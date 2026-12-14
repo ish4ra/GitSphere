@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/BorisGautier"><img src="https://avatars.githubusercontent.com/u/26621264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BorisGautier"><b>Boris Gautier</b></a><br><sub>&#64;BorisGautier</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">63</td>
 <td><sub>Douala,Cameroun</sub></td>
 </tr>

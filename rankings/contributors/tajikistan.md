@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
 
 </div>
 
@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/bezhan2009"><img src="https://avatars.githubusercontent.com/u/157696306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bezhan2009"><b>Karimov Bezhan</b></a><br><sub>&#64;bezhan2009 · 27 followers</sub></td>
-<td align="right"><b>733</b></td>
-<td align="right">727</td>
+<td align="right"><b>720</b></td>
+<td align="right">713</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

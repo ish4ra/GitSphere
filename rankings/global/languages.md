@@ -19,43 +19,43 @@ Every ranked repository grouped by its primary language.
 
 | # | Language | Repositories | | Combined ★ | Countries | Most-starred |
 | --: | :-- | --: | :-- | --: | --: | :-- |
-| 1 | **Python** | 3,069 | ████████ | 12M | 239 | <a href="https://github.com/donnemartin/system-design-primer">donnemartin/system-design-primer</a> |
-| 2 | **JavaScript** | 2,737 | ███████▏ | 7.5M | 237 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
-| 3 | **TypeScript** | 2,238 | █████▉ | 8.9M | 234 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
-| 4 | **PHP** | 1,009 | ██▋ | 1.1M | 207 | <a href="https://github.com/danielmiessler/SecLists">danielmiessler/SecLists</a> |
-| 5 | **HTML** | 960 | ██▌ | 1.1M | 230 | <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
-| 6 | **Java** | 894 | ██▍ | 2.2M | 210 | <a href="https://github.com/NationalSecurityAgency/ghidra">NationalSecurityAgency/ghidra</a> |
-| 7 | **Go** | 809 | ██▏ | 3.5M | 186 | <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
-| 8 | **C#** | 763 | ██ | 1.2M | 190 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
-| 9 | **C++** | 708 | █▉ | 2.1M | 191 | <a href="https://github.com/electron/electron">electron/electron</a> |
-| 10 | **Dart** | 593 | █▌ | 391k | 135 | <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
+| 1 | **Python** | 3,116 | ████████ | 12M | 240 | <a href="https://github.com/donnemartin/system-design-primer">donnemartin/system-design-primer</a> |
+| 2 | **JavaScript** | 2,769 | ███████▏ | 7.5M | 241 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
+| 3 | **TypeScript** | 2,244 | █████▊ | 8.9M | 234 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
+| 4 | **PHP** | 1,018 | ██▋ | 1.1M | 208 | <a href="https://github.com/danielmiessler/SecLists">danielmiessler/SecLists</a> |
+| 5 | **HTML** | 980 | ██▌ | 1.1M | 231 | <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
+| 6 | **Java** | 894 | ██▎ | 2.2M | 209 | <a href="https://github.com/NationalSecurityAgency/ghidra">NationalSecurityAgency/ghidra</a> |
+| 7 | **Go** | 805 | ██▏ | 3.5M | 186 | <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
+| 8 | **C#** | 766 | ██ | 1.2M | 189 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
+| 9 | **C++** | 707 | █▉ | 2.1M | 192 | <a href="https://github.com/electron/electron">electron/electron</a> |
+| 10 | **Dart** | 594 | █▌ | 391k | 134 | <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
 | 11 | **Shell** | 583 | █▌ | 2.0M | 200 | <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
-| 12 | **C** | 535 | █▍ | 1.7M | 172 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
-| 13 | **Rust** | 510 | █▍ | 2.8M | 165 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
-| 14 | **Kotlin** | 402 | █ | 838k | 139 | <a href="https://github.com/topjohnwu/Magisk">topjohnwu/Magisk</a> |
-| 15 | **CSS** | 386 | █ | 486k | 168 | <a href="https://github.com/Nutlope/hallmark">Nutlope/hallmark</a> |
-| 16 | **Jupyter Notebook** | 382 | █ | 1.5M | 146 | <a href="https://github.com/jackfrued/Python-100-Days">jackfrued/Python-100-Days</a> |
-| 17 | **Swift** | 335 | ▉ | 859k | 122 | <a href="https://github.com/jaywcjlove/awesome-mac">jaywcjlove/awesome-mac</a> |
-| 18 | **Ruby** | 260 | ▋ | 309k | 114 | <a href="https://github.com/mastodon/mastodon">mastodon/mastodon</a> |
-| 19 | **Lua** | 196 | ▌ | 237k | 88 | <a href="https://github.com/nagadomi/waifu2x">nagadomi/waifu2x</a> |
-| 20 | **Vue** | 159 | ▍ | 428k | 87 | <a href="https://github.com/PanJiaChen/vue-element-admin">PanJiaChen/vue-element-admin</a> |
-| 21 | **Objective-C** | 125 | ▍ | 225k | 72 | <a href="https://github.com/MustangYM/WeChatExtension-ForMac">MustangYM/WeChatExtension-ForMac</a> |
-| 22 | **R** | 72 | ▎ | 7.8k | 37 | <a href="https://github.com/thomasp85/patchwork">thomasp85/patchwork</a> |
-| 23 | **Solidity** | 64 | ▏ | 18k | 31 | <a href="https://github.com/AmazingAng/WTF-Solidity">AmazingAng/WTF-Solidity</a> |
+| 12 | **C** | 539 | █▍ | 1.7M | 174 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
+| 13 | **Rust** | 523 | █▍ | 2.8M | 167 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
+| 14 | **Kotlin** | 410 | █ | 838k | 141 | <a href="https://github.com/topjohnwu/Magisk">topjohnwu/Magisk</a> |
+| 15 | **CSS** | 401 | █ | 486k | 170 | <a href="https://github.com/Nutlope/hallmark">Nutlope/hallmark</a> |
+| 16 | **Jupyter Notebook** | 387 | █ | 1.5M | 147 | <a href="https://github.com/jackfrued/Python-100-Days">jackfrued/Python-100-Days</a> |
+| 17 | **Swift** | 341 | ▉ | 859k | 124 | <a href="https://github.com/jaywcjlove/awesome-mac">jaywcjlove/awesome-mac</a> |
+| 18 | **Ruby** | 259 | ▋ | 309k | 115 | <a href="https://github.com/mastodon/mastodon">mastodon/mastodon</a> |
+| 19 | **Lua** | 194 | ▌ | 237k | 89 | <a href="https://github.com/nagadomi/waifu2x">nagadomi/waifu2x</a> |
+| 20 | **Vue** | 157 | ▍ | 428k | 88 | <a href="https://github.com/PanJiaChen/vue-element-admin">PanJiaChen/vue-element-admin</a> |
+| 21 | **Objective-C** | 124 | ▍ | 225k | 72 | <a href="https://github.com/MustangYM/WeChatExtension-ForMac">MustangYM/WeChatExtension-ForMac</a> |
+| 22 | **R** | 71 | ▏ | 7.9k | 37 | <a href="https://github.com/thomasp85/patchwork">thomasp85/patchwork</a> |
+| 23 | **Solidity** | 68 | ▏ | 18k | 31 | <a href="https://github.com/AmazingAng/WTF-Solidity">AmazingAng/WTF-Solidity</a> |
 | 24 | **PowerShell** | 59 | ▏ | 184k | 42 | <a href="https://github.com/ChrisTitusTech/winutil">ChrisTitusTech/winutil</a> |
 | 25 | **Elixir** | 56 | ▏ | 36k | 24 | <a href="https://github.com/h4cc/awesome-elixir">h4cc/awesome-elixir</a> |
 | 26 | **TeX** | 55 | ▏ | 182k | 39 | <a href="https://github.com/exacity/deeplearningbook-chinese">exacity/deeplearningbook-chinese</a> |
 | 27 | **GDScript** | 48 | ▏ | 26k | 29 | <a href="https://github.com/Orama-Interactive/Pixelorama">Orama-Interactive/Pixelorama</a> |
-| 28 | **SCSS** | 44 | ▏ | 79k | 39 | <a href="https://github.com/IanLunn/Hover">IanLunn/Hover</a> |
-| 29 | **Dockerfile** | 42 | ▏ | 182k | 34 | <a href="https://github.com/goldbergyoni/nodebestpractices">goldbergyoni/nodebestpractices</a> |
-| 30 | **Astro** | 42 | ▏ | 91k | 33 | <a href="https://github.com/ColorlibHQ/AdminLTE">ColorlibHQ/AdminLTE</a> |
+| 28 | **Dockerfile** | 45 | ▏ | 182k | 37 | <a href="https://github.com/goldbergyoni/nodebestpractices">goldbergyoni/nodebestpractices</a> |
+| 29 | **SCSS** | 45 | ▏ | 79k | 40 | <a href="https://github.com/IanLunn/Hover">IanLunn/Hover</a> |
+| 30 | **Astro** | 43 | ▏ | 91k | 34 | <a href="https://github.com/ColorlibHQ/AdminLTE">ColorlibHQ/AdminLTE</a> |
 
-<sub>197 languages in total; the 30 most common are shown.</sub>
+<sub>196 languages in total; the 30 most common are shown.</sub>
 
 ## 🏅 Top 10 per language
 
 <details>
-<summary><b>Python</b> — 3,069 repositories · ★ 12M</summary>
+<summary><b>Python</b> — 3,116 repositories · ★ 12M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -73,7 +73,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>JavaScript</b> — 2,737 repositories · ★ 7.5M</summary>
+<summary><b>JavaScript</b> — 2,769 repositories · ★ 7.5M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -91,7 +91,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>TypeScript</b> — 2,238 repositories · ★ 8.9M</summary>
+<summary><b>TypeScript</b> — 2,244 repositories · ★ 8.9M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -109,7 +109,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>PHP</b> — 1,009 repositories · ★ 1.1M</summary>
+<summary><b>PHP</b> — 1,018 repositories · ★ 1.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -127,7 +127,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>HTML</b> — 960 repositories · ★ 1.1M</summary>
+<summary><b>HTML</b> — 980 repositories · ★ 1.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -163,7 +163,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Go</b> — 809 repositories · ★ 3.5M</summary>
+<summary><b>Go</b> — 805 repositories · ★ 3.5M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -181,7 +181,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>C#</b> — 763 repositories · ★ 1.2M</summary>
+<summary><b>C#</b> — 766 repositories · ★ 1.2M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -199,7 +199,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>C++</b> — 708 repositories · ★ 2.1M</summary>
+<summary><b>C++</b> — 707 repositories · ★ 2.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -217,7 +217,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Dart</b> — 593 repositories · ★ 391k</summary>
+<summary><b>Dart</b> — 594 repositories · ★ 391k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -253,7 +253,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>C</b> — 535 repositories · ★ 1.7M</summary>
+<summary><b>C</b> — 539 repositories · ★ 1.7M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -271,7 +271,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Rust</b> — 510 repositories · ★ 2.8M</summary>
+<summary><b>Rust</b> — 523 repositories · ★ 2.8M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -289,7 +289,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Kotlin</b> — 402 repositories · ★ 838k</summary>
+<summary><b>Kotlin</b> — 410 repositories · ★ 838k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -307,7 +307,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>CSS</b> — 386 repositories · ★ 486k</summary>
+<summary><b>CSS</b> — 401 repositories · ★ 486k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -325,7 +325,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Jupyter Notebook</b> — 382 repositories · ★ 1.5M</summary>
+<summary><b>Jupyter Notebook</b> — 387 repositories · ★ 1.5M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -343,7 +343,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Swift</b> — 335 repositories · ★ 859k</summary>
+<summary><b>Swift</b> — 341 repositories · ★ 859k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -361,7 +361,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Ruby</b> — 260 repositories · ★ 309k</summary>
+<summary><b>Ruby</b> — 259 repositories · ★ 309k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -379,7 +379,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Lua</b> — 196 repositories · ★ 237k</summary>
+<summary><b>Lua</b> — 194 repositories · ★ 237k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -397,7 +397,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Vue</b> — 159 repositories · ★ 428k</summary>
+<summary><b>Vue</b> — 157 repositories · ★ 428k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |

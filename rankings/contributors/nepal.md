@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>146</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;120k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>146</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;120k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NP.json">JSON</a>
 
 </div>
 
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohanidamodar"><b>Damodar Lohani</b></a><br><sub>&#64;lohanidamodar · 2,094 followers</sub></td>
+<td><a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohanidamodar"><b>Damodar Lohani</b></a><br><sub>&#64;lohanidamodar · 2,093 followers</sub></td>
 <td align="right"><b>7,749</b></td>
 <td align="right">7,238</td>
 <td align="right">391</td>
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/Santoshkurmi"><img src="https://avatars.githubusercontent.com/u/49045680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Santoshkurmi"><b>Santosh kurmi</b></a><br><sub>&#64;Santoshkurmi · 158 followers</sub></td>
+<td><a href="https://github.com/Santoshkurmi"><img src="https://avatars.githubusercontent.com/u/49045680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Santoshkurmi"><b>Santosh kurmi</b></a><br><sub>&#64;Santoshkurmi · 162 followers</sub></td>
 <td align="right"><b>1,076</b></td>
 <td align="right">1,026</td>
 <td align="right">19</td>
@@ -378,7 +378,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/erluxman"><img src="https://avatars.githubusercontent.com/u/6260014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erluxman"><b>Laxman Bhattarai</b></a><br><sub>&#64;erluxman · 265 followers</sub></td>
-<td align="right"><b>408</b></td>
+<td align="right"><b>407</b></td>
 <td align="right">376</td>
 <td align="right">19</td>
 <td align="right">0</td>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/virtualabishek"><img src="https://avatars.githubusercontent.com/u/88627841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/virtualabishek"><b>Abishek Neupane</b></a><br><sub>&#64;virtualabishek · 165 followers</sub></td>
+<td><a href="https://github.com/virtualabishek"><img src="https://avatars.githubusercontent.com/u/88627841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/virtualabishek"><b>Abishek Neupane</b></a><br><sub>&#64;virtualabishek · 164 followers</sub></td>
 <td align="right"><b>292</b></td>
 <td align="right">221</td>
 <td align="right">39</td>

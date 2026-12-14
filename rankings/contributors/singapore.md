@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/Brooooooklyn"><img src="https://avatars.githubusercontent.com/u/3468483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brooooooklyn"><b>LongYinan</b></a><br><sub>&#64;Brooooooklyn · 5,140 followers</sub></td>
+<td><a href="https://github.com/Brooooooklyn"><img src="https://avatars.githubusercontent.com/u/3468483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brooooooklyn"><b>LongYinan</b></a><br><sub>&#64;Brooooooklyn · 5,139 followers</sub></td>
 <td align="right"><b>5,772</b></td>
 <td align="right">3,157</td>
 <td align="right">1,856</td>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/fuxingloh"><img src="https://avatars.githubusercontent.com/u/4266087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fuxingloh"><b>Fuxing Loh</b></a><br><sub>&#64;fuxingloh · 165 followers</sub></td>
+<td><a href="https://github.com/fuxingloh"><img src="https://avatars.githubusercontent.com/u/4266087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fuxingloh"><b>Fuxing Loh</b></a><br><sub>&#64;fuxingloh · 164 followers</sub></td>
 <td align="right"><b>1,665</b></td>
 <td align="right">1,329</td>
 <td align="right">127</td>
@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/rmdort"><img src="https://avatars.githubusercontent.com/u/118231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmdort"><b>Vinay M</b></a><br><sub>&#64;rmdort · 169 followers</sub></td>
+<td><a href="https://github.com/rmdort"><img src="https://avatars.githubusercontent.com/u/118231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmdort"><b>Vinay M</b></a><br><sub>&#64;rmdort · 168 followers</sub></td>
 <td align="right"><b>761</b></td>
 <td align="right">668</td>
 <td align="right">92</td>
@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/Wuvist"><img src="https://avatars.githubusercontent.com/u/657796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wuvist"><b>Weng Wei</b></a><br><sub>&#64;Wuvist · 172 followers</sub></td>
+<td><a href="https://github.com/Wuvist"><img src="https://avatars.githubusercontent.com/u/657796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wuvist"><b>Weng Wei</b></a><br><sub>&#64;Wuvist · 171 followers</sub></td>
 <td align="right"><b>479</b></td>
 <td align="right">456</td>
 <td align="right">4</td>
@@ -957,7 +957,7 @@
 | 121 | [thinkpoet](https://github.com/hongshibao) <sub>&#64;hongshibao</sub> | **45** | 30 | 6 | 0 | 0 |
 | 122 | [Liang](https://github.com/qbig) <sub>&#64;qbig</sub> | **45** | 29 | 9 | 0 | 0 |
 | 123 | [X.K. YANG](https://github.com/yanggis) <sub>&#64;yanggis</sub> | **41** | 39 | 0 | 0 | 0 |
-| 124 | [Lien Li](https://github.com/lilien1010) <sub>&#64;lilien1010</sub> | **39** | 21 | 9 | 1 | 1 |
+| 124 | [Lien Li](https://github.com/lilien1010) <sub>&#64;lilien1010</sub> | **41** | 21 | 9 | 1 | 3 |
 | 125 | [Louis](https://github.com/GhostCatcg) <sub>&#64;GhostCatcg</sub> | **36** | 5 | 4 | 0 | 1 |
 | 126 | [minhaz](https://github.com/mebjas) <sub>&#64;mebjas</sub> | **30** | 24 | 0 | 4 | 0 |
 | 127 | [Xiangtai Li](https://github.com/lxtGH) <sub>&#64;lxtGH</sub> | **29** | 19 | 3 | 0 | 1 |

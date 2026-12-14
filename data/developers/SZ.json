@@ -146,8 +146,8 @@
   {"rank":137,"id":"U_kgDOC_fr5A","login":"Sandilem10","name":null,"url":"https://github.com/Sandilem10","avatarUrl":"https://avatars.githubusercontent.com/u/200797156?s=80&v=4","followers":0,"publicRepos":23,"location":"Mbabane, Eswatini","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":138,"id":"MDQ6VXNlcjU0MjI5NTQz","login":"Machawe","name":"Mbuso Machawe Shongwe","url":"https://github.com/Machawe","avatarUrl":"https://avatars.githubusercontent.com/u/54229543?s=80&v=4","followers":0,"publicRepos":22,"location":"Eswatini","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":139,"id":"U_kgDODfbPpQ","login":"khayalethu-code","name":"Khayalethu Welcome Myeni","url":"https://github.com/khayalethu-code","avatarUrl":"https://avatars.githubusercontent.com/u/234278821?s=80&v=4","followers":0,"publicRepos":21,"location":"Swaziland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
-  {"rank":140,"id":"MDQ6VXNlcjE2MjE1NTEy","login":"mkhiwa","name":"Ricardo","url":"https://github.com/mkhiwa","avatarUrl":"https://avatars.githubusercontent.com/u/16215512?s=80&v=4","followers":0,"publicRepos":16,"location":"Swaziland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
-  {"rank":141,"id":"U_kgDOB-BRKg","login":"Sizasutfu","name":"Siza Mndzawe","url":"https://github.com/Sizasutfu","avatarUrl":"https://avatars.githubusercontent.com/u/132141354?s=80&v=4","followers":0,"publicRepos":16,"location":"eswatini","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":140,"id":"U_kgDOB-BRKg","login":"Sizasutfu","name":"Siza Mndzawe","url":"https://github.com/Sizasutfu","avatarUrl":"https://avatars.githubusercontent.com/u/132141354?s=80&v=4","followers":0,"publicRepos":17,"location":"eswatini","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
+  {"rank":141,"id":"MDQ6VXNlcjE2MjE1NTEy","login":"mkhiwa","name":"Ricardo","url":"https://github.com/mkhiwa","avatarUrl":"https://avatars.githubusercontent.com/u/16215512?s=80&v=4","followers":0,"publicRepos":16,"location":"Swaziland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":142,"id":"U_kgDOCRYJiA","login":"minenhledlamini12","name":"Temalangeni Minenhle Dlamini","url":"https://github.com/minenhledlamini12","avatarUrl":"https://avatars.githubusercontent.com/u/152439176?s=80&v=4","followers":0,"publicRepos":15,"location":"Manzini","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
   {"rank":143,"id":"MDQ6VXNlcjQyMzM3MDk0","login":"celothusi","name":"Celumusa Thusi","url":"https://github.com/celothusi","avatarUrl":"https://avatars.githubusercontent.com/u/42337094?s=80&v=4","followers":0,"publicRepos":13,"location":"Eswatini","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":144,"id":"U_kgDOB-qvUw","login":"DavidHECHENG","name":"HE CHENG","url":"https://github.com/DavidHECHENG","avatarUrl":"https://avatars.githubusercontent.com/u/132820819?s=80&v=4","followers":0,"publicRepos":13,"location":"Eswatini","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -373,8 +373,8 @@
   {"rank":364,"id":"U_kgDOCKvq-w","login":"vuyoo-sojama95","name":"VuyoL2 Mngomezulu","url":"https://github.com/vuyoo-sojama95","avatarUrl":"https://avatars.githubusercontent.com/u/145484539?s=80&v=4","followers":0,"publicRepos":0,"location":"1st Floor Riverstone Mall, Manzini Eswatini","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":365,"id":"U_kgDOEDZY0w","login":"ziyanda000tsabedze-a11y","name":"Ziyanda Tsabedze","url":"https://github.com/ziyanda000tsabedze-a11y","avatarUrl":"https://avatars.githubusercontent.com/u/271997139?s=80&v=4","followers":0,"publicRepos":0,"location":"Eswatini","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "73c990ccb3836af8",
-"updatedAt": "2026-12-14T04:04:14.373Z",
+"contentHash": "7550f6e042ad77cc",
+"updatedAt": "2026-12-14T04:49:30.392Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-14T04:04:14.373Z"
+"generatedAt": "2026-12-14T04:49:30.392Z"
 }

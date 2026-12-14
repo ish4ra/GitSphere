@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>150</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;171k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>150</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;171k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RO.json">JSON</a>
 
 </div>
 
@@ -603,9 +603,9 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/serbanghita"><img src="https://avatars.githubusercontent.com/u/1106849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serbanghita"><b>Serban Ghita</b></a><br><sub>&#64;serbanghita · 326 followers</sub></td>
-<td align="right"><b>372</b></td>
-<td align="right">320</td>
-<td align="right">32</td>
+<td align="right"><b>387</b></td>
+<td align="right">331</td>
+<td align="right">36</td>
 <td align="right">2</td>
 <td align="right">10</td>
 </tr>
@@ -946,9 +946,9 @@
 | 110 | [Cristian Bote](https://github.com/cristianbote) <sub>&#64;cristianbote</sub> | **48** | 35 | 10 | 2 | 1 |
 | 111 | [Maria Sfiraiala](https://github.com/mariasfiraiala) <sub>&#64;mariasfiraiala</sub> | **48** | 25 | 9 | 7 | 1 |
 | 112 | [Vlad Babii](https://github.com/vladbabii) <sub>&#64;vladbabii</sub> | **39** | 36 | 0 | 0 | 0 |
-| 113 | [Aringold](https://github.com/AringoldX) <sub>&#64;AringoldX</sub> | **35** | 34 | 0 | 0 | 0 |
-| 114 | [Darie-Dragoș Mitoiu](https://github.com/dmitoiu) <sub>&#64;dmitoiu</sub> | **35** | 34 | 0 | 0 | 0 |
-| 115 | [Daniel Atitienei](https://github.com/daniatitienei) <sub>&#64;daniatitienei</sub> | **35** | 34 | 0 | 0 | 0 |
+| 113 | [Darie-Dragoș Mitoiu](https://github.com/dmitoiu) <sub>&#64;dmitoiu</sub> | **35** | 34 | 0 | 0 | 0 |
+| 114 | [Daniel Atitienei](https://github.com/daniatitienei) <sub>&#64;daniatitienei</sub> | **35** | 34 | 0 | 0 | 0 |
+| 115 | [Aringold](https://github.com/AringoldX) <sub>&#64;AringoldX</sub> | **34** | 33 | 0 | 0 | 0 |
 | 116 | [vstamate](https://github.com/vstamate) <sub>&#64;vstamate</sub> | **34** | 28 | 2 | 0 | 1 |
 | 117 | [Mihail Feraru](https://github.com/JustBeYou) <sub>&#64;JustBeYou</sub> | **33** | 32 | 0 | 0 | 0 |
 | 118 | [Ionuț Bara](https://github.com/ionuttbara) <sub>&#64;ionuttbara</sub> | **31** | 5 | 0 | 2 | 6 |

@@ -125,6 +125,15 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/tchiinhemba"><img src="https://avatars.githubusercontent.com/u/46297161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchiinhemba"><b>Eládio Tchiinhemba</b></a><br><sub>&#64;tchiinhemba · 181 followers</sub></td>
+<td align="right"><b>246</b></td>
+<td align="right">233</td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/joeln356"><img src="https://avatars.githubusercontent.com/u/217451241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joeln356"><b>Joel</b></a><br><sub>&#64;joeln356 · 79 followers</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">192</td>
@@ -133,7 +142,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Silvano-Paulino"><img src="https://avatars.githubusercontent.com/u/108142022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Silvano-Paulino"><b>Silvano Paulino</b></a><br><sub>&#64;Silvano-Paulino · 70 followers</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">200</td>
@@ -142,20 +151,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/PedroMakengo"><img src="https://avatars.githubusercontent.com/u/61626420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PedroMakengo"><b>Pedro Makengo</b></a><br><sub>&#64;PedroMakengo · 89 followers</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">185</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/tchiinhemba"><img src="https://avatars.githubusercontent.com/u/46297161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchiinhemba"><b>Eládio Tchiinhemba</b></a><br><sub>&#64;tchiinhemba · 181 followers</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">185</td>
-<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Mario-Coxe"><img src="https://avatars.githubusercontent.com/u/94186890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mario-Coxe"><b>Mário Coxe</b></a><br><sub>&#64;Mario-Coxe · 51 followers</sub></td>
+<td><a href="https://github.com/Mario-Coxe"><img src="https://avatars.githubusercontent.com/u/94186890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mario-Coxe"><b>Mário Coxe</b></a><br><sub>&#64;Mario-Coxe · 50 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">43</td>
 <td align="right">0</td>
@@ -476,7 +476,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/nicolaujoao1"><img src="https://avatars.githubusercontent.com/u/86793507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicolaujoao1"><b>Ilola Nicolau João</b></a><br><sub>&#64;nicolaujoao1 · 65 followers</sub></td>
+<td><a href="https://github.com/nicolaujoao1"><img src="https://avatars.githubusercontent.com/u/86793507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicolaujoao1"><b>Ilola Nicolau João</b></a><br><sub>&#64;nicolaujoao1 · 64 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">18</td>
 <td align="right">1</td>

@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <b>🌍 Europe</b> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./europe.md#-top-repositories-in-europe">⭐<br><sub>Repositories</sub><br><sub>5,195 ranked · 52 countries</sub></a> | <a href="./europe.md#-top-developers-in-europe">👥<br><sub>Developers</sub><br><sub>40,758 ranked · 52 countries</sub></a> | <a href="./europe.md#-top-contributors-in-europe">🔥<br><sub>Contributors</sub><br><sub>6,560 ranked · 52 countries</sub></a> |
+| <a href="./europe.md#-top-repositories-in-europe">⭐<br><sub>Repositories</sub><br><sub>5,195 ranked · 52 countries</sub></a> | <a href="./europe.md#-top-developers-in-europe">👥<br><sub>Developers</sub><br><sub>40,776 ranked · 52 countries</sub></a> | <a href="./europe.md#-top-contributors-in-europe">🔥<br><sub>Contributors</sub><br><sub>6,559 ranked · 52 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -83,11 +83,11 @@ Every country of Europe side by side. Select a count to open that ranking; the d
 | 🇮🇸 <a href="../iceland.md">Iceland</a> | 🟢 <a href="../iceland.md">100</a> | 161k | 🟡 <a href="../developers/iceland.md">1,000</a> | 🟡 <a href="../contributors/iceland.md">131</a> |
 | 🇱🇹 <a href="../lithuania.md">Lithuania</a> | 🟢 <a href="../lithuania.md">100</a> | 106k | 🟡 <a href="../developers/lithuania.md">1,000</a> | 🟡 <a href="../contributors/lithuania.md">106</a> |
 | 🇮🇲 <a href="../isle-of-man.md">Isle of Man</a> | 🟡 <a href="../isle-of-man.md">100</a> | 30k | 🟡 <a href="../developers/isle-of-man.md">362</a> | 🟡 <a href="../contributors/isle-of-man.md">95</a> |
-| 🇯🇪 <a href="../jersey.md">Jersey</a> | 🟡 <a href="../jersey.md">100</a> | 5.3k | 🟡 <a href="../developers/jersey.md">105</a> | 🟡 <a href="../contributors/jersey.md">23</a> |
+| 🇯🇪 <a href="../jersey.md">Jersey</a> | 🟡 <a href="../jersey.md">100</a> | 6.1k | 🟡 <a href="../developers/jersey.md">118</a> | 🟡 <a href="../contributors/jersey.md">23</a> |
 | 🇬🇬 <a href="../guernsey.md">Guernsey</a> | 🟡 <a href="../guernsey.md">100</a> | 3.2k | 🟢 <a href="../developers/guernsey.md">149</a> | 🟢 <a href="../contributors/guernsey.md">50</a> |
 | 🇦🇽 <a href="../aland-islands.md">Åland Islands</a> | 🟡 <a href="../aland-islands.md">100</a> | 2.7k | 🟡 <a href="../developers/aland-islands.md">136</a> | 🟡 <a href="../contributors/aland-islands.md">56</a> |
 | 🇸🇯 <a href="../svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> | 🟡 <a href="../svalbard-jan-mayen.md">100</a> | 1.6k | 🟢 <a href="../developers/svalbard-jan-mayen.md">61</a> | 🟢 <a href="../contributors/svalbard-jan-mayen.md">27</a> |
-| 🇫🇴 <a href="../faroe-islands.md">Faroe Islands</a> | 🟡 <a href="../faroe-islands.md">100</a> | 964 | 🟡 <a href="../developers/faroe-islands.md">133</a> | 🟡 <a href="../contributors/faroe-islands.md">55</a> |
+| 🇫🇴 <a href="../faroe-islands.md">Faroe Islands</a> | 🟡 <a href="../faroe-islands.md">100</a> | 993 | 🟡 <a href="../developers/faroe-islands.md">133</a> | 🟡 <a href="../contributors/faroe-islands.md">55</a> |
 
 ### Western Europe
 
@@ -114,7 +114,7 @@ Every country of Europe side by side. Select a count to open that ranking; the d
 | 🇸🇮 <a href="../slovenia.md">Slovenia</a> | 🟢 <a href="../slovenia.md">100</a> | 209k | 🟡 <a href="../developers/slovenia.md">1,000</a> | 🟡 <a href="../contributors/slovenia.md">119</a> |
 | 🇭🇷 <a href="../croatia.md">Croatia</a> | 🟢 <a href="../croatia.md">100</a> | 191k | 🟡 <a href="../developers/croatia.md">1,000</a> | 🟡 <a href="../contributors/croatia.md">152</a> |
 | 🇲🇹 <a href="../malta.md">Malta</a> | 🟢 <a href="../malta.md">100</a> | 169k | 🟡 <a href="../developers/malta.md">929</a> | 🟡 <a href="../contributors/malta.md">114</a> |
-| 🇷🇸 <a href="../serbia.md">Serbia</a> | 🟢 <a href="../serbia.md">100</a> | 164k | 🟡 <a href="../developers/serbia.md">445</a> | 🟡 <a href="../contributors/serbia.md">142</a> |
+| 🇷🇸 <a href="../serbia.md">Serbia</a> | 🟢 <a href="../serbia.md">100</a> | 164k | 🟡 <a href="../developers/serbia.md">448</a> | 🟡 <a href="../contributors/serbia.md">142</a> |
 | 🇧🇦 <a href="../bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> | 🟢 <a href="../bosnia-herzegovina.md">100</a> | 60k | 🟡 <a href="../developers/bosnia-herzegovina.md">993</a> | 🟡 <a href="../contributors/bosnia-herzegovina.md">146</a> |
 | 🇲🇪 <a href="../montenegro.md">Montenegro</a> | 🟡 <a href="../montenegro.md">100</a> | 29k | 🟡 <a href="../developers/montenegro.md">685</a> | 🟡 <a href="../contributors/montenegro.md">129</a> |
 | 🇲🇰 <a href="../north-macedonia.md">North Macedonia</a> | 🟡 <a href="../north-macedonia.md">100</a> | 28k | 🟡 <a href="../developers/north-macedonia.md">950</a> | 🟡 <a href="../contributors/north-macedonia.md">121</a> |
@@ -122,7 +122,7 @@ Every country of Europe side by side. Select a count to open that ranking; the d
 | 🇦🇩 <a href="../andorra.md">Andorra</a> | 🟡 <a href="../andorra.md">100</a> | 20k | 🟢 <a href="../developers/andorra.md">500</a> | 🟡 <a href="../contributors/andorra.md">124</a> |
 | 🇬🇮 <a href="../gibraltar.md">Gibraltar</a> | 🟡 <a href="../gibraltar.md">100</a> | 11k | 🟢 <a href="../developers/gibraltar.md">272</a> | 🟡 <a href="../contributors/gibraltar.md">64</a> |
 | 🇽🇰 <a href="../kosovo.md">Kosovo</a> | 🟡 <a href="../kosovo.md">100</a> | 7.2k | 🟡 <a href="../developers/kosovo.md">716</a> | 🟡 <a href="../contributors/kosovo.md">126</a> |
-| 🇸🇲 <a href="../san-marino.md">San Marino</a> | 🟡 <a href="../san-marino.md">100</a> | 983 | 🟢 <a href="../developers/san-marino.md">129</a> | 🟢 <a href="../contributors/san-marino.md">58</a> |
+| 🇸🇲 <a href="../san-marino.md">San Marino</a> | 🟡 <a href="../san-marino.md">100</a> | 1.0k | 🟢 <a href="../developers/san-marino.md">129</a> | 🟢 <a href="../contributors/san-marino.md">58</a> |
 | 🇻🇦 <a href="../vatican-city.md">Vatican City</a> | 🟡 <a href="../vatican-city.md">95</a> | 385 | 🟢 <a href="../developers/vatican-city.md">100</a> | 🟢 <a href="../contributors/vatican-city.md">42</a> |
 
 ### Eastern Europe
@@ -137,8 +137,8 @@ Every country of Europe side by side. Select a count to open that ranking; the d
 | 🇧🇬 <a href="../bulgaria.md">Bulgaria</a> | 🟢 <a href="../bulgaria.md">100</a> | 251k | 🟡 <a href="../developers/bulgaria.md">1,000</a> | 🟡 <a href="../contributors/bulgaria.md">168</a> |
 | 🇭🇺 <a href="../hungary.md">Hungary</a> | 🟢 <a href="../hungary.md">100</a> | 184k | 🟡 <a href="../developers/hungary.md">1,000</a> | 🟡 <a href="../contributors/hungary.md">156</a> |
 | 🇧🇾 <a href="../belarus.md">Belarus</a> | 🟢 <a href="../belarus.md">100</a> | 135k | 🟡 <a href="../developers/belarus.md">1,000</a> | 🟡 <a href="../contributors/belarus.md">88</a> |
-| 🇸🇰 <a href="../slovakia.md">Slovakia</a> | 🟢 <a href="../slovakia.md">100</a> | 113k | 🟡 <a href="../developers/slovakia.md">1,000</a> | 🟡 <a href="../contributors/slovakia.md">127</a> |
-| 🇲🇩 <a href="../moldova.md">Moldova</a> | 🟢 <a href="../moldova.md">100</a> | 40k | 🟡 <a href="../developers/moldova.md">430</a> | 🟡 <a href="../contributors/moldova.md">116</a> |
+| 🇸🇰 <a href="../slovakia.md">Slovakia</a> | 🟢 <a href="../slovakia.md">100</a> | 113k | 🟡 <a href="../developers/slovakia.md">1,000</a> | 🟡 <a href="../contributors/slovakia.md">126</a> |
+| 🇲🇩 <a href="../moldova.md">Moldova</a> | 🟢 <a href="../moldova.md">100</a> | 40k | 🟡 <a href="../developers/moldova.md">432</a> | 🟡 <a href="../contributors/moldova.md">116</a> |
 
 
 ---

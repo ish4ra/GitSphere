@@ -5,7 +5,7 @@
 "country": {"code":"KY","name":"Cayman Islands","slug":"cayman-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":19,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":122,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":25,"terms":67,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":19,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":122,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":28,"terms":67,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5Njc2NzIwNg==","name":"web","nameWithOwner":"gitcoinco/web","url":"https://github.com/gitcoinco/web","description":"Grow Open Source","stars":1822,"forks":771,"primaryLanguage":"JavaScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-07-10T10:53:45Z","pushedAt":"2024-08-09T22:35:57Z","archived":false,"owner":{"login":"gitcoinco","name":"Gitcoin","type":"Organization","url":"https://github.com/gitcoinco","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOSVFaHw","name":"deeptide","nameWithOwner":"paean-ai/deeptide","url":"https://github.com/paean-ai/deeptide","description":"Built by DeepSeek, for DeepSeek — a Swift-native macOS coding agent","stars":1112,"forks":142,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-05-05T16:40:06Z","pushedAt":"2026-08-22T08:56:10Z","archived":false,"owner":{"login":"paean-ai","name":"Paean","type":"Organization","url":"https://github.com/paean-ai","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOGGw9-Q","name":"xxchain","nameWithOwner":"xxfoundation/xxchain","url":"https://github.com/xxfoundation/xxchain","description":"xx network Substrate based blockchain node","stars":19,"forks":12,"primaryLanguage":"Rust","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-09-23T21:21:16Z","pushedAt":"2026-10-11T18:50:53Z","archived":false,"owner":{"login":"xxfoundation","name":"xx network foundation","type":"Organization","url":"https://github.com/xxfoundation","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOHKDQmw","name":"grant-hub","nameWithOwner":"gitcoinco/grant-hub","url":"https://github.com/gitcoinco/grant-hub","description":null,"stars":19,"forks":8,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2022-04-11T08:57:00Z","pushedAt":"2023-02-06T15:01:38Z","archived":true,"owner":{"login":"gitcoinco","name":"Gitcoin","type":"Organization","url":"https://github.com/gitcoinco","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "10ebcda1c75a2e24",
-"updatedAt": "2026-12-14T04:04:14.373Z",
+"contentHash": "0dfdfc28c044d2d4",
+"updatedAt": "2026-12-14T04:49:30.392Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-14T04:04:14.373Z"
+"generatedAt": "2026-12-14T04:49:30.392Z"
 }

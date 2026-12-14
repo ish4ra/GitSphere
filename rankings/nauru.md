@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 13</sub> | <a href="./developers/nauru.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/nauru.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 39</sub> | <a href="./developers/nauru.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/nauru.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>39</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;22 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NR.json">JSON</a>
 
 </div>
 
@@ -31,83 +31,265 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/bower-richmarker"><b>Melonbwead/bower-richmarker</b></a><br><sub>Bower package for Google Map Utility Library richmarker</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><img src="https://github.com/nauru-jp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nauru-jp/nauru"><b>nauru-jp/nauru</b></a><br><sub>Nauru Japan Official Website</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
+<td align="right">4</td>
 <td><img src="https://github.com/ensonfun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ensonfun/ensonfun.github.io"><b>ensonfun/ensonfun.github.io</b></a><br><sub>Summarizing top 10 news and top 2 comments of each article from Hacker News every day using GPT-3.5.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><img src="https://github.com/nutsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nutsi/rust-mysql"><b>nutsi/rust-mysql</b></a><br><sub>mysql binding for rust language</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/stream-protect"><b>Melonbwead/stream-protect</b></a><br><sub>✨Atom Plugin for streaming ✨</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/taste-like-purple-theme"><b>Melonbwead/taste-like-purple-theme</b></a><br><sub>Color Theme: Taste like purple</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/bower-jquery.simulate"><b>Melonbwead/bower-jquery.simulate</b></a><br><sub>Bower package for jquery.simulate library</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/01LuckyStrike10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01LuckyStrike10/overtone"><b>01LuckyStrike10/overtone</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">10</td>
 <td><img src="https://github.com/AquaBera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AquaBera/aquabera-assets"><b>AquaBera/aquabera-assets</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">11</td>
 <td><img src="https://github.com/bonifacyfirefly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bonifacyfirefly/bonifacyfirefly"><b>bonifacyfirefly/bonifacyfirefly</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">12</td>
 <td><img src="https://github.com/I3lackExo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/I3lackExo/edge-chat"><b>I3lackExo/edge-chat</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">13</td>
 <td><img src="https://github.com/ktpnn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktpnn/re"><b>ktpnn/re</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">14</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/.dotfiles_arch"><b>Melonbwead/.dotfiles&#95;arch</b></a><br><sub>me dotfiles for arch setup</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/bower-geolocationmarker"><b>Melonbwead/bower-geolocationmarker</b></a><br><sub>working Bower package for Google Map Utility Library (GeoLocationMarker)</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/Deal-exports"><b>Melonbwead/Deal-exports</b></a><br><sub>Building on the Affinity Deals repo to allow for different types of deal exports</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/github-doodle"><b>Melonbwead/github-doodle</b></a><br><sub>my commit history doodle~</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/how-to-map-json-object"><b>Melonbwead/how-to-map-json-object</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/impact-workshop"><b>Melonbwead/impact-workshop</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/impactJS-coffee"><b>Melonbwead/impactJS-coffee</b></a><br><sub>impactJS-coffee</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/lets-chit-chat"><b>Melonbwead/lets-chit-chat</b></a><br><sub>chitchat</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/mc-backups"><b>Melonbwead/mc-backups</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/Melonbwead.github.io"><b>Melonbwead/Melonbwead.github.io</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Astro</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/my-atom"><b>Melonbwead/my-atom</b></a><br><sub>atom config</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>CoffeeScript</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/nomnomchatwidget"><b>Melonbwead/nomnomchatwidget</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/phaser-snake-game"><b>Melonbwead/phaser-snake-game</b></a><br><sub>Snake Game in Phaser</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/platformer"><b>Melonbwead/platformer</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/purple-unicorns-syntax"><b>Melonbwead/purple-unicorns-syntax</b></a><br><sub>atom editor syntax theme</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/reactjs-app-boilerplate"><b>Melonbwead/reactjs-app-boilerplate</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/schedule-power"><b>Melonbwead/schedule-power</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/Student-Technical-Task"><b>Melonbwead/Student-Technical-Task</b></a><br><sub>So they gave the students a technical task to build a lottery generator, how cliché~! Let&#39;s build something they will r…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/test-repo"><b>Melonbwead/test-repo</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/weird-bug-with-jsx"><b>Melonbwead/weird-bug-with-jsx</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/youtube-download-app"><b>Melonbwead/youtube-download-app</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/zmk-config-corne-nice-nano-v2"><b>Melonbwead/zmk-config-corne-nice-nano-v2</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/poxmetologdwarf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poxmetologdwarf/poxmetologdwarf"><b>poxmetologdwarf/poxmetologdwarf</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">37</td>
 <td><img src="https://github.com/rabbitwolfder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rabbitwolfder/rabbitwolfder"><b>rabbitwolfder/rabbitwolfder</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">38</td>
 <td><img src="https://github.com/SatiaLee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SatiaLee/Soundness"><b>SatiaLee/Soundness</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">39</td>
 <td><img src="https://github.com/therealsocke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/therealsocke/power-assert"><b>therealsocke/power-assert</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -119,15 +301,19 @@
 ## 🧩 By language
 
 <details>
-<summary><b>5 languages</b> — led by No language detected (7 repositories)</summary>
+<summary><b>9 languages</b> — led by No language detected (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 7 | ████████ | 0 | #5 <a href="https://github.com/01LuckyStrike10/overtone">01LuckyStrike10/overtone</a> |
-| HTML | 3 | ███▍ | 4 | #2 <a href="https://github.com/nauru-jp/nauru">nauru-jp/nauru</a> |
-| Shell | 1 | █▏ | 11 | #1 <a href="https://github.com/Melonbwead/lucky-zsh-theme">Melonbwead/lucky-zsh-theme</a> |
-| Rust | 1 | █▏ | 1 | #4 <a href="https://github.com/nutsi/rust-mysql">nutsi/rust-mysql</a> |
-| CSS | 1 | █▏ | 0 | #9 <a href="https://github.com/ktpnn/re">ktpnn/re</a> |
+| No language detected | 17 | ████████ | 1 | #7 <a href="https://github.com/Melonbwead/taste-like-purple-theme">Melonbwead/taste-like-purple-theme</a> |
+| JavaScript | 9 | ████▎ | 5 | #2 <a href="https://github.com/Melonbwead/bower-richmarker">Melonbwead/bower-richmarker</a> |
+| HTML | 4 | █▉ | 4 | #3 <a href="https://github.com/nauru-jp/nauru">nauru-jp/nauru</a> |
+| Shell | 3 | █▍ | 11 | #1 <a href="https://github.com/Melonbwead/lucky-zsh-theme">Melonbwead/lucky-zsh-theme</a> |
+| CSS | 2 | █ | 0 | #13 <a href="https://github.com/ktpnn/re">ktpnn/re</a> |
+| Rust | 1 | ▌ | 1 | #5 <a href="https://github.com/nutsi/rust-mysql">nutsi/rust-mysql</a> |
+| Astro | 1 | ▌ | 0 | #23 <a href="https://github.com/Melonbwead/Melonbwead.github.io">Melonbwead/Melonbwead.github.io</a> |
+| CoffeeScript | 1 | ▌ | 0 | #24 <a href="https://github.com/Melonbwead/my-atom">Melonbwead/my-atom</a> |
+| Ruby | 1 | ▌ | 0 | #33 <a href="https://github.com/Melonbwead/weird-bug-with-jsx">Melonbwead/weird-bug-with-jsx</a> |
 
 </details>
 
@@ -136,8 +322,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 13 attributed candidates are tracked.
-- 16 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 39 attributed candidates are tracked.
+- 15 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

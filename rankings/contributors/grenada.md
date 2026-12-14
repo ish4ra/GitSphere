@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/fgcoca"><img src="https://avatars.githubusercontent.com/u/20954142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fgcoca"><b>Federico Coca</b></a><br><sub>&#64;fgcoca · 70 followers</sub></td>
+<td><a href="https://github.com/fgcoca"><img src="https://avatars.githubusercontent.com/u/20954142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fgcoca"><b>Federico Coca</b></a><br><sub>&#64;fgcoca · 69 followers</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">155</td>
 <td align="right">0</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/teradorad"><img src="https://avatars.githubusercontent.com/u/138619140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teradorad"><b>Lord</b></a><br><sub>&#64;teradorad · 164 followers</sub></td>
+<td><a href="https://github.com/teradorad"><img src="https://avatars.githubusercontent.com/u/138619140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teradorad"><b>Lord</b></a><br><sub>&#64;teradorad · 163 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td align="right">0</td>

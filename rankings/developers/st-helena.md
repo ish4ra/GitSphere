@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../st-helena.md">⭐<br><sub>Repositories</sub><br><sub>🟡 44</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 37</sub> | <a href="../contributors/st-helena.md">🔥<br><sub>Contributors</sub><br><sub>🟡 13</sub></a> |
+| <a href="../st-helena.md">⭐<br><sub>Repositories</sub><br><sub>🟡 62</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 37</sub> | <a href="../contributors/st-helena.md">🔥<br><sub>Contributors</sub><br><sub>🟡 13</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

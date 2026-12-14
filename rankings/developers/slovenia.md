@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><a href="https://github.com/refaktor"><img src="https://avatars.githubusercontent.com/u/1375005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/refaktor"><b>Refaktor</b></a><br><sub>&#64;refaktor</sub></td>
 <td align="right"><b>164</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/lynxlynxlynx"><img src="https://avatars.githubusercontent.com/u/121515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lynxlynxlynx"><b>Jaka Kranjc</b></a><br><sub>&#64;lynxlynxlynx</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">45</td>
-<td><sub>Ljubljana</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/inejc"><img src="https://avatars.githubusercontent.com/u/3806837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inejc"><b>Nejc Ilenic</b></a><br><sub>&#64;inejc</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">42</td>
 <td><sub>Slovenia</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/lynxlynxlynx"><img src="https://avatars.githubusercontent.com/u/121515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lynxlynxlynx"><b>Jaka Kranjc</b></a><br><sub>&#64;lynxlynxlynx</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">45</td>
+<td><sub>Ljubljana</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

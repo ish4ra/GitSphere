@@ -577,150 +577,150 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/mrstev3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrstev3n/balise-skills"><b>mrstev3n/balise-skills</b></a><br><sub>Catalogue francophone de skills portables pour Claude Code, Codex, Cursor, le Figma Agent et Figma Make, fondé sur le s…</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/mrstev3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrstev3n/figma-widgets-on-github"><b>mrstev3n/figma-widgets-on-github</b></a><br><sub>A list of Figma widgets and related resources that have been shared on Github.</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/flutter-web-samples"><b>JideGuru/flutter-web-samples</b></a><br><sub>Flutter Web Samples</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/lbgm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lbgm/otp-widget-vue"><b>lbgm/otp-widget-vue</b></a><br><sub>OTP code input widget for Vue</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
+<td><img src="https://github.com/stangandaho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stangandaho/declas"><b>stangandaho/declas</b></a><br><sub>Species detection and classification software designed to handle efficiently camera trap data.</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/quantsphere-terminal"><b>GeneralTradingSarl/quantsphere-terminal</b></a><br><sub>Institutional-grade quantitative finance terminal: C++20 engine + Python. Options pricing (Black-Scholes, Heston, Merto…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/issotina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/issotina/mns"><b>issotina/mns</b></a><br><sub>Dgram Server to query phone number information (carrier) over DNS protocol</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>Zig</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/NemesisX1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NemesisX1/NemesisX1"><b>NemesisX1/NemesisX1</b></a><br><sub>Me in a nutshell</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
+<td><img src="https://github.com/ludndev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ludndev/tool-backup-emails"><b>ludndev/tool-backup-emails</b></a><br><sub>Automate your email backups effortlessly</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/devalade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devalade/shango-deploy"><b>devalade/shango-deploy</b></a><br><sub>📦 Shango Deploy &#124; Modern deployment automation tool that simplifies deploying web applications with zero configuration…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/lbgm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lbgm/tiny-dialog"><b>lbgm/tiny-dialog</b></a><br><sub>Tiny Javascript dialog box made with TypeScript,</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/monlasan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monlasan/Saasvite"><b>monlasan/Saasvite</b></a><br><sub>Open-source multi-tenant backend app built with AdonisJS and MongoDB 🍀.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/NemesisX1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NemesisX1/moneroo-react-sdk"><b>NemesisX1/moneroo-react-sdk</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
+<td><img src="https://github.com/abrahamkoloboe27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abrahamkoloboe27/Fruits-Recognition-Training"><b>abrahamkoloboe27/Fruits-Recognition-Training</b></a><br><sub>Projet de Classification d&#39;Images de Fruits</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">1</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/NemesisX1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NemesisX1/RedditClient"><b>NemesisX1/RedditClient</b></a><br><sub>This is a simple client of Reddit built with MVVM and Provider powered by a custom OAuth2.0 login</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">95</td>
 <td><img src="https://github.com/tcisse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcisse/update-bj-number"><b>tcisse/update-bj-number</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">96</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/flappy_bird_stream"><b>JideGuru/flappy&#95;bird&#95;stream</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">97</td>
 <td><img src="https://github.com/issotina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/issotina/alert.sh"><b>issotina/alert.sh</b></a><br><sub>Desktop notification for CI pipelines</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">98</td>
 <td><img src="https://github.com/koladev32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koladev32/react-redux-test-driven-development"><b>koladev32/react-redux-test-driven-development</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">99</td>
 <td><img src="https://github.com/lbgm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lbgm/phone-input"><b>lbgm/phone-input</b></a><br><sub>An Angular phone input component module</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">100</td>
 <td><img src="https://github.com/NemesisX1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NemesisX1/FlutterChatBot"><b>NemesisX1/FlutterChatBot</b></a><br><sub>This is the source code of a chatbot built with Flutter and Dialogflow. It is able to answer a lot of questions about E…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/koladev32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koladev32/react-websocket-docker-chat-room"><b>koladev32/react-websocket-docker-chat-room</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part4"><b>GeneralTradingSarl/mql5&#95;indicators&#95;mt5&#95;part4</b></a><br><sub>Part 4/4 of an 845+ open-source MQL5 indicator collection for MetaTrader 5: technical analysis tools for forex trading.</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">4</td>
-<td>MQL5</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/NemesisX1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NemesisX1/CleanSFML"><b>NemesisX1/CleanSFML</b></a><br><sub>It is top level library based on CSFML for making easy game and ui development in C.</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">2</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/NemesisX1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NemesisX1/CutieTodo"><b>NemesisX1/CutieTodo</b></a><br><sub>A fullstack dart todo app&#39;s server built with Dart&#39;s Frog backend framework and &#64;deta free cloud hosting. This is an ex…</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/obrymec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obrymec/gitlab_home_page_clone"><b>obrymec/gitlab&#95;home&#95;page&#95;clone</b></a><br><sub>The old home page clone of GitLab website.</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,31 +728,30 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by Dart (33 repositories)</summary>
+<summary><b>20 languages</b> — led by Dart (32 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Dart | 33 | ████████ | 11k | #1 <a href="https://github.com/JideGuru/FlutterEbookApp">JideGuru/FlutterEbookApp</a> |
-| TypeScript | 22 | █████▍ | 1.8k | #5 <a href="https://github.com/onesine/react-tailwindcss-datepicker">onesine/react-tailwindcss-datepicker</a> |
-| JavaScript | 8 | ██ | 366 | #13 <a href="https://github.com/kamhix/todoist-linux">kamhix/todoist-linux</a> |
-| Python | 7 | █▊ | 243 | #23 <a href="https://github.com/5uru/Discute">5uru/Discute</a> |
+| Dart | 32 | ████████ | 11k | #1 <a href="https://github.com/JideGuru/FlutterEbookApp">JideGuru/FlutterEbookApp</a> |
+| TypeScript | 22 | █████▌ | 1.8k | #5 <a href="https://github.com/onesine/react-tailwindcss-datepicker">onesine/react-tailwindcss-datepicker</a> |
+| Python | 10 | ██▌ | 282 | #23 <a href="https://github.com/5uru/Discute">5uru/Discute</a> |
+| JavaScript | 6 | █▌ | 349 | #13 <a href="https://github.com/kamhix/todoist-linux">kamhix/todoist-linux</a> |
 | Java | 4 | █ | 235 | #18 <a href="https://github.com/JideGuru/epub_viewer">JideGuru/epub&#95;viewer</a> |
 | Vue | 4 | █ | 153 | #24 <a href="https://github.com/lbgm/vue-pro-calendar">lbgm/vue-pro-calendar</a> |
-| MQL5 | 4 | █ | 82 | #46 <a href="https://github.com/GeneralTradingSarl/expert-mt5">GeneralTradingSarl/expert-mt5</a> |
+| MQL5 | 3 | ▊ | 74 | #46 <a href="https://github.com/GeneralTradingSarl/expert-mt5">GeneralTradingSarl/expert-mt5</a> |
 | Kotlin | 3 | ▊ | 64 | #55 <a href="https://github.com/fabricethilaw/sonarnet">fabricethilaw/sonarnet</a> |
+| No language detected | 3 | ▊ | 51 | #54 <a href="https://github.com/olivsinz/made-in-benin">olivsinz/made-in-benin</a> |
+| Jupyter Notebook | 2 | ▌ | 107 | #22 <a href="https://github.com/kevindegila/data-analyst">kevindegila/data-analyst</a> |
 | HTML | 2 | ▌ | 81 | #29 <a href="https://github.com/AnalyticAce/myresumo">AnalyticAce/myresumo</a> |
-| No language detected | 2 | ▌ | 37 | #54 <a href="https://github.com/olivsinz/made-in-benin">olivsinz/made-in-benin</a> |
 | QML | 1 | ▎ | 412 | #8 <a href="https://github.com/brexis/qml-bootstrap">brexis/qml-bootstrap</a> |
-| Jupyter Notebook | 1 | ▎ | 96 | #22 <a href="https://github.com/kevindegila/data-analyst">kevindegila/data-analyst</a> |
 | PHP | 1 | ▎ | 81 | #25 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
 | Svelte | 1 | ▎ | 75 | #27 <a href="https://github.com/nazifbara/repos-timeline">nazifbara/repos-timeline</a> |
 | Go | 1 | ▎ | 29 | #49 <a href="https://github.com/koladev32/golang-wehook">koladev32/golang-wehook</a> |
 | Perl | 1 | ▎ | 25 | #53 <a href="https://github.com/underscoDe/alx-low_level_programming">underscoDe/alx-low&#95;level&#95;programming</a> |
 | MQL4 | 1 | ▎ | 24 | #56 <a href="https://github.com/GeneralTradingSarl/mql4_experts">GeneralTradingSarl/mql4&#95;experts</a> |
 | C++ | 1 | ▎ | 16 | #74 <a href="https://github.com/tawaliou/TinyDatabase_Arduino">tawaliou/TinyDatabase&#95;Arduino</a> |
-| Zig | 1 | ▎ | 13 | #83 <a href="https://github.com/issotina/mns">issotina/mns</a> |
-| Shell | 1 | ▎ | 10 | #92 <a href="https://github.com/issotina/alert.sh">issotina/alert.sh</a> |
-| C | 1 | ▎ | 8 | #98 <a href="https://github.com/NemesisX1/CleanSFML">NemesisX1/CleanSFML</a> |
+| Zig | 1 | ▎ | 13 | #86 <a href="https://github.com/issotina/mns">issotina/mns</a> |
+| Shell | 1 | ▎ | 10 | #97 <a href="https://github.com/issotina/alert.sh">issotina/alert.sh</a> |
 
 </details>
 
@@ -761,8 +760,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 8 stars; 150 attributed candidates are tracked.
-- 127 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 10 stars; 150 attributed candidates are tracked.
+- 122 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

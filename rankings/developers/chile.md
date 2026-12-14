@@ -627,37 +627,37 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/ehernandezvilla"><img src="https://avatars.githubusercontent.com/u/16871400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ehernandezvilla"><b>Eduardo Hernández Villa</b></a><br><sub>&#64;ehernandezvilla</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">72</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/wdelcant"><img src="https://avatars.githubusercontent.com/u/99770820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wdelcant"><b>Wilson Del Canto Cepeda</b></a><br><sub>&#64;wdelcant</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">74</td>
-<td><sub>Chile</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/sebastianbreguel"><img src="https://avatars.githubusercontent.com/u/62109266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastianbreguel"><b>Seba Breguel</b></a><br><sub>&#64;sebastianbreguel</sub></td>
-<td align="right"><b>163</b></td>
+<td align="right"><b>164</b></td>
 <td align="right">17</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
+<td align="right">89</td>
+<td><a href="https://github.com/wdelcant"><img src="https://avatars.githubusercontent.com/u/99770820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wdelcant"><b>Wilson Del Canto Cepeda</b></a><br><sub>&#64;wdelcant</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">74</td>
+<td><sub>Chile</sub></td>
+</tr>
+<tr>
 <td align="right">90</td>
+<td><a href="https://github.com/hcarrasc"><img src="https://avatars.githubusercontent.com/u/153291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hcarrasc"><b>Héctor Carrasco</b></a><br><sub>&#64;hcarrasc</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">39</td>
+<td><sub>Concepción, Chile</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/KrlitosForever"><img src="https://avatars.githubusercontent.com/u/7423579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrlitosForever"><b>Carlos Carrasco Varas</b></a><br><sub>&#64;KrlitosForever</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">24</td>
 <td><sub>Chile</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/hcarrasc"><img src="https://avatars.githubusercontent.com/u/153291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hcarrasc"><b>Héctor Carrasco</b></a><br><sub>&#64;hcarrasc</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">39</td>
-<td><sub>Concepción, Chile</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/vay3t"><img src="https://avatars.githubusercontent.com/u/6080369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vay3t"><b>Vay3t</b></a><br><sub>&#64;vay3t</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">30</td>
-<td><sub>Antártica</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/longemen3000"><img src="https://avatars.githubusercontent.com/u/38795484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longemen3000"><b>Andrés Riedemann</b></a><br><sub>&#64;longemen3000</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">118</td>
 <td><sub>Chile</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/vay3t"><img src="https://avatars.githubusercontent.com/u/6080369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vay3t"><b>Vay3t</b></a><br><sub>&#64;vay3t</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">30</td>
+<td><sub>Antártica</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>

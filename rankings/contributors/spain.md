@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>147</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;330k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ES.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>147</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;330k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ES.json">JSON</a>
 
 </div>
 
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/tomayac"><img src="https://avatars.githubusercontent.com/u/145676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomayac"><b>Thomas Steiner</b></a><br><sub>&#64;tomayac · 2,039 followers</sub></td>
+<td><a href="https://github.com/tomayac"><img src="https://avatars.githubusercontent.com/u/145676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomayac"><b>Thomas Steiner</b></a><br><sub>&#64;tomayac · 2,038 followers</sub></td>
 <td align="right"><b>2,456</b></td>
 <td align="right">1,816</td>
 <td align="right">319</td>
@@ -728,15 +728,6 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/juananpe"><img src="https://avatars.githubusercontent.com/u/1078305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juananpe"><b>Juanan Pereira</b></a><br><sub>&#64;juananpe · 162 followers</sub></td>
-<td align="right"><b>540</b></td>
-<td align="right">369</td>
-<td align="right">12</td>
-<td align="right">16</td>
-<td align="right">103</td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/jespino"><img src="https://avatars.githubusercontent.com/u/290303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jespino"><b>Jesús Espino</b></a><br><sub>&#64;jespino · 574 followers</sub></td>
 <td align="right"><b>526</b></td>
 <td align="right">427</td>
@@ -745,7 +736,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/macagua"><img src="https://avatars.githubusercontent.com/u/185395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macagua"><b>Leonardo J. Caballero G.</b></a><br><sub>&#64;macagua · 429 followers</sub></td>
 <td align="right"><b>522</b></td>
 <td align="right">390</td>
@@ -754,7 +745,7 @@
 <td align="right">76</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/severin-lemaignan"><img src="https://avatars.githubusercontent.com/u/385379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/severin-lemaignan"><b>Séverin Lemaignan</b></a><br><sub>&#64;severin-lemaignan · 151 followers</sub></td>
 <td align="right"><b>521</b></td>
 <td align="right">475</td>
@@ -763,13 +754,22 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/danigb"><img src="https://avatars.githubusercontent.com/u/7457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danigb"><b>danigb</b></a><br><sub>&#64;danigb · 347 followers</sub></td>
 <td align="right"><b>509</b></td>
 <td align="right">293</td>
 <td align="right">205</td>
 <td align="right">3</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/juananpe"><img src="https://avatars.githubusercontent.com/u/1078305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juananpe"><b>Juanan Pereira</b></a><br><sub>&#64;juananpe · 162 followers</sub></td>
+<td align="right"><b>504</b></td>
+<td align="right">338</td>
+<td align="right">12</td>
+<td align="right">12</td>
+<td align="right">100</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -949,7 +949,7 @@
 | 113 | [AEK](https://github.com/anicetkeric) <sub>&#64;anicetkeric</sub> | **97** | 66 | 2 | 0 | 0 |
 | 114 | [Manolo Torres](https://github.com/ualmtorres) <sub>&#64;ualmtorres</sub> | **94** | 79 | 0 | 0 | 0 |
 | 115 | [Ruslan Gonzalez](https://github.com/ruslanguns) <sub>&#64;ruslanguns</sub> | **92** | 76 | 4 | 3 | 1 |
-| 116 | [Victor Bolinches](https://github.com/vicboma1) <sub>&#64;vicboma1</sub> | **89** | 50 | 3 | 0 | 0 |
+| 116 | [Victor Bolinches](https://github.com/vicboma1) <sub>&#64;vicboma1</sub> | **90** | 50 | 3 | 0 | 0 |
 | 117 | [Raimon Grau](https://github.com/kidd) <sub>&#64;kidd</sub> | **53** | 37 | 2 | 12 | 0 |
 | 118 | [Miguel Molina](https://github.com/erizocosmico) <sub>&#64;erizocosmico</sub> | **41** | 31 | 0 | 6 | 1 |
 | 119 | [Luis Llamas](https://github.com/luisllamasbinaburo) <sub>&#64;luisllamasbinaburo</sub> | **40** | 14 | 0 | 0 | 0 |
@@ -973,9 +973,9 @@
 | 137 | [Alejandro Oviedo](https://github.com/a0viedo) <sub>&#64;a0viedo</sub> | **6** | 3 | 1 | 0 | 0 |
 | 138 | [Anartz Mugika Ledo](https://github.com/mugan86) <sub>&#64;mugan86</sub> | **6** | 3 | 0 | 0 | 0 |
 | 139 | [Zava](https://github.com/EdZava) <sub>&#64;EdZava</sub> | **6** | 0 | 0 | 0 | 0 |
-| 140 | [Dan Tamas](https://github.com/rborn) <sub>&#64;rborn</sub> | **3** | 0 | 0 | 0 | 2 |
-| 141 | [Luis Geniole](https://github.com/librity) <sub>&#64;librity</sub> | **2** | 1 | 0 | 0 | 0 |
-| 142 | [Nicolas Gryman](https://github.com/ngryman) <sub>&#64;ngryman</sub> | **2** | 0 | 0 | 0 | 2 |
+| 140 | [Luis Geniole](https://github.com/librity) <sub>&#64;librity</sub> | **2** | 1 | 0 | 0 | 0 |
+| 141 | [Nicolas Gryman](https://github.com/ngryman) <sub>&#64;ngryman</sub> | **2** | 0 | 0 | 0 | 2 |
+| 142 | [Dan Tamas](https://github.com/rborn) <sub>&#64;rborn</sub> | **2** | 0 | 0 | 0 | 1 |
 | 143 | [Franc1sco Franug](https://github.com/Franc1sco) <sub>&#64;Franc1sco</sub> | **1** | 1 | 0 | 0 | 0 |
 | 144 | [Victor Bjelkholm](https://github.com/victorb) <sub>&#64;victorb</sub> | **1** | 0 | 0 | 0 | 0 |
 | 145 | [Sergi Tur Badenas](https://github.com/acacha) <sub>&#64;acacha</sub> | **1** | 0 | 0 | 0 | 0 |

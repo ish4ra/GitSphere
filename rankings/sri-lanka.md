@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Dakkshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dakkshin/after-effects-mcp"><b>Dakkshin/after-effects-mcp</b></a><br><sub>MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Mod…</sub></td>
-<td align="right"><b>1,014</b></td>
+<td align="right"><b>1,015</b></td>
 <td align="right">175</td>
 <td>JavaScript</td>
 </tr>
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 222 stars; 150 attributed candidates are tracked.
-- 97 multi-repository owners are queued for expansion.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

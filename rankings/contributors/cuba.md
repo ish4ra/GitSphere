@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>165</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;79k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>165</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;79k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CU.json">JSON</a>
 
 </div>
 
@@ -396,9 +396,9 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/ybenitezf"><img src="https://avatars.githubusercontent.com/u/8646381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ybenitezf"><b>Yoel Benítez Fonseca</b></a><br><sub>&#64;ybenitezf · 12 followers</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">274</td>
-<td align="right">28</td>
+<td align="right"><b>364</b></td>
+<td align="right">282</td>
+<td align="right">29</td>
 <td align="right">4</td>
 <td align="right">40</td>
 </tr>
@@ -602,21 +602,21 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/SrDyw"><img src="https://avatars.githubusercontent.com/u/96890386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SrDyw"><b>Dayniel Martinez</b></a><br><sub>&#64;SrDyw · 12 followers</sub></td>
-<td align="right"><b>207</b></td>
-<td align="right">168</td>
-<td align="right">21</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/ArielLeyva"><img src="https://avatars.githubusercontent.com/u/70982507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArielLeyva"><b>Ariel Leyva</b></a><br><sub>&#64;ArielLeyva · 5 followers</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">152</td>
 <td align="right">35</td>
 <td align="right">2</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/SrDyw"><img src="https://avatars.githubusercontent.com/u/96890386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SrDyw"><b>Dayniel Martinez</b></a><br><sub>&#64;SrDyw · 12 followers</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">163</td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">67</td>

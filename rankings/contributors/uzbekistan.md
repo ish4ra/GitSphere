@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;100k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;100k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UZ.json">JSON</a>
 
 </div>
 
@@ -467,6 +467,15 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/yunuscode"><img src="https://avatars.githubusercontent.com/u/69850756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunuscode"><b>Yunusjon Yusupov</b></a><br><sub>&#64;yunuscode · 303 followers</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">88</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/Asadbek682"><img src="https://avatars.githubusercontent.com/u/214815728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asadbek682"><b>Asadbek</b></a><br><sub>&#64;Asadbek682 · 103 followers</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">78</td>
@@ -475,17 +484,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
-<td><a href="https://github.com/yunuscode"><img src="https://avatars.githubusercontent.com/u/69850756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunuscode"><b>Yunusjon Yusupov</b></a><br><sub>&#64;yunuscode · 303 followers</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">88</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">52</td>
-<td><a href="https://github.com/BlogCASH"><img src="https://avatars.githubusercontent.com/u/221124618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlogCASH"><b>Axmedov Sulaymon</b></a><br><sub>&#64;BlogCASH · 159 followers</sub></td>
+<td><a href="https://github.com/BlogCASH"><img src="https://avatars.githubusercontent.com/u/221124618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlogCASH"><b>Axmedov Sulaymon</b></a><br><sub>&#64;BlogCASH · 158 followers</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">78</td>
 <td align="right">0</td>
@@ -1015,7 +1015,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 1,285 discovered developers (1,140 awaiting measurement).
+- **Measured:** 145 of 1,289 discovered developers (1,144 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 1.

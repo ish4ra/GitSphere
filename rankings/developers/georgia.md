@@ -311,16 +311,16 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/ttodua"><img src="https://avatars.githubusercontent.com/u/7117978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttodua"><b>T. Todua</b></a><br><sub>&#64;ttodua</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">33</td>
+<td><a href="https://github.com/aleko988"><img src="https://avatars.githubusercontent.com/u/175729640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleko988"><b>Aleko Bedinadze</b></a><br><sub>&#64;aleko988</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">17</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/aleko988"><img src="https://avatars.githubusercontent.com/u/175729640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleko988"><b>Aleko Bedinadze</b></a><br><sub>&#64;aleko988</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">17</td>
+<td><a href="https://github.com/ttodua"><img src="https://avatars.githubusercontent.com/u/7117978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttodua"><b>T. Todua</b></a><br><sub>&#64;ttodua</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">33</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>

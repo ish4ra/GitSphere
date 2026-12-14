@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>162</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;275k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>162</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;275k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IE.json">JSON</a>
 
 </div>
 
@@ -521,11 +521,11 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Fortune-Ndlovu"><img src="https://avatars.githubusercontent.com/u/109510679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fortune-Ndlovu"><b>Fortune Ndlovu</b></a><br><sub>&#64;Fortune-Ndlovu · 112 followers</sub></td>
-<td align="right"><b>574</b></td>
-<td align="right">357</td>
-<td align="right">120</td>
-<td align="right">81</td>
+<td><a href="https://github.com/Fortune-Ndlovu"><img src="https://avatars.githubusercontent.com/u/109510679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fortune-Ndlovu"><b>Fortune Ndlovu</b></a><br><sub>&#64;Fortune-Ndlovu · 109 followers</sub></td>
+<td align="right"><b>591</b></td>
+<td align="right">365</td>
+<td align="right">125</td>
+<td align="right">85</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -593,7 +593,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/purcell"><img src="https://avatars.githubusercontent.com/u/5636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/purcell"><b>Steve Purcell</b></a><br><sub>&#64;purcell · 3,278 followers</sub></td>
+<td><a href="https://github.com/purcell"><img src="https://avatars.githubusercontent.com/u/5636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/purcell"><b>Steve Purcell</b></a><br><sub>&#64;purcell · 3,277 followers</sub></td>
 <td align="right"><b>467</b></td>
 <td align="right">343</td>
 <td align="right">43</td>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/ivarprudnikov"><img src="https://avatars.githubusercontent.com/u/1052642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivarprudnikov"><b>Ivar (aɪvɑr)</b></a><br><sub>&#64;ivarprudnikov · 40 followers</sub></td>
+<td><a href="https://github.com/ivarprudnikov"><img src="https://avatars.githubusercontent.com/u/1052642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivarprudnikov"><b>Ivar (aɪvɑr)</b></a><br><sub>&#64;ivarprudnikov · 39 followers</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">82</td>
 <td align="right">50</td>
@@ -1059,7 +1059,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 171 of 1,304 discovered developers (1,133 awaiting measurement).
+- **Measured:** 171 of 1,370 discovered developers (1,199 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 135 in round 1.

@@ -269,28 +269,28 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/yousefelsonbaty"><img src="https://avatars.githubusercontent.com/u/126959659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousefelsonbaty"><b>Yousef Elsonbaty</b></a><br><sub>&#64;yousefelsonbaty</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">20</td>
+<td><sub>Bahrain</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/juandl"><img src="https://avatars.githubusercontent.com/u/25650720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juandl"><b>Juan David</b></a><br><sub>&#64;juandl</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">11</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/anamorph"><img src="https://avatars.githubusercontent.com/u/1339995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anamorph"><b>Nicolas David</b></a><br><sub>&#64;anamorph</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">23</td>
 <td><sub>Al-Manāmah, Capital Governorate, Kingdom of Bah…</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><a href="https://github.com/heshamalmosawi"><img src="https://avatars.githubusercontent.com/u/151864110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heshamalmosawi"><b>Sayed Hesham Ahmed</b></a><br><sub>&#64;heshamalmosawi</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">20</td>
-<td><sub>Bahrain</sub></td>
-</tr>
-<tr>
 <td align="right">39</td>
-<td><a href="https://github.com/yousefelsonbaty"><img src="https://avatars.githubusercontent.com/u/126959659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousefelsonbaty"><b>Yousef Elsonbaty</b></a><br><sub>&#64;yousefelsonbaty</sub></td>
+<td><a href="https://github.com/heshamalmosawi"><img src="https://avatars.githubusercontent.com/u/151864110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heshamalmosawi"><b>Sayed Hesham Ahmed</b></a><br><sub>&#64;heshamalmosawi</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">20</td>
 <td><sub>Bahrain</sub></td>

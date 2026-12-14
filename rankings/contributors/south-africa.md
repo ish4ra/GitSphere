@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;175k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;175k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
 
 </div>
 
@@ -431,19 +431,19 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/QMS85"><img src="https://avatars.githubusercontent.com/u/72918619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QMS85"><b>Jonathan Peters</b></a><br><sub>&#64;QMS85 · 599 followers</sub></td>
-<td align="right"><b>517</b></td>
-<td align="right">448</td>
-<td align="right">8</td>
+<td><a href="https://github.com/ghost2468developer"><img src="https://avatars.githubusercontent.com/u/160495796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghost2468developer"><b>Kenneth Siyabonga Ncube</b></a><br><sub>&#64;ghost2468developer · 677 followers</sub></td>
+<td align="right"><b>514</b></td>
+<td align="right">468</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/ghost2468developer"><img src="https://avatars.githubusercontent.com/u/160495796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghost2468developer"><b>Kenneth Siyabonga Ncube</b></a><br><sub>&#64;ghost2468developer · 677 followers</sub></td>
-<td align="right"><b>514</b></td>
-<td align="right">468</td>
-<td align="right">2</td>
+<td><a href="https://github.com/QMS85"><img src="https://avatars.githubusercontent.com/u/72918619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QMS85"><b>Jonathan Peters</b></a><br><sub>&#64;QMS85 · 599 followers</sub></td>
+<td align="right"><b>507</b></td>
+<td align="right">438</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -485,7 +485,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/K3ysTr0K3R"><img src="https://avatars.githubusercontent.com/u/70909693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K3ysTr0K3R"><b>Jared Brits</b></a><br><sub>&#64;K3ysTr0K3R · 343 followers</sub></td>
+<td><a href="https://github.com/K3ysTr0K3R"><img src="https://avatars.githubusercontent.com/u/70909693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K3ysTr0K3R"><b>Jared Brits</b></a><br><sub>&#64;K3ysTr0K3R · 344 followers</sub></td>
 <td align="right"><b>401</b></td>
 <td align="right">345</td>
 <td align="right">14</td>
@@ -611,21 +611,21 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/ByteBeem"><img src="https://avatars.githubusercontent.com/u/137010579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ByteBeem"><b>Donald Mxolisi Mohlala</b></a><br><sub>&#64;ByteBeem · 149 followers</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">161</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/rehanvdm"><img src="https://avatars.githubusercontent.com/u/22810856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rehanvdm"><b>Rehan van der Merwe</b></a><br><sub>&#64;rehanvdm · 113 followers</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">94</td>
 <td align="right">50</td>
 <td align="right">23</td>
 <td align="right">13</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/ByteBeem"><img src="https://avatars.githubusercontent.com/u/137010579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ByteBeem"><b>Donald Mxolisi Mohlala</b></a><br><sub>&#64;ByteBeem · 150 followers</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">158</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/itsayopapi"><img src="https://avatars.githubusercontent.com/u/111683116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsayopapi"><b>Papi</b></a><br><sub>&#64;itsayopapi · 161 followers</sub></td>
+<td><a href="https://github.com/itsayopapi"><img src="https://avatars.githubusercontent.com/u/111683116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsayopapi"><b>Papi</b></a><br><sub>&#64;itsayopapi · 158 followers</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">85</td>
 <td align="right">0</td>

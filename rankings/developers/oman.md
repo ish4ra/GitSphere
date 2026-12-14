@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/salahalmahmeed"><img src="https://avatars.githubusercontent.com/u/301924676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salahalmahmeed"><b>Mohammad</b></a><br><sub>&#64;salahalmahmeed</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">1</td>
 <td><sub>Sultan Qaboos, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/alexanderjohnso"><img src="https://avatars.githubusercontent.com/u/301923318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderjohnso"><b>Musallama Mohammed Al-Kharusi</b></a><br><sub>&#64;alexanderjohnso</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">1</td>
 <td><sub>Seeb, Oman</sub></td>
 </tr>

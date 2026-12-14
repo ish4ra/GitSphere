@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>145</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>145</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MW.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>28 Nov 2025</b> to <b>28 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,10 +27,10 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mcleanka"><img src="https://avatars.githubusercontent.com/u/46553065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcleanka"><b>Mclean Kasambala</b></a><br><sub>&#64;mcleanka · 13 followers</sub></td>
-<td align="right"><b>4,009</b></td>
-<td align="right">3,500</td>
-<td align="right">369</td>
-<td align="right">79</td>
+<td align="right"><b>4,273</b></td>
+<td align="right">3,657</td>
+<td align="right">391</td>
+<td align="right">164</td>
 <td align="right">58</td>
 </tr>
 <tr>
@@ -890,15 +890,6 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/twabi"><img src="https://avatars.githubusercontent.com/u/40010596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twabi"><b>Ahmed twabi</b></a><br><sub>&#64;twabi · 16 followers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">32</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/Pangani"><img src="https://avatars.githubusercontent.com/u/16220081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pangani"><b>Roy Pangani</b></a><br><sub>&#64;Pangani · 4 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">34</td>
@@ -907,7 +898,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/hanieyo1407"><img src="https://avatars.githubusercontent.com/u/93349052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hanieyo1407"><b>Yohane Maluwa</b></a><br><sub>&#64;hanieyo1407 · 2 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">31</td>
@@ -916,11 +907,20 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/nickson-majawa"><img src="https://avatars.githubusercontent.com/u/34072181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickson-majawa"><b>nickson-majawa</b></a><br><sub>&#64;nickson-majawa · 5 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">25</td>
 <td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/SandeepJustine"><img src="https://avatars.githubusercontent.com/u/98021262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SandeepJustine"><b>Sandeep Joseph Justine</b></a><br><sub>&#64;SandeepJustine · 2 followers</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">20</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -934,12 +934,12 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Sandeep Joseph Justine](https://github.com/SandeepJustine) <sub>&#64;SandeepJustine</sub> | **37** | 20 | 2 | 0 | 0 |
-| 102 | [Michael Kachiwala](https://github.com/magnito777) <sub>&#64;magnito777</sub> | **36** | 30 | 0 | 0 | 0 |
-| 103 | [Kondwani Nantchito](https://github.com/KhoGusher) <sub>&#64;KhoGusher</sub> | **35** | 29 | 0 | 0 | 0 |
-| 104 | [Alex Imani](https://github.com/alexdev2001) <sub>&#64;alexdev2001</sub> | **34** | 33 | 0 | 0 | 0 |
-| 105 | [Joseph Mkonda](https://github.com/JosephGMkonda) <sub>&#64;JosephGMkonda</sub> | **34** | 28 | 0 | 0 | 0 |
-| 106 | [Tadala Kapengule](https://github.com/tnaomi) <sub>&#64;tnaomi</sub> | **32** | 28 | 0 | 0 | 0 |
+| 101 | [Michael Kachiwala](https://github.com/magnito777) <sub>&#64;magnito777</sub> | **36** | 30 | 0 | 0 | 0 |
+| 102 | [Kondwani Nantchito](https://github.com/KhoGusher) <sub>&#64;KhoGusher</sub> | **35** | 29 | 0 | 0 | 0 |
+| 103 | [Alex Imani](https://github.com/alexdev2001) <sub>&#64;alexdev2001</sub> | **34** | 33 | 0 | 0 | 0 |
+| 104 | [Joseph Mkonda](https://github.com/JosephGMkonda) <sub>&#64;JosephGMkonda</sub> | **34** | 28 | 0 | 0 | 0 |
+| 105 | [Tadala Kapengule](https://github.com/tnaomi) <sub>&#64;tnaomi</sub> | **32** | 28 | 0 | 0 | 0 |
+| 106 | [Ahmed twabi](https://github.com/twabi) <sub>&#64;twabi</sub> | **31** | 24 | 0 | 0 | 0 |
 | 107 | [lauryn Mwase](https://github.com/lauryn06) <sub>&#64;lauryn06</sub> | **30** | 17 | 0 | 0 | 0 |
 | 108 | [Patrick Ken Kalonde](https://github.com/Kalondepatrick) <sub>&#64;Kalondepatrick</sub> | **29** | 18 | 0 | 0 | 6 |
 | 109 | [Alice](https://github.com/amusukwa) <sub>&#64;amusukwa</sub> | **25** | 11 | 0 | 0 | 0 |
@@ -989,7 +989,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mclean Kasambala](https://github.com/mcleanka) <sub>&#64;mcleanka</sub> | **369** | #1 |
+| 🥇 | [Mclean Kasambala](https://github.com/mcleanka) <sub>&#64;mcleanka</sub> | **391** | #1 |
 | 🥈 | [Troy Kunsauka](https://github.com/priam1247) <sub>&#64;priam1247</sub> | **310** | #6 |
 | 🥉 | [Mich-Seth Owusu](https://github.com/michsethowusu) <sub>&#64;michsethowusu</sub> | **138** | #2 |
 | 4 | [Zikani Nyirenda Mwase](https://github.com/zikani03) <sub>&#64;zikani03</sub> | **125** | #4 |
@@ -1008,8 +1008,8 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Zikani Nyirenda Mwase](https://github.com/zikani03) <sub>&#64;zikani03</sub> | **612** | #4 |
-| 🥈 | [Daniel Justin](https://github.com/uniquedj95) <sub>&#64;uniquedj95</sub> | **135** | #10 |
-| 🥉 | [Mclean Kasambala](https://github.com/mcleanka) <sub>&#64;mcleanka</sub> | **79** | #1 |
+| 🥈 | [Mclean Kasambala](https://github.com/mcleanka) <sub>&#64;mcleanka</sub> | **164** | #1 |
+| 🥉 | [Daniel Justin](https://github.com/uniquedj95) <sub>&#64;uniquedj95</sub> | **135** | #10 |
 | 4 | [Wiza Munthali](https://github.com/Wiza-Munthali) <sub>&#64;Wiza-Munthali</sub> | **78** | #15 |
 | 5 | [Patrick Solomon](https://github.com/Patisto) <sub>&#64;Patisto</sub> | **40** | #13 |
 | 6 | [Andre Mfune](https://github.com/andie23) <sub>&#64;andie23</sub> | **26** | #68 |

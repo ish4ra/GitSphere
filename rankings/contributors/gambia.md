@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
 
 </div>
 
@@ -143,15 +143,6 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/Ass-Gaye"><img src="https://avatars.githubusercontent.com/u/204865216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ass-Gaye"><b>Ass&#95;Gaye</b></a><br><sub>&#64;Ass-Gaye · 3 followers</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">195</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/Juniorbarry26"><img src="https://avatars.githubusercontent.com/u/165874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juniorbarry26"><b>Alsainey Barry</b></a><br><sub>&#64;Juniorbarry26 · 9 followers</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">158</td>
@@ -160,11 +151,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/Musbi8788"><img src="https://avatars.githubusercontent.com/u/187058040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Musbi8788"><b>Musa Jawo</b></a><br><sub>&#64;Musbi8788 · 41 followers</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">161</td>
 <td align="right">32</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/Ass-Gaye"><img src="https://avatars.githubusercontent.com/u/204865216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ass-Gaye"><b>Ass&#95;Gaye</b></a><br><sub>&#64;Ass-Gaye · 3 followers</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">174</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -960,9 +960,9 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Saul Zayn](https://github.com/ZaynSaul) <sub>&#64;ZaynSaul</sub> | **187** | #2 |
-| 🥈 | [Alsainey Barry](https://github.com/Juniorbarry26) <sub>&#64;Juniorbarry26</sub> | **44** | #15 |
+| 🥈 | [Alsainey Barry](https://github.com/Juniorbarry26) <sub>&#64;Juniorbarry26</sub> | **44** | #14 |
 | 🥉 | [ebrima touray](https://github.com/touraye) <sub>&#64;touraye</sub> | **42** | #11 |
-| 4 | [Musa Jawo](https://github.com/Musbi8788) <sub>&#64;Musbi8788</sub> | **32** | #16 |
+| 4 | [Musa Jawo](https://github.com/Musbi8788) <sub>&#64;Musbi8788</sub> | **32** | #15 |
 | 5 | [Momodou khan](https://github.com/khanmomodou101) <sub>&#64;khanmomodou101</sub> | **26** | #12 |
 | 6 | [Yunusa Bah](https://github.com/YunusaBah) <sub>&#64;YunusaBah</sub> | **25** | #28 |
 | 7 | [Haruna A Baldeh](https://github.com/harunaabaldeh) <sub>&#64;harunaabaldeh</sub> | **24** | #24 |

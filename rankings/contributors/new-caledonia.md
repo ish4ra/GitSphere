@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>83</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>83</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
 
 </div>
 
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Julien-Fruteau"><img src="https://avatars.githubusercontent.com/u/25820123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Julien-Fruteau"><b>Julien</b></a><br><sub>&#64;Julien-Fruteau · 3 followers</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">130</td>
+<td align="right"><b>143</b></td>
+<td align="right">132</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">11</td>
@@ -413,18 +413,18 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/nwdaudt"><img src="https://avatars.githubusercontent.com/u/72047174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nwdaudt"><b>Nicholas W Daudt</b></a><br><sub>&#64;nwdaudt · 7 followers</sub></td>
+<td><a href="https://github.com/Guerison"><img src="https://avatars.githubusercontent.com/u/104477585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Guerison"><b>Lucas</b></a><br><sub>&#64;Guerison · 0 followers</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">15</td>
+<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/Guerison"><img src="https://avatars.githubusercontent.com/u/104477585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Guerison"><b>Lucas</b></a><br><sub>&#64;Guerison · 0 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">13</td>
+<td><a href="https://github.com/nwdaudt"><img src="https://avatars.githubusercontent.com/u/72047174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nwdaudt"><b>Nicholas W Daudt</b></a><br><sub>&#64;nwdaudt · 7 followers</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

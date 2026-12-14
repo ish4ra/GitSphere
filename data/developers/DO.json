@@ -25,7 +25,7 @@
   {"rank":16,"id":"U_kgDOCIBq2w","login":"Hanuel08","name":"Hanuel Martínez","url":"https://github.com/Hanuel08","avatarUrl":"https://avatars.githubusercontent.com/u/142633691?s=80&v=4","followers":192,"publicRepos":50,"location":"Republica Dominicana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":17,"id":"MDQ6VXNlcjkxMTAwMDg=","login":"vanesa","name":"Vanesa","url":"https://github.com/vanesa","avatarUrl":"https://avatars.githubusercontent.com/u/9110008?s=80&v=4","followers":189,"publicRepos":48,"location":"Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":18,"id":"MDQ6VXNlcjEzODMxNDQ=","login":"enelramon","name":"Enel Almonte","url":"https://github.com/enelramon","avatarUrl":"https://avatars.githubusercontent.com/u/1383144?s=80&v=4","followers":184,"publicRepos":168,"location":"República Dominicana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
-  {"rank":19,"id":"MDQ6VXNlcjEzOTkxNDM5","login":"robertlluberes","name":"Robert Lluberes","url":"https://github.com/robertlluberes","avatarUrl":"https://avatars.githubusercontent.com/u/13991439?s=80&v=4","followers":161,"publicRepos":43,"location":"Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":19,"id":"MDQ6VXNlcjEzOTkxNDM5","login":"robertlluberes","name":"Robert Lluberes","url":"https://github.com/robertlluberes","avatarUrl":"https://avatars.githubusercontent.com/u/13991439?s=80&v=4","followers":161,"publicRepos":43,"location":"Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":20,"id":"MDQ6VXNlcjM1MzEwMjI2","login":"itsalb3rt","name":"Albert E. Hidalgo Taveras","url":"https://github.com/itsalb3rt","avatarUrl":"https://avatars.githubusercontent.com/u/35310226?s=80&v=4","followers":155,"publicRepos":75,"location":"Santiago,Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":21,"id":"MDQ6VXNlcjg3NjE=","login":"wilburhimself","name":"Wilbur Suero","url":"https://github.com/wilburhimself","avatarUrl":"https://avatars.githubusercontent.com/u/8761?s=80&v=4","followers":155,"publicRepos":72,"location":"Santo Domingo, Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":22,"id":"MDQ6VXNlcjIwMTc1OTY5","login":"LuisMiguelS","name":"Luis Miguel R.","url":"https://github.com/LuisMiguelS","avatarUrl":"https://avatars.githubusercontent.com/u/20175969?s=80&v=4","followers":154,"publicRepos":6,"location":"República Dominicana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjI0NTcwMTc1","login":"FelixAVeras","name":"Felix Veras","url":"https://github.com/FelixAVeras","avatarUrl":"https://avatars.githubusercontent.com/u/24570175?s=80&v=4","followers":6,"publicRepos":24,"location":"Santo Domingo, Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjk3MzQ1NTE=","login":"gdiazcamilo","name":"Gustavo Díaz","url":"https://github.com/gdiazcamilo","avatarUrl":"https://avatars.githubusercontent.com/u/9734551?s=80&v=4","followers":6,"publicRepos":24,"location":"Santo Domingo, Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "1e0e4f273e326e53",
-"updatedAt": "2026-12-14T04:04:14.373Z",
+"contentHash": "d57cc33080b7033a",
+"updatedAt": "2026-12-14T04:49:30.392Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T04:04:14.373Z"
+"generatedAt": "2026-12-14T04:49:30.392Z"
 }

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
 
 </div>
 
@@ -269,15 +269,6 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/anonymouslyanonymous1"><img src="https://avatars.githubusercontent.com/u/99310000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonymouslyanonymous1"><b>Anonymously Anonymous</b></a><br><sub>&#64;anonymouslyanonymous1 · 15 followers</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">40</td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/secures92"><img src="https://avatars.githubusercontent.com/u/5305542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/secures92"><b>Samuel Kranz</b></a><br><sub>&#64;secures92 · 9 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">15</td>
@@ -286,13 +277,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/ColinFrick"><img src="https://avatars.githubusercontent.com/u/5517677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ColinFrick"><b>Colin Frick</b></a><br><sub>&#64;ColinFrick · 20 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">17</td>
 <td align="right">12</td>
 <td align="right">1</td>
 <td align="right">5</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/anonymouslyanonymous1"><img src="https://avatars.githubusercontent.com/u/99310000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonymouslyanonymous1"><b>Anonymously Anonymous</b></a><br><sub>&#64;anonymouslyanonymous1 · 15 followers</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">32</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -754,7 +754,7 @@
 | 7 | [Felix Jankowski](https://github.com/FeeJai) <sub>&#64;FeeJai</sub> | **23** | #10 |
 | 8 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **17** | #16 |
 | 9 | [Dan Heron](https://github.com/danheron) <sub>&#64;danheron</sub> | **12** | #23 |
-| 10 | [Colin Frick](https://github.com/ColinFrick) <sub>&#64;ColinFrick</sub> | **12** | #30 |
+| 10 | [Colin Frick](https://github.com/ColinFrick) <sub>&#64;ColinFrick</sub> | **12** | #29 |
 
 </details>
 

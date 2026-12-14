@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/guoyunhe"><img src="https://avatars.githubusercontent.com/u/5836790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guoyunhe"><b>Guo Yunhe</b></a><br><sub>&#64;guoyunhe · 163 followers</sub></td>
+<td><a href="https://github.com/guoyunhe"><img src="https://avatars.githubusercontent.com/u/5836790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guoyunhe"><b>Guo Yunhe</b></a><br><sub>&#64;guoyunhe · 162 followers</sub></td>
 <td align="right"><b>4,340</b></td>
 <td align="right">3,804</td>
 <td align="right">151</td>
@@ -314,6 +314,15 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/LubyRuffy"><img src="https://avatars.githubusercontent.com/u/6939101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LubyRuffy"><b>Luby Ruffy</b></a><br><sub>&#64;LubyRuffy · 494 followers</sub></td>
+<td align="right"><b>1,743</b></td>
+<td align="right">1,454</td>
+<td align="right">35</td>
+<td align="right">2</td>
+<td align="right">196</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/cuiweixie"><img src="https://avatars.githubusercontent.com/u/1579517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuiweixie"><b>cui</b></a><br><sub>&#64;cuiweixie · 178 followers</sub></td>
 <td align="right"><b>1,696</b></td>
 <td align="right">566</td>
@@ -322,7 +331,7 @@
 <td align="right">37</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/LinuxSuRen"><img src="https://avatars.githubusercontent.com/u/1450685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LinuxSuRen"><b>Rick</b></a><br><sub>&#64;LinuxSuRen · 979 followers</sub></td>
 <td align="right"><b>1,562</b></td>
 <td align="right">926</td>
@@ -331,22 +340,13 @@
 <td align="right">106</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/yhyu13"><img src="https://avatars.githubusercontent.com/u/19365678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yhyu13"><b>俞航</b></a><br><sub>&#64;yhyu13 · 104 followers</sub></td>
 <td align="right"><b>1,537</b></td>
 <td align="right">1,165</td>
 <td align="right">238</td>
 <td align="right">4</td>
 <td align="right">49</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/LubyRuffy"><img src="https://avatars.githubusercontent.com/u/6939101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LubyRuffy"><b>Luby Ruffy</b></a><br><sub>&#64;LubyRuffy · 494 followers</sub></td>
-<td align="right"><b>1,504</b></td>
-<td align="right">1,236</td>
-<td align="right">23</td>
-<td align="right">1</td>
-<td align="right">190</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/landv"><img src="https://avatars.githubusercontent.com/u/11452861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/landv"><b>landv</b></a><br><sub>&#64;landv · 165 followers</sub></td>
+<td><a href="https://github.com/landv"><img src="https://avatars.githubusercontent.com/u/11452861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/landv"><b>landv</b></a><br><sub>&#64;landv · 164 followers</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">28</td>
 <td align="right">0</td>
@@ -1006,7 +1006,7 @@
 | 4 | [EGOIST](https://github.com/egoist) <sub>&#64;egoist</sub> | **1,301** | #5 |
 | 5 | [2233admin](https://github.com/2233admin) <sub>&#64;2233admin</sub> | **1,176** | #9 |
 | 6 | [DefTruth](https://github.com/DefTruth) <sub>&#64;DefTruth</sub> | **1,086** | #16 |
-| 7 | [cui](https://github.com/cuiweixie) <sub>&#64;cuiweixie</sub> | **979** | #33 |
+| 7 | [cui](https://github.com/cuiweixie) <sub>&#64;cuiweixie</sub> | **979** | #34 |
 | 8 | [Zongle Wang](https://github.com/Goooler) <sub>&#64;Goooler</sub> | **912** | #21 |
 | 9 | [Johnson.Chen](https://github.com/chenxingqiang) <sub>&#64;chenxingqiang</sub> | **791** | #15 |
 | 10 | [Simon He](https://github.com/Simon-He95) <sub>&#64;Simon-He95</sub> | **727** | #4 |
@@ -1025,7 +1025,7 @@
 | 5 | [EGOIST](https://github.com/egoist) <sub>&#64;egoist</sub> | **304** | #5 |
 | 6 | [Zongle Wang](https://github.com/Goooler) <sub>&#64;Goooler</sub> | **246** | #21 |
 | 7 | [Daniel Sun](https://github.com/daniellansun) <sub>&#64;daniellansun</sub> | **189** | #43 |
-| 8 | [Rick](https://github.com/LinuxSuRen) <sub>&#64;LinuxSuRen</sub> | **176** | #34 |
+| 8 | [Rick](https://github.com/LinuxSuRen) <sub>&#64;LinuxSuRen</sub> | **176** | #35 |
 | 9 | [DefTruth](https://github.com/DefTruth) <sub>&#64;DefTruth</sub> | **130** | #16 |
 | 10 | [Guo Yunhe](https://github.com/guoyunhe) <sub>&#64;guoyunhe</sub> | **117** | #10 |
 
@@ -1044,8 +1044,8 @@
 | 6 | [Maynor](https://github.com/xianyu110) <sub>&#64;xianyu110</sub> | **302** | #20 |
 | 7 | [DefTruth](https://github.com/DefTruth) <sub>&#64;DefTruth</sub> | **260** | #16 |
 | 8 | [wangxiaolei](https://github.com/fatelei) <sub>&#64;fatelei</sub> | **231** | #27 |
-| 9 | [Simon He](https://github.com/Simon-He95) <sub>&#64;Simon-He95</sub> | **191** | #4 |
-| 10 | [Luby Ruffy](https://github.com/LubyRuffy) <sub>&#64;LubyRuffy</sub> | **190** | #36 |
+| 9 | [Luby Ruffy](https://github.com/LubyRuffy) <sub>&#64;LubyRuffy</sub> | **196** | #33 |
+| 10 | [Simon He](https://github.com/Simon-He95) <sub>&#64;Simon-He95</sub> | **191** | #4 |
 
 </details>
 

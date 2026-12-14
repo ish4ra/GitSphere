@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;66k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;66k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RW.json">JSON</a>
 
 </div>
 
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/CREDO23"><img src="https://avatars.githubusercontent.com/u/103337221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CREDO23"><b>Thierry CH.</b></a><br><sub>&#64;CREDO23 · 163 followers</sub></td>
+<td><a href="https://github.com/CREDO23"><img src="https://avatars.githubusercontent.com/u/103337221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CREDO23"><b>Thierry CH.</b></a><br><sub>&#64;CREDO23 · 164 followers</sub></td>
 <td align="right"><b>3,626</b></td>
 <td align="right">3,293</td>
 <td align="right">269</td>
@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/Josephat-S"><img src="https://avatars.githubusercontent.com/u/194397238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josephat-S"><b>Josephat Sangwa</b></a><br><sub>&#64;Josephat-S · 164 followers</sub></td>
+<td><a href="https://github.com/Josephat-S"><img src="https://avatars.githubusercontent.com/u/194397238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josephat-S"><b>Josephat Sangwa</b></a><br><sub>&#64;Josephat-S · 163 followers</sub></td>
 <td align="right"><b>1,224</b></td>
 <td align="right">738</td>
 <td align="right">319</td>
@@ -242,20 +242,20 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/shemaikuzwe"><img src="https://avatars.githubusercontent.com/u/130182097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shemaikuzwe"><b>Ikuzwe shema Elie</b></a><br><sub>&#64;shemaikuzwe · 312 followers</sub></td>
+<td align="right"><b>516</b></td>
+<td align="right">444</td>
+<td align="right">40</td>
+<td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/Elie1Z"><img src="https://avatars.githubusercontent.com/u/103949227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elie1Z"><b>Elie Mugisha</b></a><br><sub>&#64;Elie1Z · 198 followers</sub></td>
 <td align="right"><b>500</b></td>
 <td align="right">487</td>
 <td align="right">2</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/shemaikuzwe"><img src="https://avatars.githubusercontent.com/u/130182097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shemaikuzwe"><b>Ikuzwe shema Elie</b></a><br><sub>&#64;shemaikuzwe · 312 followers</sub></td>
-<td align="right"><b>492</b></td>
-<td align="right">418</td>
-<td align="right">41</td>
-<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/obed-niyomugisha"><img src="https://avatars.githubusercontent.com/u/204957866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obed-niyomugisha"><b>Obed Niyomugisha</b></a><br><sub>&#64;obed-niyomugisha · 167 followers</sub></td>
+<td><a href="https://github.com/obed-niyomugisha"><img src="https://avatars.githubusercontent.com/u/204957866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obed-niyomugisha"><b>Obed Niyomugisha</b></a><br><sub>&#64;obed-niyomugisha · 165 followers</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">385</td>
 <td align="right">26</td>
@@ -513,7 +513,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/jazzybruno"><img src="https://avatars.githubusercontent.com/u/95282931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jazzybruno"><b>Jazzy Bruno</b></a><br><sub>&#64;jazzybruno · 128 followers</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">81</td>
 <td align="right">2</td>
 <td align="right">0</td>

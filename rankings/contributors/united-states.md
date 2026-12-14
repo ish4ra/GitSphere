@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>131</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;434k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/US.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>131</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;434k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/US.json">JSON</a>
 
 </div>
 
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/sguzman"><img src="https://avatars.githubusercontent.com/u/6679733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sguzman"><b>Salvador Guzman</b></a><br><sub>&#64;sguzman · 173 followers</sub></td>
+<td><a href="https://github.com/sguzman"><img src="https://avatars.githubusercontent.com/u/6679733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sguzman"><b>Salvador Guzman</b></a><br><sub>&#64;sguzman · 171 followers</sub></td>
 <td align="right"><b>41,771</b></td>
 <td align="right">40,877</td>
 <td align="right">514</td>
@@ -765,9 +765,9 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/amilajack"><img src="https://avatars.githubusercontent.com/u/6374832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amilajack"><b>Amila Welihinda</b></a><br><sub>&#64;amilajack · 1,468 followers</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">78</td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td align="right">10</td>
 <td align="right">1</td>
 </tr>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/kziemski"><img src="https://avatars.githubusercontent.com/u/321453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kziemski"><b>Kryspin Ziemski</b></a><br><sub>&#64;kziemski · 160 followers</sub></td>
+<td><a href="https://github.com/kziemski"><img src="https://avatars.githubusercontent.com/u/321453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kziemski"><b>Kryspin Ziemski</b></a><br><sub>&#64;kziemski · 161 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">8</td>
 <td align="right">10</td>
@@ -1028,7 +1028,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 151 of 2,160 discovered developers (2,009 awaiting measurement).
+- **Measured:** 151 of 2,162 discovered developers (2,011 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

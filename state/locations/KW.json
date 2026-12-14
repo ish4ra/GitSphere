@@ -6,9 +6,9 @@
 "terms": {"count":32,"fingerprint":"32:218a3faf"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Kuwait","kind":"users","queue":[{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:43:06.324Z","stats":{"splits":25,"leaves":25,"pages":31}},
+"active": {"term":"Kuwait","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:43:06.324Z","stats":{"splits":27,"leaves":26,"pages":35}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":56,"pages":31,"accounts":448},
+"stats": {"requests":62,"pages":35,"accounts":603},
 "updatedAt": "2026-11-23T12:43:06.324Z"
 }

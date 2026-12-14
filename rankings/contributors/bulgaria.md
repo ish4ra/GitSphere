@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>168</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;173k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>168</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;173k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BG.json">JSON</a>
 
 </div>
 
@@ -80,12 +80,12 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov · 21,433 followers</sub></td>
-<td align="right"><b>4,854</b></td>
-<td align="right">2,173</td>
-<td align="right">822</td>
-<td align="right">1,804</td>
-<td align="right">26</td>
+<td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov · 21,437 followers</sub></td>
+<td align="right"><b>4,800</b></td>
+<td align="right">2,147</td>
+<td align="right">823</td>
+<td align="right">1,778</td>
+<td align="right">23</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -351,11 +351,11 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/tyxla"><img src="https://avatars.githubusercontent.com/u/8436925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyxla"><b>Marin Atanasov</b></a><br><sub>&#64;tyxla · 275 followers</sub></td>
-<td align="right"><b>925</b></td>
-<td align="right">411</td>
-<td align="right">112</td>
-<td align="right">389</td>
-<td align="right">11</td>
+<td align="right"><b>886</b></td>
+<td align="right">392</td>
+<td align="right">104</td>
+<td align="right">378</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -1016,7 +1016,7 @@
 | 🥈 | [Bozhidar Batsov](https://github.com/bbatsov) <sub>&#64;bbatsov</sub> | **2,389** | #4 |
 | 🥉 | [Jordan Parker](https://github.com/heyJordanParker) <sub>&#64;heyJordanParker</sub> | **1,383** | #8 |
 | 4 | [Pres Mihaylov](https://github.com/presmihaylov) <sub>&#64;presmihaylov</sub> | **1,025** | #12 |
-| 5 | [Georgi Gerganov](https://github.com/ggerganov) <sub>&#64;ggerganov</sub> | **822** | #7 |
+| 5 | [Georgi Gerganov](https://github.com/ggerganov) <sub>&#64;ggerganov</sub> | **823** | #7 |
 | 6 | [Petar Kirov](https://github.com/PetarKirov) <sub>&#64;PetarKirov</sub> | **758** | #6 |
 | 7 | [Bobby Iliev](https://github.com/bobbyiliev) <sub>&#64;bobbyiliev</sub> | **715** | #13 |
 | 8 | [Alexander Todorov](https://github.com/atodorov) <sub>&#64;atodorov</sub> | **493** | #18 |
@@ -1031,14 +1031,14 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Rumen Damyanov](https://github.com/RumenDamyanov) <sub>&#64;RumenDamyanov</sub> | **1,840** | #9 |
-| 🥈 | [Georgi Gerganov](https://github.com/ggerganov) <sub>&#64;ggerganov</sub> | **1,804** | #7 |
+| 🥈 | [Georgi Gerganov](https://github.com/ggerganov) <sub>&#64;ggerganov</sub> | **1,778** | #7 |
 | 🥉 | [Nikolay Vitkov](https://github.com/Lightning00Blade) <sub>&#64;Lightning00Blade</sub> | **891** | #14 |
 | 4 | [Mihail Stoykov](https://github.com/mstoykov) <sub>&#64;mstoykov</sub> | **796** | #22 |
 | 5 | [Martin Grigorov](https://github.com/martin-g) <sub>&#64;martin-g</sub> | **791** | #24 |
 | 6 | [Bobby Iliev](https://github.com/bobbyiliev) <sub>&#64;bobbyiliev</sub> | **671** | #13 |
 | 7 | [Alexander Todorov](https://github.com/atodorov) <sub>&#64;atodorov</sub> | **505** | #18 |
 | 8 | [Ismail Alidzhikov](https://github.com/ialidzhikov) <sub>&#64;ialidzhikov</sub> | **422** | #36 |
-| 9 | [Marin Atanasov](https://github.com/tyxla) <sub>&#64;tyxla</sub> | **389** | #37 |
+| 9 | [Marin Atanasov](https://github.com/tyxla) <sub>&#64;tyxla</sub> | **378** | #37 |
 | 10 | [Me No Dev](https://github.com/me-no-dev) <sub>&#64;me-no-dev</sub> | **370** | #49 |
 
 </details>

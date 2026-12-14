@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>150</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;38k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>150</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;38k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DZ.json">JSON</a>
 
 </div>
 
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Samir-Guenchi"><img src="https://avatars.githubusercontent.com/u/110299280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samir-Guenchi"><b>Samir Guenchi</b></a><br><sub>&#64;Samir-Guenchi · 164 followers</sub></td>
+<td><a href="https://github.com/Samir-Guenchi"><img src="https://avatars.githubusercontent.com/u/110299280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samir-Guenchi"><b>Samir Guenchi</b></a><br><sub>&#64;Samir-Guenchi · 165 followers</sub></td>
 <td align="right"><b>666</b></td>
 <td align="right">356</td>
 <td align="right">153</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/bboysidou"><img src="https://avatars.githubusercontent.com/u/10978947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bboysidou"><b>SidouXP3</b></a><br><sub>&#64;bboysidou · 174 followers</sub></td>
+<td><a href="https://github.com/bboysidou"><img src="https://avatars.githubusercontent.com/u/10978947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bboysidou"><b>SidouXP3</b></a><br><sub>&#64;bboysidou · 172 followers</sub></td>
 <td align="right"><b>556</b></td>
 <td align="right">554</td>
 <td align="right">0</td>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/sabuuuu"><img src="https://avatars.githubusercontent.com/u/96147666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabuuuu"><b>Sabrina Yafa</b></a><br><sub>&#64;sabuuuu · 423 followers</sub></td>
-<td align="right"><b>210</b></td>
-<td align="right">201</td>
+<td align="right"><b>211</b></td>
+<td align="right">202</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/abderrahimlaribi"><img src="https://avatars.githubusercontent.com/u/149615519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abderrahimlaribi"><b>Abderrahim Laribi</b></a><br><sub>&#64;abderrahimlaribi · 170 followers</sub></td>
+<td><a href="https://github.com/abderrahimlaribi"><img src="https://avatars.githubusercontent.com/u/149615519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abderrahimlaribi"><b>Abderrahim Laribi</b></a><br><sub>&#64;abderrahimlaribi · 169 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">40</td>
 <td align="right">5</td>

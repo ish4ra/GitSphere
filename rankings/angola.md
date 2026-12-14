@@ -675,51 +675,51 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/anastaciopaulino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anastaciopaulino/app_calculadora"><b>anastaciopaulino/app&#95;calculadora</b></a></td>
+<td align="right"><b>15</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/joao-tambue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joao-tambue/Blip-toast"><b>joao-tambue/Blip-toast</b></a><br><sub>Toast notifications for React Native.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/noejunior299.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noejunior299/pegatudo"><b>noejunior299/pegatudo</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
+<td><img src="https://github.com/Tsiangana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tsiangana/AOFlix"><b>Tsiangana/AOFlix</b></a><br><sub>A Plataforma AOFlix é uma plataforma de divulgação de Filmes, para além de ser uma plataforma voltada a divulgação de f…</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/uhmiller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uhmiller/django-proxypay"><b>uhmiller/django-proxypay</b></a><br><sub>Django Proxypay is a Django Framework application/library that facilitates the integration of your Django project with…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/angolaosc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angolaosc/savanna-bot"><b>angolaosc/savanna-bot</b></a> <sub>archived</sub><br><sub>A discord bot to find github&#39;s good first issue on different repositories.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/DVS2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DVS2000/reprodutor_musica_online"><b>DVS2000/reprodutor&#95;musica&#95;online</b></a></td>
-<td align="right"><b>14</b></td>
-<td align="right">2</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/FabioJunik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FabioJunik/FabioJunik"><b>FabioJunik/FabioJunik</b></a></td>
-<td align="right"><b>14</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/noejunior299.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noejunior299/lookify"><b>noejunior299/lookify</b></a><br><sub>A complete SaaS application for virtual fashion try-on using AI, built with Next.js and targeting the Brazilian market.</sub></td>
+<td><img src="https://github.com/Mario-Coxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mario-Coxe/audittrailjs"><b>Mario-Coxe/audittrailjs</b></a><br><sub>AuditTrailJS is an open-source library built in JavaScript/TypeScript for Node.js applications, designed to provide a c…</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">1</td>
+<td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 </tbody>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by Dart (30 repositories)</summary>
+<summary><b>17 languages</b> — led by Dart (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Dart | 30 | ████████ | 3.1k | #2 <a href="https://github.com/braulio94/menu_flutter">braulio94/menu&#95;flutter</a> |
-| TypeScript | 13 | ███▌ | 343 | #18 <a href="https://github.com/AdilsonFuxe/auth-microservice">AdilsonFuxe/auth-microservice</a> |
-| Python | 10 | ██▋ | 3.3k | #1 <a href="https://github.com/kurogai/100-redteam-projects">kurogai/100-redteam-projects</a> |
-| JavaScript | 8 | ██▏ | 220 | #19 <a href="https://github.com/interjs/inter">interjs/inter</a> |
-| No language detected | 7 | █▉ | 472 | #5 <a href="https://github.com/kurogai/100-mitre-attack-projects">kurogai/100-mitre-attack-projects</a> |
+| Dart | 29 | ████████ | 3.1k | #2 <a href="https://github.com/braulio94/menu_flutter">braulio94/menu&#95;flutter</a> |
+| TypeScript | 13 | ███▋ | 343 | #18 <a href="https://github.com/AdilsonFuxe/auth-microservice">AdilsonFuxe/auth-microservice</a> |
+| Python | 10 | ██▊ | 3.3k | #1 <a href="https://github.com/kurogai/100-redteam-projects">kurogai/100-redteam-projects</a> |
+| JavaScript | 9 | ██▌ | 235 | #19 <a href="https://github.com/interjs/inter">interjs/inter</a> |
+| No language detected | 6 | █▋ | 458 | #5 <a href="https://github.com/kurogai/100-mitre-attack-projects">kurogai/100-mitre-attack-projects</a> |
 | Kotlin | 6 | █▋ | 202 | #15 <a href="https://github.com/manuelernesto/meu_kumbu">manuelernesto/meu&#95;kumbu</a> |
 | C++ | 5 | █▍ | 115 | #31 <a href="https://github.com/antonio-nicolau/chaleno">antonio-nicolau/chaleno</a> |
 | PHP | 4 | █▏ | 80 | #50 <a href="https://github.com/amaralsalgado/angola-provincias-api">amaralsalgado/angola-provincias-api</a> |
 | Shell | 4 | █▏ | 76 | #61 <a href="https://github.com/runtechx/oss-stack">runtechx/oss-stack</a> |
-| Go | 3 | ▊ | 97 | #24 <a href="https://github.com/ortizdavid/go-nopain">ortizdavid/go-nopain</a> |
+| Go | 3 | ▉ | 97 | #24 <a href="https://github.com/ortizdavid/go-nopain">ortizdavid/go-nopain</a> |
+| HTML | 3 | ▉ | 64 | #37 <a href="https://github.com/angolaosc/mentorship">angolaosc/mentorship</a> |
 | VBA | 2 | ▌ | 53 | #35 <a href="https://github.com/ricardocamisa/clsTextBox">ricardocamisa/clsTextBox</a> |
 | CSS | 2 | ▌ | 49 | #47 <a href="https://github.com/matheus-x91q/site-simples-com-html-e-css-">matheus-x91q/site-simples-com-html-e-cs…</a> |
-| HTML | 2 | ▌ | 49 | #37 <a href="https://github.com/angolaosc/mentorship">angolaosc/mentorship</a> |
 | C | 1 | ▎ | 23 | #54 <a href="https://github.com/Creuma-Kuzola/Biblioteca-de-provas-e-materiais">Creuma-Kuzola/Biblioteca-de-provas-e-ma…</a> |
 | SCSS | 1 | ▎ | 20 | #66 <a href="https://github.com/BaziotaBeans/game-landing-page-react">BaziotaBeans/game-landing-page-react</a> |
 | Rust | 1 | ▎ | 18 | #74 <a href="https://github.com/noejunior299/biblia-sagrada">noejunior299/biblia-sagrada</a> |
@@ -758,7 +758,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 14 stars; 150 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

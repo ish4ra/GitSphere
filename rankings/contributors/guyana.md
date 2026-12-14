@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>80</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>80</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
 
 </div>
 
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/hdconception-cpu"><img src="https://avatars.githubusercontent.com/u/241393987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hdconception-cpu"><b>HDCG</b></a><br><sub>&#64;hdconception-cpu · 0 followers</sub></td>
+<td><a href="https://github.com/Akanjiro"><img src="https://avatars.githubusercontent.com/u/150699528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akanjiro"><b>Calaffe Christian</b></a><br><sub>&#64;Akanjiro · 48 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
@@ -440,6 +440,15 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/hdconception-cpu"><img src="https://avatars.githubusercontent.com/u/241393987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hdconception-cpu"><b>HDCG</b></a><br><sub>&#64;hdconception-cpu · 0 followers</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/Cmcos2005"><img src="https://avatars.githubusercontent.com/u/189040580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cmcos2005"><b>Yohan Sinclair</b></a><br><sub>&#64;Cmcos2005 · 0 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
@@ -448,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Aether686"><img src="https://avatars.githubusercontent.com/u/171593821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aether686"><b>Joshua Edwards</b></a><br><sub>&#64;Aether686 · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">10</td>
@@ -457,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/racMart00"><img src="https://avatars.githubusercontent.com/u/106419521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/racMart00"><b>Rafael A. Castillo Martínez</b></a><br><sub>&#64;racMart00 · 1 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -466,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/zer0bytz"><img src="https://avatars.githubusercontent.com/u/37600794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zer0bytz"><b>Nash Ragoobeer</b></a><br><sub>&#64;zer0bytz · 2 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
@@ -475,7 +484,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/stephonfraser"><img src="https://avatars.githubusercontent.com/u/43830615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephonfraser"><b>Stephon Fraser</b></a><br><sub>&#64;stephonfraser · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
@@ -484,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/Teknetic"><img src="https://avatars.githubusercontent.com/u/135681189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Teknetic"><b>Rawle Felix</b></a><br><sub>&#64;Teknetic · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
@@ -493,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/KeenanV-0"><img src="https://avatars.githubusercontent.com/u/319991380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KeenanV-0"><b>Keenan Veerasammy</b></a><br><sub>&#64;KeenanV-0 · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
@@ -502,17 +511,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
-<td><a href="https://github.com/zeekyboogydoog"><img src="https://avatars.githubusercontent.com/u/219071742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeekyboogydoog"><b>andy</b></a><br><sub>&#64;zeekyboogydoog · 137 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">55</td>
-<td><a href="https://github.com/Akanjiro"><img src="https://avatars.githubusercontent.com/u/150699528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akanjiro"><b>Calaffe Christian</b></a><br><sub>&#64;Akanjiro · 49 followers</sub></td>
+<td><a href="https://github.com/zeekyboogydoog"><img src="https://avatars.githubusercontent.com/u/219071742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeekyboogydoog"><b>andy</b></a><br><sub>&#64;zeekyboogydoog · 137 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
@@ -786,7 +786,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ken Andrew Taylor](https://github.com/ktappdev) <sub>&#64;ktappdev</sub> | **15** | #1 |
-| 🥈 | [Nash Ragoobeer](https://github.com/zer0bytz) <sub>&#64;zer0bytz</sub> | **9** | #50 |
+| 🥈 | [Nash Ragoobeer](https://github.com/zer0bytz) <sub>&#64;zer0bytz</sub> | **9** | #51 |
 | 🥉 | [Aditya (Ruben) Prasad](https://github.com/adi-pr) <sub>&#64;adi-pr</sub> | **4** | #8 |
 | 4 | [Deon Thomas](https://github.com/deonthomasgy) <sub>&#64;deonthomasgy</sub> | **3** | #15 |
 | 5 | [Leandre Jack](https://github.com/leandrejack-afk) <sub>&#64;leandrejack-afk</sub> | **3** | #18 |
@@ -805,7 +805,7 @@
 - **Measured:** 170 of 280 discovered developers (110 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 27 of 36 in round 1.
+- **Location discovery:** term 30 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

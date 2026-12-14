@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>157</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;225k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>157</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;225k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IL.json">JSON</a>
 
 </div>
 
@@ -818,15 +818,6 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/snoyberg"><img src="https://avatars.githubusercontent.com/u/49415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snoyberg"><b>Michael Snoyman</b></a><br><sub>&#64;snoyberg · 1,519 followers</sub></td>
-<td align="right"><b>300</b></td>
-<td align="right">212</td>
-<td align="right">47</td>
-<td align="right">37</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/alonronin"><img src="https://avatars.githubusercontent.com/u/846044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alonronin"><b>Alon Valadji</b></a><br><sub>&#64;alonronin · 162 followers</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">258</td>
@@ -835,7 +826,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/dimkr"><img src="https://avatars.githubusercontent.com/u/1471149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimkr"><b>Dima Krasner</b></a><br><sub>&#64;dimkr · 205 followers</sub></td>
 <td align="right"><b>258</b></td>
 <td align="right">195</td>
@@ -844,7 +835,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/pgilad"><img src="https://avatars.githubusercontent.com/u/4533329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pgilad"><b>Gilad Peleg</b></a><br><sub>&#64;pgilad · 125 followers</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">175</td>
@@ -853,7 +844,7 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/amitaibu"><img src="https://avatars.githubusercontent.com/u/125707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amitaibu"><b>Amitai Burstein</b></a><br><sub>&#64;amitaibu · 167 followers</sub></td>
 <td align="right"><b>230</b></td>
 <td align="right">91</td>
@@ -862,13 +853,22 @@
 <td align="right">21</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/cool-RR"><img src="https://avatars.githubusercontent.com/u/56778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cool-RR"><b>Ram Rachum</b></a><br><sub>&#64;cool-RR · 555 followers</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">191</td>
 <td align="right">10</td>
 <td align="right">2</td>
 <td align="right">12</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/snoyberg"><img src="https://avatars.githubusercontent.com/u/49415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snoyberg"><b>Michael Snoyman</b></a><br><sub>&#64;snoyberg · 1,519 followers</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">151</td>
+<td align="right">36</td>
+<td align="right">32</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -945,8 +945,8 @@
 | 109 | [Avrumy](https://github.com/vrumger) <sub>&#64;vrumger</sub> | **131** | 126 | 1 | 0 | 3 |
 | 110 | [Tomer Rosenfeld](https://github.com/rosenpin) <sub>&#64;rosenpin</sub> | **127** | 97 | 14 | 2 | 5 |
 | 111 | [Yosi Attias](https://github.com/yosiat) <sub>&#64;yosiat</sub> | **117** | 64 | 27 | 24 | 0 |
-| 112 | [AnywhereSoftware](https://github.com/AnywhereSoftware) <sub>&#64;AnywhereSoftware</sub> | **106** | 106 | 0 | 0 | 0 |
-| 113 | [Evgenii Zheltonozhskii](https://github.com/Randl) <sub>&#64;Randl</sub> | **104** | 29 | 49 | 4 | 10 |
+| 112 | [Evgenii Zheltonozhskii](https://github.com/Randl) <sub>&#64;Randl</sub> | **108** | 31 | 51 | 4 | 10 |
+| 113 | [AnywhereSoftware](https://github.com/AnywhereSoftware) <sub>&#64;AnywhereSoftware</sub> | **106** | 106 | 0 | 0 | 0 |
 | 114 | [Adam Hopkins](https://github.com/ahopkins) <sub>&#64;ahopkins</sub> | **102** | 53 | 26 | 20 | 2 |
 | 115 | [Adam Klein](https://github.com/adamkleingit) <sub>&#64;adamkleingit</sub> | **102** | 46 | 46 | 0 | 4 |
 | 116 | [Yaniv Efraim](https://github.com/yanivefraim) <sub>&#64;yanivefraim</sub> | **97** | 37 | 54 | 4 | 0 |
@@ -1054,7 +1054,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 166 of 1,315 discovered developers (1,149 awaiting measurement).
+- **Measured:** 166 of 1,337 discovered developers (1,171 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

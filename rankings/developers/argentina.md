@@ -875,13 +875,13 @@
 | 241 | [Wan Cirone](https://github.com/WanCirone) <sub>&#64;WanCirone</sub> | **174** | 21 | <sub>Buenos Aires, Argentina</sub> |
 | 242 | [Federico Andres Lois](https://github.com/redknightlois) <sub>&#64;redknightlois</sub> | **173** | 51 | <sub>Buenos Aires - Argentina</sub> |
 | 243 | [Cristhian Duran](https://github.com/durancristhian) <sub>&#64;durancristhian</sub> | **173** | 49 | <sub>Buenos Aires, Argentina</sub> |
-| 244 | [Angel Daniel Fuentes](https://github.com/cedavilu-web-academy) <sub>&#64;cedavilu-web-academy</sub> | **172** | 107 | <sub>Argentina - Buenos Aires</sub> |
-| 245 | [EduMMoreno](https://github.com/EduMMorenolp) <sub>&#64;EduMMorenolp</sub> | **172** | 85 | <sub>Argentina</sub> |
-| 246 | [Pablo Ruiz](https://github.com/pabloruiz55) <sub>&#64;pabloruiz55</sub> | **172** | 36 | <sub>Buenos Aires, Argentina</sub> |
-| 247 | [César Casas](https://github.com/lortmorris) <sub>&#64;lortmorris</sub> | **172** | 13 | <sub>Buenos Aires, Argentina</sub> |
-| 248 | [Ulises](https://github.com/ulysses-ck) <sub>&#64;ulysses-ck</sub> | **171** | 137 | <sub>Ciudad Autónoma de Buenos Aires…</sub> |
-| 249 | [JuanJo Ciarlante](https://github.com/jjo) <sub>&#64;jjo</sub> | **171** | 103 | <sub>Mendoza, Argentina</sub> |
-| 250 | [Masse Fierro](https://github.com/elmasse) <sub>&#64;elmasse</sub> | **171** | 38 | <sub>La Plata, Buenos Aires.</sub> |
+| 244 | [EduMMoreno](https://github.com/EduMMorenolp) <sub>&#64;EduMMorenolp</sub> | **172** | 85 | <sub>Argentina</sub> |
+| 245 | [Pablo Ruiz](https://github.com/pabloruiz55) <sub>&#64;pabloruiz55</sub> | **172** | 36 | <sub>Buenos Aires, Argentina</sub> |
+| 246 | [César Casas](https://github.com/lortmorris) <sub>&#64;lortmorris</sub> | **172** | 13 | <sub>Buenos Aires, Argentina</sub> |
+| 247 | [Ulises](https://github.com/ulysses-ck) <sub>&#64;ulysses-ck</sub> | **171** | 138 | <sub>Ciudad Autónoma de Buenos Aires…</sub> |
+| 248 | [JuanJo Ciarlante](https://github.com/jjo) <sub>&#64;jjo</sub> | **171** | 103 | <sub>Mendoza, Argentina</sub> |
+| 249 | [Masse Fierro](https://github.com/elmasse) <sub>&#64;elmasse</sub> | **171** | 38 | <sub>La Plata, Buenos Aires.</sub> |
+| 250 | [Santiago Carmuega](https://github.com/scarmuega) <sub>&#64;scarmuega</sub> | **171** | 32 | <sub>Buenos Aires, Argentina</sub> |
 
 </details>
 
@@ -890,28 +890,28 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Santiago Carmuega](https://github.com/scarmuega) <sub>&#64;scarmuega</sub> | **171** | 32 | <sub>Buenos Aires, Argentina</sub> |
-| 252 | [Ramiro Saenz](https://github.com/saenzramiro) <sub>&#64;saenzramiro</sub> | **170** | 38 | <sub>Rosario, Argentina</sub> |
-| 253 | [Alberto Solino](https://github.com/asolino) <sub>&#64;asolino</sub> | **170** | 8 | <sub>Argentina</sub> |
+| 251 | [Ramiro Saenz](https://github.com/saenzramiro) <sub>&#64;saenzramiro</sub> | **170** | 38 | <sub>Rosario, Argentina</sub> |
+| 252 | [Alberto Solino](https://github.com/asolino) <sub>&#64;asolino</sub> | **170** | 8 | <sub>Argentina</sub> |
+| 253 | [Angel Daniel Fuentes](https://github.com/cedavilu-web-academy) <sub>&#64;cedavilu-web-academy</sub> | **168** | 107 | <sub>Argentina - Buenos Aires</sub> |
 | 254 | [Arthur ITurres](https://github.com/ITurres) <sub>&#64;ITurres</sub> | **168** | 73 | <sub>Cordoba - Argentina</sub> |
 | 255 | [Andrés Nicolás Tonello](https://github.com/andreuscafe) <sub>&#64;andreuscafe</sub> | **168** | 57 | <sub>Buenos Aires, Argentina</sub> |
 | 256 | [Matias Vallejos](https://github.com/mativallej) <sub>&#64;mativallej</sub> | **168** | 32 | <sub>Argentina</sub> |
 | 257 | [Federico Carles](https://github.com/fedecarles) <sub>&#64;fedecarles</sub> | **167** | 33 | <sub>Buenos Aires</sub> |
 | 258 | [Fermin Rodriguez Penelas](https://github.com/ferminrp) <sub>&#64;ferminrp</sub> | **167** | 24 | <sub>Buenos Aires, Argentina</sub> |
-| 259 | [Caos binario](https://github.com/caosbinario) <sub>&#64;caosbinario</sub> | **165** | 10 | <sub>Buenos Aires, Argentina</sub> |
-| 260 | [Jordan Iralde](https://github.com/Jordan-Iralde) <sub>&#64;Jordan-Iralde</sub> | **164** | 29 | <sub>Cordoba, Argentina</sub> |
-| 261 | [Javier Balonga (MetalitoDev)](https://github.com/JavierBalonga) <sub>&#64;JavierBalonga</sub> | **163** | 37 | <sub>Buenos Aires - Argentina</sub> |
-| 262 | [Ramiro Olivencia](https://github.com/rolivencia) <sub>&#64;rolivencia</sub> | **163** | 31 | <sub>Santa Fe de la Vera Cruz, Argen…</sub> |
-| 263 | [DaniLlano](https://github.com/DaniLlano) <sub>&#64;DaniLlano</sub> | **163** | 19 | <sub>Buenos Aires, Argentina</sub> |
-| 264 | [Raul E. Lopez Briega](https://github.com/relopezbriega) <sub>&#64;relopezbriega</sub> | **163** | 12 | <sub>Buenos Aires, Argentina</sub> |
-| 265 | [ꔫㅤㅤׄㅤㅤノㅤㅤ 13 : 13 ୧](https://github.com/spawnlovrr) <sub>&#64;spawnlovrr</sub> | **163** | 1 | <sub>◞◟ I&#39;m from Argentina, Spanish…</sub> |
-| 266 | [Carolina](https://github.com/AstroCaro) <sub>&#64;AstroCaro</sub> | **162** | 28 | <sub>Argentina</sub> |
-| 267 | [Ernesto A. Cevasco](https://github.com/Not1Kairos) <sub>&#64;Not1Kairos</sub> | **162** | 25 | <sub>Argentina</sub> |
-| 268 | [Ignacio Amatt](https://github.com/nachoamatt) <sub>&#64;nachoamatt</sub> | **161** | 13 | <sub>Buenos Aires</sub> |
+| 259 | [Caos binario](https://github.com/caosbinario) <sub>&#64;caosbinario</sub> | **164** | 10 | <sub>Buenos Aires, Argentina</sub> |
+| 260 | [Javier Balonga (MetalitoDev)](https://github.com/JavierBalonga) <sub>&#64;JavierBalonga</sub> | **163** | 37 | <sub>Buenos Aires - Argentina</sub> |
+| 261 | [Ramiro Olivencia](https://github.com/rolivencia) <sub>&#64;rolivencia</sub> | **163** | 31 | <sub>Santa Fe de la Vera Cruz, Argen…</sub> |
+| 262 | [Raul E. Lopez Briega](https://github.com/relopezbriega) <sub>&#64;relopezbriega</sub> | **163** | 12 | <sub>Buenos Aires, Argentina</sub> |
+| 263 | [DaniLlano](https://github.com/DaniLlano) <sub>&#64;DaniLlano</sub> | **162** | 19 | <sub>Buenos Aires, Argentina</sub> |
+| 264 | [Emmanuel R.](https://github.com/Emmanuel-Rojas) <sub>&#64;Emmanuel-Rojas</sub> | **162** | 4 | <sub>Paraná, Entre Ríos, Argentina</sub> |
+| 265 | [Jordan Iralde](https://github.com/Jordan-Iralde) <sub>&#64;Jordan-Iralde</sub> | **161** | 29 | <sub>Cordoba, Argentina</sub> |
+| 266 | [Ignacio Amatt](https://github.com/nachoamatt) <sub>&#64;nachoamatt</sub> | **161** | 13 | <sub>Buenos Aires</sub> |
+| 267 | [ꔫㅤㅤׄㅤㅤノㅤㅤ 13 : 13 ୧](https://github.com/spawnlovrr) <sub>&#64;spawnlovrr</sub> | **161** | 1 | <sub>◞◟ I&#39;m from Argentina, Spanish…</sub> |
+| 268 | [Ernesto A. Cevasco](https://github.com/Not1Kairos) <sub>&#64;Not1Kairos</sub> | **160** | 25 | <sub>Argentina</sub> |
 | 269 | [Martín Lucas Golini](https://github.com/SpartanJ) <sub>&#64;SpartanJ</sub> | **160** | 20 | <sub>Argentina</sub> |
 | 270 | [Lucas Zarandón](https://github.com/lucaszhh) <sub>&#64;lucaszhh</sub> | **160** | 11 | <sub>Mendoza, Argentina</sub> |
-| 271 | [Nicolás Díaz](https://github.com/N1CKWEB) <sub>&#64;N1CKWEB</sub> | **159** | 28 | <sub>Mendoza/Argentina</sub> |
-| 272 | [Emmanuel R.](https://github.com/Emmanuel-Rojas) <sub>&#64;Emmanuel-Rojas</sub> | **159** | 4 | <sub>Paraná, Entre Ríos, Argentina</sub> |
+| 271 | [Carolina](https://github.com/AstroCaro) <sub>&#64;AstroCaro</sub> | **159** | 28 | <sub>Argentina</sub> |
+| 272 | [Nicolás Díaz](https://github.com/N1CKWEB) <sub>&#64;N1CKWEB</sub> | **159** | 28 | <sub>Mendoza/Argentina</sub> |
 | 273 | [Niv Sardi](https://github.com/xaiki) <sub>&#64;xaiki</sub> | **157** | 195 | <sub>Argentina</sub> |
 | 274 | [Felipe Sodré M. Barros](https://github.com/FelipeSBarros) <sub>&#64;FelipeSBarros</sub> | **157** | 91 | <sub>Posadas, Argentina</sub> |
 | 275 | [Flavia Daniela Reisenauer](https://github.com/flaviadanielareisenauer) <sub>&#64;flaviadanielareisenauer</sub> | **157** | 50 | <sub>Entre Rios, Argentina</sub> |
@@ -1680,7 +1680,7 @@
 | CABA | 7 | ▏ | #130 <a href="https://github.com/azhernan">&#64;azhernan</a> |
 | Capital Federal | 6 | ▏ | #58 <a href="https://github.com/jorgeucano">&#64;jorgeucano</a> |
 | Tandil | 5 | ▏ | #31 <a href="https://github.com/fedebayer">&#64;fedebayer</a> |
-| Paraná | 4 | ▏ | #272 <a href="https://github.com/Emmanuel-Rojas">&#64;Emmanuel-Rojas</a> |
+| Paraná | 4 | ▏ | #264 <a href="https://github.com/Emmanuel-Rojas">&#64;Emmanuel-Rojas</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

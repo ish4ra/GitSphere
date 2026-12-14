@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>109</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>109</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PA.json">JSON</a>
 
 </div>
 
@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/HugoAquinoNavarrete"><img src="https://avatars.githubusercontent.com/u/46193358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HugoAquinoNavarrete"><b>Hugo Aquino</b></a><br><sub>&#64;HugoAquinoNavarrete · 4 followers</sub></td>
+<td><a href="https://github.com/jose-tells"><img src="https://avatars.githubusercontent.com/u/77627433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jose-tells"><b>Jose Marquinez</b></a><br><sub>&#64;jose-tells · 4 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td align="right">5</td>
@@ -934,9 +934,9 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Jose Marquinez](https://github.com/jose-tells) <sub>&#64;jose-tells</sub> | **5** | 0 | 5 | 0 | 0 |
-| 102 | [Axel Villalobos Cortés](https://github.com/axelvillalobos) <sub>&#64;axelvillalobos</sub> | **4** | 3 | 0 | 0 | 0 |
-| 103 | [Marlon Rodriguez Rivera](https://github.com/marlon7piri) <sub>&#64;marlon7piri</sub> | **4** | 3 | 0 | 0 | 0 |
+| 101 | [Axel Villalobos Cortés](https://github.com/axelvillalobos) <sub>&#64;axelvillalobos</sub> | **4** | 3 | 0 | 0 | 0 |
+| 102 | [Marlon Rodriguez Rivera](https://github.com/marlon7piri) <sub>&#64;marlon7piri</sub> | **4** | 3 | 0 | 0 | 0 |
+| 103 | [Hugo Aquino](https://github.com/HugoAquinoNavarrete) <sub>&#64;HugoAquinoNavarrete</sub> | **4** | 0 | 4 | 0 | 0 |
 | 104 | [Jamal Saied](https://github.com/jsaied99) <sub>&#64;jsaied99</sub> | **2** | 2 | 0 | 0 | 0 |
 | 105 | [Abraham R](https://github.com/Metsanpeitto) <sub>&#64;Metsanpeitto</sub> | **2** | 1 | 0 | 0 | 0 |
 | 106 | [Enier Arauz](https://github.com/ligmaster3) <sub>&#64;ligmaster3</sub> | **2** | 1 | 0 | 0 | 0 |

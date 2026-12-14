@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>119</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>119</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CG.json">JSON</a>
 
 </div>
 
@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/aleck2209"><img src="https://avatars.githubusercontent.com/u/116892289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleck2209"><b>Aleck Yann</b></a><br><sub>&#64;aleck2209 · 1 followers</sub></td>
-<td align="right"><b>604</b></td>
-<td align="right">487</td>
+<td align="right"><b>609</b></td>
+<td align="right">492</td>
 <td align="right">44</td>
 <td align="right">30</td>
 <td align="right">19</td>
@@ -647,8 +647,8 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/gracevayisiriria"><img src="https://avatars.githubusercontent.com/u/177427954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gracevayisiriria"><b>Grace vayisirirya</b></a><br><sub>&#64;gracevayisiriria · 3 followers</sub></td>
-<td align="right"><b>30</b></td>
+<td><a href="https://github.com/ninonhermellon"><img src="https://avatars.githubusercontent.com/u/206313978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ninonhermellon"><b>ninonhermelloncg</b></a><br><sub>&#64;ninonhermellon · 0 followers</sub></td>
+<td align="right"><b>28</b></td>
 <td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -656,9 +656,9 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/ninonhermellon"><img src="https://avatars.githubusercontent.com/u/206313978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ninonhermellon"><b>ninonhermelloncg</b></a><br><sub>&#64;ninonhermellon · 0 followers</sub></td>
+<td><a href="https://github.com/gracevayisiriria"><img src="https://avatars.githubusercontent.com/u/177427954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gracevayisiriria"><b>Grace vayisirirya</b></a><br><sub>&#64;gracevayisiriria · 3 followers</sub></td>
 <td align="right"><b>28</b></td>
-<td align="right">23</td>
+<td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

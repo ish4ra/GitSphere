@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Mohammad-Abohasan"><img src="https://avatars.githubusercontent.com/u/74917940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammad-Abohasan"><b>Mohammad Abohasan</b></a><br><sub>&#64;Mohammad-Abohasan</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>168</b></td>
 <td align="right">30</td>
 <td><sub>Jenin, Palestine</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/raghad-murad"><img src="https://avatars.githubusercontent.com/u/189636173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raghad-murad"><b>Raghad Murad</b></a><br><sub>&#64;raghad-murad</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">43</td>
 <td><sub>Salfeet, Palestine</sub></td>
 </tr>
@@ -409,24 +409,24 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Abdalrhman-Abuwarda"><img src="https://avatars.githubusercontent.com/u/114994888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdalrhman-Abuwarda"><b>Abdalrhman Abuwarda</b></a><br><sub>&#64;Abdalrhman-Abuwarda</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">37</td>
-<td><sub>Palestine - Gaza</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/MeqdadDev"><img src="https://avatars.githubusercontent.com/u/28983415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeqdadDev"><b>Meqdad Darwish</b></a><br><sub>&#64;MeqdadDev</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">55</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/Eng-MaysQasem"><img src="https://avatars.githubusercontent.com/u/124937725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-MaysQasem"><b>Mays Qasem</b></a><br><sub>&#64;Eng-MaysQasem</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">49</td>
 <td><sub>Palestine</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/Abdalrhman-Abuwarda"><img src="https://avatars.githubusercontent.com/u/114994888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdalrhman-Abuwarda"><b>Abdalrhman Abuwarda</b></a><br><sub>&#64;Abdalrhman-Abuwarda</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">37</td>
+<td><sub>Palestine - Gaza</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>

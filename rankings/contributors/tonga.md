@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../tonga.md">⭐<br><sub>Repositories</sub><br><sub>🟡 46</sub></a> | <a href="../developers/tonga.md">👥<br><sub>Developers</sub><br><sub>🟡 115</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 38</sub> |
+| <a href="../tonga.md">⭐<br><sub>Repositories</sub><br><sub>🟡 48</sub></a> | <a href="../developers/tonga.md">👥<br><sub>Developers</sub><br><sub>🟡 115</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 38</sub> |
 | :---: | :---: | :---: |
 
 </div>

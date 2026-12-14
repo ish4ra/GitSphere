@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 558</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 148</sub> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 559</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 148</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;304k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;304k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GH.json">JSON</a>
 
 </div>
 
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/Grld-Andy"><img src="https://avatars.githubusercontent.com/u/169835168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Grld-Andy"><b>Andy Ansong</b></a><br><sub>&#64;Grld-Andy · 161 followers</sub></td>
+<td><a href="https://github.com/Grld-Andy"><img src="https://avatars.githubusercontent.com/u/169835168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Grld-Andy"><b>Andy Ansong</b></a><br><sub>&#64;Grld-Andy · 160 followers</sub></td>
 <td align="right"><b>910</b></td>
 <td align="right">878</td>
 <td align="right">18</td>
@@ -198,10 +198,10 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/Bendomey"><img src="https://avatars.githubusercontent.com/u/41929243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bendomey"><b>Ben Domey</b></a><br><sub>&#64;Bendomey · 219 followers</sub></td>
-<td align="right"><b>786</b></td>
-<td align="right">510</td>
-<td align="right">145</td>
-<td align="right">125</td>
+<td align="right"><b>761</b></td>
+<td align="right">504</td>
+<td align="right">141</td>
+<td align="right">110</td>
 <td align="right">5</td>
 </tr>
 <tr>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/jasp3r-dev"><img src="https://avatars.githubusercontent.com/u/214521005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasp3r-dev"><b>Jeremy Yankson</b></a><br><sub>&#64;jasp3r-dev · 163 followers</sub></td>
+<td><a href="https://github.com/jasp3r-dev"><img src="https://avatars.githubusercontent.com/u/214521005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasp3r-dev"><b>Jeremy Yankson</b></a><br><sub>&#64;jasp3r-dev · 165 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">48</td>
 <td align="right">0</td>
@@ -999,7 +999,7 @@
 | 5 | [Phillipa Bennett-Eghan](https://github.com/abena07) <sub>&#64;abena07</sub> | **152** | #24 |
 | 6 | [Cyan.dev](https://github.com/0x15BA88FF) <sub>&#64;0x15BA88FF</sub> | **148** | #1 |
 | 7 | [TheDumbTechGuy](https://github.com/thedumbtechguy) <sub>&#64;thedumbtechguy</sub> | **148** | #11 |
-| 8 | [Ben Domey](https://github.com/Bendomey) <sub>&#64;Bendomey</sub> | **145** | #20 |
+| 8 | [Ben Domey](https://github.com/Bendomey) <sub>&#64;Bendomey</sub> | **141** | #20 |
 | 9 | [Emmanuel Aidoo](https://github.com/1mrnewton) <sub>&#64;1mrnewton</sub> | **117** | #5 |
 | 10 | [Joel Adjetey Komieter](https://github.com/JKomieter) <sub>&#64;JKomieter</sub> | **112** | #25 |
 
@@ -1012,7 +1012,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Fiifi Foh Arkhurst Jr.](https://github.com/arkhurst) <sub>&#64;arkhurst</sub> | **334** | #43 |
 | 🥈 | [David Selorm Walker](https://github.com/davidselorm) <sub>&#64;davidselorm</sub> | **199** | #2 |
-| 🥉 | [Ben Domey](https://github.com/Bendomey) <sub>&#64;Bendomey</sub> | **125** | #20 |
+| 🥉 | [Ben Domey](https://github.com/Bendomey) <sub>&#64;Bendomey</sub> | **110** | #20 |
 | 4 | [Johanan Oppong Amoateng](https://github.com/JohananOppongAmoateng) <sub>&#64;JohananOppongAmoateng</sub> | **65** | #21 |
 | 5 | [Mesrenyame Dogbe](https://github.com/mesrenyamedogbe) <sub>&#64;mesrenyamedogbe</sub> | **47** | #48 |
 | 6 | [Michael Darko](https://github.com/mychidarko) <sub>&#64;mychidarko</sub> | **22** | #14 |
@@ -1045,7 +1045,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 173 of 558 discovered developers (385 awaiting measurement).
+- **Measured:** 173 of 559 discovered developers (386 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 108 in round 2.

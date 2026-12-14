@@ -68,7 +68,7 @@
   {"rank":59,"id":"MDQ6VXNlcjIyMjk0NzA3","login":"tasdendu","name":"Tashi Dendup","url":"https://github.com/tasdendu","avatarUrl":"https://avatars.githubusercontent.com/u/22294707?s=80&v=4","followers":8,"publicRepos":85,"location":"Thimphu, Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":60,"id":"U_kgDOBvL6Bw","login":"Jimsss55","name":"Jimpa Jamtsho","url":"https://github.com/Jimsss55","avatarUrl":"https://avatars.githubusercontent.com/u/116587015?s=80&v=4","followers":8,"publicRepos":33,"location":"Bhutan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":61,"id":"MDQ6VXNlcjIyODU4MTI1","login":"sohana08","name":"HaNa","url":"https://github.com/sohana08","avatarUrl":"https://avatars.githubusercontent.com/u/22858125?s=80&v=4","followers":8,"publicRepos":30,"location":"Thimphu","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-11"},
-  {"rank":62,"id":"MDQ6VXNlcjM2MzczNzE1","login":"chimiwangchuk","name":"chimi wangchuk","url":"https://github.com/chimiwangchuk","avatarUrl":"https://avatars.githubusercontent.com/u/36373715?s=80&v=4","followers":8,"publicRepos":27,"location":"Bhutan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":62,"id":"MDQ6VXNlcjM2MzczNzE1","login":"chimiwangchuk","name":"chimi wangchuk","url":"https://github.com/chimiwangchuk","avatarUrl":"https://avatars.githubusercontent.com/u/36373715?s=80&v=4","followers":8,"publicRepos":27,"location":"Bhutan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":63,"id":"MDQ6VXNlcjgxNzYyMTg5","login":"PravaatChhetri","name":"Pravaat Chhetri","url":"https://github.com/PravaatChhetri","avatarUrl":"https://avatars.githubusercontent.com/u/81762189?s=80&v=4","followers":8,"publicRepos":26,"location":"Bhutan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":64,"id":"U_kgDOBmWEYg","login":"TasheeWangchuk","name":"Tashi Wangchuk","url":"https://github.com/TasheeWangchuk","avatarUrl":"https://avatars.githubusercontent.com/u/107316322?s=80&v=4","followers":8,"publicRepos":22,"location":"Bhutan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":65,"id":"MDQ6VXNlcjQ4MDQ1NDk0","login":"Chimi-S","name":"yonto","url":"https://github.com/Chimi-S","avatarUrl":"https://avatars.githubusercontent.com/u/48045494?s=80&v=4","followers":8,"publicRepos":20,"location":"Thimphu, Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-11"},
@@ -794,8 +794,8 @@
   {"rank":785,"id":"U_kgDOCZ0RvA","login":"younten-dk","name":"Younten Jamtsho","url":"https://github.com/younten-dk","avatarUrl":"https://avatars.githubusercontent.com/u/161288636?s=80&v=4","followers":0,"publicRepos":0,"location":"Thimphu, Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":786,"id":"U_kgDODqasBA","login":"zeendeen1992","name":"Ugyen Tenzin","url":"https://github.com/zeendeen1992","avatarUrl":"https://avatars.githubusercontent.com/u/245804036?s=80&v=4","followers":0,"publicRepos":0,"location":"Samtse Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-11"}
 ],
-"contentHash": "388e6a5ba6cca84f",
-"updatedAt": "2026-12-14T04:04:14.373Z",
+"contentHash": "98965613779b0737",
+"updatedAt": "2026-12-14T04:49:30.392Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-14T04:04:14.373Z"
+"generatedAt": "2026-12-14T04:49:30.392Z"
 }

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/max"><img src="https://avatars.githubusercontent.com/u/111631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/max"><b>Max Schoening</b></a><br><sub>&#64;max</sub></td>
-<td align="right"><b>673</b></td>
+<td align="right"><b>672</b></td>
 <td align="right">227</td>
 <td><sub>San Francisco, US</sub></td>
 </tr>

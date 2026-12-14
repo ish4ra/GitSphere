@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>154</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;152k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>154</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;154k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IN.json">JSON</a>
 
 </div>
 
@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/rajeshpillai"><img src="https://avatars.githubusercontent.com/u/521102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rajeshpillai"><b>Rajesh Pillai</b></a><br><sub>&#64;rajeshpillai · 205 followers</sub></td>
-<td align="right"><b>7,355</b></td>
-<td align="right">7,297</td>
-<td align="right">11</td>
+<td align="right"><b>9,335</b></td>
+<td align="right">9,272</td>
+<td align="right">16</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
@@ -801,8 +801,8 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/plaban1981"><img src="https://avatars.githubusercontent.com/u/23618329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plaban1981"><b>PLABAN NAYAK</b></a><br><sub>&#64;plaban1981 · 112 followers</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">133</td>
+<td align="right"><b>183</b></td>
+<td align="right">128</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

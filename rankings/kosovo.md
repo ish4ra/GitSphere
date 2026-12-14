@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/egzonpllana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egzonpllana/EMediaPicker"><b>egzonpllana/EMediaPicker</b></a><br><sub>EMediaPicker is an iOS package that tries to make the simplest possible way of implementation for AVCaptureSession, Ass…</sub></td>
+<td><img src="https://github.com/eneshamzaj328.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eneshamzaj328/Ecommerce-Free-Template"><b>eneshamzaj328/Ecommerce-Free-Template</b></a><br><sub>Ecommerce Project &#124; v1.0 is a Free Template that you can use as Front-End for Your New Ecommerce Project</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">3</td>
-<td>Swift</td>
+<td align="right">5</td>
+<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -737,14 +737,14 @@
 | C# | 10 | █████ | 322 | #24 <a href="https://github.com/ledjon-behluli/OrleanSpaces">ledjon-behluli/OrleanSpaces</a> |
 | PHP | 9 | ████▌ | 1.0k | #3 <a href="https://github.com/kutia-software-company/larafirebase">kutia-software-company/larafirebase</a> |
 | TypeScript | 9 | ████▌ | 497 | #9 <a href="https://github.com/kutia-software-company/express-typescript-starter">kutia-software-company/express-typescri…</a> |
-| Swift | 7 | ███▌ | 207 | #33 <a href="https://github.com/egzonpllana/interactive-image-view-ios">egzonpllana/interactive-image-view-ios</a> |
 | Java | 6 | ███ | 242 | #14 <a href="https://github.com/majlindavdylaj/ChatAppTutorial">majlindavdylaj/ChatAppTutorial</a> |
+| Swift | 6 | ███ | 195 | #33 <a href="https://github.com/egzonpllana/interactive-image-view-ios">egzonpllana/interactive-image-view-ios</a> |
 | Go | 5 | ██▌ | 983 | #2 <a href="https://github.com/kujtimiihoxha/kit">kujtimiihoxha/kit</a> |
 | CSS | 5 | ██▌ | 136 | #27 <a href="https://github.com/gentritabazi/vuejs-soft-ui-starter">gentritabazi/vuejs-soft-ui-starter</a> |
 | No language detected | 4 | ██ | 1.3k | #1 <a href="https://github.com/arddluma/awesome-list-rpc-nodes-providers">arddluma/awesome-list-rpc-nodes-provide…</a> |
 | Vue | 4 | ██ | 286 | #10 <a href="https://github.com/Jettonn/originui-vue">Jettonn/originui-vue</a> |
+| HTML | 3 | █▌ | 80 | #42 <a href="https://github.com/lendk/Lint-HTML-with-SCSS-CSS">lendk/Lint-HTML-with-SCSS-CSS</a> |
 | C++ | 3 | █▌ | 71 | #48 <a href="https://github.com/YyepPo/Data_Driven_Projectile">YyepPo/Data&#95;Driven&#95;Projectile</a> |
-| HTML | 2 | █ | 68 | #42 <a href="https://github.com/lendk/Lint-HTML-with-SCSS-CSS">lendk/Lint-HTML-with-SCSS-CSS</a> |
 | Dart | 2 | █ | 39 | #61 <a href="https://github.com/majlindavdylaj/lindi_sticker_widget">majlindavdylaj/lindi&#95;sticker&#95;widget</a> |
 | Lua | 2 | █ | 36 | #65 <a href="https://github.com/grapefizz/dotfiles">grapefizz/dotfiles</a> |
 | C | 2 | █ | 35 | #68 <a href="https://github.com/hylianfin/Aliro-homekey">hylianfin/Aliro-homekey</a> |
@@ -761,7 +761,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 12 stars; 150 attributed candidates are tracked.
-- 112 multi-repository owners are queued for expansion.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 54 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

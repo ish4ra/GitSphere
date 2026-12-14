@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>181</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;315k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>181</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;315k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CZ.json">JSON</a>
 
 </div>
 
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/marxin"><img src="https://avatars.githubusercontent.com/u/2658545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marxin"><b>Martin Liška</b></a><br><sub>&#64;marxin · 164 followers</sub></td>
+<td><a href="https://github.com/marxin"><img src="https://avatars.githubusercontent.com/u/2658545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marxin"><b>Martin Liška</b></a><br><sub>&#64;marxin · 163 followers</sub></td>
 <td align="right"><b>2,914</b></td>
 <td align="right">1,562</td>
 <td align="right">850</td>
@@ -333,11 +333,11 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/mkouba"><img src="https://avatars.githubusercontent.com/u/913004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkouba"><b>Martin Kouba</b></a><br><sub>&#64;mkouba · 134 followers</sub></td>
-<td align="right"><b>1,907</b></td>
-<td align="right">1,054</td>
-<td align="right">501</td>
+<td align="right"><b>1,886</b></td>
+<td align="right">1,041</td>
+<td align="right">493</td>
 <td align="right">256</td>
-<td align="right">81</td>
+<td align="right">83</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/wentasah"><img src="https://avatars.githubusercontent.com/u/140542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wentasah"><b>Michal Sojka</b></a><br><sub>&#64;wentasah · 85 followers</sub></td>
+<td><a href="https://github.com/wentasah"><img src="https://avatars.githubusercontent.com/u/140542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wentasah"><b>Michal Sojka</b></a><br><sub>&#64;wentasah · 86 followers</sub></td>
 <td align="right"><b>1,562</b></td>
 <td align="right">1,238</td>
 <td align="right">223</td>
@@ -942,8 +942,8 @@
 | 106 | [Instafluff](https://github.com/instafluff) <sub>&#64;instafluff</sub> | **364** | 359 | 1 | 0 | 1 |
 | 107 | [František Milt](https://github.com/TheLazyTomcat) <sub>&#64;TheLazyTomcat</sub> | **361** | 336 | 0 | 0 | 0 |
 | 108 | [Filip Troníček](https://github.com/filiptronicek) <sub>&#64;filiptronicek</sub> | **355** | 267 | 50 | 20 | 7 |
-| 109 | [Filip Hracek](https://github.com/filiph) <sub>&#64;filiph</sub> | **354** | 308 | 5 | 0 | 31 |
-| 110 | [Tomas Petricek](https://github.com/tpetricek) <sub>&#64;tpetricek</sub> | **342** | 337 | 0 | 0 | 2 |
+| 109 | [Tomas Petricek](https://github.com/tpetricek) <sub>&#64;tpetricek</sub> | **342** | 337 | 0 | 0 | 2 |
+| 110 | [Filip Hracek](https://github.com/filiph) <sub>&#64;filiph</sub> | **339** | 294 | 2 | 0 | 32 |
 | 111 | [Jan Kuča](https://github.com/jankuca) <sub>&#64;jankuca</sub> | **310** | 259 | 47 | 1 | 0 |
 | 112 | [Filip Navara](https://github.com/filipnavara) <sub>&#64;filipnavara</sub> | **309** | 141 | 63 | 21 | 59 |
 | 113 | [Josef Pospíšil](https://github.com/pepe) <sub>&#64;pepe</sub> | **307** | 130 | 14 | 146 | 5 |
@@ -1078,7 +1078,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 183 of 1,559 discovered developers (1,376 awaiting measurement).
+- **Measured:** 183 of 1,564 discovered developers (1,381 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 1.

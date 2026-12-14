@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>139</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;76k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>139</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;76k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AM.json">JSON</a>
 
 </div>
 
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/mahdis24"><img src="https://avatars.githubusercontent.com/u/17318665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahdis24"><b>Mahdi Salek</b></a><br><sub>&#64;mahdis24 · 171 followers</sub></td>
+<td><a href="https://github.com/mahdis24"><img src="https://avatars.githubusercontent.com/u/17318665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahdis24"><b>Mahdi Salek</b></a><br><sub>&#64;mahdis24 · 169 followers</sub></td>
 <td align="right"><b>385</b></td>
 <td align="right">373</td>
 <td align="right">2</td>

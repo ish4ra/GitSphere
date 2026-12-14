@@ -521,15 +521,6 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Abaijan"><img src="https://avatars.githubusercontent.com/u/122785653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abaijan"><b>Abaijan Alimbekov</b></a><br><sub>&#64;Abaijan · 4 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">24</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/Elyosh5"><img src="https://avatars.githubusercontent.com/u/175908321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elyosh5"><b>Elaman</b></a><br><sub>&#64;Elyosh5 · 2 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">20</td>
@@ -538,7 +529,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/bmamatkadyr"><img src="https://avatars.githubusercontent.com/u/90905002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmamatkadyr"><b>beks</b></a><br><sub>&#64;bmamatkadyr · 112 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">30</td>
@@ -547,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/mustafanabiev"><img src="https://avatars.githubusercontent.com/u/95737924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustafanabiev"><b>Mustafa Nabiev</b></a><br><sub>&#64;mustafanabiev · 83 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">28</td>
@@ -556,10 +547,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Oziabr"><img src="https://avatars.githubusercontent.com/u/5451508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oziabr"><b>Yury Tvardovsky</b></a><br><sub>&#64;Oziabr · 0 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">24</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/Abaijan"><img src="https://avatars.githubusercontent.com/u/122785653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abaijan"><b>Abaijan Alimbekov</b></a><br><sub>&#64;Abaijan · 4 followers</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1007,7 +1007,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 168 of 1,012 discovered developers (844 awaiting measurement).
+- **Measured:** 168 of 1,228 discovered developers (1,060 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 89 in round 1.

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 42</sub> | <a href="./developers/comoros.md">👥<br><sub>Developers</sub><br><sub>🟡 53</sub></a> | <a href="./contributors/comoros.md">🔥<br><sub>Contributors</sub><br><sub>🟡 24</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 47</sub> | <a href="./developers/comoros.md">👥<br><sub>Developers</sub><br><sub>🟡 53</sub></a> | <a href="./contributors/comoros.md">🔥<br><sub>Contributors</sub><br><sub>🟡 24</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>47</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;26 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KM.json">JSON</a>
 
 </div>
 
@@ -24,293 +24,328 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><img src="https://github.com/fazad-colab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fazad-colab/MonQuizKivy"><b>fazad-colab/MonQuizKivy</b></a><br><sub>Application éducative Android (Kivy/Python) de quiz mathématiques. Backend Flask, rendu formel via KaTeX, assistant IA…</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><img src="https://github.com/faustfizz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faustfizz/footup"><b>faustfizz/footup</b></a><br><sub>A Rich Featured Mini PHP MVC Framework</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">🥈</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/AnkidineIbrahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnkidineIbrahim/PlatfIne"><b>AnkidineIbrahim/PlatfIne</b></a><br><sub>Mon framework web open-source écrit en PHP respectant le principe modèle-vue-contrôleur et entièrement développé en pro…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
+<td align="right">4</td>
 <td><img src="https://github.com/azad-YM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azad-YM/learn-go-by-tdd"><b>azad-YM/learn-go-by-tdd</b></a><br><sub>Apprendre go par tdd</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
+<td><img src="https://github.com/fazad-colab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fazad-colab/Korastudio"><b>fazad-colab/Korastudio</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><img src="https://github.com/fefe269.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fefe269/git_test"><b>fefe269/git&#95;test</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">7</td>
 <td><img src="https://github.com/linkhousni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkhousni/twominutes"><b>linkhousni/twominutes</b></a><br><sub>Countdown for 120 sec</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">8</td>
 <td><img src="https://github.com/MoneyXGG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoneyXGG/crash_v2"><b>MoneyXGG/crash&#95;v2</b></a><br><sub>The Crash v2 provably fair library pieces</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">9</td>
 <td><img src="https://github.com/SanyaKRY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SanyaKRY/automation-training"><b>SanyaKRY/automation-training</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">10</td>
 <td><img src="https://github.com/yvssineyh269.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yvssineyh269/Flutter_bottom_navigation"><b>yvssineyh269/Flutter&#95;bottom&#95;navigation</b></a><br><sub>Création de barre de navigation inférieure pour la navigation sur différentes pages dans une application mobile #FLUTTE…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">11</td>
 <td><img src="https://github.com/abdallahsoulaimana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdallahsoulaimana/gesco-udc-test"><b>abdallahsoulaimana/gesco-udc-test</b></a><br><sub>Platforme de gestion de scolarite</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">12</td>
 <td><img src="https://github.com/Aleik-Malik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aleik-Malik/kalimaPrivacy"><b>Aleik-Malik/kalimaPrivacy</b></a><br><sub>Privacy policies for Kalima App</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">13</td>
 <td><img src="https://github.com/ANADEN-KM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ANADEN-KM/ANADEN-KM.github.io"><b>ANADEN-KM/ANADEN-KM.github.io</b></a><br><sub>Personnal website for developers</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">14</td>
 <td><img src="https://github.com/azzhyinc-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azzhyinc-cloud/waiichia"><b>azzhyinc-cloud/waiichia</b></a><br><sub>African Audio Streaming Social Platform</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">15</td>
 <td><img src="https://github.com/BEEComores.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEEComores/km"><b>BEEComores/km</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">16</td>
 <td><img src="https://github.com/bossmarksman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bossmarksman/bossmarksman"><b>bossmarksman/bossmarksman</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">17</td>
 <td><img src="https://github.com/Chimiste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chimiste/prepod"><b>Chimiste/prepod</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">18</td>
 <td><img src="https://github.com/daoud269.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daoud269/daoud269"><b>daoud269/daoud269</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">19</td>
 <td><img src="https://github.com/darklightkffe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darklightkffe/darklightkffe"><b>darklightkffe/darklightkffe</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">20</td>
 <td><img src="https://github.com/Darknahayane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darknahayane/test"><b>Darknahayane/test</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">21</td>
 <td><img src="https://github.com/daroussilab88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daroussilab88/strapi-nextjs-and-magic-frontend"><b>daroussilab88/strapi-nextjs-and-magic-frontend</b></a><br><sub>Sample strapi nextjs with Magic frontend</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">22</td>
 <td><img src="https://github.com/data-sas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/data-sas/datasas"><b>data-sas/datasas</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">23</td>
 <td><img src="https://github.com/demzex5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/demzex5/projetTeste"><b>demzex5/projetTeste</b></a><br><sub>Projet de gestion de stock</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">24</td>
 <td><img src="https://github.com/epkaz-ecole-priveekaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epkaz-ecole-priveekaz/-cole-Priv-e-Kaz"><b>epkaz-ecole-priveekaz/-cole-Priv-e-Kaz</b></a><br><sub>Éducation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">25</td>
+<td><img src="https://github.com/fazad-colab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fazad-colab/Comores-expess-transport-"><b>fazad-colab/Comores-expess-transport-</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/fazad-colab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fazad-colab/Omnimath.dev"><b>fazad-colab/Omnimath.dev</b></a><br><sub>Omnimath.dev est un éditeur EdTech basé aux Comores dédié à l&#39;apprentissage des sciences et des maths. Notre applicatio…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/fazad-colab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fazad-colab/supreme-guide"><b>fazad-colab/supreme-guide</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/hassanidjaloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hassanidjaloud/git-test"><b>hassanidjaloud/git-test</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">29</td>
 <td><img src="https://github.com/horizoninfojeune-ux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/horizoninfojeune-ux/NCT-Agent-Network"><b>horizoninfojeune-ux/NCT-Agent-Network</b></a><br><sub>NCT Agent Network — Plateforme web de gestion et de collaboration des agents, accessible depuis n’importe quel téléphon…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">30</td>
 <td><img src="https://github.com/intospacemrgenry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intospacemrgenry/intospacemrgenry"><b>intospacemrgenry/intospacemrgenry</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">31</td>
 <td><img src="https://github.com/JXR-Juicer-Studios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JXR-Juicer-Studios/jxr-js"><b>JXR-Juicer-Studios/jxr-js</b></a><br><sub>React Native + React build framework with MoQ transport, Web Crypto, and Worker pools. Use it in VSCode, Warp, Cursor —…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Kaissanes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaissanes/safarloc"><b>Kaissanes/safarloc</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Twig</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/CS50p-projet-Gestion-des-preinscriptions-dans-un-etablissemnt-superieur"><b>Kymhd/CS50p-projet-Gestion-des-preinscriptions-dans-un-etablissemnt-superieur</b></a><br><sub>Ce programme a pour objectif de simuler le processus d’inscription des étudiants à l’Université des Comores (UDC), dans…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">34</td>
 <td><img src="https://github.com/LaGuildeInteractive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LaGuildeInteractive/script-generation"><b>LaGuildeInteractive/script-generation</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">35</td>
 <td><img src="https://github.com/m-abz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-abz/School_Management"><b>m-abz/School&#95;Management</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">36</td>
 <td><img src="https://github.com/maanrouf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maanrouf/fil_rouge1.md"><b>maanrouf/fil&#95;rouge1.md</b></a><br><sub>Mooc Afrique Innovation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">37</td>
 <td><img src="https://github.com/mymouzioini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mymouzioini/MOHAMEDIAS.sarlu"><b>mymouzioini/MOHAMEDIAS.sarlu</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">38</td>
 <td><img src="https://github.com/myuni-su.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myuni-su/myuni.github.io"><b>myuni-su/myuni.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">39</td>
 <td><img src="https://github.com/NizarMouridi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NizarMouridi/wemasant-"><b>NizarMouridi/wemasant-</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">40</td>
 <td><img src="https://github.com/numberoneduke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/numberoneduke/numberoneduke"><b>numberoneduke/numberoneduke</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Open-Shikomori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Open-Shikomori/Open-Shikomori.github.io"><b>Open-Shikomori/Open-Shikomori.github.io</b></a><br><sub>Official website for OpenShikomori — the first open-source AI initiative for the Comorian language (Shikomori)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">42</td>
 <td><img src="https://github.com/saroumaia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saroumaia/skills-test-with-actions"><b>saroumaia/skills-test-with-actions</b></a><br><sub>My clone repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">43</td>
 <td><img src="https://github.com/sarredrissa-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarredrissa-dev/procurement-anomaly-detection"><b>sarredrissa-dev/procurement-anomaly-detection</b></a><br><sub>MSIT 5910 Capstone — ML-powered procurement anomaly detection system</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">44</td>
 <td><img src="https://github.com/slashedk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slashedk/web_training"><b>slashedk/web&#95;training</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">45</td>
 <td><img src="https://github.com/state321Herobrine000000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/state321Herobrine000000/timber"><b>state321Herobrine000000/timber</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Torche-km.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Torche-km/cschool-feedback"><b>Torche-km/cschool-feedback</b></a><br><sub>Une repo publique dédiée uniquement aux feedbacks, features et suggestions pour Cschool</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Yssoufa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yssoufa/Multidimensional-Poverty-Paper"><b>Yssoufa/Multidimensional-Poverty-Paper</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -326,17 +361,17 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 22 | ████████ | 1 | #6 <a href="https://github.com/MoneyXGG/crash_v2">MoneyXGG/crash&#95;v2</a> |
-| JavaScript | 7 | ██▌ | 1 | #5 <a href="https://github.com/linkhousni/twominutes">linkhousni/twominutes</a> |
-| HTML | 4 | █▌ | 1 | #4 <a href="https://github.com/fefe269/git_test">fefe269/git&#95;test</a> |
-| PHP | 2 | ▊ | 10 | #1 <a href="https://github.com/faustfizz/footup">faustfizz/footup</a> |
-| C++ | 1 | ▍ | 1 | #8 <a href="https://github.com/yvssineyh269/Flutter_bottom_navigation">yvssineyh269/Flutter&#95;bottom&#95;navigation</a> |
-| Go | 1 | ▍ | 1 | #3 <a href="https://github.com/azad-YM/learn-go-by-tdd">azad-YM/learn-go-by-tdd</a> |
-| Java | 1 | ▍ | 1 | #7 <a href="https://github.com/SanyaKRY/automation-training">SanyaKRY/automation-training</a> |
-| Jupyter Notebook | 1 | ▍ | 0 | #38 <a href="https://github.com/sarredrissa-dev/procurement-anomaly-detection">sarredrissa-dev/procurement-anomaly-det…</a> |
-| Python | 1 | ▍ | 0 | #28 <a href="https://github.com/Kymhd/CS50p-projet-Gestion-des-preinscriptions-dans-un-etablissemnt-superieur">Kymhd/CS50p-projet-Gestion-des-preinscr…</a> |
-| Twig | 1 | ▍ | 0 | #27 <a href="https://github.com/Kaissanes/safarloc">Kaissanes/safarloc</a> |
-| TypeScript | 1 | ▍ | 0 | #36 <a href="https://github.com/Open-Shikomori/Open-Shikomori.github.io">Open-Shikomori/Open-Shikomori.github.io</a> |
+| No language detected | 22 | ████████ | 1 | #8 <a href="https://github.com/MoneyXGG/crash_v2">MoneyXGG/crash&#95;v2</a> |
+| JavaScript | 9 | ███▎ | 1 | #7 <a href="https://github.com/linkhousni/twominutes">linkhousni/twominutes</a> |
+| Python | 4 | █▌ | 10 | #1 <a href="https://github.com/fazad-colab/MonQuizKivy">fazad-colab/MonQuizKivy</a> |
+| HTML | 4 | █▌ | 1 | #6 <a href="https://github.com/fefe269/git_test">fefe269/git&#95;test</a> |
+| PHP | 2 | ▊ | 10 | #2 <a href="https://github.com/faustfizz/footup">faustfizz/footup</a> |
+| C++ | 1 | ▍ | 1 | #10 <a href="https://github.com/yvssineyh269/Flutter_bottom_navigation">yvssineyh269/Flutter&#95;bottom&#95;navigation</a> |
+| Go | 1 | ▍ | 1 | #4 <a href="https://github.com/azad-YM/learn-go-by-tdd">azad-YM/learn-go-by-tdd</a> |
+| Java | 1 | ▍ | 1 | #9 <a href="https://github.com/SanyaKRY/automation-training">SanyaKRY/automation-training</a> |
+| Jupyter Notebook | 1 | ▍ | 0 | #43 <a href="https://github.com/sarredrissa-dev/procurement-anomaly-detection">sarredrissa-dev/procurement-anomaly-det…</a> |
+| Twig | 1 | ▍ | 0 | #32 <a href="https://github.com/Kaissanes/safarloc">Kaissanes/safarloc</a> |
+| TypeScript | 1 | ▍ | 0 | #41 <a href="https://github.com/Open-Shikomori/Open-Shikomori.github.io">Open-Shikomori/Open-Shikomori.github.io</a> |
 
 </details>
 
@@ -345,9 +380,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 42 attributed candidates are tracked.
-- 47 multi-repository owners are queued for expansion.
-- **Location discovery:** term 29 of 88 in round 1.
+- **Cutoff:** the last listed repository has 0 stars; 47 attributed candidates are tracked.
+- 46 multi-repository owners are queued for expansion.
+- **Location discovery:** term 32 of 88 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

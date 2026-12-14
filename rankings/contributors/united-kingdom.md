@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>139</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;444k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>139</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;444k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GB.json">JSON</a>
 
 </div>
 
@@ -197,21 +197,21 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/avsm"><img src="https://avatars.githubusercontent.com/u/53164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avsm"><b>Anil Madhavapeddy</b></a><br><sub>&#64;avsm · 1,354 followers</sub></td>
-<td align="right"><b>4,443</b></td>
-<td align="right">4,043</td>
-<td align="right">238</td>
-<td align="right">121</td>
-<td align="right">9</td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/championswimmer"><img src="https://avatars.githubusercontent.com/u/1327050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/championswimmer"><b>Arnav Gupta</b></a><br><sub>&#64;championswimmer · 5,157 followers</sub></td>
 <td align="right"><b>4,430</b></td>
 <td align="right">3,963</td>
 <td align="right">315</td>
 <td align="right">61</td>
 <td align="right">37</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/avsm"><img src="https://avatars.githubusercontent.com/u/53164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avsm"><b>Anil Madhavapeddy</b></a><br><sub>&#64;avsm · 1,354 followers</sub></td>
+<td align="right"><b>4,408</b></td>
+<td align="right">4,008</td>
+<td align="right">241</td>
+<td align="right">120</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">22</td>

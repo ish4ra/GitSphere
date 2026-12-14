@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟡 664</sub></a> | <a href="./contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟡 850</sub></a> | <a href="./contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -647,80 +647,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/ibrahimelaradi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahimelaradi/Neural-Network-demo"><b>ibrahimelaradi/Neural-Network-demo</b></a><br><sub>A feedforward type of neural network implemented in godot&#39;s gdscript</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">3</td>
+<td>GDScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/mamon-aburawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamon-aburawi/Banking-App"><b>mamon-aburawi/Banking-App</b></a><br><sub>Our beautifully designed banking app, built with Kotlin, features a custom bottom sheet, chart bar, OTP design, and key…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/alma3lol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alma3lol/zellij-bar"><b>alma3lol/zellij-bar</b></a><br><sub>Nice looking tabs &amp; status bar by &#64;alex35mil</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Software_Engineer_Department"><b>Nojaid-Ad/Software&#95;Engineer&#95;Department</b></a><br><sub>مستودع خاص لطلاب كلية تقنية المعلومات قسم هندسة البرمجيات</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>TSQL</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/risc-vee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/risc-vee/Pulsr"><b>risc-vee/Pulsr</b></a><br><sub>An in-process pub-sub broadcaster</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Alashiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alashiq/Flutter-GetX-Auth-Api-Starter"><b>Alashiq/Flutter-GetX-Auth-Api-Starter</b></a><br><sub>Starter Flutter Project (Authentication System with GetX and Restful API)</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/absholi7ly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absholi7ly/-CVE-2024-21683-RCE-in-Confluence-Data-Center-and-Server"><b>absholi7ly/-CVE-2024-21683-RCE-in-Confluence-Data-Center-and-Server</b></a><br><sub>This vulnerability could allow an attacker to take complete control of a vulnerable Confluence server. This could allow…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/ghonx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghonx/ECS_Report"><b>ghonx/ECS&#95;Report</b></a><br><sub>for printing QtableView &amp; QtableWidget and export them to pdf</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/arousi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arousi/uot-it-swe"><b>arousi/uot-it-swe</b></a><br><sub>المستودع الخاص بقسم هندسة البرمجيات بكلية تقنية المعلومات، بعد تراكم مجهودات و مساهمة من طلبة الكلية على مر دفعات</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/mamon-aburawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamon-aburawi/FileMapper-KMP"><b>mamon-aburawi/FileMapper-KMP</b></a><br><sub>FileMapper KMP is a lightweight Kotlin Multiplatform library that seamlessly maps XLSX and JSON files directly to Kotli…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/IMYdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMYdev/PGM"><b>IMYdev/PGM</b></a> <sub>archived</sub><br><sub>PGM: Pacstall GUI Manager.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/BADR-DEEV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BADR-DEEV/Fault-Detection-in-Motors"><b>BADR-DEEV/Fault-Detection-in-Motors</b></a><br><sub>fault diagnosis using vibration analysis, Machine Learning, Deep Learning, Explainable AI (XAI), data visualisation, an…</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by Python (20 repositories)</summary>
+<summary><b>23 languages</b> — led by Python (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -739,7 +739,7 @@
 | JavaScript | 7 | ██▊ | 153 | #15 <a href="https://github.com/torgodly/Html2Media">torgodly/Html2Media</a> |
 | PHP | 6 | ██▍ | 114 | #25 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
 | TypeScript | 5 | ██ | 153 | #13 <a href="https://github.com/Mahamed-Belkheir/qufl">Mahamed-Belkheir/qufl</a> |
-| HTML | 5 | ██ | 136 | #8 <a href="https://github.com/mared4reall/Floating-Context-Panels">mared4reall/Floating-Context-Panels</a> |
+| HTML | 4 | █▋ | 126 | #8 <a href="https://github.com/mared4reall/Floating-Context-Panels">mared4reall/Floating-Context-Panels</a> |
 | C# | 3 | █▎ | 124 | #7 <a href="https://github.com/omsharp/BetterComments">omsharp/BetterComments</a> |
 | Rust | 3 | █▎ | 89 | #11 <a href="https://github.com/almontasser/crust">almontasser/crust</a> |
 | Java | 3 | █▎ | 57 | #36 <a href="https://github.com/Nojaid-Ad/MiniSmartMeter">Nojaid-Ad/MiniSmartMeter</a> |
@@ -753,7 +753,8 @@
 | Batchfile | 1 | ▍ | 17 | #56 <a href="https://github.com/K4PS3/ps4-dlc-unlocker-maker">K4PS3/ps4-dlc-unlocker-maker</a> |
 | MQL4 | 1 | ▍ | 14 | #73 <a href="https://github.com/ehabyahia/MT4-Martingale-Bot-With-Reinforcement-Learning">ehabyahia/MT4-Martingale-Bot-With-Reinf…</a> |
 | Jupyter Notebook | 1 | ▍ | 12 | #83 <a href="https://github.com/rema17/Python-For-Petroleum-Engineering">rema17/Python-For-Petroleum-Engineering</a> |
-| TSQL | 1 | ▍ | 11 | #92 <a href="https://github.com/Nojaid-Ad/Software_Engineer_Department">Nojaid-Ad/Software&#95;Engineer&#95;Department</a> |
+| GDScript | 1 | ▍ | 11 | #90 <a href="https://github.com/ibrahimelaradi/Neural-Network-demo">ibrahimelaradi/Neural-Network-demo</a> |
+| TSQL | 1 | ▍ | 11 | #93 <a href="https://github.com/Nojaid-Ad/Software_Engineer_Department">Nojaid-Ad/Software&#95;Engineer&#95;Department</a> |
 
 </details>
 
@@ -763,7 +764,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 10 stars; 150 attributed candidates are tracked.
-- 118 multi-repository owners are queued for expansion.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

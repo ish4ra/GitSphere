@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 19</sub> | <a href="./developers/south-georgia-south-sandwich-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/south-georgia-south-sandwich-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 3</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 42</sub> | <a href="./developers/south-georgia-south-sandwich-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/south-georgia-south-sandwich-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 3</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>19</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GS.json">JSON</a>
 
 </div>
 
@@ -80,76 +80,237 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/py2ez80"><b>Voblit/py2ez80</b></a><br><sub>A program in D that converts basic python to ez80 assembly</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">1</td>
+<td>D</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/zukijourney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zukijourney/example-api"><b>zukijourney/example-api</b></a><br><sub>Simple base code for AI reverse proxies.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><img src="https://github.com/zukijourney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zukijourney/api-docs"><b>zukijourney/api-docs</b></a><br><sub>Documentation of the ZukiJourney-API business.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/jailctf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jailctf/challenges-2026"><b>jailctf/challenges-2026</b></a><br><sub>challenges-2026</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/jailctf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jailctf/dependency-map"><b>jailctf/dependency-map</b></a><br><sub>dungeons and diners and dragons and drive-ins and dives: escape from flavortown</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/zukijourney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zukijourney/api-tests"><b>zukijourney/api-tests</b></a><br><sub>A set of tests to make sure the api works!</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/zukijourney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zukijourney/archives"><b>zukijourney/archives</b></a><br><sub>archives of the g4f community</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/zukijourney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zukijourney/bots-docs"><b>zukijourney/bots-docs</b></a><br><sub>The Hub of zukijourney&#39;s Discord Bots!</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Dyna-QR"><b>Voblit/Dyna-QR</b></a><br><sub>dynamic QR code hoster</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Population_weatherscan"><b>Voblit/Population&#95;weatherscan</b></a><br><sub>not sure what this is</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/RISC-V-ecall-Handler"><b>Voblit/RISC-V-ecall-Handler</b></a><br><sub>RARS-style system calls ported via a UART on bare metal</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Assembly</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/TI84CE"><b>Voblit/TI84CE</b></a><br><sub>Yes guys, yes I did not forget :P</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/voblit.github.io"><b>Voblit/voblit.github.io</b></a><br><sub>my home</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/whatpwa"><b>Voblit/whatpwa</b></a><br><sub>Explaining what a pwa is, one link at a time.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/zukijourney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zukijourney/frontpage"><b>zukijourney/frontpage</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">24</td>
 <td><img src="https://github.com/60928375092815.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/60928375092815/Mainstay_interest"><b>60928375092815/Mainstay&#95;interest</b></a><br><sub>Python calculating interest</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Roff</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">25</td>
 <td><img src="https://github.com/jailctf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jailctf/jailctf.github.io"><b>jailctf/jailctf.github.io</b></a><br><sub>ctf.pyjail.club redirection</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">26</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Crappy-simco-transport-tool"><b>Voblit/Crappy-simco-transport-tool</b></a><br><sub>Just some crappy vibe coded html tool to give me high and low neans for transport in Sim Companies</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/GOST_Kuznyechik_Encryptor"><b>Voblit/GOST&#95;Kuznyechik&#95;Encryptor</b></a><br><sub>Just a simple tool I decided to make after learning about GOST, capable of decently secure encryption. DO NOT USE THIS…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/MifireD00M"><b>Voblit/MifireD00M</b></a><br><sub>Putting doom on an Mifare Classic 1k (kind of)</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Modem"><b>Voblit/Modem</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/MVK"><b>Voblit/MVK</b></a><br><sub>MVK, english spelling of Моделируемый Войдным Контуром, is a fictional nuclear reactor type I made up in school. it cou…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Pey"><b>Voblit/Pey</b></a><br><sub>Pey.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/rabbithole"><b>Voblit/rabbithole</b></a><br><sub>~get lost in a rabbit hole of your own making... or stay here traveler~</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/riscv-asm"><b>Voblit/riscv-asm</b></a><br><sub>^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/simco-bulletin"><b>Voblit/simco-bulletin</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Singularityism"><b>Voblit/Singularityism</b></a><br><sub>A stupid joke :P</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/v86-chromeos"><b>Voblit/v86-chromeos</b></a><br><sub>v86 for google chrome</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/VBcat"><b>Voblit/VBcat</b></a><br><sub>An IDE that allows for the creation and conversion of legacy VBS code soon to be EOL by microsoft into powershell.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/vob.irc"><b>Voblit/vob.irc</b></a><br><sub>thingy</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Voblit"><b>Voblit/Voblit</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/wordpad"><b>Voblit/wordpad</b></a><br><sub>ChromeOS/Android/PWA implementation of wordpad. Beautiful</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/xropy"><b>Voblit/xropy</b></a><br><sub>friendly neighborhood proxy</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/zukijourney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zukijourney/.github"><b>zukijourney/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -161,17 +322,20 @@
 ## 🧩 By language
 
 <details>
-<summary><b>7 languages</b> — led by Python (9 repositories)</summary>
+<summary><b>10 languages</b> — led by HTML (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 9 | ████████ | 407 | #2 <a href="https://github.com/jailctf/pyjailbreaker">jailctf/pyjailbreaker</a> |
-| No language detected | 3 | ██▋ | 14 | #10 <a href="https://github.com/zukijourney/api-docs">zukijourney/api-docs</a> |
-| HTML | 2 | █▊ | 5 | #12 <a href="https://github.com/jailctf/dependency-map">jailctf/dependency-map</a> |
-| TypeScript | 2 | █▊ | 3 | #14 <a href="https://github.com/zukijourney/archives">zukijourney/archives</a> |
-| C | 1 | ▉ | 635 | #1 <a href="https://github.com/Autossh/autossh">Autossh/autossh</a> |
-| Brainfuck | 1 | ▉ | 16 | #8 <a href="https://github.com/jailctf/challenges-2025">jailctf/challenges-2025</a> |
-| Roff | 1 | ▉ | 0 | #17 <a href="https://github.com/60928375092815/Mainstay_interest">60928375092815/Mainstay&#95;interest</a> |
+| HTML | 18 | ████████ | 10 | #13 <a href="https://github.com/jailctf/dependency-map">jailctf/dependency-map</a> |
+| Python | 10 | ████▌ | 407 | #2 <a href="https://github.com/jailctf/pyjailbreaker">jailctf/pyjailbreaker</a> |
+| No language detected | 6 | ██▋ | 14 | #11 <a href="https://github.com/zukijourney/api-docs">zukijourney/api-docs</a> |
+| TypeScript | 2 | ▉ | 3 | #15 <a href="https://github.com/zukijourney/archives">zukijourney/archives</a> |
+| C | 1 | ▌ | 635 | #1 <a href="https://github.com/Autossh/autossh">Autossh/autossh</a> |
+| Brainfuck | 1 | ▌ | 16 | #8 <a href="https://github.com/jailctf/challenges-2025">jailctf/challenges-2025</a> |
+| D | 1 | ▌ | 12 | #9 <a href="https://github.com/Voblit/py2ez80">Voblit/py2ez80</a> |
+| JavaScript | 1 | ▌ | 2 | #18 <a href="https://github.com/Voblit/Population_weatherscan">Voblit/Population&#95;weatherscan</a> |
+| Assembly | 1 | ▌ | 1 | #19 <a href="https://github.com/Voblit/RISC-V-ecall-Handler">Voblit/RISC-V-ecall-Handler</a> |
+| Roff | 1 | ▌ | 0 | #24 <a href="https://github.com/60928375092815/Mainstay_interest">60928375092815/Mainstay&#95;interest</a> |
 
 </details>
 
@@ -180,8 +344,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 19 attributed candidates are tracked.
-- 13 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 42 attributed candidates are tracked.
+- 12 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 12 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

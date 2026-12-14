@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>171</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;411k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>171</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;411k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DE.json">JSON</a>
 
 </div>
 
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/cedricziel"><img src="https://avatars.githubusercontent.com/u/418970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cedricziel"><b>Cedric Ziel</b></a><br><sub>&#64;cedricziel · 168 followers</sub></td>
+<td><a href="https://github.com/cedricziel"><img src="https://avatars.githubusercontent.com/u/418970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cedricziel"><b>Cedric Ziel</b></a><br><sub>&#64;cedricziel · 169 followers</sub></td>
 <td align="right"><b>19,948</b></td>
 <td align="right">12,561</td>
 <td align="right">6,368</td>
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/jamesmunns"><img src="https://avatars.githubusercontent.com/u/2097964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesmunns"><b>James Munns</b></a><br><sub>&#64;jamesmunns · 1,185 followers</sub></td>
+<td><a href="https://github.com/jamesmunns"><img src="https://avatars.githubusercontent.com/u/2097964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesmunns"><b>James Munns</b></a><br><sub>&#64;jamesmunns · 1,184 followers</sub></td>
 <td align="right"><b>1,079</b></td>
 <td align="right">543</td>
 <td align="right">260</td>
@@ -950,8 +950,8 @@
 | 114 | [Michael Hoffer](https://github.com/miho) <sub>&#64;miho</sub> | **460** | 314 | 73 | 0 | 64 |
 | 115 | [Josh Moore](https://github.com/joshmoore) <sub>&#64;joshmoore</sub> | **425** | 266 | 14 | 67 | 69 |
 | 116 | [Gregor Wolf](https://github.com/gregorwolf) <sub>&#64;gregorwolf</sub> | **417** | 367 | 26 | 0 | 9 |
-| 117 | [Shahabub Alam](https://github.com/NabidAlam) <sub>&#64;NabidAlam</sub> | **414** | 345 | 10 | 0 | 0 |
-| 118 | [Ahmed Ammar](https://github.com/ahmedash95) <sub>&#64;ahmedash95</sub> | **395** | 324 | 41 | 2 | 5 |
+| 117 | [Ahmed Ammar](https://github.com/ahmedash95) <sub>&#64;ahmedash95</sub> | **395** | 324 | 41 | 2 | 5 |
+| 118 | [Shahabub Alam](https://github.com/NabidAlam) <sub>&#64;NabidAlam</sub> | **385** | 321 | 10 | 0 | 0 |
 | 119 | [Christian Tietze](https://github.com/DivineDominion) <sub>&#64;DivineDominion</sub> | **378** | 249 | 35 | 5 | 68 |
 | 120 | [Hasan Tayyar Beşik](https://github.com/hasantayyar) <sub>&#64;hasantayyar</sub> | **367** | 302 | 20 | 1 | 1 |
 | 121 | [René Föhring](https://github.com/rrrene) <sub>&#64;rrrene</sub> | **362** | 359 | 1 | 1 | 0 |
@@ -967,7 +967,7 @@
 | 131 | [Karl Heinz Marbaise](https://github.com/khmarbaise) <sub>&#64;khmarbaise</sub> | **241** | 215 | 3 | 1 | 17 |
 | 132 | [Benjamin Milde](https://github.com/LostKobrakai) <sub>&#64;LostKobrakai</sub> | **234** | 155 | 26 | 4 | 36 |
 | 133 | [shafaypro](https://github.com/shafaypro) <sub>&#64;shafaypro</sub> | **222** | 134 | 59 | 0 | 3 |
-| 134 | [Jan Piotrowski](https://github.com/janpio) <sub>&#64;janpio</sub> | **184** | 81 | 26 | 4 | 59 |
+| 134 | [Jan Piotrowski](https://github.com/janpio) <sub>&#64;janpio</sub> | **185** | 84 | 26 | 2 | 59 |
 | 135 | [Mehdi Cherti](https://github.com/mehdidc) <sub>&#64;mehdidc</sub> | **171** | 138 | 16 | 1 | 8 |
 | 136 | [Andy](https://github.com/andys8) <sub>&#64;andys8</sub> | **168** | 149 | 6 | 2 | 4 |
 | 137 | [Jan Jurzitza](https://github.com/WebFreak001) <sub>&#64;WebFreak001</sub> | **165** | 83 | 30 | 24 | 15 |

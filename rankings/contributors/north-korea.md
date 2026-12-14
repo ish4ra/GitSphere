@@ -305,15 +305,6 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/adriancho39"><img src="https://avatars.githubusercontent.com/u/233037352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriancho39"><b>adriancho39</b></a><br><sub>&#64;adriancho39 · 6 followers</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">22</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/RhysSands"><img src="https://avatars.githubusercontent.com/u/184562641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RhysSands"><b>Rhys Sands</b></a><br><sub>&#64;RhysSands · 0 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">36</td>
@@ -322,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/tsung-sc"><img src="https://avatars.githubusercontent.com/u/70376376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsung-sc"><b>Tsung</b></a><br><sub>&#64;tsung-sc · 8 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">31</td>
@@ -331,7 +322,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Foxtrot81"><img src="https://avatars.githubusercontent.com/u/202002480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Foxtrot81"><b>Namit Kaushik</b></a><br><sub>&#64;Foxtrot81 · 6 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">24</td>
@@ -340,7 +331,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Rachxlouise"><img src="https://avatars.githubusercontent.com/u/252795065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rachxlouise"><b>Rachel Louise</b></a><br><sub>&#64;Rachxlouise · 0 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
@@ -349,11 +340,20 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/0x4f53"><img src="https://avatars.githubusercontent.com/u/71916237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x4f53"><b>Owais Shaikh</b></a><br><sub>&#64;0x4f53 · 66 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">29</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/adriancho39"><img src="https://avatars.githubusercontent.com/u/233037352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriancho39"><b>adriancho39</b></a><br><sub>&#64;adriancho39 · 6 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">15</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -755,11 +755,11 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Andrew](https://github.com/andrewlee1807) <sub>&#64;andrewlee1807</sub> | **23** | #12 |
-| 🥈 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **15** | #36 |
+| 🥈 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **15** | #35 |
 | 🥉 | [lavrent](https://github.com/lavrentious) <sub>&#64;lavrentious</sub> | **9** | #13 |
 | 4 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **6** | #29 |
 | 5 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **6** | #45 |
-| 6 | [Namit Kaushik](https://github.com/Foxtrot81) <sub>&#64;Foxtrot81</sub> | **5** | #35 |
+| 6 | [Namit Kaushik](https://github.com/Foxtrot81) <sub>&#64;Foxtrot81</sub> | **5** | #34 |
 | 7 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **3** | #25 |
 | 8 | [ltecoin](https://github.com/lietcoin) <sub>&#64;lietcoin</sub> | **3** | #40 |
 | 9 | [Z-one Tian](https://github.com/ZuyuanTian) <sub>&#64;ZuyuanTian</sub> | **3** | #42 |
@@ -772,7 +772,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #36 |
+| 🥇 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #35 |
 | 🥈 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **2** | #25 |
 | 🥉 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **1** | #29 |
 
@@ -783,7 +783,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #36 |
+| 🥇 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #35 |
 | 🥈 | [Ewing](https://github.com/EwingYangs) <sub>&#64;EwingYangs</sub> | **6** | #18 |
 | 🥉 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **5** | #45 |
 | 4 | [Radless0](https://github.com/Radless0) <sub>&#64;Radless0</sub> | **3** | #23 |
@@ -791,7 +791,7 @@
 | 6 | [lijiaxing1997](https://github.com/lijiaxing1997) <sub>&#64;lijiaxing1997</sub> | **3** | #26 |
 | 7 | [dl4194](https://github.com/dl4194) <sub>&#64;dl4194</sub> | **2** | #14 |
 | 8 | [Meresye](https://github.com/Meresye) <sub>&#64;Meresye</sub> | **2** | #17 |
-| 9 | [Tsung](https://github.com/tsung-sc) <sub>&#64;tsung-sc</sub> | **2** | #34 |
+| 9 | [Tsung](https://github.com/tsung-sc) <sub>&#64;tsung-sc</sub> | **2** | #33 |
 | 10 | [Koekenpan333](https://github.com/Koekenpan333) <sub>&#64;Koekenpan333</sub> | **2** | #38 |
 
 </details>
@@ -803,7 +803,7 @@
 - **Measured:** 156 of 448 discovered developers (292 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 24 of 130 in round 1.
+- **Location discovery:** term 27 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

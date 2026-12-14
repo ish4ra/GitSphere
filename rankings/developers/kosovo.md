@@ -766,20 +766,20 @@
 | 132 | [OsmanBytyqi](https://github.com/OsmanBytyqi) <sub>&#64;OsmanBytyqi</sub> | **13** | 33 | <sub>Kosovo</sub> |
 | 133 | [Sami Maxhuni](https://github.com/samushi) <sub>&#64;samushi</sub> | **13** | 30 | <sub>Mitrovice, Kosovo</sub> |
 | 134 | [Gazi](https://github.com/gazmorabdiu) <sub>&#64;gazmorabdiu</sub> | **13** | 25 | <sub>Kosovo</sub> |
-| 135 | [Enis Halimi](https://github.com/EnisHalimi) <sub>&#64;EnisHalimi</sub> | **13** | 19 | <sub>Kosovo</sub> |
-| 136 | [Sibora Berisha](https://github.com/siboraberishaa) <sub>&#64;siboraberishaa</sub> | **13** | 18 | <sub>Prizren, Kosovo</sub> |
-| 137 | [Lindrit Krasniqi](https://github.com/lindritkrasniqi) <sub>&#64;lindritkrasniqi</sub> | **13** | 17 | <sub>Kosovo</sub> |
-| 138 | [Gravitas LLC](https://github.com/gravitasllc) <sub>&#64;gravitasllc</sub> | **13** | 12 | <sub>Pristina, Kosovo</sub> |
-| 139 | [Shuajb Mema](https://github.com/shuajbmemaa) <sub>&#64;shuajbmemaa</sub> | **13** | 12 | <sub>Kosovo</sub> |
-| 140 | [Driton Gashi](https://github.com/Driton-Gashi) <sub>&#64;Driton-Gashi</sub> | **13** | 11 | <sub>Prishtina, Kosovo</sub> |
-| 141 | [Drin Vitia](https://github.com/DrinVitia) <sub>&#64;DrinVitia</sub> | **13** | 6 | <sub>Kosovo</sub> |
-| 142 | [Gentrit Halili](https://github.com/gentrithalili1) <sub>&#64;gentrithalili1</sub> | **13** | 6 | <sub>Pristina, Kosovo</sub> |
-| 143 | [Bleona Jashari](https://github.com/bleonajashari) <sub>&#64;bleonajashari</sub> | **13** | 5 | <sub>Kosovo</sub> |
-| 144 | [Argton Zekaj](https://github.com/argtonzekaj) <sub>&#64;argtonzekaj</sub> | **13** | 4 | <sub>Pristina, Kosovo</sub> |
-| 145 | [Driton Jasiqi](https://github.com/dritonjasiqi) <sub>&#64;dritonjasiqi</sub> | **13** | 4 | <sub>Kosovo</sub> |
-| 146 | [Rijad Bivolaku](https://github.com/rijadbivolaku) <sub>&#64;rijadbivolaku</sub> | **13** | 4 | <sub>Kosovo</sub> |
-| 147 | [Shpetim Selaci](https://github.com/shpetimselaci) <sub>&#64;shpetimselaci</sub> | **12** | 37 | <sub>Kosovo</sub> |
-| 148 | [Zuma](https://github.com/zymrytekabashi) <sub>&#64;zymrytekabashi</sub> | **12** | 26 | <sub>Kosovo</sub> |
+| 135 | [Sibora Berisha](https://github.com/siboraberishaa) <sub>&#64;siboraberishaa</sub> | **13** | 18 | <sub>Prizren, Kosovo</sub> |
+| 136 | [Lindrit Krasniqi](https://github.com/lindritkrasniqi) <sub>&#64;lindritkrasniqi</sub> | **13** | 17 | <sub>Kosovo</sub> |
+| 137 | [Gravitas LLC](https://github.com/gravitasllc) <sub>&#64;gravitasllc</sub> | **13** | 12 | <sub>Pristina, Kosovo</sub> |
+| 138 | [Shuajb Mema](https://github.com/shuajbmemaa) <sub>&#64;shuajbmemaa</sub> | **13** | 12 | <sub>Kosovo</sub> |
+| 139 | [Driton Gashi](https://github.com/Driton-Gashi) <sub>&#64;Driton-Gashi</sub> | **13** | 11 | <sub>Prishtina, Kosovo</sub> |
+| 140 | [Drin Vitia](https://github.com/DrinVitia) <sub>&#64;DrinVitia</sub> | **13** | 6 | <sub>Kosovo</sub> |
+| 141 | [Gentrit Halili](https://github.com/gentrithalili1) <sub>&#64;gentrithalili1</sub> | **13** | 6 | <sub>Pristina, Kosovo</sub> |
+| 142 | [Bleona Jashari](https://github.com/bleonajashari) <sub>&#64;bleonajashari</sub> | **13** | 5 | <sub>Kosovo</sub> |
+| 143 | [Argton Zekaj](https://github.com/argtonzekaj) <sub>&#64;argtonzekaj</sub> | **13** | 4 | <sub>Pristina, Kosovo</sub> |
+| 144 | [Driton Jasiqi](https://github.com/dritonjasiqi) <sub>&#64;dritonjasiqi</sub> | **13** | 4 | <sub>Kosovo</sub> |
+| 145 | [Rijad Bivolaku](https://github.com/rijadbivolaku) <sub>&#64;rijadbivolaku</sub> | **13** | 4 | <sub>Kosovo</sub> |
+| 146 | [Shpetim Selaci](https://github.com/shpetimselaci) <sub>&#64;shpetimselaci</sub> | **12** | 37 | <sub>Kosovo</sub> |
+| 147 | [Zuma](https://github.com/zymrytekabashi) <sub>&#64;zymrytekabashi</sub> | **12** | 26 | <sub>Kosovo</sub> |
+| 148 | [Enis Halimi](https://github.com/EnisHalimi) <sub>&#64;EnisHalimi</sub> | **12** | 19 | <sub>Kosovo</sub> |
 | 149 | [EltonPajaziti](https://github.com/EltonPajaziti) <sub>&#64;EltonPajaziti</sub> | **12** | 18 | <sub>Mitrovica, Kosovo</sub> |
 | 150 | [Ylljetë Kicaj](https://github.com/ylljetakicaj) <sub>&#64;ylljetakicaj</sub> | **12** | 15 | <sub>Kosovo</sub> |
 | 151 | [Arbnor Tasholli](https://github.com/arbnortasholli) <sub>&#64;arbnortasholli</sub> | **12** | 14 | <sub>Kosovo</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>129</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>129</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MV.json">JSON</a>
 
 </div>
 
@@ -503,6 +503,15 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/reallynattu"><img src="https://avatars.githubusercontent.com/u/2539454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reallynattu"><b>Nattu Adnan</b></a><br><sub>&#64;reallynattu · 133 followers</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">40</td>
+<td align="right">47</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/musaid"><img src="https://avatars.githubusercontent.com/u/637461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musaid"><b>musaid</b></a><br><sub>&#64;musaid · 31 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">79</td>
@@ -511,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/mafuth"><img src="https://avatars.githubusercontent.com/u/57235839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mafuth"><b>Mohamed Mafaaz</b></a><br><sub>&#64;mafuth · 10 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">78</td>
@@ -520,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/ibrahimhuycn"><img src="https://avatars.githubusercontent.com/u/25236192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimhuycn"><b>Ibrahim Hussain</b></a><br><sub>&#64;ibrahimhuycn · 10 followers</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">68</td>
@@ -529,7 +538,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/ashrafmajdee"><img src="https://avatars.githubusercontent.com/u/3441250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashrafmajdee"><b>Ashraf</b></a><br><sub>&#64;ashrafmajdee · 17 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">0</td>
@@ -538,21 +547,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/shihaamabr"><img src="https://avatars.githubusercontent.com/u/14050675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihaamabr"><b>Shihaam Abdul Rahman</b></a><br><sub>&#64;shihaamabr · 32 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">69</td>
 <td align="right">5</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/reallynattu"><img src="https://avatars.githubusercontent.com/u/2539454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reallynattu"><b>Nattu Adnan</b></a><br><sub>&#64;reallynattu · 133 followers</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">26</td>
-<td align="right">47</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -978,7 +978,7 @@
 | 🥉 | [Ahmed Zahir](https://github.com/xahiru) <sub>&#64;xahiru</sub> | **62** | #23 |
 | 4 | [72](https://github.com/72sevenzy2) <sub>&#64;72sevenzy2</sub> | **53** | #3 |
 | 5 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **52** | #11 |
-| 6 | [Nattu Adnan](https://github.com/reallynattu) <sub>&#64;reallynattu</sub> | **47** | #59 |
+| 6 | [Nattu Adnan](https://github.com/reallynattu) <sub>&#64;reallynattu</sub> | **47** | #54 |
 | 7 | [Naffah Abdulla Rasheed](https://github.com/n4ff4h) <sub>&#64;n4ff4h</sub> | **46** | #6 |
 | 8 | [Ahmed Imraan](https://github.com/ahmed-imraan-ai) <sub>&#64;ahmed-imraan-ai</sub> | **39** | #33 |
 | 9 | [Athfan Khaleel](https://github.com/athphane) <sub>&#64;athphane</sub> | **33** | #18 |

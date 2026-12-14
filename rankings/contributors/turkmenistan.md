@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>112</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>112</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
 
 </div>
 
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/mad808"><img src="https://avatars.githubusercontent.com/u/172385199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mad808"><b>Abdyleziz Sopyyev</b></a><br><sub>&#64;mad808 · 6 followers</sub></td>
+<td><a href="https://github.com/mad808"><img src="https://avatars.githubusercontent.com/u/172385199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mad808"><b>Abdyleziz Sopyyev</b></a><br><sub>&#64;mad808 · 7 followers</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">155</td>
 <td align="right">0</td>
@@ -476,15 +476,6 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/bayramBabagulyyev"><img src="https://avatars.githubusercontent.com/u/134759394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayramBabagulyyev"><b>Bayram Babagulyyev</b></a><br><sub>&#64;bayramBabagulyyev · 24 followers</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">35</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/DowranRowshenow"><img src="https://avatars.githubusercontent.com/u/104587267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DowranRowshenow"><b>Dowran Rowshenow</b></a><br><sub>&#64;DowranRowshenow · 1 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">37</td>
@@ -493,13 +484,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Dragon-0609"><img src="https://avatars.githubusercontent.com/u/80271099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dragon-0609"><b>Dragon-LV</b></a><br><sub>&#64;Dragon-0609 · 14 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">36</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/bayramBabagulyyev"><img src="https://avatars.githubusercontent.com/u/134759394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayramBabagulyyev"><b>Bayram Babagulyyev</b></a><br><sub>&#64;bayramBabagulyyev · 24 followers</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">31</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -683,15 +683,6 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/Hudayberdyyev"><img src="https://avatars.githubusercontent.com/u/72361135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hudayberdyyev"><b>&#91;A&#93;&#91;H&#93;</b></a><br><sub>&#64;Hudayberdyyev · 24 followers</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/focusdev2024"><img src="https://avatars.githubusercontent.com/u/124024132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/focusdev2024"><b>FocusDev</b></a><br><sub>&#64;focusdev2024 · 4 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">6</td>
@@ -700,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Atamyrat2005"><img src="https://avatars.githubusercontent.com/u/111558815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atamyrat2005"><b>ᴀᴛᴀᴍʏʀᴀᴛ</b></a><br><sub>&#64;Atamyrat2005 · 88 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">11</td>
@@ -709,13 +700,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Kerim-N"><img src="https://avatars.githubusercontent.com/u/211007551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kerim-N"><b>Kerim Nuryyev</b></a><br><sub>&#64;Kerim-N · 1 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/Hudayberdyyev"><img src="https://avatars.githubusercontent.com/u/72361135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hudayberdyyev"><b>&#91;A&#93;&#91;H&#93;</b></a><br><sub>&#64;Hudayberdyyev · 24 followers</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">78</td>

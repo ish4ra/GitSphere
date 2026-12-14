@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 952</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 116</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 116</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,388 +339,388 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/BrayanG07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrayanG07/MecaniSoft"><b>BrayanG07/MecaniSoft</b></a><br><sub>MecaniSoft es un sistema para un taller mecánico, utilizando las siguientes tecnologías: PHP, JavaScript, JQuery, Boots…</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">4</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/YamilG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YamilG/gamedev"><b>YamilG/gamedev</b></a><br><sub>Game Development Resources</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/EliteArmy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliteArmy/shadcn-tables-example"><b>EliteArmy/shadcn-tables-example</b></a></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/schemetastic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schemetastic/typelib-js"><b>schemetastic/typelib-js</b></a><br><sub>Detects over 35 types of data and classifies 9 groups of data in less than 6 KB</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/LuisValladaresC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuisValladaresC/portafolio-demo"><b>LuisValladaresC/portafolio-demo</b></a><br><sub>Página web creada como modelo para un sitio web personal.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">11</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
+<td><img src="https://github.com/Svetjana666.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Svetjana666/das-cybermobbing-kartell"><b>Svetjana666/das-cybermobbing-kartell</b></a><br><sub>Evidenzbasierte Sammlung von Künstlern, die dem Cybermobbing Kartell zuzuordnen sind</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">11</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/gaboelnuevo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gaboelnuevo/mylaunchpad"><b>gaboelnuevo/mylaunchpad</b></a><br><sub>A eye-candy full screen launcher for openbox</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/andrepg-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrepg-dev/Cuevana-3"><b>andrepg-dev/Cuevana-3</b></a><br><sub>Réplica de Cuevana 8: Explora y busca películas</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">4</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/Prism-Shell-Stream"><b>dansiegel/Prism-Shell-Stream</b></a><br><sub>This repo contains the work being done to help Xamarin.Forms Shell be able to support 3rd party Navigation integration…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">55</td>
 <td><img src="https://github.com/DavidBrionesFF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidBrionesFF/spring-boot-mail"><b>DavidBrionesFF/spring-boot-mail</b></a><br><sub>Enviando correos</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">56</td>
+<td><img src="https://github.com/ideras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ideras/tiny-pascal"><b>ideras/tiny-pascal</b></a><br><sub>Tiny Pascal compiler and interpreter</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">2</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/ideras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ideras/PSFEditor"><b>ideras/PSFEditor</b></a><br><sub>PC Screen font editor</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">58</td>
+<td><img src="https://github.com/JorgeMeraz107.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JorgeMeraz107/sistema-quirurgico-ihss-leq"><b>JorgeMeraz107/sistema-quirurgico-ihss-leq</b></a><br><sub>Sistema de gestion de Operaciones Quirugicas para el IHSS</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/MGeovany.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MGeovany/cei-web-portal"><b>MGeovany/cei-web-portal</b></a><br><sub>Sitio Web Creado para el Centro de Emprendimiento e Innovacion de CEUTEC 🎓</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">60</td>
 <td><img src="https://github.com/yahir91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yahir91/TheNextWeb"><b>yahir91/TheNextWeb</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">61</td>
 <td><img src="https://github.com/serpel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serpel/USSDParser"><b>serpel/USSDParser</b></a><br><sub>USSDParser is an Android service that allows intercepting and receiving USSD text messages results and re-broadcasting…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">62</td>
+<td><img src="https://github.com/Turupawn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Turupawn/PrivacyDAppDemo"><b>Turupawn/PrivacyDAppDemo</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>Solidity</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/ShellAppTemplate"><b>dansiegel/ShellAppTemplate</b></a><br><sub>This is an experimental app template for creating Prism Modules for Xamarin Forms apps. This is in no way related to Xa…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">64</td>
 <td><img src="https://github.com/TheXDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheXDS/Vivianne"><b>TheXDS/Vivianne</b></a><br><sub>Need For Speed 3/4 modding tool</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">65</td>
 <td><img src="https://github.com/obetancourthunicah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obetancourthunicah/SimplePHPMvcOPP"><b>obetancourthunicah/SimplePHPMvcOPP</b></a><br><sub>Versión de SimplePHPMvc portada a OOP</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">8</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">66</td>
 <td><img src="https://github.com/ajomuch92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajomuch92/simple-fontelico-progress-dialog-flutter"><b>ajomuch92/simple-fontelico-progress-dialog-flutter</b></a><br><sub>Flutter project to show a small dialog modal with a loading indicator and text.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">67</td>
 <td><img src="https://github.com/christiansc96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christiansc96/firebase-storage-net"><b>christiansc96/firebase-storage-net</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">68</td>
 <td><img src="https://github.com/jorgeabrahan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jorgeabrahan/budgtcalc"><b>jorgeabrahan/budgtcalc</b></a><br><sub>Have you ever struggled to manage your personal finances before? This Budget Calculator web app built-in with JavaScrip…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">69</td>
 <td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/AppCenter.DemoApp"><b>dansiegel/AppCenter.DemoApp</b></a> <sub>archived</sub><br><sub>Demo App for AppCenter</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">70</td>
+<td><img src="https://github.com/ideras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ideras/MimasV2Configurator"><b>ideras/MimasV2Configurator</b></a><br><sub>Mimas V2 FPGA Board Configurator</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">6</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/ajomuch92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajomuch92/vue-tailwind-elements"><b>ajomuch92/vue-tailwind-elements</b></a><br><sub>Project for Vuejs 2, to build components based on Tailwind Elements package</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">72</td>
 <td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/azure-mobile-apps-net-files-client"><b>dansiegel/azure-mobile-apps-net-files-client</b></a> <sub>archived</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">73</td>
 <td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/SoCalCodeCamp.AuthModule"><b>dansiegel/SoCalCodeCamp.AuthModule</b></a><br><sub>This is a sample Prism Module demonstrating how to use a Shell Application to develop and ship a Module independent fro…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">74</td>
 <td><img src="https://github.com/jorgeabrahan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jorgeabrahan/me"><b>jorgeabrahan/me</b></a><br><sub>(Responsive) (localStorage) Microverse portfolio currently in development to show my projects and skills.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">75</td>
 <td><img src="https://github.com/josecastellanos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josecastellanos/TeoriadeBasedeDatosII_StorageManager"><b>josecastellanos/TeoriadeBasedeDatosII&#95;StorageManager</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">76</td>
 <td><img src="https://github.com/KevinADeras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevinADeras/CardCss"><b>KevinADeras/CardCss</b></a><br><sub>Create a presentation card to practice css skills.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">77</td>
 <td><img src="https://github.com/StarSheriff2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StarSheriff2/receipe-buddies"><b>StarSheriff2/receipe-buddies</b></a><br><sub>Recipe Buddies is a desktop-first responsive app for cooking enthusiasts, built with Rails, Bootstrap, Postgresql, and…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">78</td>
 <td><img src="https://github.com/StarSheriff2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StarSheriff2/Salsa-Bachata-Summit-2020"><b>StarSheriff2/Salsa-Bachata-Summit-2020</b></a><br><sub>I built a fully responsive website for a Salsa conference festival, using CSS flexbox, grids, SASS, and Bootstrap.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">79</td>
 <td><img src="https://github.com/jamthebest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamthebest/Numeric-Methods"><b>jamthebest/Numeric-Methods</b></a><br><sub>Codigo fuente de los metodos numericos</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">12</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">80</td>
+<td><img src="https://github.com/ideras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ideras/EasyASM"><b>ideras/EasyASM</b></a><br><sub>MIPS32 and x86 simulator for easy learning of assembler language</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">4</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/ShinyPrismApp"><b>dansiegel/ShinyPrismApp</b></a><br><sub>The demo app created on my live stream https://twitch.tv/dansiegel</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Dziban-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dziban-dev/dde-appknitter"><b>Dziban-dev/dde-appknitter</b></a><br><sub>Start a .desktop file wizard from the rick click manu. to create icon launchers for your executables (appimages, shell…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">83</td>
 <td><img src="https://github.com/LuisValladaresC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuisValladaresC/platzi-video"><b>LuisValladaresC/platzi-video</b></a><br><sub>Página web creada como modelo para un servicio de películas en línea.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">84</td>
 <td><img src="https://github.com/aalvrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aalvrz/ZenPacks.itri.NetworkTopology"><b>aalvrz/ZenPacks.itri.NetworkTopology</b></a><br><sub>Maps network topology in Zenoss using LLDP and D3</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ajomuch92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajomuch92/flutter-bottom-sheet-expandable-bar"><b>ajomuch92/flutter-bottom-sheet-expandable-bar</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">86</td>
 <td><img src="https://github.com/andriksantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andriksantos/FileCompressor"><b>andriksantos/FileCompressor</b></a><br><sub>compress files quickly and easily with File Compressor just select the file and place the address where you want to sav…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">87</td>
 <td><img src="https://github.com/shuuwi36.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shuuwi36/resume"><b>shuuwi36/resume</b></a><br><sub>My Resume made in Latex</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">88</td>
 <td><img src="https://github.com/cesarcoello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesarcoello/control-de-presupuesto"><b>cesarcoello/control-de-presupuesto</b></a><br><sub>App para planificar presupuesto y control de gastos, hecha en React.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">89</td>
 <td><img src="https://github.com/hdavider.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hdavider/clase-javascript"><b>hdavider/clase-javascript</b></a><br><sub>Ejercicios de JS</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">90</td>
+<td><img src="https://github.com/JorgeMeraz107.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JorgeMeraz107/AloNatural"><b>JorgeMeraz107/AloNatural</b></a><br><sub>Alonatural es una farmacia de medicina natural, para la salud de las personas. Esta es la tienda oficial / Sitio de Alo…</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/ns819114.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ns819114/BOMB_HAS_BEEN_PLANTED"><b>ns819114/BOMB&#95;HAS&#95;BEEN&#95;PLANTED</b></a><br><sub>This is New World Order &#91;A combination of AI fake news, Bitcoin and long-term narrative building&#93;</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">92</td>
 <td><img src="https://github.com/samuelrponce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samuelrponce/Flutter-Dart"><b>samuelrponce/Flutter-Dart</b></a><br><sub>Curso de flutter</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">93</td>
 <td><img src="https://github.com/saturnette.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saturnette/MageMuse-DiscordBot"><b>saturnette/MageMuse-DiscordBot</b></a><br><sub>Un bot de Discord desarrollado con Node y MongoDB. Este bot gestiona perfiles de usuario, tablas de clasificación (ELO)…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">94</td>
+<td><img src="https://github.com/Turupawn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Turupawn/zk-hangman-noir"><b>Turupawn/zk-hangman-noir</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>Solidity</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/INDIGOAZUL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/INDIGOAZUL/la-tanda-web"><b>INDIGOAZUL/la-tanda-web</b></a><br><sub>Digital tandas (rotating savings circles) for Honduras: 80 registered users, 5 groups, own Cosmos testnet with 45 valid…</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">145</td>
+<td align="right">144</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ajomuch92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajomuch92/flutter-scrolling-fab-animated"><b>ajomuch92/flutter-scrolling-fab-animated</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">8</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">97</td>
 <td><img src="https://github.com/reussy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reussy/BedWars1058-WinStreak"><b>reussy/BedWars1058-WinStreak</b></a><br><sub>Smart &amp; fast winning streak system for Bed Wars.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">98</td>
 <td><img src="https://github.com/ricardochl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricardochl/AngularInterceptors"><b>ricardochl/AngularInterceptors</b></a><br><sub>Angular interceptors</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">99</td>
 <td><img src="https://github.com/luicho9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luicho9/kapso-chat-sdk"><b>luicho9/kapso-chat-sdk</b></a><br><sub>WhatsApp adapter for Chat SDK via Kapso, using Kapso webhook payloads and history APIs.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">100</td>
 <td><img src="https://github.com/DavidBrionesFF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidBrionesFF/SistemaMatriculas"><b>DavidBrionesFF/SistemaMatriculas</b></a><br><sub>Sistema para la gestion de matriculas</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/MegaBedder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MegaBedder/wsoshell"><b>MegaBedder/wsoshell</b></a><br><sub>WSO WebShell</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/Bryan-0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bryan-0/AylBot-League-of-Legends"><b>Bryan-0/AylBot-League-of-Legends</b></a><br><sub>Free league of legends bot! (Python)</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">2</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/HaleBopp"><b>dansiegel/HaleBopp</b></a><br><sub>A lightweight Application framework for Clancey.Comet</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/Prism.Magician-Demo"><b>dansiegel/Prism.Magician-Demo</b></a><br><sub>Demo app for the Prism.Magician</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/fjosue4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fjosue4/trace-ux"><b>fjosue4/trace-ux</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/pauldvlp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pauldvlp/vp-templates"><b>pauldvlp/vp-templates</b></a><br><sub>A collection of templates for Vite Plus</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/StarSheriff2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StarSheriff2/StarSheriff2"><b>StarSheriff2/StarSheriff2</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Vicra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vicra/MeetingRoomBookingSystem"><b>Vicra/MeetingRoomBookingSystem</b></a><br><sub>Meeting Rooms Booking System is an application developed in NodeJs using HapiJs Framework</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/XamarinDevOps"><b>dansiegel/XamarinDevOps</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/jorgeabrahan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jorgeabrahan/quizzical"><b>jorgeabrahan/quizzical</b></a><br><sub>Want to test your knowledge? This quiz app will allow you to test how much you know about many different topics. Is bui…</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/kosail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosail/KVantage"><b>kosail/KVantage</b></a><br><sub>Minimal control center for Lenovo laptops on Linux, inspired in Lenovo Vantage software</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>Kotlin</td>
 </tr>
 </tbody>
 </table>
@@ -728,28 +728,29 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by C# (26 repositories)</summary>
+<summary><b>19 languages</b> — led by C# (23 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| C# | 26 | ████████ | 1.1k | #4 <a href="https://github.com/dansiegel/Mobile.BuildTools">dansiegel/Mobile.BuildTools</a> |
-| TypeScript | 12 | ███▊ | 1.5k | #2 <a href="https://github.com/Siumauricio/nextui-dashboard-template">Siumauricio/nextui-dashboard-template</a> |
-| JavaScript | 10 | ███▏ | 110 | #21 <a href="https://github.com/eliac-d/kirito-Bot-MD">eliac-d/kirito-Bot-MD</a> |
-| Python | 9 | ██▊ | 261 | #9 <a href="https://github.com/notasnek/roblox-autojoiner">notasnek/roblox-autojoiner</a> |
-| CSS | 7 | ██▏ | 1.1k | #1 <a href="https://github.com/Siumauricio/rippleui">Siumauricio/rippleui</a> |
-| No language detected | 7 | ██▏ | 142 | #15 <a href="https://github.com/antoniolocandro/aeronautical_charting">antoniolocandro/aeronautical&#95;charting</a> |
-| HTML | 6 | █▉ | 78 | #26 <a href="https://github.com/serpel/Opengradebook">serpel/Opengradebook</a> |
-| Java | 5 | █▌ | 57 | #23 <a href="https://github.com/DavidBrionesFF/TrastCMS">DavidBrionesFF/TrastCMS</a> |
-| C++ | 5 | █▌ | 41 | #52 <a href="https://github.com/ideras/PSFEditor">ideras/PSFEditor</a> |
-| Kotlin | 3 | ▉ | 38 | #37 <a href="https://github.com/EDUARDJ1001/car-radio-launcher">EDUARDJ1001/car-radio-launcher</a> |
-| Go | 2 | ▋ | 37 | #25 <a href="https://github.com/disturb16/go_examples">disturb16/go&#95;examples</a> |
-| PHP | 2 | ▋ | 15 | #58 <a href="https://github.com/obetancourthunicah/SimplePHPMvcOPP">obetancourthunicah/SimplePHPMvcOPP</a> |
-| Solidity | 1 | ▎ | 13 | #45 <a href="https://github.com/Turupawn/EcrecoverInclusionProof">Turupawn/EcrecoverInclusionProof</a> |
-| Ruby | 1 | ▎ | 8 | #69 <a href="https://github.com/StarSheriff2/receipe-buddies">StarSheriff2/receipe-buddies</a> |
-| Vue | 1 | ▎ | 8 | #63 <a href="https://github.com/ajomuch92/vue-tailwind-elements">ajomuch92/vue-tailwind-elements</a> |
-| Dart | 1 | ▎ | 7 | #76 <a href="https://github.com/ajomuch92/flutter-bottom-sheet-expandable-bar">ajomuch92/flutter-bottom-sheet-expandab…</a> |
-| Shell | 1 | ▎ | 7 | #73 <a href="https://github.com/Dziban-dev/dde-appknitter">Dziban-dev/dde-appknitter</a> |
-| TeX | 1 | ▎ | 7 | #78 <a href="https://github.com/shuuwi36/resume">shuuwi36/resume</a> |
+| C# | 23 | ████████ | 1.1k | #4 <a href="https://github.com/dansiegel/Mobile.BuildTools">dansiegel/Mobile.BuildTools</a> |
+| TypeScript | 10 | ███▌ | 1.5k | #2 <a href="https://github.com/Siumauricio/nextui-dashboard-template">Siumauricio/nextui-dashboard-template</a> |
+| JavaScript | 10 | ███▌ | 122 | #21 <a href="https://github.com/eliac-d/kirito-Bot-MD">eliac-d/kirito-Bot-MD</a> |
+| Python | 9 | ███▏ | 266 | #9 <a href="https://github.com/notasnek/roblox-autojoiner">notasnek/roblox-autojoiner</a> |
+| No language detected | 9 | ███▏ | 165 | #15 <a href="https://github.com/antoniolocandro/aeronautical_charting">antoniolocandro/aeronautical&#95;charting</a> |
+| CSS | 7 | ██▍ | 1.1k | #1 <a href="https://github.com/Siumauricio/rippleui">Siumauricio/rippleui</a> |
+| HTML | 6 | ██▏ | 78 | #26 <a href="https://github.com/serpel/Opengradebook">serpel/Opengradebook</a> |
+| Java | 6 | ██▏ | 65 | #23 <a href="https://github.com/DavidBrionesFF/TrastCMS">DavidBrionesFF/TrastCMS</a> |
+| C++ | 6 | ██▏ | 52 | #56 <a href="https://github.com/ideras/tiny-pascal">ideras/tiny-pascal</a> |
+| Solidity | 3 | █ | 30 | #45 <a href="https://github.com/Turupawn/EcrecoverInclusionProof">Turupawn/EcrecoverInclusionProof</a> |
+| Go | 2 | ▊ | 37 | #25 <a href="https://github.com/disturb16/go_examples">disturb16/go&#95;examples</a> |
+| Kotlin | 2 | ▊ | 32 | #37 <a href="https://github.com/EDUARDJ1001/car-radio-launcher">EDUARDJ1001/car-radio-launcher</a> |
+| PHP | 1 | ▍ | 9 | #65 <a href="https://github.com/obetancourthunicah/SimplePHPMvcOPP">obetancourthunicah/SimplePHPMvcOPP</a> |
+| Ruby | 1 | ▍ | 8 | #77 <a href="https://github.com/StarSheriff2/receipe-buddies">StarSheriff2/receipe-buddies</a> |
+| Vue | 1 | ▍ | 8 | #71 <a href="https://github.com/ajomuch92/vue-tailwind-elements">ajomuch92/vue-tailwind-elements</a> |
+| C | 1 | ▍ | 7 | #80 <a href="https://github.com/ideras/EasyASM">ideras/EasyASM</a> |
+| Dart | 1 | ▍ | 7 | #85 <a href="https://github.com/ajomuch92/flutter-bottom-sheet-expandable-bar">ajomuch92/flutter-bottom-sheet-expandab…</a> |
+| Shell | 1 | ▍ | 7 | #82 <a href="https://github.com/Dziban-dev/dde-appknitter">Dziban-dev/dde-appknitter</a> |
+| TeX | 1 | ▍ | 7 | #87 <a href="https://github.com/shuuwi36/resume">shuuwi36/resume</a> |
 
 </details>
 
@@ -759,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
-- 125 multi-repository owners are queued for expansion.
+- 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

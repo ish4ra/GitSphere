@@ -152,21 +152,21 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Nmk78"><img src="https://avatars.githubusercontent.com/u/111330986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nmk78"><b>Nay Myo Khant</b></a><br><sub>&#64;Nmk78 · 23 followers</sub></td>
-<td align="right"><b>229</b></td>
-<td align="right">202</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">5</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/wintun-devop"><img src="https://avatars.githubusercontent.com/u/71956577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wintun-devop"><b>Win Tun Hlaing</b></a><br><sub>&#64;wintun-devop · 108 followers</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">188</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/Nmk78"><img src="https://avatars.githubusercontent.com/u/111330986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nmk78"><b>Nay Myo Khant</b></a><br><sub>&#64;Nmk78 · 23 followers</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">181</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -955,7 +955,7 @@
 | 7 | [Hein Htet Kyaw](https://github.com/h2kyaw) <sub>&#64;h2kyaw</sub> | **23** | #6 |
 | 8 | [Yan Naing Soe](https://github.com/YanNaingSoe469) <sub>&#64;YanNaingSoe469</sub> | **20** | #22 |
 | 9 | [Arkar Min](https://github.com/arkarmin-gg) <sub>&#64;arkarmin-gg</sub> | **19** | #13 |
-| 10 | [Win Tun Hlaing](https://github.com/wintun-devop) <sub>&#64;wintun-devop</sub> | **13** | #16 |
+| 10 | [Win Tun Hlaing](https://github.com/wintun-devop) <sub>&#64;wintun-devop</sub> | **13** | #15 |
 
 </details>
 
@@ -986,7 +986,7 @@
 | 4 | [Naing Ye Minn](https://github.com/naingyeminn) <sub>&#64;naingyeminn</sub> | **10** | #48 |
 | 5 | [Lwin Moe Paing](https://github.com/lwinmoepaing) <sub>&#64;lwinmoepaing</sub> | **6** | #18 |
 | 6 | [Soe Thura &#64; thixpin](https://github.com/thixpin) <sub>&#64;thixpin</sub> | **5** | #3 |
-| 7 | [Nay Myo Khant](https://github.com/Nmk78) <sub>&#64;Nmk78</sub> | **5** | #15 |
+| 7 | [Nay Myo Khant](https://github.com/Nmk78) <sub>&#64;Nmk78</sub> | **5** | #16 |
 | 8 | [dev&#64;hnhts](https://github.com/Hein-HtetSan) <sub>&#64;Hein-HtetSan</sub> | **4** | #20 |
 | 9 | [Aung Myat Moe](https://github.com/theaungmyatmoe) <sub>&#64;theaungmyatmoe</sub> | **2** | #10 |
 | 10 | [Arkar Min](https://github.com/Noxety) <sub>&#64;Noxety</sub> | **2** | #25 |

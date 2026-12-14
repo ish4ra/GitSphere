@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;64k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;64k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MO.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/sou350121"><img src="https://avatars.githubusercontent.com/u/26254602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sou350121"><b>KenSou</b></a><br><sub>&#64;sou350121 · 44 followers</sub></td>
-<td align="right"><b>6,279</b></td>
-<td align="right">6,215</td>
+<td align="right"><b>6,435</b></td>
+<td align="right">6,371</td>
 <td align="right">10</td>
 <td align="right">0</td>
-<td align="right">24</td>
+<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/1595901624"><img src="https://avatars.githubusercontent.com/u/35366425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1595901624"><b>Cloris</b></a><br><sub>&#64;1595901624 · 71 followers</sub></td>
-<td align="right"><b>907</b></td>
-<td align="right">887</td>
+<td align="right"><b>854</b></td>
+<td align="right">835</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">9</td>

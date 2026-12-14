@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>131</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;161k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>131</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;161k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IS.json">JSON</a>
 
 </div>
 
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/jamestomasino"><img src="https://avatars.githubusercontent.com/u/201422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamestomasino"><b>James Tomasino</b></a><br><sub>&#64;jamestomasino · 168 followers</sub></td>
+<td><a href="https://github.com/jamestomasino"><img src="https://avatars.githubusercontent.com/u/201422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamestomasino"><b>James Tomasino</b></a><br><sub>&#64;jamestomasino · 167 followers</sub></td>
 <td align="right"><b>1,187</b></td>
 <td align="right">1,024</td>
 <td align="right">135</td>
@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/BjarniRunar"><img src="https://avatars.githubusercontent.com/u/3943592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BjarniRunar"><b>Bjarni Rúnar Einarsson</b></a><br><sub>&#64;BjarniRunar · 167 followers</sub></td>
+<td><a href="https://github.com/BjarniRunar"><img src="https://avatars.githubusercontent.com/u/3943592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BjarniRunar"><b>Bjarni Rúnar Einarsson</b></a><br><sub>&#64;BjarniRunar · 166 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">138</td>
 <td align="right">0</td>
@@ -683,15 +683,6 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/victor-shepardson"><img src="https://avatars.githubusercontent.com/u/4522484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victor-shepardson"><b>Victor Shepardson</b></a><br><sub>&#64;victor-shepardson · 108 followers</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">59</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/qzx"><img src="https://avatars.githubusercontent.com/u/374678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qzx"><b>Freyr Guðjónsson</b></a><br><sub>&#64;qzx · 4 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">61</td>
@@ -700,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/haukurhafsteins"><img src="https://avatars.githubusercontent.com/u/8937068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haukurhafsteins"><b>haukurhafsteins</b></a><br><sub>&#64;haukurhafsteins · 4 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">48</td>
@@ -709,13 +700,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/gumeo"><img src="https://avatars.githubusercontent.com/u/10545006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gumeo"><b>Gumeo</b></a><br><sub>&#64;gumeo · 48 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">48</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/victor-shepardson"><img src="https://avatars.githubusercontent.com/u/4522484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victor-shepardson"><b>Victor Shepardson</b></a><br><sub>&#64;victor-shepardson · 108 followers</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">42</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -1028,7 +1028,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 1,154 discovered developers (984 awaiting measurement).
+- **Measured:** 170 of 1,298 discovered developers (1,128 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 107 in round 1.

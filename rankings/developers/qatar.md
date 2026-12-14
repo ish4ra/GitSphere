@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Offensive-Panda"><img src="https://avatars.githubusercontent.com/u/76246439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Offensive-Panda"><b>Usman Sikander</b></a><br><sub>&#64;Offensive-Panda</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">68</td>
 <td><sub>Qatar</sub></td>
 </tr>
@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/ouailkhelas"><img src="https://avatars.githubusercontent.com/u/218421177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouailkhelas"><b>Ouail Mokhtar Khelas</b></a><br><sub>&#64;ouailkhelas</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">43</td>
+<td><sub>Doha, Qatar</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/brainconnect93"><img src="https://avatars.githubusercontent.com/u/78634841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brainconnect93"><b>Afolabi Akorede</b></a><br><sub>&#64;brainconnect93</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">51</td>
 <td><sub>Al-Wakrah, Qatar</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/ouailkhelas"><img src="https://avatars.githubusercontent.com/u/218421177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouailkhelas"><b>Ouail Mokhtar Khelas</b></a><br><sub>&#64;ouailkhelas</sub></td>
-<td align="right"><b>98</b></td>
-<td align="right">43</td>
-<td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>

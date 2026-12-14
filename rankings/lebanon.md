@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LB.json">JSON</a>
 
 </div>
 
@@ -549,178 +549,178 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/Bark-fa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bark-fa/Anglish-Translator"><b>Bark-fa/Anglish-Translator</b></a><br><sub>An English to Anglish (fully Germanic English) translator</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">26</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/jeffryhawchab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeffryhawchab/hospital-system-mangment"><b>jeffryhawchab/hospital-system-mangment</b></a> <sub>archived</sub><br><sub>The Hospital Management System Project in Laravel (HMS) is a software program that helps hospitals manage their activit…</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">21</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/mahmoudissmail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahmoudissmail/ionic2Accordion"><b>mahmoudissmail/ionic2Accordion</b></a><br><sub>This is a simple variant implementation of an accordion within ionic 2</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/technolaaji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technolaaji/nodejs-express-cheatsheet"><b>technolaaji/nodejs-express-cheatsheet</b></a></td>
 <td align="right"><b>44</b></td>
 <td align="right">13</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/SaraSoueidan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaraSoueidan/textured-text-techniques"><b>SaraSoueidan/textured-text-techniques</b></a><br><sub>Techniques for Creating Textured Text.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">8</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/NFSHubster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NFSHubster/SimpleVPK"><b>NFSHubster/SimpleVPK</b></a><br><sub>SimpleVPK is a homebrew app based on easyVPK that&#39;s designed for the PlayStation®Vita that allows the user to easily do…</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/abbood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abbood/audioSamplingToAudioQueue"><b>abbood/audioSamplingToAudioQueue</b></a><br><sub>This is a simple program that reads a media file from an iOS iPod library using AVAssetReader and send it over to an Au…</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">62</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/ramizebian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramizebian/Software-Security"><b>ramizebian/Software-Security</b></a><br><sub>Solutions and discussions from the Software Security course on Coursera. Open for collaboration and knowledge sharing.</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">61</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/samih93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samih93/MarketSystem"><b>samih93/MarketSystem</b></a></td>
 <td align="right"><b>43</b></td>
 <td align="right">29</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/bassel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bassel/BloodDonation"><b>bassel/BloodDonation</b></a><br><sub>:drop&#95;of&#95;blood: Blood donation app that connects donors and recipients</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">10</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/technolaaji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technolaaji/scribe-library"><b>technolaaji/scribe-library</b></a><br><sub>A local server for browsing your Kindle Scribe</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Mahmoud7Osman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmoud7Osman/VSS"><b>Mahmoud7Osman/VSS</b></a><br><sub>Linux-Based Reverse Shell Builder For Linux Penetration Testers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">7</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/PsychoPast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PsychoPast/LawinServer"><b>PsychoPast/LawinServer</b></a><br><sub>A launcher for LawinServer (Fortnite&#39;s private server).</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">21</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/callmephil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmephil/SunWellCore"><b>callmephil/SunWellCore</b></a><br><sub>This is lite distribution of SunWellCore. (Sunwell.pl)</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">61</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/mhasbini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhasbini/gmail_analyzer"><b>mhasbini/gmail&#95;analyzer</b></a><br><sub>Show statistics of your Gmail account</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/mohamadmansourX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamadmansourX/Merge_COCO_FILES"><b>mohamadmansourX/Merge&#95;COCO&#95;FILES</b></a><br><sub>merging coco files</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ChrisRahme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChrisRahme/FYP-Chatbot"><b>ChrisRahme/FYP-Chatbot</b></a><br><sub>WebApp: https://github.com/ChrisRahme/fyp-webapp</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/KABBOUCHI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KABBOUCHI/adonisjs-jobs"><b>KABBOUCHI/adonisjs-jobs</b></a><br><sub>Job processing for AdonisJS</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/mohamadzoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamadzoh/tideorm"><b>mohamadzoh/tideorm</b></a><br><sub>Async ActiveRecord ORM for Rust: your structs are the models, relations are fields, and typed queries catch mistakes at…</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/MoRebaie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoRebaie/Sequences-Time-Series-Prediction-in-Tensorflow"><b>MoRebaie/Sequences-Time-Series-Prediction-in-Tensorflow</b></a><br><sub>This Repo includes my work in the Sequences and Time Series course of the Tensorflow in Practice Specialization by deep…</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">28</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/VitoMedlej.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VitoMedlej/free-developer-portfolio-template"><b>VitoMedlej/free-developer-portfolio-template</b></a><br><sub>✨A free awesome personal portfolio template for software engineers to display their projects and skills✨</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">28</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/KhaledSaeed18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhaledSaeed18/node-express-boilerplate"><b>KhaledSaeed18/node-express-boilerplate</b></a><br><sub>Production-ready Express + TypeScript backend boilerplate with clean layered architecture, dependency injection, JWT +…</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Mahmoud7Osman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmoud7Osman/Burpsuite"><b>Mahmoud7Osman/Burpsuite</b></a><br><sub>Activation For Burpsuite Professional By UNCIA</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/mhasbini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhasbini/ServoTesterApp"><b>mhasbini/ServoTesterApp</b></a><br><sub>FlipperZero app to test servo motors</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">7</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/FouadRaheb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FouadRaheb/FouadRaheb"><b>FouadRaheb/FouadRaheb</b></a></td>
 <td align="right"><b>36</b></td>
 <td align="right">6</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Joe-Moussally.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Joe-Moussally/react-native-neo-ui"><b>Joe-Moussally/react-native-neo-ui</b></a><br><sub>A modern, customizable React Native UI library built with TypeScript. Inspired by Material-UI, &#64;neo-ui provides a compr…</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,9 +733,9 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 12 | ████████ | 5.7k | #1 <a href="https://github.com/anasty17/mirror-leech-telegram-bot">anasty17/mirror-leech-telegram-bot</a> |
-| JavaScript | 11 | ███████▍ | 985 | #15 <a href="https://github.com/munchy-bytes/FreeDevCertifications">munchy-bytes/FreeDevCertifications</a> |
+| JavaScript | 12 | ████████ | 1.0k | #15 <a href="https://github.com/munchy-bytes/FreeDevCertifications">munchy-bytes/FreeDevCertifications</a> |
 | No language detected | 10 | ██████▋ | 3.1k | #2 <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">FouadRaheb/Watusi-for-WhatsApp</a> |
-| TypeScript | 10 | ██████▋ | 1.3k | #4 <a href="https://github.com/KABBOUCHI/vue-tippy">KABBOUCHI/vue-tippy</a> |
+| TypeScript | 9 | ██████ | 1.3k | #4 <a href="https://github.com/KABBOUCHI/vue-tippy">KABBOUCHI/vue-tippy</a> |
 | C++ | 7 | ████▋ | 689 | #12 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
 | PHP | 6 | ████ | 848 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
 | C | 5 | ███▍ | 346 | #21 <a href="https://github.com/abbood/Learning-Core-Audio-Book-Code-Sample">abbood/Learning-Core-Audio-Book-Code-Sa…</a> |
@@ -765,7 +765,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 36 stars; 150 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

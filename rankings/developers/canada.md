@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/joshwcomeau"><img src="https://avatars.githubusercontent.com/u/6692932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshwcomeau"><b>Joshua Comeau</b></a><br><sub>&#64;joshwcomeau</sub></td>
-<td align="right"><b>8,223</b></td>
+<td align="right"><b>8,222</b></td>
 <td align="right">235</td>
 <td><sub>Montreal, QC</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/orangeduck"><img src="https://avatars.githubusercontent.com/u/177299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orangeduck"><b>Daniel Holden</b></a><br><sub>&#64;orangeduck</sub></td>
-<td align="right"><b>3,068</b></td>
+<td align="right"><b>3,067</b></td>
 <td align="right">40</td>
 <td><sub>Montreal</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/MylesBorins"><img src="https://avatars.githubusercontent.com/u/498775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MylesBorins"><b>Myles Borins</b></a><br><sub>&#64;MylesBorins</sub></td>
-<td align="right"><b>2,759</b></td>
+<td align="right"><b>2,757</b></td>
 <td align="right">340</td>
 <td><sub>Toronto</sub></td>
 </tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/fnando"><img src="https://avatars.githubusercontent.com/u/3009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fnando"><b>Nando Vieira</b></a><br><sub>&#64;fnando</sub></td>
-<td align="right"><b>1,985</b></td>
+<td align="right"><b>1,986</b></td>
 <td align="right">322</td>
 <td><sub>Vancouver, Canada</sub></td>
 </tr>
@@ -1023,8 +1023,8 @@
 | 381 | [Morgan McGuire](https://github.com/morgan3d) <sub>&#64;morgan3d</sub> | **578** | 15 | <sub>Vancouver, BC</sub> |
 | 382 | [Laura Doktorova](https://github.com/olado) <sub>&#64;olado</sub> | **578** | 7 | <sub>Toronto, Canada</sub> |
 | 383 | [Mo Binni](https://github.com/mobinni) <sub>&#64;mobinni</sub> | **576** | 78 | <sub>Toronto, Ontario</sub> |
-| 384 | [Rob Loach](https://github.com/RobLoach) <sub>&#64;RobLoach</sub> | **575** | 1,033 | <sub>Canada</sub> |
-| 385 | [Glavin Wiechert](https://github.com/Glavin001) <sub>&#64;Glavin001</sub> | **575** | 654 | <sub>Canada</sub> |
+| 384 | [Glavin Wiechert](https://github.com/Glavin001) <sub>&#64;Glavin001</sub> | **575** | 654 | <sub>Canada</sub> |
+| 385 | [Rob Loach](https://github.com/RobLoach) <sub>&#64;RobLoach</sub> | **574** | 1,033 | <sub>Canada</sub> |
 | 386 | [Chris Scott](https://github.com/christocracy) <sub>&#64;christocracy</sub> | **572** | 22 | <sub>Montreal</sub> |
 | 387 | [Faisal Abid](https://github.com/FaisalAbid) <sub>&#64;FaisalAbid</sub> | **567** | 116 | <sub>Toronto</sub> |
 | 388 | [Henry Pham](https://github.com/huyphams) <sub>&#64;huyphams</sub> | **567** | 53 | <sub>Canada</sub> |

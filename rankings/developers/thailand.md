@@ -776,22 +776,22 @@
 | 142 | [Kittipod Lambangchang](https://github.com/Kittonn) <sub>&#64;Kittonn</sub> | **173** | 69 | <sub>Bangkok, Thailand</sub> |
 | 143 | [Chanchana Sornsoontorn](https://github.com/offchan42) <sub>&#64;offchan42</sub> | **173** | 62 | <sub>Thailand</sub> |
 | 144 | [Ruchida](https://github.com/Fai) <sub>&#64;Fai</sub> | **173** | 45 | <sub>Bangkok</sub> |
-| 145 | [Allen Day](https://github.com/allenday) <sub>&#64;allenday</sub> | **171** | 261 | <sub>Bangkok</sub> |
-| 146 | [Sitinut Waisara](https://github.com/maxmacstn) <sub>&#64;maxmacstn</sub> | **171** | 73 | <sub>Bangkok, TH</sub> |
+| 145 | [Sitinut Waisara](https://github.com/maxmacstn) <sub>&#64;maxmacstn</sub> | **172** | 73 | <sub>Bangkok, TH</sub> |
+| 146 | [Allen Day](https://github.com/allenday) <sub>&#64;allenday</sub> | **171** | 261 | <sub>Bangkok</sub> |
 | 147 | [Kongpon Charanwattanakit](https://github.com/kykungz) <sub>&#64;kykungz</sub> | **170** | 120 | <sub>Bangkok, Thailand</sub> |
 | 148 | [Nattee Niparnan](https://github.com/nattee) <sub>&#64;nattee</sub> | **170** | 20 | <sub>Bangkok, THAILAND</sub> |
 | 149 | [Putta Khunchalee](https://github.com/ultimaweapon) <sub>&#64;ultimaweapon</sub> | **168** | 41 | <sub>Thailand</sub> |
 | 150 | [Benjamin Benda Gates](https://github.com/Saramagrean) <sub>&#64;Saramagrean</sub> | **168** | 21 | <sub>Thailand</sub> |
 | 151 | [Chanin Nantasenamat](https://github.com/chaninn) <sub>&#64;chaninn</sub> | **167** | 26 | <sub>Thailand</sub> |
 | 152 | [Dmitry Katson](https://github.com/DmitryKatson) <sub>&#64;DmitryKatson</sub> | **166** | 62 | <sub>Thailand</sub> |
-| 153 | [David Whitlock](https://github.com/riverrun) <sub>&#64;riverrun</sub> | **166** | 31 | <sub>Chiang Mai, Thailand</sub> |
+| 153 | [David Whitlock](https://github.com/riverrun) <sub>&#64;riverrun</sub> | **166** | 32 | <sub>Chiang Mai, Thailand</sub> |
 | 154 | [Wasinthorn Suksri](https://github.com/SteveKunG) <sub>&#64;SteveKunG</sub> | **164** | 83 | <sub>Bangkok, Thailand</sub> |
 | 155 | [Suthep Chanchuphol](https://github.com/rootEnginear) <sub>&#64;rootEnginear</sub> | **164** | 60 | <sub>Thailand</sub> |
 | 156 | [TatyanaSD](https://github.com/AlpacaLayer2) <sub>&#64;AlpacaLayer2</sub> | **164** | 44 | <sub>Bangkok</sub> |
 | 157 | [Murat Kasimov](https://github.com/iokasimov) <sub>&#64;iokasimov</sub> | **161** | 68 | <sub>เชียงใหม่</sub> |
-| 158 | [Ben](https://github.com/zfben) <sub>&#64;zfben</sub> | **160** | 101 | <sub>Bangkok, Thailand</sub> |
-| 159 | [Eak Netpanya](https://github.com/ilmsg) <sub>&#64;ilmsg</sub> | **159** | 244 | <sub>thailand</sub> |
-| 160 | [Ye Lwin Oo](https://github.com/YeLwinOo-Steve) <sub>&#64;YeLwinOo-Steve</sub> | **159** | 68 | <sub>Thailand</sub> |
+| 158 | [Eak Netpanya](https://github.com/ilmsg) <sub>&#64;ilmsg</sub> | **159** | 244 | <sub>thailand</sub> |
+| 159 | [Ben](https://github.com/zfben) <sub>&#64;zfben</sub> | **159** | 101 | <sub>Bangkok, Thailand</sub> |
+| 160 | [Ye Lwin Oo](https://github.com/YeLwinOo-Steve) <sub>&#64;YeLwinOo-Steve</sub> | **158** | 68 | <sub>Thailand</sub> |
 | 161 | [Prawee Wongsa](https://github.com/prawee) <sub>&#64;prawee</sub> | **156** | 437 | <sub>LakSi , Bangkok , Thailand</sub> |
 | 162 | [Piyush Chauhan](https://github.com/piyushchauhan2011) <sub>&#64;piyushchauhan2011</sub> | **156** | 362 | <sub>Bangkok, Thailand</sub> |
 | 163 | [Juk - Chukkrit V.](https://github.com/jukbot) <sub>&#64;jukbot</sub> | **156** | 246 | <sub>Bangkok, Thailand</sub> |
@@ -898,9 +898,9 @@
 | 256 | [Khaomi](https://github.com/Khaomi) <sub>&#64;Khaomi</sub> | **114** | 86 | <sub>Bangkok, Thailand</sub> |
 | 257 | [Sarin Na Wangkanai](https://github.com/wangkanai) <sub>&#64;wangkanai</sub> | **114** | 26 | <sub>Thailand</sub> |
 | 258 | [Noppakorn Kaewsalabnil](https://github.com/PunGrumpy) <sub>&#64;PunGrumpy</sub> | **113** | 216 | <sub>Bangkok, Thailand</sub> |
-| 259 | [Pongsatorn](https://github.com/biigpongsatorn) <sub>&#64;biigpongsatorn</sub> | **113** | 98 | <sub>Bangkok, Thailand</sub> |
-| 260 | [Natchapol Srisang](https://github.com/UtopiaBeam) <sub>&#64;UtopiaBeam</sub> | **113** | 46 | <sub>Thailand</sub> |
-| 261 | [Jose Barbosa](https://github.com/kidchenko) <sub>&#64;kidchenko</sub> | **112** | 119 | <sub>Bangkok</sub> |
+| 259 | [Natchapol Srisang](https://github.com/UtopiaBeam) <sub>&#64;UtopiaBeam</sub> | **113** | 46 | <sub>Thailand</sub> |
+| 260 | [Jose Barbosa](https://github.com/kidchenko) <sub>&#64;kidchenko</sub> | **112** | 119 | <sub>Bangkok</sub> |
+| 261 | [Pongsatorn](https://github.com/biigpongsatorn) <sub>&#64;biigpongsatorn</sub> | **112** | 98 | <sub>Bangkok, Thailand</sub> |
 | 262 | [Atten/HS5TQA](https://github.com/nakhonthai) <sub>&#64;nakhonthai</sub> | **112** | 83 | <sub>Bangkok Thailand.</sub> |
 | 263 | [Kasidis Satangmongkol](https://github.com/toyeiei) <sub>&#64;toyeiei</sub> | **112** | 62 | <sub>Bangkok Thailand</sub> |
 | 264 | [Dan](https://github.com/khazifire) <sub>&#64;khazifire</sub> | **112** | 60 | <sub>Thailand</sub> |

@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/starkbaknet"><img src="https://avatars.githubusercontent.com/u/183338040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starkbaknet"><b>StarkBak</b></a><br><sub>&#64;starkbaknet</sub></td>
-<td align="right"><b>153</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">24</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
@@ -213,24 +213,24 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Asmatullah-Elham190"><img src="https://avatars.githubusercontent.com/u/246938415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asmatullah-Elham190"><b>AsmatullahElham</b></a><br><sub>&#64;Asmatullah-Elham190</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">25</td>
-<td><sub>Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/Maryamahmadi2006"><img src="https://avatars.githubusercontent.com/u/207366056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maryamahmadi2006"><b>Maryam Ahmadi</b></a><br><sub>&#64;Maryamahmadi2006</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">17</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/TheHadiAhmadi"><img src="https://avatars.githubusercontent.com/u/42554876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheHadiAhmadi"><b>Hadi Ahmadi</b></a><br><sub>&#64;TheHadiAhmadi</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">32</td>
 <td><sub>Kabul, Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/Asmatullah-Elham190"><img src="https://avatars.githubusercontent.com/u/246938415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asmatullah-Elham190"><b>AsmatullahElham</b></a><br><sub>&#64;Asmatullah-Elham190</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">25</td>
+<td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>

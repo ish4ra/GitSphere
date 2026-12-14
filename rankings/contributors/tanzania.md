@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>106</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>106</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TZ.json">JSON</a>
 
 </div>
 
@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mwijay12"><img src="https://avatars.githubusercontent.com/u/165444351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwijay12"><b>Mwijay Davie</b></a><br><sub>&#64;mwijay12 · 275 followers</sub></td>
-<td align="right"><b>1,497</b></td>
-<td align="right">1,232</td>
-<td align="right">217</td>
+<td align="right"><b>2,035</b></td>
+<td align="right">1,632</td>
+<td align="right">346</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -950,8 +950,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **246** | #2 |
-| 🥈 | [Mwijay Davie](https://github.com/mwijay12) <sub>&#64;mwijay12</sub> | **217** | #6 |
+| 🥇 | [Mwijay Davie](https://github.com/mwijay12) <sub>&#64;mwijay12</sub> | **346** | #6 |
+| 🥈 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **246** | #2 |
 | 🥉 | [Shadrackovsky](https://github.com/zuck30) <sub>&#64;zuck30</sub> | **171** | #3 |
 | 4 | [neicore](https://github.com/neicore) <sub>&#64;neicore</sub> | **139** | #11 |
 | 5 | [&#64;EdwinPNchia](https://github.com/Edwingudfriend) <sub>&#64;Edwingudfriend</sub> | **135** | #23 |

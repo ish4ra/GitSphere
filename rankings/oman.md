@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;26k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/OM.json">JSON</a>
 
 </div>
 
@@ -598,129 +598,129 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/omr00t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omr00t/OSED_md_reporter"><b>omr00t/OSED&#95;md&#95;reporter</b></a><br><sub>This tool is used to generate Offensive Security Exploit Developer (OSED) exam report. This is a modified version of ht…</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/timesheet"><b>pylover/timesheet</b></a><br><sub>A simple timesheet system, for developers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/rtl"><b>pylover/rtl</b></a><br><sub>Right-to-Left text reshaper, useful for reading rtl text on the terminal, or any naive text renderrer</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/PhazeRoOman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhazeRoOman/create-express-app"><b>PhazeRoOman/create-express-app</b></a><br><sub>A Cli that handles the creation of a basic express App that supports Husky configuration &amp; static analysis tools</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/fixedsys"><b>foxoman/fixedsys</b></a><br><sub>Font repository for fixedsys family fonts</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
+<td><img src="https://github.com/omr00t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omr00t/dns_exfiltration"><b>omr00t/dns&#95;exfiltration</b></a><br><sub>client &amp; server that can be used to transfer data from a client to a DNS server using DNS only.</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/omr00t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omr00t/python-for-pentesters"><b>omr00t/python-for-pentesters</b></a></td>
+<td align="right"><b>13</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/habibalmawali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habibalmawali/COVID-19-IONIC5-Angular9-UI"><b>habibalmawali/COVID-19-IONIC5-Angular9-UI</b></a><br><sub>Covid-19 guide Mobile App UI User Interface Design Project with ionic 5, Angular Framework V9, and Angular Materials.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/byteab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteab/Twitter-React-Native"><b>byteab/Twitter-React-Native</b></a><br><sub>responsive Twitter clone. built with expo</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/habibalmawali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habibalmawali/habibalmawali-ui-2021"><b>habibalmawali/habibalmawali-ui-2021</b></a><br><sub>2021 UI Designs</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/qtmaterial"><b>foxoman/qtmaterial</b></a><br><sub>Qt Creator Syntax color theme inspired by Google Material</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/heydardsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heydardsm/Redis2PG"><b>heydardsm/Redis2PG</b></a><br><sub>A Redis-compatible server that stores data in PostgreSQL instead of Redis.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/tom-jerry-war-of-the-whiskers-pc"><b>shihabal3amri/tom-jerry-war-of-the-whiskers-pc</b></a><br><sub>Native Windows port of Tom &amp; Jerry: War of the Whiskers (Xbox, 2003). Not an emulator. Ships no game data - the install…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/rihal-om.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rihal-om/rihal-challenges"><b>rihal-om/rihal-challenges</b></a><br><sub>This repository is used to house Rihal&#39;s challenges for hiring.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">20</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/NanOS-old"><b>prp-e/NanOS-old</b></a><br><sub>A tiny operating system, written in C and ASM</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/mootoo11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mootoo11/xworm-7.4-RCE-PoC"><b>mootoo11/xworm-7.4-RCE-PoC</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
+<td><img src="https://github.com/salim3dd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salim3dd/FirebaseUIRealTimeDatabase"><b>salim3dd/FirebaseUIRealTimeDatabase</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">19</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/habibalmawali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habibalmawali/prototype-into-real"><b>habibalmawali/prototype-into-real</b></a><br><sub>https://youtu.be/yG1reodGRFY</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/salim3dd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salim3dd/MPSound_Local"><b>salim3dd/MPSound&#95;Local</b></a></td>
-<td align="right"><b>10</b></td>
-<td align="right">8</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/sweelam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sweelam/flight-system"><b>sweelam/flight-system</b></a></td>
-<td align="right"><b>10</b></td>
-<td align="right">3</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/zidhuss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zidhuss/coc-lbdbq"><b>zidhuss/coc-lbdbq</b></a><br><sub>lbdbq completion for coc.nvim</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/MaskedAlkindi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaskedAlkindi/Cancer-Detection-App"><b>MaskedAlkindi/Cancer-Detection-App</b></a><br><sub>Cancer Detection App! This app is designed to assist in the early detection of skin cancer using cutting-edge AI techno…</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,24 +728,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by Python (22 repositories)</summary>
+<summary><b>23 languages</b> — led by Python (25 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 22 | ████████ | 4.8k | #2 <a href="https://github.com/sanjeed5/awesome-cursor-rules-mdc">sanjeed5/awesome-cursor-rules-mdc</a> |
-| TypeScript | 19 | ██████▉ | 1.6k | #8 <a href="https://github.com/Aslemammad/vitext">Aslemammad/vitext</a> |
-| No language detected | 13 | ████▊ | 1.3k | #4 <a href="https://github.com/AhmedBafkir/DLiPA">AhmedBafkir/DLiPA</a> |
-| JavaScript | 8 | ██▉ | 812 | #5 <a href="https://github.com/HosseinShabani/react-native-modern-datepicker">HosseinShabani/react-native-modern-date…</a> |
-| Jupyter Notebook | 6 | ██▏ | 173 | #18 <a href="https://github.com/prp-e/persian_ocr_project">prp-e/persian&#95;ocr&#95;project</a> |
-| Kotlin | 4 | █▌ | 15k | #1 <a href="https://github.com/shihabal3amri/DiPlay">shihabal3amri/DiPlay</a> |
-| HTML | 3 | █▏ | 81 | #36 <a href="https://github.com/HosseinShabani/pomodoro-app">HosseinShabani/pomodoro-app</a> |
-| TeX | 3 | █▏ | 81 | #32 <a href="https://github.com/sweelam/microservices-architecture-talks">sweelam/microservices-architecture-talks</a> |
-| Java | 3 | █▏ | 56 | #34 <a href="https://github.com/sweelam/api-design-and-management-talk">sweelam/api-design-and-management-talk</a> |
-| Vue | 2 | ▊ | 1.3k | #3 <a href="https://github.com/Zerx0r/Kage">Zerx0r/Kage</a> |
-| C++ | 2 | ▊ | 331 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
-| Nim | 2 | ▊ | 64 | #35 <a href="https://github.com/foxoman/ned">foxoman/ned</a> |
-| Lua | 2 | ▊ | 52 | #45 <a href="https://github.com/zidhuss/neotest-minitest">zidhuss/neotest-minitest</a> |
-| PHP | 2 | ▊ | 50 | #37 <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce">PhazeRoOman/thawani-for-woocommerce</a> |
+| Python | 25 | ████████ | 4.9k | #2 <a href="https://github.com/sanjeed5/awesome-cursor-rules-mdc">sanjeed5/awesome-cursor-rules-mdc</a> |
+| TypeScript | 18 | █████▊ | 1.6k | #8 <a href="https://github.com/Aslemammad/vitext">Aslemammad/vitext</a> |
+| No language detected | 13 | ████▏ | 1.3k | #4 <a href="https://github.com/AhmedBafkir/DLiPA">AhmedBafkir/DLiPA</a> |
+| JavaScript | 7 | ██▎ | 803 | #5 <a href="https://github.com/HosseinShabani/react-native-modern-datepicker">HosseinShabani/react-native-modern-date…</a> |
+| Jupyter Notebook | 6 | █▉ | 173 | #18 <a href="https://github.com/prp-e/persian_ocr_project">prp-e/persian&#95;ocr&#95;project</a> |
+| Kotlin | 4 | █▎ | 15k | #1 <a href="https://github.com/shihabal3amri/DiPlay">shihabal3amri/DiPlay</a> |
+| HTML | 3 | █ | 81 | #36 <a href="https://github.com/HosseinShabani/pomodoro-app">HosseinShabani/pomodoro-app</a> |
+| TeX | 3 | █ | 81 | #32 <a href="https://github.com/sweelam/microservices-architecture-talks">sweelam/microservices-architecture-talks</a> |
+| Vue | 2 | ▋ | 1.3k | #3 <a href="https://github.com/Zerx0r/Kage">Zerx0r/Kage</a> |
+| C++ | 2 | ▋ | 331 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
+| Nim | 2 | ▋ | 64 | #35 <a href="https://github.com/foxoman/ned">foxoman/ned</a> |
+| Lua | 2 | ▋ | 52 | #45 <a href="https://github.com/zidhuss/neotest-minitest">zidhuss/neotest-minitest</a> |
+| PHP | 2 | ▋ | 50 | #37 <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce">PhazeRoOman/thawani-for-woocommerce</a> |
+| Java | 2 | ▋ | 46 | #34 <a href="https://github.com/sweelam/api-design-and-management-talk">sweelam/api-design-and-management-talk</a> |
 | Go | 1 | ▍ | 157 | #12 <a href="https://github.com/Zerx0r/dvenom">Zerx0r/dvenom</a> |
 | Svelte | 1 | ▍ | 76 | #20 <a href="https://github.com/HosseinShabani/svelte-checkbox">HosseinShabani/svelte-checkbox</a> |
 | QML | 1 | ▍ | 59 | #26 <a href="https://github.com/foxoman/pdftoword">foxoman/pdftoword</a> |
@@ -754,7 +754,7 @@
 | Shell | 1 | ▍ | 24 | #49 <a href="https://github.com/sanjeed5/new-mac-setup">sanjeed5/new-mac-setup</a> |
 | PLpgSQL | 1 | ▍ | 21 | #56 <a href="https://github.com/heydardsm/topn">heydardsm/topn</a> |
 | Dart | 1 | ▍ | 16 | #74 <a href="https://github.com/abom-me/Lockit">abom-me/Lockit</a> |
-| C | 1 | ▍ | 11 | #94 <a href="https://github.com/prp-e/NanOS-old">prp-e/NanOS-old</a> |
+| C | 1 | ▍ | 11 | #97 <a href="https://github.com/prp-e/NanOS-old">prp-e/NanOS-old</a> |
 
 </details>
 
@@ -763,8 +763,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
-- 127 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 10 stars; 150 attributed candidates are tracked.
+- 120 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 46 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

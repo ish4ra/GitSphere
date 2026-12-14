@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov</sub></td>
-<td align="right"><b>21,433</b></td>
+<td align="right"><b>21,437</b></td>
 <td align="right">72</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -743,8 +743,8 @@
 | 109 | [Salif Mehmed](https://github.com/salif) <sub>&#64;salif</sub> | **170** | 81 | <sub>Bulgaria</sub> |
 | 110 | [Trifon Trifonov](https://github.com/triffon) <sub>&#64;triffon</sub> | **169** | 124 | <sub>Sofia, Bulgaria</sub> |
 | 111 | [Ivan Yonkov](https://github.com/RoYaLBG) <sub>&#64;RoYaLBG</sub> | **164** | 36 | <sub>Sofia, Bulgaria</sub> |
-| 112 | [Slavomir Kaslev](https://github.com/skaslev) <sub>&#64;skaslev</sub> | **163** | 61 | <sub>Sofia, Bulgaria</sub> |
-| 113 | [Simeon Radivoev](https://github.com/simeonradivoev) <sub>&#64;simeonradivoev</sub> | **160** | 66 | <sub>Plovdiv, Bulgaria</sub> |
+| 112 | [Slavomir Kaslev](https://github.com/skaslev) <sub>&#64;skaslev</sub> | **162** | 61 | <sub>Sofia, Bulgaria</sub> |
+| 113 | [Simeon Radivoev](https://github.com/simeonradivoev) <sub>&#64;simeonradivoev</sub> | **160** | 67 | <sub>Plovdiv, Bulgaria</sub> |
 | 114 | [Ivan Vasilev](https://github.com/ivan-vasilev) <sub>&#64;ivan-vasilev</sub> | **160** | 13 | <sub>Sofia, Bulgaria</sub> |
 | 115 | [Stoyan Cheresharov](https://github.com/wingman007) <sub>&#64;wingman007</sub> | **158** | 53 | <sub>Bulgaria</sub> |
 | 116 | [Nikolay Vitkov](https://github.com/Lightning00Blade) <sub>&#64;Lightning00Blade</sub> | **158** | 26 | <sub>Plovdiv, Bulgaria</sub> |
@@ -758,11 +758,11 @@
 | 124 | [Petar Georgiev](https://github.com/PKGeorgiev) <sub>&#64;PKGeorgiev</sub> | **151** | 50 | <sub>Sofia, Bulgaria</sub> |
 | 125 | [sahwar](https://github.com/sahwar) <sub>&#64;sahwar</sub> | **148** | 4,037 | <sub>Bulgaria/Mr. worldwide</sub> |
 | 126 | [kanastasov](https://github.com/kanastasov) <sub>&#64;kanastasov</sub> | **147** | 142 | <sub>Bulgaria</sub> |
-| 127 | [Ivan Zorin](https://github.com/ia) <sub>&#64;ia</sub> | **147** | 62 | <sub>Sofia, Bulgaria</sub> |
-| 128 | [Dimitar D. Mitov](https://github.com/ddmitov) <sub>&#64;ddmitov</sub> | **147** | 39 | <sub>Sofia, Bulgaria</sub> |
-| 129 | [Peter Veentjer](https://github.com/pveentjer) <sub>&#64;pveentjer</sub> | **147** | 23 | <sub>Varna, Bulgaria</sub> |
-| 130 | [mrvux](https://github.com/mrvux) <sub>&#64;mrvux</sub> | **146** | 90 | <sub>Sofia, Bulgaria</sub> |
-| 131 | [Atanas Atanasov](https://github.com/scriptex) <sub>&#64;scriptex</sub> | **146** | 89 | <sub>Varna, Bulgaria</sub> |
+| 127 | [Dimitar D. Mitov](https://github.com/ddmitov) <sub>&#64;ddmitov</sub> | **147** | 39 | <sub>Sofia, Bulgaria</sub> |
+| 128 | [Peter Veentjer](https://github.com/pveentjer) <sub>&#64;pveentjer</sub> | **147** | 23 | <sub>Varna, Bulgaria</sub> |
+| 129 | [mrvux](https://github.com/mrvux) <sub>&#64;mrvux</sub> | **146** | 90 | <sub>Sofia, Bulgaria</sub> |
+| 130 | [Atanas Atanasov](https://github.com/scriptex) <sub>&#64;scriptex</sub> | **146** | 89 | <sub>Varna, Bulgaria</sub> |
+| 131 | [Ivan Zorin](https://github.com/ia) <sub>&#64;ia</sub> | **146** | 62 | <sub>Sofia, Bulgaria</sub> |
 | 132 | [Tony Tomov](https://github.com/tonytomov) <sub>&#64;tonytomov</sub> | **145** | 4 | <sub>Sofia, Bulgaria</sub> |
 | 133 | [Radoslav Astardzhiev](https://github.com/RAstardzhiev) <sub>&#64;RAstardzhiev</sub> | **144** | 7 | <sub>Stara Zagora, Bulgaria</sub> |
 | 134 | [Mihail Petrov](https://github.com/mihail-petrov) <sub>&#64;mihail-petrov</sub> | **143** | 12 | <sub>Bulgaria</sub> |

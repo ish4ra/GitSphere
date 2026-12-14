@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/Dharisd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dharisd/bml_notifier"><b>Dharisd/bml&#95;notifier</b></a><br><sub>Notifications for incoming transactions using bml web api</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/oreofreakshake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oreofreakshake/thaana"><b>oreofreakshake/thaana</b></a><br><sub>Shadcn registry for dhivehi components</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Z3d0X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Z3d0X/laravel-dhiraagu-sms"><b>Z3d0X/laravel-dhiraagu-sms</b></a><br><sub>Dhiraagu Bulk SMS Service API Wrapper for laravel</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/infosecjunky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infosecjunky/FreePBX-2.10.0---Elastix-2.2.0---Remote-Code-Execution"><b>infosecjunky/FreePBX-2.10.0---Elastix-2.2.0---Remote-Code-Execution</b></a><br><sub>Modified version of the original one for HackTheBox Beep</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/naxeem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naxeem/maldives-atoll-islands"><b>naxeem/maldives-atoll-islands</b></a><br><sub>A list of Islands in Maldives grouped by atoll code. Json and Js object format.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/CustomIcon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CustomIcon/Pyrogram-Boiler-Plate"><b>CustomIcon/Pyrogram-Boiler-Plate</b></a><br><sub>A simple Example Userbot/Bot Boilerplate written for 🔥 Pyrogram Projects</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/fallenbagel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fallenbagel/webhook-consolidator"><b>fallenbagel/webhook-consolidator</b></a><br><sub>This is a webhook consolidator for jellyfin-webhook-plugin that merges and sorts the episodes to its own title and send…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/inash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inash/phearman"><b>inash/phearman</b></a><br><sub>PHP library for Gearman</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/mbting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbting/basfoiy"><b>mbting/basfoiy</b></a><br><sub>dhivehi english dictionary</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/baraveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baraveli/thaana-lorem"><b>baraveli/thaana-lorem</b></a><br><sub>Thaana Lorem ipsum generator written in php</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/D3CRYPT360.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D3CRYPT360/valoStatus"><b>D3CRYPT360/valoStatus</b></a><br><sub>Valorant server status checker which does not require API key</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/DhivehiAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DhivehiAI/DV-Subs"><b>DhivehiAI/DV-Subs</b></a><br><sub>&#91;demo&#93; Simple automated subtitle generator for Dhivehi</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/ibnnajjaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibnnajjaar/mib-global-pay"><b>ibnnajjaar/mib-global-pay</b></a><br><sub>Framework-agnostic MIB Global Pay integration in PHP</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/WovenCoast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WovenCoast/prayertimes-db"><b>WovenCoast/prayertimes-db</b></a><br><sub>Database of prayertimes for Maldives</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,18 +728,18 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by Python (29 repositories)</summary>
+<summary><b>18 languages</b> — led by Python (30 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 29 | ████████ | 855 | #7 <a href="https://github.com/athphane/userbot">athphane/userbot</a> |
-| PHP | 21 | █████▊ | 1.0k | #4 <a href="https://github.com/Z3d0X/filament-logger">Z3d0X/filament-logger</a> |
-| TypeScript | 11 | ███ | 14k | #1 <a href="https://github.com/seerr-team/seerr">seerr-team/seerr</a> |
-| JavaScript | 7 | █▉ | 329 | #6 <a href="https://github.com/raftalks/ravel">raftalks/ravel</a> |
+| Python | 30 | ████████ | 863 | #7 <a href="https://github.com/athphane/userbot">athphane/userbot</a> |
+| PHP | 21 | █████▋ | 1.0k | #4 <a href="https://github.com/Z3d0X/filament-logger">Z3d0X/filament-logger</a> |
+| TypeScript | 11 | ██▉ | 14k | #1 <a href="https://github.com/seerr-team/seerr">seerr-team/seerr</a> |
 | No language detected | 7 | █▉ | 123 | #26 <a href="https://github.com/bankofmaldives/bml-connect">bankofmaldives/bml-connect</a> |
+| JavaScript | 6 | █▋ | 322 | #6 <a href="https://github.com/raftalks/ravel">raftalks/ravel</a> |
 | C++ | 4 | █▏ | 1.1k | #2 <a href="https://github.com/Raais/ImStudio">Raais/ImStudio</a> |
 | Shell | 4 | █▏ | 172 | #9 <a href="https://github.com/ameer1234567890/OnlineNandroid">ameer1234567890/OnlineNandroid</a> |
-| HTML | 3 | ▉ | 57 | #28 <a href="https://github.com/hadithmv/hadithmv.github.io">hadithmv/hadithmv.github.io</a> |
+| HTML | 3 | ▊ | 57 | #28 <a href="https://github.com/hadithmv/hadithmv.github.io">hadithmv/hadithmv.github.io</a> |
 | CSS | 2 | ▌ | 30 | #36 <a href="https://github.com/fallenbagel/Hint-of-Colors">fallenbagel/Hint-of-Colors</a> |
 | Dart | 2 | ▌ | 30 | #35 <a href="https://github.com/dunkerbunker/Ecom-flutter">dunkerbunker/Ecom-flutter</a> |
 | Jupyter Notebook | 2 | ▌ | 26 | #40 <a href="https://github.com/DhivehiAI/TTS-Demos">DhivehiAI/TTS-Demos</a> |
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
-- 121 multi-repository owners are queued for expansion.
+- 113 multi-repository owners are queued for expansion.
 - **Location discovery:** term 19 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

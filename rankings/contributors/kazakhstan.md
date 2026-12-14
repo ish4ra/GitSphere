@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 573</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 96</sub> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 574</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 96</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;72k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;73k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KZ.json">JSON</a>
 
 </div>
 
@@ -80,6 +80,15 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/fnc12"><img src="https://avatars.githubusercontent.com/u/6009640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fnc12"><b>Yevgeniy Zakharov</b></a><br><sub>&#64;fnc12 · 115 followers</sub></td>
+<td align="right"><b>2,124</b></td>
+<td align="right">1,478</td>
+<td align="right">471</td>
+<td align="right">110</td>
+<td align="right">56</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/D00mch"><img src="https://avatars.githubusercontent.com/u/14236531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D00mch"><b>Artur Dumchev</b></a><br><sub>&#64;D00mch · 71 followers</sub></td>
 <td align="right"><b>1,675</b></td>
 <td align="right">786</td>
@@ -88,22 +97,13 @@
 <td align="right">317</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/anuveyatsu"><img src="https://avatars.githubusercontent.com/u/17809581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anuveyatsu"><b>Anuar Ustayev (aka Anu)</b></a><br><sub>&#64;anuveyatsu · 98 followers</sub></td>
 <td align="right"><b>1,662</b></td>
 <td align="right">1,141</td>
 <td align="right">486</td>
 <td align="right">30</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/fnc12"><img src="https://avatars.githubusercontent.com/u/6009640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fnc12"><b>Yevgeniy Zakharov</b></a><br><sub>&#64;fnc12 · 115 followers</sub></td>
-<td align="right"><b>1,490</b></td>
-<td align="right">958</td>
-<td align="right">359</td>
-<td align="right">109</td>
-<td align="right">56</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/AeliusFateful"><img src="https://avatars.githubusercontent.com/u/174218791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AeliusFateful"><b>Aelius</b></a><br><sub>&#64;AeliusFateful · 167 followers</sub></td>
+<td><a href="https://github.com/AeliusFateful"><img src="https://avatars.githubusercontent.com/u/174218791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AeliusFateful"><b>Aelius</b></a><br><sub>&#64;AeliusFateful · 171 followers</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">171</td>
 <td align="right">0</td>
@@ -414,10 +414,10 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/zerobias"><img src="https://avatars.githubusercontent.com/u/15912112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zerobias"><b>Dmitry</b></a><br><sub>&#64;zerobias · 434 followers</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">90</td>
+<td align="right"><b>123</b></td>
+<td align="right">89</td>
 <td align="right">16</td>
-<td align="right">18</td>
+<td align="right">17</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -901,9 +901,9 @@
 | 🥇 | [Danil Silantyev](https://github.com/rldyourmnd) <sub>&#64;rldyourmnd</sub> | **3,206** | #1 |
 | 🥈 | [PhysShell](https://github.com/PhysShell) <sub>&#64;PhysShell</sub> | **917** | #3 |
 | 🥉 | [Mikhail Podgurskiy](https://github.com/kmmbvnr) <sub>&#64;kmmbvnr</sub> | **512** | #2 |
-| 4 | [Anuar Ustayev (aka Anu)](https://github.com/anuveyatsu) <sub>&#64;anuveyatsu</sub> | **486** | #8 |
-| 5 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **446** | #7 |
-| 6 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **359** | #9 |
+| 4 | [Anuar Ustayev (aka Anu)](https://github.com/anuveyatsu) <sub>&#64;anuveyatsu</sub> | **486** | #9 |
+| 5 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **471** | #7 |
+| 6 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **446** | #8 |
 | 7 | [Konstantin Skobeltsyn](https://github.com/Skobeltsyn) <sub>&#64;Skobeltsyn</sub> | **213** | #12 |
 | 8 | [Alex Kuleshov](https://github.com/0xAX) <sub>&#64;0xAX</sub> | **151** | #13 |
 | 9 | [Nikita Tsukanov](https://github.com/kekekeks) <sub>&#64;kekekeks</sub> | **128** | #15 |
@@ -916,15 +916,15 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **116** | #7 |
-| 🥈 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **109** | #9 |
+| 🥇 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **116** | #8 |
+| 🥈 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **110** | #7 |
 | 🥉 | [Nikita Tsukanov](https://github.com/kekekeks) <sub>&#64;kekekeks</sub> | **87** | #15 |
 | 4 | [Alisher A. Khassanov](https://github.com/khssnv) <sub>&#64;khssnv</sub> | **46** | #17 |
 | 5 | [Alex Kuleshov](https://github.com/0xAX) <sub>&#64;0xAX</sub> | **32** | #13 |
-| 6 | [Anuar Ustayev (aka Anu)](https://github.com/anuveyatsu) <sub>&#64;anuveyatsu</sub> | **30** | #8 |
+| 6 | [Anuar Ustayev (aka Anu)](https://github.com/anuveyatsu) <sub>&#64;anuveyatsu</sub> | **30** | #9 |
 | 7 | [Danil Silantyev](https://github.com/rldyourmnd) <sub>&#64;rldyourmnd</sub> | **28** | #1 |
 | 8 | [PhysShell](https://github.com/PhysShell) <sub>&#64;PhysShell</sub> | **18** | #3 |
-| 9 | [Dmitry](https://github.com/zerobias) <sub>&#64;zerobias</sub> | **18** | #44 |
+| 9 | [Dmitry](https://github.com/zerobias) <sub>&#64;zerobias</sub> | **17** | #44 |
 | 10 | [Aleksey Mikhailov](https://github.com/Alex009) <sub>&#64;Alex009</sub> | **15** | #49 |
 
 </details>
@@ -936,10 +936,10 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Danil Silantyev](https://github.com/rldyourmnd) <sub>&#64;rldyourmnd</sub> | **1,216** | #1 |
 | 🥈 | [Mikhail Podgurskiy](https://github.com/kmmbvnr) <sub>&#64;kmmbvnr</sub> | **793** | #2 |
-| 🥉 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **317** | #7 |
+| 🥉 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **317** | #8 |
 | 4 | [PhysShell](https://github.com/PhysShell) <sub>&#64;PhysShell</sub> | **255** | #3 |
 | 5 | [Arman Jussupgaliyev](https://github.com/shinovon) <sub>&#64;shinovon</sub> | **62** | #5 |
-| 6 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **56** | #9 |
+| 6 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **56** | #7 |
 | 7 | [Bogdan Shevchenko](https://github.com/ScriptedSnark) <sub>&#64;ScriptedSnark</sub> | **45** | #21 |
 | 8 | [Alisher A. Khassanov](https://github.com/khssnv) <sub>&#64;khssnv</sub> | **44** | #17 |
 | 9 | [Rodion Mostovoi](https://github.com/rodion-m) <sub>&#64;rodion-m</sub> | **34** | #10 |
@@ -951,7 +951,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 167 of 573 discovered developers (406 awaiting measurement).
+- **Measured:** 167 of 574 discovered developers (407 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 2.

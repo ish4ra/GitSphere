@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/Mutasem-mk4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mutasem-mk4/procscope"><b>Mutasem-mk4/procscope</b></a><br><sub>Zero-overhead eBPF process tracer for Linux malware triage and incident response. Traces syscalls, network, and file ev…</sub></td>
-<td align="right"><b>81</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
@@ -745,7 +745,7 @@
 | C++ | 2 | █ | 273 | #45 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
 | Kotlin | 2 | █ | 267 | #41 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
 | Ruby | 2 | █ | 198 | #50 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
-| C | 2 | █ | 167 | #67 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
+| C | 2 | █ | 168 | #67 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
 | AutoHotkey | 1 | ▌ | 290 | #17 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |
 | PowerShell | 1 | ▌ | 125 | #48 <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database">DefinetlyNotAI/Full&#95;Flipper&#95;Database</a> |
 | Vue | 1 | ▌ | 100 | #58 <a href="https://github.com/z3by/vuepress-theme-modern-blog">z3by/vuepress-theme-modern-blog</a> |
@@ -761,7 +761,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 55 stars; 150 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

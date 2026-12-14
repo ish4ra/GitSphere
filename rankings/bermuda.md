@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Ruby &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BM.json">JSON</a>
 
 </div>
 
@@ -507,220 +507,220 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/reddy-eimann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reddy-eimann/quotex-python-candle-prediction-bot"><b>reddy-eimann/quotex-python-candle-prediction-bot</b></a><br><sub>quotex python candle prediction trading signals</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/augustoproiete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augustoproiete/ExcelDnaPack-NuGet"><b>augustoproiete/ExcelDnaPack-NuGet</b></a><br><sub>ExcelDnaPack distributed as a NuGet package for use as a tool in build scenarios</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/amypeniston.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amypeniston/game-of-life"><b>amypeniston/game-of-life</b></a><br><sub>A command line interface to generate universes. Based on Conway&#39;s Game of Life and implemented in Python.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/brianerdelyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianerdelyi/ChessPGN"><b>brianerdelyi/ChessPGN</b></a><br><sub>Collection of select chess games in PGN format</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Tsuey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tsuey/L4D2-Decompiled-Assets"><b>Tsuey/L4D2-Decompiled-Assets</b></a><br><sub>Various types of decompiled or referential Retail L4D2 assets.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/augustoproiete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augustoproiete/microsoft-solver-foundation-express-nuget"><b>augustoproiete/microsoft-solver-foundation-express-nuget</b></a><br><sub>NuGet Package for the Microsoft Solver Foundation Express</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/sinatra-default_charset"><b>raggi/sinatra-default&#95;charset</b></a><br><sub>A sinatra plugin to specify a default charset for all responses (applied to the content&#95;type header)</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/resolutionlife.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/resolutionlife/terraform-provider-looker"><b>resolutionlife/terraform-provider-looker</b></a><br><sub>Terraform Provider for Looker</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/net-http-batch"><b>raggi/net-http-batch</b></a><br><sub>Really simple batch requests for net-http</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/augustoproiete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augustoproiete/exceldna-abstractions"><b>augustoproiete/exceldna-abstractions</b></a><br><sub>ExcelDna.Abstractions allows you to mock / unit test Excel-DNA Add-ins</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
+<td><img src="https://github.com/damionw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damionw/pythonbcp"><b>damionw/pythonbcp</b></a><br><sub>BCP for SQLServer from Python</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">3</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/PiCon"><b>DesktopECHO/PiCon</b></a><br><sub>Pi-hole container for macOS - Built with QEMU · Lima · PiBar · Alacritty</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/PirateTok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PirateTok/live-py"><b>PirateTok/live-py</b></a><br><sub>TikTok Live WebSocket connector for Python — real-time chat, gifts, likes, viewer events. No API keys required.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/MSIX-Version-Patcher"><b>DesktopECHO/MSIX-Version-Patcher</b></a><br><sub>Patch Apps in the Windows Store to run on older Windows versions</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/Pi-Hole-for-WoA"><b>DesktopECHO/Pi-Hole-for-WoA</b></a><br><sub>Pi-Hole for Windows on ARM</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Batchfile</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/asahi-cuttlefish"><b>DesktopECHO/asahi-cuttlefish</b></a> <sub>archived</sub><br><sub>This repo has been superseded by https://github.com/desktopECHO/ika</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/subload"><b>raggi/subload</b></a><br><sub>like &#39;using&#39;, but different</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/talker_js_plugins"><b>raggi/talker&#95;js&#95;plugins</b></a><br><sub>A collection of plugins for talkerapps javascript plugin infrastructure</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Pear1y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pear1y/Vuln-Env"><b>Pear1y/Vuln-Env</b></a><br><sub>Vuln-Environments.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/object_protocol"><b>raggi/object&#95;protocol</b></a><br><sub>An Object Protocol for ruby.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/stunnel_generator"><b>raggi/stunnel&#95;generator</b></a><br><sub>A minimal but handy generator for configuring basic stunnel networks</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/yahoo_upcoming"><b>raggi/yahoo&#95;upcoming</b></a><br><sub>A ruby interface for the Yahoo Upcoming API</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/vim-color-raggi"><b>raggi/vim-color-raggi</b></a><br><sub>A lightweight white background grayscale theme with bold keywords. Good in the sun.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Pear1y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pear1y/JNDIExploit"><b>Pear1y/JNDIExploit</b></a><br><sub>Optimization of feihong-cs/JNDIExploit project.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/2048li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2048li/AboutTrustZone"><b>2048li/AboutTrustZone</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
+<td><img src="https://github.com/AddinX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AddinX/AddinX.WPF"><b>AddinX/AddinX.WPF</b></a><br><sub>WPF helper method to ease the usage of WPF with Excel-DNA</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/djrarky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djrarky/netbird-unifi"><b>djrarky/netbird-unifi</b></a><br><sub>Run NetBird on your UniFi OS device</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/filter_chain"><b>raggi/filter&#95;chain</b></a><br><sub>Experimental - filter chains for text</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/raggi_rake_generic"><b>raggi/raggi&#95;rake&#95;generic</b></a><br><sub>A generic set of rake tasks built out of rake built-ins. To be platform safe, and generally agnostic, but succinct.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/sized_header_protocol"><b>raggi/sized&#95;header&#95;protocol</b></a><br><sub>A simple chainable implementation of a basic sized header protocol.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/aryrk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aryrk/Project-Diva-X-vita-60-FPS-Patch"><b>aryrk/Project-Diva-X-vita-60-FPS-Patch</b></a><br><sub>Patching Hatsune Miku: Project Diva X from PSVita to 60fps</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/rcraid-nvme"><b>DesktopECHO/rcraid-nvme</b></a><br><sub>AMD RAIDXpert2 drivers (rcraid 9.3.3.302) for Linux on Ryzen APUs</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/DiamondGo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiamondGo/chloe"><b>DiamondGo/chloe</b></a><br><sub>A telegram chatbot backended by ChatGPT. Build your personal assistant easily.</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/any_data"><b>raggi/any&#95;data</b></a><br><sub>Small helper which provides and IO like ruby&#39;s DATA for $0, but for any file</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>Ruby</td>
 </tr>
 </tbody>
 </table>
@@ -728,31 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by Ruby (14 repositories)</summary>
+<summary><b>21 languages</b> — led by Ruby (13 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Ruby | 14 | ████████ | 705 | #6 <a href="https://github.com/raggi/async_sinatra">raggi/async&#95;sinatra</a> |
-| C# | 12 | ██████▉ | 335 | #16 <a href="https://github.com/augustoproiete/EmptyLicensesLicx">augustoproiete/EmptyLicensesLicx</a> |
-| No language detected | 10 | █████▊ | 831 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
-| Shell | 8 | ████▋ | 1.0k | #2 <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">DesktopECHO/Pi-hole-for-Android</a> |
-| Python | 8 | ████▋ | 291 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
-| Batchfile | 5 | ██▉ | 1.1k | #5 <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1">DesktopECHO/Pi-Hole-for-WSL1</a> |
-| Java | 5 | ██▉ | 449 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |
-| C++ | 5 | ██▉ | 309 | #11 <a href="https://github.com/DesktopECHO/ika">DesktopECHO/ika</a> |
-| R | 5 | ██▉ | 222 | #14 <a href="https://github.com/nvelden/geneviewer">nvelden/geneviewer</a> |
-| HTML | 5 | ██▉ | 82 | #34 <a href="https://github.com/OwshenNetwork/OwshenNetwork.github.io">OwshenNetwork/OwshenNetwork.github.io</a> |
-| C | 4 | ██▎ | 608 | #4 <a href="https://github.com/404name/winter">404name/winter</a> |
-| JavaScript | 4 | ██▎ | 115 | #25 <a href="https://github.com/colinbate/redux-form-submit-saga">colinbate/redux-form-submit-saga</a> |
-| Go | 3 | █▊ | 27 | #55 <a href="https://github.com/404name/bilibili-terminal">404name/bilibili-terminal</a> |
-| Rust | 2 | █▏ | 2.0k | #1 <a href="https://github.com/OwshenNetwork/owshen">OwshenNetwork/owshen</a> |
-| Svelte | 2 | █▏ | 78 | #21 <a href="https://github.com/colinbate/svelte-ts-tailwind-template">colinbate/svelte-ts-tailwind-template</a> |
-| PowerShell | 2 | █▏ | 57 | #27 <a href="https://github.com/augustoproiete/DevExpress-NuGet">augustoproiete/DevExpress-NuGet</a> |
-| TypeScript | 2 | █▏ | 49 | #31 <a href="https://github.com/colinbate/ng2-brunch">colinbate/ng2-brunch</a> |
+| Ruby | 13 | ████████ | 700 | #6 <a href="https://github.com/raggi/async_sinatra">raggi/async&#95;sinatra</a> |
+| C# | 13 | ████████ | 340 | #16 <a href="https://github.com/augustoproiete/EmptyLicensesLicx">augustoproiete/EmptyLicensesLicx</a> |
+| No language detected | 11 | ██████▊ | 840 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
+| Python | 8 | ████▉ | 291 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
+| Shell | 7 | ████▎ | 1.0k | #2 <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">DesktopECHO/Pi-hole-for-Android</a> |
+| Batchfile | 5 | ███▏ | 1.1k | #5 <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1">DesktopECHO/Pi-Hole-for-WSL1</a> |
+| C | 5 | ███▏ | 615 | #4 <a href="https://github.com/404name/winter">404name/winter</a> |
+| Java | 5 | ███▏ | 449 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |
+| C++ | 5 | ███▏ | 309 | #11 <a href="https://github.com/DesktopECHO/ika">DesktopECHO/ika</a> |
+| R | 5 | ███▏ | 222 | #14 <a href="https://github.com/nvelden/geneviewer">nvelden/geneviewer</a> |
+| HTML | 5 | ███▏ | 82 | #34 <a href="https://github.com/OwshenNetwork/OwshenNetwork.github.io">OwshenNetwork/OwshenNetwork.github.io</a> |
+| JavaScript | 4 | ██▌ | 115 | #25 <a href="https://github.com/colinbate/redux-form-submit-saga">colinbate/redux-form-submit-saga</a> |
+| Rust | 2 | █▎ | 2.0k | #1 <a href="https://github.com/OwshenNetwork/owshen">OwshenNetwork/owshen</a> |
+| Svelte | 2 | █▎ | 78 | #21 <a href="https://github.com/colinbate/svelte-ts-tailwind-template">colinbate/svelte-ts-tailwind-template</a> |
+| PowerShell | 2 | █▎ | 57 | #27 <a href="https://github.com/augustoproiete/DevExpress-NuGet">augustoproiete/DevExpress-NuGet</a> |
+| TypeScript | 2 | █▎ | 49 | #31 <a href="https://github.com/colinbate/ng2-brunch">colinbate/ng2-brunch</a> |
+| Go | 2 | █▎ | 22 | #55 <a href="https://github.com/404name/bilibili-terminal">404name/bilibili-terminal</a> |
 | Squirrel | 1 | ▋ | 80 | #18 <a href="https://github.com/Tsuey/L4D2-Community-Update">Tsuey/L4D2-Community-Update</a> |
 | Swift | 1 | ▋ | 40 | #32 <a href="https://github.com/gabriel-jones/iOS-Animated-Waveform-in-Swift">gabriel-jones/iOS-Animated-Waveform-in-…</a> |
 | GLSL | 1 | ▋ | 19 | #49 <a href="https://github.com/littleblack111/dotfiles">littleblack111/dotfiles</a> |
-| Vim Script | 1 | ▋ | 5 | #90 <a href="https://github.com/raggi/vim-color-raggi">raggi/vim-color-raggi</a> |
+| Vim Script | 1 | ▋ | 5 | #92 <a href="https://github.com/raggi/vim-color-raggi">raggi/vim-color-raggi</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
-- 133 multi-repository owners are queued for expansion.
+- 129 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SN.json">JSON</a>
 
 </div>
 
@@ -117,9 +117,9 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/lionnelpat"><img src="https://avatars.githubusercontent.com/u/20041588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lionnelpat"><b>Lionnel Patrick</b></a><br><sub>&#64;lionnelpat · 21 followers</sub></td>
-<td align="right"><b>445</b></td>
-<td align="right">375</td>
-<td align="right">33</td>
+<td align="right"><b>480</b></td>
+<td align="right">394</td>
+<td align="right">51</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/khalifabeye"><img src="https://avatars.githubusercontent.com/u/122393408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalifabeye"><b>Khalifa Ababacar BEYE</b></a><br><sub>&#64;khalifabeye · 166 followers</sub></td>
+<td><a href="https://github.com/khalifabeye"><img src="https://avatars.githubusercontent.com/u/122393408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalifabeye"><b>Khalifa Ababacar BEYE</b></a><br><sub>&#64;khalifabeye · 164 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">96</td>
 <td align="right">3</td>
@@ -485,7 +485,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/niemet0502"><img src="https://avatars.githubusercontent.com/u/62050249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niemet0502"><b>Marius Vincent NIEMET</b></a><br><sub>&#64;niemet0502 · 43 followers</sub></td>
+<td><a href="https://github.com/niemet0502"><img src="https://avatars.githubusercontent.com/u/62050249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niemet0502"><b>Marius Vincent NIEMET</b></a><br><sub>&#64;niemet0502 · 42 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">88</td>
 <td align="right">14</td>
@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/andrewSarr"><img src="https://avatars.githubusercontent.com/u/109352018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewSarr"><b>Andre Sarr</b></a><br><sub>&#64;andrewSarr · 166 followers</sub></td>
+<td><a href="https://github.com/andrewSarr"><img src="https://avatars.githubusercontent.com/u/109352018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewSarr"><b>Andre Sarr</b></a><br><sub>&#64;andrewSarr · 164 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">37</td>
 <td align="right">0</td>

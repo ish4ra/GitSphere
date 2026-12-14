@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/burakovski"><img src="https://avatars.githubusercontent.com/u/70508132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burakovski"><b>Siarhei Burakouski</b></a><br><sub>&#64;burakovski · 160 followers</sub></td>
+<td><a href="https://github.com/burakovski"><img src="https://avatars.githubusercontent.com/u/70508132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burakovski"><b>Siarhei Burakouski</b></a><br><sub>&#64;burakovski · 162 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">24</td>
 <td align="right">1</td>

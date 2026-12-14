@@ -5,7 +5,7 @@
 "country": {"code":"LS","name":"Lesotho","slug":"lesotho"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":148,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":22,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":148,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":25,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzMjkzOTA5NjY=","name":"bat","nameWithOwner":"tshakalekholoane/bat","url":"https://github.com/tshakalekholoane/bat","description":"Battery management utility for Linux laptops.","stars":378,"forks":29,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2021-01-13T18:02:46Z","pushedAt":"2026-09-14T03:15:27Z","archived":false,"owner":{"login":"tshakalekholoane","name":"Tshaka Lekholoane","type":"User","url":"https://github.com/tshakalekholoane","location":"Maseru, Lesotho","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMDgwNjAwODY=","name":"real_estate","nameWithOwner":"ramoletane/real_estate","url":"https://github.com/ramoletane/real_estate","description":"ERPNext Real Estate Property Management System module","stars":26,"forks":15,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2019-09-12T13:39:58Z","pushedAt":"2020-03-24T12:04:02Z","archived":false,"owner":{"login":"ramoletane","name":"Ramoletane Lekhanya","type":"User","url":"https://github.com/ramoletane","location":"Maseru, Lesotho","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOPuoQ9A","name":"TweetTech","nameWithOwner":"TweetTech1/TweetTech","url":"https://github.com/TweetTech1/TweetTech","description":"TweetTech AI","stars":1,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2025-09-12T11:54:35Z","pushedAt":"2025-09-12T14:55:12Z","archived":false,"owner":{"login":"TweetTech1","name":"Thebesa Stephan Chaba","type":"User","url":"https://github.com/TweetTech1","location":"Maseru, Lesotho","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzMzAwNDE0NjY=","name":"BluePriar_Forensics","nameWithOwner":"UTIIKMI/BluePriar_Forensics","url":"https://github.com/UTIIKMI/BluePriar_Forensics","description":"This program or tool is created for educational purposes only whosover's on fraud attempt we are not responsible","stars":1,"forks":0,"primaryLanguage":"Batchfile","license":{"spdxId":"MIT"},"createdAt":"2021-01-15T23:05:01Z","pushedAt":"2022-07-06T20:58:06Z","archived":false,"owner":{"login":"UTIIKMI","name":"Kebane Maitse","type":"User","url":"https://github.com/UTIIKMI","location":"Lesotho","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "8b0ea1f0b177a555",
-"updatedAt": "2026-12-14T03:21:01.734Z",
+"contentHash": "f3d5a483e5f17b4a",
+"updatedAt": "2026-12-14T04:49:30.392Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-14T03:21:01.734Z"
+"generatedAt": "2026-12-14T04:49:30.392Z"
 }

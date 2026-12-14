@@ -5,7 +5,7 @@
 "country": {"code":"CK","name":"Cook Islands","slug":"cook-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":32,"candidates":48,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":29,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":31,"candidates":48,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":29,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOPdcFZA","name":"fatality-source-fixed","nameWithOwner":"cacamelio/fatality-source-fixed","url":"https://github.com/cacamelio/fatality-source-fixed","description":null,"stars":24,"forks":7,"primaryLanguage":"C++","license":null,"createdAt":"2025-08-13T17:06:13Z","pushedAt":"2026-07-12T08:58:29Z","archived":false,"owner":{"login":"cacamelio","name":null,"type":"User","url":"https://github.com/cacamelio","location":"Aitutaki, Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"R_kgDOQH61eA","name":"contrib-pool-3-694","nameWithOwner":"kortizol2/contrib-pool-3-694","url":"https://github.com/kortizol2/contrib-pool-3-694","description":"Auto-generated repo for contributions","stars":5,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2025-10-23T16:49:23Z","pushedAt":"2025-10-23T16:52:01Z","archived":false,"owner":{"login":"kortizol2","name":"Joshua Harris","type":"User","url":"https://github.com/kortizol2","location":"North Megantown, Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -56,8 +56,8 @@
   {"rank":47,"id":"R_kgDOSlwTwA","name":"Zoomka","nameWithOwner":"weareomniscienti/Zoomka","url":"https://github.com/weareomniscienti/Zoomka","description":"Zoomka App is a pwa mobile first to generate business cards and flyers as QR code format to facilitate business across Africa","stars":0,"forks":0,"primaryLanguage":"Vue","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-05-23T13:14:27Z","pushedAt":"2026-05-23T13:16:27Z","archived":false,"owner":{"login":"weareomniscienti","name":"omniscienti.com","type":"User","url":"https://github.com/weareomniscienti","location":"Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":48,"id":"R_kgDOM5ms-w","name":"ziziskalexander","nameWithOwner":"ziziskalexander/ziziskalexander","url":"https://github.com/ziziskalexander/ziziskalexander","description":"Config files for my GitHub profile.","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2024-10-01T01:53:33Z","pushedAt":"2024-10-01T01:53:43Z","archived":false,"owner":{"login":"ziziskalexander","name":null,"type":"User","url":"https://github.com/ziziskalexander","location":"Cookeilanden (CK)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "474477039b274d23",
-"updatedAt": "2026-12-14T03:21:01.734Z",
+"contentHash": "bbd87a49449ad262",
+"updatedAt": "2026-12-14T04:49:30.392Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-14T03:21:01.734Z"
+"generatedAt": "2026-12-14T04:49:30.392Z"
 }

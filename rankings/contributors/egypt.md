@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>167</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;76k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>167</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;76k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EG.json">JSON</a>
 
 </div>
 
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/MKamelll"><img src="https://avatars.githubusercontent.com/u/49268098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MKamelll"><b>Mina</b></a><br><sub>&#64;MKamelll · 161 followers</sub></td>
+<td><a href="https://github.com/MKamelll"><img src="https://avatars.githubusercontent.com/u/49268098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MKamelll"><b>Mina</b></a><br><sub>&#64;MKamelll · 159 followers</sub></td>
 <td align="right"><b>641</b></td>
 <td align="right">617</td>
 <td align="right">0</td>
@@ -422,21 +422,21 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/Mohamed00Abdelmonem"><img src="https://avatars.githubusercontent.com/u/110636015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed00Abdelmonem"><b>Mohamed Abdelmonem</b></a><br><sub>&#64;Mohamed00Abdelmonem · 276 followers</sub></td>
+<td align="right"><b>390</b></td>
+<td align="right">344</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/DEMON1A"><img src="https://avatars.githubusercontent.com/u/54229853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEMON1A"><b>Mohamed Dief</b></a><br><sub>&#64;DEMON1A · 155 followers</sub></td>
 <td align="right"><b>346</b></td>
 <td align="right">339</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/Mohamed00Abdelmonem"><img src="https://avatars.githubusercontent.com/u/110636015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed00Abdelmonem"><b>Mohamed Abdelmonem</b></a><br><sub>&#64;Mohamed00Abdelmonem · 276 followers</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">301</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -458,6 +458,15 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/a7madmostafa"><img src="https://avatars.githubusercontent.com/u/24614020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a7madmostafa"><b>Ahmad Mostafa</b></a><br><sub>&#64;a7madmostafa · 106 followers</sub></td>
+<td align="right"><b>336</b></td>
+<td align="right">323</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/maherelgamil"><img src="https://avatars.githubusercontent.com/u/6294478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maherelgamil"><b>Maher El Gamil</b></a><br><sub>&#64;maherelgamil · 130 followers</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">289</td>
@@ -466,7 +475,7 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/MahmoodElbadri"><img src="https://avatars.githubusercontent.com/u/61979779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahmoodElbadri"><b>Mahmood Salah Elbadri</b></a><br><sub>&#64;MahmoodElbadri · 284 followers</sub></td>
 <td align="right"><b>332</b></td>
 <td align="right">312</td>
@@ -475,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/pavly-gerges"><img src="https://avatars.githubusercontent.com/u/60224159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavly-gerges"><b>Pavly Gerges (pavl&#95;g)</b></a><br><sub>&#64;pavly-gerges · 130 followers</sub></td>
 <td align="right"><b>327</b></td>
 <td align="right">286</td>
@@ -484,20 +493,11 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/MoatazAbdAlmageed"><img src="https://avatars.githubusercontent.com/u/17373050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoatazAbdAlmageed"><b>Moataz Mohammady</b></a><br><sub>&#64;MoatazAbdAlmageed · 255 followers</sub></td>
 <td align="right"><b>323</b></td>
 <td align="right">295</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/a7madmostafa"><img src="https://avatars.githubusercontent.com/u/24614020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a7madmostafa"><b>Ahmad Mostafa</b></a><br><sub>&#64;a7madmostafa · 106 followers</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">300</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -719,7 +719,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/Noorhesham"><img src="https://avatars.githubusercontent.com/u/72474378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noorhesham"><b>Noorhesham99</b></a><br><sub>&#64;Noorhesham · 159 followers</sub></td>
+<td><a href="https://github.com/Noorhesham"><img src="https://avatars.githubusercontent.com/u/72474378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noorhesham"><b>Noorhesham99</b></a><br><sub>&#64;Noorhesham · 160 followers</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">112</td>
 <td align="right">0</td>

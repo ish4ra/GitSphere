@@ -123,14 +123,14 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/protendai"><img src="https://avatars.githubusercontent.com/u/55027177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/protendai"><b>Tendai Karuma</b></a><br><sub>&#64;protendai</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">7</td>
 <td><sub>Harare Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/kudak3"><img src="https://avatars.githubusercontent.com/u/52527906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kudak3"><b>Kudakwashe Kuzvindiwana</b></a><br><sub>&#64;kudak3</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">25</td>
 <td><sub>Harare,Zimbabwe</sub></td>
 </tr>

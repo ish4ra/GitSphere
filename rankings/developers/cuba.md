@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/kurokykun"><img src="https://avatars.githubusercontent.com/u/54726872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurokykun"><b>Miguel Angel Nápoles Molina</b></a><br><sub>&#64;kurokykun</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>66</b></td>
 <td align="right">14</td>
 <td><sub>Habana,Cuba</sub></td>
 </tr>
@@ -668,38 +668,38 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/melisapo"><img src="https://avatars.githubusercontent.com/u/129457523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melisapo"><b>melisapo ᯓ★</b></a><br><sub>&#64;melisapo</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">15</td>
+<td><sub>Matanzas, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/Cabero07"><img src="https://avatars.githubusercontent.com/u/128192925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cabero07"><b>Lázaro Javier</b></a><br><sub>&#64;Cabero07</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">13</td>
 <td><sub>Santa Clara, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/shorazi"><img src="https://avatars.githubusercontent.com/u/130747250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shorazi"><b>Shorazi Azizov</b></a><br><sub>&#64;shorazi</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">9</td>
 <td><sub>Cienfuegos, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/x80486"><img src="https://avatars.githubusercontent.com/u/34633617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x80486"><b>x80486</b></a><br><sub>&#64;x80486</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">1</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/andaniel05"><img src="https://avatars.githubusercontent.com/u/21297818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andaniel05"><b>Andy Daniel Navarro Taño</b></a><br><sub>&#64;andaniel05</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">25</td>
 <td><sub>Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><a href="https://github.com/melisapo"><img src="https://avatars.githubusercontent.com/u/129457523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melisapo"><b>melisapo ᯓ★</b></a><br><sub>&#64;melisapo</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">15</td>
-<td><sub>Matanzas, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -1602,7 +1602,7 @@
 | Havana | 139 | ████████ | #25 <a href="https://github.com/daironln">&#64;daironln</a> |
 | La Habana | 134 | ███████▊ | #7 <a href="https://github.com/LFrench03">&#64;LFrench03</a> |
 | Habana | 32 | █▉ | #5 <a href="https://github.com/Aran-tm">&#64;Aran-tm</a> |
-| Matanzas | 18 | █ | #97 <a href="https://github.com/melisapo">&#64;melisapo</a> |
+| Matanzas | 18 | █ | #93 <a href="https://github.com/melisapo">&#64;melisapo</a> |
 | Santiago de Cuba | 14 | ▊ | #30 <a href="https://github.com/RoldanIsaac">&#64;RoldanIsaac</a> |
 | Santa Clara | 13 | ▊ | #55 <a href="https://github.com/reneespinosa">&#64;reneespinosa</a> |
 | Holguín | 12 | ▊ | #16 <a href="https://github.com/saulin18">&#64;saulin18</a> |

@@ -5,7 +5,7 @@
 "country": {"code":"GL","name":"Greenland","slug":"greenland"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":117,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":31,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":115,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":31,"terms":36,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0MTM0MjM1MQ==","name":"BetterDiscordApp","nameWithOwner":"Jiiks/BetterDiscordApp","url":"https://github.com/Jiiks/BetterDiscordApp","description":"Better Discord App enhances Discord desktop app with new features.","stars":1265,"forks":697,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2015-08-25T04:08:22Z","pushedAt":"2022-06-22T18:36:44Z","archived":true,"owner":{"login":"Jiiks","name":"Alexei Stukov","type":"User","url":"https://github.com/Jiiks","location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxODEwMjg0NzM=","name":"The_Lightmapper","nameWithOwner":"Naxela/The_Lightmapper","url":"https://github.com/Naxela/The_Lightmapper","description":"Fast and easy baked GI Lightmaps for Blender and Cycles","stars":827,"forks":67,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2019-04-12T14:51:28Z","pushedAt":"2026-09-24T18:54:46Z","archived":false,"owner":{"login":"Naxela","name":"Alexander Kleemann","type":"User","url":"https://github.com/Naxela","location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk0NDE1MzI3OA==","name":"TwitchVodTime","nameWithOwner":"Jiiks/TwitchVodTime","url":"https://github.com/Jiiks/TwitchVodTime","description":"Restore \"Copy video url at current time\" to Twitch.tv vods","stars":2,"forks":1,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2015-10-13T05:08:19Z","pushedAt":"2015-10-13T05:12:17Z","archived":false,"owner":{"login":"Jiiks","name":"Alexei Stukov","type":"User","url":"https://github.com/Jiiks","location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOJAepIQ","name":"i686-compiler","nameWithOwner":"Nelson-Cheung/i686-compiler","url":"https://github.com/Nelson-Cheung/i686-compiler","description":"i686 Cross Compiler","stars":2,"forks":1,"primaryLanguage":null,"license":null,"createdAt":"2023-02-21T06:35:40Z","pushedAt":"2023-02-21T15:39:51Z","archived":false,"owner":{"login":"Nelson-Cheung","name":"Nelson Cheung","type":"User","url":"https://github.com/Nelson-Cheung","location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "24be6260b9328f10",
-"updatedAt": "2026-12-14T04:04:14.373Z",
+"contentHash": "db96fb5ebc786bb7",
+"updatedAt": "2026-12-14T04:49:30.392Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-14T04:04:14.373Z"
+"generatedAt": "2026-12-14T04:49:30.392Z"
 }

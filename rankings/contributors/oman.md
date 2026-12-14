@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;283k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;283k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/OM.json">JSON</a>
 
 </div>
 
@@ -153,10 +153,10 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/lqji"><img src="https://avatars.githubusercontent.com/u/60099089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lqji"><b>Ahmed Abdullah</b></a><br><sub>&#64;lqji · 8 followers</sub></td>
-<td align="right"><b>669</b></td>
-<td align="right">510</td>
+<td align="right"><b>672</b></td>
+<td align="right">511</td>
 <td align="right">59</td>
-<td align="right">36</td>
+<td align="right">38</td>
 <td align="right">30</td>
 </tr>
 <tr>
@@ -377,18 +377,18 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/Sharouq2512"><img src="https://avatars.githubusercontent.com/u/244484767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sharouq2512"><b>Sharoouq Al-Badi</b></a><br><sub>&#64;Sharouq2512 · 5 followers</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">122</td>
+<td><a href="https://github.com/sajadevo"><img src="https://avatars.githubusercontent.com/u/35235759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sajadevo"><b>Sajad</b></a><br><sub>&#64;sajadevo · 171 followers</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">146</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/sajadevo"><img src="https://avatars.githubusercontent.com/u/35235759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sajadevo"><b>Sajad</b></a><br><sub>&#64;sajadevo · 171 followers</sub></td>
+<td><a href="https://github.com/Sharouq2512"><img src="https://avatars.githubusercontent.com/u/244484767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sharouq2512"><b>Sharoouq Al-Badi</b></a><br><sub>&#64;Sharouq2512 · 5 followers</sub></td>
 <td align="right"><b>148</b></td>
-<td align="right">146</td>
+<td align="right">121</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -989,7 +989,7 @@
 | 7 | [Zubin Qayam](https://github.com/zubinqayam) <sub>&#64;zubinqayam</sub> | **80** | #16 |
 | 8 | [Mohammad Bagher Abiyat](https://github.com/Aslemammad) <sub>&#64;Aslemammad</sub> | **46** | #49 |
 | 9 | [Abdulmajeed Albalushi](https://github.com/abdulmajeedalbalushi) <sub>&#64;abdulmajeedalbalushi</sub> | **39** | #36 |
-| 10 | [Ahmed Abdullah](https://github.com/lqji) <sub>&#64;lqji</sub> | **36** | #15 |
+| 10 | [Ahmed Abdullah](https://github.com/lqji) <sub>&#64;lqji</sub> | **38** | #15 |
 
 </details>
 

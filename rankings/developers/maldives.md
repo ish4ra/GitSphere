@@ -788,21 +788,21 @@
 | 154 | [Naza](https://github.com/N4ZEN) <sub>&#64;N4ZEN</sub> | **6** | 17 | <sub>Maldives</sub> |
 | 155 | [ZzAyyn](https://github.com/ZzAyyn) <sub>&#64;ZzAyyn</sub> | **6** | 17 | <sub>Maldives</sub> |
 | 156 | [Joodh999](https://github.com/joodh999) <sub>&#64;joodh999</sub> | **6** | 14 | <sub>maldives</sub> |
-| 157 | [Abdulla Shaheed](https://github.com/lonum1rus) <sub>&#64;lonum1rus</sub> | **6** | 13 | <sub>Male&#39;, Maldives</sub> |
-| 158 | [Anastasiia Shaposhnikova](https://github.com/polosate) <sub>&#64;polosate</sub> | **6** | 11 | <sub>Maldives</sub> |
-| 159 | [Hussain Zayan](https://github.com/Syndrom7) <sub>&#64;Syndrom7</sub> | **6** | 7 | <sub>Maldives</sub> |
-| 160 | [Arman Ćulah](https://github.com/armanculah) <sub>&#64;armanculah</sub> | **6** | 6 | <sub>Maldivi</sub> |
-| 161 | [Mohamed Niyaz](https://github.com/xaayin) <sub>&#64;xaayin</sub> | **6** | 6 | <sub>Maldives</sub> |
-| 162 | [Mohamed Arushad](https://github.com/attu11) <sub>&#64;attu11</sub> | **6** | 4 | <sub>Maldives</sub> |
-| 163 | [Mohamed Sibaaq Ali Saleem](https://github.com/MohamedSibaaq) <sub>&#64;MohamedSibaaq</sub> | **6** | 3 | <sub>Male&#39;, Maldives</sub> |
-| 164 | [Jack Smith](https://github.com/jacksmith117) <sub>&#64;jacksmith117</sub> | **6** | 1 | <sub>Maldives</sub> |
-| 165 | [JNJBBATPT](https://github.com/jnjbbatpt) <sub>&#64;jnjbbatpt</sub> | **6** | 0 | <sub>Maldives</sub> |
-| 166 | [Mohamed Shadhaan](https://github.com/byytelope) <sub>&#64;byytelope</sub> | **5** | 33 | <sub>Hithadhoo, Addu City, Maldives</sub> |
-| 167 | [Shazin](https://github.com/xSil3nt) <sub>&#64;xSil3nt</sub> | **5** | 31 | <sub>Male&#39;, Maldives</sub> |
-| 168 | [Abdulla Musthafa](https://github.com/kolity) <sub>&#64;kolity</sub> | **5** | 22 | <sub>Maldives</sub> |
-| 169 | [IYR3775](https://github.com/IYR3775) <sub>&#64;IYR3775</sub> | **5** | 20 | <sub>Maldives</sub> |
-| 170 | [ForeignStyle](https://github.com/foreignstyle) <sub>&#64;foreignstyle</sub> | **5** | 15 | <sub>Maldives</sub> |
-| 171 | [aMMu](https://github.com/poisonshell) <sub>&#64;poisonshell</sub> | **5** | 14 | <sub>Maldives</sub> |
+| 157 | [aMMu](https://github.com/poisonshell) <sub>&#64;poisonshell</sub> | **6** | 14 | <sub>Maldives</sub> |
+| 158 | [Abdulla Shaheed](https://github.com/lonum1rus) <sub>&#64;lonum1rus</sub> | **6** | 13 | <sub>Male&#39;, Maldives</sub> |
+| 159 | [Anastasiia Shaposhnikova](https://github.com/polosate) <sub>&#64;polosate</sub> | **6** | 11 | <sub>Maldives</sub> |
+| 160 | [Hussain Zayan](https://github.com/Syndrom7) <sub>&#64;Syndrom7</sub> | **6** | 7 | <sub>Maldives</sub> |
+| 161 | [Arman Ćulah](https://github.com/armanculah) <sub>&#64;armanculah</sub> | **6** | 6 | <sub>Maldivi</sub> |
+| 162 | [Mohamed Niyaz](https://github.com/xaayin) <sub>&#64;xaayin</sub> | **6** | 6 | <sub>Maldives</sub> |
+| 163 | [Mohamed Arushad](https://github.com/attu11) <sub>&#64;attu11</sub> | **6** | 4 | <sub>Maldives</sub> |
+| 164 | [Mohamed Sibaaq Ali Saleem](https://github.com/MohamedSibaaq) <sub>&#64;MohamedSibaaq</sub> | **6** | 3 | <sub>Male&#39;, Maldives</sub> |
+| 165 | [Jack Smith](https://github.com/jacksmith117) <sub>&#64;jacksmith117</sub> | **6** | 1 | <sub>Maldives</sub> |
+| 166 | [JNJBBATPT](https://github.com/jnjbbatpt) <sub>&#64;jnjbbatpt</sub> | **6** | 0 | <sub>Maldives</sub> |
+| 167 | [Mohamed Shadhaan](https://github.com/byytelope) <sub>&#64;byytelope</sub> | **5** | 33 | <sub>Hithadhoo, Addu City, Maldives</sub> |
+| 168 | [Shazin](https://github.com/xSil3nt) <sub>&#64;xSil3nt</sub> | **5** | 31 | <sub>Male&#39;, Maldives</sub> |
+| 169 | [Abdulla Musthafa](https://github.com/kolity) <sub>&#64;kolity</sub> | **5** | 22 | <sub>Maldives</sub> |
+| 170 | [IYR3775](https://github.com/IYR3775) <sub>&#64;IYR3775</sub> | **5** | 20 | <sub>Maldives</sub> |
+| 171 | [ForeignStyle](https://github.com/foreignstyle) <sub>&#64;foreignstyle</sub> | **5** | 15 | <sub>Maldives</sub> |
 | 172 | [Yameen Rasheed](https://github.com/yameenr) <sub>&#64;yameenr</sub> | **5** | 12 | <sub>Maldives</sub> |
 | 173 | [DULARI SANDEEPANI](https://github.com/hwdsJayathissa) <sub>&#64;hwdsJayathissa</sub> | **5** | 11 | <sub>Male,Maldives</sub> |
 | 174 | [shyy](https://github.com/shybruh) <sub>&#64;shybruh</sub> | **5** | 10 | <sub>Maldives</sub> |

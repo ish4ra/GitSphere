@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../nauru.md">⭐<br><sub>Repositories</sub><br><sub>🟡 13</sub></a> | <a href="../developers/nauru.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 4</sub> |
+| <a href="../nauru.md">⭐<br><sub>Repositories</sub><br><sub>🟡 39</sub></a> | <a href="../developers/nauru.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 4</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/Melonbwead"><img src="https://avatars.githubusercontent.com/u/1523107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Melonbwead"><b>Melon</b></a><br><sub>&#64;Melonbwead · 115 followers</sub></td>
+<td><a href="https://github.com/Melonbwead"><img src="https://avatars.githubusercontent.com/u/1523107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Melonbwead"><b>Melon</b></a><br><sub>&#64;Melonbwead · 114 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

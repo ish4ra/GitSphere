@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>158</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>158</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CM.json">JSON</a>
 
 </div>
 
@@ -206,10 +206,10 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/BorisGautier"><img src="https://avatars.githubusercontent.com/u/26621264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BorisGautier"><b>Boris Gautier</b></a><br><sub>&#64;BorisGautier · 133 followers</sub></td>
-<td align="right"><b>799</b></td>
-<td align="right">567</td>
-<td align="right">110</td>
+<td><a href="https://github.com/BorisGautier"><img src="https://avatars.githubusercontent.com/u/26621264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BorisGautier"><b>Boris Gautier</b></a><br><sub>&#64;BorisGautier · 132 followers</sub></td>
+<td align="right"><b>796</b></td>
+<td align="right">565</td>
+<td align="right">109</td>
 <td align="right">116</td>
 <td align="right">0</td>
 </tr>
@@ -242,6 +242,15 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/elroykanye"><img src="https://avatars.githubusercontent.com/u/68631069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elroykanye"><b>Elroy Kimbi</b></a><br><sub>&#64;elroykanye · 86 followers</sub></td>
+<td align="right"><b>584</b></td>
+<td align="right">482</td>
+<td align="right">50</td>
+<td align="right">0</td>
+<td align="right">37</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/citec-47"><img src="https://avatars.githubusercontent.com/u/93107716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/citec-47"><b>Ndonyi Maurice Djam</b></a><br><sub>&#64;citec-47 · 48 followers</sub></td>
 <td align="right"><b>566</b></td>
 <td align="right">548</td>
@@ -250,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/Blair2004"><img src="https://avatars.githubusercontent.com/u/5265663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blair2004"><b>Blair Jersyer</b></a><br><sub>&#64;Blair2004 · 178 followers</sub></td>
 <td align="right"><b>543</b></td>
 <td align="right">414</td>
@@ -259,7 +268,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/dascomsoft"><img src="https://avatars.githubusercontent.com/u/145954570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dascomsoft"><b>Dassi Dieudonne</b></a><br><sub>&#64;dascomsoft · 73 followers</sub></td>
 <td align="right"><b>527</b></td>
 <td align="right">496</td>
@@ -268,22 +277,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><img src="https://avatars.githubusercontent.com/u/180976800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><b>&#64;Nkwenti &#64;Severian</b></a><br><sub>&#64;Nkwenti-Severian-Ndongtsop · 353 followers</sub></td>
 <td align="right"><b>503</b></td>
 <td align="right">344</td>
 <td align="right">70</td>
 <td align="right">61</td>
 <td align="right">19</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/elroykanye"><img src="https://avatars.githubusercontent.com/u/68631069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elroykanye"><b>Elroy Kimbi</b></a><br><sub>&#64;elroykanye · 86 followers</sub></td>
-<td align="right"><b>492</b></td>
-<td align="right">404</td>
-<td align="right">39</td>
-<td align="right">0</td>
-<td align="right">37</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -1025,11 +1025,11 @@
 | 🥉 | [Boris Gautier](https://github.com/BorisGautier) <sub>&#64;BorisGautier</sub> | **116** | #21 |
 | 4 | [tegha-romeo](https://github.com/tegha-romeo) <sub>&#64;tegha-romeo</sub> | **103** | #40 |
 | 5 | [arielpetit](https://github.com/Arielpetit) <sub>&#64;Arielpetit</sub> | **99** | #7 |
-| 6 | [Blair Jersyer](https://github.com/Blair2004) <sub>&#64;Blair2004</sub> | **76** | #26 |
+| 6 | [Blair Jersyer](https://github.com/Blair2004) <sub>&#64;Blair2004</sub> | **76** | #27 |
 | 7 | [Fonyuy Gita](https://github.com/iws3) <sub>&#64;iws3</sub> | **73** | #1 |
 | 8 | [Assah Bismark](https://github.com/AssahBismarkabah) <sub>&#64;AssahBismarkabah</sub> | **72** | #9 |
 | 9 | [Lele Maxwell](https://github.com/lele-maxwell) <sub>&#64;lele-maxwell</sub> | **70** | #16 |
-| 10 | [&#64;Nkwenti &#64;Severian](https://github.com/Nkwenti-Severian-Ndongtsop) <sub>&#64;Nkwenti-Severian-Ndongtsop</sub> | **61** | #28 |
+| 10 | [&#64;Nkwenti &#64;Severian](https://github.com/Nkwenti-Severian-Ndongtsop) <sub>&#64;Nkwenti-Severian-Ndongtsop</sub> | **61** | #29 |
 
 </details>
 

@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;192k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;198k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BR.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>28 Nov 2025</b> to <b>28 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/jeffersongoncalves"><img src="https://avatars.githubusercontent.com/u/411493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeffersongoncalves"><b>Jefferson Gonçalves</b></a><br><sub>&#64;jeffersongoncalves · 6,250 followers</sub></td>
-<td align="right"><b>29,393</b></td>
-<td align="right">23,184</td>
-<td align="right">5,791</td>
+<td align="right"><b>35,257</b></td>
+<td align="right">26,989</td>
+<td align="right">7,844</td>
 <td align="right">21</td>
-<td align="right">296</td>
+<td align="right">302</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/marceloneppel"><img src="https://avatars.githubusercontent.com/u/26063517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marceloneppel"><b>Marcelo Henrique Neppel</b></a><br><sub>&#64;marceloneppel · 159 followers</sub></td>
+<td><a href="https://github.com/marceloneppel"><img src="https://avatars.githubusercontent.com/u/26063517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marceloneppel"><b>Marcelo Henrique Neppel</b></a><br><sub>&#64;marceloneppel · 158 followers</sub></td>
 <td align="right"><b>1,848</b></td>
 <td align="right">178</td>
 <td align="right">362</td>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/JoasASantos"><img src="https://avatars.githubusercontent.com/u/34966120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoasASantos"><b>Joas A Santos</b></a><br><sub>&#64;JoasASantos · 5,779 followers</sub></td>
+<td><a href="https://github.com/JoasASantos"><img src="https://avatars.githubusercontent.com/u/34966120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoasASantos"><b>Joas A Santos</b></a><br><sub>&#64;JoasASantos · 5,780 followers</sub></td>
 <td align="right"><b>1,434</b></td>
 <td align="right">1,181</td>
 <td align="right">183</td>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/ErickWendel"><img src="https://avatars.githubusercontent.com/u/8060102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickWendel"><b>Erick Wendel</b></a><br><sub>&#64;ErickWendel · 11,413 followers</sub></td>
+<td><a href="https://github.com/ErickWendel"><img src="https://avatars.githubusercontent.com/u/8060102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickWendel"><b>Erick Wendel</b></a><br><sub>&#64;ErickWendel · 11,414 followers</sub></td>
 <td align="right"><b>888</b></td>
 <td align="right">559</td>
 <td align="right">249</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/faustinopsy"><img src="https://avatars.githubusercontent.com/u/20606579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faustinopsy"><b>Rodrigo dos santos Faustino</b></a><br><sub>&#64;faustinopsy · 173 followers</sub></td>
+<td><a href="https://github.com/faustinopsy"><img src="https://avatars.githubusercontent.com/u/20606579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faustinopsy"><b>Rodrigo dos santos Faustino</b></a><br><sub>&#64;faustinopsy · 171 followers</sub></td>
 <td align="right"><b>332</b></td>
 <td align="right">288</td>
 <td align="right">5</td>
@@ -1018,7 +1018,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Jefferson Gonçalves](https://github.com/jeffersongoncalves) <sub>&#64;jeffersongoncalves</sub> | **5,791** | #1 |
+| 🥇 | [Jefferson Gonçalves](https://github.com/jeffersongoncalves) <sub>&#64;jeffersongoncalves</sub> | **7,844** | #1 |
 | 🥈 | [Matheus Nunes Puppe](https://github.com/puppe1990) <sub>&#64;puppe1990</sub> | **1,474** | #5 |
 | 🥉 | [George Gastaldi](https://github.com/gastaldi) <sub>&#64;gastaldi</sub> | **1,117** | #13 |
 | 4 | [suissAI](https://github.com/suissa) <sub>&#64;suissa</sub> | **989** | #6 |
@@ -1060,7 +1060,7 @@
 | 4 | [Tiago Lubiana](https://github.com/lubianat) <sub>&#64;lubianat</sub> | **365** | #24 |
 | 5 | [Osmar de Oliveira Braz Junior](https://github.com/osmarbraz) <sub>&#64;osmarbraz</sub> | **343** | #40 |
 | 6 | [Cleilson](https://github.com/marcialwushu) <sub>&#64;marcialwushu</sub> | **338** | #52 |
-| 7 | [Jefferson Gonçalves](https://github.com/jeffersongoncalves) <sub>&#64;jeffersongoncalves</sub> | **296** | #1 |
+| 7 | [Jefferson Gonçalves](https://github.com/jeffersongoncalves) <sub>&#64;jeffersongoncalves</sub> | **302** | #1 |
 | 8 | [Regis Santos](https://github.com/rg3915) <sub>&#64;rg3915</sub> | **175** | #58 |
 | 9 | [Patrick José Pereira](https://github.com/patrickelectric) <sub>&#64;patrickelectric</sub> | **174** | #15 |
 | 10 | [Carlos Delfino](https://github.com/carlosdelfino) <sub>&#64;carlosdelfino</sub> | **149** | #26 |

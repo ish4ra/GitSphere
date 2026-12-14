@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>93</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>93</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>28 Nov 2025</b> to <b>28 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/davelee001"><img src="https://avatars.githubusercontent.com/u/209218865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davelee001"><b>David Leek</b></a><br><sub>&#64;davelee001 · 9 followers</sub></td>
-<td align="right"><b>5,823</b></td>
-<td align="right">5,800</td>
+<td align="right"><b>5,808</b></td>
+<td align="right">5,787</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -593,17 +593,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/magienol"><img src="https://avatars.githubusercontent.com/u/31886366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/magienol"><b>James Poijo</b></a><br><sub>&#64;magienol · 7 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">7</td>
+<td><a href="https://github.com/Techgiants023"><img src="https://avatars.githubusercontent.com/u/306581463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Techgiants023"><b>Tech Giants</b></a><br><sub>&#64;Techgiants023 · 1 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/Techgiants023"><img src="https://avatars.githubusercontent.com/u/306581463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Techgiants023"><b>Tech Giants</b></a><br><sub>&#64;Techgiants023 · 1 followers</sub></td>
-<td align="right"><b>9</b></td>
+<td><a href="https://github.com/magienol"><img src="https://avatars.githubusercontent.com/u/31886366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/magienol"><b>James Poijo</b></a><br><sub>&#64;magienol · 7 followers</sub></td>
+<td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>

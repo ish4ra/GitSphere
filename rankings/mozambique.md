@@ -647,80 +647,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/EdNgulele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdNgulele/Login-with-RxKotlin"><b>EdNgulele/Login-with-RxKotlin</b></a><br><sub>Android App that implements RxKotlin and RxBinding for a Login screen.</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">4</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/doilio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doilio/ShopifyMobileIntern2020"><b>doilio/ShopifyMobileIntern2020</b></a><br><sub>🎮Memory matching game proposal built for the Mobile Developer Intern (Android) position - Summer 2020 at Shopify</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/edilson258.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edilson258/short"><b>edilson258/short</b></a><br><sub>A URL shorter app (NextJs 13.x)</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/henck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henck/bootstrap-visio-templates"><b>henck/bootstrap-visio-templates</b></a><br><sub>A set of stencils for drawing bootstrap mockups in Visio. Many shapes have configuration features.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/rafael-the-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafael-the-dev/devjobs"><b>rafael-the-dev/devjobs</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ataidechilaule.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ataidechilaule/SimpleListView"><b>ataidechilaule/SimpleListView</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/JefferMarcelino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JefferMarcelino/memes-app"><b>JefferMarcelino/memes-app</b></a><br><sub>Meme search application that uses OCR to recognize text in memes and Elasticsearch to perform efficient text-based sear…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/JoneBulande.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoneBulande/JogoDosFeriadosDeMocambique"><b>JoneBulande/JogoDosFeriadosDeMocambique</b></a><br><sub>Jogo Quiz bem simples que fiz para praticar meus conhecimentos em JavaScript</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/AghastyGD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AghastyGD/Tic-Tac-Toe-Jogo-da-Velha-GUI-Tkinter"><b>AghastyGD/Tic-Tac-Toe-Jogo-da-Velha-GUI-Tkinter</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/arlindo0x73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arlindo0x73/Hack-The-Flag"><b>arlindo0x73/Hack-The-Flag</b></a><br><sub>Hack The Flag - is a kind of information security competition that challenges contestants to solve a variety of tasks</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/arnaldo-tomo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arnaldo-tomo/Gestao-de-ticket"><b>arnaldo-tomo/Gestao-de-ticket</b></a><br><sub>Um sistema de gestão de tickets é uma ferramenta de automatização, que transforma chamados de atendimento ao cliente em…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/corteisjr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/corteisjr/PomodoroTimer"><b>corteisjr/PomodoroTimer</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -734,13 +734,13 @@
 | :-- | --: | :-- | --: | :-- |
 | Java | 14 | ████████ | 158 | #25 <a href="https://github.com/MelvinNunes/moz-regional-api">MelvinNunes/moz-regional-api</a> |
 | TypeScript | 13 | ███████▍ | 284 | #7 <a href="https://github.com/Uanela/arkos">Uanela/arkos</a> |
-| Python | 10 | █████▊ | 671 | #3 <a href="https://github.com/americo/sqlifinder">americo/sqlifinder</a> |
 | JavaScript | 10 | █████▊ | 146 | #12 <a href="https://github.com/paymentsds/mpesa-js-sdk">paymentsds/mpesa-js-sdk</a> |
+| Python | 9 | █████▏ | 665 | #3 <a href="https://github.com/americo/sqlifinder">americo/sqlifinder</a> |
 | PHP | 9 | █████▏ | 214 | #6 <a href="https://github.com/henck/rtf-html-php">henck/rtf-html-php</a> |
 | No language detected | 8 | ████▋ | 132 | #17 <a href="https://github.com/PauloPhagula/awesome-mpesa">PauloPhagula/awesome-mpesa</a> |
 | Rust | 5 | ██▉ | 472 | #2 <a href="https://github.com/KevenGoncalves/lig">KevenGoncalves/lig</a> |
 | HTML | 5 | ██▉ | 134 | #8 <a href="https://github.com/isneezy/open-weather-icons">isneezy/open-weather-icons</a> |
-| Kotlin | 4 | ██▎ | 73 | #20 <a href="https://github.com/doilio/Dowy">doilio/Dowy</a> |
+| Kotlin | 5 | ██▉ | 79 | #20 <a href="https://github.com/doilio/Dowy">doilio/Dowy</a> |
 | Dart | 4 | ██▎ | 55 | #32 <a href="https://github.com/realrgt/mpesa_sdk_dart">realrgt/mpesa&#95;sdk&#95;dart</a> |
 | C++ | 3 | █▊ | 66 | #14 <a href="https://github.com/edilsonmatola/habitual-ecommerce-app-getx">edilsonmatola/habitual-ecommerce-app-ge…</a> |
 | Jupyter Notebook | 3 | █▊ | 34 | #33 <a href="https://github.com/HercoZauZau/GitHub_Insights--Mozambique">HercoZauZau/GitHub&#95;Insights--Mozambique</a> |
@@ -761,7 +761,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
-- 128 multi-repository owners are queued for expansion.
+- 120 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;238k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;238k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FI.json">JSON</a>
 
 </div>
 
@@ -197,12 +197,12 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/jku"><img src="https://avatars.githubusercontent.com/u/31889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jku"><b>Jussi Kukkonen</b></a><br><sub>&#64;jku · 112 followers</sub></td>
-<td align="right"><b>2,864</b></td>
-<td align="right">994</td>
-<td align="right">245</td>
-<td align="right">1,432</td>
-<td align="right">169</td>
+<td><a href="https://github.com/jku"><img src="https://avatars.githubusercontent.com/u/31889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jku"><b>Jussi Kukkonen</b></a><br><sub>&#64;jku · 111 followers</sub></td>
+<td align="right"><b>2,919</b></td>
+<td align="right">1,014</td>
+<td align="right">251</td>
+<td align="right">1,458</td>
+<td align="right">172</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -495,9 +495,9 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/xiaohan2012"><img src="https://avatars.githubusercontent.com/u/789353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaohan2012"><b>Xiao Han</b></a><br><sub>&#64;xiaohan2012 · 108 followers</sub></td>
-<td align="right"><b>882</b></td>
-<td align="right">506</td>
-<td align="right">173</td>
+<td align="right"><b>853</b></td>
+<td align="right">485</td>
+<td align="right">165</td>
 <td align="right">31</td>
 <td align="right">161</td>
 </tr>
@@ -1038,7 +1038,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Juan Antonio Osorio](https://github.com/JAORMX) <sub>&#64;JAORMX</sub> | **1,927** | #8 |
 | 🥈 | [Artur Signell](https://github.com/Artur-) <sub>&#64;Artur-</sub> | **1,728** | #15 |
-| 🥉 | [Jussi Kukkonen](https://github.com/jku) <sub>&#64;jku</sub> | **1,432** | #20 |
+| 🥉 | [Jussi Kukkonen](https://github.com/jku) <sub>&#64;jku</sub> | **1,458** | #20 |
 | 4 | [Lari Hotari](https://github.com/lhotari) <sub>&#64;lhotari</sub> | **1,113** | #16 |
 | 5 | [Hugo van Kemenade](https://github.com/hugovk) <sub>&#64;hugovk</sub> | **1,110** | #10 |
 | 6 | [Tulir Asokan](https://github.com/tulir) <sub>&#64;tulir</sub> | **1,023** | #13 |
@@ -1063,7 +1063,7 @@
 | 7 | [Steve Kemp](https://github.com/skx) <sub>&#64;skx</sub> | **261** | #22 |
 | 8 | [Riku Rouvila](https://github.com/rikukissa) <sub>&#64;rikukissa</sub> | **244** | #37 |
 | 9 | [Sampo Kivistö](https://github.com/Havunen) <sub>&#64;Havunen</sub> | **178** | #29 |
-| 10 | [Jussi Kukkonen](https://github.com/jku) <sub>&#64;jku</sub> | **169** | #20 |
+| 10 | [Jussi Kukkonen](https://github.com/jku) <sub>&#64;jku</sub> | **172** | #20 |
 
 </details>
 
@@ -1071,7 +1071,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 177 of 1,412 discovered developers (1,235 awaiting measurement).
+- **Measured:** 177 of 1,413 discovered developers (1,236 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 176 in round 1.

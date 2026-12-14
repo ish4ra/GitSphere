@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><a href="https://github.com/Ass-Gaye"><img src="https://avatars.githubusercontent.com/u/204865216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ass-Gaye"><b>Ass&#95;Gaye</b></a><br><sub>&#64;Ass-Gaye</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Nema Nasir, The Gambia</sub></td>
 </tr>
 <tr>

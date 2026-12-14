@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 933</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 105</sub> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 934</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 105</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -135,9 +135,9 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/dylanb"><img src="https://avatars.githubusercontent.com/u/79245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dylanb"><b>Dylan Barrell</b></a><br><sub>&#64;dylanb · 103 followers</sub></td>
-<td align="right"><b>1,063</b></td>
+<td align="right"><b>1,064</b></td>
 <td align="right">720</td>
-<td align="right">216</td>
+<td align="right">217</td>
 <td align="right">4</td>
 <td align="right">121</td>
 </tr>
@@ -953,7 +953,7 @@
 | 🥈 | [Raúl Negrón-Otero](https://github.com/rnegron) <sub>&#64;rnegron</sub> | **1,167** | #3 |
 | 🥉 | [Théophile Delmas](https://github.com/thdelmas) <sub>&#64;thdelmas</sub> | **442** | #9 |
 | 4 | [Jefferson González](https://github.com/jgmdev) <sub>&#64;jgmdev</sub> | **261** | #11 |
-| 5 | [Dylan Barrell](https://github.com/dylanb) <sub>&#64;dylanb</sub> | **216** | #13 |
+| 5 | [Dylan Barrell](https://github.com/dylanb) <sub>&#64;dylanb</sub> | **217** | #13 |
 | 6 | [Jonathan Colon](https://github.com/rebelinux) <sub>&#64;rebelinux</sub> | **202** | #5 |
 | 7 | [Victor Sanchez](https://github.com/juaniquillo) <sub>&#64;juaniquillo</sub> | **200** | #8 |
 | 8 | [Ricardo Juan Morales De Jesús](https://github.com/ricardojuanmorales) <sub>&#64;ricardojuanmorales</sub> | **135** | #6 |
@@ -1002,7 +1002,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 933 discovered developers (774 awaiting measurement).
+- **Measured:** 159 of 934 discovered developers (775 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 84 in round 1.

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/hadpro24"><img src="https://avatars.githubusercontent.com/u/36333565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hadpro24"><b>Harouna Diallo</b></a><br><sub>&#64;hadpro24</sub></td>
-<td align="right"><b>76</b></td>
+<td align="right"><b>75</b></td>
 <td align="right">130</td>
 <td><sub>Guinée, Conakry, GN</sub></td>
 </tr>

@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/EienMosu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EienMosu/LinkedIn-Auto-Job-Apply-or-Save"><b>EienMosu/LinkedIn-Auto-Job-Apply-or-Save</b></a></td>
+<td><img src="https://github.com/tivanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tivanov/Arduino-BGA-Rework-Station-Controller"><b>tivanov/Arduino-BGA-Rework-Station-Controller</b></a><br><sub>Code for Arduino based BGA Rework Station controller using a solid state relay and a k-type thermocouple.</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">0</td>
-<td>Python</td>
+<td align="right">3</td>
+<td>Arduino</td>
 </tr>
 </tbody>
 </table>
@@ -728,12 +728,12 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by JavaScript (20 repositories)</summary>
+<summary><b>24 languages</b> — led by JavaScript (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 20 | ████████ | 1.8k | #9 <a href="https://github.com/doxout/recluster">doxout/recluster</a> |
-| Python | 17 | ██████▊ | 4.7k | #2 <a href="https://github.com/MTrajK/coding-problems">MTrajK/coding-problems</a> |
+| Python | 16 | ██████▍ | 4.7k | #2 <a href="https://github.com/MTrajK/coding-problems">MTrajK/coding-problems</a> |
 | TypeScript | 10 | ████ | 12k | #1 <a href="https://github.com/usekaneo/kaneo">usekaneo/kaneo</a> |
 | Java | 8 | ███▎ | 2.6k | #6 <a href="https://github.com/sAleksovski/react-native-android-widget">sAleksovski/react-native-android-widget</a> |
 | No language detected | 6 | ██▍ | 219 | #39 <a href="https://github.com/bor0/gidti">bor0/gidti</a> |
@@ -755,6 +755,7 @@
 | Haskell | 1 | ▍ | 25 | #66 <a href="https://github.com/Risto-Stevcev/haskell-church-encodings">Risto-Stevcev/haskell-church-encodings</a> |
 | PureScript | 1 | ▍ | 21 | #74 <a href="https://github.com/Risto-Stevcev/purescript-ffi-utils">Risto-Stevcev/purescript-ffi-utils</a> |
 | Starlark | 1 | ▍ | 21 | #75 <a href="https://github.com/flakrimjusufi/grpc-with-rest">flakrimjusufi/grpc-with-rest</a> |
+| Arduino | 1 | ▍ | 12 | #100 <a href="https://github.com/tivanov/Arduino-BGA-Rework-Station-Controller">tivanov/Arduino-BGA-Rework-Station-Cont…</a> |
 
 </details>
 
@@ -764,7 +765,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 12 stars; 150 attributed candidates are tracked.
-- 131 multi-repository owners are queued for expansion.
+- 126 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

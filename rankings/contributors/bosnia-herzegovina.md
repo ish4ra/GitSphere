@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>146</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>146</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BA.json">JSON</a>
 
 </div>
 
@@ -368,15 +368,6 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/bratpeki"><img src="https://avatars.githubusercontent.com/u/44314748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bratpeki"><b>Petar Katić</b></a><br><sub>&#64;bratpeki · 33 followers</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">158</td>
-<td align="right">5</td>
-<td align="right">40</td>
-<td align="right">7</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/hkolos1"><img src="https://avatars.githubusercontent.com/u/75615888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hkolos1"><b>Harun Kološ</b></a><br><sub>&#64;hkolos1 · 13 followers</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">192</td>
@@ -385,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Toni-d-e-v"><img src="https://avatars.githubusercontent.com/u/62844491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Toni-d-e-v"><b>toni-dev</b></a><br><sub>&#64;Toni-d-e-v · 153 followers</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">190</td>
@@ -394,13 +385,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/besirovic"><img src="https://avatars.githubusercontent.com/u/7594216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/besirovic"><b>Ademir Beširović</b></a><br><sub>&#64;besirovic · 17 followers</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">196</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/bratpeki"><img src="https://avatars.githubusercontent.com/u/44314748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bratpeki"><b>Petar Katić</b></a><br><sub>&#64;bratpeki · 33 followers</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">141</td>
+<td align="right">4</td>
+<td align="right">37</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -1017,7 +1017,7 @@
 | 7 | [Aleksa Majkić](https://github.com/AleksaMCode) <sub>&#64;AleksaMCode</sub> | **78** | #8 |
 | 8 | [Tajib Smajlović](https://github.com/TajibSmajlovic) <sub>&#64;TajibSmajlovic</sub> | **77** | #17 |
 | 9 | [Hasan Smajlović](https://github.com/Hasan-Smajlovic) <sub>&#64;Hasan-Smajlovic</sub> | **65** | #33 |
-| 10 | [Petar Katić](https://github.com/bratpeki) <sub>&#64;bratpeki</sub> | **40** | #39 |
+| 10 | [Petar Katić](https://github.com/bratpeki) <sub>&#64;bratpeki</sub> | **37** | #42 |
 
 </details>
 

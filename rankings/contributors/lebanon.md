@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LB.json">JSON</a>
 
 </div>
 
@@ -233,19 +233,19 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/Rasha-AlHajHasan"><img src="https://avatars.githubusercontent.com/u/152489289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rasha-AlHajHasan"><b>Rasha AlHajHasan</b></a><br><sub>&#64;Rasha-AlHajHasan · 0 followers</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">119</td>
-<td align="right">3</td>
+<td><a href="https://github.com/ahmadhlahib"><img src="https://avatars.githubusercontent.com/u/146345510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadhlahib"><b>Ahmad El Lahib</b></a><br><sub>&#64;ahmadhlahib · 0 followers</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">63</td>
+<td align="right">61</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/ahmadhlahib"><img src="https://avatars.githubusercontent.com/u/146345510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadhlahib"><b>Ahmad El Lahib</b></a><br><sub>&#64;ahmadhlahib · 0 followers</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">57</td>
-<td align="right">60</td>
+<td><a href="https://github.com/Rasha-AlHajHasan"><img src="https://avatars.githubusercontent.com/u/152489289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rasha-AlHajHasan"><b>Rasha AlHajHasan</b></a><br><sub>&#64;Rasha-AlHajHasan · 0 followers</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">119</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -954,7 +954,7 @@
 | 🥇 | [Shahed Nasser](https://github.com/shahednasser) <sub>&#64;shahednasser</sub> | **1,137** | #2 |
 | 🥈 | [Khaled Saeed](https://github.com/KhaledSaeed18) <sub>&#64;KhaledSaeed18</sub> | **457** | #1 |
 | 🥉 | [ع](https://github.com/khatibomar) <sub>&#64;khatibomar</sub> | **72** | #6 |
-| 4 | [Ahmad El Lahib](https://github.com/ahmadhlahib) <sub>&#64;ahmadhlahib</sub> | **60** | #25 |
+| 4 | [Ahmad El Lahib](https://github.com/ahmadhlahib) <sub>&#64;ahmadhlahib</sub> | **61** | #24 |
 | 5 | [Jay Khawaja](https://github.com/jihadkhawaja) <sub>&#64;jihadkhawaja</sub> | **56** | #8 |
 | 6 | [Bassel Kanso](https://github.com/Bassel17) <sub>&#64;Bassel17</sub> | **55** | #13 |
 | 7 | [Monica Khoury](https://github.com/monicakh) <sub>&#64;monicakh</sub> | **54** | #27 |
@@ -1004,7 +1004,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 167 of 1,092 discovered developers (925 awaiting measurement).
+- **Measured:** 167 of 1,300 discovered developers (1,133 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 61 in round 1.

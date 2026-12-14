@@ -395,21 +395,21 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/Sizasutfu"><img src="https://avatars.githubusercontent.com/u/132141354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sizasutfu"><b>Siza Mndzawe</b></a><br><sub>&#64;Sizasutfu · 0 followers</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/BrianMsane"><img src="https://avatars.githubusercontent.com/u/154548195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrianMsane"><b>Brian Msane</b></a><br><sub>&#64;BrianMsane · 15 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/Sizasutfu"><img src="https://avatars.githubusercontent.com/u/132141354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sizasutfu"><b>Siza Mndzawe</b></a><br><sub>&#64;Sizasutfu · 0 followers</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -962,7 +962,7 @@
 | 🥉 | [Sicelo](https://github.com/sicelo) <sub>&#64;sicelo</sub> | **13** | #19 |
 | 4 | [Nigel Johnson](https://github.com/nigeljohnson73) <sub>&#64;nigeljohnson73</sub> | **4** | #15 |
 | 5 | [wnxumalo](https://github.com/wnxumalo) <sub>&#64;wnxumalo</sub> | **3** | #41 |
-| 6 | [Brian Msane](https://github.com/BrianMsane) <sub>&#64;BrianMsane</sub> | **2** | #42 |
+| 6 | [Brian Msane](https://github.com/BrianMsane) <sub>&#64;BrianMsane</sub> | **2** | #43 |
 | 7 | [Charles Bartaria](https://github.com/CBahtaria) <sub>&#64;CBahtaria</sub> | **1** | #3 |
 
 </details>

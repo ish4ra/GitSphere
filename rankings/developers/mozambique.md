@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/kelven939"><img src="https://avatars.githubusercontent.com/u/112175768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelven939"><b>Kelven Bruno Carlos Lopes Bulha (KB)</b></a><br><sub>&#64;kelven939</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">43</td>
 <td><sub>Beira, Sofala, Mozambique</sub></td>
 </tr>
@@ -801,11 +801,11 @@
 | 167 | [Marino Ricardo](https://github.com/marinoricardo) <sub>&#64;marinoricardo</sub> | **16** | 49 | <sub>Mozambique</sub> |
 | 168 | [Firmino Massango](https://github.com/FirminoMassango) <sub>&#64;FirminoMassango</sub> | **16** | 28 | <sub>Maputo - Mozambique</sub> |
 | 169 | [Gledse&#95;Jamisse](https://github.com/Gledse) <sub>&#64;Gledse</sub> | **16** | 24 | <sub>Mozambique</sub> |
-| 170 | [Herminio Machava](https://github.com/iniohd) <sub>&#64;iniohd</sub> | **16** | 6 | <sub>Mozambique (Maputo)</sub> |
-| 171 | [Delfim Marime](https://github.com/Delfimarime) <sub>&#64;Delfimarime</sub> | **16** | 2 | <sub>Mozambique,Maputo City</sub> |
-| 172 | [Éric António](https://github.com/eric-antonio) <sub>&#64;eric-antonio</sub> | **15** | 22 | <sub>Maputo, Mozambique</sub> |
-| 173 | [Michelle Evans](https://github.com/mvevans89) <sub>&#64;mvevans89</sub> | **15** | 21 | <sub>Maputo, Mozambique</sub> |
-| 174 | [Niels Achimo](https://github.com/nielsero) <sub>&#64;nielsero</sub> | **15** | 19 | <sub>Maputo, Mozambique</sub> |
+| 170 | [Delfim Marime](https://github.com/Delfimarime) <sub>&#64;Delfimarime</sub> | **16** | 2 | <sub>Mozambique,Maputo City</sub> |
+| 171 | [Éric António](https://github.com/eric-antonio) <sub>&#64;eric-antonio</sub> | **15** | 22 | <sub>Maputo, Mozambique</sub> |
+| 172 | [Michelle Evans](https://github.com/mvevans89) <sub>&#64;mvevans89</sub> | **15** | 21 | <sub>Maputo, Mozambique</sub> |
+| 173 | [Niels Achimo](https://github.com/nielsero) <sub>&#64;nielsero</sub> | **15** | 19 | <sub>Maputo, Mozambique</sub> |
+| 174 | [Herminio Machava](https://github.com/iniohd) <sub>&#64;iniohd</sub> | **15** | 6 | <sub>Mozambique (Maputo)</sub> |
 | 175 | [Khayllane Nyambir](https://github.com/nyambirkhayllane-svg) <sub>&#64;nyambirkhayllane-svg</sub> | **15** | 6 | <sub>Mozambique</sub> |
 | 176 | [Feliciano Mazoio](https://github.com/nozotrox) <sub>&#64;nozotrox</sub> | **14** | 43 | <sub>Maputo, Mozambique</sub> |
 | 177 | [Samuel Bie](https://github.com/Samuel-Bie) <sub>&#64;Samuel-Bie</sub> | **14** | 43 | <sub>Mozambique, Beira</sub> |

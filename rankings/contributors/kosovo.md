@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/XK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/XK.json">JSON</a>
 
 </div>
 
@@ -719,24 +719,6 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/OsmanBytyqi"><img src="https://avatars.githubusercontent.com/u/75097365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OsmanBytyqi"><b>OsmanBytyqi</b></a><br><sub>&#64;OsmanBytyqi · 13 followers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">25</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/lorentsinani"><img src="https://avatars.githubusercontent.com/u/66006296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lorentsinani"><b>Lorent Sinani</b></a><br><sub>&#64;lorentsinani · 40 followers</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">23</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/KujtimGj"><img src="https://avatars.githubusercontent.com/u/45470342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KujtimGj"><b>Kujtim Gjokaj</b></a><br><sub>&#64;KujtimGj · 4 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">23</td>
@@ -745,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">79</td>
 <td><a href="https://github.com/fiskryeziu"><img src="https://avatars.githubusercontent.com/u/64495368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fiskryeziu"><b>fiskryeziu</b></a><br><sub>&#64;fiskryeziu · 11 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">20</td>
@@ -754,7 +736,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">80</td>
 <td><a href="https://github.com/edberv1"><img src="https://avatars.githubusercontent.com/u/61921478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edberv1"><b>Edber</b></a><br><sub>&#64;edberv1 · 8 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">18</td>
@@ -763,7 +745,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">81</td>
 <td><a href="https://github.com/ergini"><img src="https://avatars.githubusercontent.com/u/113962607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ergini"><b>Ergin K</b></a><br><sub>&#64;ergini · 5 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">14</td>
@@ -772,7 +754,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">82</td>
 <td><a href="https://github.com/gdavud"><img src="https://avatars.githubusercontent.com/u/82092605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdavud"><b>davud</b></a><br><sub>&#64;gdavud · 14 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">15</td>
@@ -781,7 +763,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">83</td>
 <td><a href="https://github.com/L3on06"><img src="https://avatars.githubusercontent.com/u/96975503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/L3on06"><b>L3on06</b></a><br><sub>&#64;L3on06 · 9 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">5</td>
@@ -790,12 +772,30 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">84</td>
+<td><a href="https://github.com/lorentsinani"><img src="https://avatars.githubusercontent.com/u/66006296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lorentsinani"><b>Lorent Sinani</b></a><br><sub>&#64;lorentsinani · 40 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">20</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/shpetimselaci"><img src="https://avatars.githubusercontent.com/u/23242179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shpetimselaci"><b>Shpetim Selaci</b></a><br><sub>&#64;shpetimselaci · 12 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">14</td>
 <td align="right">2</td>
 <td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/OsmanBytyqi"><img src="https://avatars.githubusercontent.com/u/75097365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OsmanBytyqi"><b>OsmanBytyqi</b></a><br><sub>&#64;OsmanBytyqi · 13 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">17</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -872,7 +872,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/EnisHalimi"><img src="https://avatars.githubusercontent.com/u/18490051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EnisHalimi"><b>Enis Halimi</b></a><br><sub>&#64;EnisHalimi · 13 followers</sub></td>
+<td><a href="https://github.com/EnisHalimi"><img src="https://avatars.githubusercontent.com/u/18490051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EnisHalimi"><b>Enis Halimi</b></a><br><sub>&#64;EnisHalimi · 12 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">11</td>
 <td align="right">0</td>

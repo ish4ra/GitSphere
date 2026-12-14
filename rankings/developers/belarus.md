@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/burakovski"><img src="https://avatars.githubusercontent.com/u/70508132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burakovski"><b>Siarhei Burakouski</b></a><br><sub>&#64;burakovski</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">6</td>
+<td><sub>Belarus</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/Oleg-Kolosov"><img src="https://avatars.githubusercontent.com/u/57184301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oleg-Kolosov"><b>Oleg-Kolosov</b></a><br><sub>&#64;Oleg-Kolosov</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">58</td>
 <td><sub>Minsk, Belarus</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/burakovski"><img src="https://avatars.githubusercontent.com/u/70508132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burakovski"><b>Siarhei Burakouski</b></a><br><sub>&#64;burakovski</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">6</td>
-<td><sub>Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

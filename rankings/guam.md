@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/tybarra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tybarra/https-github.com-jtleek.datasharing"><b>tybarra/https-github.com-jtleek.datasharing</b></a></td>
+<td><img src="https://github.com/ThaumX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThaumX/NeonTank"><b>ThaumX/NeonTank</b></a><br><sub>A simple side scrolling combat game in Phaser</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/udoyoung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/udoyoung/FCC-CatPhotoApp"><b>udoyoung/FCC-CatPhotoApp</b></a><br><sub>My 1st Free Code Camp Front End Dev Project</sub></td>
+<td><img src="https://github.com/ThaumX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThaumX/Suborbital"><b>ThaumX/Suborbital</b></a><br><sub>The Suborbital game, a gravity-based game of orbital mechanics</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/vero-tek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vero-tek/twitch-duel-scoreboard"><b>vero-tek/twitch-duel-scoreboard</b></a><br><sub>Twitch 1v1 Scoreboard</sub></td>
+<td><img src="https://github.com/ThaumX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThaumX/SugarCube_SanityCheckr"><b>ThaumX/SugarCube&#95;SanityCheckr</b></a><br><sub>A validation tool for twee/twine script in the SugarCube format</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Svelte</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/wakesho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wakesho/webserver"><b>wakesho/webserver</b></a></td>
+<td><img src="https://github.com/ThaumX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThaumX/tempo"><b>ThaumX/tempo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/WaypointPages.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WaypointPages/Waypoint-Themes-Default"><b>WaypointPages/Waypoint-Themes-Default</b></a><br><sub>Default theme presets for the free to host Waypoint CMS</sub></td>
+<td><img src="https://github.com/tybarra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tybarra/https-github.com-jtleek.datasharing"><b>tybarra/https-github.com-jtleek.datasharing</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/WXslaughter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WXslaughter/Guam2022"><b>WXslaughter/Guam2022</b></a><br><sub>Derrick, Nick, and Brandon 2022 summer research project</sub></td>
+<td><img src="https://github.com/udoyoung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/udoyoung/FCC-CatPhotoApp"><b>udoyoung/FCC-CatPhotoApp</b></a><br><sub>My 1st Free Code Camp Front End Dev Project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/yourdreambillyjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yourdreambillyjoe/yourdreambillyjoe"><b>yourdreambillyjoe/yourdreambillyjoe</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/vero-tek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vero-tek/twitch-duel-scoreboard"><b>vero-tek/twitch-duel-scoreboard</b></a><br><sub>Twitch 1v1 Scoreboard</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Svelte</td>
 </tr>
 </tbody>
 </table>
@@ -728,14 +728,14 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by No language detected (49 repositories)</summary>
+<summary><b>21 languages</b> — led by No language detected (46 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 49 | ████████ | 7 | #8 <a href="https://github.com/chichiyacompany/GodsWar-Cheats">chichiyacompany/GodsWar-Cheats</a> |
-| HTML | 10 | █▋ | 2 | #18 <a href="https://github.com/eavguam/eavguam.github.io">eavguam/eavguam.github.io</a> |
+| No language detected | 46 | ████████ | 7 | #8 <a href="https://github.com/chichiyacompany/GodsWar-Cheats">chichiyacompany/GodsWar-Cheats</a> |
+| HTML | 10 | █▊ | 2 | #18 <a href="https://github.com/eavguam/eavguam.github.io">eavguam/eavguam.github.io</a> |
+| JavaScript | 9 | █▋ | 1 | #20 <a href="https://github.com/Guam-Hydrologic-Survey/well-nitrates-app">Guam-Hydrologic-Survey/well-nitrates-app</a> |
 | Python | 6 | █ | 6 | #6 <a href="https://github.com/xiaden/nomarr">xiaden/nomarr</a> |
-| JavaScript | 6 | █ | 1 | #20 <a href="https://github.com/Guam-Hydrologic-Survey/well-nitrates-app">Guam-Hydrologic-Survey/well-nitrates-app</a> |
 | Java | 5 | ▉ | 7 | #3 <a href="https://github.com/jasonsalas/TrendingTimeForAndroidWear">jasonsalas/TrendingTimeForAndroidWear</a> |
 | CSS | 5 | ▉ | 2 | #7 <a href="https://github.com/cshellz/brain-party">cshellz/brain-party</a> |
 | TypeScript | 2 | ▍ | 13 | #1 <a href="https://github.com/ThaumX/Accidental-Woman-Public">ThaumX/Accidental-Woman-Public</a> |
@@ -761,8 +761,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 100 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 104 attributed candidates are tracked.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 31 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

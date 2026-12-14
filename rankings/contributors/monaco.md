@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>84</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>84</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
 
 </div>
 
@@ -206,15 +206,6 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/SAVKALEGA"><img src="https://avatars.githubusercontent.com/u/70808686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SAVKALEGA"><b>Viacheslav Bondar</b></a><br><sub>&#64;SAVKALEGA · 0 followers</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">39</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/Faooel"><img src="https://avatars.githubusercontent.com/u/70144155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Faooel"><b>Benoit G</b></a><br><sub>&#64;Faooel · 2 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">45</td>
@@ -223,11 +214,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/ameliefar"><img src="https://avatars.githubusercontent.com/u/47567810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameliefar"><b>Amélie Fargevieille</b></a><br><sub>&#64;ameliefar · 1 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">44</td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/davidovg"><img src="https://avatars.githubusercontent.com/u/63375774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidovg"><b>Boyan Davidov</b></a><br><sub>&#64;davidovg · 4 followers</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">37</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -251,9 +251,9 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/davidovg"><img src="https://avatars.githubusercontent.com/u/63375774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidovg"><b>Boyan Davidov</b></a><br><sub>&#64;davidovg · 4 followers</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">27</td>
+<td><a href="https://github.com/SAVKALEGA"><img src="https://avatars.githubusercontent.com/u/70808686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SAVKALEGA"><b>Viacheslav Bondar</b></a><br><sub>&#64;SAVKALEGA · 0 followers</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">33</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

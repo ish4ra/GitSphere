@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:45:17.575Z",
 "terms": {"count":42,"fingerprint":"42:fd14a5b0"},
-"termIndex": 21,
+"termIndex": 22,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Monrovia","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-14T04:25:33.666Z","stats":{"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":60,"pages":60,"accounts":984},
-"updatedAt": "2026-12-14T00:47:23.568Z"
+"stats": {"requests":66,"pages":66,"accounts":1184},
+"updatedAt": "2026-12-14T04:25:33.666Z"
 }

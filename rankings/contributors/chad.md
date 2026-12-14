@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>92</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>92</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
 
 </div>
 
@@ -332,15 +332,6 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/cherifissa"><img src="https://avatars.githubusercontent.com/u/86322317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cherifissa"><b>Mahamt cherif issa</b></a><br><sub>&#64;cherifissa · 6 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">25</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/leScythekill"><img src="https://avatars.githubusercontent.com/u/72173884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leScythekill"><b>leScythekill</b></a><br><sub>&#64;leScythekill · 4 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">29</td>
@@ -349,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/AbakarDev"><img src="https://avatars.githubusercontent.com/u/189323055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbakarDev"><b>AbakarDev</b></a><br><sub>&#64;AbakarDev · 4 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">24</td>
@@ -358,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/MadjiyengarAxelJoseph"><img src="https://avatars.githubusercontent.com/u/289250464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MadjiyengarAxelJoseph"><b>MADJIYENGAR Axel Joseph</b></a><br><sub>&#64;MadjiyengarAxelJoseph · 3 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">22</td>
@@ -367,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/sokchad90-debug"><img src="https://avatars.githubusercontent.com/u/273334966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sokchad90-debug"><b>Abdarahim — Software Developer</b></a><br><sub>&#64;sokchad90-debug · 1 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">23</td>
@@ -376,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Rosa-Demaye"><img src="https://avatars.githubusercontent.com/u/200790328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rosa-Demaye"><b>Rosa Demaye</b></a><br><sub>&#64;Rosa-Demaye · 1 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">21</td>
@@ -385,11 +376,20 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/faure235"><img src="https://avatars.githubusercontent.com/u/253803596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faure235"><b>Faure-dev</b></a><br><sub>&#64;faure235 · 0 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">18</td>
 <td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/cherifissa"><img src="https://avatars.githubusercontent.com/u/86322317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cherifissa"><b>Mahamt cherif issa</b></a><br><sub>&#64;cherifissa · 6 followers</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">20</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -868,7 +868,7 @@
 | 4 | [Betan Gildas Ongbaye](https://github.com/Solid2017) <sub>&#64;Solid2017</sub> | **7** | #12 |
 | 5 | [Deoule-Allah Madjitoloum Heliodore](https://github.com/Helionux) <sub>&#64;Helionux</sub> | **5** | #10 |
 | 6 | [MAHAMAT HAMID](https://github.com/Wusa01) <sub>&#64;Wusa01</sub> | **5** | #14 |
-| 7 | [Faure-dev](https://github.com/faure235) <sub>&#64;faure235</sub> | **5** | #41 |
+| 7 | [Faure-dev](https://github.com/faure235) <sub>&#64;faure235</sub> | **5** | #40 |
 | 8 | [MBAIRAM BENJAMIN BEASSOUM](https://github.com/BenjosMB235) <sub>&#64;BenjosMB235</sub> | **4** | #16 |
 | 9 | [Djeradé Golbé Parfait](https://github.com/Djerade) <sub>&#64;Djerade</sub> | **4** | #17 |
 | 10 | [Mahamat Hamid Haggar](https://github.com/ceohaggar) <sub>&#64;ceohaggar</sub> | **4** | #79 |
@@ -892,7 +892,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Emmanuel Adoum](https://github.com/adoumouangnamouemmanuel) <sub>&#64;adoumouangnamouemmanuel</sub> | **42** | #1 |
-| 🥈 | [Rosa Demaye](https://github.com/Rosa-Demaye) <sub>&#64;Rosa-Demaye</sub> | **5** | #40 |
+| 🥈 | [Rosa Demaye](https://github.com/Rosa-Demaye) <sub>&#64;Rosa-Demaye</sub> | **5** | #39 |
 | 🥉 | [Nassir Idriss ADAM](https://github.com/n140289) <sub>&#64;n140289</sub> | **3** | #80 |
 | 4 | [Ahmat Adoum Assoudi](https://github.com/DariusUlrich) <sub>&#64;DariusUlrich</sub> | **2** | #32 |
 | 5 | [mittb1g](https://github.com/mittb1g) <sub>&#64;mittb1g</sub> | **2** | #47 |

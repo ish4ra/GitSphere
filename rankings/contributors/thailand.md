@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;215k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;215k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
 
 </div>
 
@@ -369,11 +369,11 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/ocodo"><img src="https://avatars.githubusercontent.com/u/71587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ocodo"><b>ocodo</b></a><br><sub>&#64;ocodo · 133 followers</sub></td>
-<td align="right"><b>979</b></td>
-<td align="right">922</td>
+<td align="right"><b>997</b></td>
+<td align="right">939</td>
 <td align="right">10</td>
 <td align="right">0</td>
-<td align="right">28</td>
+<td align="right">27</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/zfben"><img src="https://avatars.githubusercontent.com/u/215433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zfben"><b>Ben</b></a><br><sub>&#64;zfben · 160 followers</sub></td>
+<td><a href="https://github.com/zfben"><img src="https://avatars.githubusercontent.com/u/215433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zfben"><b>Ben</b></a><br><sub>&#64;zfben · 159 followers</sub></td>
 <td align="right"><b>762</b></td>
 <td align="right">736</td>
 <td align="right">24</td>
@@ -774,8 +774,8 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/pureexe"><img src="https://avatars.githubusercontent.com/u/1303847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pureexe"><b>Pakkapon Phongthawee</b></a><br><sub>&#64;pureexe · 105 followers</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">232</td>
+<td align="right"><b>253</b></td>
+<td align="right">233</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">4</td>

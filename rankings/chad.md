@@ -703,21 +703,21 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/ChatImproVR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChatImproVR/rust-opengl-openxr-example"><b>ChatImproVR/rust-opengl-openxr-example</b></a><br><sub>(WARNING WIP PROBABLY UB) A simple example rendering a triangle through either OpenXR or through a desktop window. Cros…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/chupacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chupacker/cpprunner.nvim"><b>chupacker/cpprunner.nvim</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/daindombaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daindombaye/projet-briques-tchad-RABBE-MADJI-"><b>daindombaye/projet-briques-tchad-RABBE-MADJI-</b></a><br><sub>À N’Djamena, entreprise RABBE MADJI se spécialise dans la fabrication de briques solides et écologiques. Nous servons p…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/ernestpayang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ernestpayang/ernestpayang"><b>ernestpayang/ernestpayang</b></a></td>
+<td><img src="https://github.com/daindombaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daindombaye/projet-briques-tchad-RABBE-MADJI-"><b>daindombaye/projet-briques-tchad-RABBE-MADJI-</b></a><br><sub>À N’Djamena, entreprise RABBE MADJI se spécialise dans la fabrication de briques solides et écologiques. Nous servons p…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -733,8 +733,8 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 23 | ████████ | 445 | #2 <a href="https://github.com/0xIntuition/chrome-extension">0xIntuition/chrome-extension</a> |
-| Rust | 21 | ███████▎ | 327 | #1 <a href="https://github.com/RustLangES/rust-book-es">RustLangES/rust-book-es</a> |
-| No language detected | 14 | ████▉ | 110 | #4 <a href="https://github.com/0xIntuition/intuition-whitepaper">0xIntuition/intuition-whitepaper</a> |
+| Rust | 22 | ███████▋ | 328 | #1 <a href="https://github.com/RustLangES/rust-book-es">RustLangES/rust-book-es</a> |
+| No language detected | 13 | ████▌ | 109 | #4 <a href="https://github.com/0xIntuition/intuition-whitepaper">0xIntuition/intuition-whitepaper</a> |
 | JavaScript | 9 | ███▏ | 118 | #7 <a href="https://github.com/fundingrate/tradingview-webhooks">fundingrate/tradingview-webhooks</a> |
 | Python | 4 | █▍ | 119 | #3 <a href="https://github.com/black-roland/homeassistant-microsoft-todo">black-roland/homeassistant-microsoft-to…</a> |
 | Solidity | 4 | █▍ | 38 | #17 <a href="https://github.com/0xIntuition/intuition-beta-contracts">0xIntuition/intuition-beta-contracts</a> |
@@ -755,7 +755,7 @@
 | Kotlin | 1 | ▍ | 2 | #89 <a href="https://github.com/SanaaBH7/Anime-Quiz_Android-Kotlin-Game">SanaaBH7/Anime-Quiz&#95;Android-Kotlin-Game</a> |
 | MDX | 1 | ▍ | 2 | #84 <a href="https://github.com/kisaigo/TDGS">kisaigo/TDGS</a> |
 | Nix | 1 | ▍ | 2 | #79 <a href="https://github.com/RustLangES/cfworker-newsletter">RustLangES/cfworker-newsletter</a> |
-| Lua | 1 | ▍ | 1 | #98 <a href="https://github.com/chupacker/cpprunner.nvim">chupacker/cpprunner.nvim</a> |
+| Lua | 1 | ▍ | 1 | #99 <a href="https://github.com/chupacker/cpprunner.nvim">chupacker/cpprunner.nvim</a> |
 
 </details>
 
@@ -765,7 +765,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 145 multi-repository owners are queued for expansion.
+- 144 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 74 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

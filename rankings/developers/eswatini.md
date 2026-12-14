@@ -771,8 +771,8 @@
 | 137 | [Sandilem10](https://github.com/Sandilem10) <sub>&#64;Sandilem10</sub> | **0** | 23 | <sub>Mbabane, Eswatini</sub> |
 | 138 | [Mbuso Machawe Shongwe](https://github.com/Machawe) <sub>&#64;Machawe</sub> | **0** | 22 | <sub>Eswatini</sub> |
 | 139 | [Khayalethu Welcome Myeni](https://github.com/khayalethu-code) <sub>&#64;khayalethu-code</sub> | **0** | 21 | <sub>Swaziland</sub> |
-| 140 | [Ricardo](https://github.com/mkhiwa) <sub>&#64;mkhiwa</sub> | **0** | 16 | <sub>Swaziland</sub> |
-| 141 | [Siza Mndzawe](https://github.com/Sizasutfu) <sub>&#64;Sizasutfu</sub> | **0** | 16 | <sub>eswatini</sub> |
+| 140 | [Siza Mndzawe](https://github.com/Sizasutfu) <sub>&#64;Sizasutfu</sub> | **0** | 17 | <sub>eswatini</sub> |
+| 141 | [Ricardo](https://github.com/mkhiwa) <sub>&#64;mkhiwa</sub> | **0** | 16 | <sub>Swaziland</sub> |
 | 142 | [Temalangeni Minenhle Dlamini](https://github.com/minenhledlamini12) <sub>&#64;minenhledlamini12</sub> | **0** | 15 | <sub>Manzini</sub> |
 | 143 | [Celumusa Thusi](https://github.com/celothusi) <sub>&#64;celothusi</sub> | **0** | 13 | <sub>Eswatini</sub> |
 | 144 | [HE CHENG](https://github.com/DavidHECHENG) <sub>&#64;DavidHECHENG</sub> | **0** | 13 | <sub>Eswatini</sub> |

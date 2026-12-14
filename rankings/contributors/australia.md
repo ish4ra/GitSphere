@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>187</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;415k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>187</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;415k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AU.json">JSON</a>
 
 </div>
 
@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/danoli3"><img src="https://avatars.githubusercontent.com/u/830748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danoli3"><b>Dan Rosser</b></a><br><sub>&#64;danoli3 · 166 followers</sub></td>
+<td><a href="https://github.com/danoli3"><img src="https://avatars.githubusercontent.com/u/830748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danoli3"><b>Dan Rosser</b></a><br><sub>&#64;danoli3 · 165 followers</sub></td>
 <td align="right"><b>2,391</b></td>
 <td align="right">1,684</td>
 <td align="right">603</td>
@@ -459,11 +459,11 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Eric-Guo"><img src="https://avatars.githubusercontent.com/u/1131536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eric-Guo"><b>Eric Guo</b></a><br><sub>&#64;Eric-Guo · 490 followers</sub></td>
-<td align="right"><b>2,069</b></td>
-<td align="right">1,975</td>
-<td align="right">61</td>
+<td align="right"><b>2,098</b></td>
+<td align="right">2,009</td>
+<td align="right">57</td>
 <td align="right">1</td>
-<td align="right">15</td>
+<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/benkaiser"><img src="https://avatars.githubusercontent.com/u/608054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benkaiser"><b>Benjamin Kaiser</b></a><br><sub>&#64;benkaiser · 169 followers</sub></td>
+<td><a href="https://github.com/benkaiser"><img src="https://avatars.githubusercontent.com/u/608054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benkaiser"><b>Benjamin Kaiser</b></a><br><sub>&#64;benkaiser · 168 followers</sub></td>
 <td align="right"><b>747</b></td>
 <td align="right">665</td>
 <td align="right">6</td>

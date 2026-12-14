@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;263k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;263k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PL.json">JSON</a>
 
 </div>
 
@@ -63,11 +63,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/hasparus"><img src="https://avatars.githubusercontent.com/u/15332326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasparus"><b>Piotr Monwid-Olechnowicz</b></a><br><sub>&#64;hasparus · 214 followers</sub></td>
-<td align="right"><b>9,035</b></td>
-<td align="right">7,324</td>
-<td align="right">1,250</td>
-<td align="right">213</td>
-<td align="right">218</td>
+<td align="right"><b>9,310</b></td>
+<td align="right">7,509</td>
+<td align="right">1,314</td>
+<td align="right">238</td>
+<td align="right">220</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -971,9 +971,9 @@
 | 135 | [Jacek Wielemborek](https://github.com/d33tah) <sub>&#64;d33tah</sub> | **36** | 26 | 10 | 0 | 0 |
 | 136 | [Rahman Usta](https://github.com/rahmanusta) <sub>&#64;rahmanusta</sub> | **32** | 25 | 0 | 2 | 0 |
 | 137 | [Michalina Sidor](https://github.com/Michcioperz) <sub>&#64;Michcioperz</sub> | **28** | 19 | 4 | 0 | 1 |
-| 138 | [macbury](https://github.com/macbury) <sub>&#64;macbury</sub> | **18** | 8 | 1 | 0 | 0 |
-| 139 | [Jakub Kanclerz](https://github.com/jkanclerz) <sub>&#64;jkanclerz</sub> | **17** | 14 | 0 | 0 | 1 |
-| 140 | [BekBrace](https://github.com/BekBrace) <sub>&#64;BekBrace</sub> | **16** | 12 | 0 | 0 | 0 |
+| 138 | [BekBrace](https://github.com/BekBrace) <sub>&#64;BekBrace</sub> | **18** | 13 | 0 | 0 | 0 |
+| 139 | [macbury](https://github.com/macbury) <sub>&#64;macbury</sub> | **18** | 8 | 1 | 0 | 0 |
+| 140 | [Jakub Kanclerz](https://github.com/jkanclerz) <sub>&#64;jkanclerz</sub> | **17** | 14 | 0 | 0 | 1 |
 | 141 | [Damian](https://github.com/noyzys) <sub>&#64;noyzys</sub> | **16** | 9 | 0 | 5 | 0 |
 | 142 | [Tomek Sulkowski](https://github.com/sulco) <sub>&#64;sulco</sub> | **11** | 7 | 1 | 1 | 0 |
 | 143 | [Witold Wasiczko](https://github.com/snapshotpl) <sub>&#64;snapshotpl</sub> | **11** | 5 | 2 | 0 | 4 |
@@ -998,7 +998,7 @@
 | 🥉 | [Adam Zieliński](https://github.com/adamziel) <sub>&#64;adamziel</sub> | **2,450** | #2 |
 | 4 | [Bartek Iwańczuk](https://github.com/bartlomieju) <sub>&#64;bartlomieju</sub> | **2,201** | #6 |
 | 5 | [Lukasz Gornicki](https://github.com/derberg) <sub>&#64;derberg</sub> | **1,584** | #10 |
-| 6 | [Piotr Monwid-Olechnowicz](https://github.com/hasparus) <sub>&#64;hasparus</sub> | **1,250** | #5 |
+| 6 | [Piotr Monwid-Olechnowicz](https://github.com/hasparus) <sub>&#64;hasparus</sub> | **1,314** | #5 |
 | 7 | [Piotr Roszatycki](https://github.com/dex4er) <sub>&#64;dex4er</sub> | **1,212** | #11 |
 | 8 | [Bartosz Kaszubowski](https://github.com/Simek) <sub>&#64;Simek</sub> | **1,201** | #12 |
 | 9 | [Mateusz Burzyński](https://github.com/Andarist) <sub>&#64;Andarist</sub> | **1,112** | #28 |
@@ -1036,7 +1036,7 @@
 | 5 | [Jarek Potiuk](https://github.com/potiuk) <sub>&#64;potiuk</sub> | **377** | #4 |
 | 6 | [Michał Górny](https://github.com/mgorny) <sub>&#64;mgorny</sub> | **307** | #1 |
 | 7 | [Robert Pająk](https://github.com/pellared) <sub>&#64;pellared</sub> | **290** | #15 |
-| 8 | [Piotr Monwid-Olechnowicz](https://github.com/hasparus) <sub>&#64;hasparus</sub> | **218** | #5 |
+| 8 | [Piotr Monwid-Olechnowicz](https://github.com/hasparus) <sub>&#64;hasparus</sub> | **220** | #5 |
 | 9 | [Piotr Findeisen](https://github.com/findepi) <sub>&#64;findepi</sub> | **203** | #29 |
 | 10 | [Łukasz Samson](https://github.com/lukaszsamson) <sub>&#64;lukaszsamson</sub> | **192** | #13 |
 

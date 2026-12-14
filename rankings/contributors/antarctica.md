@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;54k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;54k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
 
 </div>
 
@@ -684,8 +684,8 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/Pancake2021"><img src="https://avatars.githubusercontent.com/u/92122200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pancake2021"><b>Pancake2021</b></a><br><sub>&#64;Pancake2021 · 20 followers</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">55</td>
+<td align="right"><b>81</b></td>
+<td align="right">53</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -746,21 +746,21 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/SeqSEE"><img src="https://avatars.githubusercontent.com/u/15011102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeqSEE"><b>Sarah</b></a><br><sub>&#64;SeqSEE · 19 followers</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">66</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/redd-rl"><img src="https://avatars.githubusercontent.com/u/107080537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redd-rl"><b>redd</b></a><br><sub>&#64;redd-rl · 9 followers</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">45</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/SeqSEE"><img src="https://avatars.githubusercontent.com/u/15011102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeqSEE"><b>Sarah</b></a><br><sub>&#64;SeqSEE · 19 followers</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">64</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">83</td>

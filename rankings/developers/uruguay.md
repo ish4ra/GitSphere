@@ -199,24 +199,24 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/badiadamas"><img src="https://avatars.githubusercontent.com/u/141623115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badiadamas"><b>Badia</b></a><br><sub>&#64;badiadamas</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">44</td>
-<td><sub>Urugvay</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/jpmonettas"><img src="https://avatars.githubusercontent.com/u/786299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpmonettas"><b>Juan Monetta</b></a><br><sub>&#64;jpmonettas</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">125</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/gonzalomelov"><img src="https://avatars.githubusercontent.com/u/1372744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gonzalomelov"><b>Gonzalo Melo</b></a><br><sub>&#64;gonzalomelov</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">99</td>
 <td><sub>Montevideo, Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/badiadamas"><img src="https://avatars.githubusercontent.com/u/141623115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badiadamas"><b>Badia</b></a><br><sub>&#64;badiadamas</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">44</td>
+<td><sub>Urugvay</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>

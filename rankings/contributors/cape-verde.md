@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
 
 </div>
 
@@ -161,18 +161,18 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/KevenFonseca"><img src="https://avatars.githubusercontent.com/u/106703639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenFonseca"><b>Keven Fonseca</b></a><br><sub>&#64;KevenFonseca · 1 followers</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">149</td>
+<td><a href="https://github.com/kjunior-dev"><img src="https://avatars.githubusercontent.com/u/115954924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kjunior-dev"><b>Kevin Developer</b></a><br><sub>&#64;kjunior-dev · 3 followers</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">150</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/kjunior-dev"><img src="https://avatars.githubusercontent.com/u/115954924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kjunior-dev"><b>Kevin Developer</b></a><br><sub>&#64;kjunior-dev · 3 followers</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">150</td>
+<td><a href="https://github.com/KevenFonseca"><img src="https://avatars.githubusercontent.com/u/106703639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenFonseca"><b>Keven Fonseca</b></a><br><sub>&#64;KevenFonseca · 1 followers</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">139</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

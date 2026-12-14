@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;142k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;142k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AR.json">JSON</a>
 
 </div>
 
@@ -593,21 +593,21 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/inkel"><img src="https://avatars.githubusercontent.com/u/108421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inkel"><b>Leandro López</b></a><br><sub>&#64;inkel · 151 followers</sub></td>
-<td align="right"><b>390</b></td>
-<td align="right">211</td>
-<td align="right">16</td>
-<td align="right">159</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/dacap"><img src="https://avatars.githubusercontent.com/u/39654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dacap"><b>David Capello</b></a><br><sub>&#64;dacap · 1,016 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">220</td>
 <td align="right">55</td>
 <td align="right">40</td>
 <td align="right">69</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/inkel"><img src="https://avatars.githubusercontent.com/u/108421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inkel"><b>Leandro López</b></a><br><sub>&#64;inkel · 151 followers</sub></td>
+<td align="right"><b>389</b></td>
+<td align="right">212</td>
+<td align="right">14</td>
+<td align="right">160</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -648,10 +648,10 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/fernandezja"><img src="https://avatars.githubusercontent.com/u/201305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fernandezja"><b>Jose A. Fernandez</b></a><br><sub>&#64;fernandezja · 102 followers</sub></td>
-<td align="right"><b>329</b></td>
-<td align="right">295</td>
-<td align="right">11</td>
-<td align="right">1</td>
+<td align="right"><b>335</b></td>
+<td align="right">300</td>
+<td align="right">12</td>
+<td align="right">0</td>
 <td align="right">4</td>
 </tr>
 <tr>
@@ -1041,7 +1041,7 @@
 | 4 | [Lucas Ontivero](https://github.com/lontivero) <sub>&#64;lontivero</sub> | **390** | #33 |
 | 5 | [Damián Suárez](https://github.com/retrofox) <sub>&#64;retrofox</sub> | **185** | #13 |
 | 6 | [Marcos Nils](https://github.com/marcosnils) <sub>&#64;marcosnils</sub> | **178** | #42 |
-| 7 | [Leandro López](https://github.com/inkel) <sub>&#64;inkel</sub> | **159** | #64 |
+| 7 | [Leandro López](https://github.com/inkel) <sub>&#64;inkel</sub> | **160** | #65 |
 | 8 | [Yanina Bellini Saibene](https://github.com/yabellini) <sub>&#64;yabellini</sub> | **156** | #20 |
 | 9 | [Emilio López](https://github.com/elopez) <sub>&#64;elopez</sub> | **151** | #47 |
 | 10 | [Martín Gaitán](https://github.com/mgaitan) <sub>&#64;mgaitan</sub> | **133** | #9 |

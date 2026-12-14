@@ -255,471 +255,471 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/sunyuchentrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunyuchentrx/Antigravity-TG-Big-Bro"><b>sunyuchentrx/Antigravity-TG-Big-Bro</b></a><br><sub>别发广告了，Big Bro is Watching You</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">6</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/DespairParadise.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DespairParadise/DCP-BuildScript"><b>DespairParadise/DCP-BuildScript</b></a><br><sub>Repo and Instruction to build Despair Codec Pack</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Inno Setup</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/Unaligned-RGBT-Semantic-Segmentation"><b>VisionVerse/Unaligned-RGBT-Semantic-Segmentation</b></a><br><sub>DML, TNNLS2025</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/andrewlee1807.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewlee1807/tcns-with-nas"><b>andrewlee1807/tcns-with-nas</b></a><br><sub>Optimizing TCN-based forecasting model for energy consump-tion with NAS</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/subs"><b>0x4f53/subs</b></a><br><sub>Grab valid subdomains, resolve them, split them and more!</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/brendan-lee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brendan-lee/SMT"><b>brendan-lee/SMT</b></a><br><sub>杀马特导航</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/norksec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norksec/zipcrack"><b>norksec/zipcrack</b></a><br><sub>A simple zip cracking tool in Python</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
+<td><img src="https://github.com/sunyuchentrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunyuchentrx/telegram-pm-anti-spam"><b>sunyuchentrx/telegram-pm-anti-spam</b></a><br><sub>Telegram 私聊机器人完美解决方案</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">5</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/georgeglaskin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/georgeglaskin/Better-DDos-Archive"><b>georgeglaskin/Better-DDos-Archive</b></a><br><sub>bbos archive by juan</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">43</td>
 <td><img src="https://github.com/kjirawong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kjirawong/OracleDatabaseChangeNotification"><b>kjirawong/OracleDatabaseChangeNotification</b></a><br><sub>Oracle Database Change Notification JDBC Style Example</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">44</td>
 <td><img src="https://github.com/The-Red-Serpent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The-Red-Serpent/Restricted-Shell-Escape-Cheatsheet"><b>The-Red-Serpent/Restricted-Shell-Escape-Cheatsheet</b></a><br><sub>Just a restricted-shell-escape-cheatsheet</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">45</td>
 <td><img src="https://github.com/aMiscreant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aMiscreant/OrangePi-Zero-3"><b>aMiscreant/OrangePi-Zero-3</b></a><br><sub>Orange Pi Zero 3, including peripherals like TFT screens, sensors, and other essential hardware. It provides a collecti…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">46</td>
 <td><img src="https://github.com/norksec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norksec/nmapscan"><b>norksec/nmapscan</b></a><br><sub>Simple python nmap scanner</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/PIIscout"><b>0x4f53/PIIscout</b></a><br><sub>Continuous PII classification and reporting on the internet, powered by AI!</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">48</td>
+<td><img src="https://github.com/sunyuchentrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunyuchentrx/v2board-admin"><b>sunyuchentrx/v2board-admin</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/Duzopy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duzopy/GunZ-The-Duel-Items"><b>Duzopy/GunZ-The-Duel-Items</b></a><br><sub>GunZ The Duel Items</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/LessThread.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LessThread/tju-tcp"><b>LessThread/tju-tcp</b></a> <sub>archived</sub><br><sub>天津大学计算机网络实践</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">51</td>
 <td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/COD-Survey"><b>VisionVerse/COD-Survey</b></a><br><sub>Camouflaged Object Detection</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">52</td>
 <td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/0x4f53"><b>0x4f53/0x4f53</b></a><br><sub>my cringe github profile page</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">53</td>
 <td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/CoVaL"><b>VisionVerse/CoVaL</b></a><br><sub>Commonality–Variation Learning for Remote Sensing Change Detection</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Cuda</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">54</td>
 <td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/gRPClyzer"><b>0x4f53/gRPClyzer</b></a><br><sub>A fast gRPC enumeration and pentesting utility</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">55</td>
 <td><img src="https://github.com/norksec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norksec/portscan"><b>norksec/portscan</b></a><br><sub>Simple python portscanner</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">56</td>
 <td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/SRDL-Net"><b>VisionVerse/SRDL-Net</b></a><br><sub>Foggy Remote Sensing Change Detection</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">57</td>
 <td><img src="https://github.com/chihongze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chihongze/restgaga"><b>chihongze/restgaga</b></a><br><sub>A RESTFul API test framework</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Groovy</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">58</td>
 <td><img src="https://github.com/popbottoms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/popbottoms/Authorities-Voice-Mail"><b>popbottoms/Authorities-Voice-Mail</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">59</td>
 <td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/subblaster"><b>0x4f53/subblaster</b></a><br><sub>lightspeed subdomain bruteforcing</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">60</td>
 <td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/textsubs"><b>0x4f53/textsubs</b></a><br><sub>A simple Golang library to extract subdomains from any piece of text.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">61</td>
 <td><img src="https://github.com/4beep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4beep/MalwareDatabase"><b>4beep/MalwareDatabase</b></a><br><sub>Made for Testing Purposes, Execute by your own risk!</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">62</td>
 <td><img src="https://github.com/chihongze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chihongze/acolyte"><b>chihongze/acolyte</b></a><br><sub>CI串联工具</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">63</td>
 <td><img src="https://github.com/flizarrq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flizarrq/troyan"><b>flizarrq/troyan</b></a><br><sub>троян для шк</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">64</td>
 <td><img src="https://github.com/harhahrahrahr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harhahrahrahr/walter-client"><b>harhahrahrahr/walter-client</b></a> <sub>archived</sub><br><sub>A Discord client made ground-up using HTML, CSS, and the magic of JS.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Koekenpan333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Koekenpan333/usbliter8"><b>Koekenpan333/usbliter8</b></a><br><sub>An A12/A13 SecureROM exploit. Not created by me</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">66</td>
 <td><img src="https://github.com/lavrentious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lavrentious/microcmdcheatsheet"><b>lavrentious/microcmdcheatsheet</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">67</td>
 <td><img src="https://github.com/mche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mche/Mojolicious-Plugin-RoutesAuthDBI"><b>mche/Mojolicious-Plugin-RoutesAuthDBI</b></a><br><sub>From DBI tables does generate app routes, make authentication and make restrict access (authorization) with roles/profi…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Perl</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">68</td>
 <td><img src="https://github.com/xrxbsx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xrxbsx/goldmine"><b>xrxbsx/goldmine</b></a><br><sub>Goldmine, a new bot for Discord that keeps things nice and snug. Featuring VOICE (MUSIC), NATURAL LANGUAGE, IMAGES, CUS…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">69</td>
 <td><img src="https://github.com/GROGNAKR33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GROGNAKR33/ENG220_access_to-health_DRIVE"><b>GROGNAKR33/ENG220&#95;access&#95;to-health&#95;DRIVE</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">70</td>
+<td><img src="https://github.com/sunyuchentrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunyuchentrx/APIOSS"><b>sunyuchentrx/APIOSS</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/surreyskahn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/surreyskahn/obsidian"><b>surreyskahn/obsidian</b></a><br><sub>致力于整理陈士铎医学全书</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">72</td>
 <td><img src="https://github.com/norksec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norksec/hostslist"><b>norksec/hostslist</b></a><br><sub>Simple script to generate a hosts list with the ip you give it and the top 500 domains, to use for dns spoofing.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">73</td>
+<td><img src="https://github.com/Duzopy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duzopy/Phoenix---July-2008-Client-Server-Unpack"><b>Duzopy/Phoenix---July-2008-Client-Server-Unpack</b></a><br><sub>Phoenix - July 2008 Client &amp; Server Unpack</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>Batchfile</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/goatparty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goatparty/kekopoly"><b>goatparty/kekopoly</b></a><br><sub>Totally not a &#42;opoly clone with &#91;s4s&#93; infused memes.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">75</td>
 <td><img src="https://github.com/kaelvanzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaelvanzz/ChineseIME-mod"><b>kaelvanzz/ChineseIME-mod</b></a><br><sub>在Minecraft中同步微软中文输入法和候选词显示，内置中州韵输入引擎可在linux未设置中文输入法的情况下使用</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Meresye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Meresye/MasterWhats-BANCO-MASTER"><b>Meresye/MasterWhats-BANCO-MASTER</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">77</td>
 <td><img src="https://github.com/retributions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/retributions/server-dmall"><b>retributions/server-dmall</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">78</td>
 <td><img src="https://github.com/ShengKai05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShengKai05/LotRMC-History_of_Middle-Earth-Chinese_localization"><b>ShengKai05/LotRMC-History&#95;of&#95;Middle-Earth-Chinese&#95;localization</b></a><br><sub>LotRMC-History&#95;of&#95;Middle-Earth-Chinese&#95;localization</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">79</td>
 <td><img src="https://github.com/vneqisntreal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vneqisntreal/Ozone-OSS"><b>vneqisntreal/Ozone-OSS</b></a><br><sub>The official source code for the Ozone AI API!</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">80</td>
 <td><img src="https://github.com/advanced-rising.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/advanced-rising/task-management"><b>advanced-rising/task-management</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">81</td>
 <td><img src="https://github.com/APT37.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APT37/ovpn-status"><b>APT37/ovpn-status</b></a> <sub>archived</sub><br><sub>OVPN&#39;s status page in the terminal.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">82</td>
 <td><img src="https://github.com/gaga-rgb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gaga-rgb/Cheap-ai-api"><b>gaga-rgb/Cheap-ai-api</b></a><br><sub>Apizio — a cheap OpenRouter alternative and OpenAI-compatible AI API gateway. 60 models (GPT, Gemini, Qwen, GLM, DeepSe…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">83</td>
 <td><img src="https://github.com/git-hub-yandexlyceum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-hub-yandexlyceum/Emailer"><b>git-hub-yandexlyceum/Emailer</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Hyyped.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hyyped/toolscript"><b>Hyyped/toolscript</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">85</td>
 <td><img src="https://github.com/k4ali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4ali/CheetoNotify"><b>k4ali/CheetoNotify</b></a><br><sub>FiveM notifications using Vue</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">86</td>
 <td><img src="https://github.com/leyisherebabe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leyisherebabe/D1"><b>leyisherebabe/D1</b></a><br><sub>HTML / JS - Streaming Plateform</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">87</td>
 <td><img src="https://github.com/manlycracker65.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manlycracker65/movie-web-clone"><b>manlycracker65/movie-web-clone</b></a><br><sub>TAKEN FROM https://github.com/movie-web ALL CREDIT TO THEM</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">88</td>
 <td><img src="https://github.com/mrg1995.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrg1995/MyWorkExperience"><b>mrg1995/MyWorkExperience</b></a><br><sub>个人工作学习中的点滴记录</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">89</td>
 <td><img src="https://github.com/qunalpha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qunalpha/music-player"><b>qunalpha/music-player</b></a><br><sub>Python music player made using customtkinter and pygame etc.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">90</td>
 <td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/AS4000"><b>VisionVerse/AS4000</b></a><br><sub>RGB-Thermal Arctic Seal Small Target Detection</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">91</td>
 <td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/Awesome-Remote-Sensing-Change-Understanding"><b>VisionVerse/Awesome-Remote-Sensing-Change-Understanding</b></a><br><sub>An awesome repository for remote sensing change detection, covering papers, datasets, benchmarks, foundation models, an…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">92</td>
 <td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/PRLNet"><b>VisionVerse/PRLNet</b></a><br><sub>PRLNet, TIP2022</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">93</td>
+<td><img src="https://github.com/sunyuchentrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunyuchentrx/onekeyhy2"><b>sunyuchentrx/onekeyhy2</b></a><br><sub>一键hy2端口跳跃脚本</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">4</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/Ardougne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ardougne/Newcord"><b>Ardougne/Newcord</b></a><br><sub>A colorful BetterDiscord theme inspired by the first page of Discord&#39;s website.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">95</td>
+<td><img src="https://github.com/Duzopy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duzopy/Masangsoft-4th-Playtest"><b>Duzopy/Masangsoft-4th-Playtest</b></a><br><sub>Masangsoft 4th Playtest</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/StudyOrCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StudyOrCode/Dcinside_Explorer_Electron"><b>StudyOrCode/Dcinside&#95;Explorer&#95;Electron</b></a><br><sub>디시인사이드 Client-Side 글 검색기 입니다. 이전 파이썬으로 제작한 버전을 일렉트론으로 개선한 프로그램 입니다.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">97</td>
 <td><img src="https://github.com/A3LifeFrance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/A3LifeFrance/ALF-Framework"><b>A3LifeFrance/ALF-Framework</b></a><br><sub>Framework originel - En l&#39;honneur de tout les développeurs qui y ont contribué</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>SQF</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/FOLDW8-4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FOLDW8-4/GimkitHacks"><b>FOLDW8-4/GimkitHacks</b></a><br><sub>Runs as a bookmark. Just copy the code.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/sakweli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sakweli/StudentSims-Must"><b>sakweli/StudentSims-Must</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/webqrscan"><b>0x4f53/webqrscan</b></a><br><sub>A Python script to scan QR codes and validate any URLs in them.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/webscreenshotter"><b>0x4f53/webscreenshotter</b></a><br><sub>A Python utility that takes a stitched screenshot of a webpage along with individual ones, at any resolution</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/akhilaapspt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akhilaapspt/random-countdown"><b>akhilaapspt/random-countdown</b></a><br><sub>It&#39;s a random countdown</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/Altue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Altue/Spam"><b>Altue/Spam</b></a><br><sub>An apple script that on command will auto spam.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/BenasPelakauskas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenasPelakauskas/G00356158---Mobile-App-Project"><b>BenasPelakauskas/G00356158---Mobile-App-Project</b></a><br><sub>Ionic Project - Benas Pelakauskas - G00356158</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/chihongze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chihongze/restgaga-example"><b>chihongze/restgaga-example</b></a><br><sub>RESTGaga 测试工程示例</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Groovy</td>
-</tr>
-<tr>
 <td align="right">98</td>
-<td><img src="https://github.com/Clownxvx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clownxvx/Clownxvx"><b>Clownxvx/Clownxvx</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/Duzopy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duzopy/GunzInternational-2005-2006"><b>Duzopy/GunzInternational-2005-2006</b></a><br><sub>GunzInternational 2005-2006</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/coolmapper01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coolmapper01/ca-gov"><b>coolmapper01/ca-gov</b></a><br><sub>Map from California Department of Transportation. (com.grabow.commuter.plugin)</sub></td>
+<td><img src="https://github.com/Duzopy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duzopy/International-GunZ-Unpack"><b>Duzopy/International-GunZ-Unpack</b></a><br><sub>International GunZ Unpack</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
+<td align="right">1</td>
+<td>HLSL</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/DetectiveCat777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DetectiveCat777/DetectiveCat777.github.io"><b>DetectiveCat777/DetectiveCat777.github.io</b></a><br><sub>Web para Detective Cat app</sub></td>
+<td><img src="https://github.com/Duzopy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duzopy/LegacyGamers-GunZ-Unpack"><b>Duzopy/LegacyGamers-GunZ-Unpack</b></a><br><sub>LegacyGamers GunZ Unpack</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td>—</td>
 </tr>
 </tbody>
@@ -728,34 +728,36 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by Python (30 repositories)</summary>
+<summary><b>26 languages</b> — led by Python (27 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 30 | ████████ | 7.3k | #1 <a href="https://github.com/EwingYangs/awesome-open-gpt">EwingYangs/awesome-open-gpt</a> |
-| No language detected | 20 | █████▍ | 923 | #3 <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection">witnessai/Awesome-Open-Vocabulary-Objec…</a> |
-| Go | 9 | ██▍ | 859 | #2 <a href="https://github.com/AmbitiousJun/go-emby2openlist">AmbitiousJun/go-emby2openlist</a> |
-| Java | 5 | █▍ | 23 | #33 <a href="https://github.com/0x4f53/GetPerms">0x4f53/GetPerms</a> |
-| JavaScript | 5 | █▍ | 9 | #66 <a href="https://github.com/surreyskahn/obsidian">surreyskahn/obsidian</a> |
-| C | 4 | █▏ | 16 | #40 <a href="https://github.com/georgeglaskin/Better-DDos-Archive">georgeglaskin/Better-DDos-Archive</a> |
-| HTML | 4 | █▏ | 13 | #38 <a href="https://github.com/brendan-lee/SMT">brendan-lee/SMT</a> |
-| Rust | 3 | ▊ | 130 | #19 <a href="https://github.com/APT37/kumono">APT37/kumono</a> |
-| TypeScript | 3 | ▊ | 81 | #18 <a href="https://github.com/lijiaxing1997/AIPPT">lijiaxing1997/AIPPT</a> |
-| Objective-C | 2 | ▌ | 376 | #5 <a href="https://github.com/wubianxiaoxian/PureCamera-Demo">wubianxiaoxian/PureCamera-Demo</a> |
-| Groovy | 2 | ▌ | 4 | #53 <a href="https://github.com/chihongze/restgaga">chihongze/restgaga</a> |
+| Python | 27 | ████████ | 7.3k | #1 <a href="https://github.com/EwingYangs/awesome-open-gpt">EwingYangs/awesome-open-gpt</a> |
+| No language detected | 21 | ██████▎ | 929 | #3 <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection">witnessai/Awesome-Open-Vocabulary-Objec…</a> |
+| Go | 9 | ██▋ | 859 | #2 <a href="https://github.com/AmbitiousJun/go-emby2openlist">AmbitiousJun/go-emby2openlist</a> |
+| JavaScript | 6 | █▊ | 25 | #34 <a href="https://github.com/sunyuchentrx/Antigravity-TG-Big-Bro">sunyuchentrx/Antigravity-TG-Big-Bro</a> |
+| TypeScript | 4 | █▏ | 86 | #18 <a href="https://github.com/lijiaxing1997/AIPPT">lijiaxing1997/AIPPT</a> |
+| Java | 4 | █▏ | 22 | #33 <a href="https://github.com/0x4f53/GetPerms">0x4f53/GetPerms</a> |
+| C | 4 | █▏ | 16 | #42 <a href="https://github.com/georgeglaskin/Better-DDos-Archive">georgeglaskin/Better-DDos-Archive</a> |
+| Rust | 3 | ▉ | 130 | #19 <a href="https://github.com/APT37/kumono">APT37/kumono</a> |
+| HTML | 3 | ▉ | 12 | #39 <a href="https://github.com/brendan-lee/SMT">brendan-lee/SMT</a> |
+| Objective-C | 2 | ▋ | 376 | #5 <a href="https://github.com/wubianxiaoxian/PureCamera-Demo">wubianxiaoxian/PureCamera-Demo</a> |
+| Shell | 2 | ▋ | 16 | #31 <a href="https://github.com/0x4f53/openTransmit">0x4f53/openTransmit</a> |
 | Kotlin | 1 | ▎ | 226 | #8 <a href="https://github.com/0x4f53/Wristkey">0x4f53/Wristkey</a> |
 | PHP | 1 | ▎ | 157 | #10 <a href="https://github.com/EwingYangs/weixin-order">EwingYangs/weixin-order</a> |
 | C++ | 1 | ▎ | 94 | #12 <a href="https://github.com/94q/valorant-internal">94q/valorant-internal</a> |
 | ActionScript | 1 | ▎ | 87 | #15 <a href="https://github.com/dofera/dofedex">dofera/dofedex</a> |
 | Dart | 1 | ▎ | 15 | #29 <a href="https://github.com/sunyuchentrx/xiaov2bclient">sunyuchentrx/xiaov2bclient</a> |
-| Shell | 1 | ▎ | 15 | #31 <a href="https://github.com/0x4f53/openTransmit">0x4f53/openTransmit</a> |
 | ShaderLab | 1 | ▎ | 14 | #32 <a href="https://github.com/Duzopy/VRChat-Crasher">Duzopy/VRChat-Crasher</a> |
-| Inno Setup | 1 | ▎ | 10 | #34 <a href="https://github.com/DespairParadise/DCP-BuildScript">DespairParadise/DCP-BuildScript</a> |
-| Cuda | 1 | ▎ | 5 | #49 <a href="https://github.com/VisionVerse/CoVaL">VisionVerse/CoVaL</a> |
-| Perl | 1 | ▎ | 3 | #63 <a href="https://github.com/mche/Mojolicious-Plugin-RoutesAuthDBI">mche/Mojolicious-Plugin-RoutesAuthDBI</a> |
-| Vue | 1 | ▎ | 2 | #79 <a href="https://github.com/k4ali/CheetoNotify">k4ali/CheetoNotify</a> |
-| CSS | 1 | ▎ | 1 | #87 <a href="https://github.com/Ardougne/Newcord">Ardougne/Newcord</a> |
-| SQF | 1 | ▎ | 1 | #89 <a href="https://github.com/A3LifeFrance/ALF-Framework">A3LifeFrance/ALF-Framework</a> |
+| Inno Setup | 1 | ▎ | 10 | #35 <a href="https://github.com/DespairParadise/DCP-BuildScript">DespairParadise/DCP-BuildScript</a> |
+| Cuda | 1 | ▎ | 5 | #53 <a href="https://github.com/VisionVerse/CoVaL">VisionVerse/CoVaL</a> |
+| Groovy | 1 | ▎ | 3 | #57 <a href="https://github.com/chihongze/restgaga">chihongze/restgaga</a> |
+| Perl | 1 | ▎ | 3 | #67 <a href="https://github.com/mche/Mojolicious-Plugin-RoutesAuthDBI">mche/Mojolicious-Plugin-RoutesAuthDBI</a> |
+| Batchfile | 1 | ▎ | 2 | #73 <a href="https://github.com/Duzopy/Phoenix---July-2008-Client-Server-Unpack">Duzopy/Phoenix---July-2008-Client-Serve…</a> |
+| Vue | 1 | ▎ | 2 | #85 <a href="https://github.com/k4ali/CheetoNotify">k4ali/CheetoNotify</a> |
+| CSS | 1 | ▎ | 1 | #94 <a href="https://github.com/Ardougne/Newcord">Ardougne/Newcord</a> |
+| HLSL | 1 | ▎ | 1 | #99 <a href="https://github.com/Duzopy/International-GunZ-Unpack">Duzopy/International-GunZ-Unpack</a> |
+| SQF | 1 | ▎ | 1 | #97 <a href="https://github.com/A3LifeFrance/ALF-Framework">A3LifeFrance/ALF-Framework</a> |
 
 </details>
 
@@ -765,8 +767,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
-- **Location discovery:** term 24 of 130 in round 1.
+- 140 multi-repository owners are queued for expansion.
+- **Location discovery:** term 27 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

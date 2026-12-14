@@ -5,7 +5,7 @@
 "country": {"code":"ID","name":"Indonesia","slug":"indonesia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":930,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":98,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":183,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":930,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":95,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":183,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOJXFz5Q","name":"GhostTrack","nameWithOwner":"HunxByts/GhostTrack","url":"https://github.com/HunxByts/GhostTrack","description":"Useful tool to track location or mobile number","stars":21145,"forks":2864,"primaryLanguage":"Python","license":null,"createdAt":"2023-04-15T07:20:47Z","pushedAt":"2024-01-11T15:36:46Z","archived":true,"owner":{"login":"HunxByts","name":"K1LLU","type":"User","url":"https://github.com/HunxByts","location":"Kaltimantan, Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDORGyANg","name":"OpenWA","nameWithOwner":"rmyndharis/OpenWA","url":"https://github.com/rmyndharis/OpenWA","description":"Free, Open Source, Self-Hosted WhatsApp API Gateway","stars":17827,"forks":4173,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-02-02T12:14:45Z","pushedAt":"2026-12-13T03:41:39Z","archived":false,"owner":{"login":"rmyndharis","name":"Yudhi Armyndharis","type":"User","url":"https://github.com/rmyndharis","location":"Batam, Indonesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJTfr5g","name":"llm-python","nameWithOwner":"onlyphantom/llm-python","url":"https://github.com/onlyphantom/llm-python","description":"Large Language Models (LLMs) tutorials & sample scripts, ft. langchain, openai, llamaindex, gpt, chromadb & pinecone","stars":931,"forks":313,"primaryLanguage":"Jupyter Notebook","license":{"spdxId":"MIT"},"createdAt":"2023-04-06T12:38:17Z","pushedAt":"2026-11-13T09:54:14Z","archived":false,"owner":{"login":"onlyphantom","name":"Samuel Chan","type":"User","url":"https://github.com/onlyphantom","location":"Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNzQxMjIxMjA=","name":"lakasir","nameWithOwner":"lakasir/lakasir","url":"https://github.com/lakasir/lakasir","description":"POS open-source, simple things only need simple solutions","stars":930,"forks":350,"primaryLanguage":"PHP","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-06-22T11:45:50Z","pushedAt":"2026-12-12T13:29:03Z","archived":false,"owner":{"login":"lakasir","name":"Lakasir","type":"Organization","url":"https://github.com/lakasir","location":"Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "7bacb6a05128fdb2",
-"updatedAt": "2026-12-14T01:10:59.084Z",
+"contentHash": "677542e9b1733a0e",
+"updatedAt": "2026-12-14T04:49:30.392Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-14T01:10:59.084Z"
+"generatedAt": "2026-12-14T04:49:30.392Z"
 }

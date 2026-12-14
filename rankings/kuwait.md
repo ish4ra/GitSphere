@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟡 719</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟡 820</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -661,24 +661,24 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/RovianDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RovianDev/PixelSuite"><b>RovianDev/PixelSuite</b></a><br><sub>Pixel Suite: LSPosed customization for Pixel, with Super Dark-Mode, drawer folders, live app names and icons, gestures,…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">4</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/MaaSTaaR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaaSTaaR/LSYSFS"><b>MaaSTaaR/LSYSFS</b></a><br><sub>Less Simple, Yet Stupid Filesystem (Using FUSE). This is an example of using FUSE to build a simple in-memory filesyste…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">14</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Maryom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maryom/Git-Arabic-Cheat-Sheet"><b>Maryom/Git-Arabic-Cheat-Sheet</b></a><br><sub>This is a cheat sheet for Git book written by &#64;abdullaheid</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">4</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/RovianDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RovianDev/PixelSuite"><b>RovianDev/PixelSuite</b></a><br><sub>Pixel Suite: LSPosed customization for Pixel, with Super Dark-Mode, drawer folders, live app names and icons, gestures,…</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">4</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -768,7 +768,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
-- 111 multi-repository owners are queued for expansion.
+- 110 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

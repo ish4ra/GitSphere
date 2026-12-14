@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/kenny516"><img src="https://avatars.githubusercontent.com/u/126701465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenny516"><b>Chan Kenny</b></a><br><sub>&#64;kenny516</sub></td>
-<td align="right"><b>76</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">51</td>
 <td><sub>Antananarivo Madagascar</sub></td>
 </tr>

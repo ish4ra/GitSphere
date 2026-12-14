@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>151</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;306k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>151</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;306k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SE.json">JSON</a>
 
 </div>
 
@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/enoch85"><img src="https://avatars.githubusercontent.com/u/4511254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enoch85"><b>enoch85</b></a><br><sub>&#64;enoch85 · 160 followers</sub></td>
+<td><a href="https://github.com/enoch85"><img src="https://avatars.githubusercontent.com/u/4511254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enoch85"><b>enoch85</b></a><br><sub>&#64;enoch85 · 161 followers</sub></td>
 <td align="right"><b>4,131</b></td>
 <td align="right">2,596</td>
 <td align="right">1,157</td>
@@ -306,11 +306,11 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/AhsanAyaz"><img src="https://avatars.githubusercontent.com/u/9844254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhsanAyaz"><b>Muhammad Ahsan Ayaz</b></a><br><sub>&#64;AhsanAyaz · 1,680 followers</sub></td>
-<td align="right"><b>3,085</b></td>
-<td align="right">2,797</td>
-<td align="right">165</td>
+<td align="right"><b>3,107</b></td>
+<td align="right">2,805</td>
+<td align="right">174</td>
 <td align="right">10</td>
-<td align="right">73</td>
+<td align="right">76</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -359,21 +359,21 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/KATT"><img src="https://avatars.githubusercontent.com/u/459267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KATT"><b>Alex / KATT</b></a><br><sub>&#64;KATT · 3,149 followers</sub></td>
+<td align="right"><b>2,515</b></td>
+<td align="right">1,210</td>
+<td align="right">1,195</td>
+<td align="right">96</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/killercup"><img src="https://avatars.githubusercontent.com/u/20063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/killercup"><b>Pascal Hertleif</b></a><br><sub>&#64;killercup · 971 followers</sub></td>
 <td align="right"><b>2,488</b></td>
 <td align="right">2,340</td>
 <td align="right">129</td>
 <td align="right">1</td>
 <td align="right">17</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/KATT"><img src="https://avatars.githubusercontent.com/u/459267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KATT"><b>Alex / KATT</b></a><br><sub>&#64;KATT · 3,149 followers</sub></td>
-<td align="right"><b>2,479</b></td>
-<td align="right">1,186</td>
-<td align="right">1,183</td>
-<td align="right">96</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/foolip"><img src="https://avatars.githubusercontent.com/u/498917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foolip"><b>Philip Jägenstedt</b></a><br><sub>&#64;foolip · 623 followers</sub></td>
+<td><a href="https://github.com/foolip"><img src="https://avatars.githubusercontent.com/u/498917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foolip"><b>Philip Jägenstedt</b></a><br><sub>&#64;foolip · 622 followers</sub></td>
 <td align="right"><b>2,304</b></td>
 <td align="right">1,834</td>
 <td align="right">137</td>
@@ -1003,7 +1003,7 @@
 | 6 | [Lukas Klingsbo](https://github.com/spydon) <sub>&#64;spydon</sub> | **1,622** | #15 |
 | 7 | [Samuel Kelemen](https://github.com/SCKelemen) <sub>&#64;SCKelemen</sub> | **1,496** | #12 |
 | 8 | [Kristoffer Carlsson](https://github.com/KristofferC) <sub>&#64;KristofferC</sub> | **1,216** | #31 |
-| 9 | [Alex / KATT](https://github.com/KATT) <sub>&#64;KATT</sub> | **1,183** | #39 |
+| 9 | [Alex / KATT](https://github.com/KATT) <sub>&#64;KATT</sub> | **1,195** | #38 |
 | 10 | [enoch85](https://github.com/enoch85) <sub>&#64;enoch85</sub> | **1,157** | #22 |
 
 </details>

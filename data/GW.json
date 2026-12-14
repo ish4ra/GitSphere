@@ -5,7 +5,7 @@
 "country": {"code":"GW","name":"Guinea-Bissau","slug":"guinea-bissau"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":34,"candidates":26,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":28,"terms":49,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":34,"candidates":26,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":31,"terms":49,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDgxMzA5OQ==","name":"dictionary-thesaurus","nameWithOwner":"nibblesoft/dictionary-thesaurus","url":"https://github.com/nibblesoft/dictionary-thesaurus","description":"Dictionary Thesaurus","stars":9,"forks":6,"primaryLanguage":null,"license":null,"createdAt":"2014-06-13T18:04:50Z","pushedAt":"2026-07-25T00:04:14Z","archived":false,"owner":{"login":"nibblesoft","name":"NibbleSoft","type":"Organization","url":"https://github.com/nibblesoft","location":"Bissau, Guinea-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"R_kgDOT5dFbg","name":"Boutique_Control","nameWithOwner":"abduramanedjalo06/Boutique_Control","url":"https://github.com/abduramanedjalo06/Boutique_Control","description":"AD_Tech_The_Pirate 🏴☠️💀🦅","stars":1,"forks":0,"primaryLanguage":"C","license":null,"createdAt":"2026-08-15T18:18:51Z","pushedAt":"2026-11-28T23:53:32Z","archived":false,"owner":{"login":"abduramanedjalo06","name":"Abduramane Djaló","type":"User","url":"https://github.com/abduramanedjalo06","location":"Guiné-Bissau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -34,8 +34,8 @@
   {"rank":25,"id":"R_kgDOPvSy9A","name":"my-first-repo","nameWithOwner":"Yoranchim/my-first-repo","url":"https://github.com/Yoranchim/my-first-repo","description":"Test","stars":0,"forks":0,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2025-09-13T16:37:29Z","pushedAt":"2025-09-13T17:04:17Z","archived":false,"owner":{"login":"Yoranchim","name":"York Joachim Antonia Graf von Bruehl","type":"User","url":"https://github.com/Yoranchim","location":"Guinea-Bissau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":26,"id":"R_kgDOOjFAIA","name":"Clothes-Shop-Project","nameWithOwner":"zaighamnaqvi/Clothes-Shop-Project","url":"https://github.com/zaighamnaqvi/Clothes-Shop-Project","description":null,"stars":0,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2025-05-01T21:48:18Z","pushedAt":"2025-05-01T23:13:06Z","archived":false,"owner":{"login":"zaighamnaqvi","name":"Zaigham Naqvi","type":"User","url":"https://github.com/zaighamnaqvi","location":"Guinea Bissau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "5c967946624a4b2a",
-"updatedAt": "2026-12-14T04:04:14.373Z",
+"contentHash": "67233c7bd90bdfec",
+"updatedAt": "2026-12-14T04:49:30.392Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-14T04:04:14.373Z"
+"generatedAt": "2026-12-14T04:49:30.392Z"
 }

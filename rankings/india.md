@@ -382,8 +382,8 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/hiteshchoudhary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary/chai-aur-react"><b>hiteshchoudhary/chai-aur-react</b></a><br><sub>chai aur react series on youtube</sub></td>
-<td align="right"><b>13,145</b></td>
-<td align="right">1,645</td>
+<td align="right"><b>13,147</b></td>
+<td align="right">1,646</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -410,8 +410,8 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/iam-veeramalla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iam-veeramalla/aws-devops-zero-to-hero"><b>iam-veeramalla/aws-devops-zero-to-hero</b></a><br><sub>AWS zero to hero repo for devops engineers to learn AWS in 30 Days. This repo includes projects, presentations, intervi…</sub></td>
-<td align="right"><b>11,792</b></td>
-<td align="right">15,929</td>
+<td align="right"><b>11,794</b></td>
+<td align="right">15,927</td>
 <td>Python</td>
 </tr>
 <tr>

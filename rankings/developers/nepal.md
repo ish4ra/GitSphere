@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohanidamodar"><b>Damodar Lohani</b></a><br><sub>&#64;lohanidamodar</sub></td>
-<td align="right"><b>2,094</b></td>
+<td align="right"><b>2,093</b></td>
 <td align="right">199</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -656,57 +656,57 @@
 <td align="right">91</td>
 <td><a href="https://github.com/theArjun"><img src="https://avatars.githubusercontent.com/u/33110520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theArjun"><b>Arjun Adhikari</b></a><br><sub>&#64;theArjun</sub></td>
 <td align="right"><b>167</b></td>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><sub>Pokhara, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/chdepz-dev"><img src="https://avatars.githubusercontent.com/u/172171512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chdepz-dev"><b>Dipak chaudhary</b></a><br><sub>&#64;chdepz-dev</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">11</td>
-<td><sub>Bharatpur,Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/virtualabishek"><img src="https://avatars.githubusercontent.com/u/88627841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/virtualabishek"><b>Abishek Neupane</b></a><br><sub>&#64;virtualabishek</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>164</b></td>
 <td align="right">38</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
+<td align="right">93</td>
+<td><a href="https://github.com/chdepz-dev"><img src="https://avatars.githubusercontent.com/u/172171512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chdepz-dev"><b>Dipak chaudhary</b></a><br><sub>&#64;chdepz-dev</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">11</td>
+<td><sub>Bharatpur,Nepal</sub></td>
+</tr>
+<tr>
 <td align="right">94</td>
+<td><a href="https://github.com/Santoshkurmi"><img src="https://avatars.githubusercontent.com/u/49045680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Santoshkurmi"><b>Santosh kurmi</b></a><br><sub>&#64;Santoshkurmi</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">66</td>
+<td><sub>Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><a href="https://github.com/shreemaan-abhishek"><img src="https://avatars.githubusercontent.com/u/61597896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shreemaan-abhishek"><b>Shreemaan Abhishek</b></a><br><sub>&#64;shreemaan-abhishek</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">60</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/V35HR4J"><img src="https://avatars.githubusercontent.com/u/54109630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/V35HR4J"><b>Veshraj Ghimire</b></a><br><sub>&#64;V35HR4J</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">52</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/dealbisac"><img src="https://avatars.githubusercontent.com/u/16040759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dealbisac"><b>Dipendra Bahadur Chand</b></a><br><sub>&#64;dealbisac</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">107</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/PrameshKarki"><img src="https://avatars.githubusercontent.com/u/54496134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrameshKarki"><b>Pramesh Karki</b></a><br><sub>&#64;PrameshKarki</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">81</td>
 <td><sub>Kathmandu,Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/Santoshkurmi"><img src="https://avatars.githubusercontent.com/u/49045680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Santoshkurmi"><b>Santosh kurmi</b></a><br><sub>&#64;Santoshkurmi</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">65</td>
-<td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -819,11 +819,11 @@
 | 185 | [Anita Sharma](https://github.com/anaida07) <sub>&#64;anaida07</sub> | **102** | 27 | <sub>Kathmandu, Nepal</sub> |
 | 186 | [Nalem7](https://github.com/nabim777) <sub>&#64;nabim777</sub> | **101** | 41 | <sub>Nepal</sub> |
 | 187 | [Hemraj Adhikari](https://github.com/Hemraj-Adhikari) <sub>&#64;Hemraj-Adhikari</sub> | **101** | 15 | <sub>Kathmandu,Nepal</sub> |
-| 188 | [Sabin Subedi](https://github.com/Sabin-Subedi) <sub>&#64;Sabin-Subedi</sub> | **100** | 112 | <sub>kathmandu,Nepal</sub> |
-| 189 | [Sahaj Raj Malla](https://github.com/sahajrajmalla) <sub>&#64;sahajrajmalla</sub> | **100** | 88 | <sub>Nepal</sub> |
-| 190 | [(void &#42;)0x0](https://github.com/BijanRegmi) <sub>&#64;BijanRegmi</sub> | **100** | 48 | <sub>Nepal</sub> |
-| 191 | [Mohit Saud](https://github.com/manutdmohit) <sub>&#64;manutdmohit</sub> | **99** | 136 | <sub>Nepal</sub> |
-| 192 | [Shooman Khatri](https://github.com/ShoomanKhatri) <sub>&#64;ShoomanKhatri</sub> | **98** | 142 | <sub>Kathmandu, Nepal</sub> |
+| 188 | [Sahaj Raj Malla](https://github.com/sahajrajmalla) <sub>&#64;sahajrajmalla</sub> | **100** | 88 | <sub>Nepal</sub> |
+| 189 | [(void &#42;)0x0](https://github.com/BijanRegmi) <sub>&#64;BijanRegmi</sub> | **100** | 48 | <sub>Nepal</sub> |
+| 190 | [Mohit Saud](https://github.com/manutdmohit) <sub>&#64;manutdmohit</sub> | **99** | 136 | <sub>Nepal</sub> |
+| 191 | [Shooman Khatri](https://github.com/ShoomanKhatri) <sub>&#64;ShoomanKhatri</sub> | **98** | 142 | <sub>Kathmandu, Nepal</sub> |
+| 192 | [Sabin Subedi](https://github.com/Sabin-Subedi) <sub>&#64;Sabin-Subedi</sub> | **98** | 112 | <sub>kathmandu,Nepal</sub> |
 | 193 | [Basab Jha](https://github.com/comethrusws) <sub>&#64;comethrusws</sub> | **98** | 91 | <sub>Bhaktapur, Nepal</sub> |
 | 194 | [Ganesh Tiwari](https://github.com/gtiwari333) <sub>&#64;gtiwari333</sub> | **98** | 77 | <sub>Nepal</sub> |
 | 195 | [Neeraj Lamsal](https://github.com/objecthuman) <sub>&#64;objecthuman</sub> | **98** | 68 | <sub>Kathmandu,Nepal</sub> |
@@ -1675,7 +1675,7 @@
 | Itahari | 9 | ▎ | #19 <a href="https://github.com/maheshbasnet089">&#64;maheshbasnet089</a> |
 | Jhapa | 9 | ▎ | #133 <a href="https://github.com/bibekoli">&#64;bibekoli</a> |
 | Biratnagar | 7 | ▏ | #120 <a href="https://github.com/mi5t4n">&#64;mi5t4n</a> |
-| Bharatpur | 6 | ▏ | #92 <a href="https://github.com/chdepz-dev">&#64;chdepz-dev</a> |
+| Bharatpur | 6 | ▏ | #93 <a href="https://github.com/chdepz-dev">&#64;chdepz-dev</a> |
 | Chitwan | 5 | ▏ | #121 <a href="https://github.com/prashantsubedii">&#64;prashantsubedii</a> |
 | Dharan | 5 | ▏ | #262 <a href="https://github.com/achyutkneupane">&#64;achyutkneupane</a> |
 | Banepa | 4 | ▏ | #361 <a href="https://github.com/divyaswormakai">&#64;divyaswormakai</a> |

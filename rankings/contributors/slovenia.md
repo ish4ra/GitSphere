@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>119</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;86k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>119</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;86k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SI.json">JSON</a>
 
 </div>
 
@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/lynxlynxlynx"><img src="https://avatars.githubusercontent.com/u/121515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lynxlynxlynx"><b>Jaka Kranjc</b></a><br><sub>&#64;lynxlynxlynx · 118 followers</sub></td>
+<td align="right"><b>1,547</b></td>
+<td align="right">1,430</td>
+<td align="right">18</td>
+<td align="right">51</td>
+<td align="right">43</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/AP0L0N"><img src="https://avatars.githubusercontent.com/u/6221196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AP0L0N"><b>Tilen Poje</b></a><br><sub>&#64;AP0L0N · 0 followers</sub></td>
 <td align="right"><b>1,516</b></td>
 <td align="right">1,507</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/lynxlynxlynx"><img src="https://avatars.githubusercontent.com/u/121515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lynxlynxlynx"><b>Jaka Kranjc</b></a><br><sub>&#64;lynxlynxlynx · 119 followers</sub></td>
-<td align="right"><b>1,508</b></td>
-<td align="right">1,394</td>
-<td align="right">19</td>
-<td align="right">48</td>
-<td align="right">42</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -459,9 +459,9 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/IsxImattI"><img src="https://avatars.githubusercontent.com/u/83732219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsxImattI"><b>Matej</b></a><br><sub>&#64;IsxImattI · 4 followers</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>207</b></td>
 <td align="right">129</td>
-<td align="right">66</td>
+<td align="right">65</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
@@ -989,7 +989,7 @@
 | 6 | [Janez Troha](https://github.com/dz0ny) <sub>&#64;dz0ny</sub> | **118** | #8 |
 | 7 | [Aljaž Mur Eržen](https://github.com/aljazerzen) <sub>&#64;aljazerzen</sub> | **72** | #20 |
 | 8 | [Peter Pisljar](https://github.com/ppisljar) <sub>&#64;ppisljar</sub> | **66** | #28 |
-| 9 | [Jaka Kranjc](https://github.com/lynxlynxlynx) <sub>&#64;lynxlynxlynx</sub> | **48** | #12 |
+| 9 | [Jaka Kranjc](https://github.com/lynxlynxlynx) <sub>&#64;lynxlynxlynx</sub> | **51** | #11 |
 | 10 | [Matej Drobnič](https://github.com/matejdro) <sub>&#64;matejdro</sub> | **26** | #7 |
 
 </details>
@@ -1007,8 +1007,8 @@
 | 6 | [Matej Drobnič](https://github.com/matejdro) <sub>&#64;matejdro</sub> | **108** | #7 |
 | 7 | [Tadej Fius](https://github.com/tfius) <sub>&#64;tfius</sub> | **50** | #33 |
 | 8 | [David Bureš](https://github.com/buresdv) <sub>&#64;buresdv</sub> | **48** | #32 |
-| 9 | [Igor](https://github.com/igorpecovnik) <sub>&#64;igorpecovnik</sub> | **42** | #2 |
-| 10 | [Jaka Kranjc](https://github.com/lynxlynxlynx) <sub>&#64;lynxlynxlynx</sub> | **42** | #12 |
+| 9 | [Jaka Kranjc](https://github.com/lynxlynxlynx) <sub>&#64;lynxlynxlynx</sub> | **43** | #11 |
+| 10 | [Igor](https://github.com/igorpecovnik) <sub>&#64;igorpecovnik</sub> | **42** | #2 |
 
 </details>
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;775 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;779 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BS.json">JSON</a>
 
 </div>
 
@@ -542,185 +542,185 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/Johndiddles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Johndiddles/fem-countries"><b>Johndiddles/fem-countries</b></a><br><sub>a list of countries inspired by the frontendmentor.io website</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>SCSS</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/Johndiddles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Johndiddles/snipcity"><b>Johndiddles/snipcity</b></a><br><sub>An app for developers and coding enthusiasts to create, explore and share code snippets.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/Johndiddles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Johndiddles/snipcity-vscode-extension"><b>Johndiddles/snipcity-vscode-extension</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/Johndiddles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Johndiddles/windows-xp-themed-portfolio"><b>Johndiddles/windows-xp-themed-portfolio</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/KSSOMSMIL3S.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KSSOMSMIL3S/Printers-Report"><b>KSSOMSMIL3S/Printers-Report</b></a><br><sub>This is just a quick code I whipped up with the help of some PS repositories, to get reports on network-based printers.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">80</td>
 <td><img src="https://github.com/LuckyGFans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuckyGFans/intro"><b>LuckyGFans/intro</b></a><br><sub>all&#95;4&#95;u &#95;GFANS &#64;PRIV</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">81</td>
 <td><img src="https://github.com/meruw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meruw/neetcode"><b>meruw/neetcode</b></a><br><sub>leet</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">82</td>
 <td><img src="https://github.com/mikkqu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikkqu/equility-xfce-theme"><b>mikkqu/equility-xfce-theme</b></a><br><sub>Equility: XFCE GTK2/GTK3 theme set</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">83</td>
 <td><img src="https://github.com/nussjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nussjs/nussjs-core"><b>nussjs/nussjs-core</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">84</td>
 <td><img src="https://github.com/ryaustin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ryaustin/factories_param"><b>ryaustin/factories&#95;param</b></a><br><sub>A clinic on using factory boy for creating objects, testing and using pytest parameterize to test multiple cases.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Tec4Sho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tec4Sho/android_device_alps_tb8163p3_bsp"><b>Tec4Sho/android&#95;device&#95;alps&#95;tb8163p3&#95;bsp</b></a><br><sub>Custom Recovery compilation script based on Github Workflows (Actions) TWRP / OFRP For Android Radio</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">86</td>
 <td><img src="https://github.com/vmmie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmmie/MacOS-RobloxAccountManager"><b>vmmie/MacOS-RobloxAccountManager</b></a><br><sub>MacOS-RobloxAccountManager is a native macOS port of Roblox Account Manager. The goal is to preserve the original appli…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Thorg-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thorg-Dev/ya-provider-winui"><b>Thorg-Dev/ya-provider-winui</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Glint-web18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Glint-web18/Personal-Portfolio"><b>Glint-web18/Personal-Portfolio</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">89</td>
 <td><img src="https://github.com/lickitungxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lickitungxbt/baseduniswap"><b>lickitungxbt/baseduniswap</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/ManInTheSky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ManInTheSky/MAGE"><b>ManInTheSky/MAGE</b></a><br><sub>For wizards only</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/valentin-mn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valentin-mn/S2_SAE4"><b>valentin-mn/S2&#95;SAE4</b></a><br><sub>Projet de S2 - SAE n°4</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/amcollie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amcollie/dragonball_super_ror"><b>amcollie/dragonball&#95;super&#95;ror</b></a><br><sub>dbz-super website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
 <td><img src="https://github.com/AnonniX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnonniX/psdt-stack"><b>AnonniX/psdt-stack</b></a><br><sub>Guix pack for Claude with Guile 3.0.11 and Zig 0.16.0</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">94</td>
 <td><img src="https://github.com/bondjacobbond.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bondjacobbond/react-complex-tree-poc"><b>bondjacobbond/react-complex-tree-poc</b></a><br><sub>A POC of react-complex-tree for participant grouping</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">95</td>
 <td><img src="https://github.com/BvsCapitalpay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BvsCapitalpay/BSD-wallet"><b>BvsCapitalpay/BSD-wallet</b></a><br><sub>Peer to peer network</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">96</td>
 <td><img src="https://github.com/caynetic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/caynetic/cayvpn"><b>caynetic/cayvpn</b></a><br><sub>Self-hosted VPN manager for Ubuntu with WireGuard, a private web panel, DNS controls, encrypted backups, and signed upd…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
 <td><img src="https://github.com/charlieboi0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlieboi0/rapid-battle-appscript"><b>charlieboi0/rapid-battle-appscript</b></a><br><sub>The code used in the Lichess4545 Rapid Battle for Google Sheets automation</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/damons-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damons-git/bluetooth-psx-controller"><b>damons-git/bluetooth-psx-controller</b></a><br><sub>An electronics project to update a standard PlayStation 1 dualshock controller into a HID compliant bluetooth variant.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/dorson755.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorson755/national-database"><b>dorson755/national-database</b></a><br><sub>National Database built in Django/React. It links with multiple databases and forwards necessary information on a need…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/dreamrsunite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreamrsunite/DreamrPlatformToken"><b>dreamrsunite/DreamrPlatformToken</b></a><br><sub>Dreamr Platform Token repository</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/ejay010.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ejay010/emobi-website"><b>ejay010/emobi-website</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Illumniousart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Illumniousart/AuraMidnightBot"><b>Illumniousart/AuraMidnightBot</b></a><br><sub>Aura Midnight is Illumnious&#39;s second OC what originally created back in 2016. She&#39;s a sister to Flares Midnight and a b…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/ItsSim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ItsSim/freeso-web-installer"><b>ItsSim/freeso-web-installer</b></a><br><sub>Web-based installer that uses a lightweight desktop utility to install the game via https://beta.freeso.org/install</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/johnsonalauddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnsonalauddin/LIMCHEEHOW-810225-10-5909-"><b>johnsonalauddin/LIMCHEEHOW-810225-10-5909-</b></a><br><sub>SULTAN&#39;PULAU&#39;PINANG&#39;</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,14 +728,14 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by HTML (17 repositories)</summary>
+<summary><b>25 languages</b> — led by TypeScript (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
+| TypeScript | 17 | ████████ | 227 | #1 <a href="https://github.com/XileHUD/poe_overlay">XileHUD/poe&#95;overlay</a> |
 | HTML | 17 | ████████ | 130 | #8 <a href="https://github.com/steveWDamesJr/awesome-books-es6">steveWDamesJr/awesome-books-es6</a> |
-| JavaScript | 17 | ████████ | 128 | #3 <a href="https://github.com/ItsSim/fsolauncher">ItsSim/fsolauncher</a> |
-| No language detected | 15 | ███████ | 124 | #2 <a href="https://github.com/Storm-WG/storm-spec">Storm-WG/storm-spec</a> |
-| TypeScript | 14 | ██████▋ | 221 | #1 <a href="https://github.com/XileHUD/poe_overlay">XileHUD/poe&#95;overlay</a> |
+| JavaScript | 16 | ███████▌ | 127 | #3 <a href="https://github.com/ItsSim/fsolauncher">ItsSim/fsolauncher</a> |
+| No language detected | 12 | █████▋ | 121 | #2 <a href="https://github.com/Storm-WG/storm-spec">Storm-WG/storm-spec</a> |
 | Python | 9 | ████▎ | 28 | #19 <a href="https://github.com/JarriqTheTechie/flask_fs_router">JarriqTheTechie/flask&#95;fs&#95;router</a> |
 | CSS | 4 | █▉ | 38 | #4 <a href="https://github.com/steveWDamesJr/html-css-js-capstone">steveWDamesJr/html-css-js-capstone</a> |
 | Makefile | 2 | █ | 11 | #17 <a href="https://github.com/scott-mackenzie/Ubuntu2004-CIS">scott-mackenzie/Ubuntu2004-CIS</a> |
@@ -743,7 +743,7 @@
 | C++ | 2 | █ | 6 | #45 <a href="https://github.com/tdro/android_device_kobo_macallan">tdro/android&#95;device&#95;kobo&#95;macallan</a> |
 | C# | 2 | █ | 5 | #57 <a href="https://github.com/itzzzryze/MeowRice-win11">itzzzryze/MeowRice-win11</a> |
 | PowerShell | 2 | █ | 5 | #64 <a href="https://github.com/lmayorga1980/packer-puppet">lmayorga1980/packer-puppet</a> |
-| Swift | 2 | █ | 3 | #82 <a href="https://github.com/vmmie/MacOS-RobloxAccountManager">vmmie/MacOS-RobloxAccountManager</a> |
+| Swift | 2 | █ | 3 | #86 <a href="https://github.com/vmmie/MacOS-RobloxAccountManager">vmmie/MacOS-RobloxAccountManager</a> |
 | Wolfram Language | 1 | ▌ | 19 | #5 <a href="https://github.com/SubTropica/SubTropica">SubTropica/SubTropica</a> |
 | EJS | 1 | ▌ | 10 | #14 <a href="https://github.com/PinePlatforms/Palladium">PinePlatforms/Palladium</a> |
 | Perl | 1 | ▌ | 7 | #26 <a href="https://github.com/lucayepa/electrum-hashcash">lucayepa/electrum-hashcash</a> |
@@ -754,8 +754,9 @@
 | PHP | 1 | ▌ | 3 | #65 <a href="https://github.com/PingPaid/main">PingPaid/main</a> |
 | Valve Data Format | 1 | ▌ | 3 | #60 <a href="https://github.com/I-103-66-7/default">I-103-66-7/default</a> |
 | Game Maker Language | 1 | ▌ | 2 | #70 <a href="https://github.com/BahamaGames/GoogleAccountsRestApi">BahamaGames/GoogleAccountsRestApi</a> |
+| SCSS | 1 | ▌ | 2 | #75 <a href="https://github.com/Johndiddles/fem-countries">Johndiddles/fem-countries</a> |
 | Shell | 1 | ▌ | 2 | #71 <a href="https://github.com/emajeru/wordpress-devcontainer-starter">emajeru/wordpress-devcontainer-starter</a> |
-| Solidity | 1 | ▌ | 1 | #96 <a href="https://github.com/dreamrsunite/DreamrPlatformToken">dreamrsunite/DreamrPlatformToken</a> |
+| Solidity | 1 | ▌ | 1 | #100 <a href="https://github.com/dreamrsunite/DreamrPlatformToken">dreamrsunite/DreamrPlatformToken</a> |
 
 </details>
 
@@ -765,7 +766,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 145 multi-repository owners are queued for expansion.
+- 143 multi-repository owners are queued for expansion.
 - **Location discovery:** term 28 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

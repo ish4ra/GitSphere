@@ -332,395 +332,395 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/0xHashstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xHashstack/hashstatic"><b>0xHashstack/hashstatic</b></a><br><sub>Hashstack Finance landing page</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">7</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/OmniFlix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmniFlix/onft"><b>OmniFlix/onft</b></a><br><sub>This is the repository for OmniFlix native nft module</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/OmniFlix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmniFlix/streampay"><b>OmniFlix/streampay</b></a><br><sub>StreamPay is a streaming payment module built for chains powered by Cosmos SDK &amp; Tendermint. It is used to stream payme…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/krumo"><b>justmoon/krumo</b></a><br><sub>My personal version of Krumo - Public as demanded by LGPL</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/node-jake-uglify"><b>justmoon/node-jake-uglify</b></a><br><sub>Uglify helper for Jake build tool</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/flare-research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flare-research/flare-ai-consensus"><b>flare-research/flare-ai-consensus</b></a><br><sub>Flare AI Kit template for Consensus Learning ☀️</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/ForetagInc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ForetagInc/arangodb-events-rs"><b>ForetagInc/arangodb-events-rs</b></a><br><sub>Subscribe to real time events on your ArangoDB database in Rust</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/easy-audit"><b>justmoon/easy-audit</b></a><br><sub>Tool to make life easier for Bitcoin exchange auditors</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/AltEstate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AltEstate/altestate"><b>AltEstate/altestate</b></a><br><sub>DApps Customization Kit</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/ibalpaca-subgraph"><b>Galxe/ibalpaca-subgraph</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/pow-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pow-co/pow.co"><b>pow-co/pow.co</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/poppler-http"><b>justmoon/poppler-http</b></a><br><sub>A fork of the poppler project supporting HTTP streaming</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/unytco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unytco/smart_agreement_library"><b>unytco/smart&#95;agreement&#95;library</b></a><br><sub>Collections of RAVE&#39;s</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Rhai</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/a3mc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a3mc/lead-inspector"><b>a3mc/lead-inspector</b></a><br><sub>Solana Validator Leader Slot Inspector</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/chalkmark"><b>justmoon/chalkmark</b></a><br><sub>Markup for the console - convert HTML-like tags to ANSI escape sequences</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/vesperfi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vesperfi/metadata"><b>vesperfi/metadata</b></a><br><sub>List of Vesper contract addresses and other relevant metadata</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/xpladev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xpladev/mainnet"><b>xpladev/mainnet</b></a><br><sub>Mainnet genesis and configuration files</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
+<td><img src="https://github.com/0xHashstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xHashstack/airdrop-snapshots"><b>0xHashstack/airdrop-snapshots</b></a></td>
+<td align="right"><b>6</b></td>
+<td align="right">4</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/xpladev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xpladev/xpla.js"><b>xpladev/xpla.js</b></a><br><sub>JavaScript SDK for XPLA Chain</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">64</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/glass-bitcoin-price"><b>justmoon/glass-bitcoin-price</b></a><br><sub>Check the current Bitcoin price using Google Glass</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">65</td>
 <td><img src="https://github.com/TrustDNS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TrustDNS/dns-servers"><b>TrustDNS/dns-servers</b></a><br><sub>The list of DNS servers used by Trust DNS apps</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">66</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/bzing"><b>justmoon/bzing</b></a><br><sub>Experimental block chain storage library (in development)</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
 <td><img src="https://github.com/whitechain-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whitechain-labs/bridge-contracts"><b>whitechain-labs/bridge-contracts</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">38</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/galxe-raffle"><b>Galxe/galxe-raffle</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/polus-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polus-dev/btn-token-smc"><b>polus-dev/btn-token-smc</b></a><br><sub>Smart contracts collection for BTN token</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
+<td><img src="https://github.com/0xHashstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xHashstack/open-ui"><b>0xHashstack/open-ui</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">3</td>
+<td>SCSS</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/libbetanet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libbetanet/libbetanet"><b>libbetanet/libbetanet</b></a><br><sub>Library for using the Betanet protocol. Join our dev server; https://discord.gg/S4pYp77Vgz</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">72</td>
 <td><img src="https://github.com/flare-labs-ltd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flare-labs-ltd/fasset-bots"><b>flare-labs-ltd/fasset-bots</b></a> <sub>archived</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">73</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/node-bitcoin-explorer"><b>justmoon/node-bitcoin-explorer</b></a><br><sub>Block explorer website using node-bitcoin-p2p.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">74</td>
+<td><img src="https://github.com/0xHashstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xHashstack/open_contracts"><b>0xHashstack/open&#95;contracts</b></a><br><sub>Hashstack core lending protocol contracts (Solidity).</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>Solidity</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/node-bitcoin-p2p"><b>justmoon/node-bitcoin-p2p</b></a><br><sub>Bitcoin client library in JavaScript using Node.js / MongoDB</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">76</td>
 <td><img src="https://github.com/kgen-protocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kgen-protocol/smartcontracts"><b>kgen-protocol/smartcontracts</b></a><br><sub>All smartcontracts used within KGeN</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Move</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">77</td>
 <td><img src="https://github.com/overliner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/overliner/orouter-serial"><b>overliner/orouter-serial</b></a><br><sub>Rust wrapping serial communication with ōRouter</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">78</td>
 <td><img src="https://github.com/overliner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/overliner/orouter-wireless"><b>overliner/orouter-wireless</b></a><br><sub>Implementation of wireless protocol for Overline network</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">79</td>
 <td><img src="https://github.com/temtum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/temtum/temtumd"><b>temtum/temtumd</b></a><br><sub>Temtum node daemon</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">80</td>
 <td><img src="https://github.com/ForetagInc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ForetagInc/engineering"><b>ForetagInc/engineering</b></a><br><sub>Foretag&#39;s Development toolkit: config files, linting, tooling and IDE extensions</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">81</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/webpayments-polyfill"><b>justmoon/webpayments-polyfill</b></a><br><sub>Web Payments Polyfill in pure JS</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">82</td>
 <td><img src="https://github.com/OmniFlix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmniFlix/insync-juno"><b>OmniFlix/insync-juno</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">16</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/opensea-trader-polygon"><b>Galxe/opensea-trader-polygon</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/alpaca-vault-subgraph"><b>Galxe/alpaca-vault-subgraph</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/erc20-subgraph"><b>Galxe/erc20-subgraph</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/BAB-SBT-Subgraph"><b>Galxe/BAB-SBT-Subgraph</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/galxe-starknet-contracts"><b>Galxe/galxe-starknet-contracts</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Cairo</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">88</td>
 <td><img src="https://github.com/top-developers-group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/top-developers-group/words"><b>top-developers-group/words</b></a><br><sub>Commit a file but the file name is a word that exists somewhere probably.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/staking-contract"><b>Galxe/staking-contract</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Tokens404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tokens404/Guilded-Joiner"><b>Tokens404/Guilded-Joiner</b></a><br><sub>🤖 &#124; The Best And Fastest Guilded Joiner</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/xpladev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xpladev/academy"><b>xpladev/academy</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/appbrewco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appbrewco/kanjiverse"><b>appbrewco/kanjiverse</b></a> <sub>archived</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ForetagInc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ForetagInc/cosmos-archived"><b>ForetagInc/cosmos-archived</b></a> <sub>archived</sub><br><sub>brand guide and design system: guidelines, marketing materials and company assets related to Foretag and its subsidiari…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ForetagInc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ForetagInc/palette"><b>ForetagInc/palette</b></a><br><sub>Design token framework — adopt a unified design language across platforms, codebases, and teams</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">95</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/beautiful-pad"><b>justmoon/beautiful-pad</b></a><br><sub>Beautiful Pad is a simple Markdown editor using node-webkit</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Liquidity-Party.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Liquidity-Party/lmsr-amm"><b>Liquidity-Party/lmsr-amm</b></a><br><sub>Liquidity Party&#39;s multi-asset automated market maker based on the logarithmic market scoring rule</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
 <td><img src="https://github.com/novovm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/novovm/supervm"><b>novovm/supervm</b></a><br><sub>A Decentralized Infrastructure Operator for the Web3 Era</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/SCNPay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SCNPay/Swiscoin-Master"><b>SCNPay/Swiscoin-Master</b></a><br><sub>MSCN to replace SCN. Swap SCN to MSCN on www.swiswallet.com</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/node-fdb"><b>justmoon/node-fdb</b></a><br><sub>(Very poorly done) port of the official fdb module for Node.js 0.12 - USE AT YOUR OWN RISK</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/drand-oracle"><b>Galxe/drand-oracle</b></a><br><sub>A Solidity smart contract and updater service for bringing randomness from the drand network on-chain.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td>Solidity</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/OmniFlix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmniFlix/marketplace"><b>OmniFlix/marketplace</b></a><br><sub>This is the repository with the code to deploy an NFT Marketplace module using the oNFT standard</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">5</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/vesperfi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vesperfi/vesper-contracts"><b>vesperfi/vesper-contracts</b></a><br><sub>Vesper ecosystem contracts and scripts</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">4</td>
-<td>Solidity</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/hot-dao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hot-dao/hot-validation-sdk"><b>hot-dao/hot-validation-sdk</b></a><br><sub>Glue code between Omni bridge, MPC network and API Gatekeepers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/unhash"><b>justmoon/unhash</b></a><br><sub>Simple NPM module to undo/reverse a SHA-256 hash (sometimes)</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,30 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by TypeScript (24 repositories)</summary>
+<summary><b>21 languages</b> — led by TypeScript (25 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 24 | ████████ | 396 | #8 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
-| JavaScript | 17 | █████▋ | 1.0k | #1 <a href="https://github.com/justmoon/node-bignum">justmoon/node-bignum</a> |
-| Rust | 13 | ████▍ | 322 | #4 <a href="https://github.com/ForetagInc/alchemy">ForetagInc/alchemy</a> |
-| No language detected | 10 | ███▍ | 272 | #6 <a href="https://github.com/Galxe/protocol-whitepaper">Galxe/protocol-whitepaper</a> |
-| Solidity | 9 | ███ | 284 | #3 <a href="https://github.com/Galxe/galxe-contracts">Galxe/galxe-contracts</a> |
-| Go | 5 | █▋ | 105 | #12 <a href="https://github.com/OmniFlix/omniflixhub">OmniFlix/omniflixhub</a> |
-| Shell | 3 | █ | 91 | #9 <a href="https://github.com/OmniFlix/testnets">OmniFlix/testnets</a> |
+| TypeScript | 25 | ████████ | 405 | #8 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
+| JavaScript | 16 | █████▏ | 1.0k | #1 <a href="https://github.com/justmoon/node-bignum">justmoon/node-bignum</a> |
+| Rust | 12 | ███▉ | 319 | #4 <a href="https://github.com/ForetagInc/alchemy">ForetagInc/alchemy</a> |
+| No language detected | 10 | ███▎ | 272 | #6 <a href="https://github.com/Galxe/protocol-whitepaper">Galxe/protocol-whitepaper</a> |
+| Solidity | 9 | ██▉ | 286 | #3 <a href="https://github.com/Galxe/galxe-contracts">Galxe/galxe-contracts</a> |
+| Go | 4 | █▎ | 102 | #12 <a href="https://github.com/OmniFlix/omniflixhub">OmniFlix/omniflixhub</a> |
+| Shell | 4 | █▎ | 97 | #9 <a href="https://github.com/OmniFlix/testnets">OmniFlix/testnets</a> |
 | Python | 3 | █ | 48 | #17 <a href="https://github.com/OmniFlix/docs">OmniFlix/docs</a> |
 | C++ | 3 | █ | 21 | #40 <a href="https://github.com/justmoon/curvebench">justmoon/curvebench</a> |
 | Java | 2 | ▋ | 30 | #27 <a href="https://github.com/Shadow-Government/MinestomLauncher">Shadow-Government/MinestomLauncher</a> |
-| C | 2 | ▋ | 11 | #64 <a href="https://github.com/justmoon/bzing">justmoon/bzing</a> |
+| C | 2 | ▋ | 11 | #66 <a href="https://github.com/justmoon/bzing">justmoon/bzing</a> |
 | C# | 1 | ▍ | 83 | #7 <a href="https://github.com/Dener1111/LowRes">Dener1111/LowRes</a> |
 | Dockerfile | 1 | ▍ | 32 | #21 <a href="https://github.com/overliner/ocash-mining-pool">overliner/ocash-mining-pool</a> |
 | Circom | 1 | ▍ | 24 | #26 <a href="https://github.com/Galxe/identity-protocol">Galxe/identity-protocol</a> |
 | MDX | 1 | ▍ | 16 | #33 <a href="https://github.com/Galxe/docs">Galxe/docs</a> |
-| PHP | 1 | ▍ | 9 | #47 <a href="https://github.com/justmoon/krumo">justmoon/krumo</a> |
-| HTML | 1 | ▍ | 7 | #52 <a href="https://github.com/AltEstate/altestate">AltEstate/altestate</a> |
-| Rhai | 1 | ▍ | 7 | #56 <a href="https://github.com/unytco/smart_agreement_library">unytco/smart&#95;agreement&#95;library</a> |
-| Move | 1 | ▍ | 5 | #72 <a href="https://github.com/kgen-protocol/smartcontracts">kgen-protocol/smartcontracts</a> |
-| Cairo | 1 | ▍ | 4 | #83 <a href="https://github.com/Galxe/galxe-starknet-contracts">Galxe/galxe-starknet-contracts</a> |
+| PHP | 1 | ▍ | 9 | #48 <a href="https://github.com/justmoon/krumo">justmoon/krumo</a> |
+| HTML | 1 | ▍ | 7 | #53 <a href="https://github.com/AltEstate/altestate">AltEstate/altestate</a> |
+| Rhai | 1 | ▍ | 7 | #57 <a href="https://github.com/unytco/smart_agreement_library">unytco/smart&#95;agreement&#95;library</a> |
+| Move | 1 | ▍ | 5 | #76 <a href="https://github.com/kgen-protocol/smartcontracts">kgen-protocol/smartcontracts</a> |
+| SCSS | 1 | ▍ | 5 | #70 <a href="https://github.com/0xHashstack/open-ui">0xHashstack/open-ui</a> |
+| Cairo | 1 | ▍ | 4 | #87 <a href="https://github.com/Galxe/galxe-starknet-contracts">Galxe/galxe-starknet-contracts</a> |
 
 </details>
 
@@ -761,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

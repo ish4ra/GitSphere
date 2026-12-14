@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/nicolaujoao1"><img src="https://avatars.githubusercontent.com/u/86793507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicolaujoao1"><b>Ilola Nicolau João</b></a><br><sub>&#64;nicolaujoao1</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">84</td>
-<td><sub>Angola-Luanda</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/ifilipe-lype"><img src="https://avatars.githubusercontent.com/u/60755982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ifilipe-lype"><b>Filipe André</b></a><br><sub>&#64;ifilipe-lype</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">15</td>
 <td><sub>Angola</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/nicolaujoao1"><img src="https://avatars.githubusercontent.com/u/86793507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicolaujoao1"><b>Ilola Nicolau João</b></a><br><sub>&#64;nicolaujoao1</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">84</td>
+<td><sub>Angola-Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/Mario-Coxe"><img src="https://avatars.githubusercontent.com/u/94186890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mario-Coxe"><b>Mário Coxe</b></a><br><sub>&#64;Mario-Coxe</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">212</td>
-<td><sub>Angola, Luanda</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/DagmarMpheio"><img src="https://avatars.githubusercontent.com/u/43245323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DagmarMpheio"><b>Dagmar de Matos Mpheio</b></a><br><sub>&#64;DagmarMpheio</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">74</td>
 <td><sub>Angola</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/Mario-Coxe"><img src="https://avatars.githubusercontent.com/u/94186890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mario-Coxe"><b>Mário Coxe</b></a><br><sub>&#64;Mario-Coxe</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">212</td>
+<td><sub>Angola, Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
