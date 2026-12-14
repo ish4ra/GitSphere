@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GA.json">JSON</a>
 
 </div>
 
@@ -306,7 +306,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/EvansNzati007"><img src="https://avatars.githubusercontent.com/u/135048426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EvansNzati007"><b>Evans</b></a><br><sub>&#64;EvansNzati007 · 4 followers</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">70</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -387,8 +387,8 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/eversDevMbini280"><img src="https://avatars.githubusercontent.com/u/173162292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eversDevMbini280"><b>Evers D MBINI</b></a><br><sub>&#64;eversDevMbini280 · 12 followers</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">43</td>
+<td align="right"><b>54</b></td>
+<td align="right">42</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1003,7 +1003,7 @@
 - **Measured:** 174 of 361 discovered developers (187 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 26 of 45 in round 1.
+- **Location discovery:** term 29 of 45 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

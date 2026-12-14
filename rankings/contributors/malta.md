@@ -296,21 +296,21 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Juliansv"><img src="https://avatars.githubusercontent.com/u/29905290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juliansv"><b>Julian Suarez Vivas</b></a><br><sub>&#64;Juliansv · 7 followers</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">151</td>
-<td align="right">42</td>
-<td align="right">0</td>
-<td align="right">7</td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/KeithFarrugia"><img src="https://avatars.githubusercontent.com/u/148719589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KeithFarrugia"><b>Keith Farrugia</b></a><br><sub>&#64;KeithFarrugia · 4 followers</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">175</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/Juliansv"><img src="https://avatars.githubusercontent.com/u/29905290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juliansv"><b>Julian Suarez Vivas</b></a><br><sub>&#64;Juliansv · 7 followers</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">141</td>
+<td align="right">40</td>
+<td align="right">0</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">33</td>

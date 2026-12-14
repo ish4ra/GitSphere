@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Seraj-Omar"><img src="https://avatars.githubusercontent.com/u/153351518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seraj-Omar"><b>Seraj Omar</b></a><br><sub>&#64;Seraj-Omar · 127 followers</sub></td>
-<td align="right"><b>258</b></td>
-<td align="right">226</td>
+<td align="right"><b>254</b></td>
+<td align="right">223</td>
 <td align="right">18</td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -845,7 +845,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/mays-najjar"><img src="https://avatars.githubusercontent.com/u/56773602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mays-najjar"><b>MaysNajjar</b></a><br><sub>&#64;mays-najjar · 187 followers</sub></td>
+<td><a href="https://github.com/mays-najjar"><img src="https://avatars.githubusercontent.com/u/56773602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mays-najjar"><b>MaysNajjar</b></a><br><sub>&#64;mays-najjar · 186 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td align="right">0</td>

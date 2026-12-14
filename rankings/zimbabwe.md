@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/alecmus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alecmus/lecui"><b>alecmus/lecui</b></a><br><sub>lecui user interface library, for rapid gui application development in C++ on Windows</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">6</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/ai-friend-chatbot"><b>zinyando/ai-friend-chatbot</b></a><br><sub>AI friend chatbot built with AutoGen and Mem0</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">3</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/chiroro-jr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chiroro-jr/pencil-design-skill"><b>chiroro-jr/pencil-design-skill</b></a> <sub>archived</sub><br><sub>Agent skill for designing UIs in Pencil (.pen files) and generating production code (React/Next.js + Tailwind v4 + shad…</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">1</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -735,18 +735,18 @@
 | JavaScript | 28 | ████████ | 3.3k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
 | TypeScript | 28 | ████████ | 1.1k | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
 | Python | 12 | ███▍ | 1.1k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
-| No language detected | 11 | ███▏ | 953 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
+| No language detected | 10 | ██▉ | 934 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
 | HTML | 5 | █▍ | 216 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
 | Dart | 4 | █▏ | 164 | #26 <a href="https://github.com/DonnC/log_book">DonnC/log&#95;book</a> |
 | Java | 3 | ▉ | 62 | #87 <a href="https://github.com/paynow/Paynow-Java-SDK">paynow/Paynow-Java-SDK</a> |
 | Jupyter Notebook | 2 | ▋ | 47 | #56 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |
+| C++ | 2 | ▋ | 39 | #93 <a href="https://github.com/alecmus/pc_info">alecmus/pc&#95;info</a> |
 | PHP | 1 | ▎ | 210 | #4 <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce">Loydtafireyi/ZimCart-Laravel-Ecommerce</a> |
 | 1C Enterprise | 1 | ▎ | 116 | #14 <a href="https://github.com/ivanov660/TestingTool-3">ivanov660/TestingTool-3</a> |
 | Shell | 1 | ▎ | 61 | #25 <a href="https://github.com/phoscoder/uncle-spufus">phoscoder/uncle-spufus</a> |
 | C# | 1 | ▎ | 48 | #31 <a href="https://github.com/dubezOniner/Deep-QLearning-Demo-csharp">dubezOniner/Deep-QLearning-Demo-csharp</a> |
 | CSS | 1 | ▎ | 27 | #64 <a href="https://github.com/tonderaikawere/shaldeen-portfolio">tonderaikawere/shaldeen-portfolio</a> |
 | Kotlin | 1 | ▎ | 24 | #85 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
-| C++ | 1 | ▎ | 20 | #93 <a href="https://github.com/alecmus/pc_info">alecmus/pc&#95;info</a> |
 
 </details>
 
@@ -756,7 +756,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
-- 121 multi-repository owners are queued for expansion.
+- 116 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

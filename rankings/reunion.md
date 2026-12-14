@@ -605,122 +605,122 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/D3nX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D3nX/NeoGame"><b>D3nX/NeoGame</b></a> <sub>archived</sub><br><sub>A Ruby game Framework - based on Gosu</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/DSIMB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DSIMB/PYTHIA"><b>DSIMB/PYTHIA</b></a><br><sub>Deep Learning Approach For Local Protein Conformation Prediction</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Perl</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/pi-flow-skills"><b>edouard-claude/pi-flow-skills</b></a><br><sub>BMAD-inspired sprint workflow skills for Pi (https://pi.dev)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/redmine-mcp"><b>edouard-claude/redmine-mcp</b></a><br><sub>MCP server for Redmine — read/write issues, comments, attachments via REST API</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/michaelwautier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelwautier/shoplocally"><b>michaelwautier/shoplocally</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/pixelhumain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pixelhumain/wiki-fr"><b>pixelhumain/wiki-fr</b></a><br><sub>Ancien wiki de COmmunecter</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Strime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Strime/luckyblock"><b>Strime/luckyblock</b></a><br><sub>Open source app to see lblock value &amp; lottery pool :)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/waavvv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waavvv/Spotify-Follow-Bot-Auto"><b>waavvv/Spotify-Follow-Bot-Auto</b></a><br><sub>The perfect spotify follow bot</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/alwyn974.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alwyn974/workshop-java"><b>alwyn974/workshop-java</b></a> <sub>archived</sub><br><sub>Workshop to learn some base of the java programming</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/DSIMB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DSIMB/VEP-Benchmark"><b>DSIMB/VEP-Benchmark</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/go-langgraph"><b>edouard-claude/go-langgraph</b></a><br><sub>A Go library for orchestrating AI agents using directed graphs.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/mailbridge-mcp"><b>edouard-claude/mailbridge-mcp</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/fabricenativel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabricenativel/NSITerminale"><b>fabricenativel/NSITerminale</b></a><br><sub>Cours de NSI en terminale</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Jlr97470.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jlr97470/DELTA_API"><b>Jlr97470/DELTA&#95;API</b></a><br><sub>Librairie de fonctions pour les applications Visual Basic 6 Non terminée</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Visual Basic 6.0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/NotaSurgele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NotaSurgele/Bootstrap_CSFML"><b>NotaSurgele/Bootstrap&#95;CSFML</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/pixelhumain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pixelhumain/communEvent"><b>pixelhumain/communEvent</b></a><br><sub>meteor mobile event application</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/alwyn974.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alwyn974/Area2024"><b>alwyn974/Area2024</b></a><br><sub>Rework of Area project for 2023 RNCP</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/alwyn974.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alwyn974/KMUComputerGraphics"><b>alwyn974/KMUComputerGraphics</b></a> <sub>archived</sub><br><sub>Computer Graphics Class taken at Keimyung University</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -741,9 +741,9 @@
 | Java | 5 | ██▌ | 125 | #7 <a href="https://github.com/alwyn974/MinecraftBOT">alwyn974/MinecraftBOT</a> |
 | HTML | 4 | ██ | 120 | #9 <a href="https://github.com/jonathan-pyt/pepite">jonathan-pyt/pepite</a> |
 | Perl | 4 | ██ | 47 | #18 <a href="https://github.com/DSIMB/SWORD2">DSIMB/SWORD2</a> |
-| C++ | 3 | █▌ | 105 | #8 <a href="https://github.com/m1cr0lab-esp32/esp-now-network-and-wifi-gateway">m1cr0lab-esp32/esp-now-network-and-wifi…</a> |
-| Ruby | 3 | █▌ | 26 | #21 <a href="https://github.com/D3nX/raylib-ruby-ffi">D3nX/raylib-ruby-ffi</a> |
+| Ruby | 4 | ██ | 29 | #21 <a href="https://github.com/D3nX/raylib-ruby-ffi">D3nX/raylib-ruby-ffi</a> |
 | Shell | 3 | █▌ | 15 | #31 <a href="https://github.com/edouard-claude/ironloop">edouard-claude/ironloop</a> |
+| C++ | 2 | █ | 103 | #8 <a href="https://github.com/m1cr0lab-esp32/esp-now-network-and-wifi-gateway">m1cr0lab-esp32/esp-now-network-and-wifi…</a> |
 | Jupyter Notebook | 2 | █ | 25 | #23 <a href="https://github.com/DSIMB/PoincareMSA">DSIMB/PoincareMSA</a> |
 | C | 2 | █ | 11 | #33 <a href="https://github.com/elmarco/coolkey">elmarco/coolkey</a> |
 | Rust | 2 | █ | 10 | #49 <a href="https://github.com/edouard-claude/whatsapp-mcp">edouard-claude/whatsapp-mcp</a> |
@@ -758,8 +758,8 @@
 | ShaderLab | 1 | ▌ | 6 | #54 <a href="https://github.com/N3ur0sis/JumpBall">N3ur0sis/JumpBall</a> |
 | PLpgSQL | 1 | ▌ | 5 | #55 <a href="https://github.com/arno974/lizmap-altiProfil">arno974/lizmap-altiProfil</a> |
 | Svelte | 1 | ▌ | 5 | #63 <a href="https://github.com/fvsch/click-precision-game">fvsch/click-precision-game</a> |
-| Dart | 1 | ▌ | 3 | #89 <a href="https://github.com/Strime/luckyblock">Strime/luckyblock</a> |
-| Visual Basic 6.0 | 1 | ▌ | 2 | #96 <a href="https://github.com/Jlr97470/DELTA_API">Jlr97470/DELTA&#95;API</a> |
+| Dart | 1 | ▌ | 3 | #90 <a href="https://github.com/Strime/luckyblock">Strime/luckyblock</a> |
+| Visual Basic 6.0 | 1 | ▌ | 2 | #97 <a href="https://github.com/Jlr97470/DELTA_API">Jlr97470/DELTA&#95;API</a> |
 
 </details>
 
@@ -769,7 +769,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 141 multi-repository owners are queued for expansion.
+- 140 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

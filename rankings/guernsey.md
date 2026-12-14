@@ -346,381 +346,381 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/jasemagee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasemagee/KeyLogger"><b>jasemagee/KeyLogger</b></a><br><sub>Windows C# .NET keylogger using the LowLevelKeyboardProc callback function</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/RicLeP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RicLeP/laravel-storyblok-css"><b>RicLeP/laravel-storyblok-css</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/RicLeP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RicLeP/laravel-storyblok-typography"><b>RicLeP/laravel-storyblok-typography</b></a><br><sub>A bunch of typographical helpers and features for Laravel Storyblok</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/RicLeP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RicLeP/the-curiosity-of-a-child"><b>RicLeP/the-curiosity-of-a-child</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/tris203.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tris203/htmxx"><b>tris203/htmxx</b></a><br><sub>A sort of copy of X written in Go and HTMX - available at htmxx.com</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/tris203.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tris203/lookatmego"><b>tris203/lookatmego</b></a><br><sub>GoLang MD Presentation Application</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Geelhem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Geelhem/Guernsey-French-Digital-Record"><b>Geelhem/Guernsey-French-Digital-Record</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/CoffeeSlave.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoffeeSlave/FixAPix"><b>CoffeeSlave/FixAPix</b></a><br><sub>Cycles colours rapidly for fixing those stuck pixels</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Visual Basic</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/cortexGG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cortexGG/BlazorWindowsAuth"><b>cortexGG/BlazorWindowsAuth</b></a><br><sub>Sample app that demonstrates Blazor running with Windows Auth (+custom policies)</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/mongodb-efcore-examples"><b>damieng/mongodb-efcore-examples</b></a><br><sub>A small quickstart for using MongoDB&#39;s Queryable Encryption with the EF Core Provider</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/tesla-preview"><b>damieng/tesla-preview</b></a> <sub>archived</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
+<td><img src="https://github.com/jasemagee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasemagee/AutoScreenshot"><b>jasemagee/AutoScreenshot</b></a><br><sub>Notify icon only app which will save printscreen and alt-printscreen screenshots automagically to your My Pictures dire…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/jasemagee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasemagee/chart-global-temp"><b>jasemagee/chart-global-temp</b></a><br><sub>A line chart showing global temperature written using DragonRuby</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/jasemagee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasemagee/VirtualKeyboard"><b>jasemagee/VirtualKeyboard</b></a><br><sub>C# .NET virtual keyboard</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/TheCodingCarlson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheCodingCarlson/flexbox-templates"><b>TheCodingCarlson/flexbox-templates</b></a><br><sub>A collection of popular web templates made using Flexbox.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">62</td>
 <td><img src="https://github.com/adrianritchie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianritchie/K8sTraefikAuth"><b>adrianritchie/K8sTraefikAuth</b></a><br><sub>Testing pre-authentication in Traefik with OIDC</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">63</td>
 <td><img src="https://github.com/damieng-zx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng-zx/legacy-to-utf8"><b>damieng-zx/legacy-to-utf8</b></a><br><sub>Convert legacy (micro computer) text files to UTF8</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">64</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/atom-humane-syntax"><b>damieng/atom-humane-syntax</b></a> <sub>archived</sub><br><sub>Humane theme for Atom</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">65</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/binarycpu"><b>damieng/binarycpu</b></a> <sub>archived</sub><br><sub>Identify the processor architecture of binary files</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">66</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/ESP8266MultiWeMoSwitch"><b>damieng/ESP8266MultiWeMoSwitch</b></a> <sub>archived</sub><br><sub>Emulate multiple WeMo switches on an ESP8266 WiFi controller</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">67</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/inform7-playground"><b>damieng/inform7-playground</b></a> <sub>archived</sub><br><sub>Playing around with the Inform 7 text adventure DSL</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Inform 7</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">68</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/LINQmock"><b>damieng/LINQmock</b></a><br><sub>Mock your remote LINQ queries against LINQ to Objects.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">69</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/SampleDomainData"><b>damieng/SampleDomainData</b></a> <sub>archived</sub><br><sub>Sample data for a few common domains</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">70</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/talks"><b>damieng/talks</b></a><br><sub>Talks and presentations I have given.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">71</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/web-adventure"><b>damieng/web-adventure</b></a><br><sub>Run legacy text adventure games on the web</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Elania-Marvers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elania-Marvers/DeathBalls"><b>Elania-Marvers/DeathBalls</b></a><br><sub>This game is a realization of Linnchoeuh and Elania. This achievement is on the occasion of the Ludum Dare 50. The them…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">73</td>
 <td><img src="https://github.com/FinleyGomez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FinleyGomez/forget-the-apps"><b>FinleyGomez/forget-the-apps</b></a><br><sub>Forget-The-Apps is an AdBlock filter that blocks all the annoying App Store and Google Play buttons from websites</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Hitthetarg3t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hitthetarg3t/ValQDodger"><b>Hitthetarg3t/ValQDodger</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">75</td>
 <td><img src="https://github.com/JamesK2754.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JamesK2754/REDACTEDLauncher"><b>JamesK2754/REDACTEDLauncher</b></a><br><sub>A Python based GUI system for hiding apps and files</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">76</td>
+<td><img src="https://github.com/jasemagee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasemagee/DirectionalSoundTest"><b>jasemagee/DirectionalSoundTest</b></a><br><sub>Small directional audio demo in Unity, perhaps for a sound based game.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/jasemagee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasemagee/FlyingSheepHuntDragonRuby"><b>jasemagee/FlyingSheepHuntDragonRuby</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/jasemagee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasemagee/FontWhiz"><b>jasemagee/FontWhiz</b></a><br><sub>Cross Platform (Linux, Windows, Mac) Fixed Width Bitmap Font Spritesheet Generator</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/kerryguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kerryguard/kerryguard"><b>kerryguard/kerryguard</b></a><br><sub>kerryguard.com</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">80</td>
 <td><img src="https://github.com/kylecowens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kylecowens/erpnext-repair-workflows"><b>kylecowens/erpnext-repair-workflows</b></a><br><sub>Sanitised ERPNext workflows for electronics repair businesses, covering purchasing, stock, repairs, invoicing and opera…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Matthew-Collins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matthew-Collins/gb.device"><b>Matthew-Collins/gb.device</b></a><br><sub>Gambas Device Components Library using GPIO, i2c, etc</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">82</td>
 <td><img src="https://github.com/MattJamesChampion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MattJamesChampion/SignalRExample"><b>MattJamesChampion/SignalRExample</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">83</td>
 <td><img src="https://github.com/NoobleMcScrunchkin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoobleMcScrunchkin/mc-launcher"><b>NoobleMcScrunchkin/mc-launcher</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">84</td>
 <td><img src="https://github.com/reformsoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reformsoft/snippets"><b>reformsoft/snippets</b></a><br><sub>Random code</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">85</td>
 <td><img src="https://github.com/RicLeP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RicLeP/flarum-lettermint-mail"><b>RicLeP/flarum-lettermint-mail</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">86</td>
 <td><img src="https://github.com/RicLeP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RicLeP/laravel-storyblok-previews"><b>RicLeP/laravel-storyblok-previews</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">87</td>
 <td><img src="https://github.com/stonedecroze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stonedecroze/ssAC"><b>stonedecroze/ssAC</b></a><br><sub>Super Simple AutoComplete</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">88</td>
 <td><img src="https://github.com/technosight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technosight/Flask_REST"><b>technosight/Flask&#95;REST</b></a><br><sub>Bootstrap for RESTful API with Flask, Connexion, Marshmallow and Celery async tasks</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">89</td>
 <td><img src="https://github.com/thebutler12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thebutler12/earnings-call-analyser"><b>thebutler12/earnings-call-analyser</b></a><br><sub>A proof-of-concept application that uses LLMs to analyze earnings call transcripts and identify potential red flags, he…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">90</td>
 <td><img src="https://github.com/TINZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TINZ/Animate"><b>TINZ/Animate</b></a><br><sub>A Windows C++ graphical multi-agent simulator completed in 1999 that uses a highly innovative form of vector fields for…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">91</td>
 <td><img src="https://github.com/tris203.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tris203/.nix"><b>tris203/.nix</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">92</td>
 <td><img src="https://github.com/watersideCO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watersideCO/hello"><b>watersideCO/hello</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ZiwKerman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZiwKerman/UnityUIHelper"><b>ZiwKerman/UnityUIHelper</b></a><br><sub>Scraps of code related to Unity 5 UI helper class</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Mira-Al.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mira-Al/PandoraX03-Kernel_base"><b>Mira-Al/PandoraX03-Kernel&#95;base</b></a><br><sub>This repository is an help for user that want to create their own Kernel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">95</td>
 <td><img src="https://github.com/aahaskins2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aahaskins2/OldReplit"><b>aahaskins2/OldReplit</b></a><br><sub>OLD project from replit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">96</td>
 <td><img src="https://github.com/acatcalledanarchy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acatcalledanarchy/digerati"><b>acatcalledanarchy/digerati</b></a><br><sub>Portfolio Website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">97</td>
 <td><img src="https://github.com/admassey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/admassey/ant-plus-websockets"><b>admassey/ant-plus-websockets</b></a><br><sub>A wrapper that exposes data from the ant-plus library via websockets to broadcast fitness data to a web app</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Aevear-Inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aevear-Inc/blue-bar"><b>Aevear-Inc/blue-bar</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">99</td>
 <td><img src="https://github.com/AimeeJATDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AimeeJATDev/Whack-a-Duck"><b>AimeeJATDev/Whack-a-Duck</b></a><br><sub>This is the game I created as part of my CS50x final project. I put this game in its own repo so I can show off the gam…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">100</td>
 <td><img src="https://github.com/AlderneyWT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlderneyWT/drone-counts"><b>AlderneyWT/drone-counts</b></a><br><sub>Utils for counting objects in drone images</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/AndyRKeys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndyRKeys/ai-dev-template"><b>AndyRKeys/ai-dev-template</b></a><br><sub>Reusable AI-led development scaffold — CLAUDE.md, docs stubs, GitHub templates, .claude hooks. Apply to any new project…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/bkp7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bkp7/elisha_dobree"><b>bkp7/elisha&#95;dobree</b></a><br><sub>Linked facsimile reader: Elisha Dobree&#39;s Guernsey journal, July-August 1779</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/cameron-allett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cameron-allett/cameron-allett.github.io"><b>cameron-allett/cameron-allett.github.io</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Channel-Islands-Aviation-Group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Channel-Islands-Aviation-Group/Trident-Hub"><b>Channel-Islands-Aviation-Group/Trident-Hub</b></a><br><sub>Desktop APP</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Channel-jet-services.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Channel-jet-services/marley-hatchard"><b>Channel-jet-services/marley-hatchard</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/charlie-ogier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlie-ogier/CropTest"><b>charlie-ogier/CropTest</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/CharlieBru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CharlieBru/Airdrop"><b>CharlieBru/Airdrop</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -728,31 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by No language detected (14 repositories)</summary>
+<summary><b>21 languages</b> — led by C# (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 14 | ████████ | 318 | #4 <a href="https://github.com/patsytau/anki_german_a1_vocab">patsytau/anki&#95;german&#95;a1&#95;vocab</a> |
-| C# | 12 | ██████▉ | 415 | #2 <a href="https://github.com/damieng/DamienGKit">damieng/DamienGKit</a> |
-| PHP | 12 | ██████▉ | 118 | #9 <a href="https://github.com/RicLeP/laravel-storyblok">RicLeP/laravel-storyblok</a> |
-| Python | 10 | █████▊ | 15 | #28 <a href="https://github.com/damieng/font-creation-tools">damieng/font-creation-tools</a> |
-| TypeScript | 9 | █████▏ | 51 | #18 <a href="https://github.com/damieng/electron-typescript-vscode">damieng/electron-typescript-vscode</a> |
-| HTML | 9 | █████▏ | 30 | #13 <a href="https://github.com/damieng/jekyll-blog-comments">damieng/jekyll-blog-comments</a> |
-| JavaScript | 6 | ███▍ | 49 | #11 <a href="https://github.com/damieng/silk-companion">damieng/silk-companion</a> |
-| Lua | 4 | ██▎ | 1.9k | #1 <a href="https://github.com/tris203/precognition.nvim">tris203/precognition.nvim</a> |
-| C | 4 | ██▎ | 193 | #6 <a href="https://github.com/damieng/setledsmac">damieng/setledsmac</a> |
-| Shell | 3 | █▊ | 10 | #23 <a href="https://github.com/damieng/BBCMicroTools">damieng/BBCMicroTools</a> |
-| C++ | 3 | █▊ | 7 | #30 <a href="https://github.com/ormermodular/shoal">ormermodular/shoal</a> |
-| Pascal | 2 | █▏ | 95 | #7 <a href="https://github.com/damieng-zx/DiskImageManager">damieng-zx/DiskImageManager</a> |
-| Dart | 2 | █▏ | 6 | #36 <a href="https://github.com/damieng/DartHash">damieng/DartHash</a> |
-| Go | 2 | █▏ | 4 | #50 <a href="https://github.com/tris203/htmxx">tris203/htmxx</a> |
-| CSS | 2 | █▏ | 2 | #57 <a href="https://github.com/TheCodingCarlson/flexbox-templates">TheCodingCarlson/flexbox-templates</a> |
-| Blade | 1 | ▋ | 4 | #33 <a href="https://github.com/RicLeP/laravel-storyblok-docs">RicLeP/laravel-storyblok-docs</a> |
-| Inform 7 | 1 | ▋ | 1 | #63 <a href="https://github.com/damieng/inform7-playground">damieng/inform7-playground</a> |
-| PowerShell | 1 | ▋ | 1 | #65 <a href="https://github.com/damieng/SampleDomainData">damieng/SampleDomainData</a> |
-| Visual Basic | 1 | ▋ | 1 | #53 <a href="https://github.com/CoffeeSlave/FixAPix">CoffeeSlave/FixAPix</a> |
-| Astro | 1 | ▋ | 0 | #91 <a href="https://github.com/Aevear-Inc/blue-bar">Aevear-Inc/blue-bar</a> |
-| Java | 1 | ▋ | 0 | #100 <a href="https://github.com/CharlieBru/Airdrop">CharlieBru/Airdrop</a> |
+| C# | 17 | ████████ | 421 | #2 <a href="https://github.com/damieng/DamienGKit">damieng/DamienGKit</a> |
+| PHP | 12 | █████▋ | 118 | #9 <a href="https://github.com/RicLeP/laravel-storyblok">RicLeP/laravel-storyblok</a> |
+| No language detected | 11 | █████▏ | 318 | #4 <a href="https://github.com/patsytau/anki_german_a1_vocab">patsytau/anki&#95;german&#95;a1&#95;vocab</a> |
+| TypeScript | 9 | ████▎ | 51 | #18 <a href="https://github.com/damieng/electron-typescript-vscode">damieng/electron-typescript-vscode</a> |
+| Python | 9 | ████▎ | 15 | #28 <a href="https://github.com/damieng/font-creation-tools">damieng/font-creation-tools</a> |
+| HTML | 7 | ███▎ | 30 | #13 <a href="https://github.com/damieng/jekyll-blog-comments">damieng/jekyll-blog-comments</a> |
+| JavaScript | 6 | ██▉ | 49 | #11 <a href="https://github.com/damieng/silk-companion">damieng/silk-companion</a> |
+| Lua | 4 | █▉ | 1.9k | #1 <a href="https://github.com/tris203/precognition.nvim">tris203/precognition.nvim</a> |
+| C | 4 | █▉ | 193 | #6 <a href="https://github.com/damieng/setledsmac">damieng/setledsmac</a> |
+| Shell | 3 | █▍ | 10 | #23 <a href="https://github.com/damieng/BBCMicroTools">damieng/BBCMicroTools</a> |
+| C++ | 3 | █▍ | 7 | #30 <a href="https://github.com/ormermodular/shoal">ormermodular/shoal</a> |
+| Pascal | 2 | █ | 95 | #7 <a href="https://github.com/damieng-zx/DiskImageManager">damieng-zx/DiskImageManager</a> |
+| Dart | 2 | █ | 6 | #36 <a href="https://github.com/damieng/DartHash">damieng/DartHash</a> |
+| Go | 2 | █ | 4 | #51 <a href="https://github.com/tris203/htmxx">tris203/htmxx</a> |
+| CSS | 2 | █ | 2 | #61 <a href="https://github.com/TheCodingCarlson/flexbox-templates">TheCodingCarlson/flexbox-templates</a> |
+| Ruby | 2 | █ | 2 | #59 <a href="https://github.com/jasemagee/chart-global-temp">jasemagee/chart-global-temp</a> |
+| Blade | 1 | ▌ | 4 | #33 <a href="https://github.com/RicLeP/laravel-storyblok-docs">RicLeP/laravel-storyblok-docs</a> |
+| Inform 7 | 1 | ▌ | 1 | #67 <a href="https://github.com/damieng/inform7-playground">damieng/inform7-playground</a> |
+| PowerShell | 1 | ▌ | 1 | #69 <a href="https://github.com/damieng/SampleDomainData">damieng/SampleDomainData</a> |
+| Visual Basic | 1 | ▌ | 1 | #54 <a href="https://github.com/CoffeeSlave/FixAPix">CoffeeSlave/FixAPix</a> |
+| Astro | 1 | ▌ | 0 | #98 <a href="https://github.com/Aevear-Inc/blue-bar">Aevear-Inc/blue-bar</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 87 multi-repository owners are queued for expansion.
+- 86 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

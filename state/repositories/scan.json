@@ -5,17 +5,16 @@
 "cycle": 1,
 "cycleStartedAt": "2026-11-22T10:32:48.200Z",
 "queue": [
-  {"metric":[53,53],"created":["2024-07-01T09:13:43Z","2025-09-11T09:53:15Z"],"cursor":"Y3Vyc29yOjgwMA==","page":9,"retrieved":800,"attempts":0},
-  {"metric":[53,53],"created":["2022-02-08T07:54:37Z","2024-07-01T09:13:42Z"],"cursor":null,"page":1},
-  {"metric":[53,53],"created":["2017-04-27T05:16:25Z","2022-02-08T07:54:36Z"],"cursor":null,"page":1},
-  {"metric":[53,53],"created":["2007-10-01T00:00:00Z","2017-04-27T05:16:24Z"],"cursor":null,"page":1},
-  {"metric":[50,52],"created":null,"cursor":null,"page":1}
+  {"metric":[52,52],"created":["2019-09-18T06:35:31Z","2022-02-08T07:54:36Z"],"cursor":null,"page":1},
+  {"metric":[52,52],"created":["2017-04-27T05:16:25Z","2019-09-18T06:35:30Z"],"cursor":null,"page":1},
+  {"metric":[52,52],"created":["2007-10-01T00:00:00Z","2017-04-27T05:16:24Z"],"cursor":null,"page":1},
+  {"metric":[50,51],"created":null,"cursor":null,"page":1}
 ],
 "unresolved": [],
-"stats": {"pages":8718,"splits":1222,"leaves":1218,"nodes":810999,"cyclePages":9940,"cycleNodes":810999},
+"stats": {"pages":8871,"splits":1243,"leaves":1240,"nodes":825494,"cyclePages":10114,"cycleNodes":825494},
 "completedCycles": [],
 "createdAt": "2026-11-22T10:32:48.200Z",
-"updatedAt": "2026-12-14T02:51:50.056Z",
+"updatedAt": "2026-12-14T03:35:06.897Z",
 "nextFloor": 50,
 "frontierLog": [
   {"at":"2026-12-13T03:59:43.674Z","requests":175,"cycle":1,"verifiedFloor":75,"advanced":true},
@@ -31,6 +30,7 @@
   {"at":"2026-12-14T00:41:26.416Z","requests":171,"cycle":1,"verifiedFloor":58,"advanced":true},
   {"at":"2026-12-14T01:25:05.012Z","requests":174,"cycle":1,"verifiedFloor":57,"advanced":true},
   {"at":"2026-12-14T02:08:31.511Z","requests":172,"cycle":1,"verifiedFloor":55,"advanced":true},
-  {"at":"2026-12-14T02:51:50.800Z","requests":172,"cycle":1,"verifiedFloor":54,"advanced":true}
+  {"at":"2026-12-14T02:51:50.800Z","requests":172,"cycle":1,"verifiedFloor":54,"advanced":true},
+  {"at":"2026-12-14T03:35:06.897Z","requests":174,"cycle":1,"verifiedFloor":53,"advanced":true}
 ]
 }

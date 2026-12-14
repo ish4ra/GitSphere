@@ -117,7 +117,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Tayeb-Ali"><img src="https://avatars.githubusercontent.com/u/9208109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tayeb-Ali"><b>Dr.ELTAYEB</b></a><br><sub>&#64;Tayeb-Ali · 115 followers</sub></td>
-<td align="right"><b>347</b></td>
+<td align="right"><b>346</b></td>
 <td align="right">336</td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -153,9 +153,9 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/osama865"><img src="https://avatars.githubusercontent.com/u/60786545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osama865"><b>Osama</b></a><br><sub>&#64;osama865 · 4 followers</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">257</td>
-<td align="right">3</td>
+<td align="right"><b>269</b></td>
+<td align="right">260</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/vrolijkk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vrolijkk/tempo"><b>vrolijkk/tempo</b></a><br><sub>Bootcamp training</sub></td>
+<td><img src="https://github.com/Vortex93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vortex93/aib-student-orientation"><b>Vortex93/aib-student-orientation</b></a><br><sub>AIB Student Orientation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/winston-govansnv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/winston-govansnv/gh-events"><b>winston-govansnv/gh-events</b></a></td>
+<td><img src="https://github.com/Vortex93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vortex93/Concurrency"><b>Vortex93/Concurrency</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/XBrewyn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XBrewyn/StockProp-releases"><b>XBrewyn/StockProp-releases</b></a><br><sub>Instaladores de ViewPOS para auto-actualización (electron-updater)</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/YahuampiGMB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahuampiGMB/YahuampiGMB"><b>YahuampiGMB/YahuampiGMB</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/YutongLi-cn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YutongLi-cn/recored"><b>YutongLi-cn/recored</b></a></td>
+<td><img src="https://github.com/Vortex93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vortex93/fomo-party"><b>Vortex93/fomo-party</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/Vortex93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vortex93/promptcat"><b>Vortex93/promptcat</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/Vortex93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vortex93/WebTechnologyAssignment2"><b>Vortex93/WebTechnologyAssignment2</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -728,26 +728,26 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by No language detected (42 repositories)</summary>
+<summary><b>17 languages</b> — led by No language detected (39 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 42 | ████████ | 24 | #7 <a href="https://github.com/awsaruba/awsaruba">awsaruba/awsaruba</a> |
-| HTML | 13 | ██▌ | 134 | #1 <a href="https://github.com/heavenaruba/codified-prompt-rule-engine">heavenaruba/codified-prompt-rule-engine</a> |
-| JavaScript | 13 | ██▌ | 3 | #17 <a href="https://github.com/brenchies/surfsideGEE">brenchies/surfsideGEE</a> |
+| No language detected | 39 | ████████ | 24 | #7 <a href="https://github.com/awsaruba/awsaruba">awsaruba/awsaruba</a> |
+| HTML | 14 | ██▉ | 134 | #1 <a href="https://github.com/heavenaruba/codified-prompt-rule-engine">heavenaruba/codified-prompt-rule-engine</a> |
+| JavaScript | 12 | ██▌ | 3 | #17 <a href="https://github.com/brenchies/surfsideGEE">brenchies/surfsideGEE</a> |
 | Python | 7 | █▍ | 80 | #2 <a href="https://github.com/flacle/truegitcodechurn">flacle/truegitcodechurn</a> |
 | TypeScript | 7 | █▍ | 1 | #29 <a href="https://github.com/ivanfeli/statement-conversion">ivanfeli/statement-conversion</a> |
 | PHP | 3 | ▋ | 10 | #11 <a href="https://github.com/flacle/simplePHPDomainParser">flacle/simplePHPDomainParser</a> |
 | C++ | 3 | ▋ | 0 | #44 <a href="https://github.com/BrandonFister/Remote-controlled-robot">BrandonFister/Remote-controlled-robot</a> |
+| Go | 2 | ▍ | 15 | #3 <a href="https://github.com/Vortex93/gatekeeper">Vortex93/gatekeeper</a> |
 | CSS | 2 | ▍ | 5 | #15 <a href="https://github.com/osoarubatours/osoarubatours.github.io">osoarubatours/osoarubatours.github.io</a> |
+| Jupyter Notebook | 2 | ▍ | 3 | #16 <a href="https://github.com/University-of-Aruba/papiamento-keyword-spotting">University-of-Aruba/papiamento-keyword-…</a> |
 | C# | 2 | ▍ | 0 | #45 <a href="https://github.com/btcaruba/btcpay-allinvoices-plugin">btcaruba/btcpay-allinvoices-plugin</a> |
-| Go | 1 | ▎ | 15 | #3 <a href="https://github.com/Vortex93/gatekeeper">Vortex93/gatekeeper</a> |
+| Java | 2 | ▍ | 0 | #68 <a href="https://github.com/IzaroHH/CGB2102">IzaroHH/CGB2102</a> |
 | Dockerfile | 1 | ▎ | 8 | #5 <a href="https://github.com/waterkip/connectiq-sdk-docker">waterkip/connectiq-sdk-docker</a> |
 | Makefile | 1 | ▎ | 6 | #8 <a href="https://github.com/ihate-work/beancount-fava-starter">ihate-work/beancount-fava-starter</a> |
-| Jupyter Notebook | 1 | ▎ | 3 | #16 <a href="https://github.com/University-of-Aruba/papiamento-keyword-spotting">University-of-Aruba/papiamento-keyword-…</a> |
 | C | 1 | ▎ | 1 | #18 <a href="https://github.com/rendell/machine_tourism">rendell/machine&#95;tourism</a> |
 | Shell | 1 | ▎ | 1 | #20 <a href="https://github.com/authomate/odoo18_install_script">authomate/odoo18&#95;install&#95;script</a> |
-| Java | 1 | ▎ | 0 | #68 <a href="https://github.com/IzaroHH/CGB2102">IzaroHH/CGB2102</a> |
 | Ruby | 1 | ▎ | 0 | #40 <a href="https://github.com/AMDiego/sorcerers-code">AMDiego/sorcerers-code</a> |
 
 </details>
@@ -757,8 +757,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 100 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 106 attributed candidates are tracked.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 11 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Antonio-Sitoe"><img src="https://avatars.githubusercontent.com/u/72309855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antonio-Sitoe"><b>Antonio Sitoe</b></a><br><sub>&#64;Antonio-Sitoe · 93 followers</sub></td>
-<td align="right"><b>445</b></td>
-<td align="right">426</td>
+<td align="right"><b>459</b></td>
+<td align="right">441</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/jose-bone"><img src="https://avatars.githubusercontent.com/u/79787418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jose-bone"><b>José Boné</b></a><br><sub>&#64;jose-bone · 189 followers</sub></td>
+<td><a href="https://github.com/jose-bone"><img src="https://avatars.githubusercontent.com/u/79787418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jose-bone"><b>José Boné</b></a><br><sub>&#64;jose-bone · 186 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">46</td>
 <td align="right">0</td>
@@ -422,20 +422,20 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/Unesio-Severino"><img src="https://avatars.githubusercontent.com/u/31408474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unesio-Severino"><b>Unesio Severino</b></a><br><sub>&#64;Unesio-Severino · 37 followers</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">71</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/GraHms"><img src="https://avatars.githubusercontent.com/u/12021468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GraHms"><b>Ismael GraHms</b></a><br><sub>&#64;GraHms · 133 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">65</td>
 <td align="right">5</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/Unesio-Severino"><img src="https://avatars.githubusercontent.com/u/31408474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unesio-Severino"><b>Unesio Severino</b></a><br><sub>&#64;Unesio-Severino · 37 followers</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">71</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>

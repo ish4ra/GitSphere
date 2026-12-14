@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;399k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;399k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CN.json">JSON</a>
 
 </div>
 
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,176 followers</sub></td>
+<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,178 followers</sub></td>
 <td align="right"><b>7,264</b></td>
 <td align="right">5,462</td>
 <td align="right">1,301</td>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/cuiweixie"><img src="https://avatars.githubusercontent.com/u/1579517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuiweixie"><b>cui</b></a><br><sub>&#64;cuiweixie · 179 followers</sub></td>
+<td><a href="https://github.com/cuiweixie"><img src="https://avatars.githubusercontent.com/u/1579517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuiweixie"><b>cui</b></a><br><sub>&#64;cuiweixie · 178 followers</sub></td>
 <td align="right"><b>1,696</b></td>
 <td align="right">566</td>
 <td align="right">979</td>
@@ -377,6 +377,15 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/leoembeddeder"><img src="https://avatars.githubusercontent.com/u/150878188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leoembeddeder"><b>sensory</b></a><br><sub>&#64;leoembeddeder · 154 followers</sub></td>
+<td align="right"><b>1,220</b></td>
+<td align="right">28</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">1,086</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/lemonhall"><img src="https://avatars.githubusercontent.com/u/637919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemonhall"><b>lemonhall</b></a><br><sub>&#64;lemonhall · 154 followers</sub></td>
 <td align="right"><b>1,152</b></td>
 <td align="right">1,048</td>
@@ -385,22 +394,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/martinadamsdev"><img src="https://avatars.githubusercontent.com/u/51536312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinadamsdev"><b>martinadamsdev</b></a><br><sub>&#64;martinadamsdev · 257 followers</sub></td>
 <td align="right"><b>1,141</b></td>
 <td align="right">1,112</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">23</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/leoembeddeder"><img src="https://avatars.githubusercontent.com/u/150878188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leoembeddeder"><b>sensory</b></a><br><sub>&#64;leoembeddeder · 152 followers</sub></td>
-<td align="right"><b>1,134</b></td>
-<td align="right">16</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">1,015</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/HudsonShi"><img src="https://avatars.githubusercontent.com/u/7246189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HudsonShi"><b>HudsonShi</b></a><br><sub>&#64;HudsonShi · 191 followers</sub></td>
+<td><a href="https://github.com/HudsonShi"><img src="https://avatars.githubusercontent.com/u/7246189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HudsonShi"><b>HudsonShi</b></a><br><sub>&#64;HudsonShi · 190 followers</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">52</td>
 <td align="right">0</td>
@@ -952,10 +952,10 @@
 | 116 | [bingoohuang](https://github.com/bingoohuang) <sub>&#64;bingoohuang</sub> | **42** | 18 | 12 | 0 | 3 |
 | 117 | [msnh2012](https://github.com/msnh2012) <sub>&#64;msnh2012</sub> | **41** | 0 | 0 | 0 | 2 |
 | 118 | [Zero](https://github.com/BytesZero) <sub>&#64;BytesZero</sub> | **40** | 33 | 0 | 0 | 1 |
-| 119 | [bbw7561135](https://github.com/bbw7561135) <sub>&#64;bbw7561135</sub> | **39** | 0 | 0 | 0 | 0 |
-| 120 | [MaxMax2016](https://github.com/MaxMax2016) <sub>&#64;MaxMax2016</sub> | **37** | 1 | 0 | 0 | 0 |
-| 121 | [xiaoyulong](https://github.com/PeterXiao) <sub>&#64;PeterXiao</sub> | **35** | 0 | 0 | 0 | 0 |
-| 122 | [稻草人(scarecrow)](https://github.com/satt-hri) <sub>&#64;satt-hri</sub> | **33** | 4 | 13 | 0 | 14 |
+| 119 | [bbw7561135](https://github.com/bbw7561135) <sub>&#64;bbw7561135</sub> | **36** | 0 | 0 | 0 | 0 |
+| 120 | [xiaoyulong](https://github.com/PeterXiao) <sub>&#64;PeterXiao</sub> | **35** | 0 | 0 | 0 | 0 |
+| 121 | [稻草人(scarecrow)](https://github.com/satt-hri) <sub>&#64;satt-hri</sub> | **33** | 4 | 13 | 0 | 14 |
+| 122 | [MaxMax2016](https://github.com/MaxMax2016) <sub>&#64;MaxMax2016</sub> | **33** | 0 | 0 | 0 | 0 |
 | 123 | [Call Me Maybe](https://github.com/liushuchun) <sub>&#64;liushuchun</sub> | **30** | 13 | 0 | 0 | 0 |
 | 124 | [Weixun Wang](https://github.com/wwxFromTju) <sub>&#64;wwxFromTju</sub> | **26** | 8 | 0 | 0 | 0 |
 | 125 | [daodaoliang](https://github.com/daodaoliang) <sub>&#64;daodaoliang</sub> | **25** | 5 | 0 | 0 | 0 |
@@ -1037,7 +1037,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [yetone](https://github.com/yetone) <sub>&#64;yetone</sub> | **2,316** | #3 |
-| 🥈 | [sensory](https://github.com/leoembeddeder) <sub>&#64;leoembeddeder</sub> | **1,015** | #42 |
+| 🥈 | [sensory](https://github.com/leoembeddeder) <sub>&#64;leoembeddeder</sub> | **1,086** | #40 |
 | 🥉 | [PerryLink](https://github.com/PerryLink) <sub>&#64;PerryLink</sub> | **969** | #2 |
 | 4 | [2233admin](https://github.com/2233admin) <sub>&#64;2233admin</sub> | **900** | #9 |
 | 5 | [luo jiyin](https://github.com/luojiyin1987) <sub>&#64;luojiyin1987</sub> | **798** | #8 |

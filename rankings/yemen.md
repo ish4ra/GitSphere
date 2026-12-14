@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/YE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/YE.json">JSON</a>
 
 </div>
 
@@ -598,129 +598,129 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/Alqudimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alqudimi/Telegram-bot-Techno"><b>Alqudimi/Telegram-bot-Techno</b></a><br><sub>تيكنو: بوت تيليجرام متقدم ومتكامل لإدارة المجموعات بذكاء اصطناعي — حماية، إدارة، وتفاعل ذكي في بوت واحد.</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/omaralalwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omaralalwi/php-py"><b>omaralalwi/php-py</b></a><br><sub>Interact with python in PHP applications</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/omaralalwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omaralalwi/laravel-trash-cleaner"><b>omaralalwi/laravel-trash-cleaner</b></a><br><sub>clean logs and debug files for debugging packages (clockwork, laravel telescope and more), and free up space .</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/w3ntao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w3ntao/q-bird"><b>w3ntao/q-bird</b></a><br><sub>Flappy Bird with Q-learning</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/waheeb71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waheeb71/WiFi-Hacking-Tool"><b>waheeb71/WiFi-Hacking-Tool</b></a><br><sub>WiFi Hacking Tool is a powerful Python-based tool designed for ethical hacking, network analysis, and Wi-Fi penetration…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/HamzaBlala49.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HamzaBlala49/react-compat-check"><b>HamzaBlala49/react-compat-check</b></a><br><sub>A CLI tool to analyze React project dependencies and determine compatibility with a target React version.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/arelazazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arelazazi/Telegrambot-Youtube-Video-Downlaoder"><b>arelazazi/Telegrambot-Youtube-Video-Downlaoder</b></a><br><sub>Telegram Bot to Downlaod Youtube video with all resolutions</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/abrahim7112.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abrahim7112/hackers_CVE_2023_poc"><b>abrahim7112/hackers&#95;CVE&#95;2023&#95;poc</b></a><br><sub>The largest hacking program with new tools CVE-2023-PoC for the year 2023 It contains all the attack and exploitation t…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/al-saloul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/al-saloul/msegat-laravel"><b>al-saloul/msegat-laravel</b></a><br><sub>This is a Laravel package for Msegat. Its goal is to remove the complexity</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
+<td><img src="https://github.com/Alqudimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alqudimi/car-price-prediction"><b>Alqudimi/car-price-prediction</b></a><br><sub>A machine-learning project for predicting used car prices in Saudi Arabia: data cleaning, feature engineering, and mode…</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">1</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/Alqudimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alqudimi/OmniCoreDB"><b>Alqudimi/OmniCoreDB</b></a><br><sub>Omni Core DB Manager v2.2.3: a universal database management interface — connect, browse, and administer multiple datab…</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/Alqudimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alqudimi/ZyraCrypt"><b>Alqudimi/ZyraCrypt</b></a><br><sub>ZyraCrypt: enterprise-grade cryptography made simple — a Python library (PyPI) with a friendly API for encryption, hash…</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/Alqudimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alqudimi/command-line-basics"><b>Alqudimi/command-line-basics</b></a><br><sub>Command Line Basics consolidates the most essential commands for Linux, Windows CMD, and PowerShell in one place — stru…</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/Salimer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Salimer/RLCS-event-landing-page"><b>Salimer/RLCS-event-landing-page</b></a><br><sub>RLCS landing page is a project to market, sell tickets and more about a hypotetical event of Rocket League. The feature…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">97</td>
 <td><img src="https://github.com/aymanalqadhi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aymanalqadhi/tikpp"><b>aymanalqadhi/tikpp</b></a><br><sub>An asynchronous MikroTik RouterOS API C++17 library</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">98</td>
 <td><img src="https://github.com/hishamco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hishamco/jsLogger"><b>hishamco/jsLogger</b></a><br><sub>Integrate JavaScript Logging with ASP.NET Core Logging APIs</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">5</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">99</td>
 <td><img src="https://github.com/mrpythonfpi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrpythonfpi/Red-Team-X"><b>mrpythonfpi/Red-Team-X</b></a><br><sub>أداة ذكية لتخمين بطاقات الدخول في شبكات Mikrotik Hotspot، مع تجاوز أنظمة الحماية مثل الحظر بعد عدد معين من المحاولات.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">100</td>
 <td><img src="https://github.com/najm-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/najm-x/Todo-flutter"><b>najm-x/Todo-flutter</b></a><br><sub>flutter todo app new desing with local database</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">3</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/yousef-aman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yousef-aman/filament-modal-repeater"><b>yousef-aman/filament-modal-repeater</b></a><br><sub>Filament repeater that shows items in a compact table and edits each one in a modal. For Filament v4 and v5.</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">3</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/YemenOpenSource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YemenOpenSource/filament-excel"><b>YemenOpenSource/filament-excel</b></a><br><sub>The easiest way to work with &quot;Excel&quot;</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">2</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/anastalal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anastalal/Payment-Gateways-Saudi-Arabia-Arab-World"><b>anastalal/Payment-Gateways-Saudi-Arabia-Arab-World</b></a><br><sub>A curated list of payment gateways in Saudi Arabia and the Arab world, featuring top providers with descriptions, links…</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Husam-Almiyah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Husam-Almiyah/Zatca-wordpress-plugin"><b>Husam-Almiyah/Zatca-wordpress-plugin</b></a><br><sub>A comprehensive WordPress plugin that enables Saudi Arabian businesses to comply with ZATCA (Zakat, Tax and Customs Aut…</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">8</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/aymanalhattami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aymanalhattami/filament-date-scopes-filter"><b>aymanalhattami/filament-date-scopes-filter</b></a><br><sub>Provide a filter by seconds, minutes, hours, days, weeks, months, quarter, years, decades and millenniums for table.</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">7</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -728,29 +728,30 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by PHP (26 repositories)</summary>
+<summary><b>20 languages</b> — led by Python (23 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| PHP | 26 | ████████ | 1.4k | #2 <a href="https://github.com/aymanalhattami/filament-page-with-sidebar">aymanalhattami/filament-page-with-sideb…</a> |
-| Python | 21 | ██████▌ | 815 | #11 <a href="https://github.com/YemenOpenSource/Yemen-info">YemenOpenSource/Yemen-info</a> |
-| JavaScript | 9 | ██▊ | 451 | #3 <a href="https://github.com/malzariey/filament-daterangepicker-filter">malzariey/filament-daterangepicker-filt…</a> |
-| No language detected | 8 | ██▌ | 345 | #7 <a href="https://github.com/O2sa/CCNA-Labs">O2sa/CCNA-Labs</a> |
-| C# | 7 | ██▏ | 292 | #6 <a href="https://github.com/hishamco/My.Extensions.Localization.Json">hishamco/My.Extensions.Localization.Json</a> |
-| Dart | 6 | █▉ | 224 | #18 <a href="https://github.com/PSHTeam/masterkey_core">PSHTeam/masterkey&#95;core</a> |
-| HTML | 4 | █▎ | 141 | #21 <a href="https://github.com/mbahomaid/freecodecamp-labs">mbahomaid/freecodecamp-labs</a> |
-| TypeScript | 4 | █▎ | 130 | #36 <a href="https://github.com/O2sa/DevImpact">O2sa/DevImpact</a> |
-| Kotlin | 2 | ▋ | 187 | #8 <a href="https://github.com/arduia/ProExpense">arduia/ProExpense</a> |
-| Blade | 2 | ▋ | 89 | #23 <a href="https://github.com/YemenOpenSource/blade-realtime-input">YemenOpenSource/blade-realtime-input</a> |
-| CSS | 2 | ▋ | 52 | #52 <a href="https://github.com/Al-shwaib/OSENT-Search">Al-shwaib/OSENT-Search</a> |
-| C++ | 2 | ▋ | 50 | #57 <a href="https://github.com/tareq-alomari/ArabicCompiler">tareq-alomari/ArabicCompiler</a> |
-| QML | 1 | ▎ | 786 | #1 <a href="https://github.com/AhmedSaadi0/NibrasShell">AhmedSaadi0/NibrasShell</a> |
-| Vue | 1 | ▎ | 141 | #5 <a href="https://github.com/hetari/portfolio">hetari/portfolio</a> |
-| Lua | 1 | ▎ | 49 | #27 <a href="https://github.com/AhmedSaadi0/MyAwesomeConfig">AhmedSaadi0/MyAwesomeConfig</a> |
-| Shell | 1 | ▎ | 39 | #40 <a href="https://github.com/hnjm/WhatsApp-Noob-Hackers-Help">hnjm/WhatsApp-Noob-Hackers-Help</a> |
-| Java | 1 | ▎ | 30 | #58 <a href="https://github.com/k-j-alarashi/OOP">k-j-alarashi/OOP</a> |
-| Cuda | 1 | ▎ | 23 | #76 <a href="https://github.com/w3ntao/pbrt-minus">w3ntao/pbrt-minus</a> |
-| RouterOS Script | 1 | ▎ | 22 | #80 <a href="https://github.com/osamahfarhan/mikrotik">osamahfarhan/mikrotik</a> |
+| Python | 23 | ████████ | 856 | #11 <a href="https://github.com/YemenOpenSource/Yemen-info">YemenOpenSource/Yemen-info</a> |
+| PHP | 22 | ███████▋ | 1.3k | #2 <a href="https://github.com/aymanalhattami/filament-page-with-sidebar">aymanalhattami/filament-page-with-sideb…</a> |
+| JavaScript | 9 | ███▏ | 451 | #3 <a href="https://github.com/malzariey/filament-daterangepicker-filter">malzariey/filament-daterangepicker-filt…</a> |
+| No language detected | 7 | ██▍ | 326 | #7 <a href="https://github.com/O2sa/CCNA-Labs">O2sa/CCNA-Labs</a> |
+| C# | 7 | ██▍ | 292 | #6 <a href="https://github.com/hishamco/My.Extensions.Localization.Json">hishamco/My.Extensions.Localization.Json</a> |
+| Dart | 6 | ██▏ | 224 | #18 <a href="https://github.com/PSHTeam/masterkey_core">PSHTeam/masterkey&#95;core</a> |
+| HTML | 5 | █▊ | 161 | #21 <a href="https://github.com/mbahomaid/freecodecamp-labs">mbahomaid/freecodecamp-labs</a> |
+| TypeScript | 5 | █▊ | 150 | #36 <a href="https://github.com/O2sa/DevImpact">O2sa/DevImpact</a> |
+| Kotlin | 2 | ▊ | 187 | #8 <a href="https://github.com/arduia/ProExpense">arduia/ProExpense</a> |
+| Blade | 2 | ▊ | 89 | #23 <a href="https://github.com/YemenOpenSource/blade-realtime-input">YemenOpenSource/blade-realtime-input</a> |
+| CSS | 2 | ▊ | 52 | #52 <a href="https://github.com/Al-shwaib/OSENT-Search">Al-shwaib/OSENT-Search</a> |
+| C++ | 2 | ▊ | 50 | #57 <a href="https://github.com/tareq-alomari/ArabicCompiler">tareq-alomari/ArabicCompiler</a> |
+| QML | 1 | ▍ | 786 | #1 <a href="https://github.com/AhmedSaadi0/NibrasShell">AhmedSaadi0/NibrasShell</a> |
+| Vue | 1 | ▍ | 141 | #5 <a href="https://github.com/hetari/portfolio">hetari/portfolio</a> |
+| Lua | 1 | ▍ | 49 | #27 <a href="https://github.com/AhmedSaadi0/MyAwesomeConfig">AhmedSaadi0/MyAwesomeConfig</a> |
+| Shell | 1 | ▍ | 39 | #40 <a href="https://github.com/hnjm/WhatsApp-Noob-Hackers-Help">hnjm/WhatsApp-Noob-Hackers-Help</a> |
+| Java | 1 | ▍ | 30 | #58 <a href="https://github.com/k-j-alarashi/OOP">k-j-alarashi/OOP</a> |
+| Cuda | 1 | ▍ | 23 | #76 <a href="https://github.com/w3ntao/pbrt-minus">w3ntao/pbrt-minus</a> |
+| RouterOS Script | 1 | ▍ | 22 | #80 <a href="https://github.com/osamahfarhan/mikrotik">osamahfarhan/mikrotik</a> |
+| Jupyter Notebook | 1 | ▍ | 20 | #92 <a href="https://github.com/Alqudimi/car-price-prediction">Alqudimi/car-price-prediction</a> |
 
 </details>
 
@@ -759,8 +760,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 18 stars; 150 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

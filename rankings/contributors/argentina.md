@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;140k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;142k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AR.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>28 Nov 2025</b> to <b>28 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ulises-jeremias"><img src="https://avatars.githubusercontent.com/u/17727170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulises-jeremias"><b>Ulises Jeremias</b></a><br><sub>&#64;ulises-jeremias · 227 followers</sub></td>
-<td align="right"><b>21,978</b></td>
-<td align="right">11,389</td>
-<td align="right">7,329</td>
-<td align="right">177</td>
-<td align="right">3,034</td>
+<td align="right"><b>23,908</b></td>
+<td align="right">12,371</td>
+<td align="right">7,881</td>
+<td align="right">419</td>
+<td align="right">3,172</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/sammwyy"><img src="https://avatars.githubusercontent.com/u/44925968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammwyy"><b>Sammwy</b></a><br><sub>&#64;sammwyy · 2,748 followers</sub></td>
+<td><a href="https://github.com/sammwyy"><img src="https://avatars.githubusercontent.com/u/44925968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammwyy"><b>Sammwy</b></a><br><sub>&#64;sammwyy · 2,749 followers</sub></td>
 <td align="right"><b>4,219</b></td>
 <td align="right">3,875</td>
 <td align="right">265</td>
@@ -494,7 +494,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/RadamantiumX"><img src="https://avatars.githubusercontent.com/u/82120092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RadamantiumX"><b>Eduardo Omar Arede</b></a><br><sub>&#64;RadamantiumX · 173 followers</sub></td>
+<td><a href="https://github.com/RadamantiumX"><img src="https://avatars.githubusercontent.com/u/82120092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RadamantiumX"><b>Eduardo Omar Arede</b></a><br><sub>&#64;RadamantiumX · 175 followers</sub></td>
 <td align="right"><b>485</b></td>
 <td align="right">455</td>
 <td align="right">1</td>
@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/G4sp4rCS"><img src="https://avatars.githubusercontent.com/u/52015401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/G4sp4rCS"><b>Gaspar</b></a><br><sub>&#64;G4sp4rCS · 185 followers</sub></td>
+<td><a href="https://github.com/G4sp4rCS"><img src="https://avatars.githubusercontent.com/u/52015401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/G4sp4rCS"><b>Gaspar</b></a><br><sub>&#64;G4sp4rCS · 186 followers</sub></td>
 <td align="right"><b>463</b></td>
 <td align="right">446</td>
 <td align="right">1</td>
@@ -665,21 +665,21 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/pangolp"><img src="https://avatars.githubusercontent.com/u/2810187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pangolp"><b>Walter Pagani</b></a><br><sub>&#64;pangolp · 102 followers</sub></td>
+<td align="right"><b>321</b></td>
+<td align="right">232</td>
+<td align="right">78</td>
+<td align="right">4</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/nicopace"><img src="https://avatars.githubusercontent.com/u/1136597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicopace"><b>Nicolás Pace</b></a><br><sub>&#64;nicopace · 127 followers</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">85</td>
 <td align="right">26</td>
 <td align="right">61</td>
 <td align="right">120</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/pangolp"><img src="https://avatars.githubusercontent.com/u/2810187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pangolp"><b>Walter Pagani</b></a><br><sub>&#64;pangolp · 102 followers</sub></td>
-<td align="right"><b>312</b></td>
-<td align="right">230</td>
-<td align="right">71</td>
-<td align="right">4</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/goncy"><img src="https://avatars.githubusercontent.com/u/6494462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goncy"><b>Gonzalo Pozzo</b></a><br><sub>&#64;goncy · 5,123 followers</sub></td>
+<td><a href="https://github.com/goncy"><img src="https://avatars.githubusercontent.com/u/6494462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goncy"><b>Gonzalo Pozzo</b></a><br><sub>&#64;goncy · 5,124 followers</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">194</td>
 <td align="right">34</td>
@@ -976,8 +976,8 @@
 | 140 | [Jоsé P. Alоnza](https://github.com/palonza) <sub>&#64;palonza</sub> | **23** | 16 | 0 | 0 | 1 |
 | 141 | [Mauro Vera](https://github.com/Mauro069) <sub>&#64;Mauro069</sub> | **22** | 15 | 0 | 0 | 0 |
 | 142 | [Marcelo Perretta](https://github.com/bubudrc) <sub>&#64;bubudrc</sub> | **21** | 1 | 0 | 0 | 1 |
-| 143 | [Rodolfo](https://github.com/rodoviario) <sub>&#64;rodoviario</sub> | **20** | 4 | 2 | 0 | 2 |
-| 144 | [JoseAlz](https://github.com/JoseAlz) <sub>&#64;JoseAlz</sub> | **19** | 10 | 0 | 0 | 0 |
+| 143 | [JoseAlz](https://github.com/JoseAlz) <sub>&#64;JoseAlz</sub> | **19** | 10 | 0 | 0 | 0 |
+| 144 | [Rodolfo](https://github.com/rodoviario) <sub>&#64;rodoviario</sub> | **19** | 4 | 2 | 0 | 2 |
 | 145 | [Nicolás Bevacqua](https://github.com/bevacqua) <sub>&#64;bevacqua</sub> | **19** | 3 | 15 | 0 | 0 |
 | 146 | [SeHoon Park](https://github.com/Tolchi) <sub>&#64;Tolchi</sub> | **18** | 15 | 0 | 0 | 0 |
 | 147 | [&#91;FacuFalcone&#93;](https://github.com/caidevOficial) <sub>&#64;caidevOficial</sub> | **17** | 8 | 2 | 0 | 1 |
@@ -1017,7 +1017,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ulises Jeremias](https://github.com/ulises-jeremias) <sub>&#64;ulises-jeremias</sub> | **7,329** | #1 |
+| 🥇 | [Ulises Jeremias](https://github.com/ulises-jeremias) <sub>&#64;ulises-jeremias</sub> | **7,881** | #1 |
 | 🥈 | [Darío Kondratiuk](https://github.com/kblok) <sub>&#64;kblok</sub> | **3,493** | #2 |
 | 🥉 | [Germán Aliprandi](https://github.com/galiprandi) <sub>&#64;galiprandi</sub> | **1,624** | #4 |
 | 4 | [Franco Arza](https://github.com/arzafran) <sub>&#64;arzafran</sub> | **1,268** | #5 |
@@ -1037,10 +1037,10 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Ary Borenszweig](https://github.com/asterite) <sub>&#64;asterite</sub> | **488** | #21 |
 | 🥈 | [Santiago Palladino](https://github.com/spalladino) <sub>&#64;spalladino</sub> | **457** | #10 |
-| 🥉 | [Lucas Ontivero](https://github.com/lontivero) <sub>&#64;lontivero</sub> | **390** | #33 |
-| 4 | [Damián Suárez](https://github.com/retrofox) <sub>&#64;retrofox</sub> | **185** | #13 |
-| 5 | [Marcos Nils](https://github.com/marcosnils) <sub>&#64;marcosnils</sub> | **178** | #42 |
-| 6 | [Ulises Jeremias](https://github.com/ulises-jeremias) <sub>&#64;ulises-jeremias</sub> | **177** | #1 |
+| 🥉 | [Ulises Jeremias](https://github.com/ulises-jeremias) <sub>&#64;ulises-jeremias</sub> | **419** | #1 |
+| 4 | [Lucas Ontivero](https://github.com/lontivero) <sub>&#64;lontivero</sub> | **390** | #33 |
+| 5 | [Damián Suárez](https://github.com/retrofox) <sub>&#64;retrofox</sub> | **185** | #13 |
+| 6 | [Marcos Nils](https://github.com/marcosnils) <sub>&#64;marcosnils</sub> | **178** | #42 |
 | 7 | [Leandro López](https://github.com/inkel) <sub>&#64;inkel</sub> | **159** | #64 |
 | 8 | [Yanina Bellini Saibene](https://github.com/yabellini) <sub>&#64;yabellini</sub> | **156** | #20 |
 | 9 | [Emilio López](https://github.com/elopez) <sub>&#64;elopez</sub> | **151** | #47 |
@@ -1053,7 +1053,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ulises Jeremias](https://github.com/ulises-jeremias) <sub>&#64;ulises-jeremias</sub> | **3,034** | #1 |
+| 🥇 | [Ulises Jeremias](https://github.com/ulises-jeremias) <sub>&#64;ulises-jeremias</sub> | **3,172** | #1 |
 | 🥈 | [Darío Kondratiuk](https://github.com/kblok) <sub>&#64;kblok</sub> | **2,968** | #2 |
 | 🥉 | [Martín Gaitán](https://github.com/mgaitan) <sub>&#64;mgaitan</sub> | **709** | #9 |
 | 4 | [Franco Arza](https://github.com/arzafran) <sub>&#64;arzafran</sub> | **323** | #5 |
@@ -1062,7 +1062,7 @@
 | 7 | [Jonathan](https://github.com/jd-apprentice) <sub>&#64;jd-apprentice</sub> | **173** | #25 |
 | 8 | [Juan Torchia](https://github.com/JuanTorchia) <sub>&#64;JuanTorchia</sub> | **145** | #19 |
 | 9 | [Lucas Videla](https://github.com/lucasvidela94) <sub>&#64;lucasvidela94</sub> | **142** | #30 |
-| 10 | [Nicolás Pace](https://github.com/nicopace) <sub>&#64;nicopace</sub> | **120** | #72 |
+| 10 | [Nicolás Pace](https://github.com/nicopace) <sub>&#64;nicopace</sub> | **120** | #73 |
 
 </details>
 

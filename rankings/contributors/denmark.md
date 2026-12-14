@@ -423,8 +423,8 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/cederdorff"><img src="https://avatars.githubusercontent.com/u/6738394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cederdorff"><b>RACE - Rasmus Cederdorff</b></a><br><sub>&#64;cederdorff · 101 followers</sub></td>
-<td align="right"><b>1,594</b></td>
-<td align="right">1,544</td>
+<td align="right"><b>1,609</b></td>
+<td align="right">1,561</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -539,7 +539,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/0xdanieltran"><img src="https://avatars.githubusercontent.com/u/89995315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xdanieltran"><b>Daniel Tran</b></a><br><sub>&#64;0xdanieltran · 180 followers</sub></td>
+<td><a href="https://github.com/0xdanieltran"><img src="https://avatars.githubusercontent.com/u/89995315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xdanieltran"><b>Daniel Tran</b></a><br><sub>&#64;0xdanieltran · 181 followers</sub></td>
 <td align="right"><b>1,160</b></td>
 <td align="right">1,129</td>
 <td align="right">6</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/nietras"><img src="https://avatars.githubusercontent.com/u/10798831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nietras"><b>nietras</b></a><br><sub>&#64;nietras · 177 followers</sub></td>
+<td><a href="https://github.com/nietras"><img src="https://avatars.githubusercontent.com/u/10798831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nietras"><b>nietras</b></a><br><sub>&#64;nietras · 178 followers</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">184</td>
 <td align="right">142</td>
@@ -937,7 +937,7 @@
 | 101 | [Rasmus Porsager](https://github.com/porsager) <sub>&#64;porsager</sub> | **229** | 176 | 0 | 0 | 1 |
 | 102 | [Brian Olsen](https://github.com/griff) <sub>&#64;griff</sub> | **222** | 216 | 1 | 0 | 1 |
 | 103 | [Anders Rune Jensen](https://github.com/arj03) <sub>&#64;arj03</sub> | **214** | 168 | 39 | 1 | 0 |
-| 104 | [Cumhur Erkut](https://github.com/cerkut) <sub>&#64;cerkut</sub> | **208** | 182 | 11 | 1 | 4 |
+| 104 | [Cumhur Erkut](https://github.com/cerkut) <sub>&#64;cerkut</sub> | **212** | 187 | 13 | 0 | 3 |
 | 105 | [Kristian Øllegaard](https://github.com/KristianOellegaard) <sub>&#64;KristianOellegaard</sub> | **205** | 99 | 104 | 0 | 0 |
 | 106 | [Thomas Mailund](https://github.com/mailund) <sub>&#64;mailund</sub> | **200** | 137 | 24 | 0 | 37 |
 | 107 | [Murat Kilic](https://github.com/muratkilic1978) <sub>&#64;muratkilic1978</sub> | **197** | 115 | 0 | 0 | 0 |
@@ -946,7 +946,7 @@
 | 110 | [Rasmus Schultz](https://github.com/mindplay-dk) <sub>&#64;mindplay-dk</sub> | **180** | 6 | 11 | 2 | 134 |
 | 111 | [Christian Winther](https://github.com/jippi) <sub>&#64;jippi</sub> | **170** | 102 | 20 | 4 | 37 |
 | 112 | [Kenneth Rohde Christiansen](https://github.com/kenchris) <sub>&#64;kenchris</sub> | **169** | 100 | 37 | 10 | 12 |
-| 113 | [Daniel Schierbeck](https://github.com/dasch) <sub>&#64;dasch</sub> | **164** | 125 | 24 | 9 | 2 |
+| 113 | [Daniel Schierbeck](https://github.com/dasch) <sub>&#64;dasch</sub> | **159** | 122 | 24 | 7 | 2 |
 | 114 | [Martin Høst Normark](https://github.com/martinnormark) <sub>&#64;martinnormark</sub> | **153** | 113 | 12 | 1 | 17 |
 | 115 | [Alicia Boya García](https://github.com/ntrrgc) <sub>&#64;ntrrgc</sub> | **153** | 69 | 43 | 32 | 4 |
 | 116 | [Anders Kristian Børjesson](https://github.com/andersbor) <sub>&#64;andersbor</sub> | **139** | 105 | 3 | 0 | 2 |
@@ -1073,7 +1073,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 183 of 1,365 discovered developers (1,182 awaiting measurement).
+- **Measured:** 183 of 1,468 discovered developers (1,285 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

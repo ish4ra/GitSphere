@@ -5,7 +5,7 @@
 "country": {"code":"GQ","name":"Equatorial Guinea","slug":"equatorial-guinea"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":88,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":29,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":88,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":47,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCPD0Sg","login":"gracycode","name":"Chidimma Grace","url":"https://github.com/gracycode","avatarUrl":"https://avatars.githubusercontent.com/u/150008906?s=80&v=4","followers":55,"publicRepos":10,"location":"Malabo, Equatorial Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"U_kgDOBZpuew","login":"Owono2001","name":"Pedro Fabian Owono","url":"https://github.com/Owono2001","avatarUrl":"https://avatars.githubusercontent.com/u/94006907?s=80&v=4","followers":30,"publicRepos":25,"location":"Malabo, Equatorial Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"},
@@ -96,8 +96,8 @@
   {"rank":87,"id":"U_kgDOBlq8nQ","login":"Sima899","name":"Anacleto Sima","url":"https://github.com/Sima899","avatarUrl":"https://avatars.githubusercontent.com/u/106609821?s=80&v=4","followers":0,"publicRepos":0,"location":"Malabo/ Guinea Ecuatorial","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":88,"id":"U_kgDOFP5yCg","login":"yohnsue","name":"YoH-LaTHe","url":"https://github.com/yohnsue","avatarUrl":"https://avatars.githubusercontent.com/u/352219658?s=80&v=4","followers":0,"publicRepos":0,"location":"Guinea Ecuatorial","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "858e66270f51c501",
-"updatedAt": "2026-12-14T00:27:15.221Z",
+"contentHash": "77b48988a70988d1",
+"updatedAt": "2026-12-14T04:04:14.373Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-14T00:27:15.221Z"
+"generatedAt": "2026-12-14T04:04:14.373Z"
 }

@@ -432,8 +432,8 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/frayosorio"><img src="https://avatars.githubusercontent.com/u/67879242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frayosorio"><b>Fray Leon Osorio Rivera</b></a><br><sub>&#64;frayosorio · 103 followers</sub></td>
-<td align="right"><b>382</b></td>
-<td align="right">303</td>
+<td align="right"><b>377</b></td>
+<td align="right">298</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -503,20 +503,20 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/mauricio-hub"><img src="https://avatars.githubusercontent.com/u/72770038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauricio-hub"><b>Mauricio González</b></a><br><sub>&#64;mauricio-hub · 121 followers</sub></td>
-<td align="right"><b>299</b></td>
-<td align="right">262</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/DiegoRBaquero"><img src="https://avatars.githubusercontent.com/u/2006839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiegoRBaquero"><b>Diego Rodríguez Baquero</b></a><br><sub>&#64;DiegoRBaquero · 518 followers</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">56</td>
 <td align="right">10</td>
 <td align="right">223</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/mauricio-hub"><img src="https://avatars.githubusercontent.com/u/72770038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauricio-hub"><b>Mauricio González</b></a><br><sub>&#64;mauricio-hub · 118 followers</sub></td>
+<td align="right"><b>288</b></td>
+<td align="right">253</td>
+<td align="right">2</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -836,7 +836,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/mayrascript"><img src="https://avatars.githubusercontent.com/u/15218336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayrascript"><b>Mayra Alejandra Rodriguez Maldonado</b></a><br><sub>&#64;mayrascript · 178 followers</sub></td>
+<td><a href="https://github.com/mayrascript"><img src="https://avatars.githubusercontent.com/u/15218336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayrascript"><b>Mayra Alejandra Rodriguez Maldonado</b></a><br><sub>&#64;mayrascript · 179 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">79</td>
 <td align="right">5</td>
@@ -1026,7 +1026,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Carlos Cordoba](https://github.com/ccordoba12) <sub>&#64;ccordoba12</sub> | **362** | #14 |
-| 🥈 | [Diego Rodríguez Baquero](https://github.com/DiegoRBaquero) <sub>&#64;DiegoRBaquero</sub> | **223** | #55 |
+| 🥈 | [Diego Rodríguez Baquero](https://github.com/DiegoRBaquero) <sub>&#64;DiegoRBaquero</sub> | **223** | #54 |
 | 🥉 | [Gonzalo Peña-Castellanos](https://github.com/goanpeca) <sub>&#64;goanpeca</sub> | **113** | #1 |
 | 4 | [KingDarBoja](https://github.com/KingDarBoja) <sub>&#64;KingDarBoja</sub> | **80** | #31 |
 | 5 | [Daniel Althviz Moré](https://github.com/dalthviz) <sub>&#64;dalthviz</sub> | **59** | #37 |
@@ -1060,7 +1060,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 184 of 1,300 discovered developers (1,116 awaiting measurement).
+- **Measured:** 184 of 1,327 discovered developers (1,143 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 119 in round 1.

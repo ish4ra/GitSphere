@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/Xfennec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xfennec/progress"><b>Xfennec/progress</b></a><br><sub>Linux tool to show progress for cp, mv, dd, ... (formerly known as cv)</sub></td>
-<td align="right"><b>8,856</b></td>
+<td align="right"><b>8,857</b></td>
 <td align="right">310</td>
 <td>C</td>
 </tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7,252 stars; 150 attributed candidates are tracked.
-- 103 multi-repository owners are queued for expansion.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

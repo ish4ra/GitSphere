@@ -683,15 +683,6 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/s17-git"><img src="https://avatars.githubusercontent.com/u/54843046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s17-git"><b>ghostG</b></a><br><sub>&#64;s17-git · 3 followers</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/mrrootc"><img src="https://avatars.githubusercontent.com/u/113844422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrrootc"><b>Abdoulaye Camara</b></a><br><sub>&#64;mrrootc · 21 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">10</td>
@@ -700,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Amadou-ly"><img src="https://avatars.githubusercontent.com/u/72695924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amadou-ly"><b>Amadou Tidiane Ly</b></a><br><sub>&#64;Amadou-ly · 1 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">8</td>
@@ -709,10 +700,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/mhadysydney"><img src="https://avatars.githubusercontent.com/u/34304353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhadysydney"><b>BugSolver</b></a><br><sub>&#64;mhadysydney · 7 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/s17-git"><img src="https://avatars.githubusercontent.com/u/54843046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s17-git"><b>ghostG</b></a><br><sub>&#64;s17-git · 3 followers</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1001,7 +1001,7 @@
 - **Measured:** 170 of 401 discovered developers (231 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 0 of 76 in round 2.
+- **Location discovery:** term 2 of 76 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

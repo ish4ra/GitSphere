@@ -746,18 +746,18 @@
 | 112 | [Cosmin Popovici](https://github.com/cossssmin) <sub>&#64;cossssmin</sub> | **192** | 54 | <sub>Bucharest, Romania</sub> |
 | 113 | [Alex Grozav](https://github.com/alexgrozav) <sub>&#64;alexgrozav</sub> | **190** | 30 | <sub>Timisoara, Romania</sub> |
 | 114 | [Marius Ungureanu](https://github.com/Therzok) <sub>&#64;Therzok</sub> | **189** | 181 | <sub>Bucharest, Romania</sub> |
-| 115 | [Bogdan Dinu](https://github.com/badu) <sub>&#64;badu</sub> | **188** | 68 | <sub>Brașov, Romania</sub> |
-| 116 | [Magda Miu](https://github.com/magdamiu) <sub>&#64;magdamiu</sub> | **188** | 44 | <sub>Bucharest, Romania</sub> |
-| 117 | [Bogdan Fometescu](https://github.com/BogdanMFometescu) <sub>&#64;BogdanMFometescu</sub> | **188** | 0 | <sub>Romania</sub> |
+| 115 | [Magda Miu](https://github.com/magdamiu) <sub>&#64;magdamiu</sub> | **188** | 44 | <sub>Bucharest, Romania</sub> |
+| 116 | [Bogdan Fometescu](https://github.com/BogdanMFometescu) <sub>&#64;BogdanMFometescu</sub> | **188** | 0 | <sub>Romania</sub> |
+| 117 | [Bogdan Dinu](https://github.com/badu) <sub>&#64;badu</sub> | **187** | 68 | <sub>Brașov, Romania</sub> |
 | 118 | [Marius Bancila](https://github.com/mariusbancila) <sub>&#64;mariusbancila</sub> | **184** | 20 | <sub>Romania</sub> |
-| 119 | [Adrian Iftode](https://github.com/adrianiftode) <sub>&#64;adrianiftode</sub> | **183** | 47 | <sub>Iași, Romania</sub> |
-| 120 | [Marius Nicolae](https://github.com/bytao7mao) <sub>&#64;bytao7mao</sub> | **183** | 47 | <sub>Bucharest</sub> |
-| 121 | [Mihaela Chiculita](https://github.com/MihaelaChicu) <sub>&#64;MihaelaChicu</sub> | **180** | 21 | <sub>Bucharest, Romania</sub> |
+| 119 | [Marius Nicolae](https://github.com/bytao7mao) <sub>&#64;bytao7mao</sub> | **182** | 47 | <sub>Bucharest</sub> |
+| 120 | [Adrian Iftode](https://github.com/adrianiftode) <sub>&#64;adrianiftode</sub> | **181** | 47 | <sub>Iași, Romania</sub> |
+| 121 | [Mihaela Chiculita](https://github.com/MihaelaChicu) <sub>&#64;MihaelaChicu</sub> | **180** | 22 | <sub>Bucharest, Romania</sub> |
 | 122 | [Theodora Cristea](https://github.com/Theodora-11) <sub>&#64;Theodora-11</sub> | **180** | 18 | <sub>Romania</sub> |
 | 123 | [Adrian Voicu](https://github.com/avenirer) <sub>&#64;avenirer</sub> | **179** | 58 | <sub>Romania</sub> |
-| 124 | [Raiber Cristian](https://github.com/cristianraiber) <sub>&#64;cristianraiber</sub> | **178** | 3 | <sub>Bucharest, Romania</sub> |
-| 125 | [Elian Doran](https://github.com/eliandoran) <sub>&#64;eliandoran</sub> | **177** | 73 | <sub>Sibiu, Romania</sub> |
-| 126 | [Simon Catalin](https://github.com/kTz1) <sub>&#64;kTz1</sub> | **175** | 72 | <sub>Romania</sub> |
+| 124 | [Elian Doran](https://github.com/eliandoran) <sub>&#64;eliandoran</sub> | **178** | 73 | <sub>Sibiu, Romania</sub> |
+| 125 | [Raiber Cristian](https://github.com/cristianraiber) <sub>&#64;cristianraiber</sub> | **178** | 3 | <sub>Bucharest, Romania</sub> |
+| 126 | [Simon Catalin](https://github.com/kTz1) <sub>&#64;kTz1</sub> | **176** | 72 | <sub>Romania</sub> |
 | 127 | [TIMIS ALIN](https://github.com/timisalin01) <sub>&#64;timisalin01</sub> | **174** | 10 | <sub>ROMANIA</sub> |
 | 128 | [AMIQ Consulting](https://github.com/amiq-consulting) <sub>&#64;amiq-consulting</sub> | **173** | 33 | <sub>Bucharest, Romania</sub> |
 | 129 | [Adrian Istrate](https://github.com/aistrate) <sub>&#64;aistrate</sub> | **171** | 39 | <sub>Romania</sub> |
@@ -1670,7 +1670,7 @@
 | Cluj-Napoca | 91 | ██▎ | #3 <a href="https://github.com/vladmihalcea">&#64;vladmihalcea</a> |
 | Timisoara | 41 | █ | #66 <a href="https://github.com/danpdc">&#64;danpdc</a> |
 | Iasi | 40 | █ | #13 <a href="https://github.com/RomulusMirauta">&#64;RomulusMirauta</a> |
-| Sibiu | 18 | ▌ | #125 <a href="https://github.com/eliandoran">&#64;eliandoran</a> |
+| Sibiu | 18 | ▌ | #124 <a href="https://github.com/eliandoran">&#64;eliandoran</a> |
 | Brasov | 13 | ▍ | #28 <a href="https://github.com/dangeabunea">&#64;dangeabunea</a> |
 | Timișoara | 10 | ▎ | #109 <a href="https://github.com/dragostis">&#64;dragostis</a> |
 | Cluj | 9 | ▎ | #75 <a href="https://github.com/danburzo">&#64;danburzo</a> |

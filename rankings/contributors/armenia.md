@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/vtereshkov"><img src="https://avatars.githubusercontent.com/u/52492460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtereshkov"><b>Vasiliy Tereshkov</b></a><br><sub>&#64;vtereshkov · 179 followers</sub></td>
+<td><a href="https://github.com/vtereshkov"><img src="https://avatars.githubusercontent.com/u/52492460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtereshkov"><b>Vasiliy Tereshkov</b></a><br><sub>&#64;vtereshkov · 178 followers</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">144</td>
 <td align="right">4</td>
@@ -593,7 +593,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/TrueMoein"><img src="https://avatars.githubusercontent.com/u/7044050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TrueMoein"><b>Moein Alizadeh</b></a><br><sub>&#64;TrueMoein · 182 followers</sub></td>
+<td><a href="https://github.com/TrueMoein"><img src="https://avatars.githubusercontent.com/u/7044050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TrueMoein"><b>Moein Alizadeh</b></a><br><sub>&#64;TrueMoein · 181 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">65</td>
 <td align="right">0</td>

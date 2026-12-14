@@ -5,7 +5,7 @@
 "country": {"code":"GR","name":"Greece","slug":"greece"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":698,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":95,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":149,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":698,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":149,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMTI1MDcwODY=","name":"30-seconds-of-code","nameWithOwner":"Chalarangelo/30-seconds-of-code","url":"https://github.com/Chalarangelo/30-seconds-of-code","description":"Coding articles to level up your development skills","stars":129733,"forks":12497,"primaryLanguage":"JavaScript","license":{"spdxId":"CC-BY-4.0"},"createdAt":"2017-11-29T17:35:03Z","pushedAt":"2026-12-05T17:49:28Z","archived":false,"owner":{"login":"Chalarangelo","name":"Angelos Chalaris","type":"User","url":"https://github.com/Chalarangelo","location":"Athens, Greece","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk1MDcwOTE1Mg==","name":"iris","nameWithOwner":"kataras/iris","url":"https://github.com/kataras/iris","description":"The fastest HTTP/2 Go Web Framework. New, modern and easy to learn. Fast development with Code you control. Unbeatable cost-performance ratio :rocket:","stars":25546,"forks":2426,"primaryLanguage":"Go","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2016-01-30T04:36:48Z","pushedAt":"2026-12-01T04:20:08Z","archived":false,"owner":{"login":"kataras","name":"Gerasimos (Makis) Maropoulos","type":"User","url":"https://github.com/kataras","location":"Greece/Athens","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk1NTU5NzM0NA==","name":"UE4-Cpp-Tutorials","nameWithOwner":"orfeasel/UE4-Cpp-Tutorials","url":"https://github.com/orfeasel/UE4-Cpp-Tutorials","description":"This repository contains all the code I've written in my website tutorials regarding the implementation of Game Systems inside UE4","stars":703,"forks":200,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2016-04-06T10:36:16Z","pushedAt":"2021-04-19T12:25:12Z","archived":false,"owner":{"login":"orfeasel","name":"Orfeas Eleftheriou","type":"User","url":"https://github.com/orfeasel","location":"Lesvos, Greece","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":100,"id":"R_kgDOQiU12g","name":"tunnl.gg","nameWithOwner":"klipitkas/tunnl.gg","url":"https://github.com/klipitkas/tunnl.gg","description":"A minimal SSH tunneling service. Expose your local apps to the internet with a single command.","stars":698,"forks":52,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2025-12-04T08:00:23Z","pushedAt":"2026-12-13T06:44:35Z","archived":false,"owner":{"login":"klipitkas","name":"Konstantinos Lypitkas","type":"User","url":"https://github.com/klipitkas","location":"Athens, Greece","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"}
 ],
-"contentHash": "4a7cd3df0655082b",
-"updatedAt": "2026-12-14T00:27:15.221Z",
+"contentHash": "2eba25f048a49ab5",
+"updatedAt": "2026-12-14T04:04:14.373Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-14T00:27:15.221Z"
+"generatedAt": "2026-12-14T04:04:14.373Z"
 }

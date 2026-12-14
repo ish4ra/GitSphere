@@ -283,23 +283,23 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/capwan"><img src="https://avatars.githubusercontent.com/u/56510976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/capwan"><b>Rahman Samadzada</b></a><br><sub>&#64;capwan</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">36</td>
+<td><sub>Baku,Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/Ali-GreenHeart"><img src="https://avatars.githubusercontent.com/u/56336368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-GreenHeart"><b>Alion-GreenHeart</b></a><br><sub>&#64;Ali-GreenHeart</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">91</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
-<td><a href="https://github.com/nadjafov05"><img src="https://avatars.githubusercontent.com/u/67289560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadjafov05"><b>Parviz Najafov</b></a><br><sub>&#64;nadjafov05</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">9</td>
-<td><sub>Baku,Azerbaijan</sub></td>
-</tr>
-<tr>
 <td align="right">40</td>
-<td><a href="https://github.com/capwan"><img src="https://avatars.githubusercontent.com/u/56510976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/capwan"><b>Rahman Samadzada</b></a><br><sub>&#64;capwan</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">36</td>
+<td><a href="https://github.com/nadjafov05"><img src="https://avatars.githubusercontent.com/u/67289560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadjafov05"><b>Parviz Najafov</b></a><br><sub>&#64;nadjafov05</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">9</td>
 <td><sub>Baku,Azerbaijan</sub></td>
 </tr>
 <tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/serkanalgur"><img src="https://avatars.githubusercontent.com/u/353690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serkanalgur"><b>Serkan Algur</b></a><br><sub>&#64;serkanalgur</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">57</td>
 <td><sub>Baku</sub></td>
 </tr>

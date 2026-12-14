@@ -152,21 +152,21 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/js2me"><img src="https://avatars.githubusercontent.com/u/16340911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/js2me"><b>Sergey S. Volkov</b></a><br><sub>&#64;js2me · 100 followers</sub></td>
+<td align="right"><b>2,342</b></td>
+<td align="right">2,196</td>
+<td align="right">92</td>
+<td align="right">9</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/webmakaka"><img src="https://avatars.githubusercontent.com/u/10372159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/webmakaka"><b>Marley</b></a><br><sub>&#64;webmakaka · 309 followers</sub></td>
 <td align="right"><b>2,164</b></td>
 <td align="right">2,098</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/js2me"><img src="https://avatars.githubusercontent.com/u/16340911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/js2me"><b>Sergey S. Volkov</b></a><br><sub>&#64;js2me · 101 followers</sub></td>
-<td align="right"><b>2,154</b></td>
-<td align="right">2,012</td>
-<td align="right">90</td>
-<td align="right">8</td>
-<td align="right">13</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -296,9 +296,9 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/gil9red"><img src="https://avatars.githubusercontent.com/u/6244078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gil9red"><b>Ilya Petrash</b></a><br><sub>&#64;gil9red · 172 followers</sub></td>
-<td align="right"><b>1,035</b></td>
-<td align="right">1,024</td>
+<td><a href="https://github.com/gil9red"><img src="https://avatars.githubusercontent.com/u/6244078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gil9red"><b>Ilya Petrash</b></a><br><sub>&#64;gil9red · 165 followers</sub></td>
+<td align="right"><b>1,019</b></td>
+<td align="right">1,008</td>
 <td align="right">1</td>
 <td align="right">5</td>
 <td align="right">2</td>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/reo7sp"><img src="https://avatars.githubusercontent.com/u/1623280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reo7sp"><b>Oleg Morozenkov</b></a><br><sub>&#64;reo7sp · 188 followers</sub></td>
+<td><a href="https://github.com/reo7sp"><img src="https://avatars.githubusercontent.com/u/1623280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reo7sp"><b>Oleg Morozenkov</b></a><br><sub>&#64;reo7sp · 187 followers</sub></td>
 <td align="right"><b>719</b></td>
 <td align="right">647</td>
 <td align="right">33</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/frenzzy"><img src="https://avatars.githubusercontent.com/u/640669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frenzzy"><b>Vladimir Kutepov</b></a><br><sub>&#64;frenzzy · 184 followers</sub></td>
+<td><a href="https://github.com/frenzzy"><img src="https://avatars.githubusercontent.com/u/640669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frenzzy"><b>Vladimir Kutepov</b></a><br><sub>&#64;frenzzy · 183 followers</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">43</td>
 <td align="right">42</td>
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/AlexGyver"><img src="https://avatars.githubusercontent.com/u/21090953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexGyver"><b>Alex</b></a><br><sub>&#64;AlexGyver · 3,803 followers</sub></td>
+<td><a href="https://github.com/AlexGyver"><img src="https://avatars.githubusercontent.com/u/21090953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexGyver"><b>Alex</b></a><br><sub>&#64;AlexGyver · 3,804 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">99</td>
 <td align="right">0</td>
@@ -947,8 +947,8 @@
 | 111 | [chayleaf](https://github.com/chayleaf) <sub>&#64;chayleaf</sub> | **31** | 27 | 1 | 0 | 1 |
 | 112 | [Vadim Kulibaba](https://github.com/recoilme) <sub>&#64;recoilme</sub> | **31** | 19 | 0 | 0 | 2 |
 | 113 | [Aleksander Milenkin](https://github.com/a-milenkin) <sub>&#64;a-milenkin</sub> | **29** | 20 | 1 | 0 | 0 |
-| 114 | [Valery Alikin](https://github.com/alikinvv) <sub>&#64;alikinvv</sub> | **27** | 26 | 0 | 0 | 0 |
-| 115 | [Vladimir Mikhailov](https://github.com/BeYkeRYkt) <sub>&#64;BeYkeRYkt</sub> | **26** | 25 | 1 | 0 | 0 |
+| 114 | [Vladimir Mikhailov](https://github.com/BeYkeRYkt) <sub>&#64;BeYkeRYkt</sub> | **27** | 26 | 1 | 0 | 0 |
+| 115 | [Valery Alikin](https://github.com/alikinvv) <sub>&#64;alikinvv</sub> | **27** | 26 | 0 | 0 | 0 |
 | 116 | [Konstantin Kornilov](https://github.com/kkorr) <sub>&#64;kkorr</sub> | **24** | 2 | 0 | 0 | 0 |
 | 117 | [Nicholas Freeman](https://github.com/nr-electronics) <sub>&#64;nr-electronics</sub> | **23** | 19 | 0 | 0 | 0 |
 | 118 | [Alexey Okhrimenko](https://github.com/obenjiro) <sub>&#64;obenjiro</sub> | **23** | 13 | 7 | 0 | 0 |
@@ -1034,7 +1034,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 1,430 discovered developers (1,273 awaiting measurement).
+- **Measured:** 157 of 1,431 discovered developers (1,274 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 200 in round 1.

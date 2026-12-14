@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/jose-bone"><img src="https://avatars.githubusercontent.com/u/79787418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jose-bone"><b>José Boné</b></a><br><sub>&#64;jose-bone</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">52</td>
-<td><sub>Quelimane, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/JefferMarcelino"><img src="https://avatars.githubusercontent.com/u/77571208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JefferMarcelino"><b>Jeffer Marcelino</b></a><br><sub>&#64;JefferMarcelino</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">100</td>
 <td><sub>Mozambique, Maputo</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/jose-bone"><img src="https://avatars.githubusercontent.com/u/79787418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jose-bone"><b>José Boné</b></a><br><sub>&#64;jose-bone</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">52</td>
+<td><sub>Quelimane, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1400,7 +1400,7 @@
 | Nampula | 7 | ▎ | #23 <a href="https://github.com/EMEDE2014">&#64;EMEDE2014</a> |
 | Maputo Mozambique | 7 | ▎ | #252 <a href="https://github.com/Denilson87">&#64;Denilson87</a> |
 | Mozambique-Maputo | 6 | ▎ | #256 <a href="https://github.com/KelvenBango">&#64;KelvenBango</a> |
-| Quelimane | 5 | ▏ | #9 <a href="https://github.com/jose-bone">&#64;jose-bone</a> |
+| Quelimane | 5 | ▏ | #10 <a href="https://github.com/jose-bone">&#64;jose-bone</a> |
 | Mozambique - Maputo | 5 | ▏ | #415 <a href="https://github.com/CauaAlfa">&#64;CauaAlfa</a> |
 | Mozambique Maputo | 3 | ▏ | #64 <a href="https://github.com/ataidechilaule">&#64;ataidechilaule</a> |
 | Manica | 3 | ▏ | #227 <a href="https://github.com/LeoChamanhonga">&#64;LeoChamanhonga</a> |

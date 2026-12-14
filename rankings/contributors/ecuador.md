@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/vasanza"><img src="https://avatars.githubusercontent.com/u/12642226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasanza"><b>vasanza</b></a><br><sub>&#64;vasanza · 92 followers</sub></td>
+<td><a href="https://github.com/vasanza"><img src="https://avatars.githubusercontent.com/u/12642226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasanza"><b>vasanza</b></a><br><sub>&#64;vasanza · 93 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">12</td>
 <td align="right">1</td>
@@ -987,7 +987,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 182 of 1,136 discovered developers (954 awaiting measurement).
+- **Measured:** 182 of 1,300 discovered developers (1,118 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 117 in round 1.

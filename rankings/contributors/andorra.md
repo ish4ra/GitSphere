@@ -414,11 +414,11 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/facundomedica"><img src="https://avatars.githubusercontent.com/u/14063057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/facundomedica"><b>Facundo Medica</b></a><br><sub>&#64;facundomedica · 93 followers</sub></td>
-<td align="right"><b>96</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">74</td>
 <td align="right">8</td>
-<td align="right">11</td>
-<td align="right">1</td>
+<td align="right">10</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -629,6 +629,15 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/real-felix"><img src="https://avatars.githubusercontent.com/u/18555389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/real-felix"><b>Félix</b></a><br><sub>&#64;real-felix · 16 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">22</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/MigueldeHaroce"><img src="https://avatars.githubusercontent.com/u/106353927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MigueldeHaroce"><b>Miguel</b></a><br><sub>&#64;MigueldeHaroce · 5 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">29</td>
@@ -637,22 +646,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/ColColty"><img src="https://avatars.githubusercontent.com/u/45457264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ColColty"><b>Tomàs Forné Cappeau</b></a><br><sub>&#64;ColColty · 22 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">25</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/real-felix"><img src="https://avatars.githubusercontent.com/u/18555389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/real-felix"><b>Félix</b></a><br><sub>&#64;real-felix · 16 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">20</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -764,6 +764,15 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/1wise"><img src="https://avatars.githubusercontent.com/u/13821744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1wise"><b>Henri W. Sirkia</b></a><br><sub>&#64;1wise · 16 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">6</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/peg500and"><img src="https://avatars.githubusercontent.com/u/44753255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peg500and"><b>Erol GIRAUDY</b></a><br><sub>&#64;peg500and · 1 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">10</td>
@@ -772,7 +781,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/maximecernot-crypto"><img src="https://avatars.githubusercontent.com/u/266327033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maximecernot-crypto"><b>Antica</b></a><br><sub>&#64;maximecernot-crypto · 1 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">8</td>
@@ -781,22 +790,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/guillemfrancisco"><img src="https://avatars.githubusercontent.com/u/28984116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guillemfrancisco"><b>Guillem Francisco</b></a><br><sub>&#64;guillemfrancisco · 9 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">5</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/1wise"><img src="https://avatars.githubusercontent.com/u/13821744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1wise"><b>Henri W. Sirkia</b></a><br><sub>&#64;1wise · 16 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">4</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -810,7 +810,7 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/zhmailikvadim"><img src="https://avatars.githubusercontent.com/u/56409854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhmailikvadim"><b>SB</b></a><br><sub>&#64;zhmailikvadim · 0 followers</sub></td>
-<td align="right"><b>13</b></td>
+<td align="right"><b>14</b></td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>

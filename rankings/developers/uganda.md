@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/zielinskikrzysz"><img src="https://avatars.githubusercontent.com/u/301914916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zielinskikrzysz"><b>Mugisha</b></a><br><sub>&#64;zielinskikrzysz</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">1</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/FahimWeblogicAndCyberTechnologies"><img src="https://avatars.githubusercontent.com/u/89752022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FahimWeblogicAndCyberTechnologies"><b>FRANKLIN</b></a><br><sub>&#64;FahimWeblogicAndCyberTechnologies</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">64</td>
 <td><sub>Uganda</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/Tumworobere"><img src="https://avatars.githubusercontent.com/u/57252352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tumworobere"><b>Annah Tumworobere</b></a><br><sub>&#64;Tumworobere</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">93</td>
 <td><sub>Kampala,Uganda</sub></td>
 </tr>
@@ -262,16 +262,16 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/rubanzasilva"><img src="https://avatars.githubusercontent.com/u/27724348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubanzasilva"><b>Rubanza Silver</b></a><br><sub>&#64;rubanzasilva</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">94</td>
+<td><a href="https://github.com/keithndiema"><img src="https://avatars.githubusercontent.com/u/226254351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithndiema"><b>Keith Ndiema</b></a><br><sub>&#64;keithndiema</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">7</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/keithndiema"><img src="https://avatars.githubusercontent.com/u/226254351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithndiema"><b>Keith Ndiema</b></a><br><sub>&#64;keithndiema</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">7</td>
+<td><a href="https://github.com/rubanzasilva"><img src="https://avatars.githubusercontent.com/u/27724348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubanzasilva"><b>Rubanza Silver</b></a><br><sub>&#64;rubanzasilva</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">94</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
@@ -486,16 +486,16 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/vanheaven-ui"><img src="https://avatars.githubusercontent.com/u/56204496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanheaven-ui"><b>Mworekwa Ezekiel</b></a><br><sub>&#64;vanheaven-ui</sub></td>
+<td><a href="https://github.com/BananaChristian"><img src="https://avatars.githubusercontent.com/u/91086239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BananaChristian"><b>Unforgivable</b></a><br><sub>&#64;BananaChristian</sub></td>
 <td align="right"><b>101</b></td>
-<td align="right">92</td>
+<td align="right">16</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/BananaChristian"><img src="https://avatars.githubusercontent.com/u/91086239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BananaChristian"><b>Unforgivable</b></a><br><sub>&#64;BananaChristian</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">16</td>
+<td><a href="https://github.com/vanheaven-ui"><img src="https://avatars.githubusercontent.com/u/56204496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanheaven-ui"><b>Mworekwa Ezekiel</b></a><br><sub>&#64;vanheaven-ui</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">92</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
@@ -834,14 +834,14 @@
 | 200 | [kinathany](https://github.com/jkinathan) <sub>&#64;jkinathan</sub> | **42** | 92 | <sub>Entebbe, Uganda</sub> |
 | 201 | [Jean Jacques Buhendwa](https://github.com/jeanbuhendwa) <sub>&#64;jeanbuhendwa</sub> | **42** | 79 | <sub>Kampala Uganda</sub> |
 | 202 | [Mubangizi Allan](https://github.com/Mubangizi) <sub>&#64;Mubangizi</sub> | **42** | 58 | <sub>Uganda</sub> |
-| 203 | [Kasim Lyee](https://github.com/kasimlyee) <sub>&#64;kasimlyee</sub> | **42** | 56 | <sub>Kampala, Uganda</sub> |
-| 204 | [Nasasiira Rajjab](https://github.com/nwrabz) <sub>&#64;nwrabz</sub> | **42** | 30 | <sub>Uganda</sub> |
-| 205 | [Kugonza-Mark](https://github.com/Kugonza-Mark) <sub>&#64;Kugonza-Mark</sub> | **42** | 8 | <sub>Uganda</sub> |
-| 206 | [Ndaebwa Joseph](https://github.com/ndaebwa) <sub>&#64;ndaebwa</sub> | **42** | 6 | <sub>Uganda</sub> |
-| 207 | [MICHAEL KASINGYE](https://github.com/MichaelKasingye) <sub>&#64;MichaelKasingye</sub> | **41** | 187 | <sub>Uganda</sub> |
-| 208 | [Kiwana Collins](https://github.com/kiwanacollins) <sub>&#64;kiwanacollins</sub> | **41** | 103 | <sub>Uganda</sub> |
-| 209 | [mumbere Habert](https://github.com/mumbereh) <sub>&#64;mumbereh</sub> | **41** | 88 | <sub>Kampla-Uganda</sub> |
-| 210 | [NIWASIIMA ASHELYCOLE](https://github.com/Ashelycole1) <sub>&#64;Ashelycole1</sub> | **41** | 59 | <sub>KAMPALA , UGANDA</sub> |
+| 203 | [Nasasiira Rajjab](https://github.com/nwrabz) <sub>&#64;nwrabz</sub> | **42** | 30 | <sub>Uganda</sub> |
+| 204 | [Kugonza-Mark](https://github.com/Kugonza-Mark) <sub>&#64;Kugonza-Mark</sub> | **42** | 8 | <sub>Uganda</sub> |
+| 205 | [Ndaebwa Joseph](https://github.com/ndaebwa) <sub>&#64;ndaebwa</sub> | **42** | 6 | <sub>Uganda</sub> |
+| 206 | [MICHAEL KASINGYE](https://github.com/MichaelKasingye) <sub>&#64;MichaelKasingye</sub> | **41** | 187 | <sub>Uganda</sub> |
+| 207 | [Kiwana Collins](https://github.com/kiwanacollins) <sub>&#64;kiwanacollins</sub> | **41** | 103 | <sub>Uganda</sub> |
+| 208 | [mumbere Habert](https://github.com/mumbereh) <sub>&#64;mumbereh</sub> | **41** | 88 | <sub>Kampla-Uganda</sub> |
+| 209 | [NIWASIIMA ASHELYCOLE](https://github.com/Ashelycole1) <sub>&#64;Ashelycole1</sub> | **41** | 59 | <sub>KAMPALA , UGANDA</sub> |
+| 210 | [Kasim Lyee](https://github.com/kasimlyee) <sub>&#64;kasimlyee</sub> | **41** | 56 | <sub>Kampala, Uganda</sub> |
 | 211 | [Mohammed Kateregga](https://github.com/mohkatz) <sub>&#64;mohkatz</sub> | **41** | 52 | <sub>Uganda</sub> |
 | 212 | [Okongo Derrick](https://github.com/derrick1451) <sub>&#64;derrick1451</sub> | **41** | 48 | <sub>Kampala,Uganda</sub> |
 | 213 | [Ssewannonda Keith Edwin](https://github.com/edcsu) <sub>&#64;edcsu</sub> | **40** | 202 | <sub>Uganda</sub> |

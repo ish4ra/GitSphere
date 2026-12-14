@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/sdebruyn"><img src="https://avatars.githubusercontent.com/u/963413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdebruyn"><b>Sam Debruyn</b></a><br><sub>&#64;sdebruyn · 173 followers</sub></td>
+<td><a href="https://github.com/sdebruyn"><img src="https://avatars.githubusercontent.com/u/963413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdebruyn"><b>Sam Debruyn</b></a><br><sub>&#64;sdebruyn · 172 followers</sub></td>
 <td align="right"><b>3,493</b></td>
 <td align="right">1,013</td>
 <td align="right">1,152</td>
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/cybersecurity-dev"><img src="https://avatars.githubusercontent.com/u/174958202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cybersecurity-dev"><b>Cyber Threat Defense Lab.</b></a><br><sub>&#64;cybersecurity-dev · 184 followers</sub></td>
+<td><a href="https://github.com/cybersecurity-dev"><img src="https://avatars.githubusercontent.com/u/174958202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cybersecurity-dev"><b>Cyber Threat Defense Lab.</b></a><br><sub>&#64;cybersecurity-dev · 183 followers</sub></td>
 <td align="right"><b>2,422</b></td>
 <td align="right">2,324</td>
 <td align="right">0</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/folke"><img src="https://avatars.githubusercontent.com/u/292349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/folke"><b>Folke Lemaitre</b></a><br><sub>&#64;folke · 10,658 followers</sub></td>
+<td><a href="https://github.com/folke"><img src="https://avatars.githubusercontent.com/u/292349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/folke"><b>Folke Lemaitre</b></a><br><sub>&#64;folke · 10,659 followers</sub></td>
 <td align="right"><b>2,074</b></td>
 <td align="right">2,057</td>
 <td align="right">8</td>
@@ -809,7 +809,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/sandrinodm"><img src="https://avatars.githubusercontent.com/u/655409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandrinodm"><b>Sandrino Di Mattia</b></a><br><sub>&#64;sandrinodm · 180 followers</sub></td>
+<td><a href="https://github.com/sandrinodm"><img src="https://avatars.githubusercontent.com/u/655409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandrinodm"><b>Sandrino Di Mattia</b></a><br><sub>&#64;sandrinodm · 179 followers</sub></td>
 <td align="right"><b>493</b></td>
 <td align="right">399</td>
 <td align="right">79</td>
@@ -882,8 +882,8 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/lynn"><img src="https://avatars.githubusercontent.com/u/16232127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lynn"><b>Lynn</b></a><br><sub>&#64;lynn · 567 followers</sub></td>
-<td align="right"><b>429</b></td>
-<td align="right">334</td>
+<td align="right"><b>428</b></td>
+<td align="right">333</td>
 <td align="right">49</td>
 <td align="right">20</td>
 <td align="right">2</td>
@@ -1003,7 +1003,7 @@
 | 167 | [Kurt De Greeff](https://github.com/KurtDeGreeff) <sub>&#64;KurtDeGreeff</sub> | **13** | 0 | 0 | 0 | 12 |
 | 168 | [Jan vStone](https://github.com/vStone) <sub>&#64;vStone</sub> | **12** | 4 | 5 | 0 | 3 |
 | 169 | [Michiel De Mey](https://github.com/MichielDeMey) <sub>&#64;MichielDeMey</sub> | **10** | 3 | 1 | 0 | 1 |
-| 170 | [Glenn Hermans](https://github.com/ghermans) <sub>&#64;ghermans</sub> | **5** | 0 | 0 | 0 | 4 |
+| 170 | [Glenn Hermans](https://github.com/ghermans) <sub>&#64;ghermans</sub> | **4** | 0 | 0 | 0 | 4 |
 | 171 | [Kevin Chapelier](https://github.com/kchapelier) <sub>&#64;kchapelier</sub> | **3** | 3 | 0 | 0 | 0 |
 | 172 | [Yann-Aël Le Borgne](https://github.com/Yannael) <sub>&#64;Yannael</sub> | **3** | 1 | 0 | 0 | 0 |
 | 173 | [Benjamin Henrion](https://github.com/zoobab) <sub>&#64;zoobab</sub> | **3** | 0 | 0 | 0 | 2 |
@@ -1074,7 +1074,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 1,381 discovered developers (1,193 awaiting measurement).
+- **Measured:** 188 of 1,383 discovered developers (1,195 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

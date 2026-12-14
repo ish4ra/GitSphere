@@ -737,9 +737,9 @@
 | 103 | [Samba Diop](https://github.com/99mass) <sub>&#64;99mass</sub> | **30** | 70 | <sub>Dakar,Senegal</sub> |
 | 104 | [El Hadji Seybatou Mbengue](https://github.com/dev0ps221) <sub>&#64;dev0ps221</sub> | **30** | 68 | <sub>Pikine, Dakar, Senegal</sub> |
 | 105 | [ibrahima](https://github.com/elhadjiibrahima) <sub>&#64;elhadjiibrahima</sub> | **30** | 44 | <sub>Senegal, Dakar</sub> |
-| 106 | [0xDar&#95;rius](https://github.com/Dar-rius) <sub>&#64;Dar-rius</sub> | **30** | 34 | <sub>Senegal. Dakar</sub> |
-| 107 | [Mohamed Camara GUEYE](https://github.com/katakeynii) <sub>&#64;katakeynii</sub> | **29** | 142 | <sub>Dakar, Senegal</sub> |
-| 108 | [Muhirwa Salomon](https://github.com/Muhirwakyeyune) <sub>&#64;Muhirwakyeyune</sub> | **29** | 50 | <sub>Senegal</sub> |
+| 106 | [Mohamed Camara GUEYE](https://github.com/katakeynii) <sub>&#64;katakeynii</sub> | **29** | 142 | <sub>Dakar, Senegal</sub> |
+| 107 | [Muhirwa Salomon](https://github.com/Muhirwakyeyune) <sub>&#64;Muhirwakyeyune</sub> | **29** | 50 | <sub>Senegal</sub> |
+| 108 | [0xDar&#95;rius](https://github.com/Dar-rius) <sub>&#64;Dar-rius</sub> | **29** | 34 | <sub>Senegal. Dakar</sub> |
 | 109 | [Ndjebayi Damaris Stephanie](https://github.com/ndams55) <sub>&#64;ndams55</sub> | **29** | 28 | <sub>Mbour, Senegal</sub> |
 | 110 | [Souleymane DIALLO](https://github.com/sdley) <sub>&#64;sdley</sub> | **28** | 91 | <sub>Dakar, Senegal</sub> |
 | 111 | [Joe Pierre](https://github.com/joe-pierre) <sub>&#64;joe-pierre</sub> | **28** | 45 | <sub>Senegal</sub> |

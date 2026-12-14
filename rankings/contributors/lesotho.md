@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/DevnProgg"><img src="https://avatars.githubusercontent.com/u/128149241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevnProgg"><b>Khalapa Lauren Qokolo</b></a><br><sub>&#64;DevnProgg · 0 followers</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">164</td>
+<td align="right"><b>197</b></td>
+<td align="right">168</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -458,6 +458,15 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/davidmothae3"><img src="https://avatars.githubusercontent.com/u/73819054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidmothae3"><b>RudraDav3</b></a><br><sub>&#64;davidmothae3 · 1 followers</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">0</td>
+<td align="right">2</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/KamoheloKoali"><img src="https://avatars.githubusercontent.com/u/152155388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamoheloKoali"><b>Kamohelo Koali</b></a><br><sub>&#64;KamoheloKoali · 247 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">29</td>
@@ -466,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/motabolamosela04-stack"><img src="https://avatars.githubusercontent.com/u/268219940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/motabolamosela04-stack"><b>Mosela Motabola</b></a><br><sub>&#64;motabolamosela04-stack · 0 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">26</td>
@@ -475,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/KenedyMoremi"><img src="https://avatars.githubusercontent.com/u/51514859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KenedyMoremi"><b>Tumisang Moremi</b></a><br><sub>&#64;KenedyMoremi · 1 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">25</td>
@@ -484,21 +493,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/leaooana"><img src="https://avatars.githubusercontent.com/u/49292439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leaooana"><b>leaooana</b></a><br><sub>&#64;leaooana · 0 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/davidmothae3"><img src="https://avatars.githubusercontent.com/u/73819054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidmothae3"><b>RudraDav3</b></a><br><sub>&#64;davidmothae3 · 1 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">0</td>
-<td align="right">2</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -961,7 +961,7 @@
 | 7 | [Teboho Koma](https://github.com/mwelazek) <sub>&#64;mwelazek</sub> | **10** | #74 |
 | 8 | [Khalapa Lauren Qokolo](https://github.com/DevnProgg) <sub>&#64;DevnProgg</sub> | **9** | #9 |
 | 9 | [Itumeleng Mphoso](https://github.com/Itumphoso) <sub>&#64;Itumphoso</sub> | **8** | #42 |
-| 10 | [Tumisang Moremi](https://github.com/KenedyMoremi) <sub>&#64;KenedyMoremi</sub> | **8** | #51 |
+| 10 | [Tumisang Moremi](https://github.com/KenedyMoremi) <sub>&#64;KenedyMoremi</sub> | **8** | #52 |
 
 </details>
 
@@ -974,7 +974,7 @@
 | 🥈 | [Tshaka Lekholoane](https://github.com/tshakalekholoane) <sub>&#64;tshakalekholoane</sub> | **21** | #15 |
 | 🥉 | [Vicent Matela](https://github.com/Matela-cyber) <sub>&#64;Matela-cyber</sub> | **1** | #2 |
 | 4 | [Rethabile Mabaso](https://github.com/rethabile-mabaso) <sub>&#64;rethabile-mabaso</sub> | **1** | #37 |
-| 5 | [RudraDav3](https://github.com/davidmothae3) <sub>&#64;davidmothae3</sub> | **1** | #53 |
+| 5 | [RudraDav3](https://github.com/davidmothae3) <sub>&#64;davidmothae3</sub> | **1** | #49 |
 | 6 | [Hlompho](https://github.com/AtomLaw) <sub>&#64;AtomLaw</sub> | **1** | #69 |
 | 7 | [Mahao Molise](https://github.com/mahaomolise92) <sub>&#64;mahaomolise92</sub> | **1** | #104 |
 

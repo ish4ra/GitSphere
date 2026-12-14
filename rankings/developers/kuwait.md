@@ -269,16 +269,16 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/2div"><img src="https://avatars.githubusercontent.com/u/96177680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2div"><b>mdiv.io</b></a><br><sub>&#64;2div</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">43</td>
+<td><a href="https://github.com/AlahmadiQ8"><img src="https://avatars.githubusercontent.com/u/3461501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlahmadiQ8"><b>Mohammad Asad Alahmadi</b></a><br><sub>&#64;AlahmadiQ8</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">201</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/AlahmadiQ8"><img src="https://avatars.githubusercontent.com/u/3461501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlahmadiQ8"><b>Mohammad Asad Alahmadi</b></a><br><sub>&#64;AlahmadiQ8</sub></td>
+<td><a href="https://github.com/2div"><img src="https://avatars.githubusercontent.com/u/96177680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2div"><b>mdiv.io</b></a><br><sub>&#64;2div</sub></td>
 <td align="right"><b>49</b></td>
-<td align="right">201</td>
+<td align="right">43</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
@@ -346,16 +346,16 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/AbdullahMaqbool22"><img src="https://avatars.githubusercontent.com/u/128978350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahMaqbool22"><b>Abdullah Maqbool</b></a><br><sub>&#64;AbdullahMaqbool22</sub></td>
+<td><a href="https://github.com/fahadaljuwausri"><img src="https://avatars.githubusercontent.com/u/30615176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fahadaljuwausri"><b>FahadAljuwausri</b></a><br><sub>&#64;fahadaljuwausri</sub></td>
 <td align="right"><b>37</b></td>
-<td align="right">50</td>
+<td align="right">0</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/fahadaljuwausri"><img src="https://avatars.githubusercontent.com/u/30615176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fahadaljuwausri"><b>FahadAljuwausri</b></a><br><sub>&#64;fahadaljuwausri</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">0</td>
+<td><a href="https://github.com/AbdullahMaqbool22"><img src="https://avatars.githubusercontent.com/u/128978350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahMaqbool22"><b>Abdullah Maqbool</b></a><br><sub>&#64;AbdullahMaqbool22</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">50</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>

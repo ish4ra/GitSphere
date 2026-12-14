@@ -819,9 +819,9 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/fishkingsin"><img src="https://avatars.githubusercontent.com/u/481343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fishkingsin"><b>James Kong</b></a><br><sub>&#64;fishkingsin · 100 followers</sub></td>
-<td align="right"><b>185</b></td>
+<td align="right"><b>186</b></td>
 <td align="right">168</td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -908,21 +908,21 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/wjl110"><img src="https://avatars.githubusercontent.com/u/53851034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wjl110"><b>WANG,JIANLIN</b></a><br><sub>&#64;wjl110 · 111 followers</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">98</td>
-<td align="right">11</td>
-<td align="right">6</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/pixeli99"><img src="https://avatars.githubusercontent.com/u/46072190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pixeli99"><b>Pengxiang Li</b></a><br><sub>&#64;pixeli99 · 102 followers</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">82</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/TooBug"><img src="https://avatars.githubusercontent.com/u/1243593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TooBug"><b>TooBug</b></a><br><sub>&#64;TooBug · 740 followers</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">109</td>
+<td align="right">1</td>
+<td align="right">5</td>
+<td align="right">14</td>
 </tr>
 </tbody>
 </table>
@@ -934,7 +934,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [TooBug](https://github.com/TooBug) <sub>&#64;TooBug</sub> | **129** | 109 | 1 | 5 | 14 |
+| 101 | [WANG,JIANLIN](https://github.com/wjl110) <sub>&#64;wjl110</sub> | **127** | 96 | 11 | 6 | 1 |
 | 102 | [Don Wong](https://github.com/doncat99) <sub>&#64;doncat99</sub> | **116** | 16 | 1 | 0 | 0 |
 | 103 | [moononournation](https://github.com/moononournation) <sub>&#64;moononournation</sub> | **112** | 107 | 1 | 0 | 0 |
 | 104 | [rabbit520](https://github.com/rabbitLove520) <sub>&#64;rabbitLove520</sub> | **109** | 96 | 0 | 0 | 5 |
@@ -957,7 +957,7 @@
 | 121 | [Sunriver](https://github.com/frontsunriver) <sub>&#64;frontsunriver</sub> | **47** | 42 | 0 | 0 | 0 |
 | 122 | [cocowy1](https://github.com/cocowy1) <sub>&#64;cocowy1</sub> | **46** | 42 | 0 | 0 | 1 |
 | 123 | [John Mak](https://github.com/JMVoid) <sub>&#64;JMVoid</sub> | **46** | 38 | 0 | 0 | 0 |
-| 124 | [Stewart Mackenzie](https://github.com/sjmackenzie) <sub>&#64;sjmackenzie</sub> | **45** | 38 | 4 | 0 | 1 |
+| 124 | [Stewart Mackenzie](https://github.com/sjmackenzie) <sub>&#64;sjmackenzie</sub> | **44** | 38 | 4 | 0 | 0 |
 | 125 | [Donald Wu](https://github.com/yeukfei02) <sub>&#64;yeukfei02</sub> | **43** | 42 | 0 | 0 | 0 |
 | 126 | [HU, Pili](https://github.com/hupili) <sub>&#64;hupili</sub> | **40** | 30 | 6 | 2 | 0 |
 | 127 | [Jasonandjay](https://github.com/jasonandjay) <sub>&#64;jasonandjay</sub> | **39** | 1 | 25 | 1 | 2 |
@@ -1055,7 +1055,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 172 of 1,326 discovered developers (1,154 awaiting measurement).
+- **Measured:** 172 of 1,329 discovered developers (1,157 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

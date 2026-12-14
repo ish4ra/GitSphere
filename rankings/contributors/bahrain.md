@@ -53,19 +53,19 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/fatema-maitham"><img src="https://avatars.githubusercontent.com/u/214379854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatema-maitham"><b>Fatema Maitham</b></a><br><sub>&#64;fatema-maitham · 29 followers</sub></td>
-<td align="right"><b>2,669</b></td>
-<td align="right">2,301</td>
-<td align="right">282</td>
-<td align="right">0</td>
+<td><a href="https://github.com/SalehAbdulla"><img src="https://avatars.githubusercontent.com/u/144586926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalehAbdulla"><b>SalehAbdulla</b></a><br><sub>&#64;SalehAbdulla · 3 followers</sub></td>
+<td align="right"><b>3,101</b></td>
+<td align="right">2,900</td>
+<td align="right">156</td>
+<td align="right">9</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/SalehAbdulla"><img src="https://avatars.githubusercontent.com/u/144586926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalehAbdulla"><b>SalehAbdulla</b></a><br><sub>&#64;SalehAbdulla · 3 followers</sub></td>
-<td align="right"><b>2,660</b></td>
-<td align="right">2,627</td>
-<td align="right">0</td>
+<td><a href="https://github.com/fatema-maitham"><img src="https://avatars.githubusercontent.com/u/214379854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatema-maitham"><b>Fatema Maitham</b></a><br><sub>&#64;fatema-maitham · 29 followers</sub></td>
+<td align="right"><b>2,669</b></td>
+<td align="right">2,301</td>
+<td align="right">282</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -278,21 +278,21 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/halalgami"><img src="https://avatars.githubusercontent.com/u/136950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halalgami"><b>Algam</b></a><br><sub>&#64;halalgami · 15 followers</sub></td>
+<td align="right"><b>329</b></td>
+<td align="right">314</td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/martourez21"><img src="https://avatars.githubusercontent.com/u/92135289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martourez21"><b>Nestor Abiangang</b></a><br><sub>&#64;martourez21 · 14 followers</sub></td>
 <td align="right"><b>325</b></td>
 <td align="right">306</td>
 <td align="right">9</td>
 <td align="right">1</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/halalgami"><img src="https://avatars.githubusercontent.com/u/136950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halalgami"><b>Algam</b></a><br><sub>&#64;halalgami · 15 followers</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">307</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -999,15 +999,15 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mohamed Hammad](https://github.com/UnbreakableMJ) <sub>&#64;UnbreakableMJ</sub> | **1,084** | #3 |
-| 🥈 | [Fatema Maitham](https://github.com/fatema-maitham) <sub>&#64;fatema-maitham</sub> | **282** | #4 |
+| 🥈 | [Fatema Maitham](https://github.com/fatema-maitham) <sub>&#64;fatema-maitham</sub> | **282** | #5 |
 | 🥉 | [meshahid.973](https://github.com/meshahid973) <sub>&#64;meshahid973</sub> | **247** | #6 |
 | 4 | [Baker](https://github.com/masterde) <sub>&#64;masterde</sub> | **175** | #7 |
-| 5 | [Hussain Alsaibai](https://github.com/hussain-alsaibai) <sub>&#64;hussain-alsaibai</sub> | **122** | #8 |
-| 6 | [Mohamed khira](https://github.com/Mkhira) <sub>&#64;Mkhira</sub> | **100** | #28 |
-| 7 | [Sayed Ali Alkamel](https://github.com/sayed3li97) <sub>&#64;sayed3li97</sub> | **94** | #48 |
-| 8 | [Hasan AlDoy](https://github.com/aldoyh) <sub>&#64;aldoyh</sub> | **83** | #13 |
-| 9 | [Ahmed](https://github.com/FnrDev) <sub>&#64;FnrDev</sub> | **83** | #17 |
-| 10 | [iret33](https://github.com/iret33) <sub>&#64;iret33</sub> | **82** | #24 |
+| 5 | [SalehAbdulla](https://github.com/SalehAbdulla) <sub>&#64;SalehAbdulla</sub> | **156** | #4 |
+| 6 | [Hussain Alsaibai](https://github.com/hussain-alsaibai) <sub>&#64;hussain-alsaibai</sub> | **122** | #8 |
+| 7 | [Mohamed khira](https://github.com/Mkhira) <sub>&#64;Mkhira</sub> | **100** | #28 |
+| 8 | [Sayed Ali Alkamel](https://github.com/sayed3li97) <sub>&#64;sayed3li97</sub> | **94** | #48 |
+| 9 | [Hasan AlDoy](https://github.com/aldoyh) <sub>&#64;aldoyh</sub> | **83** | #13 |
+| 10 | [Ahmed](https://github.com/FnrDev) <sub>&#64;FnrDev</sub> | **83** | #17 |
 
 </details>
 
@@ -1021,11 +1021,11 @@
 | 🥉 | [Hasan AlDoy](https://github.com/aldoyh) <sub>&#64;aldoyh</sub> | **18** | #13 |
 | 4 | [Ali M.](https://github.com/xCuzSkillz) <sub>&#64;xCuzSkillz</sub> | **13** | #34 |
 | 5 | [meshahid.973](https://github.com/meshahid973) <sub>&#64;meshahid973</sub> | **11** | #6 |
-| 6 | [Naser Hussain](https://github.com/nasoooor29) <sub>&#64;nasoooor29</sub> | **6** | #14 |
-| 7 | [Sameh El Sayed Rajab](https://github.com/sameh0el0sayed) <sub>&#64;sameh0el0sayed</sub> | **3** | #53 |
-| 8 | [Ben Geo Abraham](https://github.com/Ben-geo) <sub>&#64;Ben-geo</sub> | **3** | #100 |
-| 9 | [Mohamed Hammad](https://github.com/UnbreakableMJ) <sub>&#64;UnbreakableMJ</sub> | **1** | #3 |
-| 10 | [Hussain Alsaibai](https://github.com/hussain-alsaibai) <sub>&#64;hussain-alsaibai</sub> | **1** | #8 |
+| 6 | [SalehAbdulla](https://github.com/SalehAbdulla) <sub>&#64;SalehAbdulla</sub> | **9** | #4 |
+| 7 | [Naser Hussain](https://github.com/nasoooor29) <sub>&#64;nasoooor29</sub> | **6** | #14 |
+| 8 | [Sameh El Sayed Rajab](https://github.com/sameh0el0sayed) <sub>&#64;sameh0el0sayed</sub> | **3** | #53 |
+| 9 | [Ben Geo Abraham](https://github.com/Ben-geo) <sub>&#64;Ben-geo</sub> | **3** | #100 |
+| 10 | [Mohamed Hammad](https://github.com/UnbreakableMJ) <sub>&#64;UnbreakableMJ</sub> | **1** | #3 |
 
 </details>
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>113</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;64k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>113</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;65k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CR.json">JSON</a>
 
 </div>
 
@@ -72,11 +72,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/xe-nvdk"><img src="https://avatars.githubusercontent.com/u/64545348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xe-nvdk"><b>Ignacio Van Droogenbroeck</b></a><br><sub>&#64;xe-nvdk · 87 followers</sub></td>
-<td align="right"><b>4,009</b></td>
-<td align="right">1,597</td>
-<td align="right">1,344</td>
-<td align="right">130</td>
-<td align="right">920</td>
+<td align="right"><b>4,285</b></td>
+<td align="right">1,719</td>
+<td align="right">1,418</td>
+<td align="right">135</td>
+<td align="right">994</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -693,8 +693,8 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/Arikatsu"><img src="https://avatars.githubusercontent.com/u/104459145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arikatsu"><b>Scald</b></a><br><sub>&#64;Arikatsu · 115 followers</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">40</td>
+<td align="right"><b>36</b></td>
+<td align="right">36</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -957,7 +957,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **1,344** | #6 |
+| 🥇 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **1,418** | #6 |
 | 🥈 | [Sebastián Salazar Solano](https://github.com/salazarsebas) <sub>&#64;salazarsebas</sub> | **913** | #4 |
 | 🥉 | [TÂCHES](https://github.com/glittercowboy) <sub>&#64;glittercowboy</sub> | **742** | #5 |
 | 4 | [skylar taylor](https://github.com/skylartaylor) <sub>&#64;skylartaylor</sub> | **571** | #1 |
@@ -979,7 +979,7 @@
 | 🥈 | [Javier Tia](https://github.com/jetm) <sub>&#64;jetm</sub> | **404** | #3 |
 | 🥉 | [skylar taylor](https://github.com/skylartaylor) <sub>&#64;skylartaylor</sub> | **339** | #1 |
 | 4 | [Angel Montenegro](https://github.com/amontenegro) <sub>&#64;amontenegro</sub> | **303** | #9 |
-| 5 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **130** | #6 |
+| 5 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **135** | #6 |
 | 6 | [TÂCHES](https://github.com/glittercowboy) <sub>&#64;glittercowboy</sub> | **117** | #5 |
 | 7 | [Freddy Montes](https://github.com/fmontes) <sub>&#64;fmontes</sub> | **107** | #8 |
 | 8 | [Kevin Porras](https://github.com/kporras07) <sub>&#64;kporras07</sub> | **91** | #30 |
@@ -994,7 +994,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Sebastián Salazar Solano](https://github.com/salazarsebas) <sub>&#64;salazarsebas</sub> | **1,059** | #4 |
-| 🥈 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **920** | #6 |
+| 🥈 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **994** | #6 |
 | 🥉 | [Freddy Montes](https://github.com/fmontes) <sub>&#64;fmontes</sub> | **182** | #8 |
 | 4 | [TÂCHES](https://github.com/glittercowboy) <sub>&#64;glittercowboy</sub> | **76** | #5 |
 | 5 | [Kevin Wolf](https://github.com/kvnwolf) <sub>&#64;kvnwolf</sub> | **73** | #26 |
@@ -1010,7 +1010,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 183 of 1,134 discovered developers (951 awaiting measurement).
+- **Measured:** 183 of 1,300 discovered developers (1,117 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 58 in round 1.

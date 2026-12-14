@@ -934,10 +934,10 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Lenglee Vaja](https://github.com/Lenglee-vaja) <sub>&#64;Lenglee-vaja</sub> | **4** | 3 | 0 | 0 | 0 |
-| 102 | [Seng](https://github.com/Seng555) <sub>&#64;Seng555</sub> | **4** | 2 | 0 | 0 | 0 |
-| 103 | [Sinxai THAVISING](https://github.com/SinxaiTHAVISING) <sub>&#64;SinxaiTHAVISING</sub> | **4** | 2 | 0 | 0 | 0 |
-| 104 | [Khampasith Chanthavong](https://github.com/mounoydev) <sub>&#64;mounoydev</sub> | **4** | 0 | 0 | 0 | 1 |
+| 101 | [Seng](https://github.com/Seng555) <sub>&#64;Seng555</sub> | **4** | 2 | 0 | 0 | 0 |
+| 102 | [Sinxai THAVISING](https://github.com/SinxaiTHAVISING) <sub>&#64;SinxaiTHAVISING</sub> | **4** | 2 | 0 | 0 | 0 |
+| 103 | [Khampasith Chanthavong](https://github.com/mounoydev) <sub>&#64;mounoydev</sub> | **4** | 0 | 0 | 0 | 1 |
+| 104 | [Lenglee Vaja](https://github.com/Lenglee-vaja) <sub>&#64;Lenglee-vaja</sub> | **3** | 3 | 0 | 0 | 0 |
 | 105 | [Phoudthavisack](https://github.com/Phoudthavisack) <sub>&#64;Phoudthavisack</sub> | **3** | 2 | 0 | 0 | 0 |
 | 106 | [Mr. Vadsalasack VORLAVONGSOR](https://github.com/tikgithub) <sub>&#64;tikgithub</sub> | **3** | 1 | 0 | 0 | 0 |
 | 107 | [Sitthiphone](https://github.com/SitthiphoneDev) <sub>&#64;SitthiphoneDev</sub> | **3** | 0 | 0 | 0 | 0 |

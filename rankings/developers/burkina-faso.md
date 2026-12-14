@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Will-create"><img src="https://avatars.githubusercontent.com/u/58294883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Will-create"><b>Louis Bertson</b></a><br><sub>&#64;Will-create</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>175</b></td>
 <td align="right">120</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>

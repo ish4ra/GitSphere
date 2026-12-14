@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;45k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;45k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LV.json">JSON</a>
 
 </div>
 
@@ -63,10 +63,10 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ar2rsawseen"><img src="https://avatars.githubusercontent.com/u/399992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ar2rsawseen"><b>Arturs Sosins</b></a><br><sub>&#64;ar2rsawseen · 105 followers</sub></td>
-<td align="right"><b>2,648</b></td>
-<td align="right">1,646</td>
-<td align="right">403</td>
-<td align="right">598</td>
+<td align="right"><b>2,563</b></td>
+<td align="right">1,592</td>
+<td align="right">404</td>
+<td align="right">566</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -161,6 +161,15 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/gsamat"><img src="https://avatars.githubusercontent.com/u/705006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsamat"><b>Samat Galimov</b></a><br><sub>&#64;gsamat · 166 followers</sub></td>
+<td align="right"><b>579</b></td>
+<td align="right">526</td>
+<td align="right">35</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/abdulhakim-altunkaya"><img src="https://avatars.githubusercontent.com/u/83095824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulhakim-altunkaya"><b>Abdulhakim</b></a><br><sub>&#64;abdulhakim-altunkaya · 127 followers</sub></td>
 <td align="right"><b>568</b></td>
 <td align="right">566</td>
@@ -169,7 +178,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/groovy-sky"><img src="https://avatars.githubusercontent.com/u/40501227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/groovy-sky"><b>Jurijs Fadejevs</b></a><br><sub>&#64;groovy-sky · 50 followers</sub></td>
 <td align="right"><b>554</b></td>
 <td align="right">495</td>
@@ -178,22 +187,13 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/cuu508"><img src="https://avatars.githubusercontent.com/u/661859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuu508"><b>Pēteris Caune</b></a><br><sub>&#64;cuu508 · 254 followers</sub></td>
 <td align="right"><b>545</b></td>
 <td align="right">511</td>
 <td align="right">15</td>
 <td align="right">2</td>
 <td align="right">10</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/gsamat"><img src="https://avatars.githubusercontent.com/u/705006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsamat"><b>Samat Galimov</b></a><br><sub>&#64;gsamat · 166 followers</sub></td>
-<td align="right"><b>538</b></td>
-<td align="right">488</td>
-<td align="right">33</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -305,6 +305,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/daGrevis"><img src="https://avatars.githubusercontent.com/u/509529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daGrevis"><b>Raitis Stengrevics</b></a><br><sub>&#64;daGrevis · 135 followers</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">189</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/zshstacks"><img src="https://avatars.githubusercontent.com/u/91894954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zshstacks"><b>zshstacks</b></a><br><sub>&#64;zshstacks · 0 followers</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">183</td>
@@ -313,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/zxpower"><img src="https://avatars.githubusercontent.com/u/280848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zxpower"><b>Reinholds Zviedris</b></a><br><sub>&#64;zxpower · 60 followers</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">128</td>
@@ -322,22 +331,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/rsim"><img src="https://avatars.githubusercontent.com/u/4736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rsim"><b>Raimonds Simanovskis</b></a><br><sub>&#64;rsim · 153 followers</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">139</td>
 <td align="right">18</td>
 <td align="right">23</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/daGrevis"><img src="https://avatars.githubusercontent.com/u/509529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daGrevis"><b>Raitis Stengrevics</b></a><br><sub>&#64;daGrevis · 137 followers</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">175</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -960,7 +960,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Jegors Čemisovs](https://github.com/rabestro) <sub>&#64;rabestro</sub> | **1,401** | #2 |
-| 🥈 | [Arturs Sosins](https://github.com/ar2rsawseen) <sub>&#64;ar2rsawseen</sub> | **403** | #5 |
+| 🥈 | [Arturs Sosins](https://github.com/ar2rsawseen) <sub>&#64;ar2rsawseen</sub> | **404** | #5 |
 | 🥉 | [Kaspars Dambis](https://github.com/kasparsd) <sub>&#64;kasparsd</sub> | **378** | #4 |
 | 4 | [Yar Kravtsov](https://github.com/yarlson) <sub>&#64;yarlson</sub> | **350** | #6 |
 | 5 | [Marcis Bergmanis](https://github.com/Marcisbee) <sub>&#64;Marcisbee</sub> | **199** | #11 |
@@ -977,13 +977,13 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Arturs Sosins](https://github.com/ar2rsawseen) <sub>&#64;ar2rsawseen</sub> | **598** | #5 |
+| 🥇 | [Arturs Sosins](https://github.com/ar2rsawseen) <sub>&#64;ar2rsawseen</sub> | **566** | #5 |
 | 🥈 | [Lauris B](https://github.com/lafriks) <sub>&#64;lafriks</sub> | **251** | #13 |
 | 🥉 | [Kaspars Dambis](https://github.com/kasparsd) <sub>&#64;kasparsd</sub> | **70** | #4 |
 | 4 | [Jegors Čemisovs](https://github.com/rabestro) <sub>&#64;rabestro</sub> | **38** | #2 |
 | 5 | [Martins Sipenko](https://github.com/martinssipenko) <sub>&#64;martinssipenko</sub> | **31** | #31 |
 | 6 | [Alex](https://github.com/aik099) <sub>&#64;aik099</sub> | **28** | #23 |
-| 7 | [Raimonds Simanovskis](https://github.com/rsim) <sub>&#64;rsim</sub> | **23** | #34 |
+| 7 | [Raimonds Simanovskis](https://github.com/rsim) <sub>&#64;rsim</sub> | **23** | #35 |
 | 8 | [Eduard Ruzga](https://github.com/wonderwhy-er) <sub>&#64;wonderwhy-er</sub> | **15** | #14 |
 | 9 | [Kristaps Kaupe](https://github.com/kristapsk) <sub>&#64;kristapsk</sub> | **13** | #22 |
 | 10 | [Reinis Ivanovs](https://github.com/slikts) <sub>&#64;slikts</sub> | **9** | #27 |
@@ -1002,7 +1002,7 @@
 | 5 | [Kaspars Dambis](https://github.com/kasparsd) <sub>&#64;kasparsd</sub> | **35** | #4 |
 | 6 | [Yar Kravtsov](https://github.com/yarlson) <sub>&#64;yarlson</sub> | **33** | #6 |
 | 7 | [Edgars Beigarts](https://github.com/ebeigarts) <sub>&#64;ebeigarts</sub> | **19** | #48 |
-| 8 | [Pēteris Caune](https://github.com/cuu508) <sub>&#64;cuu508</sub> | **10** | #18 |
+| 8 | [Pēteris Caune](https://github.com/cuu508) <sub>&#64;cuu508</sub> | **10** | #19 |
 | 9 | [&#91;aka&#93;bomb](https://github.com/b0mbie) <sub>&#64;b0mbie</sub> | **10** | #37 |
 | 10 | [Oleg Andreyev](https://github.com/oleg-andreyev) <sub>&#64;oleg-andreyev</sub> | **10** | #65 |
 

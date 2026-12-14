@@ -396,8 +396,8 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/ElXak"><img src="https://avatars.githubusercontent.com/u/2688996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElXak"><b>Elmurod Boboev</b></a><br><sub>&#64;ElXak · 3 followers</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">75</td>
+<td align="right"><b>81</b></td>
+<td align="right">79</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -746,19 +746,19 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/AbuSM"><img src="https://avatars.githubusercontent.com/u/44544330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbuSM"><b>Abdufatokh Saidov</b></a><br><sub>&#64;AbuSM · 4 followers</sub></td>
-<td align="right"><b>12</b></td>
+<td><a href="https://github.com/doniyorniazov"><img src="https://avatars.githubusercontent.com/u/37545941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doniyorniazov"><b>Doniyor Niazov</b></a><br><sub>&#64;doniyorniazov · 43 followers</sub></td>
+<td align="right"><b>11</b></td>
 <td align="right">8</td>
-<td align="right">2</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/doniyorniazov"><img src="https://avatars.githubusercontent.com/u/37545941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doniyorniazov"><b>Doniyor Niazov</b></a><br><sub>&#64;doniyorniazov · 43 followers</sub></td>
+<td><a href="https://github.com/AbuSM"><img src="https://avatars.githubusercontent.com/u/44544330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbuSM"><b>Abdufatokh Saidov</b></a><br><sub>&#64;AbuSM · 4 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">8</td>
-<td align="right">0</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

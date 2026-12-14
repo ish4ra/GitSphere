@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;33k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;33k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
 
 </div>
 
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb · 28,867 followers</sub></td>
+<td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb · 28,868 followers</sub></td>
 <td align="right"><b>363</b></td>
 <td align="right">363</td>
 <td align="right">0</td>
@@ -377,15 +377,6 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/EVAST9919"><img src="https://avatars.githubusercontent.com/u/22874522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EVAST9919"><b>Andrei Zavatski</b></a><br><sub>&#64;EVAST9919 · 98 followers</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">65</td>
-<td align="right">19</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/Jamim"><img src="https://avatars.githubusercontent.com/u/5607572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jamim"><b>Aliaksei Urbanski</b></a><br><sub>&#64;Jamim · 103 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">56</td>
@@ -394,13 +385,22 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Duff89"><img src="https://avatars.githubusercontent.com/u/66443222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Duff89"><b>Serhey Davydovich</b></a><br><sub>&#64;Duff89 · 180 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">65</td>
 <td align="right">5</td>
 <td align="right">1</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/EVAST9919"><img src="https://avatars.githubusercontent.com/u/22874522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EVAST9919"><b>Andrei Zavatski</b></a><br><sub>&#64;EVAST9919 · 98 followers</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">50</td>
+<td align="right">18</td>
+<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">43</td>

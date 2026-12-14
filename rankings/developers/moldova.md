@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/steevehook"><img src="https://avatars.githubusercontent.com/u/16312516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steevehook"><b>Steve Hook</b></a><br><sub>&#64;steevehook</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>186</b></td>
 <td align="right">38</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Ywxig"><img src="https://avatars.githubusercontent.com/u/82500877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ywxig"><b>Ywxig</b></a><br><sub>&#64;Ywxig</sub></td>
-<td align="right"><b>179</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">23</td>
 <td><sub>Moldova Chisinau</sub></td>
 </tr>

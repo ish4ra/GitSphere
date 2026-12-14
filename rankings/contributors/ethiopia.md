@@ -269,15 +269,6 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/ubeyidah"><img src="https://avatars.githubusercontent.com/u/159727076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ubeyidah"><b>Ubeyidah</b></a><br><sub>&#64;ubeyidah · 107 followers</sub></td>
-<td align="right"><b>586</b></td>
-<td align="right">509</td>
-<td align="right">44</td>
-<td align="right">7</td>
-<td align="right">12</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/zacktam12"><img src="https://avatars.githubusercontent.com/u/152074229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zacktam12"><b>Zekarias Tamiru</b></a><br><sub>&#64;zacktam12 · 492 followers</sub></td>
 <td align="right"><b>575</b></td>
 <td align="right">531</td>
@@ -286,13 +277,22 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/biruk1122"><img src="https://avatars.githubusercontent.com/u/97092282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biruk1122"><b>Biruk Fikadu</b></a><br><sub>&#64;biruk1122 · 319 followers</sub></td>
 <td align="right"><b>566</b></td>
 <td align="right">386</td>
 <td align="right">169</td>
 <td align="right">0</td>
 <td align="right">9</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/ubeyidah"><img src="https://avatars.githubusercontent.com/u/159727076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ubeyidah"><b>Ubeyidah</b></a><br><sub>&#64;ubeyidah · 105 followers</sub></td>
+<td align="right"><b>562</b></td>
+<td align="right">482</td>
+<td align="right">48</td>
+<td align="right">7</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/bonatolasa"><img src="https://avatars.githubusercontent.com/u/146835715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonatolasa"><b>BonaTolasa</b></a><br><sub>&#64;bonatolasa · 189 followers</sub></td>
+<td><a href="https://github.com/bonatolasa"><img src="https://avatars.githubusercontent.com/u/146835715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonatolasa"><b>BonaTolasa</b></a><br><sub>&#64;bonatolasa · 188 followers</sub></td>
 <td align="right"><b>368</b></td>
 <td align="right">348</td>
 <td align="right">4</td>
@@ -486,8 +486,8 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/abdimk"><img src="https://avatars.githubusercontent.com/u/63399762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdimk"><b>Abdisa Merga</b></a><br><sub>&#64;abdimk · 100 followers</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">163</td>
+<td align="right"><b>182</b></td>
+<td align="right">156</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/tsega"><img src="https://avatars.githubusercontent.com/u/206924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsega"><b>Tsegaselassie Tadesse</b></a><br><sub>&#64;tsega · 106 followers</sub></td>
+<td><a href="https://github.com/tsega"><img src="https://avatars.githubusercontent.com/u/206924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsega"><b>Tsegaselassie Tadesse</b></a><br><sub>&#64;tsega · 105 followers</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">79</td>
 <td align="right">36</td>
@@ -987,7 +987,7 @@
 | 🥉 | [yared aregayehu](https://github.com/yared2124) <sub>&#64;yared2124</sub> | **220** | #1 |
 | 4 | [tewachew melaku](https://github.com/tewa0121) <sub>&#64;tewa0121</sub> | **218** | #17 |
 | 5 | [Gemechu Alemu Bedasa](https://github.com/game-ale) <sub>&#64;game-ale</sub> | **175** | #2 |
-| 6 | [Biruk Fikadu](https://github.com/biruk1122) <sub>&#64;biruk1122</sub> | **169** | #30 |
+| 6 | [Biruk Fikadu](https://github.com/biruk1122) <sub>&#64;biruk1122</sub> | **169** | #29 |
 | 7 | [Bana Dawit](https://github.com/banadawit) <sub>&#64;banadawit</sub> | **81** | #41 |
 | 8 | [ab3lT](https://github.com/ab3lT) <sub>&#64;ab3lT</sub> | **79** | #34 |
 | 9 | [Mikiyas Zenebe](https://github.com/mikilezen) <sub>&#64;mikilezen</sub> | **66** | #12 |
@@ -1009,7 +1009,7 @@
 | 7 | [Mubarek Seid Juhar](https://github.com/mubareksd) <sub>&#64;mubareksd</sub> | **11** | #55 |
 | 8 | [Bezawit Assaye](https://github.com/bezawitassaye) <sub>&#64;bezawitassaye</sub> | **11** | #97 |
 | 9 | [Gemechu Alemu Bedasa](https://github.com/game-ale) <sub>&#64;game-ale</sub> | **10** | #2 |
-| 10 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **7** | #28 |
+| 10 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **7** | #30 |
 
 </details>
 
@@ -1021,10 +1021,10 @@
 | 🥇 | [Habtamu (ቤናዊ) Alemayehu](https://github.com/Benawi) <sub>&#64;Benawi</sub> | **688** | #18 |
 | 🥈 | [vernu](https://github.com/vernu) <sub>&#64;vernu</sub> | **94** | #5 |
 | 🥉 | [Tsegaselassie Tadesse](https://github.com/tsega) <sub>&#64;tsega</sub> | **35** | #56 |
-| 4 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **12** | #28 |
-| 5 | [Zekarias Tamiru](https://github.com/zacktam12) <sub>&#64;zacktam12</sub> | **11** | #29 |
+| 4 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **12** | #30 |
+| 5 | [Zekarias Tamiru](https://github.com/zacktam12) <sub>&#64;zacktam12</sub> | **11** | #28 |
 | 6 | [Gemechu Alemu Bedasa](https://github.com/game-ale) <sub>&#64;game-ale</sub> | **9** | #2 |
-| 7 | [Biruk Fikadu](https://github.com/biruk1122) <sub>&#64;biruk1122</sub> | **9** | #30 |
+| 7 | [Biruk Fikadu](https://github.com/biruk1122) <sub>&#64;biruk1122</sub> | **9** | #29 |
 | 8 | [Fraol Lemecha](https://github.com/frectonz) <sub>&#64;frectonz</sub> | **7** | #8 |
 | 9 | [tewachew melaku](https://github.com/tewa0121) <sub>&#64;tewa0121</sub> | **7** | #17 |
 | 10 | [ab3lT](https://github.com/ab3lT) <sub>&#64;ab3lT</sub> | **7** | #34 |
@@ -1035,7 +1035,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 177 of 1,282 discovered developers (1,105 awaiting measurement).
+- **Measured:** 177 of 1,300 discovered developers (1,123 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

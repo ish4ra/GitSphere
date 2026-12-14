@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/RDH36"><img src="https://avatars.githubusercontent.com/u/60923484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RDH36"><b>Raymond Dzery Hago</b></a><br><sub>&#64;RDH36 · 4 followers</sub></td>
-<td align="right"><b>812</b></td>
-<td align="right">790</td>
+<td align="right"><b>810</b></td>
+<td align="right">788</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -396,8 +396,8 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/alain-nambi"><img src="https://avatars.githubusercontent.com/u/82823217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alain-nambi"><b>Alain Nambi</b></a><br><sub>&#64;alain-nambi · 64 followers</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">196</td>
+<td align="right"><b>205</b></td>
+<td align="right">194</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>

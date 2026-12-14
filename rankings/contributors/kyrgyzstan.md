@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>111</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>111</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KG.json">JSON</a>
 
 </div>
 
@@ -179,19 +179,19 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/Mardon-programm"><img src="https://avatars.githubusercontent.com/u/190729212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mardon-programm"><b>Mardon-programm</b></a><br><sub>&#64;Mardon-programm · 0 followers</sub></td>
-<td align="right"><b>312</b></td>
-<td align="right">287</td>
-<td align="right">8</td>
+<td><a href="https://github.com/bekrahoon"><img src="https://avatars.githubusercontent.com/u/146942992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekrahoon"><b>Bekrahun</b></a><br><sub>&#64;bekrahoon · 1 followers</sub></td>
+<td align="right"><b>286</b></td>
+<td align="right">261</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/bekrahoon"><img src="https://avatars.githubusercontent.com/u/146942992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekrahoon"><b>Bekrahun</b></a><br><sub>&#64;bekrahoon · 1 followers</sub></td>
-<td align="right"><b>286</b></td>
-<td align="right">261</td>
-<td align="right">1</td>
+<td><a href="https://github.com/DanilkaCrazy"><img src="https://avatars.githubusercontent.com/u/95550202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanilkaCrazy"><b>Danil</b></a><br><sub>&#64;DanilkaCrazy · 3 followers</sub></td>
+<td align="right"><b>282</b></td>
+<td align="right">250</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -206,15 +206,6 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/DanilkaCrazy"><img src="https://avatars.githubusercontent.com/u/95550202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanilkaCrazy"><b>Danil</b></a><br><sub>&#64;DanilkaCrazy · 3 followers</sub></td>
-<td align="right"><b>272</b></td>
-<td align="right">243</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/SoftEngX"><img src="https://avatars.githubusercontent.com/u/183173431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoftEngX"><b>Bekbolsun Akimov</b></a><br><sub>&#64;SoftEngX · 2 followers</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">216</td>
@@ -223,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/songhee24"><img src="https://avatars.githubusercontent.com/u/44497623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/songhee24"><b>Azamat</b></a><br><sub>&#64;songhee24 · 135 followers</sub></td>
 <td align="right"><b>227</b></td>
 <td align="right">156</td>
@@ -232,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/s0b0lev"><img src="https://avatars.githubusercontent.com/u/2613381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s0b0lev"><b>Aleksandr Sobolev</b></a><br><sub>&#64;s0b0lev · 87 followers</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">192</td>
@@ -241,7 +232,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/eszdman"><img src="https://avatars.githubusercontent.com/u/45270494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eszdman"><b>eszdman</b></a><br><sub>&#64;eszdman · 103 followers</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">197</td>
@@ -250,7 +241,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/edzen12"><img src="https://avatars.githubusercontent.com/u/45586276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edzen12"><b>EDZEN OICHIEV</b></a><br><sub>&#64;edzen12 · 63 followers</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">174</td>
@@ -259,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/alvina1104"><img src="https://avatars.githubusercontent.com/u/237740777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvina1104"><b>Алвина Токтосунова</b></a><br><sub>&#64;alvina1104 · 4 followers</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">133</td>
@@ -268,13 +259,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/soffokl"><img src="https://avatars.githubusercontent.com/u/8612618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soffokl"><b>Dmitry Shihovtsev</b></a><br><sub>&#64;soffokl · 49 followers</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">118</td>
 <td align="right">40</td>
 <td align="right">25</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/Mardon-programm"><img src="https://avatars.githubusercontent.com/u/190729212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mardon-programm"><b>Mardon-programm</b></a><br><sub>&#64;Mardon-programm · 0 followers</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">155</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -404,19 +404,19 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/Timur2010-creator"><img src="https://avatars.githubusercontent.com/u/226156829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timur2010-creator"><b>𝙐𝙉𝙄𝙆𝘿𝙊𝙊𝙎</b></a><br><sub>&#64;Timur2010-creator · 3 followers</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">22</td>
-<td align="right">5</td>
+<td><a href="https://github.com/mirlanbekovaalina504-lgtm"><img src="https://avatars.githubusercontent.com/u/247931825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirlanbekovaalina504-lgtm"><b>Alina</b></a><br><sub>&#64;mirlanbekovaalina504-lgtm · 2 followers</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">50</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/mirlanbekovaalina504-lgtm"><img src="https://avatars.githubusercontent.com/u/247931825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirlanbekovaalina504-lgtm"><b>Alina</b></a><br><sub>&#64;mirlanbekovaalina504-lgtm · 2 followers</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">50</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Timur2010-creator"><img src="https://avatars.githubusercontent.com/u/226156829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timur2010-creator"><b>𝙐𝙉𝙄𝙆𝘿𝙊𝙊𝙎</b></a><br><sub>&#64;Timur2010-creator · 3 followers</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">22</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -961,7 +961,7 @@
 | 4 | [Aleksei](https://github.com/AlekseiChirkov) <sub>&#64;AlekseiChirkov</sub> | **175** | #5 |
 | 5 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **145** | #6 |
 | 6 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **75** | #16 |
-| 7 | [Dmitry Shihovtsev](https://github.com/soffokl) <sub>&#64;soffokl</sub> | **40** | #28 |
+| 7 | [Dmitry Shihovtsev](https://github.com/soffokl) <sub>&#64;soffokl</sub> | **40** | #27 |
 | 8 | [Basil Sh.](https://github.com/bashu) <sub>&#64;bashu</sub> | **36** | #9 |
 | 9 | [Rinat](https://github.com/rinatwebric) <sub>&#64;rinatwebric</sub> | **33** | #13 |
 | 10 | [Nurai](https://github.com/kalybekovanurai) <sub>&#64;kalybekovanurai</sub> | **30** | #30 |
@@ -976,7 +976,7 @@
 | 🥇 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **108** | #16 |
 | 🥈 | [Sergey Biryukov](https://github.com/SergeyBiryukov) <sub>&#64;SergeyBiryukov</sub> | **50** | #10 |
 | 🥉 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **30** | #2 |
-| 4 | [Dmitry Shihovtsev](https://github.com/soffokl) <sub>&#64;soffokl</sub> | **25** | #28 |
+| 4 | [Dmitry Shihovtsev](https://github.com/soffokl) <sub>&#64;soffokl</sub> | **25** | #27 |
 | 5 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **24** | #6 |
 | 6 | [it.Architect](https://github.com/rubygitflow) <sub>&#64;rubygitflow</sub> | **3** | #61 |
 | 7 | [Andrew Zhuravlev](https://github.com/gen1us2k) <sub>&#64;gen1us2k</sub> | **2** | #37 |
@@ -999,7 +999,7 @@
 | 7 | [murat](https://github.com/jumasheff) <sub>&#64;jumasheff</sub> | **11** | #32 |
 | 8 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **6** | #16 |
 | 9 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **5** | #2 |
-| 10 | [Aleksandr Sobolev](https://github.com/s0b0lev) <sub>&#64;s0b0lev</sub> | **5** | #24 |
+| 10 | [Aleksandr Sobolev](https://github.com/s0b0lev) <sub>&#64;s0b0lev</sub> | **5** | #23 |
 
 </details>
 

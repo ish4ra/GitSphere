@@ -81,11 +81,11 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/omznc"><img src="https://avatars.githubusercontent.com/u/38432561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omznc"><b>Omar Zunic</b></a><br><sub>&#64;omznc · 52 followers</sub></td>
-<td align="right"><b>2,568</b></td>
-<td align="right">2,118</td>
-<td align="right">318</td>
+<td align="right"><b>2,438</b></td>
+<td align="right">1,970</td>
+<td align="right">334</td>
 <td align="right">6</td>
-<td align="right">105</td>
+<td align="right">109</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -764,20 +764,20 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/merima98"><img src="https://avatars.githubusercontent.com/u/55186271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/merima98"><b>Merima Aličić</b></a><br><sub>&#64;merima98 · 31 followers</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">34</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/emindzanko1"><img src="https://avatars.githubusercontent.com/u/92335260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emindzanko1"><b>Emin Džanko</b></a><br><sub>&#64;emindzanko1 · 34 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">16</td>
 <td align="right">6</td>
 <td align="right">16</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/merima98"><img src="https://avatars.githubusercontent.com/u/55186271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/merima98"><b>Merima Aličić</b></a><br><sub>&#64;merima98 · 31 followers</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">31</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -991,7 +991,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Abdulah Proho](https://github.com/pr0h0) <sub>&#64;pr0h0</sub> | **742** | #2 |
-| 🥈 | [Omar Zunic](https://github.com/omznc) <sub>&#64;omznc</sub> | **318** | #7 |
+| 🥈 | [Omar Zunic](https://github.com/omznc) <sub>&#64;omznc</sub> | **334** | #7 |
 | 🥉 | [Zlatko Alomerovic](https://github.com/zalom) <sub>&#64;zalom</sub> | **256** | #5 |
 | 4 | [Sakib Hadžiavdić](https://github.com/sake92) <sub>&#64;sake92</sub> | **242** | #3 |
 | 5 | [Aleksa Majkić](https://github.com/AleksaMCode) <sub>&#64;AleksaMCode</sub> | **224** | #8 |
@@ -1028,7 +1028,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Aleksa Majkić](https://github.com/AleksaMCode) <sub>&#64;AleksaMCode</sub> | **394** | #8 |
 | 🥈 | [Goran Jović](https://github.com/goran1010) <sub>&#64;goran1010</sub> | **175** | #6 |
-| 🥉 | [Omar Zunic](https://github.com/omznc) <sub>&#64;omznc</sub> | **105** | #7 |
+| 🥉 | [Omar Zunic](https://github.com/omznc) <sub>&#64;omznc</sub> | **109** | #7 |
 | 4 | [Admir Voloder](https://github.com/voloder) <sub>&#64;voloder</sub> | **54** | #52 |
 | 5 | [Tajib Smajlović](https://github.com/TajibSmajlovic) <sub>&#64;TajibSmajlovic</sub> | **48** | #17 |
 | 6 | [Hasan Smajlović](https://github.com/Hasan-Smajlovic) <sub>&#64;Hasan-Smajlovic</sub> | **42** | #33 |

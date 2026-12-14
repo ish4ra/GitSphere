@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/clencyc"><img src="https://avatars.githubusercontent.com/u/124239727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clencyc"><b>Clency Christine</b></a><br><sub>&#64;clencyc · 191 followers</sub></td>
+<td><a href="https://github.com/clencyc"><img src="https://avatars.githubusercontent.com/u/124239727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clencyc"><b>Clency Christine</b></a><br><sub>&#64;clencyc · 190 followers</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">294</td>
 <td align="right">18</td>
@@ -683,6 +683,15 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/kadimasum"><img src="https://avatars.githubusercontent.com/u/82600684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kadimasum"><b>kadimasum</b></a><br><sub>&#64;kadimasum · 147 followers</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">114</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/Valentino-Junior"><img src="https://avatars.githubusercontent.com/u/87479153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valentino-Junior"><b>Valentino</b></a><br><sub>&#64;Valentino-Junior · 895 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">122</td>
@@ -691,22 +700,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/ramongitau"><img src="https://avatars.githubusercontent.com/u/156841711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramongitau"><b>Ramon Gitau</b></a><br><sub>&#64;ramongitau · 147 followers</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">23</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/kadimasum"><img src="https://avatars.githubusercontent.com/u/82600684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kadimasum"><b>kadimasum</b></a><br><sub>&#64;kadimasum · 148 followers</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">106</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -944,14 +944,14 @@
 | 108 | [Tralah M](https://github.com/TralahM) <sub>&#64;TralahM</sub> | **30** | 19 | 0 | 0 | 3 |
 | 109 | [Mulili Nzuki](https://github.com/mul1sh) <sub>&#64;mul1sh</sub> | **28** | 11 | 0 | 0 | 2 |
 | 110 | [Anthony Nandaa](https://github.com/profnandaa) <sub>&#64;profnandaa</sub> | **27** | 18 | 1 | 5 | 0 |
-| 111 | [Tony Kharioki](https://github.com/kharioki) <sub>&#64;kharioki</sub> | **24** | 18 | 0 | 0 | 0 |
-| 112 | [Ahmed Maawy](https://github.com/ultimateprogramer) <sub>&#64;ultimateprogramer</sub> | **22** | 21 | 0 | 0 | 0 |
-| 113 | [jenny kibiri](https://github.com/jenniekibiri) <sub>&#64;jenniekibiri</sub> | **19** | 9 | 8 | 1 | 0 |
-| 114 | [Ian Marx](https://github.com/Marx-wrld) <sub>&#64;Marx-wrld</sub> | **19** | 1 | 0 | 0 | 0 |
+| 111 | [Andrew-dev](https://github.com/Andrew-Ochieng) <sub>&#64;Andrew-Ochieng</sub> | **26** | 20 | 0 | 0 | 0 |
+| 112 | [Tony Kharioki](https://github.com/kharioki) <sub>&#64;kharioki</sub> | **24** | 18 | 0 | 0 | 0 |
+| 113 | [Ahmed Maawy](https://github.com/ultimateprogramer) <sub>&#64;ultimateprogramer</sub> | **22** | 21 | 0 | 0 | 0 |
+| 114 | [jenny kibiri](https://github.com/jenniekibiri) <sub>&#64;jenniekibiri</sub> | **19** | 9 | 8 | 1 | 0 |
 | 115 | [Aricha Samson](https://github.com/samAricha) <sub>&#64;samAricha</sub> | **17** | 15 | 0 | 0 | 0 |
-| 116 | [Andrew-dev](https://github.com/Andrew-Ochieng) <sub>&#64;Andrew-Ochieng</sub> | **17** | 11 | 0 | 0 | 0 |
-| 117 | [Sospeter Mong&#39;are](https://github.com/sosmongare) <sub>&#64;sosmongare</sub> | **17** | 10 | 0 | 0 | 0 |
-| 118 | [Collins Mbathi](https://github.com/Collins87mbathi) <sub>&#64;Collins87mbathi</sub> | **16** | 13 | 0 | 0 | 0 |
+| 116 | [Sospeter Mong&#39;are](https://github.com/sosmongare) <sub>&#64;sosmongare</sub> | **17** | 10 | 0 | 0 | 0 |
+| 117 | [Collins Mbathi](https://github.com/Collins87mbathi) <sub>&#64;Collins87mbathi</sub> | **16** | 13 | 0 | 0 | 0 |
+| 118 | [Ian Marx](https://github.com/Marx-wrld) <sub>&#64;Marx-wrld</sub> | **16** | 1 | 0 | 0 | 0 |
 | 119 | [Austine Gwa](https://github.com/AustineGwa) <sub>&#64;AustineGwa</sub> | **15** | 14 | 0 | 0 | 0 |
 | 120 | [anita-that-chiq](https://github.com/kahenya-anita) <sub>&#64;kahenya-anita</sub> | **13** | 9 | 0 | 0 | 0 |
 | 121 | [Hungai Amuhinda](https://github.com/hungaikev) <sub>&#64;hungaikev</sub> | **13** | 7 | 2 | 0 | 0 |

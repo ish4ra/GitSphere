@@ -125,6 +125,15 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/abbuss11"><img src="https://avatars.githubusercontent.com/u/104237146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbuss11"><b>ABBA</b></a><br><sub>&#64;abbuss11 · 8 followers</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">139</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/kodjodevf"><img src="https://avatars.githubusercontent.com/u/107993382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kodjodevf"><b>Moustapha Kodjo Amadou</b></a><br><sub>&#64;kodjodevf · 247 followers</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">149</td>
@@ -133,22 +142,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Life-Is-Nothing"><img src="https://avatars.githubusercontent.com/u/124459726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Life-Is-Nothing"><b>Mohamed Adoungouss Ibrahim</b></a><br><sub>&#64;Life-Is-Nothing · 1 followers</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">115</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/abbuss11"><img src="https://avatars.githubusercontent.com/u/104237146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbuss11"><b>ABBA</b></a><br><sub>&#64;abbuss11 · 8 followers</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">127</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -959,7 +959,7 @@
 | 7 | [Farida](https://github.com/faridabachir769-code) <sub>&#64;faridabachir769-code</sub> | **17** | #22 |
 | 8 | [Ayomide Olajide](https://github.com/debugAyo) <sub>&#64;debugAyo</sub> | **11** | #8 |
 | 9 | [Abdoul-Nasser](https://github.com/abdoulNassr) <sub>&#64;abdoulNassr</sub> | **8** | #36 |
-| 10 | [ABBA](https://github.com/abbuss11) <sub>&#64;abbuss11</sub> | **7** | #14 |
+| 10 | [ABBA](https://github.com/abbuss11) <sub>&#64;abbuss11</sub> | **7** | #12 |
 
 </details>
 
@@ -971,7 +971,7 @@
 | 🥇 | [Seybou Siddo Yacine](https://github.com/Yacine-ai-tech) <sub>&#64;Yacine-ai-tech</sub> | **42** | #1 |
 | 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **26** | #7 |
 | 🥉 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **3** | #2 |
-| 4 | [Moustapha Kodjo Amadou](https://github.com/kodjodevf) <sub>&#64;kodjodevf</sub> | **2** | #12 |
+| 4 | [Moustapha Kodjo Amadou](https://github.com/kodjodevf) <sub>&#64;kodjodevf</sub> | **2** | #13 |
 | 5 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **1** | #6 |
 
 </details>

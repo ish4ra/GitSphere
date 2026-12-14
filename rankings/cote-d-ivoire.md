@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 674</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 925</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Boanerges7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boanerges7/school_timetable"><b>Boanerges7/school&#95;timetable</b></a><br><sub>A script to create a school timetable.</sub></td>
+<td><img src="https://github.com/daoudaDiallo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daoudaDiallo/NoteProjetNode"><b>daoudaDiallo/NoteProjetNode</b></a><br><sub>BackEnd - Note Projet Node</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">4</td>
-<td>Python</td>
+<td align="right">7</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -734,9 +734,9 @@
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 23 | ████████ | 269 | #9 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
 | PHP | 14 | ████▉ | 299 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
-| JavaScript | 12 | ████▏ | 460 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
+| JavaScript | 13 | ████▌ | 463 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
 | No language detected | 8 | ██▊ | 647 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
-| Python | 6 | ██▏ | 34 | #36 <a href="https://github.com/alzeph/django-forge-log">alzeph/django-forge-log</a> |
+| Python | 5 | █▊ | 31 | #36 <a href="https://github.com/alzeph/django-forge-log">alzeph/django-forge-log</a> |
 | Go | 5 | █▊ | 30 | #34 <a href="https://github.com/Ano2225/go-h2m-cli-convertor">Ano2225/go-h2m-cli-convertor</a> |
 | Java | 4 | █▍ | 508 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
 | CSS | 4 | █▍ | 109 | #8 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 141 multi-repository owners are queued for expansion.
+- 140 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -249,14 +249,14 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/TrueMoein"><img src="https://avatars.githubusercontent.com/u/7044050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TrueMoein"><b>Moein Alizadeh</b></a><br><sub>&#64;TrueMoein</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">37</td>
 <td><sub>Armenia / Yerevan</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/vtereshkov"><img src="https://avatars.githubusercontent.com/u/52492460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtereshkov"><b>Vasiliy Tereshkov</b></a><br><sub>&#64;vtereshkov</sub></td>
-<td align="right"><b>179</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">19</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>

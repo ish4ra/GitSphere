@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 70</sub> | <a href="./developers/french-guiana.md">👥<br><sub>Developers</sub><br><sub>🟡 81</sub></a> | <a href="./contributors/french-guiana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 32</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 71</sub> | <a href="./developers/french-guiana.md">👥<br><sub>Developers</sub><br><sub>🟡 81</sub></a> | <a href="./contributors/french-guiana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 32</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>70</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>71</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GF.json">JSON</a>
 
 </div>
 
@@ -192,321 +192,328 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/drainerw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drainerw/gta-mp"><b>drainerw/gta-mp</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/haylie28575.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haylie28575/theine"><b>haylie28575/theine</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/Itz-Capy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Itz-Capy/minesweeper-gui-4-roblox"><b>Itz-Capy/minesweeper-gui-4-roblox</b></a><br><sub>Full interactible minesweeper gui for roblox. Coded in LuaU. This code was principally made for learning but i felt lik…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Malice0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Malice0/Optimisation_d_un_site"><b>Malice0/Optimisation&#95;d&#95;un&#95;site</b></a><br><sub>Optimisation d&#39;un site</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/marioaranha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marioaranha/l2p01"><b>marioaranha/l2p01</b></a><br><sub>projetwebmagasin</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/Mediamazonie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mediamazonie/AMAZONIA-GPT"><b>Mediamazonie/AMAZONIA-GPT</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/S3F1RO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S3F1RO/Alerte-Rouge-au-CSG"><b>S3F1RO/Alerte-Rouge-au-CSG</b></a><br><sub>Dans le cadre de notre SAE, nous avons du mettre en place un escape game avec le thème de choix. Dans notre cas, étant…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Shyrka973.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shyrka973/profilarr-db-french-strict"><b>Shyrka973/profilarr-db-french-strict</b></a><br><sub>Fork strict-FR de Jojont54/Profilarr-database-french-regex : les profils FR imposent language=French au lieu de Any</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/ymlambert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ymlambert/malakitr"><b>ymlambert/malakitr</b></a><br><sub>MalakitR package</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/Zakanawaner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zakanawaner/ficcionyciencia"><b>Zakanawaner/ficcionyciencia</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/StephaneKourou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StephaneKourou/projetTest"><b>StephaneKourou/projetTest</b></a><br><sub>cours R avancé Eric</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/alixdet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alixdet/bwt"><b>alixdet/bwt</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/Anne-Sophie-Andersson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anne-Sophie-Andersson/Python-Labs"><b>Anne-Sophie-Andersson/Python-Labs</b></a><br><sub>repo for python labs project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/aschounette1D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aschounette1D/aschou-euh"><b>aschounette1D/aschou-euh</b></a><br><sub>une fille normale dans blog normale</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/ashiyr-agency.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ashiyr-agency/ashiyr-replay"><b>ashiyr-agency/ashiyr-replay</b></a><br><sub>ASHIYR Replay - site officiel / official website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/babooblackflame.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/babooblackflame/babooblackflame"><b>babooblackflame/babooblackflame</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Bitwip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bitwip/bitwip-extension-chrome-bouncer-meet"><b>Bitwip/bitwip-extension-chrome-bouncer-meet</b></a><br><sub>Auto admit and deny for Google Meet. You write the guest list, Bouncer applies your rules. Open source, zero network, M…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/BlxckDust.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlxckDust/LuarBuscasSource"><b>BlxckDust/LuarBuscasSource</b></a><br><sub>Luar Search Source.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/CamillaVelvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CamillaVelvin/datasciencecoursera"><b>CamillaVelvin/datasciencecoursera</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/carlteck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlteck/bycarl-app-aavie"><b>carlteck/bycarl-app-aavie</b></a><br><sub>Application demarches express</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/code-warren.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-warren/next-test"><b>code-warren/next-test</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/ElectiHard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElectiHard/Moderato"><b>ElectiHard/Moderato</b></a><br><sub>Moderate program for moderate people</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/finnpiatscheck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finnpiatscheck/Fig_wasp_interactions"><b>finnpiatscheck/Fig&#95;wasp&#95;interactions</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/jonathanValere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonathanValere/random-work-app"><b>jonathanValere/random-work-app</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/kasskhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasskhan/Macgyver2"><b>kasskhan/Macgyver2</b></a><br><sub>Video game project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/lespep973.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lespep973/ThreatFeed_WhiteList"><b>lespep973/ThreatFeed&#95;WhiteList</b></a><br><sub>custom whitelist for lespep973</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/LOPESDECASTRO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LOPESDECASTRO/mon-portfolio"><b>LOPESDECASTRO/mon-portfolio</b></a><br><sub>Mon portfolio en ligne</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Ludoc0de.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ludoc0de/PY4E"><b>Ludoc0de/PY4E</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/M-Reynoso-pena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M-Reynoso-pena/chess-on-python"><b>M-Reynoso-pena/chess-on-python</b></a><br><sub>chess game made on python</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Materiel-et-Services.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Materiel-et-Services/Refonte-Custom-CSS-Guyanemateriels.com"><b>Materiel-et-Services/Refonte-Custom-CSS-Guyanemateriels.com</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/mbwq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbwq/Coding_game-royal"><b>mbwq/Coding&#95;game-royal</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/mountainmandonrol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mountainmandonrol/mountainmandonrol"><b>mountainmandonrol/mountainmandonrol</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Nathanski973.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nathanski973/Nathanski973"><b>Nathanski973/Nathanski973</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Nzox973.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nzox973/Nzox973.github.io"><b>Nzox973/Nzox973.github.io</b></a><br><sub>Portfolio d’Enzo ATTICOT — Python, FastAPI, API, qualité logicielle et trajectoire data/BI.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/Portalstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Portalstudio/portalstudio"><b>Portalstudio/portalstudio</b></a><br><sub>Web site of portalstudio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/qlspanda17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qlspanda17/Site_E_commerce_L3"><b>qlspanda17/Site&#95;E&#95;commerce&#95;L3</b></a><br><sub>Projet académique L3 : fleuriste en ligne (Pancha) développé avec Laravel 13, MySQL et Bootstrap. Panier, commandes, co…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/R3n1er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R3n1er/e2i-msp-assets"><b>R3n1er/e2i-msp-assets</b></a><br><sub>E2I MSP — Assets publics (logos, bannières, signatures mail)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/roberttouzard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roberttouzard/Ooolinkalyzer"><b>roberttouzard/Ooolinkalyzer</b></a><br><sub>Describe and understand how OOO files are linked in an arbitrary folder or drive</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/romainthierry973.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romainthierry973/Inventaire"><b>romainthierry973/Inventaire</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/rtouzard70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rtouzard70/rtouzard70"><b>rtouzard70/rtouzard70</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/RVSD973.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RVSD973/CarrArk"><b>RVSD973/CarrArk</b></a><br><sub>CarrArk Navigator est un outil d&#39;aide à la triangulation dans Star Citizen.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Saint-Paulin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saint-Paulin/drawio"><b>Saint-Paulin/drawio</b></a><br><sub>https://app.diagrams.net/</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/taunandigarcia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/taunandigarcia/taunandigarcia"><b>taunandigarcia/taunandigarcia</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/thomasdenis973.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomasdenis973/FormatDataToGDS"><b>thomasdenis973/FormatDataToGDS</b></a><br><sub>Format data to estimate abundance using gdistsamp function (package unmarked, Chandler et al, 2011)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/tpape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tpape/tpape.github.io"><b>tpape/tpape.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/vigilance973-art.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vigilance973-art/Linux-tools-"><b>vigilance973-art/Linux-tools-</b></a><br><sub>linux ( debian ubuntu pi-os)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/XucisaSuj26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XucisaSuj26/kinopub"><b>XucisaSuj26/kinopub</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -518,28 +525,28 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by No language detected (21 repositories)</summary>
+<summary><b>18 languages</b> — led by No language detected (22 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 21 | ████████ | 13 | #9 <a href="https://github.com/baffy-req/contrib-pool-3-347">baffy-req/contrib-pool-3-347</a> |
-| JavaScript | 9 | ███▍ | 6 | #15 <a href="https://github.com/Dunvii/Projet_7_Groupomania_Nuxt3">Dunvii/Projet&#95;7&#95;Groupomania&#95;Nuxt3</a> |
-| TypeScript | 6 | ██▎ | 10 | #7 <a href="https://github.com/Primo-Studio/openclaw-memoria">Primo-Studio/openclaw-memoria</a> |
-| R | 6 | ██▎ | 4 | #14 <a href="https://github.com/ArianeMirabel/Dendrochronology">ArianeMirabel/Dendrochronology</a> |
+| No language detected | 22 | ████████ | 14 | #9 <a href="https://github.com/baffy-req/contrib-pool-3-347">baffy-req/contrib-pool-3-347</a> |
+| JavaScript | 9 | ███▎ | 6 | #15 <a href="https://github.com/Dunvii/Projet_7_Groupomania_Nuxt3">Dunvii/Projet&#95;7&#95;Groupomania&#95;Nuxt3</a> |
+| TypeScript | 6 | ██▏ | 10 | #7 <a href="https://github.com/Primo-Studio/openclaw-memoria">Primo-Studio/openclaw-memoria</a> |
+| R | 6 | ██▏ | 4 | #14 <a href="https://github.com/ArianeMirabel/Dendrochronology">ArianeMirabel/Dendrochronology</a> |
 | HTML | 5 | █▉ | 5 | #11 <a href="https://github.com/portonaute/teleprompter">portonaute/teleprompter</a> |
 | Rust | 3 | █▏ | 2.9k | #1 <a href="https://github.com/Equim-chan/Mortal">Equim-chan/Mortal</a> |
 | Go | 3 | █▏ | 277 | #3 <a href="https://github.com/Equim-chan/h2s">Equim-chan/h2s</a> |
 | PHP | 3 | █▏ | 3 | #17 <a href="https://github.com/PaulZer/edens-garden">PaulZer/edens-garden</a> |
-| CSS | 3 | █▏ | 2 | #30 <a href="https://github.com/S3F1RO/Alerte-Rouge-au-CSG">S3F1RO/Alerte-Rouge-au-CSG</a> |
+| CSS | 3 | █▏ | 2 | #31 <a href="https://github.com/S3F1RO/Alerte-Rouge-au-CSG">S3F1RO/Alerte-Rouge-au-CSG</a> |
 | Python | 2 | ▊ | 2 | #13 <a href="https://github.com/stirera/d-chimer_v1">stirera/d-chimer&#95;v1</a> |
 | C | 2 | ▊ | 1 | #22 <a href="https://github.com/Atlas-00/my_shell">Atlas-00/my&#95;shell</a> |
 | TeX | 1 | ▍ | 5 | #8 <a href="https://github.com/EcoFoG/EcoFoG">EcoFoG/EcoFoG</a> |
 | CoffeeScript | 1 | ▍ | 2 | #16 <a href="https://github.com/mobapi/dugout">mobapi/dugout</a> |
-| Lua | 1 | ▍ | 1 | #26 <a href="https://github.com/Itz-Capy/minesweeper-gui-4-roblox">Itz-Capy/minesweeper-gui-4-roblox</a> |
-| Ruby | 1 | ▍ | 1 | #25 <a href="https://github.com/haylie28575/theine">haylie28575/theine</a> |
-| Jupyter Notebook | 1 | ▍ | 0 | #36 <a href="https://github.com/Anne-Sophie-Andersson/Python-Labs">Anne-Sophie-Andersson/Python-Labs</a> |
-| PowerShell | 1 | ▍ | 0 | #56 <a href="https://github.com/Nathanski973/Nathanski973">Nathanski973/Nathanski973</a> |
-| SCSS | 1 | ▍ | 0 | #68 <a href="https://github.com/tpape/tpape.github.io">tpape/tpape.github.io</a> |
+| Lua | 1 | ▍ | 1 | #27 <a href="https://github.com/Itz-Capy/minesweeper-gui-4-roblox">Itz-Capy/minesweeper-gui-4-roblox</a> |
+| Ruby | 1 | ▍ | 1 | #26 <a href="https://github.com/haylie28575/theine">haylie28575/theine</a> |
+| Jupyter Notebook | 1 | ▍ | 0 | #37 <a href="https://github.com/Anne-Sophie-Andersson/Python-Labs">Anne-Sophie-Andersson/Python-Labs</a> |
+| PowerShell | 1 | ▍ | 0 | #57 <a href="https://github.com/Nathanski973/Nathanski973">Nathanski973/Nathanski973</a> |
+| SCSS | 1 | ▍ | 0 | #69 <a href="https://github.com/tpape/tpape.github.io">tpape/tpape.github.io</a> |
 
 </details>
 
@@ -548,9 +555,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 70 attributed candidates are tracked.
-- 68 multi-repository owners are queued for expansion.
-- **Location discovery:** term 29 of 35 in round 1.
+- **Cutoff:** the last listed repository has 0 stars; 71 attributed candidates are tracked.
+- 67 multi-repository owners are queued for expansion.
+- **Location discovery:** term 32 of 35 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

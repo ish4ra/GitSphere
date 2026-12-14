@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../french-southern-territories.md">⭐<br><sub>Repositories</sub><br><sub>🟡 10</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 17</sub> | <a href="../contributors/french-southern-territories.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1</sub></a> |
+| <a href="../french-southern-territories.md">⭐<br><sub>Repositories</sub><br><sub>🟡 39</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 17</sub> | <a href="../contributors/french-southern-territories.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

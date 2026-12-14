@@ -5,7 +5,7 @@
 "country": {"code":"DJ","name":"Djibouti","slug":"djibouti"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":203,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":28,"terms":37,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":203,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":31,"terms":37,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjg1ODEwOTQ1","login":"bassim18ramad","name":"BassimRH","url":"https://github.com/bassim18ramad","avatarUrl":"https://avatars.githubusercontent.com/u/85810945?s=80&v=4","followers":36,"publicRepos":14,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"U_kgDOBjRSVQ","login":"Captain-iiro","name":"Captain iiro (Abdourahman)","url":"https://github.com/Captain-iiro","avatarUrl":"https://avatars.githubusercontent.com/u/104092245?s=80&v=4","followers":26,"publicRepos":93,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -79,8 +79,8 @@
   {"rank":70,"id":"U_kgDOBp06Hw","login":"HalimaAhmedAli","name":null,"url":"https://github.com/HalimaAhmedAli","avatarUrl":"https://avatars.githubusercontent.com/u/110967327?s=80&v=4","followers":0,"publicRepos":8,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":71,"id":"U_kgDOBal1QQ","login":"WalidFD","name":"Walid Farah Djama","url":"https://github.com/WalidFD","avatarUrl":"https://avatars.githubusercontent.com/u/94991681?s=80&v=4","followers":0,"publicRepos":8,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":72,"id":"U_kgDOBp5aVQ","login":"nasra2001","name":"Nasra","url":"https://github.com/nasra2001","avatarUrl":"https://avatars.githubusercontent.com/u/111041109?s=80&v=4","followers":0,"publicRepos":7,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
-  {"rank":73,"id":"U_kgDOEIkA5w","login":"raninewalid6-glitch","name":"RanineDev","url":"https://github.com/raninewalid6-glitch","avatarUrl":"https://avatars.githubusercontent.com/u/277414119?s=80&v=4","followers":0,"publicRepos":7,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
-  {"rank":74,"id":"MDQ6VXNlcjgwMzk0MTQy","login":"yussuf253","name":"Youyou","url":"https://github.com/yussuf253","avatarUrl":"https://avatars.githubusercontent.com/u/80394142?s=80&v=4","followers":0,"publicRepos":7,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":73,"id":"U_kgDOEIkA5w","login":"raninewalid6-glitch","name":"RanineDev","url":"https://github.com/raninewalid6-glitch","avatarUrl":"https://avatars.githubusercontent.com/u/277414119?s=80&v=4","followers":0,"publicRepos":7,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
+  {"rank":74,"id":"MDQ6VXNlcjgwMzk0MTQy","login":"yussuf253","name":"Youyou","url":"https://github.com/yussuf253","avatarUrl":"https://avatars.githubusercontent.com/u/80394142?s=80&v=4","followers":0,"publicRepos":7,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":75,"id":"MDQ6VXNlcjc0MDEyNzAw","login":"1991Abdoulfatah","name":"Abdoulfatah Omar Abdillahi","url":"https://github.com/1991Abdoulfatah","avatarUrl":"https://avatars.githubusercontent.com/u/74012700?s=80&v=4","followers":0,"publicRepos":6,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":76,"id":"MDQ6VXNlcjE2Mjk3MDI2","login":"abdulhafit","name":"Abdulhafit","url":"https://github.com/abdulhafit","avatarUrl":"https://avatars.githubusercontent.com/u/16297026?s=80&v=4","followers":0,"publicRepos":6,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":77,"id":"U_kgDOBZ0qng","login":"Aboubakarfarahbouh","name":"Aboubakar Farah","url":"https://github.com/Aboubakarfarahbouh","avatarUrl":"https://avatars.githubusercontent.com/u/94186142?s=80&v=4","followers":0,"publicRepos":6,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -211,8 +211,8 @@
   {"rank":202,"id":"U_kgDOBdhgKw","login":"theactualv4sh","name":"jeff","url":"https://github.com/theactualv4sh","avatarUrl":"https://avatars.githubusercontent.com/u/98066475?s=80&v=4","followers":0,"publicRepos":0,"location":"djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"},
   {"rank":203,"id":"U_kgDOBwHqbw","login":"Toukale","name":"Daher","url":"https://github.com/Toukale","avatarUrl":"https://avatars.githubusercontent.com/u/117566063?s=80&v=4","followers":0,"publicRepos":0,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "5e59aae1c483ec82",
-"updatedAt": "2026-12-14T03:21:01.734Z",
+"contentHash": "d999d9437eefe3a4",
+"updatedAt": "2026-12-14T04:04:14.373Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-14T03:21:01.734Z"
+"generatedAt": "2026-12-14T04:04:14.373Z"
 }

@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/EndrII"><img src="https://avatars.githubusercontent.com/u/12465465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EndrII"><b>Andrei Yankovich</b></a><br><sub>&#64;EndrII</sub></td>
 <td align="right"><b>69</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><sub>Bar Montenegro</sub></td>
 </tr>
 <tr>

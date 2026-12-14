@@ -315,10 +315,10 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/ba0f3"><img src="https://avatars.githubusercontent.com/u/106477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ba0f3"><b>Huy Doan</b></a><br><sub>&#64;ba0f3 · 243 followers</sub></td>
-<td align="right"><b>1,272</b></td>
-<td align="right">824</td>
+<td align="right"><b>1,279</b></td>
+<td align="right">828</td>
 <td align="right">305</td>
-<td align="right">4</td>
+<td align="right">6</td>
 <td align="right">73</td>
 </tr>
 <tr>
@@ -405,8 +405,8 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/nhattran998"><img src="https://avatars.githubusercontent.com/u/24296018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nhattran998"><b>Nhat Tran</b></a><br><sub>&#64;nhattran998 · 200 followers</sub></td>
-<td align="right"><b>673</b></td>
-<td align="right">568</td>
+<td align="right"><b>675</b></td>
+<td align="right">571</td>
 <td align="right">39</td>
 <td align="right">15</td>
 <td align="right">15</td>
@@ -476,7 +476,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/khanhtc1202"><img src="https://avatars.githubusercontent.com/u/32532742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khanhtc1202"><b>Khanh Tran</b></a><br><sub>&#64;khanhtc1202 · 182 followers</sub></td>
+<td><a href="https://github.com/khanhtc1202"><img src="https://avatars.githubusercontent.com/u/32532742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khanhtc1202"><b>Khanh Tran</b></a><br><sub>&#64;khanhtc1202 · 181 followers</sub></td>
 <td align="right"><b>459</b></td>
 <td align="right">126</td>
 <td align="right">76</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/foreverLoveWisdom"><img src="https://avatars.githubusercontent.com/u/63062498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foreverLoveWisdom"><b>Tien Do</b></a><br><sub>&#64;foreverLoveWisdom · 173 followers</sub></td>
+<td><a href="https://github.com/foreverLoveWisdom"><img src="https://avatars.githubusercontent.com/u/63062498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foreverLoveWisdom"><b>Tien Do</b></a><br><sub>&#64;foreverLoveWisdom · 172 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">43</td>
 <td align="right">23</td>
@@ -899,7 +899,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/lampts"><img src="https://avatars.githubusercontent.com/u/656949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lampts"><b>Pham Thanh Lam</b></a><br><sub>&#64;lampts · 179 followers</sub></td>
+<td><a href="https://github.com/lampts"><img src="https://avatars.githubusercontent.com/u/656949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lampts"><b>Pham Thanh Lam</b></a><br><sub>&#64;lampts · 178 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">7</td>
 <td align="right">5</td>
@@ -1030,7 +1030,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 1,394 discovered developers (1,249 awaiting measurement).
+- **Measured:** 145 of 1,396 discovered developers (1,251 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 170 in round 1.

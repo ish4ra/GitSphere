@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a><br><sub>&#64;akitaonrails</sub></td>
-<td align="right"><b>23,618</b></td>
+<td align="right"><b>23,617</b></td>
 <td align="right">222</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/arthurspk"><img src="https://avatars.githubusercontent.com/u/70382532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurspk"><b>Arthur Coutinho</b></a><br><sub>&#64;arthurspk</sub></td>
-<td align="right"><b>10,078</b></td>
+<td align="right"><b>10,076</b></td>
 <td align="right">176</td>
 <td><sub>Alagoas, Brazil</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/alineai18"><img src="https://avatars.githubusercontent.com/u/93167956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alineai18"><b>Aline Angela Ibers</b></a><br><sub>&#64;alineai18</sub></td>
-<td align="right"><b>8,258</b></td>
+<td align="right"><b>8,254</b></td>
 <td align="right">4</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/JeffersonRPM"><img src="https://avatars.githubusercontent.com/u/48998618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeffersonRPM"><b>Jefferson Martines</b></a><br><sub>&#64;JeffersonRPM</sub></td>
-<td align="right"><b>3,718</b></td>
+<td align="right"><b>3,715</b></td>
 <td align="right">31</td>
 <td><sub>SP - Brasil</sub></td>
 </tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/leandromoreira"><img src="https://avatars.githubusercontent.com/u/55913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandromoreira"><b>Leandro Moreira</b></a><br><sub>&#64;leandromoreira</sub></td>
-<td align="right"><b>2,387</b></td>
+<td align="right"><b>2,386</b></td>
 <td align="right">148</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -1196,7 +1196,7 @@
 | 546 | [Fabio](https://github.com/fgrehm) <sub>&#64;fgrehm</sub> | **592** | 242 | <sub>Brazil</sub> |
 | 547 | [Julio Della Flora](https://github.com/jcldf) <sub>&#64;jcldf</sub> | **592** | 38 | <sub>Londrina</sub> |
 | 548 | [Enzo anthony](https://github.com/EnzoAnthony006) <sub>&#64;EnzoAnthony006</sub> | **592** | 18 | <sub>Osasco, São Paulo</sub> |
-| 549 | [Gio](https://github.com/gio-yaml) <sub>&#64;gio-yaml</sub> | **590** | 16 | <sub>São Paulo, SP</sub> |
+| 549 | [Gio](https://github.com/gio-yaml) <sub>&#64;gio-yaml</sub> | **591** | 16 | <sub>São Paulo, SP</sub> |
 | 550 | [Amanda P. Pinha](https://github.com/appinha) <sub>&#64;appinha</sub> | **588** | 37 | <sub>São Paulo, Brazil</sub> |
 | 551 | [Tiago A. Silva](https://github.com/tiagotas) <sub>&#64;tiagotas</sub> | **586** | 242 | <sub>Jaú (SP)</sub> |
 | 552 | [Rychillie](https://github.com/Rychillie) <sub>&#64;Rychillie</sub> | **585** | 149 | <sub>Brazil</sub> |

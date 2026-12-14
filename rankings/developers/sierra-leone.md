@@ -917,8 +917,8 @@
 | 275 | [senjoemunu](https://github.com/SENJOEMUNU) <sub>&#64;SENJOEMUNU</sub> | **2** | 0 | <sub>sierra leone</sub> |
 | 276 | [Mohamed Yankson Sankoh](https://github.com/syankson) <sub>&#64;syankson</sub> | **2** | 0 | <sub>Sierra Leone</sub> |
 | 277 | [Fatimah](https://github.com/Timah1999) <sub>&#64;Timah1999</sub> | **2** | 0 | <sub>Sierra leone, freetown</sub> |
-| 278 | [Mohamed Kortu Konneh](https://github.com/konneh-hub) <sub>&#64;konneh-hub</sub> | **1** | 49 | <sub>Sierra Leone</sub> |
-| 279 | [Ayorinde John](https://github.com/giantfoe) <sub>&#64;giantfoe</sub> | **1** | 48 | <sub>Freetown Sierra Leone</sub> |
+| 278 | [Ayorinde John](https://github.com/giantfoe) <sub>&#64;giantfoe</sub> | **1** | 49 | <sub>Freetown Sierra Leone</sub> |
+| 279 | [Mohamed Kortu Konneh](https://github.com/konneh-hub) <sub>&#64;konneh-hub</sub> | **1** | 49 | <sub>Sierra Leone</sub> |
 | 280 | [pessima&#95;au](https://github.com/pessima-au) <sub>&#64;pessima-au</sub> | **1** | 37 | <sub>Freetown, Sierra Leone</sub> |
 | 281 | [Peter Daniel Chadda Turay](https://github.com/Don-Chadda) <sub>&#64;Don-Chadda</sub> | **1** | 33 | <sub>Freetown, Sierra Leone</sub> |
 | 282 | [Michael L. Bangura](https://github.com/micdev123) <sub>&#64;micdev123</sub> | **1** | 31 | <sub>Freetown, Sierra Leone</sub> |

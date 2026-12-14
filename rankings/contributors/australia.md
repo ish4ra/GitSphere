@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/kim-em"><img src="https://avatars.githubusercontent.com/u/477956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kim-em"><b>Kim Morrison</b></a><br><sub>&#64;kim-em · 708 followers</sub></td>
+<td><a href="https://github.com/kim-em"><img src="https://avatars.githubusercontent.com/u/477956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kim-em"><b>Kim Morrison</b></a><br><sub>&#64;kim-em · 709 followers</sub></td>
 <td align="right"><b>61,812</b></td>
 <td align="right">39,906</td>
 <td align="right">9,587</td>
@@ -341,6 +341,15 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/flcdrg"><img src="https://avatars.githubusercontent.com/u/384747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flcdrg"><b>David Gardiner</b></a><br><sub>&#64;flcdrg · 101 followers</sub></td>
+<td align="right"><b>2,984</b></td>
+<td align="right">2,477</td>
+<td align="right">354</td>
+<td align="right">37</td>
+<td align="right">73</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/andreabedini"><img src="https://avatars.githubusercontent.com/u/69135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreabedini"><b>Andrea Bedini</b></a><br><sub>&#64;andreabedini · 125 followers</sub></td>
 <td align="right"><b>2,931</b></td>
 <td align="right">2,730</td>
@@ -349,22 +358,13 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/navidcy"><img src="https://avatars.githubusercontent.com/u/7112768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/navidcy"><b>Navid C. Constantinou</b></a><br><sub>&#64;navidcy · 275 followers</sub></td>
 <td align="right"><b>2,910</b></td>
 <td align="right">1,813</td>
 <td align="right">507</td>
 <td align="right">494</td>
 <td align="right">81</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/flcdrg"><img src="https://avatars.githubusercontent.com/u/384747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flcdrg"><b>David Gardiner</b></a><br><sub>&#64;flcdrg · 101 followers</sub></td>
-<td align="right"><b>2,857</b></td>
-<td align="right">2,392</td>
-<td align="right">312</td>
-<td align="right">32</td>
-<td align="right">76</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -828,9 +828,9 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/settermjd"><img src="https://avatars.githubusercontent.com/u/196801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/settermjd"><b>Matthew Setter</b></a><br><sub>&#64;settermjd · 228 followers</sub></td>
-<td align="right"><b>625</b></td>
-<td align="right">488</td>
-<td align="right">99</td>
+<td align="right"><b>602</b></td>
+<td align="right">466</td>
+<td align="right">98</td>
 <td align="right">8</td>
 <td align="right">9</td>
 </tr>
@@ -981,7 +981,7 @@
 | 145 | [Aria Dolatabadian](https://github.com/Aria-Dolatabadian) <sub>&#64;Aria-Dolatabadian</sub> | **94** | 71 | 0 | 0 | 0 |
 | 146 | [Daniel Oaks](https://github.com/DanielOaks) <sub>&#64;DanielOaks</sub> | **90** | 85 | 1 | 0 | 0 |
 | 147 | [Steve Bennett](https://github.com/stevage) <sub>&#64;stevage</sub> | **90** | 15 | 7 | 0 | 66 |
-| 148 | [Ali Shakiba](https://github.com/alishakiba) <sub>&#64;alishakiba</sub> | **88** | 63 | 0 | 0 | 0 |
+| 148 | [Ali Shakiba](https://github.com/alishakiba) <sub>&#64;alishakiba</sub> | **89** | 63 | 0 | 0 | 0 |
 | 149 | [barrystyle](https://github.com/barrystyle) <sub>&#64;barrystyle</sub> | **82** | 55 | 12 | 1 | 0 |
 | 150 | [Tom Coleman](https://github.com/tmeasday) <sub>&#64;tmeasday</sub> | **80** | 41 | 22 | 6 | 6 |
 | 151 | [Tomas Trescak](https://github.com/tomitrescak) <sub>&#64;tomitrescak</sub> | **79** | 65 | 0 | 0 | 4 |
@@ -1017,9 +1017,9 @@
 | 181 | [Steven Shaw](https://github.com/steshaw) <sub>&#64;steshaw</sub> | **6** | 6 | 0 | 0 | 0 |
 | 182 | [Josh Morony](https://github.com/joshuamorony) <sub>&#64;joshuamorony</sub> | **6** | 4 | 1 | 0 | 0 |
 | 183 | [Rhommel Lamas](https://github.com/rhoml) <sub>&#64;rhoml</sub> | **4** | 0 | 1 | 0 | 0 |
-| 184 | [Artem Govorov](https://github.com/ArtemGovorov) <sub>&#64;ArtemGovorov</sub> | **2** | 1 | 0 | 0 | 1 |
-| 185 | [Ross Crawford-d&#39;Heureuse](https://github.com/rosscdh) <sub>&#64;rosscdh</sub> | **2** | 0 | 0 | 0 | 1 |
-| 186 | [Burin Choomnuan](https://github.com/agilecreativity) <sub>&#64;agilecreativity</sub> | **2** | 0 | 0 | 2 | 0 |
+| 184 | [Ross Crawford-d&#39;Heureuse](https://github.com/rosscdh) <sub>&#64;rosscdh</sub> | **2** | 0 | 0 | 0 | 1 |
+| 185 | [Burin Choomnuan](https://github.com/agilecreativity) <sub>&#64;agilecreativity</sub> | **2** | 0 | 0 | 2 | 0 |
+| 186 | [Artem Govorov](https://github.com/ArtemGovorov) <sub>&#64;ArtemGovorov</sub> | **1** | 1 | 0 | 0 | 0 |
 | 187 | [DT](https://github.com/epoch) <sub>&#64;epoch</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>

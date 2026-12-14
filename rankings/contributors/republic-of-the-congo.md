@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/bienfaitshm"><img src="https://avatars.githubusercontent.com/u/64687565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bienfaitshm"><b>bienfait shomari</b></a><br><sub>&#64;bienfaitshm · 6 followers</sub></td>
-<td align="right"><b>1,016</b></td>
-<td align="right">965</td>
-<td align="right">41</td>
+<td align="right"><b>1,010</b></td>
+<td align="right">958</td>
+<td align="right">42</td>
 <td align="right">0</td>
 <td align="right">8</td>
 </tr>
@@ -306,8 +306,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/jiramaru"><img src="https://avatars.githubusercontent.com/u/84083922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiramaru"><b>M!ster D. Ace</b></a><br><sub>&#64;jiramaru · 8 followers</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">88</td>
+<td align="right"><b>102</b></td>
+<td align="right">87</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -971,7 +971,7 @@
 | 6 | [Chalbhery MALONGA](https://github.com/Chal-B) <sub>&#64;Chal-B</sub> | **50** | #9 |
 | 7 | [Hervé Kyle MUTOMBO MATANDA](https://github.com/hervinhio) <sub>&#64;hervinhio</sub> | **47** | #8 |
 | 8 | [Aleck Yann](https://github.com/aleck2209) <sub>&#64;aleck2209</sub> | **44** | #5 |
-| 9 | [bienfait shomari](https://github.com/bienfaitshm) <sub>&#64;bienfaitshm</sub> | **41** | #4 |
+| 9 | [bienfait shomari](https://github.com/bienfaitshm) <sub>&#64;bienfaitshm</sub> | **42** | #4 |
 | 10 | [Christ-Henoc MOUNGABIO](https://github.com/Christ-Moungabio) <sub>&#64;Christ-Moungabio</sub> | **30** | #19 |
 
 </details>

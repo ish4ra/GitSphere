@@ -654,37 +654,37 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/safnimj"><img src="https://avatars.githubusercontent.com/u/141785061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safnimj"><b>SAFNI mj</b></a><br><sub>&#64;safnimj</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">21</td>
-<td><sub>Batticaloa</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/a-sahabandu"><img src="https://avatars.githubusercontent.com/u/151359436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a-sahabandu"><b>Arunadha Sahabandu</b></a><br><sub>&#64;a-sahabandu</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">3</td>
 <td><sub>Colombo &#124; Sri Lanka</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><a href="https://github.com/Rashmi-Wijesekara"><img src="https://avatars.githubusercontent.com/u/89580298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rashmi-Wijesekara"><b>Rashmi Wijesekara</b></a><br><sub>&#64;Rashmi-Wijesekara</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">45</td>
-<td><sub>Hanwella, Colombo, Sri Lanka</sub></td>
+<td align="right">92</td>
+<td><a href="https://github.com/safnimj"><img src="https://avatars.githubusercontent.com/u/141785061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safnimj"><b>SAFNI mj</b></a><br><sub>&#64;safnimj</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">21</td>
+<td><sub>Batticaloa</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/darkalphaxteam"><img src="https://avatars.githubusercontent.com/u/106463443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkalphaxteam"><b>DARK&#95;ALPHA&#95;XTEAM</b></a><br><sub>&#64;darkalphaxteam</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">13</td>
 <td><sub>Kurunegala / Sri Lanka</sub></td>
 </tr>
 <tr>
+<td align="right">94</td>
+<td><a href="https://github.com/Rashmi-Wijesekara"><img src="https://avatars.githubusercontent.com/u/89580298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rashmi-Wijesekara"><b>Rashmi Wijesekara</b></a><br><sub>&#64;Rashmi-Wijesekara</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">45</td>
+<td><sub>Hanwella, Colombo, Sri Lanka</sub></td>
+</tr>
+<tr>
 <td align="right">95</td>
 <td><a href="https://github.com/yasindu1997"><img src="https://avatars.githubusercontent.com/u/46299380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasindu1997"><b>Yasindu Sathsara</b></a><br><sub>&#64;yasindu1997</sub></td>
 <td align="right"><b>184</b></td>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
@@ -696,10 +696,10 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/Hasitha-Lakshan404"><img src="https://avatars.githubusercontent.com/u/61306323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hasitha-Lakshan404"><b>Hasitha Lakshan</b></a><br><sub>&#64;Hasitha-Lakshan404</sub></td>
+<td><a href="https://github.com/jayasanka-sack"><img src="https://avatars.githubusercontent.com/u/33048395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jayasanka-sack"><b>Jayasanka Weerasinghe</b></a><br><sub>&#64;jayasanka-sack</sub></td>
 <td align="right"><b>181</b></td>
-<td align="right">32</td>
-<td><sub>Bandaragama, Sri Lanka</sub></td>
+<td align="right">135</td>
+<td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/jayasanka-sack"><img src="https://avatars.githubusercontent.com/u/33048395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jayasanka-sack"><b>Jayasanka Weerasinghe</b></a><br><sub>&#64;jayasanka-sack</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">135</td>
-<td><sub>Sri Lanka</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/hiranthaR"><img src="https://avatars.githubusercontent.com/u/27926576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiranthaR"><b>нιяαитнα</b></a><br><sub>&#64;hiranthaR</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">73</td>
 <td><sub>Colombo,Sri lanka</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/Hasitha-Lakshan404"><img src="https://avatars.githubusercontent.com/u/61306323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hasitha-Lakshan404"><b>Hasitha Lakshan</b></a><br><sub>&#64;Hasitha-Lakshan404</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">32</td>
+<td><sub>Bandaragama, Sri Lanka</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,13 +732,13 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Vihanga Anuththara](https://github.com/vihanga-anuththara) <sub>&#64;vihanga-anuththara</sub> | **180** | 21 | <sub>Sri Lanka</sub> |
-| 102 | [Supun Lakmal Abesekara](https://github.com/supunlakmal) <sub>&#64;supunlakmal</sub> | **179** | 104 | <sub>Sri Lanka</sub> |
+| 101 | [Rukshan J. Senanayaka](https://github.com/RukshanJS) <sub>&#64;RukshanJS</sub> | **179** | 58 | <sub>Sri Lanka</sub> |
+| 102 | [Supun Lakmal Abesekara](https://github.com/supunlakmal) <sub>&#64;supunlakmal</sub> | **178** | 104 | <sub>Sri Lanka</sub> |
 | 103 | [Curi0](https://github.com/xCuri0) <sub>&#64;xCuri0</sub> | **178** | 64 | <sub>Colombo, Sri Lanka</sub> |
-| 104 | [Rukshan J. Senanayaka](https://github.com/RukshanJS) <sub>&#64;RukshanJS</sub> | **178** | 58 | <sub>Sri Lanka</sub> |
-| 105 | [Kavindu Santhusa](https://github.com/Ksengine) <sub>&#64;Ksengine</sub> | **178** | 56 | <sub>Sri Lanka</sub> |
-| 106 | [K.Prabhasha](https://github.com/prabhasha2006) <sub>&#64;prabhasha2006</sub> | **178** | 23 | <sub>Sri Lanka</sub> |
-| 107 | [Srinesh Nisala](https://github.com/s1n7ax) <sub>&#64;s1n7ax</sub> | **177** | 158 | <sub>Sri Lanka</sub> |
+| 104 | [Kavindu Santhusa](https://github.com/Ksengine) <sub>&#64;Ksengine</sub> | **178** | 56 | <sub>Sri Lanka</sub> |
+| 105 | [K.Prabhasha](https://github.com/prabhasha2006) <sub>&#64;prabhasha2006</sub> | **178** | 23 | <sub>Sri Lanka</sub> |
+| 106 | [Srinesh Nisala](https://github.com/s1n7ax) <sub>&#64;s1n7ax</sub> | **177** | 158 | <sub>Sri Lanka</sub> |
+| 107 | [Vihanga Anuththara](https://github.com/vihanga-anuththara) <sub>&#64;vihanga-anuththara</sub> | **177** | 21 | <sub>Sri Lanka</sub> |
 | 108 | [Theekshana Jayasinghe](https://github.com/DaVe-Smith-89) <sub>&#64;DaVe-Smith-89</sub> | **176** | 15 | <sub>Kurunegala, Sri lanka</sub> |
 | 109 | [Janindu Malshan](https://github.com/ImJanindu) <sub>&#64;ImJanindu</sub> | **173** | 32 | <sub>Matara, Sri Lanka</sub> |
 | 110 | [Ashen&#95;Wijesingha](https://github.com/AshenWijesingha) <sub>&#64;AshenWijesingha</sub> | **172** | 325 | <sub>Colombo, Sri Lanka</sub> |
@@ -1672,7 +1672,7 @@
 | Kandy | 28 | █ | #45 <a href="https://github.com/YoshithaRathnayake">&#64;YoshithaRathnayake</a> |
 | Gampaha | 18 | ▋ | #17 <a href="https://github.com/lynx7843">&#64;lynx7843</a> |
 | Jaffna | 8 | ▎ | #131 <a href="https://github.com/sahithyandev">&#64;sahithyandev</a> |
-| Kurunegala | 7 | ▎ | #94 <a href="https://github.com/darkalphaxteam">&#64;darkalphaxteam</a> |
+| Kurunegala | 7 | ▎ | #93 <a href="https://github.com/darkalphaxteam">&#64;darkalphaxteam</a> |
 | Panadura | 6 | ▎ | #168 <a href="https://github.com/hiranthaPeiris">&#64;hiranthaPeiris</a> |
 | Horana | 5 | ▏ | #20 <a href="https://github.com/chamodshehanka">&#64;chamodshehanka</a> |
 | Malabe | 5 | ▏ | #76 <a href="https://github.com/R-Tharanka">&#64;R-Tharanka</a> |

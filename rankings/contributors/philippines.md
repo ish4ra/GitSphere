@@ -117,11 +117,11 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/purefunctor"><img src="https://avatars.githubusercontent.com/u/66708316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/purefunctor"><b>Justin Garcia</b></a><br><sub>&#64;purefunctor · 183 followers</sub></td>
-<td align="right"><b>3,993</b></td>
-<td align="right">3,391</td>
-<td align="right">504</td>
+<td align="right"><b>4,107</b></td>
+<td align="right">3,507</td>
+<td align="right">509</td>
 <td align="right">15</td>
-<td align="right">77</td>
+<td align="right">70</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -143,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/jofftiquez"><img src="https://avatars.githubusercontent.com/u/8638243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jofftiquez"><b>Joff Tiquez</b></a><br><sub>&#64;jofftiquez · 455 followers</sub></td>
+<td align="right"><b>3,298</b></td>
+<td align="right">1,767</td>
+<td align="right">691</td>
+<td align="right">73</td>
+<td align="right">751</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/vezaynk"><img src="https://avatars.githubusercontent.com/u/10255546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vezaynk"><b>Slava Knyazev</b></a><br><sub>&#64;vezaynk · 77 followers</sub></td>
 <td align="right"><b>3,292</b></td>
 <td align="right">2,580</td>
 <td align="right">605</td>
 <td align="right">28</td>
 <td align="right">66</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/jofftiquez"><img src="https://avatars.githubusercontent.com/u/8638243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jofftiquez"><b>Joff Tiquez</b></a><br><sub>&#64;jofftiquez · 455 followers</sub></td>
-<td align="right"><b>3,217</b></td>
-<td align="right">1,749</td>
-<td align="right">625</td>
-<td align="right">74</td>
-<td align="right">753</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/sitiom"><img src="https://avatars.githubusercontent.com/u/56180050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitiom"><b>Ryan</b></a><br><sub>&#64;sitiom · 179 followers</sub></td>
+<td><a href="https://github.com/sitiom"><img src="https://avatars.githubusercontent.com/u/56180050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitiom"><b>Ryan</b></a><br><sub>&#64;sitiom · 177 followers</sub></td>
 <td align="right"><b>594</b></td>
 <td align="right">300</td>
 <td align="right">264</td>
@@ -958,8 +958,8 @@
 | 122 | [John Lester Legaspi](https://github.com/PseudoDevs) <sub>&#64;PseudoDevs</sub> | **30** | 22 | 0 | 0 | 0 |
 | 123 | [John Dave Decano](https://github.com/johndavedecano) <sub>&#64;johndavedecano</sub> | **29** | 26 | 0 | 0 | 0 |
 | 124 | [Abakus](https://github.com/TonYacapin) <sub>&#64;TonYacapin</sub> | **25** | 20 | 1 | 0 | 0 |
-| 125 | [Julian Lugod](https://github.com/akiraaisha) <sub>&#64;akiraaisha</sub> | **25** | 14 | 3 | 0 | 0 |
-| 126 | [Kevin Basina](https://github.com/rookiemonkey) <sub>&#64;rookiemonkey</sub> | **24** | 0 | 0 | 0 | 0 |
+| 125 | [Kevin Basina](https://github.com/rookiemonkey) <sub>&#64;rookiemonkey</sub> | **24** | 0 | 0 | 0 | 0 |
+| 126 | [Julian Lugod](https://github.com/akiraaisha) <sub>&#64;akiraaisha</sub> | **21** | 12 | 3 | 0 | 0 |
 | 127 | [Mac Chic](https://github.com/mharrvic) <sub>&#64;mharrvic</sub> | **17** | 16 | 0 | 0 | 0 |
 | 128 | [Rem &quot;Kuya Dev&quot; Lampa](https://github.com/RemLampa) <sub>&#64;RemLampa</sub> | **16** | 15 | 0 | 0 | 0 |
 | 129 | [Jaggy](https://github.com/jaggy) <sub>&#64;jaggy</sub> | **16** | 14 | 1 | 0 | 0 |
@@ -1000,11 +1000,11 @@
 | 🥈 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **1,856** | #5 |
 | 🥉 | [Alexis H. Munsayac](https://github.com/lxsmnsyc) <sub>&#64;lxsmnsyc</sub> | **1,591** | #1 |
 | 4 | [Waren Gonzaga](https://github.com/warengonzaga) <sub>&#64;warengonzaga</sub> | **711** | #13 |
-| 5 | [Joff Tiquez](https://github.com/jofftiquez) <sub>&#64;jofftiquez</sub> | **625** | #15 |
-| 6 | [Slava Knyazev](https://github.com/vezaynk) <sub>&#64;vezaynk</sub> | **605** | #14 |
+| 5 | [Joff Tiquez](https://github.com/jofftiquez) <sub>&#64;jofftiquez</sub> | **691** | #14 |
+| 6 | [Slava Knyazev](https://github.com/vezaynk) <sub>&#64;vezaynk</sub> | **605** | #15 |
 | 7 | [Ron Vincent Cada](https://github.com/lucifron28) <sub>&#64;lucifron28</sub> | **594** | #9 |
 | 8 | [Ian Macalinao](https://github.com/macalinao) <sub>&#64;macalinao</sub> | **511** | #18 |
-| 9 | [Justin Garcia](https://github.com/purefunctor) <sub>&#64;purefunctor</sub> | **504** | #11 |
+| 9 | [Justin Garcia](https://github.com/purefunctor) <sub>&#64;purefunctor</sub> | **509** | #11 |
 | 10 | [Ned](https://github.com/nedpals) <sub>&#64;nedpals</sub> | **461** | #39 |
 
 </details>
@@ -1019,7 +1019,7 @@
 | 🥉 | [Alexis H. Munsayac](https://github.com/lxsmnsyc) <sub>&#64;lxsmnsyc</sub> | **445** | #1 |
 | 4 | [Waren Gonzaga](https://github.com/warengonzaga) <sub>&#64;warengonzaga</sub> | **150** | #13 |
 | 5 | [Arjay Angeles](https://github.com/yajra) <sub>&#64;yajra</sub> | **108** | #57 |
-| 6 | [Joff Tiquez](https://github.com/jofftiquez) <sub>&#64;jofftiquez</sub> | **74** | #15 |
+| 6 | [Joff Tiquez](https://github.com/jofftiquez) <sub>&#64;jofftiquez</sub> | **73** | #14 |
 | 7 | [Jovanni Lo](https://github.com/lodev09) <sub>&#64;lodev09</sub> | **68** | #27 |
 | 8 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **64** | #5 |
 | 9 | [Basti Ortiz](https://github.com/BastiDood) <sub>&#64;BastiDood</sub> | **58** | #17 |
@@ -1034,7 +1034,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Jasper Blues](https://github.com/jasperblues) <sub>&#64;jasperblues</sub> | **1,834** | #7 |
 | 🥈 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **975** | #5 |
-| 🥉 | [Joff Tiquez](https://github.com/jofftiquez) <sub>&#64;jofftiquez</sub> | **753** | #15 |
+| 🥉 | [Joff Tiquez](https://github.com/jofftiquez) <sub>&#64;jofftiquez</sub> | **751** | #14 |
 | 4 | [Waren Gonzaga](https://github.com/warengonzaga) <sub>&#64;warengonzaga</sub> | **168** | #13 |
 | 5 | [Lyra Phasma](https://github.com/whinee) <sub>&#64;whinee</sub> | **160** | #37 |
 | 6 | [Joenel Sevellejo](https://github.com/Tobikun11-Arch) <sub>&#64;Tobikun11-Arch</sub> | **146** | #35 |

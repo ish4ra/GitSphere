@@ -35,12 +35,12 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/tacheraSasi"><img src="https://avatars.githubusercontent.com/u/141908385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tacheraSasi"><b>Tach</b></a><br><sub>&#64;tacheraSasi · 97 followers</sub></td>
-<td align="right"><b>3,936</b></td>
-<td align="right">3,197</td>
-<td align="right">219</td>
-<td align="right">43</td>
-<td align="right">392</td>
+<td><a href="https://github.com/tacheraSasi"><img src="https://avatars.githubusercontent.com/u/141908385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tacheraSasi"><b>Tach</b></a><br><sub>&#64;tacheraSasi · 96 followers</sub></td>
+<td align="right"><b>3,904</b></td>
+<td align="right">3,148</td>
+<td align="right">246</td>
+<td align="right">37</td>
+<td align="right">387</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -54,10 +54,10 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/APKnation"><img src="https://avatars.githubusercontent.com/u/189861655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/APKnation"><b>apknation</b></a><br><sub>&#64;APKnation · 119 followers</sub></td>
-<td align="right"><b>3,195</b></td>
-<td align="right">3,148</td>
-<td align="right">3</td>
-<td align="right">0</td>
+<td align="right"><b>3,256</b></td>
+<td align="right">3,204</td>
+<td align="right">5</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -950,7 +950,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **219** | #2 |
+| 🥇 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **246** | #2 |
 | 🥈 | [Mwijay Davie](https://github.com/mwijay12) <sub>&#64;mwijay12</sub> | **217** | #6 |
 | 🥉 | [Shadrackovsky](https://github.com/zuck30) <sub>&#64;zuck30</sub> | **171** | #3 |
 | 4 | [neicore](https://github.com/neicore) <sub>&#64;neicore</sub> | **139** | #11 |
@@ -968,8 +968,8 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **43** | #2 |
-| 🥈 | [Emmanuel Evance](https://github.com/mtuchi) <sub>&#64;mtuchi</sub> | **39** | #28 |
+| 🥇 | [Emmanuel Evance](https://github.com/mtuchi) <sub>&#64;mtuchi</sub> | **39** | #28 |
+| 🥈 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **37** | #2 |
 | 🥉 | [Joseph Chingalo](https://github.com/chingalo) <sub>&#64;chingalo</sub> | **24** | #9 |
 | 4 | [neicore](https://github.com/neicore) <sub>&#64;neicore</sub> | **9** | #11 |
 | 5 | [Gift Nnko](https://github.com/nnkogift) <sub>&#64;nnkogift</sub> | **9** | #16 |
@@ -986,7 +986,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **392** | #2 |
+| 🥇 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **387** | #2 |
 | 🥈 | [Joseph Chingalo](https://github.com/chingalo) <sub>&#64;chingalo</sub> | **23** | #9 |
 | 🥉 | [Emmanuel Evance](https://github.com/mtuchi) <sub>&#64;mtuchi</sub> | **22** | #28 |
 | 4 | [cleven](https://github.com/cleven12) <sub>&#64;cleven12</sub> | **7** | #1 |

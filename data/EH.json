@@ -5,7 +5,7 @@
 "country": {"code":"EH","name":"Western Sahara","slug":"western-sahara"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":25,"candidates":49,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":9,"terms":35,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":25,"candidates":49,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":12,"terms":35,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKHHVeQ","name":"rettiwt","nameWithOwner":"tecmie/rettiwt","url":"https://github.com/tecmie/rettiwt","description":"Interactive Social Media Simulation of Believable Human Proxies","stars":71,"forks":1,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2023-08-14T20:12:38Z","pushedAt":"2026-08-28T15:09:40Z","archived":false,"owner":{"login":"tecmie","name":"Tecmie","type":"Organization","url":"https://github.com/tecmie","location":"Western Sahara","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyOTczOTc5NzE=","name":"uri","nameWithOwner":"coroboros/uri","url":"https://github.com/coroboros/uri","description":"RFC-3986 URI toolkit for Node.js. IDN (RFC-3987), IPv6 zone identifiers (RFC 6874), Sitemap protocol. Zero dependencies.","stars":15,"forks":1,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2020-09-21T16:29:36Z","pushedAt":"2026-10-29T19:14:43Z","archived":false,"owner":{"login":"coroboros","name":"Coroboros","type":"Organization","url":"https://github.com/coroboros","location":"Western Sahara","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -57,8 +57,8 @@
   {"rank":48,"id":"R_kgDOJG8GaQ","name":"wyre.contracts","nameWithOwner":"tecmie/wyre.contracts","url":"https://github.com/tecmie/wyre.contracts","description":"repo for the contract methods we'd use in wyre","stars":0,"forks":0,"primaryLanguage":"Solidity","license":null,"createdAt":"2023-03-08T13:00:46Z","pushedAt":"2023-03-08T13:15:01Z","archived":false,"owner":{"login":"tecmie","name":"Tecmie","type":"Organization","url":"https://github.com/tecmie","location":"Western Sahara","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":49,"id":"R_kgDOJVYfUg","name":"wyre.docs","nameWithOwner":"tecmie/wyre.docs","url":"https://github.com/tecmie/wyre.docs","description":"Documentation and website for wyre.cc","stars":0,"forks":0,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2023-04-11T11:53:53Z","pushedAt":"2023-04-17T11:47:35Z","archived":false,"owner":{"login":"tecmie","name":"Tecmie","type":"Organization","url":"https://github.com/tecmie","location":"Western Sahara","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "ba516c26da64cbce",
-"updatedAt": "2026-12-14T01:10:59.084Z",
+"contentHash": "e27616d54d92805e",
+"updatedAt": "2026-12-14T04:04:14.373Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-14T01:10:59.084Z"
+"generatedAt": "2026-12-14T04:04:14.373Z"
 }

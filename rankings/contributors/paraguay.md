@@ -62,6 +62,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanhuttemann"><b>Juan Hüttemann</b></a><br><sub>&#64;juanhuttemann · 83 followers</sub></td>
+<td align="right"><b>972</b></td>
+<td align="right">962</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/mathiasgrimm"><img src="https://avatars.githubusercontent.com/u/450069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathiasgrimm"><b>Mathias Grimm</b></a><br><sub>&#64;mathiasgrimm · 94 followers</sub></td>
 <td align="right"><b>929</b></td>
 <td align="right">705</td>
@@ -70,7 +79,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/oscar0pavon"><img src="https://avatars.githubusercontent.com/u/13213686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscar0pavon"><b>Oscar Pavon</b></a><br><sub>&#64;oscar0pavon · 55 followers</sub></td>
 <td align="right"><b>912</b></td>
 <td align="right">900</td>
@@ -79,22 +88,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/melizeche"><img src="https://avatars.githubusercontent.com/u/484773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melizeche"><b>Marcelo Elizeche Landó</b></a><br><sub>&#64;melizeche · 391 followers</sub></td>
 <td align="right"><b>906</b></td>
 <td align="right">401</td>
 <td align="right">379</td>
 <td align="right">108</td>
 <td align="right">14</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanhuttemann"><b>Juan Hüttemann</b></a><br><sub>&#64;juanhuttemann · 83 followers</sub></td>
-<td align="right"><b>829</b></td>
-<td align="right">819</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/VincentMardon"><img src="https://avatars.githubusercontent.com/u/14007483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentMardon"><b>Vincent Mardon</b></a><br><sub>&#64;VincentMardon · 194 followers</sub></td>
+<td><a href="https://github.com/VincentMardon"><img src="https://avatars.githubusercontent.com/u/14007483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentMardon"><b>Vincent Mardon</b></a><br><sub>&#64;VincentMardon · 189 followers</sub></td>
 <td align="right"><b>401</b></td>
 <td align="right">398</td>
 <td align="right">0</td>
@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/rodrigojv"><img src="https://avatars.githubusercontent.com/u/17142306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigojv"><b>Rodrigo Villalba</b></a><br><sub>&#64;rodrigojv · 64 followers</sub></td>
+<td><a href="https://github.com/rodrigojv"><img src="https://avatars.githubusercontent.com/u/17142306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigojv"><b>Rodrigo Villalba</b></a><br><sub>&#64;rodrigojv · 63 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">40</td>
 <td align="right">0</td>
@@ -962,9 +962,9 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [zot24](https://github.com/zot24) <sub>&#64;zot24</sub> | **616** | #3 |
-| 🥈 | [Marcelo Elizeche Landó](https://github.com/melizeche) <sub>&#64;melizeche</sub> | **379** | #7 |
+| 🥈 | [Marcelo Elizeche Landó](https://github.com/melizeche) <sub>&#64;melizeche</sub> | **379** | #8 |
 | 🥉 | [Matías Insaurralde](https://github.com/matiasinsaurralde) <sub>&#64;matiasinsaurralde</sub> | **345** | #4 |
-| 4 | [Mathias Grimm](https://github.com/mathiasgrimm) <sub>&#64;mathiasgrimm</sub> | **192** | #5 |
+| 4 | [Mathias Grimm](https://github.com/mathiasgrimm) <sub>&#64;mathiasgrimm</sub> | **192** | #6 |
 | 5 | [skyvanguard](https://github.com/skyvanguard) <sub>&#64;skyvanguard</sub> | **138** | #2 |
 | 6 | [waytooeasy](https://github.com/waytooeasy) <sub>&#64;waytooeasy</sub> | **102** | #18 |
 | 7 | [Martin Abente Lahaye](https://github.com/tchx84) <sub>&#64;tchx84</sub> | **79** | #14 |
@@ -980,13 +980,13 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Matías Insaurralde](https://github.com/matiasinsaurralde) <sub>&#64;matiasinsaurralde</sub> | **165** | #4 |
-| 🥈 | [Marcelo Elizeche Landó](https://github.com/melizeche) <sub>&#64;melizeche</sub> | **108** | #7 |
+| 🥈 | [Marcelo Elizeche Landó](https://github.com/melizeche) <sub>&#64;melizeche</sub> | **108** | #8 |
 | 🥉 | [Martin Abente Lahaye](https://github.com/tchx84) <sub>&#64;tchx84</sub> | **103** | #14 |
 | 4 | [Gary Servin](https://github.com/garyservin) <sub>&#64;garyservin</sub> | **78** | #25 |
 | 5 | [Mauro Stettler](https://github.com/replay) <sub>&#64;replay</sub> | **63** | #26 |
 | 6 | [Amédée DERA](https://github.com/a-dera) <sub>&#64;a-dera</sub> | **9** | #67 |
 | 7 | [Dominator008](https://github.com/Dominator008) <sub>&#64;Dominator008</sub> | **7** | #69 |
-| 8 | [Mathias Grimm](https://github.com/mathiasgrimm) <sub>&#64;mathiasgrimm</sub> | **4** | #5 |
+| 8 | [Mathias Grimm](https://github.com/mathiasgrimm) <sub>&#64;mathiasgrimm</sub> | **4** | #6 |
 | 9 | [Matias Sebastian Ramirez Brizuela](https://github.com/ramirezsebas) <sub>&#64;ramirezsebas</sub> | **3** | #54 |
 | 10 | [Kenny Meyer](https://github.com/kennym) <sub>&#64;kennym</sub> | **3** | #61 |
 
@@ -1002,7 +1002,7 @@
 | 🥉 | [skyvanguard](https://github.com/skyvanguard) <sub>&#64;skyvanguard</sub> | **46** | #2 |
 | 4 | [waytooeasy](https://github.com/waytooeasy) <sub>&#64;waytooeasy</sub> | **36** | #18 |
 | 5 | [David Ruiz Diaz](https://github.com/davidruizdiaz) <sub>&#64;davidruizdiaz</sub> | **29** | #28 |
-| 6 | [Marcelo Elizeche Landó](https://github.com/melizeche) <sub>&#64;melizeche</sub> | **14** | #7 |
+| 6 | [Marcelo Elizeche Landó](https://github.com/melizeche) <sub>&#64;melizeche</sub> | **14** | #8 |
 | 7 | [Nicolás Montiel](https://github.com/nicolasmontielf) <sub>&#64;nicolasmontielf</sub> | **14** | #23 |
 | 8 | [Matías Insaurralde](https://github.com/matiasinsaurralde) <sub>&#64;matiasinsaurralde</sub> | **13** | #4 |
 | 9 | [Martin Abente Lahaye](https://github.com/tchx84) <sub>&#64;tchx84</sub> | **11** | #14 |

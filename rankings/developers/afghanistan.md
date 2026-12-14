@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/SarwarEbrahimi01"><img src="https://avatars.githubusercontent.com/u/202443636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SarwarEbrahimi01"><b>Sarwar Ebrahimi</b></a><br><sub>&#64;SarwarEbrahimi01</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">33</td>
 <td><sub>Kabul , Afghanistan</sub></td>
 </tr>
@@ -353,24 +353,24 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/pamzak"><img src="https://avatars.githubusercontent.com/u/145165779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pamzak"><b>Ahmad Pamir</b></a><br><sub>&#64;pamzak</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">27</td>
-<td><sub>Kabul, Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/emadrasooli"><img src="https://avatars.githubusercontent.com/u/155413103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emadrasooli"><b>Emad Rasooli</b></a><br><sub>&#64;emadrasooli</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">31</td>
 <td><sub>Herat, Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Mahdia-Hassani"><img src="https://avatars.githubusercontent.com/u/221473604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahdia-Hassani"><b>Mahdia Hassani</b></a><br><sub>&#64;Mahdia-Hassani</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">13</td>
 <td><sub>Kabul Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/pamzak"><img src="https://avatars.githubusercontent.com/u/145165779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pamzak"><b>Ahmad Pamir</b></a><br><sub>&#64;pamzak</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">27</td>
+<td><sub>Kabul, Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>

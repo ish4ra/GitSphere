@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/gsamat"><img src="https://avatars.githubusercontent.com/u/705006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsamat"><b>Samat Galimov</b></a><br><sub>&#64;gsamat</sub></td>
 <td align="right"><b>166</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/daGrevis"><img src="https://avatars.githubusercontent.com/u/509529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daGrevis"><b>Raitis Stengrevics</b></a><br><sub>&#64;daGrevis</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">39</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>

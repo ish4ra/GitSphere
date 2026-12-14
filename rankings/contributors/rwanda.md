@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/leandre000"><img src="https://avatars.githubusercontent.com/u/147309980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandre000"><b>Izere Shema Leandre</b></a><br><sub>&#64;leandre000 · 88 followers</sub></td>
+<td><a href="https://github.com/leandre000"><img src="https://avatars.githubusercontent.com/u/147309980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandre000"><b>Izere Shema Leandre</b></a><br><sub>&#64;leandre000 · 86 followers</sub></td>
 <td align="right"><b>1,335</b></td>
 <td align="right">1,293</td>
 <td align="right">15</td>
@@ -152,6 +152,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/Emmanuel-Melon"><img src="https://avatars.githubusercontent.com/u/21015204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanuel-Melon"><b>Emmanuel Gatwech</b></a><br><sub>&#64;Emmanuel-Melon · 103 followers</sub></td>
+<td align="right"><b>796</b></td>
+<td align="right">664</td>
+<td align="right">111</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/mugisha12john"><img src="https://avatars.githubusercontent.com/u/167216174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mugisha12john"><b>Jean Baptiste Mugisha</b></a><br><sub>&#64;mugisha12john · 139 followers</sub></td>
 <td align="right"><b>792</b></td>
 <td align="right">737</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/njosuedev"><img src="https://avatars.githubusercontent.com/u/149709646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njosuedev"><b>NIYOMWUNGERI Josue</b></a><br><sub>&#64;njosuedev · 212 followers</sub></td>
 <td align="right"><b>770</b></td>
 <td align="right">763</td>
@@ -169,22 +178,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/uwenayoallain"><img src="https://avatars.githubusercontent.com/u/66881609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uwenayoallain"><b>Alain Pacifique UWENAYO</b></a><br><sub>&#64;uwenayoallain · 427 followers</sub></td>
 <td align="right"><b>729</b></td>
 <td align="right">708</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/Emmanuel-Melon"><img src="https://avatars.githubusercontent.com/u/21015204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanuel-Melon"><b>Emmanuel Gatwech</b></a><br><sub>&#64;Emmanuel-Melon · 103 followers</sub></td>
-<td align="right"><b>727</b></td>
-<td align="right">596</td>
-<td align="right">111</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/jazzybruno"><img src="https://avatars.githubusercontent.com/u/95282931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jazzybruno"><b>Jazzy Bruno</b></a><br><sub>&#64;jazzybruno · 132 followers</sub></td>
+<td><a href="https://github.com/jazzybruno"><img src="https://avatars.githubusercontent.com/u/95282931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jazzybruno"><b>Jazzy Bruno</b></a><br><sub>&#64;jazzybruno · 128 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">81</td>
 <td align="right">2</td>
@@ -854,6 +854,15 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/elpacificmb"><img src="https://avatars.githubusercontent.com/u/62771569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elpacificmb"><b>El Pacific Binagha</b></a><br><sub>&#64;elpacificmb · 103 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/divinecharlotte"><img src="https://avatars.githubusercontent.com/u/60146030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divinecharlotte"><b>Divine Charlotte</b></a><br><sub>&#64;divinecharlotte · 131 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">9</td>
@@ -862,8 +871,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><a href="https://github.com/benax-rw"><img src="https://avatars.githubusercontent.com/u/5646652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benax-rw"><b>Benax Labs</b></a><br><sub>&#64;benax-rw · 74 followers</sub></td>
+<td align="right">95</td>
+<td><a href="https://github.com/benax-rw"><img src="https://avatars.githubusercontent.com/u/5646652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benax-rw"><b>Benax Labs</b></a><br><sub>&#64;benax-rw · 72 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
@@ -871,7 +880,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Ben-creator-del"><img src="https://avatars.githubusercontent.com/u/189613307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ben-creator-del"><b>ben creator</b></a><br><sub>&#64;Ben-creator-del · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
@@ -880,7 +889,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Gisubizothierry"><img src="https://avatars.githubusercontent.com/u/220020529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gisubizothierry"><b>Thierry Gisubizo</b></a><br><sub>&#64;Gisubizothierry · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
@@ -889,19 +898,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Emmanuel-KIBISI"><img src="https://avatars.githubusercontent.com/u/233711176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanuel-KIBISI"><b>Emmanuel Kibisi</b></a><br><sub>&#64;Emmanuel-KIBISI · 0 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/elpacificmb"><img src="https://avatars.githubusercontent.com/u/62771569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elpacificmb"><b>El Pacific Binagha</b></a><br><sub>&#64;elpacificmb · 103 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -965,7 +965,7 @@
 | 🥈 | [Thierry CH.](https://github.com/CREDO23) <sub>&#64;CREDO23</sub> | **269** | #3 |
 | 🥉 | [Wilson Goal BUGIRI](https://github.com/Goal651) <sub>&#64;Goal651</sub> | **189** | #4 |
 | 4 | [Ndungutse Charles](https://github.com/ndungtse) <sub>&#64;ndungtse</sub> | **118** | #28 |
-| 5 | [Emmanuel Gatwech](https://github.com/Emmanuel-Melon) <sub>&#64;Emmanuel-Melon</sub> | **111** | #18 |
+| 5 | [Emmanuel Gatwech](https://github.com/Emmanuel-Melon) <sub>&#64;Emmanuel-Melon</sub> | **111** | #15 |
 | 6 | [ITUZE Agacyo Ebed Meleck](https://github.com/ISONIC0788) <sub>&#64;ISONIC0788</sub> | **110** | #23 |
 | 7 | [Clarance Liberiste Ntwari](https://github.com/claranceliberi) <sub>&#64;claranceliberi</sub> | **96** | #43 |
 | 8 | [Aime Malaika](https://github.com/aimemalaika) <sub>&#64;aimemalaika</sub> | **88** | #27 |

@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/joslat"><img src="https://avatars.githubusercontent.com/u/9831011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joslat"><b>Jose Luis Latorre Millas</b></a><br><sub>&#64;joslat · 177 followers</sub></td>
+<td><a href="https://github.com/joslat"><img src="https://avatars.githubusercontent.com/u/9831011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joslat"><b>Jose Luis Latorre Millas</b></a><br><sub>&#64;joslat · 176 followers</sub></td>
 <td align="right"><b>4,478</b></td>
 <td align="right">3,641</td>
 <td align="right">648</td>
@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/mafintosh"><img src="https://avatars.githubusercontent.com/u/376661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mafintosh"><b>Mathias Buus</b></a><br><sub>&#64;mafintosh · 6,394 followers</sub></td>
+<td><a href="https://github.com/mafintosh"><img src="https://avatars.githubusercontent.com/u/376661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mafintosh"><b>Mathias Buus</b></a><br><sub>&#64;mafintosh · 6,395 followers</sub></td>
 <td align="right"><b>2,479</b></td>
 <td align="right">1,560</td>
 <td align="right">421</td>
@@ -458,6 +458,15 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/tiero"><img src="https://avatars.githubusercontent.com/u/3596602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiero"><b>Marco Argentieri</b></a><br><sub>&#64;tiero · 292 followers</sub></td>
+<td align="right"><b>1,402</b></td>
+<td align="right">855</td>
+<td align="right">371</td>
+<td align="right">75</td>
+<td align="right">84</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/devnoname120"><img src="https://avatars.githubusercontent.com/u/2824100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devnoname120"><b>Paul</b></a><br><sub>&#64;devnoname120 · 411 followers</sub></td>
 <td align="right"><b>1,396</b></td>
 <td align="right">944</td>
@@ -466,22 +475,13 @@
 <td align="right">57</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/dmikushin"><img src="https://avatars.githubusercontent.com/u/5672874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmikushin"><b>Dmitry Mikushin</b></a><br><sub>&#64;dmikushin · 111 followers</sub></td>
 <td align="right"><b>1,392</b></td>
 <td align="right">1,320</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/tiero"><img src="https://avatars.githubusercontent.com/u/3596602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiero"><b>Marco Argentieri</b></a><br><sub>&#64;tiero · 292 followers</sub></td>
-<td align="right"><b>1,376</b></td>
-<td align="right">838</td>
-<td align="right">355</td>
-<td align="right">77</td>
-<td align="right">88</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -620,6 +620,15 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/Andre601"><img src="https://avatars.githubusercontent.com/u/11576465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andre601"><b>Andre&#95;601</b></a><br><sub>&#64;Andre601 · 140 followers</sub></td>
+<td align="right"><b>933</b></td>
+<td align="right">686</td>
+<td align="right">53</td>
+<td align="right">91</td>
+<td align="right">53</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/m-kuhn"><img src="https://avatars.githubusercontent.com/u/588407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-kuhn"><b>Matthias Kuhn</b></a><br><sub>&#64;m-kuhn · 237 followers</sub></td>
 <td align="right"><b>922</b></td>
 <td align="right">544</td>
@@ -628,7 +637,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Yatekii"><img src="https://avatars.githubusercontent.com/u/529795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yatekii"><b>Noah Hüsser</b></a><br><sub>&#64;Yatekii · 176 followers</sub></td>
 <td align="right"><b>912</b></td>
 <td align="right">719</td>
@@ -637,22 +646,13 @@
 <td align="right">21</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/loleg"><img src="https://avatars.githubusercontent.com/u/31819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loleg"><b>Oleg Lavrovsky</b></a><br><sub>&#64;loleg · 403 followers</sub></td>
 <td align="right"><b>878</b></td>
 <td align="right">684</td>
 <td align="right">112</td>
 <td align="right">26</td>
 <td align="right">33</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/Andre601"><img src="https://avatars.githubusercontent.com/u/11576465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andre601"><b>Andre&#95;601</b></a><br><sub>&#64;Andre601 · 140 followers</sub></td>
-<td align="right"><b>870</b></td>
-<td align="right">628</td>
-<td align="right">50</td>
-<td align="right">90</td>
-<td align="right">54</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/henrybear327"><img src="https://avatars.githubusercontent.com/u/9054879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henrybear327"><b>Chun-Hung Tseng</b></a><br><sub>&#64;henrybear327 · 183 followers</sub></td>
+<td><a href="https://github.com/henrybear327"><img src="https://avatars.githubusercontent.com/u/9054879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henrybear327"><b>Chun-Hung Tseng</b></a><br><sub>&#64;henrybear327 · 184 followers</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">195</td>
 <td align="right">151</td>
@@ -981,7 +981,7 @@
 | 145 | [Lars Holm Nielsen](https://github.com/lnielsen) <sub>&#64;lnielsen</sub> | **11** | 10 | 0 | 0 | 1 |
 | 146 | [Tom de Geus](https://github.com/tdegeus) <sub>&#64;tdegeus</sub> | **8** | 7 | 0 | 0 | 1 |
 | 147 | [Anish Sachdeva](https://github.com/anishLearnsToCode) <sub>&#64;anishLearnsToCode</sub> | **4** | 3 | 0 | 0 | 0 |
-| 148 | [Simona Cotin](https://github.com/simonaco) <sub>&#64;simonaco</sub> | **3** | 0 | 3 | 0 | 0 |
+| 148 | [Simona Cotin](https://github.com/simonaco) <sub>&#64;simonaco</sub> | **2** | 0 | 2 | 0 | 0 |
 | 149 | [Nicolas Stalder](https://github.com/nickray) <sub>&#64;nickray</sub> | **1** | 0 | 0 | 1 | 0 |
 
 </details>

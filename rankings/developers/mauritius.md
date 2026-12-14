@@ -619,59 +619,59 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/rc0j"><img src="https://avatars.githubusercontent.com/u/30076491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rc0j"><b>Raif COONJAH</b></a><br><sub>&#64;rc0j</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">31</td>
-<td><sub>Port-Louis, Mauritius</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/ZiadJ"><img src="https://avatars.githubusercontent.com/u/1817207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZiadJ"><b>Ziad Jeeroburkhan</b></a><br><sub>&#64;ZiadJ</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">23</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/CaffeinatedStud"><img src="https://avatars.githubusercontent.com/u/18511437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CaffeinatedStud"><b>Yash Paupiah</b></a><br><sub>&#64;CaffeinatedStud</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">9</td>
 <td><sub>Republic of Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/FarzeenKist"><img src="https://avatars.githubusercontent.com/u/90398313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FarzeenKist"><b>Farzeen Kistnareddy</b></a><br><sub>&#64;FarzeenKist</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">555</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/cbongard90"><img src="https://avatars.githubusercontent.com/u/85570483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbongard90"><b>Christian Bongard</b></a><br><sub>&#64;cbongard90</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">109</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/jp-nullpod"><img src="https://avatars.githubusercontent.com/u/64223993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jp-nullpod"><b>Jean Paul Fortuno</b></a><br><sub>&#64;jp-nullpod</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">81</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Stanley00011"><img src="https://avatars.githubusercontent.com/u/73467145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stanley00011"><b>Olajide Ajao</b></a><br><sub>&#64;Stanley00011</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">42</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/christopher-adolphe"><img src="https://avatars.githubusercontent.com/u/25394589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christopher-adolphe"><b>Christopher Adolphe</b></a><br><sub>&#64;christopher-adolphe</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">31</td>
 <td><sub>Mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/rc0j"><img src="https://avatars.githubusercontent.com/u/30076491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rc0j"><b>Raif COONJAH</b></a><br><sub>&#64;rc0j</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">31</td>
+<td><sub>Port-Louis, Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -1337,7 +1337,7 @@
 | Curepipe | 4 | ██▉ | #285 <a href="https://github.com/Mobee33">&#64;Mobee33</a> |
 | Port Louis Mauritius | 3 | ██▏ | #26 <a href="https://github.com/percymamedy">&#64;percymamedy</a> |
 | Flic en Flac | 3 | ██▏ | #64 <a href="https://github.com/Dilane-Kamga">&#64;Dilane-Kamga</a> |
-| Port-Louis | 3 | ██▏ | #86 <a href="https://github.com/rc0j">&#64;rc0j</a> |
+| Port-Louis | 3 | ██▏ | #93 <a href="https://github.com/rc0j">&#64;rc0j</a> |
 | Tamarin | 3 | ██▏ | #157 <a href="https://github.com/borissedov">&#64;borissedov</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

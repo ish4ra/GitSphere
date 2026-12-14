@@ -109,21 +109,21 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/VincentMardon"><img src="https://avatars.githubusercontent.com/u/14007483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentMardon"><b>Vincent Mardon</b></a><br><sub>&#64;VincentMardon</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>189</b></td>
 <td align="right">16</td>
 <td><sub>Cosmos</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/geosynapse"><img src="https://avatars.githubusercontent.com/u/5288943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geosynapse"><b>𒅐</b></a><br><sub>&#64;geosynapse</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>186</b></td>
 <td align="right">4</td>
 <td><sub>Cosmos</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/abdelp"><img src="https://avatars.githubusercontent.com/u/24982811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelp"><b>Abdel Pérez Téllez</b></a><br><sub>&#64;abdelp</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">82</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/laychopy"><img src="https://avatars.githubusercontent.com/u/1952468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laychopy"><b>Luis Albarenga</b></a><br><sub>&#64;laychopy</sub></td>
-<td align="right"><b>71</b></td>
+<td align="right"><b>70</b></td>
 <td align="right">65</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/rodrigojv"><img src="https://avatars.githubusercontent.com/u/17142306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigojv"><b>Rodrigo Villalba</b></a><br><sub>&#64;rodrigojv</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>63</b></td>
 <td align="right">62</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>171</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;410k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>171</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;411k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DE.json">JSON</a>
 
 </div>
 
@@ -261,11 +261,11 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/ctron"><img src="https://avatars.githubusercontent.com/u/202474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ctron"><b>Jens Reimann</b></a><br><sub>&#64;ctron · 291 followers</sub></td>
-<td align="right"><b>4,156</b></td>
-<td align="right">3,496</td>
-<td align="right">325</td>
-<td align="right">267</td>
-<td align="right">49</td>
+<td align="right"><b>4,335</b></td>
+<td align="right">3,636</td>
+<td align="right">352</td>
+<td align="right">272</td>
+<td align="right">57</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -296,6 +296,15 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/flying-sheep"><img src="https://avatars.githubusercontent.com/u/291575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flying-sheep"><b>Philipp A.</b></a><br><sub>&#64;flying-sheep · 336 followers</sub></td>
+<td align="right"><b>3,667</b></td>
+<td align="right">1,871</td>
+<td align="right">985</td>
+<td align="right">455</td>
+<td align="right">311</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/posva"><img src="https://avatars.githubusercontent.com/u/664177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/posva"><b>Eduardo San Martin Morote</b></a><br><sub>&#64;posva · 6,610 followers</sub></td>
 <td align="right"><b>3,445</b></td>
 <td align="right">2,717</td>
@@ -304,22 +313,13 @@
 <td align="right">26</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/guettli"><img src="https://avatars.githubusercontent.com/u/414336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guettli"><b>Thomas Güttler</b></a><br><sub>&#64;guettli · 216 followers</sub></td>
 <td align="right"><b>3,384</b></td>
 <td align="right">1,913</td>
 <td align="right">439</td>
 <td align="right">65</td>
 <td align="right">904</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/flying-sheep"><img src="https://avatars.githubusercontent.com/u/291575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flying-sheep"><b>Philipp A.</b></a><br><sub>&#64;flying-sheep · 336 followers</sub></td>
-<td align="right"><b>3,379</b></td>
-<td align="right">1,667</td>
-<td align="right">929</td>
-<td align="right">445</td>
-<td align="right">297</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -503,6 +503,15 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/andreypopp"><img src="https://avatars.githubusercontent.com/u/30594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreypopp"><b>Andre Popp</b></a><br><sub>&#64;andreypopp · 965 followers</sub></td>
+<td align="right"><b>2,190</b></td>
+<td align="right">2,113</td>
+<td align="right">44</td>
+<td align="right">12</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/pinpox"><img src="https://avatars.githubusercontent.com/u/1719781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinpox"><b>Pablo Ovelleiro Corral</b></a><br><sub>&#64;pinpox · 162 followers</sub></td>
 <td align="right"><b>2,114</b></td>
 <td align="right">1,910</td>
@@ -511,7 +520,7 @@
 <td align="right">27</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/eps1lon"><img src="https://avatars.githubusercontent.com/u/12292047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eps1lon"><b>Sebastian &quot;Sebbie&quot; Silbermann</b></a><br><sub>&#64;eps1lon · 1,866 followers</sub></td>
 <td align="right"><b>2,111</b></td>
 <td align="right">614</td>
@@ -520,7 +529,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/kpcyrd"><img src="https://avatars.githubusercontent.com/u/7763184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpcyrd"><b>kpcyrd</b></a><br><sub>&#64;kpcyrd · 1,034 followers</sub></td>
 <td align="right"><b>2,088</b></td>
 <td align="right">1,793</td>
@@ -529,7 +538,7 @@
 <td align="right">71</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/FrancisVarga"><img src="https://avatars.githubusercontent.com/u/142090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancisVarga"><b>Francis Varga</b></a><br><sub>&#64;FrancisVarga · 180 followers</sub></td>
 <td align="right"><b>2,087</b></td>
 <td align="right">750</td>
@@ -538,7 +547,7 @@
 <td align="right">1,271</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/captn3m0"><img src="https://avatars.githubusercontent.com/u/584253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/captn3m0"><b>Nemo</b></a><br><sub>&#64;captn3m0 · 2,106 followers</sub></td>
 <td align="right"><b>2,032</b></td>
 <td align="right">1,775</td>
@@ -547,17 +556,8 @@
 <td align="right">42</td>
 </tr>
 <tr>
-<td align="right">59</td>
-<td><a href="https://github.com/andreypopp"><img src="https://avatars.githubusercontent.com/u/30594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreypopp"><b>Andre Popp</b></a><br><sub>&#64;andreypopp · 965 followers</sub></td>
-<td align="right"><b>1,956</b></td>
-<td align="right">1,877</td>
-<td align="right">44</td>
-<td align="right">12</td>
-<td align="right">6</td>
-</tr>
-<tr>
 <td align="right">60</td>
-<td><a href="https://github.com/haesleinhuepf"><img src="https://avatars.githubusercontent.com/u/12660498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haesleinhuepf"><b>Robert Haase</b></a><br><sub>&#64;haesleinhuepf · 871 followers</sub></td>
+<td><a href="https://github.com/haesleinhuepf"><img src="https://avatars.githubusercontent.com/u/12660498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haesleinhuepf"><b>Robert Haase</b></a><br><sub>&#64;haesleinhuepf · 870 followers</sub></td>
 <td align="right"><b>1,940</b></td>
 <td align="right">1,644</td>
 <td align="right">79</td>
@@ -992,9 +992,9 @@
 | 156 | [Sara Tasche](https://github.com/sa-tasche) <sub>&#64;sa-tasche</sub> | **35** | 15 | 2 | 0 | 10 |
 | 157 | [Leo Gallucci](https://github.com/elgalu) <sub>&#64;elgalu</sub> | **31** | 19 | 4 | 1 | 0 |
 | 158 | [Ryman](https://github.com/Ryman) <sub>&#64;Ryman</sub> | **27** | 0 | 1 | 0 | 0 |
-| 159 | [Divyanshu Rawat](https://github.com/divyanshu-rawat) <sub>&#64;divyanshu-rawat</sub> | **23** | 21 | 0 | 0 | 0 |
-| 160 | [Jürgen Hötzel](https://github.com/juergenhoetzel) <sub>&#64;juergenhoetzel</sub> | **21** | 20 | 1 | 0 | 0 |
-| 161 | [infiSTAR.de](https://github.com/infiSTAR) <sub>&#64;infiSTAR</sub> | **21** | 0 | 0 | 0 | 1 |
+| 159 | [infiSTAR.de](https://github.com/infiSTAR) <sub>&#64;infiSTAR</sub> | **24** | 0 | 0 | 0 | 1 |
+| 160 | [Divyanshu Rawat](https://github.com/divyanshu-rawat) <sub>&#64;divyanshu-rawat</sub> | **23** | 21 | 0 | 0 | 0 |
+| 161 | [Jürgen Hötzel](https://github.com/juergenhoetzel) <sub>&#64;juergenhoetzel</sub> | **21** | 20 | 1 | 0 | 0 |
 | 162 | [Aakarsh Nair](https://github.com/aakarsh) <sub>&#64;aakarsh</sub> | **19** | 0 | 0 | 0 | 0 |
 | 163 | [Mebus](https://github.com/Mebus) <sub>&#64;Mebus</sub> | **15** | 6 | 0 | 0 | 2 |
 | 164 | [Microsvuln](https://github.com/Microsvuln) <sub>&#64;Microsvuln</sub> | **12** | 3 | 0 | 0 | 4 |
@@ -1052,10 +1052,10 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Markus Mayer](https://github.com/sunsided) <sub>&#64;sunsided</sub> | **1,923** | #5 |
-| 🥈 | [Francis Varga](https://github.com/FrancisVarga) <sub>&#64;FrancisVarga</sub> | **1,271** | #57 |
+| 🥈 | [Francis Varga](https://github.com/FrancisVarga) <sub>&#64;FrancisVarga</sub> | **1,271** | #58 |
 | 🥉 | [Gunnar Morling](https://github.com/gunnarmorling) <sub>&#64;gunnarmorling</sub> | **1,001** | #30 |
 | 4 | [Cedric Ziel](https://github.com/cedricziel) <sub>&#64;cedricziel</sub> | **947** | #2 |
-| 5 | [Thomas Güttler](https://github.com/guettli) <sub>&#64;guettli</sub> | **904** | #32 |
+| 5 | [Thomas Güttler](https://github.com/guettli) <sub>&#64;guettli</sub> | **904** | #33 |
 | 6 | [Jakob Voß](https://github.com/nichtich) <sub>&#64;nichtich</sub> | **556** | #63 |
 | 7 | [Lars Moelleken](https://github.com/voku) <sub>&#64;voku</sub> | **543** | #7 |
 | 8 | [Jayson Reis](https://github.com/jaysonsantos) <sub>&#64;jaysonsantos</sub> | **525** | #35 |
@@ -1068,7 +1068,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 174 of 1,957 discovered developers (1,783 awaiting measurement).
+- **Measured:** 174 of 1,958 discovered developers (1,784 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 137 in round 1.

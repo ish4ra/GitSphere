@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/mariocesar"><img src="https://avatars.githubusercontent.com/u/25034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariocesar"><b>Mario-César</b></a><br><sub>&#64;mariocesar</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">83</td>
 <td><sub>Santa Cruz de la Sierra, Bolivia</sub></td>
 </tr>
@@ -269,16 +269,16 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/FernandoVCG33"><img src="https://avatars.githubusercontent.com/u/197964541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FernandoVCG33"><b>Fernando Vidal Catacora Gonzales</b></a><br><sub>&#64;FernandoVCG33</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">25</td>
+<td><a href="https://github.com/devferx"><img src="https://avatars.githubusercontent.com/u/37563836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devferx"><b>Fernando Quinteros Gutierrez</b></a><br><sub>&#64;devferx</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">101</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/devferx"><img src="https://avatars.githubusercontent.com/u/37563836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devferx"><b>Fernando Quinteros Gutierrez</b></a><br><sub>&#64;devferx</sub></td>
+<td><a href="https://github.com/FernandoVCG33"><img src="https://avatars.githubusercontent.com/u/197964541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FernandoVCG33"><b>Fernando Vidal Catacora Gonzales</b></a><br><sub>&#64;FernandoVCG33</sub></td>
 <td align="right"><b>66</b></td>
-<td align="right">101</td>
+<td align="right">25</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/igidio"><img src="https://avatars.githubusercontent.com/u/61283392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igidio"><b>Salvador Cáceres C.</b></a><br><sub>&#64;igidio</sub></td>
-<td align="right"><b>60</b></td>
+<td align="right"><b>59</b></td>
 <td align="right">30</td>
 <td><sub>Bolivia</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/darvein"><img src="https://avatars.githubusercontent.com/u/12852802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darvein"><b>Dennis Ruiz</b></a><br><sub>&#64;darvein</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">29</td>
 <td><sub>Bolivia</sub></td>
 </tr>

@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/kyuna0312.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyuna0312/Word2VectorMongolia"><b>kyuna0312/Word2VectorMongolia</b></a> <sub>archived</sub><br><sub>Монгол дата нь дээр тулгууралсан ялгалт</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">2</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/sharavsambuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sharavsambuu/Little-Python-Ball-Game"><b>sharavsambuu/Little-Python-Ball-Game</b></a><br><sub>My old physics ball game written around 2009.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/grove"><b>tortuvshin/grove</b></a><br><sub>Build a curated directory from Markdown files. An open-source Astro framework that publishes a searchable site, README…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/ByamB4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByamB4/oyusec"><b>ByamB4/oyusec</b></a><br><sub>Make it better place to learn, practice, compete in security field in :mongolia:</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/AltangerelG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AltangerelG/react-mongol"><b>AltangerelG/react-mongol</b></a><br><sub>React primitives for traditional Mongolian script (ᠮᠣᠩᠭᠣᠯ ᠪᠢᠴᠢᠭ): vertical layout, mixed-script orientation, font detec…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/bilguun0203.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bilguun0203/mon-nlp"><b>bilguun0203/mon-nlp</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/ByamB4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByamB4/MUST-Bachelor"><b>ByamB4/MUST-Bachelor</b></a><br><sub>Оюутан байх хугацаандаа хийсэн төсөл, бичсэн код, бие даалт зэргээ хадгалах хэрэгтэй нэгэнд нь хэрэг болох үүднээс оруу…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/DogFoxX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DogFoxX/tunein-gui"><b>DogFoxX/tunein-gui</b></a><br><sub>An unofficial GUI for TuneinCrew by FTIW</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>Svelte</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by TypeScript (19 repositories)</summary>
+<summary><b>22 languages</b> — led by TypeScript (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -743,9 +743,9 @@
 | Shell | 4 | █▋ | 59 | #43 <a href="https://github.com/tortuvshin/installer">tortuvshin/installer</a> |
 | Go | 3 | █▎ | 329 | #8 <a href="https://github.com/shinebayar-g/ufw-docker-automated">shinebayar-g/ufw-docker-automated</a> |
 | C++ | 3 | █▎ | 90 | #19 <a href="https://github.com/bilguun0203/WSL-ArchLinux">bilguun0203/WSL-ArchLinux</a> |
+| CSS | 3 | █▎ | 35 | #52 <a href="https://github.com/tortuvshin/intelligo-game">tortuvshin/intelligo-game</a> |
 | Jupyter Notebook | 2 | ▉ | 51 | #31 <a href="https://github.com/sharavsambuu/mongolian-text-classification">sharavsambuu/mongolian-text-classificat…</a> |
 | HTML | 2 | ▉ | 46 | #32 <a href="https://github.com/Pekly/modern-html5-music-player">Pekly/modern-html5-music-player</a> |
-| CSS | 2 | ▉ | 29 | #52 <a href="https://github.com/tortuvshin/intelligo-game">tortuvshin/intelligo-game</a> |
 | Rust | 2 | ▉ | 20 | #70 <a href="https://github.com/orshih6/webmail">orshih6/webmail</a> |
 | Astro | 1 | ▍ | 4.5k | #1 <a href="https://github.com/tortuvshin/open-apps">tortuvshin/open-apps</a> |
 | Ruby | 1 | ▍ | 59 | #21 <a href="https://github.com/ochko/markdoc">ochko/markdoc</a> |
@@ -754,7 +754,6 @@
 | C# | 1 | ▍ | 10 | #72 <a href="https://github.com/ebattulga/LongToMongolString">ebattulga/LongToMongolString</a> |
 | C | 1 | ▍ | 7 | #81 <a href="https://github.com/je3f0o/42_piscine">je3f0o/42&#95;piscine</a> |
 | Haskell | 1 | ▍ | 7 | #86 <a href="https://github.com/TrueWarg/vorbild">TrueWarg/vorbild</a> |
-| Svelte | 1 | ▍ | 6 | #100 <a href="https://github.com/DogFoxX/tunein-gui">DogFoxX/tunein-gui</a> |
 
 </details>
 
@@ -764,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
-- 130 multi-repository owners are queued for expansion.
+- 127 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

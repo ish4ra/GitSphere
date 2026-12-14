@@ -549,11 +549,11 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/thomasf"><img src="https://avatars.githubusercontent.com/u/330847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasf"><b>Thomas Frössman</b></a><br><sub>&#64;thomasf · 143 followers</sub></td>
-<td align="right"><b>1,292</b></td>
-<td align="right">1,249</td>
-<td align="right">16</td>
+<td align="right"><b>1,348</b></td>
+<td align="right">1,297</td>
+<td align="right">20</td>
 <td align="right">13</td>
-<td align="right">8</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -674,15 +674,6 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/lydell"><img src="https://avatars.githubusercontent.com/u/2142817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lydell"><b>Simon Lydell</b></a><br><sub>&#64;lydell · 576 followers</sub></td>
-<td align="right"><b>735</b></td>
-<td align="right">560</td>
-<td align="right">111</td>
-<td align="right">39</td>
-<td align="right">10</td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/molebox"><img src="https://avatars.githubusercontent.com/u/22930449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/molebox"><b>Rich Haines</b></a><br><sub>&#64;molebox · 261 followers</sub></td>
 <td align="right"><b>734</b></td>
 <td align="right">263</td>
@@ -691,7 +682,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/carlthome"><img src="https://avatars.githubusercontent.com/u/1595907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlthome"><b>Carl Thomé</b></a><br><sub>&#64;carlthome · 432 followers</sub></td>
 <td align="right"><b>733</b></td>
 <td align="right">691</td>
@@ -700,13 +691,22 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/jimdowling"><img src="https://avatars.githubusercontent.com/u/1904928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jimdowling"><b>Jim Dowling</b></a><br><sub>&#64;jimdowling · 156 followers</sub></td>
 <td align="right"><b>725</b></td>
 <td align="right">352</td>
 <td align="right">258</td>
 <td align="right">81</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/lydell"><img src="https://avatars.githubusercontent.com/u/2142817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lydell"><b>Simon Lydell</b></a><br><sub>&#64;lydell · 576 followers</sub></td>
+<td align="right"><b>706</b></td>
+<td align="right">533</td>
+<td align="right">109</td>
+<td align="right">39</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -939,9 +939,9 @@
 | 103 | [kopiro](https://github.com/kopiro) <sub>&#64;kopiro</sub> | **216** | 159 | 35 | 1 | 4 |
 | 104 | [Sebastian Karlsson (ianertson)](https://github.com/sebbekarlsson) <sub>&#64;sebbekarlsson</sub> | **195** | 186 | 2 | 0 | 0 |
 | 105 | [David Flemström](https://github.com/dflemstr) <sub>&#64;dflemstr</sub> | **194** | 133 | 54 | 6 | 0 |
-| 106 | [Fredrik Forsmo](https://github.com/frozzare) <sub>&#64;frozzare</sub> | **190** | 169 | 17 | 3 | 0 |
-| 107 | [Fangsong Long](https://github.com/longfangsong) <sub>&#64;longfangsong</sub> | **186** | 136 | 9 | 2 | 26 |
-| 108 | [Iury Alves de Souza](https://github.com/IuryAlves) <sub>&#64;IuryAlves</sub> | **184** | 105 | 21 | 58 | 0 |
+| 106 | [Fangsong Long](https://github.com/longfangsong) <sub>&#64;longfangsong</sub> | **186** | 136 | 9 | 2 | 26 |
+| 107 | [Iury Alves de Souza](https://github.com/IuryAlves) <sub>&#64;IuryAlves</sub> | **184** | 105 | 21 | 58 | 0 |
+| 108 | [Fredrik Forsmo](https://github.com/frozzare) <sub>&#64;frozzare</sub> | **182** | 161 | 17 | 3 | 0 |
 | 109 | [Jens Rantil](https://github.com/JensRantil) <sub>&#64;JensRantil</sub> | **171** | 126 | 18 | 0 | 21 |
 | 110 | [William Boman](https://github.com/williamboman) <sub>&#64;williamboman</sub> | **171** | 82 | 50 | 37 | 1 |
 | 111 | [Joachim Strömbergson](https://github.com/secworks) <sub>&#64;secworks</sub> | **160** | 117 | 25 | 13 | 3 |

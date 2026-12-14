@@ -638,21 +638,21 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/salespaulo"><img src="https://avatars.githubusercontent.com/u/55711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salespaulo"><b>Paulo R. A. Sales</b></a><br><sub>&#64;salespaulo · 122 followers</sub></td>
+<td align="right"><b>441</b></td>
+<td align="right">397</td>
+<td align="right">20</td>
+<td align="right">0</td>
+<td align="right">16</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/DanSmaR"><img src="https://avatars.githubusercontent.com/u/58406436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanSmaR"><b>Danilo Martins</b></a><br><sub>&#64;DanSmaR · 312 followers</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">333</td>
 <td align="right">71</td>
 <td align="right">11</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/salespaulo"><img src="https://avatars.githubusercontent.com/u/55711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salespaulo"><b>Paulo R. A. Sales</b></a><br><sub>&#64;salespaulo · 123 followers</sub></td>
-<td align="right"><b>414</b></td>
-<td align="right">373</td>
-<td align="right">17</td>
-<td align="right">0</td>
-<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">71</td>

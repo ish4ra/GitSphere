@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/raihan71"><img src="https://avatars.githubusercontent.com/u/31585789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raihan71"><b>Raihan Nismara</b></a><br><sub>&#64;raihan71 · 184 followers</sub></td>
+<td><a href="https://github.com/raihan71"><img src="https://avatars.githubusercontent.com/u/31585789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raihan71"><b>Raihan Nismara</b></a><br><sub>&#64;raihan71 · 183 followers</sub></td>
 <td align="right"><b>1,196</b></td>
 <td align="right">74</td>
 <td align="right">1,093</td>
@@ -467,21 +467,21 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/GulajavaMinistudio"><img src="https://avatars.githubusercontent.com/u/11639412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GulajavaMinistudio"><b>Gulajava Ministudio</b></a><br><sub>&#64;GulajavaMinistudio · 475 followers</sub></td>
-<td align="right"><b>812</b></td>
-<td align="right">623</td>
-<td align="right">160</td>
-<td align="right">0</td>
-<td align="right">9</td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/agusibrahim"><img src="https://avatars.githubusercontent.com/u/5948377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agusibrahim"><b>Agus Ibrahim</b></a><br><sub>&#64;agusibrahim · 211 followers</sub></td>
 <td align="right"><b>804</b></td>
 <td align="right">760</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/GulajavaMinistudio"><img src="https://avatars.githubusercontent.com/u/11639412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GulajavaMinistudio"><b>Gulajava Ministudio</b></a><br><sub>&#64;GulajavaMinistudio · 475 followers</sub></td>
+<td align="right"><b>754</b></td>
+<td align="right">606</td>
+<td align="right">119</td>
+<td align="right">0</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">52</td>

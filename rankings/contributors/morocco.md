@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;60k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;61k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MA.json">JSON</a>
 
 </div>
 
@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/sounny"><img src="https://avatars.githubusercontent.com/u/18355391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sounny"><b>sounny</b></a><br><sub>&#64;sounny · 102 followers</sub></td>
-<td align="right"><b>3,735</b></td>
-<td align="right">1,435</td>
-<td align="right">2,227</td>
+<td align="right"><b>3,752</b></td>
+<td align="right">1,450</td>
+<td align="right">2,231</td>
 <td align="right">6</td>
 <td align="right">2</td>
 </tr>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/A-fethi"><img src="https://avatars.githubusercontent.com/u/95975702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-fethi"><b>FETHI Abderrahmane</b></a><br><sub>&#64;A-fethi · 180 followers</sub></td>
+<td><a href="https://github.com/A-fethi"><img src="https://avatars.githubusercontent.com/u/95975702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-fethi"><b>FETHI Abderrahmane</b></a><br><sub>&#64;A-fethi · 178 followers</sub></td>
 <td align="right"><b>344</b></td>
 <td align="right">331</td>
 <td align="right">0</td>
@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/ILyasZobair"><img src="https://avatars.githubusercontent.com/u/136468474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ILyasZobair"><b>ILyas Zobair</b></a><br><sub>&#64;ILyasZobair · 1,491 followers</sub></td>
+<td><a href="https://github.com/ILyasZobair"><img src="https://avatars.githubusercontent.com/u/136468474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ILyasZobair"><b>ILyas Zobair</b></a><br><sub>&#64;ILyasZobair · 1,494 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">46</td>
 <td align="right">0</td>
@@ -710,9 +710,9 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/Lazhari"><img src="https://avatars.githubusercontent.com/u/1580426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lazhari"><b>Mohammed Lazhari</b></a><br><sub>&#64;Lazhari · 105 followers</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">54</td>
+<td><a href="https://github.com/Lazhari"><img src="https://avatars.githubusercontent.com/u/1580426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lazhari"><b>Mohammed Lazhari</b></a><br><sub>&#64;Lazhari · 104 followers</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">52</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -854,6 +854,15 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/DevOam"><img src="https://avatars.githubusercontent.com/u/114288376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevOam"><b>mohamed reda lakouas</b></a><br><sub>&#64;DevOam · 811 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/usrbinomarbash"><img src="https://avatars.githubusercontent.com/u/31806568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/usrbinomarbash"><b>Omar Belkady</b></a><br><sub>&#64;usrbinomarbash · 111 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">24</td>
@@ -862,20 +871,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/zHaytam"><img src="https://avatars.githubusercontent.com/u/34218324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zHaytam"><b>Haytam Zanid</b></a><br><sub>&#64;zHaytam · 155 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">22</td>
 <td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><a href="https://github.com/DevOam"><img src="https://avatars.githubusercontent.com/u/114288376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevOam"><b>mohamed reda lakouas</b></a><br><sub>&#64;DevOam · 811 followers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">17</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -936,9 +936,9 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [AYMANE BENHIMA](https://github.com/aymanebenhima) <sub>&#64;aymanebenhima</sub> | **19** | 8 | 0 | 0 | 0 |
 | 102 | [Ayoub Bahmad](https://github.com/ayoubbahmad) <sub>&#64;ayoubbahmad</sub> | **18** | 2 | 0 | 0 | 0 |
-| 103 | [&#95;&#95;mo&#95;san&#95;&#95;](https://github.com/m0saan) <sub>&#64;m0saan</sub> | **17** | 8 | 3 | 0 | 0 |
-| 104 | [Mehdi Bounya](https://github.com/mehdibo) <sub>&#64;mehdibo</sub> | **17** | 6 | 9 | 0 | 1 |
-| 105 | [Soufiane Boussali](https://github.com/MrMugiwara) <sub>&#64;MrMugiwara</sub> | **17** | 0 | 0 | 0 | 0 |
+| 103 | [Mehdi Bounya](https://github.com/mehdibo) <sub>&#64;mehdibo</sub> | **17** | 6 | 9 | 0 | 1 |
+| 104 | [Soufiane Boussali](https://github.com/MrMugiwara) <sub>&#64;MrMugiwara</sub> | **17** | 0 | 0 | 0 | 0 |
+| 105 | [&#95;&#95;mo&#95;san&#95;&#95;](https://github.com/m0saan) <sub>&#64;m0saan</sub> | **16** | 8 | 3 | 0 | 0 |
 | 106 | [Moncef khafif 🔻](https://github.com/ELMERIKH) <sub>&#64;ELMERIKH</sub> | **15** | 11 | 3 | 0 | 0 |
 | 107 | [Abdellah Abnoune](https://github.com/abdel2000-dply) <sub>&#64;abdel2000-dply</sub> | **13** | 9 | 0 | 0 | 0 |
 | 108 | [Anas AIT BAHA](https://github.com/ans1genie) <sub>&#64;ans1genie</sub> | **13** | 0 | 0 | 1 | 1 |
@@ -984,7 +984,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [sounny](https://github.com/sounny) <sub>&#64;sounny</sub> | **2,227** | #3 |
+| 🥇 | [sounny](https://github.com/sounny) <sub>&#64;sounny</sub> | **2,231** | #3 |
 | 🥈 | [Abdelkader Boudih](https://github.com/seuros) <sub>&#64;seuros</sub> | **909** | #2 |
 | 🥉 | [Zakaria Labib](https://github.com/Zakarialabib) <sub>&#64;Zakarialabib</sub> | **356** | #4 |
 | 4 | [Kardache Zakaria](https://github.com/kardasch404) <sub>&#64;kardasch404</sub> | **230** | #13 |

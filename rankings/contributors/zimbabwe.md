@@ -233,15 +233,6 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/musungare-tanaka"><img src="https://avatars.githubusercontent.com/u/115931503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musungare-tanaka"><b>Tanaka Musungare Wonder</b></a><br><sub>&#64;musungare-tanaka · 111 followers</sub></td>
-<td align="right"><b>236</b></td>
-<td align="right">213</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/Cod3Uchiha"><img src="https://avatars.githubusercontent.com/u/157640942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cod3Uchiha"><b>Takudzwa-Mlambo</b></a><br><sub>&#64;Cod3Uchiha · 85 followers</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">194</td>
@@ -250,13 +241,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Westruva"><img src="https://avatars.githubusercontent.com/u/77727707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Westruva"><b>Sifiso Wayne Moyo</b></a><br><sub>&#64;Westruva · 59 followers</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">186</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/musungare-tanaka"><img src="https://avatars.githubusercontent.com/u/115931503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musungare-tanaka"><b>Tanaka Musungare Wonder</b></a><br><sub>&#64;musungare-tanaka · 109 followers</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">202</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -279,8 +279,8 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/brianmahove"><img src="https://avatars.githubusercontent.com/u/110036031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianmahove"><b>Brian Mahove</b></a><br><sub>&#64;brianmahove · 3 followers</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">163</td>
+<td align="right"><b>193</b></td>
+<td align="right">160</td>
 <td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/brighton0102"><img src="https://avatars.githubusercontent.com/u/103440988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brighton0102"><b>Brighton</b></a><br><sub>&#64;brighton0102 · 85 followers</sub></td>
+<td><a href="https://github.com/brighton0102"><img src="https://avatars.githubusercontent.com/u/103440988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brighton0102"><b>Brighton</b></a><br><sub>&#64;brighton0102 · 84 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">16</td>
 <td align="right">7</td>

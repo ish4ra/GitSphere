@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;52k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
 
 </div>
 
@@ -117,11 +117,11 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/itaybre"><img src="https://avatars.githubusercontent.com/u/860036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itaybre"><b>Itay Brenner</b></a><br><sub>&#64;itaybre · 140 followers</sub></td>
-<td align="right"><b>1,625</b></td>
-<td align="right">494</td>
-<td align="right">457</td>
-<td align="right">645</td>
-<td align="right">23</td>
+<td align="right"><b>1,767</b></td>
+<td align="right">542</td>
+<td align="right">511</td>
+<td align="right">677</td>
+<td align="right">30</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -656,15 +656,6 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/fdiaz"><img src="https://avatars.githubusercontent.com/u/530662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fdiaz"><b>Francisco Diaz</b></a><br><sub>&#64;fdiaz · 124 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">2</td>
-<td align="right">2</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/yoandypv"><img src="https://avatars.githubusercontent.com/u/31771358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yoandypv"><b>Yoandy Pérez Villazón</b></a><br><sub>&#64;yoandypv · 204 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -673,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/buenode"><img src="https://avatars.githubusercontent.com/u/114620066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buenode"><b>Miguel Bueno</b></a><br><sub>&#64;buenode · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
@@ -682,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/paulaeloisa"><img src="https://avatars.githubusercontent.com/u/32474787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulaeloisa"><b>paula</b></a><br><sub>&#64;paulaeloisa · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
@@ -691,13 +682,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/luciofm"><img src="https://avatars.githubusercontent.com/u/224255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luciofm"><b>Lucio Maciel</b></a><br><sub>&#64;luciofm · 197 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/fdiaz"><img src="https://avatars.githubusercontent.com/u/530662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fdiaz"><b>Francisco Diaz</b></a><br><sub>&#64;fdiaz · 124 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">2</td>
+<td align="right">2</td>
+<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -814,7 +814,7 @@
 | 4 | [Santiago Mattiauda](https://github.com/santimattius) <sub>&#64;santimattius</sub> | **624** | #8 |
 | 5 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **597** | #2 |
 | 6 | [Ionésio Junior](https://github.com/IonesioJunior) <sub>&#64;IonesioJunior</sub> | **511** | #10 |
-| 7 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **457** | #11 |
+| 7 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **511** | #11 |
 | 8 | [David Montero Crespo](https://github.com/davidmonterocrespo24) <sub>&#64;davidmonterocrespo24</sub> | **263** | #3 |
 | 9 | [Daniel Graña](https://github.com/dangra) <sub>&#64;dangra</sub> | **254** | #17 |
 | 10 | [Ignacio Gutierrez](https://github.com/devnacho) <sub>&#64;devnacho</sub> | **190** | #21 |
@@ -828,7 +828,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **1,743** | #2 |
 | 🥈 | [Felipe Zipitría](https://github.com/fzipi) <sub>&#64;fzipi</sub> | **905** | #4 |
-| 🥉 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **645** | #11 |
+| 🥉 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **677** | #11 |
 | 4 | [Marcelo Forets](https://github.com/mforets) <sub>&#64;mforets</sub> | **126** | #32 |
 | 5 | [Diego Muracciole](https://github.com/diegomura) <sub>&#64;diegomura</sub> | **55** | #22 |
 | 6 | [Daniel Graña](https://github.com/dangra) <sub>&#64;dangra</sub> | **51** | #17 |
@@ -852,7 +852,7 @@
 | 6 | [Kenneth Belitzky](https://github.com/httpdss) <sub>&#64;httpdss</sub> | **61** | #23 |
 | 7 | [David Montero Crespo](https://github.com/davidmonterocrespo24) <sub>&#64;davidmonterocrespo24</sub> | **53** | #3 |
 | 8 | [Pablo Pazos Gutiérrez](https://github.com/ppazos) <sub>&#64;ppazos</sub> | **41** | #25 |
-| 9 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **23** | #11 |
+| 9 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **30** | #11 |
 | 10 | [Alejandro Revilla](https://github.com/ar) <sub>&#64;ar</sub> | **18** | #20 |
 
 </details>

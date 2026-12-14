@@ -668,59 +668,59 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/luchobenitez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luchobenitez/monda-guasu"><b>luchobenitez/monda-guasu</b></a></td>
+<td align="right"><b>20</b></td>
+<td align="right">2</td>
+<td>R</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/nemesiscodex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nemesiscodex/hello-rocket"><b>nemesiscodex/hello-rocket</b></a><br><sub>Source code for the video &quot;Rust web development &#124; Boilerplate free with Rocket&quot;</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/zot24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zot24/openclaw-docker"><b>zot24/openclaw-docker</b></a> <sub>archived</sub><br><sub>Docker image for OpenClaw (HAGI) - built for Umbrel</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">5</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/cabupy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cabupy/node-cotizaciones"><b>cabupy/node-cotizaciones</b></a><br><sub>Es una API REST desarrollada en NODE.JS para obtener cotizaciones de casas de cambio. En paraguay.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/miguelmchavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelmchavez/laravel-bancard"><b>miguelmchavez/laravel-bancard</b></a><br><sub>Laravel Package that interacts with Bancard API vPOS 2.0</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">12</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/diegostaPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegostaPy/cursoIA"><b>diegostaPy/cursoIA</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">5</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/janparkio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janparkio/love2d-docs"><b>janparkio/love2d-docs</b></a><br><sub>An easy to follow tutorial for the LÖVE 2D game framework.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/prolic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prolic/awesomeness"><b>prolic/awesomeness</b></a><br><sub>Experimental new EventStore Implementation.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/abdelp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdelp/weather-app"><b>abdelp/weather-app</b></a><br><sub>Weather App written in JavaScript to search for the forecast of cities using the API of openweather.org</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,13 +728,13 @@
 ## 🧩 By language
 
 <details>
-<summary><b>26 languages</b> — led by Python (16 repositories)</summary>
+<summary><b>27 languages</b> — led by Python (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 16 | ████████ | 1.2k | #16 <a href="https://github.com/tchx84/Gameeky">tchx84/Gameeky</a> |
 | PHP | 13 | ██████▌ | 943 | #10 <a href="https://github.com/prolic/fpp">prolic/fpp</a> |
-| JavaScript | 11 | █████▌ | 21k | #1 <a href="https://github.com/PavelDoGreat/WebGL-Fluid-Simulation">PavelDoGreat/WebGL-Fluid-Simulation</a> |
+| JavaScript | 10 | █████ | 21k | #1 <a href="https://github.com/PavelDoGreat/WebGL-Fluid-Simulation">PavelDoGreat/WebGL-Fluid-Simulation</a> |
 | Go | 10 | █████ | 1.3k | #6 <a href="https://github.com/pwh-pwh/aiwechat-vercel">pwh-pwh/aiwechat-vercel</a> |
 | C | 6 | ███ | 356 | #20 <a href="https://github.com/replay/ngx_http_consistent_hash">replay/ngx&#95;http&#95;consistent&#95;hash</a> |
 | TypeScript | 5 | ██▌ | 1.1k | #8 <a href="https://github.com/olrtg/emmet-language-server">olrtg/emmet-language-server</a> |
@@ -757,7 +757,8 @@
 | CSS | 1 | ▌ | 44 | #59 <a href="https://github.com/wcs/tepid">wcs/tepid</a> |
 | C# | 1 | ▌ | 28 | #73 <a href="https://github.com/Sligili/HDLethalCompany">Sligili/HDLethalCompany</a> |
 | Perl | 1 | ▌ | 22 | #86 <a href="https://github.com/scanterog/munin-plugin-docker">scanterog/munin-plugin-docker</a> |
-| Jupyter Notebook | 1 | ▌ | 18 | #97 <a href="https://github.com/diegostaPy/cursoIA">diegostaPy/cursoIA</a> |
+| R | 1 | ▌ | 20 | #93 <a href="https://github.com/luchobenitez/monda-guasu">luchobenitez/monda-guasu</a> |
+| Jupyter Notebook | 1 | ▌ | 18 | #98 <a href="https://github.com/diegostaPy/cursoIA">diegostaPy/cursoIA</a> |
 
 </details>
 
@@ -767,7 +768,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 18 stars; 150 attributed candidates are tracked.
-- 113 multi-repository owners are queued for expansion.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

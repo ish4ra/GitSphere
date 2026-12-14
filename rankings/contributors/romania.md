@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/eliandoran"><img src="https://avatars.githubusercontent.com/u/21236836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliandoran"><b>Elian Doran</b></a><br><sub>&#64;eliandoran · 177 followers</sub></td>
+<td><a href="https://github.com/eliandoran"><img src="https://avatars.githubusercontent.com/u/21236836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliandoran"><b>Elian Doran</b></a><br><sub>&#64;eliandoran · 178 followers</sub></td>
 <td align="right"><b>16,468</b></td>
 <td align="right">15,375</td>
 <td align="right">507</td>
@@ -207,9 +207,9 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/alexandru"><img src="https://avatars.githubusercontent.com/u/11753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandru"><b>Alexandru Nedelcu</b></a><br><sub>&#64;alexandru · 843 followers</sub></td>
-<td align="right"><b>2,007</b></td>
-<td align="right">1,783</td>
-<td align="right">116</td>
+<td align="right"><b>1,992</b></td>
+<td align="right">1,769</td>
+<td align="right">115</td>
 <td align="right">39</td>
 <td align="right">45</td>
 </tr>
@@ -225,8 +225,8 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Gagniuc"><img src="https://avatars.githubusercontent.com/u/88835962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gagniuc"><b>Paul A. Gagniuc</b></a><br><sub>&#64;Gagniuc · 534 followers</sub></td>
-<td align="right"><b>1,836</b></td>
-<td align="right">1,821</td>
+<td align="right"><b>1,845</b></td>
+<td align="right">1,830</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/adrianiftode"><img src="https://avatars.githubusercontent.com/u/13752939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianiftode"><b>Adrian Iftode</b></a><br><sub>&#64;adrianiftode · 183 followers</sub></td>
+<td><a href="https://github.com/adrianiftode"><img src="https://avatars.githubusercontent.com/u/13752939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianiftode"><b>Adrian Iftode</b></a><br><sub>&#64;adrianiftode · 181 followers</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">249</td>
 <td align="right">45</td>

@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><a href="https://github.com/idavidov13"><img src="https://avatars.githubusercontent.com/u/118520300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idavidov13"><b>Ivan Davidov</b></a><br><sub>&#64;idavidov13</sub></td>
 <td align="right"><b>186</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/sldimitrov"><img src="https://avatars.githubusercontent.com/u/135168991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sldimitrov"><b>Slavi Dimitrov</b></a><br><sub>&#64;sldimitrov</sub></td>
+<td><a href="https://github.com/ayatakinci"><img src="https://avatars.githubusercontent.com/u/76471156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayatakinci"><b>Ayat AKINCI</b></a><br><sub>&#64;ayatakinci</sub></td>
 <td align="right"><b>181</b></td>
-<td align="right">68</td>
-<td><sub>Bulgaria</sub></td>
+<td align="right">67</td>
+<td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,12 +732,12 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Ayat AKINCI](https://github.com/ayatakinci) <sub>&#64;ayatakinci</sub> | **181** | 67 | <sub>Sofia, Bulgaria</sub> |
-| 102 | [Matt](https://github.com/uixmat) <sub>&#64;uixmat</sub> | **181** | 31 | <sub>Bulgaria</sub> |
-| 103 | [Dimitar Dimitrov](https://github.com/MitkoVtori) <sub>&#64;MitkoVtori</sub> | **176** | 45 | <sub>Sofia, Bulgaria</sub> |
-| 104 | [Timothy Z.](https://github.com/kKaskak) <sub>&#64;kKaskak</sub> | **175** | 59 | <sub>Bulgaria</sub> |
-| 105 | [Georgi Angelov](https://github.com/Wiz-IO) <sub>&#64;Wiz-IO</sub> | **174** | 62 | <sub>Bulgaria</sub> |
-| 106 | [Petar Ivaylov Ivanov](https://github.com/petarivanovv9) <sub>&#64;petarivanovv9</sub> | **174** | 44 | <sub>Sofia, Bulgaria</sub> |
+| 101 | [Matt](https://github.com/uixmat) <sub>&#64;uixmat</sub> | **180** | 31 | <sub>Bulgaria</sub> |
+| 102 | [Slavi Dimitrov](https://github.com/sldimitrov) <sub>&#64;sldimitrov</sub> | **178** | 68 | <sub>Bulgaria</sub> |
+| 103 | [Timothy Z.](https://github.com/kKaskak) <sub>&#64;kKaskak</sub> | **176** | 59 | <sub>Bulgaria</sub> |
+| 104 | [Dimitar Dimitrov](https://github.com/MitkoVtori) <sub>&#64;MitkoVtori</sub> | **176** | 45 | <sub>Sofia, Bulgaria</sub> |
+| 105 | [Petar Ivaylov Ivanov](https://github.com/petarivanovv9) <sub>&#64;petarivanovv9</sub> | **175** | 44 | <sub>Sofia, Bulgaria</sub> |
+| 106 | [Georgi Angelov](https://github.com/Wiz-IO) <sub>&#64;Wiz-IO</sub> | **174** | 62 | <sub>Bulgaria</sub> |
 | 107 | [Dobromir Hristov](https://github.com/dobromir-hristov) <sub>&#64;dobromir-hristov</sub> | **171** | 67 | <sub>Bulgaria</sub> |
 | 108 | [Vladimir Alexiev](https://github.com/VladimirAlexiev) <sub>&#64;VladimirAlexiev</sub> | **170** | 126 | <sub>Bulgaria</sub> |
 | 109 | [Salif Mehmed](https://github.com/salif) <sub>&#64;salif</sub> | **170** | 81 | <sub>Bulgaria</sub> |

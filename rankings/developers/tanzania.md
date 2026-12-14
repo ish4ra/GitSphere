@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/tacheraSasi"><img src="https://avatars.githubusercontent.com/u/141908385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tacheraSasi"><b>Tach</b></a><br><sub>&#64;tacheraSasi</sub></td>
-<td align="right"><b>97</b></td>
+<td align="right"><b>96</b></td>
 <td align="right">290</td>
 <td><sub>Dar es salaam</sub></td>
 </tr>

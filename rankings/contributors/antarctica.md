@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/nicopancakes"><img src="https://avatars.githubusercontent.com/u/225037280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicopancakes"><b>niko</b></a><br><sub>&#64;nicopancakes · 1 followers</sub></td>
-<td align="right"><b>670</b></td>
-<td align="right">609</td>
+<td align="right"><b>666</b></td>
+<td align="right">608</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -494,6 +494,15 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/PurSnake"><img src="https://avatars.githubusercontent.com/u/56314743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PurSnake"><b>Herman Khomich</b></a><br><sub>&#64;PurSnake · 65 followers</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">92</td>
+<td align="right">70</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/DrBrad"><img src="https://avatars.githubusercontent.com/u/20123198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrBrad"><b>Brad</b></a><br><sub>&#64;DrBrad · 64 followers</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">166</td>
@@ -502,7 +511,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/kura"><img src="https://avatars.githubusercontent.com/u/109507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kura"><b>Kura</b></a><br><sub>&#64;kura · 201 followers</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">164</td>
@@ -511,21 +520,12 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/cilegordev"><img src="https://avatars.githubusercontent.com/u/123652808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cilegordev"><b>Narogong Guy</b></a><br><sub>&#64;cilegordev · 7 followers</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">163</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/PurSnake"><img src="https://avatars.githubusercontent.com/u/56314743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PurSnake"><b>Herman Khomich</b></a><br><sub>&#64;PurSnake · 65 followers</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">85</td>
-<td align="right">62</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -881,19 +881,19 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/TakashiNord"><img src="https://avatars.githubusercontent.com/u/2316430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TakashiNord"><b>Evgeny</b></a><br><sub>&#64;TakashiNord · 20 followers</sub></td>
+<td><a href="https://github.com/sdkyuanpanda"><img src="https://avatars.githubusercontent.com/u/49769610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdkyuanpanda"><b>Samuel Yuan</b></a><br><sub>&#64;sdkyuanpanda · 7 followers</sub></td>
 <td align="right"><b>29</b></td>
-<td align="right">29</td>
-<td align="right">0</td>
+<td align="right">19</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/sdkyuanpanda"><img src="https://avatars.githubusercontent.com/u/49769610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdkyuanpanda"><b>Samuel Yuan</b></a><br><sub>&#64;sdkyuanpanda · 7 followers</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">19</td>
-<td align="right">1</td>
+<td><a href="https://github.com/TakashiNord"><img src="https://avatars.githubusercontent.com/u/2316430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TakashiNord"><b>Evgeny</b></a><br><sub>&#64;TakashiNord · 19 followers</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">26</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

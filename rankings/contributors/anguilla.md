@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../anguilla.md">⭐<br><sub>Repositories</sub><br><sub>🟡 24</sub></a> | <a href="../developers/anguilla.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 10</sub> |
+| <a href="../anguilla.md">⭐<br><sub>Repositories</sub><br><sub>🟡 31</sub></a> | <a href="../developers/anguilla.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 10</sub> |
 | :---: | :---: | :---: |
 
 </div>

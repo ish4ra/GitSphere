@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/JHIMMY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JHIMMY/HMI-Jadsa"><b>JHIMMY/HMI-Jadsa</b></a><br><sub>This is the arduino sketch for the HMI Series of my Youtube channel</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">6</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/AndyIbanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndyIbanez/fsduplicates"><b>AndyIbanez/fsduplicates</b></a><br><sub>Command line tool to detect duplicate songs in OS X/macOS based on their Audio Fingerprints.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/SergioRibera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergioRibera/nix-bundle-app"><b>SergioRibera/nix-bundle-app</b></a><br><sub>Turn any Nix derivation into native installers for Linux/MacOS/Windows, no Nix required on the target machine</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">3</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/edwinab1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edwinab1/Android-recycler-view-multiselect"><b>edwinab1/Android-recycler-view-multiselect</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">11</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/vacho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vacho/DrupalDeveloper"><b>vacho/DrupalDeveloper</b></a><br><sub>Contiene los conocimientos básicos que debe tener un dev para trabajar en desarrollo web sobre drupal</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">10</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/nicobytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicobytes/open-stylo"><b>nicobytes/open-stylo</b></a><br><sub>IA para la Gestión Inteligente de Citas en WhatsApp para “Sander’s Peluqueria y Barbería”</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,9 +733,9 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 23 | ████████ | 6.9k | #2 <a href="https://github.com/vitiko98/qobuz-dl">vitiko98/qobuz-dl</a> |
-| TypeScript | 8 | ██▊ | 3.5k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
-| No language detected | 8 | ██▊ | 797 | #8 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
+| No language detected | 9 | ███▏ | 817 | #8 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
 | Rust | 8 | ██▊ | 464 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
+| TypeScript | 7 | ██▍ | 3.5k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
 | Dart | 5 | █▊ | 389 | #12 <a href="https://github.com/VictorRancesCode/flutter_dialogflow">VictorRancesCode/flutter&#95;dialogflow</a> |
 | Lua | 5 | █▊ | 308 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
 | PHP | 4 | █▍ | 163 | #28 <a href="https://github.com/parkhub/envoyer-deploy">parkhub/envoyer-deploy</a> |
@@ -768,7 +768,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

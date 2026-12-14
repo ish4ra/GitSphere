@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/its4nas"><img src="https://avatars.githubusercontent.com/u/77188279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/its4nas"><b>Anas Al-Dharei</b></a><br><sub>&#64;its4nas</sub></td>
 <td align="right"><b>144</b></td>
-<td align="right">78</td>
+<td align="right">76</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>

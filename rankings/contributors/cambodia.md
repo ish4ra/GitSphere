@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 439</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 144</sub> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 440</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 144</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KH.json">JSON</a>
 
 </div>
 
@@ -503,19 +503,19 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/chaovanthoung168"><img src="https://avatars.githubusercontent.com/u/177836680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chaovanthoung168"><b>Chao VanThoung</b></a><br><sub>&#64;chaovanthoung168 · 3 followers</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">145</td>
-<td align="right">3</td>
+<td><a href="https://github.com/bsthen"><img src="https://avatars.githubusercontent.com/u/67461012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsthen"><b>BAN Sothen</b></a><br><sub>&#64;bsthen · 62 followers</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">161</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/bsthen"><img src="https://avatars.githubusercontent.com/u/67461012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsthen"><b>BAN Sothen</b></a><br><sub>&#64;bsthen · 62 followers</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">161</td>
-<td align="right">0</td>
+<td><a href="https://github.com/chaovanthoung168"><img src="https://avatars.githubusercontent.com/u/177836680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chaovanthoung168"><b>Chao VanThoung</b></a><br><sub>&#64;chaovanthoung168 · 3 followers</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">141</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -964,7 +964,7 @@
 | 128 | [SILA](https://github.com/kongchansila05) <sub>&#64;kongchansila05</sub> | **7** | 1 | 0 | 0 | 0 |
 | 129 | [CHEA Devit](https://github.com/devit-chea) <sub>&#64;devit-chea</sub> | **7** | 0 | 0 | 0 | 0 |
 | 130 | [B1](https://github.com/anbeong) <sub>&#64;anbeong</sub> | **6** | 5 | 0 | 0 | 0 |
-| 131 | [Chunlee Thong](https://github.com/chunlee-thong) <sub>&#64;chunlee-thong</sub> | **6** | 3 | 0 | 0 | 0 |
+| 131 | [Chunlee Thong](https://github.com/chunlee-thong) <sub>&#64;chunlee-thong</sub> | **5** | 3 | 0 | 0 | 0 |
 | 132 | [Radin Reth](https://github.com/radinreth) <sub>&#64;radinreth</sub> | **4** | 4 | 0 | 0 | 0 |
 | 133 | [Nithh](https://github.com/Nithhzzy) <sub>&#64;Nithhzzy</sub> | **4** | 3 | 0 | 0 | 0 |
 | 134 | [Diseirang CHHEUN](https://github.com/DiseirangCHHEUN) <sub>&#64;DiseirangCHHEUN</sub> | **4** | 2 | 0 | 0 | 0 |
@@ -1041,7 +1041,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 439 discovered developers (254 awaiting measurement).
+- **Measured:** 185 of 440 discovered developers (255 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 174 in round 2.

@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/IronOnet"><img src="https://avatars.githubusercontent.com/u/17996611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IronOnet"><b>Arnaud Wanet</b></a><br><sub>&#64;IronOnet</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">456</td>
 <td><sub>Kinshasa</sub></td>
 </tr>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><a href="https://github.com/Bienfait-ijambo"><img src="https://avatars.githubusercontent.com/u/83658692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bienfait-ijambo"><b>Bienfait-Ijambo</b></a><br><sub>&#64;Bienfait-ijambo</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><sub>Goma/DRC</sub></td>
 </tr>
 <tr>

@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/IvinoDev"><img src="https://avatars.githubusercontent.com/u/56479227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IvinoDev"><b>Mariam Kayantao</b></a><br><sub>&#64;IvinoDev</sub></td>
 <td align="right"><b>68</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><sub>Mali, Bamako</sub></td>
 </tr>
 <tr>

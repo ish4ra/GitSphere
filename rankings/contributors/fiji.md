@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟡 621</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
+| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟡 849</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -80,21 +80,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/SRVSRR"><img src="https://avatars.githubusercontent.com/u/135499024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SRVSRR"><b>Rohan Nandan</b></a><br><sub>&#64;SRVSRR · 17 followers</sub></td>
-<td align="right"><b>307</b></td>
-<td align="right">295</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/alexwoo79"><img src="https://avatars.githubusercontent.com/u/62610579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexwoo79"><b>Alex&#95;Woo</b></a><br><sub>&#64;alexwoo79 · 4 followers</sub></td>
 <td align="right"><b>306</b></td>
 <td align="right">283</td>
 <td align="right">0</td>
 <td align="right">2</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/SRVSRR"><img src="https://avatars.githubusercontent.com/u/135499024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SRVSRR"><b>Rohan Nandan</b></a><br><sub>&#64;SRVSRR · 17 followers</sub></td>
+<td align="right"><b>299</b></td>
+<td align="right">287</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -611,6 +611,15 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/coderlfm"><img src="https://avatars.githubusercontent.com/u/59016499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coderlfm"><b>宿愿Cc</b></a><br><sub>&#64;coderlfm · 15 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/aaronsuscb"><img src="https://avatars.githubusercontent.com/u/32237855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaronsuscb"><b>aaron</b></a><br><sub>&#64;aaronsuscb · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
@@ -619,16 +628,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><a href="https://github.com/coderlfm"><img src="https://avatars.githubusercontent.com/u/59016499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coderlfm"><b>宿愿Cc</b></a><br><sub>&#64;coderlfm · 15 followers</sub></td>
+<td align="right">68</td>
+<td><a href="https://github.com/salamiGeek"><img src="https://avatars.githubusercontent.com/u/50391336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salamiGeek"><b>Yarnell Tao</b></a><br><sub>&#64;salamiGeek · 8 followers</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">3</td>
+<td align="right">1</td>
+<td align="right">1</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
+<td align="right">1</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/rahulduttt"><img src="https://avatars.githubusercontent.com/u/5867838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahulduttt"><b>Rahul Dutt</b></a><br><sub>&#64;rahulduttt · 4 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
@@ -637,22 +646,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/KUKHUA"><img src="https://avatars.githubusercontent.com/u/118825279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KUKHUA"><b>KUKHUA</b></a><br><sub>&#64;KUKHUA · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/salamiGeek"><img src="https://avatars.githubusercontent.com/u/50391336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salamiGeek"><b>Yarnell Tao</b></a><br><sub>&#64;salamiGeek · 8 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/rht-fsang"><img src="https://avatars.githubusercontent.com/u/83858861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rht-fsang"><b>Fsang Rao</b></a><br><sub>&#64;rht-fsang · 9 followers</sub></td>
+<td><a href="https://github.com/rht-fsang"><img src="https://avatars.githubusercontent.com/u/83858861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rht-fsang"><b>Fsang Rao</b></a><br><sub>&#64;rht-fsang · 7 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -980,7 +980,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **15** | #2 |
-| 🥈 | [Alex&#95;Woo](https://github.com/alexwoo79) <sub>&#64;alexwoo79</sub> | **2** | #8 |
+| 🥈 | [Alex&#95;Woo](https://github.com/alexwoo79) <sub>&#64;alexwoo79</sub> | **2** | #7 |
 | 🥉 | [jiangjinlei](https://github.com/jsjjl) <sub>&#64;jsjjl</sub> | **1** | #45 |
 
 </details>
@@ -998,7 +998,7 @@
 | 6 | [Rudr Prasad](https://github.com/rudrprasad05) <sub>&#64;rudrprasad05</sub> | **4** | #12 |
 | 7 | [phpoh](https://github.com/phpoh) <sub>&#64;phpoh</sub> | **4** | #14 |
 | 8 | [Mike Wojcik](https://github.com/panyy0) <sub>&#64;panyy0</sub> | **4** | #42 |
-| 9 | [KUKHUA](https://github.com/KUKHUA) <sub>&#64;KUKHUA</sub> | **4** | #69 |
+| 9 | [KUKHUA](https://github.com/KUKHUA) <sub>&#64;KUKHUA</sub> | **4** | #70 |
 | 10 | [Segen](https://github.com/lqsyyy) <sub>&#64;lqsyyy</sub> | **4** | #76 |
 
 </details>
@@ -1007,7 +1007,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 177 of 621 discovered developers (444 awaiting measurement).
+- **Measured:** 177 of 849 discovered developers (672 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 32 in round 1.

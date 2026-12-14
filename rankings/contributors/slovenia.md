@@ -306,11 +306,11 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/buresdv"><img src="https://avatars.githubusercontent.com/u/22037369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buresdv"><b>David Bureš</b></a><br><sub>&#64;buresdv · 241 followers</sub></td>
-<td align="right"><b>487</b></td>
-<td align="right">419</td>
-<td align="right">9</td>
-<td align="right">9</td>
-<td align="right">38</td>
+<td align="right"><b>494</b></td>
+<td align="right">408</td>
+<td align="right">11</td>
+<td align="right">13</td>
+<td align="right">48</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -395,21 +395,21 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/pavlin-policar"><img src="https://avatars.githubusercontent.com/u/5758119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavlin-policar"><b>Pavlin Poličar</b></a><br><sub>&#64;pavlin-policar · 107 followers</sub></td>
+<td align="right"><b>363</b></td>
+<td align="right">310</td>
+<td align="right">44</td>
+<td align="right">3</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/Miha-2"><img src="https://avatars.githubusercontent.com/u/52750967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miha-2"><b>Miha Perpar</b></a><br><sub>&#64;Miha-2 · 0 followers</sub></td>
 <td align="right"><b>340</b></td>
 <td align="right">327</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/pavlin-policar"><img src="https://avatars.githubusercontent.com/u/5758119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavlin-policar"><b>Pavlin Poličar</b></a><br><sub>&#64;pavlin-policar · 107 followers</sub></td>
-<td align="right"><b>339</b></td>
-<td align="right">293</td>
-<td align="right">38</td>
-<td align="right">2</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -1006,9 +1006,9 @@
 | 5 | [Tit Petric](https://github.com/titpetric) <sub>&#64;titpetric</sub> | **143** | #5 |
 | 6 | [Matej Drobnič](https://github.com/matejdro) <sub>&#64;matejdro</sub> | **108** | #7 |
 | 7 | [Tadej Fius](https://github.com/tfius) <sub>&#64;tfius</sub> | **50** | #33 |
-| 8 | [Igor](https://github.com/igorpecovnik) <sub>&#64;igorpecovnik</sub> | **42** | #2 |
-| 9 | [Jaka Kranjc](https://github.com/lynxlynxlynx) <sub>&#64;lynxlynxlynx</sub> | **42** | #12 |
-| 10 | [Janko Slavič](https://github.com/jankoslavic) <sub>&#64;jankoslavic</sub> | **42** | #25 |
+| 8 | [David Bureš](https://github.com/buresdv) <sub>&#64;buresdv</sub> | **48** | #32 |
+| 9 | [Igor](https://github.com/igorpecovnik) <sub>&#64;igorpecovnik</sub> | **42** | #2 |
+| 10 | [Jaka Kranjc](https://github.com/lynxlynxlynx) <sub>&#64;lynxlynxlynx</sub> | **42** | #12 |
 
 </details>
 

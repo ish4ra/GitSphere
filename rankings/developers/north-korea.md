@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/The-Red-Serpent"><img src="https://avatars.githubusercontent.com/u/189882747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/The-Red-Serpent"><b>The&#95;Red&#95;Serpent</b></a><br><sub>&#64;The-Red-Serpent</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">25</td>
+<td align="right">27</td>
 <td><sub>Pyongyang, North Korea</sub></td>
 </tr>
 <tr>
@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/VisionVerse"><img src="https://avatars.githubusercontent.com/u/154716884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VisionVerse"><b>Vision Verse</b></a><br><sub>&#64;VisionVerse</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">23</td>
+<td><sub>North Korea</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/Lou1sEx"><img src="https://avatars.githubusercontent.com/u/50538744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lou1sEx"><b>Lou1s</b></a><br><sub>&#64;Lou1sEx</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">21</td>
 <td><sub>North korea</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/VisionVerse"><img src="https://avatars.githubusercontent.com/u/154716884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VisionVerse"><b>Vision Verse</b></a><br><sub>&#64;VisionVerse</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">21</td>
-<td><sub>North Korea</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>

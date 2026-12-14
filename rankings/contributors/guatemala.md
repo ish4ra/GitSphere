@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>87</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>87</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GT.json">JSON</a>
 
 </div>
 
@@ -242,15 +242,6 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/luislopez-dev"><img src="https://avatars.githubusercontent.com/u/48783255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luislopez-dev"><b>Luis René López</b></a><br><sub>&#64;luislopez-dev · 122 followers</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">151</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/llealgt"><img src="https://avatars.githubusercontent.com/u/10162801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/llealgt"><b>Luis Fernando Leal</b></a><br><sub>&#64;llealgt · 91 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">109</td>
@@ -259,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/tuxtor"><img src="https://avatars.githubusercontent.com/u/126580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tuxtor"><b>Víctor Orozco</b></a><br><sub>&#64;tuxtor · 299 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">99</td>
@@ -268,13 +259,22 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/fredydlemus"><img src="https://avatars.githubusercontent.com/u/56806728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredydlemus"><b>Fredy Daniel Flores Lemus</b></a><br><sub>&#64;fredydlemus · 31 followers</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">92</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/luislopez-dev"><img src="https://avatars.githubusercontent.com/u/48783255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luislopez-dev"><b>Luis René López</b></a><br><sub>&#64;luislopez-dev · 122 followers</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">98</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -683,8 +683,8 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/angelluisblasconovalbos"><img src="https://avatars.githubusercontent.com/u/53236108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelluisblasconovalbos"><b>Angel Luis Blasco</b></a><br><sub>&#64;angelluisblasconovalbos · 0 followers</sub></td>
-<td align="right"><b>6</b></td>
+<td><a href="https://github.com/NeurAlch"><img src="https://avatars.githubusercontent.com/u/2329117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeurAlch"><b>NeurAlch</b></a><br><sub>&#64;NeurAlch · 64 followers</sub></td>
+<td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -692,9 +692,9 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/NeurAlch"><img src="https://avatars.githubusercontent.com/u/2329117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeurAlch"><b>NeurAlch</b></a><br><sub>&#64;NeurAlch · 65 followers</sub></td>
+<td><a href="https://github.com/angelluisblasconovalbos"><img src="https://avatars.githubusercontent.com/u/53236108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelluisblasconovalbos"><b>Angel Luis Blasco</b></a><br><sub>&#64;angelluisblasconovalbos · 0 followers</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -862,7 +862,7 @@
 | 7 | [Douglas Butner 🜛 Gudasol](https://github.com/dougbutner) <sub>&#64;dougbutner</sub> | **6** | #10 |
 | 8 | [Lili](https://github.com/Guerra24) <sub>&#64;Guerra24</sub> | **6** | #14 |
 | 9 | [Daniel Alfredo Rayo Roldán](https://github.com/DanielRasho) <sub>&#64;DanielRasho</sub> | **3** | #13 |
-| 10 | [Víctor Orozco](https://github.com/tuxtor) <sub>&#64;tuxtor</sub> | **3** | #27 |
+| 10 | [Víctor Orozco](https://github.com/tuxtor) <sub>&#64;tuxtor</sub> | **3** | #26 |
 
 </details>
 
@@ -870,7 +870,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 169 of 1,075 discovered developers (906 awaiting measurement).
+- **Measured:** 169 of 1,301 discovered developers (1,132 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 115 in round 1.

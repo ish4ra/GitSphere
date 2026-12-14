@@ -5,7 +5,7 @@
 "country": {"code":"FO","name":"Faroe Islands","slug":"faroe-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":114,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":29,"terms":50,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":114,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":50,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOMJBQfQ","name":"hygg","nameWithOwner":"kruseio/hygg","url":"https://github.com/kruseio/hygg","description":"📚 Simplifying the way you read. Minimalistic Vim-like TUI document reader.","stars":365,"forks":17,"primaryLanguage":"Rust","license":{"spdxId":"AGPL-3.0"},"createdAt":"2024-06-13T16:51:05Z","pushedAt":"2026-10-30T02:32:55Z","archived":false,"owner":{"login":"kruseio","name":"Ragnar Kruse","type":"User","url":"https://github.com/kruseio","location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNTE2MDIxMw==","name":"selectator","nameWithOwner":"QODIO/selectator","url":"https://github.com/QODIO/selectator","description":"Selectator is a jQuery-based replacement for select boxes","stars":87,"forks":43,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2013-12-13T09:52:37Z","pushedAt":"2020-12-15T05:11:37Z","archived":true,"owner":{"login":"QODIO","name":"KODIO","type":"Organization","url":"https://github.com/QODIO","location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOLdFttw","name":"flowcore-influx-adapter","nameWithOwner":"argilzar/flowcore-influx-adapter","url":"https://github.com/argilzar/flowcore-influx-adapter","description":null,"stars":0,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2024-03-07T15:15:28Z","pushedAt":"2024-03-07T15:15:30Z","archived":false,"owner":{"login":"argilzar","name":"Brian Bischoff","type":"User","url":"https://github.com/argilzar","location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOKlzZVQ","name":"flowcore-payload-type-filter","nameWithOwner":"argilzar/flowcore-payload-type-filter","url":"https://github.com/argilzar/flowcore-payload-type-filter","description":null,"stars":0,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2023-10-27T10:04:02Z","pushedAt":"2023-10-31T12:36:34Z","archived":false,"owner":{"login":"argilzar","name":"Brian Bischoff","type":"User","url":"https://github.com/argilzar","location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "9cb7cae4233f5e15",
-"updatedAt": "2026-12-14T03:21:01.734Z",
+"contentHash": "95a4013f63a7d113",
+"updatedAt": "2026-12-14T04:04:14.373Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-14T03:21:01.734Z"
+"generatedAt": "2026-12-14T04:04:14.373Z"
 }

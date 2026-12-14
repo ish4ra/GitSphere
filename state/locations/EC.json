@@ -6,9 +6,9 @@
 "terms": {"count":117,"fingerprint":"117:4d58728e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Ecuador","kind":"users","queue":[{"metric":[6,11],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:38.478Z","stats":{"splits":24,"leaves":23,"pages":36}},
+"active": {"term":"Ecuador","kind":"users","queue":[{"metric":[6,11],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:38.478Z","stats":{"splits":24,"leaves":23,"pages":42}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":60,"pages":36,"accounts":782},
+"stats": {"requests":66,"pages":42,"accounts":1082},
 "updatedAt": "2026-11-22T22:03:38.478Z"
 }

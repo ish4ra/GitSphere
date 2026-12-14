@@ -315,15 +315,15 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/ErcinDedeoglu"><img src="https://avatars.githubusercontent.com/u/6512072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErcinDedeoglu"><b>Ercin Dedeoglu</b></a><br><sub>&#64;ErcinDedeoglu · 106 followers</sub></td>
-<td align="right"><b>880</b></td>
-<td align="right">787</td>
+<td align="right"><b>874</b></td>
+<td align="right">782</td>
 <td align="right">26</td>
 <td align="right">0</td>
 <td align="right">35</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/aenawi"><img src="https://avatars.githubusercontent.com/u/158606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aenawi"><b>Hashem Aldhaheri</b></a><br><sub>&#64;aenawi · 172 followers</sub></td>
+<td><a href="https://github.com/aenawi"><img src="https://avatars.githubusercontent.com/u/158606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aenawi"><b>Hashem Aldhaheri</b></a><br><sub>&#64;aenawi · 174 followers</sub></td>
 <td align="right"><b>804</b></td>
 <td align="right">406</td>
 <td align="right">202</td>

@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/Dostonjon21"><img src="https://avatars.githubusercontent.com/u/191857958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dostonjon21"><b>Doston12</b></a><br><sub>&#64;Dostonjon21</sub></td>
-<td align="right"><b>186</b></td>
+<td align="right"><b>185</b></td>
 <td align="right">30</td>
 <td><sub>Karshi,Uzbekistan</sub></td>
 </tr>
@@ -437,22 +437,22 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/Abduep53"><img src="https://avatars.githubusercontent.com/u/188174699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abduep53"><b>Yusufbek Abdurakhimov</b></a><br><sub>&#64;Abduep53</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">22</td>
-<td><sub>Tashkent, Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/begyy"><img src="https://avatars.githubusercontent.com/u/44405438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/begyy"><b>Bekhzod</b></a><br><sub>&#64;begyy</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">54</td>
 <td><sub>Uzbekistan,Tashkent</sub></td>
 </tr>
 <tr>
+<td align="right">61</td>
+<td><a href="https://github.com/Abduep53"><img src="https://avatars.githubusercontent.com/u/188174699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abduep53"><b>Yusufbek Abdurakhimov</b></a><br><sub>&#64;Abduep53</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">22</td>
+<td><sub>Tashkent, Uzbekistan</sub></td>
+</tr>
+<tr>
 <td align="right">62</td>
 <td><a href="https://github.com/unbrokencivilization"><img src="https://avatars.githubusercontent.com/u/51368522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unbrokencivilization"><b>Ibrohim</b></a><br><sub>&#64;unbrokencivilization</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">50</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
@@ -741,8 +741,8 @@
 | 107 | [Keylase](https://github.com/keylase) <sub>&#64;keylase</sub> | **117** | 64 | <sub>Tashkent</sub> |
 | 108 | [𝙅𝙖𝙨𝙪𝙧𝙗𝙚𝙠 𝙃𝙖𝙮𝙙𝙖𝙧𝙤𝙫](https://github.com/hexjasur) <sub>&#64;hexjasur</sub> | **116** | 39 | <sub>C. A. Uzbekistan</sub> |
 | 109 | [Kamran Pulatov](https://github.com/WrldEngine) <sub>&#64;WrldEngine</sub> | **116** | 32 | <sub>Tashkent, Uzbekistan</sub> |
-| 110 | [Muslima](https://github.com/MyseLina) <sub>&#64;MyseLina</sub> | **116** | 6 | <sub>Uzbekistan</sub> |
-| 111 | [Arslan Khadjibudinov](https://github.com/arsLan4k1390) <sub>&#64;arsLan4k1390</sub> | **115** | 10 | <sub>Samarkand, Uzbekistan</sub> |
+| 110 | [Arslan Khadjibudinov](https://github.com/arsLan4k1390) <sub>&#64;arsLan4k1390</sub> | **116** | 10 | <sub>Samarkand, Uzbekistan</sub> |
+| 111 | [Muslima](https://github.com/MyseLina) <sub>&#64;MyseLina</sub> | **116** | 6 | <sub>Uzbekistan</sub> |
 | 112 | [Botir](https://github.com/Botir) <sub>&#64;Botir</sub> | **115** | 9 | <sub>Uzbekistan Tashkent</sub> |
 | 113 | [Farrukh Mamatkhalilov](https://github.com/webstyle) <sub>&#64;webstyle</sub> | **114** | 110 | <sub>Tashkent, Uzbekistan</sub> |
 | 114 | [asad](https://github.com/Acadbek) <sub>&#64;Acadbek</sub> | **114** | 91 | <sub>Fergana, Uzbekistan</sub> |

@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/musungare-tanaka"><img src="https://avatars.githubusercontent.com/u/115931503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musungare-tanaka"><b>Tanaka Musungare Wonder</b></a><br><sub>&#64;musungare-tanaka</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">58</td>
-<td><sub>Harare</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/zim-bot"><img src="https://avatars.githubusercontent.com/u/100164866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zim-bot"><b>DRIPS MEMES BLENNIE BLESSED TUNA</b></a><br><sub>&#64;zim-bot</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">10</td>
 <td><sub>Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/musungare-tanaka"><img src="https://avatars.githubusercontent.com/u/115931503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musungare-tanaka"><b>Tanaka Musungare Wonder</b></a><br><sub>&#64;musungare-tanaka</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">58</td>
+<td><sub>Harare</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -241,24 +241,24 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/brighton0102"><img src="https://avatars.githubusercontent.com/u/103440988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brighton0102"><b>Brighton</b></a><br><sub>&#64;brighton0102</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">59</td>
-<td><sub>Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/Cod3Uchiha"><img src="https://avatars.githubusercontent.com/u/157640942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cod3Uchiha"><b>Takudzwa-Mlambo</b></a><br><sub>&#64;Cod3Uchiha</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">30</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/kukuthecoder"><img src="https://avatars.githubusercontent.com/u/15101344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kukuthecoder"><b>Kudzai Chikomwe</b></a><br><sub>&#64;kukuthecoder</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">7</td>
 <td><sub>Bulawayo,Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/brighton0102"><img src="https://avatars.githubusercontent.com/u/103440988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brighton0102"><b>Brighton</b></a><br><sub>&#64;brighton0102</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">59</td>
+<td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>

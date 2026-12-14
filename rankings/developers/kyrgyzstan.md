@@ -1356,8 +1356,8 @@
 | 706 | [Amantur](https://github.com/Amantura) <sub>&#64;Amantura</sub> | **3** | 64 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 707 | [Oscar Zhantaev](https://github.com/oscar223Po) <sub>&#64;oscar223Po</sub> | **3** | 60 | <sub>Bishkek / Kyrgyzstan</sub> |
 | 708 | [𝙐𝙉𝙄𝙆𝘿𝙊𝙊𝙎](https://github.com/Timur2010-creator) <sub>&#64;Timur2010-creator</sub> | **3** | 55 | <sub>Kyrgyzstan, Bishkek</sub> |
-| 709 | [Daniyar Abykeev](https://github.com/daniarabykeev) <sub>&#64;daniarabykeev</sub> | **3** | 53 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 710 | [Danil](https://github.com/DanilkaCrazy) <sub>&#64;DanilkaCrazy</sub> | **3** | 53 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 709 | [Danil](https://github.com/DanilkaCrazy) <sub>&#64;DanilkaCrazy</sub> | **3** | 54 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 710 | [Daniyar Abykeev](https://github.com/daniarabykeev) <sub>&#64;daniarabykeev</sub> | **3** | 53 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 711 | [Nursultan](https://github.com/Nursmen) <sub>&#64;Nursmen</sub> | **3** | 46 | <sub>Kyrgyzstan</sub> |
 | 712 | [Toktonazarov Aktan](https://github.com/jstAga) <sub>&#64;jstAga</sub> | **3** | 43 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 713 | [Denis Kominarets](https://github.com/DenKarlos) <sub>&#64;DenKarlos</sub> | **3** | 40 | <sub>Bishkek, Kyrgyzstan</sub> |

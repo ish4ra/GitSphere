@@ -188,15 +188,6 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/astridesaman"><img src="https://avatars.githubusercontent.com/u/146706217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astridesaman"><b>Astride</b></a><br><sub>&#64;astridesaman · 3 followers</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">86</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/romain-lavoix"><img src="https://avatars.githubusercontent.com/u/92861064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romain-lavoix"><b>Romain Lavoix</b></a><br><sub>&#64;romain-lavoix · 0 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">85</td>
@@ -205,11 +196,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Eli0uce"><img src="https://avatars.githubusercontent.com/u/93868767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eli0uce"><b>Eli0uce</b></a><br><sub>&#64;Eli0uce · 2 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">67</td>
 <td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/astridesaman"><img src="https://avatars.githubusercontent.com/u/146706217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astridesaman"><b>Astride</b></a><br><sub>&#64;astridesaman · 3 followers</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">65</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -432,7 +432,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/karimdev731"><img src="https://avatars.githubusercontent.com/u/198173706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karimdev731"><b>karim.dev</b></a><br><sub>&#64;karimdev731 · 5 followers</sub></td>
-<td align="right"><b>16</b></td>
+<td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

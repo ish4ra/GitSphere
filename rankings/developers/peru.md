@@ -522,8 +522,8 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/soymichaelpacheco"><img src="https://avatars.githubusercontent.com/u/85034795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soymichaelpacheco"><b>Michael Pacheco</b></a><br><sub>&#64;soymichaelpacheco</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">102</td>
+<td align="right"><b>183</b></td>
+<td align="right">104</td>
 <td><sub>Lima</sub></td>
 </tr>
 <tr>
@@ -535,23 +535,23 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/alexmarinmendez"><img src="https://avatars.githubusercontent.com/u/77815088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmarinmendez"><b>Alex Marin Mendez</b></a><br><sub>&#64;alexmarinmendez</sub></td>
+<td><a href="https://github.com/jmcastagnetto"><img src="https://avatars.githubusercontent.com/u/364668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmcastagnetto"><b>Jesus M. Castagnetto</b></a><br><sub>&#64;jmcastagnetto</sub></td>
 <td align="right"><b>177</b></td>
-<td align="right">546</td>
+<td align="right">110</td>
 <td><sub>Peru</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/marcelo-earth"><img src="https://avatars.githubusercontent.com/u/47821093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelo-earth"><b>Marcelo</b></a><br><sub>&#64;marcelo-earth</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">156</td>
+<td><a href="https://github.com/alexmarinmendez"><img src="https://avatars.githubusercontent.com/u/77815088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmarinmendez"><b>Alex Marin Mendez</b></a><br><sub>&#64;alexmarinmendez</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">546</td>
 <td><sub>Peru</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/jmcastagnetto"><img src="https://avatars.githubusercontent.com/u/364668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmcastagnetto"><b>Jesus M. Castagnetto</b></a><br><sub>&#64;jmcastagnetto</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">110</td>
+<td><a href="https://github.com/marcelo-earth"><img src="https://avatars.githubusercontent.com/u/47821093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelo-earth"><b>Marcelo</b></a><br><sub>&#64;marcelo-earth</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">156</td>
 <td><sub>Peru</sub></td>
 </tr>
 <tr>
@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/lmcanavals"><img src="https://avatars.githubusercontent.com/u/43156214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmcanavals"><b>Luis M Canaval S</b></a><br><sub>&#64;lmcanavals</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">59</td>
-<td><sub>Lima, Perú</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/tocache"><img src="https://avatars.githubusercontent.com/u/13710230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tocache"><b>Kalun Lau</b></a><br><sub>&#64;tocache</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">46</td>
 <td><sub>Perú</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/lmcanavals"><img src="https://avatars.githubusercontent.com/u/43156214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmcanavals"><b>Luis M Canaval S</b></a><br><sub>&#64;lmcanavals</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">59</td>
+<td><sub>Lima, Perú</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>

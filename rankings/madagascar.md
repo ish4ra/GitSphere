@@ -640,87 +640,87 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/drowolath.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drowolath/flask-ldap-auth"><b>drowolath/flask-ldap-auth</b></a><br><sub>Simple Flask extension to allow authentication with a LDAP server</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/fatratra-png.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fatratra-png/python-spotify-playlist-exporter"><b>fatratra-png/python-spotify-playlist-exporter</b></a><br><sub>Download your entire Spotify playlist as MP3 files with embedded metadata and cover art — no Spotify subscription requi…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/josoavj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josoavj/josoavj"><b>josoavj/josoavj</b></a><br><sub>My GitHub Readme Profile</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/NicolasMaku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NicolasMaku/MrMeuble"><b>NicolasMaku/MrMeuble</b></a><br><sub>Devoir de gestion d&#39;entreprise</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/letsila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/letsila/ionic2-jwt-auth-example"><b>letsila/ionic2-jwt-auth-example</b></a><br><sub>An example of client side implementation of JWT (JSON web token) authentication using Ionic2</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ratheo1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ratheo1/landingpage-pr01"><b>ratheo1/landingpage-pr01</b></a><br><sub>This project is a website landing page &quot;Fintech&quot; made with nextjs, tailwindcss and gsap for the animation. You can see…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/krishna2206.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krishna2206/fakerdb"><b>krishna2206/fakerdb</b></a><br><sub>FakerDB is an AI-powered SQL data generator that helps developers create realistic test data for database tables. Using…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/romeomanoela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romeomanoela/jery"><b>romeomanoela/jery</b></a><br><sub>Real-time server monitoring dashboard: a Python agent streams metrics over WebSockets to a FastAPI + Next.js app.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/fireup"><b>tsirysndr/fireup</b></a><br><sub>Prepare, configure, and manage Firecracker microVMs in seconds!</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/j03-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/j03-dev/russenger"><b>j03-dev/russenger</b></a><br><sub>Russenger: Simplify Facebook Messenger Webhooks with Rust</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/mvola-go"><b>tsirysndr/mvola-go</b></a><br><sub>Go library for the MVola API.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/elsycharles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elsycharles/feezer.old"><b>elsycharles/feezer.old</b></a><br><sub>Mobile application built with Flutter that helps users calculate and optimize transaction fees across different financi…</sub></td>
+<td align="right">100</td>
+<td><img src="https://github.com/AnachiAndria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnachiAndria/AnachiAndria"><b>AnachiAndria/AnachiAndria</b></a><br><sub>Developer React, Vue.js, Angular, Node &#124; Currently learning GitOps &#124; Passionate about modern web development and DevOps…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/josoavj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josoavj/aichat"><b>josoavj/aichat</b></a><br><sub>Simple AI chat integration using gemini&#39;s API on flutter</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">0</td>
-<td>Dart</td>
 </tr>
 </tbody>
 </table>
@@ -733,16 +733,16 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 20 | ████████ | 1.1k | #5 <a href="https://github.com/fetrarij/ngx-daterangepicker-material">fetrarij/ngx-daterangepicker-material</a> |
+| Python | 15 | ██████ | 654 | #10 <a href="https://github.com/netpr1s0ner/RuishuBypass">netpr1s0ner/RuishuBypass</a> |
 | Rust | 14 | █████▋ | 3.7k | #1 <a href="https://github.com/RivoLink/leaf">RivoLink/leaf</a> |
-| Python | 14 | █████▋ | 637 | #10 <a href="https://github.com/netpr1s0ner/RuishuBypass">netpr1s0ner/RuishuBypass</a> |
 | No language detected | 14 | █████▋ | 415 | #21 <a href="https://github.com/julkwel/madagascar-map">julkwel/madagascar-map</a> |
 | PHP | 6 | ██▍ | 308 | #16 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
 | JavaScript | 5 | ██ | 174 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
 | Lua | 4 | █▋ | 988 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
 | Java | 3 | █▎ | 96 | #33 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |
 | C | 3 | █▎ | 74 | #56 <a href="https://github.com/DavFilsDev/unix-toolbox-evolution">DavFilsDev/unix-toolbox-evolution</a> |
-| Dart | 3 | █▎ | 57 | #75 <a href="https://github.com/josoavj/lvlmindapp">josoavj/lvlmindapp</a> |
 | PureScript | 2 | ▊ | 163 | #11 <a href="https://github.com/tsirysndr/tunein-cli">tsirysndr/tunein-cli</a> |
+| Dart | 2 | ▊ | 41 | #75 <a href="https://github.com/josoavj/lvlmindapp">josoavj/lvlmindapp</a> |
 | Shell | 1 | ▍ | 158 | #7 <a href="https://github.com/Ublimjo/Termux-login">Ublimjo/Termux-login</a> |
 | R | 1 | ▍ | 120 | #9 <a href="https://github.com/netZoo/netZooR">netZoo/netZooR</a> |
 | Jupyter Notebook | 1 | ▍ | 98 | #15 <a href="https://github.com/netZoo/netZooPy">netZoo/netZooPy</a> |
@@ -754,7 +754,7 @@
 | HTML | 1 | ▍ | 30 | #61 <a href="https://github.com/tsiresymila1/flutter_better_auth">tsiresymila1/flutter&#95;better&#95;auth</a> |
 | MQL5 | 1 | ▍ | 20 | #78 <a href="https://github.com/Don-Gio/QuantumTius">Don-Gio/QuantumTius</a> |
 | Assembly | 1 | ▍ | 18 | #86 <a href="https://github.com/julkwel/Hello-World">julkwel/Hello-World</a> |
-| Go | 1 | ▍ | 16 | #98 <a href="https://github.com/tsirysndr/mvola-go">tsirysndr/mvola-go</a> |
+| Go | 1 | ▍ | 16 | #99 <a href="https://github.com/tsirysndr/mvola-go">tsirysndr/mvola-go</a> |
 
 </details>
 
@@ -764,7 +764,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 16 stars; 150 attributed candidates are tracked.
-- 119 multi-repository owners are queued for expansion.
+- 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

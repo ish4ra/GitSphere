@@ -323,12 +323,12 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/theronic"><img src="https://avatars.githubusercontent.com/u/1011676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theronic"><b>Petrus Theron</b></a><br><sub>&#64;theronic · 134 followers</sub></td>
-<td align="right"><b>1,012</b></td>
-<td align="right">641</td>
-<td align="right">311</td>
+<td><a href="https://github.com/theronic"><img src="https://avatars.githubusercontent.com/u/1011676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theronic"><b>Petrus Theron</b></a><br><sub>&#64;theronic · 133 followers</sub></td>
+<td align="right"><b>1,001</b></td>
+<td align="right">633</td>
+<td align="right">307</td>
 <td align="right">0</td>
-<td align="right">43</td>
+<td align="right">44</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -378,10 +378,10 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/adrianmoisey"><img src="https://avatars.githubusercontent.com/u/736329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianmoisey"><b>Adrian Moisey</b></a><br><sub>&#64;adrianmoisey · 124 followers</sub></td>
-<td align="right"><b>796</b></td>
-<td align="right">312</td>
-<td align="right">239</td>
-<td align="right">216</td>
+<td align="right"><b>806</b></td>
+<td align="right">317</td>
+<td align="right">246</td>
+<td align="right">214</td>
 <td align="right">19</td>
 </tr>
 <tr>
@@ -719,7 +719,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/telmon95"><img src="https://avatars.githubusercontent.com/u/104770094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/telmon95"><b>Telmon Maluleka</b></a><br><sub>&#64;telmon95 · 125 followers</sub></td>
+<td><a href="https://github.com/telmon95"><img src="https://avatars.githubusercontent.com/u/104770094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/telmon95"><b>Telmon Maluleka</b></a><br><sub>&#64;telmon95 · 127 followers</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">73</td>
 <td align="right">5</td>
@@ -1003,7 +1003,7 @@
 | 🥉 | [Keegan Carruthers-Smith](https://github.com/keegancsmith) <sub>&#64;keegancsmith</sub> | **287** | #36 |
 | 4 | [Alex Hall](https://github.com/alexmojaki) <sub>&#64;alexmojaki</sub> | **285** | #27 |
 | 5 | [Koketso Raphasha](https://github.com/Raphasha27) <sub>&#64;Raphasha27</sub> | **277** | #7 |
-| 6 | [Adrian Moisey](https://github.com/adrianmoisey) <sub>&#64;adrianmoisey</sub> | **216** | #40 |
+| 6 | [Adrian Moisey](https://github.com/adrianmoisey) <sub>&#64;adrianmoisey</sub> | **214** | #40 |
 | 7 | [Shaun Hamilton](https://github.com/ShaunSHamilton) <sub>&#64;ShaunSHamilton</sub> | **161** | #29 |
 | 8 | [Matthew Leibowitz](https://github.com/mattleibow) <sub>&#64;mattleibow</sub> | **140** | #6 |
 | 9 | [Cobus Greyling](https://github.com/cobusgreyling) <sub>&#64;cobusgreyling</sub> | **122** | #26 |

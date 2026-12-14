@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>123</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>123</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;52k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BO.json">JSON</a>
 
 </div>
 
@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/mariocesar"><img src="https://avatars.githubusercontent.com/u/25034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariocesar"><b>Mario-César</b></a><br><sub>&#64;mariocesar · 177 followers</sub></td>
+<td><a href="https://github.com/mariocesar"><img src="https://avatars.githubusercontent.com/u/25034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariocesar"><b>Mario-César</b></a><br><sub>&#64;mariocesar · 176 followers</sub></td>
 <td align="right"><b>942</b></td>
 <td align="right">903</td>
 <td align="right">14</td>
@@ -98,30 +98,30 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/igidio"><img src="https://avatars.githubusercontent.com/u/61283392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igidio"><b>Salvador Cáceres C.</b></a><br><sub>&#64;igidio · 60 followers</sub></td>
-<td align="right"><b>913</b></td>
-<td align="right">910</td>
+<td><a href="https://github.com/igidio"><img src="https://avatars.githubusercontent.com/u/61283392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igidio"><b>Salvador Cáceres C.</b></a><br><sub>&#64;igidio · 59 followers</sub></td>
+<td align="right"><b>843</b></td>
+<td align="right">839</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/FernandoVCG33"><img src="https://avatars.githubusercontent.com/u/197964541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FernandoVCG33"><b>Fernando Vidal Catacora Gonzales</b></a><br><sub>&#64;FernandoVCG33 · 67 followers</sub></td>
-<td align="right"><b>791</b></td>
-<td align="right">748</td>
-<td align="right">25</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/ospfranco"><img src="https://avatars.githubusercontent.com/u/1634213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ospfranco"><b>Oscar Franco</b></a><br><sub>&#64;ospfranco · 582 followers</sub></td>
 <td align="right"><b>722</b></td>
 <td align="right">612</td>
 <td align="right">86</td>
 <td align="right">5</td>
 <td align="right">11</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/FernandoVCG33"><img src="https://avatars.githubusercontent.com/u/197964541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FernandoVCG33"><b>Fernando Vidal Catacora Gonzales</b></a><br><sub>&#64;FernandoVCG33 · 66 followers</sub></td>
+<td align="right"><b>707</b></td>
+<td align="right">671</td>
+<td align="right">22</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -971,7 +971,7 @@
 | 🥈 | [Gustavo Gonzalez](https://github.com/ggonzalez94) <sub>&#64;ggonzalez94</sub> | **273** | #5 |
 | 🥉 | [Nicolas Molina Monroy](https://github.com/nicobytes) <sub>&#64;nicobytes</sub> | **166** | #6 |
 | 4 | [Henrique Alvarez Corrales](https://github.com/ArtesanoWeb) <sub>&#64;ArtesanoWeb</sub> | **91** | #19 |
-| 5 | [Oscar Franco](https://github.com/ospfranco) <sub>&#64;ospfranco</sub> | **86** | #11 |
+| 5 | [Oscar Franco](https://github.com/ospfranco) <sub>&#64;ospfranco</sub> | **86** | #10 |
 | 6 | [Luishiño](https://github.com/Pericena) <sub>&#64;Pericena</sub> | **60** | #22 |
 | 7 | [Fernando Quinteros Gutierrez](https://github.com/devferx) <sub>&#64;devferx</sub> | **44** | #18 |
 | 8 | [David Callizaya](https://github.com/caleeli) <sub>&#64;caleeli</sub> | **44** | #20 |
@@ -991,7 +991,7 @@
 | 4 | [Sergio Alejandro Ribera Costa](https://github.com/SergioRibera) <sub>&#64;SergioRibera</sub> | **47** | #2 |
 | 5 | [Luishiño](https://github.com/Pericena) <sub>&#64;Pericena</sub> | **25** | #22 |
 | 6 | [Simon Abasto Martinis](https://github.com/Frosmin) <sub>&#64;Frosmin</sub> | **10** | #14 |
-| 7 | [Oscar Franco](https://github.com/ospfranco) <sub>&#64;ospfranco</sub> | **5** | #11 |
+| 7 | [Oscar Franco](https://github.com/ospfranco) <sub>&#64;ospfranco</sub> | **5** | #10 |
 | 8 | [Mario-César](https://github.com/mariocesar) <sub>&#64;mariocesar</sub> | **4** | #8 |
 | 9 | [Owen Peredo Diaz](https://github.com/owen2345) <sub>&#64;owen2345</sub> | **4** | #93 |
 | 10 | [Carlos Antonio Gutierrez Copara](https://github.com/Lotiel-Dev) <sub>&#64;Lotiel-Dev</sub> | **2** | #7 |
@@ -1012,7 +1012,7 @@
 | 7 | [Ignacio Sanga Olmos](https://github.com/elnachto) <sub>&#64;elnachto</sub> | **21** | #26 |
 | 8 | [Mario-César](https://github.com/mariocesar) <sub>&#64;mariocesar</sub> | **15** | #8 |
 | 9 | [Simon Abasto Martinis](https://github.com/Frosmin) <sub>&#64;Frosmin</sub> | **12** | #14 |
-| 10 | [Oscar Franco](https://github.com/ospfranco) <sub>&#64;ospfranco</sub> | **11** | #11 |
+| 10 | [Oscar Franco](https://github.com/ospfranco) <sub>&#64;ospfranco</sub> | **11** | #10 |
 
 </details>
 

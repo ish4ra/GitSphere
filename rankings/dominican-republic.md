@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/Alexandro521.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexandro521/Tanko"><b>Alexandro521/Tanko</b></a><br><sub>Tanko is a tool for reading and downloading manga from the terminal</sub></td>
 <td align="right"><b>97</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/ymigval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ymigval/laravel-model-cache"><b>ymigval/laravel-model-cache</b></a><br><sub>Laravel Model Cache is an efficient and easy-to-implement caching solution for Laravel Eloquent models. It provides aut…</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">8</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/venturachrisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/venturachrisdev/djurl"><b>venturachrisdev/djurl</b></a><br><sub>Simple yet helpful library for writing Django urls by an easy, short and intuitive way.</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">2</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/ymigval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ymigval/laravel-model-cache"><b>ymigval/laravel-model-cache</b></a><br><sub>Laravel Model Cache is an efficient and easy-to-implement caching solution for Laravel Eloquent models. It provides aut…</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">8</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -737,7 +737,7 @@
 | Python | 11 | ███ | 4.2k | #1 <a href="https://github.com/KevRojo/Dulus">KevRojo/Dulus</a> |
 | TypeScript | 10 | ██▊ | 2.1k | #4 <a href="https://github.com/crewdevio/Trex">crewdevio/Trex</a> |
 | Vue | 4 | █▏ | 1.0k | #3 <a href="https://github.com/javisperez/tailwindcolorshades">javisperez/tailwindcolorshades</a> |
-| PHP | 4 | █▏ | 793 | #8 <a href="https://github.com/rmariuzzo/Laravel-JS-Localization">rmariuzzo/Laravel-JS-Localization</a> |
+| PHP | 4 | █▏ | 794 | #8 <a href="https://github.com/rmariuzzo/Laravel-JS-Localization">rmariuzzo/Laravel-JS-Localization</a> |
 | C++ | 4 | █▏ | 328 | #52 <a href="https://github.com/lab-cosmo/sphericart">lab-cosmo/sphericart</a> |
 | Go | 3 | ▉ | 911 | #5 <a href="https://github.com/xhit/go-simple-mail">xhit/go-simple-mail</a> |
 | No language detected | 3 | ▉ | 260 | #37 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 55 stars; 150 attributed candidates are tracked.
-- 111 multi-repository owners are queued for expansion.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

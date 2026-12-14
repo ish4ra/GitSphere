@@ -5,7 +5,7 @@
 "country": {"code":"MW","name":"Malawi","slug":"malawi"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":6,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":137,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":46,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":6,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":136,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":46,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNDcyMzg2MDI=","name":"anigrab","nameWithOwner":"ngomile/anigrab","url":"https://github.com/ngomile/anigrab","description":"Anime downloader that is fast and efficient","stars":135,"forks":24,"primaryLanguage":"JavaScript","license":{"spdxId":"Unlicense"},"createdAt":"2020-03-14T08:21:05Z","pushedAt":"2025-02-17T07:08:16Z","archived":false,"owner":{"login":"ngomile","name":"Noel Gomile","type":"User","url":"https://github.com/ngomile","location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTI2MjgzODg=","name":"zerocell","nameWithOwner":"creditdatamw/zerocell","url":"https://github.com/creditdatamw/zerocell","description":"Simple, efficient Excel to POJO library for Java","stars":83,"forks":26,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2017-11-30T15:35:00Z","pushedAt":"2024-12-12T12:31:05Z","archived":false,"owner":{"login":"creditdatamw","name":"Credit Data CRB","type":"Organization","url":"https://github.com/creditdatamw","location":"Blantyre, Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMzE2ODc=","name":"touchscreen","nameWithOwner":"soyapi/touchscreen","url":"https://github.com/soyapi/touchscreen","description":"Creates touch-friendly user interfaces from HTML forms","stars":6,"forks":8,"primaryLanguage":"JavaScript","license":null,"createdAt":"2009-02-18T13:27:34Z","pushedAt":"2009-03-12T17:17:44Z","archived":false,"owner":{"login":"soyapi","name":"Soyapi Mumba","type":"User","url":"https://github.com/soyapi","location":"Lilongwe, Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOQyusdg","name":"Python-Backend-Api","nameWithOwner":"nbolok-code/Python-Backend-Api","url":"https://github.com/nbolok-code/Python-Backend-Api","description":"A minimal, single-file FastAPI backend with complete CRUD operations. Perfect for prototypes, demos, and learning.","stars":6,"forks":2,"primaryLanguage":"Python","license":null,"createdAt":"2026-01-02T21:09:45Z","pushedAt":"2026-01-02T21:15:39Z","archived":false,"owner":{"login":"nbolok-code","name":"Nathan Bolokonya","type":"User","url":"https://github.com/nbolok-code","location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "96bae792cd83bc13",
-"updatedAt": "2026-12-14T03:21:01.734Z",
+"contentHash": "f4b3f7a68e928c57",
+"updatedAt": "2026-12-14T04:04:14.373Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-14T03:21:01.734Z"
+"generatedAt": "2026-12-14T04:04:14.373Z"
 }

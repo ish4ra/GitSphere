@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NA.json">JSON</a>
 
 </div>
 
@@ -521,205 +521,205 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/b-venter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/b-venter/miWallboard"><b>b-venter/miWallboard</b></a><br><sub>Wallboard for Mitel&#39;s MiCCB</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/FendlerConsulting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FendlerConsulting/ninja-quartz"><b>FendlerConsulting/ninja-quartz</b></a><br><sub>Quartz Scheduler Integration for the Ninja Web Framework</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/SpendSmart"><b>Lucas-Erkana/SpendSmart</b></a><br><sub>SpendSmart is a mobile web application that allows users to manage their budget. Users can create a list of transaction…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/nitrx"><b>Eckhardt-D/nitrx</b></a><br><sub>HTMX everywhere with Nitro 🔥</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/Accessibility"><b>Lucas-Erkana/Accessibility</b></a><br><sub>Accessibility is making your webpage easy for all people to use – even people with disabilities. In this course, you&#39;ll…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/CodeWise"><b>Lucas-Erkana/CodeWise</b></a><br><sub>A coding challenge platform for technical interview prep, offering diverse problems in data structures, algorithms, and…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/hello-rails-react"><b>Lucas-Erkana/hello-rails-react</b></a><br><sub>Hello Rails React is a project that combines the power of Ruby on Rails and React.js to create a dynamic web applicatio…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/HelloRails"><b>Lucas-Erkana/HelloRails</b></a><br><sub>As you know by now, we have a clear path from the browser to the routes file to the Controller action, which can pull d…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/LucasErkana-Backend"><b>Lucas-Erkana/LucasErkana-Backend</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/random_quotes"><b>Lucas-Erkana/random&#95;quotes</b></a><br><sub>This is a project created for the FreeCodeCamp curriculum, where I built a simple web app that generates random quotes…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/RubyOnRails_template"><b>Lucas-Erkana/RubyOnRails&#95;template</b></a><br><sub>this is a repo template for Ruby on Rails(ROR)</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/carleii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carleii/Realtime-Chat-app-With-PHP"><b>carleii/Realtime-Chat-app-With-PHP</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/nanocell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nanocell/lsync"><b>nanocell/lsync</b></a><br><sub>Cloud Sync utility to synchronize files in a collaborative fashion to amazon&#39;s S3 store.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Matiastomas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matiastomas/html-css-form-layout"><b>Matiastomas/html-css-form-layout</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/rigred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rigred/spd_tool"><b>rigred/spd&#95;tool</b></a><br><sub>Python CLI+GUI for decoding, analyzing, diffing, and patching RAM SPD EEPROM data (SDR,DDR,DDR2,DDR3) with JEDEC, XMP,…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/vite-worker-wasm"><b>Eckhardt-D/vite-worker-wasm</b></a><br><sub>Vite, WebWorkers and Zig WebAssembly example</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/m-spangenberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-spangenberg/exercises_flask_webapp"><b>m-spangenberg/exercises&#95;flask&#95;webapp</b></a> <sub>archived</sub><br><sub>Daydream: Flask Web Development Exercise - A mock web app that hooks into Stable Diffusion</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/RaoulBock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoulBock/SELF-DRIVING-CAR-OPEN-WORLD-NEURAL-NETWORK"><b>RaoulBock/SELF-DRIVING-CAR-OPEN-WORLD-NEURAL-NETWORK</b></a><br><sub>Step into a groundbreaking virtual realm where a self-driving car navigates its way through an intricate landscape, dri…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/vue-responsive-about-page"><b>Eckhardt-D/vue-responsive-about-page</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/DanKibwikaAkillix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanKibwikaAkillix/Distributed-System"><b>DanKibwikaAkillix/Distributed-System</b></a><br><sub>This Re&#91;ository contains all my works related to Distributed System and the main Language of focus in Ballerina</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Ballerina</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Fox520.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fox520/bio-met"><b>Fox520/bio-met</b></a><br><sub>Fingerprint authentication in Kivy</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ohrionmartin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ohrionmartin/recipe-manager"><b>ohrionmartin/recipe-manager</b></a><br><sub>Collect, search, organize, and browse recipes</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/m-spangenberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-spangenberg/ooba-startrek"><b>m-spangenberg/ooba-startrek</b></a><br><sub>A collection of characters from the Star Trek universe for use with oobabooga&#39;s text generation web ui.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/UnitBuilds-CC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UnitBuilds-CC/MCP-Lite"><b>UnitBuilds-CC/MCP-Lite</b></a><br><sub>AOM driven Agentic browser MCP</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/kaizenry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaizenry/kaizen-ui"><b>kaizenry/kaizen-ui</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Ngatatue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ngatatue/Introduction-to-FoxDot"><b>Ngatatue/Introduction-to-FoxDot</b></a><br><sub>A brief introduction to live coding with foxdot</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/rvs1257.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rvs1257/svelte-zitadel-pkce"><b>rvs1257/svelte-zitadel-pkce</b></a><br><sub>SvelteKit &lt;Skeleton project&gt; with Zitadel PKCE and oidc-client-ts, largely built with GPT4, though it got none of the r…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/nuxt-content-tutorial"><b>Eckhardt-D/nuxt-content-tutorial</b></a><br><sub>Build a blog with Nuxt.js content</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Onyothi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Onyothi/NamJedi"><b>Onyothi/NamJedi</b></a><br><sub>Modelling Synchrotron Radiation using Python: Astronomy and Astrophysics Workshop Namibia</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/axelmukwena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axelmukwena/named-entity-recognition"><b>axelmukwena/named-entity-recognition</b></a><br><sub>Person Named-entity recognition</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -728,26 +728,26 @@
 ## 🧩 By language
 
 <details>
-<summary><b>16 languages</b> — led by Python (16 repositories)</summary>
+<summary><b>16 languages</b> — led by TypeScript (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 16 | ████████ | 588 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
-| TypeScript | 16 | ████████ | 218 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
-| JavaScript | 16 | ████████ | 197 | #18 <a href="https://github.com/Eckhardt-D/nuxt-fire-auth">Eckhardt-D/nuxt-fire-auth</a> |
-| Ruby | 11 | █████▌ | 87 | #37 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
-| HTML | 8 | ████ | 233 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
-| No language detected | 7 | ███▌ | 163 | #14 <a href="https://github.com/rigred/sandsifter-tests">rigred/sandsifter-tests</a> |
-| PHP | 5 | ██▌ | 84 | #15 <a href="https://github.com/namibia/eHealth-Portal">namibia/eHealth-Portal</a> |
-| CSS | 5 | ██▌ | 77 | #13 <a href="https://github.com/TylerByte666/gitea-matrix-template">TylerByte666/gitea-matrix-template</a> |
-| Vue | 4 | ██ | 97 | #6 <a href="https://github.com/Eckhardt-D/blanq">Eckhardt-D/blanq</a> |
-| Java | 3 | █▌ | 41 | #20 <a href="https://github.com/Fox520/pushyy">Fox520/pushyy</a> |
+| TypeScript | 17 | ████████ | 224 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
+| JavaScript | 16 | ███████▌ | 197 | #18 <a href="https://github.com/Eckhardt-D/nuxt-fire-auth">Eckhardt-D/nuxt-fire-auth</a> |
+| Python | 15 | ███████ | 585 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
+| Ruby | 11 | █████▏ | 87 | #37 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
+| HTML | 8 | ███▊ | 233 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
+| No language detected | 7 | ███▎ | 163 | #14 <a href="https://github.com/rigred/sandsifter-tests">rigred/sandsifter-tests</a> |
+| PHP | 5 | ██▍ | 84 | #15 <a href="https://github.com/namibia/eHealth-Portal">namibia/eHealth-Portal</a> |
+| CSS | 5 | ██▍ | 77 | #13 <a href="https://github.com/TylerByte666/gitea-matrix-template">TylerByte666/gitea-matrix-template</a> |
+| Vue | 4 | █▉ | 97 | #6 <a href="https://github.com/Eckhardt-D/blanq">Eckhardt-D/blanq</a> |
+| Java | 3 | █▍ | 41 | #20 <a href="https://github.com/Fox520/pushyy">Fox520/pushyy</a> |
 | Go | 2 | █ | 180 | #3 <a href="https://github.com/dolotech/Texas-Hold-em-Poker">dolotech/Texas-Hold-em-Poker</a> |
 | C++ | 2 | █ | 54 | #12 <a href="https://github.com/rigred/SPD">rigred/SPD</a> |
 | Shell | 2 | █ | 39 | #24 <a href="https://github.com/evertvorster/dualfisheye2equirectangular_ffmpeg_remap">evertvorster/dualfisheye2equirectangula…</a> |
 | Vim Script | 1 | ▌ | 2.1k | #1 <a href="https://github.com/dolotech/ebook">dolotech/ebook</a> |
 | C | 1 | ▌ | 35 | #17 <a href="https://github.com/rigred/BattlefieldRespawn">rigred/BattlefieldRespawn</a> |
-| Ballerina | 1 | ▌ | 4 | #90 <a href="https://github.com/DanKibwikaAkillix/Distributed-System">DanKibwikaAkillix/Distributed-System</a> |
+| Ballerina | 1 | ▌ | 4 | #91 <a href="https://github.com/DanKibwikaAkillix/Distributed-System">DanKibwikaAkillix/Distributed-System</a> |
 
 </details>
 
@@ -757,7 +757,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 138 multi-repository owners are queued for expansion.
+- 136 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 91 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -224,21 +224,21 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/MARSFOREVER472"><img src="https://avatars.githubusercontent.com/u/69094327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MARSFOREVER472"><b>Marcelo Andrés ॐ</b></a><br><sub>&#64;MARSFOREVER472 · 541 followers</sub></td>
+<td align="right"><b>1,128</b></td>
+<td align="right">1,112</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/sebastianbreguel"><img src="https://avatars.githubusercontent.com/u/62109266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastianbreguel"><b>Seba Breguel</b></a><br><sub>&#64;sebastianbreguel · 163 followers</sub></td>
 <td align="right"><b>1,109</b></td>
 <td align="right">620</td>
 <td align="right">453</td>
 <td align="right">1</td>
 <td align="right">19</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/MARSFOREVER472"><img src="https://avatars.githubusercontent.com/u/69094327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MARSFOREVER472"><b>Marcelo Andrés ॐ</b></a><br><sub>&#64;MARSFOREVER472 · 541 followers</sub></td>
-<td align="right"><b>1,102</b></td>
-<td align="right">1,086</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -323,21 +323,21 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/longemen3000"><img src="https://avatars.githubusercontent.com/u/38795484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longemen3000"><b>Andrés Riedemann</b></a><br><sub>&#64;longemen3000 · 155 followers</sub></td>
+<td align="right"><b>801</b></td>
+<td align="right">643</td>
+<td align="right">60</td>
+<td align="right">56</td>
+<td align="right">30</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/CamilaJaviera91"><img src="https://avatars.githubusercontent.com/u/184698841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CamilaJaviera91"><b>Camila Javiera Muñoz Navarro</b></a><br><sub>&#64;CamilaJaviera91 · 297 followers</sub></td>
 <td align="right"><b>799</b></td>
 <td align="right">784</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/longemen3000"><img src="https://avatars.githubusercontent.com/u/38795484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longemen3000"><b>Andrés Riedemann</b></a><br><sub>&#64;longemen3000 · 155 followers</sub></td>
-<td align="right"><b>796</b></td>
-<td align="right">648</td>
-<td align="right">59</td>
-<td align="right">49</td>
-<td align="right">29</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/galenzo17"><img src="https://avatars.githubusercontent.com/u/9113159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galenzo17"><b>Agustin Bereciartua Castillo</b></a><br><sub>&#64;galenzo17 · 180 followers</sub></td>
+<td><a href="https://github.com/galenzo17"><img src="https://avatars.githubusercontent.com/u/9113159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galenzo17"><b>Agustin Bereciartua Castillo</b></a><br><sub>&#64;galenzo17 · 185 followers</sub></td>
 <td align="right"><b>558</b></td>
 <td align="right">335</td>
 <td align="right">90</td>
@@ -710,19 +710,19 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/felipebravom"><img src="https://avatars.githubusercontent.com/u/3768963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felipebravom"><b>Felipe Bravo-Marquez</b></a><br><sub>&#64;felipebravom · 148 followers</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">225</td>
-<td align="right">0</td>
+<td><a href="https://github.com/aastroza"><img src="https://avatars.githubusercontent.com/u/8590877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aastroza"><b>Alonso Astroza Tagle</b></a><br><sub>&#64;aastroza · 237 followers</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">214</td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/aastroza"><img src="https://avatars.githubusercontent.com/u/8590877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aastroza"><b>Alonso Astroza Tagle</b></a><br><sub>&#64;aastroza · 237 followers</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">201</td>
-<td align="right">7</td>
+<td><a href="https://github.com/felipebravom"><img src="https://avatars.githubusercontent.com/u/3768963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felipebravom"><b>Felipe Bravo-Marquez</b></a><br><sub>&#64;felipebravom · 148 followers</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">225</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1016,7 +1016,7 @@
 | 🥉 | [aarón montoya-moraga](https://github.com/montoyamoraga) <sub>&#64;montoyamoraga</sub> | **2,926** | #3 |
 | 4 | [Manuel Alejandro de Brito Fontes](https://github.com/aledbf) <sub>&#64;aledbf</sub> | **1,563** | #5 |
 | 5 | [maria](https://github.com/maria-rcks) <sub>&#64;maria-rcks</sub> | **922** | #10 |
-| 6 | [Seba Breguel](https://github.com/sebastianbreguel) <sub>&#64;sebastianbreguel</sub> | **453** | #23 |
+| 6 | [Seba Breguel](https://github.com/sebastianbreguel) <sub>&#64;sebastianbreguel</sub> | **453** | #24 |
 | 7 | [Ernesto García](https://github.com/gnapse) <sub>&#64;gnapse</sub> | **437** | #21 |
 | 8 | [Jonathan Delgado](https://github.com/JonDotsoy) <sub>&#64;JonDotsoy</sub> | **412** | #20 |
 | 9 | [Gonzalo Fleming](https://github.com/gonzafg2) <sub>&#64;gonzafg2</sub> | **359** | #31 |
@@ -1037,8 +1037,8 @@
 | 6 | [Ernesto García](https://github.com/gnapse) <sub>&#64;gnapse</sub> | **98** | #21 |
 | 7 | [maria](https://github.com/maria-rcks) <sub>&#64;maria-rcks</sub> | **82** | #10 |
 | 8 | [Riva Quiroga](https://github.com/rivaquiroga) <sub>&#64;rivaquiroga</sub> | **57** | #44 |
-| 9 | [Camilo Vera Vidales](https://github.com/caverav) <sub>&#64;caverav</sub> | **53** | #26 |
-| 10 | [Andrés Riedemann](https://github.com/longemen3000) <sub>&#64;longemen3000</sub> | **49** | #35 |
+| 9 | [Andrés Riedemann](https://github.com/longemen3000) <sub>&#64;longemen3000</sub> | **56** | #34 |
+| 10 | [Camilo Vera Vidales](https://github.com/caverav) <sub>&#64;caverav</sub> | **53** | #26 |
 
 </details>
 
@@ -1064,7 +1064,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 184 of 1,300 discovered developers (1,116 awaiting measurement).
+- **Measured:** 184 of 1,313 discovered developers (1,129 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 113 in round 1.

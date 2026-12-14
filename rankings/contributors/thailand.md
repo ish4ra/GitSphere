@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/densmirnov"><img src="https://avatars.githubusercontent.com/u/811885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/densmirnov"><b>Denis Smirnov</b></a><br><sub>&#64;densmirnov · 186 followers</sub></td>
+<td><a href="https://github.com/densmirnov"><img src="https://avatars.githubusercontent.com/u/811885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/densmirnov"><b>Denis Smirnov</b></a><br><sub>&#64;densmirnov · 185 followers</sub></td>
 <td align="right"><b>14,556</b></td>
 <td align="right">12,612</td>
 <td align="right">1,798</td>
@@ -125,10 +125,10 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/chatman-media"><img src="https://avatars.githubusercontent.com/u/883279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chatman-media"><b>Alexander Kireyev</b></a><br><sub>&#64;chatman-media · 3,406 followers</sub></td>
-<td align="right"><b>4,247</b></td>
-<td align="right">2,703</td>
-<td align="right">1,150</td>
+<td><a href="https://github.com/chatman-media"><img src="https://avatars.githubusercontent.com/u/883279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chatman-media"><b>Alexander Kireyev</b></a><br><sub>&#64;chatman-media · 3,398 followers</sub></td>
+<td align="right"><b>3,994</b></td>
+<td align="right">2,452</td>
+<td align="right">1,148</td>
 <td align="right">0</td>
 <td align="right">293</td>
 </tr>
@@ -620,21 +620,21 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/veer66"><img src="https://avatars.githubusercontent.com/u/370688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veer66"><b>Vee Satayamas</b></a><br><sub>&#64;veer66 · 155 followers</sub></td>
+<td align="right"><b>431</b></td>
+<td align="right">393</td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/HRNPH"><img src="https://avatars.githubusercontent.com/u/51855316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HRNPH"><b>HRNPH</b></a><br><sub>&#64;HRNPH · 143 followers</sub></td>
 <td align="right"><b>429</b></td>
 <td align="right">400</td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/veer66"><img src="https://avatars.githubusercontent.com/u/370688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veer66"><b>Vee Satayamas</b></a><br><sub>&#64;veer66 · 155 followers</sub></td>
-<td align="right"><b>427</b></td>
-<td align="right">389</td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -739,7 +739,7 @@
 <td align="right">80</td>
 <td><a href="https://github.com/rayriffy"><img src="https://avatars.githubusercontent.com/u/22584594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rayriffy"><b>Phumrapee Limpianchop</b></a><br><sub>&#64;rayriffy · 420 followers</sub></td>
 <td align="right"><b>279</b></td>
-<td align="right">236</td>
+<td align="right">237</td>
 <td align="right">21</td>
 <td align="right">4</td>
 <td align="right">1</td>
@@ -989,7 +989,7 @@
 | 🥉 | [Denis Smirnov](https://github.com/densmirnov) <sub>&#64;densmirnov</sub> | **1,798** | #5 |
 | 4 | [Steven T. Cramer](https://github.com/StevenTCramer) <sub>&#64;StevenTCramer</sub> | **1,464** | #3 |
 | 5 | [Noppakorn Kaewsalabnil](https://github.com/PunGrumpy) <sub>&#64;PunGrumpy</sub> | **1,326** | #10 |
-| 6 | [Alexander Kireyev](https://github.com/chatman-media) <sub>&#64;chatman-media</sub> | **1,150** | #12 |
+| 6 | [Alexander Kireyev](https://github.com/chatman-media) <sub>&#64;chatman-media</sub> | **1,148** | #12 |
 | 7 | [Thanatat Tamtan](https://github.com/acoshift) <sub>&#64;acoshift</sub> | **1,140** | #16 |
 | 8 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **600** | #15 |
 | 9 | [Allen Day](https://github.com/allenday) <sub>&#64;allenday</sub> | **554** | #22 |

@@ -71,11 +71,11 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/KevLehman"><img src="https://avatars.githubusercontent.com/u/11577696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevLehman"><b>Kevin Aleman</b></a><br><sub>&#64;KevLehman · 87 followers</sub></td>
-<td align="right"><b>1,447</b></td>
-<td align="right">555</td>
-<td align="right">339</td>
-<td align="right">537</td>
+<td><a href="https://github.com/KevLehman"><img src="https://avatars.githubusercontent.com/u/11577696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevLehman"><b>Kevin Aleman</b></a><br><sub>&#64;KevLehman · 88 followers</sub></td>
+<td align="right"><b>1,581</b></td>
+<td align="right">643</td>
+<td align="right">363</td>
+<td align="right">558</td>
 <td align="right">3</td>
 </tr>
 <tr>
@@ -978,7 +978,7 @@
 | 🥈 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **487** | #7 |
 | 🥉 | [Honghao](https://github.com/honghaoz) <sub>&#64;honghaoz</sub> | **375** | #8 |
 | 4 | [Esun Kim](https://github.com/veblush) <sub>&#64;veblush</sub> | **365** | #10 |
-| 5 | [Kevin Aleman](https://github.com/KevLehman) <sub>&#64;KevLehman</sub> | **339** | #6 |
+| 5 | [Kevin Aleman](https://github.com/KevLehman) <sub>&#64;KevLehman</sub> | **363** | #6 |
 | 6 | [Miguel Angel Escalante](https://github.com/Skalas) <sub>&#64;Skalas</sub> | **166** | #14 |
 | 7 | [Glenn Rempe](https://github.com/grempe) <sub>&#64;grempe</sub> | **163** | #12 |
 | 8 | [Walter Morales](https://github.com/wmoralesdev) <sub>&#64;wmoralesdev</sub> | **129** | #9 |
@@ -993,7 +993,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Kazuaki Matsuo](https://github.com/KazuCocoa) <sub>&#64;KazuCocoa</sub> | **1,306** | #2 |
-| 🥈 | [Kevin Aleman](https://github.com/KevLehman) <sub>&#64;KevLehman</sub> | **537** | #6 |
+| 🥈 | [Kevin Aleman](https://github.com/KevLehman) <sub>&#64;KevLehman</sub> | **558** | #6 |
 | 🥉 | [Esun Kim](https://github.com/veblush) <sub>&#64;veblush</sub> | **121** | #10 |
 | 4 | [Mike Jumper](https://github.com/mike-jumper) <sub>&#64;mike-jumper</sub> | **53** | #30 |
 | 5 | [Steven Nguyen](https://github.com/stnguyen90) <sub>&#64;stnguyen90</sub> | **41** | #42 |
@@ -1027,7 +1027,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 180 of 1,155 discovered developers (975 awaiting measurement).
+- **Measured:** 180 of 1,156 discovered developers (976 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 71 in round 1.

@@ -535,24 +535,24 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/TakashiNord"><img src="https://avatars.githubusercontent.com/u/2316430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TakashiNord"><b>Evgeny</b></a><br><sub>&#64;TakashiNord</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">61</td>
-<td><sub>antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/Pancake2021"><img src="https://avatars.githubusercontent.com/u/92122200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pancake2021"><b>Pancake2021</b></a><br><sub>&#64;Pancake2021</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">56</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/lambwheit"><img src="https://avatars.githubusercontent.com/u/38606611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lambwheit"><b>lambwheit</b></a><br><sub>&#64;lambwheit</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">22</td>
 <td><sub>Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/TakashiNord"><img src="https://avatars.githubusercontent.com/u/2316430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TakashiNord"><b>Evgeny</b></a><br><sub>&#64;TakashiNord</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">61</td>
+<td><sub>antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>

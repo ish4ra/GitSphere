@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/rougier"><img src="https://avatars.githubusercontent.com/u/327203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rougier"><b>Nicolas P. Rougier</b></a><br><sub>&#64;rougier</sub></td>
-<td align="right"><b>8,028</b></td>
+<td align="right"><b>8,027</b></td>
 <td align="right">301</td>
 <td><sub>Bordeaux, France</sub></td>
 </tr>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/cfrBernard"><img src="https://avatars.githubusercontent.com/u/153459846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cfrBernard"><b>C. Bernard</b></a><br><sub>&#64;cfrBernard</sub></td>
-<td align="right"><b>5,615</b></td>
+<td align="right"><b>5,613</b></td>
 <td align="right">44</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/atinux"><img src="https://avatars.githubusercontent.com/u/904724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atinux"><b>Sébastien Chopin</b></a><br><sub>&#64;atinux</sub></td>
-<td align="right"><b>5,547</b></td>
+<td align="right"><b>5,545</b></td>
 <td align="right">329</td>
 <td><sub>France</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ogrisel"><img src="https://avatars.githubusercontent.com/u/89061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ogrisel"><b>Olivier Grisel</b></a><br><sub>&#64;ogrisel</sub></td>
-<td align="right"><b>5,052</b></td>
+<td align="right"><b>5,053</b></td>
 <td align="right">228</td>
 <td><sub>Paris, France</sub></td>
 </tr>
@@ -269,17 +269,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/gwen001"><img src="https://avatars.githubusercontent.com/u/5347721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gwen001"><b>Gwendal Le Coguic</b></a><br><sub>&#64;gwen001</sub></td>
+<td align="right"><b>2,738</b></td>
+<td align="right">70</td>
+<td><sub>Paris - France</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/JingMatrix"><img src="https://avatars.githubusercontent.com/u/24476093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JingMatrix"><b>JingMatrix</b></a><br><sub>&#64;JingMatrix</sub></td>
 <td align="right"><b>2,736</b></td>
 <td align="right">88</td>
 <td><sub>Toulouse, France</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/gwen001"><img src="https://avatars.githubusercontent.com/u/5347721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gwen001"><b>Gwendal Le Coguic</b></a><br><sub>&#64;gwen001</sub></td>
-<td align="right"><b>2,736</b></td>
-<td align="right">70</td>
-<td><sub>Paris - France</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -1215,12 +1215,12 @@
 | 565 | [MscrmTools](https://github.com/MscrmTools) <sub>&#64;MscrmTools</sub> | **356** | 73 | <sub>Nantes, France</sub> |
 | 566 | [Iliyas Jorio](https://github.com/jorio) <sub>&#64;jorio</sub> | **356** | 25 | <sub>France</sub> |
 | 567 | [Sebastien Blanc](https://github.com/sebastienblanc) <sub>&#64;sebastienblanc</sub> | **355** | 416 | <sub>Vallauris</sub> |
-| 568 | [Eric Torreborre](https://github.com/etorreborre) <sub>&#64;etorreborre</sub> | **355** | 226 | <sub>Alençon, France</sub> |
-| 569 | [Frank Taillandier](https://github.com/DirtyF) <sub>&#64;DirtyF</sub> | **355** | 106 | <sub>Toulouse, France</sub> |
-| 570 | [Victor Meunier (MrEliptik)](https://github.com/MrEliptik) <sub>&#64;MrEliptik</sub> | **355** | 77 | <sub>France</sub> |
-| 571 | [stilic](https://github.com/stilic) <sub>&#64;stilic</sub> | **355** | 32 | <sub>France</sub> |
-| 572 | [Simon](https://github.com/fyhertz) <sub>&#64;fyhertz</sub> | **355** | 13 | <sub>Paris</sub> |
-| 573 | [Dyma](https://github.com/dymafr) <sub>&#64;dymafr</sub> | **354** | 797 | <sub>France</sub> |
+| 568 | [Frank Taillandier](https://github.com/DirtyF) <sub>&#64;DirtyF</sub> | **355** | 106 | <sub>Toulouse, France</sub> |
+| 569 | [Victor Meunier (MrEliptik)](https://github.com/MrEliptik) <sub>&#64;MrEliptik</sub> | **355** | 77 | <sub>France</sub> |
+| 570 | [stilic](https://github.com/stilic) <sub>&#64;stilic</sub> | **355** | 32 | <sub>France</sub> |
+| 571 | [Simon](https://github.com/fyhertz) <sub>&#64;fyhertz</sub> | **355** | 13 | <sub>Paris</sub> |
+| 572 | [Dyma](https://github.com/dymafr) <sub>&#64;dymafr</sub> | **354** | 797 | <sub>France</sub> |
+| 573 | [Eric Torreborre](https://github.com/etorreborre) <sub>&#64;etorreborre</sub> | **354** | 226 | <sub>Alençon, France</sub> |
 | 574 | [Funtowicz Morgan](https://github.com/mfuntowicz) <sub>&#64;mfuntowicz</sub> | **354** | 42 | <sub>Paris, France</sub> |
 | 575 | [Nazky](https://github.com/Nazky) <sub>&#64;Nazky</sub> | **353** | 58 | <sub>France</sub> |
 | 576 | [RandoriSec](https://github.com/randorisec) <sub>&#64;randorisec</sub> | **353** | 16 | <sub>Paris</sub> |
@@ -1669,14 +1669,14 @@
 | Paris | 381 | ████████ | #2 <a href="https://github.com/brunosimon">&#64;brunosimon</a> |
 | Lyon | 38 | ▊ | #13 <a href="https://github.com/fasterthanlime">&#64;fasterthanlime</a> |
 | Nantes | 25 | ▌ | #48 <a href="https://github.com/samber">&#64;samber</a> |
-| Toulouse | 20 | ▍ | #36 <a href="https://github.com/JingMatrix">&#64;JingMatrix</a> |
+| Toulouse | 20 | ▍ | #37 <a href="https://github.com/JingMatrix">&#64;JingMatrix</a> |
 | Bordeaux | 15 | ▍ | #5 <a href="https://github.com/rougier">&#64;rougier</a> |
 | Lille | 14 | ▎ | #15 <a href="https://github.com/dunglas">&#64;dunglas</a> |
 | Rennes | 14 | ▎ | #31 <a href="https://github.com/AliSoftware">&#64;AliSoftware</a> |
 | Grenoble | 9 | ▎ | #215 <a href="https://github.com/vicb">&#64;vicb</a> |
 | Antibes | 7 | ▏ | #16 <a href="https://github.com/jedisct1">&#64;jedisct1</a> |
 | Montpellier | 6 | ▏ | #14 <a href="https://github.com/holtzy">&#64;holtzy</a> |
-| Paris - France | 6 | ▏ | #37 <a href="https://github.com/gwen001">&#64;gwen001</a> |
+| Paris - France | 6 | ▏ | #36 <a href="https://github.com/gwen001">&#64;gwen001</a> |
 | Paris France | 6 | ▏ | #45 <a href="https://github.com/donho">&#64;donho</a> |
 | Paris (France) | 6 | ▏ | #218 <a href="https://github.com/MysteriousSonOfGod">&#64;MysteriousSonOfGod</a> |
 | Brittany | 5 | ▏ | #213 <a href="https://github.com/mathis1M">&#64;mathis1M</a> |

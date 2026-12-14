@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/hylianfin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hylianfin/dental-clinic"><b>hylianfin/dental-clinic</b></a><br><sub>Luxury dental clinic website featuring elegant design with Next.js, TailwindCSS, and seamless appointment booking syste…</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/arberiii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arberiii/Bloom-clock"><b>arberiii/Bloom-clock</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/edongashi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edongashi/ShipScript"><b>edongashi/ShipScript</b></a><br><sub>ClearScript based runtime with Node-style require for .NET</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ledjon-behluli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ledjon-behluli/SeparateDMAndPmWithTracking"><b>ledjon-behluli/SeparateDMAndPmWithTracking</b></a><br><sub>Example application on how to do DDD with separate domain &amp; persistence model while still keeping highly wanted feature…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/EmirXK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EmirXK/bad_apple"><b>EmirXK/bad&#95;apple</b></a><br><sub>Bad Apple but it&#39;s rendered in ASCII</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ledjon-behluli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ledjon-behluli/SOLID-Wash-Tunnel"><b>ledjon-behluli/SOLID-Wash-Tunnel</b></a><br><sub>Educational programming series on how to model an automatic wash tunnel with SOLID principles &amp; various design patterns.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/omermaksutii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omermaksutii/RugProof"><b>omermaksutii/RugProof</b></a><br><sub>Smart contract security auditor for Claude Code — vuln detection, exploit PoCs, mainnet-fork simulation, audit cards, o…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/rilindbicaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rilindbicaj/fluentmapper"><b>rilindbicaj/fluentmapper</b></a><br><sub>Configure JPA entities programmatically. Inspired by EFCore&#39;s fluent API for model configuration.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Leka74.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Leka74/openbot"><b>Leka74/openbot</b></a><br><sub>Open-source, self-hosted Grok Bot alternative: AI teammates on Claude, Codex or OpenCode harnesses</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/egzonpllana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egzonpllana/EMediaPicker"><b>egzonpllana/EMediaPicker</b></a><br><sub>EMediaPicker is an iOS package that tries to make the simplest possible way of implementation for AVCaptureSession, Ass…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ledjon-behluli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ledjon-behluli/SimulinkModelGenerator"><b>ledjon-behluli/SimulinkModelGenerator</b></a><br><sub>Fluenty build your Simulink model in .NET</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">3</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -733,10 +733,10 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 16 | ████████ | 1.2k | #5 <a href="https://github.com/godd0t/django-docker-quickstart">godd0t/django-docker-quickstart</a> |
-| C# | 11 | █████▌ | 334 | #24 <a href="https://github.com/ledjon-behluli/OrleanSpaces">ledjon-behluli/OrleanSpaces</a> |
 | JavaScript | 10 | █████ | 502 | #7 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
+| C# | 10 | █████ | 322 | #24 <a href="https://github.com/ledjon-behluli/OrleanSpaces">ledjon-behluli/OrleanSpaces</a> |
 | PHP | 9 | ████▌ | 1.0k | #3 <a href="https://github.com/kutia-software-company/larafirebase">kutia-software-company/larafirebase</a> |
-| TypeScript | 8 | ████ | 484 | #9 <a href="https://github.com/kutia-software-company/express-typescript-starter">kutia-software-company/express-typescri…</a> |
+| TypeScript | 9 | ████▌ | 497 | #9 <a href="https://github.com/kutia-software-company/express-typescript-starter">kutia-software-company/express-typescri…</a> |
 | Swift | 7 | ███▌ | 207 | #33 <a href="https://github.com/egzonpllana/interactive-image-view-ios">egzonpllana/interactive-image-view-ios</a> |
 | Java | 6 | ███ | 242 | #14 <a href="https://github.com/majlindavdylaj/ChatAppTutorial">majlindavdylaj/ChatAppTutorial</a> |
 | Go | 5 | ██▌ | 983 | #2 <a href="https://github.com/kujtimiihoxha/kit">kujtimiihoxha/kit</a> |
@@ -761,7 +761,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 12 stars; 150 attributed candidates are tracked.
-- 120 multi-repository owners are queued for expansion.
+- 112 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 54 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

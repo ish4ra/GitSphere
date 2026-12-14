@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/saarors"><img src="https://avatars.githubusercontent.com/u/171342946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saarors"><b>saar-IL</b></a><br><sub>&#64;saarors · 173 followers</sub></td>
+<td><a href="https://github.com/saarors"><img src="https://avatars.githubusercontent.com/u/171342946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saarors"><b>saar-IL</b></a><br><sub>&#64;saarors · 172 followers</sub></td>
 <td align="right"><b>715</b></td>
 <td align="right">561</td>
 <td align="right">66</td>
@@ -729,11 +729,11 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/giltayar"><img src="https://avatars.githubusercontent.com/u/403268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giltayar"><b>Gil Tayar</b></a><br><sub>&#64;giltayar · 477 followers</sub></td>
-<td align="right"><b>430</b></td>
-<td align="right">381</td>
+<td align="right"><b>424</b></td>
+<td align="right">380</td>
 <td align="right">0</td>
 <td align="right">7</td>
-<td align="right">37</td>
+<td align="right">32</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -755,21 +755,21 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/ramiy"><img src="https://avatars.githubusercontent.com/u/576623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramiy"><b>Rami Yushuvaev</b></a><br><sub>&#64;ramiy · 109 followers</sub></td>
-<td align="right"><b>418</b></td>
-<td align="right">297</td>
-<td align="right">90</td>
-<td align="right">22</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/yarons"><img src="https://avatars.githubusercontent.com/u/406826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yarons"><b>Yaron Shahrabani</b></a><br><sub>&#64;yarons · 108 followers</sub></td>
 <td align="right"><b>404</b></td>
 <td align="right">365</td>
 <td align="right">9</td>
 <td align="right">1</td>
 <td align="right">16</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/ramiy"><img src="https://avatars.githubusercontent.com/u/576623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramiy"><b>Rami Yushuvaev</b></a><br><sub>&#64;ramiy · 109 followers</sub></td>
+<td align="right"><b>397</b></td>
+<td align="right">271</td>
+<td align="right">95</td>
+<td align="right">22</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -1054,7 +1054,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 166 of 1,312 discovered developers (1,146 awaiting measurement).
+- **Measured:** 166 of 1,315 discovered developers (1,149 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

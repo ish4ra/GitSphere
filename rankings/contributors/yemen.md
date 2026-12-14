@@ -656,15 +656,6 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/its4nas"><img src="https://avatars.githubusercontent.com/u/77188279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/its4nas"><b>Anas Al-Dharei</b></a><br><sub>&#64;its4nas · 144 followers</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">8</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/Ismailalsharehi"><img src="https://avatars.githubusercontent.com/u/184775401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ismailalsharehi"><b>Ismail Saeed Alsharehi</b></a><br><sub>&#64;Ismailalsharehi · 4 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
@@ -673,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/SSB2002S"><img src="https://avatars.githubusercontent.com/u/122568880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SSB2002S"><b>SAEED BAAIDHAN</b></a><br><sub>&#64;SSB2002S · 3 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">24</td>
@@ -682,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/yezen57"><img src="https://avatars.githubusercontent.com/u/163479212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yezen57"><b>Dhi yezen Al-Mansoob</b></a><br><sub>&#64;yezen57 · 4 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">21</td>
@@ -691,11 +682,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Alssqr2024"><img src="https://avatars.githubusercontent.com/u/150684355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alssqr2024"><b>Ahmed Abdullah Al-Dhuraibi</b></a><br><sub>&#64;Alssqr2024 · 2 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">20</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/its4nas"><img src="https://avatars.githubusercontent.com/u/77188279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/its4nas"><b>Anas Al-Dharei</b></a><br><sub>&#64;its4nas · 144 followers</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">8</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

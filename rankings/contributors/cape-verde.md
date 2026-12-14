@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/erilshackle"><img src="https://avatars.githubusercontent.com/u/74083037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erilshackle"><b>Eril TS Carvalho</b></a><br><sub>&#64;erilshackle · 6 followers</sub></td>
-<td align="right"><b>605</b></td>
-<td align="right">585</td>
+<td align="right"><b>586</b></td>
+<td align="right">566</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -800,19 +800,19 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/Edmilson-999"><img src="https://avatars.githubusercontent.com/u/130395940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edmilson-999"><b>Edmilson</b></a><br><sub>&#64;Edmilson-999 · 3 followers</sub></td>
+<td><a href="https://github.com/Brutosippon"><img src="https://avatars.githubusercontent.com/u/68130015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brutosippon"><b>João Carlos Cunha Fidalgo</b></a><br><sub>&#64;Brutosippon · 9 followers</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">11</td>
-<td align="right">0</td>
+<td align="right">8</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/Brutosippon"><img src="https://avatars.githubusercontent.com/u/68130015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brutosippon"><b>João Carlos Cunha Fidalgo</b></a><br><sub>&#64;Brutosippon · 9 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">8</td>
-<td align="right">1</td>
+<td><a href="https://github.com/Edmilson-999"><img src="https://avatars.githubusercontent.com/u/130395940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edmilson-999"><b>Edmilson</b></a><br><sub>&#64;Edmilson-999 · 3 followers</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">10</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1026,7 +1026,7 @@
 - **Measured:** 185 of 440 discovered developers (255 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 24 of 120 in round 1.
+- **Location discovery:** term 27 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

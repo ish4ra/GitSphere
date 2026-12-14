@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/WANI12"><img src="https://avatars.githubusercontent.com/u/26743344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WANI12"><b>wani geoffrey</b></a><br><sub>&#64;WANI12 · 11 followers</sub></td>
-<td align="right"><b>455</b></td>
-<td align="right">300</td>
-<td align="right">143</td>
+<td align="right"><b>474</b></td>
+<td align="right">309</td>
+<td align="right">153</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
@@ -836,7 +836,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/OchudhoCham"><img src="https://avatars.githubusercontent.com/u/91796587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OchudhoCham"><b>Ochudho Cham</b></a><br><sub>&#64;OchudhoCham · 59 followers</sub></td>
+<td><a href="https://github.com/OchudhoCham"><img src="https://avatars.githubusercontent.com/u/91796587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OchudhoCham"><b>Ochudho Cham</b></a><br><sub>&#64;OchudhoCham · 57 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -872,7 +872,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Stephen Victor](https://github.com/stephen-morlex) <sub>&#64;stephen-morlex</sub> | **177** | #6 |
-| 🥈 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **143** | #10 |
+| 🥈 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **153** | #10 |
 | 🥉 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **82** | #4 |
 | 4 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **56** | #7 |
 | 5 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **19** | #29 |

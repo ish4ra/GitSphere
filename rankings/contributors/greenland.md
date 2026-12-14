@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>48</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>48</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
 
 </div>
 
@@ -134,19 +134,19 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/adarshdev2"><img src="https://avatars.githubusercontent.com/u/115486472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adarshdev2"><b>ADARSH</b></a><br><sub>&#64;adarshdev2 · 5 followers</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">81</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Mango-pomelo-sago"><img src="https://avatars.githubusercontent.com/u/231398346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mango-pomelo-sago"><b>Mango-pomelo-sago</b></a><br><sub>&#64;Mango-pomelo-sago · 1 followers</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">74</td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/Mango-pomelo-sago"><img src="https://avatars.githubusercontent.com/u/231398346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mango-pomelo-sago"><b>Mango-pomelo-sago</b></a><br><sub>&#64;Mango-pomelo-sago · 1 followers</sub></td>
+<td><a href="https://github.com/adarshdev2"><img src="https://avatars.githubusercontent.com/u/115486472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adarshdev2"><b>ADARSH</b></a><br><sub>&#64;adarshdev2 · 5 followers</sub></td>
 <td align="right"><b>87</b></td>
-<td align="right">72</td>
-<td align="right">9</td>
+<td align="right">81</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -179,19 +179,19 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/Jiiks"><img src="https://avatars.githubusercontent.com/u/1470024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jiiks"><b>Alexei Stukov</b></a><br><sub>&#64;Jiiks · 295 followers</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">41</td>
-<td align="right">4</td>
+<td><a href="https://github.com/grottski"><img src="https://avatars.githubusercontent.com/u/198843879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grottski"><b>grottski</b></a><br><sub>&#64;grottski · 0 followers</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">45</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/grottski"><img src="https://avatars.githubusercontent.com/u/198843879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grottski"><b>grottski</b></a><br><sub>&#64;grottski · 0 followers</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">36</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Jiiks"><img src="https://avatars.githubusercontent.com/u/1470024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jiiks"><b>Alexei Stukov</b></a><br><sub>&#64;Jiiks · 295 followers</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">41</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -475,7 +475,7 @@
 | 7 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **13** | #15 |
 | 8 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **11** | #8 |
 | 9 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **9** | #9 |
-| 10 | [Mango-pomelo-sago](https://github.com/Mango-pomelo-sago) <sub>&#64;Mango-pomelo-sago</sub> | **9** | #14 |
+| 10 | [Mango-pomelo-sago](https://github.com/Mango-pomelo-sago) <sub>&#64;Mango-pomelo-sago</sub> | **9** | #13 |
 
 </details>
 
@@ -516,7 +516,7 @@
 - **Measured:** 163 of 173 discovered developers (10 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 28 of 36 in round 1.
+- **Location discovery:** term 31 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

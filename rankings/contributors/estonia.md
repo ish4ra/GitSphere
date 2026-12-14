@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/madisvain"><img src="https://avatars.githubusercontent.com/u/727994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madisvain"><b>Madis Väin</b></a><br><sub>&#64;madisvain · 174 followers</sub></td>
+<td><a href="https://github.com/madisvain"><img src="https://avatars.githubusercontent.com/u/727994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madisvain"><b>Madis Väin</b></a><br><sub>&#64;madisvain · 173 followers</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">128</td>
 <td align="right">44</td>
@@ -845,21 +845,21 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/mortenpi"><img src="https://avatars.githubusercontent.com/u/147757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortenpi"><b>Morten Piibeleht</b></a><br><sub>&#64;mortenpi · 101 followers</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">26</td>
-<td align="right">19</td>
-<td align="right">41</td>
-<td align="right">9</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/taivop"><img src="https://avatars.githubusercontent.com/u/5147210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taivop"><b>Taivo Pungas</b></a><br><sub>&#64;taivop · 168 followers</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">71</td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/mortenpi"><img src="https://avatars.githubusercontent.com/u/147757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortenpi"><b>Morten Piibeleht</b></a><br><sub>&#64;mortenpi · 101 followers</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">21</td>
+<td align="right">18</td>
+<td align="right">39</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -1045,7 +1045,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 179 of 1,237 discovered developers (1,058 awaiting measurement).
+- **Measured:** 179 of 1,300 discovered developers (1,121 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

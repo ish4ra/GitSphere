@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 724</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 933</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -444,283 +444,283 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/ObisoftDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ObisoftDev/tguploaderpro"><b>ObisoftDev/tguploaderpro</b></a><br><sub>Descargador gratis de contenido desde internet a hacia moodles , nexcloud</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">25</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/yeikel16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeikel16/ir_sensor_plugin"><b>yeikel16/ir&#95;sensor&#95;plugin</b></a><br><sub>This plugin allows Flutter applications to make use of the Infrared Sensor.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">11</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Hect0rius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hect0rius/TorrentBits"><b>Hect0rius/TorrentBits</b></a><br><sub>The Original Tracker with mysql updates and security fixes for 2019.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">10</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/apiad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apiad/animeflv-downloader"><b>apiad/animeflv-downloader</b></a> <sub>archived</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/oneohthree.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oneohthree/sudo-jekyll"><b>oneohthree/sudo-jekyll</b></a><br><sub>Very minimal Jekyll theme for personal blogs</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">8</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/ObisoftDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ObisoftDev/pyobigram"><b>ObisoftDev/pyobigram</b></a><br><sub>Python 3 library for telegram bots</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
+<td><img src="https://github.com/SJopez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SJopez/Yu-Gi-Oh-Codeforces-Stats"><b>SJopez/Yu-Gi-Oh-Codeforces-Stats</b></a><br><sub>Web application that converts your Codeforces user into a Yu-Gi-Oh! card based on your problem-solving skills</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/stdevPavelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stdevPavelmc/ft817"><b>stdevPavelmc/ft817</b></a><br><sub>Improved Arduino CAT library for the Yaesu FT817</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/blacknoize404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blacknoize404/MiniJWS"><b>blacknoize404/MiniJWS</b></a><br><sub>A lightweight modular and native Java HTTP server framework built from scratch.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><img src="https://github.com/kevsantamaria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevsantamaria/mango-dotfiles"><b>kevsantamaria/mango-dotfiles</b></a><br><sub>My personal Arch-based dots for MangoWM</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/yudivian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yudivian/fuzzython"><b>yudivian/fuzzython</b></a><br><sub>Fuzzy Logic and Fuzzy Inference Python 3 Library</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/matcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matcom/ml"><b>matcom/ml</b></a> <sub>archived</sub><br><sub>Base machine learning image and environment.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/matcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matcom/matcom.github.io"><b>matcom/matcom.github.io</b></a><br><sub>Información general sobre la Facultad de Matemática y Computación de la Universidad de La Habana</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/ricar2ce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricar2ce/yii2-material-theme"><b>ricar2ce/yii2-material-theme</b></a><br><sub>Material Theme for Yii2</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
+<td><img src="https://github.com/Hect0rius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hect0rius/GFWL-Offline-Method-Install"><b>Hect0rius/GFWL-Offline-Method-Install</b></a><br><sub>Games For Windows Live Final (Original) Offline Install Method as install cannot download the files from ms as some whe…</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/victorovento-zz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/victorovento-zz/gestion-aeropuertos"><b>victorovento-zz/gestion-aeropuertos</b></a><br><sub>Proyecto de Curso de Estructura de Datos, Base de Datos e Ingenieria de Software, 2do Año - 1er Semestre</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><img src="https://github.com/alexfdezsauco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexfdezsauco/Nothing.Nauta"><b>alexfdezsauco/Nothing.Nauta</b></a><br><sub>The ultimate dotnet API to manage ETECSA nauta sessions</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><img src="https://github.com/DarkHater01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarkHater01/slopbench"><b>DarkHater01/slopbench</b></a><br><sub>Measures how much code LLM agents waste. 5 tasks, sandboxed, weekly snapshots, contestable references.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/reiarseni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reiarseni/youtube-cookies-exporter"><b>reiarseni/youtube-cookies-exporter</b></a><br><sub>YouTube Cookies Exporter is a Chrome extension that exports cookies from youtube.com for use with external tools like y…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/apiad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apiad/pydock"><b>apiad/pydock</b></a> <sub>archived</sub><br><sub>A Python environment management tool based on Docker</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
+<td><img src="https://github.com/rodnye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodnye/codepicker"><b>rodnye/codepicker</b></a><br><sub>👌🏻 Pick code into Markdown. Apply Markdown to code. Built for LLMs and quick backups.</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/SJopez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SJopez/Chaos-Viewer"><b>SJopez/Chaos-Viewer</b></a><br><sub>Interactive fractal explorer for Android — real-time rendering, advanced coloring, and a Newton fractal calculator buil…</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">0</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/artechedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artechedi/FreeRTOS-lwIP-Vivado-2016"><b>artechedi/FreeRTOS-lwIP-Vivado-2016</b></a><br><sub>FreeRTOS/lwIP (XAPP1026) for Xilinx Zynq devices using Vivado 2016.1. This port is compatible with Xilinx Vivado 2016.1…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">84</td>
 <td><img src="https://github.com/matcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matcom/metaheuristics"><b>matcom/metaheuristics</b></a> <sub>archived</sub><br><sub>A crash course on metaheuristics, graduate level</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">85</td>
 <td><img src="https://github.com/rodnye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodnye/kodekloud.inspector"><b>rodnye/kodekloud.inspector</b></a><br><sub>Inspector for all KodeKloud courses compiled in markdown</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">86</td>
 <td><img src="https://github.com/melisapo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melisapo/pixel-avatar-api"><b>melisapo/pixel-avatar-api</b></a><br><sub>Generador de avatares estilo pixel-art &lt;𝟑 .ᐟ</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">87</td>
 <td><img src="https://github.com/matcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matcom/cool-compiler-2020"><b>matcom/cool-compiler-2020</b></a> <sub>archived</sub><br><sub>Proyecto base para el compilador de 4to año en Ciencia de la Computación.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">30</td>
 <td>Cool</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">88</td>
 <td><img src="https://github.com/matcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matcom/domino"><b>matcom/domino</b></a> <sub>archived</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">89</td>
 <td><img src="https://github.com/antoniodavid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antoniodavid/odf-agent-team"><b>antoniodavid/odf-agent-team</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">90</td>
 <td><img src="https://github.com/yasmramos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yasmramos/tailwindfx"><b>yasmramos/tailwindfx</b></a><br><sub>Utility-first UI framework for JavaFX, inspired by Tailwind CSS.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">6</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">91</td>
 <td><img src="https://github.com/matcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matcom/autoexam"><b>matcom/autoexam</b></a> <sub>archived</sub><br><sub>A simple exam generator and grader written in Python with OpenCV</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">92</td>
 <td><img src="https://github.com/plinkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plinkr/flash-blip"><b>plinkr/flash-blip</b></a><br><sub>A fast-paced 2D game built with the LÖVE framework. Dodge obstacles, survive as long as you can, and get the highest sc…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">3</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">93</td>
 <td><img src="https://github.com/kurosaki1976.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurosaki1976/lets-encrypt-acme"><b>kurosaki1976/lets-encrypt-acme</b></a><br><sub>Let&#39;s Encrypt Certificates with acme.sh</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">94</td>
 <td><img src="https://github.com/matcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matcom/codex"><b>matcom/codex</b></a> <sub>archived</sub><br><sub>Reference Python implementations of algorithms and data structures</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">95</td>
 <td><img src="https://github.com/apiad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apiad/jsonapi"><b>apiad/jsonapi</b></a> <sub>archived</sub><br><sub>A minimalistic JSON API framework in Python with support for graphql-style queries.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">96</td>
 <td><img src="https://github.com/kurokykun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurokykun/cuota"><b>kurokykun/cuota</b></a><br><sub>A cntlm graphic user interface written in flutter and quota managment for the Informatic Sciences University,with supor…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">97</td>
 <td><img src="https://github.com/mnicolas94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mnicolas94/UnityUtils"><b>mnicolas94/UnityUtils</b></a><br><sub>Unity utils</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">98</td>
+<td><img src="https://github.com/blacknoize404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blacknoize404/MathUtils-Studio"><b>blacknoize404/MathUtils-Studio</b></a><br><sub>MathUtils Studio: aplicación de escritorio de matemáticas paso a paso (derivadas, límites, integrales, matrices, estadí…</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">0</td>
+<td>Nix</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/matcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matcom/ai-skills"><b>matcom/ai-skills</b></a><br><sub>Anthropic-format AI skills for academic research and writing: pull sources, ingest into a wiki, distill atomic notes, b…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">100</td>
 <td><img src="https://github.com/reneespinosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reneespinosa/Terminal-Chess-Game"><b>reneespinosa/Terminal-Chess-Game</b></a><br><sub>Terminal based multiplayer chess game built with C++ and OOP</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/EduardoProfe666.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EduardoProfe666/Perdoname"><b>EduardoProfe666/Perdoname</b></a><br><sub>💔 Proyecto para los bros que necesitan el perdón</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">25</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/WiseGeorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WiseGeorge/Fast-Facial-Emotion-Monitoring-FFEM-Package"><b>WiseGeorge/Fast-Facial-Emotion-Monitoring-FFEM-Package</b></a><br><sub>This package provides a simple and efficient way to perform Facial Emotion Recognition (FER). It leverages advanced tec…</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">12</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/MiguelAntonioRS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MiguelAntonioRS/HappyBirthday"><b>MiguelAntonioRS/HappyBirthday</b></a></td>
-<td align="right"><b>13</b></td>
-<td align="right">8</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/ThemeMarket.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThemeMarket/portfolio-demo-1"><b>ThemeMarket/portfolio-demo-1</b></a><br><sub>Plantilla de portafolio de desarrollador web</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">8</td>
-<td>Astro</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/apiad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apiad/unity3d-pcg"><b>apiad/unity3d-pcg</b></a> <sub>archived</sub><br><sub>PCG Tools for Unity3D</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">3</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/EduardoProfe666.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EduardoProfe666/Proyecto-Api-Personalizada"><b>EduardoProfe666/Proyecto-Api-Personalizada</b></a><br><sub>🌌 Proyecto de una api en Java con componentes visuales (Java Swing), funcionalidades y utilidades lógicas</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">1</td>
-<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -732,28 +732,28 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 25 | ████████ | 995 | #4 <a href="https://github.com/gia-uh/autogoal">gia-uh/autogoal</a> |
-| JavaScript | 9 | ██▉ | 222 | #27 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
+| Python | 25 | ████████ | 1.0k | #4 <a href="https://github.com/gia-uh/autogoal">gia-uh/autogoal</a> |
+| No language detected | 8 | ██▌ | 453 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
 | Shell | 8 | ██▌ | 313 | #7 <a href="https://github.com/geobarrod/KDE-Services">geobarrod/KDE-Services</a> |
+| TypeScript | 8 | ██▌ | 207 | #24 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
 | C++ | 7 | ██▎ | 820 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
-| No language detected | 7 | ██▎ | 437 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
-| C# | 7 | ██▎ | 210 | #11 <a href="https://github.com/matcom/programming">matcom/programming</a> |
-| TypeScript | 6 | █▉ | 173 | #24 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
+| JavaScript | 7 | ██▎ | 196 | #27 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
+| C# | 6 | █▉ | 197 | #11 <a href="https://github.com/matcom/programming">matcom/programming</a> |
 | Rust | 5 | █▋ | 581 | #3 <a href="https://github.com/sdleffler/tarpit-rs">sdleffler/tarpit-rs</a> |
-| Java | 5 | █▋ | 130 | #19 <a href="https://github.com/thunderbit/thunderbit">thunderbit/thunderbit</a> |
+| Java | 4 | █▎ | 117 | #19 <a href="https://github.com/thunderbit/thunderbit">thunderbit/thunderbit</a> |
 | CSS | 3 | █ | 82 | #25 <a href="https://github.com/matcom/moogle">matcom/moogle</a> |
 | Dart | 3 | █ | 56 | #48 <a href="https://github.com/yeikel16/tele_web_app">yeikel16/tele&#95;web&#95;app</a> |
 | HTML | 2 | ▋ | 345 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |
 | PHP | 2 | ▋ | 86 | #15 <a href="https://github.com/stdevPavelmc/FAASGS">stdevPavelmc/FAASGS</a> |
 | TeX | 2 | ▋ | 80 | #22 <a href="https://github.com/matcom/dm">matcom/dm</a> |
+| Kotlin | 2 | ▋ | 57 | #29 <a href="https://github.com/orlandev/compose-image-blurhash">orlandev/compose-image-blurhash</a> |
 | C | 2 | ▋ | 39 | #50 <a href="https://github.com/plinkr/Wild9Recomp">plinkr/Wild9Recomp</a> |
-| Kotlin | 1 | ▍ | 41 | #29 <a href="https://github.com/orlandev/compose-image-blurhash">orlandev/compose-image-blurhash</a> |
 | Arduino | 1 | ▍ | 34 | #36 <a href="https://github.com/pavelmc/arduino-arcs">pavelmc/arduino-arcs</a> |
-| SCSS | 1 | ▍ | 16 | #72 <a href="https://github.com/ricar2ce/yii2-material-theme">ricar2ce/yii2-material-theme</a> |
-| Jupyter Notebook | 1 | ▍ | 15 | #79 <a href="https://github.com/matcom/metaheuristics">matcom/metaheuristics</a> |
-| Cool | 1 | ▍ | 14 | #82 <a href="https://github.com/matcom/cool-compiler-2020">matcom/cool-compiler-2020</a> |
-| Lua | 1 | ▍ | 14 | #87 <a href="https://github.com/plinkr/flash-blip">plinkr/flash-blip</a> |
-| Astro | 1 | ▍ | 13 | #98 <a href="https://github.com/ThemeMarket/portfolio-demo-1">ThemeMarket/portfolio-demo-1</a> |
+| SCSS | 1 | ▍ | 16 | #74 <a href="https://github.com/ricar2ce/yii2-material-theme">ricar2ce/yii2-material-theme</a> |
+| Jupyter Notebook | 1 | ▍ | 15 | #84 <a href="https://github.com/matcom/metaheuristics">matcom/metaheuristics</a> |
+| Cool | 1 | ▍ | 14 | #87 <a href="https://github.com/matcom/cool-compiler-2020">matcom/cool-compiler-2020</a> |
+| Lua | 1 | ▍ | 14 | #92 <a href="https://github.com/plinkr/flash-blip">plinkr/flash-blip</a> |
+| Nix | 1 | ▍ | 14 | #98 <a href="https://github.com/blacknoize404/MathUtils-Studio">blacknoize404/MathUtils-Studio</a> |
 
 </details>
 
@@ -762,8 +762,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 13 stars; 150 attributed candidates are tracked.
-- 122 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 14 stars; 150 attributed candidates are tracked.
+- 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 90 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

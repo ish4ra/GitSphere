@@ -514,24 +514,24 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/grottski"><img src="https://avatars.githubusercontent.com/u/198843879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grottski"><b>grottski</b></a><br><sub>&#64;grottski</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">8</td>
+<td><sub>greenland</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/mbahmeong"><img src="https://avatars.githubusercontent.com/u/63919834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbahmeong"><b>Mbah Meong</b></a><br><sub>&#64;mbahmeong</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/funnypanba"><img src="https://avatars.githubusercontent.com/u/135039260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/funnypanba"><b>Milana</b></a><br><sub>&#64;funnypanba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Greenland</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/grottski"><img src="https://avatars.githubusercontent.com/u/198843879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grottski"><b>grottski</b></a><br><sub>&#64;grottski</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>greenland</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -831,7 +831,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 173 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 28 of 36 in round 1.
+- **Location discovery:** term 31 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

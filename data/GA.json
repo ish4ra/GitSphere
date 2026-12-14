@@ -5,7 +5,7 @@
 "country": {"code":"GA","name":"Gabon","slug":"gabon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":26,"terms":45,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":29,"terms":45,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNzA5OTY4NTc=","name":"illusion-wine-guide","nameWithOwner":"Mantas-2155X/illusion-wine-guide","url":"https://github.com/Mantas-2155X/illusion-wine-guide","description":null,"stars":58,"forks":9,"primaryLanguage":null,"license":{"spdxId":"GPL-3.0"},"createdAt":"2020-06-09T12:29:55Z","pushedAt":"2024-01-29T23:44:56Z","archived":false,"owner":{"login":"Mantas-2155X","name":"2155X","type":"User","url":"https://github.com/Mantas-2155X","location":"ayaya?","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"R_kgDOIwjWqw","name":"my_quick_stater_nodejs","nameWithOwner":"Steeven1995/my_quick_stater_nodejs","url":"https://github.com/Steeven1995/my_quick_stater_nodejs","description":"Apres plusieurs projets de développement sur NodeJs ! je vous met en open source mon Quick start Node js","stars":15,"forks":6,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-01-11T15:17:48Z","pushedAt":"2024-01-24T11:15:41Z","archived":false,"owner":{"login":"Steeven1995","name":"Gabin Moundziegou","type":"User","url":"https://github.com/Steeven1995","location":"Libreville, Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOP9xtDg","name":"Arthur-EVA-PORTFOLIO","nameWithOwner":"Arhureva/Arthur-EVA-PORTFOLIO","url":"https://github.com/Arhureva/Arthur-EVA-PORTFOLIO","description":"Ceci est mon portfolio. Je suis Arthur EVA PACKAT, Développeur Web","stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2025-10-07T10:07:24Z","pushedAt":"2025-10-07T11:18:47Z","archived":false,"owner":{"login":"Arhureva","name":"ARTHUR VIANEY EVA PACKAT","type":"User","url":"https://github.com/Arhureva","location":"Libreville, GABON","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk2MDkwMjA1OA==","name":"mor","nameWithOwner":"atumachimela/mor","url":"https://github.com/atumachimela/mor","description":null,"stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2016-06-11T10:26:29Z","pushedAt":"2016-06-18T11:17:45Z","archived":false,"owner":{"login":"atumachimela","name":"Will","type":"User","url":"https://github.com/atumachimela","location":"Port-Gentil, Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "034c5aa966f936ed",
-"updatedAt": "2026-12-14T01:10:59.084Z",
+"contentHash": "3b200af981648eb7",
+"updatedAt": "2026-12-14T04:04:14.373Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-14T01:10:59.084Z"
+"generatedAt": "2026-12-14T04:04:14.373Z"
 }
