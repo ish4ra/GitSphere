@@ -1078,7 +1078,7 @@
 | 436 | [Jon Bytyçi](https://github.com/jonbytyqiii) <sub>&#64;jonbytyqiii</sub> | **2** | 1 | <sub>Prishtina, Kosovo</sub> |
 | 437 | [Gentian (Gex) Nuka](https://github.com/gentw) <sub>&#64;gentw</sub> | **1** | 80 | <sub>Kosovo</sub> |
 | 438 | [Adrian Shala](https://github.com/adrianxshala) <sub>&#64;adrianxshala</sub> | **1** | 42 | <sub>Kosovo</sub> |
-| 439 | [Ahmet](https://github.com/AhmetNishefci) <sub>&#64;AhmetNishefci</sub> | **1** | 33 | <sub>Podujeva, Kosovo</sub> |
+| 439 | [Ahmet](https://github.com/AhmetNishefci) <sub>&#64;AhmetNishefci</sub> | **1** | 34 | <sub>Podujeva, Kosovo</sub> |
 | 440 | [Albin Izmaku](https://github.com/AlbinIzmaku) <sub>&#64;AlbinIzmaku</sub> | **1** | 28 | <sub>Vushtrri, Kosovo</sub> |
 | 441 | [Tribun](https://github.com/tribun04) <sub>&#64;tribun04</sub> | **1** | 27 | <sub>Kosovo</sub> |
 | 442 | [Murat Mehmeti](https://github.com/infinite667) <sub>&#64;infinite667</sub> | **1** | 25 | <sub>Kosovo</sub> |

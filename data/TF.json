@@ -5,7 +5,7 @@
 "country": {"code":"TF","name":"French Southern Territories","slug":"french-southern-territories"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":11,"candidates":10,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":27,"terms":27,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":11,"candidates":10,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":27,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2ODQwODk1Mw==","name":"jus","nameWithOwner":"seeschloss/jus","url":"https://github.com/seeschloss/jus","description":"jus - Just Upload Stuff","stars":17,"forks":2,"primaryLanguage":"PHP","license":{"spdxId":"GPL-3.0"},"createdAt":"2016-09-16T19:28:12Z","pushedAt":"2026-10-21T15:11:11Z","archived":false,"owner":{"login":"seeschloss","name":"SeeSchloß","type":"User","url":"https://github.com/seeschloss","location":"Port-aux-Français","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOMtpj9w","name":"slurpy","nameWithOwner":"litmus-ritten/slurpy","url":"https://github.com/litmus-ritten/slurpy","description":"An unofficial Python API for the Tlon app on Urbit","stars":2,"forks":0,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2024-09-06T06:10:50Z","pushedAt":"2025-02-18T09:35:25Z","archived":false,"owner":{"login":"litmus-ritten","name":null,"type":"User","url":"https://github.com/litmus-ritten","location":"Kerguelen Islands","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
@@ -18,8 +18,8 @@
   {"rank":9,"id":"R_kgDOM2iVpg","name":"woodoosniper","nameWithOwner":"woodoosniper/woodoosniper","url":"https://github.com/woodoosniper/woodoosniper","description":"Config files for my GitHub profile.","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2024-09-24T17:31:42Z","pushedAt":"2024-09-24T17:31:53Z","archived":false,"owner":{"login":"woodoosniper","name":null,"type":"User","url":"https://github.com/woodoosniper","location":"French Southern Territories (TF)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":10,"id":"R_kgDOLGTAqw","name":"oj-Study-frontend","nameWithOwner":"Zzl-0/oj-Study-frontend","url":"https://github.com/Zzl-0/oj-Study-frontend","description":"基于 vue3 开发的前端项目，界面仿照 lc ,主要特点使用 openapi 根据接口文档自动生成 axiox 请求","stars":0,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2024-01-18T02:57:55Z","pushedAt":"2024-01-18T03:43:47Z","archived":false,"owner":{"login":"Zzl-0","name":"Zzl_like","type":"User","url":"https://github.com/Zzl-0","location":"31076 ,Breitenberg Tunnel ,Port Alannaberg ,Connecticut ,French Southern Territories","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "d01db99e0c4fde0e",
-"updatedAt": "2026-12-13T22:43:05.912Z",
+"contentHash": "22744a709adaff06",
+"updatedAt": "2026-12-14T02:37:53.084Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-13T22:43:05.912Z"
+"generatedAt": "2026-12-14T02:37:53.084Z"
 }

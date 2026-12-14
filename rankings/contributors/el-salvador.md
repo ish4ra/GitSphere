@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 863</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 130</sub> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 130</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>130</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>130</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SV.json">JSON</a>
 
 </div>
 
@@ -99,9 +99,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/wmoralesdev"><img src="https://avatars.githubusercontent.com/u/45005491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wmoralesdev"><b>Walter Morales</b></a><br><sub>&#64;wmoralesdev · 73 followers</sub></td>
-<td align="right"><b>900</b></td>
-<td align="right">752</td>
-<td align="right">121</td>
+<td align="right"><b>877</b></td>
+<td align="right">718</td>
+<td align="right">129</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -144,11 +144,11 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Skalas"><img src="https://avatars.githubusercontent.com/u/5437081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skalas"><b>Miguel Angel Escalante</b></a><br><sub>&#64;Skalas · 87 followers</sub></td>
-<td align="right"><b>722</b></td>
-<td align="right">190</td>
-<td align="right">165</td>
+<td align="right"><b>726</b></td>
+<td align="right">191</td>
+<td align="right">166</td>
 <td align="right">0</td>
-<td align="right">352</td>
+<td align="right">354</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -296,6 +296,15 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/exequiel-miranda"><img src="https://avatars.githubusercontent.com/u/94820436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exequiel-miranda"><b>Exequiel Miranda</b></a><br><sub>&#64;exequiel-miranda · 124 followers</sub></td>
+<td align="right"><b>219</b></td>
+<td align="right">182</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">17</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/oicrruf"><img src="https://avatars.githubusercontent.com/u/15336350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oicrruf"><b>Víctor M. Reyes</b></a><br><sub>&#64;oicrruf · 164 followers</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">134</td>
@@ -304,7 +313,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/BP202302"><img src="https://avatars.githubusercontent.com/u/141946842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BP202302"><b>Brandon Steven Barrera Portillo</b></a><br><sub>&#64;BP202302 · 0 followers</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">136</td>
@@ -313,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/ia-MarvinRios"><img src="https://avatars.githubusercontent.com/u/169842816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ia-MarvinRios"><b>Marvin Rios</b></a><br><sub>&#64;ia-MarvinRios · 0 followers</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">164</td>
@@ -322,7 +331,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Deaht-Bite-the-Pain"><img src="https://avatars.githubusercontent.com/u/181019964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deaht-Bite-the-Pain"><b>Julian Andres Santacruz Palomino</b></a><br><sub>&#64;Deaht-Bite-the-Pain · 0 followers</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">132</td>
@@ -331,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Miguel203Sopa"><img src="https://avatars.githubusercontent.com/u/150635001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miguel203Sopa"><b>Miguel Vega</b></a><br><sub>&#64;Miguel203Sopa · 0 followers</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">128</td>
@@ -340,22 +349,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/nolash"><img src="https://avatars.githubusercontent.com/u/9886925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nolash"><b>lash</b></a><br><sub>&#64;nolash · 70 followers</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">148</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">6</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/exequiel-miranda"><img src="https://avatars.githubusercontent.com/u/94820436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exequiel-miranda"><b>Exequiel Miranda</b></a><br><sub>&#64;exequiel-miranda · 124 followers</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">127</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -979,10 +979,10 @@
 | 🥉 | [Honghao](https://github.com/honghaoz) <sub>&#64;honghaoz</sub> | **375** | #8 |
 | 4 | [Esun Kim](https://github.com/veblush) <sub>&#64;veblush</sub> | **362** | #11 |
 | 5 | [Kevin Aleman](https://github.com/KevLehman) <sub>&#64;KevLehman</sub> | **339** | #6 |
-| 6 | [Miguel Angel Escalante](https://github.com/Skalas) <sub>&#64;Skalas</sub> | **165** | #14 |
+| 6 | [Miguel Angel Escalante](https://github.com/Skalas) <sub>&#64;Skalas</sub> | **166** | #14 |
 | 7 | [Glenn Rempe](https://github.com/grempe) <sub>&#64;grempe</sub> | **163** | #12 |
-| 8 | [Thomas Farstrike](https://github.com/ThomasFarstrike) <sub>&#64;ThomasFarstrike</sub> | **126** | #1 |
-| 9 | [Walter Morales](https://github.com/wmoralesdev) <sub>&#64;wmoralesdev</sub> | **121** | #9 |
+| 8 | [Walter Morales](https://github.com/wmoralesdev) <sub>&#64;wmoralesdev</sub> | **129** | #9 |
+| 9 | [Thomas Farstrike](https://github.com/ThomasFarstrike) <sub>&#64;ThomasFarstrike</sub> | **126** | #1 |
 | 10 | [Fuji Nguyen](https://github.com/workcontrolgit) <sub>&#64;workcontrolgit</sub> | **116** | #4 |
 
 </details>
@@ -1010,7 +1010,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Miguel Angel Escalante](https://github.com/Skalas) <sub>&#64;Skalas</sub> | **352** | #14 |
+| 🥇 | [Miguel Angel Escalante](https://github.com/Skalas) <sub>&#64;Skalas</sub> | **354** | #14 |
 | 🥈 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **148** | #7 |
 | 🥉 | [Honghao](https://github.com/honghaoz) <sub>&#64;honghaoz</sub> | **108** | #8 |
 | 4 | [Glenn Rempe](https://github.com/grempe) <sub>&#64;grempe</sub> | **99** | #12 |
@@ -1027,7 +1027,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 180 of 863 discovered developers (683 awaiting measurement).
+- **Measured:** 180 of 1,155 discovered developers (975 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 71 in round 1.

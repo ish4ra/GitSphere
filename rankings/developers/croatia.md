@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/senko"><img src="https://avatars.githubusercontent.com/u/3362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senko"><b>Senko Rašić</b></a><br><sub>&#64;senko</sub></td>
-<td align="right"><b>230</b></td>
-<td align="right">53</td>
-<td><sub>Zagreb, Croatia</sub></td>
+<td><a href="https://github.com/Ss1107S"><img src="https://avatars.githubusercontent.com/u/152962158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ss1107S"><b>Svetlana</b></a><br><sub>&#64;Ss1107S</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">30</td>
+<td><sub>Croatia, Zagreb</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Ss1107S"><img src="https://avatars.githubusercontent.com/u/152962158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ss1107S"><b>Svetlana</b></a><br><sub>&#64;Ss1107S</sub></td>
+<td><a href="https://github.com/senko"><img src="https://avatars.githubusercontent.com/u/3362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senko"><b>Senko Rašić</b></a><br><sub>&#64;senko</sub></td>
 <td align="right"><b>230</b></td>
-<td align="right">30</td>
-<td><sub>Croatia, Zagreb</sub></td>
+<td align="right">54</td>
+<td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -753,11 +753,11 @@
 | 119 | [Zdravko Curic](https://github.com/zcuric) <sub>&#64;zcuric</sub> | **79** | 63 | <sub>Split, Croatia</sub> |
 | 120 | [Ivan Ficko](https://github.com/DynamicsNinja) <sub>&#64;DynamicsNinja</sub> | **78** | 52 | <sub>Zagreb, Croatia</sub> |
 | 121 | [Saša Barišić](https://github.com/sbarisic) <sub>&#64;sbarisic</sub> | **77** | 157 | <sub>Bjelovar, Croatia</sub> |
-| 122 | [Kosta Korenkov](https://github.com/troggy) <sub>&#64;troggy</sub> | **76** | 105 | <sub>Croatia</sub> |
-| 123 | [Aljosa Mohorovic](https://github.com/aljosa) <sub>&#64;aljosa</sub> | **76** | 15 | <sub>Zagreb, Croatia</sub> |
-| 124 | [Nikola](https://github.com/jurkovic-nikola) <sub>&#64;jurkovic-nikola</sub> | **76** | 11 | <sub>Croatia</sub> |
-| 125 | [Radan Skorić](https://github.com/radanskoric) <sub>&#64;radanskoric</sub> | **75** | 67 | <sub>Zagreb, Croatia</sub> |
-| 126 | [Daniel Bratulić](https://github.com/danchyy) <sub>&#64;danchyy</sub> | **75** | 22 | <sub>Croatia</sub> |
+| 122 | [Aljosa Mohorovic](https://github.com/aljosa) <sub>&#64;aljosa</sub> | **76** | 15 | <sub>Zagreb, Croatia</sub> |
+| 123 | [Nikola](https://github.com/jurkovic-nikola) <sub>&#64;jurkovic-nikola</sub> | **76** | 11 | <sub>Croatia</sub> |
+| 124 | [Radan Skorić](https://github.com/radanskoric) <sub>&#64;radanskoric</sub> | **75** | 67 | <sub>Zagreb, Croatia</sub> |
+| 125 | [Daniel Bratulić](https://github.com/danchyy) <sub>&#64;danchyy</sub> | **75** | 22 | <sub>Croatia</sub> |
+| 126 | [Kosta Korenkov](https://github.com/troggy) <sub>&#64;troggy</sub> | **74** | 105 | <sub>Croatia</sub> |
 | 127 | [Marin Peko](https://github.com/m-peko) <sub>&#64;m-peko</sub> | **74** | 17 | <sub>Croatia</sub> |
 | 128 | [Filip Krajcar](https://github.com/fkrajcar) <sub>&#64;fkrajcar</sub> | **74** | 9 | <sub>Croatia</sub> |
 | 129 | [Tomislav Grospić](https://github.com/tgrospic) <sub>&#64;tgrospic</sub> | **73** | 125 | <sub>Zagreb, Croatia</sub> |
@@ -1572,7 +1572,7 @@
 | 914 | [beakona](https://github.com/beakona) <sub>&#64;beakona</sub> | **3** | 0 | <sub>Zagreb, Croatia</sub> |
 | 915 | [Jakov Vidulić](https://github.com/jakovidulic) <sub>&#64;jakovidulic</sub> | **3** | 0 | <sub>Mali Lošinj, Croatia</sub> |
 | 916 | [Matt Freeman](https://github.com/Mohfath) <sub>&#64;Mohfath</sub> | **2** | 5 | <sub>Zagreb, Croatia</sub> |
-| 917 | [Ivan Kovacevic](https://github.com/ivankovacevic) <sub>&#64;ivankovacevic</sub> | **2** | 0 | <sub>Croatia, Split</sub> |
+| 917 | [Ivan Kovacevic](https://github.com/ivankovacevic) <sub>&#64;ivankovacevic</sub> | **2** | 2 | <sub>Croatia, Split</sub> |
 | 918 | [Denis](https://github.com/Ja1Denis) <sub>&#64;Ja1Denis</sub> | **2** | 0 | <sub>Croatia,Medjimurje county</sub> |
 | 919 | [Vito Hacker](https://github.com/VG-dev1) <sub>&#64;VG-dev1</sub> | **2** | 0 | <sub>Croatia</sub> |
 | 920 | [Ivan Nuić](https://github.com/crkva) <sub>&#64;crkva</sub> | **1** | 18 | <sub>Croatia</sub> |

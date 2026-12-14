@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/Thant998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thant998/oop-project"><b>Thant998/oop-project</b></a><br><sub>Mini Project in Java Object Oriented Programming</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">14</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/TwizzyIndy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TwizzyIndy/icloud_id_info"><b>TwizzyIndy/icloud&#95;id&#95;info</b></a><br><sub>Get Apple Account Informations using some APIs</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/tharhtetsan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tharhtetsan/ML-in-Prod-batch-3"><b>tharhtetsan/ML-in-Prod-batch-3</b></a></td>
 <td align="right"><b>29</b></td>
 <td align="right">8</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/PyaeSoneAungRgn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PyaeSoneAungRgn/laravel-myanmar-tools"><b>PyaeSoneAungRgn/laravel-myanmar-tools</b></a><br><sub>A package for Myanmar tools which extend Laravel’s core.</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/IndieCoderMM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IndieCoderMM/platformer-raylib"><b>IndieCoderMM/platformer-raylib</b></a><br><sub>🧱 2D platformer game with procedural level generation, smooth camera, collectibles and checkpoints. Made with Raylib.</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/LunaM00n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LunaM00n/Free-WebSec-Class"><b>LunaM00n/Free-WebSec-Class</b></a><br><sub>Course materials for LOL&#39;s Free Web Security Class</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">15</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/tharhtetsan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tharhtetsan/ML-in-Prod-batch-2"><b>tharhtetsan/ML-in-Prod-batch-2</b></a></td>
 <td align="right"><b>28</b></td>
 <td align="right">10</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/helix"><b>eimg/helix</b></a><br><sub>Experimental agent orchestration loop built on pi (command: helix)</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/laravel-book"><b>eimg/laravel-book</b></a><br><sub>Source code for Laravel book written by Ei Maung</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">7</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/amd_eop_poc"><b>sailay1996/amd&#95;eop&#95;poc</b></a><br><sub>CVE-2020-8950 AMD User Experience Program Launcher from Radeon Software Privilege Escalation ( FileWrite eop)</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">5</td>
 <td>Batchfile</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/hello-nn-js"><b>eimg/hello-nn-js</b></a><br><sub>Simple Neural Network Example in JavaScript</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/sannlynnhtun-coding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sannlynnhtun-coding/burma-project-ideas-api-with-nestjs"><b>sannlynnhtun-coding/burma-project-ideas-api-with-nestjs</b></a><br><sub>Burma Project Ideas API</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/sannlynnhtun-coding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sannlynnhtun-coding/dotnet-samples"><b>sannlynnhtun-coding/dotnet-samples</b></a><br><sub>Packages, Dev Code, Software Design (Architecture), Mini Project Examples</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">1</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/lime"><b>eimg/lime</b></a><br><sub>Lime — Lite Image Editor. Built with Rust and GPUI.</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">13</td>
-<td>Rust</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by No language detected (14 repositories)</summary>
+<summary><b>22 languages</b> — led by No language detected (14 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -739,7 +739,7 @@
 | PHP | 8 | ████▋ | 751 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
 | C | 6 | ███▍ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
 | C++ | 6 | ███▍ | 740 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
-| Java | 4 | ██▎ | 1.3k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
+| Java | 5 | ██▉ | 1.3k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
 | Kotlin | 3 | █▊ | 241 | #23 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
 | HTML | 3 | █▊ | 216 | #31 <a href="https://github.com/lwinmoepaing/html-and-css-beginner-to-super-beginner-ebook">lwinmoepaing/html-and-css-beginner-to-s…</a> |
 | Shell | 3 | █▊ | 185 | #37 <a href="https://github.com/naingyeminn/ntfsx">naingyeminn/ntfsx</a> |
@@ -754,7 +754,6 @@
 | Swift | 1 | ▋ | 62 | #51 <a href="https://github.com/sethuaung/ITIL_V4_Materials">sethuaung/ITIL&#95;V4&#95;Materials</a> |
 | CSS | 1 | ▋ | 45 | #64 <a href="https://github.com/eimg/tinymvc">eimg/tinymvc</a> |
 | Svelte | 1 | ▋ | 36 | #77 <a href="https://github.com/K4UNG/svelte-otp">K4UNG/svelte-otp</a> |
-| Rust | 1 | ▋ | 26 | #100 <a href="https://github.com/eimg/lime">eimg/lime</a> |
 
 </details>
 
@@ -763,8 +762,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 26 stars; 150 attributed candidates are tracked.
-- 131 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 27 stars; 150 attributed candidates are tracked.
+- 123 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;171k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;171k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
 
 </div>
 
@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/battlesnake"><img src="https://avatars.githubusercontent.com/u/4949354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/battlesnake"><b>Mark Cowan</b></a><br><sub>&#64;battlesnake · 113 followers</sub></td>
-<td align="right"><b>3,132</b></td>
-<td align="right">2,832</td>
-<td align="right">292</td>
+<td align="right"><b>3,195</b></td>
+<td align="right">2,891</td>
+<td align="right">296</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
@@ -458,21 +458,21 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/itsbalamurali"><img src="https://avatars.githubusercontent.com/u/1926303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsbalamurali"><b>Balamurali Pandranki</b></a><br><sub>&#64;itsbalamurali · 110 followers</sub></td>
+<td align="right"><b>428</b></td>
+<td align="right">294</td>
+<td align="right">52</td>
+<td align="right">0</td>
+<td align="right">39</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/maltsev"><img src="https://avatars.githubusercontent.com/u/923973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maltsev"><b>Kirill Maltsev</b></a><br><sub>&#64;maltsev · 48 followers</sub></td>
 <td align="right"><b>423</b></td>
 <td align="right">411</td>
 <td align="right">4</td>
 <td align="right">2</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/itsbalamurali"><img src="https://avatars.githubusercontent.com/u/1926303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsbalamurali"><b>Balamurali Pandranki</b></a><br><sub>&#64;itsbalamurali · 110 followers</sub></td>
-<td align="right"><b>417</b></td>
-<td align="right">289</td>
-<td align="right">47</td>
-<td align="right">0</td>
-<td align="right">39</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -629,6 +629,15 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/simonoff"><img src="https://avatars.githubusercontent.com/u/14304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonoff"><b>Oleksandr Simonov</b></a><br><sub>&#64;simonoff · 115 followers</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">181</td>
+<td align="right">29</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/seemk"><img src="https://avatars.githubusercontent.com/u/5329631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seemk"><b>Siim Kallas</b></a><br><sub>&#64;seemk · 18 followers</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">82</td>
@@ -637,22 +646,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/amPerl"><img src="https://avatars.githubusercontent.com/u/461652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amPerl"><b>Romet Tagobert</b></a><br><sub>&#64;amPerl · 73 followers</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">206</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/simonoff"><img src="https://avatars.githubusercontent.com/u/14304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonoff"><b>Oleksandr Simonov</b></a><br><sub>&#64;simonoff · 115 followers</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">166</td>
-<td align="right">29</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -948,8 +948,8 @@
 | 112 | [Raivo Kolde](https://github.com/raivokolde) <sub>&#64;raivokolde</sub> | **28** | 27 | 0 | 0 | 0 |
 | 113 | [Daniil Popov](https://github.com/int02h) <sub>&#64;int02h</sub> | **27** | 26 | 0 | 1 | 0 |
 | 114 | [Gapur Kassym](https://github.com/Gapur) <sub>&#64;Gapur</sub> | **27** | 0 | 1 | 25 | 0 |
-| 115 | [Leho Kraav](https://github.com/lkraav) <sub>&#64;lkraav</sub> | **26** | 0 | 0 | 6 | 18 |
-| 116 | [Dmitry Polushkin](https://github.com/dmitry) <sub>&#64;dmitry</sub> | **25** | 15 | 4 | 0 | 1 |
+| 115 | [Dmitry Polushkin](https://github.com/dmitry) <sub>&#64;dmitry</sub> | **26** | 15 | 4 | 0 | 2 |
+| 116 | [Leho Kraav](https://github.com/lkraav) <sub>&#64;lkraav</sub> | **26** | 0 | 0 | 6 | 18 |
 | 117 | [Anton Aavik](https://github.com/antonaavik) <sub>&#64;antonaavik</sub> | **24** | 15 | 8 | 0 | 0 |
 | 118 | [Tomi Alagbe](https://github.com/tomialagbe) <sub>&#64;tomialagbe</sub> | **22** | 9 | 4 | 0 | 0 |
 | 119 | [Dew25](https://github.com/Dew25) <sub>&#64;Dew25</sub> | **21** | 18 | 0 | 0 | 0 |
@@ -1045,7 +1045,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 179 of 1,234 discovered developers (1,055 awaiting measurement).
+- **Measured:** 179 of 1,235 discovered developers (1,056 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

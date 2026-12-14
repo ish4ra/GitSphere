@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟡 504</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 128</sub> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟡 712</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 128</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Juniorleriche27"><img src="https://avatars.githubusercontent.com/u/204098179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juniorleriche27"><b>Juniorleriche27</b></a><br><sub>&#64;Juniorleriche27 · 2 followers</sub></td>
+<td><a href="https://github.com/Juniorleriche27"><img src="https://avatars.githubusercontent.com/u/204098179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juniorleriche27"><b>Juniorleriche27</b></a><br><sub>&#64;Juniorleriche27 · 1 followers</sub></td>
 <td align="right"><b>1,606</b></td>
 <td align="right">1,438</td>
 <td align="right">136</td>
@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/Docteur-Parfait"><img src="https://avatars.githubusercontent.com/u/77333941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Docteur-Parfait"><b>Tech Pastor</b></a><br><sub>&#64;Docteur-Parfait · 136 followers</sub></td>
+<td align="right"><b>1,182</b></td>
+<td align="right">982</td>
+<td align="right">172</td>
+<td align="right">7</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/Donchaminade"><img src="https://avatars.githubusercontent.com/u/160006595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donchaminade"><b>chaminade Dondah Adjolou</b></a><br><sub>&#64;Donchaminade · 33 followers</sub></td>
 <td align="right"><b>1,165</b></td>
 <td align="right">817</td>
 <td align="right">271</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/Docteur-Parfait"><img src="https://avatars.githubusercontent.com/u/77333941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Docteur-Parfait"><b>Tech Pastor</b></a><br><sub>&#64;Docteur-Parfait · 136 followers</sub></td>
-<td align="right"><b>1,150</b></td>
-<td align="right">960</td>
-<td align="right">162</td>
-<td align="right">7</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -494,6 +494,15 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/its-kevin228"><img src="https://avatars.githubusercontent.com/u/181291365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/its-kevin228"><b>PEKPELI kevin</b></a><br><sub>&#64;its-kevin228 · 12 followers</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">98</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/JeanKouss"><img src="https://avatars.githubusercontent.com/u/70731505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeanKouss"><b>Ekoé Jean</b></a><br><sub>&#64;JeanKouss · 24 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">81</td>
@@ -502,7 +511,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/matieydjato"><img src="https://avatars.githubusercontent.com/u/66729860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matieydjato"><b>Matieyendou Djato</b></a><br><sub>&#64;matieydjato · 17 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">79</td>
@@ -511,22 +520,13 @@
 <td align="right">19</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Gregoir30"><img src="https://avatars.githubusercontent.com/u/148396519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gregoir30"><b>Grégoir SABA</b></a><br><sub>&#64;Gregoir30 · 3 followers</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">103</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/its-kevin228"><img src="https://avatars.githubusercontent.com/u/181291365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/its-kevin228"><b>PEKPELI kevin</b></a><br><sub>&#64;its-kevin228 · 12 followers</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">91</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -975,9 +975,9 @@
 | 🥇 | [Hermann EHO](https://github.com/hermannleboss) <sub>&#64;hermannleboss</sub> | **485** | #2 |
 | 🥈 | [AMADOU AROUNA](https://github.com/kodesonik) <sub>&#64;kodesonik</sub> | **374** | #9 |
 | 🥉 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **277** | #3 |
-| 4 | [chaminade Dondah Adjolou](https://github.com/Donchaminade) <sub>&#64;Donchaminade</sub> | **271** | #6 |
+| 4 | [chaminade Dondah Adjolou](https://github.com/Donchaminade) <sub>&#64;Donchaminade</sub> | **271** | #7 |
 | 5 | [Henoc N&#39;GASAMA](https://github.com/henocn) <sub>&#64;henocn</sub> | **200** | #5 |
-| 6 | [Tech Pastor](https://github.com/Docteur-Parfait) <sub>&#64;Docteur-Parfait</sub> | **162** | #7 |
+| 6 | [Tech Pastor](https://github.com/Docteur-Parfait) <sub>&#64;Docteur-Parfait</sub> | **172** | #6 |
 | 7 | [Omar farouk KOUGBADA](https://github.com/omarfarouk228) <sub>&#64;omarfarouk228</sub> | **159** | #10 |
 | 8 | [Juniorleriche27](https://github.com/Juniorleriche27) <sub>&#64;Juniorleriche27</sub> | **136** | #4 |
 | 9 | [KOUTSAVA Epiphane](https://github.com/kkepiphane) <sub>&#64;kkepiphane</sub> | **49** | #27 |
@@ -993,7 +993,7 @@
 | 🥇 | [Hermann EHO](https://github.com/hermannleboss) <sub>&#64;hermannleboss</sub> | **252** | #2 |
 | 🥈 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **32** | #3 |
 | 🥉 | [paulpascal](https://github.com/paulpascal) <sub>&#64;paulpascal</sub> | **9** | #74 |
-| 4 | [Tech Pastor](https://github.com/Docteur-Parfait) <sub>&#64;Docteur-Parfait</sub> | **7** | #7 |
+| 4 | [Tech Pastor](https://github.com/Docteur-Parfait) <sub>&#64;Docteur-Parfait</sub> | **7** | #6 |
 | 5 | [Armel Bogue](https://github.com/ABP01) <sub>&#64;ABP01</sub> | **3** | #48 |
 | 6 | [Ghislin](https://github.com/ica1010) <sub>&#64;ica1010</sub> | **3** | #102 |
 | 7 | [Juniorleriche27](https://github.com/Juniorleriche27) <sub>&#64;Juniorleriche27</sub> | **1** | #4 |
@@ -1012,11 +1012,11 @@
 | 🥈 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **233** | #3 |
 | 🥉 | [SINGO Yao Dieu Donné](https://github.com/Singosirutonamikaze) <sub>&#64;Singosirutonamikaze</sub> | **145** | #30 |
 | 4 | [AMADOU AROUNA](https://github.com/kodesonik) <sub>&#64;kodesonik</sub> | **45** | #9 |
-| 5 | [Matieyendou Djato](https://github.com/matieydjato) <sub>&#64;matieydjato</sub> | **19** | #54 |
+| 5 | [Matieyendou Djato](https://github.com/matieydjato) <sub>&#64;matieydjato</sub> | **19** | #55 |
 | 6 | [Gauthier Eholoum](https://github.com/gausoft) <sub>&#64;gausoft</sub> | **15** | #21 |
 | 7 | [skai-dev](https://github.com/skai-shiroe) <sub>&#64;skai-shiroe</sub> | **14** | #22 |
 | 8 | [DJAKPA koffi tepé venougne](https://github.com/kof70) <sub>&#64;kof70</sub> | **9** | #40 |
-| 9 | [Ekoé Jean](https://github.com/JeanKouss) <sub>&#64;JeanKouss</sub> | **8** | #53 |
+| 9 | [Ekoé Jean](https://github.com/JeanKouss) <sub>&#64;JeanKouss</sub> | **8** | #54 |
 | 10 | [Nelsdev](https://github.com/Nels-G) <sub>&#64;Nels-G</sub> | **7** | #78 |
 
 </details>
@@ -1025,7 +1025,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 151 of 504 discovered developers (353 awaiting measurement).
+- **Measured:** 151 of 712 discovered developers (561 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 37 in round 1.

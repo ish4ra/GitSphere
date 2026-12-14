@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PR.json">JSON</a>
 
 </div>
 
@@ -99,9 +99,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/thdelmas"><img src="https://avatars.githubusercontent.com/u/49293011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thdelmas"><b>Théophile Delmas</b></a><br><sub>&#64;thdelmas · 125 followers</sub></td>
-<td align="right"><b>1,533</b></td>
-<td align="right">694</td>
-<td align="right">434</td>
+<td align="right"><b>1,548</b></td>
+<td align="right">701</td>
+<td align="right">442</td>
 <td align="right">0</td>
 <td align="right">376</td>
 </tr>
@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Spatialgineers"><img src="https://avatars.githubusercontent.com/u/267115993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Spatialgineers"><b>Spatialgineers</b></a><br><sub>&#64;Spatialgineers · 0 followers</sub></td>
-<td align="right"><b>455</b></td>
-<td align="right">379</td>
+<td align="right"><b>563</b></td>
+<td align="right">489</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -342,8 +342,8 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/armandojimenez"><img src="https://avatars.githubusercontent.com/u/28992210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armandojimenez"><b>Armando Jimenez</b></a><br><sub>&#64;armandojimenez · 4 followers</sub></td>
-<td align="right"><b>217</b></td>
-<td align="right">192</td>
+<td align="right"><b>221</b></td>
+<td align="right">196</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -951,7 +951,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [John Anderson](https://github.com/sontek) <sub>&#64;sontek</sub> | **3,140** | #1 |
 | 🥈 | [Raúl Negrón-Otero](https://github.com/rnegron) <sub>&#64;rnegron</sub> | **1,167** | #3 |
-| 🥉 | [Théophile Delmas](https://github.com/thdelmas) <sub>&#64;thdelmas</sub> | **434** | #9 |
+| 🥉 | [Théophile Delmas](https://github.com/thdelmas) <sub>&#64;thdelmas</sub> | **442** | #9 |
 | 4 | [Jefferson González](https://github.com/jgmdev) <sub>&#64;jgmdev</sub> | **267** | #11 |
 | 5 | [Dylan Barrell](https://github.com/dylanb) <sub>&#64;dylanb</sub> | **216** | #13 |
 | 6 | [Jonathan Colon](https://github.com/rebelinux) <sub>&#64;rebelinux</sub> | **202** | #5 |

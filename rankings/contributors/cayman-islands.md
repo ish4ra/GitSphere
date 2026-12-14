@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>73</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>73</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KY.json">JSON</a>
 
 </div>
 
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/NazgulT"><img src="https://avatars.githubusercontent.com/u/29123182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NazgulT"><b>Nazgul Sagatova</b></a><br><sub>&#64;NazgulT · 4 followers</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">104</td>
+<td align="right"><b>103</b></td>
+<td align="right">93</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

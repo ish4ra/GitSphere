@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/iamngoni"><img src="https://avatars.githubusercontent.com/u/38191932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamngoni"><b>Ngonidzashe Mangudya</b></a><br><sub>&#64;iamngoni · 235 followers</sub></td>
+<td><a href="https://github.com/iamngoni"><img src="https://avatars.githubusercontent.com/u/38191932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamngoni"><b>Ngonidzashe Mangudya</b></a><br><sub>&#64;iamngoni · 233 followers</sub></td>
 <td align="right"><b>4,704</b></td>
 <td align="right">3,737</td>
 <td align="right">686</td>
@@ -782,15 +782,6 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/kudapara"><img src="https://avatars.githubusercontent.com/u/13519184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kudapara"><b>Kudakwashe Paradzayi</b></a><br><sub>&#64;kudapara · 80 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">2</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/who0sy"><img src="https://avatars.githubusercontent.com/u/40428449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/who0sy"><b>小二</b></a><br><sub>&#64;who0sy · 196 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
@@ -799,11 +790,20 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/TakudzwaDavidMakumbe"><img src="https://avatars.githubusercontent.com/u/183507173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TakudzwaDavidMakumbe"><b>TakudzwaDavidMakumbe</b></a><br><sub>&#64;TakudzwaDavidMakumbe · 4 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/kudapara"><img src="https://avatars.githubusercontent.com/u/13519184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kudapara"><b>Kudakwashe Paradzayi</b></a><br><sub>&#64;kudapara · 80 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">2</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

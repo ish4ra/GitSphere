@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 97</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 97</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Sad3nwl"><img src="https://avatars.githubusercontent.com/u/173697427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sad3nwl"><b>Sadeen</b></a><br><sub>&#64;Sad3nwl</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">22</td>
+<td align="right"><b>210</b></td>
+<td align="right">21</td>
 <td><sub>Amman ,Jordan</sub></td>
 </tr>
 <tr>
@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><a href="https://github.com/skkuull"><img src="https://avatars.githubusercontent.com/u/86374920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skkuull"><b>skkuull</b></a><br><sub>&#64;skkuull</sub></td>
 <td align="right"><b>114</b></td>
-<td align="right">21</td>
+<td align="right">24</td>
 <td><sub>Hashemite Kingdom of Jordan</sub></td>
 </tr>
 <tr>
@@ -1436,7 +1436,7 @@
 | 778 | [Abdallah S. Nasief](https://github.com/abdallahnasief) <sub>&#64;abdallahnasief</sub> | **1** | 2 | <sub>Jordan / Amman</sub> |
 | 779 | [Mohammad AL-Qaisi](https://github.com/Qaisii) <sub>&#64;Qaisii</sub> | **1** | 1 | <sub>jordan</sub> |
 | 780 | [Amna Abunasra](https://github.com/Aamnnaa) <sub>&#64;Aamnnaa</sub> | **0** | 8 | <sub>amman / jordan</sub> |
-| 781 | [Abdallah Ahmad](https://github.com/abd5514) <sub>&#64;abd5514</sub> | **0** | 7 | <sub>Amman, Jordan</sub> |
+| 781 | [Abdallah Ahmad](https://github.com/abd5514) <sub>&#64;abd5514</sub> | **0** | 6 | <sub>Amman, Jordan</sub> |
 | 782 | [Abdullah Abu Amara](https://github.com/ab8d-DS) <sub>&#64;ab8d-DS</sub> | **0** | 5 | <sub>Amman, Jordan</sub> |
 | 783 | [Abdullah Bdour](https://github.com/AbdullahBdour) <sub>&#64;AbdullahBdour</sub> | **0** | 5 | <sub>Jordan</sub> |
 | 784 | [Ahmad Sirbel](https://github.com/adamcenterjor) <sub>&#64;adamcenterjor</sub> | **0** | 5 | <sub>Jordan</sub> |

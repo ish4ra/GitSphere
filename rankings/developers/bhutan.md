@@ -743,10 +743,10 @@
 | 109 | [Choki](https://github.com/choki-dorji) <sub>&#64;choki-dorji</sub> | **4** | 115 | <sub>Thimphu Bhutan</sub> |
 | 110 | [ThuktenSingye](https://github.com/ThuktenSingye) <sub>&#64;ThuktenSingye</sub> | **4** | 39 | <sub>Bhutan</sub> |
 | 111 | [Gautam Sunuwar](https://github.com/sunofwar2323) <sub>&#64;sunofwar2323</sub> | **4** | 37 | <sub>Bhutan</sub> |
-| 112 | [Jigme Phuntsho Wangyel](https://github.com/JigmePwangyel) <sub>&#64;JigmePwangyel</sub> | **4** | 28 | <sub>Bhutan</sub> |
-| 113 | [Nar Bdr Kharka](https://github.com/naryeen) <sub>&#64;naryeen</sub> | **4** | 27 | <sub>Mongar, Bhutan</sub> |
-| 114 | [Jigme Tenzin Chogyel](https://github.com/JigmeTenzinChogyel) <sub>&#64;JigmeTenzinChogyel</sub> | **4** | 26 | <sub>Thimphu, Bhutan</sub> |
-| 115 | [Thukten Dendup](https://github.com/thukten) <sub>&#64;thukten</sub> | **4** | 25 | <sub>Thimphu</sub> |
+| 112 | [Nar Bdr Kharka](https://github.com/naryeen) <sub>&#64;naryeen</sub> | **4** | 27 | <sub>Mongar, Bhutan</sub> |
+| 113 | [Jigme Tenzin Chogyel](https://github.com/JigmeTenzinChogyel) <sub>&#64;JigmeTenzinChogyel</sub> | **4** | 26 | <sub>Thimphu, Bhutan</sub> |
+| 114 | [Thukten Dendup](https://github.com/thukten) <sub>&#64;thukten</sub> | **4** | 25 | <sub>Thimphu</sub> |
+| 115 | [Jigme Phuntsho Wangyel](https://github.com/JigmePwangyel) <sub>&#64;JigmePwangyel</sub> | **4** | 21 | <sub>Bhutan</sub> |
 | 116 | [Dorji Tshering](https://github.com/dorji-tshering) <sub>&#64;dorji-tshering</sub> | **4** | 17 | <sub>Thimphu, Bhutan</sub> |
 | 117 | [Choedra Gyamtsho](https://github.com/Choedra) <sub>&#64;Choedra</sub> | **4** | 15 | <sub>Chubachu, Thimphu</sub> |
 | 118 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **4** | 14 | <sub>Thimphu, Bhutan</sub> |
@@ -1449,7 +1449,7 @@
 | Thimphu | 342 | ████████ | #1 <a href="https://github.com/kinleyrabgay">&#64;kinleyrabgay</a> |
 | Thimphu Bhutan | 28 | ▋ | #5 <a href="https://github.com/jigmeloday">&#64;jigmeloday</a> |
 | Phuentsholing | 9 | ▎ | #23 <a href="https://github.com/KarmaCST">&#64;KarmaCST</a> |
-| Mongar | 9 | ▎ | #113 <a href="https://github.com/naryeen">&#64;naryeen</a> |
+| Mongar | 9 | ▎ | #112 <a href="https://github.com/naryeen">&#64;naryeen</a> |
 | Babesa | 8 | ▏ | #19 <a href="https://github.com/sonamtaa">&#64;sonamtaa</a> |
 | Samtse | 5 | ▏ | #200 <a href="https://github.com/Y0geshsharma">&#64;Y0geshsharma</a> |
 | Phuntsholing | 4 | ▏ | #142 <a href="https://github.com/pemanamgay710">&#64;pemanamgay710</a> |

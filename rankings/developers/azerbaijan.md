@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/GulsenZalova"><img src="https://avatars.githubusercontent.com/u/95272056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GulsenZalova"><b>Gülşən Zalova</b></a><br><sub>&#64;GulsenZalova</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>239</b></td>
 <td align="right">71</td>
 <td><sub>Baku,Azerbaijan</sub></td>
 </tr>
@@ -207,14 +207,14 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/MehrajLatifli"><img src="https://avatars.githubusercontent.com/u/30021708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MehrajLatifli"><b>Mehrac Lətifli</b></a><br><sub>&#64;MehrajLatifli</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>218</b></td>
 <td align="right">234</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/NurullaBackEnd"><img src="https://avatars.githubusercontent.com/u/182861170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NurullaBackEnd"><b>Nurulla</b></a><br><sub>&#64;NurullaBackEnd</sub></td>
-<td align="right"><b>215</b></td>
+<td align="right"><b>217</b></td>
 <td align="right">18</td>
 <td><sub>Baku</sub></td>
 </tr>

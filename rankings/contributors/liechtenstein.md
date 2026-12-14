@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
 
 </div>
 
@@ -63,11 +63,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/masteradhoc"><img src="https://avatars.githubusercontent.com/u/6242098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masteradhoc"><b>Brian</b></a><br><sub>&#64;masteradhoc · 30 followers</sub></td>
-<td align="right"><b>757</b></td>
-<td align="right">480</td>
-<td align="right">144</td>
-<td align="right">66</td>
-<td align="right">58</td>
+<td align="right"><b>810</b></td>
+<td align="right">496</td>
+<td align="right">145</td>
+<td align="right">76</td>
+<td align="right">84</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -747,7 +747,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **486** | #2 |
 | 🥈 | [Niklas Frick](https://github.com/niklasfrick) <sub>&#64;niklasfrick</sub> | **167** | #3 |
-| 🥉 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **144** | #5 |
+| 🥉 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **145** | #5 |
 | 4 | [denkfabrik-li](https://github.com/denkfabrik-li) <sub>&#64;denkfabrik-li</sub> | **92** | #13 |
 | 5 | [Oscar Devos](https://github.com/oscardvs) <sub>&#64;oscardvs</sub> | **80** | #1 |
 | 6 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **52** | #8 |
@@ -765,7 +765,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Nicolas Eberle](https://github.com/archham) <sub>&#64;archham</sub> | **126** | #7 |
 | 🥈 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **104** | #8 |
-| 🥉 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **66** | #5 |
+| 🥉 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **76** | #5 |
 | 4 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **20** | #2 |
 | 5 | [mgdev](https://github.com/tinur5) <sub>&#64;tinur5</sub> | **8** | #11 |
 | 6 | [IronWallet-admin](https://github.com/ironwallet-admin) <sub>&#64;ironwallet-admin</sub> | **7** | #24 |
@@ -781,8 +781,8 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Niklas Frick](https://github.com/niklasfrick) <sub>&#64;niklasfrick</sub> | **61** | #3 |
-| 🥈 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **58** | #5 |
+| 🥇 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **84** | #5 |
+| 🥈 | [Niklas Frick](https://github.com/niklasfrick) <sub>&#64;niklasfrick</sub> | **61** | #3 |
 | 🥉 | [mgdev](https://github.com/tinur5) <sub>&#64;tinur5</sub> | **57** | #11 |
 | 4 | [Harry Pfleger](https://github.com/iwhp) <sub>&#64;iwhp</sub> | **17** | #4 |
 | 5 | [Philipp H. Gerber](https://github.com/PhilippHGerber) <sub>&#64;PhilippHGerber</sub> | **13** | #6 |

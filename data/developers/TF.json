@@ -3,9 +3,9 @@
 "mode": "developers",
 "methodologyVersion": "1.0.0",
 "country": {"code":"TF","name":"French Southern Territories","slug":"french-southern-territories"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":17,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":27,"terms":27,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":17,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":27,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjEzOTQyMDQ=","login":"seeschloss","name":"SeeSchloß","url":"https://github.com/seeschloss","avatarUrl":"https://avatars.githubusercontent.com/u/1394204?s=80&v=4","followers":16,"publicRepos":95,"location":"Port-aux-Français","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDQ6VXNlcjYyNzgxMTk3","login":"litmus-ritten","name":null,"url":"https://github.com/litmus-ritten","avatarUrl":"https://avatars.githubusercontent.com/u/62781197?s=80&v=4","followers":3,"publicRepos":7,"location":"Kerguelen Islands","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
@@ -25,8 +25,8 @@
   {"rank":16,"id":"MDQ6VXNlcjc1NjcyMjM4","login":"martn-k","name":"Martin","url":"https://github.com/martn-k","avatarUrl":"https://avatars.githubusercontent.com/u/75672238?s=80&v=4","followers":0,"publicRepos":0,"location":"Kerguelen","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
   {"rank":17,"id":"U_kgDOB454Aw","login":"VlaandreScralet","name":null,"url":"https://github.com/VlaandreScralet","avatarUrl":"https://avatars.githubusercontent.com/u/126777347?s=80&v=4","followers":0,"publicRepos":0,"location":"Kerguelen Islands","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "928fb9fd61b7e861",
-"updatedAt": "2026-12-13T22:43:05.912Z",
+"contentHash": "cb5fb4e07c02a7e0",
+"updatedAt": "2026-12-14T02:37:53.084Z",
 "verifiedOn": "2026-12-09",
-"generatedAt": "2026-12-13T22:43:05.912Z"
+"generatedAt": "2026-12-14T02:37:53.084Z"
 }

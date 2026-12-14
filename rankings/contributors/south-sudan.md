@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 77</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 375</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 93</sub> |
+| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 97</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 375</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 93</sub> |
 | :---: | :---: | :---: |
 
 </div>

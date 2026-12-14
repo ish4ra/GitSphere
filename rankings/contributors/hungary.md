@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;104k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;105k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HU.json">JSON</a>
 
 </div>
 
@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/vigoo"><img src="https://avatars.githubusercontent.com/u/2292489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vigoo"><b>Daniel Vigovszky</b></a><br><sub>&#64;vigoo · 126 followers</sub></td>
-<td align="right"><b>5,400</b></td>
-<td align="right">3,189</td>
-<td align="right">1,315</td>
-<td align="right">542</td>
-<td align="right">344</td>
+<td align="right"><b>5,512</b></td>
+<td align="right">3,268</td>
+<td align="right">1,372</td>
+<td align="right">581</td>
+<td align="right">277</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -260,6 +260,15 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/akarnokd"><img src="https://avatars.githubusercontent.com/u/1269832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akarnokd"><b>David Karnok</b></a><br><sub>&#64;akarnokd · 1,403 followers</sub></td>
+<td align="right"><b>1,014</b></td>
+<td align="right">444</td>
+<td align="right">149</td>
+<td align="right">375</td>
+<td align="right">35</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/kisvegabor"><img src="https://avatars.githubusercontent.com/u/7599318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kisvegabor"><b>Gabor Kiss-Vamosi</b></a><br><sub>&#64;kisvegabor · 733 followers</sub></td>
 <td align="right"><b>875</b></td>
 <td align="right">265</td>
@@ -268,22 +277,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/mondalaci"><img src="https://avatars.githubusercontent.com/u/300402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mondalaci"><b>László Monda</b></a><br><sub>&#64;mondalaci · 145 followers</sub></td>
 <td align="right"><b>822</b></td>
 <td align="right">737</td>
 <td align="right">50</td>
 <td align="right">1</td>
 <td align="right">16</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/akarnokd"><img src="https://avatars.githubusercontent.com/u/1269832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akarnokd"><b>David Karnok</b></a><br><sub>&#64;akarnokd · 1,403 followers</sub></td>
-<td align="right"><b>801</b></td>
-<td align="right">420</td>
-<td align="right">139</td>
-<td align="right">204</td>
-<td align="right">27</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/csabika98"><img src="https://avatars.githubusercontent.com/u/68144659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csabika98"><b>Csaba Sallai</b></a><br><sub>&#64;csabika98 · 230 followers</sub></td>
+<td><a href="https://github.com/csabika98"><img src="https://avatars.githubusercontent.com/u/68144659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csabika98"><b>Csaba Sallai</b></a><br><sub>&#64;csabika98 · 227 followers</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">156</td>
 <td align="right">12</td>
@@ -892,7 +892,7 @@
 <td align="right">97</td>
 <td><a href="https://github.com/balika011"><img src="https://avatars.githubusercontent.com/u/1523956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balika011"><b>Balázs Triszka</b></a><br><sub>&#64;balika011 · 268 followers</sub></td>
 <td align="right"><b>92</b></td>
-<td align="right">80</td>
+<td align="right">82</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1001,8 +1001,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Zoltan Kochan](https://github.com/zkochan) <sub>&#64;zkochan</sub> | **4,612** | #1 |
-| 🥈 | [Dániel Buga](https://github.com/bugadani) <sub>&#64;bugadani</sub> | **1,364** | #6 |
-| 🥉 | [Daniel Vigovszky](https://github.com/vigoo) <sub>&#64;vigoo</sub> | **1,315** | #4 |
+| 🥈 | [Daniel Vigovszky](https://github.com/vigoo) <sub>&#64;vigoo</sub> | **1,372** | #4 |
+| 🥉 | [Dániel Buga](https://github.com/bugadani) <sub>&#64;bugadani</sub> | **1,364** | #6 |
 | 4 | [Anton Zinovyev](https://github.com/xobotyi) <sub>&#64;xobotyi</sub> | **990** | #3 |
 | 5 | [Márk Sági-Kazár](https://github.com/sagikazarmark) <sub>&#64;sagikazarmark</sub> | **787** | #2 |
 | 6 | [Miklós Fazekas](https://github.com/mfazekas) <sub>&#64;mfazekas</sub> | **679** | #10 |
@@ -1021,13 +1021,13 @@
 | 🥇 | [Zoltan Kochan](https://github.com/zkochan) <sub>&#64;zkochan</sub> | **1,884** | #1 |
 | 🥈 | [Dániel Buga](https://github.com/bugadani) <sub>&#64;bugadani</sub> | **1,055** | #6 |
 | 🥉 | [Márk Sági-Kazár](https://github.com/sagikazarmark) <sub>&#64;sagikazarmark</sub> | **852** | #2 |
-| 4 | [Daniel Vigovszky](https://github.com/vigoo) <sub>&#64;vigoo</sub> | **542** | #4 |
-| 5 | [Gabor Kiss-Vamosi](https://github.com/kisvegabor) <sub>&#64;kisvegabor</sub> | **486** | #27 |
+| 4 | [Daniel Vigovszky](https://github.com/vigoo) <sub>&#64;vigoo</sub> | **581** | #4 |
+| 5 | [Gabor Kiss-Vamosi](https://github.com/kisvegabor) <sub>&#64;kisvegabor</sub> | **486** | #28 |
 | 6 | [Gergely Daróczi](https://github.com/daroczig) <sub>&#64;daroczig</sub> | **380** | #8 |
-| 7 | [István Soós](https://github.com/isoos) <sub>&#64;isoos</sub> | **253** | #25 |
-| 8 | [Miklos Vajna](https://github.com/vmiklos) <sub>&#64;vmiklos</sub> | **240** | #19 |
-| 9 | [Adam Tauber](https://github.com/asciimoo) <sub>&#64;asciimoo</sub> | **215** | #9 |
-| 10 | [David Karnok](https://github.com/akarnokd) <sub>&#64;akarnokd</sub> | **204** | #29 |
+| 7 | [David Karnok](https://github.com/akarnokd) <sub>&#64;akarnokd</sub> | **375** | #27 |
+| 8 | [István Soós](https://github.com/isoos) <sub>&#64;isoos</sub> | **253** | #25 |
+| 9 | [Miklos Vajna](https://github.com/vmiklos) <sub>&#64;vmiklos</sub> | **240** | #19 |
+| 10 | [Adam Tauber](https://github.com/asciimoo) <sub>&#64;asciimoo</sub> | **215** | #9 |
 
 </details>
 
@@ -1040,7 +1040,7 @@
 | 🥈 | [Anton Zinovyev](https://github.com/xobotyi) <sub>&#64;xobotyi</sub> | **1,048** | #3 |
 | 🥉 | [Zoltan Kochan](https://github.com/zkochan) <sub>&#64;zkochan</sub> | **709** | #1 |
 | 4 | [Istvan](https://github.com/l1x) <sub>&#64;l1x</sub> | **447** | #7 |
-| 5 | [Daniel Vigovszky](https://github.com/vigoo) <sub>&#64;vigoo</sub> | **344** | #4 |
+| 5 | [Daniel Vigovszky](https://github.com/vigoo) <sub>&#64;vigoo</sub> | **277** | #4 |
 | 6 | [David Szabo-Stuban](https://github.com/ssdavidai) <sub>&#64;ssdavidai</sub> | **201** | #17 |
 | 7 | [Dániel Buga](https://github.com/bugadani) <sub>&#64;bugadani</sub> | **163** | #6 |
 | 8 | [György Orosz](https://github.com/oroszgy) <sub>&#64;oroszgy</sub> | **141** | #34 |
@@ -1053,7 +1053,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 1,283 discovered developers (1,113 awaiting measurement).
+- **Measured:** 170 of 1,285 discovered developers (1,115 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

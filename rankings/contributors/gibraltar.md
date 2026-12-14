@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>64</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>64</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
 
 </div>
 
@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/pmozdzynski"><img src="https://avatars.githubusercontent.com/u/7669923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmozdzynski"><b>P.S. Mozdzynski</b></a><br><sub>&#64;pmozdzynski · 2 followers</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">71</td>
+<td align="right"><b>80</b></td>
+<td align="right">69</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

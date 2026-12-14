@@ -6,9 +6,9 @@
 "terms": {"count":47,"fingerprint":"47:7369e079"},
 "termIndex": 22,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Lakes","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-14T02:11:03.451Z","stats":{"pages":6}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":52,"pages":52,"accounts":484},
+"stats": {"requests":58,"pages":58,"accounts":784},
 "updatedAt": "2026-12-13T22:15:11.856Z"
 }

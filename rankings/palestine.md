@@ -570,157 +570,157 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/AhmadShubita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadShubita/MoviesApp"><b>AhmadShubita/MoviesApp</b></a></td>
+<td align="right"><b>15</b></td>
+<td align="right">0</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/msafadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msafadi/laravel-messenger-app"><b>msafadi/laravel-messenger-app</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/NasriLadaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NasriLadaa/PyPie"><b>NasriLadaa/PyPie</b></a><br><sub>Django framework project</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/AbedAlqaderSwedan1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbedAlqaderSwedan1/USB-Rubber-Ducky-Arduino"><b>AbedAlqaderSwedan1/USB-Rubber-Ducky-Arduino</b></a><br><sub>USB-Rubber-Ducky-Arduino-New-Payloads</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/mkhoudary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkhoudary/ZKTeco4J"><b>mkhoudary/ZKTeco4J</b></a><br><sub>A Java implementation to the ZKTeco attendance protocol</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/SarahAbuirmeileh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SarahAbuirmeileh/Express-RBAC"><b>SarahAbuirmeileh/Express-RBAC</b></a><br><sub>Role-Based Access Control (RBAC) system using Express.js, TypeORM and RDS.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/IsmaelMousa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IsmaelMousa/TTL"><b>IsmaelMousa/TTL</b></a><br><sub>Full-stack simulator for a todo task list application using FastAPI, I built it for covering all practical QA concepts</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/hamarshehmhmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamarshehmhmd/Promptly"><b>hamarshehmhmd/Promptly</b></a><br><sub>QGIS plugin that provides a simple interface to send prompts to various LLM providers and execute the generated Python…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/fayez-nazzal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fayez-nazzal/mouse_position"><b>fayez-nazzal/mouse&#95;position</b></a><br><sub>Rust crate to get mouse position on Linux, MacOS, and Windows.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">7</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/rshgithub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rshgithub/FlutterFirebaseNotes"><b>rshgithub/FlutterFirebaseNotes</b></a><br><sub>using local database</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">4</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/kmlbdh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmlbdh/ComfyUI_LocalLLMNodes"><b>kmlbdh/ComfyUI&#95;LocalLLMNodes</b></a><br><sub>A custom node pack for ComfyUI to run Large Language Models (LLMs) locally for flux kontext dev prompt generation withi…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/IsmailAshour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IsmailAshour/powersync-laravel-backend"><b>IsmailAshour/powersync-laravel-backend</b></a><br><sub>This a demo for powersync laravel backend demo</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/ma7moudk3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ma7moudk3/FireStore-Chat-App"><b>ma7moudk3/FireStore-Chat-App</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Eyab0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eyab0/Eyab0"><b>Eyab0/Eyab0</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/shadeed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadeed/css-garden"><b>shadeed/css-garden</b></a><br><sub>Work on a different design without changing the HTML</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/BADBOY671.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BADBOY671/discord.id"><b>BADBOY671/discord.id</b></a><br><sub>Made By Badboy</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>EJS</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Rahaf-Mansour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rahaf-Mansour/travel-booking-platform"><b>Rahaf-Mansour/travel-booking-platform</b></a><br><sub>Launch and immerse yourself in the experience 🚀✨ Note: To login as user: username: user, password: user, and to login…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/AssadAnabosi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AssadAnabosi/Workbench"><b>AssadAnabosi/Workbench</b></a><br><sub>PWA that helps digitalize a family workshop’s data: bills, worker logs, payees and cheques. React + Hono on Cloudflare…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/khaledhajsalem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khaledhajsalem/zatca-php"><b>khaledhajsalem/zatca-php</b></a><br><sub>An unofficial PHP package for ZATCA (Saudi Arabia e-invoicing) invoice processing, signing, and submission.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/ayahabeeb98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayahabeeb98/Front-end-mentor-projects"><b>ayahabeeb98/Front-end-mentor-projects</b></a><br><sub>My submissions for the Frontend Mentor Challenges.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/m5atib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m5atib/dotNet-Login-Register"><b>m5atib/dotNet-Login-Register</b></a><br><sub>Login and Registeration user Windows Form APP using C# language .Net</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/SupervisionT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SupervisionT/arSoundex"><b>SupervisionT/arSoundex</b></a><br><sub>Generate soundex index for Arabic words.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/AQaddora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AQaddora/gaza-geo-sync"><b>AQaddora/gaza-geo-sync</b></a><br><sub>Live map positions in ~7 bytes per vehicle: compact binary sync with JSON fallback, offline-cache friendly, built in Ga…</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,14 +733,14 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 16 | ████████ | 564 | #21 <a href="https://github.com/Nazeh-Taha/react-responsive-animate-navbar">Nazeh-Taha/react-responsive-animate-nav…</a> |
-| TypeScript | 13 | ██████▌ | 1.7k | #1 <a href="https://github.com/skmail/responsive-viewer">skmail/responsive-viewer</a> |
+| TypeScript | 12 | ██████ | 1.6k | #1 <a href="https://github.com/skmail/responsive-viewer">skmail/responsive-viewer</a> |
 | Python | 12 | ██████ | 907 | #5 <a href="https://github.com/blshaer/python-by-example">blshaer/python-by-example</a> |
 | No language detected | 9 | ████▌ | 400 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |
 | Dart | 8 | ████ | 481 | #15 <a href="https://github.com/aqsharef/flutter_grocery_app">aqsharef/flutter&#95;grocery&#95;app</a> |
 | PHP | 7 | ███▌ | 327 | #11 <a href="https://github.com/msafadi/laravel-eloquent-join-with">msafadi/laravel-eloquent-join-with</a> |
 | C# | 6 | ███ | 155 | #23 <a href="https://github.com/Nedal-Esrar/Travel-and-Accommodation-Booking-Platform">Nedal-Esrar/Travel-and-Accommodation-Bo…</a> |
 | CSS | 5 | ██▌ | 209 | #20 <a href="https://github.com/shadeed/underliner">shadeed/underliner</a> |
-| Kotlin | 4 | ██ | 148 | #28 <a href="https://github.com/OneDroid/RadioWave">OneDroid/RadioWave</a> |
+| Kotlin | 5 | ██▌ | 163 | #28 <a href="https://github.com/OneDroid/RadioWave">OneDroid/RadioWave</a> |
 | Shell | 3 | █▌ | 338 | #3 <a href="https://github.com/AbedAlqaderSwedan1/ASWCrypter">AbedAlqaderSwedan1/ASWCrypter</a> |
 | Java | 3 | █▌ | 79 | #38 <a href="https://github.com/AhmadShubita/MVVM-with-RXJava-and-Retrofit-Users-Generated-Example-">AhmadShubita/MVVM-with-RXJava-and-Retro…</a> |
 | Vue | 2 | █ | 280 | #10 <a href="https://github.com/skmail/vue-free-transform">skmail/vue-free-transform</a> |
@@ -750,9 +750,9 @@
 | HTML | 1 | ▌ | 518 | #2 <a href="https://github.com/shadeed/headers-css">shadeed/headers-css</a> |
 | Dockerfile | 1 | ▌ | 24 | #53 <a href="https://github.com/mhmdio/iac-taskfile-framework">mhmdio/iac-taskfile-framework</a> |
 | C | 1 | ▌ | 16 | #74 <a href="https://github.com/tariqodeh0/Birzeit-University-Courses-Projects">tariqodeh0/Birzeit-University-Courses-P…</a> |
-| Blade | 1 | ▌ | 15 | #79 <a href="https://github.com/msafadi/laravel-messenger-app">msafadi/laravel-messenger-app</a> |
-| Rust | 1 | ▌ | 13 | #86 <a href="https://github.com/fayez-nazzal/mouse_position">fayez-nazzal/mouse&#95;position</a> |
-| EJS | 1 | ▌ | 12 | #93 <a href="https://github.com/BADBOY671/discord.id">BADBOY671/discord.id</a> |
+| Blade | 1 | ▌ | 15 | #80 <a href="https://github.com/msafadi/laravel-messenger-app">msafadi/laravel-messenger-app</a> |
+| Rust | 1 | ▌ | 13 | #87 <a href="https://github.com/fayez-nazzal/mouse_position">fayez-nazzal/mouse&#95;position</a> |
+| EJS | 1 | ▌ | 12 | #94 <a href="https://github.com/BADBOY671/discord.id">BADBOY671/discord.id</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 11 stars; 150 attributed candidates are tracked.
-- 129 multi-repository owners are queued for expansion.
+- 125 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

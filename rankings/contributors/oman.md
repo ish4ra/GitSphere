@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>119</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;283k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>119</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;283k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/OM.json">JSON</a>
 
 </div>
 
@@ -162,11 +162,11 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/zubinqayam"><img src="https://avatars.githubusercontent.com/u/221898115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zubinqayam"><b>Zubin Qayam</b></a><br><sub>&#64;zubinqayam · 11 followers</sub></td>
-<td align="right"><b>626</b></td>
-<td align="right">422</td>
+<td align="right"><b>611</b></td>
+<td align="right">415</td>
 <td align="right">72</td>
-<td align="right">87</td>
-<td align="right">5</td>
+<td align="right">80</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/nRafinia"><img src="https://avatars.githubusercontent.com/u/3767882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nRafinia"><b>Vali (naser) Rafinia</b></a><br><sub>&#64;nRafinia · 37 followers</sub></td>
+<td><a href="https://github.com/nRafinia"><img src="https://avatars.githubusercontent.com/u/3767882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nRafinia"><b>Vali (naser) Rafinia</b></a><br><sub>&#64;nRafinia · 36 followers</sub></td>
 <td align="right"><b>511</b></td>
 <td align="right">444</td>
 <td align="right">55</td>
@@ -206,15 +206,6 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/widaadalhandasi-wq"><img src="https://avatars.githubusercontent.com/u/244494245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/widaadalhandasi-wq"><b>Widaad Khalifa Said Alhandasi</b></a><br><sub>&#64;widaadalhandasi-wq · 7 followers</sub></td>
-<td align="right"><b>451</b></td>
-<td align="right">394</td>
-<td align="right">22</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/AnanyaIntech-source"><img src="https://avatars.githubusercontent.com/u/287256525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnanyaIntech-source"><b>Ananya Siju</b></a><br><sub>&#64;AnanyaIntech-source · 4 followers</sub></td>
 <td align="right"><b>438</b></td>
 <td align="right">422</td>
@@ -223,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/Gblnn"><img src="https://avatars.githubusercontent.com/u/122973682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gblnn"><b>Gokul</b></a><br><sub>&#64;Gblnn · 1 followers</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">427</td>
@@ -232,12 +223,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/AbdullahAlHadabi"><img src="https://avatars.githubusercontent.com/u/259025333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahAlHadabi"><b>Abdullah AL Hadabi</b></a><br><sub>&#64;AbdullahAlHadabi · 2 followers</sub></td>
 <td align="right"><b>422</b></td>
 <td align="right">174</td>
 <td align="right">65</td>
 <td align="right">150</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/widaadalhandasi-wq"><img src="https://avatars.githubusercontent.com/u/244494245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/widaadalhandasi-wq"><b>Widaad Khalifa Said Alhandasi</b></a><br><sub>&#64;widaadalhandasi-wq · 7 followers</sub></td>
+<td align="right"><b>411</b></td>
+<td align="right">355</td>
+<td align="right">22</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -982,12 +982,12 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Shihab](https://github.com/shihabal3amri) <sub>&#64;shihabal3amri</sub> | **235** | #7 |
-| 🥈 | [Abdullah AL Hadabi](https://github.com/AbdullahAlHadabi) <sub>&#64;AbdullahAlHadabi</sub> | **150** | #24 |
+| 🥈 | [Abdullah AL Hadabi](https://github.com/AbdullahAlHadabi) <sub>&#64;AbdullahAlHadabi</sub> | **150** | #23 |
 | 🥉 | [Abdullah Hosni -prog](https://github.com/aaabAlhosni) <sub>&#64;aaabAlhosni</sub> | **117** | #10 |
 | 4 | [Mohammed Al Abri](https://github.com/6qzr) <sub>&#64;6qzr</sub> | **103** | #8 |
 | 5 | [Ibrahim Alrahbi](https://github.com/IbrahimAlrahbi) <sub>&#64;IbrahimAlrahbi</sub> | **97** | #18 |
 | 6 | [Ahed Albarhi](https://github.com/AhedALbarhi) <sub>&#64;AhedALbarhi</sub> | **97** | #27 |
-| 7 | [Zubin Qayam](https://github.com/zubinqayam) <sub>&#64;zubinqayam</sub> | **87** | #16 |
+| 7 | [Zubin Qayam](https://github.com/zubinqayam) <sub>&#64;zubinqayam</sub> | **80** | #16 |
 | 8 | [Mohammad Bagher Abiyat](https://github.com/Aslemammad) <sub>&#64;Aslemammad</sub> | **46** | #49 |
 | 9 | [Abdulmajeed Albalushi](https://github.com/abdulmajeedalbalushi) <sub>&#64;abdulmajeedalbalushi</sub> | **39** | #36 |
 | 10 | [Ahmed Abdullah](https://github.com/lqji) <sub>&#64;lqji</sub> | **36** | #15 |

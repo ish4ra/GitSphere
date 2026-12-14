@@ -19,28 +19,28 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>28 Nov 2025</b> to <b>28 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/lnds"><img src="https://avatars.githubusercontent.com/u/515492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lnds"><b>Eduardo Díaz</b></a><br><sub>&#64;lnds · 114 followers</sub></td>
+<td align="right"><b>15,471</b></td>
+<td align="right">10,704</td>
+<td align="right">2,953</td>
+<td align="right">17</td>
+<td align="right">1,746</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/grisuno"><img src="https://avatars.githubusercontent.com/u/1097185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grisuno"><b>Grisuno</b></a><br><sub>&#64;grisuno · 104 followers</sub></td>
 <td align="right"><b>15,460</b></td>
 <td align="right">5,870</td>
 <td align="right">9,485</td>
 <td align="right">3</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">🥈</td>
-<td><a href="https://github.com/lnds"><img src="https://avatars.githubusercontent.com/u/515492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lnds"><b>Eduardo Díaz</b></a><br><sub>&#64;lnds · 114 followers</sub></td>
-<td align="right"><b>15,310</b></td>
-<td align="right">10,609</td>
-<td align="right">2,914</td>
-<td align="right">18</td>
-<td align="right">1,720</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -125,21 +125,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/felipealfonsog"><img src="https://avatars.githubusercontent.com/u/7793517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felipealfonsog"><b>Felipe Alfonso González</b></a><br><sub>&#64;felipealfonsog · 112 followers</sub></td>
-<td align="right"><b>1,806</b></td>
-<td align="right">1,768</td>
-<td align="right">25</td>
-<td align="right">1</td>
-<td align="right">8</td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/bastianolea"><img src="https://avatars.githubusercontent.com/u/3477437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastianolea"><b>Bastián Olea Herera</b></a><br><sub>&#64;bastianolea · 385 followers</sub></td>
 <td align="right"><b>1,704</b></td>
 <td align="right">1,647</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">20</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/felipealfonsog"><img src="https://avatars.githubusercontent.com/u/7793517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felipealfonsog"><b>Felipe Alfonso González</b></a><br><sub>&#64;felipealfonsog · 111 followers</sub></td>
+<td align="right"><b>1,674</b></td>
+<td align="right">1,639</td>
+<td align="right">22</td>
+<td align="right">1</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -665,7 +665,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/vizPilot"><img src="https://avatars.githubusercontent.com/u/66806243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vizPilot"><b>viZPilot</b></a><br><sub>&#64;vizPilot · 227 followers</sub></td>
+<td><a href="https://github.com/vizPilot"><img src="https://avatars.githubusercontent.com/u/66806243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vizPilot"><b>viZPilot</b></a><br><sub>&#64;vizPilot · 224 followers</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">237</td>
 <td align="right">25</td>
@@ -719,7 +719,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/aastroza"><img src="https://avatars.githubusercontent.com/u/8590877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aastroza"><b>Alonso Astroza Tagle</b></a><br><sub>&#64;aastroza · 235 followers</sub></td>
+<td><a href="https://github.com/aastroza"><img src="https://avatars.githubusercontent.com/u/8590877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aastroza"><b>Alonso Astroza Tagle</b></a><br><sub>&#64;aastroza · 237 followers</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">201</td>
 <td align="right">7</td>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/tiagofabian"><img src="https://avatars.githubusercontent.com/u/76975965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagofabian"><b>Tiago Alcázar</b></a><br><sub>&#64;tiagofabian · 232 followers</sub></td>
+<td><a href="https://github.com/tiagofabian"><img src="https://avatars.githubusercontent.com/u/76975965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagofabian"><b>Tiago Alcázar</b></a><br><sub>&#64;tiagofabian · 237 followers</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">176</td>
 <td align="right">38</td>
@@ -1011,9 +1011,9 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Grisuno](https://github.com/grisuno) <sub>&#64;grisuno</sub> | **9,485** | #1 |
-| 🥈 | [aarón montoya-moraga](https://github.com/montoyamoraga) <sub>&#64;montoyamoraga</sub> | **2,926** | #3 |
-| 🥉 | [Eduardo Díaz](https://github.com/lnds) <sub>&#64;lnds</sub> | **2,914** | #2 |
+| 🥇 | [Grisuno](https://github.com/grisuno) <sub>&#64;grisuno</sub> | **9,485** | #2 |
+| 🥈 | [Eduardo Díaz](https://github.com/lnds) <sub>&#64;lnds</sub> | **2,953** | #1 |
+| 🥉 | [aarón montoya-moraga](https://github.com/montoyamoraga) <sub>&#64;montoyamoraga</sub> | **2,926** | #3 |
 | 4 | [Manuel Alejandro de Brito Fontes](https://github.com/aledbf) <sub>&#64;aledbf</sub> | **1,563** | #5 |
 | 5 | [maria](https://github.com/maria-rcks) <sub>&#64;maria-rcks</sub> | **922** | #10 |
 | 6 | [Seba Breguel](https://github.com/sebastianbreguel) <sub>&#64;sebastianbreguel</sub> | **453** | #23 |
@@ -1047,7 +1047,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Eduardo Díaz](https://github.com/lnds) <sub>&#64;lnds</sub> | **1,720** | #2 |
+| 🥇 | [Eduardo Díaz](https://github.com/lnds) <sub>&#64;lnds</sub> | **1,746** | #1 |
 | 🥈 | [Manuel Alejandro de Brito Fontes](https://github.com/aledbf) <sub>&#64;aledbf</sub> | **351** | #5 |
 | 🥉 | [Eduardo Bray](https://github.com/polirritmico) <sub>&#64;polirritmico</sub> | **113** | #16 |
 | 4 | [Carlos Muñoz](https://github.com/DerSarco) <sub>&#64;DerSarco</sub> | **113** | #54 |

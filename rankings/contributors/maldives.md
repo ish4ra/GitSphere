@@ -71,9 +71,9 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/n4ff4h"><img src="https://avatars.githubusercontent.com/u/52469245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n4ff4h"><b>Naffah Abdulla Rasheed</b></a><br><sub>&#64;n4ff4h · 29 followers</sub></td>
-<td align="right"><b>849</b></td>
-<td align="right">341</td>
+<td><a href="https://github.com/n4ff4h"><img src="https://avatars.githubusercontent.com/u/52469245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n4ff4h"><b>Naffah Abdulla Rasheed</b></a><br><sub>&#64;n4ff4h · 27 followers</sub></td>
+<td align="right"><b>954</b></td>
+<td align="right">446</td>
 <td align="right">46</td>
 <td align="right">0</td>
 <td align="right">447</td>

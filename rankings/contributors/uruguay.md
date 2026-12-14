@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 970</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 86</sub> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 86</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/francocorreasosa"><img src="https://avatars.githubusercontent.com/u/4152942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francocorreasosa"><b>Franco Correa</b></a><br><sub>&#64;francocorreasosa · 223 followers</sub></td>
+<td><a href="https://github.com/francocorreasosa"><img src="https://avatars.githubusercontent.com/u/4152942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francocorreasosa"><b>Franco Correa</b></a><br><sub>&#64;francocorreasosa · 222 followers</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">111</td>
 <td align="right">55</td>
@@ -861,7 +861,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 970 discovered developers (825 awaiting measurement).
+- **Measured:** 145 of 1,246 discovered developers (1,101 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 80 in round 1.

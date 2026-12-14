@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>112</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>112</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LR.json">JSON</a>
 
 </div>
 
@@ -332,10 +332,10 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/tommyiversonj"><img src="https://avatars.githubusercontent.com/u/75326197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommyiversonj"><b>Tommy Iverson Johnson</b></a><br><sub>&#64;tommyiversonj · 7 followers</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">64</td>
-<td align="right">19</td>
+<td><a href="https://github.com/Stephenparteh"><img src="https://avatars.githubusercontent.com/u/138071179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephenparteh"><b>Stephen Parteh</b></a><br><sub>&#64;Stephenparteh · 3 followers</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">79</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -350,6 +350,15 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/tommyiversonj"><img src="https://avatars.githubusercontent.com/u/75326197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommyiversonj"><b>Tommy Iverson Johnson</b></a><br><sub>&#64;tommyiversonj · 7 followers</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">60</td>
+<td align="right">17</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/thompsontheo155"><img src="https://avatars.githubusercontent.com/u/248514770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thompsontheo155"><b>Theo T. Thompson</b></a><br><sub>&#64;thompsontheo155 · 1 followers</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">59</td>
@@ -358,20 +367,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/HUIX-2099"><img src="https://avatars.githubusercontent.com/u/235377626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HUIX-2099"><b>H U I X - 2 0 9 9</b></a><br><sub>&#64;HUIX-2099 · 0 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">77</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/Stephenparteh"><img src="https://avatars.githubusercontent.com/u/138071179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephenparteh"><b>Stephen Parteh</b></a><br><sub>&#64;Stephenparteh · 3 followers</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">76</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -416,311 +416,311 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/paynow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paynow/Paynow-Java-SDK"><b>paynow/Paynow-Java-SDK</b></a><br><sub>Java SDK for Zimbabwe&#39;s leading payments gateway, Paynow</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">18</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/awesome-crewai"><b>zinyando/awesome-crewai</b></a><br><sub>A list of CrewAI resources</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">18</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/Ngonie-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ngonie-x/todo-application-kivymd"><b>Ngonie-x/todo-application-kivymd</b></a><br><sub>A simple todo application made using kivymd</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/wallet-app-redesign"><b>DonnC/wallet-app-redesign</b></a><br><sub>bank wallet app redesign in flutter dart</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">11</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/PhilemonChiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilemonChiro/obsidian-notekeeper"><b>PhilemonChiro/obsidian-notekeeper</b></a><br><sub>A Google Keep-style masonry card view for your Obsidian vault.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/terencetachiona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terencetachiona/Machine-Learning-Python-Cookbook"><b>terencetachiona/Machine-Learning-Python-Cookbook</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">14</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/alecmus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alecmus/pc_info"><b>alecmus/pc&#95;info</b></a><br><sub>View essential pc specs in a snap</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/AyuGram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyuGram/.github"><b>AyuGram/.github</b></a><br><sub>👻</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
+<td><img src="https://github.com/alistairholmes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alistairholmes/devjournal"><b>alistairholmes/devjournal</b></a><br><sub>Dev Journal is a note taking app made for the 7 days of code challenge for the first phase of the ALC with Google Schol…</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">9</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-svg-editor"><b>Ju99ernaut/grapesjs-svg-editor</b></a><br><sub>Method-Draw intergration into grapesjs</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">8</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
 <td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/ai-friend-chatbot"><b>zinyando/ai-friend-chatbot</b></a><br><sub>AI friend chatbot built with AutoGen and Mem0</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><img src="https://github.com/chiroro-jr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chiroro-jr/pencil-design-skill"><b>chiroro-jr/pencil-design-skill</b></a> <sub>archived</sub><br><sub>Agent skill for designing UIs in Pencil (.pen files) and generating production code (React/Next.js + Tailwind v4 + shad…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/tusomx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tusomx/ecocash"><b>tusomx/ecocash</b></a><br><sub>Ruby library for EcoCash API</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">13</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
+<td><img src="https://github.com/alistairholmes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alistairholmes/flutter-appwrite-login"><b>alistairholmes/flutter-appwrite-login</b></a><br><sub>Flutter Appwrite Backend Service Login Starter template</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">9</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/PraiseTechzw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PraiseTechzw/autopilot-cli"><b>PraiseTechzw/autopilot-cli</b></a><br><sub>Intelligent Git automation CLI that auto-commits and pushes your code so you can focus on building.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">72</td>
 <td><img src="https://github.com/chinyavadav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinyavadav/Employee-Tracking-System"><b>chinyavadav/Employee-Tracking-System</b></a><br><sub>Employee Tracking System is a Human Resources Management App used to track the exact location of an employee on duty in…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">73</td>
 <td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/the-detective-game"><b>zinyando/the-detective-game</b></a><br><sub>A detective game built with NextJS and Mastra</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">74</td>
 <td><img src="https://github.com/TaqsBlaze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TaqsBlaze/amen-cli"><b>TaqsBlaze/amen-cli</b></a><br><sub>A python web Application Scaffolding tool Inspired by the Laravel artisan tool</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Loydtafireyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loydtafireyi/blog-magazine"><b>Loydtafireyi/blog-magazine</b></a><br><sub>Blog and magazine Full Web App with Laravel VUE, &amp; Bootstrap</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Amen-Musingarimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amen-Musingarimi/todo-app"><b>Amen-Musingarimi/todo-app</b></a><br><sub>This is a to-do application that allows users to set their goals and mark or delete them when they completed the goal.…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/rally-discordbot-dashboard"><b>Ju99ernaut/rally-discordbot-dashboard</b></a><br><sub>Dashboard for managing rally.io discord bot</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">13</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/e-shop-bot"><b>DonnC/e-shop-bot</b></a><br><sub>e-shop whatsapp bot template</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
+<td><img src="https://github.com/paynow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paynow/Paynow-PHP-SDK"><b>paynow/Paynow-PHP-SDK</b></a></td>
+<td align="right"><b>15</b></td>
+<td align="right">8</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/Hot-Recharge-ZW"><b>DonnC/Hot-Recharge-ZW</b></a><br><sub>perform hot-recharge services with hot-recharge python library</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/cubic-bezier"><b>Ju99ernaut/cubic-bezier</b></a><br><sub>Cubic bezier curve editor</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">82</td>
 <td><img src="https://github.com/2kDarki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2kDarki/codex-mem"><b>2kDarki/codex-mem</b></a><br><sub>A Codex plugin that automatically captures everything Codex does during your coding sessions, compresses it with AI (us…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">83</td>
 <td><img src="https://github.com/phoscoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phoscoder/laratron"><b>phoscoder/laratron</b></a><br><sub>Making Laravel desktop application using Electron Js(For MAC OS)</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">84</td>
 <td><img src="https://github.com/hmncube.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hmncube/JuiceMe"><b>hmncube/JuiceMe</b></a><br><sub>Android app using computer vision to read text from a recharge card and recharge the airtime.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">85</td>
 <td><img src="https://github.com/mrxdking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrxdking/LITE-XD"><b>mrxdking/LITE-XD</b></a><br><sub>A WhatsApp base bot by Malvin King, fork ,star, edit as u wish....</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">86</td>
+<td><img src="https://github.com/paynow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paynow/Paynow-Python-SDK"><b>paynow/Paynow-Python-SDK</b></a></td>
+<td align="right"><b>14</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/phoscoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phoscoder/zimra-fdms-mock-server"><b>phoscoder/zimra-fdms-mock-server</b></a><br><sub>Is a mock server for the Zimra FDMS API</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Ngonie-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ngonie-x/kivymd_todo_and_workout_app"><b>Ngonie-x/kivymd&#95;todo&#95;and&#95;workout&#95;app</b></a><br><sub>To do and workout application created using kivymd and python</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">89</td>
 <td><img src="https://github.com/sanchotech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanchotech/SANCHO-XMD"><b>sanchotech/SANCHO-XMD</b></a><br><sub>SANCHO-XMD is a dynamic WhatsApp bot designed to provide instant assistance and personalized services to users. It is e…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">26</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">90</td>
 <td><img src="https://github.com/lordskyzw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordskyzw/zimra-public"><b>lordskyzw/zimra-public</b></a><br><sub>python library for using ZIMRA&#39;s FDMS API</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">91</td>
 <td><img src="https://github.com/shannonchimutengo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shannonchimutengo/demo-online-banking"><b>shannonchimutengo/demo-online-banking</b></a><br><sub>demo-online-banking</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ivanov660.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanov660/scripts-for-testing-1c"><b>ivanov660/scripts-for-testing-1c</b></a><br><sub>Скрипты для тестирования 1С</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">93</td>
 <td><img src="https://github.com/chikondot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chikondot/janusSIPclient"><b>chikondot/janusSIPclient</b></a><br><sub>Example SIP implementation of a WebRTC client connecting to a Janus Server</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">94</td>
 <td><img src="https://github.com/tanaka-mambinge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanaka-mambinge/x-post-saver"><b>tanaka-mambinge/x-post-saver</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">95</td>
 <td><img src="https://github.com/irmhonde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/irmhonde/shades-of-purple-theme"><b>irmhonde/shades-of-purple-theme</b></a><br><sub>Shades of purple theme for Zed.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">96</td>
 <td><img src="https://github.com/mrxdking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrxdking/starcore-session"><b>mrxdking/starcore-session</b></a><br><sub>𝖲𝗍𝖺𝗋𝖼𝗈𝗋𝖾 𝖲𝖾𝗌𝗌𝗂𝗈𝗇 is a high-performance session generator designed to streamline session management for B…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">33</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">97</td>
 <td><img src="https://github.com/josemukorivo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josemukorivo/josemukorivo.com"><b>josemukorivo/josemukorivo.com</b></a><br><sub>Personal Website for Joseph Mukorivo built with Next.js, Tailwind and Vercel.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">98</td>
 <td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/food_app"><b>DonnC/food&#95;app</b></a><br><sub>a full-stack flutter food mobile app with flutter, momentum state-management and aqueduct server</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-blockly"><b>Ju99ernaut/grapesjs-blockly</b></a><br><sub>Blockly intergration for grapesjs</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">100</td>
 <td><img src="https://github.com/hubertnare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hubertnare/notion-clone-strapi-backend"><b>hubertnare/notion-clone-strapi-backend</b></a></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/emberjs-resources"><b>zinyando/emberjs-resources</b></a><br><sub>A collection of Ember.js resources</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/kculz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kculz/greycodejs"><b>kculz/greycodejs</b></a><br><sub>The GreyCode.js framework is designed to streamline the development of applications using Sequelize and Express.js. Thi…</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">6</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/tate2301.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tate2301/paynow-react"><b>tate2301/paynow-react</b></a><br><sub>React SDK for Zimbabwe&#39;s leading payments gateway, Paynow.</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">6</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/crewai_lead_qualification_chatbot"><b>zinyando/crewai&#95;lead&#95;qualification&#95;chatbot</b></a><br><sub>A lead qualification demo chatbot using CrewAI and Gradio</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">6</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/hotel-booking"><b>zinyando/hotel-booking</b></a><br><sub>Laravel API Application for a hotel booking system following this tutorial http://bit.ly/1XH5R9w</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">6</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -728,26 +728,27 @@
 ## 🧩 By language
 
 <details>
-<summary><b>16 languages</b> — led by JavaScript (32 repositories)</summary>
+<summary><b>17 languages</b> — led by JavaScript (31 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 32 | ████████ | 3.3k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
-| TypeScript | 16 | ████ | 699 | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
-| Python | 14 | ███▌ | 1.1k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
-| No language detected | 13 | ███▎ | 957 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
-| Dart | 6 | █▌ | 189 | #26 <a href="https://github.com/DonnC/log_book">DonnC/log&#95;book</a> |
-| HTML | 5 | █▎ | 189 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
-| PHP | 3 | ▊ | 237 | #4 <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce">Loydtafireyi/ZimCart-Laravel-Ecommerce</a> |
+| JavaScript | 31 | ████████ | 3.3k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
+| Python | 15 | ███▉ | 1.1k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
+| TypeScript | 15 | ███▉ | 688 | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
+| No language detected | 12 | ███▏ | 945 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
+| Dart | 7 | █▊ | 207 | #26 <a href="https://github.com/DonnC/log_book">DonnC/log&#95;book</a> |
+| HTML | 4 | █ | 178 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
+| PHP | 3 | ▊ | 241 | #4 <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce">Loydtafireyi/ZimCart-Laravel-Ecommerce</a> |
 | Jupyter Notebook | 2 | ▌ | 47 | #53 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |
+| Java | 2 | ▌ | 42 | #57 <a href="https://github.com/paynow/Paynow-Java-SDK">paynow/Paynow-Java-SDK</a> |
 | Kotlin | 2 | ▌ | 39 | #55 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
 | 1C Enterprise | 1 | ▎ | 116 | #14 <a href="https://github.com/ivanov660/TestingTool-3">ivanov660/TestingTool-3</a> |
 | Shell | 1 | ▎ | 61 | #25 <a href="https://github.com/phoscoder/uncle-spufus">phoscoder/uncle-spufus</a> |
 | C# | 1 | ▎ | 48 | #31 <a href="https://github.com/dubezOniner/Deep-QLearning-Demo-csharp">dubezOniner/Deep-QLearning-Demo-csharp</a> |
-| C++ | 1 | ▎ | 20 | #62 <a href="https://github.com/alecmus/pc_info">alecmus/pc&#95;info</a> |
-| Ruby | 1 | ▎ | 18 | #67 <a href="https://github.com/tusomx/ecocash">tusomx/ecocash</a> |
-| C | 1 | ▎ | 15 | #79 <a href="https://github.com/phoscoder/laratron">phoscoder/laratron</a> |
-| Vue | 1 | ▎ | 15 | #74 <a href="https://github.com/Ju99ernaut/rally-discordbot-dashboard">Ju99ernaut/rally-discordbot-dashboard</a> |
+| C++ | 1 | ▎ | 20 | #63 <a href="https://github.com/alecmus/pc_info">alecmus/pc&#95;info</a> |
+| Ruby | 1 | ▎ | 18 | #69 <a href="https://github.com/tusomx/ecocash">tusomx/ecocash</a> |
+| C | 1 | ▎ | 15 | #83 <a href="https://github.com/phoscoder/laratron">phoscoder/laratron</a> |
+| Vue | 1 | ▎ | 15 | #77 <a href="https://github.com/Ju99ernaut/rally-discordbot-dashboard">Ju99ernaut/rally-discordbot-dashboard</a> |
 
 </details>
 
@@ -756,8 +757,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 11 stars; 150 attributed candidates are tracked.
-- 132 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 12 stars; 150 attributed candidates are tracked.
+- 129 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

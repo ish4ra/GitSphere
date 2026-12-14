@@ -467,15 +467,6 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/SychO9"><img src="https://avatars.githubusercontent.com/u/20267363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SychO9"><b>Sami Mazouz</b></a><br><sub>&#64;SychO9 · 113 followers</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">104</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/mohamed00736"><img src="https://avatars.githubusercontent.com/u/26388125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamed00736"><b>Mohamed Abdelhakim Hacine</b></a><br><sub>&#64;mohamed00736 · 129 followers</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">98</td>
@@ -484,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/djeddiouael"><img src="https://avatars.githubusercontent.com/u/200479919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djeddiouael"><b>Ouael DJEDDI</b></a><br><sub>&#64;djeddiouael · 531 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">82</td>
@@ -493,10 +484,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/rafa-houssam"><img src="https://avatars.githubusercontent.com/u/157894588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafa-houssam"><b>Rafa Houssam</b></a><br><sub>&#64;rafa-houssam · 138 followers</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">91</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/SychO9"><img src="https://avatars.githubusercontent.com/u/20267363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SychO9"><b>Sami Mazouz</b></a><br><sub>&#64;SychO9 · 113 followers</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">92</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/WalaEddine01"><img src="https://avatars.githubusercontent.com/u/135642375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WalaEddine01"><b>Wala Eddine</b></a><br><sub>&#64;WalaEddine01 · 228 followers</sub></td>
+<td><a href="https://github.com/WalaEddine01"><img src="https://avatars.githubusercontent.com/u/135642375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WalaEddine01"><b>Wala Eddine</b></a><br><sub>&#64;WalaEddine01 · 227 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">44</td>
 <td align="right">14</td>
@@ -863,18 +863,18 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/Ayoubbenderdouch"><img src="https://avatars.githubusercontent.com/u/152822152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoubbenderdouch"><b>Ayoub Benderdouch</b></a><br><sub>&#64;Ayoubbenderdouch · 110 followers</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">9</td>
+<td><a href="https://github.com/itshamzabendelladj"><img src="https://avatars.githubusercontent.com/u/208038094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itshamzabendelladj"><b>Hamza BENDELLADJ &#124; حمزة بن دلاج</b></a><br><sub>&#64;itshamzabendelladj · 373 followers</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/itshamzabendelladj"><img src="https://avatars.githubusercontent.com/u/208038094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itshamzabendelladj"><b>Hamza BENDELLADJ &#124; حمزة بن دلاج</b></a><br><sub>&#64;itshamzabendelladj · 373 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">5</td>
+<td><a href="https://github.com/Ayoubbenderdouch"><img src="https://avatars.githubusercontent.com/u/152822152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoubbenderdouch"><b>Ayoub Benderdouch</b></a><br><sub>&#64;Ayoubbenderdouch · 110 followers</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1047,7 +1047,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 189 of 1,269 discovered developers (1,080 awaiting measurement).
+- **Measured:** 189 of 1,271 discovered developers (1,082 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

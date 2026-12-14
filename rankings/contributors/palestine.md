@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PS.json">JSON</a>
 
 </div>
 
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/hayasam"><img src="https://avatars.githubusercontent.com/u/7658783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hayasam"><b>Haya Samaana</b></a><br><sub>&#64;hayasam · 225 followers</sub></td>
+<td><a href="https://github.com/hayasam"><img src="https://avatars.githubusercontent.com/u/7658783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hayasam"><b>Haya Samaana</b></a><br><sub>&#64;hayasam · 224 followers</sub></td>
 <td align="right"><b>667</b></td>
 <td align="right">46</td>
 <td align="right">592</td>

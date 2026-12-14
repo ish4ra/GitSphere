@@ -374,30 +374,30 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/danielcdz"><img src="https://avatars.githubusercontent.com/u/66186331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielcdz"><b>Daniel C</b></a><br><sub>&#64;danielcdz</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">68</td>
+<td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/Thatyana1997"><img src="https://avatars.githubusercontent.com/u/33838366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thatyana1997"><b>Karla Brenes</b></a><br><sub>&#64;Thatyana1997</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">19</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/itsmichaeldiego"><img src="https://avatars.githubusercontent.com/u/6419886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsmichaeldiego"><b>Michael D</b></a><br><sub>&#64;itsmichaeldiego</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">4</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/AndrewJey"><img src="https://avatars.githubusercontent.com/u/8399156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewJey"><b>Andrés Joseph Jiménez Leandro</b></a><br><sub>&#64;AndrewJey</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">84</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/danielcdz"><img src="https://avatars.githubusercontent.com/u/66186331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielcdz"><b>Daniel C</b></a><br><sub>&#64;danielcdz</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">68</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>

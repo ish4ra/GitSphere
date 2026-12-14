@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone · 11,902 followers</sub></td>
+<td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone · 11,906 followers</sub></td>
 <td align="right"><b>14,200</b></td>
 <td align="right">11,106</td>
 <td align="right">279</td>
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,174 followers</sub></td>
+<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,175 followers</sub></td>
 <td align="right"><b>7,264</b></td>
 <td align="right">5,462</td>
 <td align="right">1,301</td>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/YukariChiba"><img src="https://avatars.githubusercontent.com/u/12855915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YukariChiba"><b>Yukari Chiba</b></a><br><sub>&#64;YukariChiba · 344 followers</sub></td>
+<td><a href="https://github.com/YukariChiba"><img src="https://avatars.githubusercontent.com/u/12855915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YukariChiba"><b>Yukari Chiba</b></a><br><sub>&#64;YukariChiba · 343 followers</sub></td>
 <td align="right"><b>2,150</b></td>
 <td align="right">1,401</td>
 <td align="right">603</td>
@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/fatelei"><img src="https://avatars.githubusercontent.com/u/961094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatelei"><b>wangxiaolei</b></a><br><sub>&#64;fatelei · 220 followers</sub></td>
+<td><a href="https://github.com/fatelei"><img src="https://avatars.githubusercontent.com/u/961094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatelei"><b>wangxiaolei</b></a><br><sub>&#64;fatelei · 221 followers</sub></td>
 <td align="right"><b>2,000</b></td>
 <td align="right">663</td>
 <td align="right">561</td>
@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/luhuadong"><img src="https://avatars.githubusercontent.com/u/13601124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luhuadong"><b>阿基米东</b></a><br><sub>&#64;luhuadong · 223 followers</sub></td>
+<td><a href="https://github.com/luhuadong"><img src="https://avatars.githubusercontent.com/u/13601124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luhuadong"><b>阿基米东</b></a><br><sub>&#64;luhuadong · 222 followers</sub></td>
 <td align="right"><b>991</b></td>
 <td align="right">967</td>
 <td align="right">3</td>
@@ -683,7 +683,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/i5ting"><img src="https://avatars.githubusercontent.com/u/3118295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i5ting"><b>狼叔</b></a><br><sub>&#64;i5ting · 9,206 followers</sub></td>
+<td><a href="https://github.com/i5ting"><img src="https://avatars.githubusercontent.com/u/3118295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i5ting"><b>狼叔</b></a><br><sub>&#64;i5ting · 9,205 followers</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">145</td>
 <td align="right">0</td>
@@ -720,7 +720,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/royalwang"><img src="https://avatars.githubusercontent.com/u/1106638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/royalwang"><b>Hao.Dongfang</b></a><br><sub>&#64;royalwang · 115 followers</sub></td>
-<td align="right"><b>113</b></td>
+<td align="right"><b>114</b></td>
 <td align="right">66</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -899,7 +899,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/edwinyzh"><img src="https://avatars.githubusercontent.com/u/541197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwinyzh"><b>Edwin Yip</b></a><br><sub>&#64;edwinyzh · 220 followers</sub></td>
+<td><a href="https://github.com/edwinyzh"><img src="https://avatars.githubusercontent.com/u/541197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwinyzh"><b>Edwin Yip</b></a><br><sub>&#64;edwinyzh · 217 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -942,7 +942,7 @@
 | 106 | [HackerVirus](https://github.com/wanglong) <sub>&#64;wanglong</sub> | **59** | 3 | 0 | 0 | 0 |
 | 107 | [obaby](https://github.com/obaby) <sub>&#64;obaby</sub> | **58** | 49 | 0 | 0 | 0 |
 | 108 | [kimmking](https://github.com/kimmking) <sub>&#64;kimmking</sub> | **54** | 22 | 1 | 4 | 0 |
-| 109 | [hcxiong](https://github.com/hcxiong) <sub>&#64;hcxiong</sub> | **51** | 51 | 0 | 0 | 0 |
+| 109 | [hcxiong](https://github.com/hcxiong) <sub>&#64;hcxiong</sub> | **50** | 50 | 0 | 0 | 0 |
 | 110 | [小坏猪猪](https://github.com/jbiaojerry) <sub>&#64;jbiaojerry</sub> | **49** | 47 | 0 | 0 | 0 |
 | 111 | [U3DC](https://github.com/U3DC) <sub>&#64;U3DC</sub> | **47** | 0 | 0 | 0 | 0 |
 | 112 | [sunguangdong](https://github.com/SunGuangdong) <sub>&#64;SunGuangdong</sub> | **46** | 0 | 0 | 0 | 0 |

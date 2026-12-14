@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/panchenko-maxim"><img src="https://avatars.githubusercontent.com/u/60844142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/panchenko-maxim"><b>Max Pnch</b></a><br><sub>&#64;panchenko-maxim</sub></td>
-<td align="right"><b>150</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">30</td>
 <td><sub>North Korea</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/advanced-rising"><img src="https://avatars.githubusercontent.com/u/34502254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/advanced-rising"><b>risingcore</b></a><br><sub>&#64;advanced-rising</sub></td>
-<td align="right"><b>56</b></td>
+<td align="right"><b>55</b></td>
 <td align="right">30</td>
 <td><sub>Democratic People&#39;s Republic of Korea</sub></td>
 </tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 55</sub> | <a href="./developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 216</sub></a> | <a href="./contributors/timor-leste.md">🔥<br><sub>Contributors</sub><br><sub>🟡 65</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 56</sub> | <a href="./developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 216</sub></a> | <a href="./contributors/timor-leste.md">🔥<br><sub>Contributors</sub><br><sub>🟡 65</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>55</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;315 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>56</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;315 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TL.json">JSON</a>
 
 </div>
 
@@ -332,76 +332,83 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/Myportofoliolucaslopes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Myportofoliolucaslopes/Myportofoliolucaslopes.github.io"><b>Myportofoliolucaslopes/Myportofoliolucaslopes.github.io</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/NickyNoodlePaws.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NickyNoodlePaws/egret-core"><b>NickyNoodlePaws/egret-core</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/kebab-stop"><b>Noro18/kebab-stop</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/Kotlin-coroutine-counter"><b>Noro18/Kotlin-coroutine-counter</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/learn-cameraX-android"><b>Noro18/learn-cameraX-android</b></a><br><sub>Learning camera module to implement on my android app</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/StudIA"><b>Noro18/StudIA</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/Tracko"><b>Noro18/Tracko</b></a><br><sub>A github Streak Style Habit Tracking app</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/nuno-magno17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuno-magno17/dosenkesehatanmasyarakat"><b>nuno-magno17/dosenkesehatanmasyarakat</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Samthreemakerek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samthreemakerek/Gunter"><b>Samthreemakerek/Gunter</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/thomasloy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomasloy/fortran"><b>thomasloy/fortran</b></a><br><sub>450 Assigment 1 in Fortran</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/valetgkl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valetgkl/CodeIgniter"><b>valetgkl/CodeIgniter</b></a><br><sub>Learn CodeIgniter</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/XICANO88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XICANO88/XICANO88"><b>XICANO88/XICANO88</b></a><br><sub>MY GITHUB PROFILE</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -421,7 +428,7 @@
 | Python | 13 | █████▌ | 16 | #4 <a href="https://github.com/Noro18/neuro-traffic-v2">Noro18/neuro-traffic-v2</a> |
 | Kotlin | 6 | ██▌ | 10 | #3 <a href="https://github.com/Noro18/CakeOrder">Noro18/CakeOrder</a> |
 | CSS | 5 | ██▏ | 93 | #2 <a href="https://github.com/Noro18/linux-ricing-dotfiles">Noro18/linux-ricing-dotfiles</a> |
-| HTML | 4 | █▋ | 3 | #13 <a href="https://github.com/Celio-err/Team-Project-SJD">Celio-err/Team-Project-SJD</a> |
+| HTML | 5 | ██▏ | 3 | #13 <a href="https://github.com/Celio-err/Team-Project-SJD">Celio-err/Team-Project-SJD</a> |
 | Jupyter Notebook | 3 | █▎ | 5 | #9 <a href="https://github.com/Noro18/AI-and-ML-learn">Noro18/AI-and-ML-learn</a> |
 | JavaScript | 3 | █▎ | 3 | #11 <a href="https://github.com/Noro18/Library-Django">Noro18/Library-Django</a> |
 | Shell | 1 | ▍ | 1 | #15 <a href="https://github.com/Noro18/aur-atomic-check">Noro18/aur-atomic-check</a> |
@@ -434,9 +441,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 55 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 56 attributed candidates are tracked.
 - 111 multi-repository owners are queued for expansion.
-- **Location discovery:** term 25 of 49 in round 1.
+- **Location discovery:** term 28 of 49 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

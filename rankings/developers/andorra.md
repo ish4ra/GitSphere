@@ -465,72 +465,72 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/dj-navarro"><img src="https://avatars.githubusercontent.com/u/56789665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dj-navarro"><b>Kalh</b></a><br><sub>&#64;dj-navarro</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">9</td>
-<td><sub>Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/mcarmenmg"><img src="https://avatars.githubusercontent.com/u/82008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcarmenmg"><b>Maria Del Carmen Martín Gómez</b></a><br><sub>&#64;mcarmenmg</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/ericfly02"><img src="https://avatars.githubusercontent.com/u/20001491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericfly02"><b>Eric Gonzalez Duro</b></a><br><sub>&#64;ericfly02</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">31</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/seniorihor"><img src="https://avatars.githubusercontent.com/u/836117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seniorihor"><b>Ihor Breza</b></a><br><sub>&#64;seniorihor</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">21</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/francrodriguez"><img src="https://avatars.githubusercontent.com/u/2232647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francrodriguez"><b>Franc Rodriguez</b></a><br><sub>&#64;francrodriguez</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">15</td>
 <td><sub>Andorra la Vella, Andorra, Europe</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/joanbono-bf"><img src="https://avatars.githubusercontent.com/u/61155548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joanbono-bf"><b>Joan Bono</b></a><br><sub>&#64;joanbono-bf</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/xdaniortega"><img src="https://avatars.githubusercontent.com/u/48654090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xdaniortega"><b>BlockByVlog</b></a><br><sub>&#64;xdaniortega</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">47</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/trebormc"><img src="https://avatars.githubusercontent.com/u/3789323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trebormc"><b>Robert Menetray</b></a><br><sub>&#64;trebormc</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">20</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/cmarfil"><img src="https://avatars.githubusercontent.com/u/798849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmarfil"><b>Cristian Marfil</b></a><br><sub>&#64;cmarfil</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">16</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/IvanBisultanov"><img src="https://avatars.githubusercontent.com/u/11385603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IvanBisultanov"><b>IvanBisultanov</b></a><br><sub>&#64;IvanBisultanov</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">12</td>
+<td><sub>Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/dj-navarro"><img src="https://avatars.githubusercontent.com/u/56789665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dj-navarro"><b>Kalh</b></a><br><sub>&#64;dj-navarro</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">9</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

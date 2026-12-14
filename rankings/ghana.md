@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 554</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 555</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;14k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;14k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GH.json">JSON</a>
 
 </div>
 
@@ -528,199 +528,199 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/gidkom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gidkom/php-openfire-restapi"><b>gidkom/php-openfire-restapi</b></a><br><sub>Remotely manage the Openfire server using Rest Api</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">38</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/AndyOsei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndyOsei/react-native-meetio"><b>AndyOsei/react-native-meetio</b></a><br><sub>A free UI Kit built-in react-native to speed up your workflow and get your app ready for market in no time...</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/overlapping_panels"><b>blackmann/overlapping&#95;panels</b></a><br><sub>Discord inspired navigation for Flutter apps</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
+<td><img src="https://github.com/devcongress.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devcongress/made-in-ghana"><b>devcongress/made-in-ghana</b></a><br><sub>Open-source projects from Ghana.</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">41</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/lesliearkorful.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lesliearkorful/clubhouse-concept"><b>lesliearkorful/clubhouse-concept</b></a><br><sub>A UI clone of a Clubhouse design concept by &#64;ZeezCrypto on Twitter</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">11</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/laudarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laudarch/Shellsploit"><b>laudarch/Shellsploit</b></a><br><sub>Mutation Of Vıruses</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">166</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/iamEtornam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamEtornam/InventoryDesktopFlutterApp"><b>iamEtornam/InventoryDesktopFlutterApp</b></a><br><sub>Implementation of Flutter Desktop Application</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">10</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/mclintprojects.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mclintprojects/ideabag2"><b>mclintprojects/ideabag2</b></a><br><sub>Idea Bag 2 provides programmers of all proficiency levels ideas for pet projects to work on when they are looking to in…</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">6</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/elidotco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elidotco/CONTENT"><b>elidotco/CONTENT</b></a></td>
 <td align="right"><b>46</b></td>
 <td align="right">13</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/codeoverdoze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeoverdoze/cs-web-tech-legon"><b>codeoverdoze/cs-web-tech-legon</b></a><br><sub>This repo contains the teaching and study material for the CSCD311 (Web Design and Development) course at the Universit…</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
+<td><img src="https://github.com/kangah-codes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kangah-codes/bolt-react-native"><b>kangah-codes/bolt-react-native</b></a></td>
+<td align="right"><b>41</b></td>
+<td align="right">21</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/Clifftech123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clifftech123/CliffTechYouTube"><b>Clifftech123/CliffTechYouTube</b></a><br><sub>CliffTech YouTube code repository! This is the one-stop destination for all the code snippets, projects, and tutorials…</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">16</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/iamEtornam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamEtornam/ProjectMgtTool_Flutter_Desktop"><b>iamEtornam/ProjectMgtTool&#95;Flutter&#95;Desktop</b></a></td>
 <td align="right"><b>39</b></td>
 <td align="right">8</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/stylebender"><b>blackmann/stylebender</b></a><br><sub>No code style generator for fast moving indie web developers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/qbentil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qbentil/genuis-weather-app"><b>qbentil/genuis-weather-app</b></a></td>
 <td align="right"><b>38</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/thedumbtechguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedumbtechguy/Folio"><b>thedumbtechguy/Folio</b></a><br><sub>A Page based navigation framework for Android with a simplified lifecycle and easy transition animations.</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">5</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Netcode-Hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Netcode-Hub/DemoMauiHybridJWTAuthenticationAndAuthorization"><b>Netcode-Hub/DemoMauiHybridJWTAuthenticationAndAuthorization</b></a><br><sub>.Net Maui Blazor Hybrid &#124; Role-Based JWT Authentication and Authorization using Web API with SQLite Database</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">9</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
+<td><img src="https://github.com/iykex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iykex/android_system_extraction_and_repack_tool"><b>iykex/android&#95;system&#95;extraction&#95;and&#95;repack&#95;tool</b></a><br><sub>For the Unpack &amp; Repack of system.new.dat of android(5.0/5.1 - 7.0/7.1); with file&#95;context.bin conversion.</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">16</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/WhatsApp-Clone-With-Flet"><b>1mrnewton/WhatsApp-Clone-With-Flet</b></a></td>
 <td align="right"><b>35</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
+<td><img src="https://github.com/Netcode-Hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Netcode-Hub/DemoConnectMauiAppToDotNet8DefaultAuthAPIEnpointSolution"><b>Netcode-Hub/DemoConnectMauiAppToDotNet8DefaultAuthAPIEnpointSolution</b></a><br><sub>.NET 8 Core Web API Authentication in Maui App: Effortless User Login &amp; Registration with Tokens! 🚀</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">11</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/qbentil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qbentil/chatbox"><b>qbentil/chatbox</b></a><br><sub>ChatBox is a WhatsApp Bussiness Clone that built with React Native &amp; Expo</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">5</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/RedHatPentester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedHatPentester/Web-Pentest-Labs"><b>RedHatPentester/Web-Pentest-Labs</b></a><br><sub>Custom Built Vulnerable Labs</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">5</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">95</td>
+<td><img src="https://github.com/Sonnysam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sonnysam/starter-template-expo"><b>Sonnysam/starter-template-expo</b></a><br><sub>A comprehensive React Native starter template built with Expo. It includes reusable UI components, Poppins font setup,…</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/Williano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Williano/Landing-Page"><b>Williano/Landing-Page</b></a><br><sub>A simple Django Landing Page for organizations.</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">97</td>
 <td><img src="https://github.com/KwabenBerko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KwabenBerko/News-API-Java"><b>KwabenBerko/News-API-Java</b></a><br><sub>An wrapper for newsapi.org</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">15</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Williano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Williano/Invoice-Management-System"><b>Williano/Invoice-Management-System</b></a><br><sub>An invoice management system built with Django</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Mmabiaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mmabiaa/Cpp-Beginner-Projects"><b>Mmabiaa/Cpp-Beginner-Projects</b></a><br><sub>Simple and beginner friendly C++ projects you can clone</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">11</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/fonted"><b>blackmann/fonted</b></a><br><sub>Change workspace font for vscode</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">4</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/KenBroTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KenBroTech/Bootstrap-Dashboard-Interface-Design"><b>KenBroTech/Bootstrap-Dashboard-Interface-Design</b></a><br><sub>This is a Dashboard Interface built using mainly HTML and a little bit of CSS. The interface is built with Bootstrap 4.…</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">23</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/3e"><b>blackmann/3e</b></a><br><sub>Next level 3d workflow inside VSCode.</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">3</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Bendomey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bendomey/project-mfoni"><b>Bendomey/project-mfoni</b></a><br><sub>Experiment for Mfoni app</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/MusheAbdulHakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MusheAbdulHakim/TailorShop-Management-System"><b>MusheAbdulHakim/TailorShop-Management-System</b></a><br><sub>A tailor shop management system with php and mysql</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">17</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/iamEtornam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamEtornam/InfinityPodcastFlutterDesktop"><b>iamEtornam/InfinityPodcastFlutterDesktop</b></a></td>
-<td align="right"><b>29</b></td>
-<td align="right">2</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/tothepointcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tothepointcode/flower-crib"><b>tothepointcode/flower-crib</b></a><br><sub>An expo react native login system application for my YouTube video. Check README for more info.</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">32</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Tech-Watt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tech-Watt/Fall-Detection"><b>Tech-Watt/Fall-Detection</b></a><br><sub>This repo contains code for the fall detection youtube tutorial</sub></td>
-<td align="right"><b>26</b></td>
+<td><img src="https://github.com/ksowah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ksowah/TESLA-CLONE"><b>ksowah/TESLA-CLONE</b></a><br><sub>This is a cloned website of the official tesla page built with react js</sub></td>
+<td align="right"><b>33</b></td>
 <td align="right">9</td>
-<td>Python</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,26 +728,26 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by Dart (16 repositories)</summary>
+<summary><b>17 languages</b> — led by JavaScript (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Dart | 16 | ████████ | 2.2k | #4 <a href="https://github.com/blackmann/story_view">blackmann/story&#95;view</a> |
-| TypeScript | 15 | ███████▌ | 2.6k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
-| JavaScript | 15 | ███████▌ | 1.6k | #16 <a href="https://github.com/urdadx/librelinks">urdadx/librelinks</a> |
-| Python | 10 | █████ | 2.3k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
-| PHP | 9 | ████▌ | 1.3k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
-| Java | 8 | ████ | 853 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
-| No language detected | 6 | ███ | 786 | #13 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
-| C# | 4 | ██ | 256 | #31 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
-| HTML | 4 | ██ | 243 | #35 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
-| C++ | 3 | █▌ | 384 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
-| Go | 3 | █▌ | 317 | #28 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
+| JavaScript | 17 | ████████ | 1.7k | #16 <a href="https://github.com/urdadx/librelinks">urdadx/librelinks</a> |
+| Dart | 15 | ███████ | 2.2k | #4 <a href="https://github.com/blackmann/story_view">blackmann/story&#95;view</a> |
+| TypeScript | 13 | ██████▏ | 2.5k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
+| Python | 9 | ████▎ | 2.3k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
+| PHP | 9 | ████▎ | 1.4k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
+| Java | 8 | ███▊ | 853 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
+| No language detected | 7 | ███▎ | 841 | #13 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
+| C# | 5 | ██▍ | 291 | #31 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
+| C++ | 3 | █▍ | 384 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
+| Go | 3 | █▍ | 317 | #28 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
+| HTML | 3 | █▍ | 213 | #35 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
 | CSS | 2 | █ | 144 | #43 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
+| Shell | 2 | █ | 125 | #50 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
 | Lua | 1 | ▌ | 248 | #12 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
 | Jupyter Notebook | 1 | ▌ | 106 | #38 <a href="https://github.com/bamtak/machine-learning-implemetation-python">bamtak/machine-learning-implemetation-p…</a> |
 | Rust | 1 | ▌ | 99 | #42 <a href="https://github.com/1mrnewton/cutlass">1mrnewton/cutlass</a> |
-| Shell | 1 | ▌ | 90 | #50 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
 | Crystal | 1 | ▌ | 57 | #72 <a href="https://github.com/GrottoPress/shield">GrottoPress/shield</a> |
 
 </details>
@@ -757,8 +757,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 26 stars; 150 attributed candidates are tracked.
-- 132 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 33 stars; 150 attributed candidates are tracked.
+- 119 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

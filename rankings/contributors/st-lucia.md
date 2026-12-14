@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-lucia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 54</sub></a> | <a href="../developers/st-lucia.md">👥<br><sub>Developers</sub><br><sub>🟡 206</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 66</sub> |
+| <a href="../st-lucia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 86</sub></a> | <a href="../developers/st-lucia.md">👥<br><sub>Developers</sub><br><sub>🟡 206</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 66</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -153,7 +153,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Paganets"><img src="https://avatars.githubusercontent.com/u/26026486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paganets"><b>Alex</b></a><br><sub>&#64;Paganets · 0 followers</sub></td>
-<td align="right"><b>55</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">42</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -368,15 +368,6 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/YapengLang"><img src="https://avatars.githubusercontent.com/u/88304818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YapengLang"><b>Yapeng Lang</b></a><br><sub>&#64;YapengLang · 19 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">7</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/xavier-1-tech"><img src="https://avatars.githubusercontent.com/u/53019832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xavier-1-tech"><b>Xavier Henry</b></a><br><sub>&#64;xavier-1-tech · 1 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">8</td>
@@ -385,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/iamJesusHusbands"><img src="https://avatars.githubusercontent.com/u/18147254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamJesusHusbands"><b>Jésus Husbands</b></a><br><sub>&#64;iamJesusHusbands · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
@@ -394,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/LDECODES"><img src="https://avatars.githubusercontent.com/u/94532389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LDECODES"><b>Leon Evans</b></a><br><sub>&#64;LDECODES · 5 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -403,11 +394,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/zynexbroker"><img src="https://avatars.githubusercontent.com/u/322737707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zynexbroker"><b>ZYNEX BROKER</b></a><br><sub>&#64;zynexbroker · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/YapengLang"><img src="https://avatars.githubusercontent.com/u/88304818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YapengLang"><b>Yapeng Lang</b></a><br><sub>&#64;YapengLang · 19 followers</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">4</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -637,7 +637,7 @@
 | 7 | [wilsonwolf](https://github.com/wilsonwolf) <sub>&#64;wilsonwolf</sub> | **5** | #6 |
 | 8 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **4** | #16 |
 | 9 | [Lidia St](https://github.com/granges0storage) <sub>&#64;granges0storage</sub> | **2** | #35 |
-| 10 | [Yapeng Lang](https://github.com/YapengLang) <sub>&#64;YapengLang</sub> | **2** | #39 |
+| 10 | [H](https://github.com/n0dal) <sub>&#64;n0dal</sub> | **1** | #8 |
 
 </details>
 

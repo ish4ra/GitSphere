@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><img src="https://github.com/johnste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnste/finicky"><b>johnste/finicky</b></a><br><sub>A macOS app for customizing which browser to start</sub></td>
 <td align="right"><b>5,360</b></td>
-<td align="right">234</td>
+<td align="right">233</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -585,8 +585,8 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/SteveLTN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SteveLTN/https-portal"><b>SteveLTN/https-portal</b></a><br><sub>A fully automated HTTPS server powered by Nginx, Let&#39;s Encrypt and Docker.</sub></td>
-<td align="right"><b>4,682</b></td>
-<td align="right">299</td>
+<td align="right"><b>4,683</b></td>
+<td align="right">300</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,997 stars; 150 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

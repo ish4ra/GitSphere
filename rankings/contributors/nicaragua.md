@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>128</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;27k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>128</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;27k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NI.json">JSON</a>
 
 </div>
 
@@ -225,9 +225,9 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/castellano17"><img src="https://avatars.githubusercontent.com/u/74161172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/castellano17"><b>Esmir Roque Castellano</b></a><br><sub>&#64;castellano17 · 0 followers</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">200</td>
-<td align="right">13</td>
+<td align="right"><b>250</b></td>
+<td align="right">214</td>
+<td align="right">27</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -485,7 +485,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/reymundotenorio"><img src="https://avatars.githubusercontent.com/u/14797730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reymundotenorio"><b>Reymundo Tenorio</b></a><br><sub>&#64;reymundotenorio · 42 followers</sub></td>
+<td><a href="https://github.com/reymundotenorio"><img src="https://avatars.githubusercontent.com/u/14797730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reymundotenorio"><b>Reymundo Tenorio</b></a><br><sub>&#64;reymundotenorio · 41 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">78</td>
 <td align="right">0</td>
@@ -917,10 +917,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/soymegh"><img src="https://avatars.githubusercontent.com/u/65799738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soymegh"><b>Marvin Ezequiel Gonzáles Hernández</b></a><br><sub>&#64;soymegh · 40 followers</sub></td>
+<td><a href="https://github.com/AndrewAlizaga"><img src="https://avatars.githubusercontent.com/u/42665392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewAlizaga"><b>Andrew Alizaga</b></a><br><sub>&#64;AndrewAlizaga · 4 followers</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">6</td>
-<td align="right">0</td>
+<td align="right">4</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -934,7 +934,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Andrew Alizaga](https://github.com/AndrewAlizaga) <sub>&#64;AndrewAlizaga</sub> | **8** | 4 | 1 | 0 | 0 |
+| 101 | [Marvin Ezequiel Gonzáles Hernández](https://github.com/soymegh) <sub>&#64;soymegh</sub> | **7** | 6 | 0 | 0 | 0 |
 | 102 | [Adilia Moreno](https://github.com/QuesilloLover) <sub>&#64;QuesilloLover</sub> | **7** | 5 | 0 | 0 | 0 |
 | 103 | [José Gabriel Griffin Silva](https://github.com/gabriel14silva) <sub>&#64;gabriel14silva</sub> | **7** | 5 | 0 | 0 | 0 |
 | 104 | [Jader Obando](https://github.com/JaderObando22) <sub>&#64;JaderObando22</sub> | **7** | 5 | 0 | 0 | 0 |

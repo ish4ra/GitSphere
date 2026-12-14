@@ -98,21 +98,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/pierredup"><img src="https://avatars.githubusercontent.com/u/144858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pierredup"><b>Pierre du Plessis</b></a><br><sub>&#64;pierredup · 110 followers</sub></td>
+<td align="right"><b>3,111</b></td>
+<td align="right">2,446</td>
+<td align="right">502</td>
+<td align="right">21</td>
+<td align="right">118</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/NickiMash17"><img src="https://avatars.githubusercontent.com/u/190922533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickiMash17"><b>Nicolette Mashaba</b></a><br><sub>&#64;NickiMash17 · 404 followers</sub></td>
 <td align="right"><b>2,916</b></td>
 <td align="right">2,788</td>
 <td align="right">47</td>
 <td align="right">0</td>
 <td align="right">53</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/pierredup"><img src="https://avatars.githubusercontent.com/u/144858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pierredup"><b>Pierre du Plessis</b></a><br><sub>&#64;pierredup · 110 followers</sub></td>
-<td align="right"><b>2,844</b></td>
-<td align="right">2,208</td>
-<td align="right">475</td>
-<td align="right">20</td>
-<td align="right">118</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/BioGeek"><img src="https://avatars.githubusercontent.com/u/59344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BioGeek"><b>Jeroen Van Goey</b></a><br><sub>&#64;BioGeek · 216 followers</sub></td>
+<td><a href="https://github.com/BioGeek"><img src="https://avatars.githubusercontent.com/u/59344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BioGeek"><b>Jeroen Van Goey</b></a><br><sub>&#64;BioGeek · 215 followers</sub></td>
 <td align="right"><b>2,094</b></td>
 <td align="right">1,554</td>
 <td align="right">255</td>
@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/TRex22"><img src="https://avatars.githubusercontent.com/u/2313094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TRex22"><b>Jason Chalom</b></a><br><sub>&#64;TRex22 · 120 followers</sub></td>
+<td><a href="https://github.com/TRex22"><img src="https://avatars.githubusercontent.com/u/2313094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TRex22"><b>Jason Chalom</b></a><br><sub>&#64;TRex22 · 119 followers</sub></td>
 <td align="right"><b>689</b></td>
 <td align="right">667</td>
 <td align="right">17</td>
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/siyabuilds"><img src="https://avatars.githubusercontent.com/u/110550090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siyabuilds"><b>Siyabonga Samson Lukhele</b></a><br><sub>&#64;siyabuilds · 230 followers</sub></td>
+<td><a href="https://github.com/siyabuilds"><img src="https://avatars.githubusercontent.com/u/110550090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siyabuilds"><b>Siyabonga Samson Lukhele</b></a><br><sub>&#64;siyabuilds · 232 followers</sub></td>
 <td align="right"><b>471</b></td>
 <td align="right">435</td>
 <td align="right">6</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/Rethabile2004"><img src="https://avatars.githubusercontent.com/u/177023752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rethabile2004"><b>Rethabile Eric Siase</b></a><br><sub>&#64;Rethabile2004 · 207 followers</sub></td>
+<td><a href="https://github.com/Rethabile2004"><img src="https://avatars.githubusercontent.com/u/177023752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rethabile2004"><b>Rethabile Eric Siase</b></a><br><sub>&#64;Rethabile2004 · 214 followers</sub></td>
 <td align="right"><b>277</b></td>
 <td align="right">251</td>
 <td align="right">1</td>
@@ -987,8 +987,8 @@
 | 5 | [Chris Bongers](https://github.com/rebelchris) <sub>&#64;rebelchris</sub> | **736** | #18 |
 | 6 | [Anton Vinogradov](https://github.com/awinogradov) <sub>&#64;awinogradov</sub> | **578** | #19 |
 | 7 | [Leon van Zyl](https://github.com/leonvanzyl) <sub>&#64;leonvanzyl</sub> | **512** | #12 |
-| 8 | [Alex Hall](https://github.com/alexmojaki) <sub>&#64;alexmojaki</sub> | **489** | #27 |
-| 9 | [Pierre du Plessis](https://github.com/pierredup) <sub>&#64;pierredup</sub> | **475** | #10 |
+| 8 | [Pierre du Plessis](https://github.com/pierredup) <sub>&#64;pierredup</sub> | **502** | #9 |
+| 9 | [Alex Hall](https://github.com/alexmojaki) <sub>&#64;alexmojaki</sub> | **489** | #27 |
 | 10 | [Rouan van der Ende](https://github.com/rvdende) <sub>&#64;rvdende</sub> | **412** | #8 |
 
 </details>
@@ -1024,7 +1024,7 @@
 | 6 | [Jonathan Bossenger](https://github.com/jonathanbossenger) <sub>&#64;jonathanbossenger</sub> | **212** | #28 |
 | 7 | [Jeroen Van Goey](https://github.com/BioGeek) <sub>&#64;BioGeek</sub> | **185** | #15 |
 | 8 | [akserg](https://github.com/akserg) <sub>&#64;akserg</sub> | **121** | #62 |
-| 9 | [Pierre du Plessis](https://github.com/pierredup) <sub>&#64;pierredup</sub> | **118** | #10 |
+| 9 | [Pierre du Plessis](https://github.com/pierredup) <sub>&#64;pierredup</sub> | **118** | #9 |
 | 10 | [Rory Preddy](https://github.com/roryp) <sub>&#64;roryp</sub> | **118** | #13 |
 
 </details>
@@ -1033,7 +1033,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 1,243 discovered developers (1,088 awaiting measurement).
+- **Measured:** 155 of 1,251 discovered developers (1,096 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

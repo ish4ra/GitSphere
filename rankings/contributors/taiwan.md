@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/philipz"><img src="https://avatars.githubusercontent.com/u/664465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philipz"><b>philipz</b></a><br><sub>&#64;philipz · 221 followers</sub></td>
+<td><a href="https://github.com/philipz"><img src="https://avatars.githubusercontent.com/u/664465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philipz"><b>philipz</b></a><br><sub>&#64;philipz · 222 followers</sub></td>
 <td align="right"><b>1,600</b></td>
 <td align="right">1,116</td>
 <td align="right">297</td>
@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/louis70109"><img src="https://avatars.githubusercontent.com/u/6940010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louis70109"><b>NiJia Lin</b></a><br><sub>&#64;louis70109 · 216 followers</sub></td>
+<td><a href="https://github.com/louis70109"><img src="https://avatars.githubusercontent.com/u/6940010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louis70109"><b>NiJia Lin</b></a><br><sub>&#64;louis70109 · 215 followers</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">290</td>
 <td align="right">68</td>
@@ -1041,7 +1041,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 1,322 discovered developers (1,169 awaiting measurement).
+- **Measured:** 153 of 1,356 discovered developers (1,203 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 57 in round 1.

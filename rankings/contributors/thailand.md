@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/tumf"><img src="https://avatars.githubusercontent.com/u/69994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tumf"><b>tumf</b></a><br><sub>&#64;tumf · 110 followers</sub></td>
+<td><a href="https://github.com/tumf"><img src="https://avatars.githubusercontent.com/u/69994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tumf"><b>tumf</b></a><br><sub>&#64;tumf · 109 followers</sub></td>
 <td align="right"><b>9,911</b></td>
 <td align="right">9,775</td>
 <td align="right">53</td>
@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/chanwit"><img src="https://avatars.githubusercontent.com/u/10666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chanwit"><b>Chanwit Kaewkasi</b></a><br><sub>&#64;chanwit · 490 followers</sub></td>
-<td align="right"><b>2,698</b></td>
-<td align="right">2,642</td>
+<td align="right"><b>2,719</b></td>
+<td align="right">2,664</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">30</td>
@@ -386,12 +386,12 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/SaltyAom"><img src="https://avatars.githubusercontent.com/u/35027979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaltyAom"><b>SaltyAom</b></a><br><sub>&#64;SaltyAom · 4,193 followers</sub></td>
-<td align="right"><b>856</b></td>
-<td align="right">811</td>
-<td align="right">17</td>
+<td><a href="https://github.com/SaltyAom"><img src="https://avatars.githubusercontent.com/u/35027979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaltyAom"><b>SaltyAom</b></a><br><sub>&#64;SaltyAom · 4,194 followers</sub></td>
+<td align="right"><b>799</b></td>
+<td align="right">757</td>
+<td align="right">15</td>
 <td align="right">7</td>
-<td align="right">8</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -593,7 +593,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/waf"><img src="https://avatars.githubusercontent.com/u/97195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waf"><b>Will Fuqua</b></a><br><sub>&#64;waf · 228 followers</sub></td>
+<td><a href="https://github.com/waf"><img src="https://avatars.githubusercontent.com/u/97195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waf"><b>Will Fuqua</b></a><br><sub>&#64;waf · 229 followers</sub></td>
 <td align="right"><b>486</b></td>
 <td align="right">380</td>
 <td align="right">91</td>
@@ -683,7 +683,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/SiwakornPhimpanit"><img src="https://avatars.githubusercontent.com/u/211640734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiwakornPhimpanit"><b>Siwakorn Phimpanit</b></a><br><sub>&#64;SiwakornPhimpanit · 232 followers</sub></td>
+<td><a href="https://github.com/SiwakornPhimpanit"><img src="https://avatars.githubusercontent.com/u/211640734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiwakornPhimpanit"><b>Siwakorn Phimpanit</b></a><br><sub>&#64;SiwakornPhimpanit · 237 followers</sub></td>
 <td align="right"><b>325</b></td>
 <td align="right">219</td>
 <td align="right">5</td>
@@ -1037,7 +1037,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 1,255 discovered developers (1,102 awaiting measurement).
+- **Measured:** 153 of 1,300 discovered developers (1,147 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

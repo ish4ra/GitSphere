@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 77</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 375</sub> | <a href="../contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 93</sub></a> |
+| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 97</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 375</sub> | <a href="../contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 93</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -472,129 +472,129 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/alayyo-south-sudan"><img src="https://avatars.githubusercontent.com/u/25363008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alayyo-south-sudan"><b>kevin</b></a><br><sub>&#64;alayyo-south-sudan</sub></td>
+<td><a href="https://github.com/AchukCodeMaster"><img src="https://avatars.githubusercontent.com/u/142490926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AchukCodeMaster"><b>Johnson Achuk</b></a><br><sub>&#64;AchukCodeMaster</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/alayyo-south-sudan"><img src="https://avatars.githubusercontent.com/u/25363008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alayyo-south-sudan"><b>kevin</b></a><br><sub>&#64;alayyo-south-sudan</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td><sub>Juba, South Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/willmcfall"><img src="https://avatars.githubusercontent.com/u/46807705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willmcfall"><b>William McFall</b></a><br><sub>&#64;willmcfall</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">30</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/MADUT206"><img src="https://avatars.githubusercontent.com/u/107460161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MADUT206"><b>Madut Kuajok</b></a><br><sub>&#64;MADUT206</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">19</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/dakdiu"><img src="https://avatars.githubusercontent.com/u/70979584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dakdiu"><b>DAK KUETH DIU</b></a><br><sub>&#64;dakdiu</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>South Sudan Juba</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/samsumon"><img src="https://avatars.githubusercontent.com/u/10187026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samsumon"><b>Mafizul Islam</b></a><br><sub>&#64;samsumon</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">12</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Deng-Goch"><img src="https://avatars.githubusercontent.com/u/173347835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deng-Goch"><b>Deng Goch</b></a><br><sub>&#64;Deng-Goch</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Melut, Upper Nile State, South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/AndreaFabbri4L"><img src="https://avatars.githubusercontent.com/u/245835993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreaFabbri4L"><b>Andrea</b></a><br><sub>&#64;AndreaFabbri4L</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Sud Sudan☂💥</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/chanpaulamol"><img src="https://avatars.githubusercontent.com/u/89222462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chanpaulamol"><b>Chan Paul Amol</b></a><br><sub>&#64;chanpaulamol</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/wellawet"><img src="https://avatars.githubusercontent.com/u/37884745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wellawet"><b>Wella Awet</b></a><br><sub>&#64;wellawet</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Khan-creator"><img src="https://avatars.githubusercontent.com/u/71877977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khan-creator"><b>Oliver Khan</b></a><br><sub>&#64;Khan-creator</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Aropmathewdaniel"><img src="https://avatars.githubusercontent.com/u/62935079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aropmathewdaniel"><b>Arop Mathew Daniel</b></a><br><sub>&#64;Aropmathewdaniel</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Juba,Central Equatoria ,South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Kinqly"><img src="https://avatars.githubusercontent.com/u/54659224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kinqly"><b>Kinqly</b></a><br><sub>&#64;Kinqly</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/Abrahammaruor"><img src="https://avatars.githubusercontent.com/u/145351528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abrahammaruor"><b>TMK</b></a><br><sub>&#64;Abrahammaruor</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/cholbol"><img src="https://avatars.githubusercontent.com/u/128136033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cholbol"><b>Chol Peter</b></a><br><sub>&#64;cholbol</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/chunkyhunky12"><img src="https://avatars.githubusercontent.com/u/154697064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chunkyhunky12"><b>GUBBBBBBBBBBBBBBBY</b></a><br><sub>&#64;chunkyhunky12</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/xaviermading"><img src="https://avatars.githubusercontent.com/u/100043515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xaviermading"><b>&#95;mading</b></a><br><sub>&#64;xaviermading</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/0912222213"><img src="https://avatars.githubusercontent.com/u/68155181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0912222213"><b>William Deng Lual Deng</b></a><br><sub>&#64;0912222213</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>South Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/AchukCodeMaster"><img src="https://avatars.githubusercontent.com/u/142490926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AchukCodeMaster"><b>Johnson Achuk</b></a><br><sub>&#64;AchukCodeMaster</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -1026,7 +1026,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Juba | 145 | ████████ | #2 <a href="https://github.com/Maiz27">&#64;Maiz27</a> |
-| South Sudan juba | 4 | ▎ | #68 <a href="https://github.com/dakdiu">&#64;dakdiu</a> |
+| South Sudan juba | 4 | ▎ | #69 <a href="https://github.com/dakdiu">&#64;dakdiu</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

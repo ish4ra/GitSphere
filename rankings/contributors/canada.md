@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/lemire"><img src="https://avatars.githubusercontent.com/u/391987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemire"><b>Daniel Lemire</b></a><br><sub>&#64;lemire · 8,491 followers</sub></td>
+<td><a href="https://github.com/lemire"><img src="https://avatars.githubusercontent.com/u/391987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemire"><b>Daniel Lemire</b></a><br><sub>&#64;lemire · 8,490 followers</sub></td>
 <td align="right"><b>4,112</b></td>
 <td align="right">3,143</td>
 <td align="right">710</td>
@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/Roger-luo"><img src="https://avatars.githubusercontent.com/u/8445510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roger-luo"><b>Xiu-zhe (Roger) Luo</b></a><br><sub>&#64;Roger-luo · 795 followers</sub></td>
+<td><a href="https://github.com/Roger-luo"><img src="https://avatars.githubusercontent.com/u/8445510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roger-luo"><b>Xiu-zhe (Roger) Luo</b></a><br><sub>&#64;Roger-luo · 794 followers</sub></td>
 <td align="right"><b>2,294</b></td>
 <td align="right">1,828</td>
 <td align="right">311</td>
@@ -792,11 +792,11 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/anthonychu"><img src="https://avatars.githubusercontent.com/u/3982077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthonychu"><b>Anthony Chu</b></a><br><sub>&#64;anthonychu · 877 followers</sub></td>
-<td align="right"><b>777</b></td>
-<td align="right">634</td>
+<td align="right"><b>759</b></td>
+<td align="right">619</td>
 <td align="right">44</td>
 <td align="right">17</td>
-<td align="right">32</td>
+<td align="right">31</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/developit"><img src="https://avatars.githubusercontent.com/u/105127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developit"><b>Jason Miller</b></a><br><sub>&#64;developit · 13,310 followers</sub></td>
+<td><a href="https://github.com/developit"><img src="https://avatars.githubusercontent.com/u/105127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developit"><b>Jason Miller</b></a><br><sub>&#64;developit · 13,309 followers</sub></td>
 <td align="right"><b>547</b></td>
 <td align="right">405</td>
 <td align="right">106</td>
@@ -881,7 +881,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/ujihisa"><img src="https://avatars.githubusercontent.com/u/11504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ujihisa"><b>ujihisa</b></a><br><sub>&#64;ujihisa · 671 followers</sub></td>
+<td><a href="https://github.com/ujihisa"><img src="https://avatars.githubusercontent.com/u/11504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ujihisa"><b>ujihisa</b></a><br><sub>&#64;ujihisa · 670 followers</sub></td>
 <td align="right"><b>462</b></td>
 <td align="right">436</td>
 <td align="right">14</td>
@@ -953,7 +953,7 @@
 | 117 | [Stewart Lynch](https://github.com/StewartLynch) <sub>&#64;StewartLynch</sub> | **282** | 222 | 0 | 0 | 0 |
 | 118 | [Pritesh Patel](https://github.com/pritamworld) <sub>&#64;pritamworld</sub> | **272** | 232 | 14 | 5 | 2 |
 | 119 | [Datt Goswami](https://github.com/dattgoswami) <sub>&#64;dattgoswami</sub> | **245** | 209 | 1 | 0 | 0 |
-| 120 | [Emily Marigold Klassen](https://github.com/forivall) <sub>&#64;forivall</sub> | **245** | 183 | 18 | 4 | 21 |
+| 120 | [Emily Marigold Klassen](https://github.com/forivall) <sub>&#64;forivall</sub> | **242** | 179 | 18 | 4 | 21 |
 | 121 | [Pei JIA](https://github.com/jiapei100) <sub>&#64;jiapei100</sub> | **216** | 213 | 1 | 0 | 1 |
 | 122 | [Marcus Edel](https://github.com/zoq) <sub>&#64;zoq</sub> | **206** | 84 | 63 | 56 | 0 |
 | 123 | [Ash Furrow](https://github.com/ashfurrow) <sub>&#64;ashfurrow</sub> | **188** | 124 | 37 | 19 | 4 |
@@ -978,8 +978,8 @@
 | 142 | [João Felipe Santos](https://github.com/jfsantos) <sub>&#64;jfsantos</sub> | **88** | 47 | 26 | 0 | 1 |
 | 143 | [bonedaddy](https://github.com/bonedaddy) <sub>&#64;bonedaddy</sub> | **84** | 58 | 5 | 0 | 1 |
 | 144 | [Tiffany A. Timbers](https://github.com/ttimbers) <sub>&#64;ttimbers</sub> | **83** | 68 | 4 | 5 | 5 |
-| 145 | [Doug A](https://github.com/DougAnderson444) <sub>&#64;DougAnderson444</sub> | **78** | 56 | 7 | 1 | 5 |
-| 146 | [Brad Parks](https://github.com/bradparks) <sub>&#64;bradparks</sub> | **78** | 0 | 0 | 0 | 4 |
+| 145 | [Brad Parks](https://github.com/bradparks) <sub>&#64;bradparks</sub> | **79** | 0 | 0 | 0 | 4 |
+| 146 | [Doug A](https://github.com/DougAnderson444) <sub>&#64;DougAnderson444</sub> | **78** | 56 | 7 | 1 | 5 |
 | 147 | [Adam Soltys](https://github.com/asoltys) <sub>&#64;asoltys</sub> | **73** | 49 | 10 | 0 | 5 |
 | 148 | [Brian LeRoux](https://github.com/brianleroux) <sub>&#64;brianleroux</sub> | **72** | 48 | 5 | 13 | 0 |
 | 149 | [David Humphrey](https://github.com/humphd) <sub>&#64;humphd</sub> | **68** | 47 | 7 | 3 | 7 |
@@ -1075,7 +1075,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 186 of 1,841 discovered developers (1,655 awaiting measurement).
+- **Measured:** 186 of 1,842 discovered developers (1,656 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 102 in round 2.

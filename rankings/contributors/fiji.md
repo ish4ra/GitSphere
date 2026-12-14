@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FJ.json">JSON</a>
 
 </div>
 
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/aryann-7"><img src="https://avatars.githubusercontent.com/u/201594176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aryann-7"><b>Aryan Singh</b></a><br><sub>&#64;aryann-7 · 73 followers</sub></td>
+<td><a href="https://github.com/aryann-7"><img src="https://avatars.githubusercontent.com/u/201594176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aryann-7"><b>Aryan Singh</b></a><br><sub>&#64;aryann-7 · 70 followers</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">264</td>
 <td align="right">17</td>

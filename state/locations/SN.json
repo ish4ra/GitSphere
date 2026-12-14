@@ -6,9 +6,9 @@
 "terms": {"count":124,"fingerprint":"124:2341c09e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Senegal","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:09:47.231Z","stats":{"splits":25,"leaves":24,"pages":29}},
+"active": {"term":"Senegal","kind":"users","queue":[{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:09:47.231Z","stats":{"splits":26,"leaves":26,"pages":34}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":54,"pages":29,"accounts":377},
+"stats": {"requests":60,"pages":34,"accounts":575},
 "updatedAt": "2026-11-24T11:09:47.231Z"
 }

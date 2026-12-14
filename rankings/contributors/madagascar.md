@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/DavFilsDev"><img src="https://avatars.githubusercontent.com/u/167893149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavFilsDev"><b>F. Miharisoa David Fils RATIANDRAIBE</b></a><br><sub>&#64;DavFilsDev · 616 followers</sub></td>
+<td><a href="https://github.com/DavFilsDev"><img src="https://avatars.githubusercontent.com/u/167893149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavFilsDev"><b>F. Miharisoa David Fils RATIANDRAIBE</b></a><br><sub>&#64;DavFilsDev · 617 followers</sub></td>
 <td align="right"><b>3,322</b></td>
 <td align="right">3,019</td>
 <td align="right">242</td>
@@ -485,9 +485,9 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/HairanRins"><img src="https://avatars.githubusercontent.com/u/159486391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HairanRins"><b>H. Rino</b></a><br><sub>&#64;HairanRins · 104 followers</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">149</td>
+<td><a href="https://github.com/HairanRins"><img src="https://avatars.githubusercontent.com/u/159486391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HairanRins"><b>H. Rino</b></a><br><sub>&#64;HairanRins · 107 followers</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">150</td>
 <td align="right">2</td>
 <td align="right">1</td>
 <td align="right">0</td>

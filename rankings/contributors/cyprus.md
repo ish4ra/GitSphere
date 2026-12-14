@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;69k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;69k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CY.json">JSON</a>
 
 </div>
 
@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/VISTALL"><img src="https://avatars.githubusercontent.com/u/542934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VISTALL"><b>Valery Semenchuk</b></a><br><sub>&#64;VISTALL · 125 followers</sub></td>
-<td align="right"><b>4,118</b></td>
-<td align="right">4,063</td>
-<td align="right">32</td>
+<td align="right"><b>4,467</b></td>
+<td align="right">4,411</td>
+<td align="right">34</td>
 <td align="right">1</td>
-<td align="right">17</td>
+<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -1031,7 +1031,7 @@
 | 5 | [Thomas Hansen](https://github.com/polterguy) <sub>&#64;polterguy</sub> | **33** | #10 |
 | 6 | [Firdevs Akbayır](https://github.com/lyushher) <sub>&#64;lyushher</sub> | **21** | #54 |
 | 7 | [Sergey Yakovlev](https://github.com/selfuryon) <sub>&#64;selfuryon</sub> | **20** | #18 |
-| 8 | [Valery Semenchuk](https://github.com/VISTALL) <sub>&#64;VISTALL</sub> | **17** | #3 |
+| 8 | [Valery Semenchuk](https://github.com/VISTALL) <sub>&#64;VISTALL</sub> | **16** | #3 |
 | 9 | [Egor Kolesnikov](https://github.com/freethinkel) <sub>&#64;freethinkel</sub> | **15** | #6 |
 | 10 | [Nick Volynkin](https://github.com/NickVolynkin) <sub>&#64;NickVolynkin</sub> | **13** | #36 |
 
@@ -1041,7 +1041,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 183 of 1,196 discovered developers (1,013 awaiting measurement).
+- **Measured:** 183 of 1,198 discovered developers (1,015 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 105 in round 1.

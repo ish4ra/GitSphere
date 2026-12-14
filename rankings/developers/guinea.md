@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><a href="https://github.com/ouberete"><img src="https://avatars.githubusercontent.com/u/64087892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouberete"><b>Oumar BERETE</b></a><br><sub>&#64;ouberete</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Conakry</sub></td>
 </tr>
 <tr>

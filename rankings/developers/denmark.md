@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SebLague"><img src="https://avatars.githubusercontent.com/u/4266663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebLague"><b>Sebastian Lague</b></a><br><sub>&#64;SebLague</sub></td>
-<td align="right"><b>24,658</b></td>
+<td align="right"><b>24,657</b></td>
 <td align="right">93</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/david-christiansen"><img src="https://avatars.githubusercontent.com/u/115330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david-christiansen"><b>David Thrane Christiansen</b></a><br><sub>&#64;david-christiansen</sub></td>
-<td align="right"><b>590</b></td>
-<td align="right">143</td>
-<td><sub>Copenhagen, Denmark</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/cafkafk"><img src="https://avatars.githubusercontent.com/u/89321978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cafkafk"><b>Christina Sørensen</b></a><br><sub>&#64;cafkafk</sub></td>
 <td align="right"><b>590</b></td>
 <td align="right">43</td>
 <td><sub>Denmark 🇩🇰</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/david-christiansen"><img src="https://avatars.githubusercontent.com/u/115330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david-christiansen"><b>David Thrane Christiansen</b></a><br><sub>&#64;david-christiansen</sub></td>
+<td align="right"><b>589</b></td>
+<td align="right">143</td>
+<td><sub>Copenhagen, Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/esbenp"><img src="https://avatars.githubusercontent.com/u/934819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esbenp"><b>Esben Petersen</b></a><br><sub>&#64;esbenp</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>446</b></td>
 <td align="right">101</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
@@ -785,17 +785,17 @@
 | 151 | [Andre McGrail](https://github.com/Verasl) <sub>&#64;Verasl</sub> | **242** | 3 | <sub>Copenhagen, Denmark</sub> |
 | 152 | [Morten Borup Petersen](https://github.com/mortbopet) <sub>&#64;mortbopet</sub> | **241** | 36 | <sub>Copenhagen, Denmark</sub> |
 | 153 | [liphwang](https://github.com/liphwang) <sub>&#64;liphwang</sub> | **241** | 6 | <sub>Copenhagen</sub> |
-| 154 | [Scopes](https://github.com/scopesfromdenmarkv2) <sub>&#64;scopesfromdenmarkv2</sub> | **238** | 8 | <sub>Danmark</sub> |
-| 155 | [Tobias Due Munk](https://github.com/duemunk) <sub>&#64;duemunk</sub> | **237** | 78 | <sub>Copenhagen</sub> |
+| 154 | [Tobias Due Munk](https://github.com/duemunk) <sub>&#64;duemunk</sub> | **237** | 78 | <sub>Copenhagen</sub> |
+| 155 | [Scopes](https://github.com/scopesfromdenmarkv2) <sub>&#64;scopesfromdenmarkv2</sub> | **237** | 8 | <sub>Danmark</sub> |
 | 156 | [Jakob Nybo Andersen](https://github.com/jakobnissen) <sub>&#64;jakobnissen</sub> | **236** | 180 | <sub>Copenhagen, Denmark</sub> |
 | 157 | [Agner Fog](https://github.com/AgnerF) <sub>&#64;AgnerF</sub> | **236** | 4 | <sub>Denmark</sub> |
 | 158 | [Rasmus Schultz](https://github.com/mindplay-dk) <sub>&#64;mindplay-dk</sub> | **235** | 183 | <sub>Denmark</sub> |
-| 159 | [Robert Aboukhalil](https://github.com/robertaboukhalil) <sub>&#64;robertaboukhalil</sub> | **235** | 19 | <sub>Copenhagen</sub> |
+| 159 | [Robert Aboukhalil](https://github.com/robertaboukhalil) <sub>&#64;robertaboukhalil</sub> | **235** | 16 | <sub>Copenhagen</sub> |
 | 160 | [Anders Holden Deleuran](https://github.com/AndersDeleuran) <sub>&#64;AndersDeleuran</sub> | **233** | 5 | <sub>Copenhagen, Denmark</sub> |
-| 161 | [Lasse](https://github.com/lassejlv) <sub>&#64;lassejlv</sub> | **228** | 94 | <sub>Denmark</sub> |
-| 162 | [Toke Høiland-Jørgensen](https://github.com/tohojo) <sub>&#64;tohojo</sub> | **227** | 110 | <sub>Denmark</sub> |
+| 161 | [Toke Høiland-Jørgensen](https://github.com/tohojo) <sub>&#64;tohojo</sub> | **227** | 110 | <sub>Denmark</sub> |
+| 162 | [Lasse](https://github.com/lassejlv) <sub>&#64;lassejlv</sub> | **227** | 98 | <sub>Denmark</sub> |
 | 163 | [Kasper Junge](https://github.com/kasperjunge) <sub>&#64;kasperjunge</sub> | **227** | 43 | <sub>Copenhagen, Denmark</sub> |
-| 164 | [Olivier Corradi](https://github.com/corradio) <sub>&#64;corradio</sub> | **226** | 21 | <sub>Copenhagen</sub> |
+| 164 | [Olivier Corradi](https://github.com/corradio) <sub>&#64;corradio</sub> | **227** | 21 | <sub>Copenhagen</sub> |
 | 165 | [Simon Larsen](https://github.com/SimonLarsen) <sub>&#64;SimonLarsen</sub> | **225** | 104 | <sub>Odense, Denmark</sub> |
 | 166 | [Finn Årup Nielsen](https://github.com/fnielsen) <sub>&#64;fnielsen</sub> | **225** | 78 | <sub>Kongens Lyngby, Denmark</sub> |
 | 167 | [Mads Marquart](https://github.com/madsmtm) <sub>&#64;madsmtm</sub> | **224** | 211 | <sub>Copenhagen, Denmark</sub> |
@@ -803,11 +803,11 @@
 | 169 | [Logicguy](https://github.com/logicguy1) <sub>&#64;logicguy1</sub> | **220** | 79 | <sub>Denmark, Copenhagen</sub> |
 | 170 | [jeppeml](https://github.com/jeppeml) <sub>&#64;jeppeml</sub> | **219** | 35 | <sub>Denmark</sub> |
 | 171 | [Alejandro Montenegro](https://github.com/aamonten) <sub>&#64;aamonten</sub> | **219** | 17 | <sub>Copenhagen, Denmark</sub> |
-| 172 | [Kenneth Enevoldsen](https://github.com/KennethEnevoldsen) <sub>&#64;KennethEnevoldsen</sub> | **216** | 103 | <sub>Aarhus</sub> |
-| 173 | [Wandenberg Peixoto](https://github.com/wandenberg) <sub>&#64;wandenberg</sub> | **216** | 55 | <sub>Copenhagen</sub> |
+| 172 | [Wandenberg Peixoto](https://github.com/wandenberg) <sub>&#64;wandenberg</sub> | **216** | 55 | <sub>Copenhagen</sub> |
+| 173 | [Kenneth Enevoldsen](https://github.com/KennethEnevoldsen) <sub>&#64;KennethEnevoldsen</sub> | **215** | 104 | <sub>Aarhus</sub> |
 | 174 | [Christian Melchior](https://github.com/cmelchior) <sub>&#64;cmelchior</sub> | **215** | 68 | <sub>Denmark</sub> |
-| 175 | [Greg](https://github.com/datrexora) <sub>&#64;datrexora</sub> | **215** | 49 | <sub>Denmark</sub> |
-| 176 | [Mogens Heller Grabe](https://github.com/mookid8000) <sub>&#64;mookid8000</sub> | **214** | 129 | <sub>Horsens, Denmark</sub> |
+| 175 | [Mogens Heller Grabe](https://github.com/mookid8000) <sub>&#64;mookid8000</sub> | **214** | 129 | <sub>Horsens, Denmark</sub> |
+| 176 | [Greg](https://github.com/datrexora) <sub>&#64;datrexora</sub> | **214** | 49 | <sub>Denmark</sub> |
 | 177 | [Mathias Hall-Andersen](https://github.com/rot256) <sub>&#64;rot256</sub> | **211** | 65 | <sub>Denmark</sub> |
 | 178 | [Duarte O.Carmo](https://github.com/duarteocarmo) <sub>&#64;duarteocarmo</sub> | **209** | 131 | <sub>Copenhagen, Denmark</sub> |
 | 179 | [Guðmundur Bjarni Ólafsson](https://github.com/gudmundur) <sub>&#64;gudmundur</sub> | **209** | 51 | <sub>Copenhagen, Denmark</sub> |
@@ -863,7 +863,7 @@
 | 229 | [Kenneth Geisshirt](https://github.com/kneth) <sub>&#64;kneth</sub> | **166** | 60 | <sub>Copenhagen, Denmark</sub> |
 | 230 | [David Himmelstrup](https://github.com/lemmih) <sub>&#64;lemmih</sub> | **163** | 92 | <sub>Copenhagen</sub> |
 | 231 | [Claus Due](https://github.com/NamelessCoder) <sub>&#64;NamelessCoder</sub> | **163** | 46 | <sub>Denmark</sub> |
-| 232 | [Wenyuan Xu](https://github.com/wyxu95) <sub>&#64;wyxu95</sub> | **161** | 174 | <sub>Aarhus, Denmark</sub> |
+| 232 | [Wenyuan Xu](https://github.com/wyxu95) <sub>&#64;wyxu95</sub> | **161** | 175 | <sub>Aarhus, Denmark</sub> |
 | 233 | [Rasmus Wriedt Larsen](https://github.com/RasmusWL) <sub>&#64;RasmusWL</sub> | **161** | 44 | <sub>Copenhagen, Denmark</sub> |
 | 234 | [Malene Trab](https://github.com/MTrab) <sub>&#64;MTrab</sub> | **160** | 36 | <sub>Grenaa, Denmark</sub> |
 | 235 | [Joen A.](https://github.com/jasmussen) <sub>&#64;jasmussen</sub> | **160** | 12 | <sub>Denmark</sub> |
@@ -1019,15 +1019,15 @@
 | 377 | [Ahmad Foroughi](https://github.com/pyhp2017) <sub>&#64;pyhp2017</sub> | **107** | 50 | <sub>Copenhagen, Denmark</sub> |
 | 378 | [Afshin Arani](https://github.com/aarani) <sub>&#64;aarani</sub> | **107** | 31 | <sub>Denmark</sub> |
 | 379 | [Jakob Truelsen](https://github.com/antialize) <sub>&#64;antialize</sub> | **107** | 30 | <sub>Denmark</sub> |
-| 380 | [Filipe G. Vieira](https://github.com/fgvieira) <sub>&#64;fgvieira</sub> | **107** | 25 | <sub>Copenhagen</sub> |
-| 381 | [Mirza Kapetanovic](https://github.com/kapetan) <sub>&#64;kapetan</sub> | **106** | 103 | <sub>Copenhagen</sub> |
-| 382 | [Ron Cohen](https://github.com/roncohen) <sub>&#64;roncohen</sub> | **106** | 68 | <sub>Copenhagen</sub> |
-| 383 | [Mah-d](https://github.com/mahdi-malv) <sub>&#64;mahdi-malv</sub> | **106** | 33 | <sub>Copenhagen, Denmark</sub> |
-| 384 | [Henrik Bulskov](https://github.com/bulskov) <sub>&#64;bulskov</sub> | **106** | 21 | <sub>Roskilde</sub> |
-| 385 | [Nico Lang](https://github.com/langnico) <sub>&#64;langnico</sub> | **106** | 14 | <sub>Copenhagen</sub> |
-| 386 | [Ole Gammelgaard Poulsen](https://github.com/olegam) <sub>&#64;olegam</sub> | **106** | 9 | <sub>Copenhagen</sub> |
-| 387 | [Anders Kristian Børjesson](https://github.com/andersbor) <sub>&#64;andersbor</sub> | **105** | 513 | <sub>Maglegårdsvej 2, Roskilde, Denm…</sub> |
-| 388 | [Christian Kjær](https://github.com/Tehnix) <sub>&#64;Tehnix</sub> | **105** | 142 | <sub>Copenhagen, Denmark</sub> |
+| 380 | [Ron Cohen](https://github.com/roncohen) <sub>&#64;roncohen</sub> | **106** | 68 | <sub>Copenhagen</sub> |
+| 381 | [Mah-d](https://github.com/mahdi-malv) <sub>&#64;mahdi-malv</sub> | **106** | 33 | <sub>Copenhagen, Denmark</sub> |
+| 382 | [Filipe G. Vieira](https://github.com/fgvieira) <sub>&#64;fgvieira</sub> | **106** | 25 | <sub>Copenhagen</sub> |
+| 383 | [Henrik Bulskov](https://github.com/bulskov) <sub>&#64;bulskov</sub> | **106** | 21 | <sub>Roskilde</sub> |
+| 384 | [Nico Lang](https://github.com/langnico) <sub>&#64;langnico</sub> | **106** | 14 | <sub>Copenhagen</sub> |
+| 385 | [Ole Gammelgaard Poulsen](https://github.com/olegam) <sub>&#64;olegam</sub> | **106** | 9 | <sub>Copenhagen</sub> |
+| 386 | [Anders Kristian Børjesson](https://github.com/andersbor) <sub>&#64;andersbor</sub> | **105** | 513 | <sub>Maglegårdsvej 2, Roskilde, Denm…</sub> |
+| 387 | [Christian Kjær](https://github.com/Tehnix) <sub>&#64;Tehnix</sub> | **105** | 142 | <sub>Copenhagen, Denmark</sub> |
+| 388 | [Mirza Kapetanovic](https://github.com/kapetan) <sub>&#64;kapetan</sub> | **105** | 103 | <sub>Copenhagen</sub> |
 | 389 | [Claus Ekstrøm](https://github.com/ekstroem) <sub>&#64;ekstroem</sub> | **105** | 67 | <sub>Copenhagen, Denmark</sub> |
 | 390 | [Christian Kongsgaard](https://github.com/ocni-dtu) <sub>&#64;ocni-dtu</sub> | **105** | 36 | <sub>Copenhagen</sub> |
 | 391 | [Jessica Tegner](https://github.com/JessicaTegner) <sub>&#64;JessicaTegner</sub> | **105** | 23 | <sub>Denmark</sub> |
@@ -1673,11 +1673,11 @@
 | København | 8 | ▏ | #6 <a href="https://github.com/yoshuawuyts">&#64;yoshuawuyts</a> |
 | Copenhagen - Denmark | 5 | ▏ | #102 <a href="https://github.com/neoneye">&#64;neoneye</a> |
 | Kolding | 4 | ▏ | #134 <a href="https://github.com/nachogentile">&#64;nachogentile</a> |
-| Horsens | 4 | ▏ | #176 <a href="https://github.com/mookid8000">&#64;mookid8000</a> |
+| Horsens | 4 | ▏ | #175 <a href="https://github.com/mookid8000">&#64;mookid8000</a> |
 | Roskilde | 4 | ▏ | #209 <a href="https://github.com/kraenhansen">&#64;kraenhansen</a> |
 | Kgs. Lyngby | 4 | ▏ | #333 <a href="https://github.com/zerothi">&#64;zerothi</a> |
 | Silkeborg | 4 | ▏ | #565 <a href="https://github.com/MortenGregersen">&#64;MortenGregersen</a> |
-| Danmark | 3 | ▏ | #154 <a href="https://github.com/scopesfromdenmarkv2">&#64;scopesfromdenmarkv2</a> |
+| Danmark | 3 | ▏ | #155 <a href="https://github.com/scopesfromdenmarkv2">&#64;scopesfromdenmarkv2</a> |
 | Vejle | 3 | ▏ | #180 <a href="https://github.com/Motaghi">&#64;Motaghi</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

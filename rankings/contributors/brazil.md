@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/araguaci"><img src="https://avatars.githubusercontent.com/u/7318668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/araguaci"><b>araguaci</b></a><br><sub>&#64;araguaci · 219 followers</sub></td>
+<td><a href="https://github.com/araguaci"><img src="https://avatars.githubusercontent.com/u/7318668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/araguaci"><b>araguaci</b></a><br><sub>&#64;araguaci · 217 followers</sub></td>
 <td align="right"><b>980</b></td>
 <td align="right">844</td>
 <td align="right">77</td>
@@ -955,9 +955,9 @@
 | 119 | [udhos](https://github.com/udhos) <sub>&#64;udhos</sub> | **119** | 54 | 11 | 0 | 33 |
 | 120 | [./SL](https://github.com/s3mPr1linux) <sub>&#64;s3mPr1linux</sub> | **116** | 44 | 2 | 0 | 0 |
 | 121 | [ScarletQuasar](https://github.com/scarletquasar) <sub>&#64;scarletquasar</sub> | **103** | 52 | 4 | 9 | 2 |
-| 122 | [Luiz Augusto](https://github.com/luiz158) <sub>&#64;luiz158</sub> | **101** | 0 | 0 | 0 | 0 |
-| 123 | [Willian R Angelo](https://github.com/movibe) <sub>&#64;movibe</sub> | **100** | 77 | 15 | 0 | 0 |
-| 124 | [Thiago Magalhães](https://github.com/lagden) <sub>&#64;lagden</sub> | **98** | 89 | 3 | 0 | 0 |
+| 122 | [Willian R Angelo](https://github.com/movibe) <sub>&#64;movibe</sub> | **100** | 77 | 15 | 0 | 0 |
+| 123 | [Thiago Magalhães](https://github.com/lagden) <sub>&#64;lagden</sub> | **98** | 89 | 3 | 0 | 0 |
+| 124 | [Luiz Augusto](https://github.com/luiz158) <sub>&#64;luiz158</sub> | **92** | 0 | 0 | 0 | 0 |
 | 125 | [Daniel Bruno](https://github.com/dsfb) <sub>&#64;dsfb</sub> | **91** | 23 | 9 | 0 | 4 |
 | 126 | [Rogerio Prado de Jesus](https://github.com/rogeriopradoj) <sub>&#64;rogeriopradoj</sub> | **90** | 76 | 4 | 0 | 6 |
 | 127 | [Gladson](https://github.com/gladson) <sub>&#64;gladson</sub> | **89** | 75 | 4 | 0 | 1 |

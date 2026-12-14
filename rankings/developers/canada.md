@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/developit"><img src="https://avatars.githubusercontent.com/u/105127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developit"><b>Jason Miller</b></a><br><sub>&#64;developit</sub></td>
-<td align="right"><b>13,310</b></td>
+<td align="right"><b>13,309</b></td>
 <td align="right">351</td>
 <td><sub>Hamilton, Ontario, Canada</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/lemire"><img src="https://avatars.githubusercontent.com/u/391987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemire"><b>Daniel Lemire</b></a><br><sub>&#64;lemire</sub></td>
-<td align="right"><b>8,491</b></td>
+<td align="right"><b>8,490</b></td>
 <td align="right">418</td>
 <td><sub>Montreal, Quebec, Canada</sub></td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/danluu"><img src="https://avatars.githubusercontent.com/u/157136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danluu"><b>Dan Luu</b></a><br><sub>&#64;danluu</sub></td>
-<td align="right"><b>2,054</b></td>
+<td align="right"><b>2,053</b></td>
 <td align="right">71</td>
 <td><sub>Vancouver, BC</sub></td>
 </tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/NoelFB"><img src="https://avatars.githubusercontent.com/u/269893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoelFB"><b>Noel Berry</b></a><br><sub>&#64;NoelFB</sub></td>
-<td align="right"><b>1,810</b></td>
+<td align="right"><b>1,809</b></td>
 <td align="right">16</td>
 <td><sub>Canada</sub></td>
 </tr>
@@ -852,8 +852,8 @@
 | 218 | [Iceburg CRM](https://github.com/iceburgcrm) <sub>&#64;iceburgcrm</sub> | **913** | 5 | <sub>Toronto, Canada</sub> |
 | 219 | [Nicholas Léonard](https://github.com/nicholas-leonard) <sub>&#64;nicholas-leonard</sub> | **911** | 77 | <sub>Montreal, Canada</sub> |
 | 220 | [Michael Ikechi](https://github.com/mykeels) <sub>&#64;mykeels</sub> | **898** | 175 | <sub>Ontario, Canada</sub> |
-| 221 | [Gérald Barré](https://github.com/meziantou) <sub>&#64;meziantou</sub> | **891** | 95 | <sub>Montreal</sub> |
-| 222 | [Louis Dionne](https://github.com/ldionne) <sub>&#64;ldionne</sub> | **891** | 56 | <sub>Quebec, Canada</sub> |
+| 221 | [Louis Dionne](https://github.com/ldionne) <sub>&#64;ldionne</sub> | **891** | 56 | <sub>Quebec, Canada</sub> |
+| 222 | [Gérald Barré](https://github.com/meziantou) <sub>&#64;meziantou</sub> | **890** | 95 | <sub>Montreal</sub> |
 | 223 | [Till Krüss](https://github.com/tillkruss) <sub>&#64;tillkruss</sub> | **884** | 114 | <sub>Nelson, British Columbia</sub> |
 | 224 | [dansup](https://github.com/dansup) <sub>&#64;dansup</sub> | **883** | 62 | <sub>Canada</sub> |
 | 225 | [Anthony Zhang](https://github.com/Uberi) <sub>&#64;Uberi</sub> | **882** | 117 | <sub>Waterloo, Ontario</sub> |
@@ -900,7 +900,7 @@
 | 258 | [Janic Duplessis](https://github.com/janicduplessis) <sub>&#64;janicduplessis</sub> | **800** | 190 | <sub>Montreal, Canada</sub> |
 | 259 | [Liz Fong-Jones](https://github.com/lizthegrey) <sub>&#64;lizthegrey</sub> | **799** | 66 | <sub>Vancouver, BC</sub> |
 | 260 | [Ylarod](https://github.com/Ylarod) <sub>&#64;Ylarod</sub> | **798** | 89 | <sub>Canada</sub> |
-| 261 | [Xiu-zhe (Roger) Luo](https://github.com/Roger-luo) <sub>&#64;Roger-luo</sub> | **795** | 292 | <sub>Toronto</sub> |
+| 261 | [Xiu-zhe (Roger) Luo](https://github.com/Roger-luo) <sub>&#64;Roger-luo</sub> | **794** | 292 | <sub>Toronto</sub> |
 | 262 | [Lazar Nikolov](https://github.com/nikolovlazar) <sub>&#64;nikolovlazar</sub> | **786** | 117 | <sub>Toronto, Canada</sub> |
 | 263 | [Ibraheem Ahmed](https://github.com/ibraheemdev) <sub>&#64;ibraheemdev</sub> | **782** | 41 | <sub>Toronto, Canada</sub> |
 | 264 | [Nick McCullum](https://github.com/nickmccullum) <sub>&#64;nickmccullum</sub> | **780** | 87 | <sub>Canada</sub> |
@@ -957,7 +957,7 @@
 | 315 | [CaiCai](https://github.com/hi-caicai) <sub>&#64;hi-caicai</sub> | **675** | 7 | <sub>Canada</sub> |
 | 316 | [Jeremiah Senkpiel](https://github.com/Fishrock123) <sub>&#64;Fishrock123</sub> | **674** | 211 | <sub>North Okanagan, BC</sub> |
 | 317 | [Alex Suraci](https://github.com/vito) <sub>&#64;vito</sub> | **672** | 290 | <sub>Toronto, ON</sub> |
-| 318 | [ujihisa](https://github.com/ujihisa) <sub>&#64;ujihisa</sub> | **671** | 406 | <sub>Vancouver, Canada</sub> |
+| 318 | [ujihisa](https://github.com/ujihisa) <sub>&#64;ujihisa</sub> | **670** | 406 | <sub>Vancouver, Canada</sub> |
 | 319 | [LI Daobing](https://github.com/lidaobing) <sub>&#64;lidaobing</sub> | **668** | 127 | <sub>Burnaby, BC, Canada</sub> |
 | 320 | [David Churchill](https://github.com/davechurchill) <sub>&#64;davechurchill</sub> | **667** | 22 | <sub>Newfoundland, Canada</sub> |
 | 321 | [Dr. Loonies](https://github.com/losingloonies) <sub>&#64;losingloonies</sub> | **661** | 3 | <sub>Canada</sub> |
@@ -1679,7 +1679,7 @@
 | Kitchener | 7 | ▎ | #17 <a href="https://github.com/swankjesse">&#64;swankjesse</a> |
 | Hamilton | 5 | ▏ | #1 <a href="https://github.com/wesbos">&#64;wesbos</a> |
 | Quebec City | 5 | ▏ | #111 <a href="https://github.com/aburkov">&#64;aburkov</a> |
-| Quebec | 5 | ▏ | #222 <a href="https://github.com/ldionne">&#64;ldionne</a> |
+| Quebec | 5 | ▏ | #221 <a href="https://github.com/ldionne">&#64;ldionne</a> |
 | Saskatoon | 5 | ▏ | #246 <a href="https://github.com/logan-markewich">&#64;logan-markewich</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,841 attributed developers are tracked; the cutoff is 258 followers.
+- Organizations are excluded. 1,842 attributed developers are tracked; the cutoff is 258 followers.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

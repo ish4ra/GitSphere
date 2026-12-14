@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/eas4ai"><img src="https://avatars.githubusercontent.com/u/7050547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eas4ai"><b>Shawn McAllister</b></a><br><sub>&#64;eas4ai · 225 followers</sub></td>
+<td><a href="https://github.com/eas4ai"><img src="https://avatars.githubusercontent.com/u/7050547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eas4ai"><b>Shawn McAllister</b></a><br><sub>&#64;eas4ai · 223 followers</sub></td>
 <td align="right"><b>16,467</b></td>
 <td align="right">15,961</td>
 <td align="right">130</td>
@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kentcdodds"><b>Kent C. Dodds</b></a><br><sub>&#64;kentcdodds · 35,967 followers</sub></td>
+<td><a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kentcdodds"><b>Kent C. Dodds</b></a><br><sub>&#64;kentcdodds · 35,963 followers</sub></td>
 <td align="right"><b>12,658</b></td>
 <td align="right">7,741</td>
 <td align="right">4,688</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/seanpm2001"><img src="https://avatars.githubusercontent.com/u/65933340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seanpm2001"><b>Sean P. Myrick V19.1.7.2</b></a><br><sub>&#64;seanpm2001 · 2,262 followers</sub></td>
+<td><a href="https://github.com/seanpm2001"><img src="https://avatars.githubusercontent.com/u/65933340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seanpm2001"><b>Sean P. Myrick V19.1.7.2</b></a><br><sub>&#64;seanpm2001 · 2,263 followers</sub></td>
 <td align="right"><b>6,893</b></td>
 <td align="right">6,774</td>
 <td align="right">0</td>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/HarleyCoops"><img src="https://avatars.githubusercontent.com/u/76745467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HarleyCoops"><b>Christian Harley Cooper</b></a><br><sub>&#64;HarleyCoops · 221 followers</sub></td>
+<td><a href="https://github.com/HarleyCoops"><img src="https://avatars.githubusercontent.com/u/76745467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HarleyCoops"><b>Christian Harley Cooper</b></a><br><sub>&#64;HarleyCoops · 223 followers</sub></td>
 <td align="right"><b>1,209</b></td>
 <td align="right">978</td>
 <td align="right">157</td>
@@ -485,7 +485,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/twilson63"><img src="https://avatars.githubusercontent.com/u/21292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twilson63"><b>Tom Wilson</b></a><br><sub>&#64;twilson63 · 488 followers</sub></td>
+<td><a href="https://github.com/twilson63"><img src="https://avatars.githubusercontent.com/u/21292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twilson63"><b>Tom Wilson</b></a><br><sub>&#64;twilson63 · 487 followers</sub></td>
 <td align="right"><b>1,014</b></td>
 <td align="right">728</td>
 <td align="right">189</td>
@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/cicorias"><img src="https://avatars.githubusercontent.com/u/1080406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cicorias"><b>Shawn Cicoria</b></a><br><sub>&#64;cicorias · 221 followers</sub></td>
+<td><a href="https://github.com/cicorias"><img src="https://avatars.githubusercontent.com/u/1080406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cicorias"><b>Shawn Cicoria</b></a><br><sub>&#64;cicorias · 220 followers</sub></td>
 <td align="right"><b>586</b></td>
 <td align="right">405</td>
 <td align="right">74</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/emtee40"><img src="https://avatars.githubusercontent.com/u/22070793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emtee40"><b>emtee40</b></a><br><sub>&#64;emtee40 · 224 followers</sub></td>
+<td><a href="https://github.com/emtee40"><img src="https://avatars.githubusercontent.com/u/22070793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emtee40"><b>emtee40</b></a><br><sub>&#64;emtee40 · 223 followers</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">1</td>
 <td align="right">2</td>
@@ -899,7 +899,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/rwaldron"><img src="https://avatars.githubusercontent.com/u/27985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rwaldron"><b>Rick Waldron</b></a><br><sub>&#64;rwaldron · 4,578 followers</sub></td>
+<td><a href="https://github.com/rwaldron"><img src="https://avatars.githubusercontent.com/u/27985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rwaldron"><b>Rick Waldron</b></a><br><sub>&#64;rwaldron · 4,577 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">55</td>
 <td align="right">31</td>

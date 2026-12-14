@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 611</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 841</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -185,45 +185,45 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/aminyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aminyx/Cybersec"><b>aminyx/Cybersec</b></a><br><sub>Бесплатный курс кибербезопасности с нуля до Junior: 270 дней на русском и таджикском, сайт с проверкой знаний, CTF, экз…</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/usmonzodasomon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usmonzodasomon/namoz_time_TJ_bot"><b>usmonzodasomon/namoz&#95;time&#95;TJ&#95;bot</b></a><br><sub>A simple Telegram bot that displays the prayer time and sends a reminder before prayer. https://t.me/NamozTimeTJBot</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/FoxBerry.API"><b>abdullokhonz/FoxBerry.API</b></a><br><sub>FoxBerry.API: Robust ASP.NET Core 9 backend for a social media platform. Features include JWT Auth, user profiles, post…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/kotlin_lessons"><b>abdullokhonz/kotlin&#95;lessons</b></a><br><sub>Kotlin lessons are here.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/AzizAlievDevelopment.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzizAlievDevelopment/python_clean_architecture"><b>AzizAlievDevelopment/python&#95;clean&#95;architecture</b></a><br><sub>Python Inspiration: Clean Architecture Project Pattern hon development.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/Hamming"><b>kurushqosimi/Hamming</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/aminyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aminyx/Cybersec"><b>aminyx/Cybersec</b></a><br><sub>Бесплатный курс кибербезопасности с нуля до Junior: 270 дней на русском и таджикском, сайт с проверкой знаний, CTF, экз…</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | C# | 17 | ████████ | 179 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
 | JavaScript | 17 | ████████ | 142 | #6 <a href="https://github.com/n1k02/three-js-projects">n1k02/three-js-projects</a> |
-| Python | 16 | ███████▌ | 453 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
+| Python | 16 | ███████▌ | 454 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
 | Go | 15 | ███████ | 161 | #4 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
 | No language detected | 6 | ██▉ | 41 | #18 <a href="https://github.com/abdullokhonz/abdullokhonz">abdullokhonz/abdullokhonz</a> |
 | PHP | 5 | ██▍ | 95 | #3 <a href="https://github.com/bakhtiyor/leetcode-challenge">bakhtiyor/leetcode-challenge</a> |
@@ -743,8 +743,8 @@
 | Rust | 2 | █ | 61 | #5 <a href="https://github.com/veyxov/qanata">veyxov/qanata</a> |
 | C | 2 | █ | 29 | #10 <a href="https://github.com/guloff/folio-firmware">guloff/folio-firmware</a> |
 | Lua | 2 | █ | 21 | #21 <a href="https://github.com/veyxov/nvim">veyxov/nvim</a> |
-| C++ | 2 | █ | 16 | #28 <a href="https://github.com/kurushqosimi/Hamming">kurushqosimi/Hamming</a> |
-| Kotlin | 2 | █ | 16 | #26 <a href="https://github.com/abdullokhonz/kotlin_lessons">abdullokhonz/kotlin&#95;lessons</a> |
+| C++ | 2 | █ | 16 | #29 <a href="https://github.com/kurushqosimi/Hamming">kurushqosimi/Hamming</a> |
+| Kotlin | 2 | █ | 16 | #27 <a href="https://github.com/abdullokhonz/kotlin_lessons">abdullokhonz/kotlin&#95;lessons</a> |
 | Java | 2 | █ | 10 | #53 <a href="https://github.com/dalerazimov/CashCodeJava">dalerazimov/CashCodeJava</a> |
 | CSS | 2 | █ | 9 | #51 <a href="https://github.com/abdullokhonz/Project">abdullokhonz/Project</a> |
 | Swift | 1 | ▌ | 17 | #9 <a href="https://github.com/behruzinho/MacSense">behruzinho/MacSense</a> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 967</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 119</sub> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 119</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>119</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>119</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;86k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SI.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/garbas"><img src="https://avatars.githubusercontent.com/u/20208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garbas"><b>Rok Garbas</b></a><br><sub>&#64;garbas · 242 followers</sub></td>
+<td><a href="https://github.com/garbas"><img src="https://avatars.githubusercontent.com/u/20208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garbas"><b>Rok Garbas</b></a><br><sub>&#64;garbas · 241 followers</sub></td>
 <td align="right"><b>12,099</b></td>
 <td align="right">2,158</td>
 <td align="right">429</td>
@@ -225,11 +225,11 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/janezd"><img src="https://avatars.githubusercontent.com/u/2387315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janezd"><b>Janez Demšar</b></a><br><sub>&#64;janezd · 140 followers</sub></td>
-<td align="right"><b>745</b></td>
-<td align="right">574</td>
-<td align="right">149</td>
+<td align="right"><b>742</b></td>
+<td align="right">572</td>
+<td align="right">150</td>
 <td align="right">3</td>
-<td align="right">17</td>
+<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/buresdv"><img src="https://avatars.githubusercontent.com/u/22037369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buresdv"><b>David Bureš</b></a><br><sub>&#64;buresdv · 240 followers</sub></td>
+<td><a href="https://github.com/buresdv"><img src="https://avatars.githubusercontent.com/u/22037369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buresdv"><b>David Bureš</b></a><br><sub>&#64;buresdv · 241 followers</sub></td>
 <td align="right"><b>487</b></td>
 <td align="right">419</td>
 <td align="right">9</td>
@@ -332,6 +332,15 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/filips123"><img src="https://avatars.githubusercontent.com/u/16626308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filips123"><b>Filip Štamcar</b></a><br><sub>&#64;filips123 · 111 followers</sub></td>
+<td align="right"><b>433</b></td>
+<td align="right">349</td>
+<td align="right">32</td>
+<td align="right">8</td>
+<td align="right">28</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/viktortaseski"><img src="https://avatars.githubusercontent.com/u/87266424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viktortaseski"><b>Viktor</b></a><br><sub>&#64;viktortaseski · 0 followers</sub></td>
 <td align="right"><b>425</b></td>
 <td align="right">413</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Maticcm"><img src="https://avatars.githubusercontent.com/u/205154927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maticcm"><b>Matic Čuk Mikeln</b></a><br><sub>&#64;Maticcm · 9 followers</sub></td>
 <td align="right"><b>414</b></td>
 <td align="right">396</td>
@@ -349,22 +358,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/j4nr0th"><img src="https://avatars.githubusercontent.com/u/55868911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j4nr0th"><b>j4nr0th</b></a><br><sub>&#64;j4nr0th · 0 followers</sub></td>
 <td align="right"><b>397</b></td>
 <td align="right">366</td>
 <td align="right">20</td>
 <td align="right">0</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/filips123"><img src="https://avatars.githubusercontent.com/u/16626308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filips123"><b>Filip Štamcar</b></a><br><sub>&#64;filips123 · 112 followers</sub></td>
-<td align="right"><b>391</b></td>
-<td align="right">311</td>
-<td align="right">30</td>
-<td align="right">7</td>
-<td align="right">28</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/GChuf"><img src="https://avatars.githubusercontent.com/u/42591821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GChuf"><b>Gašper Čefarin</b></a><br><sub>&#64;GChuf · 12 followers</sub></td>
+<td><a href="https://github.com/GChuf"><img src="https://avatars.githubusercontent.com/u/42591821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GChuf"><b>Gašper Čefarin</b></a><br><sub>&#64;GChuf · 11 followers</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">249</td>
 <td align="right">55</td>
@@ -755,21 +755,21 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/Vid201"><img src="https://avatars.githubusercontent.com/u/38610409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vid201"><b>Vid Kersic</b></a><br><sub>&#64;Vid201 · 160 followers</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">24</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/rubuz"><img src="https://avatars.githubusercontent.com/u/31879894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubuz"><b>Matjaz</b></a><br><sub>&#64;rubuz · 0 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">26</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/Vid201"><img src="https://avatars.githubusercontent.com/u/38610409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vid201"><b>Vid Kersic</b></a><br><sub>&#64;Vid201 · 160 followers</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">23</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -1016,7 +1016,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 967 discovered developers (811 awaiting measurement).
+- **Measured:** 156 of 1,172 discovered developers (1,016 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 220 in round 1.

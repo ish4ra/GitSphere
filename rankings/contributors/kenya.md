@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;71k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;71k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KE.json">JSON</a>
 
 </div>
 
@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/Dantechdevs"><img src="https://avatars.githubusercontent.com/u/56880881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dantechdevs"><b>Daniel Ngwasi</b></a><br><sub>&#64;Dantechdevs · 236 followers</sub></td>
+<td><a href="https://github.com/Dantechdevs"><img src="https://avatars.githubusercontent.com/u/56880881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dantechdevs"><b>Daniel Ngwasi</b></a><br><sub>&#64;Dantechdevs · 235 followers</sub></td>
 <td align="right"><b>1,444</b></td>
 <td align="right">1,336</td>
 <td align="right">35</td>
@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/MamboBryan"><img src="https://avatars.githubusercontent.com/u/40160345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamboBryan"><b>MamboBryan</b></a><br><sub>&#64;MamboBryan · 225 followers</sub></td>
+<td><a href="https://github.com/MamboBryan"><img src="https://avatars.githubusercontent.com/u/40160345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamboBryan"><b>MamboBryan</b></a><br><sub>&#64;MamboBryan · 224 followers</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">290</td>
 <td align="right">2</td>
@@ -836,7 +836,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/otsembo"><img src="https://avatars.githubusercontent.com/u/38042565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/otsembo"><b>Ian Otsembo</b></a><br><sub>&#64;otsembo · 232 followers</sub></td>
+<td><a href="https://github.com/otsembo"><img src="https://avatars.githubusercontent.com/u/38042565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/otsembo"><b>Ian Otsembo</b></a><br><sub>&#64;otsembo · 231 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">58</td>
 <td align="right">1</td>

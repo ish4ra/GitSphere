@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/manuelcunga"><img src="https://avatars.githubusercontent.com/u/52803570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manuelcunga"><b>Lázaro Manuel Cunga</b></a><br><sub>&#64;manuelcunga</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">69</td>
 <td><sub>Angola/Luanda</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/overlineink"><img src="https://avatars.githubusercontent.com/u/24974840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/overlineink"><b>𝔍𝖔𝖗𝖌𝖊 𝕮𝖔𝖘𝖙𝖆</b></a><br><sub>&#64;overlineink</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">31</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>

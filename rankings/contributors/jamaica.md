@@ -81,9 +81,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/JonCooperWorks"><img src="https://avatars.githubusercontent.com/u/2176510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonCooperWorks"><b>JonCooperWorks</b></a><br><sub>&#64;JonCooperWorks · 100 followers</sub></td>
-<td align="right"><b>638</b></td>
-<td align="right">504</td>
-<td align="right">122</td>
+<td align="right"><b>629</b></td>
+<td align="right">497</td>
+<td align="right">121</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -972,7 +972,7 @@
 | 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **2,624** | #1 |
 | 🥈 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **343** | #4 |
 | 🥉 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **284** | #6 |
-| 4 | [JonCooperWorks](https://github.com/JonCooperWorks) <sub>&#64;JonCooperWorks</sub> | **122** | #7 |
+| 4 | [JonCooperWorks](https://github.com/JonCooperWorks) <sub>&#64;JonCooperWorks</sub> | **121** | #7 |
 | 5 | [Romario Fitzgerald](https://github.com/SirFitz) <sub>&#64;SirFitz</sub> | **115** | #8 |
 | 6 | [Daryn Brown](https://github.com/daryn-brown) <sub>&#64;daryn-brown</sub> | **92** | #10 |
 | 7 | [Yannick Lyn Fatt](https://github.com/ylynfatt) <sub>&#64;ylynfatt</sub> | **72** | #17 |

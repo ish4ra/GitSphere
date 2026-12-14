@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mohamadsleiman963-maker"><img src="https://avatars.githubusercontent.com/u/307889473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamadsleiman963-maker"><b>Med963</b></a><br><sub>&#64;mohamadsleiman963-maker</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>240</b></td>
 <td align="right">0</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -248,16 +248,16 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/aabouissa"><img src="https://avatars.githubusercontent.com/u/33400295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aabouissa"><b>Ahmad Abouissa</b></a><br><sub>&#64;aabouissa</sub></td>
+<td><a href="https://github.com/Bashar"><img src="https://avatars.githubusercontent.com/u/142219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bashar"><b>Bashar Al-Abdulhadi</b></a><br><sub>&#64;Bashar</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">25</td>
+<td align="right">53</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/Bashar"><img src="https://avatars.githubusercontent.com/u/142219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bashar"><b>Bashar Al-Abdulhadi</b></a><br><sub>&#64;Bashar</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">53</td>
+<td><a href="https://github.com/aabouissa"><img src="https://avatars.githubusercontent.com/u/33400295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aabouissa"><b>Ahmad Abouissa</b></a><br><sub>&#64;aabouissa</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">25</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
@@ -1114,7 +1114,7 @@
 | 472 | [kesyohi704526](https://github.com/kesyohi704526) <sub>&#64;kesyohi704526</sub> | **2** | 1 | <sub>Villain, Kuwait</sub> |
 | 473 | [Yasmeen](https://github.com/YasmeenAlmuhanna) <sub>&#64;YasmeenAlmuhanna</sub> | **2** | 1 | <sub>Denver/Kuwait</sub> |
 | 474 | [Chris Vaz](https://github.com/chris-vaz) <sub>&#64;chris-vaz</sub> | **1** | 71 | <sub>Kuwait</sub> |
-| 475 | [Ahmed Alsaber](https://github.com/alsaberACS) <sub>&#64;alsaberACS</sub> | **1** | 38 | <sub>Kuwait</sub> |
+| 475 | [Ahmed Alsaber](https://github.com/alsaberACS) <sub>&#64;alsaberACS</sub> | **1** | 39 | <sub>Kuwait</sub> |
 | 476 | [Abdullah Alghadouri](https://github.com/SubyiaLab) <sub>&#64;SubyiaLab</sub> | **1** | 38 | <sub>Kuwait</sub> |
 | 477 | [Isaac Rabin](https://github.com/Isaac-Rabin) <sub>&#64;Isaac-Rabin</sub> | **1** | 27 | <sub>Kuwait City, Kuwait</sub> |
 | 478 | [peter samuel](https://github.com/petersamuel10) <sub>&#64;petersamuel10</sub> | **1** | 27 | <sub>kuwait</sub> |

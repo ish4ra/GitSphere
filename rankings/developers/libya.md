@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/tahaelfitouri"><img src="https://avatars.githubusercontent.com/u/232692906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tahaelfitouri"><b>Taha Elfitouri</b></a><br><sub>&#64;tahaelfitouri</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">2</td>
 <td><sub>Tripoli, Libya</sub></td>
 </tr>
@@ -276,23 +276,23 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/khengari77"><img src="https://avatars.githubusercontent.com/u/56775117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khengari77"><b>Abdulrahman Khengari</b></a><br><sub>&#64;khengari77</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">62</td>
-<td><sub>Tripoli, Libya</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/Mo7ammedXD"><img src="https://avatars.githubusercontent.com/u/141755868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mo7ammedXD"><b>MOHAMMED&#95;XD</b></a><br><sub>&#64;Mo7ammedXD</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">11</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/getplutu"><img src="https://avatars.githubusercontent.com/u/126381629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/getplutu"><b>Plutu</b></a><br><sub>&#64;getplutu</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">2</td>
+<td><sub>Tripoli, Libya</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/khengari77"><img src="https://avatars.githubusercontent.com/u/56775117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khengari77"><b>Abdulrahman Khengari</b></a><br><sub>&#64;khengari77</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">62</td>
 <td><sub>Tripoli, Libya</sub></td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"WS","name":"Samoa","slug":"samoa"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":38,"candidates":37,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":25,"terms":41,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":38,"candidates":37,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":26,"terms":41,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQDqdHw","name":"Reactor70","nameWithOwner":"njustup70/Reactor70","url":"https://github.com/njustup70/Reactor70","description":"南京理工大学 ROBOCON-Up70 机器人队 嵌入式电控框架仓库 REACTOR70框架","stars":8,"forks":14,"primaryLanguage":"C++","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-10-16T13:00:01Z","pushedAt":"2026-11-22T11:47:51Z","archived":false,"owner":{"login":"njustup70","name":"NJUST_UP70","type":"Organization","url":"https://github.com/njustup70","location":"Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOJJ2o8Q","name":"sita-membership","nameWithOwner":"sita-samoa/sita-membership","url":"https://github.com/sita-samoa/sita-membership","description":"VILT (Vue.js, Inertia.js, Laravel, Tailwind CSS) repo for SITA Membership Database","stars":7,"forks":22,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2023-03-15T10:35:35Z","pushedAt":"2026-12-11T08:36:46Z","archived":false,"owner":{"login":"sita-samoa","name":"Samoa Information Technology Association","type":"Organization","url":"https://github.com/sita-samoa","location":"Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -45,8 +45,8 @@
   {"rank":36,"id":"R_kgDOUTXppA","name":"Wynn-Samoa-Mobile-Games","nameWithOwner":"wynnsamoa/Wynn-Samoa-Mobile-Games","url":"https://github.com/wynnsamoa/Wynn-Samoa-Mobile-Games","description":"WynnSamoa Free Credit offers eligible players access to promotional rewards and special bonuses. Check the latest terms, qualifying requirements, wagering cond…","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-09-09T09:42:03Z","pushedAt":"2026-09-09T09:46:43Z","archived":false,"owner":{"login":"wynnsamoa","name":"Wynnsamoa Free Credit","type":"User","url":"https://github.com/wynnsamoa","location":"Main Beach Road, Apia, Samoa, WS1000","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":37,"id":"R_kgDOKDyIgg","name":"fate","nameWithOwner":"xfy777/fate","url":"https://github.com/xfy777/fate","description":null,"stars":0,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2023-08-05T16:16:50Z","pushedAt":"2023-08-05T16:17:20Z","archived":false,"owner":{"login":"xfy777","name":"xfy","type":"User","url":"https://github.com/xfy777","location":"Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "d66b4e642c17845e",
-"updatedAt": "2026-12-13T22:43:05.912Z",
+"contentHash": "eb7abe95d5cbc237",
+"updatedAt": "2026-12-14T02:37:53.084Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-13T22:43:05.912Z"
+"generatedAt": "2026-12-14T02:37:53.084Z"
 }

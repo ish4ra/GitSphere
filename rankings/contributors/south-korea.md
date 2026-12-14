@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/devxoul"><img src="https://avatars.githubusercontent.com/u/931655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devxoul"><b>Jeon Suyeol</b></a><br><sub>&#64;devxoul · 4,043 followers</sub></td>
+<td><a href="https://github.com/devxoul"><img src="https://avatars.githubusercontent.com/u/931655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devxoul"><b>Jeon Suyeol</b></a><br><sub>&#64;devxoul · 4,042 followers</sub></td>
 <td align="right"><b>13,139</b></td>
 <td align="right">10,471</td>
 <td align="right">2,523</td>
@@ -476,7 +476,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/HelloWorld017"><img src="https://avatars.githubusercontent.com/u/3919433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HelloWorld017"><b>nenw&#42;</b></a><br><sub>&#64;HelloWorld017 · 231 followers</sub></td>
+<td><a href="https://github.com/HelloWorld017"><img src="https://avatars.githubusercontent.com/u/3919433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HelloWorld017"><b>nenw&#42;</b></a><br><sub>&#64;HelloWorld017 · 230 followers</sub></td>
 <td align="right"><b>1,226</b></td>
 <td align="right">1,215</td>
 <td align="right">0</td>
@@ -756,7 +756,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/mazelines"><img src="https://avatars.githubusercontent.com/u/4396439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mazelines"><b>jplee</b></a><br><sub>&#64;mazelines · 111 followers</sub></td>
-<td align="right"><b>348</b></td>
+<td align="right"><b>347</b></td>
 <td align="right">216</td>
 <td align="right">40</td>
 <td align="right">0</td>

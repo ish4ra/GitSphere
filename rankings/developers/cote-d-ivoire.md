@@ -813,7 +813,7 @@
 | 179 | [KRE PAUL ROCHE ENOCK](https://github.com/kalipaulo) <sub>&#64;kalipaulo</sub> | **6** | 5 | <sub>Abidjan, Côte d&#39;Ivoire 🇨🇮</sub> |
 | 180 | [MORIE Wielfrid](https://github.com/mmw01) <sub>&#64;mmw01</sub> | **6** | 1 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 181 | [Sery Sery Patrick](https://github.com/nesssery) <sub>&#64;nesssery</sub> | **6** | 0 | <sub>Ivory Coast</sub> |
-| 182 | [SOLITAIRE HACK](https://github.com/MALICK-GITH) <sub>&#64;MALICK-GITH</sub> | **5** | 96 | <sub>Ivory coast 🇨🇮</sub> |
+| 182 | [SOLITAIRE HACK](https://github.com/MALICK-GITH) <sub>&#64;MALICK-GITH</sub> | **5** | 97 | <sub>Ivory coast 🇨🇮</sub> |
 | 183 | [mind2codes](https://github.com/mind2code) <sub>&#64;mind2code</sub> | **5** | 94 | <sub>Côte d&#39;Ivoire</sub> |
 | 184 | [Samuel Adewale](https://github.com/adewalesamuel) <sub>&#64;adewalesamuel</sub> | **5** | 64 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 185 | [Kam kara](https://github.com/Kamkara007) <sub>&#64;Kamkara007</sub> | **5** | 53 | <sub>Côte d&#39;Ivoire - Tiassalé</sub> |

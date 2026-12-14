@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>171</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;410k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>171</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;410k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DE.json">JSON</a>
 
 </div>
 
@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Turbo87"><img src="https://avatars.githubusercontent.com/u/141300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Turbo87"><b>Tobias Bieniek</b></a><br><sub>&#64;Turbo87 · 715 followers</sub></td>
+<td><a href="https://github.com/Turbo87"><img src="https://avatars.githubusercontent.com/u/141300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Turbo87"><b>Tobias Bieniek</b></a><br><sub>&#64;Turbo87 · 714 followers</sub></td>
 <td align="right"><b>6,427</b></td>
 <td align="right">4,382</td>
 <td align="right">1,352</td>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/mrueg"><img src="https://avatars.githubusercontent.com/u/489370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrueg"><b>Manuel Rüger</b></a><br><sub>&#64;mrueg · 232 followers</sub></td>
+<td><a href="https://github.com/mrueg"><img src="https://avatars.githubusercontent.com/u/489370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrueg"><b>Manuel Rüger</b></a><br><sub>&#64;mrueg · 231 followers</sub></td>
 <td align="right"><b>4,489</b></td>
 <td align="right">2,932</td>
 <td align="right">1,395</td>
@@ -350,21 +350,21 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/dignifiedquire"><img src="https://avatars.githubusercontent.com/u/790842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dignifiedquire"><b>Friedel Ziegelmayer</b></a><br><sub>&#64;dignifiedquire · 1,043 followers</sub></td>
+<td align="right"><b>2,966</b></td>
+<td align="right">2,091</td>
+<td align="right">336</td>
+<td align="right">479</td>
+<td align="right">27</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/rurban"><img src="https://avatars.githubusercontent.com/u/41809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rurban"><b>Reini Urban</b></a><br><sub>&#64;rurban · 523 followers</sub></td>
 <td align="right"><b>2,940</b></td>
 <td align="right">2,595</td>
 <td align="right">91</td>
 <td align="right">138</td>
 <td align="right">98</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/dignifiedquire"><img src="https://avatars.githubusercontent.com/u/790842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dignifiedquire"><b>Friedel Ziegelmayer</b></a><br><sub>&#64;dignifiedquire · 1,044 followers</sub></td>
-<td align="right"><b>2,867</b></td>
-<td align="right">1,980</td>
-<td align="right">330</td>
-<td align="right">497</td>
-<td align="right">32</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -710,30 +710,30 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/bmwiedemann"><img src="https://avatars.githubusercontent.com/u/637990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmwiedemann"><b>Bernhard M. Wiedemann</b></a><br><sub>&#64;bmwiedemann · 110 followers</sub></td>
+<td align="right"><b>1,345</b></td>
+<td align="right">1,092</td>
+<td align="right">131</td>
+<td align="right">3</td>
+<td align="right">19</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/edwardtanguay"><img src="https://avatars.githubusercontent.com/u/446574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwardtanguay"><b>Edward Tanguay</b></a><br><sub>&#64;edwardtanguay · 113 followers</sub></td>
+<td align="right"><b>1,315</b></td>
+<td align="right">1,271</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/mr-c"><img src="https://avatars.githubusercontent.com/u/1330696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mr-c"><b>Michael R. Crusoe</b></a><br><sub>&#64;mr-c · 314 followers</sub></td>
 <td align="right"><b>1,270</b></td>
 <td align="right">601</td>
 <td align="right">251</td>
 <td align="right">307</td>
 <td align="right">76</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/bmwiedemann"><img src="https://avatars.githubusercontent.com/u/637990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmwiedemann"><b>Bernhard M. Wiedemann</b></a><br><sub>&#64;bmwiedemann · 110 followers</sub></td>
-<td align="right"><b>1,250</b></td>
-<td align="right">995</td>
-<td align="right">133</td>
-<td align="right">3</td>
-<td align="right">19</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/edwardtanguay"><img src="https://avatars.githubusercontent.com/u/446574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwardtanguay"><b>Edward Tanguay</b></a><br><sub>&#64;edwardtanguay · 113 followers</sub></td>
-<td align="right"><b>1,227</b></td>
-<td align="right">1,174</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/felixge"><img src="https://avatars.githubusercontent.com/u/15000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixge"><b>Felix Geisendörfer</b></a><br><sub>&#64;felixge · 4,256 followers</sub></td>
+<td><a href="https://github.com/felixge"><img src="https://avatars.githubusercontent.com/u/15000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixge"><b>Felix Geisendörfer</b></a><br><sub>&#64;felixge · 4,254 followers</sub></td>
 <td align="right"><b>1,112</b></td>
 <td align="right">986</td>
 <td align="right">23</td>
@@ -899,7 +899,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/cdeil"><img src="https://avatars.githubusercontent.com/u/852409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdeil"><b>Christoph Deil</b></a><br><sub>&#64;cdeil · 214 followers</sub></td>
+<td><a href="https://github.com/cdeil"><img src="https://avatars.githubusercontent.com/u/852409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdeil"><b>Christoph Deil</b></a><br><sub>&#64;cdeil · 215 followers</sub></td>
 <td align="right"><b>747</b></td>
 <td align="right">290</td>
 <td align="right">285</td>

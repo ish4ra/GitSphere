@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>374</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;646 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>374</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;645 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BZ.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/AlexDev404"><img src="https://avatars.githubusercontent.com/u/34188635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexDev404"><b>Immanuel Daviel A. Garcia</b></a><br><sub>&#64;AlexDev404</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">434</td>
 <td><sub>Belmopan, BZ</sub></td>
 </tr>
@@ -423,16 +423,16 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/Rubi3r3"><img src="https://avatars.githubusercontent.com/u/64884499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rubi3r3"><b>Rubiere Ramirez</b></a><br><sub>&#64;Rubi3r3</sub></td>
+<td><a href="https://github.com/revworxai"><img src="https://avatars.githubusercontent.com/u/13527039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revworxai"><b>Dale Smith</b></a><br><sub>&#64;revworxai</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/revworxai"><img src="https://avatars.githubusercontent.com/u/13527039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revworxai"><b>Dale Smith</b></a><br><sub>&#64;revworxai</sub></td>
+<td><a href="https://github.com/Rubi3r3"><img src="https://avatars.githubusercontent.com/u/64884499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rubi3r3"><b>Rubiere Ramirez</b></a><br><sub>&#64;Rubi3r3</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">12</td>
+<td align="right">14</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>

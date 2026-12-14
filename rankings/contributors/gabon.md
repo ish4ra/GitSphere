@@ -278,21 +278,21 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/Mantas-2155X"><img src="https://avatars.githubusercontent.com/u/13873974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mantas-2155X"><b>2155X</b></a><br><sub>&#64;Mantas-2155X · 109 followers</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">109</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/onelngoma-source"><img src="https://avatars.githubusercontent.com/u/245840401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onelngoma-source"><b>Onel M</b></a><br><sub>&#64;onelngoma-source · 0 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">100</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/Mantas-2155X"><img src="https://avatars.githubusercontent.com/u/13873974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mantas-2155X"><b>2155X</b></a><br><sub>&#64;Mantas-2155X · 109 followers</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">104</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -992,8 +992,8 @@
 | 6 | [WillmoCode](https://github.com/wilfried-maurice) <sub>&#64;wilfried-maurice</sub> | **2** | #90 |
 | 7 | [Michel NGWA AYI](https://github.com/Kezayi) <sub>&#64;Kezayi</sub> | **1** | #2 |
 | 8 | [Youssouf ⚜️](https://github.com/Yusufibin) <sub>&#64;Yusufibin</sub> | **1** | #14 |
-| 9 | [Cedric Megnie N.](https://github.com/stoneC0der) <sub>&#64;stoneC0der</sub> | **1** | #45 |
-| 10 | [Nospi Nick](https://github.com/nospi510) <sub>&#64;nospi510</sub> | **1** | #49 |
+| 9 | [2155X](https://github.com/Mantas-2155X) <sub>&#64;Mantas-2155X</sub> | **1** | #30 |
+| 10 | [Cedric Megnie N.](https://github.com/stoneC0der) <sub>&#64;stoneC0der</sub> | **1** | #45 |
 
 </details>
 

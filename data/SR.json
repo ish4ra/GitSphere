@@ -5,7 +5,7 @@
 "country": {"code":"SR","name":"Suriname","slug":"suriname"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":147,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":23,"terms":33,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":147,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":26,"terms":33,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOTWrd4w","name":"pulsar","nameWithOwner":"giannisanni/pulsar","url":"https://github.com/giannisanni/pulsar","description":"SSD-streaming inference engine for giant MoE models (Rust + CUDA). GLM 5.2 743B at 2 tok/s and Hy3 295B at 7 tok/s on two consumer 16GB GPUs. Zero-config multi…","stars":242,"forks":32,"primaryLanguage":"Rust","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-07-13T04:08:14Z","pushedAt":"2026-09-01T17:59:13Z","archived":false,"owner":{"login":"giannisanni","name":"Gianni Sanrochman","type":"User","url":"https://github.com/giannisanni","location":"Paramaribo, Suriname","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMzI2NjUzMzU=","name":"QuantumGate","nameWithOwner":"kareldonk/QuantumGate","url":"https://github.com/kareldonk/QuantumGate","description":"QuantumGate is a peer-to-peer (P2P) communications protocol, library and API written in C++.","stars":117,"forks":22,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2018-05-08T21:08:14Z","pushedAt":"2022-09-10T20:22:49Z","archived":false,"owner":{"login":"kareldonk","name":"Karel Donk","type":"User","url":"https://github.com/kareldonk","location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOM4BdKg","name":"bambinafatlo","nameWithOwner":"bambinafatlo/bambinafatlo","url":"https://github.com/bambinafatlo/bambinafatlo","description":"Config files for my GitHub profile.","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2024-09-27T11:58:40Z","pushedAt":"2024-09-27T11:58:52Z","archived":false,"owner":{"login":"bambinafatlo","name":null,"type":"User","url":"https://github.com/bambinafatlo","location":"Suriname (SR)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOSlcTMw","name":"QR-Management-System","nameWithOwner":"BeefyDrewy/QR-Management-System","url":"https://github.com/BeefyDrewy/QR-Management-System","description":null,"stars":0,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2026-05-23T03:26:04Z","pushedAt":"2026-05-24T22:34:35Z","archived":false,"owner":{"login":"BeefyDrewy","name":"Andrew Atmonadi","type":"User","url":"https://github.com/BeefyDrewy","location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "5b4173ba92224992",
-"updatedAt": "2026-12-14T01:10:59.084Z",
+"contentHash": "d6941416c67b644f",
+"updatedAt": "2026-12-14T02:37:53.084Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-14T01:10:59.084Z"
+"generatedAt": "2026-12-14T02:37:53.084Z"
 }

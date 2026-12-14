@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MZ.json">JSON</a>
 
 </div>
 
@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mabuie-test"><img src="https://avatars.githubusercontent.com/u/210995547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mabuie-test"><b>Jorge Augusto Mabuie</b></a><br><sub>&#64;mabuie-test · 3 followers</sub></td>
-<td align="right"><b>1,366</b></td>
-<td align="right">989</td>
-<td align="right">346</td>
+<td align="right"><b>1,334</b></td>
+<td align="right">967</td>
+<td align="right">341</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -152,6 +152,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenGoncalves"><b>Keven Gonçalves</b></a><br><sub>&#64;KevenGoncalves · 32 followers</sub></td>
+<td align="right"><b>409</b></td>
+<td align="right">358</td>
+<td align="right">9</td>
+<td align="right">2</td>
+<td align="right">26</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/felizardochirindja"><img src="https://avatars.githubusercontent.com/u/81972253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felizardochirindja"><b>Felizardo Chirindja</b></a><br><sub>&#64;felizardochirindja · 13 followers</sub></td>
 <td align="right"><b>400</b></td>
 <td align="right">382</td>
@@ -160,22 +169,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/JoaquimMagode"><img src="https://avatars.githubusercontent.com/u/135075390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoaquimMagode"><b>Joaquim Magode</b></a><br><sub>&#64;JoaquimMagode · 14 followers</sub></td>
 <td align="right"><b>382</b></td>
 <td align="right">355</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenGoncalves"><b>Keven Gonçalves</b></a><br><sub>&#64;KevenGoncalves · 32 followers</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">307</td>
-<td align="right">9</td>
-<td align="right">2</td>
-<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -476,19 +476,19 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/jeffenyinnah"><img src="https://avatars.githubusercontent.com/u/29462510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeffenyinnah"><b>Amamihe J. Enyinnah</b></a><br><sub>&#64;jeffenyinnah · 0 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">50</td>
-<td align="right">2</td>
+<td><a href="https://github.com/allen-21"><img src="https://avatars.githubusercontent.com/u/77080274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allen-21"><b>Anibal Valter Muchanga</b></a><br><sub>&#64;allen-21 · 21 followers</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">58</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/allen-21"><img src="https://avatars.githubusercontent.com/u/77080274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allen-21"><b>Anibal Valter Muchanga</b></a><br><sub>&#64;allen-21 · 21 followers</sub></td>
+<td><a href="https://github.com/jeffenyinnah"><img src="https://avatars.githubusercontent.com/u/29462510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeffenyinnah"><b>Amamihe J. Enyinnah</b></a><br><sub>&#64;jeffenyinnah · 0 followers</sub></td>
 <td align="right"><b>61</b></td>
-<td align="right">58</td>
-<td align="right">0</td>
+<td align="right">47</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -963,7 +963,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Imre Eilertsen](https://github.com/DandelionSprout) <sub>&#64;DandelionSprout</sub> | **2,281** | #1 |
 | 🥈 | [Enoque Macanda](https://github.com/enoqueJonas) <sub>&#64;enoqueJonas</sub> | **423** | #3 |
-| 🥉 | [Jorge Augusto Mabuie](https://github.com/mabuie-test) <sub>&#64;mabuie-test</sub> | **346** | #5 |
+| 🥉 | [Jorge Augusto Mabuie](https://github.com/mabuie-test) <sub>&#64;mabuie-test</sub> | **341** | #5 |
 | 4 | [Uanela Como](https://github.com/Uanela) <sub>&#64;Uanela</sub> | **82** | #4 |
 | 5 | [rurushu](https://github.com/rnrnshn) <sub>&#64;rnrnshn</sub> | **74** | #8 |
 | 6 | [Edson Michaque](https://github.com/edsonmichaque) <sub>&#64;edsonmichaque</sub> | **53** | #25 |
@@ -1004,7 +1004,7 @@
 | 5 | [rurushu](https://github.com/rnrnshn) <sub>&#64;rnrnshn</sub> | **35** | #8 |
 | 6 | [Feliciano Mazoio](https://github.com/nozotrox) <sub>&#64;nozotrox</sub> | **35** | #43 |
 | 7 | [Carsai Mozambique](https://github.com/carsaimz) <sub>&#64;carsaimz</sub> | **32** | #10 |
-| 8 | [Keven Gonçalves](https://github.com/KevenGoncalves) <sub>&#64;KevenGoncalves</sub> | **25** | #17 |
+| 8 | [Keven Gonçalves](https://github.com/KevenGoncalves) <sub>&#64;KevenGoncalves</sub> | **26** | #15 |
 | 9 | [&#64;jaguar](https://github.com/ctivir) <sub>&#64;ctivir</sub> | **10** | #74 |
 | 10 | [Paulo Phagula](https://github.com/PauloPhagula) <sub>&#64;PauloPhagula</sub> | **7** | #50 |
 

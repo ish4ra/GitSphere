@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 7</sub> | <a href="./developers/u-s-outlying-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 16</sub></a> | <a href="./contributors/u-s-outlying-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 3</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 7</sub> | <a href="./developers/u-s-outlying-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 16</sub></a> | <a href="./contributors/u-s-outlying-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 3</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -94,7 +94,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 7 attributed candidates are tracked.
 - 26 multi-repository owners are queued for expansion.
-- **Location discovery:** term 26 of 29 in round 1.
+- **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

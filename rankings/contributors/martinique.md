@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>77</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>77</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MQ.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/pyleglise"><img src="https://avatars.githubusercontent.com/u/101606260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pyleglise"><b>Pierre-Yves Léglise</b></a><br><sub>&#64;pyleglise · 2 followers</sub></td>
-<td align="right"><b>4,863</b></td>
+<td align="right"><b>4,691</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">4,861</td>
+<td align="right">4,689</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/blazux"><img src="https://avatars.githubusercontent.com/u/16634590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blazux"><b>Vincent B.</b></a><br><sub>&#64;blazux · 26 followers</sub></td>
-<td align="right"><b>494</b></td>
-<td align="right">490</td>
+<td align="right"><b>542</b></td>
+<td align="right">538</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -758,7 +758,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Pierre-Yves Léglise](https://github.com/pyleglise) <sub>&#64;pyleglise</sub> | **4,861** | #2 |
+| 🥇 | [Pierre-Yves Léglise](https://github.com/pyleglise) <sub>&#64;pyleglise</sub> | **4,689** | #2 |
 | 🥈 | [Guillem Lefait](https://github.com/glefait) <sub>&#64;glefait</sub> | **4,597** | #1 |
 | 🥉 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **169** | #3 |
 | 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **27** | #28 |

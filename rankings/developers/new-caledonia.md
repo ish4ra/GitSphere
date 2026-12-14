@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><a href="https://github.com/kyuhank"><img src="https://avatars.githubusercontent.com/u/51262923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyuhank"><b>Kyuhan Kim</b></a><br><sub>&#64;kyuhank</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Noumea, New Caledonia</sub></td>
 </tr>
 <tr>

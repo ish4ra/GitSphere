@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/tqwewe"><img src="https://avatars.githubusercontent.com/u/16362377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tqwewe"><b>Ari Seyhun</b></a><br><sub>&#64;tqwewe · 232 followers</sub></td>
+<td><a href="https://github.com/tqwewe"><img src="https://avatars.githubusercontent.com/u/16362377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tqwewe"><b>Ari Seyhun</b></a><br><sub>&#64;tqwewe · 233 followers</sub></td>
 <td align="right"><b>1,135</b></td>
 <td align="right">1,008</td>
 <td align="right">91</td>
@@ -863,21 +863,21 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><a href="https://github.com/wezm"><img src="https://avatars.githubusercontent.com/u/21787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wezm"><b>Wesley Moore</b></a><br><sub>&#64;wezm · 479 followers</sub></td>
+<td align="right"><b>584</b></td>
+<td align="right">387</td>
+<td align="right">94</td>
+<td align="right">39</td>
+<td align="right">50</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><a href="https://github.com/philnash"><img src="https://avatars.githubusercontent.com/u/31462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philnash"><b>Phil Nash</b></a><br><sub>&#64;philnash · 1,061 followers</sub></td>
 <td align="right"><b>573</b></td>
 <td align="right">463</td>
 <td align="right">49</td>
 <td align="right">15</td>
 <td align="right">27</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><a href="https://github.com/wezm"><img src="https://avatars.githubusercontent.com/u/21787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wezm"><b>Wesley Moore</b></a><br><sub>&#64;wezm · 480 followers</sub></td>
-<td align="right"><b>567</b></td>
-<td align="right">378</td>
-<td align="right">87</td>
-<td align="right">39</td>
-<td align="right">49</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -984,11 +984,11 @@
 | 148 | [Steve Bennett](https://github.com/stevage) <sub>&#64;stevage</sub> | **90** | 15 | 7 | 0 | 66 |
 | 149 | [Ali Shakiba](https://github.com/alishakiba) <sub>&#64;alishakiba</sub> | **88** | 63 | 0 | 0 | 0 |
 | 150 | [barrystyle](https://github.com/barrystyle) <sub>&#64;barrystyle</sub> | **82** | 55 | 12 | 1 | 0 |
-| 151 | [Tomas Trescak](https://github.com/tomitrescak) <sub>&#64;tomitrescak</sub> | **79** | 65 | 0 | 0 | 4 |
-| 152 | [Tony Morris](https://github.com/tonymorris) <sub>&#64;tonymorris</sub> | **73** | 64 | 5 | 1 | 1 |
-| 153 | [Dr Nic Williams](https://github.com/drnic) <sub>&#64;drnic</sub> | **72** | 42 | 13 | 0 | 6 |
-| 154 | [Nicholas Renotte](https://github.com/nicknochnack) <sub>&#64;nicknochnack</sub> | **69** | 58 | 0 | 0 | 0 |
-| 155 | [Tom Coleman](https://github.com/tmeasday) <sub>&#64;tmeasday</sub> | **68** | 31 | 21 | 6 | 6 |
+| 151 | [Tom Coleman](https://github.com/tmeasday) <sub>&#64;tmeasday</sub> | **80** | 41 | 22 | 6 | 6 |
+| 152 | [Tomas Trescak](https://github.com/tomitrescak) <sub>&#64;tomitrescak</sub> | **79** | 65 | 0 | 0 | 4 |
+| 153 | [Tony Morris](https://github.com/tonymorris) <sub>&#64;tonymorris</sub> | **73** | 64 | 5 | 1 | 1 |
+| 154 | [Dr Nic Williams](https://github.com/drnic) <sub>&#64;drnic</sub> | **72** | 42 | 13 | 0 | 6 |
+| 155 | [Nicholas Renotte](https://github.com/nicknochnack) <sub>&#64;nicknochnack</sub> | **69** | 58 | 0 | 0 | 0 |
 | 156 | [Huon Wilson](https://github.com/huonw) <sub>&#64;huonw</sub> | **67** | 49 | 4 | 0 | 8 |
 | 157 | [Nathan Glover](https://github.com/t04glovern) <sub>&#64;t04glovern</sub> | **63** | 49 | 10 | 0 | 0 |
 | 158 | [Joshua Leivenzon](https://github.com/hacker1024) <sub>&#64;hacker1024</sub> | **61** | 15 | 13 | 6 | 18 |
@@ -1001,7 +1001,7 @@
 | 165 | [Tony Arnold](https://github.com/tonyarnold) <sub>&#64;tonyarnold</sub> | **30** | 14 | 5 | 2 | 6 |
 | 166 | [George Wilson](https://github.com/gwils) <sub>&#64;gwils</sub> | **26** | 21 | 1 | 1 | 0 |
 | 167 | [Craig Morris](https://github.com/morrislaptop) <sub>&#64;morrislaptop</sub> | **26** | 12 | 6 | 3 | 2 |
-| 168 | [Kory Nunn](https://github.com/KoryNunn) <sub>&#64;KoryNunn</sub> | **25** | 12 | 10 | 0 | 0 |
+| 168 | [Kory Nunn](https://github.com/KoryNunn) <sub>&#64;KoryNunn</sub> | **26** | 12 | 10 | 0 | 1 |
 | 169 | [Abartan Dhakal](https://github.com/haxormad) <sub>&#64;haxormad</sub> | **21** | 1 | 1 | 0 | 0 |
 | 170 | [Alex Ghiculescu](https://github.com/ghiculescu) <sub>&#64;ghiculescu</sub> | **19** | 5 | 3 | 4 | 4 |
 | 171 | [Eugene Ware](https://github.com/eugeneware) <sub>&#64;eugeneware</sub> | **19** | 2 | 6 | 1 | 4 |

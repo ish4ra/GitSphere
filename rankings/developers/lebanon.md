@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SaraSoueidan"><img src="https://avatars.githubusercontent.com/u/2527933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaraSoueidan"><b>Sara Soueidan</b></a><br><sub>&#64;SaraSoueidan</sub></td>
-<td align="right"><b>4,403</b></td>
+<td align="right"><b>4,402</b></td>
 <td align="right">4</td>
 <td><sub>Lebanon</sub></td>
 </tr>

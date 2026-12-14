@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;68k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;68k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PE.json">JSON</a>
 
 </div>
 
@@ -153,10 +153,10 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/dbritto-dev"><img src="https://avatars.githubusercontent.com/u/1697714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbritto-dev"><b>Danilo Britto</b></a><br><sub>&#64;dbritto-dev · 110 followers</sub></td>
-<td align="right"><b>1,002</b></td>
-<td align="right">921</td>
-<td align="right">27</td>
-<td align="right">27</td>
+<td align="right"><b>1,069</b></td>
+<td align="right">980</td>
+<td align="right">38</td>
+<td align="right">24</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -170,9 +170,9 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/jmayta1984"><img src="https://avatars.githubusercontent.com/u/38768001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmayta1984"><b>Jorge M</b></a><br><sub>&#64;jmayta1984 · 240 followers</sub></td>
-<td align="right"><b>916</b></td>
-<td align="right">914</td>
+<td><a href="https://github.com/jmayta1984"><img src="https://avatars.githubusercontent.com/u/38768001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmayta1984"><b>Jorge M</b></a><br><sub>&#64;jmayta1984 · 241 followers</sub></td>
+<td align="right"><b>903</b></td>
+<td align="right">901</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/brian-emarquez"><img src="https://avatars.githubusercontent.com/u/11839204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brian-emarquez"><b>Brian Marquez Inca Roca</b></a><br><sub>&#64;brian-emarquez · 220 followers</sub></td>
+<td><a href="https://github.com/brian-emarquez"><img src="https://avatars.githubusercontent.com/u/11839204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brian-emarquez"><b>Brian Marquez Inca Roca</b></a><br><sub>&#64;brian-emarquez · 222 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">25</td>
 <td align="right">1</td>
@@ -845,21 +845,21 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/CodigoEstudiante"><img src="https://avatars.githubusercontent.com/u/102183275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodigoEstudiante"><b>Codigo Estudiante</b></a><br><sub>&#64;CodigoEstudiante · 641 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/ericktijerou"><img src="https://avatars.githubusercontent.com/u/17746153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericktijerou"><b>Erick Tijero</b></a><br><sub>&#64;ericktijerou · 103 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">21</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/CodigoEstudiante"><img src="https://avatars.githubusercontent.com/u/102183275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodigoEstudiante"><b>Codigo Estudiante</b></a><br><sub>&#64;CodigoEstudiante · 641 followers</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -934,8 +934,8 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Gustavo Leon](https://github.com/hpneo) <sub>&#64;hpneo</sub> | **19** | 19 | 0 | 0 | 0 |
-| 102 | [Barthur Thomsen](https://github.com/bardurt) <sub>&#64;bardurt</sub> | **19** | 17 | 0 | 0 | 0 |
+| 101 | [Barthur Thomsen](https://github.com/bardurt) <sub>&#64;bardurt</sub> | **19** | 17 | 0 | 0 | 0 |
+| 102 | [Gustavo Leon](https://github.com/hpneo) <sub>&#64;hpneo</sub> | **17** | 17 | 0 | 0 | 0 |
 | 103 | [Oscar Alejandro Flavio García Fuentes](https://github.com/UskoKruM) <sub>&#64;UskoKruM</sub> | **17** | 10 | 1 | 0 | 0 |
 | 104 | [Gustavo Mamani](https://github.com/gustarting) <sub>&#64;gustarting</sub> | **16** | 15 | 0 | 0 | 0 |
 | 105 | [Frank Moreno](https://github.com/kranfix) <sub>&#64;kranfix</sub> | **16** | 8 | 8 | 0 | 0 |
@@ -1000,8 +1000,8 @@
 | 🥉 | [anthony](https://github.com/cuevaio) <sub>&#64;cuevaio</sub> | **49** | #4 |
 | 4 | [Ivan Medina](https://github.com/ivandevp) <sub>&#64;ivandevp</sub> | **37** | #36 |
 | 5 | [Sergio Xalambrí](https://github.com/sergiodxa) <sub>&#64;sergiodxa</sub> | **28** | #1 |
-| 6 | [Danilo Britto](https://github.com/dbritto-dev) <sub>&#64;dbritto-dev</sub> | **27** | #15 |
-| 7 | [Andree Valle Campos](https://github.com/avallecam) <sub>&#64;avallecam</sub> | **27** | #22 |
+| 6 | [Andree Valle Campos](https://github.com/avallecam) <sub>&#64;avallecam</sub> | **27** | #22 |
+| 7 | [Danilo Britto](https://github.com/dbritto-dev) <sub>&#64;dbritto-dev</sub> | **24** | #15 |
 | 8 | [Jhon Samuel](https://github.com/jhonsferg) <sub>&#64;jhonsferg</sub> | **13** | #2 |
 | 9 | [Rafnix Guzman](https://github.com/rafnixg) <sub>&#64;rafnixg</sub> | **8** | #35 |
 | 10 | [Diego Torres](https://github.com/diegotc86) <sub>&#64;diegotc86</sub> | **6** | #76 |
@@ -1030,7 +1030,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 160 of 1,285 discovered developers (1,125 awaiting measurement).
+- **Measured:** 160 of 1,286 discovered developers (1,126 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 118 in round 1.

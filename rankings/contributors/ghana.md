@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 554</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 148</sub> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 555</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 148</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;304k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;304k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GH.json">JSON</a>
 
 </div>
 
@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Clifftech123"><img src="https://avatars.githubusercontent.com/u/89735381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Clifftech123"><b>Isaiah Clifford Opoku</b></a><br><sub>&#64;Clifftech123 · 191 followers</sub></td>
+<td><a href="https://github.com/Clifftech123"><img src="https://avatars.githubusercontent.com/u/89735381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Clifftech123"><b>Isaiah Clifford Opoku</b></a><br><sub>&#64;Clifftech123 · 190 followers</sub></td>
 <td align="right"><b>606</b></td>
 <td align="right">484</td>
 <td align="right">97</td>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/evansachie"><img src="https://avatars.githubusercontent.com/u/102630199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evansachie"><b>Evans Acheampong</b></a><br><sub>&#64;evansachie · 227 followers</sub></td>
+<td><a href="https://github.com/evansachie"><img src="https://avatars.githubusercontent.com/u/102630199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evansachie"><b>Evans Acheampong</b></a><br><sub>&#64;evansachie · 224 followers</sub></td>
 <td align="right"><b>464</b></td>
 <td align="right">358</td>
 <td align="right">101</td>
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/kangah-codes"><img src="https://avatars.githubusercontent.com/u/47978604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kangah-codes"><b>Joshua Akangah</b></a><br><sub>&#64;kangah-codes · 119 followers</sub></td>
+<td><a href="https://github.com/kangah-codes"><img src="https://avatars.githubusercontent.com/u/47978604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kangah-codes"><b>Joshua Akangah</b></a><br><sub>&#64;kangah-codes · 118 followers</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">402</td>
 <td align="right">3</td>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/adjeibernardmarfo"><img src="https://avatars.githubusercontent.com/u/141770969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adjeibernardmarfo"><b>Bernard Marfo Adjei</b></a><br><sub>&#64;adjeibernardmarfo · 242 followers</sub></td>
+<td><a href="https://github.com/adjeibernardmarfo"><img src="https://avatars.githubusercontent.com/u/141770969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adjeibernardmarfo"><b>Bernard Marfo Adjei</b></a><br><sub>&#64;adjeibernardmarfo · 239 followers</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">184</td>
 <td align="right">43</td>
@@ -504,8 +504,8 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/iykex"><img src="https://avatars.githubusercontent.com/u/17634928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iykex"><b>Antwi Isaac Benoah</b></a><br><sub>&#64;iykex · 110 followers</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">160</td>
+<td align="right"><b>163</b></td>
+<td align="right">148</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -666,11 +666,11 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/Khoby-790"><img src="https://avatars.githubusercontent.com/u/36919307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khoby-790"><b>Emmanuel Baidoo</b></a><br><sub>&#64;Khoby-790 · 111 followers</sub></td>
-<td align="right"><b>76</b></td>
+<td align="right"><b>77</b></td>
 <td align="right">69</td>
 <td align="right">5</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/kennydop"><img src="https://avatars.githubusercontent.com/u/66583052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennydop"><b>Patrick Offei Danso</b></a><br><sub>&#64;kennydop · 240 followers</sub></td>
+<td><a href="https://github.com/kennydop"><img src="https://avatars.githubusercontent.com/u/66583052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennydop"><b>Patrick Offei Danso</b></a><br><sub>&#64;kennydop · 233 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">55</td>
 <td align="right">0</td>
@@ -934,10 +934,10 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Kelvin Sowah](https://github.com/ksowah) <sub>&#64;ksowah</sub> | **34** | 30 | 0 | 0 | 0 |
-| 102 | [Jonas Ababio](https://github.com/mk-milly02) <sub>&#64;mk-milly02</sub> | **34** | 29 | 1 | 0 | 2 |
-| 103 | [Emmanuel Arhinful](https://github.com/Arhin27emma) <sub>&#64;Arhin27emma</sub> | **34** | 28 | 0 | 0 | 0 |
-| 104 | [Bright Kobe Orton](https://github.com/ortonb110) <sub>&#64;ortonb110</sub> | **34** | 11 | 0 | 0 | 0 |
+| 101 | [Jonas Ababio](https://github.com/mk-milly02) <sub>&#64;mk-milly02</sub> | **34** | 29 | 1 | 0 | 2 |
+| 102 | [Emmanuel Arhinful](https://github.com/Arhin27emma) <sub>&#64;Arhin27emma</sub> | **34** | 28 | 0 | 0 | 0 |
+| 103 | [Bright Kobe Orton](https://github.com/ortonb110) <sub>&#64;ortonb110</sub> | **34** | 11 | 0 | 0 | 0 |
+| 104 | [Kelvin Sowah](https://github.com/ksowah) <sub>&#64;ksowah</sub> | **33** | 29 | 0 | 0 | 0 |
 | 105 | [Owusu Joseph Gyimah](https://github.com/Joewus12345) <sub>&#64;Joewus12345</sub> | **33** | 17 | 7 | 6 | 0 |
 | 106 | [Nicholas Amissah](https://github.com/atok624) <sub>&#64;atok624</sub> | **32** | 32 | 0 | 0 | 0 |
 | 107 | [Matilda Esenam Gbeve](https://github.com/gemgeek) <sub>&#64;gemgeek</sub> | **31** | 28 | 0 | 0 | 0 |
@@ -1045,7 +1045,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 173 of 554 discovered developers (381 awaiting measurement).
+- **Measured:** 173 of 555 discovered developers (382 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 108 in round 2.

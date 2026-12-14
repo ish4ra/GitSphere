@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 513</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 108</sub> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 515</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 107</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;78k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;79k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GE.json">JSON</a>
 
 </div>
 
@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/Mamaduka"><img src="https://avatars.githubusercontent.com/u/240569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamaduka"><b>George Mamadashvili</b></a><br><sub>&#64;Mamaduka · 382 followers</sub></td>
-<td align="right"><b>3,355</b></td>
-<td align="right">1,857</td>
-<td align="right">466</td>
-<td align="right">1,015</td>
-<td align="right">14</td>
+<td><a href="https://github.com/awarebayes"><img src="https://avatars.githubusercontent.com/u/42784580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awarebayes"><b>Mikhail Scherbina</b></a><br><sub>&#64;awarebayes · 109 followers</sub></td>
+<td align="right"><b>3,565</b></td>
+<td align="right">2,597</td>
+<td align="right">812</td>
+<td align="right">2</td>
+<td align="right">140</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/awarebayes"><img src="https://avatars.githubusercontent.com/u/42784580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awarebayes"><b>Mikhail Scherbina</b></a><br><sub>&#64;awarebayes · 109 followers</sub></td>
-<td align="right"><b>2,735</b></td>
-<td align="right">1,819</td>
-<td align="right">766</td>
-<td align="right">1</td>
-<td align="right">137</td>
+<td><a href="https://github.com/Mamaduka"><img src="https://avatars.githubusercontent.com/u/240569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamaduka"><b>George Mamadashvili</b></a><br><sub>&#64;Mamaduka · 382 followers</sub></td>
+<td align="right"><b>3,357</b></td>
+<td align="right">1,868</td>
+<td align="right">456</td>
+<td align="right">1,017</td>
+<td align="right">13</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -252,10 +252,10 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/dimaip"><img src="https://avatars.githubusercontent.com/u/837032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimaip"><b>Dmitri Pisarev</b></a><br><sub>&#64;dimaip · 114 followers</sub></td>
-<td align="right"><b>361</b></td>
-<td align="right">293</td>
-<td align="right">39</td>
-<td align="right">23</td>
+<td align="right"><b>369</b></td>
+<td align="right">295</td>
+<td align="right">43</td>
+<td align="right">25</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/vladislav0sidorov"><img src="https://avatars.githubusercontent.com/u/93033078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladislav0sidorov"><b>Vladislav Sidorov</b></a><br><sub>&#64;vladislav0sidorov · 238 followers</sub></td>
+<td><a href="https://github.com/vladislav0sidorov"><img src="https://avatars.githubusercontent.com/u/93033078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladislav0sidorov"><b>Vladislav Sidorov</b></a><br><sub>&#64;vladislav0sidorov · 237 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">16</td>
 <td align="right">0</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–108
+### Ranks 101–107
 
 <details>
-<summary><b>Ranks 101–108</b></summary>
+<summary><b>Ranks 101–107</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -938,10 +938,9 @@
 | 102 | [Сорочинский Гарри Владимирович](https://github.com/vsgarry) <sub>&#64;vsgarry</sub> | **2** | 0 | 0 | 0 | 0 |
 | 103 | [Dmitry Rakovets](https://github.com/rakovets) <sub>&#64;rakovets</sub> | **1** | 1 | 0 | 0 | 0 |
 | 104 | [gmukeria](https://github.com/gmukeria) <sub>&#64;gmukeria</sub> | **1** | 1 | 0 | 0 | 0 |
-| 105 | [Alexander Pataridze](https://github.com/alexandrius) <sub>&#64;alexandrius</sub> | **1** | 0 | 0 | 1 | 0 |
-| 106 | [G.Zirakashvili](https://github.com/gzirakashvili) <sub>&#64;gzirakashvili</sub> | **1** | 0 | 0 | 0 | 0 |
-| 107 | [Badri](https://github.com/smartphpcoder) <sub>&#64;smartphpcoder</sub> | **1** | 0 | 0 | 0 | 0 |
-| 108 | [Denis Moshchenok](https://github.com/Volkacid) <sub>&#64;Volkacid</sub> | **1** | 0 | 0 | 0 | 0 |
+| 105 | [G.Zirakashvili](https://github.com/gzirakashvili) <sub>&#64;gzirakashvili</sub> | **1** | 0 | 0 | 0 | 0 |
+| 106 | [Badri](https://github.com/smartphpcoder) <sub>&#64;smartphpcoder</sub> | **1** | 0 | 0 | 0 | 0 |
+| 107 | [Denis Moshchenok](https://github.com/Volkacid) <sub>&#64;Volkacid</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -957,10 +956,10 @@
 | 🥉 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **1,682** | #3 |
 | 4 | [Dmitry Zakharov](https://github.com/DZakh) <sub>&#64;DZakh</sub> | **1,139** | #8 |
 | 5 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **1,073** | #4 |
-| 6 | [T. Todua](https://github.com/ttodua) <sub>&#64;ttodua</sub> | **791** | #11 |
-| 7 | [Mikhail Scherbina](https://github.com/awarebayes) <sub>&#64;awarebayes</sub> | **766** | #7 |
+| 6 | [Mikhail Scherbina](https://github.com/awarebayes) <sub>&#64;awarebayes</sub> | **812** | #6 |
+| 7 | [T. Todua](https://github.com/ttodua) <sub>&#64;ttodua</sub> | **791** | #11 |
 | 8 | [Irakli Janiashvili](https://github.com/IrakliJani) <sub>&#64;IrakliJani</sub> | **653** | #9 |
-| 9 | [George Mamadashvili](https://github.com/Mamaduka) <sub>&#64;Mamaduka</sub> | **466** | #6 |
+| 9 | [George Mamadashvili](https://github.com/Mamaduka) <sub>&#64;Mamaduka</sub> | **456** | #7 |
 | 10 | [Tornike Gomareli](https://github.com/tornikegomareli) <sub>&#64;tornikegomareli</sub> | **409** | #5 |
 
 </details>
@@ -970,7 +969,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [George Mamadashvili](https://github.com/Mamaduka) <sub>&#64;Mamaduka</sub> | **1,015** | #6 |
+| 🥇 | [George Mamadashvili](https://github.com/Mamaduka) <sub>&#64;Mamaduka</sub> | **1,017** | #7 |
 | 🥈 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **601** | #4 |
 | 🥉 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **392** | #3 |
 | 4 | [Sergey Zhukov](https://github.com/zhukovsd) <sub>&#64;zhukovsd</sub> | **168** | #13 |
@@ -979,7 +978,7 @@
 | 7 | [T. Todua](https://github.com/ttodua) <sub>&#64;ttodua</sub> | **37** | #11 |
 | 8 | [David Meister](https://github.com/thedavidmeister) <sub>&#64;thedavidmeister</sub> | **31** | #1 |
 | 9 | [Stanislav Zmiev](https://github.com/zmievsa) <sub>&#64;zmievsa</sub> | **25** | #18 |
-| 10 | [Tornike Gomareli](https://github.com/tornikegomareli) <sub>&#64;tornikegomareli</sub> | **24** | #5 |
+| 10 | [Dmitri Pisarev](https://github.com/dimaip) <sub>&#64;dimaip</sub> | **25** | #26 |
 
 </details>
 
@@ -990,7 +989,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [David Meister](https://github.com/thedavidmeister) <sub>&#64;thedavidmeister</sub> | **3,177** | #1 |
 | 🥈 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **419** | #3 |
-| 🥉 | [Mikhail Scherbina](https://github.com/awarebayes) <sub>&#64;awarebayes</sub> | **137** | #7 |
+| 🥉 | [Mikhail Scherbina](https://github.com/awarebayes) <sub>&#64;awarebayes</sub> | **140** | #6 |
 | 4 | [Tornike Gomareli](https://github.com/tornikegomareli) <sub>&#64;tornikegomareli</sub> | **96** | #5 |
 | 5 | [Stanislav Zmiev](https://github.com/zmievsa) <sub>&#64;zmievsa</sub> | **73** | #18 |
 | 6 | [Irakli Janiashvili](https://github.com/IrakliJani) <sub>&#64;IrakliJani</sub> | **63** | #9 |
@@ -1005,7 +1004,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 173 of 513 discovered developers (340 awaiting measurement).
+- **Measured:** 173 of 515 discovered developers (342 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 9 of 166 in round 2.

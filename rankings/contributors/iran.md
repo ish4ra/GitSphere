@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>150</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>150</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IR.json">JSON</a>
 
 </div>
 
@@ -404,12 +404,12 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/hamidb80"><img src="https://avatars.githubusercontent.com/u/33871336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamidb80"><b>Palestine/humanity is in danger</b></a><br><sub>&#64;hamidb80 · 110 followers</sub></td>
-<td align="right"><b>341</b></td>
+<td><a href="https://github.com/hamidb80"><img src="https://avatars.githubusercontent.com/u/33871336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamidb80"><b>Palestine/humanity is in danger</b></a><br><sub>&#64;hamidb80 · 109 followers</sub></td>
+<td align="right"><b>342</b></td>
 <td align="right">222</td>
 <td align="right">27</td>
 <td align="right">2</td>
-<td align="right">58</td>
+<td align="right">60</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/mablue"><img src="https://avatars.githubusercontent.com/u/5004900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mablue"><b>Masoud Azizi</b></a><br><sub>&#64;mablue · 224 followers</sub></td>
+<td><a href="https://github.com/mablue"><img src="https://avatars.githubusercontent.com/u/5004900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mablue"><b>Masoud Azizi</b></a><br><sub>&#64;mablue · 223 followers</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">261</td>
 <td align="right">1</td>
@@ -539,21 +539,21 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/ALYREZA"><img src="https://avatars.githubusercontent.com/u/4415820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALYREZA"><b>Alyreza mahmoudy</b></a><br><sub>&#64;ALYREZA · 113 followers</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">170</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/sadafamininia99"><img src="https://avatars.githubusercontent.com/u/66588239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadafamininia99"><b>Sadaf Amini-nia</b></a><br><sub>&#64;sadafamininia99 · 437 followers</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">182</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/ALYREZA"><img src="https://avatars.githubusercontent.com/u/4415820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALYREZA"><b>Alyreza mahmoudy</b></a><br><sub>&#64;ALYREZA · 114 followers</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">168</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1036,7 +1036,7 @@
 | 4 | [Amir H Mohammadi](https://github.com/BlackIQ) <sub>&#64;BlackIQ</sub> | **77** | #6 |
 | 5 | [sajjad hayati](https://github.com/sajjaddg) <sub>&#64;sajjaddg</sub> | **69** | #74 |
 | 6 | [hkalbasi](https://github.com/hkalbasi) <sub>&#64;hkalbasi</sub> | **63** | #18 |
-| 7 | [Palestine/humanity is in danger](https://github.com/hamidb80) <sub>&#64;hamidb80</sub> | **58** | #43 |
+| 7 | [Palestine/humanity is in danger](https://github.com/hamidb80) <sub>&#64;hamidb80</sub> | **60** | #43 |
 | 8 | [Ahmad Asadi](https://github.com/AsadiAhmad) <sub>&#64;AsadiAhmad</sub> | **38** | #55 |
 | 9 | [Ali Qasemzadeh](https://github.com/aliqasemzadeh) <sub>&#64;aliqasemzadeh</sub> | **29** | #2 |
 | 10 | [Sohrab Behdani](https://github.com/behdanisohrab) <sub>&#64;behdanisohrab</sub> | **27** | #22 |

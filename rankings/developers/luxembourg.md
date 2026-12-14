@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/Sitraka17"><img src="https://avatars.githubusercontent.com/u/49253764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sitraka17"><b>Sitraka Forler</b></a><br><sub>&#64;Sitraka17</sub></td>
 <td align="right"><b>118</b></td>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
@@ -1503,7 +1503,7 @@
 | 845 | [Andrei Ursan](https://github.com/andreiursan23) <sub>&#64;andreiursan23</sub> | **0** | 35 | <sub>Luxembourg</sub> |
 | 846 | [Rodrigo Nascimento](https://github.com/rodrigocmn) <sub>&#64;rodrigocmn</sub> | **0** | 34 | <sub>Luxembourg</sub> |
 | 847 | [Louis](https://github.com/LA-Silva) <sub>&#64;LA-Silva</sub> | **0** | 32 | <sub>Luxembourg</sub> |
-| 848 | [Yuliia Sotnichenko](https://github.com/JuliiaSotnichenko) <sub>&#64;JuliiaSotnichenko</sub> | **0** | 30 | <sub>Luxembourg</sub> |
+| 848 | [Yuliia Sotnichenko](https://github.com/JuliiaSotnichenko) <sub>&#64;JuliiaSotnichenko</sub> | **0** | 31 | <sub>Luxembourg</sub> |
 | 849 | [Boghos Youseef](https://github.com/BoghosYouseef) <sub>&#64;BoghosYouseef</sub> | **0** | 29 | <sub>Luxembourg</sub> |
 | 850 | [Leslie Gayard](https://github.com/LesGayard) <sub>&#64;LesGayard</sub> | **0** | 27 | <sub>Luxembourg</sub> |
 | 851 | [Maxim Ryzhenkov](https://github.com/Maxim-Ryzhenkov) <sub>&#64;Maxim-Ryzhenkov</sub> | **0** | 27 | <sub>Luxembourg</sub> |

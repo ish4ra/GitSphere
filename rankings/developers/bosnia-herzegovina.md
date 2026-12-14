@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/enisdenjo"><img src="https://avatars.githubusercontent.com/u/11807600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enisdenjo"><b>Denis Badurina</b></a><br><sub>&#64;enisdenjo</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>234</b></td>
 <td align="right">68</td>
 <td><sub>Sarajevo</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/adnanh"><img src="https://avatars.githubusercontent.com/u/82367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adnanh"><b>Adnan Hajdarević</b></a><br><sub>&#64;adnanh</sub></td>
-<td align="right"><b>231</b></td>
+<td align="right"><b>232</b></td>
 <td align="right">42</td>
 <td><sub>Sarajevo, Bosnia &amp; Herzegovina</sub></td>
 </tr>

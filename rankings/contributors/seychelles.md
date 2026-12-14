@@ -197,6 +197,15 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/ChrKo1"><img src="https://avatars.githubusercontent.com/u/8571010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrKo1"><b>Christoph Konrad</b></a><br><sub>&#64;ChrKo1 · 2 followers</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">19</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/InterraMedia"><img src="https://avatars.githubusercontent.com/u/322187660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InterraMedia"><b>Interra</b></a><br><sub>&#64;InterraMedia · 0 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">5</td>
@@ -205,22 +214,13 @@
 <td align="right">19</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/imprezahost"><img src="https://avatars.githubusercontent.com/u/45517946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imprezahost"><b>Impreza Host</b></a><br><sub>&#64;imprezahost · 3 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/ChrKo1"><img src="https://avatars.githubusercontent.com/u/8571010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrKo1"><b>Christoph Konrad</b></a><br><sub>&#64;ChrKo1 · 2 followers</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">10</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -481,9 +481,9 @@
 | 4 | [Julien Lebranchu](https://github.com/JulienLebranchu) <sub>&#64;JulienLebranchu</sub> | **12** | #12 |
 | 5 | [Olivier Cornu](https://github.com/ocornu) <sub>&#64;ocornu</sub> | **8** | #18 |
 | 6 | [Garry Mounac](https://github.com/Attica-oss) <sub>&#64;Attica-oss</sub> | **5** | #7 |
-| 7 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **3** | #21 |
-| 8 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |
-| 9 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **2** | #22 |
+| 7 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **3** | #20 |
+| 8 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **3** | #22 |
+| 9 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |
 | 10 | [VertEXchange.pro - Crypto Exchange](https://github.com/vertexchange-pro) <sub>&#64;vertexchange-pro</sub> | **2** | #33 |
 
 </details>
@@ -505,13 +505,13 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [websphera](https://github.com/neowebsphere) <sub>&#64;neowebsphere</sub> | **25** | #6 |
-| 🥈 | [Interra](https://github.com/InterraMedia) <sub>&#64;InterraMedia</sub> | **19** | #20 |
+| 🥈 | [Interra](https://github.com/InterraMedia) <sub>&#64;InterraMedia</sub> | **19** | #21 |
 | 🥉 | [Olivier Cornu](https://github.com/ocornu) <sub>&#64;ocornu</sub> | **11** | #18 |
 | 4 | [Julien Lebranchu](https://github.com/JulienLebranchu) <sub>&#64;JulienLebranchu</sub> | **8** | #12 |
-| 5 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **4** | #22 |
+| 5 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **4** | #20 |
 | 6 | [nidhogg-1](https://github.com/nidhogg-1) <sub>&#64;nidhogg-1</sub> | **4** | #36 |
 | 7 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |
-| 8 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **2** | #21 |
+| 8 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **2** | #22 |
 | 9 | [VertEXchange.pro - Crypto Exchange](https://github.com/vertexchange-pro) <sub>&#64;vertexchange-pro</sub> | **1** | #33 |
 | 10 | [Sebastian Michalowski](https://github.com/smichalowski) <sub>&#64;smichalowski</sub> | **1** | #39 |
 
@@ -524,7 +524,7 @@
 - **Measured:** 156 of 195 discovered developers (39 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 25 of 39 in round 1.
+- **Location discovery:** term 28 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

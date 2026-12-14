@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>724</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>724</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CU.json">JSON</a>
 
 </div>
 
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/SolAriass"><img src="https://avatars.githubusercontent.com/u/152441341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SolAriass"><b>Sol Macarena Arias</b></a><br><sub>&#64;SolAriass</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">6</td>
 <td><sub>Ramos Mejía, Buenos Aires</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Aran-tm"><img src="https://avatars.githubusercontent.com/u/113542332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aran-tm"><b>Aran</b></a><br><sub>&#64;Aran-tm</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">32</td>
 <td><sub>Habana</sub></td>
 </tr>
@@ -430,38 +430,38 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/Chichimokers"><img src="https://avatars.githubusercontent.com/u/87203631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chichimokers"><b>Ernesto Rodriguez Castillo</b></a><br><sub>&#64;Chichimokers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">83</td>
-<td><sub>Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/yeikel16"><img src="https://avatars.githubusercontent.com/u/26438532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeikel16"><b>Yeikel Uriarte Arteaga</b></a><br><sub>&#64;yeikel16</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">70</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/egmaleta"><img src="https://avatars.githubusercontent.com/u/57372721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egmaleta"><b>Eduardo García Maleta</b></a><br><sub>&#64;egmaleta</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">37</td>
 <td><sub>Havana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/nikofabelo"><img src="https://avatars.githubusercontent.com/u/91634882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikofabelo"><b>Yoel N. Fabelo González</b></a><br><sub>&#64;nikofabelo</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">14</td>
 <td><sub>Los Palacios, Pinar del Río, Cuba.</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/pfrito"><img src="https://avatars.githubusercontent.com/u/109175632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pfrito"><b>Carlos Morell</b></a><br><sub>&#64;pfrito</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">13</td>
 <td><sub>Santa Clara, Villa Clara, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/Chichimokers"><img src="https://avatars.githubusercontent.com/u/87203631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chichimokers"><b>Ernesto Rodriguez Castillo</b></a><br><sub>&#64;Chichimokers</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">83</td>
+<td><sub>Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -640,31 +640,31 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/danro-dev"><img src="https://avatars.githubusercontent.com/u/105675604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danro-dev"><b>Daniel Rojas Grass</b></a><br><sub>&#64;danro-dev</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">78</td>
-<td><sub>Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/josem-nex"><img src="https://avatars.githubusercontent.com/u/110191406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josem-nex"><b>José Miguel Zayas</b></a><br><sub>&#64;josem-nex</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">34</td>
 <td><sub>La Habana, Cuba.</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/kurosaki1976"><img src="https://avatars.githubusercontent.com/u/54046045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurosaki1976"><b>Ixen Rodríguez Pérez</b></a><br><sub>&#64;kurosaki1976</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">17</td>
 <td><sub>Nueva Gerona, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/hydra1990"><img src="https://avatars.githubusercontent.com/u/51375909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hydra1990"><b>Dairelys García Rivas</b></a><br><sub>&#64;hydra1990</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">8</td>
 <td><sub>La Habana, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><a href="https://github.com/danro-dev"><img src="https://avatars.githubusercontent.com/u/105675604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danro-dev"><b>Daniel Rojas Grass</b></a><br><sub>&#64;danro-dev</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">79</td>
+<td><sub>Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>

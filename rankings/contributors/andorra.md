@@ -674,6 +674,15 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/jgimeno"><img src="https://avatars.githubusercontent.com/u/4056757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgimeno"><b>Jonathan Gimeno</b></a><br><sub>&#64;jgimeno · 43 followers</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">7</td>
+<td align="right">11</td>
+<td align="right">2</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/bfcapell"><img src="https://avatars.githubusercontent.com/u/64509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bfcapell"><b>Bernat Foj Capell</b></a><br><sub>&#64;bfcapell · 28 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">25</td>
@@ -682,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Kest3"><img src="https://avatars.githubusercontent.com/u/170255919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kest3"><b>Kevin Stiven Guzmán Ovalle</b></a><br><sub>&#64;Kest3 · 0 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">18</td>
@@ -691,7 +700,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/JMarquesG"><img src="https://avatars.githubusercontent.com/u/22752770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JMarquesG"><b>JMarquesG</b></a><br><sub>&#64;JMarquesG · 2 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">23</td>
@@ -700,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/pedro-seo"><img src="https://avatars.githubusercontent.com/u/8530142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedro-seo"><b>Pedro SEO</b></a><br><sub>&#64;pedro-seo · 11 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">14</td>
@@ -709,31 +718,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
+<td><a href="https://github.com/alexenc"><img src="https://avatars.githubusercontent.com/u/80543940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexenc"><b>Alex Encinas</b></a><br><sub>&#64;alexenc · 28 followers</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">6</td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/aseques"><img src="https://avatars.githubusercontent.com/u/555542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aseques"><b>aseques</b></a><br><sub>&#64;aseques · 15 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">6</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">12</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/alexenc"><img src="https://avatars.githubusercontent.com/u/80543940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexenc"><b>Alex Encinas</b></a><br><sub>&#64;alexenc · 28 followers</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">6</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/jgimeno"><img src="https://avatars.githubusercontent.com/u/4056757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgimeno"><b>Jonathan Gimeno</b></a><br><sub>&#64;jgimeno · 43 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">6</td>
-<td align="right">7</td>
-<td align="right">2</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/dj-navarro"><img src="https://avatars.githubusercontent.com/u/56789665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dj-navarro"><b>Kalh</b></a><br><sub>&#64;dj-navarro · 14 followers</sub></td>
+<td><a href="https://github.com/dj-navarro"><img src="https://avatars.githubusercontent.com/u/56789665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dj-navarro"><b>Kalh</b></a><br><sub>&#64;dj-navarro · 12 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td align="right">3</td>
@@ -1013,7 +1013,7 @@
 | 7 | [estemobs](https://github.com/Estemobs) <sub>&#64;Estemobs</sub> | **22** | #9 |
 | 8 | [Kopenkin Dmitrii](https://github.com/kopenkinda) <sub>&#64;kopenkinda</sub> | **15** | #14 |
 | 9 | [Josep Oriol Carné](https://github.com/joor0x) <sub>&#64;joor0x</sub> | **13** | #57 |
-| 10 | [aseques](https://github.com/aseques) <sub>&#64;aseques</sub> | **12** | #77 |
+| 10 | [aseques](https://github.com/aseques) <sub>&#64;aseques</sub> | **12** | #79 |
 
 </details>
 

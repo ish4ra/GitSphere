@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/LukaDut7"><img src="https://avatars.githubusercontent.com/u/172186748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LukaDut7"><b>Luka Dutina</b></a><br><sub>&#64;LukaDut7</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">51</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>

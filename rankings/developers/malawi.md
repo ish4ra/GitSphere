@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/IsaacKalambo22"><img src="https://avatars.githubusercontent.com/u/95420213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsaacKalambo22"><b>Isaac Kalambo</b></a><br><sub>&#64;IsaacKalambo22</sub></td>
-<td align="right"><b>228</b></td>
-<td align="right">23</td>
+<td align="right"><b>231</b></td>
+<td align="right">24</td>
 <td><sub>Lilongwe</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/nbolok-code"><img src="https://avatars.githubusercontent.com/u/251292855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbolok-code"><b>Nathan Bolokonya</b></a><br><sub>&#64;nbolok-code</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>222</b></td>
 <td align="right">10</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/Bright-Phiri"><img src="https://avatars.githubusercontent.com/u/75673222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bright-Phiri"><b>Bright Issah</b></a><br><sub>&#64;Bright-Phiri</sub></td>
-<td align="right"><b>80</b></td>
+<td align="right"><b>79</b></td>
 <td align="right">32</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>

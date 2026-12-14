@@ -3,9 +3,9 @@
 "mode": "repositories",
 "methodologyVersion": "1.0.0",
 "country": {"code":"JO","name":"Jordan","slug":"jordan"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":55,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":106,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":55,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":106,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDMyODg0MA==","name":"AngularJSAuthentication","nameWithOwner":"tjoudeh/AngularJSAuthentication","url":"https://github.com/tjoudeh/AngularJSAuthentication","description":"Tutorial shows Authentication in AngularJS with ASP.NET Web API 2 and Owin Middle-ware using access tokens and refresh tokens approach","stars":1167,"forks":738,"primaryLanguage":"C#","license":null,"createdAt":"2014-05-30T12:43:22Z","pushedAt":"2017-05-17T20:42:39Z","archived":false,"owner":{"login":"tjoudeh","name":"Taiseer Joudeh","type":"User","url":"https://github.com/tjoudeh","location":"Jordan-Amman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"R_kgDOHTH5iA","name":"prisma-zod-generator","nameWithOwner":"omar-dulaimi/prisma-zod-generator","url":"https://github.com/omar-dulaimi/prisma-zod-generator","description":"Prisma 2+ generator to emit Zod schemas from your Prisma schema","stars":828,"forks":78,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-05-08T00:57:16Z","pushedAt":"2026-08-21T12:50:34Z","archived":false,"owner":{"login":"omar-dulaimi","name":"Omar Dulaimi","type":"User","url":"https://github.com/omar-dulaimi","location":"Jordan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDONOnYKw","name":"M3DOCRAG","nameWithOwner":"Omaralsaabi/M3DOCRAG","url":"https://github.com/Omaralsaabi/M3DOCRAG","description":"An implementation of \"M3DOCRAG: Multi-modal Retrieval is What You Need for Multi-page Multi-document Understanding\" by Jaemin Cho, Debanjan Mahata, Ozan Irsoy,…","stars":55,"forks":2,"primaryLanguage":"Python","license":null,"createdAt":"2024-11-13T07:47:44Z","pushedAt":"2024-11-13T14:42:02Z","archived":false,"owner":{"login":"Omaralsaabi","name":"Omar Alsaabi","type":"User","url":"https://github.com/Omaralsaabi","location":"Amman,Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOPIj4XQ","name":"laravel-enum-translatable","nameWithOwner":"osama-98/laravel-enum-translatable","url":"https://github.com/osama-98/laravel-enum-translatable","description":null,"stars":55,"forks":2,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2025-07-07T19:03:34Z","pushedAt":"2026-12-02T10:11:54Z","archived":false,"owner":{"login":"osama-98","name":"osama sadah","type":"User","url":"https://github.com/osama-98","location":"Jordan,Amman, St. Mecca","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "9c967c9c6c6f7821",
-"updatedAt": "2026-12-14T01:54:34.165Z",
+"contentHash": "3aa42c2e7abd58cd",
+"updatedAt": "2026-12-14T02:37:53.084Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-14T01:54:34.165Z"
+"generatedAt": "2026-12-14T02:37:53.084Z"
 }

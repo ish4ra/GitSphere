@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/CrisBelDev"><img src="https://avatars.githubusercontent.com/u/126825548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisBelDev"><b>Cristian Abel</b></a><br><sub>&#64;CrisBelDev</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>242</b></td>
 <td align="right">63</td>
 <td><sub>La Paz, Bolivia</sub></td>
 </tr>
@@ -185,16 +185,16 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/alvarosiles11"><img src="https://avatars.githubusercontent.com/u/61075383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarosiles11"><b>Alvaro Siles Estrada</b></a><br><sub>&#64;alvarosiles11</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">42</td>
+<td><a href="https://github.com/mauforonda"><img src="https://avatars.githubusercontent.com/u/4010711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauforonda"><b>Mau Foronda</b></a><br><sub>&#64;mauforonda</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">124</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/mauforonda"><img src="https://avatars.githubusercontent.com/u/4010711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauforonda"><b>Mau Foronda</b></a><br><sub>&#64;mauforonda</sub></td>
+<td><a href="https://github.com/alvarosiles11"><img src="https://avatars.githubusercontent.com/u/61075383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarosiles11"><b>Alvaro Siles Estrada</b></a><br><sub>&#64;alvarosiles11</sub></td>
 <td align="right"><b>119</b></td>
-<td align="right">124</td>
+<td align="right">42</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/edsonmgoz"><img src="https://avatars.githubusercontent.com/u/8063556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edsonmgoz"><b>Edson Mollericona Marín</b></a><br><sub>&#64;edsonmgoz</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">47</td>
-<td><sub>Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/JoseAndresHV"><img src="https://avatars.githubusercontent.com/u/30439829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoseAndresHV"><b>Jose Andres Hurtado</b></a><br><sub>&#64;JoseAndresHV</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">20</td>
 <td><sub>Santa Cruz de la Sierra, Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/edsonmgoz"><img src="https://avatars.githubusercontent.com/u/8063556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edsonmgoz"><b>Edson Mollericona Marín</b></a><br><sub>&#64;edsonmgoz</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">47</td>
+<td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>

@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/GeneralTradingSarl"><img src="https://avatars.githubusercontent.com/u/217506897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeneralTradingSarl"><b>LADJOHOUNLOU Ismael</b></a><br><sub>&#64;GeneralTradingSarl · 88 followers</sub></td>
+<td><a href="https://github.com/GeneralTradingSarl"><img src="https://avatars.githubusercontent.com/u/217506897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeneralTradingSarl"><b>LADJOHOUNLOU Ismael</b></a><br><sub>&#64;GeneralTradingSarl · 95 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">104</td>
 <td align="right">2</td>

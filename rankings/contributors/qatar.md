@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>127</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>127</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/QA.json">JSON</a>
 
 </div>
 
@@ -189,8 +189,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Moussa-M"><img src="https://avatars.githubusercontent.com/u/8303345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moussa-M"><b>Moussa Mokhtari</b></a><br><sub>&#64;Moussa-M · 3 followers</sub></td>
-<td align="right"><b>383</b></td>
-<td align="right">374</td>
+<td align="right"><b>388</b></td>
+<td align="right">378</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -728,19 +728,19 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/Ah93"><img src="https://avatars.githubusercontent.com/u/23232229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ah93"><b>Ahmed Sheikh</b></a><br><sub>&#64;Ah93 · 1 followers</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">38</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Xset-Gg"><img src="https://avatars.githubusercontent.com/u/256999975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xset-Gg"><b>Awab Rehman</b></a><br><sub>&#64;Xset-Gg · 1 followers</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">20</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/Xset-Gg"><img src="https://avatars.githubusercontent.com/u/256999975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xset-Gg"><b>Awab Rehman</b></a><br><sub>&#64;Xset-Gg · 1 followers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">20</td>
-<td align="right">1</td>
+<td><a href="https://github.com/Ah93"><img src="https://avatars.githubusercontent.com/u/23232229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ah93"><b>Ahmed Sheikh</b></a><br><sub>&#64;Ah93 · 1 followers</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">29</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

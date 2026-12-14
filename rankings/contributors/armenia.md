@@ -485,6 +485,15 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/ivan4th"><img src="https://avatars.githubusercontent.com/u/190448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan4th"><b>Ivan Shvedunov</b></a><br><sub>&#64;ivan4th · 111 followers</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">81</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/arturdev"><img src="https://avatars.githubusercontent.com/u/6263856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arturdev"><b>Artur Mkrtchyan</b></a><br><sub>&#64;arturdev · 104 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">75</td>
@@ -493,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/sponomarev"><img src="https://avatars.githubusercontent.com/u/2322774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sponomarev"><b>Sergey Ponomarev</b></a><br><sub>&#64;sponomarev · 138 followers</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">16</td>
@@ -502,7 +511,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/javaherisaber"><img src="https://avatars.githubusercontent.com/u/29440700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javaherisaber"><b>Mahdi Javaheri</b></a><br><sub>&#64;javaherisaber · 57 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">86</td>
@@ -511,17 +520,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
-<td><a href="https://github.com/ivan4th"><img src="https://avatars.githubusercontent.com/u/190448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan4th"><b>Ivan Shvedunov</b></a><br><sub>&#64;ivan4th · 111 followers</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">77</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">56</td>
-<td><a href="https://github.com/armdev"><img src="https://avatars.githubusercontent.com/u/467183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armdev"><b>Armen</b></a><br><sub>&#64;armdev · 228 followers</sub></td>
+<td><a href="https://github.com/armdev"><img src="https://avatars.githubusercontent.com/u/467183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armdev"><b>Armen</b></a><br><sub>&#64;armdev · 227 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">47</td>
 <td align="right">29</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/nightwing"><img src="https://avatars.githubusercontent.com/u/341801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nightwing"><b>Harutyun Amirjanyan</b></a><br><sub>&#64;nightwing · 234 followers</sub></td>
+<td><a href="https://github.com/nightwing"><img src="https://avatars.githubusercontent.com/u/341801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nightwing"><b>Harutyun Amirjanyan</b></a><br><sub>&#64;nightwing · 235 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">47</td>
 <td align="right">22</td>
@@ -1005,7 +1005,7 @@
 | 🥈 | [Ivan Vakhrushev](https://github.com/mfvanek) <sub>&#64;mfvanek</sub> | **406** | #14 |
 | 🥉 | [Dmitry Kurmanov](https://github.com/dmitry-kurmanov) <sub>&#64;dmitry-kurmanov</sub> | **160** | #9 |
 | 4 | [Danila Poyarkov](https://github.com/dannote) <sub>&#64;dannote</sub> | **109** | #1 |
-| 5 | [Sergey Ponomarev](https://github.com/sponomarev) <sub>&#64;sponomarev</sub> | **47** | #53 |
+| 5 | [Sergey Ponomarev](https://github.com/sponomarev) <sub>&#64;sponomarev</sub> | **47** | #54 |
 | 6 | [Kar Petrosyan](https://github.com/karpetrosyan) <sub>&#64;karpetrosyan</sub> | **41** | #19 |
 | 7 | [Ali Tavallaie](https://github.com/tavallaie) <sub>&#64;tavallaie</sub> | **36** | #15 |
 | 8 | [Kirill](https://github.com/g4s8) <sub>&#64;g4s8</sub> | **27** | #44 |

@@ -1117,7 +1117,7 @@
 | 475 | [nOSkr](https://github.com/nOSkr04) <sub>&#64;nOSkr04</sub> | **2** | 48 | <sub>Mongolia</sub> |
 | 476 | [chinbeis](https://github.com/chinbeis) <sub>&#64;chinbeis</sub> | **2** | 43 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 477 | [Kai Uuganbadrakh](https://github.com/baaska23) <sub>&#64;baaska23</sub> | **2** | 42 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 478 | [B ZOLBAYAR](https://github.com/Zolb646) <sub>&#64;Zolb646</sub> | **2** | 37 | <sub>Mongolia</sub> |
+| 478 | [B ZOLBAYAR](https://github.com/Zolb646) <sub>&#64;Zolb646</sub> | **2** | 38 | <sub>Mongolia</sub> |
 | 479 | [Tuguldur Tuvshintugs](https://github.com/tuguldur0) <sub>&#64;tuguldur0</sub> | **2** | 35 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 480 | [badral](https://github.com/Badralbb) <sub>&#64;Badralbb</sub> | **2** | 29 | <sub>Mongolia</sub> |
 | 481 | [Лувсанням](https://github.com/iluvya-bb) <sub>&#64;iluvya-bb</sub> | **2** | 28 | <sub>Mongolia</sub> |

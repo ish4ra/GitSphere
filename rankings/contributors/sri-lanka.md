@@ -279,10 +279,10 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/keizer619"><img src="https://avatars.githubusercontent.com/u/2918812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keizer619"><b>Tharik Kanaka</b></a><br><sub>&#64;keizer619 · 180 followers</sub></td>
-<td align="right"><b>860</b></td>
-<td align="right">409</td>
-<td align="right">161</td>
-<td align="right">262</td>
+<td align="right"><b>850</b></td>
+<td align="right">412</td>
+<td align="right">160</td>
+<td align="right">250</td>
 <td align="right">17</td>
 </tr>
 <tr>
@@ -557,7 +557,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/Eranda724"><img src="https://avatars.githubusercontent.com/u/169965407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eranda724"><b>Eranda Jayasinghe</b></a><br><sub>&#64;Eranda724 · 222 followers</sub></td>
+<td><a href="https://github.com/Eranda724"><img src="https://avatars.githubusercontent.com/u/169965407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eranda724"><b>Eranda Jayasinghe</b></a><br><sub>&#64;Eranda724 · 224 followers</sub></td>
 <td align="right"><b>246</b></td>
 <td align="right">234</td>
 <td align="right">0</td>
@@ -765,11 +765,11 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/sirinath"><img src="https://avatars.githubusercontent.com/u/637415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirinath"><b>Suminda Sirinath Salpitikorala Dharmasena</b></a><br><sub>&#64;sirinath · 403 followers</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>114</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">74</td>
+<td align="right">76</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/tsuresh"><img src="https://avatars.githubusercontent.com/u/3047253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsuresh"><b>Suresh Peiris</b></a><br><sub>&#64;tsuresh · 236 followers</sub></td>
+<td><a href="https://github.com/tsuresh"><img src="https://avatars.githubusercontent.com/u/3047253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsuresh"><b>Suresh Peiris</b></a><br><sub>&#64;tsuresh · 237 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">64</td>
 <td align="right">2</td>
@@ -1009,8 +1009,8 @@
 | 🥇 | [Nipuna Ranasinghe](https://github.com/NipunaRanasinghe) <sub>&#64;NipunaRanasinghe</sub> | **936** | #10 |
 | 🥈 | [Shayan Malinda](https://github.com/shayanmalinda) <sub>&#64;shayanmalinda</sub> | **758** | #13 |
 | 🥉 | [Shalitha Suranga](https://github.com/shalithasuranga) <sub>&#64;shalithasuranga</sub> | **272** | #30 |
-| 4 | [Tharik Kanaka](https://github.com/keizer619) <sub>&#64;keizer619</sub> | **262** | #29 |
-| 5 | [sameerasw.com](https://github.com/sameerasw) <sub>&#64;sameerasw</sub> | **256** | #3 |
+| 4 | [sameerasw.com](https://github.com/sameerasw) <sub>&#64;sameerasw</sub> | **256** | #3 |
+| 5 | [Tharik Kanaka](https://github.com/keizer619) <sub>&#64;keizer619</sub> | **250** | #29 |
 | 6 | [Ashen&#95;Wijesingha](https://github.com/AshenWijesingha) <sub>&#64;AshenWijesingha</sub> | **221** | #8 |
 | 7 | [Jayasanka Weerasinghe](https://github.com/jayasanka-sack) <sub>&#64;jayasanka-sack</sub> | **196** | #41 |
 | 8 | [kavi castelo](https://github.com/kavicastelo) <sub>&#64;kavicastelo</sub> | **191** | #15 |
@@ -1031,7 +1031,7 @@
 | 5 | [LAHIRU UDAYAKUMARA](https://github.com/lahiruudayakumara) <sub>&#64;lahiruudayakumara</sub> | **124** | #24 |
 | 6 | [Sahithyan Kandathasan](https://github.com/sahithyandev) <sub>&#64;sahithyandev</sub> | **111** | #12 |
 | 7 | [Srinesh Nisala](https://github.com/s1n7ax) <sub>&#64;s1n7ax</sub> | **110** | #17 |
-| 8 | [Suminda Sirinath Salpitikorala Dharmase…](https://github.com/sirinath) <sub>&#64;sirinath</sub> | **74** | #83 |
+| 8 | [Suminda Sirinath Salpitikorala Dharmase…](https://github.com/sirinath) <sub>&#64;sirinath</sub> | **76** | #83 |
 | 9 | [Nipuna Ranasinghe](https://github.com/NipunaRanasinghe) <sub>&#64;NipunaRanasinghe</sub> | **68** | #10 |
 | 10 | [Madhusha Prasad](https://github.com/MadhushaPrasad) <sub>&#64;MadhushaPrasad</sub> | **68** | #50 |
 

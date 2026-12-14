@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>111</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;34k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>111</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KG.json">JSON</a>
 
 </div>
 
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/raimbekovm"><img src="https://avatars.githubusercontent.com/u/144048515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raimbekovm"><b>Murat Raimbekov</b></a><br><sub>&#64;raimbekovm · 51 followers</sub></td>
+<td><a href="https://github.com/raimbekovm"><img src="https://avatars.githubusercontent.com/u/144048515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raimbekovm"><b>Murat Raimbekov</b></a><br><sub>&#64;raimbekovm · 54 followers</sub></td>
 <td align="right"><b>1,762</b></td>
 <td align="right">845</td>
 <td align="right">854</td>
@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/dontsovcmc"><img src="https://avatars.githubusercontent.com/u/6192152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dontsovcmc"><b>Evgeny Dontsov</b></a><br><sub>&#64;dontsovcmc · 72 followers</sub></td>
-<td align="right"><b>1,523</b></td>
-<td align="right">1,156</td>
-<td align="right">317</td>
+<td align="right"><b>1,631</b></td>
+<td align="right">1,242</td>
+<td align="right">340</td>
 <td align="right">0</td>
-<td align="right">32</td>
+<td align="right">31</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -305,15 +305,6 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/oscar223Po"><img src="https://avatars.githubusercontent.com/u/99406219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscar223Po"><b>Oscar Zhantaev</b></a><br><sub>&#64;oscar223Po · 3 followers</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">135</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/jumasheff"><img src="https://avatars.githubusercontent.com/u/3319967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jumasheff"><b>murat</b></a><br><sub>&#64;jumasheff · 72 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">97</td>
@@ -322,7 +313,7 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/minbaevv"><img src="https://avatars.githubusercontent.com/u/238444904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minbaevv"><b>Kubanychbek Duishekeev</b></a><br><sub>&#64;minbaevv · 2 followers</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">87</td>
@@ -331,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/MoxForever"><img src="https://avatars.githubusercontent.com/u/100273088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoxForever"><b>MoxForever</b></a><br><sub>&#64;MoxForever · 1 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">118</td>
@@ -340,13 +331,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/timdjol"><img src="https://avatars.githubusercontent.com/u/11206816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timdjol"><b>Temirlan Dzholdoshev</b></a><br><sub>&#64;timdjol · 0 followers</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">82</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/oscar223Po"><img src="https://avatars.githubusercontent.com/u/99406219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscar223Po"><b>Oscar Zhantaev</b></a><br><sub>&#64;oscar223Po · 3 followers</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">99</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -485,19 +485,19 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/2bj"><img src="https://avatars.githubusercontent.com/u/71068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2bj"><b>Bakyt</b></a><br><sub>&#64;2bj · 63 followers</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">7</td>
-<td align="right">20</td>
+<td><a href="https://github.com/boluerbol"><img src="https://avatars.githubusercontent.com/u/92913666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boluerbol"><b>Erbol Bolushov</b></a><br><sub>&#64;boluerbol · 2 followers</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">34</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/boluerbol"><img src="https://avatars.githubusercontent.com/u/92913666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boluerbol"><b>Erbol Bolushov</b></a><br><sub>&#64;boluerbol · 2 followers</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">32</td>
-<td align="right">0</td>
+<td><a href="https://github.com/2bj"><img src="https://avatars.githubusercontent.com/u/71068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2bj"><b>Bakyt</b></a><br><sub>&#64;2bj · 63 followers</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">7</td>
+<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -957,7 +957,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **854** | #2 |
 | 🥈 | [Mansurshakh Japarov](https://github.com/oxura) <sub>&#64;oxura</sub> | **503** | #4 |
-| 🥉 | [Evgeny Dontsov](https://github.com/dontsovcmc) <sub>&#64;dontsovcmc</sub> | **317** | #3 |
+| 🥉 | [Evgeny Dontsov](https://github.com/dontsovcmc) <sub>&#64;dontsovcmc</sub> | **340** | #3 |
 | 4 | [Aleksei](https://github.com/AlekseiChirkov) <sub>&#64;AlekseiChirkov</sub> | **175** | #5 |
 | 5 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **145** | #6 |
 | 6 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **75** | #15 |
@@ -992,11 +992,11 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Toksaitov Dmitrii Alexandrovich](https://github.com/toksaitov) <sub>&#64;toksaitov</sub> | **5,473** | #1 |
 | 🥈 | [Mansurshakh Japarov](https://github.com/oxura) <sub>&#64;oxura</sub> | **246** | #4 |
-| 🥉 | [Evgeny Dontsov](https://github.com/dontsovcmc) <sub>&#64;dontsovcmc</sub> | **32** | #3 |
+| 🥉 | [Evgeny Dontsov](https://github.com/dontsovcmc) <sub>&#64;dontsovcmc</sub> | **31** | #3 |
 | 4 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **20** | #6 |
 | 5 | [Dan](https://github.com/Dasakami) <sub>&#64;Dasakami</sub> | **16** | #29 |
 | 6 | [Basil Sh.](https://github.com/bashu) <sub>&#64;bashu</sub> | **14** | #9 |
-| 7 | [murat](https://github.com/jumasheff) <sub>&#64;jumasheff</sub> | **11** | #33 |
+| 7 | [murat](https://github.com/jumasheff) <sub>&#64;jumasheff</sub> | **11** | #32 |
 | 8 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **6** | #15 |
 | 9 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **5** | #2 |
 | 10 | [Aleksandr Sobolev](https://github.com/s0b0lev) <sub>&#64;s0b0lev</sub> | **5** | #24 |

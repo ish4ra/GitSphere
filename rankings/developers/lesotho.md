@@ -743,7 +743,7 @@
 | 109 | [LeetoTenki](https://github.com/LeetTenki) <sub>&#64;LeetTenki</sub> | **1** | 48 | <sub>LESOTHO, Maseru, Qoaling</sub> |
 | 110 | [Mohau](https://github.com/mateyisi) <sub>&#64;mateyisi</sub> | **1** | 45 | <sub>Lesotho</sub> |
 | 111 | [Tseliso Isaac Marata](https://github.com/Marata459) <sub>&#64;Marata459</sub> | **1** | 39 | <sub>Maseru, Lesotho</sub> |
-| 112 | [RudraDav3](https://github.com/davidmothae3) <sub>&#64;davidmothae3</sub> | **1** | 31 | <sub>Southern Africa , Kingdom of Le…</sub> |
+| 112 | [RudraDav3](https://github.com/davidmothae3) <sub>&#64;davidmothae3</sub> | **1** | 36 | <sub>Southern Africa , Kingdom of Le…</sub> |
 | 113 | [Amohelang Thoabala](https://github.com/amohelangthoabala) <sub>&#64;amohelangthoabala</sub> | **1** | 29 | <sub>Lesotho Maseru</sub> |
 | 114 | [Eric Molati](https://github.com/Molatii) <sub>&#64;Molatii</sub> | **1** | 29 | <sub>Lesotho</sub> |
 | 115 | [&#39;Mualle Mats&#39;ela](https://github.com/mualle) <sub>&#64;mualle</sub> | **1** | 25 | <sub>Maseru, Lesotho</sub> |

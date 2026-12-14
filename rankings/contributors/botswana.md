@@ -189,9 +189,9 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/cse21-077"><img src="https://avatars.githubusercontent.com/u/102771883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cse21-077"><b>Topo Lefika Rapula</b></a><br><sub>&#64;cse21-077 · 9 followers</sub></td>
-<td align="right"><b>236</b></td>
-<td align="right">222</td>
-<td align="right">4</td>
+<td align="right"><b>237</b></td>
+<td align="right">224</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -224,9 +224,9 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/Goitseone-Themba"><img src="https://avatars.githubusercontent.com/u/97857682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goitseone-Themba"><b>ISOTOPE &#124; THEMBA</b></a><br><sub>&#64;Goitseone-Themba · 102 followers</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">167</td>
+<td><a href="https://github.com/Goitseone-Themba"><img src="https://avatars.githubusercontent.com/u/97857682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goitseone-Themba"><b>ISOTOPE &#124; THEMBA</b></a><br><sub>&#64;Goitseone-Themba · 100 followers</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">166</td>
 <td align="right">11</td>
 <td align="right">2</td>
 <td align="right">8</td>

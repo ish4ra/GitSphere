@@ -304,45 +304,45 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/n4ff4h"><img src="https://avatars.githubusercontent.com/u/52469245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n4ff4h"><b>Naffah Abdulla Rasheed</b></a><br><sub>&#64;n4ff4h</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">64</td>
-<td><sub>Malé, Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/maaldheefee"><img src="https://avatars.githubusercontent.com/u/16198035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maaldheefee"><b>Hassaan Abdul Razzaq</b></a><br><sub>&#64;maaldheefee</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">28</td>
 <td><sub>Veymandoo, Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/xihuny"><img src="https://avatars.githubusercontent.com/u/16811618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xihuny"><b>Ali</b></a><br><sub>&#64;xihuny</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">22</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/roris"><img src="https://avatars.githubusercontent.com/u/3112235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roris"><b>Thoail Ahmed</b></a><br><sub>&#64;roris</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">17</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/glomyst"><img src="https://avatars.githubusercontent.com/u/5370064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glomyst"><b>Afsah Nasir</b></a><br><sub>&#64;glomyst</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">8</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/whosaynow"><img src="https://avatars.githubusercontent.com/u/1712481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whosaynow"><b>whosaynow</b></a><br><sub>&#64;whosaynow</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">6</td>
 <td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/n4ff4h"><img src="https://avatars.githubusercontent.com/u/52469245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n4ff4h"><b>Naffah Abdulla Rasheed</b></a><br><sub>&#64;n4ff4h</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">64</td>
+<td><sub>Malé, Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>

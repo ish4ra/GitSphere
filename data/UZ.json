@@ -5,7 +5,7 @@
 "country": {"code":"UZ","name":"Uzbekistan","slug":"uzbekistan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":71,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":118,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":71,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":115,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2MzQwOTk3MQ==","name":"nvidia-patch","nameWithOwner":"keylase/nvidia-patch","url":"https://github.com/keylase/nvidia-patch","description":"This patch removes restriction on maximum number of simultaneous NVENC video encoding sessions imposed by Nvidia to consumer-grade GPUs.","stars":4934,"forks":397,"primaryLanguage":"Python","license":null,"createdAt":"2016-07-15T09:30:34Z","pushedAt":"2026-11-27T07:25:37Z","archived":false,"owner":{"login":"keylase","name":"Keylase","type":"User","url":"https://github.com/keylase","location":"Tashkent","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDOP4KlIg","name":"ComfyUI_VNCCS","nameWithOwner":"AHEKOT/ComfyUI_VNCCS","url":"https://github.com/AHEKOT/ComfyUI_VNCCS","description":"Visual Novel Character Creation Suite is a comprehensive tool for creating character sprites for visual novels. It allows you to create unique characters with…","stars":1837,"forks":122,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2025-09-27T22:45:45Z","pushedAt":"2026-12-12T16:25:07Z","archived":false,"owner":{"login":"AHEKOT","name":"MiuProject","type":"User","url":"https://github.com/AHEKOT","location":"Uzbekistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOR9CUBg","name":"8","nameWithOwner":"abadovsardor45-alt/8","url":"https://github.com/abadovsardor45-alt/8","description":null,"stars":71,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2026-04-08T11:52:39Z","pushedAt":"2026-04-13T08:48:27Z","archived":false,"owner":{"login":"abadovsardor45-alt","name":"shixnazar","type":"User","url":"https://github.com/abadovsardor45-alt","location":"xiva","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOR9CUug","name":"9","nameWithOwner":"abadovsardor45-alt/9","url":"https://github.com/abadovsardor45-alt/9","description":null,"stars":71,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2026-04-08T11:52:52Z","pushedAt":"2026-04-13T08:50:52Z","archived":false,"owner":{"login":"abadovsardor45-alt","name":"shixnazar","type":"User","url":"https://github.com/abadovsardor45-alt","location":"xiva","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "52177dbb02eab5f6",
-"updatedAt": "2026-12-14T01:10:59.084Z",
+"contentHash": "e4b0cbaa2b3e1fa3",
+"updatedAt": "2026-12-14T02:37:53.084Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-14T01:10:59.084Z"
+"generatedAt": "2026-12-14T02:37:53.084Z"
 }

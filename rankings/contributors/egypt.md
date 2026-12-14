@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>167</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;76k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>167</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;76k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EG.json">JSON</a>
 
 </div>
 
@@ -270,8 +270,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/EmanHerawy"><img src="https://avatars.githubusercontent.com/u/10674070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmanHerawy"><b>Eman Herawy</b></a><br><sub>&#64;EmanHerawy · 165 followers</sub></td>
-<td align="right"><b>709</b></td>
-<td align="right">670</td>
+<td align="right"><b>702</b></td>
+<td align="right">664</td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/galal-hussein"><img src="https://avatars.githubusercontent.com/u/3309968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galal-hussein"><b>Hussein Galal</b></a><br><sub>&#64;galal-hussein · 230 followers</sub></td>
+<td><a href="https://github.com/galal-hussein"><img src="https://avatars.githubusercontent.com/u/3309968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galal-hussein"><b>Hussein Galal</b></a><br><sub>&#64;galal-hussein · 229 followers</sub></td>
 <td align="right"><b>346</b></td>
 <td align="right">97</td>
 <td align="right">65</td>
@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/AbdelrahmanBayoumi"><img src="https://avatars.githubusercontent.com/u/48678280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdelrahmanBayoumi"><b>Abdelrahman Bayoumi</b></a><br><sub>&#64;AbdelrahmanBayoumi · 227 followers</sub></td>
+<td><a href="https://github.com/AbdelrahmanBayoumi"><img src="https://avatars.githubusercontent.com/u/48678280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdelrahmanBayoumi"><b>Abdelrahman Bayoumi</b></a><br><sub>&#64;AbdelrahmanBayoumi · 228 followers</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">190</td>
 <td align="right">31</td>
@@ -557,7 +557,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/ahmed605"><img src="https://avatars.githubusercontent.com/u/34550324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed605"><b>Ahmed Walid</b></a><br><sub>&#64;ahmed605 · 237 followers</sub></td>
+<td><a href="https://github.com/ahmed605"><img src="https://avatars.githubusercontent.com/u/34550324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed605"><b>Ahmed Walid</b></a><br><sub>&#64;ahmed605 · 236 followers</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">194</td>
 <td align="right">2</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/THEKINGSTAR"><img src="https://avatars.githubusercontent.com/u/25788408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/THEKINGSTAR"><b>KHALED MOHAMED FATHALLAH</b></a><br><sub>&#64;THEKINGSTAR · 220 followers</sub></td>
+<td><a href="https://github.com/THEKINGSTAR"><img src="https://avatars.githubusercontent.com/u/25788408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/THEKINGSTAR"><b>KHALED MOHAMED FATHALLAH</b></a><br><sub>&#64;THEKINGSTAR · 217 followers</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">145</td>
 <td align="right">1</td>
@@ -947,12 +947,12 @@
 | 111 | [Kareim Tarek](https://github.com/KareimGazer) <sub>&#64;KareimGazer</sub> | **41** | 34 | 0 | 0 | 0 |
 | 112 | [Malek Kamel](https://github.com/MalekKamel) <sub>&#64;MalekKamel</sub> | **40** | 39 | 0 | 0 | 0 |
 | 113 | [Ahmed Moustafa](https://github.com/geekahmed) <sub>&#64;geekahmed</sub> | **40** | 31 | 2 | 0 | 0 |
-| 114 | [Muhammad Saif](https://github.com/0xsirsaif) <sub>&#64;0xsirsaif</sub> | **40** | 28 | 8 | 0 | 0 |
-| 115 | [Ahmed EL Bagory](https://github.com/ahmedelbagory332) <sub>&#64;ahmedelbagory332</sub> | **37** | 33 | 0 | 0 | 0 |
-| 116 | [Usama Elgendy](https://github.com/usamaaelgendy) <sub>&#64;usamaaelgendy</sub> | **37** | 23 | 3 | 1 | 3 |
-| 117 | [Mohamed Khalifa](https://github.com/Khalifa5000) <sub>&#64;Khalifa5000</sub> | **36** | 28 | 0 | 0 | 0 |
-| 118 | [Ahmed Mohamed Abd El Ftah](https://github.com/amaelftah) <sub>&#64;amaelftah</sub> | **32** | 27 | 4 | 0 | 0 |
-| 119 | [abdallah abu sidu](https://github.com/abdallahabusidu) <sub>&#64;abdallahabusidu</sub> | **32** | 25 | 4 | 0 | 1 |
+| 114 | [Ahmed EL Bagory](https://github.com/ahmedelbagory332) <sub>&#64;ahmedelbagory332</sub> | **37** | 33 | 0 | 0 | 0 |
+| 115 | [Usama Elgendy](https://github.com/usamaaelgendy) <sub>&#64;usamaaelgendy</sub> | **37** | 23 | 3 | 1 | 3 |
+| 116 | [Mohamed Khalifa](https://github.com/Khalifa5000) <sub>&#64;Khalifa5000</sub> | **36** | 28 | 0 | 0 | 0 |
+| 117 | [Ahmed Mohamed Abd El Ftah](https://github.com/amaelftah) <sub>&#64;amaelftah</sub> | **32** | 27 | 4 | 0 | 0 |
+| 118 | [abdallah abu sidu](https://github.com/abdallahabusidu) <sub>&#64;abdallahabusidu</sub> | **32** | 25 | 4 | 0 | 1 |
+| 119 | [Muhammad Saif](https://github.com/0xsirsaif) <sub>&#64;0xsirsaif</sub> | **31** | 22 | 5 | 0 | 0 |
 | 120 | [Ramii Zaki](https://github.com/Ramisky) <sub>&#64;Ramisky</sub> | **30** | 29 | 0 | 0 | 0 |
 | 121 | [Elmarakbeno](https://github.com/abdelrahmanelmarakby) <sub>&#64;abdelrahmanelmarakby</sub> | **28** | 26 | 0 | 0 | 1 |
 | 122 | [Ahmed Omara](https://github.com/AhmedOmara14) <sub>&#64;AhmedOmara14</sub> | **27** | 22 | 0 | 0 | 0 |

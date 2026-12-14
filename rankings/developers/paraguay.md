@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Tom5521"><img src="https://avatars.githubusercontent.com/u/88908582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tom5521"><b>Tom</b></a><br><sub>&#64;Tom5521</sub></td>
-<td align="right"><b>228</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">37</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/juancarlosmiranda"><img src="https://avatars.githubusercontent.com/u/43625026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juancarlosmiranda"><b>Juan Carlos Miranda</b></a><br><sub>&#64;juancarlosmiranda</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">24</td>
-<td><sub>Encarnación - Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/3mp8r3"><img src="https://avatars.githubusercontent.com/u/3013114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3mp8r3"><b>3mp8r3</b></a><br><sub>&#64;3mp8r3</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">103</td>
 <td><sub>COSMOS</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/juancarlosmiranda"><img src="https://avatars.githubusercontent.com/u/43625026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juancarlosmiranda"><b>Juan Carlos Miranda</b></a><br><sub>&#64;juancarlosmiranda</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">24</td>
+<td><sub>Encarnación - Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/cardozoaldama"><img src="https://avatars.githubusercontent.com/u/43677419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cardozoaldama"><b>Fernando Cardozo</b></a><br><sub>&#64;cardozoaldama</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">11</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/rparrapy"><img src="https://avatars.githubusercontent.com/u/742097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rparrapy"><b>Rodrigo Parra</b></a><br><sub>&#64;rparrapy</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">76</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
@@ -1677,7 +1677,7 @@
 | Ciudad del Este - Paraguay | 9 | ▌ | #59 <a href="https://github.com/rorogarcete">&#64;rorogarcete</a> |
 | Luque | 9 | ▌ | #149 <a href="https://github.com/MatiasLGonzalez">&#64;MatiasLGonzalez</a> |
 | Asunción-Paraguay | 8 | ▌ | #35 <a href="https://github.com/deniswou">&#64;deniswou</a> |
-| Encarnación - Paraguay | 7 | ▍ | #24 <a href="https://github.com/juancarlosmiranda">&#64;juancarlosmiranda</a> |
+| Encarnación - Paraguay | 7 | ▍ | #25 <a href="https://github.com/juancarlosmiranda">&#64;juancarlosmiranda</a> |
 | Coronel Oviedo | 7 | ▍ | #480 <a href="https://github.com/rociomtz9">&#64;rociomtz9</a> |
 | Encarnacion | 6 | ▍ | #97 <a href="https://github.com/queavos">&#64;queavos</a> |
 | San Lorenzo - Paraguay | 6 | ▍ | #142 <a href="https://github.com/diegostaPy">&#64;diegostaPy</a> |

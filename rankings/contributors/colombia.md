@@ -341,21 +341,21 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/dalthviz"><img src="https://avatars.githubusercontent.com/u/16781833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalthviz"><b>Daniel Althviz Moré</b></a><br><sub>&#64;dalthviz · 143 followers</sub></td>
-<td align="right"><b>465</b></td>
-<td align="right">225</td>
-<td align="right">116</td>
-<td align="right">58</td>
-<td align="right">65</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/lmac-1"><img src="https://avatars.githubusercontent.com/u/64803272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmac-1"><b>Lucy Macartney</b></a><br><sub>&#64;lmac-1 · 221 followers</sub></td>
+<td><a href="https://github.com/lmac-1"><img src="https://avatars.githubusercontent.com/u/64803272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmac-1"><b>Lucy Macartney</b></a><br><sub>&#64;lmac-1 · 219 followers</sub></td>
 <td align="right"><b>463</b></td>
 <td align="right">126</td>
 <td align="right">239</td>
 <td align="right">42</td>
 <td align="right">54</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/dalthviz"><img src="https://avatars.githubusercontent.com/u/16781833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalthviz"><b>Daniel Althviz Moré</b></a><br><sub>&#64;dalthviz · 142 followers</sub></td>
+<td align="right"><b>451</b></td>
+<td align="right">215</td>
+<td align="right">112</td>
+<td align="right">59</td>
+<td align="right">64</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/andfoy"><img src="https://avatars.githubusercontent.com/u/1878982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andfoy"><b>Edgar Andrés Margffoy Tuay</b></a><br><sub>&#64;andfoy · 218 followers</sub></td>
+<td><a href="https://github.com/andfoy"><img src="https://avatars.githubusercontent.com/u/1878982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andfoy"><b>Edgar Andrés Margffoy Tuay</b></a><br><sub>&#64;andfoy · 217 followers</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">219</td>
 <td align="right">40</td>
@@ -756,8 +756,8 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/simonhoyos"><img src="https://avatars.githubusercontent.com/u/23706543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonhoyos"><b>Simon Hoyos</b></a><br><sub>&#64;simonhoyos · 114 followers</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">107</td>
+<td align="right"><b>130</b></td>
+<td align="right">106</td>
 <td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/san99tiago"><img src="https://avatars.githubusercontent.com/u/23286431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/san99tiago"><b>Santiago Garcia Arango</b></a><br><sub>&#64;san99tiago · 233 followers</sub></td>
+<td><a href="https://github.com/san99tiago"><img src="https://avatars.githubusercontent.com/u/23286431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/san99tiago"><b>Santiago Garcia Arango</b></a><br><sub>&#64;san99tiago · 234 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">75</td>
 <td align="right">9</td>
@@ -1012,7 +1012,7 @@
 | 🥉 | [Jhoan Stiven Zamora](https://github.com/jzamora5) <sub>&#64;jzamora5</sub> | **373** | #21 |
 | 4 | [Lucas Patron](https://github.com/lucas-barake) <sub>&#64;lucas-barake</sub> | **313** | #18 |
 | 5 | [Johnny Villegas](https://github.com/jvillegasd) <sub>&#64;jvillegasd</sub> | **310** | #16 |
-| 6 | [Lucy Macartney](https://github.com/lmac-1) <sub>&#64;lmac-1</sub> | **239** | #37 |
+| 6 | [Lucy Macartney](https://github.com/lmac-1) <sub>&#64;lmac-1</sub> | **239** | #36 |
 | 7 | [Jose Felipe Duarte Coronado](https://github.com/josefdc) <sub>&#64;josefdc</sub> | **195** | #30 |
 | 8 | [César Daniel Meneses Guevara](https://github.com/cedaniel200) <sub>&#64;cedaniel200</sub> | **170** | #24 |
 | 9 | [ander-ECI](https://github.com/AnderssonProgramming) <sub>&#64;AnderssonProgramming</sub> | **167** | #11 |
@@ -1029,10 +1029,10 @@
 | 🥈 | [Diego Rodríguez Baquero](https://github.com/DiegoRBaquero) <sub>&#64;DiegoRBaquero</sub> | **223** | #55 |
 | 🥉 | [Gonzalo Peña-Castellanos](https://github.com/goanpeca) <sub>&#64;goanpeca</sub> | **113** | #1 |
 | 4 | [KingDarBoja](https://github.com/KingDarBoja) <sub>&#64;KingDarBoja</sub> | **80** | #31 |
-| 5 | [Daniel Althviz Moré](https://github.com/dalthviz) <sub>&#64;dalthviz</sub> | **58** | #36 |
+| 5 | [Daniel Althviz Moré](https://github.com/dalthviz) <sub>&#64;dalthviz</sub> | **59** | #37 |
 | 6 | [Alejandro Estrada](https://github.com/estrada9166) <sub>&#64;estrada9166</sub> | **54** | #73 |
 | 7 | [Jhonny Pong](https://github.com/jthan24) <sub>&#64;jthan24</sub> | **53** | #60 |
-| 8 | [Lucy Macartney](https://github.com/lmac-1) <sub>&#64;lmac-1</sub> | **42** | #37 |
+| 8 | [Lucy Macartney](https://github.com/lmac-1) <sub>&#64;lmac-1</sub> | **42** | #36 |
 | 9 | [ander-ECI](https://github.com/AnderssonProgramming) <sub>&#64;AnderssonProgramming</sub> | **20** | #11 |
 | 10 | [Johnny Villegas](https://github.com/jvillegasd) <sub>&#64;jvillegasd</sub> | **19** | #16 |
 
@@ -1050,7 +1050,7 @@
 | 5 | [Johnny Villegas](https://github.com/jvillegasd) <sub>&#64;jvillegasd</sub> | **86** | #16 |
 | 6 | [Khriztian Moreno](https://github.com/khriztianmoreno) <sub>&#64;khriztianmoreno</sub> | **82** | #27 |
 | 7 | [ander-ECI](https://github.com/AnderssonProgramming) <sub>&#64;AnderssonProgramming</sub> | **67** | #11 |
-| 8 | [Daniel Althviz Moré](https://github.com/dalthviz) <sub>&#64;dalthviz</sub> | **65** | #36 |
+| 8 | [Daniel Althviz Moré](https://github.com/dalthviz) <sub>&#64;dalthviz</sub> | **64** | #37 |
 | 9 | [Lucas Patron](https://github.com/lucas-barake) <sub>&#64;lucas-barake</sub> | **62** | #18 |
 | 10 | [Katheryn Guasca](https://github.com/KillerZeus666) <sub>&#64;KillerZeus666</sub> | **55** | #56 |
 

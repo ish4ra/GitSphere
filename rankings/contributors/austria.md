@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>187</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;272k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>187</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;273k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AT.json">JSON</a>
 
 </div>
 
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/ViktorHofer"><img src="https://avatars.githubusercontent.com/u/7412651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ViktorHofer"><b>Viktor Hofer</b></a><br><sub>&#64;ViktorHofer · 220 followers</sub></td>
+<td><a href="https://github.com/ViktorHofer"><img src="https://avatars.githubusercontent.com/u/7412651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ViktorHofer"><b>Viktor Hofer</b></a><br><sub>&#64;ViktorHofer · 218 followers</sub></td>
 <td align="right"><b>2,974</b></td>
 <td align="right">805</td>
 <td align="right">463</td>
@@ -404,21 +404,21 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/jycouet"><img src="https://avatars.githubusercontent.com/u/5312607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jycouet"><b>jyc.dev</b></a><br><sub>&#64;jycouet · 155 followers</sub></td>
+<td align="right"><b>1,796</b></td>
+<td align="right">1,070</td>
+<td align="right">498</td>
+<td align="right">155</td>
+<td align="right">44</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/flomotlik"><img src="https://avatars.githubusercontent.com/u/132653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flomotlik"><b>Florian Motlik</b></a><br><sub>&#64;flomotlik · 183 followers</sub></td>
 <td align="right"><b>1,755</b></td>
 <td align="right">1,353</td>
 <td align="right">292</td>
 <td align="right">0</td>
 <td align="right">105</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/jycouet"><img src="https://avatars.githubusercontent.com/u/5312607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jycouet"><b>jyc.dev</b></a><br><sub>&#64;jycouet · 155 followers</sub></td>
-<td align="right"><b>1,706</b></td>
-<td align="right">1,028</td>
-<td align="right">454</td>
-<td align="right">148</td>
-<td align="right">45</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -827,6 +827,15 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/stefnotch"><img src="https://avatars.githubusercontent.com/u/10220080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefnotch"><b>stefnotch</b></a><br><sub>&#64;stefnotch · 116 followers</sub></td>
+<td align="right"><b>530</b></td>
+<td align="right">211</td>
+<td align="right">87</td>
+<td align="right">80</td>
+<td align="right">136</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/theStack"><img src="https://avatars.githubusercontent.com/u/91535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theStack"><b>Sebastian Falbesoner</b></a><br><sub>&#64;theStack · 180 followers</sub></td>
 <td align="right"><b>526</b></td>
 <td align="right">275</td>
@@ -835,22 +844,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/ahyield"><img src="https://avatars.githubusercontent.com/u/4132009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahyield"><b>Ahmed</b></a><br><sub>&#64;ahyield · 308 followers</sub></td>
 <td align="right"><b>518</b></td>
 <td align="right">456</td>
 <td align="right">56</td>
 <td align="right">1</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/stefnotch"><img src="https://avatars.githubusercontent.com/u/10220080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefnotch"><b>stefnotch</b></a><br><sub>&#64;stefnotch · 116 followers</sub></td>
-<td align="right"><b>517</b></td>
-<td align="right">204</td>
-<td align="right">82</td>
-<td align="right">81</td>
-<td align="right">135</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/zoltanctoth"><img src="https://avatars.githubusercontent.com/u/445752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoltanctoth"><b>Zoltan C. Toth</b></a><br><sub>&#64;zoltanctoth · 189 followers</sub></td>
+<td><a href="https://github.com/zoltanctoth"><img src="https://avatars.githubusercontent.com/u/445752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoltanctoth"><b>Zoltan C. Toth</b></a><br><sub>&#64;zoltanctoth · 188 followers</sub></td>
 <td align="right"><b>419</b></td>
 <td align="right">371</td>
 <td align="right">25</td>
@@ -1084,7 +1084,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 190 of 1,470 discovered developers (1,280 awaiting measurement).
+- **Measured:** 190 of 1,467 discovered developers (1,277 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 2.

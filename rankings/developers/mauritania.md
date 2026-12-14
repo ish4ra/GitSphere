@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/babasahi"><img src="https://avatars.githubusercontent.com/u/77709362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babasahi"><b>Babe Saleh Dahi</b></a><br><sub>&#64;babasahi</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">37</td>
-<td><sub>Nouakchott, Mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/lavantora"><img src="https://avatars.githubusercontent.com/u/132600785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lavantora"><b>Aysha</b></a><br><sub>&#64;lavantora</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">34</td>
 <td><sub>Mauritania</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/babasahi"><img src="https://avatars.githubusercontent.com/u/77709362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babasahi"><b>Babe Saleh Dahi</b></a><br><sub>&#64;babasahi</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">37</td>
+<td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -754,7 +754,7 @@
 | 120 | [Gheith](https://github.com/cheikhtourad19) <sub>&#64;cheikhtourad19</sub> | **3** | 49 | <sub>Mauritania</sub> |
 | 121 | [Abdrazagh babana](https://github.com/AbdouNavaa) <sub>&#64;AbdouNavaa</sub> | **3** | 43 | <sub>Arafat Nouakchott Sud Mauritania</sub> |
 | 122 | [CHAIEB Adel](https://github.com/chaieb-adel) <sub>&#64;chaieb-adel</sub> | **3** | 35 | <sub>Nouakchott : Mauritania</sub> |
-| 123 | [sidattBelkhair](https://github.com/sidattBelkhair) <sub>&#64;sidattBelkhair</sub> | **3** | 34 | <sub>Nuakchott , Mauritanie</sub> |
+| 123 | [sidattBelkhair](https://github.com/sidattBelkhair) <sub>&#64;sidattBelkhair</sub> | **3** | 35 | <sub>Nuakchott , Mauritanie</sub> |
 | 124 | [Oussoufi Camara](https://github.com/Oussoufi) <sub>&#64;Oussoufi</sub> | **3** | 27 | <sub>Mauritania</sub> |
 | 125 | [SIDI AHMED NEJABA](https://github.com/SIDIAHMED-4) <sub>&#64;SIDIAHMED-4</sub> | **3** | 22 | <sub>Mauritania</sub> |
 | 126 | [Sidi Mohamed El Eyil](https://github.com/kalibsm) <sub>&#64;kalibsm</sub> | **3** | 21 | <sub>Nouakchott, Mauritania</sub> |

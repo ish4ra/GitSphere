@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/anatoly-bobrovsky"><img src="https://avatars.githubusercontent.com/u/45330762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anatoly-bobrovsky"><b>Anatoly Bobrovsky</b></a><br><sub>&#64;anatoly-bobrovsky</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>242</b></td>
 <td align="right">15</td>
 <td><sub>Bishkek</sub></td>
 </tr>
@@ -353,31 +353,31 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/raimbekovm"><img src="https://avatars.githubusercontent.com/u/144048515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raimbekovm"><b>Murat Raimbekov</b></a><br><sub>&#64;raimbekovm</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">23</td>
+<td><sub>Bishkek, Kyrgyzstan</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/Nurisaaa"><img src="https://avatars.githubusercontent.com/u/94673147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nurisaaa"><b>Nurisa Mamiraim kyzy</b></a><br><sub>&#64;Nurisaaa</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">10</td>
 <td><sub>Bishkek,Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/kadishmal"><img src="https://avatars.githubusercontent.com/u/978004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kadishmal"><b>Esen Sagynov</b></a><br><sub>&#64;kadishmal</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">18</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/paradigmajs"><img src="https://avatars.githubusercontent.com/u/39859826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paradigmajs"><b>paradigma&#95;js</b></a><br><sub>&#64;paradigmajs</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">80</td>
 <td><sub>Bishkek/Kyrgyzstan</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/raimbekovm"><img src="https://avatars.githubusercontent.com/u/144048515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raimbekovm"><b>Murat Raimbekov</b></a><br><sub>&#64;raimbekovm</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">23</td>
-<td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/IsrafilliRamin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IsrafilliRamin/Mente-Academy-2-ci-Ders"><b>IsrafilliRamin/Mente-Academy-2-ci-Ders</b></a><br><sub>Html son ders form ve table teqleri. Githubla tanisliq , inpectle tanisliq.</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/devkit"><b>nazarli-shabnam/devkit</b></a><br><sub>CLI to set up local dev environments from a single config: dependencies, DB migrations, seed, and docker-compose genera…</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">27</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/AfigAliyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AfigAliyev/Cinemax-CMP"><b>AfigAliyev/Cinemax-CMP</b></a><br><sub>Cinemax is a Movies &amp; TV Shows application for Android and iOS, built with Compose Multiplatform.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">9</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/MuradIsazade777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuradIsazade777/Task-Tracker"><b>MuradIsazade777/Task-Tracker</b></a><br><sub>hello everyone! I used libraries and modules in C#. I like coding.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/VOID"><b>theahmadov/VOID</b></a><br><sub>VOID is for scanning and hacking. There is many popular tools in VOID. You can scan web databases and vulnerabilities.…</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/nihaddev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nihaddev/next-binfo"><b>nihaddev/next-binfo</b></a><br><sub>Next.js Website Lookup</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/MuradIsazade777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuradIsazade777/LoreGenerator"><b>MuradIsazade777/LoreGenerator</b></a><br><sub>A minimalist Java console app that generates random lore texts for SkillSync and other creative platforms.</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">1</td>
-<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -741,12 +741,12 @@
 | Swift | 6 | █▉ | 552 | #28 <a href="https://github.com/Nijat-Hamid/Debloatfy-Android_App_Debloater">Nijat-Hamid/Debloatfy-Android&#95;App&#95;Deblo…</a> |
 | Go | 4 | █▎ | 991 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
 | Kotlin | 4 | █▎ | 519 | #15 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
-| Java | 4 | █▎ | 359 | #17 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
 | Astro | 3 | █ | 1.7k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
+| Java | 3 | █ | 319 | #17 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
 | C | 3 | █ | 223 | #35 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | Rust | 2 | ▋ | 687 | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
+| HTML | 2 | ▋ | 340 | #14 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
 | PHP | 1 | ▍ | 388 | #10 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
-| HTML | 1 | ▍ | 298 | #14 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
 | QML | 1 | ▍ | 165 | #23 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
 | CSS | 1 | ▍ | 63 | #59 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
 | Shell | 1 | ▍ | 56 | #70 <a href="https://github.com/TraftG/opencode-game-studio">TraftG/opencode-game-studio</a> |
@@ -760,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 40 stars; 150 attributed candidates are tracked.
-- 112 multi-repository owners are queued for expansion.
+- 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

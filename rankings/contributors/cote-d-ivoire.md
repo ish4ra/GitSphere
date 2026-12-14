@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ske-ci"><img src="https://avatars.githubusercontent.com/u/62618356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ske-ci"><b>SIGUI Kessé Emmanuel</b></a><br><sub>&#64;ske-ci · 30 followers</sub></td>
-<td align="right"><b>462</b></td>
-<td align="right">448</td>
+<td align="right"><b>433</b></td>
+<td align="right">419</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -729,7 +729,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/Menachem225"><img src="https://avatars.githubusercontent.com/u/59943138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Menachem225"><b>Menachem Elhim</b></a><br><sub>&#64;Menachem225 · 24 followers</sub></td>
-<td align="right"><b>35</b></td>
+<td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

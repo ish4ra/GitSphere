@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 525</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 133</sub> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 663</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 133</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -531,8 +531,8 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/Denver-sn"><img src="https://avatars.githubusercontent.com/u/50638006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denver-sn"><b>DℰℕVℰℛ</b></a><br><sub>&#64;Denver-sn · 46 followers</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">81</td>
+<td align="right"><b>93</b></td>
+<td align="right">82</td>
 <td align="right">3</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -647,15 +647,6 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/Kepsondiaz"><img src="https://avatars.githubusercontent.com/u/67605105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kepsondiaz"><b>Kepson Diaz</b></a><br><sub>&#64;Kepsondiaz · 69 followers</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">48</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/zometh"><img src="https://avatars.githubusercontent.com/u/63927888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zometh"><b>Mouhamed Diop</b></a><br><sub>&#64;zometh · 4 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">21</td>
@@ -664,7 +655,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/dgthegeek"><img src="https://avatars.githubusercontent.com/u/117014599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgthegeek"><b>Dame Gaye</b></a><br><sub>&#64;dgthegeek · 13 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">17</td>
@@ -673,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/DiopBabacarEdu"><img src="https://avatars.githubusercontent.com/u/20286290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiopBabacarEdu"><b>Babacar Diop</b></a><br><sub>&#64;DiopBabacarEdu · 23 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">50</td>
@@ -682,13 +673,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/andrewSarr"><img src="https://avatars.githubusercontent.com/u/109352018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewSarr"><b>Andre Sarr</b></a><br><sub>&#64;andrewSarr · 166 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">37</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/Kepsondiaz"><img src="https://avatars.githubusercontent.com/u/67605105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kepsondiaz"><b>Kepson Diaz</b></a><br><sub>&#64;Kepsondiaz · 69 followers</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">39</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -746,6 +746,15 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/PapiHack"><img src="https://avatars.githubusercontent.com/u/26209571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PapiHack"><b>Meissa (Papi) Mbaye</b></a><br><sub>&#64;PapiHack · 202 followers</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">31</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/elhazsow"><img src="https://avatars.githubusercontent.com/u/61098410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhazsow"><b>ElhadjiSow</b></a><br><sub>&#64;elhazsow · 6 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">35</td>
@@ -754,7 +763,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/PappaLaity"><img src="https://avatars.githubusercontent.com/u/38842298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PappaLaity"><b>Pappa laity</b></a><br><sub>&#64;PappaLaity · 2 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">27</td>
@@ -763,7 +772,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/MahomedCissokho"><img src="https://avatars.githubusercontent.com/u/78382270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahomedCissokho"><b>Mahomed CISSOKHO</b></a><br><sub>&#64;MahomedCissokho · 56 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">25</td>
@@ -772,20 +781,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/NdeneSENE"><img src="https://avatars.githubusercontent.com/u/25567666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NdeneSENE"><b>Ndéné SENE</b></a><br><sub>&#64;NdeneSENE · 23 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">36</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/PapiHack"><img src="https://avatars.githubusercontent.com/u/26209571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PapiHack"><b>Meissa (Papi) Mbaye</b></a><br><sub>&#64;PapiHack · 202 followers</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">27</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1030,7 +1030,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 525 discovered developers (370 awaiting measurement).
+- **Measured:** 155 of 663 discovered developers (508 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 124 in round 1.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../vanuatu.md">⭐<br><sub>Repositories</sub><br><sub>🟡 55</sub></a> | <a href="../developers/vanuatu.md">👥<br><sub>Developers</sub><br><sub>🟡 80</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 20</sub> |
+| <a href="../vanuatu.md">⭐<br><sub>Repositories</sub><br><sub>🟡 68</sub></a> | <a href="../developers/vanuatu.md">👥<br><sub>Developers</sub><br><sub>🟡 80</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 20</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -238,7 +238,7 @@
 - **Measured:** 80 of 80 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 8 of 22 in round 2.
+- **Location discovery:** term 11 of 22 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

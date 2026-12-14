@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;47k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;47k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KW.json">JSON</a>
 
 </div>
 
@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/jamalxcode"><img src="https://avatars.githubusercontent.com/u/59729959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamalxcode"><b>jamal xcode</b></a><br><sub>&#64;jamalxcode · 4 followers</sub></td>
+<td align="right"><b>1,911</b></td>
+<td align="right">1,773</td>
+<td align="right">77</td>
+<td align="right">0</td>
+<td align="right">16</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/saskw2010"><img src="https://avatars.githubusercontent.com/u/3606587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saskw2010"><b>Mostafa Elnagar</b></a><br><sub>&#64;saskw2010 · 58 followers</sub></td>
 <td align="right"><b>1,741</b></td>
 <td align="right">1,670</td>
 <td align="right">40</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/jamalxcode"><img src="https://avatars.githubusercontent.com/u/59729959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamalxcode"><b>jamal xcode</b></a><br><sub>&#64;jamalxcode · 4 followers</sub></td>
-<td align="right"><b>1,738</b></td>
-<td align="right">1,605</td>
-<td align="right">76</td>
-<td align="right">0</td>
-<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -956,12 +956,12 @@
 | 🥈 | [Synapse-Solutions](https://github.com/Synapsekw) <sub>&#64;Synapsekw</sub> | **391** | #1 |
 | 🥉 | [Abdulkader Safi](https://github.com/Abdulkader-Safi) <sub>&#64;Abdulkader-Safi</sub> | **134** | #4 |
 | 4 | [Ali AlEnezi](https://github.com/SiteQ8) <sub>&#64;SiteQ8</sub> | **105** | #3 |
-| 5 | [Maz](https://github.com/Mazyod) <sub>&#64;Mazyod</sub> | **77** | #9 |
-| 6 | [jamal xcode](https://github.com/jamalxcode) <sub>&#64;jamalxcode</sub> | **76** | #6 |
+| 5 | [jamal xcode](https://github.com/jamalxcode) <sub>&#64;jamalxcode</sub> | **77** | #5 |
+| 6 | [Maz](https://github.com/Mazyod) <sub>&#64;Mazyod</sub> | **77** | #9 |
 | 7 | [Muhammad Usman Al Haq](https://github.com/muhammadusmanalhaq) <sub>&#64;muhammadusmanalhaq</sub> | **58** | #13 |
 | 8 | [Tareq Alansari](https://github.com/tareqayz) <sub>&#64;tareqayz</sub> | **45** | #17 |
 | 9 | [Michele Cedolin, PhD](https://github.com/MicheleCedolin) <sub>&#64;MicheleCedolin</sub> | **44** | #11 |
-| 10 | [Mostafa Elnagar](https://github.com/saskw2010) <sub>&#64;saskw2010</sub> | **40** | #5 |
+| 10 | [Mostafa Elnagar](https://github.com/saskw2010) <sub>&#64;saskw2010</sub> | **40** | #6 |
 
 </details>
 
@@ -985,13 +985,13 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **1,277** | #2 |
 | 🥈 | [Mohammad Asad Alahmadi](https://github.com/AlahmadiQ8) <sub>&#64;AlahmadiQ8</sub> | **18** | #16 |
-| 🥉 | [jamal xcode](https://github.com/jamalxcode) <sub>&#64;jamalxcode</sub> | **16** | #6 |
+| 🥉 | [jamal xcode](https://github.com/jamalxcode) <sub>&#64;jamalxcode</sub> | **16** | #5 |
 | 4 | [Maz](https://github.com/Mazyod) <sub>&#64;Mazyod</sub> | **11** | #9 |
 | 5 | [Yusuf Qasem](https://github.com/BenjisCollector) <sub>&#64;BenjisCollector</sub> | **7** | #20 |
 | 6 | [Azalea](https://github.com/Azalea224) <sub>&#64;Azalea224</sub> | **6** | #34 |
 | 7 | [Abdulkader Safi](https://github.com/Abdulkader-Safi) <sub>&#64;Abdulkader-Safi</sub> | **5** | #4 |
 | 8 | [Ali AlEnezi](https://github.com/SiteQ8) <sub>&#64;SiteQ8</sub> | **4** | #3 |
-| 9 | [Mostafa Elnagar](https://github.com/saskw2010) <sub>&#64;saskw2010</sub> | **4** | #5 |
+| 9 | [Mostafa Elnagar](https://github.com/saskw2010) <sub>&#64;saskw2010</sub> | **4** | #6 |
 | 10 | [Jasem Mutlaq](https://github.com/knro) <sub>&#64;knro</sub> | **4** | #8 |
 
 </details>

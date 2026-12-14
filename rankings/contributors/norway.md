@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;301k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;301k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NO.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/HelgeSverre"><img src="https://avatars.githubusercontent.com/u/1089652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HelgeSverre"><b>Helge Sverre</b></a><br><sub>&#64;HelgeSverre · 300 followers</sub></td>
-<td align="right"><b>18,351</b></td>
-<td align="right">17,453</td>
-<td align="right">621</td>
+<td align="right"><b>18,830</b></td>
+<td align="right">17,908</td>
+<td align="right">646</td>
 <td align="right">10</td>
-<td align="right">207</td>
+<td align="right">210</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -90,10 +90,10 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/eiriksm"><img src="https://avatars.githubusercontent.com/u/865153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eiriksm"><b>Eirik Stanghelle Morland</b></a><br><sub>&#64;eiriksm · 112 followers</sub></td>
-<td align="right"><b>8,561</b></td>
-<td align="right">418</td>
-<td align="right">8,117</td>
-<td align="right">8</td>
+<td align="right"><b>8,934</b></td>
+<td align="right">439</td>
+<td align="right">8,463</td>
+<td align="right">11</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -306,11 +306,11 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/jonhoo"><img src="https://avatars.githubusercontent.com/u/176295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonhoo"><b>Jon Gjengset</b></a><br><sub>&#64;jonhoo · 14,107 followers</sub></td>
-<td align="right"><b>2,480</b></td>
-<td align="right">2,056</td>
-<td align="right">139</td>
-<td align="right">256</td>
-<td align="right">15</td>
+<td align="right"><b>2,469</b></td>
+<td align="right">2,063</td>
+<td align="right">136</td>
+<td align="right">240</td>
+<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/datagutt"><img src="https://avatars.githubusercontent.com/u/67436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datagutt"><b>Thomas Lekanger</b></a><br><sub>&#64;datagutt · 228 followers</sub></td>
+<td><a href="https://github.com/datagutt"><img src="https://avatars.githubusercontent.com/u/67436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datagutt"><b>Thomas Lekanger</b></a><br><sub>&#64;datagutt · 227 followers</sub></td>
 <td align="right"><b>2,322</b></td>
 <td align="right">2,184</td>
 <td align="right">92</td>
@@ -557,10 +557,10 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/unhammer"><img src="https://avatars.githubusercontent.com/u/56868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unhammer"><b>Kevin Brubeck Unhammer</b></a><br><sub>&#64;unhammer · 111 followers</sub></td>
-<td align="right"><b>718</b></td>
-<td align="right">670</td>
-<td align="right">13</td>
+<td><a href="https://github.com/unhammer"><img src="https://avatars.githubusercontent.com/u/56868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unhammer"><b>Kevin Brubeck Unhammer</b></a><br><sub>&#64;unhammer · 110 followers</sub></td>
+<td align="right"><b>690</b></td>
+<td align="right">641</td>
+<td align="right">14</td>
 <td align="right">1</td>
 <td align="right">22</td>
 </tr>
@@ -1000,7 +1000,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Eirik Stanghelle Morland](https://github.com/eiriksm) <sub>&#64;eiriksm</sub> | **8,117** | #8 |
+| 🥇 | [Eirik Stanghelle Morland](https://github.com/eiriksm) <sub>&#64;eiriksm</sub> | **8,463** | #8 |
 | 🥈 | [Hans Kristian Flaatten](https://github.com/Starefossen) <sub>&#64;Starefossen</sub> | **4,508** | #3 |
 | 🥉 | [Cody Olsen](https://github.com/stipsan) <sub>&#64;stipsan</sub> | **2,689** | #5 |
 | 4 | [Alexander Alemayhu](https://github.com/aalemayhu) <sub>&#64;aalemayhu</sub> | **2,623** | #9 |
@@ -1027,7 +1027,7 @@
 | 7 | [Peder Bergebakken Sundt](https://github.com/pbsds) <sub>&#64;pbsds</sub> | **357** | #13 |
 | 8 | [Aslak Knutsen](https://github.com/aslakknutsen) <sub>&#64;aslakknutsen</sub> | **277** | #55 |
 | 9 | [Ulf Lilleengen](https://github.com/lulf) <sub>&#64;lulf</sub> | **270** | #50 |
-| 10 | [Jon Gjengset](https://github.com/jonhoo) <sub>&#64;jonhoo</sub> | **256** | #32 |
+| 10 | [Jon Gjengset](https://github.com/jonhoo) <sub>&#64;jonhoo</sub> | **240** | #32 |
 
 </details>
 
@@ -1043,7 +1043,7 @@
 | 5 | [Anders Hafreager](https://github.com/andeplane) <sub>&#64;andeplane</sub> | **637** | #7 |
 | 6 | [Peter Rekdal Khan-Sunde](https://github.com/peters) <sub>&#64;peters</sub> | **443** | #19 |
 | 7 | [Særgeir](https://github.com/serpro69) <sub>&#64;serpro69</sub> | **224** | #16 |
-| 8 | [Helge Sverre](https://github.com/HelgeSverre) <sub>&#64;HelgeSverre</sub> | **207** | #2 |
+| 8 | [Helge Sverre](https://github.com/HelgeSverre) <sub>&#64;HelgeSverre</sub> | **210** | #2 |
 | 9 | [Mikal](https://github.com/mikalv) <sub>&#64;mikalv</sub> | **198** | #51 |
 | 10 | [Aslak Knutsen](https://github.com/aslakknutsen) <sub>&#64;aslakknutsen</sub> | **186** | #55 |
 
@@ -1053,7 +1053,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 1,332 discovered developers (1,173 awaiting measurement).
+- **Measured:** 159 of 1,336 discovered developers (1,177 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 167 in round 1.

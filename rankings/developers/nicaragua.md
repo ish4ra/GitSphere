@@ -311,24 +311,24 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/reymundotenorio"><img src="https://avatars.githubusercontent.com/u/14797730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reymundotenorio"><b>Reymundo Tenorio</b></a><br><sub>&#64;reymundotenorio</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">66</td>
-<td><sub>Nicaragua</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/byroncorrales"><img src="https://avatars.githubusercontent.com/u/99616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/byroncorrales"><b>Byron Corrales</b></a><br><sub>&#64;byroncorrales</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">43</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/darwinsalinas"><img src="https://avatars.githubusercontent.com/u/1806232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darwinsalinas"><b>Darwin Salinas</b></a><br><sub>&#64;darwinsalinas</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">116</td>
 <td><sub>Nueva Guinea, Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/reymundotenorio"><img src="https://avatars.githubusercontent.com/u/14797730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reymundotenorio"><b>Reymundo Tenorio</b></a><br><sub>&#64;reymundotenorio</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">66</td>
+<td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -1617,7 +1617,7 @@
 | Managua | 282 | ████████ | #14 <a href="https://github.com/soyjimmysaenz">&#64;soyjimmysaenz</a> |
 | Masaya | 11 | ▎ | #70 <a href="https://github.com/Cvga">&#64;Cvga</a> |
 | Granada | 9 | ▎ | #130 <a href="https://github.com/Remy349">&#64;Remy349</a> |
-| Nueva Guinea | 8 | ▎ | #44 <a href="https://github.com/darwinsalinas">&#64;darwinsalinas</a> |
+| Nueva Guinea | 8 | ▎ | #43 <a href="https://github.com/darwinsalinas">&#64;darwinsalinas</a> |
 | Managua - Nicaragua | 8 | ▎ | #102 <a href="https://github.com/FranciscoMelen10">&#64;FranciscoMelen10</a> |
 | Leon | 7 | ▎ | #11 <a href="https://github.com/linuxmel27">&#64;linuxmel27</a> |
 | León | 7 | ▎ | #55 <a href="https://github.com/slzno">&#64;slzno</a> |

@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/GeneralTradingSarl"><img src="https://avatars.githubusercontent.com/u/217506897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeneralTradingSarl"><b>LADJOHOUNLOU Ismael</b></a><br><sub>&#64;GeneralTradingSarl</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">26</td>
+<td><sub>Benin</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/aploon"><img src="https://avatars.githubusercontent.com/u/69767160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aploon"><b>Arnaud</b></a><br><sub>&#64;aploon</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">100</td>
 <td><sub>COTONOU - BENIN</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/GeneralTradingSarl"><img src="https://avatars.githubusercontent.com/u/217506897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeneralTradingSarl"><b>LADJOHOUNLOU Ismael</b></a><br><sub>&#64;GeneralTradingSarl</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">26</td>
-<td><sub>Benin</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -1023,7 +1023,7 @@
 | Cotonou | 123 | ████████ | #1 <a href="https://github.com/JideGuru">&#64;JideGuru</a> |
 | Abomey-Calavi | 17 | █▏ | #9 <a href="https://github.com/prince0xdev">&#64;prince0xdev</a> |
 | Cotonou Benin | 12 | ▊ | #38 <a href="https://github.com/SylvestreZodyorida">&#64;SylvestreZodyorida</a> |
-| Cotonou - Benin | 5 | ▍ | #19 <a href="https://github.com/aploon">&#64;aploon</a> |
+| Cotonou - Benin | 5 | ▍ | #20 <a href="https://github.com/aploon">&#64;aploon</a> |
 | Bénin | 4 | ▎ | #6 <a href="https://github.com/MikeCHOKKI">&#64;MikeCHOKKI</a> |
 | Benin-Cotonou | 3 | ▎ | #10 <a href="https://github.com/underscoDe">&#64;underscoDe</a> |
 | Cotonou-Benin | 3 | ▎ | #75 <a href="https://github.com/Iso-Doss">&#64;Iso-Doss</a> |

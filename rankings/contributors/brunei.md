@@ -171,8 +171,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/90XV"><img src="https://avatars.githubusercontent.com/u/181296346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/90XV"><b>adham</b></a><br><sub>&#64;90XV · 0 followers</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">82</td>
+<td align="right"><b>97</b></td>
+<td align="right">88</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 50</sub> | <a href="./developers/turks-caicos-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 35</sub></a> | <a href="./contributors/turks-caicos-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 50</sub> | <a href="./developers/turks-caicos-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 35</sub></a> | <a href="./contributors/turks-caicos-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,7 +402,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 50 attributed candidates are tracked.
 - 27 multi-repository owners are queued for expansion.
-- **Location discovery:** term 27 of 29 in round 1.
+- **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

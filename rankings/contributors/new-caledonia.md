@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/kyuhank"><img src="https://avatars.githubusercontent.com/u/51262923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyuhank"><b>Kyuhan Kim</b></a><br><sub>&#64;kyuhank · 3 followers</sub></td>
-<td align="right"><b>2,909</b></td>
-<td align="right">2,886</td>
-<td align="right">6</td>
+<td align="right"><b>2,942</b></td>
+<td align="right">2,914</td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -790,7 +790,7 @@
 | 7 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **38** | #9 |
 | 8 | [Nevi](https://github.com/nevizsh) <sub>&#64;nevizsh</sub> | **32** | #11 |
 | 9 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **14** | #24 |
-| 10 | [Thomas](https://github.com/thomaswithlinux) <sub>&#64;thomaswithlinux</sub> | **8** | #28 |
+| 10 | [Kyuhan Kim](https://github.com/kyuhank) <sub>&#64;kyuhank</sub> | **10** | #3 |
 
 </details>
 

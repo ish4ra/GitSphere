@@ -543,49 +543,49 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/tsuresh"><img src="https://avatars.githubusercontent.com/u/3047253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsuresh"><b>Suresh Peiris</b></a><br><sub>&#64;tsuresh</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">74</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/R-Tharanka"><img src="https://avatars.githubusercontent.com/u/150226449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R-Tharanka"><b>Ruchira Tharanka</b></a><br><sub>&#64;R-Tharanka</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">41</td>
+<td><sub>Malabe, Sri Lanka</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/chanakaudaya"><img src="https://avatars.githubusercontent.com/u/6091917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chanakaudaya"><b>Chanaka Fernando</b></a><br><sub>&#64;chanakaudaya</sub></td>
 <td align="right"><b>227</b></td>
 <td align="right">182</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><a href="https://github.com/R-Tharanka"><img src="https://avatars.githubusercontent.com/u/150226449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R-Tharanka"><b>Ruchira Tharanka</b></a><br><sub>&#64;R-Tharanka</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">41</td>
-<td><sub>Malabe, Sri Lanka</sub></td>
-</tr>
-<tr>
 <td align="right">78</td>
-<td><a href="https://github.com/thenuka99"><img src="https://avatars.githubusercontent.com/u/65975721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thenuka99"><b>Janith Thenuka Herath</b></a><br><sub>&#64;thenuka99</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">54</td>
-<td><sub>Dehiwala-Mount Lavinia ,Sri Lanka</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/lakmalrupasinghe"><img src="https://avatars.githubusercontent.com/u/7529618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakmalrupasinghe"><b>Lakmal Rupasinghe</b></a><br><sub>&#64;lakmalrupasinghe</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">253</td>
-<td><sub>Malabe, Sri Lanka</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/Eranda724"><img src="https://avatars.githubusercontent.com/u/169965407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eranda724"><b>Eranda Jayasinghe</b></a><br><sub>&#64;Eranda724</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">69</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
+<td align="right">79</td>
+<td><a href="https://github.com/thenuka99"><img src="https://avatars.githubusercontent.com/u/65975721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thenuka99"><b>Janith Thenuka Herath</b></a><br><sub>&#64;thenuka99</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">54</td>
+<td><sub>Dehiwala-Mount Lavinia ,Sri Lanka</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/lakmalrupasinghe"><img src="https://avatars.githubusercontent.com/u/7529618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakmalrupasinghe"><b>Lakmal Rupasinghe</b></a><br><sub>&#64;lakmalrupasinghe</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">253</td>
+<td><sub>Malabe, Sri Lanka</sub></td>
+</tr>
+<tr>
 <td align="right">81</td>
 <td><a href="https://github.com/chamithgithub"><img src="https://avatars.githubusercontent.com/u/101160440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chamithgithub"><b>A.C.Dilshan</b></a><br><sub>&#64;chamithgithub</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">61</td>
 <td><sub>Kalutara,Srilanka</sub></td>
 </tr>
@@ -1675,7 +1675,7 @@
 | Kurunegala | 7 | ▎ | #94 <a href="https://github.com/darkalphaxteam">&#64;darkalphaxteam</a> |
 | Panadura | 6 | ▎ | #168 <a href="https://github.com/hiranthaPeiris">&#64;hiranthaPeiris</a> |
 | Horana | 5 | ▏ | #20 <a href="https://github.com/chamodshehanka">&#64;chamodshehanka</a> |
-| Malabe | 5 | ▏ | #77 <a href="https://github.com/R-Tharanka">&#64;R-Tharanka</a> |
+| Malabe | 5 | ▏ | #76 <a href="https://github.com/R-Tharanka">&#64;R-Tharanka</a> |
 | Kalutara | 5 | ▏ | #81 <a href="https://github.com/chamithgithub">&#64;chamithgithub</a> |
 | Negombo | 5 | ▏ | #259 <a href="https://github.com/HarshaG2005">&#64;HarshaG2005</a> |
 | Kegalle | 5 | ▏ | #277 <a href="https://github.com/Randula98">&#64;Randula98</a> |

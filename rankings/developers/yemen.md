@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/masterfiras101"><img src="https://avatars.githubusercontent.com/u/126325197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masterfiras101"><b>Firas Muhammed</b></a><br><sub>&#64;masterfiras101</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">121</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/GeekyHacks"><img src="https://avatars.githubusercontent.com/u/86020057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeekyHacks"><b>Abdullah</b></a><br><sub>&#64;GeekyHacks</sub></td>
 <td align="right"><b>73</b></td>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/A909M"><img src="https://avatars.githubusercontent.com/u/119125167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A909M"><b>Assem Hussein Ali Alwaseai</b></a><br><sub>&#64;A909M</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">65</td>
-<td><sub>Yemen</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/yahya659"><img src="https://avatars.githubusercontent.com/u/221438236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yahya659"><b>Yahya Al-haifi</b></a><br><sub>&#64;yahya659</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">25</td>
 <td><sub>Yemen,-Sanaa</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/A909M"><img src="https://avatars.githubusercontent.com/u/119125167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A909M"><b>Assem Hussein Ali Alwaseai</b></a><br><sub>&#64;A909M</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">65</td>
+<td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>

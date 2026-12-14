@@ -54,13 +54,13 @@
 <td align="right">5</td>
 <td><a href="https://github.com/bernard-ng"><img src="https://avatars.githubusercontent.com/u/31113941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bernard-ng"><b>Bernard Ngandu</b></a><br><sub>&#64;bernard-ng</sub></td>
 <td align="right"><b>242</b></td>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><sub>DR Congo, Lubumbashi</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/guillainbisimwa"><img src="https://avatars.githubusercontent.com/u/10418211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guillainbisimwa"><b>Guillain bisimwa</b></a><br><sub>&#64;guillainbisimwa</sub></td>
-<td align="right"><b>228</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">114</td>
 <td><sub>DRC</sub></td>
 </tr>
@@ -810,7 +810,7 @@
 | 176 | [Victoire Kat](https://github.com/SiegK18) <sub>&#64;SiegK18</sub> | **9** | 5 | <sub>Avenue Industrielle, Quartier I…</sub> |
 | 177 | [HUBERT MISONIA](https://github.com/Wakmazel) <sub>&#64;Wakmazel</sub> | **9** | 4 | <sub>République Démocratique du Congo</sub> |
 | 178 | [Script Wang](https://github.com/scriptwang) <sub>&#64;scriptwang</sub> | **9** | 0 | <sub>CD</sub> |
-| 179 | [Espoir Kakesa](https://github.com/Kakesa) <sub>&#64;Kakesa</sub> | **8** | 69 | <sub>kinshasa DRC</sub> |
+| 179 | [Espoir Kakesa](https://github.com/Kakesa) <sub>&#64;Kakesa</sub> | **8** | 70 | <sub>kinshasa DRC</sub> |
 | 180 | [Musongela](https://github.com/Mcleroi01) <sub>&#64;Mcleroi01</sub> | **8** | 68 | <sub>Kinshasa, Drc</sub> |
 | 181 | [Acha umba](https://github.com/AchaUmbaPretre) <sub>&#64;AchaUmbaPretre</sub> | **8** | 59 | <sub>Kinshasa, DRC</sub> |
 | 182 | [Lionel Kaniki](https://github.com/mr-leo44) <sub>&#64;mr-leo44</sub> | **8** | 55 | <sub>Kinshasa, Drc</sub> |
@@ -1259,10 +1259,10 @@
 | 609 | [PadithCoding](https://github.com/Padith-code) <sub>&#64;Padith-code</sub> | **0** | 28 | <sub>Kinshasa, DR Congo</sub> |
 | 610 | [Baraka Ntwali Baba](https://github.com/baraka-cmd) <sub>&#64;baraka-cmd</sub> | **0** | 25 | <sub>Goma, Democratic Republic of th…</sub> |
 | 611 | [morisho nyembo](https://github.com/nyembo24) <sub>&#64;nyembo24</sub> | **0** | 23 | <sub>Butembo, DR Congo</sub> |
-| 612 | [Anthony Mulumba](https://github.com/anthony-Mulumba) <sub>&#64;anthony-Mulumba</sub> | **0** | 22 | <sub>DRC</sub> |
-| 613 | [Darcin Kwamiso](https://github.com/NickeNicrad) <sub>&#64;NickeNicrad</sub> | **0** | 22 | <sub>Goma/DRC</sub> |
-| 614 | [prince-kab](https://github.com/prince601) <sub>&#64;prince601</sub> | **0** | 22 | <sub>Goma, DR Congo</sub> |
-| 615 | [Victorien Ilunga](https://github.com/VictorienIlunga) <sub>&#64;VictorienIlunga</sub> | **0** | 22 | <sub>Goma DRC</sub> |
+| 612 | [Victorien Ilunga](https://github.com/VictorienIlunga) <sub>&#64;VictorienIlunga</sub> | **0** | 23 | <sub>Goma DRC</sub> |
+| 613 | [Anthony Mulumba](https://github.com/anthony-Mulumba) <sub>&#64;anthony-Mulumba</sub> | **0** | 22 | <sub>DRC</sub> |
+| 614 | [Darcin Kwamiso](https://github.com/NickeNicrad) <sub>&#64;NickeNicrad</sub> | **0** | 22 | <sub>Goma/DRC</sub> |
+| 615 | [prince-kab](https://github.com/prince601) <sub>&#64;prince601</sub> | **0** | 22 | <sub>Goma, DR Congo</sub> |
 | 616 | [yankande](https://github.com/Yankande) <sub>&#64;Yankande</sub> | **0** | 21 | <sub>DRC</sub> |
 | 617 | [Elie BULAKALI](https://github.com/ElieBulakali) <sub>&#64;ElieBulakali</sub> | **0** | 20 | <sub>Bukavu, DRC</sub> |
 | 618 | [Jordan Nsadisi](https://github.com/Jordan-Nsadisi) <sub>&#64;Jordan-Nsadisi</sub> | **0** | 18 | <sub>kinshasa - RD Congo</sub> |
@@ -1275,10 +1275,10 @@
 | 625 | [#CodeLikeAGirl - Matadi](https://github.com/codelikeagirlmatadi) <sub>&#64;codelikeagirlmatadi</sub> | **0** | 14 | <sub>Kinshasa, République Démocratiq…</sub> |
 | 626 | [JEAN BAPTISTE MULUMEODERWA YVES](https://github.com/JeanBaptisteMulume) <sub>&#64;JeanBaptisteMulume</sub> | **0** | 14 | <sub>DRC Bukavu</sub> |
 | 627 | [Jeshurun Nasser](https://github.com/jeshurun01) <sub>&#64;jeshurun01</sub> | **0** | 14 | <sub>Africa/DRC</sub> |
-| 628 | [Bienvenu Musale](https://github.com/Lightops31) <sub>&#64;Lightops31</sub> | **0** | 14 | <sub>DRC, Kinshasa, Barumbu</sub> |
-| 629 | [Pierre Musili](https://github.com/cephasM) <sub>&#64;cephasM</sub> | **0** | 13 | <sub>DR Congo, Lubumbashi</sub> |
-| 630 | [IRAGI NZIBONERA DANIEL](https://github.com/Danieliragi) <sub>&#64;Danieliragi</sub> | **0** | 13 | <sub>kinshasa DRC</sub> |
-| 631 | [NTAMBWE](https://github.com/john591) <sub>&#64;john591</sub> | **0** | 13 | <sub>KINSHASA/DRC</sub> |
+| 628 | [NTAMBWE](https://github.com/john591) <sub>&#64;john591</sub> | **0** | 14 | <sub>KINSHASA/DRC</sub> |
+| 629 | [Bienvenu Musale](https://github.com/Lightops31) <sub>&#64;Lightops31</sub> | **0** | 14 | <sub>DRC, Kinshasa, Barumbu</sub> |
+| 630 | [Pierre Musili](https://github.com/cephasM) <sub>&#64;cephasM</sub> | **0** | 13 | <sub>DR Congo, Lubumbashi</sub> |
+| 631 | [IRAGI NZIBONERA DANIEL](https://github.com/Danieliragi) <sub>&#64;Danieliragi</sub> | **0** | 13 | <sub>kinshasa DRC</sub> |
 | 632 | [clark&#95;michel](https://github.com/Michelkamwanga) <sub>&#64;Michelkamwanga</sub> | **0** | 13 | <sub>DRC</sub> |
 | 633 | [Steven MBIYA](https://github.com/stevenmak) <sub>&#64;stevenmak</sub> | **0** | 13 | <sub>Lubumbashi, Haut-Katanga, DR Co…</sub> |
 | 634 | [Bertin Gundimba konzi](https://github.com/bertingundimba-sudo) <sub>&#64;bertingundimba-sudo</sub> | **0** | 12 | <sub>Gemena, DR Congo</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,221 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,220 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 11 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

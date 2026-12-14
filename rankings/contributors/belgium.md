@@ -108,11 +108,11 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/EloiStree"><img src="https://avatars.githubusercontent.com/u/20149493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EloiStree"><b>Éloi Strée</b></a><br><sub>&#64;EloiStree · 113 followers</sub></td>
-<td align="right"><b>6,578</b></td>
-<td align="right">4,687</td>
+<td align="right"><b>6,510</b></td>
+<td align="right">4,620</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">1,790</td>
+<td align="right">1,789</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/boegel"><img src="https://avatars.githubusercontent.com/u/620876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boegel"><b>Kenneth Hoste</b></a><br><sub>&#64;boegel · 233 followers</sub></td>
+<td><a href="https://github.com/boegel"><img src="https://avatars.githubusercontent.com/u/620876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boegel"><b>Kenneth Hoste</b></a><br><sub>&#64;boegel · 232 followers</sub></td>
 <td align="right"><b>4,240</b></td>
 <td align="right">2,453</td>
 <td align="right">489</td>
@@ -557,21 +557,21 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/cudeso"><img src="https://avatars.githubusercontent.com/u/256028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cudeso"><b>Koen Van Impe</b></a><br><sub>&#64;cudeso · 224 followers</sub></td>
+<td align="right"><b>1,164</b></td>
+<td align="right">843</td>
+<td align="right">251</td>
+<td align="right">2</td>
+<td align="right">62</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/wdecoster"><img src="https://avatars.githubusercontent.com/u/11660522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wdecoster"><b>Wouter De Coster</b></a><br><sub>&#64;wdecoster · 458 followers</sub></td>
 <td align="right"><b>1,152</b></td>
 <td align="right">973</td>
 <td align="right">62</td>
 <td align="right">61</td>
 <td align="right">39</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/cudeso"><img src="https://avatars.githubusercontent.com/u/256028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cudeso"><b>Koen Van Impe</b></a><br><sub>&#64;cudeso · 224 followers</sub></td>
-<td align="right"><b>1,132</b></td>
-<td align="right">814</td>
-<td align="right">249</td>
-<td align="right">2</td>
-<td align="right">61</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -958,7 +958,7 @@
 | 122 | [Lieven](https://github.com/vortex314) <sub>&#64;vortex314</sub> | **191** | 174 | 2 | 0 | 7 |
 | 123 | [Alyx](https://github.com/ephys) <sub>&#64;ephys</sub> | **174** | 127 | 15 | 26 | 2 |
 | 124 | [Fabian Vilers](https://github.com/fvilers) <sub>&#64;fvilers</sub> | **169** | 163 | 1 | 0 | 1 |
-| 125 | [Godefroid Chapelle](https://github.com/gotcha) <sub>&#64;gotcha</sub> | **169** | 127 | 27 | 2 | 5 |
+| 125 | [Godefroid Chapelle](https://github.com/gotcha) <sub>&#64;gotcha</sub> | **166** | 123 | 27 | 2 | 5 |
 | 126 | [iTitou](https://github.com/titouanc) <sub>&#64;titouanc</sub> | **164** | 118 | 31 | 10 | 1 |
 | 127 | [Matthias Moulin](https://github.com/matt77hias) <sub>&#64;matt77hias</sub> | **150** | 148 | 1 | 0 | 0 |
 | 128 | [Robin Berjon](https://github.com/darobin) <sub>&#64;darobin</sub> | **149** | 83 | 16 | 11 | 22 |
@@ -1060,7 +1060,7 @@
 | 🥇 | [NielsRogge](https://github.com/NielsRogge) <sub>&#64;NielsRogge</sub> | **9,834** | #1 |
 | 🥈 | [Sebastien Dubois](https://github.com/dsebastien) <sub>&#64;dsebastien</sub> | **2,034** | #4 |
 | 🥉 | [Stéphane Nicoll](https://github.com/snicoll) <sub>&#64;snicoll</sub> | **1,891** | #14 |
-| 4 | [Éloi Strée](https://github.com/EloiStree) <sub>&#64;EloiStree</sub> | **1,790** | #10 |
+| 4 | [Éloi Strée](https://github.com/EloiStree) <sub>&#64;EloiStree</sub> | **1,789** | #10 |
 | 5 | [Sam Debruyn](https://github.com/sdebruyn) <sub>&#64;sdebruyn</sub> | **737** | #20 |
 | 6 | [Michaël De Boey](https://github.com/MichaelDeBoey) <sub>&#64;MichaelDeBoey</sub> | **434** | #47 |
 | 7 | [Francis De Brabandere](https://github.com/francisdb) <sub>&#64;francisdb</sub> | **420** | #2 |
@@ -1074,7 +1074,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 1,330 discovered developers (1,142 awaiting measurement).
+- **Measured:** 188 of 1,334 discovered developers (1,146 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

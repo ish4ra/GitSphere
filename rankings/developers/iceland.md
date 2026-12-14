@@ -283,22 +283,22 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/iloveyuri73"><img src="https://avatars.githubusercontent.com/u/139816524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iloveyuri73"><b>yuri lover</b></a><br><sub>&#64;iloveyuri73</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">1</td>
-<td><sub>Angel island</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/samuraswife"><img src="https://avatars.githubusercontent.com/u/236795549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuraswife"><b>❤︎ 𓏼 ︶ ba ku ᣟ݂ ㅤ ㅤ ㅤ ㅤ</b></a><br><sub>&#64;samuraswife</sub></td>
-<td align="right"><b>221</b></td>
+<td align="right"><b>223</b></td>
 <td align="right">1</td>
 <td><sub>docks, island, sometimes danganronpa spot</sub></td>
 </tr>
 <tr>
+<td align="right">39</td>
+<td><a href="https://github.com/iloveyuri73"><img src="https://avatars.githubusercontent.com/u/139816524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iloveyuri73"><b>yuri lover</b></a><br><sub>&#64;iloveyuri73</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">1</td>
+<td><sub>Angel island</sub></td>
+</tr>
+<tr>
 <td align="right">40</td>
 <td><a href="https://github.com/Mitxsukii"><img src="https://avatars.githubusercontent.com/u/238949708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mitxsukii"><b>𐐪⠀Eve⠀ɞ</b></a><br><sub>&#64;Mitxsukii</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">1</td>
 <td><sub>★ ⏖ mostly in the library or outside it, someti…</sub></td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/dahIia"><img src="https://avatars.githubusercontent.com/u/161749359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dahIia"><b>◠ ✩ 𝔇AHLIA 🦇 ﹒</b></a><br><sub>&#64;dahIia</sub></td>
-<td align="right"><b>218</b></td>
+<td align="right"><b>216</b></td>
 <td align="right">1</td>
 <td><sub>+ ㅤ ㅤAlways at hyv area or on island !</sub></td>
 </tr>
@@ -756,7 +756,7 @@
 | 122 | [Vilhjalmur Thorsteinsson](https://github.com/vthorsteinsson) <sub>&#64;vthorsteinsson</sub> | **75** | 10 | <sub>Reykjavik, Iceland</sub> |
 | 123 | [CakeAL](https://github.com/CakeAL) <sub>&#64;CakeAL</sub> | **72** | 0 | <sub>Hengqin Island, Zhuhai</sub> |
 | 124 | [Gustavo De Souza](https://github.com/gusthavosouza) <sub>&#64;gusthavosouza</sub> | **70** | 177 | <sub>Reykjavík Iceland</sub> |
-| 125 | [Þorvaldur Tumi Baldursson](https://github.com/ofurtumi) <sub>&#64;ofurtumi</sub> | **69** | 79 | <sub>Iceland</sub> |
+| 125 | [Þorvaldur Tumi Baldursson](https://github.com/ofurtumi) <sub>&#64;ofurtumi</sub> | **69** | 80 | <sub>Iceland</sub> |
 | 126 | [Kristinn Örn Sigurðsson](https://github.com/kristinn) <sub>&#64;kristinn</sub> | **69** | 72 | <sub>Iceland</sub> |
 | 127 | [Tryggvi Björgvinsson](https://github.com/trickvi) <sub>&#64;trickvi</sub> | **69** | 58 | <sub>Iceland</sub> |
 | 128 | [Fannar Snær Harðarson](https://github.com/fannarsh) <sub>&#64;fannarsh</sub> | **69** | 40 | <sub>Reykjavík, Iceland</sub> |
@@ -771,7 +771,7 @@
 | 137 | [Naoki Nishida](https://github.com/domitry) <sub>&#64;domitry</sub> | **61** | 0 | <sub>cats&#39; island</sub> |
 | 138 | [Valtýr Örn Kjartansson](https://github.com/valtyr) <sub>&#64;valtyr</sub> | **60** | 73 | <sub>Reykjavík, Iceland</sub> |
 | 139 | [Alfred Hall](https://github.com/ahall) <sub>&#64;ahall</sub> | **60** | 6 | <sub>Iceland</sub> |
-| 140 | [Ansel Santosa](https://github.com/anstosa) <sub>&#64;anstosa</sub> | **59** | 0 | <sub>Whidbey Island, WA</sub> |
+| 140 | [Ansel Santosa](https://github.com/anstosa) <sub>&#64;anstosa</sub> | **59** | 35 | <sub>Whidbey Island, WA</sub> |
 | 141 | [Jacob Neumann](https://github.com/jacobneu) <sub>&#64;jacobneu</sub> | **58** | 16 | <sub>Reykjavik, Iceland</sub> |
 | 142 | [Yann Vaillant](https://github.com/vayan) <sub>&#64;vayan</sub> | **57** | 92 | <sub>Reykjavík, Iceland</sub> |
 | 143 | [Stefan Kjartansson](https://github.com/StefanKjartansson) <sub>&#64;StefanKjartansson</sub> | **56** | 88 | <sub>Reykjavík, Iceland</sub> |

@@ -66,17 +66,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/MariamHasanat"><img src="https://avatars.githubusercontent.com/u/103320980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MariamHasanat"><b>Mariam Hasanat</b></a><br><sub>&#64;MariamHasanat</sub></td>
-<td align="right"><b>228</b></td>
-<td align="right">43</td>
-<td><sub>Dura, Palestine</sub></td>
+<td><a href="https://github.com/hayasam"><img src="https://avatars.githubusercontent.com/u/7658783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hayasam"><b>Haya Samaana</b></a><br><sub>&#64;hayasam</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">378</td>
+<td><sub>Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/hayasam"><img src="https://avatars.githubusercontent.com/u/7658783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hayasam"><b>Haya Samaana</b></a><br><sub>&#64;hayasam</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">378</td>
-<td><sub>Palestine</sub></td>
+<td><a href="https://github.com/MariamHasanat"><img src="https://avatars.githubusercontent.com/u/103320980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MariamHasanat"><b>Mariam Hasanat</b></a><br><sub>&#64;MariamHasanat</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">43</td>
+<td><sub>Dura, Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>

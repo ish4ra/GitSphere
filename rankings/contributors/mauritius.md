@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;46k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>28 Nov 2025</b> to <b>28 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/EdgarEldy"><img src="https://avatars.githubusercontent.com/u/26207338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdgarEldy"><b>EDGAR MUHAMYANGABO</b></a><br><sub>&#64;EdgarEldy · 80 followers</sub></td>
-<td align="right"><b>11,134</b></td>
-<td align="right">10,654</td>
-<td align="right">451</td>
+<td align="right"><b>12,835</b></td>
+<td align="right">12,344</td>
+<td align="right">460</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/luxnaramnauth1"><img src="https://avatars.githubusercontent.com/u/285244827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luxnaramnauth1"><b>Luxna Ramnauth</b></a><br><sub>&#64;luxnaramnauth1 · 2 followers</sub></td>
+<td><a href="https://github.com/luxnaramnauth1"><img src="https://avatars.githubusercontent.com/u/285244827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luxnaramnauth1"><b>Luxna Ramnauth</b></a><br><sub>&#64;luxnaramnauth1 · 1 followers</sub></td>
 <td align="right"><b>351</b></td>
 <td align="right">277</td>
 <td align="right">0</td>
@@ -323,6 +323,15 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/Virgo-Alpha"><img src="https://avatars.githubusercontent.com/u/79147634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Virgo-Alpha"><b>Benson King&#39;ori</b></a><br><sub>&#64;Virgo-Alpha · 31 followers</sub></td>
+<td align="right"><b>278</b></td>
+<td align="right">182</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">86</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/Ashfaaq-cmd"><img src="https://avatars.githubusercontent.com/u/174488272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashfaaq-cmd"><b>Ashfaaq Dulloo</b></a><br><sub>&#64;Ashfaaq-cmd · 2 followers</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">255</td>
@@ -331,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/alx-m24"><img src="https://avatars.githubusercontent.com/u/156537084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alx-m24"><b>Alexandre Mohamudally</b></a><br><sub>&#64;alx-m24 · 6 followers</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">224</td>
@@ -340,22 +349,13 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/nyashaChiza"><img src="https://avatars.githubusercontent.com/u/32567407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyashaChiza"><b>Nyasha Chizampeni</b></a><br><sub>&#64;nyashaChiza · 38 followers</sub></td>
 <td align="right"><b>246</b></td>
 <td align="right">234</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/Virgo-Alpha"><img src="https://avatars.githubusercontent.com/u/79147634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Virgo-Alpha"><b>Benson King&#39;ori</b></a><br><sub>&#64;Virgo-Alpha · 31 followers</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">172</td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">62</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -647,6 +647,15 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/xeonnux"><img src="https://avatars.githubusercontent.com/u/80192120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeonnux"><b>Fabrice Madre</b></a><br><sub>&#64;xeonnux · 22 followers</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">41</td>
+<td align="right">14</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/krishnenc"><img src="https://avatars.githubusercontent.com/u/727371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krishnenc"><b>krishnen chedambarum</b></a><br><sub>&#64;krishnenc · 17 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">55</td>
@@ -655,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/kesaven8"><img src="https://avatars.githubusercontent.com/u/22795408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kesaven8"><b>kesaven</b></a><br><sub>&#64;kesaven8 · 2 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">44</td>
@@ -664,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/aminalali8"><img src="https://avatars.githubusercontent.com/u/17765698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aminalali8"><b>Amin Al-Ali Al-Darwish</b></a><br><sub>&#64;aminalali8 · 3 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">42</td>
@@ -673,22 +682,13 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/chrisfraser"><img src="https://avatars.githubusercontent.com/u/929529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisfraser"><b>Chris Fraser</b></a><br><sub>&#64;chrisfraser · 11 followers</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">34</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/xeonnux"><img src="https://avatars.githubusercontent.com/u/80192120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeonnux"><b>Fabrice Madre</b></a><br><sub>&#64;xeonnux · 22 followers</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">39</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -978,7 +978,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [EDGAR MUHAMYANGABO](https://github.com/EdgarEldy) <sub>&#64;EdgarEldy</sub> | **451** | #1 |
+| 🥇 | [EDGAR MUHAMYANGABO](https://github.com/EdgarEldy) <sub>&#64;EdgarEldy</sub> | **460** | #1 |
 | 🥈 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **365** | #5 |
 | 🥉 | [Sandeep Ramgolam](https://github.com/MrSunshyne) <sub>&#64;MrSunshyne</sub> | **273** | #3 |
 | 4 | [Abdur-Rahmaan Janhangeer](https://github.com/Abdur-rahmaanJ) <sub>&#64;Abdur-rahmaanJ</sub> | **230** | #4 |
@@ -1017,8 +1017,8 @@
 | 🥇 | [Bruno Bernard](https://github.com/eznix86) <sub>&#64;eznix86</sub> | **148** | #7 |
 | 🥈 | [Duksh Koonjoobeeharry](https://github.com/duksh) <sub>&#64;duksh</sub> | **145** | #31 |
 | 🥉 | [Jain Ramchurn](https://github.com/k3ii) <sub>&#64;k3ii</sub> | **102** | #32 |
-| 4 | [Kifah M](https://github.com/MaskyS) <sub>&#64;MaskyS</sub> | **65** | #19 |
-| 5 | [Benson King&#39;ori](https://github.com/Virgo-Alpha) <sub>&#64;Virgo-Alpha</sub> | **62** | #37 |
+| 4 | [Benson King&#39;ori](https://github.com/Virgo-Alpha) <sub>&#64;Virgo-Alpha</sub> | **86** | #34 |
+| 5 | [Kifah M](https://github.com/MaskyS) <sub>&#64;MaskyS</sub> | **65** | #19 |
 | 6 | [Alex Bissessur](https://github.com/xelab04) <sub>&#64;xelab04</sub> | **41** | #10 |
 | 7 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **39** | #5 |
 | 8 | [Spimy](https://github.com/Spimy) <sub>&#64;Spimy</sub> | **27** | #14 |

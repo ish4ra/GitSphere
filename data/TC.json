@@ -5,7 +5,7 @@
 "country": {"code":"TC","name":"Turks & Caicos Islands","slug":"turks-caicos-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":27,"candidates":50,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":27,"terms":29,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":27,"candidates":50,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":29,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2NDA5NzQx","name":"Flask-S3-Uploader","nameWithOwner":"doobeh/Flask-S3-Uploader","url":"https://github.com/doobeh/Flask-S3-Uploader","description":"A simple project to show how to use Flask with Amazon S3 to enable user's uploaded files to be stored directly to an S3 bucket","stars":97,"forks":41,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2012-10-26T20:07:00Z","pushedAt":"2016-10-26T20:28:04Z","archived":false,"owner":{"login":"doobeh","name":"Anthony Plunkett","type":"User","url":"https://github.com/doobeh","location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk5MjMzMDY1Ng==","name":"flask-gunicorn","nameWithOwner":"doobeh/flask-gunicorn","url":"https://github.com/doobeh/flask-gunicorn","description":"Flask-Gunicorn replaces the default `flask run` web server with gunicorn.","stars":25,"forks":7,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2017-05-24T19:50:03Z","pushedAt":"2017-11-10T21:50:33Z","archived":false,"owner":{"login":"doobeh","name":"Anthony Plunkett","type":"User","url":"https://github.com/doobeh","location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
@@ -58,8 +58,8 @@
   {"rank":49,"id":"R_kgDOMqJwjg","name":"VSSApi","nameWithOwner":"TargonYazilim/VSSApi","url":"https://github.com/TargonYazilim/VSSApi","description":null,"stars":0,"forks":0,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2024-08-29T17:57:30Z","pushedAt":"2024-08-29T17:58:27Z","archived":false,"owner":{"login":"TargonYazilim","name":"Targon","type":"Organization","url":"https://github.com/TargonYazilim","location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":50,"id":"R_kgDOTN-HMw","name":"theme","nameWithOwner":"techpreneur02/theme","url":"https://github.com/techpreneur02/theme","description":null,"stars":0,"forks":0,"primaryLanguage":"PHP","license":null,"createdAt":"2026-07-05T05:37:04Z","pushedAt":"2026-07-05T05:37:48Z","archived":false,"owner":{"login":"techpreneur02","name":"Sherwin Cruz","type":"User","url":"https://github.com/techpreneur02","location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "2443b9283c83389c",
-"updatedAt": "2026-12-14T01:10:59.084Z",
+"contentHash": "20c04b57dde6b808",
+"updatedAt": "2026-12-14T02:37:53.084Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-14T01:10:59.084Z"
+"generatedAt": "2026-12-14T02:37:53.084Z"
 }

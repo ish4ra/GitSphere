@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>404</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>404</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/OM.json">JSON</a>
 
 </div>
 
@@ -311,16 +311,16 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/nRafinia"><img src="https://avatars.githubusercontent.com/u/3767882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nRafinia"><b>Vali (naser) Rafinia</b></a><br><sub>&#64;nRafinia</sub></td>
+<td><a href="https://github.com/omr00t"><img src="https://avatars.githubusercontent.com/u/76473301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omr00t"><b>omr00t</b></a><br><sub>&#64;omr00t</sub></td>
 <td align="right"><b>37</b></td>
-<td align="right">35</td>
+<td align="right">14</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/omr00t"><img src="https://avatars.githubusercontent.com/u/76473301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omr00t"><b>omr00t</b></a><br><sub>&#64;omr00t</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">14</td>
+<td><a href="https://github.com/nRafinia"><img src="https://avatars.githubusercontent.com/u/3767882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nRafinia"><b>Vali (naser) Rafinia</b></a><br><sub>&#64;nRafinia</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">35</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>

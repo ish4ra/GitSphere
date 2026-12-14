@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 822</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 110</sub> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 823</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 110</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>110</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>110</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PA.json">JSON</a>
 
 </div>
 
@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/nmlemus"><img src="https://avatars.githubusercontent.com/u/7611853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nmlemus"><b>Noel Moreno Lemus</b></a><br><sub>&#64;nmlemus · 3 followers</sub></td>
-<td align="right"><b>2,134</b></td>
-<td align="right">1,799</td>
-<td align="right">215</td>
+<td align="right"><b>2,140</b></td>
+<td align="right">1,804</td>
+<td align="right">216</td>
 <td align="right">0</td>
 <td align="right">102</td>
 </tr>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/tanDivina"><img src="https://avatars.githubusercontent.com/u/206440299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tanDivina"><b>Dorien</b></a><br><sub>&#64;tanDivina · 0 followers</sub></td>
-<td align="right"><b>505</b></td>
-<td align="right">471</td>
+<td align="right"><b>614</b></td>
+<td align="right">580</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -315,11 +315,11 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/ErickAgrazal"><img src="https://avatars.githubusercontent.com/u/2469331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickAgrazal"><b>Erick Agrazal</b></a><br><sub>&#64;ErickAgrazal · 205 followers</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">57</td>
-<td align="right">48</td>
-<td align="right">0</td>
+<td align="right"><b>126</b></td>
+<td align="right">61</td>
+<td align="right">52</td>
 <td align="right">3</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -955,15 +955,15 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Demostenes Garcia G.](https://github.com/demogar) <sub>&#64;demogar</sub> | **294** | #7 |
-| 🥈 | [Noel Moreno Lemus](https://github.com/nmlemus) <sub>&#64;nmlemus</sub> | **215** | #3 |
+| 🥈 | [Noel Moreno Lemus](https://github.com/nmlemus) <sub>&#64;nmlemus</sub> | **216** | #3 |
 | 🥉 | [Eliel García](https://github.com/notSoEliel) <sub>&#64;notSoEliel</sub> | **128** | #8 |
 | 4 | [eynhaender](https://github.com/eynhaender) <sub>&#64;eynhaender</sub> | **116** | #11 |
 | 5 | [Matt Berryhill](https://github.com/berryhill) <sub>&#64;berryhill</sub> | **108** | #12 |
 | 6 | [Rafael Caballero](https://github.com/Ginazai) <sub>&#64;Ginazai</sub> | **89** | #18 |
 | 7 | [Ramon](https://github.com/ramonfabrega) <sub>&#64;ramonfabrega</sub> | **64** | #1 |
 | 8 | [Techno](https://github.com/Commandtechno) <sub>&#64;Commandtechno</sub> | **61** | #14 |
-| 9 | [Adrian](https://github.com/AdrianAAsoft) <sub>&#64;AdrianAAsoft</sub> | **49** | #23 |
-| 10 | [Pablo Gonzalez Robles](https://github.com/pangoro24) <sub>&#64;pangoro24</sub> | **48** | #27 |
+| 9 | [Erick Agrazal](https://github.com/ErickAgrazal) <sub>&#64;ErickAgrazal</sub> | **52** | #33 |
+| 10 | [Adrian](https://github.com/AdrianAAsoft) <sub>&#64;AdrianAAsoft</sub> | **49** | #23 |
 
 </details>
 
@@ -977,11 +977,11 @@
 | 🥉 | [Rafael Caballero](https://github.com/Ginazai) <sub>&#64;Ginazai</sub> | **12** | #18 |
 | 4 | [Adrian](https://github.com/AdrianAAsoft) <sub>&#64;AdrianAAsoft</sub> | **9** | #23 |
 | 5 | [Eliel García](https://github.com/notSoEliel) <sub>&#64;notSoEliel</sub> | **3** | #8 |
-| 6 | [Ahmed Rangel](https://github.com/ahmedrangel) <sub>&#64;ahmedrangel</sub> | **2** | #5 |
-| 7 | [Demostenes Garcia G.](https://github.com/demogar) <sub>&#64;demogar</sub> | **2** | #7 |
-| 8 | [eynhaender](https://github.com/eynhaender) <sub>&#64;eynhaender</sub> | **1** | #11 |
-| 9 | [Donnie Ferris](https://github.com/don-ferris) <sub>&#64;don-ferris</sub> | **1** | #28 |
-| 10 | [Omar Jaramillo](https://github.com/Reelez) <sub>&#64;Reelez</sub> | **1** | #37 |
+| 6 | [Erick Agrazal](https://github.com/ErickAgrazal) <sub>&#64;ErickAgrazal</sub> | **3** | #33 |
+| 7 | [Ahmed Rangel](https://github.com/ahmedrangel) <sub>&#64;ahmedrangel</sub> | **2** | #5 |
+| 8 | [Demostenes Garcia G.](https://github.com/demogar) <sub>&#64;demogar</sub> | **2** | #7 |
+| 9 | [eynhaender](https://github.com/eynhaender) <sub>&#64;eynhaender</sub> | **1** | #11 |
+| 10 | [Donnie Ferris](https://github.com/don-ferris) <sub>&#64;don-ferris</sub> | **1** | #28 |
 
 </details>
 
@@ -1007,7 +1007,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 822 discovered developers (663 awaiting measurement).
+- **Measured:** 159 of 823 discovered developers (664 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 81 in round 1.

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/aryann-7"><img src="https://avatars.githubusercontent.com/u/201594176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aryann-7"><b>Aryan Singh</b></a><br><sub>&#64;aryann-7</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>70</b></td>
 <td align="right">50</td>
 <td><sub>Suva, Fiji</sub></td>
 </tr>

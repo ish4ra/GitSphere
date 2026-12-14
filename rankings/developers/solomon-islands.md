@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 90</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 95</sub> | <a href="../contributors/solomon-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 25</sub></a> |
+| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 96</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 95</sub> | <a href="../contributors/solomon-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 25</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -712,7 +712,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 95 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 26 of 37 in round 1.
+- **Location discovery:** term 29 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

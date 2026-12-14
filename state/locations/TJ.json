@@ -6,9 +6,9 @@
 "terms": {"count":97,"fingerprint":"97:e5053568"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Tajikistan","kind":"users","queue":[{"metric":[0,11],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:12:31.844Z","stats":{"splits":23,"leaves":23,"pages":31}},
+"active": {"term":"Tajikistan","kind":"users","queue":[{"metric":[0,11],"created":null,"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:12:31.844Z","stats":{"splits":23,"leaves":23,"pages":37}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":54,"pages":31,"accounts":501},
+"stats": {"requests":60,"pages":37,"accounts":801},
 "updatedAt": "2026-11-24T11:12:31.843Z"
 }
