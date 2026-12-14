@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;501 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ML.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;502 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ML.json">JSON</a>
 
 </div>
 
@@ -549,175 +549,175 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/guindoallayecontact7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindoallayecontact7/index-calculator-qgis"><b>guindoallayecontact7/index-calculator-qgis</b></a><br><sub>Extension QGIS pour calculer 80 indices spectraux sur des scènes Sentinel-2 et Landsat 4-9, avec téléchargement limité…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/IvinoDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IvinoDev/InterfaceErpODC"><b>IvinoDev/InterfaceErpODC</b></a><br><sub>An ERP system that enables the management of personnel and activities at Orange Digital Center Mali.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/kdiawara96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kdiawara96/gateWay"><b>kdiawara96/gateWay</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/kdiawara96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kdiawara96/NewApiRegion"><b>kdiawara96/NewApiRegion</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Lex-corp-crypto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lex-corp-crypto/Chat-NEXUS"><b>Lex-corp-crypto/Chat-NEXUS</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Lex-corp-crypto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lex-corp-crypto/dev-context-switcher"><b>Lex-corp-crypto/dev-context-switcher</b></a><br><sub>A cross-platform application developed with Flutter that allows developers to instantly capture, save, and restore thei…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Lex-corp-crypto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lex-corp-crypto/diabete-predictor-pro"><b>Lex-corp-crypto/diabete-predictor-pro</b></a><br><sub>Système de prédiction du diabète avec Machine Learning</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Lex-corp-crypto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lex-corp-crypto/live-quiz"><b>Lex-corp-crypto/live-quiz</b></a><br><sub>Système de quiz en temps réel avec QR code, timer et classement</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Lex-corp-crypto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lex-corp-crypto/MALIAGRI_AI"><b>Lex-corp-crypto/MALIAGRI&#95;AI</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Lex-corp-crypto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lex-corp-crypto/pharmacie-api-laravel"><b>Lex-corp-crypto/pharmacie-api-laravel</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Lex-corp-crypto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lex-corp-crypto/python-english-lab"><b>Lex-corp-crypto/python-english-lab</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/lynn-eRP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lynn-eRP/cockpit_client"><b>lynn-eRP/cockpit&#95;client</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Malamine-Diabira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Malamine-Diabira/bambaravoice2image"><b>Malamine-Diabira/bambaravoice2image</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/minato223.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minato223/mino_chat"><b>minato223/mino&#95;chat</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/mosclang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mosclang/mosc"><b>mosclang/mosc</b></a><br><sub>Mosc is tiny programming language writen in C for bambara lang speakers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/RobotsMali-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobotsMali-AI/Africa-Voice-App"><b>RobotsMali-AI/Africa-Voice-App</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/sic-sic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sic-sic/spring-boot-rest-oracle"><b>sic-sic/spring-boot-rest-oracle</b></a><br><sub>a Spring boot project with Oracle database</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Sidaty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sidaty/mda_flutter_2022"><b>Sidaty/mda&#95;flutter&#95;2022</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/thltechnologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thltechnologies/cid-documentation"><b>thltechnologies/cid-documentation</b></a><br><sub>Documentation de CID Core Banking</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/touredri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/touredri/blog"><b>touredri/blog</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/yeleman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeleman/ntd"><b>yeleman/ntd</b></a><br><sub>Rapidsms apps to manage Neglected Tropical Diseases</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/soulogic-mali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soulogic-mali/openclinic-ga"><b>soulogic-mali/openclinic-ga</b></a><br><sub>OpenClinic GA is an open source integrated hospital information management system covering management of administrative…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Dayifour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dayifour/scoop"><b>Dayifour/scoop</b></a><br><sub>🌟 Scoop is a PHP/MySQL promo site that lets buyers instantly connect with sellers via WhatsApp 💬. It showcases produc…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/MrSakine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrSakine/AirBnB_clone_v3"><b>MrSakine/AirBnB&#95;clone&#95;v3</b></a><br><sub>AirBnB clone - RESTful API</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><img src="https://github.com/MrSakine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrSakine/AirBnB_clone_v4"><b>MrSakine/AirBnB&#95;clone&#95;v4</b></a></td>
+<td><img src="https://github.com/guindoallayecontact7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindoallayecontact7/batiscan-qgis"><b>guindoallayecontact7/batiscan-qgis</b></a><br><sub>Extension QGIS : cartographie des bâtiments par IA (détection automatique sur image satellite, ou points de terrain tra…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/yeleman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeleman/rapidpro-tools"><b>yeleman/rapidpro-tools</b></a><br><sub>Toolbox for rapidpro users.</sub></td>
+<td><img src="https://github.com/MrSakine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrSakine/AirBnB_clone_v3"><b>MrSakine/AirBnB&#95;clone&#95;v3</b></a><br><sub>AirBnB clone - RESTful API</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Python</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 24 | ████████ | 101 | #7 <a href="https://github.com/yeleman/nosms">yeleman/nosms</a> |
+| Python | 24 | ████████ | 102 | #7 <a href="https://github.com/yeleman/nosms">yeleman/nosms</a> |
 | Dart | 15 | █████ | 84 | #2 <a href="https://github.com/minato223/journey_world">minato223/journey&#95;world</a> |
 | TypeScript | 10 | ███▍ | 50 | #10 <a href="https://github.com/Dayifour/nexus">Dayifour/nexus</a> |
 | JavaScript | 9 | ███ | 73 | #3 <a href="https://github.com/Dayifour/video_downloader">Dayifour/video&#95;downloader</a> |
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- 77 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

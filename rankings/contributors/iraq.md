@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/icodeiq01"><img src="https://avatars.githubusercontent.com/u/309418493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icodeiq01"><b>Software Developer</b></a><br><sub>&#64;icodeiq01 · 92 followers</sub></td>
+<td><a href="https://github.com/icodeiq01"><img src="https://avatars.githubusercontent.com/u/309418493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icodeiq01"><b>Software Developer</b></a><br><sub>&#64;icodeiq01 · 91 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">16</td>
 <td align="right">2</td>

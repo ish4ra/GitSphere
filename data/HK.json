@@ -5,7 +5,7 @@
 "country": {"code":"HK","name":"Hong Kong","slug":"hong-kong"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":2651,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":117,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":142,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":2651,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":117,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":142,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNDM5NTA0MDg=","name":"HowToCook","nameWithOwner":"Anduin2017/HowToCook","url":"https://github.com/Anduin2017/HowToCook","description":"Programmer's guide about how to cook at home.","stars":104795,"forks":11245,"primaryLanguage":null,"license":{"spdxId":"Unlicense"},"createdAt":"2020-02-29T10:43:49Z","pushedAt":"2026-11-17T15:15:21Z","archived":false,"owner":{"login":"Anduin2017","name":"Anduin Xue","type":"User","url":"https://github.com/Anduin2017","location":"Hong Kong SAR","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzODI0OTYzNjE=","name":"uptime-kuma","nameWithOwner":"louislam/uptime-kuma","url":"https://github.com/louislam/uptime-kuma","description":"A fancy self-hosted monitoring tool","stars":95535,"forks":8947,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2021-07-03T01:02:42Z","pushedAt":"2026-12-14T14:45:40Z","archived":false,"owner":{"login":"louislam","name":"Louis Lam","type":"User","url":"https://github.com/louislam","location":"Hong Kong","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOSJuUpg","name":"MingLi-Bench","nameWithOwner":"DestinyLinker/MingLi-Bench","url":"https://github.com/DestinyLinker/MingLi-Bench","description":"A benchmark for evaluating LLMs on Chinese traditional fortune telling — Bazi (八字) and Ziwei Doushu (紫微斗数).","stars":2665,"forks":374,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2026-04-22T15:32:29Z","pushedAt":"2026-05-09T17:49:34Z","archived":false,"owner":{"login":"DestinyLinker","name":"Destinylinker","type":"Organization","url":"https://github.com/DestinyLinker","location":"Hong Kong","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzNzY0MzEyODc=","name":"ShiroAttack2","nameWithOwner":"SummerSec/ShiroAttack2","url":"https://github.com/SummerSec/ShiroAttack2","description":"shiro反序列化漏洞综合利用（仅限授权测试使用）","stars":2651,"forks":292,"primaryLanguage":"Java","license":{"spdxId":"MIT"},"createdAt":"2021-06-13T03:44:13Z","pushedAt":"2026-06-04T05:39:26Z","archived":false,"owner":{"login":"SummerSec","name":"SummerSec","type":"User","url":"https://github.com/SummerSec","location":"HongKong","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "5766b822107a9499",
-"updatedAt": "2026-12-14T16:51:03.498Z",
+"contentHash": "647d321b7049a4bf",
+"updatedAt": "2026-12-14T17:35:01.251Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-14T16:51:03.498Z"
+"generatedAt": "2026-12-14T17:35:01.251Z"
 }

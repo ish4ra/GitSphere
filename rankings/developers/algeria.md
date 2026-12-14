@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/bencheayoub"><img src="https://avatars.githubusercontent.com/u/147947828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bencheayoub"><b>Ayoub BenChetioui</b></a><br><sub>&#64;bencheayoub</sub></td>
-<td align="right"><b>2,279</b></td>
+<td align="right"><b>2,277</b></td>
 <td align="right">36</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/boussadjra"><img src="https://avatars.githubusercontent.com/u/11801238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boussadjra"><b>Brahim</b></a><br><sub>&#64;boussadjra</sub></td>
-<td align="right"><b>211</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">38</td>
 <td><sub>Hadj Mechri Laghout ⇄ Bab Ezzouar Algiers, Alge…</sub></td>
 </tr>
@@ -765,13 +765,13 @@
 | 131 | [🎀 sɪʟᴠᴇʀ ᴛᴇᴀʀs 💌](https://github.com/SW3ETRELIGI0N) <sub>&#64;SW3ETRELIGI0N</sub> | **129** | 0 | <sub>♢ Safe serv. Near or below BSD…</sub> |
 | 132 | [Mohamed Benabdelghani](https://github.com/MOHAMEDB999) <sub>&#64;MOHAMEDB999</sub> | **125** | 14 | <sub>Bab Ezzouar, Algiers 🇩🇿</sub> |
 | 133 | [Abdennacer](https://github.com/Abdennacerbld) <sub>&#64;Abdennacerbld</sub> | **125** | 7 | <sub>Algerie</sub> |
-| 134 | [abdallah bouhannache](https://github.com/abdallahbouhannache) <sub>&#64;abdallahbouhannache</sub> | **123** | 173 | <sub>algeria</sub> |
+| 134 | [abdallah bouhannache](https://github.com/abdallahbouhannache) <sub>&#64;abdallahbouhannache</sub> | **122** | 173 | <sub>algeria</sub> |
 | 135 | [mouadh bali](https://github.com/balimou) <sub>&#64;balimou</sub> | **122** | 7 | <sub>EL OUED, Algeria</sub> |
 | 136 | [KHALDOUN Mohsen](https://github.com/mohsenuss91) <sub>&#64;mohsenuss91</sub> | **121** | 469 | <sub>Algeria, El tarf, El kala</sub> |
 | 137 | [Amine Mokeddem](https://github.com/MokeddemAmine) <sub>&#64;MokeddemAmine</sub> | **121** | 46 | <sub>Algeria, Tlemcen</sub> |
-| 138 | [Mino](https://github.com/wanderman0) <sub>&#64;wanderman0</sub> | **121** | 1 | <sub>Algeria 🇩🇿</sub> |
-| 139 | [Yasser Messahli](https://github.com/yassermessahli) <sub>&#64;yassermessahli</sub> | **120** | 24 | <sub>Sétif</sub> |
-| 140 | [Bennacer Mohamed Akram](https://github.com/akramex-dz) <sub>&#64;akramex-dz</sub> | **120** | 23 | <sub>Blida , Algeria</sub> |
+| 138 | [Yasser Messahli](https://github.com/yassermessahli) <sub>&#64;yassermessahli</sub> | **120** | 24 | <sub>Sétif</sub> |
+| 139 | [Bennacer Mohamed Akram](https://github.com/akramex-dz) <sub>&#64;akramex-dz</sub> | **120** | 23 | <sub>Blida , Algeria</sub> |
+| 140 | [Mino](https://github.com/wanderman0) <sub>&#64;wanderman0</sub> | **119** | 1 | <sub>Algeria 🇩🇿</sub> |
 | 141 | [ShininGami](https://github.com/ScriptSK) <sub>&#64;ScriptSK</sub> | **118** | 19 | <sub>Algeria</sub> |
 | 142 | [ilies ouldmenouer](https://github.com/ilies-space) <sub>&#64;ilies-space</sub> | **116** | 100 | <sub>algeria</sub> |
 | 143 | [Walid Lamraoui](https://github.com/dzc0d3r) <sub>&#64;dzc0d3r</sub> | **114** | 194 | <sub>Algiers, Algeria</sub> |
@@ -791,10 +791,10 @@
 | 157 | [Abdelouahab Djoudi](https://github.com/djoudi) <sub>&#64;djoudi</sub> | **105** | 1,078 | <sub>Alger Algeria</sub> |
 | 158 | [benassloun abdallah](https://github.com/BenAbdou1001) <sub>&#64;BenAbdou1001</sub> | **105** | 22 | <sub>Algeria,Alger</sub> |
 | 159 | [Younes1](https://github.com/Younes1u) <sub>&#64;Younes1u</sub> | **105** | 7 | <sub>Algérie</sub> |
-| 160 | [Toumi Meriem](https://github.com/Eve-SatOrU) <sub>&#64;Eve-SatOrU</sub> | **104** | 39 | <sub>algeria</sub> |
-| 161 | [Elaziz Dhia eddine](https://github.com/dhiaa00) <sub>&#64;dhiaa00</sub> | **104** | 28 | <sub>Algeria</sub> |
-| 162 | [Ahmed Belmehnouf](https://github.com/Untitled-Master) <sub>&#64;Untitled-Master</sub> | **103** | 162 | <sub>Algeria</sub> |
-| 163 | [Mohamed El Mehdi Khalfoun](https://github.com/useCallback) <sub>&#64;useCallback</sub> | **103** | 46 | <sub>Algeria</sub> |
+| 160 | [Elaziz Dhia eddine](https://github.com/dhiaa00) <sub>&#64;dhiaa00</sub> | **104** | 28 | <sub>Algeria</sub> |
+| 161 | [Ahmed Belmehnouf](https://github.com/Untitled-Master) <sub>&#64;Untitled-Master</sub> | **103** | 162 | <sub>Algeria</sub> |
+| 162 | [Mohamed El Mehdi Khalfoun](https://github.com/useCallback) <sub>&#64;useCallback</sub> | **103** | 46 | <sub>Algeria</sub> |
+| 163 | [Toumi Meriem](https://github.com/Eve-SatOrU) <sub>&#64;Eve-SatOrU</sub> | **103** | 39 | <sub>algeria</sub> |
 | 164 | [hiba&#95;neh](https://github.com/hibounashi) <sub>&#64;hibounashi</sub> | **103** | 33 | <sub>Algeria , Skikda &#124; Bejaia</sub> |
 | 165 | [Zakaria Harrane](https://github.com/zharrane) <sub>&#64;zharrane</sub> | **103** | 27 | <sub>Algeria</sub> |
 | 166 | [Abdessamed Britah](https://github.com/abdessamed-britah) <sub>&#64;abdessamed-britah</sub> | **102** | 13 | <sub>Algeria</sub> |
@@ -1674,11 +1674,11 @@
 | Tiaret | 10 | ▋ | #9 <a href="https://github.com/Younes-Charfaoui">&#64;Younes-Charfaoui</a> |
 | Annaba | 10 | ▋ | #33 <a href="https://github.com/01walid">&#64;01walid</a> |
 | Batna | 8 | ▌ | #283 <a href="https://github.com/BadreddineZatout">&#64;BadreddineZatout</a> |
-| Blida | 7 | ▌ | #140 <a href="https://github.com/akramex-dz">&#64;akramex-dz</a> |
+| Blida | 7 | ▌ | #139 <a href="https://github.com/akramex-dz">&#64;akramex-dz</a> |
 | Jijel | 6 | ▍ | #8 <a href="https://github.com/yasserbdj96">&#64;yasserbdj96</a> |
 | Mostaganem | 5 | ▍ | #23 <a href="https://github.com/WissalManseri">&#64;WissalManseri</a> |
 | Chlef | 5 | ▍ | #45 <a href="https://github.com/aladin002dz">&#64;aladin002dz</a> |
-| Sétif | 5 | ▍ | #139 <a href="https://github.com/yassermessahli">&#64;yassermessahli</a> |
+| Sétif | 5 | ▍ | #138 <a href="https://github.com/yassermessahli">&#64;yassermessahli</a> |
 | Bouira | 4 | ▎ | #5 <a href="https://github.com/linuxscout">&#64;linuxscout</a> |
 | Algiers - Algeria | 4 | ▎ | #88 <a href="https://github.com/BrouthenKamel">&#64;BrouthenKamel</a> |
 

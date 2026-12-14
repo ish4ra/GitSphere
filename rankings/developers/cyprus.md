@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/asimcanyagiz"><img src="https://avatars.githubusercontent.com/u/89473605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asimcanyagiz"><b>Asım Can Yağız</b></a><br><sub>&#64;asimcanyagiz</sub></td>
-<td align="right"><b>255</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">26</td>
 <td><sub>Famagusta, Cyprus</sub></td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/asenabeshiktepeli"><img src="https://avatars.githubusercontent.com/u/241377981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asenabeshiktepeli"><b>Asena Beshiktepeli</b></a><br><sub>&#64;asenabeshiktepeli</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">25</td>
 <td><sub>Kyrenia, Cyprus</sub></td>
 </tr>

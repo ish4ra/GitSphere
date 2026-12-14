@@ -188,19 +188,19 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Orliluq"><img src="https://avatars.githubusercontent.com/u/122529721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Orliluq"><b>Orlibet Dun González</b></a><br><sub>&#64;Orliluq · 182 followers</sub></td>
-<td align="right"><b>276</b></td>
-<td align="right">248</td>
-<td align="right">1</td>
+<td><a href="https://github.com/ZITZ-bit"><img src="https://avatars.githubusercontent.com/u/191728792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZITZ-bit"><b>Andrew Carrero</b></a><br><sub>&#64;ZITZ-bit · 132 followers</sub></td>
+<td align="right"><b>290</b></td>
+<td align="right">269</td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/ZITZ-bit"><img src="https://avatars.githubusercontent.com/u/191728792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZITZ-bit"><b>Andrew Carrero</b></a><br><sub>&#64;ZITZ-bit · 132 followers</sub></td>
-<td align="right"><b>267</b></td>
-<td align="right">246</td>
-<td align="right">16</td>
+<td><a href="https://github.com/Orliluq"><img src="https://avatars.githubusercontent.com/u/122529721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Orliluq"><b>Orlibet Dun González</b></a><br><sub>&#64;Orliluq · 182 followers</sub></td>
+<td align="right"><b>276</b></td>
+<td align="right">248</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -404,15 +404,6 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/thevacs"><img src="https://avatars.githubusercontent.com/u/8504550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thevacs"><b>Juan Rivas</b></a><br><sub>&#64;thevacs · 210 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">31</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/abixaiprin"><img src="https://avatars.githubusercontent.com/u/35114468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abixaiprin"><b>Abixai Prin</b></a><br><sub>&#64;abixaiprin · 1 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">21</td>
@@ -421,7 +412,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/ernestomedinam"><img src="https://avatars.githubusercontent.com/u/28765343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ernestomedinam"><b>Ernesto Medina</b></a><br><sub>&#64;ernestomedinam · 121 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">14</td>
@@ -430,7 +421,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/MoonJeWoong"><img src="https://avatars.githubusercontent.com/u/31722737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoonJeWoong"><b>hiiro</b></a><br><sub>&#64;MoonJeWoong · 115 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">21</td>
@@ -439,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/avaleryr"><img src="https://avatars.githubusercontent.com/u/53656801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avaleryr"><b>Alexis Valery</b></a><br><sub>&#64;avaleryr · 0 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">20</td>
@@ -448,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/anibalcarpio"><img src="https://avatars.githubusercontent.com/u/120061372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anibalcarpio"><b>Anibal</b></a><br><sub>&#64;anibalcarpio · 0 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">19</td>
@@ -457,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/lalan21j"><img src="https://avatars.githubusercontent.com/u/14109534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lalan21j"><b>Luis Mata</b></a><br><sub>&#64;lalan21j · 385 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">11</td>
@@ -466,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Angelo12"><img src="https://avatars.githubusercontent.com/u/8108524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angelo12"><b>Angelo Gomez</b></a><br><sub>&#64;Angelo12 · 0 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">15</td>
@@ -475,10 +466,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/luisdgd07"><img src="https://avatars.githubusercontent.com/u/26287606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisdgd07"><b>Luis Gonzalez</b></a><br><sub>&#64;luisdgd07 · 573 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/thevacs"><img src="https://avatars.githubusercontent.com/u/8504550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thevacs"><b>Juan Rivas</b></a><br><sub>&#64;thevacs · 210 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

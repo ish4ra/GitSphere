@@ -621,13 +621,13 @@
 <td align="right">86</td>
 <td><img src="https://github.com/luc-github.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luc-github/ESP3D"><b>luc-github/ESP3D</b></a><br><sub>FW for ESP8266/ESP8285/ESP32 used with 3D printer</sub></td>
 <td align="right"><b>2,016</b></td>
-<td align="right">506</td>
+<td align="right">505</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/ranile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranile/gloo"><b>ranile/gloo</b></a><br><sub>A modular toolkit for building fast, reliable Web applications and libraries with Rust and WASM</sub></td>
-<td align="right"><b>2,007</b></td>
+<td align="right"><b>2,006</b></td>
 <td align="right">167</td>
 <td>Rust</td>
 </tr>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/miaomiaosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miaomiaosoft/PandaOCR.Pro"><b>miaomiaosoft/PandaOCR.Pro</b></a><br><sub>多功能多引擎OCR文字识别、翻译、朗读、语音合成、日漫游戏机翻汉化、验证码识别、图床上传、以图搜图、扫码工具</sub></td>
-<td align="right"><b>1,933</b></td>
+<td align="right"><b>1,934</b></td>
 <td align="right">131</td>
 <td>—</td>
 </tr>
@@ -689,22 +689,22 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/maple3142.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maple3142/GDIndex"><b>maple3142/GDIndex</b></a><br><sub>A Google Drive Index built with Vue Running on CloudFlare Workers</sub></td>
-<td align="right"><b>1,870</b></td>
-<td align="right">1,070</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><img src="https://github.com/f2etw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f2etw/jobs"><b>f2etw/jobs</b></a><br><sub>Our jobs board.</sub></td>
 <td align="right"><b>1,870</b></td>
 <td align="right">74</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">97</td>
+<td><img src="https://github.com/maple3142.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maple3142/GDIndex"><b>maple3142/GDIndex</b></a><br><sub>A Google Drive Index built with Vue Running on CloudFlare Workers</sub></td>
+<td align="right"><b>1,869</b></td>
+<td align="right">1,070</td>
+<td>HTML</td>
+</tr>
+<tr>
 <td align="right">98</td>
 <td><img src="https://github.com/realdennis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realdennis/md2pdf"><b>realdennis/md2pdf</b></a><br><sub>Privacy-first, offline Markdown to PDF converter running entirely in the browser.</sub></td>
-<td align="right"><b>1,852</b></td>
+<td align="right"><b>1,853</b></td>
 <td align="right">194</td>
 <td>JavaScript</td>
 </tr>
@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/CatxFish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CatxFish/obs-virtual-cam"><b>CatxFish/obs-virtual-cam</b></a> <sub>archived</sub><br><sub>obs-studio plugin to simulate a directshow webcam</sub></td>
 <td align="right"><b>1,827</b></td>
-<td align="right">350</td>
+<td align="right">349</td>
 <td>C++</td>
 </tr>
 </tbody>

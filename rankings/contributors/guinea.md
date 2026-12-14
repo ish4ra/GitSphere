@@ -161,15 +161,6 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/AlhsGdev"><img src="https://avatars.githubusercontent.com/u/168209110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlhsGdev"><b>Alhousseny Bangoura</b></a><br><sub>&#64;AlhsGdev · 1 followers</sub></td>
-<td align="right"><b>214</b></td>
-<td align="right">199</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/popytech"><img src="https://avatars.githubusercontent.com/u/76801881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/popytech"><b>POPY TRAORE</b></a><br><sub>&#64;popytech · 3 followers</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">185</td>
@@ -178,10 +169,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/EORBAH"><img src="https://avatars.githubusercontent.com/u/182552823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EORBAH"><b>EOR&#95;BAH545</b></a><br><sub>&#64;EORBAH · 6 followers</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">192</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/AlhsGdev"><img src="https://avatars.githubusercontent.com/u/168209110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlhsGdev"><b>Alhousseny Bangoura</b></a><br><sub>&#64;AlhsGdev · 1 followers</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">181</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -620,6 +620,15 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/mamady1999"><img src="https://avatars.githubusercontent.com/u/49819591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamady1999"><b>Mamady Konaté</b></a><br><sub>&#64;mamady1999 · 4 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/BOUBACARSI"><img src="https://avatars.githubusercontent.com/u/163284281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BOUBACARSI"><b>Boubacar SIDIBE</b></a><br><sub>&#64;BOUBACARSI · 1 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">16</td>
@@ -628,19 +637,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/YabGui224"><img src="https://avatars.githubusercontent.com/u/222436574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YabGui224"><b>Yaboigui</b></a><br><sub>&#64;YabGui224 · 1 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/mamady1999"><img src="https://avatars.githubusercontent.com/u/49819591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamady1999"><b>Mamady Konaté</b></a><br><sub>&#64;mamady1999 · 4 followers</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

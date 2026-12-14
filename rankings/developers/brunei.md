@@ -304,66 +304,66 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/AlipMagical"><img src="https://avatars.githubusercontent.com/u/191563076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlipMagical"><b>Mohamad Alip Abdullah</b></a><br><sub>&#64;AlipMagical</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">21</td>
-<td><sub>Brunei Darussalam</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/affenrahim66"><img src="https://avatars.githubusercontent.com/u/51023257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/affenrahim66"><b>Affandy Bin Abdul Rahim</b></a><br><sub>&#64;affenrahim66</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">13</td>
 <td><sub>brunei darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/AlipAbdullah"><img src="https://avatars.githubusercontent.com/u/194106451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlipAbdullah"><b>AlipAbdullah</b></a><br><sub>&#64;AlipAbdullah</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/hfzizz"><img src="https://avatars.githubusercontent.com/u/110881644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hfzizz"><b>Hafiz Izzuddin</b></a><br><sub>&#64;hfzizz</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Aswana"><img src="https://avatars.githubusercontent.com/u/3693313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aswana"><b>Aswana</b></a><br><sub>&#64;Aswana</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">7</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/KaramelBytes"><img src="https://avatars.githubusercontent.com/u/72232709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KaramelBytes"><b>Jeremiah Henning</b></a><br><sub>&#64;KaramelBytes</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/alijanah"><img src="https://avatars.githubusercontent.com/u/106218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alijanah"><b>Ali Janah Abdullah</b></a><br><sub>&#64;alijanah</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/adibsyauqi"><img src="https://avatars.githubusercontent.com/u/62271679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adibsyauqi"><b>Adib Syauqi</b></a><br><sub>&#64;adibsyauqi</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Bandar Seri Begawan</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Faiz-Rahim"><img src="https://avatars.githubusercontent.com/u/163799543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Faiz-Rahim"><b>Faiz</b></a><br><sub>&#64;Faiz-Rahim</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Brunei</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/AlipMagical"><img src="https://avatars.githubusercontent.com/u/191563076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlipMagical"><b>Mohamad Alip Abdullah</b></a><br><sub>&#64;AlipMagical</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">21</td>
+<td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -486,241 +486,241 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/waznahHMS"><img src="https://avatars.githubusercontent.com/u/202608717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waznahHMS"><b>Key</b></a><br><sub>&#64;waznahHMS</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">10</td>
+<td><sub>Brunei Darussalam</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/VER-SI"><img src="https://avatars.githubusercontent.com/u/263158878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VER-SI"><b>Haziq</b></a><br><sub>&#64;VER-SI</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">8</td>
+<td><sub>Brunei</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/Danial-n"><img src="https://avatars.githubusercontent.com/u/155614233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danial-n"><b>Danial</b></a><br><sub>&#64;Danial-n</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">7</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><a href="https://github.com/ReenaHR"><img src="https://avatars.githubusercontent.com/u/81664334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReenaHR"><b>Reena HR</b></a><br><sub>&#64;ReenaHR</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><a href="https://github.com/TrickydaStickylate"><img src="https://avatars.githubusercontent.com/u/154682852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TrickydaStickylate"><b>TrickydaStickylate</b></a><br><sub>&#64;TrickydaStickylate</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Yusof108"><img src="https://avatars.githubusercontent.com/u/81166607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yusof108"><b>Yusof Salleh</b></a><br><sub>&#64;Yusof108</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><a href="https://github.com/affenrahim99"><img src="https://avatars.githubusercontent.com/u/86309855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/affenrahim99"><b>Affandy Bin Abdul Rahim</b></a><br><sub>&#64;affenrahim99</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><a href="https://github.com/azmilhanif"><img src="https://avatars.githubusercontent.com/u/63489687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azmilhanif"><b>Azmil Hanif Alirupendi</b></a><br><sub>&#64;azmilhanif</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><a href="https://github.com/HazwanMohaimin"><img src="https://avatars.githubusercontent.com/u/86303502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HazwanMohaimin"><b>Hazwan Mohaimin</b></a><br><sub>&#64;HazwanMohaimin</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><a href="https://github.com/derogate"><img src="https://avatars.githubusercontent.com/u/81664041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/derogate"><b>derogate</b></a><br><sub>&#64;derogate</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><a href="https://github.com/FadhilSufri"><img src="https://avatars.githubusercontent.com/u/82379024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FadhilSufri"><b>Fadhil Sufri</b></a><br><sub>&#64;FadhilSufri</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><a href="https://github.com/Fiqcena"><img src="https://avatars.githubusercontent.com/u/114472015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fiqcena"><b>Mohd Affiq</b></a><br><sub>&#64;Fiqcena</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>brunei</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><a href="https://github.com/NorliyanaNoorhalim"><img src="https://avatars.githubusercontent.com/u/163787690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NorliyanaNoorhalim"><b>Liyana Halim</b></a><br><sub>&#64;NorliyanaNoorhalim</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><a href="https://github.com/adlitbn"><img src="https://avatars.githubusercontent.com/u/6204958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adlitbn"><b>Adli Tebian</b></a><br><sub>&#64;adlitbn</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><a href="https://github.com/muizmustaqiim"><img src="https://avatars.githubusercontent.com/u/110510244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muizmustaqiim"><b>Muiz Mustaqiim</b></a><br><sub>&#64;muizmustaqiim</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Nadzuan96"><img src="https://avatars.githubusercontent.com/u/57398448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nadzuan96"><b>Nadzuan</b></a><br><sub>&#64;Nadzuan96</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><a href="https://github.com/zack21"><img src="https://avatars.githubusercontent.com/u/4441281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zack21"><b>Zack21</b></a><br><sub>&#64;zack21</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><a href="https://github.com/akaahl"><img src="https://avatars.githubusercontent.com/u/78789149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akaahl"><b>A.K.Afiq</b></a><br><sub>&#64;akaahl</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">52</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><a href="https://github.com/itiscollin"><img src="https://avatars.githubusercontent.com/u/63587651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itiscollin"><b>Collin</b></a><br><sub>&#64;itiscollin</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">20</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><a href="https://github.com/Faiz-AR"><img src="https://avatars.githubusercontent.com/u/74257945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Faiz-AR"><b>Faiz Rahim</b></a><br><sub>&#64;Faiz-AR</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">19</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><a href="https://github.com/hilmishah"><img src="https://avatars.githubusercontent.com/u/199204858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hilmishah"><b>Hilmi Shah</b></a><br><sub>&#64;hilmishah</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">18</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><a href="https://github.com/NazirulAziman"><img src="https://avatars.githubusercontent.com/u/82592333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NazirulAziman"><b>Naz</b></a><br><sub>&#64;NazirulAziman</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">17</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><a href="https://github.com/fn-r"><img src="https://avatars.githubusercontent.com/u/73539860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fn-r"><b>Farah Rusli</b></a><br><sub>&#64;fn-r</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">15</td>
 <td><sub>Belait, Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><a href="https://github.com/MirzaMukri"><img src="https://avatars.githubusercontent.com/u/24612063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MirzaMukri"><b>Mukri</b></a><br><sub>&#64;MirzaMukri</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><a href="https://github.com/VER-SI"><img src="https://avatars.githubusercontent.com/u/263158878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VER-SI"><b>Haziq</b></a><br><sub>&#64;VER-SI</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
-<td><sub>Brunei</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/aku1997"><img src="https://avatars.githubusercontent.com/u/18533474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aku1997"><b>Akash Kumar</b></a><br><sub>&#64;aku1997</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/cjal"><img src="https://avatars.githubusercontent.com/u/3481933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cjal"><b>rezal</b></a><br><sub>&#64;cjal</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>brunei</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Nekrozu"><img src="https://avatars.githubusercontent.com/u/111578873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nekrozu"><b>Luq</b></a><br><sub>&#64;Nekrozu</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Scrap-H"><img src="https://avatars.githubusercontent.com/u/91042102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Scrap-H"><b>Mervin Chung</b></a><br><sub>&#64;Scrap-H</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/baxid-debug"><img src="https://avatars.githubusercontent.com/u/74032432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baxid-debug"><b>Baxid Debug</b></a><br><sub>&#64;baxid-debug</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/naqiuddinihsan"><img src="https://avatars.githubusercontent.com/u/15049683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naqiuddinihsan"><b>Ihsan</b></a><br><sub>&#64;naqiuddinihsan</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/omarng"><img src="https://avatars.githubusercontent.com/u/46696374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarng"><b>Omar Ibrahim</b></a><br><sub>&#64;omarng</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/yajragit06"><img src="https://avatars.githubusercontent.com/u/5855858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yajragit06"><b>Arjay Bernardo</b></a><br><sub>&#64;yajragit06</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/AfiqMutaz"><img src="https://avatars.githubusercontent.com/u/69148091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AfiqMutaz"><b>Afiq Mu&#39;taz</b></a><br><sub>&#64;AfiqMutaz</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/jimosman311"><img src="https://avatars.githubusercontent.com/u/26374711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jimosman311"><b>Jim Osman</b></a><br><sub>&#64;jimosman311</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Brunei Darussalam</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Juunyy"><img src="https://avatars.githubusercontent.com/u/81206022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juunyy"><b>Junny</b></a><br><sub>&#64;Juunyy</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>Brunei</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,30 +732,30 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Md Farhan](https://github.com/md7arhan) <sub>&#64;md7arhan</sub> | **2** | 2 | <sub>Brunei Darussalam</sub> |
-| 102 | [Musa Satria](https://github.com/WilliamEdison) <sub>&#64;WilliamEdison</sub> | **2** | 2 | <sub>Brunei Darussalam</sub> |
-| 103 | [Adib Syauqi](https://github.com/adib-syauqi) <sub>&#64;adib-syauqi</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
-| 104 | [Muhamad Sufi Sofri](https://github.com/Fiisof) <sub>&#64;Fiisof</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
-| 105 | [Izzan Kassim](https://github.com/IzzanK) <sub>&#64;IzzanK</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
-| 106 | [KitsuneJackFan](https://github.com/Jackphonics) <sub>&#64;Jackphonics</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
-| 107 | [Amalina M.](https://github.com/mallyn-mohaimin) <sub>&#64;mallyn-mohaimin</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
-| 108 | [ProgresifEngineerIntern1](https://github.com/Muizz-Kasim) <sub>&#64;Muizz-Kasim</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
-| 109 | [Safuraa Zali](https://github.com/safuraa-zali) <sub>&#64;safuraa-zali</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
-| 110 | [Afiq Phy](https://github.com/v84hax) <sub>&#64;v84hax</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
-| 111 | [Mohammad Adlee Shafie BIn Masli](https://github.com/AlongAS) <sub>&#64;AlongAS</sub> | **2** | 0 | <sub>Bandar Seri Begawan, Brunei-Mua…</sub> |
-| 112 | [Abd Jabbar Hassan](https://github.com/aragorn7297) <sub>&#64;aragorn7297</sub> | **2** | 0 | <sub>Bandar Seri Begawan</sub> |
-| 113 | [Ash Pba](https://github.com/ashpba) <sub>&#64;ashpba</sub> | **2** | 0 | <sub>Brunei Darussalam</sub> |
-| 114 | [Michael A. Echague](https://github.com/leiandromiguel) <sub>&#64;leiandromiguel</sub> | **2** | 0 | <sub>Brunei Darussalam</sub> |
-| 115 | [Amal Syafii](https://github.com/Satayayam2) <sub>&#64;Satayayam2</sub> | **2** | 0 | <sub>Brunei Darussalam</sub> |
-| 116 | [Mohammad Omar bin Haji Ibrahim](https://github.com/OmarIbrahimDymk) <sub>&#64;OmarIbrahimDymk</sub> | **1** | 20 | <sub>Brunei</sub> |
-| 117 | [Azizi Keffli](https://github.com/ZeeyKhm) <sub>&#64;ZeeyKhm</sub> | **1** | 18 | <sub>Brunei Darussalam</sub> |
-| 118 | [najib-r](https://github.com/najib-r) <sub>&#64;najib-r</sub> | **1** | 16 | <sub>Brunei</sub> |
-| 119 | [devbalth](https://github.com/devbalth) <sub>&#64;devbalth</sub> | **1** | 11 | <sub>Brunei</sub> |
-| 120 | [Mintong](https://github.com/mintongli0125) <sub>&#64;mintongli0125</sub> | **1** | 11 | <sub>Brunei</sub> |
-| 121 | [Oreki Kyou](https://github.com/orekikyou) <sub>&#64;orekikyou</sub> | **1** | 11 | <sub>Brunei Darussalam</sub> |
-| 122 | [Zul](https://github.com/Hifdzullah) <sub>&#64;Hifdzullah</sub> | **1** | 10 | <sub>Brunei</sub> |
-| 123 | [Syahmi Rahim](https://github.com/syahmirahims) <sub>&#64;syahmirahims</sub> | **1** | 10 | <sub>Brunei</sub> |
-| 124 | [Key](https://github.com/waznahHMS) <sub>&#64;waznahHMS</sub> | **1** | 9 | <sub>Brunei Darussalam</sub> |
+| 101 | [Junny](https://github.com/Juunyy) <sub>&#64;Juunyy</sub> | **2** | 2 | <sub>Brunei</sub> |
+| 102 | [Md Farhan](https://github.com/md7arhan) <sub>&#64;md7arhan</sub> | **2** | 2 | <sub>Brunei Darussalam</sub> |
+| 103 | [Musa Satria](https://github.com/WilliamEdison) <sub>&#64;WilliamEdison</sub> | **2** | 2 | <sub>Brunei Darussalam</sub> |
+| 104 | [Adib Syauqi](https://github.com/adib-syauqi) <sub>&#64;adib-syauqi</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
+| 105 | [Muhamad Sufi Sofri](https://github.com/Fiisof) <sub>&#64;Fiisof</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
+| 106 | [Izzan Kassim](https://github.com/IzzanK) <sub>&#64;IzzanK</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
+| 107 | [KitsuneJackFan](https://github.com/Jackphonics) <sub>&#64;Jackphonics</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
+| 108 | [Amalina M.](https://github.com/mallyn-mohaimin) <sub>&#64;mallyn-mohaimin</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
+| 109 | [ProgresifEngineerIntern1](https://github.com/Muizz-Kasim) <sub>&#64;Muizz-Kasim</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
+| 110 | [Safuraa Zali](https://github.com/safuraa-zali) <sub>&#64;safuraa-zali</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
+| 111 | [Afiq Phy](https://github.com/v84hax) <sub>&#64;v84hax</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
+| 112 | [Mohammad Adlee Shafie BIn Masli](https://github.com/AlongAS) <sub>&#64;AlongAS</sub> | **2** | 0 | <sub>Bandar Seri Begawan, Brunei-Mua…</sub> |
+| 113 | [Abd Jabbar Hassan](https://github.com/aragorn7297) <sub>&#64;aragorn7297</sub> | **2** | 0 | <sub>Bandar Seri Begawan</sub> |
+| 114 | [Ash Pba](https://github.com/ashpba) <sub>&#64;ashpba</sub> | **2** | 0 | <sub>Brunei Darussalam</sub> |
+| 115 | [Michael A. Echague](https://github.com/leiandromiguel) <sub>&#64;leiandromiguel</sub> | **2** | 0 | <sub>Brunei Darussalam</sub> |
+| 116 | [Amal Syafii](https://github.com/Satayayam2) <sub>&#64;Satayayam2</sub> | **2** | 0 | <sub>Brunei Darussalam</sub> |
+| 117 | [Mohammad Omar bin Haji Ibrahim](https://github.com/OmarIbrahimDymk) <sub>&#64;OmarIbrahimDymk</sub> | **1** | 20 | <sub>Brunei</sub> |
+| 118 | [Azizi Keffli](https://github.com/ZeeyKhm) <sub>&#64;ZeeyKhm</sub> | **1** | 18 | <sub>Brunei Darussalam</sub> |
+| 119 | [najib-r](https://github.com/najib-r) <sub>&#64;najib-r</sub> | **1** | 16 | <sub>Brunei</sub> |
+| 120 | [devbalth](https://github.com/devbalth) <sub>&#64;devbalth</sub> | **1** | 11 | <sub>Brunei</sub> |
+| 121 | [Mintong](https://github.com/mintongli0125) <sub>&#64;mintongli0125</sub> | **1** | 11 | <sub>Brunei</sub> |
+| 122 | [Oreki Kyou](https://github.com/orekikyou) <sub>&#64;orekikyou</sub> | **1** | 11 | <sub>Brunei Darussalam</sub> |
+| 123 | [Zul](https://github.com/Hifdzullah) <sub>&#64;Hifdzullah</sub> | **1** | 10 | <sub>Brunei</sub> |
+| 124 | [Syahmi Rahim](https://github.com/syahmirahims) <sub>&#64;syahmirahims</sub> | **1** | 10 | <sub>Brunei</sub> |
 | 125 | [Arif Salleh](https://github.com/arifdev67) <sub>&#64;arifdev67</sub> | **1** | 8 | <sub>Brunei</sub> |
 | 126 | [Muhammad Syahmi](https://github.com/MuhdSyahmi1) <sub>&#64;MuhdSyahmi1</sub> | **1** | 7 | <sub>Brunei Darussalam</sub> |
 | 127 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **1** | 7 | <sub>Brunei</sub> |

@@ -494,18 +494,18 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/bayramBabagulyyev"><img src="https://avatars.githubusercontent.com/u/134759394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayramBabagulyyev"><b>Bayram Babagulyyev</b></a><br><sub>&#64;bayramBabagulyyev · 24 followers</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">31</td>
+<td><a href="https://github.com/JB5621"><img src="https://avatars.githubusercontent.com/u/207410472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JB5621"><b>JB5621</b></a><br><sub>&#64;JB5621 · 6 followers</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/JB5621"><img src="https://avatars.githubusercontent.com/u/207410472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JB5621"><b>JB5621</b></a><br><sub>&#64;JB5621 · 6 followers</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">19</td>
+<td><a href="https://github.com/bayramBabagulyyev"><img src="https://avatars.githubusercontent.com/u/134759394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayramBabagulyyev"><b>Bayram Babagulyyev</b></a><br><sub>&#64;bayramBabagulyyev · 24 followers</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">31</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

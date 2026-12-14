@@ -640,87 +640,87 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/andersongoumou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersongoumou/Bloc_Note"><b>andersongoumou/Bloc&#95;Note</b></a><br><sub>Une application de bloc note</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/andersongoumou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersongoumou/devoir1"><b>andersongoumou/devoir1</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/andersongoumou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersongoumou/guicooode"><b>andersongoumou/guicooode</b></a><br><sub>Une application dans laquelle vous trouverez à peu près tous les codes ussd de Orange, MTN et Celcom en Guinée Conakry</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/andersongoumou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersongoumou/guinea_phone_number"><b>andersongoumou/guinea&#95;phone&#95;number</b></a><br><sub>Un package flutter qui permet de vérifier l&#39;operateur téléphonique.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/andersongoumou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersongoumou/Locativ"><b>andersongoumou/Locativ</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/andersongoumou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersongoumou/UI-Portefeuille"><b>andersongoumou/UI-Portefeuille</b></a><br><sub>Interface Utilisateur d&#39;une application de portefeuille electronique</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/aradradev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aradradev/aradradev"><b>aradradev/aradradev</b></a><br><sub>About me. Want to know more about me visit my portfolio down below.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">96</td>
 <td><img src="https://github.com/aradradev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aradradev/Awesome-book-ES6"><b>aradradev/Awesome-book-ES6</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">97</td>
 <td><img src="https://github.com/aradradev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aradradev/Blog-app"><b>aradradev/Blog-app</b></a><br><sub>Blog-app is a fully functioning website that show the list of posts and empower readers to interact with them by adding…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">98</td>
 <td><img src="https://github.com/aradradev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aradradev/todo-list-review"><b>aradradev/todo-list-review</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">99</td>
 <td><img src="https://github.com/aradradev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aradradev/Webpack-boiler"><b>aradradev/Webpack-boiler</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">100</td>
 <td><img src="https://github.com/camara94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camara94/adminVPS"><b>camara94/adminVPS</b></a><br><sub>Administration d&#39;un serveur VPS</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/camara94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camara94/choisir-son-modele-de-machine-learning"><b>camara94/choisir-son-modele-de-machine-learning</b></a><br><sub>Le Machine Learning, aussi appelé apprentissage automatique en français, est une forme d’intelligence artificielle perm…</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/camara94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camara94/Cognitive-Deep-Learning-with-TensorFlow"><b>camara94/Cognitive-Deep-Learning-with-TensorFlow</b></a><br><sub>The majority of data in the world is unlabeled and unstructured, for instance images, sound, and text data. Shallow neu…</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/camara94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camara94/coursera-tensorflow-js"><b>camara94/coursera-tensorflow-js</b></a><br><sub>Welcome. This specialization will teach you how to take machine learnings that you may have trained and deploy them in…</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/camara94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camara94/crawlers"><b>camara94/crawlers</b></a><br><sub>Web scraping is the process of using bots to extract content and data from a website. Unlike screen scraping, which onl…</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/camara94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camara94/Data-Visualization-with-Python"><b>camara94/Data-Visualization-with-Python</b></a><br><sub>Data visualization and some of the best practices when creating plots and visuals. The history and architecture of Matp…</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/camara94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camara94/formation-deep-learning"><b>camara94/formation-deep-learning</b></a><br><sub>Les bases du Deep Learning en Intelligence Artificielle.</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Jupyter Notebook</td>
 </tr>
 </tbody>
 </table>
@@ -728,29 +728,29 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by Jupyter Notebook (19 repositories)</summary>
+<summary><b>19 languages</b> — led by Jupyter Notebook (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Jupyter Notebook | 19 | ████████ | 92 | #6 <a href="https://github.com/camara94/natural-language-processing-tensorflow">camara94/natural-language-processing-te…</a> |
-| Python | 12 | █████ | 71 | #3 <a href="https://github.com/sudomarc/NETWATCH">sudomarc/NETWATCH</a> |
-| JavaScript | 12 | █████ | 48 | #10 <a href="https://github.com/NoxCoreDev/NOXFREEMINIBOT">NoxCoreDev/NOXFREEMINIBOT</a> |
-| Java | 9 | ███▊ | 46 | #13 <a href="https://github.com/sitatec/RealEstateManager">sitatec/RealEstateManager</a> |
-| Dart | 8 | ███▍ | 138 | #1 <a href="https://github.com/sitatec/Taluxi-Open-Source">sitatec/Taluxi-Open-Source</a> |
-| No language detected | 8 | ███▍ | 46 | #4 <a href="https://github.com/camara94/ms-power-bi">camara94/ms-power-bi</a> |
-| HTML | 6 | ██▌ | 25 | #18 <a href="https://github.com/aradradev/abdulsportfolio">aradradev/abdulsportfolio</a> |
-| TypeScript | 5 | ██▏ | 18 | #32 <a href="https://github.com/SouleymaneSy7/fyrre-magazine-website">SouleymaneSy7/fyrre-magazine-website</a> |
-| CSS | 3 | █▎ | 21 | #7 <a href="https://github.com/hadpro24/django-forms-fieldset">hadpro24/django-forms-fieldset</a> |
-| Vue | 3 | █▎ | 11 | #27 <a href="https://github.com/SouleymaneSy7/dictionary-web-app">SouleymaneSy7/dictionary-web-app</a> |
-| PHP | 3 | █▎ | 10 | #31 <a href="https://github.com/gideonzozingao/laravel-anvil">gideonzozingao/laravel-anvil</a> |
-| Kotlin | 2 | ▉ | 43 | #2 <a href="https://github.com/sitatec/GameRes">sitatec/GameRes</a> |
-| C++ | 2 | ▉ | 10 | #20 <a href="https://github.com/evanxg852000/cppmonkey">evanxg852000/cppmonkey</a> |
-| Ruby | 2 | ▉ | 6 | #35 <a href="https://github.com/Zakui/ChatGem">Zakui/ChatGem</a> |
-| Zig | 2 | ▉ | 6 | #42 <a href="https://github.com/evanxg852000/clack">evanxg852000/clack</a> |
-| Go | 1 | ▍ | 22 | #5 <a href="https://github.com/evanxg852000/simpledb-go">evanxg852000/simpledb-go</a> |
-| CMake | 1 | ▍ | 5 | #24 <a href="https://github.com/evanxg852000/cpp-conan-docker-starter">evanxg852000/cpp-conan-docker-starter</a> |
-| Rust | 1 | ▍ | 4 | #43 <a href="https://github.com/evanxg852000/lsmdb">evanxg852000/lsmdb</a> |
-| Blade | 1 | ▍ | 2 | #78 <a href="https://github.com/fiicode/fiifoods">fiicode/fiifoods</a> |
+| Jupyter Notebook | 15 | ████████ | 84 | #6 <a href="https://github.com/camara94/natural-language-processing-tensorflow">camara94/natural-language-processing-te…</a> |
+| Dart | 12 | ██████▍ | 146 | #1 <a href="https://github.com/sitatec/Taluxi-Open-Source">sitatec/Taluxi-Open-Source</a> |
+| JavaScript | 12 | ██████▍ | 48 | #10 <a href="https://github.com/NoxCoreDev/NOXFREEMINIBOT">NoxCoreDev/NOXFREEMINIBOT</a> |
+| Python | 11 | █████▉ | 69 | #3 <a href="https://github.com/sudomarc/NETWATCH">sudomarc/NETWATCH</a> |
+| Java | 9 | ████▊ | 46 | #13 <a href="https://github.com/sitatec/RealEstateManager">sitatec/RealEstateManager</a> |
+| No language detected | 7 | ███▊ | 44 | #4 <a href="https://github.com/camara94/ms-power-bi">camara94/ms-power-bi</a> |
+| HTML | 7 | ███▊ | 27 | #18 <a href="https://github.com/aradradev/abdulsportfolio">aradradev/abdulsportfolio</a> |
+| TypeScript | 5 | ██▋ | 18 | #32 <a href="https://github.com/SouleymaneSy7/fyrre-magazine-website">SouleymaneSy7/fyrre-magazine-website</a> |
+| CSS | 3 | █▋ | 21 | #7 <a href="https://github.com/hadpro24/django-forms-fieldset">hadpro24/django-forms-fieldset</a> |
+| C++ | 3 | █▋ | 12 | #20 <a href="https://github.com/evanxg852000/cppmonkey">evanxg852000/cppmonkey</a> |
+| Vue | 3 | █▋ | 11 | #27 <a href="https://github.com/SouleymaneSy7/dictionary-web-app">SouleymaneSy7/dictionary-web-app</a> |
+| PHP | 3 | █▋ | 10 | #31 <a href="https://github.com/gideonzozingao/laravel-anvil">gideonzozingao/laravel-anvil</a> |
+| Kotlin | 2 | █▏ | 43 | #2 <a href="https://github.com/sitatec/GameRes">sitatec/GameRes</a> |
+| Ruby | 2 | █▏ | 6 | #35 <a href="https://github.com/Zakui/ChatGem">Zakui/ChatGem</a> |
+| Zig | 2 | █▏ | 6 | #42 <a href="https://github.com/evanxg852000/clack">evanxg852000/clack</a> |
+| Go | 1 | ▌ | 22 | #5 <a href="https://github.com/evanxg852000/simpledb-go">evanxg852000/simpledb-go</a> |
+| CMake | 1 | ▌ | 5 | #24 <a href="https://github.com/evanxg852000/cpp-conan-docker-starter">evanxg852000/cpp-conan-docker-starter</a> |
+| Rust | 1 | ▌ | 4 | #43 <a href="https://github.com/evanxg852000/lsmdb">evanxg852000/lsmdb</a> |
+| Blade | 1 | ▌ | 2 | #78 <a href="https://github.com/fiicode/fiifoods">fiicode/fiifoods</a> |
 
 </details>
 
@@ -760,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 122 multi-repository owners are queued for expansion.
+- 116 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 76 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

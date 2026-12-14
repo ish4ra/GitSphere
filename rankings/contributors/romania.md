@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/ExtremeXT"><img src="https://avatars.githubusercontent.com/u/75576145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ExtremeXT"><b>ExtremeXT</b></a><br><sub>&#64;ExtremeXT · 275 followers</sub></td>
-<td align="right"><b>2,334</b></td>
-<td align="right">2,312</td>
+<td align="right"><b>2,300</b></td>
+<td align="right">2,278</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -350,9 +350,9 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/mihai209"><img src="https://avatars.githubusercontent.com/u/251850463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mihai209"><b>Mihai</b></a><br><sub>&#64;mihai209 · 275 followers</sub></td>
-<td align="right"><b>1,146</b></td>
-<td align="right">1,060</td>
+<td><a href="https://github.com/mihai209"><img src="https://avatars.githubusercontent.com/u/251850463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mihai209"><b>Mihai</b></a><br><sub>&#64;mihai209 · 274 followers</sub></td>
+<td align="right"><b>1,150</b></td>
+<td align="right">1,064</td>
 <td align="right">3</td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -467,6 +467,15 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/icflorescu"><img src="https://avatars.githubusercontent.com/u/581999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icflorescu"><b>Ionut-Cristian Florescu</b></a><br><sub>&#64;icflorescu · 360 followers</sub></td>
+<td align="right"><b>578</b></td>
+<td align="right">485</td>
+<td align="right">77</td>
+<td align="right">3</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/joswha"><img src="https://avatars.githubusercontent.com/u/30861155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joswha"><b>Vlad Toie</b></a><br><sub>&#64;joswha · 83 followers</sub></td>
 <td align="right"><b>570</b></td>
 <td align="right">552</td>
@@ -475,22 +484,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/cristeab"><img src="https://avatars.githubusercontent.com/u/544112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristeab"><b>Bogdan Cristea</b></a><br><sub>&#64;cristeab · 36 followers</sub></td>
 <td align="right"><b>547</b></td>
 <td align="right">498</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">45</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/icflorescu"><img src="https://avatars.githubusercontent.com/u/581999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icflorescu"><b>Ionut-Cristian Florescu</b></a><br><sub>&#64;icflorescu · 360 followers</sub></td>
-<td align="right"><b>547</b></td>
-<td align="right">460</td>
-<td align="right">68</td>
-<td align="right">3</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -674,21 +674,21 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/irinascurtu"><img src="https://avatars.githubusercontent.com/u/27294452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irinascurtu"><b>Irina Dominte(Scurtu)</b></a><br><sub>&#64;irinascurtu · 158 followers</sub></td>
+<td align="right"><b>253</b></td>
+<td align="right">117</td>
+<td align="right">47</td>
+<td align="right">86</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/sebuzdugan"><img src="https://avatars.githubusercontent.com/u/81054605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebuzdugan"><b>Sebastian Buzdugan</b></a><br><sub>&#64;sebuzdugan · 253 followers</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">215</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/irinascurtu"><img src="https://avatars.githubusercontent.com/u/27294452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irinascurtu"><b>Irina Dominte(Scurtu)</b></a><br><sub>&#64;irinascurtu · 158 followers</sub></td>
-<td align="right"><b>220</b></td>
-<td align="right">98</td>
-<td align="right">41</td>
-<td align="right">77</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">75</td>

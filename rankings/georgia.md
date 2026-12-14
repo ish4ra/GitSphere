@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 517</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 106</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/malbiruk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malbiruk/driftwm"><b>malbiruk/driftwm</b></a><br><sub>A trackpad-first infinite canvas Wayland compositor.</sub></td>
-<td align="right"><b>1,981</b></td>
+<td align="right"><b>1,984</b></td>
 <td align="right">89</td>
 <td>Rust</td>
 </tr>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/EntityFramework.Exceptions"><b>Giorgi/EntityFramework.Exceptions</b></a><br><sub>Strongly typed exceptions for Entity Framework Core. Supports SQLServer, PostgreSQL, SQLite, Oracle and MySql.</sub></td>
-<td align="right"><b>1,742</b></td>
+<td align="right"><b>1,746</b></td>
 <td align="right">88</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Paxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paxa/postbird"><b>Paxa/postbird</b></a><br><sub>Open source PostgreSQL GUI client for macOS, Linux and Windows</sub></td>
-<td align="right"><b>1,732</b></td>
+<td align="right"><b>1,734</b></td>
 <td align="right">133</td>
 <td>TypeScript</td>
 </tr>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/n7olkachev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n7olkachev/imgdiff"><b>n7olkachev/imgdiff</b></a><br><sub>Faster than the fastest in the world pixel-by-pixel image difference tool.</sub></td>
 <td align="right"><b>1,700</b></td>
-<td align="right">69</td>
+<td align="right">68</td>
 <td>Go</td>
 </tr>
 <tr>

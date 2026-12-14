@@ -165,15 +165,15 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/me-shaon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-shaon/bangla-programming-resources"><b>me-shaon/bangla-programming-resources</b></a><br><sub>Bangla tutorial, reference and resource list on programming topics</sub></td>
-<td align="right"><b>2,020</b></td>
+<td align="right"><b>2,021</b></td>
 <td align="right">1,540</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/ZhFahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhFahim/anchor"><b>ZhFahim/anchor</b></a><br><sub>Offline first, self hostable note taking application</sub></td>
-<td align="right"><b>1,893</b></td>
-<td align="right">82</td>
+<td align="right"><b>1,896</b></td>
+<td align="right">81</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -193,8 +193,8 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/MShawon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MShawon/YouTube-Viewer"><b>MShawon/YouTube-Viewer</b></a><br><sub>A multithreaded view bot for YouTube</sub></td>
-<td align="right"><b>1,686</b></td>
-<td align="right">795</td>
+<td align="right"><b>1,685</b></td>
+<td align="right">794</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/codewithsadee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codewithsadee/anon-ecommerce-website"><b>codewithsadee/anon-ecommerce-website</b></a><br><sub>Fully responsive ecommerce website, built using HTML CSS and JavaScript.</sub></td>
-<td align="right"><b>1,638</b></td>
-<td align="right">1,106</td>
+<td align="right"><b>1,639</b></td>
+<td align="right">1,107</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/faahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faahim/happy-birthday"><b>faahim/happy-birthday</b></a><br><sub>Wish your friend/loved-ones happy birthday in a nerdy way.</sub></td>
-<td align="right"><b>1,564</b></td>
+<td align="right"><b>1,566</b></td>
 <td align="right">2,424</td>
 <td>JavaScript</td>
 </tr>

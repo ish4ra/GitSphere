@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/GTRONICK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GTRONICK/QSS"><b>GTRONICK/QSS</b></a><br><sub>QT Style Sheets templates</sub></td>
-<td align="right"><b>1,650</b></td>
+<td align="right"><b>1,649</b></td>
 <td align="right">460</td>
 <td>—</td>
 </tr>

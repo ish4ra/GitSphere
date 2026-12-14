@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/nezvers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nezvers/Godot-GameTemplate"><b>nezvers/Godot-GameTemplate</b></a><br><sub>Template for top-down shooter, with solutions for tough problems.</sub></td>
-<td align="right"><b>1,681</b></td>
+<td align="right"><b>1,680</b></td>
 <td align="right">106</td>
 <td>GDScript</td>
 </tr>

@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><a href="https://github.com/SemyonSinchenko"><img src="https://avatars.githubusercontent.com/u/29755009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SemyonSinchenko"><b>Sem</b></a><br><sub>&#64;SemyonSinchenko</sub></td>
 <td align="right"><b>216</b></td>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
@@ -549,17 +549,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/nbursa"><img src="https://avatars.githubusercontent.com/u/14315378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbursa"><b>Nenad Bursać</b></a><br><sub>&#64;nbursa</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">72</td>
-<td><sub>Belgrade, Serbia</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/nikolalsvk"><img src="https://avatars.githubusercontent.com/u/3028124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikolalsvk"><b>Nikola Đuza</b></a><br><sub>&#64;nikolalsvk</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">117</td>
 <td><sub>Novi Sad, Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/nbursa"><img src="https://avatars.githubusercontent.com/u/14315378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbursa"><b>Nenad Bursać</b></a><br><sub>&#64;nbursa</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">72</td>
+<td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -750,17 +750,17 @@
 | 116 | [Marko Tadic](https://github.com/tadija) <sub>&#64;tadija</sub> | **129** | 67 | <sub>Belgrade</sub> |
 | 117 | [Šeila Čalaković](https://github.com/seilacalakovic) <sub>&#64;seilacalakovic</sub> | **127** | 5 | <sub>Serbia</sub> |
 | 118 | [Darkø Tasevski](https://github.com/darktasevski) <sub>&#64;darktasevski</sub> | **125** | 191 | <sub>Serbia</sub> |
-| 119 | [Tomislav Jovanovic](https://github.com/zombie) <sub>&#64;zombie</sub> | **124** | 47 | <sub>Serbia</sub> |
-| 120 | [tooolg](https://github.com/tooolg) <sub>&#64;tooolg</sub> | **124** | 0 | <sub>lock</sub> |
-| 121 | [&#91;eureka&#64;nixos&#93;](https://github.com/eureka-cpu) <sub>&#64;eureka-cpu</sub> | **123** | 79 | <sub>/nix</sub> |
-| 122 | [Damjan Pavlica](https://github.com/mudroljub) <sub>&#64;mudroljub</sub> | **123** | 49 | <sub>Belgrade</sub> |
-| 123 | [Nemanja Peruničić](https://github.com/nemper) <sub>&#64;nemper</sub> | **123** | 4 | <sub>Novi Sad, Serbia</sub> |
-| 124 | [Arsen Arsenović](https://github.com/ArsenArsen) <sub>&#64;ArsenArsen</sub> | **122** | 66 | <sub>Belgrade, Serbia</sub> |
-| 125 | [Danijel Markovic](https://github.com/dmark1029) <sub>&#64;dmark1029</sub> | **122** | 49 | <sub>Serbia</sub> |
-| 126 | [Nikola Poša](https://github.com/nikolaposa) <sub>&#64;nikolaposa</sub> | **122** | 28 | <sub>Belgrade, Serbia</sub> |
-| 127 | [Nemanja Nedeljković](https://github.com/nemanjan00) <sub>&#64;nemanjan00</sub> | **121** | 258 | <sub>Belgrade, Serbia</sub> |
-| 128 | [CodeMyst](https://github.com/CodeMyst) <sub>&#64;CodeMyst</sub> | **121** | 79 | <sub>Serbia</sub> |
-| 129 | [Ermakov Petr](https://github.com/ermakovpetr) <sub>&#64;ermakovpetr</sub> | **121** | 64 | <sub>Serbia</sub> |
+| 119 | [&#91;eureka&#64;nixos&#93;](https://github.com/eureka-cpu) <sub>&#64;eureka-cpu</sub> | **123** | 79 | <sub>/nix</sub> |
+| 120 | [Damjan Pavlica](https://github.com/mudroljub) <sub>&#64;mudroljub</sub> | **123** | 49 | <sub>Belgrade</sub> |
+| 121 | [Tomislav Jovanovic](https://github.com/zombie) <sub>&#64;zombie</sub> | **123** | 47 | <sub>Serbia</sub> |
+| 122 | [Nemanja Peruničić](https://github.com/nemper) <sub>&#64;nemper</sub> | **123** | 4 | <sub>Novi Sad, Serbia</sub> |
+| 123 | [Arsen Arsenović](https://github.com/ArsenArsen) <sub>&#64;ArsenArsen</sub> | **122** | 66 | <sub>Belgrade, Serbia</sub> |
+| 124 | [Nikola Poša](https://github.com/nikolaposa) <sub>&#64;nikolaposa</sub> | **122** | 28 | <sub>Belgrade, Serbia</sub> |
+| 125 | [tooolg](https://github.com/tooolg) <sub>&#64;tooolg</sub> | **122** | 0 | <sub>lock</sub> |
+| 126 | [Nemanja Nedeljković](https://github.com/nemanjan00) <sub>&#64;nemanjan00</sub> | **121** | 258 | <sub>Belgrade, Serbia</sub> |
+| 127 | [CodeMyst](https://github.com/CodeMyst) <sub>&#64;CodeMyst</sub> | **121** | 79 | <sub>Serbia</sub> |
+| 128 | [Ermakov Petr](https://github.com/ermakovpetr) <sub>&#64;ermakovpetr</sub> | **121** | 64 | <sub>Serbia</sub> |
+| 129 | [Danijel Markovic](https://github.com/dmark1029) <sub>&#64;dmark1029</sub> | **121** | 49 | <sub>Serbia</sub> |
 | 130 | [onajlikezz](https://github.com/onajlikezz) <sub>&#64;onajlikezz</sub> | **119** | 10 | <sub>Serbia</sub> |
 | 131 | [Lazar Telebak](https://github.com/Lazar-T) <sub>&#64;Lazar-T</sub> | **118** | 28 | <sub>Serbia</sub> |
 | 132 | [Nick Kovalsky](https://github.com/taublast) <sub>&#64;taublast</sub> | **117** | 133 | <sub>Serbia, Novi Sad</sub> |
@@ -791,8 +791,8 @@
 | 157 | [vaske](https://github.com/vvaske) <sub>&#64;vvaske</sub> | **109** | 53 | <sub>Serbia</sub> |
 | 158 | [Marko Kunic](https://github.com/kunicmarko20) <sub>&#64;kunicmarko20</sub> | **107** | 117 | <sub>Serbia</sub> |
 | 159 | [Kivooeo](https://github.com/Kivooeo) <sub>&#64;Kivooeo</sub> | **107** | 47 | <sub>Serbia, Novi Sad</sub> |
-| 160 | [Nikita Rusetskii](https://github.com/xtenzQ) <sub>&#64;xtenzQ</sub> | **106** | 72 | <sub>Belgrade</sub> |
-| 161 | [DreyAnd](https://github.com/DreyAnd) <sub>&#64;DreyAnd</sub> | **106** | 17 | <sub>Serbia</sub> |
+| 160 | [DreyAnd](https://github.com/DreyAnd) <sub>&#64;DreyAnd</sub> | **106** | 17 | <sub>Serbia</sub> |
+| 161 | [Nikita Rusetskii](https://github.com/xtenzQ) <sub>&#64;xtenzQ</sub> | **105** | 72 | <sub>Belgrade</sub> |
 | 162 | [Marko Anić](https://github.com/anicmarko9) <sub>&#64;anicmarko9</sub> | **104** | 4 | <sub>Belgrade</sub> |
 | 163 | [cryptoniknik](https://github.com/cryptoniknik) <sub>&#64;cryptoniknik</sub> | **104** | 1 | <sub>Belgrad</sub> |
 | 164 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **103** | 115 | <sub>Novi Sad, Serbia</sub> |

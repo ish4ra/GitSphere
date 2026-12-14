@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/brendon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brendon/acts_as_list"><b>brendon/acts&#95;as&#95;list</b></a><br><sub>An ActiveRecord plugin for managing lists.</sub></td>
-<td align="right"><b>2,077</b></td>
-<td align="right">358</td>
-<td>Ruby</td>
+<td><img src="https://github.com/benhoyt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benhoyt/goawk"><b>benhoyt/goawk</b></a><br><sub>A POSIX-compliant AWK interpreter written in Go, with CSV support</sub></td>
+<td align="right"><b>2,078</b></td>
+<td align="right">113</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/benhoyt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benhoyt/goawk"><b>benhoyt/goawk</b></a><br><sub>A POSIX-compliant AWK interpreter written in Go, with CSV support</sub></td>
-<td align="right"><b>2,077</b></td>
-<td align="right">112</td>
-<td>Go</td>
+<td><img src="https://github.com/brendon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brendon/acts_as_list"><b>brendon/acts&#95;as&#95;list</b></a><br><sub>An ActiveRecord plugin for managing lists.</sub></td>
+<td align="right"><b>2,076</b></td>
+<td align="right">358</td>
+<td>Ruby</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/severity1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/severity1/claude-code-prompt-improver"><b>severity1/claude-code-prompt-improver</b></a><br><sub>Intelligent prompt improver hook for Claude Code. Type vibes, ship precision.</sub></td>
 <td align="right"><b>1,980</b></td>
-<td align="right">158</td>
+<td align="right">159</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -411,13 +411,13 @@
 <td align="right">56</td>
 <td><img src="https://github.com/yackermann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yackermann/awesome-webauthn"><b>yackermann/awesome-webauthn</b></a><br><sub>🔐 A curated list of awesome WebAuthn and Passkey resources</sub></td>
 <td align="right"><b>1,868</b></td>
-<td align="right">158</td>
+<td align="right">159</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/jchanvfx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jchanvfx/NodeGraphQt"><b>jchanvfx/NodeGraphQt</b></a><br><sub>A node graph UI framework written in python using Qt.</sub></td>
-<td align="right"><b>1,848</b></td>
+<td align="right"><b>1,851</b></td>
 <td align="right">348</td>
 <td>Python</td>
 </tr>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/lukemurraynz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukemurraynz/awesome-azure-architecture"><b>lukemurraynz/awesome-azure-architecture</b></a><br><sub>AWESOME-Azure-Architecture - https://aka.ms/AwesomeAzureArchitecture</sub></td>
 <td align="right"><b>1,741</b></td>
-<td align="right">363</td>
+<td align="right">366</td>
 <td>—</td>
 </tr>
 <tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/mikespook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikespook/gorbac"><b>mikespook/gorbac</b></a><br><sub>goRBAC provides a lightweight role-based access control (RBAC) implementation in Golang.</sub></td>
 <td align="right"><b>1,675</b></td>
-<td align="right">182</td>
+<td align="right">183</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/RichardLitt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RichardLitt/awesome-fantasy"><b>RichardLitt/awesome-fantasy</b></a><br><sub>:european&#95;castle: Fantasy literature worth reading</sub></td>
-<td align="right"><b>1,641</b></td>
+<td align="right"><b>1,644</b></td>
 <td align="right">164</td>
 <td>—</td>
 </tr>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><img src="https://github.com/hardbyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hardbyte/python-can"><b>hardbyte/python-can</b></a><br><sub>The can package provides controller area network support for Python developers</sub></td>
 <td align="right"><b>1,635</b></td>
-<td align="right">734</td>
+<td align="right">735</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/mwh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwh/dragon"><b>mwh/dragon</b></a><br><sub>Drag and drop source/target for X</sub></td>
-<td align="right"><b>1,576</b></td>
+<td align="right"><b>1,577</b></td>
 <td align="right">51</td>
 <td>C</td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu"><b>ChenYilong/CollectionViewClassifyMenu</b></a><br><sub>CollectionView做的两级菜单，可以折叠第二级菜单。应用场景：taglist、弹幕、搜索备选框、联系人tag</sub></td>
-<td align="right"><b>1,528</b></td>
+<td align="right"><b>1,527</b></td>
 <td align="right">358</td>
 <td>ArkTS</td>
 </tr>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/username-anarchy"><b>urbanadventurer/username-anarchy</b></a><br><sub>Username tools for penetration testing</sub></td>
-<td align="right"><b>1,516</b></td>
+<td align="right"><b>1,517</b></td>
 <td align="right">165</td>
 <td>Ruby</td>
 </tr>
@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/denandz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denandz/sourcemapper"><b>denandz/sourcemapper</b></a><br><sub>Extract JavaScript source trees from Sourcemap files</sub></td>
 <td align="right"><b>1,476</b></td>
-<td align="right">146</td>
+<td align="right">145</td>
 <td>Go</td>
 </tr>
 <tr>

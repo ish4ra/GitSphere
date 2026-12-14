@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/dockerpi"><b>lukechilds/dockerpi</b></a><br><sub>A Virtualised Raspberry Pi inside a Docker image</sub></td>
 <td align="right"><b>2,045</b></td>
-<td align="right">216</td>
+<td align="right">215</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/Famolus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Famolus/awesome-sass"><b>Famolus/awesome-sass</b></a><br><sub>🎨 Curated list of awesome Sass and SCSS frameworks, libraries, style guides, articles, and resources.</sub></td>
 <td align="right"><b>1,901</b></td>
-<td align="right">131</td>
+<td align="right">132</td>
 <td>—</td>
 </tr>
 <tr>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/akexorcist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akexorcist/BluetoothSPPLibrary"><b>akexorcist/BluetoothSPPLibrary</b></a> <sub>archived</sub><br><sub>&#91;UNMAINTAINED&#93;&#91;Android&#93; Bluetooth Serial Port Profile which comfortable to developer application to communication with…</sub></td>
 <td align="right"><b>1,698</b></td>
-<td align="right">561</td>
+<td align="right">560</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/dtinth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dtinth/superwhite"><b>dtinth/superwhite</b></a><br><sub>display a very bright white color on HDR-enabled displays</sub></td>
-<td align="right"><b>1,648</b></td>
+<td align="right"><b>1,647</b></td>
 <td align="right">32</td>
 <td>—</td>
 </tr>
@@ -263,14 +263,14 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/PrithivirajDamodaran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrithivirajDamodaran/Gramformer"><b>PrithivirajDamodaran/Gramformer</b></a><br><sub>A framework for detecting, highlighting and correcting grammatical errors on natural language text. Created by Prithivi…</sub></td>
-<td align="right"><b>1,579</b></td>
+<td align="right"><b>1,580</b></td>
 <td align="right">172</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/NotPrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NotPrab/.NET-Deobfuscator"><b>NotPrab/.NET-Deobfuscator</b></a><br><sub>Lists of .NET Deobfuscator and Unpacker (Open Source)</sub></td>
-<td align="right"><b>1,534</b></td>
+<td align="right"><b>1,533</b></td>
 <td align="right">297</td>
 <td>—</td>
 </tr>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/NotPrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NotPrab/.NET-Obfuscator"><b>NotPrab/.NET-Obfuscator</b></a><br><sub>Lists of .NET Obfuscator (Free, Freemium, Paid and Open Source )</sub></td>
 <td align="right"><b>1,504</b></td>
-<td align="right">221</td>
+<td align="right">222</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Ttanasart-pt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ttanasart-pt/Pixel-Composer"><b>Ttanasart-pt/Pixel-Composer</b></a><br><sub>Node base VFX editor for pixel art.</sub></td>
-<td align="right"><b>1,474</b></td>
+<td align="right"><b>1,476</b></td>
 <td align="right">99</td>
 <td>Game Maker Language</td>
 </tr>

@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/glittercowboy"><img src="https://avatars.githubusercontent.com/u/186001655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glittercowboy"><b>TÂCHES</b></a><br><sub>&#64;glittercowboy · 1,285 followers</sub></td>
+<td><a href="https://github.com/glittercowboy"><img src="https://avatars.githubusercontent.com/u/186001655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glittercowboy"><b>TÂCHES</b></a><br><sub>&#64;glittercowboy · 1,286 followers</sub></td>
 <td align="right"><b>4,617</b></td>
 <td align="right">3,657</td>
 <td align="right">742</td>
@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/Jeffser"><img src="https://avatars.githubusercontent.com/u/69224322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeffser"><b>Jeffry Samuel</b></a><br><sub>&#64;Jeffser · 184 followers</sub></td>
+<td><a href="https://github.com/Jeffser"><img src="https://avatars.githubusercontent.com/u/69224322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeffser"><b>Jeffry Samuel</b></a><br><sub>&#64;Jeffser · 183 followers</sub></td>
 <td align="right"><b>1,627</b></td>
 <td align="right">1,524</td>
 <td align="right">67</td>

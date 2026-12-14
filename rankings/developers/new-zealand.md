@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/lukemurraynz"><img src="https://avatars.githubusercontent.com/u/24467442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukemurraynz"><b>Luke Murray</b></a><br><sub>&#64;lukemurraynz</sub></td>
-<td align="right"><b>499</b></td>
+<td align="right"><b>498</b></td>
 <td align="right">255</td>
 <td><sub>Hamilton, New Zealand</sub></td>
 </tr>
@@ -763,8 +763,8 @@
 | 129 | [Eion Robb](https://github.com/EionRobb) <sub>&#64;EionRobb</sub> | **217** | 141 | <sub>Christchurch, New Zealand</sub> |
 | 130 | [Le Thu Nguyen](https://github.com/nglthu) <sub>&#64;nglthu</sub> | **214** | 167 | <sub>Auckland, NZ</sub> |
 | 131 | [Ralph Slooten](https://github.com/axllent) <sub>&#64;axllent</sub> | **213** | 71 | <sub>New Zealand</sub> |
-| 132 | [Don Smith](https://github.com/don-smith) <sub>&#64;don-smith</sub> | **212** | 157 | <sub>Tākaka, NZ</sub> |
-| 133 | [Yan Li](https://github.com/eyeplum) <sub>&#64;eyeplum</sub> | **212** | 40 | <sub>Auckland, New Zealand</sub> |
+| 132 | [Yan Li](https://github.com/eyeplum) <sub>&#64;eyeplum</sub> | **212** | 40 | <sub>Auckland, New Zealand</sub> |
+| 133 | [Don Smith](https://github.com/don-smith) <sub>&#64;don-smith</sub> | **211** | 157 | <sub>Tākaka, NZ</sub> |
 | 134 | [Zane Hambly](https://github.com/Zaneham) <sub>&#64;Zaneham</sub> | **211** | 110 | <sub>Auckland, New Zealand</sub> |
 | 135 | [James](https://github.com/Taiko2k) <sub>&#64;Taiko2k</sub> | **211** | 16 | <sub>New Zealand</sub> |
 | 136 | [Andrew Chilton](https://github.com/chilts) <sub>&#64;chilts</sub> | **209** | 224 | <sub>Palmerston North, New Zealand</sub> |
@@ -890,21 +890,21 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Hamish Mackenzie](https://github.com/hamishmack) <sub>&#64;hamishmack</sub> | **124** | 146 | <sub>New Zealand</sub> |
-| 252 | [Otis Sutton](https://github.com/chopfitzroy) <sub>&#64;chopfitzroy</sub> | **124** | 97 | <sub>New Zealand</sub> |
-| 253 | [Kaarthik Andavar](https://github.com/kaarthik108) <sub>&#64;kaarthik108</sub> | **124** | 47 | <sub>New Zealand</sub> |
-| 254 | [Alan Grainger](https://github.com/alangrainger) <sub>&#64;alangrainger</sub> | **124** | 38 | <sub>New Zealand</sub> |
-| 255 | [Peter Reutemann](https://github.com/fracpete) <sub>&#64;fracpete</sub> | **123** | 164 | <sub>New Zealand</sub> |
-| 256 | [Felix Schlitter](https://github.com/felixSchl) <sub>&#64;felixSchl</sub> | **123** | 163 | <sub>Auckland, New Zealand</sub> |
-| 257 | [Evan Shaw](https://github.com/edsrzf) <sub>&#64;edsrzf</sub> | **123** | 77 | <sub>Auckland, New Zealand</sub> |
-| 258 | [Matthaus Woolard](https://github.com/hishnash) <sub>&#64;hishnash</sub> | **123** | 63 | <sub>Alexandra, New Zealand</sub> |
-| 259 | [Ruslan Golovinskii](https://github.com/golxzn) <sub>&#64;golxzn</sub> | **123** | 40 | <sub>Auckland, New Zealand</sub> |
-| 260 | [Daniel Beer](https://github.com/dlbeer) <sub>&#64;dlbeer</sub> | **123** | 18 | <sub>New Zealand</sub> |
-| 261 | [sinnovah](https://github.com/sinnovah) <sub>&#64;sinnovah</sub> | **123** | 2 | <sub>New Zealand</sub> |
-| 262 | [Oli Treadwell (he/him)](https://github.com/olitreadwell) <sub>&#64;olitreadwell</sub> | **122** | 323 | <sub>Te Whanganui-a-Tara Wellington,…</sub> |
-| 263 | [Mark Derricutt](https://github.com/talios) <sub>&#64;talios</sub> | **122** | 103 | <sub>Auckland, New Zealand</sub> |
-| 264 | [Lucas Saldanha](https://github.com/lucassaldanha) <sub>&#64;lucassaldanha</sub> | **122** | 102 | <sub>New Zealand</sub> |
-| 265 | [Ryan Maxwell](https://github.com/ryanmaxwell) <sub>&#64;ryanmaxwell</sub> | **122** | 61 | <sub>Auckland, New Zealand</sub> |
+| 251 | [Otis Sutton](https://github.com/chopfitzroy) <sub>&#64;chopfitzroy</sub> | **124** | 97 | <sub>New Zealand</sub> |
+| 252 | [Alan Grainger](https://github.com/alangrainger) <sub>&#64;alangrainger</sub> | **124** | 38 | <sub>New Zealand</sub> |
+| 253 | [Peter Reutemann](https://github.com/fracpete) <sub>&#64;fracpete</sub> | **123** | 164 | <sub>New Zealand</sub> |
+| 254 | [Hamish Mackenzie](https://github.com/hamishmack) <sub>&#64;hamishmack</sub> | **123** | 146 | <sub>New Zealand</sub> |
+| 255 | [Evan Shaw](https://github.com/edsrzf) <sub>&#64;edsrzf</sub> | **123** | 77 | <sub>Auckland, New Zealand</sub> |
+| 256 | [Matthaus Woolard](https://github.com/hishnash) <sub>&#64;hishnash</sub> | **123** | 63 | <sub>Alexandra, New Zealand</sub> |
+| 257 | [Ruslan Golovinskii](https://github.com/golxzn) <sub>&#64;golxzn</sub> | **123** | 40 | <sub>Auckland, New Zealand</sub> |
+| 258 | [Daniel Beer](https://github.com/dlbeer) <sub>&#64;dlbeer</sub> | **123** | 18 | <sub>New Zealand</sub> |
+| 259 | [Oli Treadwell (he/him)](https://github.com/olitreadwell) <sub>&#64;olitreadwell</sub> | **122** | 323 | <sub>Te Whanganui-a-Tara Wellington,…</sub> |
+| 260 | [Felix Schlitter](https://github.com/felixSchl) <sub>&#64;felixSchl</sub> | **122** | 163 | <sub>Auckland, New Zealand</sub> |
+| 261 | [Mark Derricutt](https://github.com/talios) <sub>&#64;talios</sub> | **122** | 103 | <sub>Auckland, New Zealand</sub> |
+| 262 | [Lucas Saldanha](https://github.com/lucassaldanha) <sub>&#64;lucassaldanha</sub> | **122** | 102 | <sub>New Zealand</sub> |
+| 263 | [Ryan Maxwell](https://github.com/ryanmaxwell) <sub>&#64;ryanmaxwell</sub> | **122** | 61 | <sub>Auckland, New Zealand</sub> |
+| 264 | [Kaarthik Andavar](https://github.com/kaarthik108) <sub>&#64;kaarthik108</sub> | **122** | 47 | <sub>New Zealand</sub> |
+| 265 | [sinnovah](https://github.com/sinnovah) <sub>&#64;sinnovah</sub> | **122** | 2 | <sub>New Zealand</sub> |
 | 266 | [Jonathan Guthrie](https://github.com/iamjono) <sub>&#64;iamjono</sub> | **121** | 74 | <sub>Auckland, New Zealand</sub> |
 | 267 | [Slackermanz](https://github.com/Slackermanz) <sub>&#64;Slackermanz</sub> | **121** | 3 | <sub>New Zealand</sub> |
 | 268 | [Antony Stubbs](https://github.com/astubbs) <sub>&#64;astubbs</sub> | **120** | 87 | <sub>Auckland, New Zealand</sub> |

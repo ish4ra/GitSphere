@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/rossmacarthur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rossmacarthur/sheldon"><b>rossmacarthur/sheldon</b></a><br><sub>:bowtie: Fast, configurable, shell plugin manager</sub></td>
-<td align="right"><b>1,617</b></td>
+<td align="right"><b>1,619</b></td>
 <td align="right">25</td>
 <td>Rust</td>
 </tr>

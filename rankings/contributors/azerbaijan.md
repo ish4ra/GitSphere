@@ -188,21 +188,21 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/SaidRafili"><img src="https://avatars.githubusercontent.com/u/105987407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaidRafili"><b>Səid Rəfili</b></a><br><sub>&#64;SaidRafili · 0 followers</sub></td>
+<td align="right"><b>344</b></td>
+<td align="right">322</td>
+<td align="right">17</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/huseynovvusal"><img src="https://avatars.githubusercontent.com/u/87518350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseynovvusal"><b>Vusal Huseynov</b></a><br><sub>&#64;huseynovvusal · 189 followers</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">194</td>
 <td align="right">29</td>
 <td align="right">48</td>
 <td align="right">47</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/SaidRafili"><img src="https://avatars.githubusercontent.com/u/105987407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaidRafili"><b>Səid Rəfili</b></a><br><sub>&#64;SaidRafili · 0 followers</sub></td>
-<td align="right"><b>327</b></td>
-<td align="right">306</td>
-<td align="right">17</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -548,21 +548,21 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/yuskraft"><img src="https://avatars.githubusercontent.com/u/89844466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuskraft"><b>Nurlan Yusifli</b></a><br><sub>&#64;yuskraft · 582 followers</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">50</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/javidanhasanov"><img src="https://avatars.githubusercontent.com/u/225348892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javidanhasanov"><b>Javidan</b></a><br><sub>&#64;javidanhasanov · 4 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">50</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/yuskraft"><img src="https://avatars.githubusercontent.com/u/89844466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuskraft"><b>Nurlan Yusifli</b></a><br><sub>&#64;yuskraft · 582 followers</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">53</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -999,7 +999,7 @@
 | 🥇 | [Shabnam](https://github.com/nazarli-shabnam) <sub>&#64;nazarli-shabnam</sub> | **358** | #2 |
 | 🥈 | [Martian](https://github.com/martian56) <sub>&#64;martian56</sub> | **177** | #1 |
 | 🥉 | [Huseyn Hajiyev](https://github.com/computerbox124) <sub>&#64;computerbox124</sub> | **95** | #22 |
-| 4 | [Vusal Huseynov](https://github.com/huseynovvusal) <sub>&#64;huseynovvusal</sub> | **48** | #19 |
+| 4 | [Vusal Huseynov](https://github.com/huseynovvusal) <sub>&#64;huseynovvusal</sub> | **48** | #20 |
 | 5 | [Orkhan Huseynli](https://github.com/orkhan-huseyn) <sub>&#64;orkhan-huseyn</sub> | **6** | #13 |
 | 6 | [RUSLAN](https://github.com/layer8labs8) <sub>&#64;layer8labs8</sub> | **5** | #18 |
 | 7 | [Nariman Huseynov](https://github.com/hnariman) <sub>&#64;hnariman</sub> | **3** | #44 |
@@ -1018,7 +1018,7 @@
 | 🥈 | [Martian](https://github.com/martian56) <sub>&#64;martian56</sub> | **1,148** | #1 |
 | 🥉 | [RUSLAN](https://github.com/layer8labs8) <sub>&#64;layer8labs8</sub> | **75** | #18 |
 | 4 | [Elmar Farajov](https://github.com/elmarfarajov) <sub>&#64;elmarfarajov</sub> | **57** | #11 |
-| 5 | [Vusal Huseynov](https://github.com/huseynovvusal) <sub>&#64;huseynovvusal</sub> | **47** | #19 |
+| 5 | [Vusal Huseynov](https://github.com/huseynovvusal) <sub>&#64;huseynovvusal</sub> | **47** | #20 |
 | 6 | [Serkan Algur](https://github.com/serkanalgur) <sub>&#64;serkanalgur</sub> | **21** | #7 |
 | 7 | [Anar Aydinli](https://github.com/anaraydinli55) <sub>&#64;anaraydinli55</sub> | **10** | #4 |
 | 8 | [Orkhan Huseynli](https://github.com/orkhan-huseyn) <sub>&#64;orkhan-huseyn</sub> | **9** | #13 |

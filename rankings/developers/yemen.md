@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Hassanein2030"><img src="https://avatars.githubusercontent.com/u/194364648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hassanein2030"><b>Mohamed Hassanein</b></a><br><sub>&#64;Hassanein2030</sub></td>
-<td align="right"><b>123</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">1</td>
 <td><sub>Yemen</sub></td>
 </tr>

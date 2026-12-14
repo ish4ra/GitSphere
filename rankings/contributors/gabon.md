@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/jennigs241"><img src="https://avatars.githubusercontent.com/u/197935885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jennigs241"><b>jennigs241</b></a><br><sub>&#64;jennigs241 · 1 followers</sub></td>
+<td><a href="https://github.com/jennigs241"><img src="https://avatars.githubusercontent.com/u/197935885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jennigs241"><b>jennigs241</b></a><br><sub>&#64;jennigs241 · 2 followers</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">149</td>
 <td align="right">2</td>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/stone-hackingod"><img src="https://avatars.githubusercontent.com/u/191920186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stone-hackingod"><b>Bayani Stone</b></a><br><sub>&#64;stone-hackingod · 36 followers</sub></td>
+<td><a href="https://github.com/stone-hackingod"><img src="https://avatars.githubusercontent.com/u/191920186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stone-hackingod"><b>Bayani Stone</b></a><br><sub>&#64;stone-hackingod · 34 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td align="right">0</td>

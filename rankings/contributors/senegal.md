@@ -54,7 +54,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/SeydinaBANE"><img src="https://avatars.githubusercontent.com/u/114364616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeydinaBANE"><b>Seydina Mouhamet BANE</b></a><br><sub>&#64;SeydinaBANE · 10 followers</sub></td>
-<td align="right"><b>1,155</b></td>
+<td align="right"><b>1,154</b></td>
 <td align="right">997</td>
 <td align="right">130</td>
 <td align="right">0</td>
@@ -81,9 +81,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/khossdev"><img src="https://avatars.githubusercontent.com/u/90140491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khossdev"><b>Alpha Diop</b></a><br><sub>&#64;khossdev · 47 followers</sub></td>
-<td align="right"><b>748</b></td>
-<td align="right">600</td>
-<td align="right">112</td>
+<td align="right"><b>710</b></td>
+<td align="right">569</td>
+<td align="right">107</td>
 <td align="right">1</td>
 <td align="right">8</td>
 </tr>
@@ -934,14 +934,14 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Ridwan Diallo](https://github.com/ridwanediallo) <sub>&#64;ridwanediallo</sub> | **13** | 6 | 3 | 0 | 0 |
-| 102 | [Adama Ndour](https://github.com/adamavip) <sub>&#64;adamavip</sub> | **13** | 5 | 1 | 0 | 0 |
-| 103 | [Mohamed Camara GUEYE](https://github.com/katakeynii) <sub>&#64;katakeynii</sub> | **12** | 10 | 0 | 0 | 0 |
-| 104 | [Kayode Adechinan](https://github.com/kayode-adechinan) <sub>&#64;kayode-adechinan</sub> | **12** | 0 | 0 | 0 | 0 |
-| 105 | [mamadou SY](https://github.com/dmx1254) <sub>&#64;dmx1254</sub> | **11** | 11 | 0 | 0 | 0 |
-| 106 | [LebzoDev](https://github.com/LebzoDev) <sub>&#64;LebzoDev</sub> | **11** | 9 | 0 | 0 | 0 |
-| 107 | [Ousseynou Diop](https://github.com/xarala221) <sub>&#64;xarala221</sub> | **11** | 7 | 0 | 0 | 0 |
-| 108 | [Bouna Bin Abdallah Dramé](https://github.com/BounAbdallah) <sub>&#64;BounAbdallah</sub> | **11** | 5 | 0 | 0 | 0 |
+| 101 | [Bouna Bin Abdallah Dramé](https://github.com/BounAbdallah) <sub>&#64;BounAbdallah</sub> | **14** | 5 | 2 | 0 | 0 |
+| 102 | [Ridwan Diallo](https://github.com/ridwanediallo) <sub>&#64;ridwanediallo</sub> | **13** | 6 | 3 | 0 | 0 |
+| 103 | [Adama Ndour](https://github.com/adamavip) <sub>&#64;adamavip</sub> | **13** | 5 | 1 | 0 | 0 |
+| 104 | [Mohamed Camara GUEYE](https://github.com/katakeynii) <sub>&#64;katakeynii</sub> | **12** | 10 | 0 | 0 | 0 |
+| 105 | [Kayode Adechinan](https://github.com/kayode-adechinan) <sub>&#64;kayode-adechinan</sub> | **12** | 0 | 0 | 0 | 0 |
+| 106 | [mamadou SY](https://github.com/dmx1254) <sub>&#64;dmx1254</sub> | **11** | 11 | 0 | 0 | 0 |
+| 107 | [LebzoDev](https://github.com/LebzoDev) <sub>&#64;LebzoDev</sub> | **11** | 9 | 0 | 0 | 0 |
+| 108 | [Ousseynou Diop](https://github.com/xarala221) <sub>&#64;xarala221</sub> | **11** | 7 | 0 | 0 | 0 |
 | 109 | [Ibrahima SY](https://github.com/syibrahima31) <sub>&#64;syibrahima31</sub> | **11** | 1 | 1 | 0 | 0 |
 | 110 | [Lamine Gueye](https://github.com/lamine2000) <sub>&#64;lamine2000</sub> | **9** | 4 | 3 | 1 | 0 |
 | 111 | [Gaoussou Abdou Khadre NDIAYE](https://github.com/abdoukhadre-searching) <sub>&#64;abdoukhadre-searching</sub> | **9** | 3 | 0 | 0 | 0 |
@@ -981,8 +981,8 @@
 | 🥈 | [Alassane Ndoye](https://github.com/aloundoye) <sub>&#64;aloundoye</sub> | **179** | #6 |
 | 🥉 | [Seydina Mouhamet BANE](https://github.com/SeydinaBANE) <sub>&#64;SeydinaBANE</sub> | **130** | #4 |
 | 4 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **112** | #1 |
-| 5 | [Alpha Diop](https://github.com/khossdev) <sub>&#64;khossdev</sub> | **112** | #7 |
-| 6 | [dofbi.eth](https://github.com/dofbi) <sub>&#64;dofbi</sub> | **109** | #8 |
+| 5 | [dofbi.eth](https://github.com/dofbi) <sub>&#64;dofbi</sub> | **109** | #8 |
+| 6 | [Alpha Diop](https://github.com/khossdev) <sub>&#64;khossdev</sub> | **107** | #7 |
 | 7 | [Lucien](https://github.com/codeurluce) <sub>&#64;codeurluce</sub> | **92** | #16 |
 | 8 | [Seydina Limamou Laye Yade](https://github.com/seydinalimamoulayeyade) <sub>&#64;seydinalimamoulayeyade</sub> | **77** | #5 |
 | 9 | [Abda Lodj](https://github.com/Abdalodj) <sub>&#64;Abdalodj</sub> | **62** | #50 |

@@ -68,14 +68,14 @@
 <td align="right">7</td>
 <td><img src="https://github.com/The404Hacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The404Hacking/AndroRAT"><b>The404Hacking/AndroRAT</b></a><br><sub>AndroRAT &#124; Remote Administrator Tool for Android OS Hacking</sub></td>
 <td align="right"><b>1,771</b></td>
-<td align="right">394</td>
+<td align="right">395</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/bezzad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bezzad/Downloader"><b>bezzad/Downloader</b></a><br><sub>Fast, cross-platform and reliable multipart downloader with asynchronous progress events for .NET applications.</sub></td>
 <td align="right"><b>1,735</b></td>
-<td align="right">253</td>
+<td align="right">254</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 352 stars; 150 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

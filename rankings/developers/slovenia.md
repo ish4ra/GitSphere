@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/CANopenNode"><img src="https://avatars.githubusercontent.com/u/13575344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CANopenNode"><b>Janez</b></a><br><sub>&#64;CANopenNode</sub></td>
-<td align="right"><b>615</b></td>
+<td align="right"><b>614</b></td>
 <td align="right">8</td>
 <td><sub>Slovenia</sub></td>
 </tr>
@@ -353,24 +353,24 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/sunderee"><img src="https://avatars.githubusercontent.com/u/67547990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunderee"><b>Peter Aleksander Bizjak</b></a><br><sub>&#64;sunderee</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">7</td>
-<td><sub>Piran, Slovenia</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/sbelak"><img src="https://avatars.githubusercontent.com/u/178038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sbelak"><b>Simon Belak</b></a><br><sub>&#64;sbelak</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">25</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/inejc"><img src="https://avatars.githubusercontent.com/u/3806837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inejc"><b>Nejc Ilenic</b></a><br><sub>&#64;inejc</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">42</td>
 <td><sub>Slovenia</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/sunderee"><img src="https://avatars.githubusercontent.com/u/67547990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunderee"><b>Peter Aleksander Bizjak</b></a><br><sub>&#64;sunderee</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">8</td>
+<td><sub>Piran, Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/KrofDrakula"><img src="https://avatars.githubusercontent.com/u/112161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrofDrakula"><b>Klemen Slavič</b></a><br><sub>&#64;KrofDrakula</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">32</td>
 <td><sub>Ljubljana, SI</sub></td>
 </tr>

@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/android-about-page"><b>medyo/android-about-page</b></a><br><sub>Create an awesome About Page for your Android App in 2 minutes</sub></td>
 <td align="right"><b>2,024</b></td>
-<td align="right">281</td>
+<td align="right">280</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/Fancybuttons"><b>medyo/Fancybuttons</b></a><br><sub>Icons, Borders, Radius ... for Android buttons</sub></td>
 <td align="right"><b>1,748</b></td>
-<td align="right">387</td>
+<td align="right">386</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 210 stars; 150 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

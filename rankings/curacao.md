@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;891 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;896 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CW.json">JSON</a>
 
 </div>
 
@@ -388,339 +388,339 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/EcoLabsHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EcoLabsHQ/sunny_airdrop"><b>EcoLabsHQ/sunny&#95;airdrop</b></a><br><sub>Airdrop module for SuperERC20 tokens based on user acccount details</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>Solidity</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/EcoLabsHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EcoLabsHQ/super-chain-smart-account-backend"><b>EcoLabsHQ/super-chain-smart-account-backend</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/EcoLabsHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EcoLabsHQ/superchain-registry-front-end"><b>EcoLabsHQ/superchain-registry-front-end</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/RubenCUR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RubenCUR/3D-Ocean-and-River"><b>RubenCUR/3D-Ocean-and-River</b></a><br><sub>3D Ocean with Animated Fishes</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">57</td>
 <td><img src="https://github.com/weyert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weyert/openprovider-home-ip-updater"><b>weyert/openprovider-home-ip-updater</b></a><br><sub>Updates a A record with the latest home ip address using the Open Provider API</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">58</td>
 <td><img src="https://github.com/BlyceOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlyceOfficial/Gulp-Workflow"><b>BlyceOfficial/Gulp-Workflow</b></a><br><sub>A complete dev stack based on a set of Gulp tasks</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">59</td>
 <td><img src="https://github.com/Color4You.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Color4You/Color4You"><b>Color4You/Color4You</b></a><br><sub>Testing Git</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">60</td>
+<td><img src="https://github.com/cubo-cms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cubo-cms/cubo-cms"><b>cubo-cms/cubo-cms</b></a><br><sub>Cubo CMS</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/cubo-cms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cubo-cms/deno-framework"><b>cubo-cms/deno-framework</b></a><br><sub>Framework based on Deno</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/cubo-cms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cubo-cms/node-framework"><b>cubo-cms/node-framework</b></a><br><sub>Cubo CMS Framework</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">63</td>
 <td><img src="https://github.com/DevataDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevataDev/ytlive"><b>DevataDev/ytlive</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">64</td>
 <td><img src="https://github.com/frankgeerlings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frankgeerlings/InternationalizationDetails"><b>frankgeerlings/InternationalizationDetails</b></a><br><sub>Taking the rough edges off i18n (in C#/.NET)</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">65</td>
 <td><img src="https://github.com/jentanbernardus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jentanbernardus/gulp-setup"><b>jentanbernardus/gulp-setup</b></a> <sub>archived</sub><br><sub>Gulp 4 + SASS + Bootstrap Boilerplate</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">66</td>
 <td><img src="https://github.com/JObersi10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JObersi10/free-my-tv"><b>JObersi10/free-my-tv</b></a><br><sub>A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Physio-2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Physio-2000/Bountyhub1"><b>Physio-2000/Bountyhub1</b></a><br><sub>closes #2843</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">68</td>
 <td><img src="https://github.com/r3c4ll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r3c4ll/my-vim-config"><b>r3c4ll/my-vim-config</b></a><br><sub>My VIM config file with a bash script to set it up.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">69</td>
 <td><img src="https://github.com/rascoop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rascoop/postgrespostgisplv8"><b>rascoop/postgrespostgisplv8</b></a><br><sub>Postgress 11.1 with PostGIS 2.5 and plv8</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">70</td>
 <td><img src="https://github.com/RubenCUR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RubenCUR/Race-Make-m-finish...-Demo"><b>RubenCUR/Race-Make-m-finish...-Demo</b></a><br><sub>Race! Make &#39;m finish... Demo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Smart-Outsourcing-Business-Consulting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smart-Outsourcing-Business-Consulting/odoo_iot_research"><b>Smart-Outsourcing-Business-Consulting/odoo&#95;iot&#95;research</b></a><br><sub>Research into the IoT infrastructure offered by Odoo. This repo explores the code of hw&#95;drivers (odoo 18), iot&#95;drivers…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">72</td>
 <td><img src="https://github.com/weyert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weyert/act-reusable-workflows"><b>weyert/act-reusable-workflows</b></a><br><sub>Act reusable workflows</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">73</td>
 <td><img src="https://github.com/weyert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weyert/act-testbed"><b>weyert/act-testbed</b></a><br><sub>Testing</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">74</td>
 <td><img src="https://github.com/weyert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weyert/gator-as3-useful"><b>weyert/gator-as3-useful</b></a><br><sub>Gator::AS3::GeneratorCollection.register&#95;subcommand Gator::AS3::Useful::GeneratorCollection</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">75</td>
 <td><img src="https://github.com/weyert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weyert/gha-experiment"><b>weyert/gha-experiment</b></a><br><sub>Learning how to write Github Workflows</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">76</td>
 <td><img src="https://github.com/weyert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weyert/guide"><b>weyert/guide</b></a><br><sub>A simple experiment for creating an application with RobotLegs</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>ActionScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">77</td>
 <td><img src="https://github.com/weyert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weyert/heroku-buildpack-docz"><b>weyert/heroku-buildpack-docz</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">78</td>
 <td><img src="https://github.com/weyert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weyert/homebrew-innerfuse"><b>weyert/homebrew-innerfuse</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">79</td>
 <td><img src="https://github.com/weyert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weyert/mplayerosx"><b>weyert/mplayerosx</b></a><br><sub>mplayerosx</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">80</td>
 <td><img src="https://github.com/weyert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weyert/nextjs"><b>weyert/nextjs</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">81</td>
 <td><img src="https://github.com/weyert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weyert/openfeature-proxy-posthog"><b>weyert/openfeature-proxy-posthog</b></a><br><sub>An OpenFeature CLI proxy for PostHog API</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">82</td>
 <td><img src="https://github.com/weyert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weyert/pnpm-issue1"><b>weyert/pnpm-issue1</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">83</td>
 <td><img src="https://github.com/weyert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weyert/testing-library-hooks-problem"><b>weyert/testing-library-hooks-problem</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">84</td>
 <td><img src="https://github.com/weyert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weyert/trailpack-kue"><b>weyert/trailpack-kue</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">85</td>
 <td><img src="https://github.com/weyert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weyert/turbo-gen-repro"><b>weyert/turbo-gen-repro</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">86</td>
+<td><img src="https://github.com/cubo-cms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cubo-cms/cms"><b>cubo-cms/cms</b></a><br><sub>Core CMS framework</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/EcoLabsHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EcoLabsHQ/superchain-raffle"><b>EcoLabsHQ/superchain-raffle</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>Solidity</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/girasol-cw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/girasol-cw/arbitrum-iso8583"><b>girasol-cw/arbitrum-iso8583</b></a><br><sub>Arbitrum Settlement Core: Experimental ISO 8583 Mapping for Onchain Card Clearin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Iceberg-Multiservices.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iceberg-Multiservices/Iceberg-Multiservices.github.io"><b>Iceberg-Multiservices/Iceberg-Multiservices.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Kolektivo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kolektivo/tokenlists"><b>Kolektivo/tokenlists</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">91</td>
 <td><img src="https://github.com/White-Pebble.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/White-Pebble/WhitePebbleWeb"><b>White-Pebble/WhitePebbleWeb</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Agenics-N-V.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Agenics-N-V/ip-checker"><b>Agenics-N-V/ip-checker</b></a><br><sub>A lightweight FastAPI-based service that checks the geolocation and proxy/VPN status of any IP address.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">93</td>
 <td><img src="https://github.com/AngeloAAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeloAAB/ProfileBlog"><b>AngeloAAB/ProfileBlog</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">94</td>
 <td><img src="https://github.com/AngoTheB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngoTheB/SQL_Advice"><b>AngoTheB/SQL&#95;Advice</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Arbitra-GameFi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arbitra-GameFi/Unreal-SDK"><b>Arbitra-GameFi/Unreal-SDK</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ArmandoGalviz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArmandoGalviz/ArmandoGalviz"><b>ArmandoGalviz/ArmandoGalviz</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">97</td>
 <td><img src="https://github.com/betvast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/betvast/betvast"><b>betvast/betvast</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Blood-Rust.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blood-Rust/maps"><b>Blood-Rust/maps</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/brickglobal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brickglobal/brick-sdk"><b>brickglobal/brick-sdk</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/cattlea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cattlea/HTML_Template_IT"><b>cattlea/HTML&#95;Template&#95;IT</b></a> <sub>archived</sub><br><sub>PEAR HTML Template IT repo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/cbs-curacao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cbs-curacao/sdg-data"><b>cbs-curacao/sdg-data</b></a><br><sub>OpenSDG Data</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/CosmosCompany.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CosmosCompany/vite-swr-2gjq-924"><b>CosmosCompany/vite-swr-2gjq-924</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/ctrlemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctrlemo/epos-react-hook"><b>ctrlemo/epos-react-hook</b></a><br><sub>A React hook for managing Epson ePOS thermal printer connections.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Cura-dao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cura-dao/curadai"><b>Cura-dao/curadai</b></a><br><sub>Solidity repository for the CuraDAI (CURA) token</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Curacao-Web-Studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Curacao-Web-Studio/restaurants-AIO"><b>Curacao-Web-Studio/restaurants-AIO</b></a><br><sub>AIO website for all delivery, reserving</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><img src="https://github.com/Cursoft-Development-Consultancy-NV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cursoft-Development-Consultancy-NV/zabbix-cli"><b>Cursoft-Development-Consultancy-NV/zabbix-cli</b></a><br><sub>Agent-friendly CLI for safely managing Zabbix through its API</sub></td>
+<td><img src="https://github.com/BlyceOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlyceOfficial/html"><b>BlyceOfficial/html</b></a><br><sub>Best practices and guidelines for writing HTML with approachable formatting, syntax, and more.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/CXPay-Global.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CXPay-Global/api-samples"><b>CXPay-Global/api-samples</b></a><br><sub>CX Pay integration samples: a Node.js and vanilla JavaScript embedded checkout with server-side payment verification.</sub></td>
+<td><img src="https://github.com/brickglobal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brickglobal/brick-sdk"><b>brickglobal/brick-sdk</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,31 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by JavaScript (20 repositories)</summary>
+<summary><b>21 languages</b> — led by Python (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 20 | ████████ | 176 | #3 <a href="https://github.com/schroef/AnimDessin2">schroef/AnimDessin2</a> |
-| Python | 18 | ███████▎ | 233 | #5 <a href="https://github.com/schroef/Extra-Image-List">schroef/Extra-Image-List</a> |
-| No language detected | 17 | ██████▊ | 144 | #1 <a href="https://github.com/Whale-io/lets-play-a-game">Whale-io/lets-play-a-game</a> |
-| TypeScript | 13 | █████▎ | 23 | #23 <a href="https://github.com/Kolektivo/geonft-registry-monorepo">Kolektivo/geonft-registry-monorepo</a> |
-| Pascal | 6 | ██▍ | 21 | #17 <a href="https://github.com/dwarfland/Browse500">dwarfland/Browse500</a> |
-| C# | 4 | █▋ | 11 | #16 <a href="https://github.com/rust-app-io/plugin">rust-app-io/plugin</a> |
-| Kotlin | 3 | █▎ | 46 | #7 <a href="https://github.com/JObersi10/apple-music-tv">JObersi10/apple-music-tv</a> |
-| Swift | 2 | ▊ | 123 | #2 <a href="https://github.com/spreadpaper/SpreadPaper">spreadpaper/SpreadPaper</a> |
-| Objective-C | 2 | ▊ | 7 | #20 <a href="https://github.com/dwarfland/adium-fullscreen">dwarfland/adium-fullscreen</a> |
-| Ruby | 2 | ▊ | 2 | #69 <a href="https://github.com/weyert/gator-as3-useful">weyert/gator-as3-useful</a> |
-| Shell | 2 | ▊ | 2 | #66 <a href="https://github.com/Smart-Outsourcing-Business-Consulting/odoo_iot_research">Smart-Outsourcing-Business-Consulting/o…</a> |
-| HTML | 2 | ▊ | 1 | #70 <a href="https://github.com/weyert/gha-experiment">weyert/gha-experiment</a> |
-| ASP | 1 | ▍ | 91 | #4 <a href="https://github.com/RubenCUR/ShaderGraph-Examples">RubenCUR/ShaderGraph-Examples</a> |
-| CSS | 1 | ▍ | 3 | #34 <a href="https://github.com/weyert/gatsby-dokku">weyert/gatsby-dokku</a> |
-| C | 1 | ▍ | 2 | #38 <a href="https://github.com/dwarfland/D300">dwarfland/D300</a> |
-| Solidity | 1 | ▍ | 2 | #36 <a href="https://github.com/EcoLabsHQ/Ecosystem-Accounts">EcoLabsHQ/Ecosystem-Accounts</a> |
-| ActionScript | 1 | ▍ | 1 | #71 <a href="https://github.com/weyert/guide">weyert/guide</a> |
-| Go | 1 | ▍ | 1 | #76 <a href="https://github.com/weyert/openfeature-proxy-posthog">weyert/openfeature-proxy-posthog</a> |
-| Java | 1 | ▍ | 1 | #61 <a href="https://github.com/JObersi10/free-my-tv">JObersi10/free-my-tv</a> |
-| Vim Script | 1 | ▍ | 1 | #63 <a href="https://github.com/r3c4ll/my-vim-config">r3c4ll/my-vim-config</a> |
-| PHP | 1 | ▍ | 0 | #93 <a href="https://github.com/cattlea/HTML_Template_IT">cattlea/HTML&#95;Template&#95;IT</a> |
+| Python | 17 | ████████ | 233 | #5 <a href="https://github.com/schroef/Extra-Image-List">schroef/Extra-Image-List</a> |
+| JavaScript | 17 | ████████ | 176 | #3 <a href="https://github.com/schroef/AnimDessin2">schroef/AnimDessin2</a> |
+| No language detected | 16 | ███████▌ | 144 | #1 <a href="https://github.com/Whale-io/lets-play-a-game">Whale-io/lets-play-a-game</a> |
+| TypeScript | 15 | ███████ | 26 | #23 <a href="https://github.com/Kolektivo/geonft-registry-monorepo">Kolektivo/geonft-registry-monorepo</a> |
+| Pascal | 6 | ██▉ | 21 | #17 <a href="https://github.com/dwarfland/Browse500">dwarfland/Browse500</a> |
+| C# | 4 | █▉ | 11 | #16 <a href="https://github.com/rust-app-io/plugin">rust-app-io/plugin</a> |
+| Kotlin | 3 | █▍ | 46 | #7 <a href="https://github.com/JObersi10/apple-music-tv">JObersi10/apple-music-tv</a> |
+| Solidity | 3 | █▍ | 3 | #36 <a href="https://github.com/EcoLabsHQ/Ecosystem-Accounts">EcoLabsHQ/Ecosystem-Accounts</a> |
+| Swift | 2 | █ | 123 | #2 <a href="https://github.com/spreadpaper/SpreadPaper">spreadpaper/SpreadPaper</a> |
+| Objective-C | 2 | █ | 7 | #20 <a href="https://github.com/dwarfland/adium-fullscreen">dwarfland/adium-fullscreen</a> |
+| Ruby | 2 | █ | 2 | #74 <a href="https://github.com/weyert/gator-as3-useful">weyert/gator-as3-useful</a> |
+| Shell | 2 | █ | 2 | #71 <a href="https://github.com/Smart-Outsourcing-Business-Consulting/odoo_iot_research">Smart-Outsourcing-Business-Consulting/o…</a> |
+| HTML | 2 | █ | 1 | #75 <a href="https://github.com/weyert/gha-experiment">weyert/gha-experiment</a> |
+| PHP | 2 | █ | 1 | #60 <a href="https://github.com/cubo-cms/cubo-cms">cubo-cms/cubo-cms</a> |
+| ASP | 1 | ▌ | 91 | #4 <a href="https://github.com/RubenCUR/ShaderGraph-Examples">RubenCUR/ShaderGraph-Examples</a> |
+| CSS | 1 | ▌ | 3 | #34 <a href="https://github.com/weyert/gatsby-dokku">weyert/gatsby-dokku</a> |
+| C | 1 | ▌ | 2 | #38 <a href="https://github.com/dwarfland/D300">dwarfland/D300</a> |
+| ActionScript | 1 | ▌ | 1 | #76 <a href="https://github.com/weyert/guide">weyert/guide</a> |
+| Go | 1 | ▌ | 1 | #81 <a href="https://github.com/weyert/openfeature-proxy-posthog">weyert/openfeature-proxy-posthog</a> |
+| Java | 1 | ▌ | 1 | #66 <a href="https://github.com/JObersi10/free-my-tv">JObersi10/free-my-tv</a> |
+| Vim Script | 1 | ▌ | 1 | #68 <a href="https://github.com/r3c4ll/my-vim-config">r3c4ll/my-vim-config</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 67 multi-repository owners are queued for expansion.
+- 62 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 06 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

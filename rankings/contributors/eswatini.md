@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>99</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;9.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>99</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;9.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SZ.json">JSON</a>
 
 </div>
 
@@ -215,6 +215,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/msibi-ignitious"><img src="https://avatars.githubusercontent.com/u/54206138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msibi-ignitious"><b>Siyabonga Msibi</b></a><br><sub>&#64;msibi-ignitious · 0 followers</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">43</td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/IpConfiq"><img src="https://avatars.githubusercontent.com/u/233511960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IpConfiq"><b>metalobrutuah</b></a><br><sub>&#64;IpConfiq · 0 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">49</td>
@@ -223,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/Sandziso"><img src="https://avatars.githubusercontent.com/u/130578226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sandziso"><b>Sandziso Mamba</b></a><br><sub>&#64;Sandziso · 1 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">43</td>
@@ -232,20 +241,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/sanele176"><img src="https://avatars.githubusercontent.com/u/125465253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanele176"><b>Mancoba Dlamini</b></a><br><sub>&#64;sanele176 · 3 followers</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">51</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/msibi-ignitious"><img src="https://avatars.githubusercontent.com/u/54206138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msibi-ignitious"><b>Siyabonga Msibi</b></a><br><sub>&#64;msibi-ignitious · 0 followers</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">39</td>
-<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -933,7 +933,7 @@
 | 6 | [Mr NeverUndermine](https://github.com/Thando-M448) <sub>&#64;Thando-M448</sub> | **11** | #26 |
 | 7 | [Sandile Dlamini](https://github.com/sandiledlaminia) <sub>&#64;sandiledlaminia</sub> | **11** | #32 |
 | 8 | [Vuyolwethu dlamini](https://github.com/kings12344) <sub>&#64;kings12344</sub> | **10** | #7 |
-| 9 | [Siyabonga Msibi](https://github.com/msibi-ignitious) <sub>&#64;msibi-ignitious</sub> | **10** | #25 |
+| 9 | [Siyabonga Msibi](https://github.com/msibi-ignitious) <sub>&#64;msibi-ignitious</sub> | **10** | #22 |
 | 10 | [Menzi Khumalo](https://github.com/M0NST312) <sub>&#64;M0NST312</sub> | **4** | #20 |
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟡 820</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 108</sub> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 108</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/aalhendi"><img src="https://avatars.githubusercontent.com/u/20049338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aalhendi"><b>Abdulrazzaq Alhendi</b></a><br><sub>&#64;aalhendi · 45 followers</sub></td>
-<td align="right"><b>1,470</b></td>
-<td align="right">1,447</td>
+<td align="right"><b>1,570</b></td>
+<td align="right">1,547</td>
 <td align="right">10</td>
 <td align="right">5</td>
 <td align="right">2</td>
@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/ayeshakhanh"><img src="https://avatars.githubusercontent.com/u/325342835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayeshakhanh"><b>Ahmad Alzain</b></a><br><sub>&#64;ayeshakhanh · 117 followers</sub></td>
+<td><a href="https://github.com/ayeshakhanh"><img src="https://avatars.githubusercontent.com/u/325342835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayeshakhanh"><b>Ahmad Alzain</b></a><br><sub>&#64;ayeshakhanh · 120 followers</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">133</td>
 <td align="right">15</td>
@@ -683,18 +683,18 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/itsWickedSyntax"><img src="https://avatars.githubusercontent.com/u/229478158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsWickedSyntax"><b>&#39;wickedSyntax</b></a><br><sub>&#64;itsWickedSyntax · 4 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">11</td>
-<td align="right">0</td>
+<td><a href="https://github.com/ileaderx"><img src="https://avatars.githubusercontent.com/u/35292306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ileaderx"><b>WARD</b></a><br><sub>&#64;ileaderx · 4 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">14</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/ileaderx"><img src="https://avatars.githubusercontent.com/u/35292306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ileaderx"><b>WARD</b></a><br><sub>&#64;ileaderx · 4 followers</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">12</td>
+<td><a href="https://github.com/itsWickedSyntax"><img src="https://avatars.githubusercontent.com/u/229478158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsWickedSyntax"><b>&#39;wickedSyntax</b></a><br><sub>&#64;itsWickedSyntax · 4 followers</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1000,7 +1000,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 166 of 820 discovered developers (654 awaiting measurement).
+- **Measured:** 166 of 1,049 discovered developers (883 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 32 in round 1.

@@ -290,23 +290,23 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/nHallecn"><img src="https://avatars.githubusercontent.com/u/194891014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nHallecn"><b>NJI HALLE CHO-NKWENTI</b></a><br><sub>&#64;nHallecn</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">83</td>
-<td><sub>Yaounde, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/RMPR"><img src="https://avatars.githubusercontent.com/u/23162145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RMPR"><b>Paul Mairo</b></a><br><sub>&#64;RMPR</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">171</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/solonkonora"><img src="https://avatars.githubusercontent.com/u/79814497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solonkonora"><b>Nkwada Nora Solonko</b></a><br><sub>&#64;solonkonora</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">91</td>
+<td><sub>Yaounde, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/nHallecn"><img src="https://avatars.githubusercontent.com/u/194891014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nHallecn"><b>NJI HALLE CHO-NKWENTI</b></a><br><sub>&#64;nHallecn</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">83</td>
 <td><sub>Yaounde, Cameroon</sub></td>
 </tr>
 <tr>

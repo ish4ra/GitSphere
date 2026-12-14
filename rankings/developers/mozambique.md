@@ -381,16 +381,16 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/Nelzio"><img src="https://avatars.githubusercontent.com/u/23185608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nelzio"><b>Nélzio Sitoe</b></a><br><sub>&#64;Nelzio</sub></td>
+<td><a href="https://github.com/aebanze"><img src="https://avatars.githubusercontent.com/u/89379357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aebanze"><b>Angel Banze</b></a><br><sub>&#64;aebanze</sub></td>
 <td align="right"><b>50</b></td>
-<td align="right">61</td>
+<td align="right">8</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/aebanze"><img src="https://avatars.githubusercontent.com/u/89379357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aebanze"><b>Angel Banze</b></a><br><sub>&#64;aebanze</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">8</td>
+<td><a href="https://github.com/Nelzio"><img src="https://avatars.githubusercontent.com/u/23185608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nelzio"><b>Nélzio Sitoe</b></a><br><sub>&#64;Nelzio</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">61</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>

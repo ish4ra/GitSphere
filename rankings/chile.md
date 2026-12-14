@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ignaciocastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciocastro/a-dove-is-dumb"><b>ignaciocastro/a-dove-is-dumb</b></a><br><sub>Easily block Adobe telemetry checking domains. Continuously Updated. Useful for HostsMan / SwitchHosts / Pi-hole users ✨</sub></td>
-<td align="right"><b>1,948</b></td>
+<td align="right"><b>1,949</b></td>
 <td align="right">76</td>
 <td>—</td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/tomas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomas/needle"><b>tomas/needle</b></a><br><sub>Nimble, streamable HTTP client for Node.js. With proxy, iconv, cookie, deflate &amp; multipart support.</sub></td>
-<td align="right"><b>1,635</b></td>
+<td align="right"><b>1,634</b></td>
 <td align="right">239</td>
 <td>JavaScript</td>
 </tr>

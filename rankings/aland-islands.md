@@ -528,199 +528,199 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/adrian-lui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrian-lui/gritlab-forum"><b>adrian-lui/gritlab-forum</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/adrian-lui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrian-lui/piscine-go"><b>adrian-lui/piscine-go</b></a><br><sub>Piscine-go is a one-month intensive Golang exercise at grit:lab, topics include the basics, web servers, go routines an…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/DanielssonThomas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanielssonThomas/guess-who"><b>DanielssonThomas/guess-who</b></a><br><sub>School project - Guess who? game!</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/DeductiveLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeductiveLabs/async_javascript"><b>DeductiveLabs/async&#95;javascript</b></a><br><sub>Asynchronous javascript using Q</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><img src="https://github.com/eMakerStudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eMakerStudio/eMakerStudio.github.io"><b>eMakerStudio/eMakerStudio.github.io</b></a><br><sub>Start Site for my Embedded Development Resources with Raspberry Pi and Arduino</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><img src="https://github.com/janlindblom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janlindblom/CheatSheets"><b>janlindblom/CheatSheets</b></a><br><sub>Cheat Sheets for different stuff, optimized for viewing on a Kindle.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/janlindblom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janlindblom/Timing"><b>janlindblom/Timing</b></a><br><sub>An app for collecting time.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/jesjos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesjos/Gaussalize"><b>jesjos/Gaussalize</b></a><br><sub>Gauss eliminator implemented in MIPS assembler</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><img src="https://github.com/mareerray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mareerray/secure-messenger"><b>mareerray/secure-messenger</b></a><br><sub>Secure Messenger is a Flutter messaging app for iOS and Android that prioritizes privacy. Built with Firebase and Cloud…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><img src="https://github.com/namnlos-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namnlos-io/embedded_programming_notes"><b>namnlos-io/embedded&#95;programming&#95;notes</b></a><br><sub>Gathered notes about embedded programming (for keyboard building purposes).</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Assembly</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/namnlos-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namnlos-io/unicorne"><b>namnlos-io/unicorne</b></a><br><sub>A single-body, single MCU, folding Corne keyboard.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>G-code</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/niklasekman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niklasekman/Petterniklas-patches"><b>niklasekman/Petterniklas-patches</b></a><br><sub>A collection of patches (QC, Pd etc.) I&#39;ve written about on my blog.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Pure Data</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/upcloud-migration-project"><b>rahulwagh/upcloud-migration-project</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/youtube-comment-tools"><b>rahulwagh/youtube-comment-tools</b></a><br><sub>Read-only YouTube comment tools (unanswered check, CSV export, quota calculator), from the makers of ReplyDial: channel…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Sequoia-Theme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sequoia-Theme/spicetify"><b>Sequoia-Theme/spicetify</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Serendipity-Theme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Serendipity-Theme/discord"><b>Serendipity-Theme/discord</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Serendipity-Theme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Serendipity-Theme/linear-app"><b>Serendipity-Theme/linear-app</b></a><br><sub>Serendipity theme adapted to Linear App https://linear.app/</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Serendipity-Theme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Serendipity-Theme/template-for-repositories"><b>Serendipity-Theme/template-for-repositories</b></a><br><sub>template for ported themes</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/tomsun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomsun/gittail"><b>tomsun/gittail</b></a><br><sub>Watches a set of Git repositores and sends notifications via Growl or Libnotify when new commits are spotted</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/tvntvn13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tvntvn13/java-test-util.nvim"><b>tvntvn13/java-test-util.nvim</b></a><br><sub>Neovim plugin for running tests in Java projects</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/azure-course"><b>rahulwagh/azure-course</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
+<td><img src="https://github.com/Muamaidbengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muamaidbengt/BlingRus"><b>Muamaidbengt/BlingRus</b></a><br><sub>A testing excersise consisting of a simple webshop with plenty of bugs in different forms</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/Muamaidbengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muamaidbengt/SeqrUs"><b>Muamaidbengt/SeqrUs</b></a><br><sub>Site to demo some OWASP vulnerabilities and countermeasures in ASP.NET Core</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Bierbunker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bierbunker/Ex2_Fragen"><b>Bierbunker/Ex2&#95;Fragen</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
 <td><img src="https://github.com/janlindblom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janlindblom/ToyArchLib"><b>janlindblom/ToyArchLib</b></a><br><sub>Emulation Library for the Toy CPU Architecture</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/janlindblom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janlindblom/Tubes"><b>janlindblom/Tubes</b></a><br><sub>Tubes is a messaging system for Java</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/jesjos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesjos/ParLab1"><b>jesjos/ParLab1</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/niklasekman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niklasekman/spacemouse"><b>niklasekman/spacemouse</b></a><br><sub>Map axes and buttons of ndof devices (3d mice) from 3dconnexion to xdotool commands</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/vpc-subnet-planner"><b>rahulwagh/vpc-subnet-planner</b></a><br><sub>Visual multi-zone VPC and subnet planner for AWS, Azure and Google Cloud - reserved-address rules, aligned packing, ove…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Sequoia-Theme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sequoia-Theme/kitty"><b>Sequoia-Theme/kitty</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Serendipity-Theme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Serendipity-Theme/old-serendipity"><b>Serendipity-Theme/old-serendipity</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/viktor-sarge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viktor-sarge/digitalasagor"><b>viktor-sarge/digitalasagor</b></a><br><sub>A tool to create and display digital fairytales originally written by Mattias Persson for Regionbibliotek Halland with…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,38 +728,38 @@
 ## 🧩 By language
 
 <details>
-<summary><b>28 languages</b> — led by No language detected (19 repositories)</summary>
+<summary><b>28 languages</b> — led by No language detected (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 19 | ████████ | 595 | #2 <a href="https://github.com/namnlos-io/choc_keycaps">namnlos-io/choc&#95;keycaps</a> |
-| Python | 12 | █████ | 336 | #6 <a href="https://github.com/Serendipity-Theme/vs-code">Serendipity-Theme/vs-code</a> |
-| Java | 10 | ████▎ | 719 | #1 <a href="https://github.com/mayabot/mynlp">mayabot/mynlp</a> |
-| HCL | 9 | ███▊ | 354 | #4 <a href="https://github.com/rahulwagh/Terraform-Topics">rahulwagh/Terraform-Topics</a> |
-| HTML | 7 | ███ | 31 | #24 <a href="https://github.com/rahulwagh/ansible-zero-to-expert-masterclass">rahulwagh/ansible-zero-to-expert-master…</a> |
-| JavaScript | 6 | ██▌ | 26 | #18 <a href="https://github.com/October45/piscine-js">October45/piscine-js</a> |
-| Ruby | 4 | █▋ | 219 | #3 <a href="https://github.com/jesjos/active_record_upsert">jesjos/active&#95;record&#95;upsert</a> |
-| TypeScript | 4 | █▋ | 71 | #15 <a href="https://github.com/AiForecast/aiforecast">AiForecast/aiforecast</a> |
-| PHP | 3 | █▎ | 114 | #9 <a href="https://github.com/hkarlstrom/openapi-validation-middleware">hkarlstrom/openapi-validation-middleware</a> |
-| Rust | 3 | █▎ | 14 | #32 <a href="https://github.com/bomanviktor/localhost">bomanviktor/localhost</a> |
-| Go | 2 | ▉ | 46 | #14 <a href="https://github.com/sagarishere/cloneAllGitea">sagarishere/cloneAllGitea</a> |
+| No language detected | 18 | ████████ | 594 | #2 <a href="https://github.com/namnlos-io/choc_keycaps">namnlos-io/choc&#95;keycaps</a> |
+| Python | 11 | ████▉ | 335 | #6 <a href="https://github.com/Serendipity-Theme/vs-code">Serendipity-Theme/vs-code</a> |
+| Java | 10 | ████▌ | 719 | #1 <a href="https://github.com/mayabot/mynlp">mayabot/mynlp</a> |
+| HCL | 9 | ████ | 354 | #4 <a href="https://github.com/rahulwagh/Terraform-Topics">rahulwagh/Terraform-Topics</a> |
+| HTML | 6 | ██▋ | 30 | #24 <a href="https://github.com/rahulwagh/ansible-zero-to-expert-masterclass">rahulwagh/ansible-zero-to-expert-master…</a> |
+| TypeScript | 5 | ██▎ | 73 | #15 <a href="https://github.com/AiForecast/aiforecast">AiForecast/aiforecast</a> |
+| JavaScript | 5 | ██▎ | 25 | #18 <a href="https://github.com/October45/piscine-js">October45/piscine-js</a> |
+| Ruby | 4 | █▊ | 219 | #3 <a href="https://github.com/jesjos/active_record_upsert">jesjos/active&#95;record&#95;upsert</a> |
+| Go | 4 | █▊ | 50 | #14 <a href="https://github.com/sagarishere/cloneAllGitea">sagarishere/cloneAllGitea</a> |
+| PHP | 3 | █▍ | 114 | #9 <a href="https://github.com/hkarlstrom/openapi-validation-middleware">hkarlstrom/openapi-validation-middleware</a> |
+| Rust | 3 | █▍ | 14 | #32 <a href="https://github.com/bomanviktor/localhost">bomanviktor/localhost</a> |
 | SCSS | 2 | ▉ | 10 | #35 <a href="https://github.com/Serendipity-Theme/color-palette">Serendipity-Theme/color-palette</a> |
 | Lua | 2 | ▉ | 5 | #61 <a href="https://github.com/Sequoia-Theme/neovim">Sequoia-Theme/neovim</a> |
-| CSS | 2 | ▉ | 4 | #84 <a href="https://github.com/Sequoia-Theme/spicetify">Sequoia-Theme/spicetify</a> |
+| CSS | 2 | ▉ | 4 | #87 <a href="https://github.com/Sequoia-Theme/spicetify">Sequoia-Theme/spicetify</a> |
 | C | 2 | ▉ | 3 | #66 <a href="https://github.com/eMakerStudio/C_for_Raspberry_Pi">eMakerStudio/C&#95;for&#95;Raspberry&#95;Pi</a> |
-| Jinja | 1 | ▍ | 118 | #7 <a href="https://github.com/rahulwagh/ansible-examples">rahulwagh/ansible-examples</a> |
-| Haskell | 1 | ▍ | 87 | #10 <a href="https://github.com/weeezes/plot">weeezes/plot</a> |
-| GDScript | 1 | ▍ | 8 | #30 <a href="https://github.com/JerryMalmstrom/no-bullshit-drifting">JerryMalmstrom/no-bullshit-drifting</a> |
-| C++ | 1 | ▍ | 3 | #55 <a href="https://github.com/eMakerStudio/C_PlusPlus_Qt5_RaspberryPi">eMakerStudio/C&#95;PlusPlus&#95;Qt5&#95;RaspberryPi</a> |
-| Perl | 1 | ▍ | 3 | #57 <a href="https://github.com/janlindblom/ToyArch">janlindblom/ToyArch</a> |
-| Assembly | 1 | ▍ | 2 | #79 <a href="https://github.com/namnlos-io/embedded_programming_notes">namnlos-io/embedded&#95;programming&#95;notes</a> |
-| Dart | 1 | ▍ | 2 | #78 <a href="https://github.com/mareerray/secure-messenger">mareerray/secure-messenger</a> |
-| G-code | 1 | ▍ | 2 | #80 <a href="https://github.com/namnlos-io/unicorne">namnlos-io/unicorne</a> |
-| MATLAB | 1 | ▍ | 2 | #70 <a href="https://github.com/jesjos/signals-systems-transforms">jesjos/signals-systems-transforms</a> |
-| Objective-C | 1 | ▍ | 2 | #76 <a href="https://github.com/janlindblom/Timing">janlindblom/Timing</a> |
-| Pure Data | 1 | ▍ | 2 | #81 <a href="https://github.com/niklasekman/Petterniklas-patches">niklasekman/Petterniklas-patches</a> |
-| C# | 1 | ▍ | 1 | #91 <a href="https://github.com/Muamaidbengt/SeqrUs">Muamaidbengt/SeqrUs</a> |
-| TeX | 1 | ▍ | 1 | #92 <a href="https://github.com/Bierbunker/Ex2_Fragen">Bierbunker/Ex2&#95;Fragen</a> |
+| C# | 2 | ▉ | 2 | #94 <a href="https://github.com/Muamaidbengt/BlingRus">Muamaidbengt/BlingRus</a> |
+| Jinja | 1 | ▌ | 118 | #7 <a href="https://github.com/rahulwagh/ansible-examples">rahulwagh/ansible-examples</a> |
+| Haskell | 1 | ▌ | 87 | #10 <a href="https://github.com/weeezes/plot">weeezes/plot</a> |
+| GDScript | 1 | ▌ | 8 | #30 <a href="https://github.com/JerryMalmstrom/no-bullshit-drifting">JerryMalmstrom/no-bullshit-drifting</a> |
+| C++ | 1 | ▌ | 3 | #55 <a href="https://github.com/eMakerStudio/C_PlusPlus_Qt5_RaspberryPi">eMakerStudio/C&#95;PlusPlus&#95;Qt5&#95;RaspberryPi</a> |
+| Perl | 1 | ▌ | 3 | #57 <a href="https://github.com/janlindblom/ToyArch">janlindblom/ToyArch</a> |
+| Assembly | 1 | ▌ | 2 | #82 <a href="https://github.com/namnlos-io/embedded_programming_notes">namnlos-io/embedded&#95;programming&#95;notes</a> |
+| Dart | 1 | ▌ | 2 | #81 <a href="https://github.com/mareerray/secure-messenger">mareerray/secure-messenger</a> |
+| G-code | 1 | ▌ | 2 | #83 <a href="https://github.com/namnlos-io/unicorne">namnlos-io/unicorne</a> |
+| MATLAB | 1 | ▌ | 2 | #70 <a href="https://github.com/jesjos/signals-systems-transforms">jesjos/signals-systems-transforms</a> |
+| Objective-C | 1 | ▌ | 2 | #79 <a href="https://github.com/janlindblom/Timing">janlindblom/Timing</a> |
+| Pure Data | 1 | ▌ | 2 | #84 <a href="https://github.com/niklasekman/Petterniklas-patches">niklasekman/Petterniklas-patches</a> |
+| TeX | 1 | ▌ | 1 | #96 <a href="https://github.com/Bierbunker/Ex2_Fragen">Bierbunker/Ex2&#95;Fragen</a> |
 
 </details>
 
@@ -769,7 +769,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 86 multi-repository owners are queued for expansion.
+- 81 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

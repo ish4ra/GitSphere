@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/linux-insides"><b>0xAX/linux-insides</b></a><br><sub>A book-in-progress about the Linux kernel and its insides.</sub></td>
-<td align="right"><b>33,826</b></td>
-<td align="right">3,578</td>
+<td align="right"><b>33,825</b></td>
+<td align="right">3,577</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -81,15 +81,15 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/go-algorithms"><b>0xAX/go-algorithms</b></a><br><sub>Algorithms and data structures for golang</sub></td>
-<td align="right"><b>1,952</b></td>
+<td align="right"><b>1,953</b></td>
 <td align="right">358</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/HmnDev-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HmnDev-Tech/shevery"><b>HmnDev-Tech/shevery</b></a><br><sub>Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.</sub></td>
-<td align="right"><b>1,937</b></td>
-<td align="right">67</td>
+<td align="right"><b>1,951</b></td>
+<td align="right">68</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -102,22 +102,22 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/kefir500.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kefir500/apk-editor-studio"><b>kefir500/apk-editor-studio</b></a><br><sub>Powerful yet easy to use APK editor for PC and Mac.</sub></td>
-<td align="right"><b>1,723</b></td>
+<td align="right"><b>1,724</b></td>
 <td align="right">208</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/bivlked.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bivlked/amneziawg-installer"><b>bivlked/amneziawg-installer</b></a><br><sub>Install your own AmneziaWG 3.1 VPN server on a fresh Ubuntu or Debian VPS with one command. Made for networks that bloc…</sub></td>
-<td align="right"><b>1,693</b></td>
+<td align="right"><b>1,695</b></td>
 <td align="right">123</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/raindropio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raindropio/app"><b>raindropio/app</b></a><br><sub>Source code of web app and browser extensions</sub></td>
-<td align="right"><b>1,645</b></td>
-<td align="right">176</td>
+<td align="right"><b>1,647</b></td>
+<td align="right">177</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/Nai64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nai64/Nai64Patches"><b>Nai64/Nai64Patches</b></a><br><sub>A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks,…</sub></td>
-<td align="right"><b>648</b></td>
+<td align="right"><b>647</b></td>
 <td align="right">17</td>
 <td>Kotlin</td>
 </tr>

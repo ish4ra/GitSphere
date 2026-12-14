@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Sedraalsabagh"><img src="https://avatars.githubusercontent.com/u/153249469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sedraalsabagh"><b>sedra sbg</b></a><br><sub>&#64;Sedraalsabagh</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">14</td>
 <td><sub>Damascus... Syria</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/ahmadabdelbary2001"><img src="https://avatars.githubusercontent.com/u/140412929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadabdelbary2001"><b>Ahmad Abdelbary</b></a><br><sub>&#64;ahmadabdelbary2001</sub></td>
-<td align="right"><b>60</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">26</td>
 <td><sub>Damascus ,Syria</sub></td>
 </tr>

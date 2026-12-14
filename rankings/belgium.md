@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/AikidoSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AikidoSec/safe-chain"><b>AikidoSec/safe-chain</b></a><br><sub>Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Fre…</sub></td>
+<td align="right"><b>1,973</b></td>
+<td align="right">135</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/gotcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gotcha/ipdb"><b>gotcha/ipdb</b></a><br><sub>Integration of IPython pdb</sub></td>
 <td align="right"><b>1,971</b></td>
 <td align="right">154</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/AikidoSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AikidoSec/safe-chain"><b>AikidoSec/safe-chain</b></a><br><sub>Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Fre…</sub></td>
-<td align="right"><b>1,967</b></td>
-<td align="right">135</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/sleeyax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sleeyax/burp-awesome-tls"><b>sleeyax/burp-awesome-tls</b></a><br><sub>Burp extension to evade TLS fingerprinting. Bypass WAF, spoof any browser.</sub></td>
-<td align="right"><b>1,925</b></td>
+<td align="right"><b>1,926</b></td>
 <td align="right">122</td>
 <td>Go</td>
 </tr>
@@ -641,14 +641,14 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/TimefoldAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimefoldAI/timefold-solver"><b>TimefoldAI/timefold-solver</b></a><br><sub>The open source Solver AI for Java and Kotlin to optimize scheduling and routing. Solve the vehicle routing problem, em…</sub></td>
-<td align="right"><b>1,902</b></td>
+<td align="right"><b>1,903</b></td>
 <td align="right">247</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/corelan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/corelan/mona"><b>corelan/mona</b></a> <sub>archived</sub><br><sub>Corelan Repository for mona.py</sub></td>
-<td align="right"><b>1,898</b></td>
+<td align="right"><b>1,899</b></td>
 <td align="right">602</td>
 <td>Python</td>
 </tr>
@@ -662,15 +662,15 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/kubb-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kubb-labs/kubb"><b>kubb-labs/kubb</b></a><br><sub>🧡 Turn your API spec into type-safe code. Generate TypeScript types, API clients, hooks, validators and mocks from a s…</sub></td>
-<td align="right"><b>1,875</b></td>
+<td align="right"><b>1,878</b></td>
 <td align="right">153</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/KasperZutterman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KasperZutterman/Second-Brain"><b>KasperZutterman/Second-Brain</b></a><br><sub>A curated list of awesome Public Zettelkastens 🗄️ / Second Brains 🧠 / Digital Gardens 🌱</sub></td>
-<td align="right"><b>1,866</b></td>
-<td align="right">102</td>
+<td align="right"><b>1,868</b></td>
+<td align="right">103</td>
 <td>—</td>
 </tr>
 <tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-data"><b>spatie/laravel-data</b></a><br><sub>Powerful data objects for Laravel</sub></td>
-<td align="right"><b>1,804</b></td>
+<td align="right"><b>1,803</b></td>
 <td align="right">300</td>
 <td>PHP</td>
 </tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Savjee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Savjee/SavjeeCoin"><b>Savjee/SavjeeCoin</b></a><br><sub>A simple blockchain in Javascript. For educational purposes only.</sub></td>
-<td align="right"><b>1,773</b></td>
+<td align="right"><b>1,772</b></td>
 <td align="right">732</td>
 <td>JavaScript</td>
 </tr>
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,773 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,772 stars; 150 attributed candidates are tracked.
 - 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

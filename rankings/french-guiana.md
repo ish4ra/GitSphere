@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Equim-chan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Equim-chan/Mortal"><b>Equim-chan/Mortal</b></a><br><sub>🚀🀄️ A fast and strong AI for riichi mahjong, powered by Rust and deep reinforcement learning.</sub></td>
-<td align="right"><b>1,641</b></td>
+<td align="right"><b>1,643</b></td>
 <td align="right">238</td>
 <td>Rust</td>
 </tr>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/highotutorn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/highotutorn/anyone-474"><b>highotutorn/anyone-474</b></a><br><sub>Record memory year really.</sub></td>
+<td><img src="https://github.com/fredericguiose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fredericguiose/airdrop-gnome"><b>fredericguiose/airdrop-gnome</b></a><br><sub>AirDrop (iPhone/Mac ↔ Linux) pour GNOME, par-dessus Owly : bouton réglages rapides, fenêtre d&#39;envoi, clic droit Fichier…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/highotutorn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/highotutorn/contrib-pool-1-468"><b>highotutorn/contrib-pool-1-468</b></a><br><sub>Auto-generated repo for contributions</sub></td>
+<td><img src="https://github.com/fredericguiose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fredericguiose/ccp"><b>fredericguiose/ccp</b></a><br><sub>Plusieurs comptes Claude Code en parallèle sous Linux : un CLAUDE&#95;CONFIG&#95;DIR par compte (ccp, ccpm, ccps)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/highotutorn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/highotutorn/contrib-pool-2-522"><b>highotutorn/contrib-pool-2-522</b></a><br><sub>Auto-generated repo for contributions</sub></td>
+<td><img src="https://github.com/fredericguiose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fredericguiose/cdi_manager"><b>fredericguiose/cdi&#95;manager</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,29 +728,29 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by No language detected (25 repositories)</summary>
+<summary><b>19 languages</b> — led by No language detected (22 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 25 | ████████ | 15 | #11 <a href="https://github.com/baffy-req/contrib-pool-3-347">baffy-req/contrib-pool-3-347</a> |
-| JavaScript | 13 | ████▏ | 11 | #23 <a href="https://github.com/Dunvii/Projet_7_Groupomania_Nuxt3">Dunvii/Projet&#95;7&#95;Groupomania&#95;Nuxt3</a> |
-| R | 11 | ███▌ | 10 | #16 <a href="https://github.com/EcoFoG/vernabota">EcoFoG/vernabota</a> |
-| HTML | 10 | ███▎ | 10 | #13 <a href="https://github.com/portonaute/teleprompter">portonaute/teleprompter</a> |
-| TeX | 7 | ██▎ | 10 | #10 <a href="https://github.com/EcoFoG/EcoFoG">EcoFoG/EcoFoG</a> |
-| TypeScript | 6 | █▉ | 13 | #9 <a href="https://github.com/Primo-Studio/openclaw-memoria">Primo-Studio/openclaw-memoria</a> |
-| Rust | 5 | █▋ | 3.0k | #1 <a href="https://github.com/Equim-chan/Mortal">Equim-chan/Mortal</a> |
-| Python | 4 | █▎ | 7 | #17 <a href="https://github.com/Primo-Studio/agent-memory-tools">Primo-Studio/agent-memory-tools</a> |
-| PHP | 4 | █▎ | 4 | #26 <a href="https://github.com/PaulZer/edens-garden">PaulZer/edens-garden</a> |
-| Go | 3 | █ | 277 | #3 <a href="https://github.com/Equim-chan/h2s">Equim-chan/h2s</a> |
-| CSS | 2 | ▋ | 2 | #54 <a href="https://github.com/S3F1RO/Alerte-Rouge-au-CSG">S3F1RO/Alerte-Rouge-au-CSG</a> |
-| Dockerfile | 2 | ▋ | 2 | #48 <a href="https://github.com/mobapi/docker-node-pm2">mobapi/docker-node-pm2</a> |
-| C | 2 | ▋ | 1 | #35 <a href="https://github.com/Atlas-00/my_shell">Atlas-00/my&#95;shell</a> |
+| No language detected | 22 | ████████ | 15 | #11 <a href="https://github.com/baffy-req/contrib-pool-3-347">baffy-req/contrib-pool-3-347</a> |
+| JavaScript | 13 | ████▊ | 11 | #23 <a href="https://github.com/Dunvii/Projet_7_Groupomania_Nuxt3">Dunvii/Projet&#95;7&#95;Groupomania&#95;Nuxt3</a> |
+| R | 11 | ████ | 10 | #16 <a href="https://github.com/EcoFoG/vernabota">EcoFoG/vernabota</a> |
+| HTML | 10 | ███▋ | 10 | #13 <a href="https://github.com/portonaute/teleprompter">portonaute/teleprompter</a> |
+| TeX | 7 | ██▌ | 10 | #10 <a href="https://github.com/EcoFoG/EcoFoG">EcoFoG/EcoFoG</a> |
+| TypeScript | 6 | ██▏ | 13 | #9 <a href="https://github.com/Primo-Studio/openclaw-memoria">Primo-Studio/openclaw-memoria</a> |
+| Python | 6 | ██▏ | 7 | #17 <a href="https://github.com/Primo-Studio/agent-memory-tools">Primo-Studio/agent-memory-tools</a> |
+| Rust | 5 | █▉ | 3.0k | #1 <a href="https://github.com/Equim-chan/Mortal">Equim-chan/Mortal</a> |
+| PHP | 4 | █▌ | 4 | #26 <a href="https://github.com/PaulZer/edens-garden">PaulZer/edens-garden</a> |
+| Go | 3 | █▏ | 277 | #3 <a href="https://github.com/Equim-chan/h2s">Equim-chan/h2s</a> |
+| CSS | 2 | ▊ | 2 | #54 <a href="https://github.com/S3F1RO/Alerte-Rouge-au-CSG">S3F1RO/Alerte-Rouge-au-CSG</a> |
+| Dockerfile | 2 | ▊ | 2 | #48 <a href="https://github.com/mobapi/docker-node-pm2">mobapi/docker-node-pm2</a> |
+| C | 2 | ▊ | 1 | #35 <a href="https://github.com/Atlas-00/my_shell">Atlas-00/my&#95;shell</a> |
+| Shell | 2 | ▊ | 0 | #60 <a href="https://github.com/highotutorn/SWC-day1">highotutorn/SWC-day1</a> |
 | CoffeeScript | 1 | ▍ | 2 | #25 <a href="https://github.com/mobapi/dugout">mobapi/dugout</a> |
 | C++ | 1 | ▍ | 1 | #29 <a href="https://github.com/EcoFoG/TROLL">EcoFoG/TROLL</a> |
 | Lua | 1 | ▍ | 1 | #42 <a href="https://github.com/Itz-Capy/minesweeper-gui-4-roblox">Itz-Capy/minesweeper-gui-4-roblox</a> |
 | Ruby | 1 | ▍ | 1 | #41 <a href="https://github.com/haylie28575/theine">haylie28575/theine</a> |
 | Jupyter Notebook | 1 | ▍ | 0 | #63 <a href="https://github.com/Anne-Sophie-Andersson/Python-Labs">Anne-Sophie-Andersson/Python-Labs</a> |
-| Shell | 1 | ▍ | 0 | #60 <a href="https://github.com/highotutorn/SWC-day1">highotutorn/SWC-day1</a> |
 
 </details>
 
@@ -759,8 +759,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 146 attributed candidates are tracked.
-- 55 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
+- 54 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

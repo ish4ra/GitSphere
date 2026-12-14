@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../british-indian-ocean-territory.md">⭐<br><sub>Repositories</sub><br><sub>🟡 46</sub></a> | <a href="../developers/british-indian-ocean-territory.md">👥<br><sub>Developers</sub><br><sub>🟢 8</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 2</sub> |
+| <a href="../british-indian-ocean-territory.md">⭐<br><sub>Repositories</sub><br><sub>🟡 57</sub></a> | <a href="../developers/british-indian-ocean-territory.md">👥<br><sub>Developers</sub><br><sub>🟢 8</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 2</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/linuxdistribution"><img src="https://avatars.githubusercontent.com/u/124876844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxdistribution"><b>linuxdistribution</b></a><br><sub>&#64;linuxdistribution · 10 followers</sub></td>
+<td><a href="https://github.com/linuxdistribution"><img src="https://avatars.githubusercontent.com/u/124876844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxdistribution"><b>linuxdistribution</b></a><br><sub>&#64;linuxdistribution · 11 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td align="right">3</td>

@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/mandjou-dama"><img src="https://avatars.githubusercontent.com/u/79732869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandjou-dama"><b>Mandjou Dama</b></a><br><sub>&#64;mandjou-dama · 9 followers</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">167</td>
+<td align="right"><b>192</b></td>
+<td align="right">181</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/diarray-hub"><img src="https://avatars.githubusercontent.com/u/114512099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diarray-hub"><b>Diarra Yacouba</b></a><br><sub>&#64;diarray-hub · 25 followers</sub></td>
+<td><a href="https://github.com/diarray-hub"><img src="https://avatars.githubusercontent.com/u/114512099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diarray-hub"><b>Diarra Yacouba</b></a><br><sub>&#64;diarray-hub · 24 followers</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">110</td>
 <td align="right">7</td>

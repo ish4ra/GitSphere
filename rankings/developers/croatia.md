@@ -523,7 +523,7 @@
 <td align="right">72</td>
 <td><a href="https://github.com/tonyiboy"><img src="https://avatars.githubusercontent.com/u/126675750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonyiboy"><b>Antonio</b></a><br><sub>&#64;tonyiboy</sub></td>
 <td align="right"><b>120</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><sub>Croatia</sub></td>
 </tr>
 <tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,299 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 1,360 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

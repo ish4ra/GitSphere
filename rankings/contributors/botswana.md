@@ -449,21 +449,21 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/kalungia"><img src="https://avatars.githubusercontent.com/u/85731451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalungia"><b>Abraham Kalungi</b></a><br><sub>&#64;kalungia · 17 followers</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">41</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/TTshimo"><img src="https://avatars.githubusercontent.com/u/156487673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TTshimo"><b>Tumisang Tshimologo</b></a><br><sub>&#64;TTshimo · 3 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">42</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/kalungia"><img src="https://avatars.githubusercontent.com/u/85731451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalungia"><b>Abraham Kalungi</b></a><br><sub>&#64;kalungia · 17 followers</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">41</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/kcee01"><img src="https://avatars.githubusercontent.com/u/105539368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kcee01"><b>Cliff Keabetswe</b></a><br><sub>&#64;kcee01 · 33 followers</sub></td>
+<td><a href="https://github.com/kcee01"><img src="https://avatars.githubusercontent.com/u/105539368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kcee01"><b>Cliff Keabetswe</b></a><br><sub>&#64;kcee01 · 32 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">18</td>
 <td align="right">2</td>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/Deirdre24"><img src="https://avatars.githubusercontent.com/u/63979319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deirdre24"><b>Deirdre G. Mmolotsa</b></a><br><sub>&#64;Deirdre24 · 3 followers</sub></td>
+<td><a href="https://github.com/Deirdre24"><img src="https://avatars.githubusercontent.com/u/63979319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deirdre24"><b>Deirdre G. Mmolotsa</b></a><br><sub>&#64;Deirdre24 · 2 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
 <td align="right">0</td>

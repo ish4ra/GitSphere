@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/Calf"><b>MohamedRejeb/Calf</b></a><br><sub>Calf is a library that allows you to easily create adaptive UIs and access platform specific APIs with Compose Multipla…</sub></td>
-<td align="right"><b>1,761</b></td>
+<td align="right"><b>1,762</b></td>
 <td align="right">97</td>
 <td>Kotlin</td>
 </tr>

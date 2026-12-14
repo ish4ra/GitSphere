@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/florinpop17"><img src="https://avatars.githubusercontent.com/u/6692364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florinpop17"><b>Florin Pop</b></a><br><sub>&#64;florinpop17</sub></td>
-<td align="right"><b>15,994</b></td>
+<td align="right"><b>15,993</b></td>
 <td align="right">100</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -514,38 +514,38 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/mihai209"><img src="https://avatars.githubusercontent.com/u/251850463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mihai209"><b>Mihai</b></a><br><sub>&#64;mihai209</sub></td>
-<td align="right"><b>275</b></td>
-<td align="right">96</td>
-<td><sub>Romania</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/ExtremeXT"><img src="https://avatars.githubusercontent.com/u/75576145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ExtremeXT"><b>ExtremeXT</b></a><br><sub>&#64;ExtremeXT</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">87</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/corsicanu"><img src="https://avatars.githubusercontent.com/u/6254131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corsicanu"><b>Razvan</b></a><br><sub>&#64;corsicanu</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">66</td>
 <td><sub>Bucharest</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/dmitoiu"><img src="https://avatars.githubusercontent.com/u/40803897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmitoiu"><b>Darie-Dragoș Mitoiu</b></a><br><sub>&#64;dmitoiu</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">42</td>
 <td><sub>Europa, România, Craiova</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/danburzo"><img src="https://avatars.githubusercontent.com/u/205375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danburzo"><b>Dan Burzo</b></a><br><sub>&#64;danburzo</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">31</td>
 <td><sub>Cluj, Romania</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/mihai209"><img src="https://avatars.githubusercontent.com/u/251850463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mihai209"><b>Mihai</b></a><br><sub>&#64;mihai209</sub></td>
+<td align="right"><b>274</b></td>
+<td align="right">96</td>
+<td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -805,15 +805,15 @@
 | 171 | [Dragoș Rotaru](https://github.com/rdragos) <sub>&#64;rdragos</sub> | **126** | 36 | <sub>Bucharest, Romania</sub> |
 | 172 | [Dan Cojocar](https://github.com/dancojocar) <sub>&#64;dancojocar</sub> | **125** | 134 | <sub>Cluj-Napoca</sub> |
 | 173 | [Dread Knight](https://github.com/DreadKnight) <sub>&#64;DreadKnight</sub> | **124** | 41 | <sub>Romania</sub> |
-| 174 | [Marius-Constantin Melemciuc](https://github.com/marius92mc) <sub>&#64;marius92mc</sub> | **123** | 190 | <sub>Bucharest, Romania</sub> |
-| 175 | [Andrei Radulescu](https://github.com/andiradulescu) <sub>&#64;andiradulescu</sub> | **123** | 116 | <sub>Romania</sub> |
-| 176 | [Robert Lucian Chiriac](https://github.com/RobertLucian) <sub>&#64;RobertLucian</sub> | **123** | 49 | <sub>Bucharest, Romania</sub> |
-| 177 | [Daniel C Nwaeke](https://github.com/danzisky) <sub>&#64;danzisky</sub> | **123** | 39 | <sub>Romania</sub> |
+| 174 | [Andrei Radulescu](https://github.com/andiradulescu) <sub>&#64;andiradulescu</sub> | **123** | 116 | <sub>Romania</sub> |
+| 175 | [Robert Lucian Chiriac](https://github.com/RobertLucian) <sub>&#64;RobertLucian</sub> | **123** | 49 | <sub>Bucharest, Romania</sub> |
+| 176 | [Daniel C Nwaeke](https://github.com/danzisky) <sub>&#64;danzisky</sub> | **123** | 39 | <sub>Romania</sub> |
+| 177 | [Marius-Constantin Melemciuc](https://github.com/marius92mc) <sub>&#64;marius92mc</sub> | **122** | 190 | <sub>Bucharest, Romania</sub> |
 | 178 | [Bogdan Ungureanu](https://github.com/ubogdan) <sub>&#64;ubogdan</sub> | **121** | 166 | <sub>Romania</sub> |
 | 179 | [Vlad Stan](https://github.com/motorina0) <sub>&#64;motorina0</sub> | **121** | 76 | <sub>Cluj-Napoca, Romania</sub> |
 | 180 | [Alexandru Pavaloi](https://github.com/iampava) <sub>&#64;iampava</sub> | **120** | 52 | <sub>Iasi</sub> |
 | 181 | [Mihail Feraru](https://github.com/JustBeYou) <sub>&#64;JustBeYou</sub> | **119** | 90 | <sub>Romania</sub> |
-| 182 | [Andrei Conache](https://github.com/xpirt) <sub>&#64;xpirt</sub> | **119** | 19 | <sub>Romania</sub> |
+| 182 | [Andrei Conache](https://github.com/xpirt) <sub>&#64;xpirt</sub> | **118** | 19 | <sub>Romania</sub> |
 | 183 | [Marius Petcu](https://github.com/dapetcu21) <sub>&#64;dapetcu21</sub> | **117** | 162 | <sub>Romania</sub> |
 | 184 | [Maria Sfiraiala](https://github.com/mariasfiraiala) <sub>&#64;mariasfiraiala</sub> | **117** | 77 | <sub>Bucharest, Romania</sub> |
 | 185 | [Ghiță Bizău](https://github.com/GhitaB) <sub>&#64;GhitaB</sub> | **116** | 34 | <sub>Romania</sub> |
@@ -1673,7 +1673,7 @@
 | Sibiu | 18 | ▌ | #124 <a href="https://github.com/eliandoran">&#64;eliandoran</a> |
 | Brasov | 13 | ▍ | #28 <a href="https://github.com/dangeabunea">&#64;dangeabunea</a> |
 | Timișoara | 10 | ▎ | #109 <a href="https://github.com/dragostis">&#64;dragostis</a> |
-| Cluj | 9 | ▎ | #75 <a href="https://github.com/danburzo">&#64;danburzo</a> |
+| Cluj | 9 | ▎ | #74 <a href="https://github.com/danburzo">&#64;danburzo</a> |
 | Iași | 7 | ▏ | #83 <a href="https://github.com/alinaduca">&#64;alinaduca</a> |
 | Oradea | 7 | ▏ | #228 <a href="https://github.com/alexaandru">&#64;alexaandru</a> |
 | Cluj Napoca | 6 | ▏ | #84 <a href="https://github.com/alexnm">&#64;alexnm</a> |

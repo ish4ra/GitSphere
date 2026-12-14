@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;216k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;217k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
 
 </div>
 
@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/densmirnov"><img src="https://avatars.githubusercontent.com/u/811885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/densmirnov"><b>Denis Smirnov</b></a><br><sub>&#64;densmirnov · 185 followers</sub></td>
-<td align="right"><b>14,556</b></td>
-<td align="right">12,612</td>
-<td align="right">1,798</td>
+<td align="right"><b>14,570</b></td>
+<td align="right">12,622</td>
+<td align="right">1,799</td>
 <td align="right">3</td>
 <td align="right">96</td>
 </tr>
@@ -107,11 +107,11 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/PunGrumpy"><img src="https://avatars.githubusercontent.com/u/108584943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PunGrumpy"><b>Noppakorn Kaewsalabnil</b></a><br><sub>&#64;PunGrumpy · 113 followers</sub></td>
-<td align="right"><b>4,667</b></td>
-<td align="right">3,179</td>
-<td align="right">1,326</td>
-<td align="right">42</td>
+<td><a href="https://github.com/PunGrumpy"><img src="https://avatars.githubusercontent.com/u/108584943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PunGrumpy"><b>Noppakorn Kaewsalabnil</b></a><br><sub>&#64;PunGrumpy · 112 followers</sub></td>
+<td align="right"><b>5,214</b></td>
+<td align="right">3,419</td>
+<td align="right">1,622</td>
+<td align="right">55</td>
 <td align="right">61</td>
 </tr>
 <tr>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dtinth"><b>Thai Pangsakulyanont</b></a><br><sub>&#64;dtinth · 2,162 followers</sub></td>
+<td><a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dtinth"><b>Thai Pangsakulyanont</b></a><br><sub>&#64;dtinth · 2,163 followers</sub></td>
 <td align="right"><b>3,739</b></td>
 <td align="right">3,315</td>
 <td align="right">186</td>
@@ -153,10 +153,10 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ntsd"><img src="https://avatars.githubusercontent.com/u/8283616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntsd"><b>Jirawat Boonkumnerd</b></a><br><sub>&#64;ntsd · 130 followers</sub></td>
-<td align="right"><b>3,002</b></td>
-<td align="right">1,836</td>
-<td align="right">600</td>
-<td align="right">550</td>
+<td align="right"><b>3,248</b></td>
+<td align="right">1,970</td>
+<td align="right">661</td>
+<td align="right">601</td>
 <td align="right">5</td>
 </tr>
 <tr>
@@ -360,8 +360,8 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/lukechilds"><img src="https://avatars.githubusercontent.com/u/2123375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukechilds"><b>Luke Childs</b></a><br><sub>&#64;lukechilds · 1,820 followers</sub></td>
-<td align="right"><b>1,053</b></td>
-<td align="right">1,014</td>
+<td align="right"><b>1,148</b></td>
+<td align="right">1,108</td>
 <td align="right">18</td>
 <td align="right">4</td>
 <td align="right">8</td>
@@ -485,7 +485,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/akkaraponph"><img src="https://avatars.githubusercontent.com/u/78582854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akkaraponph"><b>Akkarapon Phikulsri</b></a><br><sub>&#64;akkaraponph · 117 followers</sub></td>
+<td><a href="https://github.com/akkaraponph"><img src="https://avatars.githubusercontent.com/u/78582854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akkaraponph"><b>Akkarapon Phikulsri</b></a><br><sub>&#64;akkaraponph · 118 followers</sub></td>
 <td align="right"><b>649</b></td>
 <td align="right">567</td>
 <td align="right">57</td>
@@ -702,8 +702,8 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/ayuthmang"><img src="https://avatars.githubusercontent.com/u/6449655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayuthmang"><b>Ayuth Mangmesap</b></a><br><sub>&#64;ayuthmang · 110 followers</sub></td>
-<td align="right"><b>302</b></td>
-<td align="right">208</td>
+<td align="right"><b>303</b></td>
+<td align="right">209</td>
 <td align="right">91</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -986,12 +986,12 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Nat](https://github.com/nazt) <sub>&#64;nazt</sub> | **5,332** | #1 |
 | 🥈 | [Jeremi Joslin](https://github.com/jeremi) <sub>&#64;jeremi</sub> | **1,872** | #4 |
-| 🥉 | [Denis Smirnov](https://github.com/densmirnov) <sub>&#64;densmirnov</sub> | **1,798** | #5 |
-| 4 | [Steven T. Cramer](https://github.com/StevenTCramer) <sub>&#64;StevenTCramer</sub> | **1,464** | #3 |
-| 5 | [Noppakorn Kaewsalabnil](https://github.com/PunGrumpy) <sub>&#64;PunGrumpy</sub> | **1,326** | #10 |
+| 🥉 | [Denis Smirnov](https://github.com/densmirnov) <sub>&#64;densmirnov</sub> | **1,799** | #5 |
+| 4 | [Noppakorn Kaewsalabnil](https://github.com/PunGrumpy) <sub>&#64;PunGrumpy</sub> | **1,622** | #10 |
+| 5 | [Steven T. Cramer](https://github.com/StevenTCramer) <sub>&#64;StevenTCramer</sub> | **1,464** | #3 |
 | 6 | [Alexander Kireyev](https://github.com/chatman-media) <sub>&#64;chatman-media</sub> | **1,148** | #12 |
 | 7 | [Thanatat Tamtan](https://github.com/acoshift) <sub>&#64;acoshift</sub> | **1,140** | #16 |
-| 8 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **600** | #15 |
+| 8 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **661** | #15 |
 | 9 | [Allen Day](https://github.com/allenday) <sub>&#64;allenday</sub> | **554** | #22 |
 | 10 | [Phoomparin Mano](https://github.com/heypoom) <sub>&#64;heypoom</sub> | **474** | #8 |
 
@@ -1003,7 +1003,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Phoomparin Mano](https://github.com/heypoom) <sub>&#64;heypoom</sub> | **608** | #8 |
-| 🥈 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **550** | #15 |
+| 🥈 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **601** | #15 |
 | 🥉 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **464** | #37 |
 | 4 | [Siriwat K](https://github.com/siriwatknp) <sub>&#64;siriwatknp</sub> | **233** | #40 |
 | 5 | [Vladimir Rudnykh](https://github.com/dreadatour) <sub>&#64;dreadatour</sub> | **135** | #78 |
@@ -1011,7 +1011,7 @@
 | 7 | [Shahar &quot;Dawn&quot; Or](https://github.com/mightyiam) <sub>&#64;mightyiam</sub> | **77** | #29 |
 | 8 | [Wannaphong Phatthiyaphaibun](https://github.com/wannaphong) <sub>&#64;wannaphong</sub> | **73** | #31 |
 | 9 | [Thai Pangsakulyanont](https://github.com/dtinth) <sub>&#64;dtinth</sub> | **60** | #13 |
-| 10 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **52** | #14 |
+| 10 | [Noppakorn Kaewsalabnil](https://github.com/PunGrumpy) <sub>&#64;PunGrumpy</sub> | **55** | #10 |
 
 </details>
 
@@ -1037,7 +1037,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 1,342 discovered developers (1,189 awaiting measurement).
+- **Measured:** 153 of 1,341 discovered developers (1,188 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

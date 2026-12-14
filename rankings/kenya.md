@@ -60,22 +60,22 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Njengah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Njengah/claude-code-cheat-sheet"><b>Njengah/claude-code-cheat-sheet</b></a><br><sub>Ultimate collection of Claude Code tips, tricks, hacks, and workflows that you can use to master Claude Code in minutes</sub></td>
-<td align="right"><b>2,003</b></td>
-<td align="right">278</td>
+<td align="right"><b>2,004</b></td>
+<td align="right">279</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/JohnTroony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnTroony/php-webshells"><b>JohnTroony/php-webshells</b></a><br><sub>Common PHP webshells you might need for your Penetration Testing assignments or CTF challenges. Do not host the file(s)…</sub></td>
-<td align="right"><b>1,964</b></td>
-<td align="right">750</td>
+<td align="right"><b>1,963</b></td>
+<td align="right">749</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/franceking1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franceking1/Flash-Md-V3"><b>franceking1/Flash-Md-V3</b></a><br><sub>Feel Free To Use FLASH-MD, Remember To STAR🌟 The Repo before Forking</sub></td>
 <td align="right"><b>1,788</b></td>
-<td align="right">6,406</td>
+<td align="right">6,405</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ranjian0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranjian0/building_tools"><b>ranjian0/building&#95;tools</b></a><br><sub>Building generation addon for blender</sub></td>
-<td align="right"><b>1,553</b></td>
-<td align="right">154</td>
+<td align="right"><b>1,555</b></td>
+<td align="right">155</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 182 stars; 150 attributed candidates are tracked.
-- 111 multi-repository owners are queued for expansion.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

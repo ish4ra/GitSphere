@@ -251,19 +251,19 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/AlvisonHunterArnuero"><img src="https://avatars.githubusercontent.com/u/54810071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlvisonHunterArnuero"><b>Alvison Hunter</b></a><br><sub>&#64;AlvisonHunterArnuero · 44 followers</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">200</td>
-<td align="right">0</td>
+<td><a href="https://github.com/xKendoVul"><img src="https://avatars.githubusercontent.com/u/125937483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xKendoVul"><b>Hadyi Dávila</b></a><br><sub>&#64;xKendoVul · 4 followers</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">150</td>
+<td align="right">36</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/xKendoVul"><img src="https://avatars.githubusercontent.com/u/125937483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xKendoVul"><b>Hadyi Dávila</b></a><br><sub>&#64;xKendoVul · 4 followers</sub></td>
-<td align="right"><b>207</b></td>
-<td align="right">148</td>
-<td align="right">36</td>
+<td><a href="https://github.com/AlvisonHunterArnuero"><img src="https://avatars.githubusercontent.com/u/54810071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlvisonHunterArnuero"><b>Alvison Hunter</b></a><br><sub>&#64;AlvisonHunterArnuero · 44 followers</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">200</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

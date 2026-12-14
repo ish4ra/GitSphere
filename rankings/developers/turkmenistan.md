@@ -813,7 +813,7 @@
 | 179 | [Эмиль/пингвин](https://github.com/SkPinguin) <sub>&#64;SkPinguin</sub> | **7** | 0 | <sub>Turkmenistan/Ashgabat</sub> |
 | 180 | [proxis](https://github.com/whyproxis) <sub>&#64;whyproxis</sub> | **7** | 0 | <sub>Ashgabat, Turkmenistan</sub> |
 | 181 | [Döwran Ataýew](https://github.com/DovranA) <sub>&#64;DovranA</sub> | **6** | 30 | <sub>Turkmenistan</sub> |
-| 182 | [JB5621](https://github.com/JB5621) <sub>&#64;JB5621</sub> | **6** | 27 | <sub>Turkmenistan</sub> |
+| 182 | [JB5621](https://github.com/JB5621) <sub>&#64;JB5621</sub> | **6** | 28 | <sub>Turkmenistan</sub> |
 | 183 | [Muhammet Berdimyradov](https://github.com/moebius5) <sub>&#64;moebius5</sub> | **6** | 27 | <sub>Ashgabat, Turkmenistan</sub> |
 | 184 | [Muhammetali Ashyrmuhammedov](https://github.com/mali-ab) <sub>&#64;mali-ab</sub> | **6** | 17 | <sub>Turkmenistan</sub> |
 | 185 | [Timur](https://github.com/user4000) <sub>&#64;user4000</sub> | **6** | 16 | <sub>Turkmenistan</sub> |

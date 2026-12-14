@@ -152,6 +152,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/IbrahemJBadawi"><img src="https://avatars.githubusercontent.com/u/47589861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IbrahemJBadawi"><b>Ibrahem Jamal Badawi</b></a><br><sub>&#64;IbrahemJBadawi · 0 followers</sub></td>
+<td align="right"><b>259</b></td>
+<td align="right">219</td>
+<td align="right">36</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/Seraj-Omar"><img src="https://avatars.githubusercontent.com/u/153351518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seraj-Omar"><b>Seraj Omar</b></a><br><sub>&#64;Seraj-Omar · 127 followers</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">223</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/Osama-Qonaibe"><img src="https://avatars.githubusercontent.com/u/250896073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Osama-Qonaibe"><b>Osama Qonaibe</b></a><br><sub>&#64;Osama-Qonaibe · 0 followers</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">177</td>
@@ -169,20 +178,11 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/layanbuirat"><img src="https://avatars.githubusercontent.com/u/175045435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/layanbuirat"><b>Leyan Buirat</b></a><br><sub>&#64;layanbuirat · 104 followers</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">196</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/IbrahemJBadawi"><img src="https://avatars.githubusercontent.com/u/47589861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IbrahemJBadawi"><b>Ibrahem Jamal Badawi</b></a><br><sub>&#64;IbrahemJBadawi · 0 followers</sub></td>
-<td align="right"><b>229</b></td>
-<td align="right">189</td>
-<td align="right">36</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -458,15 +458,6 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/islamyasin07"><img src="https://avatars.githubusercontent.com/u/151960312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/islamyasin07"><b>Islam</b></a><br><sub>&#64;islamyasin07 · 4 followers</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">62</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/maisamkhader363-a11y"><img src="https://avatars.githubusercontent.com/u/236195981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maisamkhader363-a11y"><b>Maisam khader</b></a><br><sub>&#64;maisamkhader363-a11y · 0 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">55</td>
@@ -475,11 +466,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/ameendababat"><img src="https://avatars.githubusercontent.com/u/61556082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameendababat"><b>Ameen Dababat</b></a><br><sub>&#64;ameendababat · 101 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">52</td>
 <td align="right">8</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/islamyasin07"><img src="https://avatars.githubusercontent.com/u/151960312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/islamyasin07"><b>Islam</b></a><br><sub>&#64;islamyasin07 · 5 followers</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">59</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -958,7 +958,7 @@
 | 5 | [Abdallah A. Zaqout](https://github.com/zaqoutabed) <sub>&#64;zaqoutabed</sub> | **57** | #20 |
 | 6 | [Ahmad Bamieh](https://github.com/Bamieh) <sub>&#64;Bamieh</sub> | **56** | #13 |
 | 7 | [iza](https://github.com/izadoesdev) <sub>&#64;izadoesdev</sub> | **38** | #3 |
-| 8 | [Ibrahem Jamal Badawi](https://github.com/IbrahemJBadawi) <sub>&#64;IbrahemJBadawi</sub> | **36** | #18 |
+| 8 | [Ibrahem Jamal Badawi](https://github.com/IbrahemJBadawi) <sub>&#64;IbrahemJBadawi</sub> | **36** | #15 |
 | 9 | [Meqdad Darwish](https://github.com/MeqdadDev) <sub>&#64;MeqdadDev</sub> | **35** | #28 |
 | 10 | [Baraa-AbuKhalil](https://github.com/BerOSilk) <sub>&#64;BerOSilk</sub> | **31** | #33 |
 
@@ -972,7 +972,7 @@
 | 🥇 | [Ahmad Bamieh](https://github.com/Bamieh) <sub>&#64;Bamieh</sub> | **165** | #13 |
 | 🥈 | [Mohammed Almusaddar](https://github.com/mhmdio) <sub>&#64;mhmdio</sub> | **31** | #7 |
 | 🥉 | [Mohammad Abohasan](https://github.com/Mohammad-Abohasan) <sub>&#64;Mohammad-Abohasan</sub> | **17** | #81 |
-| 4 | [Osama Qonaibe](https://github.com/Osama-Qonaibe) <sub>&#64;Osama-Qonaibe</sub> | **9** | #16 |
+| 4 | [Osama Qonaibe](https://github.com/Osama-Qonaibe) <sub>&#64;Osama-Qonaibe</sub> | **9** | #17 |
 | 5 | [abdalrheem salah](https://github.com/AbdalrheemHasanSalah) <sub>&#64;AbdalrheemHasanSalah</sub> | **4** | #42 |
 | 6 | [Hala Madi](https://github.com/HalaMadi) <sub>&#64;HalaMadi</sub> | **4** | #66 |
 | 7 | [Nedal-Esrar Ahmad](https://github.com/Nedal-Esrar) <sub>&#64;Nedal-Esrar</sub> | **4** | #80 |
@@ -989,7 +989,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Ahmad Bamieh](https://github.com/Bamieh) <sub>&#64;Bamieh</sub> | **21** | #13 |
 | 🥈 | [Muna Zeer](https://github.com/Muna-Zeer) <sub>&#64;Muna-Zeer</sub> | **14** | #43 |
-| 🥉 | [Osama Qonaibe](https://github.com/Osama-Qonaibe) <sub>&#64;Osama-Qonaibe</sub> | **11** | #16 |
+| 🥉 | [Osama Qonaibe](https://github.com/Osama-Qonaibe) <sub>&#64;Osama-Qonaibe</sub> | **11** | #17 |
 | 4 | [iza](https://github.com/izadoesdev) <sub>&#64;izadoesdev</sub> | **4** | #3 |
 | 5 | [MrM8BRH](https://github.com/MrM8BRH) <sub>&#64;MrM8BRH</sub> | **4** | #11 |
 | 6 | [Mohammad AbuSafat](https://github.com/Mo7ammadAbuSafat) <sub>&#64;Mo7ammadAbuSafat</sub> | **3** | #92 |

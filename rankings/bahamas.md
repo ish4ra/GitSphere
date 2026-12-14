@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bahamas.md">👥<br><sub>Developers</sub><br><sub>🟡 415</sub></a> | <a href="./contributors/bahamas.md">🔥<br><sub>Contributors</sub><br><sub>🟡 74</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bahamas.md">👥<br><sub>Developers</sub><br><sub>🟡 415</sub></a> | <a href="./contributors/bahamas.md">🔥<br><sub>Contributors</sub><br><sub>🟡 73</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 31 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

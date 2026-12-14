@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 39</sub> | <a href="./developers/sao-tome-principe.md">👥<br><sub>Developers</sub><br><sub>🟡 21</sub></a> | <a href="./contributors/sao-tome-principe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 7</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 70</sub> | <a href="./developers/sao-tome-principe.md">👥<br><sub>Developers</sub><br><sub>🟡 21</sub></a> | <a href="./contributors/sao-tome-principe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 7</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>39</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;35 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ST.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>70</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;44 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ST.json">JSON</a>
 
 </div>
 
@@ -122,174 +122,391 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/API-GraphQL"><b>denisquintasluiz/API-GraphQL</b></a><br><sub>Projeto Introdutório de criação de uma API com GraphQL, que é a terceira forma de criação de uma API e que também é mui…</sub></td>
+<td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/benildebonfim"><b>benildebonfim/benildebonfim</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/Portfolio"><b>benildebonfim/Portfolio</b></a><br><sub>Projeto5</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">16</td>
-<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/consumidor-cep"><b>denisquintasluiz/consumidor-cep</b></a><br><sub>Aplicação web que consome os dados de um webservice de terceiro no formato Json, faz o tratamento dos mesmos e mostra o…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>CSS</td>
-</tr>
-<tr>
 <td align="right">17</td>
-<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/Fiscalizacao-aluno-ustp"><b>denisquintasluiz/Fiscalizacao-aluno-ustp</b></a><br><sub>Webservice que fornece serviço de fiscalização da situação escolar de todos os alunos da universidade de USTP através d…</sub></td>
+<td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/Potfolio"><b>benildebonfim/Potfolio</b></a><br><sub>Proj4</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>TypeScript</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/gestor-situacao-escolar-alunos"><b>denisquintasluiz/gestor-situacao-escolar-alunos</b></a><br><sub>webservice que faz a fiscalização da situação escolar dos alunos da USTP</sub></td>
+<td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/React-Primeiro"><b>benildebonfim/React-Primeiro</b></a><br><sub>Projeto-React</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/Jogo_de_Galo"><b>denisquintasluiz/Jogo&#95;de&#95;Galo</b></a><br><sub>Este projeto consiste na criação do jogo de galo, onde pode ser disputado entre duas pessoas ou contra o computador(IA)…</sub></td>
+<td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/Restaurante"><b>benildebonfim/Restaurante</b></a><br><sub>Projeto3 - react</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/Salos.stp"><b>denisquintasluiz/Salos.stp</b></a><br><sub>Plataforma de divulgação de vagas de emprego, específicamente na area de programação em São Tomé e Príncipe.</sub></td>
+<td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/S-o-Tom-e-Pr-ncipe-Site-"><b>benildebonfim/S-o-Tom-e-Pr-ncipe-Site-</b></a><br><sub>Projecto2</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>Handlebars</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/henilcioterras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henilcioterras/Padr_mvc_php"><b>henilcioterras/Padr&#95;mvc&#95;php</b></a><br><sub>Este repositório contem o padrão desenvolvido por mim para Projetos Web com PHP usando o MVC</sub></td>
+<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/API-GraphQL"><b>denisquintasluiz/API-GraphQL</b></a><br><sub>Projeto Introdutório de criação de uma API com GraphQL, que é a terceira forma de criação de uma API e que também é mui…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>PHP</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/calculadoraIMC"><b>JoelGraca/calculadoraIMC</b></a><br><sub>Construção e desenvolvimento de uma calculadora de IMC, em JavaScript usando HTML e CSS.</sub></td>
+<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/consumidor-cep"><b>denisquintasluiz/consumidor-cep</b></a><br><sub>Aplicação web que consome os dados de um webservice de terceiro no formato Json, faz o tratamento dos mesmos e mostra o…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/Fiscalizacao-aluno-ustp"><b>denisquintasluiz/Fiscalizacao-aluno-ustp</b></a><br><sub>Webservice que fornece serviço de fiscalização da situação escolar de todos os alunos da universidade de USTP através d…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/gestor-situacao-escolar-alunos"><b>denisquintasluiz/gestor-situacao-escolar-alunos</b></a><br><sub>webservice que faz a fiscalização da situação escolar dos alunos da USTP</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/Jogo_de_Galo"><b>denisquintasluiz/Jogo&#95;de&#95;Galo</b></a><br><sub>Este projeto consiste na criação do jogo de galo, onde pode ser disputado entre duas pessoas ou contra o computador(IA)…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/Salos.stp"><b>denisquintasluiz/Salos.stp</b></a><br><sub>Plataforma de divulgação de vagas de emprego, específicamente na area de programação em São Tomé e Príncipe.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Handlebars</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/henilcioterras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henilcioterras/Padr_mvc_php"><b>henilcioterras/Padr&#95;mvc&#95;php</b></a><br><sub>Este repositório contem o padrão desenvolvido por mim para Projetos Web com PHP usando o MVC</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/calculadoraIMC"><b>JoelGraca/calculadoraIMC</b></a><br><sub>Construção e desenvolvimento de uma calculadora de IMC, em JavaScript usando HTML e CSS.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/app-bank-transfert"><b>nevesade/app-bank-transfert</b></a><br><sub>Aplicação de transferências bancárias</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">24</td>
-<td><img src="https://github.com/bigdaddydobby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigdaddydobby/bigdaddydobby"><b>bigdaddydobby/bigdaddydobby</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><img src="https://github.com/danielneto81.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danielneto81/Tool-System"><b>danielneto81/Tool-System</b></a><br><sub>Help update phones &amp; Alls</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/compiler-Jflex_lexical_analyzer"><b>denisquintasluiz/compiler-Jflex&#95;lexical&#95;analyzer</b></a></td>
-<td align="right"><b>0</b></td>
+<td align="right">30</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/BDS-projectclient"><b>nevesade/BDS-projectclient</b></a></td>
+<td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">27</td>
-<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/next14_crud"><b>denisquintasluiz/next14&#95;crud</b></a><br><sub>Desenvolvi um CRUD utilizando o framework next.js com o auxilio da ferramenta Next API no back-end com conexão a base d…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/nlw_journey_devops"><b>denisquintasluiz/nlw&#95;journey&#95;devops</b></a><br><sub>Este projeto, desenvolvi no NLW&#95;journey, onde objetivo principal foi de pegar uma Api desenvolvida na Lingiagem Go e Do…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/nlw-expert-barcode"><b>denisquintasluiz/nlw-expert-barcode</b></a><br><sub>Projeto criado na NLW(Next Level Week) na edição Experts, onde juntamente com o Rafa Ferreira, criei uma API em python…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/nlw-experts-polls"><b>denisquintasluiz/nlw-experts-polls</b></a><br><sub>Projeto criado na NLW(Next Level Week) na edição Experts, onde juntamente com o &#64;diego3g CTO da RocketSeat, criei uma A…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">31</td>
-<td><img src="https://github.com/EdmyPenhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdmyPenhor/EdmyPenhor"><b>EdmyPenhor/EdmyPenhor</b></a></td>
-<td align="right"><b>0</b></td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/dsmovieflix"><b>nevesade/dsmovieflix</b></a><br><sub>Back-end do sistema de avaliação de filmes.</sub></td>
+<td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/EuclidesPn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EuclidesPn/EuclidesPn"><b>EuclidesPn/EuclidesPn</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/fredemarta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fredemarta/Projecto-"><b>fredemarta/Projecto-</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/JoaoNoel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoaoNoel/admin-tempalte"><b>JoaoNoel/admin-tempalte</b></a><br><sub>template for administration off project</sub></td>
-<td align="right"><b>0</b></td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/projectGithub-User-Search-"><b>nevesade/projectGithub-User-Search-</b></a></td>
+<td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
-<td><img src="https://github.com/josias-gsd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josias-gsd/loveRepository-frontEnd"><b>josias-gsd/loveRepository-frontEnd</b></a></td>
+<td align="right">33</td>
+<td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/Buscador_Cep_Aplicacao_web_Service_terceiro"><b>benildebonfim/Buscador&#95;Cep&#95;Aplicacao&#95;web&#95;Service&#95;terceiro</b></a><br><sub>Projecto8</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
+<td align="right">34</td>
+<td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/exercicio_Spring-Boot-"><b>benildebonfim/exercicio&#95;Spring-Boot-</b></a><br><sub>Projeto6</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/Jogo-da-Velha"><b>benildebonfim/Jogo-da-Velha</b></a><br><sub>Projeto7</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">36</td>
-<td><img src="https://github.com/kotvnaskefunmaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kotvnaskefunmaker/kotvnaskefunmaker"><b>kotvnaskefunmaker/kotvnaskefunmaker</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/JogoScratch"><b>benildebonfim/JogoScratch</b></a><br><sub>Projecto9</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/MiniAplicacaoVestuario"><b>benildebonfim/MiniAplicacaoVestuario</b></a><br><sub>Projecto11</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/Procurar_Bi_Aluno_Aplicacao_web_Service_Meu"><b>benildebonfim/Procurar&#95;Bi&#95;Aluno&#95;Aplicacao&#95;web&#95;Service&#95;Meu</b></a><br><sub>Projecto10</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/bigdaddydobby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigdaddydobby/bigdaddydobby"><b>bigdaddydobby/bigdaddydobby</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/danielneto81.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danielneto81/Tool-System"><b>danielneto81/Tool-System</b></a><br><sub>Help update phones &amp; Alls</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/compiler-Jflex_lexical_analyzer"><b>denisquintasluiz/compiler-Jflex&#95;lexical&#95;analyzer</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/next14_crud"><b>denisquintasluiz/next14&#95;crud</b></a><br><sub>Desenvolvi um CRUD utilizando o framework next.js com o auxilio da ferramenta Next API no back-end com conexão a base d…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/nlw_journey_devops"><b>denisquintasluiz/nlw&#95;journey&#95;devops</b></a><br><sub>Este projeto, desenvolvi no NLW&#95;journey, onde objetivo principal foi de pegar uma Api desenvolvida na Lingiagem Go e Do…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/nlw-expert-barcode"><b>denisquintasluiz/nlw-expert-barcode</b></a><br><sub>Projeto criado na NLW(Next Level Week) na edição Experts, onde juntamente com o Rafa Ferreira, criei uma API em python…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/nlw-experts-polls"><b>denisquintasluiz/nlw-experts-polls</b></a><br><sub>Projeto criado na NLW(Next Level Week) na edição Experts, onde juntamente com o &#64;diego3g CTO da RocketSeat, criei uma A…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/EdmyPenhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdmyPenhor/EdmyPenhor"><b>EdmyPenhor/EdmyPenhor</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/EuclidesPn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EuclidesPn/EuclidesPn"><b>EuclidesPn/EuclidesPn</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/fredemarta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fredemarta/Projecto-"><b>fredemarta/Projecto-</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/JoaoNoel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoaoNoel/admin-tempalte"><b>JoaoNoel/admin-tempalte</b></a><br><sub>template for administration off project</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/josias-gsd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josias-gsd/loveRepository-frontEnd"><b>josias-gsd/loveRepository-frontEnd</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/kotvnaskefunmaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kotvnaskefunmaker/kotvnaskefunmaker"><b>kotvnaskefunmaker/kotvnaskefunmaker</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/linkolndanyamirny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkolndanyamirny/linkolndanyamirny"><b>linkolndanyamirny/linkolndanyamirny</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">53</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/bdsvendas-frontend"><b>nevesade/bdsvendas-frontend</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/carrosTop"><b>nevesade/carrosTop</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/desafioDIO-AppSeries"><b>nevesade/desafioDIO-AppSeries</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/dscatalog-bootcamp-React"><b>nevesade/dscatalog-bootcamp-React</b></a><br><sub>dscatalog: Catálogo de produtos</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/DsLocalizaLabs"><b>nevesade/DsLocalizaLabs</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/dsmeta"><b>nevesade/dsmeta</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/dssales-bc3"><b>nevesade/dssales-bc3</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/img-location"><b>nevesade/img-location</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/mobile-dscatalog"><b>nevesade/mobile-dscatalog</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/movieFlix-bc3"><b>nevesade/movieFlix-bc3</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/MyImages"><b>nevesade/MyImages</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/pj-asp-dotnet-mongo-infectado-virus"><b>nevesade/pj-asp-dotnet-mongo-infectado-virus</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/pj-DIO-testVaquinhaOnline"><b>nevesade/pj-DIO-testVaquinhaOnline</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/reactForm_EstudoDeCaso"><b>nevesade/reactForm&#95;EstudoDeCaso</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/sds_dsmovie"><b>nevesade/sds&#95;dsmovie</b></a><br><sub>DSMovie permite à visualização e avaliação de filmes.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/WebTestingRobotFramework"><b>nevesade/WebTestingRobotFramework</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>RobotFramework</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/pretpo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pretpo/RunJS"><b>pretpo/RunJS</b></a><br><sub>Run JavaScript instantly in your browser.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">70</td>
 <td><img src="https://github.com/thebestfragbetman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thebestfragbetman/thebestfragbetman"><b>thebestfragbetman/thebestfragbetman</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -301,22 +518,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>12 languages</b> — led by No language detected (11 repositories)</summary>
+<summary><b>13 languages</b> — led by No language detected (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 11 | ████████ | 4 | #7 <a href="https://github.com/denisquintasluiz/denisquintasluiz">denisquintasluiz/denisquintasluiz</a> |
-| JavaScript | 7 | █████▏ | 9 | #4 <a href="https://github.com/denisquintasluiz/Calculo-de-IMC">denisquintasluiz/Calculo-de-IMC</a> |
-| HTML | 4 | ██▉ | 6 | #1 <a href="https://github.com/benildebonfim/Proj_Apresentacao">benildebonfim/Proj&#95;Apresentacao</a> |
-| Java | 4 | ██▉ | 6 | #3 <a href="https://github.com/denisquintasluiz/Calculadora-Basica">denisquintasluiz/Calculadora-Basica</a> |
-| TypeScript | 4 | ██▉ | 1 | #17 <a href="https://github.com/denisquintasluiz/Fiscalizacao-aluno-ustp">denisquintasluiz/Fiscalizacao-aluno-ustp</a> |
-| CSS | 3 | ██▏ | 4 | #5 <a href="https://github.com/denisquintasluiz/Clima_Global">denisquintasluiz/Clima&#95;Global</a> |
-| C | 1 | ▊ | 2 | #10 <a href="https://github.com/denisquintasluiz/Linguagem-C-e-MYSQL">denisquintasluiz/Linguagem-C-e-MYSQL</a> |
-| C# | 1 | ▊ | 1 | #23 <a href="https://github.com/nevesade/app-bank-transfert">nevesade/app-bank-transfert</a> |
-| Handlebars | 1 | ▊ | 1 | #20 <a href="https://github.com/denisquintasluiz/Salos.stp">denisquintasluiz/Salos.stp</a> |
-| PHP | 1 | ▊ | 1 | #21 <a href="https://github.com/henilcioterras/Padr_mvc_php">henilcioterras/Padr&#95;mvc&#95;php</a> |
-| Go | 1 | ▊ | 0 | #28 <a href="https://github.com/denisquintasluiz/nlw_journey_devops">denisquintasluiz/nlw&#95;journey&#95;devops</a> |
-| Python | 1 | ▊ | 0 | #29 <a href="https://github.com/denisquintasluiz/nlw-expert-barcode">denisquintasluiz/nlw-expert-barcode</a> |
+| No language detected | 16 | ████████ | 5 | #7 <a href="https://github.com/denisquintasluiz/denisquintasluiz">denisquintasluiz/denisquintasluiz</a> |
+| JavaScript | 14 | ███████ | 13 | #4 <a href="https://github.com/denisquintasluiz/Calculo-de-IMC">denisquintasluiz/Calculo-de-IMC</a> |
+| Java | 14 | ███████ | 8 | #3 <a href="https://github.com/denisquintasluiz/Calculadora-Basica">denisquintasluiz/Calculadora-Basica</a> |
+| TypeScript | 8 | ████ | 2 | #23 <a href="https://github.com/denisquintasluiz/Fiscalizacao-aluno-ustp">denisquintasluiz/Fiscalizacao-aluno-ustp</a> |
+| HTML | 5 | ██▌ | 7 | #1 <a href="https://github.com/benildebonfim/Proj_Apresentacao">benildebonfim/Proj&#95;Apresentacao</a> |
+| C# | 4 | ██ | 1 | #29 <a href="https://github.com/nevesade/app-bank-transfert">nevesade/app-bank-transfert</a> |
+| CSS | 3 | █▌ | 4 | #5 <a href="https://github.com/denisquintasluiz/Clima_Global">denisquintasluiz/Clima&#95;Global</a> |
+| C | 1 | ▌ | 2 | #10 <a href="https://github.com/denisquintasluiz/Linguagem-C-e-MYSQL">denisquintasluiz/Linguagem-C-e-MYSQL</a> |
+| Handlebars | 1 | ▌ | 1 | #26 <a href="https://github.com/denisquintasluiz/Salos.stp">denisquintasluiz/Salos.stp</a> |
+| PHP | 1 | ▌ | 1 | #27 <a href="https://github.com/henilcioterras/Padr_mvc_php">henilcioterras/Padr&#95;mvc&#95;php</a> |
+| Go | 1 | ▌ | 0 | #43 <a href="https://github.com/denisquintasluiz/nlw_journey_devops">denisquintasluiz/nlw&#95;journey&#95;devops</a> |
+| Python | 1 | ▌ | 0 | #44 <a href="https://github.com/denisquintasluiz/nlw-expert-barcode">denisquintasluiz/nlw-expert-barcode</a> |
+| RobotFramework | 1 | ▌ | 0 | #68 <a href="https://github.com/nevesade/WebTestingRobotFramework">nevesade/WebTestingRobotFramework</a> |
 
 </details>
 
@@ -325,8 +543,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 39 attributed candidates are tracked.
-- 19 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 70 attributed candidates are tracked.
+- 16 multi-repository owners are queued for expansion.
 - **Location discovery:** term 33 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/nHallecn"><img src="https://avatars.githubusercontent.com/u/194891014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nHallecn"><b>NJI HALLE CHO-NKWENTI</b></a><br><sub>&#64;nHallecn · 123 followers</sub></td>
+<td><a href="https://github.com/nHallecn"><img src="https://avatars.githubusercontent.com/u/194891014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nHallecn"><b>NJI HALLE CHO-NKWENTI</b></a><br><sub>&#64;nHallecn · 122 followers</sub></td>
 <td align="right"><b>1,127</b></td>
 <td align="right">927</td>
 <td align="right">139</td>
@@ -189,11 +189,11 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/ken-morel"><img src="https://avatars.githubusercontent.com/u/137279923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ken-morel"><b>Engon Ken Morel</b></a><br><sub>&#64;ken-morel · 147 followers</sub></td>
-<td align="right"><b>866</b></td>
-<td align="right">788</td>
-<td align="right">32</td>
+<td align="right"><b>880</b></td>
+<td align="right">798</td>
+<td align="right">33</td>
 <td align="right">0</td>
-<td align="right">31</td>
+<td align="right">30</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -431,6 +431,15 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/Enow-brenda"><img src="https://avatars.githubusercontent.com/u/121228259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Enow-brenda"><b>ENOW EWEH MAC BRENDA</b></a><br><sub>&#64;Enow-brenda · 4 followers</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">179</td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/kenrique100"><img src="https://avatars.githubusercontent.com/u/72971484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenrique100"><b>Kenrique &#95;Ngwa</b></a><br><sub>&#64;kenrique100 · 286 followers</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">184</td>
@@ -439,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/RMPR"><img src="https://avatars.githubusercontent.com/u/23162145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RMPR"><b>Paul Mairo</b></a><br><sub>&#64;RMPR · 122 followers</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">136</td>
@@ -448,7 +457,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/BryZeNtZa"><img src="https://avatars.githubusercontent.com/u/5372900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BryZeNtZa"><b>BryZe NtZa</b></a><br><sub>&#64;BryZeNtZa · 0 followers</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">157</td>
@@ -457,21 +466,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/xSavitar"><img src="https://avatars.githubusercontent.com/u/4872561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xSavitar"><b>Derick Alangi</b></a><br><sub>&#64;xSavitar · 224 followers</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">177</td>
 <td align="right">9</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/Enow-brenda"><img src="https://avatars.githubusercontent.com/u/121228259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Enow-brenda"><b>ENOW EWEH MAC BRENDA</b></a><br><sub>&#64;Enow-brenda · 4 followers</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">150</td>
-<td align="right">10</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>

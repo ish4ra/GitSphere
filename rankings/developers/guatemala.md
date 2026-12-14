@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/luislopez-dev"><img src="https://avatars.githubusercontent.com/u/48783255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luislopez-dev"><b>Luis René López</b></a><br><sub>&#64;luislopez-dev</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">16</td>
 <td><sub>Guatemala</sub></td>
 </tr>

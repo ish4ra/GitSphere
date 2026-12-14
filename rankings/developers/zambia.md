@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/harrybanda"><img src="https://avatars.githubusercontent.com/u/25469312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harrybanda"><b>Harry Banda</b></a><br><sub>&#64;harrybanda</sub></td>
-<td align="right"><b>93</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">46</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>

@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;211k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;199k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SA.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>30 Nov 2025</b> to <b>30 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Saleh7"><img src="https://avatars.githubusercontent.com/u/5176469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saleh7"><b>~/Saleh</b></a><br><sub>&#64;Saleh7 · 161 followers</sub></td>
-<td align="right"><b>158,766</b></td>
-<td align="right">158,765</td>
+<td align="right"><b>147,373</b></td>
+<td align="right">147,372</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -296,6 +296,15 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/rn0x"><img src="https://avatars.githubusercontent.com/u/76129163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rn0x"><b>rn0x</b></a><br><sub>&#64;rn0x · 286 followers</sub></td>
+<td align="right"><b>276</b></td>
+<td align="right">258</td>
+<td align="right">6</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/vectozavr"><img src="https://avatars.githubusercontent.com/u/60608292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vectozavr"><b>Ivan Ilin</b></a><br><sub>&#64;vectozavr · 457 followers</sub></td>
 <td align="right"><b>274</b></td>
 <td align="right">265</td>
@@ -304,22 +313,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Zeeshan138063"><img src="https://avatars.githubusercontent.com/u/38259687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeeshan138063"><b>zeeshan</b></a><br><sub>&#64;Zeeshan138063 · 123 followers</sub></td>
 <td align="right"><b>270</b></td>
 <td align="right">147</td>
 <td align="right">66</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/rn0x"><img src="https://avatars.githubusercontent.com/u/76129163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rn0x"><b>rn0x</b></a><br><sub>&#64;rn0x · 285 followers</sub></td>
-<td align="right"><b>240</b></td>
-<td align="right">226</td>
-<td align="right">6</td>
-<td align="right">1</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -935,13 +935,13 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Bandar Alruwaili](https://github.com/BandarHL) <sub>&#64;BandarHL</sub> | **8** | 3 | 2 | 0 | 0 |
-| 102 | [Mais Alheraki](https://github.com/pr-Mais) <sub>&#64;pr-Mais</sub> | **7** | 6 | 0 | 0 | 1 |
-| 103 | [Mazen Abdullah](https://github.com/mznmel) <sub>&#64;mznmel</sub> | **7** | 5 | 0 | 0 | 0 |
-| 104 | [Abdullah Alhazmy](https://github.com/alhazmy13) <sub>&#64;alhazmy13</sub> | **7** | 3 | 1 | 2 | 0 |
-| 105 | [Suhail Alkowaileet](https://github.com/xsoh) <sub>&#64;xsoh</sub> | **7** | 2 | 2 | 1 | 0 |
-| 106 | [AbdulRhman Alfaifi](https://github.com/AbdulRhmanAlfaifi) <sub>&#64;AbdulRhmanAlfaifi</sub> | **5** | 5 | 0 | 0 | 0 |
-| 107 | [Saif Al-Harthi](https://github.com/saifalharthi) <sub>&#64;saifalharthi</sub> | **5** | 1 | 1 | 0 | 0 |
-| 108 | [Naif Alshaye](https://github.com/naifalshaye) <sub>&#64;naifalshaye</sub> | **4** | 4 | 0 | 0 | 0 |
+| 102 | [Mazen Abdullah](https://github.com/mznmel) <sub>&#64;mznmel</sub> | **7** | 5 | 0 | 0 | 0 |
+| 103 | [Abdullah Alhazmy](https://github.com/alhazmy13) <sub>&#64;alhazmy13</sub> | **7** | 3 | 1 | 2 | 0 |
+| 104 | [Suhail Alkowaileet](https://github.com/xsoh) <sub>&#64;xsoh</sub> | **7** | 2 | 2 | 1 | 0 |
+| 105 | [AbdulRhman Alfaifi](https://github.com/AbdulRhmanAlfaifi) <sub>&#64;AbdulRhmanAlfaifi</sub> | **5** | 5 | 0 | 0 | 0 |
+| 106 | [Saif Al-Harthi](https://github.com/saifalharthi) <sub>&#64;saifalharthi</sub> | **5** | 1 | 1 | 0 | 0 |
+| 107 | [Naif Alshaye](https://github.com/naifalshaye) <sub>&#64;naifalshaye</sub> | **4** | 4 | 0 | 0 | 0 |
+| 108 | [Mais Alheraki](https://github.com/pr-Mais) <sub>&#64;pr-Mais</sub> | **4** | 3 | 0 | 0 | 1 |
 | 109 | [Rayan Aldafas](https://github.com/iRayan7) <sub>&#64;iRayan7</sub> | **4** | 3 | 0 | 0 | 0 |
 | 110 | [Abdullah](https://github.com/vm32) <sub>&#64;vm32</sub> | **4** | 3 | 0 | 0 | 0 |
 | 111 | [Sajjad Gul](https://github.com/SajjadArifGul) <sub>&#64;SajjadArifGul</sub> | **4** | 2 | 2 | 0 | 0 |

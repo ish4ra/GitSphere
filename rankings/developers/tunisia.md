@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/chahe-dridi"><img src="https://avatars.githubusercontent.com/u/91032735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chahe-dridi"><b>chaher dridi</b></a><br><sub>&#64;chahe-dridi</sub></td>
-<td align="right"><b>3,648</b></td>
+<td align="right"><b>3,640</b></td>
 <td align="right">57</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/MohamedRejeb"><img src="https://avatars.githubusercontent.com/u/41842296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedRejeb"><b>Mohamed Rejeb</b></a><br><sub>&#64;MohamedRejeb</sub></td>
-<td align="right"><b>931</b></td>
+<td align="right"><b>932</b></td>
 <td align="right">93</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/ShaheenJawadi"><img src="https://avatars.githubusercontent.com/u/25234311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShaheenJawadi"><b>Shaheen Jawadi</b></a><br><sub>&#64;ShaheenJawadi</sub></td>
 <td align="right"><b>638</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><sub>Ariana, Tunisia</sub></td>
 </tr>
 <tr>

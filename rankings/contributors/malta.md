@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/Koshux"><img src="https://avatars.githubusercontent.com/u/21141573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koshux"><b>James</b></a><br><sub>&#64;Koshux · 3 followers</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">127</td>
+<td align="right">53</td>
+<td align="right">16</td>
+<td align="right">23</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/DamainRamsajan"><img src="https://avatars.githubusercontent.com/u/75503131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DamainRamsajan"><b>Damain Peter Ramsajan</b></a><br><sub>&#64;DamainRamsajan · 0 followers</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">209</td>
@@ -259,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/TykoDev"><img src="https://avatars.githubusercontent.com/u/174830180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TykoDev"><b>LionTech</b></a><br><sub>&#64;TykoDev · 10 followers</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">146</td>
@@ -268,7 +277,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/siko001"><img src="https://avatars.githubusercontent.com/u/108596875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siko001"><b>Neil Mallia</b></a><br><sub>&#64;siko001 · 0 followers</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">189</td>
@@ -277,8 +286,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
-<td><a href="https://github.com/SakuraIsayeki"><img src="https://avatars.githubusercontent.com/u/4705518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SakuraIsayeki"><b>Sakura Isayeki</b></a><br><sub>&#64;SakuraIsayeki · 118 followers</sub></td>
+<td align="right">30</td>
+<td><a href="https://github.com/SakuraIsayeki"><img src="https://avatars.githubusercontent.com/u/4705518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SakuraIsayeki"><b>Sakura Isayeki</b></a><br><sub>&#64;SakuraIsayeki · 119 followers</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">184</td>
 <td align="right">18</td>
@@ -286,22 +295,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Geod24"><img src="https://avatars.githubusercontent.com/u/2180215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geod24"><b>Mathias LANG</b></a><br><sub>&#64;Geod24 · 72 followers</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">96</td>
 <td align="right">79</td>
 <td align="right">7</td>
 <td align="right">17</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/KeithFarrugia"><img src="https://avatars.githubusercontent.com/u/148719589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KeithFarrugia"><b>Keith Farrugia</b></a><br><sub>&#64;KeithFarrugia · 4 followers</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">175</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -314,15 +314,6 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Koshux"><img src="https://avatars.githubusercontent.com/u/21141573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koshux"><b>James</b></a><br><sub>&#64;Koshux · 3 followers</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">113</td>
-<td align="right">38</td>
-<td align="right">12</td>
-<td align="right">23</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/zk2"><img src="https://avatars.githubusercontent.com/u/4775391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zk2"><b>Evgeniy Budanov</b></a><br><sub>&#64;zk2 · 3 followers</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">154</td>
@@ -331,11 +322,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/dmzinc"><img src="https://avatars.githubusercontent.com/u/28094702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmzinc"><b>Oguntuase Afolabi</b></a><br><sub>&#64;dmzinc · 9 followers</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">135</td>
 <td align="right">10</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/KeithFarrugia"><img src="https://avatars.githubusercontent.com/u/148719589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KeithFarrugia"><b>Keith Farrugia</b></a><br><sub>&#64;KeithFarrugia · 4 followers</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">128</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1003,7 +1003,7 @@
 | 7 | [Kevin Busuttil](https://github.com/KevinBusuttil) <sub>&#64;KevinBusuttil</sub> | **77** | #4 |
 | 8 | [Terran](https://github.com/terranc) <sub>&#64;terranc</sub> | **57** | #5 |
 | 9 | [Timid Robot Zehta](https://github.com/TimidRobot) <sub>&#64;TimidRobot</sub> | **35** | #8 |
-| 10 | [James](https://github.com/Koshux) <sub>&#64;Koshux</sub> | **23** | #33 |
+| 10 | [James](https://github.com/Koshux) <sub>&#64;Koshux</sub> | **23** | #26 |
 
 </details>
 

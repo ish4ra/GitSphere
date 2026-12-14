@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
 
 </div>
 
@@ -269,23 +269,23 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/Getro31"><img src="https://avatars.githubusercontent.com/u/49842455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Getro31"><b>Semushahu</b></a><br><sub>&#64;Getro31</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">26</td>
+<td><sub>Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/eloge257"><img src="https://avatars.githubusercontent.com/u/94231582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eloge257"><b>eloge257</b></a><br><sub>&#64;eloge257</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">17</td>
 <td><sub>BUJUMBURA, BURUNDI</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Janeirohurley"><img src="https://avatars.githubusercontent.com/u/93239335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Janeirohurley"><b>Janeiro Hurley</b></a><br><sub>&#64;Janeirohurley</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">90</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/Getro31"><img src="https://avatars.githubusercontent.com/u/49842455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Getro31"><b>Semushahu</b></a><br><sub>&#64;Getro31</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">26</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
@@ -786,7 +786,7 @@
 | 152 | [LUSUNZO DOD](https://github.com/dodbkt) <sub>&#64;dodbkt</sub> | **5** | 6 | <sub>BURUNDI</sub> |
 | 153 | [Mike Kwizera](https://github.com/mikekwizera) <sub>&#64;mikekwizera</sub> | **5** | 4 | <sub>Bujumbura</sub> |
 | 154 | [Alain Veron](https://github.com/ManirambonaAlainVeron) <sub>&#64;ManirambonaAlainVeron</sub> | **4** | 28 | <sub>Burundi</sub> |
-| 155 | [XP TOOLS](https://github.com/XPTOOLS) <sub>&#64;XPTOOLS</sub> | **4** | 27 | <sub>Burundi</sub> |
+| 155 | [XP TOOLS](https://github.com/XPTOOLS) <sub>&#64;XPTOOLS</sub> | **4** | 28 | <sub>Burundi</sub> |
 | 156 | [Billy juste](https://github.com/Billyjux) <sub>&#64;Billyjux</sub> | **4** | 19 | <sub>Burundi</sub> |
 | 157 | [XXIII](https://github.com/darksq13) <sub>&#64;darksq13</sub> | **4** | 16 | <sub>Burundi</sub> |
 | 158 | [Ma-San-Chan](https://github.com/MaSanChan) <sub>&#64;MaSanChan</sub> | **4** | 16 | <sub>Burundi</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>367</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;847 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>367</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;846 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SZ.json">JSON</a>
 
 </div>
 
@@ -59,17 +59,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/brian25online"><img src="https://avatars.githubusercontent.com/u/15199577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brian25online"><b>Brian Dlamini</b></a><br><sub>&#64;brian25online</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">10</td>
-<td><sub>Lozitha, Swaziland</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/SiveMdluli"><img src="https://avatars.githubusercontent.com/u/99050177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiveMdluli"><b>Sive Mdluli</b></a><br><sub>&#64;SiveMdluli</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">50</td>
 <td><sub>ESwatini, Mbabane</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/brian25online"><img src="https://avatars.githubusercontent.com/u/15199577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brian25online"><b>Brian Dlamini</b></a><br><sub>&#64;brian25online</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">10</td>
+<td><sub>Lozitha, Swaziland</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>

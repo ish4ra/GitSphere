@@ -46,15 +46,15 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Z4nzu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Z4nzu/hackingtool"><b>Z4nzu/hackingtool</b></a><br><sub>ALL IN ONE Hacking Tool For Hackers</sub></td>
-<td align="right"><b>82,684</b></td>
-<td align="right">9,332</td>
+<td align="right"><b>82,687</b></td>
+<td align="right">9,333</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/anuraghazra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anuraghazra/github-readme-stats"><b>anuraghazra/github-readme-stats</b></a><br><sub>:zap: Dynamically generated stats for your github readmes</sub></td>
-<td align="right"><b>79,840</b></td>
-<td align="right">38,338</td>
+<td align="right"><b>79,841</b></td>
+<td align="right">38,339</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/kovidgoyal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovidgoyal/kitty"><b>kovidgoyal/kitty</b></a><br><sub>If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.</sub></td>
-<td align="right"><b>36,165</b></td>
+<td align="right"><b>36,169</b></td>
 <td align="right">1,663</td>
 <td>Python</td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/s0md3v.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s0md3v/XSStrike"><b>s0md3v/XSStrike</b></a><br><sub>Most advanced XSS scanner.</sub></td>
-<td align="right"><b>15,308</b></td>
+<td align="right"><b>15,312</b></td>
 <td align="right">2,102</td>
 <td>Python</td>
 </tr>

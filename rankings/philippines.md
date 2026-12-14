@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ivanceras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanceras/sauron"><b>ivanceras/sauron</b></a><br><sub>A versatile web framework and library for building client-side and server-side web applications</sub></td>
-<td align="right"><b>2,064</b></td>
+<td align="right"><b>2,063</b></td>
 <td align="right">61</td>
 <td>Rust</td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/AeolusUX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AeolusUX/ArkOS-R3XS"><b>AeolusUX/ArkOS-R3XS</b></a> <sub>archived</sub><br><sub>Community Maintained Image of ArkOS for the RetroBox Console / Game Station / Game Consoie R35S / R36S / PowKiddy RGB20S</sub></td>
-<td align="right"><b>1,602</b></td>
+<td align="right"><b>1,603</b></td>
 <td align="right">86</td>
 <td>HTML</td>
 </tr>

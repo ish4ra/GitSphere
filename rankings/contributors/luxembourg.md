@@ -368,19 +368,19 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/SvenGDK"><img src="https://avatars.githubusercontent.com/u/84620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SvenGDK"><b>SvenGDK</b></a><br><sub>&#64;SvenGDK · 312 followers</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">141</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/ricproenca"><img src="https://avatars.githubusercontent.com/u/8436543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricproenca"><b>Ricardo Proença</b></a><br><sub>&#64;ricproenca · 0 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">126</td>
 <td align="right">17</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/SvenGDK"><img src="https://avatars.githubusercontent.com/u/84620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SvenGDK"><b>SvenGDK</b></a><br><sub>&#64;SvenGDK · 312 followers</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">142</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -539,19 +539,19 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/Fede-Berga"><img src="https://avatars.githubusercontent.com/u/74826598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fede-Berga"><b>Federico Bergamini</b></a><br><sub>&#64;Fede-Berga · 4 followers</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">47</td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/michaelkonstantinou"><img src="https://avatars.githubusercontent.com/u/55360694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelkonstantinou"><b>Michael Konstantinou</b></a><br><sub>&#64;michaelkonstantinou · 3 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">71</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/Fede-Berga"><img src="https://avatars.githubusercontent.com/u/74826598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fede-Berga"><b>Federico Bergamini</b></a><br><sub>&#64;Fede-Berga · 4 followers</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">46</td>
-<td align="right">17</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1017,7 +1017,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 1,300 discovered developers (1,135 awaiting measurement).
+- **Measured:** 165 of 1,403 discovered developers (1,238 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

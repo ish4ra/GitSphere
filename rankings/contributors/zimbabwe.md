@@ -170,6 +170,15 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/innotauzeni"><img src="https://avatars.githubusercontent.com/u/195961397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innotauzeni"><b>Innocent Tauzeni</b></a><br><sub>&#64;innotauzeni · 3 followers</sub></td>
+<td align="right"><b>316</b></td>
+<td align="right">231</td>
+<td align="right">58</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/alistairholmes"><img src="https://avatars.githubusercontent.com/u/22801227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alistairholmes"><b>Alistair Holmes</b></a><br><sub>&#64;alistairholmes · 183 followers</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">296</td>
@@ -178,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/elonskzwzim"><img src="https://avatars.githubusercontent.com/u/181257087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elonskzwzim"><b>zimsecpastpapers</b></a><br><sub>&#64;elonskzwzim · 1 followers</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">272</td>
@@ -187,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/nia-cloud-official"><img src="https://avatars.githubusercontent.com/u/146335315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nia-cloud-official"><b>Milton Vafana</b></a><br><sub>&#64;nia-cloud-official · 62 followers</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">270</td>
@@ -196,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/tadiwamanwere-code"><img src="https://avatars.githubusercontent.com/u/250451631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tadiwamanwere-code"><b>Wil Manwere</b></a><br><sub>&#64;tadiwamanwere-code · 0 followers</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">250</td>
@@ -205,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/arnoldduo2"><img src="https://avatars.githubusercontent.com/u/77221339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnoldduo2"><b>Tinashe Arnold Samhungu</b></a><br><sub>&#64;arnoldduo2 · 0 followers</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">254</td>
@@ -214,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/mchigangawa"><img src="https://avatars.githubusercontent.com/u/56768581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mchigangawa"><b>Munyaradzi Chigangawa</b></a><br><sub>&#64;mchigangawa · 56 followers</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">191</td>
@@ -223,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/BandaweJ"><img src="https://avatars.githubusercontent.com/u/9567648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BandaweJ"><b>Joseph Bandawe</b></a><br><sub>&#64;BandaweJ · 0 followers</sub></td>
 <td align="right"><b>246</b></td>
 <td align="right">245</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Cod3Uchiha"><img src="https://avatars.githubusercontent.com/u/157640942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cod3Uchiha"><b>Takudzwa-Mlambo</b></a><br><sub>&#64;Cod3Uchiha · 85 followers</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">194</td>
@@ -241,7 +250,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/Westruva"><img src="https://avatars.githubusercontent.com/u/77727707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Westruva"><b>Sifiso Wayne Moyo</b></a><br><sub>&#64;Westruva · 59 followers</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">186</td>
@@ -250,7 +259,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/musungare-tanaka"><img src="https://avatars.githubusercontent.com/u/115931503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musungare-tanaka"><b>Tanaka Musungare Wonder</b></a><br><sub>&#64;musungare-tanaka · 109 followers</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">202</td>
@@ -259,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/mlestiwege-maker"><img src="https://avatars.githubusercontent.com/u/228183336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mlestiwege-maker"><b>Lestiwege Mufutumari</b></a><br><sub>&#64;mlestiwege-maker · 1 followers</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">205</td>
@@ -268,7 +277,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/TadiwanasheZvidzaRodney"><img src="https://avatars.githubusercontent.com/u/124642536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TadiwanasheZvidzaRodney"><b>Tadiwanashe Zvidza</b></a><br><sub>&#64;TadiwanasheZvidzaRodney · 50 followers</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">197</td>
@@ -277,20 +286,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/brianmahove"><img src="https://avatars.githubusercontent.com/u/110036031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianmahove"><b>Brian Mahove</b></a><br><sub>&#64;brianmahove · 3 followers</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">160</td>
 <td align="right">23</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/innotauzeni"><img src="https://avatars.githubusercontent.com/u/195961397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innotauzeni"><b>Innocent Tauzeni</b></a><br><sub>&#64;innotauzeni · 3 followers</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">119</td>
-<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/ronna"><img src="https://avatars.githubusercontent.com/u/1917293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronna"><b>Ronald Munjoma</b></a><br><sub>&#64;ronna · 101 followers</sub></td>
+<td><a href="https://github.com/ronna"><img src="https://avatars.githubusercontent.com/u/1917293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronna"><b>Ronald Munjoma</b></a><br><sub>&#64;ronna · 99 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -958,7 +958,7 @@
 | 7 | [Malvin T. Machingura](https://github.com/sehmaluva) <sub>&#64;sehmaluva</sub> | **71** | #9 |
 | 8 | [Victor Phos](https://github.com/phoscoder) <sub>&#64;phoscoder</sub> | **67** | #8 |
 | 9 | [Andile Jaden Mbele](https://github.com/xeroxzen) <sub>&#64;xeroxzen</sub> | **60** | #11 |
-| 10 | [Munyaradzi Chigangawa](https://github.com/mchigangawa) <sub>&#64;mchigangawa</sub> | **56** | #22 |
+| 10 | [Innocent Tauzeni](https://github.com/innotauzeni) <sub>&#64;innotauzeni</sub> | **58** | #17 |
 
 </details>
 
@@ -972,8 +972,8 @@
 | 🥉 | [Madzinga Theophelos Munashe](https://github.com/Muna18madzinga) <sub>&#64;Muna18madzinga</sub> | **2** | #14 |
 | 4 | [Danai Mlambo](https://github.com/Danai-Mlambo) <sub>&#64;Danai-Mlambo</sub> | **2** | #61 |
 | 5 | [meraki 🐦⬛](https://github.com/prjctimg) <sub>&#64;prjctimg</sub> | **1** | #4 |
-| 6 | [Lestiwege Mufutumari](https://github.com/mlestiwege-maker) <sub>&#64;mlestiwege-maker</sub> | **1** | #27 |
-| 7 | [Tadiwanashe Zvidza](https://github.com/TadiwanasheZvidzaRodney) <sub>&#64;TadiwanasheZvidzaRodney</sub> | **1** | #28 |
+| 6 | [Lestiwege Mufutumari](https://github.com/mlestiwege-maker) <sub>&#64;mlestiwege-maker</sub> | **1** | #28 |
+| 7 | [Tadiwanashe Zvidza](https://github.com/TadiwanasheZvidzaRodney) <sub>&#64;TadiwanasheZvidzaRodney</sub> | **1** | #29 |
 | 8 | [Mayibongwe Khumalo](https://github.com/mayibongwekhumalo1) <sub>&#64;mayibongwekhumalo1</sub> | **1** | #50 |
 | 9 | [Chitsidzo Varaidzo Nemazuwa](https://github.com/chits-nema) <sub>&#64;chits-nema</sub> | **1** | #60 |
 | 10 | [Brighton](https://github.com/brighton0102) <sub>&#64;brighton0102</sub> | **1** | #66 |

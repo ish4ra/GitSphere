@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Mixaill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mixaill/awesome-gog-galaxy"><b>Mixaill/awesome-gog-galaxy</b></a><br><sub>A list of GOG Galaxy 2.0 integrations and upcoming features</sub></td>
-<td align="right"><b>1,893</b></td>
+<td align="right"><b>1,892</b></td>
 <td align="right">86</td>
 <td>—</td>
 </tr>

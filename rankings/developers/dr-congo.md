@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/marcellintacite"><img src="https://avatars.githubusercontent.com/u/71480535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcellintacite"><b>Aksanti Bahiga</b></a><br><sub>&#64;marcellintacite</sub></td>
-<td align="right"><b>123</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">64</td>
 <td><sub>Bukavu</sub></td>
 </tr>
@@ -220,16 +220,16 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/BirushaNdegeya"><img src="https://avatars.githubusercontent.com/u/142086785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BirushaNdegeya"><b>Birusha Ndegeya</b></a><br><sub>&#64;BirushaNdegeya</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">48</td>
+<td><a href="https://github.com/GedeonTS"><img src="https://avatars.githubusercontent.com/u/97834160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GedeonTS"><b>Ushindi Gedeon</b></a><br><sub>&#64;GedeonTS</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">59</td>
 <td><sub>Goma, DR Congo</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/GedeonTS"><img src="https://avatars.githubusercontent.com/u/97834160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GedeonTS"><b>Ushindi Gedeon</b></a><br><sub>&#64;GedeonTS</sub></td>
+<td><a href="https://github.com/BirushaNdegeya"><img src="https://avatars.githubusercontent.com/u/142086785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BirushaNdegeya"><b>Birusha Ndegeya</b></a><br><sub>&#64;BirushaNdegeya</sub></td>
 <td align="right"><b>65</b></td>
-<td align="right">59</td>
+<td align="right">49</td>
 <td><sub>Goma, DR Congo</sub></td>
 </tr>
 <tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/victoiremupikano"><img src="https://avatars.githubusercontent.com/u/96738243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victoiremupikano"><b>Victoire Mupikano</b></a><br><sub>&#64;victoiremupikano</sub></td>
+<td><a href="https://github.com/IrAlfred"><img src="https://avatars.githubusercontent.com/u/44422833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IrAlfred"><b>Alfred Syatsukwa</b></a><br><sub>&#64;IrAlfred</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">36</td>
+<td align="right">49</td>
 <td><sub>Butembo, DRC</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/teddy-walter"><img src="https://avatars.githubusercontent.com/u/56096050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teddy-walter"><b>Teddy Walter</b></a><br><sub>&#64;teddy-walter</sub></td>
+<td><a href="https://github.com/victoiremupikano"><img src="https://avatars.githubusercontent.com/u/96738243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victoiremupikano"><b>Victoire Mupikano</b></a><br><sub>&#64;victoiremupikano</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">27</td>
-<td><sub>DRC, Bukavu</sub></td>
+<td align="right">36</td>
+<td><sub>Butembo, DRC</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Aggestor](https://github.com/aggestor) <sub>&#64;aggestor</sub> | **19** | 16 | <sub>Butembo, DRC</sub> |
-| 102 | [Amani Bisimwa](https://github.com/amanibisimwa) <sub>&#64;amanibisimwa</sub> | **19** | 15 | <sub>Bukavu, DR Congo</sub> |
-| 103 | [Daniel Assani](https://github.com/asddaniel) <sub>&#64;asddaniel</sub> | **18** | 113 | <sub>DRC/Lubumbashi</sub> |
-| 104 | [Alfred Syatsukwa](https://github.com/IrAlfred) <sub>&#64;IrAlfred</sub> | **18** | 49 | <sub>Butembo, DRC</sub> |
+| 101 | [Teddy Walter](https://github.com/teddy-walter) <sub>&#64;teddy-walter</sub> | **19** | 27 | <sub>DRC, Bukavu</sub> |
+| 102 | [Aggestor](https://github.com/aggestor) <sub>&#64;aggestor</sub> | **19** | 16 | <sub>Butembo, DRC</sub> |
+| 103 | [Amani Bisimwa](https://github.com/amanibisimwa) <sub>&#64;amanibisimwa</sub> | **19** | 15 | <sub>Bukavu, DR Congo</sub> |
+| 104 | [Daniel Assani](https://github.com/asddaniel) <sub>&#64;asddaniel</sub> | **18** | 113 | <sub>DRC/Lubumbashi</sub> |
 | 105 | [Alphonse Kazadi](https://github.com/alphonsekazadi) <sub>&#64;alphonsekazadi</sub> | **18** | 44 | <sub>Mbujimayi , DRC</sub> |
 | 106 | [Antares](https://github.com/AntaresMugisho) <sub>&#64;AntaresMugisho</sub> | **18** | 39 | <sub>Goma, DR Congo</sub> |
 | 107 | [Archimede Body](https://github.com/Abarchibody) <sub>&#64;Abarchibody</sub> | **18** | 32 | <sub>Kinshasa, DRC</sub> |
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Kinshasa | 165 | ████████ | #1 <a href="https://github.com/Mardo-k12">&#64;Mardo-k12</a> |
-| Goma | 83 | ████ | #29 <a href="https://github.com/BirushaNdegeya">&#64;BirushaNdegeya</a> |
+| Goma | 83 | ████ | #29 <a href="https://github.com/GedeonTS">&#64;GedeonTS</a> |
 | Lubumbashi | 73 | ███▌ | #4 <a href="https://github.com/yveskalume">&#64;yveskalume</a> |
 | Bukavu | 68 | ███▎ | #16 <a href="https://github.com/marcellintacite">&#64;marcellintacite</a> |
 | République Démocratique du Congo | 52 | ██▌ | #63 <a href="https://github.com/Mahi2">&#64;Mahi2</a> |

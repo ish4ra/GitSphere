@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/shamiraty"><img src="https://avatars.githubusercontent.com/u/129072179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shamiraty"><b>shamiraty</b></a><br><sub>&#64;shamiraty</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">142</td>
 <td><sub>DODOMA</sub></td>
 </tr>

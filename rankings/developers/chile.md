@@ -766,9 +766,9 @@
 | 132 | [Patricio Rojas](https://github.com/appwebd) <sub>&#64;appwebd</sub> | **126** | 15 | <sub>Chile</sub> |
 | 133 | [Juan Ignacio Donoso](https://github.com/blackjid) <sub>&#64;blackjid</sub> | **123** | 149 | <sub>Santiago, Chile</sub> |
 | 134 | [Jose Antonio Castro](https://github.com/Baelfire18) <sub>&#64;Baelfire18</sub> | **123** | 44 | <sub>Santiago, Chile</sub> |
-| 135 | [Darkonnen](https://github.com/darkonnen-10101) <sub>&#64;darkonnen-10101</sub> | **122** | 179 | <sub>Chile</sub> |
-| 136 | [Antonio Ossa-Guerra](https://github.com/aaossa) <sub>&#64;aaossa</sub> | **122** | 31 | <sub>Santiago, Chile</sub> |
-| 137 | [Nicolas Bruna Fuentealba](https://github.com/NicolasBruna24) <sub>&#64;NicolasBruna24</sub> | **122** | 8 | <sub>Chile</sub> |
+| 135 | [Antonio Ossa-Guerra](https://github.com/aaossa) <sub>&#64;aaossa</sub> | **122** | 31 | <sub>Santiago, Chile</sub> |
+| 136 | [Nicolas Bruna Fuentealba](https://github.com/NicolasBruna24) <sub>&#64;NicolasBruna24</sub> | **122** | 8 | <sub>Chile</sub> |
+| 137 | [Darkonnen](https://github.com/darkonnen-10101) <sub>&#64;darkonnen-10101</sub> | **120** | 179 | <sub>Chile</sub> |
 | 138 | [Benjamín Vicente](https://github.com/benjavicente) <sub>&#64;benjavicente</sub> | **120** | 161 | <sub>Chile</sub> |
 | 139 | [Hugo Araya Carrasco](https://github.com/hugo-araya) <sub>&#64;hugo-araya</sub> | **120** | 62 | <sub>Chile</sub> |
 | 140 | [Eliseo Ávila](https://github.com/Cheosphere) <sub>&#64;Cheosphere</sub> | **117** | 57 | <sub>Santiago, Chile</sub> |

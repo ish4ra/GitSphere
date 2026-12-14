@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../british-indian-ocean-territory.md">⭐<br><sub>Repositories</sub><br><sub>🟡 46</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 8</sub> | <a href="../contributors/british-indian-ocean-territory.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
+| <a href="../british-indian-ocean-territory.md">⭐<br><sub>Repositories</sub><br><sub>🟡 57</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 8</sub> | <a href="../contributors/british-indian-ocean-territory.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>8</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;98 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>8</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;99 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IO.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/linuxdistribution"><img src="https://avatars.githubusercontent.com/u/124876844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxdistribution"><b>linuxdistribution</b></a><br><sub>&#64;linuxdistribution</sub></td>
-<td align="right"><b>10</b></td>
+<td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td><sub>British Indian Ocean Territory</sub></td>
 </tr>

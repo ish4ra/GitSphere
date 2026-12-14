@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;483 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;492 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TL.json">JSON</a>
 
 </div>
 
@@ -185,542 +185,542 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/raul-jamur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raul-jamur/oinsa"><b>raul-jamur/oinsa</b></a><br><sub>Projektu Oinsaa??</sub></td>
+<td><img src="https://github.com/JabesNelma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JabesNelma/JabesNelma"><b>JabesNelma/JabesNelma</b></a><br><sub>My Github profile</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/raul-jamur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raul-jamur/oinsa"><b>raul-jamur/oinsa</b></a><br><sub>Projektu Oinsaa??</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/RunPiBoss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RunPiBoss/ChatGPT-Next-Web"><b>RunPiBoss/ChatGPT-Next-Web</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/timorleste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timorleste/raster-surface-overlay-vector-map"><b>timorleste/raster-surface-overlay-vector-map</b></a><br><sub>This map illustrates the extent of the settlement locality, suco boundaries database. Click on the map to receive more…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/sql-learning-journey"><b>abindacarmo/sql-learning-journey</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/ajitonelsonnn"><b>ajitonelsonn/ajitonelsonnn</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/ajuda_digital"><b>ajitonelsonn/ajuda&#95;digital</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/KulturalMente"><b>ajitonelsonn/KulturalMente</b></a><br><sub>Your Mind. Your Culture. Your Story.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/personal-x-ray"><b>ajitonelsonn/personal-x-ray</b></a><br><sub>Advanced medical imaging analysis powered by LLAMA 3.2 AI technology</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/TELE_Feedback"><b>ajitonelsonn/TELE&#95;Feedback</b></a><br><sub>TELE Feedback is an AI-powered chatbot designed for a telecommunications company in Timor-Leste. It allows customers to…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/tutorial_django"><b>ajitonelsonn/tutorial&#95;django</b></a><br><sub>Just for fun</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
+<td><img src="https://github.com/FlavioCristinoBubu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FlavioCristinoBubu/flaviocristinobubu-gmail.com-"><b>FlavioCristinoBubu/flaviocristinobubu-gmail.com-</b></a><br><sub>Aprende buat sira laos fasil maibe presiza tempu</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/gabriel-de-jesus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabriel-de-jesus/labadain-crawler"><b>gabriel-de-jesus/labadain-crawler</b></a><br><sub>A data collection pipeline for low-resource languages</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/Kicebear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kicebear/pointo-fix"><b>Kicebear/pointo-fix</b></a><br><sub>一个屏幕上画画的软件</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">38</td>
+<td><img src="https://github.com/KituDoutel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KituDoutel/flower-surprise"><b>KituDoutel/flower-surprise</b></a><br><sub>Animated digital flower garden</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/AI-and-ML-learn"><b>Noro18/AI-and-ML-learn</b></a><br><sub>This is my NoteBook of me learning algorithm, libary and everything related to machine learning or AI</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/Aprende-Data-Strucutre"><b>Noro18/Aprende-Data-Strucutre</b></a><br><sub>Aprende Data Structure Basika</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/Library-Django"><b>Noro18/Library-Django</b></a><br><sub>Projeto oan ida ne&#39;ebe uza Bootstrap no Django atu desenvole Sistema LIbrary ida</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">42</td>
 <td><img src="https://github.com/pvosco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pvosco/Deep-Learning"><b>pvosco/Deep-Learning</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">43</td>
 <td><img src="https://github.com/pvosco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pvosco/Exploratory-Data-Analyse"><b>pvosco/Exploratory-Data-Analyse</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">44</td>
 <td><img src="https://github.com/pvosco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pvosco/Image-Processing"><b>pvosco/Image-Processing</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">45</td>
 <td><img src="https://github.com/pvosco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pvosco/Machine-Learning"><b>pvosco/Machine-Learning</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">46</td>
+<td><img src="https://github.com/raul-amaral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raul-amaral/haluhapassword"><b>raul-amaral/haluhapassword</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/RunPiBoss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RunPiBoss/CapabilityBattle"><b>RunPiBoss/CapabilityBattle</b></a><br><sub>一个在线对战平台，为用户提供了一个展示和比较自身能力的平台，实现代码测试功能，多人对战，满足用户与其他用户交流、展示和提升能力的需求。</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">48</td>
 <td><img src="https://github.com/RunPiBoss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RunPiBoss/runpiboss_chatrunpiboss_chat"><b>RunPiBoss/runpiboss&#95;chatrunpiboss&#95;chat</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">49</td>
 <td><img src="https://github.com/sergiojosevalente.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiojosevalente/server-redhat-botman"><b>sergiojosevalente/server-redhat-botman</b></a><br><sub>hi, here are a botman for Red Hat that will send an automatic message based on the desired request to telegram with mys…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">50</td>
+<td><img src="https://github.com/tomebarros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomebarros/tomebarros.github.io"><b>tomebarros/tomebarros.github.io</b></a><br><sub>Portfolio</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/EC-Backlog"><b>Noro18/EC-Backlog</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">52</td>
 <td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/personal-finance-tracker"><b>abindacarmo/personal-finance-tracker</b></a><br><sub>A simple Android app to manage student finances - Built as a learning project</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">53</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/ajitonelsonn.github.io"><b>ajitonelsonn/ajitonelsonn.github.io</b></a><br><sub>Personal Portfolio Website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">54</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/lafaek_ai_farm"><b>ajitonelsonn/lafaek&#95;ai&#95;farm</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">55</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/Lkwiz-YT"><b>ajitonelsonn/Lkwiz-YT</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">56</td>
 <td><img src="https://github.com/raul-jamur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raul-jamur/aset"><b>raul-jamur/aset</b></a><br><sub>Sistem Informasi Aset ISBI Bandung</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">57</td>
 <td><img src="https://github.com/timorleste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timorleste/audiovisualarchive"><b>timorleste/audiovisualarchive</b></a><br><sub>https://timorleste.github.io/audiovisualarchive</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">58</td>
 <td><img src="https://github.com/xfitu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xfitu/Java-web-application"><b>xfitu/Java-web-application</b></a><br><sub>Java web application to register new user to Microsoft Active Directory and send activation link to user email address</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">59</td>
 <td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/create-calculator-using-python"><b>abindacarmo/create-calculator-using-python</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">60</td>
 <td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/laravel_basic_learning"><b>abindacarmo/laravel&#95;basic&#95;learning</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">61</td>
 <td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/learning-django-crud"><b>abindacarmo/learning-django-crud</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">62</td>
 <td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/python-for-DE"><b>abindacarmo/python-for-DE</b></a><br><sub>Python for Data Engineering: from foundations to ETL pipelines and Airflow orchestration — with PostgreSQL, pandas, and…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">63</td>
 <td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/python-learning"><b>abindacarmo/python-learning</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">64</td>
 <td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/Simple-Clinic-Information-System"><b>abindacarmo/Simple-Clinic-Information-System</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">65</td>
 <td><img src="https://github.com/aersida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aersida/PhonemeJs"><b>aersida/PhonemeJs</b></a><br><sub>Node package to convert a text string to its phonetic equivalent. Useful for basic text to speech, or sounds like hashi…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">66</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/aiorreal"><b>ajitonelsonn/aiorreal</b></a><br><sub>Test your perception in this fast-paced arena. 12 images. 2 seconds each. Can you tell AI-generated images from real ph…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">67</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/garbageidentify"><b>ajitonelsonn/garbageidentify</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">68</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/LafeAINet"><b>ajitonelsonn/LafeAINet</b></a><br><sub>🏆 Submission for AI for Connectivity Hackathon II: Building Resilient Networks</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">69</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/napkin-to-cloud"><b>ajitonelsonn/napkin-to-cloud</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Celio-err.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Celio-err/Team-Project-SJD"><b>Celio-err/Team-Project-SJD</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">71</td>
+<td><img src="https://github.com/FlavioCristinoBubu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FlavioCristinoBubu/Flavio-Cristino-Bubu"><b>FlavioCristinoBubu/Flavio-Cristino-Bubu</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/FlavioCristinoBubu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FlavioCristinoBubu/web_development"><b>FlavioCristinoBubu/web&#95;development</b></a><br><sub>test</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/gabriel-de-jesus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabriel-de-jesus/labadain-stemmer"><b>gabriel-de-jesus/labadain-stemmer</b></a><br><sub>A rule-based stemming algorithm for Tetun</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/gabriel-de-jesus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabriel-de-jesus/tetun-tokenizer"><b>gabriel-de-jesus/tetun-tokenizer</b></a><br><sub>A set of rule-based tokenization techniques for Tetun</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/Kicebear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kicebear/DosBox-"><b>Kicebear/DosBox-</b></a><br><sub>一些Dosbox软件</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Kicebear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kicebear/notepad"><b>Kicebear/notepad</b></a><br><sub>一个记事本软件</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">77</td>
+<td><img src="https://github.com/KituDoutel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KituDoutel/python-Regular-Languages-main"><b>KituDoutel/python-Regular-Languages-main</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/marobo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marobo/project_hub"><b>marobo/project&#95;hub</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/aur-atomic-check"><b>Noro18/aur-atomic-check</b></a><br><sub>Script to check malicious packages installed on your arch systems</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/Caesar-Cipher-App"><b>Noro18/Caesar-Cipher-App</b></a><br><sub>This app allows User to enter a message with a key and decipher or cipher an encrypted message</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/CLI-TaskTracker---Roadmap.sh"><b>Noro18/CLI-TaskTracker---Roadmap.sh</b></a><br><sub>This is my project solution for roadmap.sh cli task tracker project</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/cryptografia"><b>Noro18/cryptografia</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/Database2"><b>Noro18/Database2</b></a><br><sub>Ida ne&#39;e ami halo database uza Framework Django no Boostrap</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/js-project-cookies"><b>Noro18/js-project-cookies</b></a><br><sub>cookie pop up with persistent cookies accepted using local storage</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/js-project-tabs"><b>Noro18/js-project-tabs</b></a><br><sub>simple tab project to learn</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/Keys-Cake"><b>Noro18/Keys-Cake</b></a><br><sub>Landing Page for my Mom</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/lyra"><b>Noro18/lyra</b></a><br><sub>Lyra is a local Linux voice command tool that listens for a wake word and runs pre-defined actions.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/neuro-traffic-team"><b>Noro18/neuro-traffic-team</b></a><br><sub>Repo ba kompetisaun Hackathon</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/omen-finance-tracker"><b>Noro18/omen-finance-tracker</b></a><br><sub>Projetu final ba Software Enginering</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/Portfolio"><b>Noro18/Portfolio</b></a><br><sub>My Personal Portfolio</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/Pulsa-Ocr"><b>Noro18/Pulsa-Ocr</b></a><br><sub>Android OCR app to automatically scan pulsa without user typing the voucher manually</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/Task-Manager-CLI"><b>Noro18/Task-Manager-CLI</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">93</td>
 <td><img src="https://github.com/raul-jamur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raul-jamur/Web-Tutorial-iha-Lian-Tetun"><b>raul-jamur/Web-Tutorial-iha-Lian-Tetun</b></a><br><sub>Web nee Kontiudu husi Tutorial oi-oin iha Lian Tetun kona ba Komputador.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">94</td>
 <td><img src="https://github.com/RunPiBoss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RunPiBoss/-Dark-Horse-Programmer-Big-Data-Practical-Training"><b>RunPiBoss/-Dark-Horse-Programmer-Big-Data-Practical-Training</b></a><br><sub>黑马程序员的大数据的实训内容，其中包括hadoop，hive，shell，开窗函数等资料，讲解视频</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">95</td>
 <td><img src="https://github.com/RunPiBoss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RunPiBoss/blog-imgs"><b>RunPiBoss/blog-imgs</b></a><br><sub>我的guithub图床用来放一下图片之类的资源</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">96</td>
 <td><img src="https://github.com/RunPiBoss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RunPiBoss/Guitar_Tab"><b>RunPiBoss/Guitar&#95;Tab</b></a><br><sub>吉他谱资料库</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">97</td>
 <td><img src="https://github.com/RunPiBoss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RunPiBoss/tank_battle-and-fly_bird"><b>RunPiBoss/tank&#95;battle-and-fly&#95;bird</b></a><br><sub>c语言接客作业坦克大战和护具结构结课作业飞翔的小鸟</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">98</td>
 <td><img src="https://github.com/RunPiBoss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RunPiBoss/wangyiyanxuan-"><b>RunPiBoss/wangyiyanxuan-</b></a><br><sub>网易严选商城前端项目，vue，javascript，node.js，vuerouter，vuex</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">99</td>
 <td><img src="https://github.com/sergiojosevalente.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiojosevalente/bot-telegram-botman"><b>sergiojosevalente/bot-telegram-botman</b></a><br><sub>hi, here are a botman that will send an automatic message based on the desired request to telegram with mysql database,…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">100</td>
 <td><img src="https://github.com/sergiojosevalente.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiojosevalente/get_datainfo_serverlinux_bash-expect_-send-Telegram"><b>sergiojosevalente/get&#95;datainfo&#95;serverlinux&#95;bash-expect&#95;-send-Telegram</b></a><br><sub>The following is how to do remote between servers to collect server data via SSH using bash scripts and expect scripts.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/sergiojosevalente.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiojosevalente/mrfc522_http_API_wifi"><b>sergiojosevalente/mrfc522&#95;http&#95;API&#95;wifi</b></a><br><sub>This project is an example of using mrfc522. Don&#39;t forget to give stars enjoy !!!</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/sergiojosevalente.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiojosevalente/server-linux-botman"><b>sergiojosevalente/server-linux-botman</b></a><br><sub>hi, here are a botman for Linux Server that will send an automatic message based on the desired request to telegram wit…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/sergiojosevalente.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiojosevalente/Tugas-Akhir-Sergio"><b>sergiojosevalente/Tugas-Akhir-Sergio</b></a><br><sub>Here are the progress of my final project Gait Cycle Detection Algorithm, enjoy !!!</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/sergiojosevalente.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiojosevalente/voltagedc_http_API_ethernet-wifi"><b>sergiojosevalente/voltagedc&#95;http&#95;API&#95;ethernet-wifi</b></a><br><sub>This project is to support automation in sending dc voltage using ethernet or wifi via http API. Don&#39;t forget to give s…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/timorleste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timorleste/audiovisual-motion"><b>timorleste/audiovisual-motion</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/timorleste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timorleste/waterbodies"><b>timorleste/waterbodies</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/zemalay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zemalay/biblioteca-spring-vue"><b>zemalay/biblioteca-spring-vue</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/zemalay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zemalay/zemalay.github.io"><b>zemalay/zemalay.github.io</b></a><br><sub>my personal portfolio</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/xfitu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xfitu/Senior-Project"><b>xfitu/Senior-Project</b></a><br><sub>ADFS authentication for healthcare systems</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/abindacarmo"><b>abindacarmo/abindacarmo</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/TLWasteR"><b>ajitonelsonn/TLWasteR</b></a><br><sub>Global AI Agents League</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,27 +728,26 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by No language detected (18 repositories)</summary>
+<summary><b>16 languages</b> — led by Python (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 18 | ████████ | 206 | #1 <a href="https://github.com/Akokonunes/Private-Nuclei-Templates">Akokonunes/Private-Nuclei-Templates</a> |
-| Python | 16 | ███████▏ | 23 | #8 <a href="https://github.com/Noro18/neuro-traffic-v2">Noro18/neuro-traffic-v2</a> |
-| TypeScript | 10 | ████▌ | 20 | #14 <a href="https://github.com/ajitonelsonn/plant-identifier">ajitonelsonn/plant-identifier</a> |
-| HTML | 10 | ████▌ | 11 | #33 <a href="https://github.com/ajitonelsonn/tutorial_django">ajitonelsonn/tutorial&#95;django</a> |
-| CSS | 8 | ███▌ | 98 | #2 <a href="https://github.com/Noro18/linux-ricing-dotfiles">Noro18/linux-ricing-dotfiles</a> |
-| Jupyter Notebook | 7 | ███▏ | 16 | #10 <a href="https://github.com/sergiojosevalente/FinalProject-gait-cycle-detection-algorithm">sergiojosevalente/FinalProject-gait-cyc…</a> |
-| Java | 6 | ██▋ | 38 | #4 <a href="https://github.com/zemalay/biblioteca">zemalay/biblioteca</a> |
-| PHP | 5 | ██▎ | 16 | #5 <a href="https://github.com/xfitu/adfsfederationPHPweb">xfitu/adfsfederationPHPweb</a> |
-| Kotlin | 4 | █▊ | 11 | #7 <a href="https://github.com/Noro18/CakeOrder">Noro18/CakeOrder</a> |
-| JavaScript | 4 | █▊ | 6 | #26 <a href="https://github.com/timorleste/raster-surface-overlay-vector-map">timorleste/raster-surface-overlay-vecto…</a> |
-| Shell | 4 | █▊ | 6 | #13 <a href="https://github.com/abindacarmo/dotfiles-i3">abindacarmo/dotfiles-i3</a> |
-| C++ | 3 | █▍ | 3 | #90 <a href="https://github.com/sergiojosevalente/mrfc522_http_API_wifi">sergiojosevalente/mrfc522&#95;http&#95;API&#95;wifi</a> |
-| C# | 1 | ▌ | 25 | #3 <a href="https://github.com/aersida/GCodeClean">aersida/GCodeClean</a> |
-| Blade | 1 | ▌ | 1 | #54 <a href="https://github.com/abindacarmo/laravel_basic_learning">abindacarmo/laravel&#95;basic&#95;learning</a> |
-| Dart | 1 | ▌ | 1 | #48 <a href="https://github.com/ajitonelsonn/lafaek_ai_farm">ajitonelsonn/lafaek&#95;ai&#95;farm</a> |
-| Elixir | 1 | ▌ | 1 | #61 <a href="https://github.com/ajitonelsonn/garbageidentify">ajitonelsonn/garbageidentify</a> |
-| Vue | 1 | ▌ | 1 | #87 <a href="https://github.com/RunPiBoss/wangyiyanxuan-">RunPiBoss/wangyiyanxuan-</a> |
+| Python | 20 | ████████ | 28 | #8 <a href="https://github.com/Noro18/neuro-traffic-v2">Noro18/neuro-traffic-v2</a> |
+| No language detected | 18 | ███████▎ | 211 | #1 <a href="https://github.com/Akokonunes/Private-Nuclei-Templates">Akokonunes/Private-Nuclei-Templates</a> |
+| TypeScript | 10 | ████ | 20 | #14 <a href="https://github.com/ajitonelsonn/plant-identifier">ajitonelsonn/plant-identifier</a> |
+| HTML | 10 | ████ | 13 | #34 <a href="https://github.com/ajitonelsonn/tutorial_django">ajitonelsonn/tutorial&#95;django</a> |
+| CSS | 8 | ███▎ | 99 | #2 <a href="https://github.com/Noro18/linux-ricing-dotfiles">Noro18/linux-ricing-dotfiles</a> |
+| Jupyter Notebook | 7 | ██▊ | 16 | #10 <a href="https://github.com/sergiojosevalente/FinalProject-gait-cycle-detection-algorithm">sergiojosevalente/FinalProject-gait-cyc…</a> |
+| Java | 5 | ██ | 37 | #4 <a href="https://github.com/zemalay/biblioteca">zemalay/biblioteca</a> |
+| PHP | 5 | ██ | 16 | #5 <a href="https://github.com/xfitu/adfsfederationPHPweb">xfitu/adfsfederationPHPweb</a> |
+| Kotlin | 4 | █▋ | 11 | #7 <a href="https://github.com/Noro18/CakeOrder">Noro18/CakeOrder</a> |
+| JavaScript | 4 | █▋ | 6 | #27 <a href="https://github.com/timorleste/raster-surface-overlay-vector-map">timorleste/raster-surface-overlay-vecto…</a> |
+| Shell | 4 | █▋ | 6 | #13 <a href="https://github.com/abindacarmo/dotfiles-i3">abindacarmo/dotfiles-i3</a> |
+| C# | 1 | ▍ | 25 | #3 <a href="https://github.com/aersida/GCodeClean">aersida/GCodeClean</a> |
+| Blade | 1 | ▍ | 1 | #60 <a href="https://github.com/abindacarmo/laravel_basic_learning">abindacarmo/laravel&#95;basic&#95;learning</a> |
+| Dart | 1 | ▍ | 1 | #54 <a href="https://github.com/ajitonelsonn/lafaek_ai_farm">ajitonelsonn/lafaek&#95;ai&#95;farm</a> |
+| Elixir | 1 | ▍ | 1 | #67 <a href="https://github.com/ajitonelsonn/garbageidentify">ajitonelsonn/garbageidentify</a> |
+| Vue | 1 | ▍ | 1 | #98 <a href="https://github.com/RunPiBoss/wangyiyanxuan-">RunPiBoss/wangyiyanxuan-</a> |
 
 </details>
 
@@ -757,8 +756,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 31 of 49 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Nai64"><img src="https://avatars.githubusercontent.com/u/122532548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nai64"><b>nai</b></a><br><sub>&#64;Nai64</sub></td>
-<td align="right"><b>8,428</b></td>
+<td align="right"><b>8,439</b></td>
 <td align="right">10</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/HmnDev-Tech"><img src="https://avatars.githubusercontent.com/u/256042304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HmnDev-Tech"><b>hamondev</b></a><br><sub>&#64;HmnDev-Tech</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">14</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -402,17 +402,17 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/chillqoder"><img src="https://avatars.githubusercontent.com/u/256945164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chillqoder"><b>Constantine</b></a><br><sub>&#64;chillqoder</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">72</td>
+<td><sub>Kostanay</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/Rocknrostov"><img src="https://avatars.githubusercontent.com/u/84806966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rocknrostov"><b>CryptoBelka</b></a><br><sub>&#64;Rocknrostov</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">27</td>
 <td><sub>Atyrau</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/chillqoder"><img src="https://avatars.githubusercontent.com/u/256945164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chillqoder"><b>Constantine</b></a><br><sub>&#64;chillqoder</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">72</td>
-<td><sub>Kostanay</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/AwesomeXjs"><img src="https://avatars.githubusercontent.com/u/146631458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AwesomeXjs"><b>AwesomeX</b></a><br><sub>&#64;AwesomeXjs</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>114</b></td>
 <td align="right">17</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -1244,7 +1244,7 @@
 | Karaganda | 5 | ▎ | #96 <a href="https://github.com/khssnv">&#64;khssnv</a> |
 | Kostanay | 3 | ▏ | #41 <a href="https://github.com/ws-jm">&#64;ws-jm</a> |
 | Shymkent | 3 | ▏ | #52 <a href="https://github.com/Skobeltsyn">&#64;Skobeltsyn</a> |
-| Atyrau | 3 | ▏ | #55 <a href="https://github.com/Rocknrostov">&#64;Rocknrostov</a> |
+| Atyrau | 3 | ▏ | #56 <a href="https://github.com/Rocknrostov">&#64;Rocknrostov</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

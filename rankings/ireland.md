@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/mjs"><b>cesanta/mjs</b></a><br><sub>Embedded JavaScript engine for C/C++</sub></td>
-<td align="right"><b>2,072</b></td>
+<td align="right"><b>2,073</b></td>
 <td align="right">187</td>
 <td>C</td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/SierraSoftworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SierraSoftworks/tailscale-unifi"><b>SierraSoftworks/tailscale-unifi</b></a><br><sub>Run Tailscale on your UniFi OS device</sub></td>
-<td align="right"><b>1,840</b></td>
+<td align="right"><b>1,843</b></td>
 <td align="right">81</td>
 <td>Shell</td>
 </tr>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/jmcnamara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmcnamara/libxlsxwriter"><b>jmcnamara/libxlsxwriter</b></a><br><sub>A C library for creating Excel XLSX files.</sub></td>
 <td align="right"><b>1,768</b></td>
-<td align="right">389</td>
+<td align="right">390</td>
 <td>C</td>
 </tr>
 <tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/gchp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gchp/iota"><b>gchp/iota</b></a><br><sub>A terminal-based text editor written in Rust</sub></td>
-<td align="right"><b>1,657</b></td>
+<td align="right"><b>1,658</b></td>
 <td align="right">80</td>
 <td>Rust</td>
 </tr>
@@ -607,22 +607,22 @@
 <td align="right">84</td>
 <td><img src="https://github.com/mdibaiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdibaiee/awesome-lite-websites"><b>mdibaiee/awesome-lite-websites</b></a><br><sub>A list of awesome lightweight websites without all the bloat</sub></td>
 <td align="right"><b>1,509</b></td>
-<td align="right">52</td>
+<td align="right">53</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/WeebLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeebLabs/DSPi"><b>WeebLabs/DSPi</b></a><br><sub>A fully featured audio DSP firmware for the Raspberry Pi Pico (RP2040) and Pico 2 (RP2350). Official Discord: https://d…</sub></td>
+<td align="right"><b>1,476</b></td>
+<td align="right">110</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/fermoya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fermoya/SwiftUIPager"><b>fermoya/SwiftUIPager</b></a><br><sub>Native Pager in SwiftUI</sub></td>
 <td align="right"><b>1,471</b></td>
 <td align="right">196</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/WeebLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeebLabs/DSPi"><b>WeebLabs/DSPi</b></a><br><sub>A fully featured audio DSP firmware for the Raspberry Pi Pico (RP2040) and Pico 2 (RP2350). Official Discord: https://d…</sub></td>
-<td align="right"><b>1,470</b></td>
-<td align="right">109</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">87</td>

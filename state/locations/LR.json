@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-23T12:45:17.575Z",
 "terms": {"count":42,"fingerprint":"42:fd14a5b0"},
 "termIndex": 22,
-"specIndex": 0,
-"active": {"term":"Monrovia","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-14T04:25:33.666Z","stats":{"pages":4}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":66,"pages":66,"accounts":1184},
-"updatedAt": "2026-12-14T04:25:33.666Z"
+"stats": {"requests":72,"pages":72,"accounts":1457},
+"updatedAt": "2026-12-14T17:13:31.587Z"
 }

@@ -5,7 +5,7 @@
 "country": {"code":"GW","name":"Guinea-Bissau","slug":"guinea-bissau"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":33,"candidates":57,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":31,"terms":49,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":33,"candidates":57,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":34,"terms":49,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDgxMzA5OQ==","name":"dictionary-thesaurus","nameWithOwner":"nibblesoft/dictionary-thesaurus","url":"https://github.com/nibblesoft/dictionary-thesaurus","description":"Dictionary Thesaurus","stars":9,"forks":6,"primaryLanguage":null,"license":null,"createdAt":"2014-06-13T18:04:50Z","pushedAt":"2026-07-25T00:04:14Z","archived":false,"owner":{"login":"nibblesoft","name":"NibbleSoft","type":"Organization","url":"https://github.com/nibblesoft","location":"Bissau, Guinea-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNTY3MzEzOA==","name":"AzLyricsSharp","nameWithOwner":"nibblesoft/AzLyricsSharp","url":"https://github.com/nibblesoft/AzLyricsSharp","description":"Unofficial API for download lyrics from http://www.azlyrics.com","stars":4,"forks":1,"primaryLanguage":"C#","license":null,"createdAt":"2015-05-15T12:38:31Z","pushedAt":"2020-01-20T14:26:50Z","archived":false,"owner":{"login":"nibblesoft","name":"NibbleSoft","type":"Organization","url":"https://github.com/nibblesoft","location":"Bissau, Guinea-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
@@ -65,8 +65,8 @@
   {"rank":56,"id":"R_kgDOPvSy9A","name":"my-first-repo","nameWithOwner":"Yoranchim/my-first-repo","url":"https://github.com/Yoranchim/my-first-repo","description":"Test","stars":0,"forks":0,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2025-09-13T16:37:29Z","pushedAt":"2025-09-13T17:04:17Z","archived":false,"owner":{"login":"Yoranchim","name":"York Joachim Antonia Graf von Bruehl","type":"User","url":"https://github.com/Yoranchim","location":"Guinea-Bissau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":57,"id":"R_kgDOOjFAIA","name":"Clothes-Shop-Project","nameWithOwner":"zaighamnaqvi/Clothes-Shop-Project","url":"https://github.com/zaighamnaqvi/Clothes-Shop-Project","description":null,"stars":0,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2025-05-01T21:48:18Z","pushedAt":"2025-05-01T23:13:06Z","archived":false,"owner":{"login":"zaighamnaqvi","name":"Zaigham Naqvi","type":"User","url":"https://github.com/zaighamnaqvi","location":"Guinea Bissau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "c9b60714499e8925",
-"updatedAt": "2026-12-14T16:51:03.498Z",
+"contentHash": "4863593419a2c3c6",
+"updatedAt": "2026-12-14T17:35:01.251Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-14T16:51:03.498Z"
+"generatedAt": "2026-12-14T17:35:01.251Z"
 }

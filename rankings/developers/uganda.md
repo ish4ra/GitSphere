@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/Lindex54"><img src="https://avatars.githubusercontent.com/u/139346961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lindex54"><b>Godwin Malinde</b></a><br><sub>&#64;Lindex54</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">26</td>
-<td><sub>Kampala, Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/Degifx"><img src="https://avatars.githubusercontent.com/u/136020298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Degifx"><b>Degi&#95;fx 23</b></a><br><sub>&#64;Degifx</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">65</td>
 <td><sub>Kampala</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/Lindex54"><img src="https://avatars.githubusercontent.com/u/139346961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lindex54"><b>Godwin Malinde</b></a><br><sub>&#64;Lindex54</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">26</td>
+<td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

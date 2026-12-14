@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>167</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;641k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>167</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;644k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JP.json">JSON</a>
 
 </div>
 
@@ -44,12 +44,12 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/zonuexe"><img src="https://avatars.githubusercontent.com/u/822086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zonuexe"><b>USAMI Kenta</b></a><br><sub>&#64;zonuexe · 421 followers</sub></td>
-<td align="right"><b>25,705</b></td>
-<td align="right">19,447</td>
-<td align="right">2,995</td>
-<td align="right">8</td>
-<td align="right">3,195</td>
+<td><a href="https://github.com/zonuexe"><img src="https://avatars.githubusercontent.com/u/822086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zonuexe"><b>USAMI Kenta</b></a><br><sub>&#64;zonuexe · 420 followers</sub></td>
+<td align="right"><b>28,862</b></td>
+<td align="right">21,783</td>
+<td align="right">3,365</td>
+<td align="right">7</td>
+<td align="right">3,648</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -368,6 +368,15 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/kou"><img src="https://avatars.githubusercontent.com/u/27350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kou"><b>Sutou Kouhei</b></a><br><sub>&#64;kou · 640 followers</sub></td>
+<td align="right"><b>5,628</b></td>
+<td align="right">2,545</td>
+<td align="right">1,449</td>
+<td align="right">1,246</td>
+<td align="right">308</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/skanehira"><img src="https://avatars.githubusercontent.com/u/7888591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skanehira"><b>skanehira</b></a><br><sub>&#64;skanehira · 748 followers</sub></td>
 <td align="right"><b>5,500</b></td>
 <td align="right">4,903</td>
@@ -376,7 +385,7 @@
 <td align="right">204</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/making"><img src="https://avatars.githubusercontent.com/u/106908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/making"><b>Toshiaki Maki</b></a><br><sub>&#64;making · 909 followers</sub></td>
 <td align="right"><b>5,431</b></td>
 <td align="right">5,143</td>
@@ -385,22 +394,13 @@
 <td align="right">58</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/shibukawa"><img src="https://avatars.githubusercontent.com/u/564612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shibukawa"><b>Yoshiki Shibukawa</b></a><br><sub>&#64;shibukawa · 247 followers</sub></td>
 <td align="right"><b>5,235</b></td>
 <td align="right">4,164</td>
 <td align="right">1,010</td>
 <td align="right">2</td>
 <td align="right">11</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/kou"><img src="https://avatars.githubusercontent.com/u/27350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kou"><b>Sutou Kouhei</b></a><br><sub>&#64;kou · 641 followers</sub></td>
-<td align="right"><b>5,176</b></td>
-<td align="right">2,286</td>
-<td align="right">1,216</td>
-<td align="right">1,264</td>
-<td align="right">331</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -755,21 +755,21 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/kahirokunn"><img src="https://avatars.githubusercontent.com/u/22343391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kahirokunn"><b>kahirokunn</b></a><br><sub>&#64;kahirokunn · 134 followers</sub></td>
-<td align="right"><b>1,506</b></td>
-<td align="right">665</td>
-<td align="right">657</td>
-<td align="right">39</td>
-<td align="right">87</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/runceel"><img src="https://avatars.githubusercontent.com/u/79868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/runceel"><b>Kazuki Ota</b></a><br><sub>&#64;runceel · 374 followers</sub></td>
 <td align="right"><b>1,502</b></td>
 <td align="right">679</td>
 <td align="right">470</td>
 <td align="right">7</td>
 <td align="right">274</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/kahirokunn"><img src="https://avatars.githubusercontent.com/u/22343391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kahirokunn"><b>kahirokunn</b></a><br><sub>&#64;kahirokunn · 134 followers</sub></td>
+<td align="right"><b>1,480</b></td>
+<td align="right">645</td>
+<td align="right">655</td>
+<td align="right">40</td>
+<td align="right">82</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -783,9 +783,9 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/e-jigsaw"><img src="https://avatars.githubusercontent.com/u/557961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/e-jigsaw"><b>jigsaw</b></a><br><sub>&#64;e-jigsaw · 207 followers</sub></td>
-<td align="right"><b>1,448</b></td>
-<td align="right">1,200</td>
-<td align="right">237</td>
+<td align="right"><b>1,443</b></td>
+<td align="right">1,174</td>
+<td align="right">258</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
@@ -827,21 +827,21 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/noppefoxwolf"><img src="https://avatars.githubusercontent.com/u/2066707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noppefoxwolf"><b>noppe</b></a><br><sub>&#64;noppefoxwolf · 334 followers</sub></td>
+<td align="right"><b>1,372</b></td>
+<td align="right">1,109</td>
+<td align="right">232</td>
+<td align="right">0</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/miya0001"><img src="https://avatars.githubusercontent.com/u/309946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miya0001"><b>Takayuki Miyauchi</b></a><br><sub>&#64;miya0001 · 393 followers</sub></td>
 <td align="right"><b>1,372</b></td>
 <td align="right">799</td>
 <td align="right">408</td>
 <td align="right">3</td>
 <td align="right">159</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/noppefoxwolf"><img src="https://avatars.githubusercontent.com/u/2066707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noppefoxwolf"><b>noppe</b></a><br><sub>&#64;noppefoxwolf · 334 followers</sub></td>
-<td align="right"><b>1,284</b></td>
-<td align="right">1,083</td>
-<td align="right">167</td>
-<td align="right">0</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -951,9 +951,9 @@
 | 115 | [GitHub30](https://github.com/GitHub30) <sub>&#64;GitHub30</sub> | **847** | 745 | 24 | 0 | 2 |
 | 116 | [JJ](https://github.com/konojunya) <sub>&#64;konojunya</sub> | **824** | 531 | 257 | 1 | 11 |
 | 117 | [Linda&#95;pp](https://github.com/rhysd) <sub>&#64;rhysd</sub> | **822** | 735 | 21 | 41 | 17 |
-| 118 | [Kentaro Kuribayashi](https://github.com/kentaro) <sub>&#64;kentaro</sub> | **817** | 726 | 31 | 3 | 6 |
-| 119 | [Kohki Miki](https://github.com/giginet) <sub>&#64;giginet</sub> | **816** | 694 | 76 | 22 | 8 |
-| 120 | [Kisaragi](https://github.com/KisaragiEffective) <sub>&#64;KisaragiEffective</sub> | **788** | 463 | 119 | 39 | 130 |
+| 118 | [Kohki Miki](https://github.com/giginet) <sub>&#64;giginet</sub> | **816** | 694 | 76 | 22 | 8 |
+| 119 | [Kisaragi](https://github.com/KisaragiEffective) <sub>&#64;KisaragiEffective</sub> | **815** | 485 | 126 | 33 | 131 |
+| 120 | [Kentaro Kuribayashi](https://github.com/kentaro) <sub>&#64;kentaro</sub> | **811** | 721 | 31 | 3 | 6 |
 | 121 | [Kei Kamikawa](https://github.com/Code-Hex) <sub>&#64;Code-Hex</sub> | **772** | 562 | 174 | 24 | 2 |
 | 122 | [Re&#42;Index. (ot&#95;inc)](https://github.com/reindex-ot) <sub>&#64;reindex-ot</sub> | **764** | 471 | 143 | 0 | 48 |
 | 123 | [Sho Hashimoto](https://github.com/shokai) <sub>&#64;shokai</sub> | **734** | 511 | 128 | 91 | 1 |
@@ -1015,9 +1015,9 @@
 | 🥈 | [Kotaro Chikuba](https://github.com/mizchi) <sub>&#64;mizchi</sub> | **7,145** | #2 |
 | 🥉 | [Shunsuke Suzuki](https://github.com/suzuki-shunsuke) <sub>&#64;suzuki-shunsuke</sub> | **3,973** | #21 |
 | 4 | [bokuweb](https://github.com/bokuweb) <sub>&#64;bokuweb</sub> | **3,881** | #8 |
-| 5 | [kenji yoshida](https://github.com/xuwei-k) <sub>&#64;xuwei-k</sub> | **3,347** | #20 |
-| 6 | [Kota Mizushima](https://github.com/kmizu) <sub>&#64;kmizu</sub> | **3,054** | #13 |
-| 7 | [USAMI Kenta](https://github.com/zonuexe) <sub>&#64;zonuexe</sub> | **2,995** | #3 |
+| 5 | [USAMI Kenta](https://github.com/zonuexe) <sub>&#64;zonuexe</sub> | **3,365** | #3 |
+| 6 | [kenji yoshida](https://github.com/xuwei-k) <sub>&#64;xuwei-k</sub> | **3,347** | #20 |
+| 7 | [Kota Mizushima](https://github.com/kmizu) <sub>&#64;kmizu</sub> | **3,054** | #13 |
 | 8 | [FUJI Goro](https://github.com/gfx) <sub>&#64;gfx</sub> | **2,804** | #12 |
 | 9 | [Genki Sugawara](https://github.com/winebarrel) <sub>&#64;winebarrel</sub> | **2,644** | #17 |
 | 10 | [Kentaro Wada](https://github.com/wkentaro) <sub>&#64;wkentaro</sub> | **2,440** | #15 |
@@ -1032,7 +1032,7 @@
 | 🥇 | [Akihiro Suda](https://github.com/AkihiroSuda) <sub>&#64;AkihiroSuda</sub> | **1,920** | #45 |
 | 🥈 | [Tetsuo Koyama](https://github.com/tkoyama010) <sub>&#64;tkoyama010</sub> | **1,576** | #31 |
 | 🥉 | [Yusuke Nakamura](https://github.com/unasuke) <sub>&#64;unasuke</sub> | **1,359** | #43 |
-| 4 | [Sutou Kouhei](https://github.com/kou) <sub>&#64;kou</sub> | **1,264** | #42 |
+| 4 | [Sutou Kouhei](https://github.com/kou) <sub>&#64;kou</sub> | **1,246** | #39 |
 | 5 | [Yudai Takada](https://github.com/ydah) <sub>&#64;ydah</sub> | **986** | #5 |
 | 6 | [ICHINOSE Shogo](https://github.com/shogo82148) <sub>&#64;shogo82148</sub> | **931** | #6 |
 | 7 | [Yusuke Wada](https://github.com/yusukebe) <sub>&#64;yusukebe</sub> | **832** | #61 |
@@ -1049,7 +1049,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Tokuhiro Matsuno](https://github.com/tokuhirom) <sub>&#64;tokuhirom</sub> | **5,210** | #1 |
 | 🥈 | [naari3](https://github.com/naari3) <sub>&#64;naari3</sub> | **5,107** | #24 |
-| 🥉 | [USAMI Kenta](https://github.com/zonuexe) <sub>&#64;zonuexe</sub> | **3,195** | #3 |
+| 🥉 | [USAMI Kenta](https://github.com/zonuexe) <sub>&#64;zonuexe</sub> | **3,648** | #3 |
 | 4 | [Kotaro Chikuba](https://github.com/mizchi) <sub>&#64;mizchi</sub> | **2,902** | #2 |
 | 5 | [Satoshi Terasaki](https://github.com/terasakisatoshi) <sub>&#64;terasakisatoshi</sub> | **1,411** | #23 |
 | 6 | [Kota Mizushima](https://github.com/kmizu) <sub>&#64;kmizu</sub> | **1,230** | #13 |

@@ -613,14 +613,14 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/memononen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/memononen/nanosvg"><b>memononen/nanosvg</b></a><br><sub>Simple stupid SVG parser</sub></td>
-<td align="right"><b>2,047</b></td>
+<td align="right"><b>2,048</b></td>
 <td align="right">427</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/CoderGamester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoderGamester/mcp-unity"><b>CoderGamester/mcp-unity</b></a><br><sub>Model Context Protocol (MCP) plugin to connect with Unity Editor — designed for Cursor, Claude Code, Codex, Windsurf an…</sub></td>
-<td align="right"><b>2,022</b></td>
+<td align="right"><b>2,023</b></td>
 <td align="right">251</td>
 <td>C#</td>
 </tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/vhakulinen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vhakulinen/gnvim"><b>vhakulinen/gnvim</b></a><br><sub>GUI for neovim, without any web bloat</sub></td>
-<td align="right"><b>1,964</b></td>
+<td align="right"><b>1,965</b></td>
 <td align="right">74</td>
 <td>Rust</td>
 </tr>
@@ -655,14 +655,14 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/Vexu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vexu/arocc"><b>Vexu/arocc</b></a><br><sub>A modern fully featured C compiler.</sub></td>
-<td align="right"><b>1,878</b></td>
-<td align="right">121</td>
+<td align="right"><b>1,877</b></td>
+<td align="right">123</td>
 <td>Zig</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/vergoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vergoh/vnstat"><b>vergoh/vnstat</b></a><br><sub>vnStat - a network traffic monitor for Linux and BSD</sub></td>
-<td align="right"><b>1,825</b></td>
+<td align="right"><b>1,826</b></td>
 <td align="right">144</td>
 <td>C</td>
 </tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/sebbbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebbbi/NoGraphicsAPI"><b>sebbbi/NoGraphicsAPI</b></a><br><sub>Minimal graphics API. Built on top of latest Vulkan extensions. As close as possibly to my &quot;No Graphics API&quot; blog post…</sub></td>
-<td align="right"><b>1,787</b></td>
+<td align="right"><b>1,789</b></td>
 <td align="right">65</td>
 <td>C++</td>
 </tr>
@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><img src="https://github.com/jaukia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaukia/zoomooz"><b>jaukia/zoomooz</b></a><br><sub>An easy-to-use jQuery plugin for making zooming web pages.</sub></td>
 <td align="right"><b>1,769</b></td>
-<td align="right">266</td>
+<td align="right">265</td>
 <td>JavaScript</td>
 </tr>
 <tr>

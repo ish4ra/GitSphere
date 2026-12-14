@@ -263,14 +263,14 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/yyyar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yyyar/gobetween"><b>yyyar/gobetween</b></a><br><sub>:cloud: Modern &amp; minimalistic load balancer for the Сloud era</sub></td>
-<td align="right"><b>1,988</b></td>
-<td align="right">226</td>
+<td align="right"><b>1,989</b></td>
+<td align="right">225</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/gsamokovarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamokovarov/jump"><b>gsamokovarov/jump</b></a><br><sub>Jump helps you navigate faster by learning your habits. ✌️</sub></td>
-<td align="right"><b>1,955</b></td>
+<td align="right"><b>1,956</b></td>
 <td align="right">66</td>
 <td>Go</td>
 </tr>
@@ -299,14 +299,14 @@
 <td align="right">40</td>
 <td><img src="https://github.com/asteasolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asteasolutions/zod-to-openapi"><b>asteasolutions/zod-to-openapi</b></a><br><sub>A library that generates OpenAPI (Swagger) docs from Zod schemas</sub></td>
 <td align="right"><b>1,637</b></td>
-<td align="right">110</td>
+<td align="right">111</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/gigobyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gigobyte/purify"><b>gigobyte/purify</b></a><br><sub>Functional programming library for TypeScript - https://gigobyte.github.io/purify/</sub></td>
-<td align="right"><b>1,602</b></td>
-<td align="right">62</td>
+<td align="right"><b>1,601</b></td>
+<td align="right">63</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/OLIMEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OLIMEX/OLINUXINO"><b>OLIMEX/OLINUXINO</b></a><br><sub>OLINUXINO is Open Source / Open Hardware, low cost from EUR 24 Linux Industrial grade Single Board Computer capable to…</sub></td>
-<td align="right"><b>1,506</b></td>
+<td align="right"><b>1,508</b></td>
 <td align="right">767</td>
 <td>C</td>
 </tr>

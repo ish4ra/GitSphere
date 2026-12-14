@@ -129,23 +129,23 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/JL-ALPHA"><img src="https://avatars.githubusercontent.com/u/181994036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JL-ALPHA"><b>Jermaine LUCΛS</b></a><br><sub>&#64;JL-ALPHA</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">10</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/EnSabanNur"><img src="https://avatars.githubusercontent.com/u/1994455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EnSabanNur"><b>Ben Clark</b></a><br><sub>&#64;EnSabanNur</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td><sub>Christ Church, Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/jasonals"><img src="https://avatars.githubusercontent.com/u/589928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasonals"><b>Jason Als</b></a><br><sub>&#64;jasonals</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">12</td>
+<td><sub>Barbados</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/JL-ALPHA"><img src="https://avatars.githubusercontent.com/u/181994036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JL-ALPHA"><b>Jermaine LUCΛS</b></a><br><sub>&#64;JL-ALPHA</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">10</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
@@ -1021,7 +1021,7 @@
 | Bridgetown | 26 | ████████ | #19 <a href="https://github.com/mr-emreerturk">&#64;mr-emreerturk</a> |
 | Bridgetown Barbados | 5 | █▌ | #157 <a href="https://github.com/DAIndia24">&#64;DAIndia24</a> |
 | Barbados (BB) | 4 | █▎ | #180 <a href="https://github.com/mrtwisterfigytebe">&#64;mrtwisterfigytebe</a> |
-| Christ Church | 3 | ▉ | #17 <a href="https://github.com/EnSabanNur">&#64;EnSabanNur</a> |
+| Christ Church | 3 | ▉ | #16 <a href="https://github.com/EnSabanNur">&#64;EnSabanNur</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

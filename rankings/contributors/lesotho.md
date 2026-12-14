@@ -359,15 +359,6 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/Rale204mo"><img src="https://avatars.githubusercontent.com/u/182691299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rale204mo"><b>Leakay</b></a><br><sub>&#64;Rale204mo · 0 followers</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">45</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/Retha-ls"><img src="https://avatars.githubusercontent.com/u/183740096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Retha-ls"><b>Rethabile Matela</b></a><br><sub>&#64;Retha-ls · 0 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">46</td>
@@ -376,10 +367,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Polokopule"><img src="https://avatars.githubusercontent.com/u/96343216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Polokopule"><b>BD-SCHOOL-OF-CREATION</b></a><br><sub>&#64;Polokopule · 2 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">48</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/Rale204mo"><img src="https://avatars.githubusercontent.com/u/182691299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rale204mo"><b>Leakay</b></a><br><sub>&#64;Rale204mo · 0 followers</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">43</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1005,7 +1005,7 @@
 - **Measured:** 167 of 567 discovered developers (400 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 25 of 47 in round 1.
+- **Location discovery:** term 28 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

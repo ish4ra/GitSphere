@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/once-for-all"><b>mit-han-lab/once-for-all</b></a><br><sub>&#91;ICLR 2020&#93; Once for All: Train One Network and Specialize it for Efficient Deployment</sub></td>
-<td align="right"><b>1,955</b></td>
+<td align="right"><b>1,954</b></td>
 <td align="right">344</td>
 <td>Python</td>
 </tr>
@@ -221,21 +221,21 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/mbadry1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbadry1/Top-Deep-Learning"><b>mbadry1/Top-Deep-Learning</b></a><br><sub>Top 200 deep learning Github repositories sorted by the number of stars.</sub></td>
-<td align="right"><b>1,777</b></td>
+<td align="right"><b>1,776</b></td>
 <td align="right">437</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/mit-cml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-cml/appinventor-sources"><b>mit-cml/appinventor-sources</b></a><br><sub>MIT App Inventor Public Open Source</sub></td>
-<td align="right"><b>1,765</b></td>
-<td align="right">2,373</td>
+<td align="right"><b>1,767</b></td>
+<td align="right">2,374</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/smoothquant"><b>mit-han-lab/smoothquant</b></a><br><sub>&#91;ICML 2023&#93; SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models</sub></td>
-<td align="right"><b>1,708</b></td>
+<td align="right"><b>1,707</b></td>
 <td align="right">206</td>
 <td>Python</td>
 </tr>

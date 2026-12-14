@@ -278,6 +278,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/armcyb"><img src="https://avatars.githubusercontent.com/u/140607511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armcyb"><b>Arman Abrahamyan</b></a><br><sub>&#64;armcyb · 0 followers</sub></td>
+<td align="right"><b>337</b></td>
+<td align="right">313</td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/vahan-sahakyan"><img src="https://avatars.githubusercontent.com/u/52359994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vahan-sahakyan"><b>Vahan Sahakyan</b></a><br><sub>&#64;vahan-sahakyan · 471 followers</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">209</td>
@@ -286,7 +295,7 @@
 <td align="right">43</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/ninoman"><img src="https://avatars.githubusercontent.com/u/25107388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ninoman"><b>Arman Ninoyan</b></a><br><sub>&#64;ninoman · 0 followers</sub></td>
 <td align="right"><b>327</b></td>
 <td align="right">248</td>
@@ -295,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/NarHakobyan"><img src="https://avatars.githubusercontent.com/u/1781506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NarHakobyan"><b>Narek Hakobyan</b></a><br><sub>&#64;NarHakobyan · 227 followers</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">269</td>
@@ -304,7 +313,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Hrant-Khachatrian"><img src="https://avatars.githubusercontent.com/u/933808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hrant-Khachatrian"><b>Hrant Khachatrian</b></a><br><sub>&#64;Hrant-Khachatrian · 176 followers</sub></td>
 <td align="right"><b>304</b></td>
 <td align="right">289</td>
@@ -313,7 +322,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/dim-s"><img src="https://avatars.githubusercontent.com/u/1113915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dim-s"><b>Dmitrii Zaitsev</b></a><br><sub>&#64;dim-s · 111 followers</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">260</td>
@@ -322,7 +331,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/InnaTarasyan"><img src="https://avatars.githubusercontent.com/u/8069064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InnaTarasyan"><b>Inna Tarasyan</b></a><br><sub>&#64;InnaTarasyan · 26 followers</sub></td>
 <td align="right"><b>270</b></td>
 <td align="right">142</td>
@@ -331,22 +340,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/AlekSi"><img src="https://avatars.githubusercontent.com/u/11512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlekSi"><b>Alexey Palazhchenko</b></a><br><sub>&#64;AlekSi · 802 followers</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">90</td>
 <td align="right">72</td>
 <td align="right">3</td>
 <td align="right">46</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/ArmanAbr"><img src="https://avatars.githubusercontent.com/u/140607511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArmanAbr"><b>Arman Abrahamyan</b></a><br><sub>&#64;ArmanAbr · 0 followers</sub></td>
-<td align="right"><b>210</b></td>
-<td align="right">190</td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1028,7 +1028,7 @@
 | 7 | [Danila Poyarkov](https://github.com/dannote) <sub>&#64;dannote</sub> | **148** | #1 |
 | 8 | [Dmitriy Lazarev](https://github.com/wKich) <sub>&#64;wKich</sub> | **71** | #2 |
 | 9 | [Kaaveh Mohamedi](https://github.com/Kaaveh) <sub>&#64;Kaaveh</sub> | **69** | #21 |
-| 10 | [Alexey Palazhchenko](https://github.com/AlekSi) <sub>&#64;AlekSi</sub> | **46** | #35 |
+| 10 | [Alexey Palazhchenko](https://github.com/AlekSi) <sub>&#64;AlekSi</sub> | **46** | #36 |
 
 </details>
 

@@ -355,34 +355,34 @@
 <td align="right">48</td>
 <td><img src="https://github.com/mrsaeeddev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrsaeeddev/free-ai-resources"><b>mrsaeeddev/free-ai-resources</b></a><br><sub>🚀 FREE AI Resources - 🎓 Courses, 👷 Jobs, 📝 Blogs, 🔬 AI Research, and many more - for everyone!</sub></td>
 <td align="right"><b>2,042</b></td>
-<td align="right">332</td>
+<td align="right">333</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/all-rl-algorithms"><b>FareedKhan-dev/all-rl-algorithms</b></a><br><sub>Implementation of all RL algorithms in a simpler way</sub></td>
-<td align="right"><b>2,011</b></td>
-<td align="right">384</td>
+<td align="right"><b>2,010</b></td>
+<td align="right">382</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/evildevill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evildevill/instahack"><b>evildevill/instahack</b></a><br><sub>instahack is a bash &amp; python based script which is officially made to test password strength of Instagram account from…</sub></td>
 <td align="right"><b>1,970</b></td>
-<td align="right">380</td>
+<td align="right">381</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/shahraizali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahraizali/awesome-django"><b>shahraizali/awesome-django</b></a><br><sub>The Best Django Resource, Awesome Django for mature packages.</sub></td>
 <td align="right"><b>1,924</b></td>
-<td align="right">288</td>
+<td align="right">290</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/ammarahm-ed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ammarahm-ed/react-native-mmkv-storage"><b>ammarahm-ed/react-native-mmkv-storage</b></a><br><sub>An ultra fast and encrypted mobile key-value storage for React Native</sub></td>
-<td align="right"><b>1,753</b></td>
+<td align="right"><b>1,752</b></td>
 <td align="right">118</td>
 <td>C++</td>
 </tr>
@@ -396,14 +396,14 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/MTK911.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MTK911/Attiny85"><b>MTK911/Attiny85</b></a><br><sub>RubberDucky like payloads for DigiSpark Attiny85</sub></td>
-<td align="right"><b>1,652</b></td>
+<td align="right"><b>1,653</b></td>
 <td align="right">406</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/RainGen-RainGenerator"><b>AhmadHassan-BTed/RainGen-RainGenerator</b></a><br><sub>This repository will be used to develop a rain generator, actually it use white noises to simulate wind and have an int…</sub></td>
-<td align="right"><b>1,635</b></td>
+<td align="right"><b>1,637</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/hashirshoaeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashirshoaeb/home"><b>hashirshoaeb/home</b></a><br><sub>The personal website/portfolio template by Hashir Shoaib. Built using React and Bootstrap.</sub></td>
 <td align="right"><b>1,481</b></td>
-<td align="right">1,660</td>
+<td align="right">1,659</td>
 <td>JavaScript</td>
 </tr>
 <tr>

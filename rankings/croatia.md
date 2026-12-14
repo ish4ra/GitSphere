@@ -208,13 +208,13 @@
 <td align="right">27</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_travel_advisor"><b>adrianhajdin/project&#95;travel&#95;advisor</b></a><br><sub>Tutorial created in collaboration with Enyel Sequeira, taught by JavaScript Mastery.</sub></td>
 <td align="right"><b>2,080</b></td>
-<td align="right">453</td>
+<td align="right">452</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/eez-open.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eez-open/studio"><b>eez-open/studio</b></a><br><sub>Cross-platform low-code GUI and automation</sub></td>
-<td align="right"><b>1,910</b></td>
+<td align="right"><b>1,911</b></td>
 <td align="right">272</td>
 <td>TypeScript</td>
 </tr>
@@ -270,8 +270,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/iphone"><b>adrianhajdin/iphone</b></a><br><sub>Recreate the Apple iPhone 15 Pro website, combining GSAP animations and Three.js 3D effects. From custom animations to…</sub></td>
-<td align="right"><b>1,665</b></td>
-<td align="right">315</td>
+<td align="right"><b>1,666</b></td>
+<td align="right">314</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -291,21 +291,21 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/hudikhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hudikhq/hoodik"><b>hudikhq/hoodik</b></a><br><sub>Self hosted, easy to install end to end encrypted storage drive</sub></td>
-<td align="right"><b>1,578</b></td>
+<td align="right"><b>1,581</b></td>
 <td align="right">75</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_react_native_jobs"><b>adrianhajdin/project&#95;react&#95;native&#95;jobs</b></a></td>
-<td align="right"><b>1,561</b></td>
-<td align="right">366</td>
+<td align="right"><b>1,560</b></td>
+<td align="right">365</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_medical_pager_chat"><b>adrianhajdin/project&#95;medical&#95;pager&#95;chat</b></a><br><sub>Medical Pager Chat App powered by GetStream</sub></td>
-<td align="right"><b>1,509</b></td>
+<td align="right"><b>1,508</b></td>
 <td align="right">464</td>
 <td>JavaScript</td>
 </tr>

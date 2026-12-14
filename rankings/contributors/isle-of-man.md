@@ -134,21 +134,21 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/dominichubble"><img src="https://avatars.githubusercontent.com/u/116594030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dominichubble"><b>Dominic Hubble</b></a><br><sub>&#64;dominichubble · 3 followers</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">226</td>
-<td align="right">30</td>
-<td align="right">1</td>
-<td align="right">23</td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/mattwilson02"><img src="https://avatars.githubusercontent.com/u/108063830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattwilson02"><b>Matt Wilson</b></a><br><sub>&#64;mattwilson02 · 11 followers</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">212</td>
 <td align="right">48</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/dominichubble"><img src="https://avatars.githubusercontent.com/u/116594030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dominichubble"><b>Dominic Hubble</b></a><br><sub>&#64;dominichubble · 3 followers</sub></td>
+<td align="right"><b>260</b></td>
+<td align="right">207</td>
+<td align="right">27</td>
+<td align="right">1</td>
+<td align="right">23</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/mayconht"><img src="https://avatars.githubusercontent.com/u/18490169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayconht"><b>Maycon Douglas</b></a><br><sub>&#64;mayconht · 53 followers</sub></td>
+<td><a href="https://github.com/mayconht"><img src="https://avatars.githubusercontent.com/u/18490169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayconht"><b>Maycon Douglas</b></a><br><sub>&#64;mayconht · 46 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">32</td>
 <td align="right">3</td>
@@ -414,7 +414,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/antcooper"><img src="https://avatars.githubusercontent.com/u/4069313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antcooper"><b>Ant Cooper</b></a><br><sub>&#64;antcooper · 5 followers</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>32</b></td>
 <td align="right">25</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -513,8 +513,8 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/harleygarrett"><img src="https://avatars.githubusercontent.com/u/70719407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harleygarrett"><b>Harley Garrett</b></a><br><sub>&#64;harleygarrett · 5 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">19</td>
+<td align="right"><b>21</b></td>
+<td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -893,12 +893,12 @@
 | 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **207** | #7 |
 | 🥉 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **84** | #8 |
 | 4 | [MDysangco](https://github.com/MDysangco) <sub>&#64;MDysangco</sub> | **54** | #22 |
-| 5 | [Matt Wilson](https://github.com/mattwilson02) <sub>&#64;mattwilson02</sub> | **48** | #14 |
+| 5 | [Matt Wilson](https://github.com/mattwilson02) <sub>&#64;mattwilson02</sub> | **48** | #13 |
 | 6 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **43** | #5 |
 | 7 | [Michael Coyle](https://github.com/coylemichael) <sub>&#64;coylemichael</sub> | **32** | #9 |
 | 8 | [Eamon McKiernan](https://github.com/EamonMcKiernan05) <sub>&#64;EamonMcKiernan05</sub> | **32** | #17 |
 | 9 | [James Harrison](https://github.com/jamesharrison2005) <sub>&#64;jamesharrison2005</sub> | **31** | #11 |
-| 10 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **30** | #13 |
+| 10 | [Andrew Martin](https://github.com/AndrewIOM) <sub>&#64;AndrewIOM</sub> | **29** | #19 |
 
 </details>
 
@@ -913,7 +913,7 @@
 | 4 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **2** | #5 |
 | 5 | [Maycon Douglas](https://github.com/mayconht) <sub>&#64;mayconht</sub> | **2** | #40 |
 | 6 | [Artem Loenko](https://github.com/dive) <sub>&#64;dive</sub> | **1** | #12 |
-| 7 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **1** | #13 |
+| 7 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **1** | #14 |
 | 8 | [Stephen Armstrong](https://github.com/industrian) <sub>&#64;industrian</sub> | **1** | #62 |
 | 9 | [Chris Jamieson](https://github.com/chris-jamieson) <sub>&#64;chris-jamieson</sub> | **1** | #85 |
 
@@ -927,7 +927,7 @@
 | 🥇 | [Mark Rodman](https://github.com/PurpleSentinel) <sub>&#64;PurpleSentinel</sub> | **306** | #2 |
 | 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **161** | #7 |
 | 🥉 | [Shane Wilson](https://github.com/shanewilson02) <sub>&#64;shanewilson02</sub> | **24** | #30 |
-| 4 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **23** | #13 |
+| 4 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **23** | #14 |
 | 5 | [Andrew Martin](https://github.com/AndrewIOM) <sub>&#64;AndrewIOM</sub> | **21** | #19 |
 | 6 | [Paul Williamson](https://github.com/wishypw) <sub>&#64;wishypw</sub> | **10** | #31 |
 | 7 | [Francis](https://github.com/francisuk1989) <sub>&#64;francisuk1989</sub> | **8** | #39 |
@@ -944,7 +944,7 @@
 - **Measured:** 170 of 362 discovered developers (192 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 24 of 39 in round 1.
+- **Location discovery:** term 27 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

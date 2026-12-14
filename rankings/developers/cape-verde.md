@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/HOMESTUCKK"><img src="https://avatars.githubusercontent.com/u/292070665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HOMESTUCKK"><b>Bry!</b></a><br><sub>&#64;HOMESTUCKK</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">0</td>
 <td><sub>Xoxo🩵</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/AgdaScript"><img src="https://avatars.githubusercontent.com/u/176329945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AgdaScript"><b>Agda Lopes</b></a><br><sub>&#64;AgdaScript</sub></td>
-<td align="right"><b>49</b></td>
+<td align="right"><b>48</b></td>
 <td align="right">21</td>
 <td><sub>Santiago, Cabo Verde</sub></td>
 </tr>
@@ -577,24 +577,24 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/tiagorspires"><img src="https://avatars.githubusercontent.com/u/65879894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagorspires"><b>Tiago Pires</b></a><br><sub>&#64;tiagorspires</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">27</td>
+<td><sub>Praia, Cabo Verde</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/GiovaniSantos9"><img src="https://avatars.githubusercontent.com/u/168835162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiovaniSantos9"><b>GiovaniSantosDev</b></a><br><sub>&#64;GiovaniSantos9</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">23</td>
 <td><sub>Cape Verde</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Rafael2883Sousa"><img src="https://avatars.githubusercontent.com/u/128843458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rafael2883Sousa"><b>Rafael Souza</b></a><br><sub>&#64;Rafael2883Sousa</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">23</td>
 <td><sub>Mindelo, São Vicente/Cape Verde</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/tiagorspires"><img src="https://avatars.githubusercontent.com/u/65879894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagorspires"><b>Tiago Pires</b></a><br><sub>&#64;tiagorspires</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">22</td>
-<td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>

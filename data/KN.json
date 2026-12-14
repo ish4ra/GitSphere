@@ -5,7 +5,7 @@
 "country": {"code":"KN","name":"St. Kitts & Nevis","slug":"st-kitts-nevis"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":44,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":43,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":35,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzE4MTY5MTQ=","name":"cake_wallet","nameWithOwner":"cake-tech/cake_wallet","url":"https://github.com/cake-tech/cake_wallet","description":"The open source repository for Cake Wallet, a noncustodial multi-currency wallet, and Monero.com, a noncustodial Monero-only wallet. Need help? Check out https…","stars":2081,"forks":426,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2020-01-04T19:26:17Z","pushedAt":"2026-12-14T15:54:45Z","archived":false,"owner":{"login":"cake-tech","name":"Cake Labs","type":"Organization","url":"https://github.com/cake-tech","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODMzNDc5MTI=","name":"bittensor","nameWithOwner":"RaoFoundation/bittensor","url":"https://github.com/RaoFoundation/bittensor","description":"Internet-scale Neural Networks","stars":1467,"forks":468,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2020-07-28T23:12:38Z","pushedAt":"2026-07-10T17:43:54Z","archived":true,"owner":{"login":"RaoFoundation","name":"RaoFoundation","type":"Organization","url":"https://github.com/RaoFoundation","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOV2Ipxg","name":"docs-assets","nameWithOwner":"cake-tech/docs-assets","url":"https://github.com/cake-tech/docs-assets","description":"Screenshots used on docs.cakewallet.com. Images only.","stars":0,"forks":1,"primaryLanguage":null,"license":null,"createdAt":"2026-11-21T00:57:25Z","pushedAt":"2026-12-08T01:14:47Z","archived":false,"owner":{"login":"cake-tech","name":"Cake Labs","type":"Organization","url":"https://github.com/cake-tech","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOHUhghA","name":"monerocom-charts","nameWithOwner":"cake-tech/monerocom-charts","url":"https://github.com/cake-tech/monerocom-charts","description":"Public charts used for the Monero.com website","stars":0,"forks":1,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2022-05-11T21:52:46Z","pushedAt":"2022-05-31T13:41:02Z","archived":false,"owner":{"login":"cake-tech","name":"Cake Labs","type":"Organization","url":"https://github.com/cake-tech","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "ec987d3b4ff7e7e6",
-"updatedAt": "2026-12-14T16:51:03.498Z",
+"contentHash": "b32b2b315574f383",
+"updatedAt": "2026-12-14T17:35:01.251Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-14T16:51:03.498Z"
+"generatedAt": "2026-12-14T17:35:01.251Z"
 }

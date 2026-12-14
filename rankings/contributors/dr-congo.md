@@ -143,10 +143,10 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/IrAlfred"><img src="https://avatars.githubusercontent.com/u/44422833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IrAlfred"><b>Alfred Syatsukwa</b></a><br><sub>&#64;IrAlfred · 18 followers</sub></td>
-<td align="right"><b>471</b></td>
-<td align="right">296</td>
-<td align="right">146</td>
+<td><a href="https://github.com/IrAlfred"><img src="https://avatars.githubusercontent.com/u/44422833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IrAlfred"><b>Alfred Syatsukwa</b></a><br><sub>&#64;IrAlfred · 19 followers</sub></td>
+<td align="right"><b>477</b></td>
+<td align="right">300</td>
+<td align="right">148</td>
 <td align="right">7</td>
 <td align="right">16</td>
 </tr>
@@ -269,10 +269,10 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/BirushaNdegeya"><img src="https://avatars.githubusercontent.com/u/142086785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BirushaNdegeya"><b>Birusha Ndegeya</b></a><br><sub>&#64;BirushaNdegeya · 67 followers</sub></td>
-<td align="right"><b>265</b></td>
-<td align="right">215</td>
-<td align="right">9</td>
+<td><a href="https://github.com/BirushaNdegeya"><img src="https://avatars.githubusercontent.com/u/142086785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BirushaNdegeya"><b>Birusha Ndegeya</b></a><br><sub>&#64;BirushaNdegeya · 65 followers</sub></td>
+<td align="right"><b>262</b></td>
+<td align="right">214</td>
+<td align="right">6</td>
 <td align="right">16</td>
 <td align="right">1</td>
 </tr>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/marcellintacite"><img src="https://avatars.githubusercontent.com/u/71480535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcellintacite"><b>Aksanti Bahiga</b></a><br><sub>&#64;marcellintacite · 123 followers</sub></td>
+<td><a href="https://github.com/marcellintacite"><img src="https://avatars.githubusercontent.com/u/71480535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcellintacite"><b>Aksanti Bahiga</b></a><br><sub>&#64;marcellintacite · 122 followers</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">106</td>
 <td align="right">17</td>
@@ -1005,7 +1005,7 @@
 | 🥈 | [Sudi David](https://github.com/SudiDav) <sub>&#64;SudiDav</sub> | **214** | #10 |
 | 🥉 | [Victoire Bake](https://github.com/vickbk) <sub>&#64;vickbk</sub> | **163** | #2 |
 | 4 | [Josue Isamuna Nkembo](https://github.com/josamuna) <sub>&#64;josamuna</sub> | **157** | #11 |
-| 5 | [Alfred Syatsukwa](https://github.com/IrAlfred) <sub>&#64;IrAlfred</sub> | **146** | #14 |
+| 5 | [Alfred Syatsukwa](https://github.com/IrAlfred) <sub>&#64;IrAlfred</sub> | **148** | #14 |
 | 6 | [RobertKule](https://github.com/RobertKule) <sub>&#64;RobertKule</sub> | **108** | #9 |
 | 7 | [Lupete Placide](https://github.com/lupete3) <sub>&#64;lupete3</sub> | **106** | #8 |
 | 8 | [Destin ASHUZA](https://github.com/AshDest) <sub>&#64;AshDest</sub> | **99** | #13 |

@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ridwanazeez"><img src="https://avatars.githubusercontent.com/u/33818404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ridwanazeez"><b>Ridwan Azeez</b></a><br><sub>&#64;ridwanazeez · 16 followers</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">108</td>
+<td align="right"><b>112</b></td>
+<td align="right">109</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/viciousfangs"><img src="https://avatars.githubusercontent.com/u/250455682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viciousfangs"><b>fang (deco 🎄)</b></a><br><sub>&#64;viciousfangs · 119 followers</sub></td>
+<td><a href="https://github.com/viciousfangs"><img src="https://avatars.githubusercontent.com/u/250455682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viciousfangs"><b>fang (deco 🎄)</b></a><br><sub>&#64;viciousfangs · 120 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">28</td>
 <td align="right">0</td>
@@ -805,7 +805,7 @@
 - **Measured:** 170 of 280 discovered developers (110 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 30 of 36 in round 1.
+- **Location discovery:** term 33 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

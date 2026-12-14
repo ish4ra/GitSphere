@@ -306,9 +306,9 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/CesarNog"><img src="https://avatars.githubusercontent.com/u/754924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CesarNog"><b>César Augusto Nogueira</b></a><br><sub>&#64;CesarNog · 234 followers</sub></td>
-<td align="right"><b>2,048</b></td>
+<td align="right"><b>2,043</b></td>
 <td align="right">1,405</td>
-<td align="right">626</td>
+<td align="right">621</td>
 <td align="right">1</td>
 <td align="right">3</td>
 </tr>
@@ -468,11 +468,11 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/rmarinho"><img src="https://avatars.githubusercontent.com/u/1235097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmarinho"><b>Rui Marinho</b></a><br><sub>&#64;rmarinho · 369 followers</sub></td>
-<td align="right"><b>1,180</b></td>
-<td align="right">487</td>
-<td align="right">333</td>
-<td align="right">151</td>
-<td align="right">194</td>
+<td align="right"><b>1,127</b></td>
+<td align="right">457</td>
+<td align="right">319</td>
+<td align="right">144</td>
+<td align="right">193</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -782,21 +782,21 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/luciopaiva"><img src="https://avatars.githubusercontent.com/u/6631859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luciopaiva"><b>Lucio Paiva</b></a><br><sub>&#64;luciopaiva · 136 followers</sub></td>
+<td align="right"><b>232</b></td>
+<td align="right">170</td>
+<td align="right">46</td>
+<td align="right">1</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/psenough"><img src="https://avatars.githubusercontent.com/u/808571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/psenough"><b>Filipe Cruz</b></a><br><sub>&#64;psenough · 256 followers</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">224</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/luciopaiva"><img src="https://avatars.githubusercontent.com/u/6631859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luciopaiva"><b>Lucio Paiva</b></a><br><sub>&#64;luciopaiva · 136 followers</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">161</td>
-<td align="right">46</td>
-<td align="right">1</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -983,7 +983,7 @@
 | 147 | [Rodrigo Castro](https://github.com/NotZeetaa) <sub>&#64;NotZeetaa</sub> | **7** | 5 | 0 | 0 | 0 |
 | 148 | [Hugo Peixoto](https://github.com/hugopeixoto) <sub>&#64;hugopeixoto</sub> | **7** | 2 | 0 | 1 | 4 |
 | 149 | [James Campbell](https://github.com/jcampbell05) <sub>&#64;jcampbell05</sub> | **6** | 1 | 0 | 1 | 2 |
-| 150 | [Amir Abushareb](https://github.com/yields) <sub>&#64;yields</sub> | **2** | 0 | 0 | 0 | 0 |
+| 150 | [Amir Abushareb](https://github.com/yields) <sub>&#64;yields</sub> | **4** | 0 | 1 | 0 | 0 |
 | 151 | [José Moreira](https://github.com/cusspvz) <sub>&#64;cusspvz</sub> | **1** | 0 | 0 | 0 | 0 |
 | 152 | [Enivaldo Queiroz](https://github.com/enivaldoqueiroz) <sub>&#64;enivaldoqueiroz</sub> | **1** | 0 | 0 | 0 | 1 |
 | 153 | [Darlan Mendonça](https://github.com/darlanmendonca) <sub>&#64;darlanmendonca</sub> | **1** | 0 | 0 | 0 | 0 |
@@ -1004,8 +1004,8 @@
 | 5 | [Colby Thomas](https://github.com/jrnxf) <sub>&#64;jrnxf</sub> | **923** | #12 |
 | 6 | [Nico Flaig](https://github.com/nflaig) <sub>&#64;nflaig</sub> | **876** | #17 |
 | 7 | [Hugo Dias](https://github.com/hugomrdias) <sub>&#64;hugomrdias</sub> | **719** | #26 |
-| 8 | [César Augusto Nogueira](https://github.com/CesarNog) <sub>&#64;CesarNog</sub> | **626** | #32 |
-| 9 | [Bruno Macabeus](https://github.com/macabeus) <sub>&#64;macabeus</sub> | **623** | #23 |
+| 8 | [Bruno Macabeus](https://github.com/macabeus) <sub>&#64;macabeus</sub> | **623** | #23 |
+| 9 | [César Augusto Nogueira](https://github.com/CesarNog) <sub>&#64;CesarNog</sub> | **621** | #32 |
 | 10 | [riaan de beer🦀](https://github.com/infinityabundance) <sub>&#64;infinityabundance</sub> | **544** | #6 |
 
 </details>

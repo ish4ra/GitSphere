@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/gokceneraslan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokceneraslan/awesome-deepbio"><b>gokceneraslan/awesome-deepbio</b></a><br><sub>A curated list of awesome deep learning applications in the field of computational biology</sub></td>
-<td align="right"><b>1,995</b></td>
+<td align="right"><b>1,994</b></td>
 <td align="right">310</td>
 <td>—</td>
 </tr>

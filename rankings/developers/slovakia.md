@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/MatejBendik"><img src="https://avatars.githubusercontent.com/u/75170699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MatejBendik"><b>Matej Bendík</b></a><br><sub>&#64;MatejBendik</sub></td>
-<td align="right"><b>337</b></td>
+<td align="right"><b>336</b></td>
 <td align="right">30</td>
 <td><sub>Slovakia</sub></td>
 </tr>
@@ -479,16 +479,16 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/zaggino"><img src="https://avatars.githubusercontent.com/u/1067319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zaggino"><b>Martin Zagora</b></a><br><sub>&#64;zaggino</sub></td>
+<td><a href="https://github.com/danielkucera"><img src="https://avatars.githubusercontent.com/u/1734256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkucera"><b>Daniel Kucera</b></a><br><sub>&#64;danielkucera</sub></td>
 <td align="right"><b>122</b></td>
-<td align="right">4</td>
+<td align="right">261</td>
 <td><sub>Trnava, Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/danielkucera"><img src="https://avatars.githubusercontent.com/u/1734256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkucera"><b>Daniel Kucera</b></a><br><sub>&#64;danielkucera</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">261</td>
+<td><a href="https://github.com/zaggino"><img src="https://avatars.githubusercontent.com/u/1067319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zaggino"><b>Martin Zagora</b></a><br><sub>&#64;zaggino</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">4</td>
 <td><sub>Trnava, Slovakia</sub></td>
 </tr>
 <tr>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/reneklacan"><img src="https://avatars.githubusercontent.com/u/1935686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reneklacan"><b>René Klačan</b></a><br><sub>&#64;reneklacan</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">36</td>
+<td><sub>Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/bbaronSVK"><img src="https://avatars.githubusercontent.com/u/2004936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbaronSVK"><b>MBP</b></a><br><sub>&#64;bbaronSVK</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">93</td>
 <td><sub>Bratislava</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><a href="https://github.com/reneklacan"><img src="https://avatars.githubusercontent.com/u/1935686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reneklacan"><b>René Klačan</b></a><br><sub>&#64;reneklacan</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">36</td>
-<td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>

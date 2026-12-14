@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 714</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 714</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 161</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Y4NN777"><b>Ragnang-Newende Yanis Axel DABO</b></a><br><sub>&#64;Y4NN777</sub></td>
 <td align="right"><b>121</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/honokini"><img src="https://avatars.githubusercontent.com/u/104803215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honokini"><b>KINI Biè Honoré</b></a><br><sub>&#64;honokini</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">26</td>
 <td><sub>Burkina Faso(Bobo-Dioulasso)</sub></td>
 </tr>
@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/elidev-pix"><img src="https://avatars.githubusercontent.com/u/197157176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elidev-pix"><b>Eliel R. Sawadogo</b></a><br><sub>&#64;elidev-pix</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">27</td>
+<td><sub>Burkina Faso, Ouagadougou</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/JokerAphro17"><img src="https://avatars.githubusercontent.com/u/98023976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JokerAphro17"><b>ILBOUDO SOULEYMANE</b></a><br><sub>&#64;JokerAphro17</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">50</td>
 <td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/elidev-pix"><img src="https://avatars.githubusercontent.com/u/197157176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elidev-pix"><b>Eliel R. Sawadogo</b></a><br><sub>&#64;elidev-pix</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">27</td>
-<td><sub>Burkina Faso, Ouagadougou</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>

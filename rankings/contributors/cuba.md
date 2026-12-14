@@ -206,10 +206,10 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/ALbertE03"><img src="https://avatars.githubusercontent.com/u/144077144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALbertE03"><b>Albert</b></a><br><sub>&#64;ALbertE03 · 76 followers</sub></td>
-<td align="right"><b>605</b></td>
-<td align="right">580</td>
-<td align="right">11</td>
+<td><a href="https://github.com/ALbertE03"><img src="https://avatars.githubusercontent.com/u/144077144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALbertE03"><b>Albert</b></a><br><sub>&#64;ALbertE03 · 75 followers</sub></td>
+<td align="right"><b>598</b></td>
+<td align="right">575</td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -297,11 +297,11 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/DarkHater01"><img src="https://avatars.githubusercontent.com/u/114360004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarkHater01"><b>K4L1NUX</b></a><br><sub>&#64;DarkHater01 · 20 followers</sub></td>
-<td align="right"><b>474</b></td>
-<td align="right">385</td>
+<td align="right"><b>472</b></td>
+<td align="right">383</td>
 <td align="right">23</td>
 <td align="right">0</td>
-<td align="right">27</td>
+<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -549,9 +549,9 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/pedrocastellanos"><img src="https://avatars.githubusercontent.com/u/53188140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrocastellanos"><b>Pedro Castellanos Alonso</b></a><br><sub>&#64;pedrocastellanos · 9 followers</sub></td>
-<td align="right"><b>255</b></td>
-<td align="right">233</td>
-<td align="right">5</td>
+<td align="right"><b>242</b></td>
+<td align="right">218</td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
@@ -621,11 +621,11 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/saulin18"><img src="https://avatars.githubusercontent.com/u/148368921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saulin18"><b>Saúl Sondón</b></a><br><sub>&#64;saulin18 · 100 followers</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">141</td>
+<td align="right"><b>198</b></td>
+<td align="right">143</td>
 <td align="right">23</td>
 <td align="right">0</td>
-<td align="right">8</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -719,7 +719,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/KarlinCoder"><img src="https://avatars.githubusercontent.com/u/175172444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarlinCoder"><b>Giancarlo Dennis</b></a><br><sub>&#64;KarlinCoder · 14 followers</sub></td>
+<td><a href="https://github.com/KarlinCoder"><img src="https://avatars.githubusercontent.com/u/175172444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarlinCoder"><b>Giancarlo Dennis</b></a><br><sub>&#64;KarlinCoder · 13 followers</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">127</td>
 <td align="right">0</td>
@@ -977,7 +977,7 @@
 | 141 | [Carlos Ernesto Brooks Lorie](https://github.com/carlosblinf) <sub>&#64;carlosblinf</sub> | **10** | 9 | 0 | 0 | 0 |
 | 142 | [Alejandro Giubel Hernández Arbelo](https://github.com/alejandrogiubel) <sub>&#64;alejandrogiubel</sub> | **10** | 7 | 0 | 0 | 2 |
 | 143 | [Adrian](https://github.com/aDogdev) <sub>&#64;aDogdev</sub> | **9** | 8 | 0 | 0 | 0 |
-| 144 | [Frank Pérez Fleita](https://github.com/frankperez-github) <sub>&#64;frankperez-github</sub> | **9** | 5 | 0 | 0 | 1 |
+| 144 | [Frank Pérez Fleita](https://github.com/frankperez-github) <sub>&#64;frankperez-github</sub> | **7** | 5 | 0 | 0 | 0 |
 | 145 | [Alejandro López Rodríguez](https://github.com/alecorodri) <sub>&#64;alecorodri</sub> | **6** | 3 | 0 | 0 | 0 |
 | 146 | [Adrián](https://github.com/adrianfoya) <sub>&#64;adrianfoya</sub> | **5** | 4 | 0 | 0 | 0 |
 | 147 | [Javier Alejandro](https://github.com/JalexCode) <sub>&#64;JalexCode</sub> | **5** | 0 | 2 | 1 | 0 |

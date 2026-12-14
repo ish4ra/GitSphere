@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/ALTUM-02"><img src="https://avatars.githubusercontent.com/u/253796738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALTUM-02"><b>Altum02</b></a><br><sub>&#64;ALTUM-02 · 143 followers</sub></td>
-<td align="right"><b>2,446</b></td>
-<td align="right">2,435</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/mwijay12"><img src="https://avatars.githubusercontent.com/u/165444351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwijay12"><b>Mwijay Davie</b></a><br><sub>&#64;mwijay12 · 275 followers</sub></td>
 <td align="right"><b>2,035</b></td>
 <td align="right">1,632</td>
 <td align="right">346</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><a href="https://github.com/ALTUM-02"><img src="https://avatars.githubusercontent.com/u/253796738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALTUM-02"><b>Altum02</b></a><br><sub>&#64;ALTUM-02 · 143 followers</sub></td>
+<td align="right"><b>1,805</b></td>
+<td align="right">1,796</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -270,11 +270,11 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/mtuchi"><img src="https://avatars.githubusercontent.com/u/6592749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtuchi"><b>Emmanuel Evance</b></a><br><sub>&#64;mtuchi · 115 followers</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">84</td>
-<td align="right">51</td>
-<td align="right">39</td>
-<td align="right">22</td>
+<td align="right"><b>186</b></td>
+<td align="right">79</td>
+<td align="right">50</td>
+<td align="right">36</td>
+<td align="right">18</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/shamiraty"><img src="https://avatars.githubusercontent.com/u/129072179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shamiraty"><b>shamiraty</b></a><br><sub>&#64;shamiraty · 121 followers</sub></td>
+<td><a href="https://github.com/shamiraty"><img src="https://avatars.githubusercontent.com/u/129072179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shamiraty"><b>shamiraty</b></a><br><sub>&#64;shamiraty · 120 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">46</td>
 <td align="right">0</td>
@@ -950,7 +950,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mwijay Davie](https://github.com/mwijay12) <sub>&#64;mwijay12</sub> | **346** | #6 |
+| 🥇 | [Mwijay Davie](https://github.com/mwijay12) <sub>&#64;mwijay12</sub> | **346** | #5 |
 | 🥈 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **246** | #2 |
 | 🥉 | [Shadrackovsky](https://github.com/zuck30) <sub>&#64;zuck30</sub> | **171** | #3 |
 | 4 | [neicore](https://github.com/neicore) <sub>&#64;neicore</sub> | **139** | #11 |
@@ -968,8 +968,8 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Emmanuel Evance](https://github.com/mtuchi) <sub>&#64;mtuchi</sub> | **39** | #28 |
-| 🥈 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **37** | #2 |
+| 🥇 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **37** | #2 |
+| 🥈 | [Emmanuel Evance](https://github.com/mtuchi) <sub>&#64;mtuchi</sub> | **36** | #28 |
 | 🥉 | [Joseph Chingalo](https://github.com/chingalo) <sub>&#64;chingalo</sub> | **24** | #9 |
 | 4 | [neicore](https://github.com/neicore) <sub>&#64;neicore</sub> | **9** | #11 |
 | 5 | [Gift Nnko](https://github.com/nnkogift) <sub>&#64;nnkogift</sub> | **9** | #16 |
@@ -988,7 +988,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **387** | #2 |
 | 🥈 | [Joseph Chingalo](https://github.com/chingalo) <sub>&#64;chingalo</sub> | **23** | #9 |
-| 🥉 | [Emmanuel Evance](https://github.com/mtuchi) <sub>&#64;mtuchi</sub> | **22** | #28 |
+| 🥉 | [Emmanuel Evance](https://github.com/mtuchi) <sub>&#64;mtuchi</sub> | **18** | #28 |
 | 4 | [cleven](https://github.com/cleven12) <sub>&#64;cleven12</sub> | **7** | #1 |
 | 5 | [Mrisho Lukamba](https://github.com/MrishoLukamba) <sub>&#64;MrishoLukamba</sub> | **7** | #39 |
 | 6 | [Shadrackovsky](https://github.com/zuck30) <sub>&#64;zuck30</sub> | **6** | #3 |

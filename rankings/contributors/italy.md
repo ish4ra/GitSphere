@@ -179,12 +179,12 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/kalwalt"><img src="https://avatars.githubusercontent.com/u/1275858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalwalt"><b>Walter Perdan</b></a><br><sub>&#64;kalwalt · 251 followers</sub></td>
-<td align="right"><b>5,184</b></td>
-<td align="right">3,134</td>
-<td align="right">1,109</td>
-<td align="right">21</td>
-<td align="right">912</td>
+<td><a href="https://github.com/kalwalt"><img src="https://avatars.githubusercontent.com/u/1275858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalwalt"><b>Walter Perdan</b></a><br><sub>&#64;kalwalt · 250 followers</sub></td>
+<td align="right"><b>5,288</b></td>
+<td align="right">3,182</td>
+<td align="right">1,137</td>
+<td align="right">19</td>
+<td align="right">943</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -198,10 +198,10 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/RCasatta"><img src="https://avatars.githubusercontent.com/u/6470319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RCasatta"><b>Riccardo Casatta</b></a><br><sub>&#64;RCasatta · 262 followers</sub></td>
-<td align="right"><b>4,496</b></td>
-<td align="right">4,324</td>
-<td align="right">119</td>
-<td align="right">29</td>
+<td align="right"><b>4,442</b></td>
+<td align="right">4,266</td>
+<td align="right">123</td>
+<td align="right">28</td>
 <td align="right">11</td>
 </tr>
 <tr>
@@ -584,6 +584,15 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/marcopiraccini"><img src="https://avatars.githubusercontent.com/u/668050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcopiraccini"><b>Marco</b></a><br><sub>&#64;marcopiraccini · 101 followers</sub></td>
+<td align="right"><b>1,179</b></td>
+<td align="right">841</td>
+<td align="right">240</td>
+<td align="right">79</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/lpinca"><img src="https://avatars.githubusercontent.com/u/1443911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lpinca"><b>Luigi Pinca</b></a><br><sub>&#64;lpinca · 630 followers</sub></td>
 <td align="right"><b>1,178</b></td>
 <td align="right">137</td>
@@ -592,22 +601,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/blues-man"><img src="https://avatars.githubusercontent.com/u/1446126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blues-man"><b>Natale Vinto</b></a><br><sub>&#64;blues-man · 120 followers</sub></td>
 <td align="right"><b>1,121</b></td>
 <td align="right">942</td>
 <td align="right">102</td>
 <td align="right">3</td>
 <td align="right">45</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/marcopiraccini"><img src="https://avatars.githubusercontent.com/u/668050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcopiraccini"><b>Marco</b></a><br><sub>&#64;marcopiraccini · 101 followers</sub></td>
-<td align="right"><b>1,114</b></td>
-<td align="right">790</td>
-<td align="right">229</td>
-<td align="right">80</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -647,21 +647,21 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/dakk"><img src="https://avatars.githubusercontent.com/u/1060425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dakk"><b>Davide Gessa</b></a><br><sub>&#64;dakk · 190 followers</sub></td>
+<td align="right"><b>949</b></td>
+<td align="right">837</td>
+<td align="right">43</td>
+<td align="right">12</td>
+<td align="right">39</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/luca020400"><img src="https://avatars.githubusercontent.com/u/3950785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luca020400"><b>Luca Stefani</b></a><br><sub>&#64;luca020400 · 286 followers</sub></td>
 <td align="right"><b>946</b></td>
 <td align="right">704</td>
 <td align="right">130</td>
 <td align="right">86</td>
 <td align="right">9</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/gragusa"><img src="https://avatars.githubusercontent.com/u/512386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gragusa"><b>Giuseppe Ragusa</b></a><br><sub>&#64;gragusa · 144 followers</sub></td>
-<td align="right"><b>915</b></td>
-<td align="right">795</td>
-<td align="right">89</td>
-<td align="right">1</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -683,21 +683,21 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/gragusa"><img src="https://avatars.githubusercontent.com/u/512386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gragusa"><b>Giuseppe Ragusa</b></a><br><sub>&#64;gragusa · 144 followers</sub></td>
+<td align="right"><b>853</b></td>
+<td align="right">743</td>
+<td align="right">82</td>
+<td align="right">1</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/rawnly"><img src="https://avatars.githubusercontent.com/u/16429579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rawnly"><b>Federico</b></a><br><sub>&#64;rawnly · 219 followers</sub></td>
 <td align="right"><b>837</b></td>
 <td align="right">709</td>
 <td align="right">55</td>
 <td align="right">10</td>
 <td align="right">10</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/dakk"><img src="https://avatars.githubusercontent.com/u/1060425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dakk"><b>Davide Gessa</b></a><br><sub>&#64;dakk · 190 followers</sub></td>
-<td align="right"><b>831</b></td>
-<td align="right">717</td>
-<td align="right">45</td>
-<td align="right">12</td>
-<td align="right">40</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/kristoff-it"><img src="https://avatars.githubusercontent.com/u/1950733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristoff-it"><b>Loris Cro</b></a><br><sub>&#64;kristoff-it · 1,540 followers</sub></td>
+<td><a href="https://github.com/kristoff-it"><img src="https://avatars.githubusercontent.com/u/1950733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristoff-it"><b>Loris Cro</b></a><br><sub>&#64;kristoff-it · 1,541 followers</sub></td>
 <td align="right"><b>684</b></td>
 <td align="right">640</td>
 <td align="right">8</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/ivanfioravanti"><img src="https://avatars.githubusercontent.com/u/1069210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanfioravanti"><b>Ivan Fioravanti</b></a><br><sub>&#64;ivanfioravanti · 617 followers</sub></td>
+<td><a href="https://github.com/ivanfioravanti"><img src="https://avatars.githubusercontent.com/u/1069210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanfioravanti"><b>Ivan Fioravanti</b></a><br><sub>&#64;ivanfioravanti · 619 followers</sub></td>
 <td align="right"><b>618</b></td>
 <td align="right">416</td>
 <td align="right">114</td>
@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/lloc"><img src="https://avatars.githubusercontent.com/u/1012205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lloc"><b>Dennis Ploetner</b></a><br><sub>&#64;lloc · 121 followers</sub></td>
+<td><a href="https://github.com/lloc"><img src="https://avatars.githubusercontent.com/u/1012205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lloc"><b>Dennis Ploetner</b></a><br><sub>&#64;lloc · 120 followers</sub></td>
 <td align="right"><b>489</b></td>
 <td align="right">236</td>
 <td align="right">58</td>
@@ -955,7 +955,7 @@
 | 119 | [Matteo Crippa](https://github.com/matteocrippa) <sub>&#64;matteocrippa</sub> | **175** | 159 | 0 | 7 | 2 |
 | 120 | [Enrico Speranza](https://github.com/Vytek) <sub>&#64;Vytek</sub> | **168** | 139 | 1 | 1 | 5 |
 | 121 | [Elia Schito](https://github.com/elia) <sub>&#64;elia</sub> | **164** | 119 | 36 | 2 | 2 |
-| 122 | [Enrico Zimuel](https://github.com/ezimuel) <sub>&#64;ezimuel</sub> | **153** | 108 | 15 | 25 | 0 |
+| 122 | [Enrico Zimuel](https://github.com/ezimuel) <sub>&#64;ezimuel</sub> | **147** | 103 | 15 | 24 | 1 |
 | 123 | [Loreto Parisi](https://github.com/loretoparisi) <sub>&#64;loretoparisi</sub> | **142** | 77 | 40 | 0 | 8 |
 | 124 | [Luca Bruno](https://github.com/lucab) <sub>&#64;lucab</sub> | **133** | 72 | 41 | 8 | 5 |
 | 125 | [Luca Guidi](https://github.com/jodosha) <sub>&#64;jodosha</sub> | **124** | 106 | 15 | 0 | 1 |
@@ -981,8 +981,8 @@
 | 145 | [angelodel80](https://github.com/angelodel80) <sub>&#64;angelodel80</sub> | **35** | 26 | 1 | 0 | 0 |
 | 146 | [Dario Longobardi](https://github.com/kashimAstro) <sub>&#64;kashimAstro</sub> | **34** | 31 | 0 | 0 | 0 |
 | 147 | [Enrico Murru](https://github.com/enreeco) <sub>&#64;enreeco</sub> | **27** | 21 | 6 | 0 | 0 |
-| 148 | [Antonio Petricca](https://github.com/antonio-petricca) <sub>&#64;antonio-petricca</sub> | **23** | 11 | 5 | 0 | 1 |
-| 149 | [Mauro Cicolella](https://github.com/mcicolella) <sub>&#64;mcicolella</sub> | **20** | 15 | 1 | 0 | 2 |
+| 148 | [Mauro Cicolella](https://github.com/mcicolella) <sub>&#64;mcicolella</sub> | **23** | 19 | 1 | 0 | 1 |
+| 149 | [Antonio Petricca](https://github.com/antonio-petricca) <sub>&#64;antonio-petricca</sub> | **23** | 11 | 5 | 0 | 1 |
 | 150 | [Hugo Saldana](https://github.com/saldanac) <sub>&#64;saldanac</sub> | **18** | 0 | 0 | 0 | 0 |
 | 151 | [Andrea Dal Ponte](https://github.com/dalpo) <sub>&#64;dalpo</sub> | **12** | 11 | 0 | 0 | 0 |
 | 152 | [Salvatore Ravidà](https://github.com/salvoravida) <sub>&#64;salvoravida</sub> | **9** | 0 | 0 | 0 | 2 |
@@ -1013,7 +1013,7 @@
 | 7 | [Matteo Collina](https://github.com/mcollina) <sub>&#64;mcollina</sub> | **1,754** | #14 |
 | 8 | [Marcello Barnaba](https://github.com/vjt) <sub>&#64;vjt</sub> | **1,297** | #6 |
 | 9 | [Ruslan Magana Vsevolodovna](https://github.com/ruslanmv) <sub>&#64;ruslanmv</sub> | **1,162** | #23 |
-| 10 | [Marco Ieni](https://github.com/marcoieni) <sub>&#64;marcoieni</sub> | **1,113** | #21 |
+| 10 | [Walter Perdan](https://github.com/kalwalt) <sub>&#64;kalwalt</sub> | **1,137** | #18 |
 
 </details>
 
@@ -1025,7 +1025,7 @@
 | 🥇 | [Andrea Cosentino](https://github.com/oscerd) <sub>&#64;oscerd</sub> | **4,562** | #10 |
 | 🥈 | [Matteo Collina](https://github.com/mcollina) <sub>&#64;mcollina</sub> | **2,434** | #14 |
 | 🥉 | [Giorgio Boa](https://github.com/gioboa) <sub>&#64;gioboa</sub> | **1,860** | #22 |
-| 4 | [Luigi Pinca](https://github.com/lpinca) <sub>&#64;lpinca</sub> | **1,029** | #63 |
+| 4 | [Luigi Pinca](https://github.com/lpinca) <sub>&#64;lpinca</sub> | **1,029** | #64 |
 | 5 | [Ettore Di Giacinto](https://github.com/mudler) <sub>&#64;mudler</sub> | **998** | #5 |
 | 6 | [Nicolò Boschi](https://github.com/nicoloboschi) <sub>&#64;nicoloboschi</sub> | **747** | #13 |
 | 7 | [Paolo Patierno](https://github.com/ppatierno) <sub>&#64;ppatierno</sub> | **713** | #55 |
@@ -1043,7 +1043,7 @@
 | 🥇 | [Marcello Barnaba](https://github.com/vjt) <sub>&#64;vjt</sub> | **1,509** | #6 |
 | 🥈 | [fab](https://github.com/fabriziosalmi) <sub>&#64;fabriziosalmi</sub> | **1,254** | #3 |
 | 🥉 | [Sebastiano Poggi](https://github.com/rock3r) <sub>&#64;rock3r</sub> | **1,151** | #8 |
-| 4 | [Walter Perdan](https://github.com/kalwalt) <sub>&#64;kalwalt</sub> | **912** | #18 |
+| 4 | [Walter Perdan](https://github.com/kalwalt) <sub>&#64;kalwalt</sub> | **943** | #18 |
 | 5 | [Andrea Grandi](https://github.com/andreagrandi) <sub>&#64;andreagrandi</sub> | **835** | #26 |
 | 6 | [Andrea Borruso](https://github.com/aborruso) <sub>&#64;aborruso</sub> | **671** | #7 |
 | 7 | [Alfredo Di Napoli](https://github.com/adinapoli) <sub>&#64;adinapoli</sub> | **568** | #28 |
@@ -1057,7 +1057,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 169 of 1,364 discovered developers (1,195 awaiting measurement).
+- **Measured:** 169 of 1,511 discovered developers (1,342 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 171 in round 1.

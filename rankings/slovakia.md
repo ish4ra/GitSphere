@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/michalmalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michalmalik/osx-re-101"><b>michalmalik/osx-re-101</b></a><br><sub>A collection of resources for OSX/iOS reverse engineering.</sub></td>
 <td align="right"><b>1,730</b></td>
-<td align="right">243</td>
+<td align="right">242</td>
 <td>—</td>
 </tr>
 <tr>

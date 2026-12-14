@@ -438,37 +438,37 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/INESCTEC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/INESCTEC/yake"><b>INESCTEC/yake</b></a><br><sub>Single-document unsupervised keyword extraction</sub></td>
-<td align="right"><b>1,895</b></td>
-<td align="right">249</td>
+<td align="right"><b>1,896</b></td>
+<td align="right">248</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/start-here"><b>dwyl/start-here</b></a><br><sub>:bulb: A Quick-start Guide for People who want to dwyl :heart: :white&#95;check&#95;mark:</sub></td>
-<td align="right"><b>1,853</b></td>
+<td align="right"><b>1,852</b></td>
 <td align="right">111</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/almeidapaulopt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almeidapaulopt/tsdproxy"><b>almeidapaulopt/tsdproxy</b></a><br><sub>Automatic Tailscale reverse proxy for Docker containers. Zero sidecars. Label-based config. Automatic HTTPS.</sub></td>
-<td align="right"><b>1,827</b></td>
-<td align="right">92</td>
+<td align="right"><b>1,825</b></td>
+<td align="right">93</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/rafaelvcaetano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelvcaetano/melonDS-android"><b>rafaelvcaetano/melonDS-android</b></a><br><sub>Android port of melonDS</sub></td>
+<td align="right"><b>1,814</b></td>
+<td align="right">215</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/gdbinit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdbinit/Gdbinit"><b>gdbinit/Gdbinit</b></a><br><sub>Gdbinit for OS X, iOS and others - x86, x86&#95;64 and ARM</sub></td>
 <td align="right"><b>1,810</b></td>
 <td align="right">461</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><img src="https://github.com/rafaelvcaetano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelvcaetano/melonDS-android"><b>rafaelvcaetano/melonDS-android</b></a><br><sub>Android port of melonDS</sub></td>
-<td align="right"><b>1,809</b></td>
-<td align="right">217</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -480,14 +480,14 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/RainEffect"><b>codrops/RainEffect</b></a><br><sub>Some experimental rain and water drop effects in different scenarios using WebGL, by Lucas Bebber.</sub></td>
-<td align="right"><b>1,804</b></td>
+<td align="right"><b>1,805</b></td>
 <td align="right">300</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/rochacbruno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rochacbruno/python-week-2022"><b>rochacbruno/python-week-2022</b></a><br><sub>Template Para a Python Week 2002 - 25 a 29 de Abril na LINUXTips</sub></td>
-<td align="right"><b>1,789</b></td>
+<td align="right"><b>1,788</b></td>
 <td align="right">1,106</td>
 <td>Python</td>
 </tr>
@@ -495,20 +495,20 @@
 <td align="right">68</td>
 <td><img src="https://github.com/feremabraz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/feremabraz/bloomberg-terminal"><b>feremabraz/bloomberg-terminal</b></a><br><sub>Bloomberg-like terminal with AI. It uses Redis with AlphaVantage data and local simulations to avoid hitting the API to…</sub></td>
 <td align="right"><b>1,759</b></td>
-<td align="right">299</td>
+<td align="right">298</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/marmottajr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmottajr/habblaud"><b>marmottajr/habblaud</b></a></td>
-<td align="right"><b>1,729</b></td>
+<td align="right"><b>1,737</b></td>
 <td align="right">442</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/tomaspinho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomaspinho/rtl8821ce"><b>tomaspinho/rtl8821ce</b></a> <sub>archived</sub></td>
-<td align="right"><b>1,708</b></td>
+<td align="right"><b>1,707</b></td>
 <td align="right">441</td>
 <td>C</td>
 </tr>
@@ -543,14 +543,14 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/sn4k3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sn4k3/UVtools"><b>sn4k3/UVtools</b></a><br><sub>MSLA/DLP, file analysis, calibration, repair, conversion and manipulation</sub></td>
-<td align="right"><b>1,668</b></td>
+<td align="right"><b>1,670</b></td>
 <td align="right">147</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/sn4k3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sn4k3/NetSonar"><b>sn4k3/NetSonar</b></a><br><sub>Network pings and other utilities</sub></td>
-<td align="right"><b>1,666</b></td>
+<td align="right"><b>1,665</b></td>
 <td align="right">159</td>
 <td>C#</td>
 </tr>
@@ -571,8 +571,8 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/Sharkord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sharkord/sharkord"><b>Sharkord/sharkord</b></a><br><sub>Lightweight, self-hosted, open-source chat server with voice, video, text, and screen sharing. Built for small groups w…</sub></td>
-<td align="right"><b>1,628</b></td>
-<td align="right">166</td>
+<td align="right"><b>1,632</b></td>
+<td align="right">167</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/dvgodoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvgodoy/dl-visuals"><b>dvgodoy/dl-visuals</b></a><br><sub>Over 200 figures and diagrams of the most popular deep learning architectures and layers FREE TO USE in your blog posts…</sub></td>
 <td align="right"><b>1,566</b></td>
-<td align="right">130</td>
+<td align="right">131</td>
 <td>—</td>
 </tr>
 <tr>
@@ -641,8 +641,8 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/brocaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brocaar/chirpstack-network-server"><b>brocaar/chirpstack-network-server</b></a> <sub>archived</sub><br><sub>ChirpStack Network Server is an open-source LoRaWAN network-server.</sub></td>
-<td align="right"><b>1,512</b></td>
-<td align="right">543</td>
+<td align="right"><b>1,511</b></td>
+<td align="right">542</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/pires.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pires/kubernetes-elasticsearch-cluster"><b>pires/kubernetes-elasticsearch-cluster</b></a> <sub>archived</sub><br><sub>Elasticsearch cluster on top of Kubernetes made easy.</sub></td>
-<td align="right"><b>1,504</b></td>
+<td align="right"><b>1,503</b></td>
 <td align="right">661</td>
 <td>—</td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/0x00-0x00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x00-0x00/ShellPop"><b>0x00-0x00/ShellPop</b></a><br><sub>Pop shells like a master.</sub></td>
-<td align="right"><b>1,487</b></td>
+<td align="right"><b>1,486</b></td>
 <td align="right">231</td>
 <td>Python</td>
 </tr>
@@ -745,8 +745,8 @@
 | Java | 3 | █▎ | 6.6k | #24 <a href="https://github.com/andremion/Music-Player">andremion/Music-Player</a> |
 | C# | 3 | █▎ | 4.9k | #75 <a href="https://github.com/sn4k3/UVtools">sn4k3/UVtools</a> |
 | Shell | 2 | ▊ | 6.6k | #14 <a href="https://github.com/rawfilejson/awesome-osint-arsenal">rawfilejson/awesome-osint-arsenal</a> |
-| Rust | 2 | ▊ | 5.2k | #22 <a href="https://github.com/maciejhirsz/logos">maciejhirsz/logos</a> |
 | Kotlin | 2 | ▊ | 5.2k | #26 <a href="https://github.com/raamcosta/compose-destinations">raamcosta/compose-destinations</a> |
+| Rust | 2 | ▊ | 5.2k | #22 <a href="https://github.com/maciejhirsz/logos">maciejhirsz/logos</a> |
 | C | 2 | ▊ | 4.6k | #38 <a href="https://github.com/gdbinit/MachOView">gdbinit/MachOView</a> |
 | Jupyter Notebook | 2 | ▊ | 3.4k | #60 <a href="https://github.com/INESCTEC/yake">INESCTEC/yake</a> |
 | Astro | 1 | ▍ | 7.4k | #5 <a href="https://github.com/andrew--r/frontend-case-studies">andrew--r/frontend-case-studies</a> |

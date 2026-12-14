@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/FouadRaheb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp"><b>FouadRaheb/Watusi-for-WhatsApp</b></a><br><sub>Your all-in-one tweak for WhatsApp Messenger!</sub></td>
-<td align="right"><b>2,044</b></td>
-<td align="right">189</td>
+<td align="right"><b>2,045</b></td>
+<td align="right">188</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/shahednasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahednasser/awesome-resources"><b>shahednasser/awesome-resources</b></a><br><sub>:sunglasses: List of helpful resources added by the community for the community!</sub></td>
-<td align="right"><b>1,976</b></td>
+<td align="right"><b>1,975</b></td>
 <td align="right">616</td>
 <td>HTML</td>
 </tr>
@@ -605,120 +605,120 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/rabihkodeih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rabihkodeih/bootstrap-transfer"><b>rabihkodeih/bootstrap-transfer</b></a><br><sub>This is a two-column transfer multi-select widget inspired by Django admin module&#39;s similar widget.</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">45</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/samih93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samih93/MarketSystem"><b>samih93/MarketSystem</b></a></td>
 <td align="right"><b>43</b></td>
 <td align="right">29</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/bassel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bassel/BloodDonation"><b>bassel/BloodDonation</b></a><br><sub>:drop&#95;of&#95;blood: Blood donation app that connects donors and recipients</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">10</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/technolaaji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technolaaji/scribe-library"><b>technolaaji/scribe-library</b></a><br><sub>A local server for browsing your Kindle Scribe</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Mahmoud7Osman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmoud7Osman/VSS"><b>Mahmoud7Osman/VSS</b></a><br><sub>Linux-Based Reverse Shell Builder For Linux Penetration Testers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">7</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/PsychoPast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PsychoPast/LawinServer"><b>PsychoPast/LawinServer</b></a><br><sub>A launcher for LawinServer (Fortnite&#39;s private server).</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">21</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/callmephil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmephil/SunWellCore"><b>callmephil/SunWellCore</b></a><br><sub>This is lite distribution of SunWellCore. (Sunwell.pl)</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">61</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
+<td><img src="https://github.com/john70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/john70/JianshenVideoEditorWeb"><b>john70/JianshenVideoEditorWeb</b></a><br><sub>《剪神》简介：一个跨平台Web（音频/视频）在线剪辑神器！A cross-platform Web (audio/video) online editing artifact!</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">19</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/mhasbini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhasbini/gmail_analyzer"><b>mhasbini/gmail&#95;analyzer</b></a><br><sub>Show statistics of your Gmail account</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/mohamadmansourX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamadmansourX/Merge_COCO_FILES"><b>mohamadmansourX/Merge&#95;COCO&#95;FILES</b></a><br><sub>merging coco files</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ChrisRahme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChrisRahme/FYP-Chatbot"><b>ChrisRahme/FYP-Chatbot</b></a><br><sub>WebApp: https://github.com/ChrisRahme/fyp-webapp</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/KABBOUCHI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KABBOUCHI/adonisjs-jobs"><b>KABBOUCHI/adonisjs-jobs</b></a><br><sub>Job processing for AdonisJS</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/mohamadzoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamadzoh/tideorm"><b>mohamadzoh/tideorm</b></a><br><sub>Async ActiveRecord ORM for Rust: your structs are the models, relations are fields, and typed queries catch mistakes at…</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/MoRebaie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoRebaie/Sequences-Time-Series-Prediction-in-Tensorflow"><b>MoRebaie/Sequences-Time-Series-Prediction-in-Tensorflow</b></a><br><sub>This Repo includes my work in the Sequences and Time Series course of the Tensorflow in Practice Specialization by deep…</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">28</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/VitoMedlej.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VitoMedlej/free-developer-portfolio-template"><b>VitoMedlej/free-developer-portfolio-template</b></a><br><sub>✨A free awesome personal portfolio template for software engineers to display their projects and skills✨</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">28</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/KhaledSaeed18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhaledSaeed18/node-express-boilerplate"><b>KhaledSaeed18/node-express-boilerplate</b></a><br><sub>Production-ready Express + TypeScript backend boilerplate with clean layered architecture, dependency injection, JWT +…</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Mahmoud7Osman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmoud7Osman/Burpsuite"><b>Mahmoud7Osman/Burpsuite</b></a><br><sub>Activation For Burpsuite Professional By UNCIA</sub></td>
 <td align="right"><b>37</b></td>
-<td align="right">6</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/mhasbini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhasbini/ServoTesterApp"><b>mhasbini/ServoTesterApp</b></a><br><sub>FlipperZero app to test servo motors</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">7</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/FouadRaheb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FouadRaheb/FouadRaheb"><b>FouadRaheb/FouadRaheb</b></a></td>
-<td align="right"><b>36</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
@@ -728,28 +728,28 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by Python (12 repositories)</summary>
+<summary><b>24 languages</b> — led by JavaScript (14 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 12 | ████████ | 5.7k | #1 <a href="https://github.com/anasty17/mirror-leech-telegram-bot">anasty17/mirror-leech-telegram-bot</a> |
-| JavaScript | 12 | ████████ | 1.0k | #15 <a href="https://github.com/munchy-bytes/FreeDevCertifications">munchy-bytes/FreeDevCertifications</a> |
-| No language detected | 10 | ██████▋ | 3.1k | #2 <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">FouadRaheb/Watusi-for-WhatsApp</a> |
-| TypeScript | 9 | ██████ | 1.3k | #4 <a href="https://github.com/KABBOUCHI/vue-tippy">KABBOUCHI/vue-tippy</a> |
-| C++ | 7 | ████▋ | 689 | #12 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
-| PHP | 6 | ████ | 848 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
-| C | 5 | ███▍ | 346 | #21 <a href="https://github.com/abbood/Learning-Core-Audio-Book-Code-Sample">abbood/Learning-Core-Audio-Book-Code-Sa…</a> |
-| Dart | 5 | ███▍ | 334 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
-| HTML | 4 | ██▋ | 2.3k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |
-| Rust | 4 | ██▋ | 391 | #16 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
-| Jupyter Notebook | 4 | ██▋ | 213 | #51 <a href="https://github.com/AmmarMohanna/oreilly-ai-engineering">AmmarMohanna/oreilly-ai-engineering</a> |
-| Swift | 3 | ██ | 745 | #6 <a href="https://github.com/RaffiKian/RKCalendar">RaffiKian/RKCalendar</a> |
-| C# | 3 | ██ | 281 | #17 <a href="https://github.com/jihadkhawaja/Egroo">jihadkhawaja/Egroo</a> |
-| PowerShell | 2 | █▍ | 461 | #8 <a href="https://github.com/V-i-x-x/AMSI-WRITE-RAID-BYPASS">V-i-x-x/AMSI-WRITE-RAID-BYPASS</a> |
-| Java | 2 | █▍ | 311 | #10 <a href="https://github.com/hadiidbouk/ChartProgressBar-Android">hadiidbouk/ChartProgressBar-Android</a> |
-| Objective-C | 2 | █▍ | 291 | #9 <a href="https://github.com/FouadRaheb/AppData">FouadRaheb/AppData</a> |
-| Vue | 2 | █▍ | 223 | #20 <a href="https://github.com/netvariant/workflow-designer">netvariant/workflow-designer</a> |
-| Shell | 2 | █▍ | 109 | #64 <a href="https://github.com/taktekhq/auto-minify">taktekhq/auto-minify</a> |
+| JavaScript | 14 | ████████ | 1.1k | #15 <a href="https://github.com/munchy-bytes/FreeDevCertifications">munchy-bytes/FreeDevCertifications</a> |
+| Python | 12 | ██████▉ | 5.7k | #1 <a href="https://github.com/anasty17/mirror-leech-telegram-bot">anasty17/mirror-leech-telegram-bot</a> |
+| No language detected | 9 | █████▏ | 3.1k | #2 <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">FouadRaheb/Watusi-for-WhatsApp</a> |
+| TypeScript | 9 | █████▏ | 1.3k | #4 <a href="https://github.com/KABBOUCHI/vue-tippy">KABBOUCHI/vue-tippy</a> |
+| C++ | 7 | ████ | 689 | #12 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
+| PHP | 6 | ███▍ | 848 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
+| Dart | 5 | ██▉ | 334 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
+| HTML | 4 | ██▎ | 2.3k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |
+| Rust | 4 | ██▎ | 391 | #16 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
+| C | 4 | ██▎ | 310 | #21 <a href="https://github.com/abbood/Learning-Core-Audio-Book-Code-Sample">abbood/Learning-Core-Audio-Book-Code-Sa…</a> |
+| Jupyter Notebook | 4 | ██▎ | 213 | #51 <a href="https://github.com/AmmarMohanna/oreilly-ai-engineering">AmmarMohanna/oreilly-ai-engineering</a> |
+| Swift | 3 | █▊ | 745 | #6 <a href="https://github.com/RaffiKian/RKCalendar">RaffiKian/RKCalendar</a> |
+| C# | 3 | █▊ | 281 | #17 <a href="https://github.com/jihadkhawaja/Egroo">jihadkhawaja/Egroo</a> |
+| PowerShell | 2 | █▏ | 461 | #8 <a href="https://github.com/V-i-x-x/AMSI-WRITE-RAID-BYPASS">V-i-x-x/AMSI-WRITE-RAID-BYPASS</a> |
+| Java | 2 | █▏ | 311 | #10 <a href="https://github.com/hadiidbouk/ChartProgressBar-Android">hadiidbouk/ChartProgressBar-Android</a> |
+| Objective-C | 2 | █▏ | 291 | #9 <a href="https://github.com/FouadRaheb/AppData">FouadRaheb/AppData</a> |
+| Vue | 2 | █▏ | 223 | #20 <a href="https://github.com/netvariant/workflow-designer">netvariant/workflow-designer</a> |
+| Shell | 2 | █▏ | 109 | #64 <a href="https://github.com/taktekhq/auto-minify">taktekhq/auto-minify</a> |
 | Go | 1 | ▋ | 137 | #23 <a href="https://github.com/hrtsegv/gitcs">hrtsegv/gitcs</a> |
 | Hack | 1 | ▋ | 71 | #49 <a href="https://github.com/NFSHubster/PS-Vita-Data-Files">NFSHubster/PS-Vita-Data-Files</a> |
 | RouterOS Script | 1 | ▋ | 68 | #50 <a href="https://github.com/mhdhaidarah/RouterOS-Library">mhdhaidarah/RouterOS-Library</a> |
@@ -764,8 +764,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 36 stars; 150 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 37 stars; 150 attributed candidates are tracked.
+- 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

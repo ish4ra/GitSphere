@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/SaniAdamou14"><img src="https://avatars.githubusercontent.com/u/195284580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaniAdamou14"><b>Mahamane Sani Adamou Mahamane</b></a><br><sub>&#64;SaniAdamou14 · 4 followers</sub></td>
-<td align="right"><b>409</b></td>
-<td align="right">338</td>
-<td align="right">56</td>
+<td align="right"><b>469</b></td>
+<td align="right">391</td>
+<td align="right">63</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -81,9 +81,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Transega"><img src="https://avatars.githubusercontent.com/u/66330859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Transega"><b>Collins Asega Amadala</b></a><br><sub>&#64;Transega · 15 followers</sub></td>
-<td align="right"><b>383</b></td>
-<td align="right">170</td>
-<td align="right">166</td>
+<td align="right"><b>395</b></td>
+<td align="right">174</td>
+<td align="right">174</td>
 <td align="right">26</td>
 <td align="right">20</td>
 </tr>
@@ -413,15 +413,6 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/redactedontop"><img src="https://avatars.githubusercontent.com/u/172515462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redactedontop"><b>Pint</b></a><br><sub>&#64;redactedontop · 3 followers</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">29</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">7</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/zifane-digital"><img src="https://avatars.githubusercontent.com/u/236493738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zifane-digital"><b>zifdigital</b></a><br><sub>&#64;zifane-digital · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">25</td>
@@ -430,13 +421,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/userad254"><img src="https://avatars.githubusercontent.com/u/107753954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/userad254"><b>Adamou Soumana</b></a><br><sub>&#64;userad254 · 0 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">25</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/redactedontop"><img src="https://avatars.githubusercontent.com/u/172515462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redactedontop"><b>Pint</b></a><br><sub>&#64;redactedontop · 3 followers</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">29</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -951,10 +951,10 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Seybou Siddo Yacine](https://github.com/Yacine-ai-tech) <sub>&#64;Yacine-ai-tech</sub> | **498** | #1 |
-| 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **166** | #7 |
+| 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **174** | #7 |
 | 🥉 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **115** | #2 |
 | 4 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **76** | #6 |
-| 5 | [Mahamane Sani Adamou Mahamane](https://github.com/SaniAdamou14) <sub>&#64;SaniAdamou14</sub> | **56** | #5 |
+| 5 | [Mahamane Sani Adamou Mahamane](https://github.com/SaniAdamou14) <sub>&#64;SaniAdamou14</sub> | **63** | #5 |
 | 6 | [Fadel](https://github.com/FadelMamar) <sub>&#64;FadelMamar</sub> | **40** | #3 |
 | 7 | [Farida](https://github.com/faridabachir769-code) <sub>&#64;faridabachir769-code</sub> | **17** | #23 |
 | 8 | [Ayomide Olajide](https://github.com/debugAyo) <sub>&#64;debugAyo</sub> | **11** | #8 |
@@ -985,8 +985,8 @@
 | 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **20** | #7 |
 | 🥉 | [Mahamadou Nouridine](https://github.com/Mahamadou-Nouridine) <sub>&#64;Mahamadou-Nouridine</sub> | **16** | #26 |
 | 4 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **15** | #2 |
-| 5 | [Pint](https://github.com/redactedontop) <sub>&#64;redactedontop</sub> | **7** | #44 |
-| 6 | [pirazzz](https://github.com/pirazz12) <sub>&#64;pirazz12</sub> | **4** | #29 |
+| 5 | [pirazzz](https://github.com/pirazz12) <sub>&#64;pirazz12</sub> | **4** | #29 |
+| 6 | [Pint](https://github.com/redactedontop) <sub>&#64;redactedontop</sub> | **4** | #46 |
 | 7 | [Fadel](https://github.com/FadelMamar) <sub>&#64;FadelMamar</sub> | **3** | #3 |
 | 8 | [saturn is hell.. 🪐](https://github.com/enfp7w6) <sub>&#64;enfp7w6</sub> | **2** | #33 |
 | 9 | [Dillon Witcher](https://github.com/sunnyforge) <sub>&#64;sunnyforge</sub> | **2** | #35 |

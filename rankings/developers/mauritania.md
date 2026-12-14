@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><a href="https://github.com/LhacenMed"><img src="https://avatars.githubusercontent.com/u/134001661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LhacenMed"><b>Lhacen Med</b></a><br><sub>&#64;LhacenMed</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>

@@ -602,6 +602,15 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/matej"><img src="https://avatars.githubusercontent.com/u/91322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matej"><b>Matej Bukovinski</b></a><br><sub>&#64;matej · 416 followers</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">58</td>
+<td align="right">28</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/leamars"><img src="https://avatars.githubusercontent.com/u/2446390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leamars"><b>Lea Marolt</b></a><br><sub>&#64;leamars · 122 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">59</td>
@@ -610,7 +619,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/PingIsFun"><img src="https://avatars.githubusercontent.com/u/101471862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PingIsFun"><b>PingIsFun</b></a><br><sub>&#64;PingIsFun · 4 followers</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">80</td>
@@ -619,7 +628,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/mikey-dev404"><img src="https://avatars.githubusercontent.com/u/250602999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikey-dev404"><b>Mikey</b></a><br><sub>&#64;mikey-dev404 · 0 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">61</td>
@@ -628,22 +637,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/brodul"><img src="https://avatars.githubusercontent.com/u/204514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brodul"><b>Andraz Brodnik</b></a><br><sub>&#64;brodul · 116 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">56</td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/matej"><img src="https://avatars.githubusercontent.com/u/91322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matej"><b>Matej Bukovinski</b></a><br><sub>&#64;matej · 416 followers</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">47</td>
-<td align="right">23</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -737,21 +737,21 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/KrofDrakula"><img src="https://avatars.githubusercontent.com/u/112161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrofDrakula"><b>Klemen Slavič</b></a><br><sub>&#64;KrofDrakula · 106 followers</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">30</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/MundaPlus"><img src="https://avatars.githubusercontent.com/u/7194096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MundaPlus"><b>Marko Munda</b></a><br><sub>&#64;MundaPlus · 0 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/KrofDrakula"><img src="https://avatars.githubusercontent.com/u/112161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrofDrakula"><b>Klemen Slavič</b></a><br><sub>&#64;KrofDrakula · 107 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">27</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">82</td>

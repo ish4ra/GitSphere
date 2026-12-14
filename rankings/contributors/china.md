@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;399k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;400k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CN.json">JSON</a>
 
 </div>
 
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,183 followers</sub></td>
+<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,184 followers</sub></td>
 <td align="right"><b>7,264</b></td>
 <td align="right">5,462</td>
 <td align="right">1,301</td>
@@ -80,6 +80,15 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/2233admin"><img src="https://avatars.githubusercontent.com/u/57929895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2233admin"><b>2233admin</b></a><br><sub>&#64;2233admin · 194 followers</sub></td>
+<td align="right"><b>5,698</b></td>
+<td align="right">3,114</td>
+<td align="right">1,422</td>
+<td align="right">5</td>
+<td align="right">1,062</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/xiaoxiang781216"><img src="https://avatars.githubusercontent.com/u/18066964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaoxiang781216"><b>Xiang Xiao</b></a><br><sub>&#64;xiaoxiang781216 · 296 followers</sub></td>
 <td align="right"><b>5,601</b></td>
 <td align="right">102</td>
@@ -88,22 +97,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/luojiyin1987"><img src="https://avatars.githubusercontent.com/u/6524977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luojiyin1987"><b>luo jiyin</b></a><br><sub>&#64;luojiyin1987 · 350 followers</sub></td>
 <td align="right"><b>5,208</b></td>
 <td align="right">2,868</td>
 <td align="right">1,404</td>
 <td align="right">11</td>
 <td align="right">820</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/2233admin"><img src="https://avatars.githubusercontent.com/u/57929895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2233admin"><b>2233admin</b></a><br><sub>&#64;2233admin · 194 followers</sub></td>
-<td align="right"><b>5,038</b></td>
-<td align="right">2,864</td>
-<td align="right">1,176</td>
-<td align="right">5</td>
-<td align="right">900</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/chenxingqiang"><img src="https://avatars.githubusercontent.com/u/12387235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chenxingqiang"><b>Johnson.Chen</b></a><br><sub>&#64;chenxingqiang · 120 followers</sub></td>
+<td><a href="https://github.com/chenxingqiang"><img src="https://avatars.githubusercontent.com/u/12387235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chenxingqiang"><b>Johnson.Chen</b></a><br><sub>&#64;chenxingqiang · 119 followers</sub></td>
 <td align="right"><b>3,044</b></td>
 <td align="right">2,213</td>
 <td align="right">791</td>
@@ -260,21 +260,21 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/fatelei"><img src="https://avatars.githubusercontent.com/u/961094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatelei"><b>wangxiaolei</b></a><br><sub>&#64;fatelei · 221 followers</sub></td>
-<td align="right"><b>2,000</b></td>
-<td align="right">663</td>
-<td align="right">561</td>
-<td align="right">473</td>
-<td align="right">231</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/admpub"><img src="https://avatars.githubusercontent.com/u/512718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admpub"><b>Hank Shen</b></a><br><sub>&#64;admpub · 146 followers</sub></td>
 <td align="right"><b>1,996</b></td>
 <td align="right">1,985</td>
 <td align="right">4</td>
 <td align="right">1</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/fatelei"><img src="https://avatars.githubusercontent.com/u/961094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatelei"><b>wangxiaolei</b></a><br><sub>&#64;fatelei · 220 followers</sub></td>
+<td align="right"><b>1,943</b></td>
+<td align="right">675</td>
+<td align="right">521</td>
+<td align="right">469</td>
+<td align="right">217</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/angcyo"><img src="https://avatars.githubusercontent.com/u/6269676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angcyo"><b>angcyo</b></a><br><sub>&#64;angcyo · 370 followers</sub></td>
+<td><a href="https://github.com/angcyo"><img src="https://avatars.githubusercontent.com/u/6269676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angcyo"><b>angcyo</b></a><br><sub>&#64;angcyo · 369 followers</sub></td>
 <td align="right"><b>1,766</b></td>
 <td align="right">1,730</td>
 <td align="right">6</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/liangdabiao"><img src="https://avatars.githubusercontent.com/u/1232260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liangdabiao"><b>liangdabiao</b></a><br><sub>&#64;liangdabiao · 788 followers</sub></td>
+<td><a href="https://github.com/liangdabiao"><img src="https://avatars.githubusercontent.com/u/1232260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liangdabiao"><b>liangdabiao</b></a><br><sub>&#64;liangdabiao · 789 followers</sub></td>
 <td align="right"><b>1,743</b></td>
 <td align="right">1,641</td>
 <td align="right">0</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/ChenglongChen"><img src="https://avatars.githubusercontent.com/u/6316171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChenglongChen"><b>Chenglong Chen</b></a><br><sub>&#64;ChenglongChen · 2,330 followers</sub></td>
+<td><a href="https://github.com/ChenglongChen"><img src="https://avatars.githubusercontent.com/u/6316171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChenglongChen"><b>Chenglong Chen</b></a><br><sub>&#64;ChenglongChen · 2,331 followers</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">105</td>
 <td align="right">0</td>
@@ -1002,9 +1002,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [PerryLink](https://github.com/PerryLink) <sub>&#64;PerryLink</sub> | **2,052** | #2 |
 | 🥈 | [Felix Yan](https://github.com/felixonmars) <sub>&#64;felixonmars</sub> | **1,634** | #1 |
-| 🥉 | [luo jiyin](https://github.com/luojiyin1987) <sub>&#64;luojiyin1987</sub> | **1,404** | #8 |
-| 4 | [EGOIST](https://github.com/egoist) <sub>&#64;egoist</sub> | **1,301** | #5 |
-| 5 | [2233admin](https://github.com/2233admin) <sub>&#64;2233admin</sub> | **1,176** | #9 |
+| 🥉 | [2233admin](https://github.com/2233admin) <sub>&#64;2233admin</sub> | **1,422** | #7 |
+| 4 | [luo jiyin](https://github.com/luojiyin1987) <sub>&#64;luojiyin1987</sub> | **1,404** | #9 |
+| 5 | [EGOIST](https://github.com/egoist) <sub>&#64;egoist</sub> | **1,301** | #5 |
 | 6 | [DefTruth](https://github.com/DefTruth) <sub>&#64;DefTruth</sub> | **1,086** | #16 |
 | 7 | [cui](https://github.com/cuiweixie) <sub>&#64;cuiweixie</sub> | **979** | #34 |
 | 8 | [Zongle Wang](https://github.com/Goooler) <sub>&#64;Goooler</sub> | **912** | #21 |
@@ -1018,8 +1018,8 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Xiang Xiao](https://github.com/xiaoxiang781216) <sub>&#64;xiaoxiang781216</sub> | **5,415** | #7 |
-| 🥈 | [wangxiaolei](https://github.com/fatelei) <sub>&#64;fatelei</sub> | **473** | #27 |
+| 🥇 | [Xiang Xiao](https://github.com/xiaoxiang781216) <sub>&#64;xiaoxiang781216</sub> | **5,415** | #8 |
+| 🥈 | [wangxiaolei](https://github.com/fatelei) <sub>&#64;fatelei</sub> | **469** | #28 |
 | 🥉 | [yetone](https://github.com/yetone) <sub>&#64;yetone</sub> | **467** | #3 |
 | 4 | [Simon He](https://github.com/Simon-He95) <sub>&#64;Simon-He95</sub> | **354** | #4 |
 | 5 | [EGOIST](https://github.com/egoist) <sub>&#64;egoist</sub> | **304** | #5 |
@@ -1038,12 +1038,12 @@
 | --: | :-- | --: | --: |
 | 🥇 | [yetone](https://github.com/yetone) <sub>&#64;yetone</sub> | **2,316** | #3 |
 | 🥈 | [sensory](https://github.com/leoembeddeder) <sub>&#64;leoembeddeder</sub> | **1,086** | #40 |
-| 🥉 | [PerryLink](https://github.com/PerryLink) <sub>&#64;PerryLink</sub> | **969** | #2 |
-| 4 | [2233admin](https://github.com/2233admin) <sub>&#64;2233admin</sub> | **900** | #9 |
-| 5 | [luo jiyin](https://github.com/luojiyin1987) <sub>&#64;luojiyin1987</sub> | **820** | #8 |
+| 🥉 | [2233admin](https://github.com/2233admin) <sub>&#64;2233admin</sub> | **1,062** | #7 |
+| 4 | [PerryLink](https://github.com/PerryLink) <sub>&#64;PerryLink</sub> | **969** | #2 |
+| 5 | [luo jiyin](https://github.com/luojiyin1987) <sub>&#64;luojiyin1987</sub> | **820** | #9 |
 | 6 | [Maynor](https://github.com/xianyu110) <sub>&#64;xianyu110</sub> | **302** | #20 |
 | 7 | [DefTruth](https://github.com/DefTruth) <sub>&#64;DefTruth</sub> | **260** | #16 |
-| 8 | [wangxiaolei](https://github.com/fatelei) <sub>&#64;fatelei</sub> | **231** | #27 |
+| 8 | [wangxiaolei](https://github.com/fatelei) <sub>&#64;fatelei</sub> | **217** | #28 |
 | 9 | [Luby Ruffy](https://github.com/LubyRuffy) <sub>&#64;LubyRuffy</sub> | **196** | #33 |
 | 10 | [Simon He](https://github.com/Simon-He95) <sub>&#64;Simon-He95</sub> | **191** | #4 |
 

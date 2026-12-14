@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/szabgab"><img src="https://avatars.githubusercontent.com/u/48833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szabgab"><b>Gábor Szabó</b></a><br><sub>&#64;szabgab</sub></td>
-<td align="right"><b>737</b></td>
+<td align="right"><b>736</b></td>
 <td align="right">1,159</td>
 <td><sub>Modiin, Israel</sub></td>
 </tr>
@@ -451,24 +451,24 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/iddan"><img src="https://avatars.githubusercontent.com/u/12671072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iddan"><b>Iddan Aaronsohn</b></a><br><sub>&#64;iddan</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">104</td>
-<td><sub>Tel Aviv, Israel</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/tontinton"><img src="https://avatars.githubusercontent.com/u/19514176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tontinton"><b>Tony Solomonik</b></a><br><sub>&#64;tontinton</sub></td>
 <td align="right"><b>326</b></td>
 <td align="right">79</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/ormizj"><img src="https://avatars.githubusercontent.com/u/81110074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ormizj"><b>Or Mizrahi</b></a><br><sub>&#64;ormizj</sub></td>
 <td align="right"><b>326</b></td>
 <td align="right">49</td>
 <td><sub>Israel</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/iddan"><img src="https://avatars.githubusercontent.com/u/12671072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iddan"><b>Iddan Aaronsohn</b></a><br><sub>&#64;iddan</sub></td>
+<td align="right"><b>325</b></td>
+<td align="right">104</td>
+<td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -836,13 +836,13 @@
 | 202 | [Ran Tavory](https://github.com/rantav) <sub>&#64;rantav</sub> | **124** | 34 | <sub>Israel</sub> |
 | 203 | [Shahar Kazaz](https://github.com/shaharkazaz) <sub>&#64;shaharkazaz</sub> | **124** | 31 | <sub>Tel Aviv, Israel</sub> |
 | 204 | [Beni Cherniavsky-Paskin](https://github.com/cben) <sub>&#64;cben</sub> | **123** | 266 | <sub>Ariel, Israel</sub> |
-| 205 | [Dan Ofer](https://github.com/ddofer) <sub>&#64;ddofer</sub> | **123** | 78 | <sub>Israel</sub> |
+| 205 | [Dan Ofer](https://github.com/ddofer) <sub>&#64;ddofer</sub> | **123** | 79 | <sub>Israel</sub> |
 | 206 | [Eliran Eliassy](https://github.com/eliraneliassy) <sub>&#64;eliraneliassy</sub> | **122** | 110 | <sub>Tel Aviv</sub> |
 | 207 | [George Djabarov](https://github.com/djabarovgeorge) <sub>&#64;djabarovgeorge</sub> | **122** | 21 | <sub>Tel Aviv, Israel</sub> |
 | 208 | [Flafy](https://github.com/FlafyDev) <sub>&#64;FlafyDev</sub> | **121** | 128 | <sub>Israel</sub> |
-| 209 | [Tomer Steinfeld](https://github.com/corevo) <sub>&#64;corevo</sub> | **121** | 51 | <sub>Tel Aviv</sub> |
-| 210 | [Yisroel Mirsky](https://github.com/ymirsky) <sub>&#64;ymirsky</sub> | **121** | 19 | <sub>Israel</sub> |
-| 211 | [benny daon](https://github.com/daonb) <sub>&#64;daonb</sub> | **120** | 164 | <sub>Tel-Aviv</sub> |
+| 209 | [Yisroel Mirsky](https://github.com/ymirsky) <sub>&#64;ymirsky</sub> | **121** | 19 | <sub>Israel</sub> |
+| 210 | [benny daon](https://github.com/daonb) <sub>&#64;daonb</sub> | **120** | 164 | <sub>Tel-Aviv</sub> |
+| 211 | [Tomer Steinfeld](https://github.com/corevo) <sub>&#64;corevo</sub> | **120** | 51 | <sub>Tel Aviv</sub> |
 | 212 | [gal kahana](https://github.com/galkahana) <sub>&#64;galkahana</sub> | **120** | 40 | <sub>Israel</sub> |
 | 213 | [Linoy Tsaban](https://github.com/linoytsaban) <sub>&#64;linoytsaban</sub> | **120** | 25 | <sub>Tel Aviv</sub> |
 | 214 | [Elad Kalif](https://github.com/eladkal) <sub>&#64;eladkal</sub> | **120** | 8 | <sub>Tel Aviv, Israel</sub> |
@@ -850,14 +850,14 @@
 | 216 | [Eva Prokofiev](https://github.com/ex16x41) <sub>&#64;ex16x41</sub> | **119** | 2 | <sub>Israel</sub> |
 | 217 | [Alexander Gherschon](https://github.com/galex) <sub>&#64;galex</sub> | **118** | 37 | <sub>Tel Aviv, Israel</sub> |
 | 218 | [Eyal Z](https://github.com/eyalz800) <sub>&#64;eyalz800</sub> | **117** | 211 | <sub>Israel</sub> |
-| 219 | [Korznikov Alexander](https://github.com/nopernik) <sub>&#64;nopernik</sub> | **117** | 37 | <sub>Israel</sub> |
-| 220 | [Eyal Lotem](https://github.com/Peaker) <sub>&#64;Peaker</sub> | **116** | 129 | <sub>Israel</sub> |
-| 221 | [Naor Peled](https://github.com/naorpeled) <sub>&#64;naorpeled</sub> | **116** | 100 | <sub>Israel</sub> |
-| 222 | [Garry Lachman](https://github.com/garrylachman) <sub>&#64;garrylachman</sub> | **115** | 143 | <sub>Tel Aviv, Israel</sub> |
-| 223 | [Yoav Sternberg](https://github.com/yoavst) <sub>&#64;yoavst</sub> | **115** | 28 | <sub>Israel</sub> |
-| 224 | [Naim A.](https://github.com/naim94a) <sub>&#64;naim94a</sub> | **115** | 16 | <sub>Israel</sub> |
-| 225 | [Antonio Zaitoun](https://github.com/Minitour) <sub>&#64;Minitour</sub> | **114** | 96 | <sub>Israel</sub> |
-| 226 | [Shlomo](https://github.com/ShlomoCode) <sub>&#64;ShlomoCode</sub> | **114** | 83 | <sub>Israel</sub> |
+| 219 | [Shlomo](https://github.com/ShlomoCode) <sub>&#64;ShlomoCode</sub> | **117** | 84 | <sub>Israel</sub> |
+| 220 | [Korznikov Alexander](https://github.com/nopernik) <sub>&#64;nopernik</sub> | **117** | 37 | <sub>Israel</sub> |
+| 221 | [Eyal Lotem](https://github.com/Peaker) <sub>&#64;Peaker</sub> | **116** | 129 | <sub>Israel</sub> |
+| 222 | [Naor Peled](https://github.com/naorpeled) <sub>&#64;naorpeled</sub> | **116** | 100 | <sub>Israel</sub> |
+| 223 | [Garry Lachman](https://github.com/garrylachman) <sub>&#64;garrylachman</sub> | **115** | 143 | <sub>Tel Aviv, Israel</sub> |
+| 224 | [Yoav Sternberg](https://github.com/yoavst) <sub>&#64;yoavst</sub> | **115** | 28 | <sub>Israel</sub> |
+| 225 | [Naim A.](https://github.com/naim94a) <sub>&#64;naim94a</sub> | **115** | 16 | <sub>Israel</sub> |
+| 226 | [Antonio Zaitoun](https://github.com/Minitour) <sub>&#64;Minitour</sub> | **114** | 96 | <sub>Israel</sub> |
 | 227 | [Noa Katsoer](https://github.com/noa1020) <sub>&#64;noa1020</sub> | **113** | 17 | <sub>israel</sub> |
 | 228 | [Omer Cohen](https://github.com/omercnet) <sub>&#64;omercnet</sub> | **112** | 169 | <sub>Israel</sub> |
 | 229 | [Arianna Method](https://github.com/ariannamethod) <sub>&#64;ariannamethod</sub> | **112** | 150 | <sub>Israel</sub> |
@@ -874,10 +874,10 @@
 | 240 | [Anatoliy](https://github.com/TheQmaks) <sub>&#64;TheQmaks</sub> | **109** | 49 | <sub>Israel</sub> |
 | 241 | [Yaron Shahrabani](https://github.com/yarons) <sub>&#64;yarons</sub> | **108** | 122 | <sub>Israel</sub> |
 | 242 | [Lior Boord](https://github.com/liorboord) <sub>&#64;liorboord</sub> | **108** | 45 | <sub>Israel</sub> |
-| 243 | [Matanya](https://github.com/matfish2) <sub>&#64;matfish2</sub> | **108** | 37 | <sub>Israel</sub> |
-| 244 | [Daniel Shemesh](https://github.com/DanielShemesh) <sub>&#64;DanielShemesh</sub> | **108** | 3 | <sub>Israel</sub> |
-| 245 | [Alexey Korolev](https://github.com/Pulimet) <sub>&#64;Pulimet</sub> | **107** | 77 | <sub>Israel</sub> |
-| 246 | [Daniel Wroblewski](https://github.com/thecodester) <sub>&#64;thecodester</sub> | **107** | 43 | <sub>Raanana, Israel</sub> |
+| 243 | [Daniel Shemesh](https://github.com/DanielShemesh) <sub>&#64;DanielShemesh</sub> | **108** | 3 | <sub>Israel</sub> |
+| 244 | [Alexey Korolev](https://github.com/Pulimet) <sub>&#64;Pulimet</sub> | **107** | 77 | <sub>Israel</sub> |
+| 245 | [Daniel Wroblewski](https://github.com/thecodester) <sub>&#64;thecodester</sub> | **107** | 43 | <sub>Raanana, Israel</sub> |
+| 246 | [Matanya](https://github.com/matfish2) <sub>&#64;matfish2</sub> | **107** | 37 | <sub>Israel</sub> |
 | 247 | [Adam Klein](https://github.com/adamkleingit) <sub>&#64;adamkleingit</sub> | **106** | 68 | <sub>Tel Aviv</sub> |
 | 248 | [Dany Shaanan](https://github.com/danyshaanan) <sub>&#64;danyshaanan</sub> | **106** | 21 | <sub>Tel Aviv</sub> |
 | 249 | [Kobi Shasha](https://github.com/KobiShashs) <sub>&#64;KobiShashs</sub> | **105** | 155 | <sub>Tel Aviv</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,339 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 1,440 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

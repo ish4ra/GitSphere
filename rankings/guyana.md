@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/Ewart592.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ewart592/module3-solution"><b>Ewart592/module3-solution</b></a><br><sub>Assignment #3; contains, dropdown menu, sub menu meals, home link &gt;main page. etc</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/Merge-Sort"><b>JoshuaKissoon/Merge-Sort</b></a><br><sub>A Generic Merge Sort implementation in Java</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/QuickSort"><b>JoshuaKissoon/QuickSort</b></a><br><sub>Implementations of different QuickSort algorithms using Java Generics</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/Socialize_Likir"><b>JoshuaKissoon/Socialize&#95;Likir</b></a><br><sub>Social Network based on Likir DHT</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/SuperDosna"><b>JoshuaKissoon/SuperDosna</b></a><br><sub>A Distributed Online Social Network Architecture based on SocialKad DHT</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ktappdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktappdev/pi-session-librarian"><b>ktappdev/pi-session-librarian</b></a><br><sub>pi extension for session scoring, bookmarking, and ranking</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/kumar100966.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kumar100966/BloodLine"><b>kumar100966/BloodLine</b></a><br><sub>A centralized Blood donation application for Trinidad and Tobago</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/kwanganton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kwanganton/WhatsApp_Integration"><b>kwanganton/WhatsApp&#95;Integration</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/adi-pr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adi-pr/deadlock"><b>adi-pr/deadlock</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/aG00Dtime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aG00Dtime/DISCORD_DISTORTION_BOT"><b>aG00Dtime/DISCORD&#95;DISTORTION&#95;BOT</b></a><br><sub>Discord bot that tracks Destiny 2&#39;s Distortion zone rotation</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/aG00Dtime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aG00Dtime/Jellyfin.Plugin.AIRecommendations"><b>aG00Dtime/Jellyfin.Plugin.AIRecommendations</b></a><br><sub>DO NOT INSTALL WIP, agent needs rework for rag</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Alien-nick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alien-nick/alien-nick.github.io"><b>Alien-nick/alien-nick.github.io</b></a><br><sub>Simple Portfolio for my landing page.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><img src="https://github.com/Alien-nick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alien-nick/Laravel-Docker-Set-Up"><b>Alien-nick/Laravel-Docker-Set-Up</b></a><br><sub>Setting up and running any laravel project using docker.</sub></td>
+<td><img src="https://github.com/Akanjiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akanjiro/AllMyProjectsInC"><b>Akanjiro/AllMyProjectsInC</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Alien-nick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alien-nick/oracle-apex-files"><b>Alien-nick/oracle-apex-files</b></a><br><sub>This repo is dedicated to the configuration settings for Oracle Apex, Oracle ORDS, and other software.</sub></td>
+<td><img src="https://github.com/Akanjiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akanjiro/initiation_algo_licenceSPI"><b>Akanjiro/initiation&#95;algo&#95;licenceSPI</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,25 +728,25 @@
 ## 🧩 By language
 
 <details>
-<summary><b>26 languages</b> — led by No language detected (17 repositories)</summary>
+<summary><b>26 languages</b> — led by No language detected (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 17 | ████████ | 44 | #18 <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5">zer0bytz/Beelink-SER5-Pro-MacOS15.5</a> |
-| Python | 12 | █████▋ | 38 | #20 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
-| Java | 10 | ████▊ | 236 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
-| JavaScript | 10 | ████▊ | 37 | #15 <a href="https://github.com/Alien-nick/UtilityTracker">Alien-nick/UtilityTracker</a> |
-| TypeScript | 8 | ███▊ | 351 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
-| HTML | 6 | ██▉ | 13 | #29 <a href="https://github.com/codedbychavez/react-docker-live-reload">codedbychavez/react-docker-live-reload</a> |
-| PHP | 5 | ██▍ | 40 | #11 <a href="https://github.com/MichaelATang/CSE2102">MichaelATang/CSE2102</a> |
-| Dart | 4 | █▉ | 12 | #37 <a href="https://github.com/racMart00/patch_d2lod_1-14d">racMart00/patch&#95;d2lod&#95;1-14d</a> |
-| C++ | 3 | █▍ | 6 | #70 <a href="https://github.com/racMart00/flutter-toktik">racMart00/flutter-toktik</a> |
-| C# | 3 | █▍ | 5 | #53 <a href="https://github.com/aG00Dtime/Jellyfin.Plugin.NtfyNotifier">aG00Dtime/Jellyfin.Plugin.NtfyNotifier</a> |
-| Ruby | 3 | █▍ | 3 | #83 <a href="https://github.com/ClintonYounge/Catalog-Of-Things-Ruby-Capstone">ClintonYounge/Catalog-Of-Things-Ruby-Ca…</a> |
-| QML | 2 | █ | 263 | #1 <a href="https://github.com/LUCKYS1NGHH/ChillPill-Shell">LUCKYS1NGHH/ChillPill-Shell</a> |
-| C | 2 | █ | 68 | #8 <a href="https://github.com/WebPlatformForEmbedded/libwpe">WebPlatformForEmbedded/libwpe</a> |
-| Shell | 2 | █ | 66 | #9 <a href="https://github.com/LUCKYS1NGHH/dotfiles">LUCKYS1NGHH/dotfiles</a> |
-| CSS | 2 | █ | 5 | #42 <a href="https://github.com/ClintonYounge/portfolio">ClintonYounge/portfolio</a> |
+| No language detected | 15 | ████████ | 42 | #18 <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5">zer0bytz/Beelink-SER5-Pro-MacOS15.5</a> |
+| Python | 13 | ██████▉ | 39 | #20 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
+| Java | 10 | █████▍ | 236 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
+| JavaScript | 10 | █████▍ | 37 | #15 <a href="https://github.com/Alien-nick/UtilityTracker">Alien-nick/UtilityTracker</a> |
+| TypeScript | 8 | ████▎ | 351 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
+| PHP | 5 | ██▋ | 40 | #11 <a href="https://github.com/MichaelATang/CSE2102">MichaelATang/CSE2102</a> |
+| HTML | 5 | ██▋ | 12 | #29 <a href="https://github.com/codedbychavez/react-docker-live-reload">codedbychavez/react-docker-live-reload</a> |
+| Dart | 4 | ██▏ | 12 | #37 <a href="https://github.com/racMart00/patch_d2lod_1-14d">racMart00/patch&#95;d2lod&#95;1-14d</a> |
+| C | 3 | █▋ | 69 | #8 <a href="https://github.com/WebPlatformForEmbedded/libwpe">WebPlatformForEmbedded/libwpe</a> |
+| C++ | 3 | █▋ | 6 | #70 <a href="https://github.com/racMart00/flutter-toktik">racMart00/flutter-toktik</a> |
+| CSS | 3 | █▋ | 6 | #42 <a href="https://github.com/ClintonYounge/portfolio">ClintonYounge/portfolio</a> |
+| C# | 3 | █▋ | 5 | #53 <a href="https://github.com/aG00Dtime/Jellyfin.Plugin.NtfyNotifier">aG00Dtime/Jellyfin.Plugin.NtfyNotifier</a> |
+| Ruby | 3 | █▋ | 3 | #83 <a href="https://github.com/ClintonYounge/Catalog-Of-Things-Ruby-Capstone">ClintonYounge/Catalog-Of-Things-Ruby-Ca…</a> |
+| QML | 2 | █▏ | 263 | #1 <a href="https://github.com/LUCKYS1NGHH/ChillPill-Shell">LUCKYS1NGHH/ChillPill-Shell</a> |
+| Shell | 2 | █▏ | 66 | #9 <a href="https://github.com/LUCKYS1NGHH/dotfiles">LUCKYS1NGHH/dotfiles</a> |
 | Liquid | 1 | ▌ | 149 | #4 <a href="https://github.com/panoply/syncify">panoply/syncify</a> |
 | BitBake | 1 | ▌ | 85 | #6 <a href="https://github.com/WebPlatformForEmbedded/meta-wpe">WebPlatformForEmbedded/meta-wpe</a> |
 | Objective-C | 1 | ▌ | 48 | #10 <a href="https://github.com/rob-miller/rTracker">rob-miller/rTracker</a> |
@@ -767,8 +767,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 123 multi-repository owners are queued for expansion.
-- **Location discovery:** term 30 of 36 in round 1.
+- 117 multi-repository owners are queued for expansion.
+- **Location discovery:** term 33 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

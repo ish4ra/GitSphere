@@ -134,21 +134,21 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/AhmedTheNetCoder"><img src="https://avatars.githubusercontent.com/u/182951581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedTheNetCoder"><b>Ahmed Al-Khaldi</b></a><br><sub>&#64;AhmedTheNetCoder · 4 followers</sub></td>
+<td align="right"><b>776</b></td>
+<td align="right">453</td>
+<td align="right">183</td>
+<td align="right">0</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/foxoman"><img src="https://avatars.githubusercontent.com/u/5356677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foxoman"><b>Sultan Al Isaiee</b></a><br><sub>&#64;foxoman · 106 followers</sub></td>
 <td align="right"><b>772</b></td>
 <td align="right">765</td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/AhmedTheNetCoder"><img src="https://avatars.githubusercontent.com/u/182951581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedTheNetCoder"><b>Ahmed Al-Khaldi</b></a><br><sub>&#64;AhmedTheNetCoder · 4 followers</sub></td>
-<td align="right"><b>753</b></td>
-<td align="right">432</td>
-<td align="right">183</td>
-<td align="right">0</td>
-<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -495,8 +495,8 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/Abdulmnom"><img src="https://avatars.githubusercontent.com/u/160651456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulmnom"><b>Abdulmunem Al-Buraiki</b></a><br><sub>&#64;Abdulmnom · 0 followers</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">76</td>
+<td align="right"><b>92</b></td>
+<td align="right">74</td>
 <td align="right">3</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -965,7 +965,7 @@
 | 🥇 | [dhyabi2](https://github.com/dhyabi2) <sub>&#64;dhyabi2</sub> | **1,273** | #3 |
 | 🥈 | [DIPIKA VAMAN KANTAPPA POOJARI](https://github.com/Dippp10-ally) <sub>&#64;Dippp10-ally</sub> | **430** | #1 |
 | 🥉 | [Mohammed Salim](https://github.com/M0hammedAlnajjar) <sub>&#64;M0hammedAlnajjar</sub> | **192** | #6 |
-| 4 | [Ahmed Al-Khaldi](https://github.com/AhmedTheNetCoder) <sub>&#64;AhmedTheNetCoder</sub> | **183** | #14 |
+| 4 | [Ahmed Al-Khaldi](https://github.com/AhmedTheNetCoder) <sub>&#64;AhmedTheNetCoder</sub> | **183** | #13 |
 | 5 | [Shihab](https://github.com/shihabal3amri) <sub>&#64;shihabal3amri</sub> | **170** | #7 |
 | 6 | [Mohammed Al Abri](https://github.com/6qzr) <sub>&#64;6qzr</sub> | **136** | #8 |
 | 7 | [Aliya Rashid Al-Isaii](https://github.com/aliyarashidsarhan-create) <sub>&#64;aliyarashidsarhan-create</sub> | **95** | #12 |
@@ -1003,7 +1003,7 @@
 | 🥉 | [Mohammed Al Abri](https://github.com/6qzr) <sub>&#64;6qzr</sub> | **134** | #8 |
 | 4 | [Ahmed Abdullah](https://github.com/lqji) <sub>&#64;lqji</sub> | **30** | #15 |
 | 5 | [Madhusudan Amoli](https://github.com/msd-amoli) <sub>&#64;msd-amoli</sub> | **23** | #45 |
-| 6 | [Ahmed Al-Khaldi](https://github.com/AhmedTheNetCoder) <sub>&#64;AhmedTheNetCoder</sub> | **14** | #14 |
+| 6 | [Ahmed Al-Khaldi](https://github.com/AhmedTheNetCoder) <sub>&#64;AhmedTheNetCoder</sub> | **14** | #13 |
 | 7 | [Sanjeed](https://github.com/sanjeed5) <sub>&#64;sanjeed5</sub> | **7** | #20 |
 | 8 | [Ahmed Saleh](https://github.com/alfooriahmed) <sub>&#64;alfooriahmed</sub> | **7** | #54 |
 | 9 | [Matthew Truth](https://github.com/truthofmatthew) <sub>&#64;truthofmatthew</sub> | **6** | #32 |

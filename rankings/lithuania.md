@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/mkobuolys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkobuolys/flutter-design-patterns"><b>mkobuolys/flutter-design-patterns</b></a><br><sub>Flutter Design Patterns application</sub></td>
-<td align="right"><b>1,841</b></td>
+<td align="right"><b>1,842</b></td>
 <td align="right">368</td>
 <td>Dart</td>
 </tr>
@@ -124,21 +124,21 @@
 <td align="right">15</td>
 <td><img src="https://github.com/justinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justinas/nosurf"><b>justinas/nosurf</b></a><br><sub>CSRF protection middleware for Go.</sub></td>
 <td align="right"><b>1,758</b></td>
-<td align="right">134</td>
+<td align="right">135</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/piratuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piratuks/invoice-builder"><b>piratuks/invoice-builder</b></a><br><sub>Open-source, offline-first invoicing and quoting for freelancers and small businesses. Create, customize, and export PD…</sub></td>
-<td align="right"><b>1,737</b></td>
+<td align="right"><b>1,739</b></td>
 <td align="right">270</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rkkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rkkr/simple-keyboard"><b>rkkr/simple-keyboard</b></a></td>
-<td align="right"><b>1,630</b></td>
-<td align="right">375</td>
+<td align="right"><b>1,633</b></td>
+<td align="right">376</td>
 <td>Java</td>
 </tr>
 <tr>

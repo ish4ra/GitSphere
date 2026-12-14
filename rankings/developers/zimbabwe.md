@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/ronna"><img src="https://avatars.githubusercontent.com/u/1917293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronna"><b>Ronald Munjoma</b></a><br><sub>&#64;ronna</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">38</td>
-<td><sub>Harare, Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/ibnufaqih77"><img src="https://avatars.githubusercontent.com/u/62078928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibnufaqih77"><b>ibnufaqih77</b></a><br><sub>&#64;ibnufaqih77</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">1</td>
 <td><sub>Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/ronna"><img src="https://avatars.githubusercontent.com/u/1917293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronna"><b>Ronald Munjoma</b></a><br><sub>&#64;ronna</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">38</td>
+<td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

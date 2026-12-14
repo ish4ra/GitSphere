@@ -107,21 +107,21 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/xelab04"><img src="https://avatars.githubusercontent.com/u/61658620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xelab04"><b>Alex Bissessur</b></a><br><sub>&#64;xelab04 · 29 followers</sub></td>
-<td align="right"><b>1,091</b></td>
-<td align="right">997</td>
-<td align="right">42</td>
-<td align="right">1</td>
-<td align="right">41</td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/Andriamahay11master"><img src="https://avatars.githubusercontent.com/u/48830551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andriamahay11master"><b>Andriamahay Henikaja IRIMANANA</b></a><br><sub>&#64;Andriamahay11master · 51 followers</sub></td>
 <td align="right"><b>1,040</b></td>
 <td align="right">1,024</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/xelab04"><img src="https://avatars.githubusercontent.com/u/61658620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xelab04"><b>Alex Bissessur</b></a><br><sub>&#64;xelab04 · 29 followers</sub></td>
+<td align="right"><b>1,036</b></td>
+<td align="right">943</td>
+<td align="right">42</td>
+<td align="right">1</td>
+<td align="right">40</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -765,11 +765,11 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/smissaertj"><img src="https://avatars.githubusercontent.com/u/45684302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smissaertj"><b>Joeri JM Smissaert</b></a><br><sub>&#64;smissaertj · 19 followers</sub></td>
-<td align="right"><b>37</b></td>
+<td align="right"><b>36</b></td>
 <td align="right">31</td>
 <td align="right">4</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -1019,7 +1019,7 @@
 | 🥉 | [Jain Ramchurn](https://github.com/k3ii) <sub>&#64;k3ii</sub> | **102** | #32 |
 | 4 | [Benson King&#39;ori](https://github.com/Virgo-Alpha) <sub>&#64;Virgo-Alpha</sub> | **86** | #34 |
 | 5 | [Kifah M](https://github.com/MaskyS) <sub>&#64;MaskyS</sub> | **65** | #19 |
-| 6 | [Alex Bissessur](https://github.com/xelab04) <sub>&#64;xelab04</sub> | **41** | #10 |
+| 6 | [Alex Bissessur](https://github.com/xelab04) <sub>&#64;xelab04</sub> | **40** | #11 |
 | 7 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **39** | #5 |
 | 8 | [Spimy](https://github.com/Spimy) <sub>&#64;Spimy</sub> | **27** | #14 |
 | 9 | [Cedric](https://github.com/cedpoilly) <sub>&#64;cedpoilly</sub> | **25** | #40 |

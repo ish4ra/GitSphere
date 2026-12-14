@@ -60,21 +60,21 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/itaybre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itaybre/CameraController"><b>itaybre/CameraController</b></a><br><sub>📷 Control USB Cameras from an app</sub></td>
-<td align="right"><b>1,776</b></td>
+<td align="right"><b>1,777</b></td>
 <td align="right">106</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/yossdotpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yossdotpro/removerized"><b>yossdotpro/removerized</b></a><br><sub>AI Image Toolkit that runs fully in your browser — free, private, and offline-first.</sub></td>
-<td align="right"><b>1,635</b></td>
+<td align="right"><b>1,634</b></td>
 <td align="right">163</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/titoBouzout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titoBouzout/Dictionaries"><b>titoBouzout/Dictionaries</b></a><br><sub>Hunspell UTF8 dictionaries. These work with Sublime Text. &#91;Spell check&#93;</sub></td>
-<td align="right"><b>1,596</b></td>
+<td align="right"><b>1,597</b></td>
 <td align="right">674</td>
 <td>Python</td>
 </tr>

@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/tchx84.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tchx84/Flatseal"><b>tchx84/Flatseal</b></a><br><sub>Manage Flatpak permissions</sub></td>
-<td align="right"><b>1,844</b></td>
-<td align="right">120</td>
+<td align="right"><b>1,845</b></td>
+<td align="right">121</td>
 <td>JavaScript</td>
 </tr>
 <tr>

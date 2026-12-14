@@ -773,14 +773,14 @@
 | 139 | [Aashish KC](https://github.com/kcaashish) <sub>&#64;kcaashish</sub> | **124** | 46 | <sub>Kathmandu, Nepal</sub> |
 | 140 | [Mamata Maharjan](https://github.com/Mavis021) <sub>&#64;Mavis021</sub> | **124** | 22 | <sub>Nepal</sub> |
 | 141 | [yāλu](https://github.com/yalu) <sub>&#64;yalu</sub> | **122** | 8 | <sub>Kathmandu</sub> |
-| 142 | [Sachit Yadav](https://github.com/ASACHIT) <sub>&#64;ASACHIT</sub> | **121** | 34 | <sub>Nepal</sub> |
-| 143 | [pradeeeeep&lt;3](https://github.com/pradipbhatt) <sub>&#64;pradipbhatt</sub> | **120** | 85 | <sub>Mahendranagr,Nepal</sub> |
-| 144 | [Dinesh Bhattarai](https://github.com/dineshdb) <sub>&#64;dineshdb</sub> | **118** | 24 | <sub>Kathmandu, Nepal</sub> |
-| 145 | [Aditya Thebe](https://github.com/adityathebe) <sub>&#64;adityathebe</sub> | **117** | 89 | <sub>Kathmandu, Nepal</sub> |
-| 146 | [Awan](https://github.com/awanshrestha) <sub>&#64;awanshrestha</sub> | **117** | 33 | <sub>Nepal</sub> |
-| 147 | [Suban](https://github.com/suban244) <sub>&#64;suban244</sub> | **117** | 27 | <sub>Nepal</sub> |
-| 148 | [ZARA](https://github.com/Nirzarah) <sub>&#64;Nirzarah</sub> | **117** | 9 | <sub>Nepal</sub> |
-| 149 | [Yugansu Rijal](https://github.com/yugansurijal) <sub>&#64;yugansurijal</sub> | **117** | 3 | <sub>Nepal</sub> |
+| 142 | [pradeeeeep&lt;3](https://github.com/pradipbhatt) <sub>&#64;pradipbhatt</sub> | **120** | 85 | <sub>Mahendranagr,Nepal</sub> |
+| 143 | [Sachit Yadav](https://github.com/ASACHIT) <sub>&#64;ASACHIT</sub> | **120** | 34 | <sub>Nepal</sub> |
+| 144 | [Yugansu Rijal](https://github.com/yugansurijal) <sub>&#64;yugansurijal</sub> | **119** | 3 | <sub>Nepal</sub> |
+| 145 | [Dinesh Bhattarai](https://github.com/dineshdb) <sub>&#64;dineshdb</sub> | **118** | 24 | <sub>Kathmandu, Nepal</sub> |
+| 146 | [Aditya Thebe](https://github.com/adityathebe) <sub>&#64;adityathebe</sub> | **117** | 89 | <sub>Kathmandu, Nepal</sub> |
+| 147 | [Awan](https://github.com/awanshrestha) <sub>&#64;awanshrestha</sub> | **117** | 33 | <sub>Nepal</sub> |
+| 148 | [Suban](https://github.com/suban244) <sub>&#64;suban244</sub> | **117** | 27 | <sub>Nepal</sub> |
+| 149 | [ZARA](https://github.com/Nirzarah) <sub>&#64;Nirzarah</sub> | **117** | 9 | <sub>Nepal</sub> |
 | 150 | [Manish Tamang](https://github.com/Manish-Tamang) <sub>&#64;Manish-Tamang</sub> | **116** | 58 | <sub>Kathmandu, Nepal</sub> |
 | 151 | [Dipesh Acharya](https://github.com/isDipesh) <sub>&#64;isDipesh</sub> | **116** | 18 | <sub>Kathmandu, Nepal</sub> |
 | 152 | [Aashish kharel](https://github.com/immortal71) <sub>&#64;immortal71</sub> | **115** | 57 | <sub>Nepal</sub> |

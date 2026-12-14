@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/birkir"><img src="https://avatars.githubusercontent.com/u/180773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/birkir"><b>Birkir Gudjonsson</b></a><br><sub>&#64;birkir</sub></td>
-<td align="right"><b>451</b></td>
+<td align="right"><b>452</b></td>
 <td align="right">83</td>
 <td><sub>Reykjavík, Iceland</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/thormagnusson"><img src="https://avatars.githubusercontent.com/u/720548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thormagnusson"><b>thor magnusson</b></a><br><sub>&#64;thormagnusson</sub></td>
-<td align="right"><b>317</b></td>
+<td align="right"><b>316</b></td>
 <td align="right">40</td>
 <td><sub>Reykjavik</sub></td>
 </tr>
@@ -571,37 +571,37 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/wiebug"><img src="https://avatars.githubusercontent.com/u/179768794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiebug"><b>Wie 🍀🌙 &#91;◣▲◢&#93;</b></a><br><sub>&#64;wiebug</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">4</td>
 <td><sub>Usually spawn, island, DW, or phighting 🥬 Alwa…</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/zhaoce"><img src="https://avatars.githubusercontent.com/u/16445113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhaoce"><b>zhaoce</b></a><br><sub>&#64;zhaoce</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">0</td>
-<td><sub>Null Island</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/YexuanXiao"><img src="https://avatars.githubusercontent.com/u/20025591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YexuanXiao"><b>Yexuan Xiao</b></a><br><sub>&#64;YexuanXiao</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">89</td>
 <td><sub>Nykz Island</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
-<td><a href="https://github.com/crucifixkill"><img src="https://avatars.githubusercontent.com/u/155371653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crucifixkill"><b>.ᐟ nova - moonberryyuri. on discord</b></a><br><sub>&#64;crucifixkill</sub></td>
+<td align="right">81</td>
+<td><a href="https://github.com/zhaoce"><img src="https://avatars.githubusercontent.com/u/16445113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhaoce"><b>zhaoce</b></a><br><sub>&#64;zhaoce</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">0</td>
-<td><sub>𐔌 dw , mouthwashing , or party island ♡</sub></td>
+<td><sub>Null Island</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/linenoise"><img src="https://avatars.githubusercontent.com/u/18333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linenoise"><b>Danne Stayskal</b></a><br><sub>&#64;linenoise</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">44</td>
 <td><sub>Orcas Island, WA</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/crucifixkill"><img src="https://avatars.githubusercontent.com/u/155371653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crucifixkill"><b>.ᐟ nova - moonberryyuri. on discord</b></a><br><sub>&#64;crucifixkill</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">0</td>
+<td><sub>𐔌 dw , mouthwashing , or party island ♡</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/ttempestinateacup"><img src="https://avatars.githubusercontent.com/u/154295982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttempestinateacup"><b>VINNIE / MAL ⦻</b></a><br><sub>&#64;ttempestinateacup</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">1</td>
 <td><sub>mostly with friends at docks / in rp / at islan…</sub></td>
 </tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,299 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,362 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

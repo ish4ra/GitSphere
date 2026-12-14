@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/azouaoui-med.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azouaoui-med/react-pro-sidebar"><b>azouaoui-med/react-pro-sidebar</b></a><br><sub>React Pro Sidebar provides a set of components for creating high level and customizable side navigation</sub></td>
 <td align="right"><b>1,790</b></td>
-<td align="right">398</td>
+<td align="right">397</td>
 <td>TypeScript</td>
 </tr>
 <tr>

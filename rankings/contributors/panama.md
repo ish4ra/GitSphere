@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Kenth06"><img src="https://avatars.githubusercontent.com/u/83135116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenth06"><b>Kenneth Rios</b></a><br><sub>&#64;Kenth06 · 62 followers</sub></td>
+<td><a href="https://github.com/Kenth06"><img src="https://avatars.githubusercontent.com/u/83135116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenth06"><b>Kenneth Rios</b></a><br><sub>&#64;Kenth06 · 61 followers</sub></td>
 <td align="right"><b>393</b></td>
 <td align="right">346</td>
 <td align="right">16</td>
@@ -306,8 +306,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/joeonthesound"><img src="https://avatars.githubusercontent.com/u/278938750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joeonthesound"><b>Joe</b></a><br><sub>&#64;joeonthesound · 0 followers</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">92</td>
+<td align="right"><b>129</b></td>
+<td align="right">95</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -48,7 +48,7 @@
   {"rank":39,"id":"U_kgDOB2LE2A","login":"Anonymous-Roys","name":"Arhin David Kwabena","url":"https://github.com/Anonymous-Roys","avatarUrl":"https://avatars.githubusercontent.com/u/123913432?s=80&v=4","followers":128,"publicRepos":98,"location":"Virginia, US","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-14"},
   {"rank":40,"id":"U_kgDOBabYVA","login":"exequiel-miranda","name":"Exequiel Miranda","url":"https://github.com/exequiel-miranda","avatarUrl":"https://avatars.githubusercontent.com/u/94820436?s=80&v=4","followers":124,"publicRepos":71,"location":"El Salvador","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":41,"id":"MDQ6VXNlcjE4MDgwNDg=","login":"ricardoerl","name":"Ricardo Ramírez","url":"https://github.com/ricardoerl","avatarUrl":"https://avatars.githubusercontent.com/u/1808048?s=80&v=4","followers":123,"publicRepos":44,"location":"El Salvador","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
-  {"rank":42,"id":"MDQ6VXNlcjQ0NDU3OTg5","login":"DanielRivera03","name":"Daniel Rivera","url":"https://github.com/DanielRivera03","avatarUrl":"https://avatars.githubusercontent.com/u/44457989?s=80&v=4","followers":120,"publicRepos":20,"location":"San Salvador, El Salvador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
+  {"rank":42,"id":"MDQ6VXNlcjQ0NDU3OTg5","login":"DanielRivera03","name":"Daniel Rivera","url":"https://github.com/DanielRivera03","avatarUrl":"https://avatars.githubusercontent.com/u/44457989?s=80&v=4","followers":120,"publicRepos":20,"location":"San Salvador, El Salvador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":43,"id":"MDQ6VXNlcjY0MDEwOTU=","login":"workcontrolgit","name":"Fuji Nguyen","url":"https://github.com/workcontrolgit","avatarUrl":"https://avatars.githubusercontent.com/u/6401095?s=80&v=4","followers":119,"publicRepos":547,"location":"Virginia, US","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-14"},
   {"rank":44,"id":"MDQ6VXNlcjI3OTMyODI=","login":"veblush","name":"Esun Kim","url":"https://github.com/veblush","avatarUrl":"https://avatars.githubusercontent.com/u/2793282?s=80&v=4","followers":118,"publicRepos":56,"location":"California, US.","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-14"},
   {"rank":45,"id":"MDQ6VXNlcjM4ODU4ODU=","login":"Nexxtor","name":"Nestor Aldana","url":"https://github.com/Nexxtor","avatarUrl":"https://avatars.githubusercontent.com/u/3885885?s=80&v=4","followers":117,"publicRepos":46,"location":"El Salvador","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCEzBZQ","login":"isabeCastillo","name":"Isabel Castillo","url":"https://github.com/isabeCastillo","avatarUrl":"https://avatars.githubusercontent.com/u/139247973?s=80&v=4","followers":4,"publicRepos":20,"location":"El Salvador","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"U_kgDOBkFF3Q","login":"kevin-rodriguez-dev","name":"Kevin Rodríguez","url":"https://github.com/kevin-rodriguez-dev","avatarUrl":"https://avatars.githubusercontent.com/u/104941021?s=80&v=4","followers":4,"publicRepos":20,"location":"La Libertad, El Salvador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "932a08cf9b6b26d4",
-"updatedAt": "2026-12-14T16:51:03.498Z",
+"contentHash": "4fe1ceeb1906caf2",
+"updatedAt": "2026-12-14T17:35:01.251Z",
 "verifiedOn": "2026-12-09",
-"generatedAt": "2026-12-14T16:51:03.498Z"
+"generatedAt": "2026-12-14T17:35:01.251Z"
 }

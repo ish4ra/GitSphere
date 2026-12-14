@@ -161,21 +161,21 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/beckortikov"><img src="https://avatars.githubusercontent.com/u/33110540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beckortikov"><b>Bekhzod Ortikov</b></a><br><sub>&#64;beckortikov · 12 followers</sub></td>
+<td align="right"><b>331</b></td>
+<td align="right">322</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/alert3002"><img src="https://avatars.githubusercontent.com/u/93189090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alert3002"><b>Alijon</b></a><br><sub>&#64;alert3002 · 0 followers</sub></td>
 <td align="right"><b>321</b></td>
 <td align="right">301</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/beckortikov"><img src="https://avatars.githubusercontent.com/u/33110540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beckortikov"><b>Bekhzod Ortikov</b></a><br><sub>&#64;beckortikov · 12 followers</sub></td>
-<td align="right"><b>315</b></td>
-<td align="right">306</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -1003,7 +1003,7 @@
 | 🥉 | [Абдураҳмонов Хайём Орифхуҷаевич](https://github.com/Khayom1) <sub>&#64;Khayom1</sub> | **11** | #1 |
 | 4 | [Faridun Fatkhullozoda](https://github.com/faridun-dev) <sub>&#64;faridun-dev</sub> | **6** | #36 |
 | 5 | [Mansurkhoja Temirkhojaev](https://github.com/mansurkhoja) <sub>&#64;mansurkhoja</sub> | **6** | #44 |
-| 6 | [Alijon](https://github.com/alert3002) <sub>&#64;alert3002</sub> | **3** | #16 |
+| 6 | [Alijon](https://github.com/alert3002) <sub>&#64;alert3002</sub> | **3** | #17 |
 | 7 | [Abdughafur Khujzoda](https://github.com/Abdughafur) <sub>&#64;Abdughafur</sub> | **3** | #19 |
 | 8 | [urunov](https://github.com/urunov-fedya) <sub>&#64;urunov-fedya</sub> | **3** | #54 |
 | 9 | [Daler](https://github.com/bdaler) <sub>&#64;bdaler</sub> | **2** | #71 |

@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/iwtem"><img src="https://avatars.githubusercontent.com/u/76606053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iwtem"><b>Iwtem</b></a><br><sub>&#64;iwtem · 12 followers</sub></td>
+<td><a href="https://github.com/iwtem"><img src="https://avatars.githubusercontent.com/u/76606053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iwtem"><b>Iwtem</b></a><br><sub>&#64;iwtem · 10 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">69</td>
 <td align="right">0</td>

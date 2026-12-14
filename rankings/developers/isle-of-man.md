@@ -108,16 +108,16 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/mayconht"><img src="https://avatars.githubusercontent.com/u/18490169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayconht"><b>Maycon Douglas</b></a><br><sub>&#64;mayconht</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">13</td>
+<td><a href="https://github.com/winter0x11"><img src="https://avatars.githubusercontent.com/u/169273572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winter0x11"><b>𝓦𝓲𝓷𝓽𝓮𝓻</b></a><br><sub>&#64;winter0x11</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">40</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/winter0x11"><img src="https://avatars.githubusercontent.com/u/169273572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winter0x11"><b>𝓦𝓲𝓷𝓽𝓮𝓻</b></a><br><sub>&#64;winter0x11</sub></td>
+<td><a href="https://github.com/mayconht"><img src="https://avatars.githubusercontent.com/u/18490169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayconht"><b>Maycon Douglas</b></a><br><sub>&#64;mayconht</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">40</td>
+<td align="right">13</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
@@ -1028,7 +1028,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 362 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 24 of 39 in round 1.
+- **Location discovery:** term 27 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

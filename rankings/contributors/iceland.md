@@ -215,21 +215,21 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/borgar"><img src="https://avatars.githubusercontent.com/u/21862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borgar"><b>Borgar</b></a><br><sub>&#64;borgar · 80 followers</sub></td>
+<td align="right"><b>747</b></td>
+<td align="right">576</td>
+<td align="right">90</td>
+<td align="right">57</td>
+<td align="right">22</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/schmmd"><img src="https://avatars.githubusercontent.com/u/954798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schmmd"><b>Michael Schmitz</b></a><br><sub>&#64;schmmd · 155 followers</sub></td>
 <td align="right"><b>720</b></td>
 <td align="right">589</td>
 <td align="right">91</td>
 <td align="right">1</td>
 <td align="right">31</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/borgar"><img src="https://avatars.githubusercontent.com/u/21862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borgar"><b>Borgar</b></a><br><sub>&#64;borgar · 80 followers</sub></td>
-<td align="right"><b>669</b></td>
-<td align="right">512</td>
-<td align="right">81</td>
-<td align="right">55</td>
-<td align="right">19</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -270,9 +270,9 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/sveinbjornt"><img src="https://avatars.githubusercontent.com/u/654045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sveinbjornt"><b>Sveinbjorn Thordarson</b></a><br><sub>&#64;sveinbjornt · 609 followers</sub></td>
-<td align="right"><b>610</b></td>
-<td align="right">583</td>
-<td align="right">18</td>
+<td align="right"><b>588</b></td>
+<td align="right">565</td>
+<td align="right">17</td>
 <td align="right">0</td>
 <td align="right">5</td>
 </tr>
@@ -504,8 +504,8 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/linenoise"><img src="https://avatars.githubusercontent.com/u/18333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linenoise"><b>Danne Stayskal</b></a><br><sub>&#64;linenoise · 120 followers</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">143</td>
+<td align="right"><b>156</b></td>
+<td align="right">153</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -845,6 +845,15 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/thormagnusson"><img src="https://avatars.githubusercontent.com/u/720548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thormagnusson"><b>thor magnusson</b></a><br><sub>&#64;thormagnusson · 316 followers</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">22</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/jamiees2"><img src="https://avatars.githubusercontent.com/u/768321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamiees2"><b>James Sigurdarson</b></a><br><sub>&#64;jamiees2 · 66 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">14</td>
@@ -853,7 +862,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Li-ym-cloud"><img src="https://avatars.githubusercontent.com/u/74354352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Li-ym-cloud"><b>Li</b></a><br><sub>&#64;Li-ym-cloud · 1 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">11</td>
@@ -862,22 +871,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/PallHaraldsson"><img src="https://avatars.githubusercontent.com/u/8005416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PallHaraldsson"><b>Páll Haraldsson</b></a><br><sub>&#64;PallHaraldsson · 64 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">4</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">7</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><a href="https://github.com/thormagnusson"><img src="https://avatars.githubusercontent.com/u/720548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thormagnusson"><b>thor magnusson</b></a><br><sub>&#64;thormagnusson · 317 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">20</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -1001,7 +1001,7 @@
 | 6 | [Yann Vaillant](https://github.com/vayan) <sub>&#64;vayan</sub> | **125** | #58 |
 | 7 | [omg-xtao](https://github.com/omg-xtao) <sub>&#64;omg-xtao</sub> | **123** | #17 |
 | 8 | [Eiríkur Heiðar Nilsson](https://github.com/eirikurn) <sub>&#64;eirikurn</sub> | **110** | #55 |
-| 9 | [Borgar](https://github.com/borgar) <sub>&#64;borgar</sub> | **55** | #23 |
+| 9 | [Borgar](https://github.com/borgar) <sub>&#64;borgar</sub> | **57** | #22 |
 | 10 | [Egil Hansen](https://github.com/egil) <sub>&#64;egil</sub> | **41** | #11 |
 
 </details>
@@ -1028,7 +1028,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 1,299 discovered developers (1,129 awaiting measurement).
+- **Measured:** 170 of 1,362 discovered developers (1,192 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 107 in round 1.

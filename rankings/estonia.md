@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/andris9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andris9/jStorage"><b>andris9/jStorage</b></a><br><sub>jStorage is a simple key/value database to store data on browser side</sub></td>
 <td align="right"><b>1,524</b></td>
-<td align="right">262</td>
+<td align="right">261</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/harrisiirak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harrisiirak/cron-parser"><b>harrisiirak/cron-parser</b></a><br><sub>Typescript library for parsing crontab instructions</sub></td>
 <td align="right"><b>1,502</b></td>
-<td align="right">192</td>
+<td align="right">194</td>
 <td>TypeScript</td>
 </tr>
 <tr>

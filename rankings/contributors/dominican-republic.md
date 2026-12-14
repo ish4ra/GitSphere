@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Kelvis123456"><img src="https://avatars.githubusercontent.com/u/93103633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kelvis123456"><b>Kelvis Guerrero</b></a><br><sub>&#64;Kelvis123456 · 0 followers</sub></td>
-<td align="right"><b>1,302</b></td>
-<td align="right">905</td>
-<td align="right">368</td>
+<td align="right"><b>1,331</b></td>
+<td align="right">920</td>
+<td align="right">382</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -135,10 +135,10 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/xeno097"><img src="https://avatars.githubusercontent.com/u/42520800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeno097"><b>xeno097</b></a><br><sub>&#64;xeno097 · 101 followers</sub></td>
-<td align="right"><b>980</b></td>
-<td align="right">180</td>
-<td align="right">212</td>
-<td align="right">587</td>
+<td align="right"><b>993</b></td>
+<td align="right">187</td>
+<td align="right">220</td>
+<td align="right">585</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -984,12 +984,12 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Max Castro](https://github.com/kaioken) <sub>&#64;kaioken</sub> | **2,918** | #1 |
 | 🥈 | [Jesus Guerrero Álvarez](https://github.com/jesusantguerrero) <sub>&#64;jesusantguerrero</sub> | **642** | #2 |
-| 🥉 | [Kelvis Guerrero](https://github.com/Kelvis123456) <sub>&#64;Kelvis123456</sub> | **368** | #6 |
+| 🥉 | [Kelvis Guerrero](https://github.com/Kelvis123456) <sub>&#64;Kelvis123456</sub> | **382** | #6 |
 | 4 | [Alan Hamlett](https://github.com/alanhamlett) <sub>&#64;alanhamlett</sub> | **337** | #8 |
 | 5 | [Pedro Hernández](https://github.com/peopleworks) <sub>&#64;peopleworks</sub> | **328** | #4 |
 | 6 | [Andrés Frías](https://github.com/SentenciaSQL) <sub>&#64;SentenciaSQL</sub> | **270** | #9 |
 | 7 | [Christian Vasquez](https://github.com/chrisvasqm) <sub>&#64;chrisvasqm</sub> | **266** | #18 |
-| 8 | [xeno097](https://github.com/xeno097) <sub>&#64;xeno097</sub> | **212** | #13 |
+| 8 | [xeno097](https://github.com/xeno097) <sub>&#64;xeno097</sub> | **220** | #13 |
 | 9 | [Victor Rosario](https://github.com/Victor1890) <sub>&#64;Victor1890</sub> | **198** | #14 |
 | 10 | [Gerlin Miguel Nolasco Hernandez](https://github.com/gntech-dev) <sub>&#64;gntech-dev</sub> | **157** | #17 |
 
@@ -1001,7 +1001,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Max Castro](https://github.com/kaioken) <sub>&#64;kaioken</sub> | **974** | #1 |
-| 🥈 | [xeno097](https://github.com/xeno097) <sub>&#64;xeno097</sub> | **587** | #13 |
+| 🥈 | [xeno097](https://github.com/xeno097) <sub>&#64;xeno097</sub> | **585** | #13 |
 | 🥉 | [Jadhiel Vélez](https://github.com/Jadhielv) <sub>&#64;Jadhielv</sub> | **280** | #12 |
 | 4 | [Joel Alberto B.V.](https://github.com/JoelAlBenitez) <sub>&#64;JoelAlBenitez</sub> | **61** | #16 |
 | 5 | [Alan Hamlett](https://github.com/alanhamlett) <sub>&#64;alanhamlett</sub> | **40** | #8 |

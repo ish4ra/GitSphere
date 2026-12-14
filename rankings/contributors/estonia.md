@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;174k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;176k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Wirasm"><img src="https://avatars.githubusercontent.com/u/152263317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wirasm"><b>Rasmus Widing</b></a><br><sub>&#64;Wirasm · 428 followers</sub></td>
-<td align="right"><b>13,316</b></td>
-<td align="right">7,221</td>
-<td align="right">3,210</td>
-<td align="right">172</td>
-<td align="right">2,689</td>
+<td align="right"><b>15,144</b></td>
+<td align="right">7,848</td>
+<td align="right">3,720</td>
+<td align="right">412</td>
+<td align="right">3,141</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/azdanov"><img src="https://avatars.githubusercontent.com/u/6123841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azdanov"><b>Anton Ždanov</b></a><br><sub>&#64;azdanov · 124 followers</sub></td>
+<td><a href="https://github.com/azdanov"><img src="https://avatars.githubusercontent.com/u/6123841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azdanov"><b>Anton Ždanov</b></a><br><sub>&#64;azdanov · 123 followers</sub></td>
 <td align="right"><b>2,820</b></td>
 <td align="right">2,238</td>
 <td align="right">382</td>
@@ -152,21 +152,21 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/pearu"><img src="https://avatars.githubusercontent.com/u/402156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pearu"><b>Pearu Peterson</b></a><br><sub>&#64;pearu · 138 followers</sub></td>
+<td align="right"><b>2,628</b></td>
+<td align="right">1,611</td>
+<td align="right">587</td>
+<td align="right">90</td>
+<td align="right">333</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/rtammekivi"><img src="https://avatars.githubusercontent.com/u/1191779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rtammekivi"><b>Rudolf Tammekivi</b></a><br><sub>&#64;rtammekivi · 135 followers</sub></td>
 <td align="right"><b>2,563</b></td>
 <td align="right">2,532</td>
 <td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/pearu"><img src="https://avatars.githubusercontent.com/u/402156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pearu"><b>Pearu Peterson</b></a><br><sub>&#64;pearu · 138 followers</sub></td>
-<td align="right"><b>2,536</b></td>
-<td align="right">1,562</td>
-<td align="right">557</td>
-<td align="right">94</td>
-<td align="right">316</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -198,11 +198,11 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/andrii-bodnar"><img src="https://avatars.githubusercontent.com/u/29282228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrii-bodnar"><b>Andrii Bodnar</b></a><br><sub>&#64;andrii-bodnar · 130 followers</sub></td>
-<td align="right"><b>2,153</b></td>
-<td align="right">695</td>
-<td align="right">396</td>
-<td align="right">930</td>
-<td align="right">117</td>
+<td align="right"><b>2,202</b></td>
+<td align="right">704</td>
+<td align="right">407</td>
+<td align="right">972</td>
+<td align="right">104</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -260,21 +260,21 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/raydac"><img src="https://avatars.githubusercontent.com/u/3008810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raydac"><b>Igor Maznitsa</b></a><br><sub>&#64;raydac · 133 followers</sub></td>
+<td align="right"><b>1,070</b></td>
+<td align="right">1,066</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/pavel-kirienko"><img src="https://avatars.githubusercontent.com/u/3298404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavel-kirienko"><b>Pavel Kirienko</b></a><br><sub>&#64;pavel-kirienko · 252 followers</sub></td>
 <td align="right"><b>1,052</b></td>
 <td align="right">764</td>
 <td align="right">145</td>
 <td align="right">60</td>
 <td align="right">69</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/raydac"><img src="https://avatars.githubusercontent.com/u/3008810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raydac"><b>Igor Maznitsa</b></a><br><sub>&#64;raydac · 133 followers</sub></td>
-<td align="right"><b>1,041</b></td>
-<td align="right">1,037</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -993,13 +993,13 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ersin KOÇ](https://github.com/ersinkoc) <sub>&#64;ersinkoc</sub> | **4,285** | #1 |
-| 🥈 | [Rasmus Widing](https://github.com/Wirasm) <sub>&#64;Wirasm</sub> | **3,210** | #2 |
+| 🥈 | [Rasmus Widing](https://github.com/Wirasm) <sub>&#64;Wirasm</sub> | **3,720** | #2 |
 | 🥉 | [Paramanantham Harrison](https://github.com/Param-Harrison) <sub>&#64;Param-Harrison</sub> | **1,206** | #8 |
 | 4 | [Kateryna](https://github.com/krambertech) <sub>&#64;krambertech</sub> | **1,132** | #17 |
 | 5 | [Thomas Klemm](https://github.com/thomasklemm) <sub>&#64;thomasklemm</sub> | **793** | #4 |
 | 6 | [Iman Tumorang](https://github.com/bxcodec) <sub>&#64;bxcodec</sub> | **768** | #5 |
 | 7 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **733** | #13 |
-| 8 | [Pearu Peterson](https://github.com/pearu) <sub>&#64;pearu</sub> | **557** | #16 |
+| 8 | [Pearu Peterson](https://github.com/pearu) <sub>&#64;pearu</sub> | **587** | #15 |
 | 9 | [Trevor I. Lasn](https://github.com/trevorlasn) <sub>&#64;trevorlasn</sub> | **553** | #25 |
 | 10 | [Andris Reinman](https://github.com/andris9) <sub>&#64;andris9</sub> | **542** | #3 |
 
@@ -1010,13 +1010,13 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Andrii Bodnar](https://github.com/andrii-bodnar) <sub>&#64;andrii-bodnar</sub> | **930** | #20 |
+| 🥇 | [Andrii Bodnar](https://github.com/andrii-bodnar) <sub>&#64;andrii-bodnar</sub> | **972** | #20 |
 | 🥈 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **581** | #13 |
 | 🥉 | [Madis Pink](https://github.com/madisp) <sub>&#64;madisp</sub> | **419** | #37 |
-| 4 | [Ersin KOÇ](https://github.com/ersinkoc) <sub>&#64;ersinkoc</sub> | **317** | #1 |
-| 5 | [Mart Sõmermaa](https://github.com/mrts) <sub>&#64;mrts</sub> | **240** | #62 |
-| 6 | [Andrei Solntsev](https://github.com/asolntsev) <sub>&#64;asolntsev</sub> | **225** | #18 |
-| 7 | [Rasmus Widing](https://github.com/Wirasm) <sub>&#64;Wirasm</sub> | **172** | #2 |
+| 4 | [Rasmus Widing](https://github.com/Wirasm) <sub>&#64;Wirasm</sub> | **412** | #2 |
+| 5 | [Ersin KOÇ](https://github.com/ersinkoc) <sub>&#64;ersinkoc</sub> | **317** | #1 |
+| 6 | [Mart Sõmermaa](https://github.com/mrts) <sub>&#64;mrts</sub> | **240** | #62 |
+| 7 | [Andrei Solntsev](https://github.com/asolntsev) <sub>&#64;asolntsev</sub> | **225** | #18 |
 | 8 | [Simmo Saan](https://github.com/sim642) <sub>&#64;sim642</sub> | **169** | #23 |
 | 9 | [Denys Smirnov](https://github.com/dennwc) <sub>&#64;dennwc</sub> | **119** | #56 |
 | 10 | [Liam Martin](https://github.com/Gizmotronn) <sub>&#64;Gizmotronn</sub> | **118** | #10 |
@@ -1028,16 +1028,16 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Rasmus Widing](https://github.com/Wirasm) <sub>&#64;Wirasm</sub> | **2,689** | #2 |
+| 🥇 | [Rasmus Widing](https://github.com/Wirasm) <sub>&#64;Wirasm</sub> | **3,141** | #2 |
 | 🥈 | [Paramanantham Harrison](https://github.com/Param-Harrison) <sub>&#64;Param-Harrison</sub> | **1,248** | #8 |
 | 🥉 | [Aleksei Lutkov](https://github.com/allut) <sub>&#64;allut</sub> | **654** | #22 |
-| 4 | [Pearu Peterson](https://github.com/pearu) <sub>&#64;pearu</sub> | **316** | #16 |
+| 4 | [Pearu Peterson](https://github.com/pearu) <sub>&#64;pearu</sub> | **333** | #15 |
 | 5 | [Ersin KOÇ](https://github.com/ersinkoc) <sub>&#64;ersinkoc</sub> | **219** | #1 |
 | 6 | [Kateryna](https://github.com/krambertech) <sub>&#64;krambertech</sub> | **186** | #17 |
 | 7 | [Trevor I. Lasn](https://github.com/trevorlasn) <sub>&#64;trevorlasn</sub> | **160** | #25 |
 | 8 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **134** | #13 |
-| 9 | [Andrii Bodnar](https://github.com/andrii-bodnar) <sub>&#64;andrii-bodnar</sub> | **117** | #20 |
-| 10 | [Simmo Saan](https://github.com/sim642) <sub>&#64;sim642</sub> | **115** | #23 |
+| 9 | [Simmo Saan](https://github.com/sim642) <sub>&#64;sim642</sub> | **115** | #23 |
+| 10 | [Anton Ždanov](https://github.com/azdanov) <sub>&#64;azdanov</sub> | **111** | #14 |
 
 </details>
 

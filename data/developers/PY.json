@@ -34,7 +34,7 @@
   {"rank":25,"id":"MDQ6VXNlcjQzNjI1MDI2","login":"juancarlosmiranda","name":"Juan Carlos Miranda","url":"https://github.com/juancarlosmiranda","avatarUrl":"https://avatars.githubusercontent.com/u/43625026?s=80&v=4","followers":130,"publicRepos":24,"location":"Encarnación - Paraguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":26,"id":"MDQ6VXNlcjYxOTc3MjE0","login":"ramirezsebas","name":"Matias Sebastian Ramirez Brizuela","url":"https://github.com/ramirezsebas","avatarUrl":"https://avatars.githubusercontent.com/u/61977214?s=80&v=4","followers":126,"publicRepos":58,"location":"Fernando de la Mora, Central, Paraguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":27,"id":"MDQ6VXNlcjUzMjcxNzA2","login":"a-dera","name":"Amédée DERA","url":"https://github.com/a-dera","avatarUrl":"https://avatars.githubusercontent.com/u/53271706?s=80&v=4","followers":119,"publicRepos":66,"location":"Cosmos","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
-  {"rank":28,"id":"MDQ6VXNlcjE1Mjk5ODY=","login":"leodufer","name":"Oscar Duarte","url":"https://github.com/leodufer","avatarUrl":"https://avatars.githubusercontent.com/u/1529986?s=80&v=4","followers":117,"publicRepos":360,"location":"Ciudad del Este, Paraguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
+  {"rank":28,"id":"MDQ6VXNlcjE1Mjk5ODY=","login":"leodufer","name":"Oscar Duarte","url":"https://github.com/leodufer","avatarUrl":"https://avatars.githubusercontent.com/u/1529986?s=80&v=4","followers":117,"publicRepos":360,"location":"Ciudad del Este, Paraguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":29,"id":"MDQ6VXNlcjQzNjc3NDE5","login":"cardozoaldama","name":"Fernando Cardozo","url":"https://github.com/cardozoaldama","avatarUrl":"https://avatars.githubusercontent.com/u/43677419?s=80&v=4","followers":116,"publicRepos":11,"location":"Paraguay","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":30,"id":"MDQ6VXNlcjE4MDYwMw==","login":"metakeule","name":"metakeule","url":"https://github.com/metakeule","avatarUrl":"https://avatars.githubusercontent.com/u/180603?s=80&v=4","followers":109,"publicRepos":136,"location":"Asunción / Paraguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":31,"id":"MDQ6VXNlcjE5NTM3MQ==","login":"replay","name":"Mauro Stettler","url":"https://github.com/replay","avatarUrl":"https://avatars.githubusercontent.com/u/195371?s=80&v=4","followers":105,"publicRepos":50,"location":"Asuncion, Paraguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjM4MjkyMzAw","login":"julienvandorland","name":"Julien van Dorland","url":"https://github.com/julienvandorland","avatarUrl":"https://avatars.githubusercontent.com/u/38292300?s=80&v=4","followers":4,"publicRepos":4,"location":"Paraguay","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":1000,"id":"MDQ6VXNlcjQ3NzQ2NzI3","login":"OsvaldoGonzalezPy","name":"Osvaldo González","url":"https://github.com/OsvaldoGonzalezPy","avatarUrl":"https://avatars.githubusercontent.com/u/47746727?s=80&v=4","followers":4,"publicRepos":4,"location":"Central, Paraguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"}
 ],
-"contentHash": "dcc4cf2337318b60",
-"updatedAt": "2026-12-14T16:51:03.498Z",
+"contentHash": "d21007f6306e83a3",
+"updatedAt": "2026-12-14T17:35:01.251Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T16:51:03.498Z"
+"generatedAt": "2026-12-14T17:35:01.251Z"
 }

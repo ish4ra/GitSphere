@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../pitcairn-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 6</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 16</sub> | <a href="../contributors/pitcairn-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
+| <a href="../pitcairn-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 28</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 16</sub> | <a href="../contributors/pitcairn-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

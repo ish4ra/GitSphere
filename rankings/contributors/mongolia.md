@@ -126,11 +126,11 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Erxsss"><img src="https://avatars.githubusercontent.com/u/208418945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Erxsss"><b>Erkhes</b></a><br><sub>&#64;Erxsss · 5 followers</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">330</td>
-<td align="right">48</td>
+<td align="right"><b>439</b></td>
+<td align="right">373</td>
+<td align="right">44</td>
 <td align="right">0</td>
-<td align="right">15</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -179,6 +179,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/Monho12"><img src="https://avatars.githubusercontent.com/u/92088341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Monho12"><b>Monho12</b></a><br><sub>&#64;Monho12 · 4 followers</sub></td>
+<td align="right"><b>282</b></td>
+<td align="right">159</td>
+<td align="right">76</td>
+<td align="right">0</td>
+<td align="right">35</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/mchigm"><img src="https://avatars.githubusercontent.com/u/91188641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mchigm"><b>Yueming CHEN</b></a><br><sub>&#64;mchigm · 59 followers</sub></td>
 <td align="right"><b>277</b></td>
 <td align="right">194</td>
@@ -187,7 +196,7 @@
 <td align="right">33</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot · 391 followers</sub></td>
 <td align="right"><b>276</b></td>
 <td align="right">234</td>
@@ -196,7 +205,7 @@
 <td align="right">14</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Batbileg247"><img src="https://avatars.githubusercontent.com/u/242314794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Batbileg247"><b>Batbileg</b></a><br><sub>&#64;Batbileg247 · 3 followers</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">122</td>
@@ -205,22 +214,13 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/Syntax404-coder"><img src="https://avatars.githubusercontent.com/u/111761717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Syntax404-coder"><b>Domenic Taganahan</b></a><br><sub>&#64;Syntax404-coder · 3 followers</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">258</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/Monho12"><img src="https://avatars.githubusercontent.com/u/92088341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Monho12"><b>Monho12</b></a><br><sub>&#64;Monho12 · 4 followers</sub></td>
-<td align="right"><b>269</b></td>
-<td align="right">154</td>
-<td align="right">68</td>
-<td align="right">0</td>
-<td align="right">35</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -964,12 +964,12 @@
 | 🥈 | [Turtuvshin Byambaa](https://github.com/tortuvshin) <sub>&#64;tortuvshin</sub> | **221** | #1 |
 | 🥉 | [mf](https://github.com/bsunduibazrr) <sub>&#64;bsunduibazrr</sub> | **177** | #2 |
 | 4 | [Temuulen Tuvshinjargal](https://github.com/CodeTemka) <sub>&#64;CodeTemka</sub> | **105** | #9 |
-| 5 | [Monho12](https://github.com/Monho12) <sub>&#64;Monho12</sub> | **68** | #22 |
+| 5 | [Monho12](https://github.com/Monho12) <sub>&#64;Monho12</sub> | **76** | #18 |
 | 6 | [kyuna0312](https://github.com/kyuna0312) <sub>&#64;kyuna0312</sub> | **63** | #7 |
-| 7 | [Erkhes](https://github.com/Erxsss) <sub>&#64;Erxsss</sub> | **48** | #12 |
-| 8 | [Yako](https://github.com/EnvyGod-dev) <sub>&#64;EnvyGod-dev</sub> | **47** | #46 |
-| 9 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **45** | #29 |
-| 10 | [Batbileg](https://github.com/Batbileg247) <sub>&#64;Batbileg247</sub> | **44** | #20 |
+| 7 | [Yako](https://github.com/EnvyGod-dev) <sub>&#64;EnvyGod-dev</sub> | **47** | #46 |
+| 8 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **45** | #29 |
+| 9 | [Erkhes](https://github.com/Erxsss) <sub>&#64;Erxsss</sub> | **44** | #12 |
+| 10 | [Batbileg](https://github.com/Batbileg247) <sub>&#64;Batbileg247</sub> | **44** | #21 |
 
 </details>
 
@@ -978,12 +978,12 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Batbileg](https://github.com/Batbileg247) <sub>&#64;Batbileg247</sub> | **73** | #20 |
+| 🥇 | [Batbileg](https://github.com/Batbileg247) <sub>&#64;Batbileg247</sub> | **73** | #21 |
 | 🥈 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **49** | #29 |
 | 🥉 | [mf](https://github.com/bsunduibazrr) <sub>&#64;bsunduibazrr</sub> | **43** | #2 |
 | 4 | [B ZOLBAYAR](https://github.com/Zolb646) <sub>&#64;Zolb646</sub> | **42** | #6 |
 | 5 | [Turtuvshin Byambaa](https://github.com/tortuvshin) <sub>&#64;tortuvshin</sub> | **28** | #1 |
-| 6 | [Yueming CHEN](https://github.com/mchigm) <sub>&#64;mchigm</sub> | **11** | #18 |
+| 6 | [Yueming CHEN](https://github.com/mchigm) <sub>&#64;mchigm</sub> | **11** | #19 |
 | 7 | [Temuulen](https://github.com/battulgamulen-png) <sub>&#64;battulgamulen-png</sub> | **7** | #32 |
 | 8 | [khangaikhuu](https://github.com/khangaikhuu) <sub>&#64;khangaikhuu</sub> | **5** | #23 |
 | 9 | [badral](https://github.com/Badralbb) <sub>&#64;Badralbb</sub> | **3** | #49 |
@@ -1002,9 +1002,9 @@
 | 4 | [B ZOLBAYAR](https://github.com/Zolb646) <sub>&#64;Zolb646</sub> | **57** | #6 |
 | 5 | [Byambadalai Sumiya](https://github.com/ByamB4) <sub>&#64;ByamB4</sub> | **56** | #38 |
 | 6 | [Turtuvshin Byambaa](https://github.com/tortuvshin) <sub>&#64;tortuvshin</sub> | **49** | #1 |
-| 7 | [Monho12](https://github.com/Monho12) <sub>&#64;Monho12</sub> | **35** | #22 |
+| 7 | [Monho12](https://github.com/Monho12) <sub>&#64;Monho12</sub> | **35** | #18 |
 | 8 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **35** | #29 |
-| 9 | [Yueming CHEN](https://github.com/mchigm) <sub>&#64;mchigm</sub> | **33** | #18 |
+| 9 | [Yueming CHEN](https://github.com/mchigm) <sub>&#64;mchigm</sub> | **33** | #19 |
 | 10 | [Temuulen](https://github.com/battulgamulen-png) <sub>&#64;battulgamulen-png</sub> | **28** | #32 |
 
 </details>

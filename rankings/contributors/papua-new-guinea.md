@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>92</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>92</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
 
 </div>
 
@@ -368,6 +368,15 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/EaFa0809"><img src="https://avatars.githubusercontent.com/u/154980869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EaFa0809"><b>EaFa</b></a><br><sub>&#64;EaFa0809 · 0 followers</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">38</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/rex-makusia"><img src="https://avatars.githubusercontent.com/u/193579130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rex-makusia"><b>Rex Makusia</b></a><br><sub>&#64;rex-makusia · 8 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">43</td>
@@ -376,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/aiAlqo"><img src="https://avatars.githubusercontent.com/u/56009073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aiAlqo"><b>Alois Seneka</b></a><br><sub>&#64;aiAlqo · 0 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">39</td>
@@ -385,20 +394,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/mlaveil"><img src="https://avatars.githubusercontent.com/u/79574767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mlaveil"><b>mlaveil</b></a><br><sub>&#64;mlaveil · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">36</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/EaFa0809"><img src="https://avatars.githubusercontent.com/u/154980869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EaFa0809"><b>EaFa</b></a><br><sub>&#64;EaFa0809 · 0 followers</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">27</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

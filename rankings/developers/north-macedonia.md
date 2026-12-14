@@ -809,11 +809,11 @@
 | 175 | [Ditlir Emush](https://github.com/ditlir01) <sub>&#64;ditlir01</sub> | **12** | 1 | <sub>North Macedonia</sub> |
 | 176 | [Darko Stojkovski](https://github.com/macstr1k3r) <sub>&#64;macstr1k3r</sub> | **12** | 0 | <sub>Skopje</sub> |
 | 177 | [Kujtim Rahmani](https://github.com/kujta1) <sub>&#64;kujta1</sub> | **11** | 81 | <sub>North Macedonia</sub> |
-| 178 | [David Stojkov](https://github.com/ScipioDS) <sub>&#64;ScipioDS</sub> | **11** | 34 | <sub>Skopje, North Macedonia</sub> |
-| 179 | [Filip Murgovski](https://github.com/murgovgram) <sub>&#64;murgovgram</sub> | **11** | 29 | <sub>Bitola , Macedonia</sub> |
-| 180 | [Narcis](https://github.com/NarcisNacev1) <sub>&#64;NarcisNacev1</sub> | **11** | 26 | <sub>North Macedonia</sub> |
-| 181 | [Nikola G.](https://github.com/nikolagp) <sub>&#64;nikolagp</sub> | **11** | 15 | <sub>Bitola</sub> |
-| 182 | [STEK1337](https://github.com/STEK1337) <sub>&#64;STEK1337</sub> | **11** | 2 | <sub>Kravari, Bitola, Macedonia</sub> |
+| 178 | [Filip Murgovski](https://github.com/murgovgram) <sub>&#64;murgovgram</sub> | **11** | 29 | <sub>Bitola , Macedonia</sub> |
+| 179 | [Narcis](https://github.com/NarcisNacev1) <sub>&#64;NarcisNacev1</sub> | **11** | 26 | <sub>North Macedonia</sub> |
+| 180 | [Nikola G.](https://github.com/nikolagp) <sub>&#64;nikolagp</sub> | **11** | 15 | <sub>Bitola</sub> |
+| 181 | [STEK1337](https://github.com/STEK1337) <sub>&#64;STEK1337</sub> | **11** | 2 | <sub>Kravari, Bitola, Macedonia</sub> |
+| 182 | [David Stojkov](https://github.com/ScipioDS) <sub>&#64;ScipioDS</sub> | **10** | 34 | <sub>Skopje, North Macedonia</sub> |
 | 183 | [Blerton Ismaili](https://github.com/ToniIsmaili) <sub>&#64;ToniIsmaili</sub> | **10** | 12 | <sub>North Macedonia</sub> |
 | 184 | [Marko Tasevski](https://github.com/markotasevski1) <sub>&#64;markotasevski1</sub> | **10** | 7 | <sub>North Macedonia</sub> |
 | 185 | [Muamet Islami](https://github.com/muametgrooby) <sub>&#64;muametgrooby</sub> | **10** | 7 | <sub>North Macedonia</sub> |

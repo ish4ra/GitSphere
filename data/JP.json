@@ -5,7 +5,7 @@
 "country": {"code":"JP","name":"Japan","slug":"japan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":5591,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":98,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":162,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":5591,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":97,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":162,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzE4NjU3MDU=","name":"ChinaTextbook","nameWithOwner":"TapXWorld/ChinaTextbook","url":"https://github.com/TapXWorld/ChinaTextbook","description":"所有小初高、大学PDF教材。","stars":85827,"forks":19512,"primaryLanguage":null,"license":null,"createdAt":"2020-01-05T04:11:06Z","pushedAt":"2026-10-26T07:05:48Z","archived":false,"owner":{"login":"TapXWorld","name":null,"type":"User","url":"https://github.com/TapXWorld","location":"Tokyo","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODQyODcyOQ==","name":"awesome-android-ui","nameWithOwner":"wasabeef/awesome-android-ui","url":"https://github.com/wasabeef/awesome-android-ui","description":"A curated list of awesome Android UI/UX libraries","stars":58946,"forks":10232,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2014-12-24T01:45:03Z","pushedAt":"2026-06-05T05:39:52Z","archived":false,"owner":{"login":"wasabeef","name":"Daichi Furiya","type":"User","url":"https://github.com/wasabeef","location":"Tokyo, Japan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMTI4MjExMDU=","name":"headless-chrome-crawler","nameWithOwner":"yujiosaka/headless-chrome-crawler","url":"https://github.com/yujiosaka/headless-chrome-crawler","description":"Distributed crawler powered by Headless Chrome","stars":5626,"forks":404,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2017-12-02T07:12:12Z","pushedAt":"2023-04-29T20:48:51Z","archived":false,"owner":{"login":"yujiosaka","name":"yujiosaka","type":"User","url":"https://github.com/yujiosaka","location":"Tokyo, Japan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzNTI3MjUzODU=","name":"innernet","nameWithOwner":"tonarino/innernet","url":"https://github.com/tonarino/innernet","description":"A private network system that uses WireGuard under the hood.","stars":5591,"forks":219,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2021-03-29T17:17:27Z","pushedAt":"2026-11-11T12:50:53Z","archived":false,"owner":{"login":"tonarino","name":"Tonari, Inc","type":"Organization","url":"https://github.com/tonarino","location":"Tokyo, Japan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"}
 ],
-"contentHash": "a75af53ea9465425",
-"updatedAt": "2026-12-14T16:07:42.812Z",
+"contentHash": "cd904accb40ec46f",
+"updatedAt": "2026-12-14T17:35:01.251Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-14T16:07:42.812Z"
+"generatedAt": "2026-12-14T17:35:01.251Z"
 }

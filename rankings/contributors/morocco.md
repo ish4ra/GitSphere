@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/lahcenassmira"><img src="https://avatars.githubusercontent.com/u/98226721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahcenassmira"><b>Assmira Lahcen</b></a><br><sub>&#64;lahcenassmira · 121 followers</sub></td>
+<td><a href="https://github.com/lahcenassmira"><img src="https://avatars.githubusercontent.com/u/98226721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahcenassmira"><b>Assmira Lahcen</b></a><br><sub>&#64;lahcenassmira · 120 followers</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">96</td>
 <td align="right">27</td>
@@ -604,10 +604,10 @@
 <td align="right">65</td>
 <td><a href="https://github.com/HoussamMrabet"><img src="https://avatars.githubusercontent.com/u/52783782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HoussamMrabet"><b>Houssam Mrabet</b></a><br><sub>&#64;HoussamMrabet · 323 followers</sub></td>
 <td align="right"><b>106</b></td>
-<td align="right">97</td>
+<td align="right">96</td>
 <td align="right">2</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/Wiran-Larbi"><img src="https://avatars.githubusercontent.com/u/71338128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wiran-Larbi"><b>DotCipher</b></a><br><sub>&#64;Wiran-Larbi · 118 followers</sub></td>
+<td><a href="https://github.com/Wiran-Larbi"><img src="https://avatars.githubusercontent.com/u/71338128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wiran-Larbi"><b>DotCipher</b></a><br><sub>&#64;Wiran-Larbi · 117 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">30</td>
 <td align="right">4</td>
@@ -801,7 +801,7 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/abdelkarimhajji"><img src="https://avatars.githubusercontent.com/u/92029974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelkarimhajji"><b>Abdelkarim Hajji</b></a><br><sub>&#64;abdelkarimhajji · 466 followers</sub></td>
-<td align="right"><b>41</b></td>
+<td align="right"><b>39</b></td>
 <td align="right">25</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -828,8 +828,8 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/najlae01"><img src="https://avatars.githubusercontent.com/u/88176530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/najlae01"><b>Najlae</b></a><br><sub>&#64;najlae01 · 573 followers</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">31</td>
+<td align="right"><b>32</b></td>
+<td align="right">30</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1037,7 +1037,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 1,300 discovered developers (1,136 awaiting measurement).
+- **Measured:** 164 of 1,357 discovered developers (1,193 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 173 in round 1.

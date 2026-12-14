@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/voghDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voghDev/PdfViewPager"><b>voghDev/PdfViewPager</b></a><br><sub>Android widget that can render PDF documents stored on SD card, linked as assets, or downloaded from a remote URL.</sub></td>
 <td align="right"><b>1,712</b></td>
-<td align="right">333</td>
+<td align="right">332</td>
 <td>Java</td>
 </tr>
 <tr>

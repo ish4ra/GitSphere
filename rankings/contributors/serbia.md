@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/gen2brain"><img src="https://avatars.githubusercontent.com/u/17418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gen2brain"><b>Milan Nikolic</b></a><br><sub>&#64;gen2brain · 439 followers</sub></td>
-<td align="right"><b>5,276</b></td>
-<td align="right">5,240</td>
-<td align="right">7</td>
+<td align="right"><b>5,597</b></td>
+<td align="right">5,556</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -288,11 +288,11 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/SemyonSinchenko"><img src="https://avatars.githubusercontent.com/u/29755009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SemyonSinchenko"><b>Sem</b></a><br><sub>&#64;SemyonSinchenko · 216 followers</sub></td>
-<td align="right"><b>849</b></td>
-<td align="right">518</td>
-<td align="right">118</td>
-<td align="right">110</td>
-<td align="right">81</td>
+<td align="right"><b>863</b></td>
+<td align="right">485</td>
+<td align="right">133</td>
+<td align="right">123</td>
+<td align="right">99</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -468,10 +468,10 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/makemake-kbo"><img src="https://avatars.githubusercontent.com/u/55022497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makemake-kbo"><b>makemake</b></a><br><sub>&#64;makemake-kbo · 157 followers</sub></td>
-<td align="right"><b>511</b></td>
-<td align="right">321</td>
+<td align="right"><b>501</b></td>
+<td align="right">313</td>
 <td align="right">119</td>
-<td align="right">60</td>
+<td align="right">57</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -701,11 +701,11 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/xtenzQ"><img src="https://avatars.githubusercontent.com/u/10103127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xtenzQ"><b>Nikita Rusetskii</b></a><br><sub>&#64;xtenzQ · 106 followers</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">134</td>
-<td align="right">23</td>
-<td align="right">1</td>
+<td><a href="https://github.com/xtenzQ"><img src="https://avatars.githubusercontent.com/u/10103127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xtenzQ"><b>Nikita Rusetskii</b></a><br><sub>&#64;xtenzQ · 105 followers</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">128</td>
+<td align="right">25</td>
+<td align="right">2</td>
 <td align="right">6</td>
 </tr>
 <tr>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/zombie"><img src="https://avatars.githubusercontent.com/u/207002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zombie"><b>Tomislav Jovanovic</b></a><br><sub>&#64;zombie · 124 followers</sub></td>
+<td><a href="https://github.com/zombie"><img src="https://avatars.githubusercontent.com/u/207002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zombie"><b>Tomislav Jovanovic</b></a><br><sub>&#64;zombie · 123 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">73</td>
 <td align="right">0</td>
@@ -1013,7 +1013,7 @@
 | 7 | [Zeljko](https://github.com/zeljkoX) <sub>&#64;zeljkoX</sub> | **222** | #28 |
 | 8 | [Dragan Spiridonov](https://github.com/proffesor-for-testing) <sub>&#64;proffesor-for-testing</sub> | **201** | #5 |
 | 9 | [Kivooeo](https://github.com/Kivooeo) <sub>&#64;Kivooeo</sub> | **179** | #63 |
-| 10 | [Sem](https://github.com/SemyonSinchenko) <sub>&#64;SemyonSinchenko</sub> | **110** | #30 |
+| 10 | [Sem](https://github.com/SemyonSinchenko) <sub>&#64;SemyonSinchenko</sub> | **123** | #30 |
 
 </details>
 

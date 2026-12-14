@@ -387,11 +387,11 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/foolip"><img src="https://avatars.githubusercontent.com/u/498917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foolip"><b>Philip Jägenstedt</b></a><br><sub>&#64;foolip · 622 followers</sub></td>
-<td align="right"><b>2,304</b></td>
-<td align="right">1,834</td>
-<td align="right">137</td>
-<td align="right">288</td>
-<td align="right">32</td>
+<td align="right"><b>2,246</b></td>
+<td align="right">1,795</td>
+<td align="right">132</td>
+<td align="right">273</td>
+<td align="right">33</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -584,15 +584,6 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/devmotion"><img src="https://avatars.githubusercontent.com/u/26102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devmotion"><b>David Müller-Widmann</b></a><br><sub>&#64;devmotion · 226 followers</sub></td>
-<td align="right"><b>1,144</b></td>
-<td align="right">436</td>
-<td align="right">269</td>
-<td align="right">294</td>
-<td align="right">128</td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/lenguyenthanh"><img src="https://avatars.githubusercontent.com/u/437967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lenguyenthanh"><b>Thanh Le</b></a><br><sub>&#64;lenguyenthanh · 165 followers</sub></td>
 <td align="right"><b>1,130</b></td>
 <td align="right">925</td>
@@ -601,22 +592,31 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">65</td>
-<td><a href="https://github.com/afbjorklund"><img src="https://avatars.githubusercontent.com/u/10364051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afbjorklund"><b>Anders Björklund</b></a><br><sub>&#64;afbjorklund · 259 followers</sub></td>
-<td align="right"><b>979</b></td>
-<td align="right">529</td>
-<td align="right">177</td>
-<td align="right">116</td>
-<td align="right">123</td>
+<td align="right">64</td>
+<td><a href="https://github.com/devmotion"><img src="https://avatars.githubusercontent.com/u/26102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devmotion"><b>David Müller-Widmann</b></a><br><sub>&#64;devmotion · 226 followers</sub></td>
+<td align="right"><b>1,124</b></td>
+<td align="right">417</td>
+<td align="right">266</td>
+<td align="right">289</td>
+<td align="right">135</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/djui"><img src="https://avatars.githubusercontent.com/u/99752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djui"><b>Uwe Dauernheim</b></a><br><sub>&#64;djui · 117 followers</sub></td>
 <td align="right"><b>975</b></td>
 <td align="right">723</td>
 <td align="right">215</td>
 <td align="right">0</td>
 <td align="right">3</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/afbjorklund"><img src="https://avatars.githubusercontent.com/u/10364051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afbjorklund"><b>Anders Björklund</b></a><br><sub>&#64;afbjorklund · 259 followers</sub></td>
+<td align="right"><b>973</b></td>
+<td align="right">524</td>
+<td align="right">178</td>
+<td align="right">120</td>
+<td align="right">117</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -729,10 +729,10 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/ulrikstrid"><img src="https://avatars.githubusercontent.com/u/1607770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulrikstrid"><b>Ulrik Strid</b></a><br><sub>&#64;ulrikstrid · 167 followers</sub></td>
-<td align="right"><b>627</b></td>
-<td align="right">497</td>
-<td align="right">6</td>
-<td align="right">122</td>
+<td align="right"><b>641</b></td>
+<td align="right">510</td>
+<td align="right">7</td>
+<td align="right">121</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/larsbrinkhoff"><img src="https://avatars.githubusercontent.com/u/775050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larsbrinkhoff"><b>Lars Brinkhoff</b></a><br><sub>&#64;larsbrinkhoff · 708 followers</sub></td>
+<td><a href="https://github.com/larsbrinkhoff"><img src="https://avatars.githubusercontent.com/u/775050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larsbrinkhoff"><b>Lars Brinkhoff</b></a><br><sub>&#64;larsbrinkhoff · 706 followers</sub></td>
 <td align="right"><b>515</b></td>
 <td align="right">416</td>
 <td align="right">48</td>
@@ -956,9 +956,9 @@
 | 120 | [Mats Engstrom](https://github.com/mengstr) <sub>&#64;mengstr</sub> | **82** | 67 | 2 | 0 | 4 |
 | 121 | [Fuyang Liu](https://github.com/liufuyang) <sub>&#64;liufuyang</sub> | **76** | 43 | 18 | 6 | 6 |
 | 122 | [magnus woldrich](https://github.com/trapd00r) <sub>&#64;trapd00r</sub> | **71** | 65 | 0 | 0 | 2 |
-| 123 | [Björn Dahlgren](https://github.com/Dahlgren) <sub>&#64;Dahlgren</sub> | **64** | 22 | 21 | 16 | 0 |
-| 124 | [Joakim Carlstein](https://github.com/joakimbeng) <sub>&#64;joakimbeng</sub> | **62** | 49 | 2 | 4 | 4 |
-| 125 | [Marcus Rådell](https://github.com/marcusradell) <sub>&#64;marcusradell</sub> | **59** | 56 | 0 | 0 | 0 |
+| 123 | [Björn Dahlgren](https://github.com/Dahlgren) <sub>&#64;Dahlgren</sub> | **67** | 25 | 21 | 16 | 0 |
+| 124 | [Marcus Rådell](https://github.com/marcusradell) <sub>&#64;marcusradell</sub> | **63** | 57 | 0 | 0 | 3 |
+| 125 | [Joakim Carlstein](https://github.com/joakimbeng) <sub>&#64;joakimbeng</sub> | **62** | 49 | 2 | 4 | 4 |
 | 126 | [Tommy Brunn](https://github.com/Nevon) <sub>&#64;Nevon</sub> | **55** | 13 | 15 | 0 | 13 |
 | 127 | [Ezedin Fedlu](https://github.com/ezedinff) <sub>&#64;ezedinff</sub> | **45** | 38 | 0 | 0 | 0 |
 | 128 | [Ahmet Abdulrahman . Señor developer](https://github.com/AhmedAbdulrahman) <sub>&#64;AhmedAbdulrahman</sub> | **42** | 23 | 5 | 0 | 13 |

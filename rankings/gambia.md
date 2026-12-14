@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;417 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;417 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GM.json">JSON</a>
 
 </div>
 
@@ -486,241 +486,241 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/assanlaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/assanlaye/role-based-cms"><b>assanlaye/role-based-cms</b></a><br><sub>Role-Based CMS with MEAN Stack. JWT authentication, dynamic permissions, and role-based access control. SuperAdmin can…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/Baboucar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Baboucar/ANCF"><b>Baboucar/ANCF</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/deedevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deedevs/backend-starter"><b>deedevs/backend-starter</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Dion-verse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dion-verse/OpenAuth"><b>Dion-verse/OpenAuth</b></a><br><sub>Open-source Alternative to Auth0 for B2B authentication SaaS with passkeys, orgs, and hosted billing via Lemon Squeezy.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Divparser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Divparser/nestlang"><b>Divparser/nestlang</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/jassehomar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jassehomar/100days100projects"><b>jassehomar/100days100projects</b></a><br><sub>100 Days 100 Projects Challenge</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/jassehomar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jassehomar/bac-website-prototype"><b>jassehomar/bac-website-prototype</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/jassehomar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jassehomar/bootstrap5-login-form"><b>jassehomar/bootstrap5-login-form</b></a><br><sub>Part of my Bootstrap 5 VS Tailwind CSS UI Challenge</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/jassehomar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jassehomar/css-for-js-devs-huckleberry"><b>jassehomar/css-for-js-devs-huckleberry</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/jassehomar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jassehomar/jcc-js-clock"><b>jassehomar/jcc-js-clock</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/kamariana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamariana/fs-bloglist-frontend"><b>kamariana/fs-bloglist-frontend</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/kamariana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamariana/Jekyll-Boilaplate"><b>kamariana/Jekyll-Boilaplate</b></a><br><sub>A minimal starter Jekyll boilaplate</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/kamariana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamariana/Programming-Fundamentals-with-HTML-CSS-and-JavaScript"><b>kamariana/Programming-Fundamentals-with-HTML-CSS-and-JavaScript</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/mahad8v.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahad8v/mahad8v"><b>mahad8v/mahad8v</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/mahad8v.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahad8v/xtramedic"><b>mahad8v/xtramedic</b></a><br><sub>pharmacy management system with angular</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Mamadou8bah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mamadou8bah/attendance-system"><b>Mamadou8bah/attendance-system</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Mamadou8bah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mamadou8bah/BlogAPI"><b>Mamadou8bah/BlogAPI</b></a><br><sub>A RESTful blog API built with Spring Boot that supports user authentication and authorization using Spring Security. Us…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Mamadou8bah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mamadou8bah/Campus-Gallery"><b>Mamadou8bah/Campus-Gallery</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Mamadou8bah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mamadou8bah/Movietron-frontend"><b>Mamadou8bah/Movietron-frontend</b></a><br><sub>A clean and responsive React.js frontend for Movietron. a movie directory platform where users can browse and explore m…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Mamadou8bah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mamadou8bah/TechGear"><b>Mamadou8bah/TechGear</b></a><br><sub>Frontend-only e-commerce application for selling mobile phones, built with clean design and user-friendly components.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/mbaldeh1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbaldeh1/binary_trees"><b>mbaldeh1/binary&#95;trees</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/medmaha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medmaha/firebase-edge"><b>medmaha/firebase-edge</b></a><br><sub>Zero-dependency Firebase Auth And Firestore over REST for Workers, Deno, Bun, and Node</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Michael-Jalloh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Michael-Jalloh/pyinapp_purchase"><b>Michael-Jalloh/pyinapp&#95;purchase</b></a><br><sub>pyinapp&#95;purchase is an open-source Python library designed to simplify and securely validate in-app purchase tokens ser…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/Sannabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sannabs/Sannabs"><b>Sannabs/Sannabs</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">90</td>
-<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/ai_chatbot"><b>sheriff-gaye/ai&#95;chatbot</b></a></td>
+<td><img src="https://github.com/pabicamz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pabicamz/arena-trade-hub-backend"><b>pabicamz/arena-trade-hub-backend</b></a><br><sub>Node.js backend for Arena Trade Hub managing user, admin, and product workflows.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
-<td>TypeScript</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/ai-software-engineer"><b>sheriff-gaye/ai-software-engineer</b></a></td>
+<td><img src="https://github.com/pabicamz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pabicamz/next.js-tailwind-portfolio"><b>pabicamz/next.js-tailwind-portfolio</b></a><br><sub>Get project inspiration from Material Tailwind CSS.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/airbnb_clone"><b>sheriff-gaye/airbnb&#95;clone</b></a></td>
+<td><img src="https://github.com/Sannabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sannabs/Sannabs"><b>Sannabs/Sannabs</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
-<td>TypeScript</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/auth_api"><b>sheriff-gaye/auth&#95;api</b></a></td>
+<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/ai_chatbot"><b>sheriff-gaye/ai&#95;chatbot</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/blood_donors"><b>sheriff-gaye/blood&#95;donors</b></a></td>
+<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/ai-software-engineer"><b>sheriff-gaye/ai-software-engineer</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
-<td>CSS</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/boardy"><b>sheriff-gaye/boardy</b></a></td>
+<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/airbnb_clone"><b>sheriff-gaye/airbnb&#95;clone</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/clean_architecture"><b>sheriff-gaye/clean&#95;architecture</b></a></td>
+<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/auth_api"><b>sheriff-gaye/auth&#95;api</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/digital_musuem"><b>sheriff-gaye/digital&#95;musuem</b></a></td>
+<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/blood_donors"><b>sheriff-gaye/blood&#95;donors</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/boardy"><b>sheriff-gaye/boardy</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/dotnet_webapi"><b>sheriff-gaye/dotnet&#95;webapi</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/doulingo_clone"><b>sheriff-gaye/doulingo&#95;clone</b></a></td>
+<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/clean_architecture"><b>sheriff-gaye/clean&#95;architecture</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/eskalate_review"><b>sheriff-gaye/eskalate&#95;review</b></a></td>
+<td><img src="https://github.com/sheriff-gaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheriff-gaye/digital_musuem"><b>sheriff-gaye/digital&#95;musuem</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,18 +733,18 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 22 | ████████ | 75 | #2 <a href="https://github.com/PaAmatJow/awwwards-landing-page-next-framermotion-gsap">PaAmatJow/awwwards-landing-page-next-fr…</a> |
-| JavaScript | 15 | █████▌ | 42 | #25 <a href="https://github.com/thanos14million605/FoodyDrop">thanos14million605/FoodyDrop</a> |
-| HTML | 14 | █████▏ | 61 | #8 <a href="https://github.com/Integify/pr-playground">Integify/pr-playground</a> |
-| Python | 11 | ████ | 42 | #9 <a href="https://github.com/Michael-Jalloh/ipwebcam">Michael-Jalloh/ipwebcam</a> |
+| JavaScript | 16 | █████▉ | 44 | #25 <a href="https://github.com/thanos14million605/FoodyDrop">thanos14million605/FoodyDrop</a> |
+| HTML | 15 | █████▌ | 63 | #8 <a href="https://github.com/Integify/pr-playground">Integify/pr-playground</a> |
+| Python | 10 | ███▋ | 40 | #9 <a href="https://github.com/Michael-Jalloh/ipwebcam">Michael-Jalloh/ipwebcam</a> |
 | No language detected | 8 | ██▉ | 29 | #13 <a href="https://github.com/jattanjie21/awesome-tools">jattanjie21/awesome-tools</a> |
 | Java | 5 | █▉ | 17 | #20 <a href="https://github.com/Michael-Jalloh/Vibrate">Michael-Jalloh/Vibrate</a> |
 | CSS | 4 | █▌ | 9 | #37 <a href="https://github.com/jassehomar/phonebook-app">jassehomar/phonebook-app</a> |
 | PHP | 3 | █▏ | 23 | #3 <a href="https://github.com/mathewharb/SCHOOL-MANAGEMENT-System">mathewharb/SCHOOL-MANAGEMENT-System</a> |
-| C# | 3 | █▏ | 7 | #38 <a href="https://github.com/jattanjie21/CSharp-Practice">jattanjie21/CSharp-Practice</a> |
 | GDScript | 2 | ▊ | 26 | #5 <a href="https://github.com/Michael-Jalloh/SyncDeck">Michael-Jalloh/SyncDeck</a> |
 | GLSL | 2 | ▊ | 21 | #6 <a href="https://github.com/turkbull/FutureClient-v3.1">turkbull/FutureClient-v3.1</a> |
 | Shell | 2 | ▊ | 21 | #1 <a href="https://github.com/jattanjie21/plan-and-build">jattanjie21/plan-and-build</a> |
 | C | 2 | ▊ | 18 | #4 <a href="https://github.com/geniuskidkanyi/aic8800">geniuskidkanyi/aic8800</a> |
+| C# | 2 | ▊ | 5 | #38 <a href="https://github.com/jattanjie21/CSharp-Practice">jattanjie21/CSharp-Practice</a> |
 | Jupyter Notebook | 2 | ▊ | 4 | #58 <a href="https://github.com/assanlaye/crop-planting-prediction">assanlaye/crop-planting-prediction</a> |
 | Vue | 2 | ▊ | 4 | #64 <a href="https://github.com/alagiesellu/base_app">alagiesellu/base&#95;app</a> |
 | Kotlin | 1 | ▍ | 13 | #7 <a href="https://github.com/ebrimasamba/react-native-sms-retriever">ebrimasamba/react-native-sms-retriever</a> |
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 123 multi-repository owners are queued for expansion.
+- 115 multi-repository owners are queued for expansion.
 - **Location discovery:** term 31 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

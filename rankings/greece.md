@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/PS5SX2"><b>Swordpdf/PS5SX2</b></a><br><sub>A port of PCSX2 for PS5</sub></td>
 <td align="right"><b>1,742</b></td>
-<td align="right">157</td>
+<td align="right">156</td>
 <td>C++</td>
 </tr>
 <tr>

@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/mmatyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmatyas/pegasus-frontend"><b>mmatyas/pegasus-frontend</b></a><br><sub>A cross platform, customizable graphical frontend for launching emulators and managing your game collection.</sub></td>
-<td align="right"><b>1,953</b></td>
+<td align="right"><b>1,955</b></td>
 <td align="right">183</td>
 <td>C++</td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/dyrector-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dyrector-io/dyrectorio"><b>dyrector-io/dyrectorio</b></a><br><sub>dyrector.io is a self-hosted continuous delivery &amp; deployment platform with version management.</sub></td>
-<td align="right"><b>1,843</b></td>
+<td align="right"><b>1,844</b></td>
 <td align="right">130</td>
 <td>TypeScript</td>
 </tr>
@@ -208,14 +208,14 @@
 <td align="right">27</td>
 <td><img src="https://github.com/molnarg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/molnarg/node-http2"><b>molnarg/node-http2</b></a><br><sub>An HTTP/2 client and server implementation for node.js</sub></td>
 <td align="right"><b>1,785</b></td>
-<td align="right">183</td>
+<td align="right">184</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Hiflylabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hiflylabs/awesome-dbt"><b>Hiflylabs/awesome-dbt</b></a><br><sub>A curated list of awesome dbt resources</sub></td>
-<td align="right"><b>1,760</b></td>
-<td align="right">202</td>
+<td align="right"><b>1,761</b></td>
+<td align="right">203</td>
 <td>—</td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/open-dronelog"><b>arpanghosh8453/open-dronelog</b></a><br><sub>Drone Log analyzer: A high-performance universal dashboard application for organizing and analyzing DJI/Litchi flight l…</sub></td>
-<td align="right"><b>1,625</b></td>
+<td align="right"><b>1,627</b></td>
 <td align="right">231</td>
 <td>TypeScript</td>
 </tr>
@@ -236,13 +236,13 @@
 <td align="right">31</td>
 <td><img src="https://github.com/relatedcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/relatedcode/RelatedChat"><b>relatedcode/RelatedChat</b></a><br><sub>RelatedChat</sub></td>
 <td align="right"><b>1,586</b></td>
-<td align="right">387</td>
+<td align="right">386</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/keraf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keraf/NoCoin"><b>keraf/NoCoin</b></a> <sub>archived</sub><br><sub>No Coin is a tiny browser extension aiming to block coin miners such as Coinhive.</sub></td>
-<td align="right"><b>1,571</b></td>
+<td align="right"><b>1,570</b></td>
 <td align="right">142</td>
 <td>JavaScript</td>
 </tr>
