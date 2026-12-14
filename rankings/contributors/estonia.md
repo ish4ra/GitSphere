@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/cool-japan"><img src="https://avatars.githubusercontent.com/u/75523087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cool-japan"><b>KitaSan</b></a><br><sub>&#64;cool-japan · 334 followers</sub></td>
+<td><a href="https://github.com/cool-japan"><img src="https://avatars.githubusercontent.com/u/75523087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cool-japan"><b>KitaSan</b></a><br><sub>&#64;cool-japan · 335 followers</sub></td>
 <td align="right"><b>616</b></td>
 <td align="right">515</td>
 <td align="right">0</td>
@@ -948,7 +948,7 @@
 | 112 | [Raivo Kolde](https://github.com/raivokolde) <sub>&#64;raivokolde</sub> | **28** | 27 | 0 | 0 | 0 |
 | 113 | [Daniil Popov](https://github.com/int02h) <sub>&#64;int02h</sub> | **27** | 26 | 0 | 1 | 0 |
 | 114 | [Gapur Kassym](https://github.com/Gapur) <sub>&#64;Gapur</sub> | **27** | 0 | 1 | 25 | 0 |
-| 115 | [Leho Kraav](https://github.com/lkraav) <sub>&#64;lkraav</sub> | **26** | 0 | 0 | 4 | 19 |
+| 115 | [Leho Kraav](https://github.com/lkraav) <sub>&#64;lkraav</sub> | **26** | 0 | 0 | 6 | 18 |
 | 116 | [Dmitry Polushkin](https://github.com/dmitry) <sub>&#64;dmitry</sub> | **25** | 15 | 4 | 0 | 1 |
 | 117 | [Anton Aavik](https://github.com/antonaavik) <sub>&#64;antonaavik</sub> | **24** | 15 | 8 | 0 | 0 |
 | 118 | [Tomi Alagbe](https://github.com/tomialagbe) <sub>&#64;tomialagbe</sub> | **22** | 9 | 4 | 0 | 0 |

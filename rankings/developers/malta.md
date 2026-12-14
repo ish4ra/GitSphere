@@ -500,17 +500,17 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/wlabatey"><img src="https://avatars.githubusercontent.com/u/12471951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wlabatey"><b>Will Batey</b></a><br><sub>&#64;wlabatey</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">19</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/louayyahyaoui"><img src="https://avatars.githubusercontent.com/u/49155930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louayyahyaoui"><b>Louay Yahyaoui</b></a><br><sub>&#64;louayyahyaoui</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">67</td>
 <td><sub>Il-Mosta, Malta</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/wlabatey"><img src="https://avatars.githubusercontent.com/u/12471951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wlabatey"><b>Will Batey</b></a><br><sub>&#64;wlabatey</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">19</td>
+<td><sub>Malta</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>

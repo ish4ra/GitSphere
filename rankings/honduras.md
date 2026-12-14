@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/npvb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npvb/MiniPython"><b>npvb/MiniPython</b></a><br><sub>A Python Compiler project</sub></td>
+<td><img src="https://github.com/JoseGaldamez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoseGaldamez/flutter_firebase_crud"><b>JoseGaldamez/flutter&#95;firebase&#95;crud</b></a><br><sub>CRUD básico entre Flutter y Firebase</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/npvb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npvb/MiniPython"><b>npvb/MiniPython</b></a><br><sub>A Python Compiler project</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/BANARIBA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BANARIBA/nest-js"><b>BANARIBA/nest-js</b></a><br><sub>All of nest js framework</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/CristianTurcios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianTurcios/nestJS-Login-Boilerplate"><b>CristianTurcios/nestJS-Login-Boilerplate</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/daldev14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daldev14/JS-Encrypt"><b>daldev14/JS-Encrypt</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/TodoDemo"><b>dansiegel/TodoDemo</b></a> <sub>archived</sub><br><sub>Demo app for the AzureMobileClient.Helpers library</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/hsabillon7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hsabillon7/wpf_reservaciones"><b>hsabillon7/wpf&#95;reservaciones</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/JAAR91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JAAR91/twitter"><b>JAAR91/twitter</b></a><br><sub>Clone website of Twitter. With log-in and out system, follow users, post text and images, and comment posts. The projec…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/lbanegas7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lbanegas7/TS-RestServer"><b>lbanegas7/TS-RestServer</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/nelbren.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nelbren/npres"><b>nelbren/npres</b></a><br><sub>npres core support</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Raimmaster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raimmaster/SpaceShipFighters"><b>Raimmaster/SpaceShipFighters</b></a><br><sub>Unity Game for Android</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/rauljosepalma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rauljosepalma/DiCFS"><b>rauljosepalma/DiCFS</b></a><br><sub>An Apache Spark package containing a distributed implementation of the popular CFS algorithm for feature selection.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/rsthn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rsthn/froxel"><b>rsthn/froxel</b></a><br><sub>Froxel Gamedev Framework</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/profeharmando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/profeharmando/EleccionesIT5N"><b>profeharmando/EleccionesIT5N</b></a><br><sub>Repositorio para el programa de Elecciones estudiantiles</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">6</td>
-<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -736,11 +736,11 @@
 | TypeScript | 19 | █████▎ | 1.5k | #2 <a href="https://github.com/Siumauricio/nextui-dashboard-template">Siumauricio/nextui-dashboard-template</a> |
 | JavaScript | 10 | ██▊ | 68 | #35 <a href="https://github.com/schemetastic/typelib-js">schemetastic/typelib-js</a> |
 | Python | 7 | █▉ | 226 | #9 <a href="https://github.com/notasnek/roblox-autojoiner">notasnek/roblox-autojoiner</a> |
-| C++ | 6 | █▋ | 40 | #37 <a href="https://github.com/ideras/PSFEditor">ideras/PSFEditor</a> |
+| C++ | 7 | █▉ | 44 | #37 <a href="https://github.com/ideras/PSFEditor">ideras/PSFEditor</a> |
 | Shell | 5 | █▍ | 26 | #51 <a href="https://github.com/Dziban-dev/dde-appknitter">Dziban-dev/dde-appknitter</a> |
-| Java | 4 | █▏ | 21 | #49 <a href="https://github.com/jamthebest/Numeric-Methods">jamthebest/Numeric-Methods</a> |
 | CSS | 3 | ▉ | 1.1k | #1 <a href="https://github.com/Siumauricio/rippleui">Siumauricio/rippleui</a> |
 | No language detected | 3 | ▉ | 32 | #31 <a href="https://github.com/dansiegel/Prism-Templates">dansiegel/Prism-Templates</a> |
+| Java | 3 | ▉ | 18 | #49 <a href="https://github.com/jamthebest/Numeric-Methods">jamthebest/Numeric-Methods</a> |
 | Kotlin | 2 | ▌ | 32 | #27 <a href="https://github.com/EDUARDJ1001/car-radio-launcher">EDUARDJ1001/car-radio-launcher</a> |
 | HTML | 2 | ▌ | 17 | #39 <a href="https://github.com/yahir91/TheNextWeb">yahir91/TheNextWeb</a> |
 | Go | 1 | ▎ | 22 | #19 <a href="https://github.com/disturb16/go_examples">disturb16/go&#95;examples</a> |
@@ -750,9 +750,9 @@
 | Swift | 1 | ▎ | 5 | #83 <a href="https://github.com/salp2403/cocxy-terminal">salp2403/cocxy-terminal</a> |
 | C | 1 | ▎ | 4 | #85 <a href="https://github.com/dariow56/raylib-guide">dariow56/raylib-guide</a> |
 | Jupyter Notebook | 1 | ▎ | 4 | #87 <a href="https://github.com/Gab0Volt/7DOF">Gab0Volt/7DOF</a> |
-| Ruby | 1 | ▎ | 4 | #94 <a href="https://github.com/JAAR91/twitter">JAAR91/twitter</a> |
-| Scala | 1 | ▎ | 4 | #98 <a href="https://github.com/rauljosepalma/DiCFS">rauljosepalma/DiCFS</a> |
-| SCSS | 1 | ▎ | 4 | #91 <a href="https://github.com/daldev14/JS-Encrypt">daldev14/JS-Encrypt</a> |
+| Ruby | 1 | ▎ | 4 | #95 <a href="https://github.com/JAAR91/twitter">JAAR91/twitter</a> |
+| Scala | 1 | ▎ | 4 | #99 <a href="https://github.com/rauljosepalma/DiCFS">rauljosepalma/DiCFS</a> |
+| SCSS | 1 | ▎ | 4 | #92 <a href="https://github.com/daldev14/JS-Encrypt">daldev14/JS-Encrypt</a> |
 
 </details>
 
@@ -761,8 +761,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 147 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
+- 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

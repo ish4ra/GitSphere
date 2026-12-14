@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/AnythingLinux"><img src="https://avatars.githubusercontent.com/u/1058663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnythingLinux"><b>Karim</b></a><br><sub>&#64;AnythingLinux · 293 followers</sub></td>
+<td><a href="https://github.com/AnythingLinux"><img src="https://avatars.githubusercontent.com/u/1058663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnythingLinux"><b>Karim</b></a><br><sub>&#64;AnythingLinux · 292 followers</sub></td>
 <td align="right"><b>1,203</b></td>
 <td align="right">1,108</td>
 <td align="right">26</td>
@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/bdsazzad3"><img src="https://avatars.githubusercontent.com/u/67178661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bdsazzad3"><b>Sazzad Chowdhury</b></a><br><sub>&#64;bdsazzad3 · 316 followers</sub></td>
+<td><a href="https://github.com/bdsazzad3"><img src="https://avatars.githubusercontent.com/u/67178661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bdsazzad3"><b>Sazzad Chowdhury</b></a><br><sub>&#64;bdsazzad3 · 313 followers</sub></td>
 <td align="right"><b>610</b></td>
 <td align="right">289</td>
 <td align="right">117</td>
@@ -656,21 +656,21 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/chayanforyou"><img src="https://avatars.githubusercontent.com/u/12654289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chayanforyou"><b>Chayan Mistry</b></a><br><sub>&#64;chayanforyou · 127 followers</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">233</td>
-<td align="right">29</td>
-<td align="right">0</td>
-<td align="right">10</td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/fahimahammed"><img src="https://avatars.githubusercontent.com/u/68865444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fahimahammed"><b>Fahim Ahammed Firoz</b></a><br><sub>&#64;fahimahammed · 444 followers</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">269</td>
 <td align="right">16</td>
 <td align="right">5</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/chayanforyou"><img src="https://avatars.githubusercontent.com/u/12654289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chayanforyou"><b>Chayan Mistry</b></a><br><sub>&#64;chayanforyou · 127 followers</sub></td>
+<td align="right"><b>300</b></td>
+<td align="right">227</td>
+<td align="right">28</td>
+<td align="right">0</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -992,9 +992,9 @@
 | 156 | [Abdur Rahman Talha](https://github.com/AbdurrahmanTalha) <sub>&#64;AbdurrahmanTalha</sub> | **14** | 1 | 12 | 0 | 0 |
 | 157 | [Nurul Ferdous](https://github.com/dynamicguy) <sub>&#64;dynamicguy</sub> | **13** | 12 | 0 | 0 | 0 |
 | 158 | [Md Rokibul Hasan](https://github.com/hasan1119) <sub>&#64;hasan1119</sub> | **13** | 11 | 0 | 0 | 0 |
-| 159 | [Rabindra Nath Nandi](https://github.com/robi56) <sub>&#64;robi56</sub> | **12** | 8 | 0 | 0 | 1 |
-| 160 | [Md. Mahamud Hasan](https://github.com/MahamudM90) <sub>&#64;MahamudM90</sub> | **11** | 7 | 0 | 0 | 0 |
-| 161 | [Md Sabbir Rahman](https://github.com/Sabbir-Rahman) <sub>&#64;Sabbir-Rahman</sub> | **11** | 7 | 0 | 0 | 0 |
+| 159 | [Md. Mahamud Hasan](https://github.com/MahamudM90) <sub>&#64;MahamudM90</sub> | **11** | 7 | 0 | 0 | 0 |
+| 160 | [Md Sabbir Rahman](https://github.com/Sabbir-Rahman) <sub>&#64;Sabbir-Rahman</sub> | **11** | 7 | 0 | 0 | 0 |
+| 161 | [Rabindra Nath Nandi](https://github.com/robi56) <sub>&#64;robi56</sub> | **10** | 6 | 0 | 0 | 1 |
 | 162 | [MH RONY](https://github.com/dev-mhrony) <sub>&#64;dev-mhrony</sub> | **6** | 5 | 0 | 0 | 0 |
 | 163 | [Md. Maruf Sarker](https://github.com/mdmarufsarker) <sub>&#64;mdmarufsarker</sub> | **6** | 0 | 0 | 6 | 0 |
 | 164 | [Al Mamun](https://github.com/mamunhpath) <sub>&#64;mamunhpath</sub> | **6** | 0 | 0 | 0 | 6 |
@@ -1071,7 +1071,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 187 of 1,327 discovered developers (1,140 awaiting measurement).
+- **Measured:** 187 of 1,338 discovered developers (1,151 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 172 in round 2.

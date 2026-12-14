@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;261k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;262k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PL.json">JSON</a>
 
 </div>
 
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/adamziel"><img src="https://avatars.githubusercontent.com/u/205419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamziel"><b>Adam Zieliński</b></a><br><sub>&#64;adamziel · 290 followers</sub></td>
+<td><a href="https://github.com/adamziel"><img src="https://avatars.githubusercontent.com/u/205419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamziel"><b>Adam Zieliński</b></a><br><sub>&#64;adamziel · 289 followers</sub></td>
 <td align="right"><b>31,746</b></td>
 <td align="right">28,972</td>
 <td align="right">2,450</td>
@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/pr0d1r2"><img src="https://avatars.githubusercontent.com/u/31430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pr0d1r2"><b>Marcin Nowicki</b></a><br><sub>&#64;pr0d1r2 · 227 followers</sub></td>
-<td align="right"><b>19,295</b></td>
-<td align="right">11,474</td>
-<td align="right">6,666</td>
+<td align="right"><b>20,297</b></td>
+<td align="right">12,191</td>
+<td align="right">6,865</td>
 <td align="right">7</td>
-<td align="right">1,051</td>
+<td align="right">1,137</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -144,11 +144,11 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/jcubic"><img src="https://avatars.githubusercontent.com/u/280241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcubic"><b>Jakub T. Jankiewicz</b></a><br><sub>&#64;jcubic · 625 followers</sub></td>
-<td align="right"><b>3,795</b></td>
-<td align="right">3,388</td>
-<td align="right">90</td>
-<td align="right">50</td>
-<td align="right">186</td>
+<td align="right"><b>3,787</b></td>
+<td align="right">3,377</td>
+<td align="right">93</td>
+<td align="right">57</td>
+<td align="right">181</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/plokhotnyuk"><img src="https://avatars.githubusercontent.com/u/890289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plokhotnyuk"><b>Andriy Plokhotnyuk</b></a><br><sub>&#64;plokhotnyuk · 299 followers</sub></td>
+<td><a href="https://github.com/plokhotnyuk"><img src="https://avatars.githubusercontent.com/u/890289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plokhotnyuk"><b>Andriy Plokhotnyuk</b></a><br><sub>&#64;plokhotnyuk · 298 followers</sub></td>
 <td align="right"><b>1,952</b></td>
 <td align="right">1,391</td>
 <td align="right">394</td>
@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/dawidd6"><img src="https://avatars.githubusercontent.com/u/9713907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dawidd6"><b>Dawid Dziurla</b></a><br><sub>&#64;dawidd6 · 290 followers</sub></td>
+<td><a href="https://github.com/dawidd6"><img src="https://avatars.githubusercontent.com/u/9713907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dawidd6"><b>Dawid Dziurla</b></a><br><sub>&#64;dawidd6 · 289 followers</sub></td>
 <td align="right"><b>1,237</b></td>
 <td align="right">1,029</td>
 <td align="right">176</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/soltysh"><img src="https://avatars.githubusercontent.com/u/576341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soltysh"><b>Maciej Szulik</b></a><br><sub>&#64;soltysh · 313 followers</sub></td>
+<td><a href="https://github.com/soltysh"><img src="https://avatars.githubusercontent.com/u/576341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soltysh"><b>Maciej Szulik</b></a><br><sub>&#64;soltysh · 312 followers</sub></td>
 <td align="right"><b>1,133</b></td>
 <td align="right">198</td>
 <td align="right">111</td>
@@ -993,7 +993,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Marcin Nowicki](https://github.com/pr0d1r2) <sub>&#64;pr0d1r2</sub> | **6,666** | #3 |
+| 🥇 | [Marcin Nowicki](https://github.com/pr0d1r2) <sub>&#64;pr0d1r2</sub> | **6,865** | #3 |
 | 🥈 | [Jarek Potiuk](https://github.com/potiuk) <sub>&#64;potiuk</sub> | **3,093** | #4 |
 | 🥉 | [Adam Zieliński](https://github.com/adamziel) <sub>&#64;adamziel</sub> | **2,450** | #2 |
 | 4 | [Bartek Iwańczuk](https://github.com/bartlomieju) <sub>&#64;bartlomieju</sub> | **2,201** | #6 |
@@ -1029,7 +1029,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Marcin Nowicki](https://github.com/pr0d1r2) <sub>&#64;pr0d1r2</sub> | **1,051** | #3 |
+| 🥇 | [Marcin Nowicki](https://github.com/pr0d1r2) <sub>&#64;pr0d1r2</sub> | **1,137** | #3 |
 | 🥈 | [Piotr Roszatycki](https://github.com/dex4er) <sub>&#64;dex4er</sub> | **613** | #12 |
 | 🥉 | [Mateusz Konieczny](https://github.com/matkoniecz) <sub>&#64;matkoniecz</sub> | **611** | #17 |
 | 4 | [Mateusz Nowak](https://github.com/MateuszNaKodach) <sub>&#64;MateuszNaKodach</sub> | **409** | #23 |

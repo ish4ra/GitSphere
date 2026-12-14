@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../marshall-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 39</sub> | <a href="../contributors/marshall-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 8</sub></a> |
+| <a href="../marshall-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 40</sub> | <a href="../contributors/marshall-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 8</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>39</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>40</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MH.json">JSON</a>
 
 </div>
 
@@ -283,13 +283,20 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/Ranaa1999"><img src="https://avatars.githubusercontent.com/u/233225497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ranaa1999"><b>Rana</b></a><br><sub>&#64;Ranaa1999</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Bikini-Atoll</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/Trade12Trading"><img src="https://avatars.githubusercontent.com/u/24849588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trade12Trading"><b>Trade12Trading</b></a><br><sub>&#64;Trade12Trading</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Majuro, Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Unli5672"><img src="https://avatars.githubusercontent.com/u/130369226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unli5672"><b>Kai kisim</b></a><br><sub>&#64;Unli5672</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -319,8 +326,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 39 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 27 of 62 in round 1.
+- Organizations are excluded. 40 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 30 of 62 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

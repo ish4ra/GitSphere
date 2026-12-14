@@ -334,9 +334,9 @@
 <td align="right">35</td>
 <td><a href="https://github.com/idvoretskyi"><img src="https://avatars.githubusercontent.com/u/118459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idvoretskyi"><b>Ihor Dvoretskyi</b></a><br><sub>&#64;idvoretskyi · 510 followers</sub></td>
 <td align="right"><b>907</b></td>
-<td align="right">378</td>
-<td align="right">223</td>
-<td align="right">266</td>
+<td align="right">382</td>
+<td align="right">228</td>
+<td align="right">258</td>
 <td align="right">10</td>
 </tr>
 <tr>
@@ -603,10 +603,10 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/leonid-shevtsov"><img src="https://avatars.githubusercontent.com/u/116518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonid-shevtsov"><b>Leonid Shevtsov</b></a><br><sub>&#64;leonid-shevtsov · 217 followers</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">129</td>
-<td align="right">57</td>
-<td align="right">105</td>
+<td align="right">58</td>
+<td align="right">104</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1000,7 +1000,7 @@
 | 🥉 | [Max Kotliar](https://github.com/makasim) <sub>&#64;makasim</sub> | **458** | #23 |
 | 4 | [Vlad Frolov](https://github.com/frol) <sub>&#64;frol</sub> | **444** | #30 |
 | 5 | [Hennadii Stepanov](https://github.com/hebasto) <sub>&#64;hebasto</sub> | **420** | #12 |
-| 6 | [Ihor Dvoretskyi](https://github.com/idvoretskyi) <sub>&#64;idvoretskyi</sub> | **266** | #35 |
+| 6 | [Ihor Dvoretskyi](https://github.com/idvoretskyi) <sub>&#64;idvoretskyi</sub> | **258** | #35 |
 | 7 | [Volodymyr Agafonkin](https://github.com/mourner) <sub>&#64;mourner</sub> | **241** | #24 |
 | 8 | [Michael Bodnarchuk](https://github.com/DavertMik) <sub>&#64;DavertMik</sub> | **188** | #27 |
 | 9 | [Viktor Svertoka](https://github.com/ViktorSvertoka) <sub>&#64;ViktorSvertoka</sub> | **180** | #20 |
@@ -1030,7 +1030,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 146 of 1,402 discovered developers (1,256 awaiting measurement).
+- **Measured:** 146 of 1,416 discovered developers (1,270 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 2.

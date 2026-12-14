@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/incrediblesy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/incrediblesy/Meloplay"><b>incrediblesy/Meloplay</b></a><br><sub>A clean, fast, offline-first local music player for Android built with Flutter and Material 3.</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">28</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/kurikomi-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurikomi-labs/komi-learn"><b>kurikomi-labs/komi-learn</b></a> <sub>archived</sub><br><sub>Continuous memory + self-improvement for AI agents. Learns how you work, recalls it automatically, no commands. Claude…</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">3</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/incrediblesy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/incrediblesy/Meloplay"><b>incrediblesy/Meloplay</b></a><br><sub>A clean, fast, offline-first local music player for Android built with Flutter and Material 3.</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">28</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -749,7 +749,7 @@
 | FreeBASIC | 2 | ▋ | 317 | #29 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Jupyter Notebook | 2 | ▋ | 244 | #43 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
 | Rust | 2 | ▋ | 235 | #49 <a href="https://github.com/kozalosev/DickGrowerBot">kozalosev/DickGrowerBot</a> |
-| Dart | 2 | ▋ | 211 | #54 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
+| Dart | 2 | ▋ | 212 | #54 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
 | C# | 2 | ▋ | 155 | #87 <a href="https://github.com/AntonovAnton/math.evaluation">AntonovAnton/math.evaluation</a> |
 | Ruby | 1 | ▎ | 287 | #24 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |
 | PLpgSQL | 1 | ▎ | 185 | #37 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 71 stars; 150 attributed candidates are tracked.
-- 124 multi-repository owners are queued for expansion.
+- 118 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

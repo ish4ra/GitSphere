@@ -90,11 +90,11 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/vtemian"><img src="https://avatars.githubusercontent.com/u/639771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtemian"><b>Vlad Temian</b></a><br><sub>&#64;vtemian · 192 followers</sub></td>
-<td align="right"><b>6,493</b></td>
-<td align="right">6,292</td>
+<td align="right"><b>6,430</b></td>
+<td align="right">6,228</td>
 <td align="right">113</td>
 <td align="right">3</td>
-<td align="right">41</td>
+<td align="right">44</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/serbanghita"><img src="https://avatars.githubusercontent.com/u/1106849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serbanghita"><b>Serban Ghita</b></a><br><sub>&#64;serbanghita · 327 followers</sub></td>
+<td><a href="https://github.com/serbanghita"><img src="https://avatars.githubusercontent.com/u/1106849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serbanghita"><b>Serban Ghita</b></a><br><sub>&#64;serbanghita · 326 followers</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">320</td>
 <td align="right">32</td>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/Alexandra2888"><img src="https://avatars.githubusercontent.com/u/76844097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexandra2888"><b>AlexandraM</b></a><br><sub>&#64;Alexandra2888 · 286 followers</sub></td>
+<td><a href="https://github.com/Alexandra2888"><img src="https://avatars.githubusercontent.com/u/76844097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexandra2888"><b>AlexandraM</b></a><br><sub>&#64;Alexandra2888 · 288 followers</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">329</td>
 <td align="right">10</td>
@@ -934,10 +934,10 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Bogdan Ungureanu](https://github.com/ubogdan) <sub>&#64;ubogdan</sub> | **63** | 19 | 3 | 13 | 0 |
-| 102 | [Cristi Fati](https://github.com/CristiFati) <sub>&#64;CristiFati</sub> | **58** | 48 | 1 | 0 | 4 |
-| 103 | [Valentin Radu](https://github.com/valinet) <sub>&#64;valinet</sub> | **57** | 41 | 1 | 0 | 6 |
-| 104 | [armync](https://github.com/armync) <sub>&#64;armync</sub> | **57** | 40 | 2 | 0 | 11 |
+| 101 | [Cristi Fati](https://github.com/CristiFati) <sub>&#64;CristiFati</sub> | **58** | 48 | 1 | 0 | 4 |
+| 102 | [Valentin Radu](https://github.com/valinet) <sub>&#64;valinet</sub> | **57** | 41 | 1 | 0 | 6 |
+| 103 | [armync](https://github.com/armync) <sub>&#64;armync</sub> | **57** | 40 | 2 | 0 | 11 |
+| 104 | [Bogdan Ungureanu](https://github.com/ubogdan) <sub>&#64;ubogdan</sub> | **57** | 18 | 2 | 9 | 0 |
 | 105 | [Teodor Dutu](https://github.com/teodutu) <sub>&#64;teodutu</sub> | **49** | 3 | 3 | 30 | 12 |
 | 106 | [Marian OANCΞA](https://github.com/cubedro) <sub>&#64;cubedro</sub> | **48** | 45 | 3 | 0 | 0 |
 | 107 | [Razvan](https://github.com/corsicanu) <sub>&#64;corsicanu</sub> | **48** | 41 | 1 | 0 | 0 |

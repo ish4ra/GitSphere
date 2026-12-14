@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmahota"><b>Guimaraes Mahota Jr.</b></a><br><sub>&#64;gmahota</sub></td>
-<td align="right"><b>316</b></td>
-<td align="right">194</td>
+<td align="right"><b>315</b></td>
+<td align="right">195</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/EdgarJFA"><img src="https://avatars.githubusercontent.com/u/62776977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdgarJFA"><b>Edgar Amado</b></a><br><sub>&#64;EdgarJFA</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>297</b></td>
 <td align="right">35</td>
 <td><sub>Mozambique</sub></td>
 </tr>
@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/Uanela"><img src="https://avatars.githubusercontent.com/u/104281989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uanela"><b>Uanela Como</b></a><br><sub>&#64;Uanela</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">88</td>
-<td><sub>Beira, Sofala, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/paulocuambe"><img src="https://avatars.githubusercontent.com/u/37635729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulocuambe"><b>Paulo Cuambe</b></a><br><sub>&#64;paulocuambe</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">30</td>
 <td><sub>Maputo, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/Uanela"><img src="https://avatars.githubusercontent.com/u/104281989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uanela"><b>Uanela Como</b></a><br><sub>&#64;Uanela</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">88</td>
+<td><sub>Beira, Sofala, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

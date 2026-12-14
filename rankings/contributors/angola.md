@@ -71,7 +71,16 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/Adyllsxn"><img src="https://avatars.githubusercontent.com/u/193728652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adyllsxn"><b>Domingos Nascimento</b></a><br><sub>&#64;Adyllsxn · 286 followers</sub></td>
+<td><a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noejunior299"><b>Noé Idagi</b></a><br><sub>&#64;noejunior299 · 104 followers</sub></td>
+<td align="right"><b>583</b></td>
+<td align="right">259</td>
+<td align="right">107</td>
+<td align="right">89</td>
+<td align="right">100</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/Adyllsxn"><img src="https://avatars.githubusercontent.com/u/193728652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adyllsxn"><b>Domingos Nascimento</b></a><br><sub>&#64;Adyllsxn · 284 followers</sub></td>
 <td align="right"><b>548</b></td>
 <td align="right">298</td>
 <td align="right">247</td>
@@ -79,22 +88,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/dedaldinodev4"><img src="https://avatars.githubusercontent.com/u/73763999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dedaldinodev4"><b>Dedaldino Daniel</b></a><br><sub>&#64;dedaldinodev4 · 24 followers</sub></td>
 <td align="right"><b>539</b></td>
 <td align="right">513</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noejunior299"><b>Noé Idagi</b></a><br><sub>&#64;noejunior299 · 104 followers</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">157</td>
-<td align="right">63</td>
-<td align="right">89</td>
-<td align="right">29</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/westjoao12"><img src="https://avatars.githubusercontent.com/u/136602112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/westjoao12"><b>West João</b></a><br><sub>&#64;westjoao12 · 345 followers</sub></td>
+<td><a href="https://github.com/westjoao12"><img src="https://avatars.githubusercontent.com/u/136602112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/westjoao12"><b>West João</b></a><br><sub>&#64;westjoao12 · 337 followers</sub></td>
 <td align="right"><b>302</b></td>
 <td align="right">286</td>
 <td align="right">5</td>
@@ -972,13 +972,13 @@
 | 🥇 | [Abner Lourenço](https://github.com/jedin01) <sub>&#64;jedin01</sub> | **745** | #3 |
 | 🥈 | [Alberto José](https://github.com/alberto-rj) <sub>&#64;alberto-rj</sub> | **571** | #4 |
 | 🥉 | [Marcio Zebedeu](https://github.com/Zebedeu) <sub>&#64;Zebedeu</sub> | **563** | #2 |
-| 4 | [Domingos Nascimento](https://github.com/Adyllsxn) <sub>&#64;Adyllsxn</sub> | **247** | #6 |
-| 5 | [Noé Idagi](https://github.com/noejunior299) <sub>&#64;noejunior299</sub> | **63** | #8 |
+| 4 | [Domingos Nascimento](https://github.com/Adyllsxn) <sub>&#64;Adyllsxn</sub> | **247** | #7 |
+| 5 | [Noé Idagi](https://github.com/noejunior299) <sub>&#64;noejunior299</sub> | **107** | #6 |
 | 6 | [Assis Ngolo](https://github.com/figassis) <sub>&#64;figassis</sub> | **43** | #24 |
 | 7 | [Marco Pitra](https://github.com/git-marcopitra) <sub>&#64;git-marcopitra</sub> | **16** | #33 |
 | 8 | [Manuel António Luvuvamo](https://github.com/manuelluvuvamo) <sub>&#64;manuelluvuvamo</sub> | **15** | #34 |
 | 9 | [Nicasio Silva](https://github.com/Nicasiomarques) <sub>&#64;Nicasiomarques</sub> | **13** | #10 |
-| 10 | [Dedaldino Daniel](https://github.com/dedaldinodev4) <sub>&#64;dedaldinodev4</sub> | **10** | #7 |
+| 10 | [Dedaldino Daniel](https://github.com/dedaldinodev4) <sub>&#64;dedaldinodev4</sub> | **10** | #8 |
 
 </details>
 
@@ -988,7 +988,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Abner Lourenço](https://github.com/jedin01) <sub>&#64;jedin01</sub> | **188** | #3 |
-| 🥈 | [Noé Idagi](https://github.com/noejunior299) <sub>&#64;noejunior299</sub> | **89** | #8 |
+| 🥈 | [Noé Idagi](https://github.com/noejunior299) <sub>&#64;noejunior299</sub> | **89** | #6 |
 | 🥉 | [Nazaré da Piedade](https://github.com/nazarepiedady) <sub>&#64;nazarepiedady</sub> | **4** | #62 |
 | 4 | [Félix Domingos](https://github.com/felixdomingos1) <sub>&#64;felixdomingos1</sub> | **2** | #29 |
 | 5 | [Aquiles&#95;Bachira](https://github.com/Keybachira) <sub>&#64;Keybachira</sub> | **1** | #1 |
@@ -1004,7 +1004,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Abner Lourenço](https://github.com/jedin01) <sub>&#64;jedin01</sub> | **559** | #3 |
-| 🥈 | [Noé Idagi](https://github.com/noejunior299) <sub>&#64;noejunior299</sub> | **29** | #8 |
+| 🥈 | [Noé Idagi](https://github.com/noejunior299) <sub>&#64;noejunior299</sub> | **100** | #6 |
 | 🥉 | [Alberto José](https://github.com/alberto-rj) <sub>&#64;alberto-rj</sub> | **9** | #4 |
 | 4 | [Marcio Zebedeu](https://github.com/Zebedeu) <sub>&#64;Zebedeu</sub> | **6** | #2 |
 | 5 | [Igor Semedo](https://github.com/IgorSemed0) <sub>&#64;IgorSemed0</sub> | **6** | #20 |

@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/IMRL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMRL/FMCW-LIO"><b>IMRL/FMCW-LIO</b></a><br><sub>FMCW-LIO: A Doppler LiDAR-Inertial Odometry &#91;IEEE RA-L 2024&#93;</sub></td>
 <td align="right"><b>108</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/IMRL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMRL/Super-LiDAR-Intensity"><b>IMRL/Super-LiDAR-Intensity</b></a><br><sub>This is the code repository for the IEEE-RAL&#39;26 paper &quot;Super LiDAR Intensity for Robotic Perception&quot;&quot;</sub></td>
 <td align="right"><b>69</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -535,192 +535,192 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/Ruiyang-061X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruiyang-061X/VL-Uncertainty"><b>Ruiyang-061X/VL-Uncertainty</b></a><br><sub>🔎Official code for our paper: &quot;VL-Uncertainty: Detecting Hallucination in Large Vision-Language Model via Uncertainty…</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/NetherXiaoYu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NetherXiaoYu/CloudTowerIDC"><b>NetherXiaoYu/CloudTowerIDC</b></a><br><sub>A highly customisable, open-sourced billing and management software for hosting business written in PHP</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">19</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
+<td><img src="https://github.com/wahengchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wahengchang/nodejs-websocket-example"><b>wahengchang/nodejs-websocket-example</b></a><br><sub>it is an example of implementing websocket(ws) on both server and client side</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">53</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/VLA-expert-skill"><b>sou350121/VLA-expert-skill</b></a><br><sub>VLA領域知識技能：按需讀取已發布Handbook、來源分級與可證偽分析；DeepSeek每日維護來源索引，歷史信念分開標示。</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/disanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disanda/Deep-GAN-Encoders"><b>disanda/Deep-GAN-Encoders</b></a><br><sub>GAN encoders in PyTorch that could match PGGAN, StyleGAN v1/v2, and BigGAN. Code also integrates the implementation of…</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/yczhou001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yczhou001/Awesome-Medical-LLM-Agent"><b>yczhou001/Awesome-Medical-LLM-Agent</b></a><br><sub>Reasoning as the Engine: The Evolution from Medical LLMs to Versatile Medical Agents</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/ChickenD233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChickenD233/harmonica-auto-player"><b>ChickenD233/harmonica-auto-player</b></a><br><sub>《三角洲行动》口琴自动演奏器：导入 MIDI 并自动按键/鼠标吹奏（含钢琴测试页）</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/ken0225.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ken0225/Reproducible-Research-DL-OFDM-WCL17"><b>ken0225/Reproducible-Research-DL-OFDM-WCL17</b></a><br><sub>Reproducible research on the paper &#39;Power of Deep Learning for Channel Estimation and Signal Detection in OFDM Systems&#39;.</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
+<td><img src="https://github.com/wahengchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wahengchang/nodejs-security-must-know"><b>wahengchang/nodejs-security-must-know</b></a><br><sub>It is a note about security on nodejs</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">11</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/HeCC928.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeCC928/shanghai-strategy-lab"><b>HeCC928/shanghai-strategy-lab</b></a><br><sub>&#96;&#96;&#96;text Interactive A-share strategy research with staged entries, walk-forward validation, trade-level explanations an…</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/hominsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hominsu/freegpt35"><b>hominsu/freegpt35</b></a> <sub>archived</sub><br><sub>Unlimited free GPT-3.5 turbo API service.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">85</td>
+<td><img src="https://github.com/wahengchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wahengchang/nodejs-firebase-example"><b>wahengchang/nodejs-firebase-example</b></a></td>
+<td align="right"><b>43</b></td>
+<td align="right">19</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Awesome-Phenotypic-Drug-Discovery"><b>Boom5426/Awesome-Phenotypic-Drug-Discovery</b></a><br><sub>PDD: Awesome Phenotypic Drug Discovery</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">87</td>
 <td><img src="https://github.com/UM-Tao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UM-Tao/ADFCNN-MI"><b>UM-Tao/ADFCNN-MI</b></a></td>
 <td align="right"><b>41</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">88</td>
+<td><img src="https://github.com/IMRL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMRL/UMAD"><b>IMRL/UMAD</b></a><br><sub>&#91;IROS 2024&#93; UMAD: University of Macau Anomaly Detection Benchmark Dataset</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">2</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/Spatial-Intelligence-Handbook"><b>sou350121/Spatial-Intelligence-Handbook</b></a><br><sub>空間智能的跨 embodiment 手冊 —— 把 SLAM / VIO / 3D 表徵 / 感測器堆疊 / 部署坑 在 機械臂 / 無人機 / 自駕 / 人形 / 水下 之間橫向比較，底層共用 3DGS / VGGT / depth f…</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">90</td>
+<td><img src="https://github.com/wahengchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wahengchang/nodejs-cron-job-must-know"><b>wahengchang/nodejs-cron-job-must-know</b></a><br><sub>it is an example of running node.js script with every certain period(cron job)</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">16</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/Shihang-Wang-58.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shihang-Wang-58/DeepSA"><b>Shihang-Wang-58/DeepSA</b></a><br><sub>A Deep-learning Driven Predictor of Compound Synthesis Accessibility</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">92</td>
 <td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/awesome-FMCW-LiDAR"><b>DoongLi/awesome-FMCW-LiDAR</b></a><br><sub>A curated list of FMCW-LiDAR papers and resources.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">93</td>
+<td><img src="https://github.com/HeCC928.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeCC928/Var_Risk_Agent"><b>HeCC928/Var&#95;Risk&#95;Agent</b></a><br><sub>DeepSeek-powered portfolio risk research agent for Shanghai A-shares and U.S. equities, featuring VaR/ES backtesting, e…</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/igarashikenshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igarashikenshin/AMD-RX-Series-VBIOS-macOS"><b>igarashikenshin/AMD-RX-Series-VBIOS-macOS</b></a> <sub>archived</sub><br><sub>VBIOS for macOS AMD Native Graphics Card</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">21</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/doesprintfwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doesprintfwork/MakeInstallmacOS"><b>doesprintfwork/MakeInstallmacOS</b></a><br><sub>For packing macOS Installer</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/addzram"><b>spiritLHLS/addzram</b></a><br><sub>为linux服务器启用zram设备压缩内存 Enable zram device to compress memory for linux servers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">97</td>
+<td><img src="https://github.com/ygqygq2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ygqygq2/charts"><b>ygqygq2/charts</b></a><br><sub>☸️kubernetes helm charts</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">28</td>
+<td>Smarty</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/Pandede.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pandede/WPODNet-Pytorch"><b>Pandede/WPODNet-Pytorch</b></a><br><sub>The implementation of ECCV 2018 paper &quot;License Plate Detection and Recognition in Unconstrained Scenarios&quot; in PyTorch</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">99</td>
 <td><img src="https://github.com/wangshanwen001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wangshanwen001/Reservation"><b>wangshanwen001/Reservation</b></a><br><sub>基于SpringBoot的网上订餐系统</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">3</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/addswap"><b>spiritLHLS/addswap</b></a><br><sub>为kvm、openvz虚拟化的linux服务器增加swap分区，请确保在root权限下使用(Add swap partition for Linux server with kvm or openvz, please make sure…</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">6</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/FinalDes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FinalDes/apollo-express-ts-server-boilerplate"><b>FinalDes/apollo-express-ts-server-boilerplate</b></a></td>
-<td align="right"><b>33</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/mhzs"><b>1595901624/mhzs</b></a><br><sub>麻花影视已凉 助手停更</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">7</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/zzz3bbb3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zzz3bbb3/RT-DETR-Deploy"><b>zzz3bbb3/RT-DETR-Deploy</b></a><br><sub>Deploy RT-EDTR with onnx from paddlepaddle framwork and graph cut</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">3</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/LostClue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LostClue/nike_purchase_system"><b>LostClue/nike&#95;purchase&#95;system</b></a><br><sub>A software that can automatic login and purchase the limited distribution products in nike official website</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">12</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Awesome-Weight-Space-Programming"><b>Boom5426/Awesome-Weight-Space-Programming</b></a><br><sub>A curated collection of Weight-Space Programming and weight-centric research, covering weight understanding, generation…</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">8</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/investment-masters-handbook"><b>sou350121/investment-masters-handbook</b></a><br><sub>📈 传奇投资人智慧框架 &#124; IF-THEN 决策规则 &#124; LLM 友好 &#124; Legendary Investors&#39; Wisdom for AI &amp; Human</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">7</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/liu-mengyang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liu-mengyang/trt-elan"><b>liu-mengyang/trt-elan</b></a><br><sub>该项目实现了图像超分辨率算法ELAN的TensorRT版本。</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">2</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/zerong7777-boop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zerong7777-boop/gtcrn-light"><b>zerong7777-boop/gtcrn-light</b></a><br><sub>Operator-level compressed GTCRN with ERB-CRM pipeline preserved and DPGRNN intact, ready for edge deployment.</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">11</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/StudyRust"><b>1595901624/StudyRust</b></a><br><sub>公众号：《Rust学习日记》Rust 学习日记 源码 ，让你的Rust从0基础小白到大牛</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">9</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/ken0225.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ken0225/Reproducible-Research-Reliable-CE-TWC17"><b>ken0225/Reproducible-Research-Reliable-CE-TWC17</b></a><br><sub>Reproducible research on the paper “Reliable Beamspace Channel Estimation for Millimeter-Wave Massive MIMO Systems with…</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">9</td>
-<td>MATLAB</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/UM_CS_QE"><b>Boom5426/UM&#95;CS&#95;QE</b></a><br><sub>UM CIS PhD Qualifying Examination Resources - A curated collection of study notes, past materials, and preparation guid…</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">4</td>
-<td>—</td>
+<td><img src="https://github.com/IMRL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMRL/Night-Voyager"><b>IMRL/Night-Voyager</b></a><br><sub>This code is an implementation of our work at IEEE Transactions on Robotics (T-RO), 2025.</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">1</td>
+<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -728,28 +728,28 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by Python (26 repositories)</summary>
+<summary><b>18 languages</b> — led by Python (25 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 26 | ████████ | 2.8k | #5 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
-| No language detected | 24 | ███████▍ | 4.9k | #3 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
-| Shell | 9 | ██▊ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
-| JavaScript | 9 | ██▊ | 1.3k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
-| C++ | 6 | █▉ | 515 | #32 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
-| HTML | 5 | █▌ | 1.8k | #4 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
-| TypeScript | 4 | █▎ | 381 | #20 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
-| Jupyter Notebook | 3 | ▉ | 290 | #25 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
+| Python | 25 | ████████ | 2.8k | #5 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
+| No language detected | 23 | ███████▍ | 4.8k | #3 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
+| JavaScript | 13 | ████▏ | 1.5k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
+| Shell | 8 | ██▌ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
+| C++ | 8 | ██▌ | 590 | #32 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
+| HTML | 4 | █▎ | 1.8k | #4 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
+| TypeScript | 3 | █ | 348 | #20 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
+| Jupyter Notebook | 3 | █ | 290 | #25 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
+| C# | 3 | █ | 151 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
 | Rust | 2 | ▋ | 862 | #6 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
-| C# | 2 | ▋ | 112 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
-| MATLAB | 2 | ▋ | 110 | #49 <a href="https://github.com/ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications">ken0225/Framework-of-Robust-Transmissio…</a> |
-| Java | 2 | ▋ | 107 | #54 <a href="https://github.com/chenjy16/gts">chenjy16/gts</a> |
-| TeX | 1 | ▎ | 175 | #23 <a href="https://github.com/dainachiba/RiichiBooks">dainachiba/RiichiBooks</a> |
-| Go | 1 | ▎ | 79 | #52 <a href="https://github.com/chenjy16/go-grpc-kit">chenjy16/go-grpc-kit</a> |
-| Kotlin | 1 | ▎ | 71 | #56 <a href="https://github.com/chunyangnet/ComicPlus_Pure">chunyangnet/ComicPlus&#95;Pure</a> |
-| R | 1 | ▎ | 63 | #64 <a href="https://github.com/GangLiLab/genekitr">GangLiLab/genekitr</a> |
-| PHP | 1 | ▎ | 55 | #74 <a href="https://github.com/NetherXiaoYu/CloudTowerIDC">NetherXiaoYu/CloudTowerIDC</a> |
-| C | 1 | ▎ | 28 | #98 <a href="https://github.com/1595901624/StudyRust">1595901624/StudyRust</a> |
+| TeX | 1 | ▍ | 175 | #23 <a href="https://github.com/dainachiba/RiichiBooks">dainachiba/RiichiBooks</a> |
+| MATLAB | 1 | ▍ | 83 | #49 <a href="https://github.com/ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications">ken0225/Framework-of-Robust-Transmissio…</a> |
+| Go | 1 | ▍ | 79 | #52 <a href="https://github.com/chenjy16/go-grpc-kit">chenjy16/go-grpc-kit</a> |
+| Java | 1 | ▍ | 75 | #54 <a href="https://github.com/chenjy16/gts">chenjy16/gts</a> |
+| Kotlin | 1 | ▍ | 71 | #56 <a href="https://github.com/chunyangnet/ComicPlus_Pure">chunyangnet/ComicPlus&#95;Pure</a> |
+| R | 1 | ▍ | 63 | #64 <a href="https://github.com/GangLiLab/genekitr">GangLiLab/genekitr</a> |
+| PHP | 1 | ▍ | 55 | #75 <a href="https://github.com/NetherXiaoYu/CloudTowerIDC">NetherXiaoYu/CloudTowerIDC</a> |
+| Smarty | 1 | ▍ | 35 | #97 <a href="https://github.com/ygqygq2/charts">ygqygq2/charts</a> |
 
 </details>
 
@@ -758,8 +758,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 27 stars; 150 attributed candidates are tracked.
-- 128 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 34 stars; 150 attributed candidates are tracked.
+- 115 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

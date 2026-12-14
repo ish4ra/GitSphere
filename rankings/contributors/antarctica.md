@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;54k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>27 Nov 2025</b> to <b>27 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ethicnology"><img src="https://avatars.githubusercontent.com/u/25751709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethicnology"><b>Azad</b></a><br><sub>&#64;ethicnology · 105 followers</sub></td>
-<td align="right"><b>7,520</b></td>
-<td align="right">6,793</td>
-<td align="right">502</td>
-<td align="right">151</td>
-<td align="right">41</td>
+<td align="right"><b>8,761</b></td>
+<td align="right">8,037</td>
+<td align="right">526</td>
+<td align="right">126</td>
+<td align="right">39</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -792,9 +792,9 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/SSE4"><img src="https://avatars.githubusercontent.com/u/870236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SSE4"><b>SSE4</b></a><br><sub>&#64;SSE4 · 63 followers</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">20</td>
-<td align="right">24</td>
+<td align="right"><b>63</b></td>
+<td align="right">19</td>
+<td align="right">25</td>
 <td align="right">3</td>
 <td align="right">9</td>
 </tr>
@@ -996,7 +996,7 @@
 | 🥇 | [Mörgæsis](https://github.com/morgaesis) <sub>&#64;morgaesis</sub> | **1,112** | #4 |
 | 🥈 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **941** | #6 |
 | 🥉 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **669** | #8 |
-| 4 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **502** | #1 |
+| 4 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **526** | #1 |
 | 5 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **230** | #5 |
 | 6 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **172** | #10 |
 | 7 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **128** | #16 |
@@ -1012,7 +1012,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **177** | #5 |
-| 🥈 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **151** | #1 |
+| 🥈 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **126** | #1 |
 | 🥉 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **82** | #16 |
 | 4 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **81** | #6 |
 | 5 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **20** | #9 |
@@ -1038,7 +1038,7 @@
 | 7 | [Joel Cato](https://github.com/joelcato) <sub>&#64;joelcato</sub> | **62** | #58 |
 | 8 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **50** | #40 |
 | 9 | [Penguin](https://github.com/PenguinDOOM) <sub>&#64;PenguinDOOM</sub> | **47** | #17 |
-| 10 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **41** | #1 |
+| 10 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **39** | #1 |
 
 </details>
 

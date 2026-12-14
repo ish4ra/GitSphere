@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/MarkEWaite"><img src="https://avatars.githubusercontent.com/u/156685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarkEWaite"><b>Mark Waite</b></a><br><sub>&#64;MarkEWaite · 306 followers</sub></td>
+<td><a href="https://github.com/MarkEWaite"><img src="https://avatars.githubusercontent.com/u/156685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarkEWaite"><b>Mark Waite</b></a><br><sub>&#64;MarkEWaite · 308 followers</sub></td>
 <td align="right"><b>7,627</b></td>
 <td align="right">1,819</td>
 <td align="right">1,014</td>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonw"><b>Simon Willison</b></a><br><sub>&#64;simonw · 18,337 followers</sub></td>
+<td><a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonw"><b>Simon Willison</b></a><br><sub>&#64;simonw · 18,339 followers</sub></td>
 <td align="right"><b>7,357</b></td>
 <td align="right">5,802</td>
 <td align="right">978</td>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/minrk"><img src="https://avatars.githubusercontent.com/u/151929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minrk"><b>Min RK</b></a><br><sub>&#64;minrk · 1,357 followers</sub></td>
+<td><a href="https://github.com/minrk"><img src="https://avatars.githubusercontent.com/u/151929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minrk"><b>Min RK</b></a><br><sub>&#64;minrk · 1,358 followers</sub></td>
 <td align="right"><b>3,834</b></td>
 <td align="right">2,936</td>
 <td align="right">637</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/konsumer"><img src="https://avatars.githubusercontent.com/u/83857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konsumer"><b>David Konsumer</b></a><br><sub>&#64;konsumer · 307 followers</sub></td>
+<td><a href="https://github.com/konsumer"><img src="https://avatars.githubusercontent.com/u/83857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konsumer"><b>David Konsumer</b></a><br><sub>&#64;konsumer · 306 followers</sub></td>
 <td align="right"><b>2,599</b></td>
 <td align="right">2,219</td>
 <td align="right">240</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/evelynmitchell"><img src="https://avatars.githubusercontent.com/u/1007591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evelynmitchell"><b>evelynmitchell</b></a><br><sub>&#64;evelynmitchell · 286 followers</sub></td>
+<td><a href="https://github.com/evelynmitchell"><img src="https://avatars.githubusercontent.com/u/1007591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evelynmitchell"><b>evelynmitchell</b></a><br><sub>&#64;evelynmitchell · 285 followers</sub></td>
 <td align="right"><b>1,607</b></td>
 <td align="right">769</td>
 <td align="right">469</td>
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/micahstubbs"><img src="https://avatars.githubusercontent.com/u/2119400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micahstubbs"><b>Micah Stubbs</b></a><br><sub>&#64;micahstubbs · 302 followers</sub></td>
+<td><a href="https://github.com/micahstubbs"><img src="https://avatars.githubusercontent.com/u/2119400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micahstubbs"><b>Micah Stubbs</b></a><br><sub>&#64;micahstubbs · 301 followers</sub></td>
 <td align="right"><b>684</b></td>
 <td align="right">403</td>
 <td align="right">90</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/linuxgurugamer"><img src="https://avatars.githubusercontent.com/u/1630166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxgurugamer"><b>linuxgurugamer</b></a><br><sub>&#64;linuxgurugamer · 308 followers</sub></td>
+<td><a href="https://github.com/linuxgurugamer"><img src="https://avatars.githubusercontent.com/u/1630166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxgurugamer"><b>linuxgurugamer</b></a><br><sub>&#64;linuxgurugamer · 307 followers</sub></td>
 <td align="right"><b>557</b></td>
 <td align="right">345</td>
 <td align="right">96</td>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/jonnydubowsky"><img src="https://avatars.githubusercontent.com/u/4249086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonnydubowsky"><b>Jonny Dubowsky</b></a><br><sub>&#64;jonnydubowsky · 303 followers</sub></td>
+<td><a href="https://github.com/jonnydubowsky"><img src="https://avatars.githubusercontent.com/u/4249086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonnydubowsky"><b>Jonny Dubowsky</b></a><br><sub>&#64;jonnydubowsky · 301 followers</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">37</td>
 <td align="right">6</td>
@@ -782,15 +782,6 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/cpiprint"><img src="https://avatars.githubusercontent.com/u/6233142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cpiprint"><b>Terry Carson</b></a><br><sub>&#64;cpiprint · 225 followers</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">22</td>
-<td align="right">5</td>
-<td align="right">1</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/kziemski"><img src="https://avatars.githubusercontent.com/u/321453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kziemski"><b>Kryspin Ziemski</b></a><br><sub>&#64;kziemski · 160 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">8</td>
@@ -799,8 +790,17 @@
 <td align="right">12</td>
 </tr>
 <tr>
+<td align="right">86</td>
+<td><a href="https://github.com/cpiprint"><img src="https://avatars.githubusercontent.com/u/6233142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cpiprint"><b>Terry Carson</b></a><br><sub>&#64;cpiprint · 222 followers</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">20</td>
+<td align="right">5</td>
+<td align="right">1</td>
+<td align="right">3</td>
+</tr>
+<tr>
 <td align="right">87</td>
-<td><a href="https://github.com/devopstoday11"><img src="https://avatars.githubusercontent.com/u/59978378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devopstoday11"><b>Chandu Paladugu</b></a><br><sub>&#64;devopstoday11 · 177 followers</sub></td>
+<td><a href="https://github.com/devopstoday11"><img src="https://avatars.githubusercontent.com/u/59978378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devopstoday11"><b>Chandu Paladugu</b></a><br><sub>&#64;devopstoday11 · 176 followers</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">20</td>
 <td align="right">1</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/msabramo"><img src="https://avatars.githubusercontent.com/u/305268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msabramo"><b>Marc Abramowitz</b></a><br><sub>&#64;msabramo · 298 followers</sub></td>
+<td><a href="https://github.com/msabramo"><img src="https://avatars.githubusercontent.com/u/305268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msabramo"><b>Marc Abramowitz</b></a><br><sub>&#64;msabramo · 299 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">70</td>
 <td align="right">30</td>

@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/rohKane"><img src="https://avatars.githubusercontent.com/u/47999933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohKane"><b>Rith Leanghor</b></a><br><sub>&#64;rohKane</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">23</td>
 <td><sub>Cambodia</sub></td>
 </tr>
@@ -409,17 +409,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/ThyMuoyhak"><img src="https://avatars.githubusercontent.com/u/176783171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThyMuoyhak"><b>~HakSimpleDev</b></a><br><sub>&#64;ThyMuoyhak</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">149</td>
+<td><sub>Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/munyoudoum"><img src="https://avatars.githubusercontent.com/u/60089135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munyoudoum"><b>munyoudoum</b></a><br><sub>&#64;munyoudoum</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">32</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/ThyMuoyhak"><img src="https://avatars.githubusercontent.com/u/176783171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThyMuoyhak"><b>~HakSimpleDev</b></a><br><sub>&#64;ThyMuoyhak</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">149</td>
-<td><sub>Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>

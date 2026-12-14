@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/vtamara"><img src="https://avatars.githubusercontent.com/u/701221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtamara"><b>Vladimir Támara Patiño</b></a><br><sub>&#64;vtamara · 290 followers</sub></td>
+<td><a href="https://github.com/vtamara"><img src="https://avatars.githubusercontent.com/u/701221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtamara"><b>Vladimir Támara Patiño</b></a><br><sub>&#64;vtamara · 286 followers</sub></td>
 <td align="right"><b>3,096</b></td>
 <td align="right">2,743</td>
 <td align="right">7</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/AnderssonProgramming"><img src="https://avatars.githubusercontent.com/u/158221956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnderssonProgramming"><b>ander-ECI</b></a><br><sub>&#64;AnderssonProgramming · 288 followers</sub></td>
+<td><a href="https://github.com/AnderssonProgramming"><img src="https://avatars.githubusercontent.com/u/158221956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnderssonProgramming"><b>ander-ECI</b></a><br><sub>&#64;AnderssonProgramming · 286 followers</sub></td>
 <td align="right"><b>1,549</b></td>
 <td align="right">1,246</td>
 <td align="right">167</td>
@@ -791,6 +791,15 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/pacgrafica"><img src="https://avatars.githubusercontent.com/u/42302863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pacgrafica"><b>Juan</b></a><br><sub>&#64;pacgrafica · 127 followers</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">87</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/sahvsergio"><img src="https://avatars.githubusercontent.com/u/82914044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sahvsergio"><b>Sergio Andrés Herrera Velásquez</b></a><br><sub>&#64;sahvsergio · 110 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">109</td>
@@ -799,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/Bethsyf"><img src="https://avatars.githubusercontent.com/u/84050237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bethsyf"><b>Bethsy Falcon</b></a><br><sub>&#64;Bethsyf · 151 followers</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">110</td>
@@ -808,20 +817,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/illuminaki"><img src="https://avatars.githubusercontent.com/u/17013285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/illuminaki"><b>Sebastian Agudelo</b></a><br><sub>&#64;illuminaki · 183 followers</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">83</td>
 <td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><a href="https://github.com/pacgrafica"><img src="https://avatars.githubusercontent.com/u/42302863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pacgrafica"><b>Juan</b></a><br><sub>&#64;pacgrafica · 127 followers</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">79</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

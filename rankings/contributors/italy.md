@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/flavio"><img src="https://avatars.githubusercontent.com/u/22728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flavio"><b>Flavio Castelli</b></a><br><sub>&#64;flavio · 302 followers</sub></td>
+<td><a href="https://github.com/flavio"><img src="https://avatars.githubusercontent.com/u/22728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flavio"><b>Flavio Castelli</b></a><br><sub>&#64;flavio · 301 followers</sub></td>
 <td align="right"><b>4,105</b></td>
 <td align="right">3,015</td>
 <td align="right">276</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/matteobruni"><img src="https://avatars.githubusercontent.com/u/176620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matteobruni"><b>Matteo Bruni</b></a><br><sub>&#64;matteobruni · 339 followers</sub></td>
+<td><a href="https://github.com/matteobruni"><img src="https://avatars.githubusercontent.com/u/176620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matteobruni"><b>Matteo Bruni</b></a><br><sub>&#64;matteobruni · 338 followers</sub></td>
 <td align="right"><b>2,708</b></td>
 <td align="right">2,517</td>
 <td align="right">181</td>
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/paoloricciuti"><img src="https://avatars.githubusercontent.com/u/26281609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paoloricciuti"><b>Paolo Ricciuti</b></a><br><sub>&#64;paoloricciuti · 331 followers</sub></td>
+<td><a href="https://github.com/paoloricciuti"><img src="https://avatars.githubusercontent.com/u/26281609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paoloricciuti"><b>Paolo Ricciuti</b></a><br><sub>&#64;paoloricciuti · 330 followers</sub></td>
 <td align="right"><b>1,580</b></td>
 <td align="right">1,057</td>
 <td align="right">253</td>
@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/Ocramius"><img src="https://avatars.githubusercontent.com/u/154256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ocramius"><b>Marco Pivetta</b></a><br><sub>&#64;Ocramius · 4,386 followers</sub></td>
+<td><a href="https://github.com/Ocramius"><img src="https://avatars.githubusercontent.com/u/154256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ocramius"><b>Marco Pivetta</b></a><br><sub>&#64;Ocramius · 4,387 followers</sub></td>
 <td align="right"><b>887</b></td>
 <td align="right">739</td>
 <td align="right">20</td>
@@ -710,15 +710,6 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/ioggstream"><img src="https://avatars.githubusercontent.com/u/1140844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ioggstream"><b>Roberto Polli</b></a><br><sub>&#64;ioggstream · 142 followers</sub></td>
-<td align="right"><b>778</b></td>
-<td align="right">300</td>
-<td align="right">167</td>
-<td align="right">92</td>
-<td align="right">203</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/sensorario"><img src="https://avatars.githubusercontent.com/u/820248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sensorario"><b>Simone Gentili</b></a><br><sub>&#64;sensorario · 141 followers</sub></td>
 <td align="right"><b>776</b></td>
 <td align="right">748</td>
@@ -727,7 +718,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/elpaso"><img src="https://avatars.githubusercontent.com/u/142164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elpaso"><b>Alessandro Pasotti</b></a><br><sub>&#64;elpaso · 178 followers</sub></td>
 <td align="right"><b>775</b></td>
 <td align="right">284</td>
@@ -736,13 +727,22 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/enrichman"><img src="https://avatars.githubusercontent.com/u/1763949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enrichman"><b>Enrico Candino</b></a><br><sub>&#64;enrichman · 114 followers</sub></td>
 <td align="right"><b>752</b></td>
 <td align="right">198</td>
 <td align="right">202</td>
 <td align="right">321</td>
 <td align="right">25</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/ioggstream"><img src="https://avatars.githubusercontent.com/u/1140844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ioggstream"><b>Roberto Polli</b></a><br><sub>&#64;ioggstream · 143 followers</sub></td>
+<td align="right"><b>732</b></td>
+<td align="right">288</td>
+<td align="right">160</td>
+<td align="right">79</td>
+<td align="right">189</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -964,7 +964,7 @@
 | 128 | [Claudio Capobianco](https://github.com/wbigger) <sub>&#64;wbigger</sub> | **111** | 96 | 3 | 0 | 1 |
 | 129 | [Jaga Santagostino](https://github.com/kandros) <sub>&#64;kandros</sub> | **106** | 63 | 10 | 0 | 18 |
 | 130 | [Luca G. Soave](https://github.com/lgs) <sub>&#64;lgs</sub> | **102** | 6 | 2 | 0 | 6 |
-| 131 | [Flavio Percoco](https://github.com/flaper87) <sub>&#64;flaper87</sub> | **98** | 0 | 0 | 0 | 1 |
+| 131 | [Flavio Percoco](https://github.com/flaper87) <sub>&#64;flaper87</sub> | **98** | 0 | 1 | 0 | 0 |
 | 132 | [GeoSn0w](https://github.com/GeoSn0w) <sub>&#64;GeoSn0w</sub> | **88** | 79 | 1 | 0 | 0 |
 | 133 | [Riccardo Binetti](https://github.com/rbino) <sub>&#64;rbino</sub> | **87** | 63 | 22 | 0 | 1 |
 | 134 | [Vincenzo Ferrari](https://github.com/wilk) <sub>&#64;wilk</sub> | **82** | 0 | 47 | 0 | 33 |
@@ -1057,7 +1057,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 169 of 1,322 discovered developers (1,153 awaiting measurement).
+- **Measured:** 169 of 1,312 discovered developers (1,143 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 171 in round 1.

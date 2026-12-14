@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 429</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 432</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>429</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;75k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>432</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;75k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RS.json">JSON</a>
 
 </div>
 
@@ -270,37 +270,37 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/stojanovic"><img src="https://avatars.githubusercontent.com/u/613478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stojanovic"><b>Slobodan Stojanović</b></a><br><sub>&#64;stojanovic</sub></td>
-<td align="right"><b>331</b></td>
-<td align="right">87</td>
+<td align="right"><b>330</b></td>
+<td align="right">88</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/proffesor-for-testing"><img src="https://avatars.githubusercontent.com/u/214853444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/proffesor-for-testing"><b>Dragan Spiridonov</b></a><br><sub>&#64;proffesor-for-testing</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>320</b></td>
 <td align="right">31</td>
 <td><sub>Petrovaradin, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/s3rius"><img src="https://avatars.githubusercontent.com/u/18153319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s3rius"><b>Pavel Kirilin</b></a><br><sub>&#64;s3rius</sub></td>
-<td align="right"><b>307</b></td>
+<td align="right"><b>308</b></td>
 <td align="right">93</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/morhetz"><img src="https://avatars.githubusercontent.com/u/554231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morhetz"><b>Pavel Pertsev</b></a><br><sub>&#64;morhetz</sub></td>
+<td><a href="https://github.com/dusanrsc"><img src="https://avatars.githubusercontent.com/u/149257819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dusanrsc"><b>Dušan Rosić</b></a><br><sub>&#64;dusanrsc</sub></td>
 <td align="right"><b>297</b></td>
-<td align="right">23</td>
-<td><sub>Serbia, Belgrade</sub></td>
+<td align="right">30</td>
+<td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/dusanrsc"><img src="https://avatars.githubusercontent.com/u/149257819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dusanrsc"><b>Dušan Rosić</b></a><br><sub>&#64;dusanrsc</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">31</td>
-<td><sub>Serbia</sub></td>
+<td><a href="https://github.com/morhetz"><img src="https://avatars.githubusercontent.com/u/554231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morhetz"><b>Pavel Pertsev</b></a><br><sub>&#64;morhetz</sub></td>
+<td align="right"><b>296</b></td>
+<td align="right">23</td>
+<td><sub>Serbia, Belgrade</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/luka0x12"><img src="https://avatars.githubusercontent.com/u/218414541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luka0x12"><b>Luka</b></a><br><sub>&#64;luka0x12</sub></td>
+<td><a href="https://github.com/igr"><img src="https://avatars.githubusercontent.com/u/2280001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igr"><b>Igor Spasić</b></a><br><sub>&#64;igr</sub></td>
 <td align="right"><b>284</b></td>
-<td align="right">7</td>
-<td><sub>Serbia</sub></td>
+<td align="right">94</td>
+<td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/igr"><img src="https://avatars.githubusercontent.com/u/2280001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igr"><b>Igor Spasić</b></a><br><sub>&#64;igr</sub></td>
-<td align="right"><b>283</b></td>
-<td align="right">94</td>
-<td><sub>Belgrade, Serbia</sub></td>
+<td><a href="https://github.com/luka0x12"><img src="https://avatars.githubusercontent.com/u/218414541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luka0x12"><b>Luka</b></a><br><sub>&#64;luka0x12</sub></td>
+<td align="right"><b>284</b></td>
+<td align="right">8</td>
+<td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–429
+### Ranks 101–432
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Demka](https://github.com/GeorgiyDemo) <sub>&#64;GeorgiyDemo</sub> | **143** | 40 | <sub>Belgrade, Serbia</sub> |
-| 102 | [Hajime Yamasaki Vukelic](https://github.com/foxbunny) <sub>&#64;foxbunny</sub> | **142** | 141 | <sub>Belgrade, Serbia</sub> |
+| 102 | [Hajime Yamasaki Vukelic](https://github.com/foxbunny) <sub>&#64;foxbunny</sub> | **141** | 141 | <sub>Belgrade, Serbia</sub> |
 | 103 | [Goran Mekić](https://github.com/mekanix) <sub>&#64;mekanix</sub> | **139** | 226 | <sub>Europe, Serbia, Vojvodina, Novi…</sub> |
 | 104 | [Slobodan Mirić](https://github.com/slobodanmiric) <sub>&#64;slobodanmiric</sub> | **139** | 64 | <sub>Novi Sad Serbia</sub> |
 | 105 | [Aleksandar Djordjevic](https://github.com/DeeJayElly) <sub>&#64;DeeJayElly</sub> | **137** | 91 | <sub>Belgrade, Serbia</sub> |
@@ -886,7 +886,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–429</b></summary>
+<summary><b>Ranks 251–432</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -1016,59 +1016,62 @@
 | 374 | [Djurovic Igor](https://github.com/djurovicigoor) <sub>&#64;djurovicigoor</sub> | **12** | 14 | <sub>Serbia</sub> |
 | 375 | [Intellex](https://github.com/IntellexApps) <sub>&#64;IntellexApps</sub> | **11** | 18 | <sub>Belgrade, Serbia</sub> |
 | 376 | [Filip Bekić](https://github.com/filipbekic01) <sub>&#64;filipbekic01</sub> | **11** | 0 | <sub>Republic of Serbia</sub> |
-| 377 | [Nenad Panić](https://github.com/nenadpnc) <sub>&#64;nenadpnc</sub> | **10** | 31 | <sub>Belgrade</sub> |
-| 378 | [Alexey Fedorov](https://github.com/alexeyfv) <sub>&#64;alexeyfv</sub> | **10** | 28 | <sub>Serbia</sub> |
-| 379 | [Luka Aleksić](https://github.com/laleksic) <sub>&#64;laleksic</sub> | **10** | 17 | <sub>Belgrade, Serbia</sub> |
-| 380 | [David Lazic](https://github.com/DavidLazic) <sub>&#64;DavidLazic</sub> | **10** | 0 | <sub>Belgrade, Serbia</sub> |
-| 381 | [Dmitry Degtyarev](https://github.com/Kvel2D) <sub>&#64;Kvel2D</sub> | **10** | 0 | <sub>Serbia</sub> |
-| 382 | [Kirill](https://github.com/USATUKirill96) <sub>&#64;USATUKirill96</sub> | **10** | 0 | <sub>Belgrade</sub> |
-| 383 | [Roman Kozodoi](https://github.com/Roman86) <sub>&#64;Roman86</sub> | **9** | 22 | <sub>Serbia, Novi Sad</sub> |
-| 384 | [DarkMannn](https://github.com/DarkMannn) <sub>&#64;DarkMannn</sub> | **9** | 21 | <sub>Belgrade, Serbia</sub> |
-| 385 | [Igor Mitrovic](https://github.com/im95able) <sub>&#64;im95able</sub> | **9** | 7 | <sub>Serbia, Kragujevac</sub> |
-| 386 | [Boško Rabrenović](https://github.com/boniverski) <sub>&#64;boniverski</sub> | **9** | 0 | <sub>Serbia</sub> |
-| 387 | [Djordje Mandic](https://github.com/DjordjeMandic) <sub>&#64;DjordjeMandic</sub> | **9** | 0 | <sub>Serbia</sub> |
-| 388 | [Dušan Šušić](https://github.com/dusansusic) <sub>&#64;dusansusic</sub> | **9** | 0 | <sub>Novi Sad</sub> |
-| 389 | [Garneg](https://github.com/Garneg) <sub>&#64;Garneg</sub> | **9** | 0 | <sub>Belgrade, Serbia</sub> |
-| 390 | [Nenad](https://github.com/nenadjokic) <sub>&#64;nenadjokic</sub> | **8** | 21 | <sub>Belgrade</sub> |
-| 391 | [Bojan Zdelar](https://github.com/bojanzdelar) <sub>&#64;bojanzdelar</sub> | **8** | 0 | <sub>Serbia</sub> |
-| 392 | [Uros Mrkobrada](https://github.com/uros-5) <sub>&#64;uros-5</sub> | **7** | 56 | <sub>Serbia</sub> |
-| 393 | [Sergey Dvoynikov](https://github.com/dvoyni) <sub>&#64;dvoyni</sub> | **7** | 36 | <sub>Serbia, Novi Sad</sub> |
-| 394 | [Milos Durdevic](https://github.com/aciddjus) <sub>&#64;aciddjus</sub> | **7** | 0 | <sub>Belgrade, Serbia</sub> |
-| 395 | [Dejan Čavić](https://github.com/deki23) <sub>&#64;deki23</sub> | **7** | 0 | <sub>Serbia</sub> |
-| 396 | [Stefan](https://github.com/DynamycSound) <sub>&#64;DynamycSound</sub> | **7** | 0 | <sub>Belgrade, Serbia</sub> |
-| 397 | [Lazar Knezevic](https://github.com/Lazzzer00) <sub>&#64;Lazzzer00</sub> | **7** | 0 | <sub>Novi Sad, Serbia, Balkans</sub> |
-| 398 | [Vuk Lekić](https://github.com/vukilis) <sub>&#64;vukilis</sub> | **7** | 0 | <sub>Serbia</sub> |
-| 399 | [Dmitrii Golub](https://github.com/DmitriyGolub) <sub>&#64;DmitriyGolub</sub> | **6** | 19 | <sub>Serbia</sub> |
-| 400 | [Vuk Tanaskovic](https://github.com/Vuk97) <sub>&#64;Vuk97</sub> | **6** | 4 | <sub>Serbia</sub> |
-| 401 | [Sergey Chernyaev](https://github.com/Sirozha1337) <sub>&#64;Sirozha1337</sub> | **6** | 0 | <sub>Novi Sad, Serbia</sub> |
-| 402 | [vogonwann](https://github.com/vogonwann) <sub>&#64;vogonwann</sub> | **6** | 0 | <sub>Smederevo, Serbia</sub> |
-| 403 | [Nikola Petkov](https://github.com/mgifos) <sub>&#64;mgifos</sub> | **5** | 14 | <sub>Serbia</sub> |
-| 404 | [Vuk Topalovic](https://github.com/vukkt) <sub>&#64;vukkt</sub> | **5** | 14 | <sub>Belgrade</sub> |
-| 405 | [Nebojsa Ilic](https://github.com/nilic) <sub>&#64;nilic</sub> | **5** | 13 | <sub>Belgrade, RS</sub> |
-| 406 | [Kirill Sidorov](https://github.com/kei-sidorov) <sub>&#64;kei-sidorov</sub> | **5** | 0 | <sub>Belgrade</sub> |
-| 407 | [Nenad Lukic](https://github.com/lnenad) <sub>&#64;lnenad</sub> | **5** | 0 | <sub>Serbia</sub> |
-| 408 | [Branko Petric](https://github.com/petricbranko) <sub>&#64;petricbranko</sub> | **5** | 0 | <sub>Novi Sad, Serbia</sub> |
-| 409 | [Ruri](https://github.com/Rurixis) <sub>&#64;Rurixis</sub> | **5** | 0 | <sub>Serbia</sub> |
-| 410 | [SYSTEM Studio](https://github.com/systeminc) <sub>&#64;systeminc</sub> | **5** | 0 | <sub>Belgrade, Serbia</sub> |
-| 411 | [Maksim Krotkov](https://github.com/DrrBurger) <sub>&#64;DrrBurger</sub> | **4** | 18 | <sub>Serbia</sub> |
-| 412 | [Andrei Petkun](https://github.com/avpetkun) <sub>&#64;avpetkun</sub> | **4** | 0 | <sub>Belgrade, Serbia</sub> |
-| 413 | [Yegor Koldov](https://github.com/ma3a) <sub>&#64;ma3a</sub> | **4** | 0 | <sub>Belgrade, Serbia</sub> |
-| 414 | [Marko Mirosavljev](https://github.com/markomirosavljev) <sub>&#64;markomirosavljev</sub> | **4** | 0 | <sub>Serbia</sub> |
-| 415 | [Nenad Djordjevic](https://github.com/ndjordjevic) <sub>&#64;ndjordjevic</sub> | **4** | 0 | <sub>Belgrade Serbia</sub> |
-| 416 | [Andrey Prokopenko](https://github.com/OneEyed1366) <sub>&#64;OneEyed1366</sub> | **4** | 0 | <sub>Subbotica, Serbia</sub> |
-| 417 | [saxon](https://github.com/saxon1964) <sub>&#64;saxon1964</sub> | **4** | 0 | <sub>Belgrade, Serbia</sub> |
-| 418 | [Shomisha](https://github.com/shomisha) <sub>&#64;shomisha</sub> | **3** | 7 | <sub>Niš, Serbia</sub> |
-| 419 | [Yura V](https://github.com/phones24) <sub>&#64;phones24</sub> | **3** | 6 | <sub>Serbia</sub> |
-| 420 | [Eugene Mikhalev](https://github.com/emikhalev) <sub>&#64;emikhalev</sub> | **3** | 0 | <sub>Serbia</sub> |
-| 421 | [Slavenko Miljic](https://github.com/slavenko) <sub>&#64;slavenko</sub> | **3** | 0 | <sub>Belgrade, Serbia</sub> |
-| 422 | [Maksim](https://github.com/stackbreak) <sub>&#64;stackbreak</sub> | **3** | 0 | <sub>Serbia</sub> |
-| 423 | [Kosta](https://github.com/kosta4a) <sub>&#64;kosta4a</sub> | **2** | 4 | <sub>Serbia</sub> |
-| 424 | [Miša Miljković](https://github.com/shommey) <sub>&#64;shommey</sub> | **2** | 0 | <sub>Serbia · Remote</sub> |
-| 425 | [Grigoriy Karelin](https://github.com/grundiss) <sub>&#64;grundiss</sub> | **1** | 16 | <sub>Mali Zvornik, Serbia</sub> |
-| 426 | [dragan mitrovic](https://github.com/gagi270683) <sub>&#64;gagi270683</sub> | **1** | 0 | <sub>Serbia</sub> |
-| 427 | [Slavko Pekaric](https://github.com/SlavkoPekaric) <sub>&#64;SlavkoPekaric</sub> | **1** | 0 | <sub>Novi Sad, Serbia</sub> |
-| 428 | [Marko Milovanovic](https://github.com/baneizalfe) <sub>&#64;baneizalfe</sub> | **0** | 21 | <sub>Belgrade, Serbia</sub> |
-| 429 | [Yulia Bezginova](https://github.com/NomGamni) <sub>&#64;NomGamni</sub> | **0** | 11 | <sub>Belgrade, Serbia</sub> |
+| 377 | [Kemal Kujovic](https://github.com/kemalkujovic) <sub>&#64;kemalkujovic</sub> | **11** | 0 | <sub>Serbia</sub> |
+| 378 | [Nenad Panić](https://github.com/nenadpnc) <sub>&#64;nenadpnc</sub> | **10** | 31 | <sub>Belgrade</sub> |
+| 379 | [Alexey Fedorov](https://github.com/alexeyfv) <sub>&#64;alexeyfv</sub> | **10** | 28 | <sub>Serbia</sub> |
+| 380 | [Luka Aleksić](https://github.com/laleksic) <sub>&#64;laleksic</sub> | **10** | 17 | <sub>Belgrade, Serbia</sub> |
+| 381 | [David Lazic](https://github.com/DavidLazic) <sub>&#64;DavidLazic</sub> | **10** | 0 | <sub>Belgrade, Serbia</sub> |
+| 382 | [HyperEther](https://github.com/hyperether) <sub>&#64;hyperether</sub> | **10** | 0 | <sub>Stanoja Glavasa 47, 21000 Novi…</sub> |
+| 383 | [Dmitry Degtyarev](https://github.com/Kvel2D) <sub>&#64;Kvel2D</sub> | **10** | 0 | <sub>Serbia</sub> |
+| 384 | [Kirill](https://github.com/USATUKirill96) <sub>&#64;USATUKirill96</sub> | **10** | 0 | <sub>Belgrade</sub> |
+| 385 | [Roman Kozodoi](https://github.com/Roman86) <sub>&#64;Roman86</sub> | **9** | 22 | <sub>Serbia, Novi Sad</sub> |
+| 386 | [DarkMannn](https://github.com/DarkMannn) <sub>&#64;DarkMannn</sub> | **9** | 21 | <sub>Belgrade, Serbia</sub> |
+| 387 | [Igor Mitrovic](https://github.com/im95able) <sub>&#64;im95able</sub> | **9** | 7 | <sub>Serbia, Kragujevac</sub> |
+| 388 | [Boško Rabrenović](https://github.com/boniverski) <sub>&#64;boniverski</sub> | **9** | 0 | <sub>Serbia</sub> |
+| 389 | [Djordje Mandic](https://github.com/DjordjeMandic) <sub>&#64;DjordjeMandic</sub> | **9** | 0 | <sub>Serbia</sub> |
+| 390 | [Dušan Šušić](https://github.com/dusansusic) <sub>&#64;dusansusic</sub> | **9** | 0 | <sub>Novi Sad</sub> |
+| 391 | [Garneg](https://github.com/Garneg) <sub>&#64;Garneg</sub> | **9** | 0 | <sub>Belgrade, Serbia</sub> |
+| 392 | [Nenad](https://github.com/nenadjokic) <sub>&#64;nenadjokic</sub> | **8** | 21 | <sub>Belgrade</sub> |
+| 393 | [Bojan Zdelar](https://github.com/bojanzdelar) <sub>&#64;bojanzdelar</sub> | **8** | 0 | <sub>Serbia</sub> |
+| 394 | [Uros Mrkobrada](https://github.com/uros-5) <sub>&#64;uros-5</sub> | **7** | 56 | <sub>Serbia</sub> |
+| 395 | [Sergey Dvoynikov](https://github.com/dvoyni) <sub>&#64;dvoyni</sub> | **7** | 36 | <sub>Serbia, Novi Sad</sub> |
+| 396 | [Milos Durdevic](https://github.com/aciddjus) <sub>&#64;aciddjus</sub> | **7** | 0 | <sub>Belgrade, Serbia</sub> |
+| 397 | [Dejan Čavić](https://github.com/deki23) <sub>&#64;deki23</sub> | **7** | 0 | <sub>Serbia</sub> |
+| 398 | [Stefan](https://github.com/DynamycSound) <sub>&#64;DynamycSound</sub> | **7** | 0 | <sub>Belgrade, Serbia</sub> |
+| 399 | [Lazar Knezevic](https://github.com/Lazzzer00) <sub>&#64;Lazzzer00</sub> | **7** | 0 | <sub>Novi Sad, Serbia, Balkans</sub> |
+| 400 | [Vuk Lekić](https://github.com/vukilis) <sub>&#64;vukilis</sub> | **7** | 0 | <sub>Serbia</sub> |
+| 401 | [Dmitrii Golub](https://github.com/DmitriyGolub) <sub>&#64;DmitriyGolub</sub> | **6** | 19 | <sub>Serbia</sub> |
+| 402 | [Vuk Tanaskovic](https://github.com/Vuk97) <sub>&#64;Vuk97</sub> | **6** | 4 | <sub>Serbia</sub> |
+| 403 | [Milos Pujic](https://github.com/m-pujic-levi9-com) <sub>&#64;m-pujic-levi9-com</sub> | **6** | 0 | <sub>Novi Sad</sub> |
+| 404 | [Sergey Chernyaev](https://github.com/Sirozha1337) <sub>&#64;Sirozha1337</sub> | **6** | 0 | <sub>Novi Sad, Serbia</sub> |
+| 405 | [vogonwann](https://github.com/vogonwann) <sub>&#64;vogonwann</sub> | **6** | 0 | <sub>Smederevo, Serbia</sub> |
+| 406 | [Nikola Petkov](https://github.com/mgifos) <sub>&#64;mgifos</sub> | **5** | 14 | <sub>Serbia</sub> |
+| 407 | [Vuk Topalovic](https://github.com/vukkt) <sub>&#64;vukkt</sub> | **5** | 14 | <sub>Belgrade</sub> |
+| 408 | [Nebojsa Ilic](https://github.com/nilic) <sub>&#64;nilic</sub> | **5** | 13 | <sub>Belgrade, RS</sub> |
+| 409 | [Kirill Sidorov](https://github.com/kei-sidorov) <sub>&#64;kei-sidorov</sub> | **5** | 0 | <sub>Belgrade</sub> |
+| 410 | [Nenad Lukic](https://github.com/lnenad) <sub>&#64;lnenad</sub> | **5** | 0 | <sub>Serbia</sub> |
+| 411 | [Branko Petric](https://github.com/petricbranko) <sub>&#64;petricbranko</sub> | **5** | 0 | <sub>Novi Sad, Serbia</sub> |
+| 412 | [Ruri](https://github.com/Rurixis) <sub>&#64;Rurixis</sub> | **5** | 0 | <sub>Serbia</sub> |
+| 413 | [SYSTEM Studio](https://github.com/systeminc) <sub>&#64;systeminc</sub> | **5** | 0 | <sub>Belgrade, Serbia</sub> |
+| 414 | [Maksim Krotkov](https://github.com/DrrBurger) <sub>&#64;DrrBurger</sub> | **4** | 18 | <sub>Serbia</sub> |
+| 415 | [Andrei Petkun](https://github.com/avpetkun) <sub>&#64;avpetkun</sub> | **4** | 0 | <sub>Belgrade, Serbia</sub> |
+| 416 | [Yegor Koldov](https://github.com/ma3a) <sub>&#64;ma3a</sub> | **4** | 0 | <sub>Belgrade, Serbia</sub> |
+| 417 | [Marko Mirosavljev](https://github.com/markomirosavljev) <sub>&#64;markomirosavljev</sub> | **4** | 0 | <sub>Serbia</sub> |
+| 418 | [Nenad Djordjevic](https://github.com/ndjordjevic) <sub>&#64;ndjordjevic</sub> | **4** | 0 | <sub>Belgrade Serbia</sub> |
+| 419 | [Andrey Prokopenko](https://github.com/OneEyed1366) <sub>&#64;OneEyed1366</sub> | **4** | 0 | <sub>Subbotica, Serbia</sub> |
+| 420 | [saxon](https://github.com/saxon1964) <sub>&#64;saxon1964</sub> | **4** | 0 | <sub>Belgrade, Serbia</sub> |
+| 421 | [Shomisha](https://github.com/shomisha) <sub>&#64;shomisha</sub> | **3** | 7 | <sub>Niš, Serbia</sub> |
+| 422 | [Yura V](https://github.com/phones24) <sub>&#64;phones24</sub> | **3** | 6 | <sub>Serbia</sub> |
+| 423 | [Eugene Mikhalev](https://github.com/emikhalev) <sub>&#64;emikhalev</sub> | **3** | 0 | <sub>Serbia</sub> |
+| 424 | [Slavenko Miljic](https://github.com/slavenko) <sub>&#64;slavenko</sub> | **3** | 0 | <sub>Belgrade, Serbia</sub> |
+| 425 | [Maksim](https://github.com/stackbreak) <sub>&#64;stackbreak</sub> | **3** | 0 | <sub>Serbia</sub> |
+| 426 | [Kosta](https://github.com/kosta4a) <sub>&#64;kosta4a</sub> | **2** | 4 | <sub>Serbia</sub> |
+| 427 | [Miša Miljković](https://github.com/shommey) <sub>&#64;shommey</sub> | **2** | 0 | <sub>Serbia · Remote</sub> |
+| 428 | [Grigoriy Karelin](https://github.com/grundiss) <sub>&#64;grundiss</sub> | **1** | 16 | <sub>Mali Zvornik, Serbia</sub> |
+| 429 | [dragan mitrovic](https://github.com/gagi270683) <sub>&#64;gagi270683</sub> | **1** | 0 | <sub>Serbia</sub> |
+| 430 | [Slavko Pekaric](https://github.com/SlavkoPekaric) <sub>&#64;SlavkoPekaric</sub> | **1** | 0 | <sub>Novi Sad, Serbia</sub> |
+| 431 | [Marko Milovanovic](https://github.com/baneizalfe) <sub>&#64;baneizalfe</sub> | **0** | 21 | <sub>Belgrade, Serbia</sub> |
+| 432 | [Yulia Bezginova](https://github.com/NomGamni) <sub>&#64;NomGamni</sub> | **0** | 11 | <sub>Belgrade, Serbia</sub> |
 
 </details>
 
@@ -1080,7 +1083,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Belgrade | 178 | ████████ | #5 <a href="https://github.com/milanm">&#64;milanm</a> |
-| Novi Sad | 59 | ██▋ | #1 <a href="https://github.com/djvelimir">&#64;djvelimir</a> |
+| Novi Sad | 60 | ██▊ | #1 <a href="https://github.com/djvelimir">&#64;djvelimir</a> |
 | Niš | 7 | ▍ | #2 <a href="https://github.com/m-jovanovic">&#64;m-jovanovic</a> |
 | Beograd | 7 | ▍ | #3 <a href="https://github.com/ancaferro">&#64;ancaferro</a> |
 | Nis | 4 | ▏ | #12 <a href="https://github.com/StefanTheCode">&#64;StefanTheCode</a> |
@@ -1095,7 +1098,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 429 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 432 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

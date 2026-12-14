@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/bezzad"><img src="https://avatars.githubusercontent.com/u/10928710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bezzad"><b>Behzad Khosravifar</b></a><br><sub>&#64;bezzad · 274 followers</sub></td>
+<td><a href="https://github.com/bezzad"><img src="https://avatars.githubusercontent.com/u/10928710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bezzad"><b>Behzad Khosravifar</b></a><br><sub>&#64;bezzad · 273 followers</sub></td>
 <td align="right"><b>2,319</b></td>
 <td align="right">1,722</td>
 <td align="right">583</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/pourmand1376"><img src="https://avatars.githubusercontent.com/u/32064808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pourmand1376"><b>Amir Pourmand</b></a><br><sub>&#64;pourmand1376 · 299 followers</sub></td>
+<td><a href="https://github.com/pourmand1376"><img src="https://avatars.githubusercontent.com/u/32064808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pourmand1376"><b>Amir Pourmand</b></a><br><sub>&#64;pourmand1376 · 298 followers</sub></td>
 <td align="right"><b>456</b></td>
 <td align="right">418</td>
 <td align="right">12</td>
@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/mohisa302"><img src="https://avatars.githubusercontent.com/u/96848068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohisa302"><b>Mohi</b></a><br><sub>&#64;mohisa302 · 319 followers</sub></td>
+<td><a href="https://github.com/mohisa302"><img src="https://avatars.githubusercontent.com/u/96848068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohisa302"><b>Mohi</b></a><br><sub>&#64;mohisa302 · 322 followers</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">88</td>
 <td align="right">10</td>
@@ -1047,7 +1047,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 1,354 discovered developers (1,189 awaiting measurement).
+- **Measured:** 165 of 1,305 discovered developers (1,140 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 159 in round 1.

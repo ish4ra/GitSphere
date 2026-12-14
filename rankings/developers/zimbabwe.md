@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/zinyando"><img src="https://avatars.githubusercontent.com/u/806774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zinyando"><b>Lennex Zinyando</b></a><br><sub>&#64;zinyando</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">101</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KH.json">JSON</a>
 
 </div>
 
@@ -227,192 +227,192 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/ThyMuoyhak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThyMuoyhak/MiniShopCambodia-FullStackWeb"><b>ThyMuoyhak/MiniShopCambodia-FullStackWeb</b></a><br><sub>MiniShopCambodia-FullStackWeb</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">20</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/saymenghour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saymenghour/vue3-enterprise-boilerplate"><b>saymenghour/vue3-enterprise-boilerplate</b></a><br><sub>The boilerplate of Vue v3, Typescript, Vite, Vue Router, Pinia, Axios, Tailwind CSS, Vue Query, VeeValidate, Zod, and V…</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">37</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/chunlee-thong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chunlee-thong/flutter_event_app"><b>chunlee-thong/flutter&#95;event&#95;app</b></a><br><sub>Flutter Event app UI design from Dribbble</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">30</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/putheakhem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/putheakhem/laravel-awesome"><b>putheakhem/laravel-awesome</b></a><br><sub>The best place for getting started with Laravel</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/Touexe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Touexe/CBBH-CWES"><b>Touexe/CBBH-CWES</b></a><br><sub>Cheat Sheet</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">25</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/hourmeng12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hourmeng12/invoice-generator"><b>hourmeng12/invoice-generator</b></a><br><sub>A Web Application generates Invoices as PDFs to your device using html-to-image and jsPDF.</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/aramvisser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aramvisser/bulma-steps"><b>aramvisser/bulma-steps</b></a> <sub>archived</sub><br><sub>Steps component for bulma.io</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">25</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/invisal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/invisal/god_crypto"><b>invisal/god&#95;crypto</b></a><br><sub>Pure Javascript/Typescript Crypto Implementation for Deno. AES, RSA, HMAC, and TOTP</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/COPPSARY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/COPPSARY/Motify"><b>COPPSARY/Motify</b></a><br><sub>An AI-powered tool that lets businesses, agencies, and marketing teams create animated ads, product videos, and explain…</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">11</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/java-swing-school-management-dashboard"><b>DJ-Raven/java-swing-school-management-dashboard</b></a></td>
 <td align="right"><b>88</b></td>
 <td align="right">30</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/rohKane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohKane/Kane-qb-hud-Nopixel-4.0-inspired"><b>rohKane/Kane-qb-hud-Nopixel-4.0-inspired</b></a><br><sub>This is a Heavily edited of QBCore Hud by kane into Nopixel 4.0 inspired design with manual transmission.</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">48</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/java-ui-dashboard-001"><b>DJ-Raven/java-ui-dashboard-001</b></a><br><sub>java swing ui design</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">42</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/HeroSony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeroSony/crud-vuejs"><b>HeroSony/crud-vuejs</b></a><br><sub>Insert, update, delete by Vue JS</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">55</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/swing-datetime-picker"><b>DJ-Raven/swing-datetime-picker</b></a><br><sub>Java swing flatlaf datetime picker</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">17</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next-saas-blog"><b>Chensokheng/next-saas-blog</b></a></td>
 <td align="right"><b>84</b></td>
 <td align="right">40</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/amosjyng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amosjyng/vcr-langchain"><b>amosjyng/vcr-langchain</b></a><br><sub>Record and replay LLM interactions for langchain</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/nysamnang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nysamnang/react-native-alert-pro"><b>nysamnang/react-native-alert-pro</b></a><br><sub>The Pro Version of React Native Alert (Android &amp; iOS)</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/sophada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sophada/IPSW-to-iBoot"><b>sophada/IPSW-to-iBoot</b></a></td>
 <td align="right"><b>76</b></td>
 <td align="right">26</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/vichhka-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vichhka-git/universal-flutter-ssl-pinning"><b>vichhka-git/universal-flutter-ssl-pinning</b></a><br><sub>Universal Flutter &amp; Shorebird SSL pinning bypass — native ELF analyzer for arm64, armeabi-v7a, and x86&#95;64 (stripped or…</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/ggonnella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggonnella/gfaviz"><b>ggonnella/gfaviz</b></a><br><sub>Graphical interactive tool for the visualization of sequence graphs in GFA format.</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/back-kh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/back-kh/SADA-Ancient-Palm-Leaf-Manuscripts-Recognitions"><b>back-kh/SADA-Ancient-Palm-Leaf-Manuscripts-Recognitions</b></a><br><sub>&#91;PRL 2025, APSIPA 2022&#93; Syllable Analysis Data Augmentation (SADA), This project introduces a glyph dictionary and gram…</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/chunlee-thong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chunlee-thong/flutter-travel-booking"><b>chunlee-thong/flutter-travel-booking</b></a><br><sub>A Flutter Travel Booking app UI concept</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">28</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/skuong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skuong/discord-clone-old"><b>skuong/discord-clone-old</b></a><br><sub>Clone Discord App with Nuxt.js and Tailwindcss. new update at https://github.com/sokhuong-uon/discord-clone</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">33</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/ggonnella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggonnella/gfapy"><b>ggonnella/gfapy</b></a><br><sub>Gfapy: a flexible and extensible software library for handling sequence graphs in Python</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/vichhka-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vichhka-git/opencode-shannon-plugin"><b>vichhka-git/opencode-shannon-plugin</b></a><br><sub>AI Penetration Testing Plugin for OpenCode — Autonomous pentesting with 600+ Kali Linux tools, Playwright browser autom…</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/rathahin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rathahin/RHRefreshControl"><b>rathahin/RHRefreshControl</b></a><br><sub>Abstract RefreshControl for freedom customization</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">8</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/cbrunnkvist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cbrunnkvist/ansistrano-symfony-deploy"><b>cbrunnkvist/ansistrano-symfony-deploy</b></a><br><sub>Common post-deploy tasks for Symfony projects, using ansistrano (a Capistrano-style Ansible role)</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">29</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><img src="https://github.com/rohKane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohKane/progressbar"><b>rohKane/progressbar</b></a><br><sub>QBCore Progressbar inspired by NoPixel 4.0.</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">32</td>
-<td>Lua</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -423,304 +423,304 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/rohKane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohKane/progressbar"><b>rohKane/progressbar</b></a><br><sub>QBCore Progressbar inspired by NoPixel 4.0.</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">32</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/theachoem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theachoem/food_panda_sticky_header"><b>theachoem/food&#95;panda&#95;sticky&#95;header</b></a><br><sub>Food fanda sticky header animation clone.</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">17</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/calledarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calledarian/airdrums"><b>calledarian/airdrums</b></a></td>
 <td align="right"><b>63</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/chunlee-thong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chunlee-thong/dart-quicktype"><b>chunlee-thong/dart-quicktype</b></a><br><sub>Convert JSON to Dart model class. Implement from Quicktype.</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">22</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next--supabase-saas-boilerplate"><b>Chensokheng/next--supabase-saas-boilerplate</b></a></td>
 <td align="right"><b>61</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/KhmerOCR"><b>seanghay/KhmerOCR</b></a><br><sub>A Fast Khmer Optical Character Recognition (KhmerOCR)</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">12</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/raven-project"><b>DJ-Raven/raven-project</b></a></td>
 <td align="right"><b>60</b></td>
 <td align="right">17</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/java-swing-login-ui-001"><b>DJ-Raven/java-swing-login-ui-001</b></a></td>
 <td align="right"><b>59</b></td>
 <td align="right">33</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/kechankrisna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kechankrisna/flutter_responsive_table"><b>kechankrisna/flutter&#95;responsive&#95;table</b></a></td>
 <td align="right"><b>59</b></td>
 <td align="right">25</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/terminal-portfolio"><b>Chensokheng/terminal-portfolio</b></a></td>
 <td align="right"><b>59</b></td>
 <td align="right">20</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/tfd-ed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfd-ed/tfd-nest-boilerplate"><b>tfd-ed/tfd-nest-boilerplate</b></a><br><sub>A Nest.js boilerplate by TFD for building scalable API.</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">38</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/vector-drawable-svg"><b>seanghay/vector-drawable-svg</b></a><br><sub>Convert Android VectorDrawable to SVG</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/KhmerCoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhmerCoders/khmercoders-web"><b>KhmerCoders/khmercoders-web</b></a><br><sub>Khmer Coders Offical Platform</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/KimangKhenng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KimangKhenng/Traffic-SImulation-and-Visualization"><b>KimangKhenng/Traffic-SImulation-and-Visualization</b></a><br><sub>Traffic Intersection Simulation Using C++ and Qt</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">12</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/raven-java-swing-tutorial-project"><b>DJ-Raven/raven-java-swing-tutorial-project</b></a><br><sub>Project source code for java swing tutorial</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">14</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
+<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next-supabase-vote"><b>Chensokheng/next-supabase-vote</b></a></td>
+<td align="right"><b>52</b></td>
+<td align="right">12</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/java-messenger"><b>DJ-Raven/java-messenger</b></a><br><sub>Java swing messenger real-time chat with nodejs as server</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">15</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
+<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next-supabase-dashboard"><b>Chensokheng/next-supabase-dashboard</b></a></td>
+<td align="right"><b>50</b></td>
+<td align="right">29</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next-14-supabase-ssr"><b>Chensokheng/next-14-supabase-ssr</b></a></td>
+<td align="right"><b>50</b></td>
+<td align="right">21</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/firebase-auth-express.js"><b>Chensokheng/firebase-auth-express.js</b></a></td>
+<td align="right"><b>49</b></td>
+<td align="right">27</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next-chat-demo"><b>Chensokheng/next-chat-demo</b></a></td>
+<td align="right"><b>49</b></td>
+<td align="right">21</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/supa-auth"><b>Chensokheng/supa-auth</b></a></td>
+<td align="right"><b>49</b></td>
+<td align="right">10</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/dwilkie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwilkie/pumi"><b>dwilkie/pumi</b></a><br><sub>A library containing Geodata for administrative regions in Cambodia</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">21</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">81</td>
 <td><img src="https://github.com/chantouchsek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chantouchsek/vue-iframes"><b>chantouchsek/vue-iframes</b></a><br><sub>A Vue js component for creating super fast loading, non-blocking iframes.</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">5</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">82</td>
+<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/daily-quest"><b>Chensokheng/daily-quest</b></a></td>
+<td align="right"><b>47</b></td>
+<td align="right">21</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/island"><b>Chensokheng/island</b></a></td>
+<td align="right"><b>44</b></td>
+<td align="right">58</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next-firebase-boilerplate"><b>Chensokheng/next-firebase-boilerplate</b></a></td>
+<td align="right"><b>44</b></td>
+<td align="right">18</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/react-tailwind-calendar"><b>Chensokheng/react-tailwind-calendar</b></a></td>
+<td align="right"><b>42</b></td>
+<td align="right">11</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/vocal"><b>seanghay/vocal</b></a><br><sub>A vocal source separation</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">87</td>
+<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/rest-api"><b>Chensokheng/rest-api</b></a></td>
+<td align="right"><b>41</b></td>
+<td align="right">23</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/MuyleangIng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuyleangIng/MekongTunnel"><b>MuyleangIng/MekongTunnel</b></a><br><sub>Expose localhost to the internet via SSH remote port forwarding. Self-hosted ngrok alternative written in Go. Self-host…</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">7</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">89</td>
 <td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/swing-glasspane-popup"><b>DJ-Raven/swing-glasspane-popup</b></a><br><sub>Java swing UI popup dialog custom using glasspane</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">12</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">90</td>
 <td><img src="https://github.com/dwilkie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwilkie/devise_paypal"><b>dwilkie/devise&#95;paypal</b></a><br><sub>Sign in and register through Paypal&#39;s authentication and permissions apis</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">7</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">91</td>
 <td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/flatlaf-dashboard-pro"><b>DJ-Raven/flatlaf-dashboard-pro</b></a><br><sub>Java swing dashboard build with flatlaf</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">8</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">92</td>
 <td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/starbucks-drinks"><b>seanghay/starbucks-drinks</b></a><br><sub>Sample project for Epoxy.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">5</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">93</td>
 <td><img src="https://github.com/bsthen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bsthen/bakong-khqr"><b>bsthen/bakong-khqr</b></a><br><sub>A Python package for generating payment transactions compliant with the Bakong KHQR standard.</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">94</td>
 <td><img src="https://github.com/rinabuoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rinabuoy/KhmerNLP"><b>rinabuoy/KhmerNLP</b></a><br><sub>Various experimental NLP tasks for Khmer language</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">11</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">95</td>
 <td><img src="https://github.com/JessicaaSun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JessicaaSun/flower-blooming"><b>JessicaaSun/flower-blooming</b></a></td>
 <td align="right"><b>33</b></td>
 <td align="right">47</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">96</td>
 <td><img src="https://github.com/dwilkie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwilkie/paypal"><b>dwilkie/paypal</b></a><br><sub>Another ruby wrapper for Paypal</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">16</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">97</td>
 <td><img src="https://github.com/kosalgeek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosalgeek/PhotoUtil"><b>kosalgeek/PhotoUtil</b></a><br><sub>This util is for Camera photos, Gallery photos, loading images, and encoding/decoding images to/from base4.</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">28</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">98</td>
 <td><img src="https://github.com/nysamnang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nysamnang/react-native-24h-timepicker"><b>nysamnang/react-native-24h-timepicker</b></a><br><sub>React Native 24 hours format TimePicker for iOS</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">99</td>
 <td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/date-chooser"><b>DJ-Raven/date-chooser</b></a></td>
 <td align="right"><b>28</b></td>
 <td align="right">14</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">100</td>
 <td><img src="https://github.com/kruyvanna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kruyvanna/node-pumi"><b>kruyvanna/node-pumi</b></a><br><sub>API Server for querying administrative regions in Cambodia including Provinces, Districts, Communes and Villages</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/studio"><b>seanghay/studio</b></a> <sub>archived</sub><br><sub>A studio for video editor with GL Transitions.</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">15</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/rin-yato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rin-yato/miracle-diagram"><b>rin-yato/miracle-diagram</b></a><br><sub>Don&#39;t draw your diagrams, Just code them!</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/java-swing-custom-chart"><b>DJ-Raven/java-swing-custom-chart</b></a></td>
-<td align="right"><b>25</b></td>
-<td align="right">15</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/java-ui-dashboard-011"><b>DJ-Raven/java-ui-dashboard-011</b></a></td>
-<td align="right"><b>25</b></td>
-<td align="right">14</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/java-swing-timepicker"><b>DJ-Raven/java-swing-timepicker</b></a></td>
-<td align="right"><b>25</b></td>
-<td align="right">6</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/dbierer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbierer/php7cookbook"><b>dbierer/php7cookbook</b></a></td>
-<td align="right"><b>24</b></td>
-<td align="right">23</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/datechooser"><b>DJ-Raven/datechooser</b></a><br><sub>java swing datechooser</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">5</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/raven-dashboard"><b>DJ-Raven/raven-dashboard</b></a></td>
-<td align="right"><b>24</b></td>
-<td align="right">5</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/theachoem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theachoem/flutter_image_editor"><b>theachoem/flutter&#95;image&#95;editor</b></a> <sub>archived</sub><br><sub>Google Snapseed UI, color picker, crop image... clone.</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">4</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/java-ui-dashboard-007"><b>DJ-Raven/java-ui-dashboard-007</b></a></td>
-<td align="right"><b>23</b></td>
-<td align="right">9</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/KLEA"><b>seanghay/KLEA</b></a><br><sub>An open-source Khmer Word to Speech Model. Just single word not sentence!</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">6</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/chamnap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chamnap/tenancy"><b>chamnap/tenancy</b></a><br><sub>A simple multitenancy with activerecord/mongoid through scoping</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">2</td>
-<td>Ruby</td>
 </tr>
 </tbody>
 </table>
@@ -728,29 +728,29 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by Java (22 repositories)</summary>
+<summary><b>19 languages</b> — led by TypeScript (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Java | 22 | ████████ | 1.5k | #11 <a href="https://github.com/newVkDing2/coinc">newVkDing2/coinc</a> |
-| Python | 13 | ████▊ | 1.9k | #4 <a href="https://github.com/amosjyng/langchain-visualizer">amosjyng/langchain-visualizer</a> |
-| TypeScript | 12 | ████▍ | 972 | #15 <a href="https://github.com/cheat2001/angkorgit">cheat2001/angkorgit</a> |
-| JavaScript | 9 | ███▎ | 2.4k | #1 <a href="https://github.com/nysamnang/react-native-raw-bottom-sheet">nysamnang/react-native-raw-bottom-sheet</a> |
-| Dart | 7 | ██▌ | 1.6k | #2 <a href="https://github.com/theachoem/storypad">theachoem/storypad</a> |
-| Ruby | 7 | ██▌ | 1.3k | #3 <a href="https://github.com/dwilkie/carrierwave_direct">dwilkie/carrierwave&#95;direct</a> |
-| HTML | 4 | █▌ | 633 | #6 <a href="https://github.com/0x1iii1ii/PPPwn-Luckfox">0x1iii1ii/PPPwn-Luckfox</a> |
-| No language detected | 4 | █▌ | 391 | #22 <a href="https://github.com/rotati/wiki">rotati/wiki</a> |
-| Vue | 4 | █▌ | 372 | #18 <a href="https://github.com/amvstrm/amvstrm">amvstrm/amvstrm</a> |
-| PHP | 3 | █▏ | 621 | #5 <a href="https://github.com/angkosal/laravel-pos">angkosal/laravel-pos</a> |
-| Lua | 3 | █▏ | 276 | #24 <a href="https://github.com/0x1iii1ii/ps4_autoLL">0x1iii1ii/ps4&#95;autoLL</a> |
-| C++ | 3 | █▏ | 192 | #48 <a href="https://github.com/ggonnella/gfaviz">ggonnella/gfaviz</a> |
-| Jupyter Notebook | 2 | ▊ | 283 | #10 <a href="https://github.com/lim-anggun/FgSegNet">lim-anggun/FgSegNet</a> |
-| Kotlin | 2 | ▊ | 61 | #80 <a href="https://github.com/seanghay/starbucks-drinks">seanghay/starbucks-drinks</a> |
-| C# | 1 | ▍ | 76 | #46 <a href="https://github.com/sophada/IPSW-to-iBoot">sophada/IPSW-to-iBoot</a> |
-| Objective-C | 1 | ▍ | 69 | #54 <a href="https://github.com/rathahin/RHRefreshControl">rathahin/RHRefreshControl</a> |
-| C | 1 | ▍ | 66 | #57 <a href="https://github.com/len/korg-prologue">len/korg-prologue</a> |
-| Go | 1 | ▍ | 39 | #76 <a href="https://github.com/MuyleangIng/MekongTunnel">MuyleangIng/MekongTunnel</a> |
-| SCSS | 1 | ▍ | 33 | #83 <a href="https://github.com/JessicaaSun/flower-blooming">JessicaaSun/flower-blooming</a> |
+| TypeScript | 18 | ████████ | 1.3k | #15 <a href="https://github.com/cheat2001/angkorgit">cheat2001/angkorgit</a> |
+| Java | 16 | ███████▏ | 1.3k | #11 <a href="https://github.com/newVkDing2/coinc">newVkDing2/coinc</a> |
+| JavaScript | 14 | ██████▎ | 2.7k | #1 <a href="https://github.com/nysamnang/react-native-raw-bottom-sheet">nysamnang/react-native-raw-bottom-sheet</a> |
+| Python | 12 | █████▍ | 1.9k | #4 <a href="https://github.com/amosjyng/langchain-visualizer">amosjyng/langchain-visualizer</a> |
+| Dart | 6 | ██▋ | 1.5k | #2 <a href="https://github.com/theachoem/storypad">theachoem/storypad</a> |
+| Ruby | 6 | ██▋ | 1.3k | #3 <a href="https://github.com/dwilkie/carrierwave_direct">dwilkie/carrierwave&#95;direct</a> |
+| HTML | 4 | █▊ | 633 | #6 <a href="https://github.com/0x1iii1ii/PPPwn-Luckfox">0x1iii1ii/PPPwn-Luckfox</a> |
+| No language detected | 4 | █▊ | 391 | #22 <a href="https://github.com/rotati/wiki">rotati/wiki</a> |
+| Vue | 4 | █▊ | 372 | #18 <a href="https://github.com/amvstrm/amvstrm">amvstrm/amvstrm</a> |
+| Lua | 3 | █▍ | 274 | #24 <a href="https://github.com/0x1iii1ii/ps4_autoLL">0x1iii1ii/ps4&#95;autoLL</a> |
+| C++ | 3 | █▍ | 192 | #49 <a href="https://github.com/ggonnella/gfaviz">ggonnella/gfaviz</a> |
+| PHP | 2 | ▉ | 597 | #5 <a href="https://github.com/angkosal/laravel-pos">angkosal/laravel-pos</a> |
+| Jupyter Notebook | 2 | ▉ | 283 | #10 <a href="https://github.com/lim-anggun/FgSegNet">lim-anggun/FgSegNet</a> |
+| C# | 1 | ▌ | 76 | #47 <a href="https://github.com/sophada/IPSW-to-iBoot">sophada/IPSW-to-iBoot</a> |
+| Objective-C | 1 | ▌ | 69 | #55 <a href="https://github.com/rathahin/RHRefreshControl">rathahin/RHRefreshControl</a> |
+| C | 1 | ▌ | 66 | #57 <a href="https://github.com/len/korg-prologue">len/korg-prologue</a> |
+| Go | 1 | ▌ | 39 | #88 <a href="https://github.com/MuyleangIng/MekongTunnel">MuyleangIng/MekongTunnel</a> |
+| Kotlin | 1 | ▌ | 35 | #92 <a href="https://github.com/seanghay/starbucks-drinks">seanghay/starbucks-drinks</a> |
+| SCSS | 1 | ▌ | 33 | #95 <a href="https://github.com/JessicaaSun/flower-blooming">JessicaaSun/flower-blooming</a> |
 
 </details>
 
@@ -759,8 +759,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
-- 140 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 28 stars; 150 attributed candidates are tracked.
+- 133 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

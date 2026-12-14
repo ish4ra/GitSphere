@@ -440,15 +440,6 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/Awei2020"><img src="https://avatars.githubusercontent.com/u/62026905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awei2020"><b>Awei</b></a><br><sub>&#64;Awei2020 · 0 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">0</td>
-<td align="right">20</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/JonGates"><img src="https://avatars.githubusercontent.com/u/6045974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonGates"><b>Jon Gates</b></a><br><sub>&#64;JonGates · 33 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">15</td>
@@ -457,11 +448,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/njitclass"><img src="https://avatars.githubusercontent.com/u/14267149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njitclass"><b>Webclass</b></a><br><sub>&#64;njitclass · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/Awei2020"><img src="https://avatars.githubusercontent.com/u/62026905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awei2020"><b>Awei</b></a><br><sub>&#64;Awei2020 · 0 followers</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">0</td>
+<td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -968,8 +968,8 @@
 | 5 | [Boxser567](https://github.com/Boxser567) <sub>&#64;Boxser567</sub> | **31** | #34 |
 | 6 | [phpoh](https://github.com/phpoh) <sub>&#64;phpoh</sub> | **25** | #14 |
 | 7 | [anlostyle](https://github.com/anlostyle) <sub>&#64;anlostyle</sub> | **20** | #22 |
-| 8 | [Awei](https://github.com/Awei2020) <sub>&#64;Awei2020</sub> | **20** | #47 |
-| 9 | [Vikash Chand](https://github.com/vikichand) <sub>&#64;vikichand</sub> | **18** | #19 |
+| 8 | [Vikash Chand](https://github.com/vikichand) <sub>&#64;vikichand</sub> | **18** | #19 |
+| 9 | [Awei](https://github.com/Awei2020) <sub>&#64;Awei2020</sub> | **18** | #49 |
 | 10 | [Aryan Singh](https://github.com/aryann-7) <sub>&#64;aryann-7</sub> | **17** | #5 |
 
 </details>

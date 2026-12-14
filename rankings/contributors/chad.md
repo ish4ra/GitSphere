@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/yayayou47"><img src="https://avatars.githubusercontent.com/u/251191616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yayayou47"><b>Yaya Youssouf Yaya</b></a><br><sub>&#64;yayayou47 · 1 followers</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">316</td>
+<td align="right"><b>355</b></td>
+<td align="right">345</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

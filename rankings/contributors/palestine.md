@@ -233,19 +233,19 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/hashimsaffarini"><img src="https://avatars.githubusercontent.com/u/124286269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hashimsaffarini"><b>Hashim Saffarini</b></a><br><sub>&#64;hashimsaffarini · 127 followers</sub></td>
+<td><a href="https://github.com/anasAboAli"><img src="https://avatars.githubusercontent.com/u/146858911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anasAboAli"><b>Anas Alhirthani</b></a><br><sub>&#64;anasAboAli · 0 followers</sub></td>
 <td align="right"><b>205</b></td>
-<td align="right">197</td>
-<td align="right">0</td>
+<td align="right">167</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/anasAboAli"><img src="https://avatars.githubusercontent.com/u/146858911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anasAboAli"><b>Anas Alhirthani</b></a><br><sub>&#64;anasAboAli · 0 followers</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">167</td>
-<td align="right">1</td>
+<td><a href="https://github.com/hashimsaffarini"><img src="https://avatars.githubusercontent.com/u/124286269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hashimsaffarini"><b>Hashim Saffarini</b></a><br><sub>&#64;hashimsaffarini · 127 followers</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">184</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -332,10 +332,10 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/AsselAlAssel"><img src="https://avatars.githubusercontent.com/u/77459566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AsselAlAssel"><b>AsselAlAssel</b></a><br><sub>&#64;AsselAlAssel · 103 followers</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">87</td>
-<td align="right">24</td>
+<td><a href="https://github.com/AsselAlAssel"><img src="https://avatars.githubusercontent.com/u/77459566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AsselAlAssel"><b>AsselAlAssel</b></a><br><sub>&#64;AsselAlAssel · 102 followers</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">90</td>
+<td align="right">26</td>
 <td align="right">2</td>
 <td align="right">1</td>
 </tr>

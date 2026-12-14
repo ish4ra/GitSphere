@@ -45,15 +45,15 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/enoqueJonas"><img src="https://avatars.githubusercontent.com/u/76396858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enoqueJonas"><b>Enoque Macanda</b></a><br><sub>&#64;enoqueJonas · 23 followers</sub></td>
-<td align="right"><b>4,558</b></td>
-<td align="right">4,063</td>
-<td align="right">418</td>
+<td align="right"><b>4,588</b></td>
+<td align="right">4,076</td>
+<td align="right">423</td>
 <td align="right">0</td>
-<td align="right">67</td>
+<td align="right">79</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Uanela"><img src="https://avatars.githubusercontent.com/u/104281989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uanela"><b>Uanela Como</b></a><br><sub>&#64;Uanela · 87 followers</sub></td>
+<td><a href="https://github.com/Uanela"><img src="https://avatars.githubusercontent.com/u/104281989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uanela"><b>Uanela Como</b></a><br><sub>&#64;Uanela · 86 followers</sub></td>
 <td align="right"><b>3,620</b></td>
 <td align="right">3,254</td>
 <td align="right">85</td>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmahota"><b>Guimaraes Mahota Jr.</b></a><br><sub>&#64;gmahota · 316 followers</sub></td>
+<td><a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmahota"><b>Guimaraes Mahota Jr.</b></a><br><sub>&#64;gmahota · 315 followers</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">177</td>
 <td align="right">50</td>
@@ -962,7 +962,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Imre Eilertsen](https://github.com/DandelionSprout) <sub>&#64;DandelionSprout</sub> | **2,281** | #1 |
-| 🥈 | [Enoque Macanda](https://github.com/enoqueJonas) <sub>&#64;enoqueJonas</sub> | **418** | #3 |
+| 🥈 | [Enoque Macanda](https://github.com/enoqueJonas) <sub>&#64;enoqueJonas</sub> | **423** | #3 |
 | 🥉 | [Jorge Augusto Mabuie](https://github.com/mabuie-test) <sub>&#64;mabuie-test</sub> | **346** | #5 |
 | 4 | [Uanela Como](https://github.com/Uanela) <sub>&#64;Uanela</sub> | **85** | #4 |
 | 5 | [rurushu](https://github.com/rnrnshn) <sub>&#64;rnrnshn</sub> | **74** | #8 |
@@ -999,7 +999,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Imre Eilertsen](https://github.com/DandelionSprout) <sub>&#64;DandelionSprout</sub> | **439** | #1 |
 | 🥈 | [Uanela Como](https://github.com/Uanela) <sub>&#64;Uanela</sub> | **204** | #4 |
-| 🥉 | [Enoque Macanda](https://github.com/enoqueJonas) <sub>&#64;enoqueJonas</sub> | **67** | #3 |
+| 🥉 | [Enoque Macanda](https://github.com/enoqueJonas) <sub>&#64;enoqueJonas</sub> | **79** | #3 |
 | 4 | [Augusto Domingos](https://github.com/AghastyGD) <sub>&#64;AghastyGD</sub> | **46** | #14 |
 | 5 | [rurushu](https://github.com/rnrnshn) <sub>&#64;rnrnshn</sub> | **35** | #8 |
 | 6 | [Feliciano Mazoio](https://github.com/nozotrox) <sub>&#64;nozotrox</sub> | **35** | #43 |

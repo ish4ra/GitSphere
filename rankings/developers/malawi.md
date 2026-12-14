@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iankulani"><b>Ian Carter Kulani</b></a><br><sub>&#64;Iankulani</sub></td>
-<td align="right"><b>2,831</b></td>
+<td align="right"><b>2,832</b></td>
 <td align="right">721</td>
 <td><sub>Mzimba, Malawi</sub></td>
 </tr>
@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/madzalo"><img src="https://avatars.githubusercontent.com/u/126821882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madzalo"><b>Resten Madzalo</b></a><br><sub>&#64;madzalo</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>324</b></td>
 <td align="right">13</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Cardkess"><img src="https://avatars.githubusercontent.com/u/45852972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cardkess"><b>Blessings Chidambe</b></a><br><sub>&#64;Cardkess</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>295</b></td>
 <td align="right">6</td>
 <td><sub>Blantyre, MALAWI</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/JimmyXtesla"><img src="https://avatars.githubusercontent.com/u/152719966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimmyXtesla"><b>Jimmy Banda</b></a><br><sub>&#64;JimmyXtesla</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">41</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>

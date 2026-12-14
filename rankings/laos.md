@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/laos.md">👥<br><sub>Developers</sub><br><sub>🟡 615</sub></a> | <a href="./contributors/laos.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/laos.md">👥<br><sub>Developers</sub><br><sub>🟡 616</sub></a> | <a href="./contributors/laos.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -760,9 +760,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1 stars; 148 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1 stars; 149 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 21 of 112 in round 1.
+- **Location discovery:** term 24 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

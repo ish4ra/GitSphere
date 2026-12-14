@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/alcaeus"><img src="https://avatars.githubusercontent.com/u/383198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alcaeus"><b>Andreas Braun</b></a><br><sub>&#64;alcaeus · 314 followers</sub></td>
+<td><a href="https://github.com/alcaeus"><img src="https://avatars.githubusercontent.com/u/383198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alcaeus"><b>Andreas Braun</b></a><br><sub>&#64;alcaeus · 313 followers</sub></td>
 <td align="right"><b>436</b></td>
 <td align="right">103</td>
 <td align="right">130</td>
@@ -782,19 +782,19 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/nirmal-k-r"><img src="https://avatars.githubusercontent.com/u/45707150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nirmal-k-r"><b>Nirmal Rampersand</b></a><br><sub>&#64;nirmal-k-r · 22 followers</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">8</td>
-<td align="right">1</td>
+<td><a href="https://github.com/sylvain12"><img src="https://avatars.githubusercontent.com/u/26870715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sylvain12"><b>sylvain kadjo</b></a><br><sub>&#64;sylvain12 · 6 followers</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">33</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/sylvain12"><img src="https://avatars.githubusercontent.com/u/26870715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sylvain12"><b>sylvain kadjo</b></a><br><sub>&#64;sylvain12 · 6 followers</sub></td>
+<td><a href="https://github.com/nirmal-k-r"><img src="https://avatars.githubusercontent.com/u/45707150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nirmal-k-r"><b>Nirmal Rampersand</b></a><br><sub>&#64;nirmal-k-r · 22 followers</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">33</td>
-<td align="right">0</td>
+<td align="right">8</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

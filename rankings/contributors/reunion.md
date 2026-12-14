@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Jlr97470"><img src="https://avatars.githubusercontent.com/u/204227346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jlr97470"><b>jlr97442</b></a><br><sub>&#64;Jlr97470 · 0 followers</sub></td>
-<td align="right"><b>448</b></td>
-<td align="right">409</td>
+<td align="right"><b>461</b></td>
+<td align="right">427</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -144,9 +144,9 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/michaelwautier"><img src="https://avatars.githubusercontent.com/u/13393121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelwautier"><b>Michael</b></a><br><sub>&#64;michaelwautier · 18 followers</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">216</td>
-<td align="right">125</td>
+<td align="right"><b>361</b></td>
+<td align="right">218</td>
+<td align="right">127</td>
 <td align="right">0</td>
 <td align="right">6</td>
 </tr>
@@ -951,7 +951,7 @@
 | 🥉 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **266** | #2 |
 | 4 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **188** | #9 |
 | 5 | [Lionel Bataille](https://github.com/Popwers) <sub>&#64;Popwers</sub> | **183** | #7 |
-| 6 | [Michael](https://github.com/michaelwautier) <sub>&#64;michaelwautier</sub> | **125** | #14 |
+| 6 | [Michael](https://github.com/michaelwautier) <sub>&#64;michaelwautier</sub> | **127** | #14 |
 | 7 | [Fiantso Harena](https://github.com/HarenaFiantso) <sub>&#64;HarenaFiantso</sub> | **120** | #5 |
 | 8 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **106** | #8 |
 | 9 | [Alwyn974](https://github.com/alwyn974) <sub>&#64;alwyn974</sub> | **76** | #4 |

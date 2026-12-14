@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/Wealthometer"><img src="https://avatars.githubusercontent.com/u/184154682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wealthometer"><b>Wealth Hajoh</b></a><br><sub>&#64;Wealthometer · 345 followers</sub></td>
+<td><a href="https://github.com/Wealthometer"><img src="https://avatars.githubusercontent.com/u/184154682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wealthometer"><b>Wealth Hajoh</b></a><br><sub>&#64;Wealthometer · 337 followers</sub></td>
 <td align="right"><b>138,014</b></td>
 <td align="right">121,850</td>
 <td align="right">6,724</td>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/kalejaiyeoluwadara"><img src="https://avatars.githubusercontent.com/u/90782485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalejaiyeoluwadara"><b>Dara</b></a><br><sub>&#64;kalejaiyeoluwadara · 286 followers</sub></td>
+<td><a href="https://github.com/kalejaiyeoluwadara"><img src="https://avatars.githubusercontent.com/u/90782485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalejaiyeoluwadara"><b>Dara</b></a><br><sub>&#64;kalejaiyeoluwadara · 284 followers</sub></td>
 <td align="right"><b>516</b></td>
 <td align="right">485</td>
 <td align="right">1</td>
@@ -539,7 +539,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/aniebietafia"><img src="https://avatars.githubusercontent.com/u/54312052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniebietafia"><b>Aniebiet Afia</b></a><br><sub>&#64;aniebietafia · 312 followers</sub></td>
+<td><a href="https://github.com/aniebietafia"><img src="https://avatars.githubusercontent.com/u/54312052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniebietafia"><b>Aniebiet Afia</b></a><br><sub>&#64;aniebietafia · 308 followers</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">197</td>
 <td align="right">53</td>
@@ -557,21 +557,21 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/henrynnamani"><img src="https://avatars.githubusercontent.com/u/97439022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henrynnamani"><b>Henry</b></a><br><sub>&#64;henrynnamani · 147 followers</sub></td>
-<td align="right"><b>382</b></td>
-<td align="right">275</td>
-<td align="right">56</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/arewageek"><img src="https://avatars.githubusercontent.com/u/79693099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arewageek"><b>Augustine Ameh</b></a><br><sub>&#64;arewageek · 154 followers</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">323</td>
 <td align="right">17</td>
 <td align="right">3</td>
 <td align="right">11</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/henrynnamani"><img src="https://avatars.githubusercontent.com/u/97439022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henrynnamani"><b>Henry</b></a><br><sub>&#64;henrynnamani · 145 followers</sub></td>
+<td align="right"><b>363</b></td>
+<td align="right">262</td>
+<td align="right">54</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">62</td>

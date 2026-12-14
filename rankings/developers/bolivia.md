@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Snifer"><img src="https://avatars.githubusercontent.com/u/1558379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snifer"><b>Snifer</b></a><br><sub>&#64;Snifer</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">75</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/kapit4n"><img src="https://avatars.githubusercontent.com/u/277572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kapit4n"><b>Luis Arce</b></a><br><sub>&#64;kapit4n</sub></td>
-<td align="right"><b>287</b></td>
+<td align="right"><b>286</b></td>
 <td align="right">278</td>
 <td><sub>Bolivia</sub></td>
 </tr>

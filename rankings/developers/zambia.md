@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/KayLemba"><img src="https://avatars.githubusercontent.com/u/79506105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KayLemba"><b>Kalolo Chola Lemba</b></a><br><sub>&#64;KayLemba</sub></td>
-<td align="right"><b>113</b></td>
+<td align="right"><b>112</b></td>
 <td align="right">100</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>

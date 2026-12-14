@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/developedbyed"><img src="https://avatars.githubusercontent.com/u/31110235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developedbyed"><b>Simo Edwin</b></a><br><sub>&#64;developedbyed</sub></td>
-<td align="right"><b>20,596</b></td>
+<td align="right"><b>20,592</b></td>
 <td align="right">22</td>
 <td><sub>Scotland</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/rohitg00"><img src="https://avatars.githubusercontent.com/u/48523873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohitg00"><b>Rohit Ghumare</b></a><br><sub>&#64;rohitg00</sub></td>
-<td align="right"><b>7,948</b></td>
+<td align="right"><b>7,947</b></td>
 <td align="right">348</td>
 <td><sub>UK</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/lissy93"><img src="https://avatars.githubusercontent.com/u/1862727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lissy93"><b>Alicia Sykes</b></a><br><sub>&#64;lissy93</sub></td>
-<td align="right"><b>7,738</b></td>
+<td align="right"><b>7,740</b></td>
 <td align="right">131</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/danielroe"><img src="https://avatars.githubusercontent.com/u/28706372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielroe"><b>Daniel Roe</b></a><br><sub>&#64;danielroe</sub></td>
-<td align="right"><b>6,119</b></td>
+<td align="right"><b>6,120</b></td>
 <td align="right">920</td>
 <td><sub>Edinburgh, UK</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/willmcgugan"><img src="https://avatars.githubusercontent.com/u/554369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willmcgugan"><b>Will McGugan</b></a><br><sub>&#64;willmcgugan</sub></td>
-<td align="right"><b>5,232</b></td>
+<td align="right"><b>5,234</b></td>
 <td align="right">44</td>
 <td><sub>Edinburgh, UK</sub></td>
 </tr>
@@ -1523,8 +1523,8 @@
 | 865 | [Vlad Shutkevych](https://github.com/Vlad1343) <sub>&#64;Vlad1343</sub> | **436** | 29 | <sub>Manchester, UK</sub> |
 | 866 | [Valerii Iatsko](https://github.com/viatsko) <sub>&#64;viatsko</sub> | **435** | 37 | <sub>London, UK</sub> |
 | 867 | [Gary Ewan Park](https://github.com/gep13) <sub>&#64;gep13</sub> | **434** | 522 | <sub>Aberdeen, UK</sub> |
-| 868 | [Martin Konicek](https://github.com/mkonicek) <sub>&#64;mkonicek</sub> | **434** | 46 | <sub>London, UK</sub> |
-| 869 | [Stephen Afam-Osemene](https://github.com/stephenafamo) <sub>&#64;stephenafamo</sub> | **433** | 120 | <sub>United Kingdom</sub> |
+| 868 | [Stephen Afam-Osemene](https://github.com/stephenafamo) <sub>&#64;stephenafamo</sub> | **434** | 120 | <sub>United Kingdom</sub> |
+| 869 | [Martin Konicek](https://github.com/mkonicek) <sub>&#64;mkonicek</sub> | **434** | 46 | <sub>London, UK</sub> |
 | 870 | [Ben Smith](https://github.com/slashdotdash) <sub>&#64;slashdotdash</sub> | **433** | 70 | <sub>UK</sub> |
 | 871 | [Ash](https://github.com/ashhart) <sub>&#64;ashhart</sub> | **433** | 40 | <sub>United Kingdom</sub> |
 | 872 | [Nawaz Dhandala](https://github.com/nawazdhandala) <sub>&#64;nawazdhandala</sub> | **433** | 38 | <sub>London. UK.</sub> |

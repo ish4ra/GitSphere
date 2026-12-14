@@ -36,10 +36,10 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/oovaa"><img src="https://avatars.githubusercontent.com/u/103980029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oovaa"><b>Omar</b></a><br><sub>&#64;oovaa · 116 followers</sub></td>
-<td align="right"><b>1,128</b></td>
-<td align="right">1,022</td>
+<td align="right"><b>1,120</b></td>
+<td align="right">1,016</td>
 <td align="right">34</td>
-<td align="right">14</td>
+<td align="right">13</td>
 <td align="right">34</td>
 </tr>
 <tr>
@@ -80,19 +80,19 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Mohammed-Moniem"><img src="https://avatars.githubusercontent.com/u/52127214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-Moniem"><b>Mohammed-Moniem</b></a><br><sub>&#64;Mohammed-Moniem · 7 followers</sub></td>
-<td align="right"><b>437</b></td>
-<td align="right">376</td>
-<td align="right">19</td>
+<td><a href="https://github.com/JohnMarit"><img src="https://avatars.githubusercontent.com/u/108179310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnMarit"><b>John Marit</b></a><br><sub>&#64;JohnMarit · 36 followers</sub></td>
+<td align="right"><b>435</b></td>
+<td align="right">412</td>
+<td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/JohnMarit"><img src="https://avatars.githubusercontent.com/u/108179310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnMarit"><b>John Marit</b></a><br><sub>&#64;JohnMarit · 36 followers</sub></td>
-<td align="right"><b>435</b></td>
-<td align="right">412</td>
-<td align="right">14</td>
+<td><a href="https://github.com/Mohammed-Moniem"><img src="https://avatars.githubusercontent.com/u/52127214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-Moniem"><b>Mohammed-Moniem</b></a><br><sub>&#64;Mohammed-Moniem · 7 followers</sub></td>
+<td align="right"><b>420</b></td>
+<td align="right">364</td>
+<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -341,15 +341,6 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/harithsiddiq"><img src="https://avatars.githubusercontent.com/u/21970011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harithsiddiq"><b>Harith Siddiq</b></a><br><sub>&#64;harithsiddiq · 3 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">66</td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/assadabdo"><img src="https://avatars.githubusercontent.com/u/192583456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assadabdo"><b>Ass&#64;d</b></a><br><sub>&#64;assadabdo · 1 followers</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">74</td>
@@ -358,13 +349,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/DrRoot85"><img src="https://avatars.githubusercontent.com/u/12204231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrRoot85"><b>Mahmoud Hassan Ahmed</b></a><br><sub>&#64;DrRoot85 · 42 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">61</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/harithsiddiq"><img src="https://avatars.githubusercontent.com/u/21970011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harithsiddiq"><b>Harith Siddiq</b></a><br><sub>&#64;harithsiddiq · 3 followers</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">61</td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -960,8 +960,8 @@
 | 6 | [Mohammed Saeed](https://github.com/MohdMuslim92) <sub>&#64;MohdMuslim92</sub> | **21** | #43 |
 | 7 | [Elmahdi Abdallh](https://github.com/almhdy24) <sub>&#64;almhdy24</sub> | **20** | #1 |
 | 8 | [MohammedKamaEldian](https://github.com/MohammedkamalEL) <sub>&#64;MohammedkamalEL</sub> | **20** | #22 |
-| 9 | [Mohammed-Moniem](https://github.com/Mohammed-Moniem) <sub>&#64;Mohammed-Moniem</sub> | **19** | #7 |
-| 10 | [Majzoub Al siddig](https://github.com/majzoub-alsiddig) <sub>&#64;majzoub-alsiddig</sub> | **17** | #14 |
+| 9 | [Majzoub Al siddig](https://github.com/majzoub-alsiddig) <sub>&#64;majzoub-alsiddig</sub> | **17** | #14 |
+| 10 | [oqbah dx](https://github.com/oqbahdx) <sub>&#64;oqbahdx</sub> | **17** | #44 |
 
 </details>
 
@@ -970,7 +970,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **14** | #2 |
+| 🥇 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **13** | #2 |
 | 🥈 | [Ani1966](https://github.com/yousifani16-source) <sub>&#64;yousifani16-source</sub> | **4** | #50 |
 | 🥉 | [abdulla bashir](https://github.com/3bdalla3adil) <sub>&#64;3bdalla3adil</sub> | **1** | #10 |
 | 4 | [Majzoub Al siddig](https://github.com/majzoub-alsiddig) <sub>&#64;majzoub-alsiddig</sub> | **1** | #14 |

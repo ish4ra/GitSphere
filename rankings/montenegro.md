@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 527</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 685</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Cipher"><b>oykos-development-hub/Cipher</b></a><br><sub>Roblox executor &#124; Level 7 · sUNC 98% · Auto-inject &#124; Windows 10/11</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">0</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/ak4nv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ak4nv/mkb10"><b>ak4nv/mkb10</b></a><br><sub>Международный классификатор болезней МКБ10</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">5</td>
 <td>Jinja</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/pybayesantispam"><b>dchest/pybayesantispam</b></a><br><sub>Simple Bayesian spam rating in Python that is easy to use, small, contained in a single file, and doesn&#39;t require any e…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/olegkoval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olegkoval/php-user_info"><b>olegkoval/php-user&#95;info</b></a><br><sub>PHP class to get information about the site visitor (IP, reverse DNS, referer, OS, etc...)</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">19</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
+<td><img src="https://github.com/mikha-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikha-dev/mt4-go"><b>mikha-dev/mt4-go</b></a><br><sub>Metratrader manager api on golang</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">25</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/kostafey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kostafey/popup-switcher"><b>kostafey/popup-switcher</b></a><br><sub>Switch to other buffers, files and functions in emacs via popup</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">8</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/anlar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anlar/prismriver-lyrics"><b>anlar/prismriver-lyrics</b></a><br><sub>A CLI and terminal UI for searching song lyrics across multiple sources via a plugin system.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/yury-egorenkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yury-egorenkov/claude-code-docker"><b>yury-egorenkov/claude-code-docker</b></a><br><sub>Quickly run Claude code in a container—minimal setup required.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">4</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/hedza06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hedza06/jpa-cursor-based-pagination"><b>hedza06/jpa-cursor-based-pagination</b></a><br><sub>Cursor Based Pagination with Spring Boot and JPA</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">6</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/EsentSerialize"><b>Const-me/EsentSerialize</b></a><br><sub>ESENT Serialization class library is built above Managed ESENT. It allows you to store your objects in the underlying e…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">5</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/krstopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krstopro/quantum-computing-cheat-sheet"><b>krstopro/quantum-computing-cheat-sheet</b></a><br><sub>Quantum Computing Cheat Sheet</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">2</td>
-<td>TeX</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/LookupTables"><b>Const-me/LookupTables</b></a></td>
-<td align="right"><b>25</b></td>
-<td align="right">1</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -728,15 +728,15 @@
 ## 🧩 By language
 
 <details>
-<summary><b>26 languages</b> — led by JavaScript (18 repositories)</summary>
+<summary><b>25 languages</b> — led by JavaScript (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 18 | ████████ | 3.8k | #3 <a href="https://github.com/dchest/tweetnacl-js">dchest/tweetnacl-js</a> |
-| C++ | 11 | ████▉ | 12k | #1 <a href="https://github.com/Const-me/Whisper">Const-me/Whisper</a> |
 | Go | 11 | ████▉ | 4.1k | #2 <a href="https://github.com/dchest/captcha">dchest/captcha</a> |
+| Python | 11 | ████▉ | 2.4k | #4 <a href="https://github.com/mifth/mifthtools">mifth/mifthtools</a> |
 | Java | 11 | ████▉ | 944 | #17 <a href="https://github.com/amelentev/java-oo">amelentev/java-oo</a> |
-| Python | 10 | ████▌ | 2.4k | #4 <a href="https://github.com/mifth/mifthtools">mifth/mifthtools</a> |
+| C++ | 10 | ████▌ | 12k | #1 <a href="https://github.com/Const-me/Whisper">Const-me/Whisper</a> |
 | TypeScript | 5 | ██▎ | 997 | #7 <a href="https://github.com/gornostay25/svelte-adapter-bun">gornostay25/svelte-adapter-bun</a> |
 | Shell | 4 | █▊ | 884 | #8 <a href="https://github.com/cblp/yaml-sucks">cblp/yaml-sucks</a> |
 | C# | 4 | █▊ | 262 | #35 <a href="https://github.com/Const-me/Vrmac">Const-me/Vrmac</a> |
@@ -744,6 +744,7 @@
 | C | 3 | █▍ | 484 | #16 <a href="https://github.com/dchest/webp-quicklook">dchest/webp-quicklook</a> |
 | Kotlin | 2 | ▉ | 269 | #21 <a href="https://github.com/mladenrakonjac/ModernAndroidApp">mladenrakonjac/ModernAndroidApp</a> |
 | Rust | 2 | ▉ | 229 | #23 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
+| Lua | 2 | ▉ | 104 | #53 <a href="https://github.com/ivansergeev/gfxp">ivansergeev/gfxp</a> |
 | Haskell | 2 | ▉ | 86 | #80 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |
 | Emacs Lisp | 2 | ▉ | 69 | #83 <a href="https://github.com/kostafey/organic-green-theme">kostafey/organic-green-theme</a> |
 | Clojure | 1 | ▌ | 322 | #14 <a href="https://github.com/kostafey/ejc-sql">kostafey/ejc-sql</a> |
@@ -751,13 +752,11 @@
 | Swift | 1 | ▌ | 144 | #30 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
 | No language detected | 1 | ▌ | 132 | #33 <a href="https://github.com/ArthurGareginyan/privacy-policy-template">ArthurGareginyan/privacy-policy-template</a> |
 | MQL5 | 1 | ▌ | 100 | #44 <a href="https://github.com/mikha-dev/mt5-rest">mikha-dev/mt5-rest</a> |
-| Lua | 1 | ▌ | 72 | #53 <a href="https://github.com/ivansergeev/gfxp">ivansergeev/gfxp</a> |
 | Objective-C | 1 | ▌ | 70 | #54 <a href="https://github.com/dchest/ellipticlicense">dchest/ellipticlicense</a> |
 | Rebol | 1 | ▌ | 53 | #68 <a href="https://github.com/dockimbel/cheyenne">dockimbel/cheyenne</a> |
 | Racket | 1 | ▌ | 43 | #81 <a href="https://github.com/lockie/racket-sdl2">lockie/racket-sdl2</a> |
 | Dart | 1 | ▌ | 32 | #90 <a href="https://github.com/Skyggedans/SonicMaster">Skyggedans/SonicMaster</a> |
-| Jinja | 1 | ▌ | 30 | #91 <a href="https://github.com/ak4nv/mkb10">ak4nv/mkb10</a> |
-| TeX | 1 | ▌ | 26 | #99 <a href="https://github.com/krstopro/quantum-computing-cheat-sheet">krstopro/quantum-computing-cheat-sheet</a> |
+| Jinja | 1 | ▌ | 30 | #92 <a href="https://github.com/ak4nv/mkb10">ak4nv/mkb10</a> |
 
 </details>
 
@@ -766,8 +765,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 25 stars; 150 attributed candidates are tracked.
-- 128 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 26 stars; 150 attributed candidates are tracked.
+- 123 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

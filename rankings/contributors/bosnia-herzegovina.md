@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 807</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 146</sub> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 808</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 146</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -170,6 +170,15 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/TajibSmajlovic"><img src="https://avatars.githubusercontent.com/u/34982684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TajibSmajlovic"><b>Tajib Smajlović</b></a><br><sub>&#64;TajibSmajlovic · 47 followers</sub></td>
+<td align="right"><b>626</b></td>
+<td align="right">385</td>
+<td align="right">109</td>
+<td align="right">77</td>
+<td align="right">48</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/bakir004"><img src="https://avatars.githubusercontent.com/u/50952977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakir004"><b>Bakir Činjarević</b></a><br><sub>&#64;bakir004 · 12 followers</sub></td>
 <td align="right"><b>623</b></td>
 <td align="right">520</td>
@@ -178,22 +187,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/armanossiloko"><img src="https://avatars.githubusercontent.com/u/16511442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armanossiloko"><b>Arman Ossi Loko</b></a><br><sub>&#64;armanossiloko · 27 followers</sub></td>
 <td align="right"><b>610</b></td>
 <td align="right">514</td>
 <td align="right">64</td>
 <td align="right">0</td>
 <td align="right">9</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/TajibSmajlovic"><img src="https://avatars.githubusercontent.com/u/34982684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TajibSmajlovic"><b>Tajib Smajlović</b></a><br><sub>&#64;TajibSmajlovic · 47 followers</sub></td>
-<td align="right"><b>610</b></td>
-<td align="right">377</td>
-<td align="right">105</td>
-<td align="right">73</td>
-<td align="right">48</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -307,7 +307,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/Aldin-SXR"><img src="https://avatars.githubusercontent.com/u/24822460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aldin-SXR"><b>Aldin Kovačević</b></a><br><sub>&#64;Aldin-SXR · 146 followers</sub></td>
 <td align="right"><b>308</b></td>
-<td align="right">290</td>
+<td align="right">291</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -938,9 +938,9 @@
 | 102 | [Igor Rodic](https://github.com/Iggy988) <sub>&#64;Iggy988</sub> | **16** | 10 | 0 | 0 | 0 |
 | 103 | [Boris Bošković](https://github.com/borisboskovic) <sub>&#64;borisboskovic</sub> | **15** | 11 | 1 | 0 | 0 |
 | 104 | [Mirza Abazovic](https://github.com/MirzaAbazovic) <sub>&#64;MirzaAbazovic</sub> | **13** | 4 | 6 | 0 | 2 |
-| 105 | [Sasha Tatar](https://github.com/sasatatar) <sub>&#64;sasatatar</sub> | **12** | 8 | 0 | 0 | 0 |
-| 106 | [Elvir Brkić](https://github.com/elvirbrk) <sub>&#64;elvirbrk</sub> | **11** | 11 | 0 | 0 | 0 |
-| 107 | [marijanasevo](https://github.com/marijanasevo) <sub>&#64;marijanasevo</sub> | **11** | 10 | 0 | 0 | 0 |
+| 105 | [Elvir Brkić](https://github.com/elvirbrk) <sub>&#64;elvirbrk</sub> | **11** | 11 | 0 | 0 | 0 |
+| 106 | [marijanasevo](https://github.com/marijanasevo) <sub>&#64;marijanasevo</sub> | **11** | 10 | 0 | 0 | 0 |
+| 107 | [Sasha Tatar](https://github.com/sasatatar) <sub>&#64;sasatatar</sub> | **11** | 8 | 0 | 0 | 0 |
 | 108 | [Admir Sabanovic](https://github.com/criticalbh) <sub>&#64;criticalbh</sub> | **10** | 6 | 2 | 0 | 0 |
 | 109 | [Stojan Kukrika](https://github.com/stojankukrika) <sub>&#64;stojankukrika</sub> | **10** | 1 | 0 | 0 | 7 |
 | 110 | [Branislav Lazic](https://github.com/BranislavLazic) <sub>&#64;BranislavLazic</sub> | **9** | 7 | 0 | 0 | 0 |
@@ -1015,7 +1015,7 @@
 | 5 | [Asmir Avdicevic](https://github.com/Arqu) <sub>&#64;Arqu</sub> | **105** | #27 |
 | 6 | [Goran Jović](https://github.com/goran1010) <sub>&#64;goran1010</sub> | **82** | #6 |
 | 7 | [Aleksa Majkić](https://github.com/AleksaMCode) <sub>&#64;AleksaMCode</sub> | **78** | #8 |
-| 8 | [Tajib Smajlović](https://github.com/TajibSmajlovic) <sub>&#64;TajibSmajlovic</sub> | **73** | #19 |
+| 8 | [Tajib Smajlović](https://github.com/TajibSmajlovic) <sub>&#64;TajibSmajlovic</sub> | **77** | #17 |
 | 9 | [Hasan Smajlović](https://github.com/Hasan-Smajlovic) <sub>&#64;Hasan-Smajlovic</sub> | **65** | #33 |
 | 10 | [Petar Katić](https://github.com/bratpeki) <sub>&#64;bratpeki</sub> | **40** | #38 |
 
@@ -1030,7 +1030,7 @@
 | 🥈 | [Goran Jović](https://github.com/goran1010) <sub>&#64;goran1010</sub> | **175** | #6 |
 | 🥉 | [Omar Zunic](https://github.com/omznc) <sub>&#64;omznc</sub> | **105** | #7 |
 | 4 | [Admir Voloder](https://github.com/voloder) <sub>&#64;voloder</sub> | **54** | #52 |
-| 5 | [Tajib Smajlović](https://github.com/TajibSmajlovic) <sub>&#64;TajibSmajlovic</sub> | **48** | #19 |
+| 5 | [Tajib Smajlović](https://github.com/TajibSmajlovic) <sub>&#64;TajibSmajlovic</sub> | **48** | #17 |
 | 6 | [Hasan Smajlović](https://github.com/Hasan-Smajlovic) <sub>&#64;Hasan-Smajlovic</sub> | **42** | #33 |
 | 7 | [Haris Osmanagić](https://github.com/hariso) <sub>&#64;hariso</sub> | **35** | #23 |
 | 8 | [Sakib Hadžiavdić](https://github.com/sake92) <sub>&#64;sake92</sub> | **28** | #4 |
@@ -1043,7 +1043,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 807 discovered developers (622 awaiting measurement).
+- **Measured:** 185 of 808 discovered developers (623 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

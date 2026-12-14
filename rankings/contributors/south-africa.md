@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/jonathanbossenger"><img src="https://avatars.githubusercontent.com/u/180629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanbossenger"><b>Jonathan Bossenger</b></a><br><sub>&#64;jonathanbossenger · 298 followers</sub></td>
+<td><a href="https://github.com/jonathanbossenger"><img src="https://avatars.githubusercontent.com/u/180629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanbossenger"><b>Jonathan Bossenger</b></a><br><sub>&#64;jonathanbossenger · 297 followers</sub></td>
 <td align="right"><b>1,234</b></td>
 <td align="right">862</td>
 <td align="right">60</td>
@@ -504,11 +504,11 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/igitur"><img src="https://avatars.githubusercontent.com/u/145854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igitur"><b>Francois Botha</b></a><br><sub>&#64;igitur · 126 followers</sub></td>
-<td align="right"><b>344</b></td>
-<td align="right">157</td>
-<td align="right">98</td>
+<td align="right"><b>378</b></td>
+<td align="right">168</td>
+<td align="right">110</td>
 <td align="right">5</td>
-<td align="right">39</td>
+<td align="right">45</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -530,21 +530,21 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/JasoonS"><img src="https://avatars.githubusercontent.com/u/6032276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JasoonS"><b>Jason Smythe</b></a><br><sub>&#64;JasoonS · 123 followers</sub></td>
-<td align="right"><b>320</b></td>
-<td align="right">171</td>
-<td align="right">109</td>
-<td align="right">32</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/rossmacarthur"><img src="https://avatars.githubusercontent.com/u/17109887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rossmacarthur"><b>Ross MacArthur</b></a><br><sub>&#64;rossmacarthur · 126 followers</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">300</td>
 <td align="right">16</td>
 <td align="right">1</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/JasoonS"><img src="https://avatars.githubusercontent.com/u/6032276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JasoonS"><b>Jason Smythe</b></a><br><sub>&#64;JasoonS · 123 followers</sub></td>
+<td align="right"><b>315</b></td>
+<td align="right">170</td>
+<td align="right">110</td>
+<td align="right">28</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -1033,7 +1033,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 1,238 discovered developers (1,083 awaiting measurement).
+- **Measured:** 155 of 1,240 discovered developers (1,085 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

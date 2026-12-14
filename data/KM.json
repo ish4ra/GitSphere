@@ -5,7 +5,7 @@
 "country": {"code":"KM","name":"Comoros","slug":"comoros"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":47,"candidates":42,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":26,"terms":88,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":47,"candidates":42,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":29,"terms":88,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOGjOrcA","name":"footup","nameWithOwner":"faustfizz/footup","url":"https://github.com/faustfizz/footup","description":"A Rich Featured Mini PHP MVC Framework","stars":9,"forks":1,"primaryLanguage":"PHP","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2021-12-18T11:07:39Z","pushedAt":"2026-11-08T09:03:23Z","archived":false,"owner":{"login":"faustfizz","name":"Youssouf Mbaé AS","type":"User","url":"https://github.com/faustfizz","location":"Comoros","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDONAkQ6A","name":"PlatfIne","nameWithOwner":"AnkidineIbrahim/PlatfIne","url":"https://github.com/AnkidineIbrahim/PlatfIne","description":"Mon framework web open-source écrit en PHP respectant le principe modèle-vue-contrôleur et entièrement développé en programmation orientée objet.","stars":1,"forks":0,"primaryLanguage":"PHP","license":null,"createdAt":"2024-10-15T13:04:38Z","pushedAt":"2025-03-12T09:37:35Z","archived":false,"owner":{"login":"AnkidineIbrahim","name":"Ankidine Ibrahim","type":"User","url":"https://github.com/AnkidineIbrahim","location":"Mouzdalifa, Moindzaza Mboini, Grande Comore, Comores","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
@@ -50,8 +50,8 @@
   {"rank":41,"id":"R_kgDOPgeEqw","name":"cschool-feedback","nameWithOwner":"Torche-km/cschool-feedback","url":"https://github.com/Torche-km/cschool-feedback","description":"Une repo publique dédiée uniquement aux feedbacks, features et suggestions pour Cschool","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2025-08-19T10:50:02Z","pushedAt":"2025-08-19T10:59:13Z","archived":false,"owner":{"login":"Torche-km","name":"Torche","type":"Organization","url":"https://github.com/Torche-km","location":"Comoros","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":42,"id":"R_kgDOUtARaQ","name":"Multidimensional-Poverty-Paper","nameWithOwner":"Yssoufa/Multidimensional-Poverty-Paper","url":"https://github.com/Yssoufa/Multidimensional-Poverty-Paper","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-09-26T14:53:32Z","pushedAt":"2026-09-26T14:53:33Z","archived":false,"owner":{"login":"Yssoufa","name":"THABITI YSSOUFA","type":"User","url":"https://github.com/Yssoufa","location":"Comoros","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "e565c8da4dc222bb",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "0a3354bd2878949e",
+"updatedAt": "2026-12-14T01:10:59.084Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-14T01:10:59.084Z"
 }

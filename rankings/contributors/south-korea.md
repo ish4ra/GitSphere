@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/kdy1"><img src="https://avatars.githubusercontent.com/u/29931815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdy1"><b>Donny/강동윤</b></a><br><sub>&#64;kdy1 · 4,516 followers</sub></td>
+<td><a href="https://github.com/kdy1"><img src="https://avatars.githubusercontent.com/u/29931815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdy1"><b>Donny/강동윤</b></a><br><sub>&#64;kdy1 · 4,513 followers</sub></td>
 <td align="right"><b>13,172</b></td>
 <td align="right">4,032</td>
 <td align="right">4,453</td>
@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/JAICHANGPARK"><img src="https://avatars.githubusercontent.com/u/19484515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JAICHANGPARK"><b>Dreamwalker</b></a><br><sub>&#64;JAICHANGPARK · 546 followers</sub></td>
-<td align="right"><b>10,013</b></td>
-<td align="right">9,902</td>
+<td align="right"><b>10,086</b></td>
+<td align="right">9,975</td>
 <td align="right">35</td>
 <td align="right">9</td>
 <td align="right">8</td>
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/gnh1201"><img src="https://avatars.githubusercontent.com/u/4439601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gnh1201"><b>Namhyeon, Go</b></a><br><sub>&#64;gnh1201 · 303 followers</sub></td>
+<td><a href="https://github.com/gnh1201"><img src="https://avatars.githubusercontent.com/u/4439601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gnh1201"><b>Namhyeon, Go</b></a><br><sub>&#64;gnh1201 · 302 followers</sub></td>
 <td align="right"><b>1,456</b></td>
 <td align="right">1,143</td>
 <td align="right">200</td>
@@ -521,11 +521,11 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/simnalamburt"><img src="https://avatars.githubusercontent.com/u/4435445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simnalamburt"><b>Jihyeon Kim (김지현)</b></a><br><sub>&#64;simnalamburt · 924 followers</sub></td>
-<td align="right"><b>936</b></td>
-<td align="right">845</td>
-<td align="right">43</td>
-<td align="right">10</td>
+<td><a href="https://github.com/simnalamburt"><img src="https://avatars.githubusercontent.com/u/4435445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simnalamburt"><b>Jihyeon Kim (김지현)</b></a><br><sub>&#64;simnalamburt · 923 followers</sub></td>
+<td align="right"><b>933</b></td>
+<td align="right">843</td>
+<td align="right">42</td>
+<td align="right">11</td>
 <td align="right">16</td>
 </tr>
 <tr>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/junsuk5"><img src="https://avatars.githubusercontent.com/u/7101560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/junsuk5"><b>Junsuk Oh</b></a><br><sub>&#64;junsuk5 · 306 followers</sub></td>
+<td><a href="https://github.com/junsuk5"><img src="https://avatars.githubusercontent.com/u/7101560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/junsuk5"><b>Junsuk Oh</b></a><br><sub>&#64;junsuk5 · 307 followers</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">354</td>
 <td align="right">5</td>
@@ -873,9 +873,9 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/wdshin"><img src="https://avatars.githubusercontent.com/u/559032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wdshin"><b>Wondong Shin</b></a><br><sub>&#64;wdshin · 126 followers</sub></td>
-<td align="right"><b>252</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">195</td>
-<td align="right">34</td>
+<td align="right">36</td>
 <td align="right">0</td>
 <td align="right">10</td>
 </tr>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/heyman333"><img src="https://avatars.githubusercontent.com/u/22214150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heyman333"><b>Yeongsu Han (zero)</b></a><br><sub>&#64;heyman333 · 305 followers</sub></td>
+<td><a href="https://github.com/heyman333"><img src="https://avatars.githubusercontent.com/u/22214150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heyman333"><b>Yeongsu Han (zero)</b></a><br><sub>&#64;heyman333 · 304 followers</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">207</td>
 <td align="right">7</td>
@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/speedyfriend433"><img src="https://avatars.githubusercontent.com/u/171631703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/speedyfriend433"><b>Speedyfriend67</b></a><br><sub>&#64;speedyfriend433 · 309 followers</sub></td>
+<td><a href="https://github.com/speedyfriend433"><img src="https://avatars.githubusercontent.com/u/171631703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/speedyfriend433"><b>Speedyfriend67</b></a><br><sub>&#64;speedyfriend433 · 310 followers</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">213</td>
 <td align="right">3</td>
@@ -1048,7 +1048,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 154 of 1,626 discovered developers (1,472 awaiting measurement).
+- **Measured:** 154 of 1,688 discovered developers (1,534 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 152 in round 1.

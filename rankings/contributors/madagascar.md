@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 829</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 144</sub> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 144</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/donovan-ratefison"><img src="https://avatars.githubusercontent.com/u/23360410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donovan-ratefison"><b>Donovan Ratefison</b></a><br><sub>&#64;donovan-ratefison · 4 followers</sub></td>
+<td><a href="https://github.com/donovan-ratefison"><img src="https://avatars.githubusercontent.com/u/23360410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donovan-ratefison"><b>Donovan Ratefison</b></a><br><sub>&#64;donovan-ratefison · 5 followers</sub></td>
 <td align="right"><b>830</b></td>
 <td align="right">781</td>
 <td align="right">13</td>
@@ -558,8 +558,8 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/gaetan1903"><img src="https://avatars.githubusercontent.com/u/43904633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaetan1903"><b>Gaetan Jonathan BAKARY</b></a><br><sub>&#64;gaetan1903 · 164 followers</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">129</td>
+<td align="right"><b>148</b></td>
+<td align="right">124</td>
 <td align="right">8</td>
 <td align="right">9</td>
 <td align="right">3</td>
@@ -638,16 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/dario208"><img src="https://avatars.githubusercontent.com/u/124611899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dario208"><b>TSIAHOUA Feno Dario Dasylva</b></a><br><sub>&#64;dario208 · 162 followers</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">86</td>
-<td align="right">17</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/TsitouhRanjafy"><img src="https://avatars.githubusercontent.com/u/133124263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TsitouhRanjafy"><b>Tsitohaina</b></a><br><sub>&#64;TsitouhRanjafy · 334 followers</sub></td>
+<td><a href="https://github.com/TsitouhRanjafy"><img src="https://avatars.githubusercontent.com/u/133124263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TsitouhRanjafy"><b>Tsitohaina</b></a><br><sub>&#64;TsitouhRanjafy · 326 followers</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">96</td>
 <td align="right">0</td>
@@ -655,7 +646,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Nick-Kevin"><img src="https://avatars.githubusercontent.com/u/105573289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-Kevin"><b>Nick Kevin RAZAFINIRINA</b></a><br><sub>&#64;Nick-Kevin · 111 followers</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">93</td>
@@ -664,13 +655,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/MandaHarou"><img src="https://avatars.githubusercontent.com/u/176880586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MandaHarou"><b>Andrainiony Manda Aroniaina</b></a><br><sub>&#64;MandaHarou · 57 followers</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">80</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/dario208"><img src="https://avatars.githubusercontent.com/u/124611899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dario208"><b>TSIAHOUA Feno Dario Dasylva</b></a><br><sub>&#64;dario208 · 160 followers</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">79</td>
+<td align="right">17</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -1041,7 +1041,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 829 discovered developers (664 awaiting measurement).
+- **Measured:** 165 of 1,069 discovered developers (904 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 174 in round 1.

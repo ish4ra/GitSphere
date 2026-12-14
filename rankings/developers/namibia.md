@@ -143,16 +143,16 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/rigred"><img src="https://avatars.githubusercontent.com/u/5716332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rigred"><b>Rigo Reddig</b></a><br><sub>&#64;rigred</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">54</td>
+<td><a href="https://github.com/Fox520"><img src="https://avatars.githubusercontent.com/u/36572168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fox520"><b>Thomas David</b></a><br><sub>&#64;Fox520</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">56</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Fox520"><img src="https://avatars.githubusercontent.com/u/36572168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fox520"><b>Thomas David</b></a><br><sub>&#64;Fox520</sub></td>
+<td><a href="https://github.com/rigred"><img src="https://avatars.githubusercontent.com/u/5716332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rigred"><b>Rigo Reddig</b></a><br><sub>&#64;rigred</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">56</td>
+<td align="right">54</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
@@ -248,31 +248,31 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/jpandeinge"><img src="https://avatars.githubusercontent.com/u/17166397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpandeinge"><b>Joseph Mwatukange</b></a><br><sub>&#64;jpandeinge</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">51</td>
-<td><sub>Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/rolandihms"><img src="https://avatars.githubusercontent.com/u/555129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rolandihms"><b>ihms</b></a><br><sub>&#64;rolandihms</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">29</td>
 <td><sub>Swakopmund, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Driftedbucket"><img src="https://avatars.githubusercontent.com/u/178065235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Driftedbucket"><b>Awike Gulu</b></a><br><sub>&#64;Driftedbucket</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">26</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/FearTheBeard95"><img src="https://avatars.githubusercontent.com/u/36531734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FearTheBeard95"><b>Carlos Sibalatani</b></a><br><sub>&#64;FearTheBeard95</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">24</td>
 <td><sub>Windhoek, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/jpandeinge"><img src="https://avatars.githubusercontent.com/u/17166397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpandeinge"><b>Joseph Mwatukange</b></a><br><sub>&#64;jpandeinge</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">51</td>
+<td><sub>Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1223,7 +1223,7 @@
 | Windhoek | 215 | ████████ | #2 <a href="https://github.com/Justin-sketch">&#64;Justin-sketch</a> |
 | Windhoek Namibia | 24 | ▉ | #55 <a href="https://github.com/rhapsodic-numrod">&#64;rhapsodic-numrod</a> |
 | Walvis Bay | 8 | ▎ | #5 <a href="https://github.com/Lucas-Erkana">&#64;Lucas-Erkana</a> |
-| Swakopmund | 6 | ▎ | #34 <a href="https://github.com/rolandihms">&#64;rolandihms</a> |
+| Swakopmund | 6 | ▎ | #33 <a href="https://github.com/rolandihms">&#64;rolandihms</a> |
 | Namibia Windhoek | 4 | ▏ | #120 <a href="https://github.com/antonlungameni">&#64;antonlungameni</a> |
 | Windhoek - Namibia | 3 | ▏ | #22 <a href="https://github.com/i-amolo">&#64;i-amolo</a> |
 | Africa | 3 | ▏ | #198 <a href="https://github.com/Vantage-0066">&#64;Vantage-0066</a> |

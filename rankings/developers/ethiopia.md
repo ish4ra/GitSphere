@@ -221,42 +221,42 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/yeabnoah"><img src="https://avatars.githubusercontent.com/u/141928801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeabnoah"><b>Yeabsra Ashebir</b></a><br><sub>&#64;yeabnoah</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">81</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Yidnekachew-cmd"><img src="https://avatars.githubusercontent.com/u/104775335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yidnekachew-cmd"><b>Yidne Kassahun</b></a><br><sub>&#64;Yidnekachew-cmd</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">36</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/mohamedabdiahmed"><img src="https://avatars.githubusercontent.com/u/102102141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedabdiahmed"><b>Mohamed Abdi Ahmed</b></a><br><sub>&#64;mohamedabdiahmed</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>326</b></td>
 <td align="right">92</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/biruk1122"><img src="https://avatars.githubusercontent.com/u/97092282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biruk1122"><b>Biruk Fikadu</b></a><br><sub>&#64;biruk1122</sub></td>
-<td align="right"><b>320</b></td>
-<td align="right">48</td>
+<td align="right"><b>319</b></td>
+<td align="right">47</td>
 <td><sub>Addis Abeba Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/codekarmainme"><img src="https://avatars.githubusercontent.com/u/119623992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codekarmainme"><b>Miki Shibabaw</b></a><br><sub>&#64;codekarmainme</sub></td>
-<td align="right"><b>296</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">81</td>
 <td><sub>Addis Ababa,Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/yadi09"><img src="https://avatars.githubusercontent.com/u/140100340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yadi09"><b>Yadamzer Terefe</b></a><br><sub>&#64;yadi09</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">56</td>
 <td><sub>addis ababa</sub></td>
 </tr>

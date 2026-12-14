@@ -416,17 +416,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/lbgm"><img src="https://avatars.githubusercontent.com/u/92580505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lbgm"><b>Balthazar DOSSOU</b></a><br><sub>&#64;lbgm</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">12</td>
-<td><sub>Benin, Cotonou</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/chyychyy"><img src="https://avatars.githubusercontent.com/u/36408053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chyychyy"><b>Chioma</b></a><br><sub>&#64;chyychyy</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">5</td>
 <td><sub>Benin</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/lbgm"><img src="https://avatars.githubusercontent.com/u/92580505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lbgm"><b>Balthazar DOSSOU</b></a><br><sub>&#64;lbgm</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">12</td>
+<td><sub>Benin, Cotonou</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>

@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/joakor89"><img src="https://avatars.githubusercontent.com/u/45221528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joakor89"><b>Joaco L.</b></a><br><sub>&#64;joakor89 · 284 followers</sub></td>
+<td><a href="https://github.com/joakor89"><img src="https://avatars.githubusercontent.com/u/45221528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joakor89"><b>Joaco L.</b></a><br><sub>&#64;joakor89 · 283 followers</sub></td>
 <td align="right"><b>410</b></td>
 <td align="right">407</td>
 <td align="right">0</td>
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/martinberlin"><img src="https://avatars.githubusercontent.com/u/2692928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinberlin"><b>Martin Fasani</b></a><br><sub>&#64;martinberlin · 173 followers</sub></td>
-<td align="right"><b>371</b></td>
-<td align="right">257</td>
+<td align="right"><b>365</b></td>
+<td align="right">251</td>
 <td align="right">34</td>
 <td align="right">22</td>
 <td align="right">42</td>
@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/dbriceno10"><img src="https://avatars.githubusercontent.com/u/77646379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbriceno10"><b>Daniel Briceño</b></a><br><sub>&#64;dbriceno10 · 119 followers</sub></td>
+<td><a href="https://github.com/dbriceno10"><img src="https://avatars.githubusercontent.com/u/77646379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbriceno10"><b>Daniel Briceño</b></a><br><sub>&#64;dbriceno10 · 116 followers</sub></td>
 <td align="right"><b>248</b></td>
 <td align="right">201</td>
 <td align="right">38</td>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/AlexR1712"><img src="https://avatars.githubusercontent.com/u/8460736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexR1712"><b>Alexander J. Rodriguez D.</b></a><br><sub>&#64;AlexR1712 · 231 followers</sub></td>
+<td><a href="https://github.com/AlexR1712"><img src="https://avatars.githubusercontent.com/u/8460736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexR1712"><b>Alexander J. Rodriguez D.</b></a><br><sub>&#64;AlexR1712 · 230 followers</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">150</td>
 <td align="right">22</td>

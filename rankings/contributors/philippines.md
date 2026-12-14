@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>152</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;189k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>152</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;190k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PH.json">JSON</a>
 
 </div>
 
@@ -53,21 +53,21 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/darknecrocities"><img src="https://avatars.githubusercontent.com/u/140617917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darknecrocities"><b>RhonzKieee</b></a><br><sub>&#64;darknecrocities · 126 followers</sub></td>
-<td align="right"><b>11,561</b></td>
-<td align="right">11,214</td>
-<td align="right">237</td>
+<td><a href="https://github.com/darknecrocities"><img src="https://avatars.githubusercontent.com/u/140617917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darknecrocities"><b>RhonzKieee</b></a><br><sub>&#64;darknecrocities · 125 followers</sub></td>
+<td align="right"><b>11,413</b></td>
+<td align="right">11,096</td>
+<td align="right">211</td>
 <td align="right">4</td>
 <td align="right">11</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/smmariquit"><img src="https://avatars.githubusercontent.com/u/137183321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smmariquit"><b>Stimmie</b></a><br><sub>&#64;smmariquit · 238 followers</sub></td>
-<td align="right"><b>10,562</b></td>
-<td align="right">7,959</td>
-<td align="right">1,614</td>
+<td><a href="https://github.com/smmariquit"><img src="https://avatars.githubusercontent.com/u/137183321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smmariquit"><b>Stimmie</b></a><br><sub>&#64;smmariquit · 240 followers</sub></td>
+<td align="right"><b>11,316</b></td>
+<td align="right">8,336</td>
+<td align="right">1,856</td>
 <td align="right">64</td>
-<td align="right">840</td>
+<td align="right">975</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/jasperblues"><img src="https://avatars.githubusercontent.com/u/430321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasperblues"><b>Jasper Blues</b></a><br><sub>&#64;jasperblues · 322 followers</sub></td>
+<td><a href="https://github.com/jasperblues"><img src="https://avatars.githubusercontent.com/u/430321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasperblues"><b>Jasper Blues</b></a><br><sub>&#64;jasperblues · 324 followers</sub></td>
 <td align="right"><b>7,747</b></td>
 <td align="right">3,760</td>
 <td align="right">2,079</td>
@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/JohnEsleyer"><img src="https://avatars.githubusercontent.com/u/66754038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnEsleyer"><b>Ralph John Policarpio</b></a><br><sub>&#64;JohnEsleyer · 324 followers</sub></td>
+<td><a href="https://github.com/JohnEsleyer"><img src="https://avatars.githubusercontent.com/u/66754038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnEsleyer"><b>Ralph John Policarpio</b></a><br><sub>&#64;JohnEsleyer · 320 followers</sub></td>
 <td align="right"><b>1,211</b></td>
 <td align="right">1,076</td>
 <td align="right">96</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/zakame"><img src="https://avatars.githubusercontent.com/u/110625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakame"><b>Zak B. Elep</b></a><br><sub>&#64;zakame · 307 followers</sub></td>
+<td><a href="https://github.com/zakame"><img src="https://avatars.githubusercontent.com/u/110625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakame"><b>Zak B. Elep</b></a><br><sub>&#64;zakame · 306 followers</sub></td>
 <td align="right"><b>452</b></td>
 <td align="right">330</td>
 <td align="right">99</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/mrdcvlsc"><img src="https://avatars.githubusercontent.com/u/59404502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrdcvlsc"><b>Jubal Mordecai Velasco</b></a><br><sub>&#64;mrdcvlsc · 292 followers</sub></td>
+<td><a href="https://github.com/mrdcvlsc"><img src="https://avatars.githubusercontent.com/u/59404502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrdcvlsc"><b>Jubal Mordecai Velasco</b></a><br><sub>&#64;mrdcvlsc · 290 followers</sub></td>
 <td align="right"><b>360</b></td>
 <td align="right">344</td>
 <td align="right">8</td>
@@ -997,7 +997,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Jasper Blues](https://github.com/jasperblues) <sub>&#64;jasperblues</sub> | **2,079** | #7 |
-| 🥈 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **1,614** | #5 |
+| 🥈 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **1,856** | #5 |
 | 🥉 | [Alexis H. Munsayac](https://github.com/lxsmnsyc) <sub>&#64;lxsmnsyc</sub> | **1,591** | #1 |
 | 4 | [Waren Gonzaga](https://github.com/warengonzaga) <sub>&#64;warengonzaga</sub> | **711** | #13 |
 | 5 | [Joff Tiquez](https://github.com/jofftiquez) <sub>&#64;jofftiquez</sub> | **625** | #15 |
@@ -1033,7 +1033,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Jasper Blues](https://github.com/jasperblues) <sub>&#64;jasperblues</sub> | **1,834** | #7 |
-| 🥈 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **840** | #5 |
+| 🥈 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **975** | #5 |
 | 🥉 | [Joff Tiquez](https://github.com/jofftiquez) <sub>&#64;jofftiquez</sub> | **753** | #15 |
 | 4 | [Waren Gonzaga](https://github.com/warengonzaga) <sub>&#64;warengonzaga</sub> | **168** | #13 |
 | 5 | [Lyra Phasma](https://github.com/whinee) <sub>&#64;whinee</sub> | **160** | #37 |
@@ -1049,7 +1049,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 1,277 discovered developers (1,118 awaiting measurement).
+- **Measured:** 159 of 1,283 discovered developers (1,124 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 210 in round 1.

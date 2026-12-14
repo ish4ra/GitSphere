@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/protesilaos"><img src="https://avatars.githubusercontent.com/u/12828033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/protesilaos"><b>Protesilaos</b></a><br><sub>&#64;protesilaos · 1,396 followers</sub></td>
+<td><a href="https://github.com/protesilaos"><img src="https://avatars.githubusercontent.com/u/12828033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/protesilaos"><b>Protesilaos</b></a><br><sub>&#64;protesilaos · 1,395 followers</sub></td>
 <td align="right"><b>3,980</b></td>
 <td align="right">3,963</td>
 <td align="right">2</td>
@@ -422,15 +422,6 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/amarao"><img src="https://avatars.githubusercontent.com/u/652496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amarao"><b>George Shuklin</b></a><br><sub>&#64;amarao · 120 followers</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">197</td>
-<td align="right">27</td>
-<td align="right">7</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/sergejey"><img src="https://avatars.githubusercontent.com/u/412987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergejey"><b>Sergei Jeihala</b></a><br><sub>&#64;sergejey · 78 followers</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">219</td>
@@ -439,7 +430,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/IlyaSkriblovsky"><img src="https://avatars.githubusercontent.com/u/909638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IlyaSkriblovsky"><b>Ilya Skriblovsky</b></a><br><sub>&#64;IlyaSkriblovsky · 20 followers</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">198</td>
@@ -448,13 +439,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/NikD0R"><img src="https://avatars.githubusercontent.com/u/106600284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikD0R"><b>Mykyta Doroshenko</b></a><br><sub>&#64;NikD0R · 0 followers</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">160</td>
 <td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/amarao"><img src="https://avatars.githubusercontent.com/u/652496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amarao"><b>George Shuklin</b></a><br><sub>&#64;amarao · 120 followers</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">182</td>
+<td align="right">27</td>
+<td align="right">5</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -494,7 +494,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/unsaldemircioglu"><img src="https://avatars.githubusercontent.com/u/142059934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unsaldemircioglu"><b>Ünsal Demircioğlu</b></a><br><sub>&#64;unsaldemircioglu · 334 followers</sub></td>
+<td><a href="https://github.com/unsaldemircioglu"><img src="https://avatars.githubusercontent.com/u/142059934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unsaldemircioglu"><b>Ünsal Demircioğlu</b></a><br><sub>&#64;unsaldemircioglu · 336 followers</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">64</td>
 <td align="right">1</td>
@@ -1015,7 +1015,7 @@
 | 7 | [Igor Soarez](https://github.com/soarez) <sub>&#64;soarez</sub> | **43** | #20 |
 | 8 | [Nick Volynkin](https://github.com/NickVolynkin) <sub>&#64;NickVolynkin</sub> | **28** | #36 |
 | 9 | [Kirill Zaitsev](https://github.com/kzaitsev) <sub>&#64;kzaitsev</sub> | **26** | #62 |
-| 10 | [Ilya Skriblovsky](https://github.com/IlyaSkriblovsky) <sub>&#64;IlyaSkriblovsky</sub> | **14** | #47 |
+| 10 | [Ilya Skriblovsky](https://github.com/IlyaSkriblovsky) <sub>&#64;IlyaSkriblovsky</sub> | **14** | #46 |
 
 </details>
 

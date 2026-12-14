@@ -233,21 +233,21 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/jsarenik"><img src="https://avatars.githubusercontent.com/u/244565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsarenik"><b>Ján Sáreník</b></a><br><sub>&#64;jsarenik · 124 followers</sub></td>
-<td align="right"><b>692</b></td>
-<td align="right">620</td>
-<td align="right">11</td>
-<td align="right">6</td>
-<td align="right">6</td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/TheMorc"><img src="https://avatars.githubusercontent.com/u/13377926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheMorc"><b>Richard Gráčik</b></a><br><sub>&#64;TheMorc · 100 followers</sub></td>
 <td align="right"><b>679</b></td>
 <td align="right">667</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/jsarenik"><img src="https://avatars.githubusercontent.com/u/244565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsarenik"><b>Ján Sáreník</b></a><br><sub>&#64;jsarenik · 123 followers</sub></td>
+<td align="right"><b>666</b></td>
+<td align="right">596</td>
+<td align="right">10</td>
+<td align="right">7</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -270,11 +270,11 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/misohu"><img src="https://avatars.githubusercontent.com/u/17260453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/misohu"><b>Michal Hucko</b></a><br><sub>&#64;misohu · 519 followers</sub></td>
-<td align="right"><b>626</b></td>
-<td align="right">104</td>
-<td align="right">113</td>
-<td align="right">277</td>
-<td align="right">126</td>
+<td align="right"><b>630</b></td>
+<td align="right">110</td>
+<td align="right">116</td>
+<td align="right">272</td>
+<td align="right">127</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -603,8 +603,8 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/ckissi"><img src="https://avatars.githubusercontent.com/u/5107590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ckissi"><b>Csaba Kissi</b></a><br><sub>&#64;ckissi · 328 followers</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">178</td>
+<td align="right"><b>193</b></td>
+<td align="right">177</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -990,7 +990,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ivan Mincik](https://github.com/imincik) <sub>&#64;imincik</sub> | **564** | #4 |
-| 🥈 | [Michal Hucko](https://github.com/misohu) <sub>&#64;misohu</sub> | **277** | #28 |
+| 🥈 | [Michal Hucko](https://github.com/misohu) <sub>&#64;misohu</sub> | **272** | #28 |
 | 🥉 | [Ivan Dlugos](https://github.com/vaind) <sub>&#64;vaind</sub> | **181** | #16 |
 | 4 | [Martin Habovštiak](https://github.com/Kixunil) <sub>&#64;Kixunil</sub> | **144** | #42 |
 | 5 | [Jano Suchal](https://github.com/jsuchal) <sub>&#64;jsuchal</sub> | **142** | #26 |
@@ -1012,7 +1012,7 @@
 | 🥉 | [Lukáš Lalinský](https://github.com/lalinsky) <sub>&#64;lalinsky</sub> | **307** | #2 |
 | 4 | [Ilyar](https://github.com/ilyar) <sub>&#64;ilyar</sub> | **301** | #6 |
 | 5 | [Jozef Izso](https://github.com/jozefizso) <sub>&#64;jozefizso</sub> | **189** | #12 |
-| 6 | [Michal Hucko](https://github.com/misohu) <sub>&#64;misohu</sub> | **126** | #28 |
+| 6 | [Michal Hucko](https://github.com/misohu) <sub>&#64;misohu</sub> | **127** | #28 |
 | 7 | [Martin Habovštiak](https://github.com/Kixunil) <sub>&#64;Kixunil</sub> | **81** | #42 |
 | 8 | [Vendelín Slezák](https://github.com/VendelinSlezak) <sub>&#64;VendelinSlezak</sub> | **70** | #58 |
 | 9 | [Jano Suchal](https://github.com/jsuchal) <sub>&#64;jsuchal</sub> | **52** | #26 |
@@ -1024,7 +1024,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 1,026 discovered developers (870 awaiting measurement).
+- **Measured:** 156 of 1,027 discovered developers (871 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

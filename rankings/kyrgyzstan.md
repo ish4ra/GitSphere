@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 797</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 111</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 111</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,388 +339,388 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/kymuco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kymuco/chatgpt-web-adapter"><b>kymuco/chatgpt-web-adapter</b></a><br><sub>Python SDK &amp; CLI for authenticated ChatGPT web sessions (Direct HTTP), plus experimental integrations for other AI web…</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">12</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/chyngyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chyngyz/awesome-angular-components"><b>chyngyz/awesome-angular-components</b></a><br><sub>This project is no longer supported.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/monit.conf.d"><b>bashu/monit.conf.d</b></a> <sub>archived</sub><br><sub>⏰ Monit configuration files / recipes supporting many programs and processes</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/OxFF00FF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OxFF00FF/Hamster_Mayhem"><b>OxFF00FF/Hamster&#95;Mayhem</b></a><br><sub>🐹 The project was created to help people complete games and other activities. Hamster Kombat is a cryptocurrency compu…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/ikasymov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikasymov/fastapi-localization"><b>ikasymov/fastapi-localization</b></a></td>
 <td align="right"><b>21</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/buzzySmile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buzzySmile/qml-image-viewer"><b>buzzySmile/qml-image-viewer</b></a><br><sub>Qt Quick Demo demonstrates usage of QML Package type.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">11</td>
 <td>QML</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/dontsovcmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dontsovcmc/emp_mos_api"><b>dontsovcmc/emp&#95;mos&#95;api</b></a> <sub>archived</sub><br><sub>Python клиент Единой мобильной платформы города Москвы</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
+<td><img src="https://github.com/Sysleec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sysleec/NotCoinBot"><b>Sysleec/NotCoinBot</b></a><br><sub>Notcoin bot-clicker for telegram &#124; Бот-кликер для Notcoin</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">2</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-filters-mixin"><b>bashu/django-filters-mixin</b></a><br><sub>django-filter meets django-pagination</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Maksbicoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maksbicoin/Pdebank"><b>Maksbicoin/Pdebank</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">56</td>
 <td><img src="https://github.com/constantinekg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/constantinekg/pcpo"><b>constantinekg/pcpo</b></a><br><sub>PC Park observer</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><img src="https://github.com/d010b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d010b/custom_geoip"><b>d010b/custom&#95;geoip</b></a><br><sub>Russian whitelist &amp; Lean GeoIP and Geosite datasets are now available for download — stripped of all unnecessary conten…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">58</td>
 <td><img src="https://github.com/bakai-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bakai-dev/private-chat"><b>bakai-dev/private-chat</b></a><br><sub>Private (one to one) realtime Chat App with Laravel 6.2 and Vue</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">59</td>
+<td><img src="https://github.com/atlantiS2k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atlantiS2k/js-change-colors"><b>atlantiS2k/js-change-colors</b></a></td>
+<td align="right"><b>16</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/CyberLight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberLight/cyxbot"><b>CyberLight/cyxbot</b></a><br><sub>Bug bounty bot for channel</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Iliiasik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iliiasik/Blockchain"><b>Iliiasik/Blockchain</b></a><br><sub>Interactive GUI simulating Bitcoin-like blockchain mechanics for learning</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Toktorov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Toktorov/telegram_bot_aiogram"><b>Toktorov/telegram&#95;bot&#95;aiogram</b></a><br><sub>The project is a Telegram bot written using the aiogram library. The bot allows users to use, get answers to questions…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">63</td>
 <td><img src="https://github.com/CyberLight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberLight/agnoster.zsh-theme"><b>CyberLight/agnoster.zsh-theme</b></a><br><sub>Fixed theme with special characters for El Capitan 10.11</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">64</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-cached-modelforms"><b>bashu/django-cached-modelforms</b></a> <sub>archived</sub><br><sub>🌟 ModelChoiceField implementation that can accept lists of objects, not just querysets</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">65</td>
 <td><img src="https://github.com/emilov2501.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emilov2501/restify"><b>emilov2501/restify</b></a><br><sub>A TypeScript library for HTTP requests with decorators, inspired by Retrofit.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">66</td>
 <td><img src="https://github.com/mustafanabiev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mustafanabiev/create_plan"><b>mustafanabiev/create&#95;plan</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">67</td>
 <td><img src="https://github.com/zhanybekovich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhanybekovich/students-list-kelechek"><b>zhanybekovich/students-list-kelechek</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">174</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">68</td>
 <td><img src="https://github.com/CyberLight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberLight/M101-Blog"><b>CyberLight/M101-Blog</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">69</td>
 <td><img src="https://github.com/donexdoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donexdoc/multipass"><b>donexdoc/multipass</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Nurlan-Abdullaev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nurlan-Abdullaev/trelo"><b>Nurlan-Abdullaev/trelo</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">71</td>
+<td><img src="https://github.com/dan-metille.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dan-metille/tailvite"><b>dan-metille/tailvite</b></a><br><sub>A Vite, TailwindCSS &amp; AlpineJS Drupal theme</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">2</td>
+<td>Twig</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/daniarabykeev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daniarabykeev/useful-links-for-beginners"><b>daniarabykeev/useful-links-for-beginners</b></a></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">73</td>
+<td><img src="https://github.com/isa1988.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isa1988/FoodOrder"><b>isa1988/FoodOrder</b></a><br><sub>Заказ еды из разных заведений</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/teimurjan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teimurjan/sync-query-redux"><b>teimurjan/sync-query-redux</b></a><br><sub>Synchronise redux state with URL query parameters.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">75</td>
 <td><img src="https://github.com/dilshat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilshat/sms-sender"><b>dilshat/sms-sender</b></a><br><sub>Simple service to send sms messages via http requests</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">5</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">76</td>
 <td><img src="https://github.com/alexcustos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexcustos/linkasanote"><b>alexcustos/linkasanote</b></a><br><sub>The LaaNo app allows you to bind Notes to Links and sync them with your Nextcloud.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">77</td>
 <td><img src="https://github.com/dontsovcmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dontsovcmc/telegram-bot-unittest"><b>dontsovcmc/telegram-bot-unittest</b></a><br><sub>unit-test framework for python-telegram-bot</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">78</td>
 <td><img src="https://github.com/teimurjan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teimurjan/lethe"><b>teimurjan/lethe</b></a><br><sub>A memory store for LLM agents. Hybrid BM25 + dense retrieval, cross-encoder reranking, clustered retrieval-induced forg…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">79</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-addthis"><b>bashu/django-addthis</b></a> <sub>archived</sub><br><sub>👍 Simple integration of the AddThis social sharing widget for Django projects</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">80</td>
 <td><img src="https://github.com/teimurjan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teimurjan/svelte-login-form"><b>teimurjan/svelte-login-form</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">81</td>
+<td><img src="https://github.com/AzamatSoodaev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzamatSoodaev/number-to-words-kg"><b>AzamatSoodaev/number-to-words-kg</b></a><br><sub>Convert a number to words in the Kyrgyz language.</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">3</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-popularity-mixin"><b>bashu/django-popularity-mixin</b></a> <sub>archived</sub><br><sub>🤩 Simple integration between django-cacheback and django-hitcount</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">83</td>
 <td><img src="https://github.com/edzen12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edzen12/edzen12"><b>edzen12/edzen12</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">84</td>
 <td><img src="https://github.com/spacegangster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spacegangster/space-ui"><b>spacegangster/space-ui</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">85</td>
 <td><img src="https://github.com/tilek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tilek/random"><b>tilek/random</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">86</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-easy-seo"><b>bashu/django-easy-seo</b></a> <sub>archived</sub><br><sub>🔍 SEO fields for objects of any model registered in admin</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">87</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-uncharted"><b>bashu/django-uncharted</b></a> <sub>archived</sub><br><sub>📊📈 Simple amCharts integration for Django</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">88</td>
 <td><img src="https://github.com/999cross999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/999cross999/hiveos-hpool-chia"><b>999cross999/hiveos-hpool-chia</b></a><br><sub>Miner CHIA OG/PP for HiveOS</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">89</td>
 <td><img src="https://github.com/OPE-zzz-NCBS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OPE-zzz-NCBS/server"><b>OPE-zzz-NCBS/server</b></a><br><sub>OPENCBS REST API Server</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Elkhan2003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elkhan2003/Next-Dentist"><b>Elkhan2003/Next-Dentist</b></a><br><sub>Next Dentist⚡️</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">91</td>
+<td><img src="https://github.com/de-salvatierra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/de-salvatierra/MyArena.Ru-API"><b>de-salvatierra/MyArena.Ru-API</b></a><br><sub>Класс для работы с API игрового хостинга MyArena.ru</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">4</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/dontsovcmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dontsovcmc/ArduinoMultiDesktop"><b>dontsovcmc/ArduinoMultiDesktop</b></a><br><sub>MultiDesktop concept for hardware devices</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">93</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-fineuploader"><b>bashu/django-fineuploader</b></a> <sub>archived</sub><br><sub>⬆️ Simple Fine Uploader integration for Django</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">94</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-unitology"><b>bashu/django-unitology</b></a> <sub>archived</sub><br><sub>📏 Custom model fields to store, retrieve and convert measurements of height, weight and more...</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">95</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-fancybox"><b>bashu/django-fancybox</b></a><br><sub>🎁 Simple fancybox modal for Django</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Softanics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Softanics/gdi-leaks"><b>Softanics/gdi-leaks</b></a><br><sub>Demonstrates how to enumerate GDI objects</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">97</td>
 <td><img src="https://github.com/dtaipov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dtaipov/crm495"><b>dtaipov/crm495</b></a><br><sub>CRM written in Node.js</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">98</td>
 <td><img src="https://github.com/elaranovikova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elaranovikova/setun"><b>elaranovikova/setun</b></a><br><sub>A balanced-ternary Setun-1958 emulator, in Python and in the browser.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ArsenLen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArsenLen/FE-35-36"><b>ArsenLen/FE-35-36</b></a><br><sub>repo for telran group 35-36</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Alymbekov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alymbekov/shop_backend"><b>Alymbekov/shop&#95;backend</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/peaksoft-school.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peaksoft-school/task-tracker-js9"><b>peaksoft-school/task-tracker-js9</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/spacegangster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spacegangster/gcal-clj"><b>spacegangster/gcal-clj</b></a><br><sub>Scribbles around Google Calendar integration from Clojure</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>Clojure</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/kadishmal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kadishmal/cubrid-shard-demo"><b>kadishmal/cubrid-shard-demo</b></a><br><sub>Easy CUBRID and MySQL database sharding through CUBRID SHARD using Vagrant and Chef cookbooks.</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">4</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-simple-currencies"><b>bashu/django-simple-currencies</b></a> <sub>archived</sub><br><sub>Currency, exchange rate and conversions support for django projects</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/byru55o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byru55o/r5steg"><b>byru55o/r5steg</b></a><br><sub>Text in text steganography program using zero width space characters.</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/gantu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gantu/hospital"><b>gantu/hospital</b></a><br><sub>his</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/VVatashi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VVatashi/Pico-I2S"><b>VVatashi/Pico-I2S</b></a><br><sub>A simple implementation of the I²S protocol for the Raspberry Pi Pico</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">2</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -728,32 +728,33 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by Python (32 repositories)</summary>
+<summary><b>23 languages</b> — led by Python (31 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 32 | ████████ | 2.8k | #3 <a href="https://github.com/dontsovcmc/waterius">dontsovcmc/waterius</a> |
-| No language detected | 12 | ███ | 247 | #39 <a href="https://github.com/temirovazat/temirovazat">temirovazat/temirovazat</a> |
-| JavaScript | 10 | ██▌ | 493 | #12 <a href="https://github.com/CyberLight/caninclude">CyberLight/caninclude</a> |
-| C++ | 6 | █▌ | 1.6k | #1 <a href="https://github.com/eszdman/PhotonCamera">eszdman/PhotonCamera</a> |
-| PHP | 5 | █▎ | 430 | #6 <a href="https://github.com/intelliants/subrion">intelliants/subrion</a> |
+| Python | 31 | ████████ | 2.8k | #3 <a href="https://github.com/dontsovcmc/waterius">dontsovcmc/waterius</a> |
+| No language detected | 12 | ███▏ | 247 | #39 <a href="https://github.com/temirovazat/temirovazat">temirovazat/temirovazat</a> |
+| JavaScript | 11 | ██▉ | 512 | #12 <a href="https://github.com/CyberLight/caninclude">CyberLight/caninclude</a> |
+| C++ | 5 | █▎ | 1.6k | #1 <a href="https://github.com/eszdman/PhotonCamera">eszdman/PhotonCamera</a> |
+| PHP | 5 | █▎ | 432 | #6 <a href="https://github.com/intelliants/subrion">intelliants/subrion</a> |
 | Pascal | 4 | █ | 367 | #16 <a href="https://github.com/AlexanderBagel/ProcessMemoryMap">AlexanderBagel/ProcessMemoryMap</a> |
-| HTML | 4 | █ | 38 | #64 <a href="https://github.com/zhanybekovich/students-list-kelechek">zhanybekovich/students-list-kelechek</a> |
+| Go | 4 | █ | 53 | #53 <a href="https://github.com/Sysleec/NotCoinBot">Sysleec/NotCoinBot</a> |
+| HTML | 4 | █ | 38 | #67 <a href="https://github.com/zhanybekovich/students-list-kelechek">zhanybekovich/students-list-kelechek</a> |
 | Objective-C | 3 | ▊ | 328 | #18 <a href="https://github.com/Antol/APPaginalTableView">Antol/APPaginalTableView</a> |
-| Clojure | 3 | ▊ | 134 | #20 <a href="https://github.com/spacegangster/page-renderer">spacegangster/page-renderer</a> |
-| TypeScript | 3 | ▊ | 35 | #62 <a href="https://github.com/emilov2501/restify">emilov2501/restify</a> |
-| Go | 3 | ▊ | 34 | #58 <a href="https://github.com/Iliiasik/Blockchain">Iliiasik/Blockchain</a> |
+| TypeScript | 3 | ▊ | 35 | #65 <a href="https://github.com/emilov2501/restify">emilov2501/restify</a> |
 | Rust | 2 | ▌ | 371 | #4 <a href="https://github.com/teimurjan/blazediff">teimurjan/blazediff</a> |
+| Clojure | 2 | ▌ | 127 | #20 <a href="https://github.com/spacegangster/page-renderer">spacegangster/page-renderer</a> |
+| C# | 2 | ▌ | 83 | #26 <a href="https://github.com/vagrod/zara">vagrod/zara</a> |
 | Dart | 2 | ▌ | 75 | #32 <a href="https://github.com/delletenebre/Yamus">delletenebre/Yamus</a> |
 | Swift | 2 | ▌ | 58 | #42 <a href="https://github.com/ekamalov/EKLongPress">ekamalov/EKLongPress</a> |
-| Java | 2 | ▌ | 17 | #71 <a href="https://github.com/alexcustos/linkasanote">alexcustos/linkasanote</a> |
 | Vim Script | 1 | ▎ | 963 | #2 <a href="https://github.com/artur-shaik/vim-javacomplete2">artur-shaik/vim-javacomplete2</a> |
 | Pug | 1 | ▎ | 258 | #7 <a href="https://github.com/zoxon/gulp-front">zoxon/gulp-front</a> |
 | Kotlin | 1 | ▎ | 75 | #25 <a href="https://github.com/4inodev/Neomorphic-FrameLayout-Android">4inodev/Neomorphic-FrameLayout-Android</a> |
-| C# | 1 | ▎ | 71 | #26 <a href="https://github.com/vagrod/zara">vagrod/zara</a> |
 | Lua | 1 | ▎ | 61 | #33 <a href="https://github.com/artur-shaik/jc.nvim">artur-shaik/jc.nvim</a> |
 | SCSS | 1 | ▎ | 28 | #43 <a href="https://github.com/Problem-With-Pr0blems/flowers">Problem-With-Pr0blems/flowers</a> |
-| QML | 1 | ▎ | 19 | #50 <a href="https://github.com/buzzySmile/qml-image-viewer">buzzySmile/qml-image-viewer</a> |
+| QML | 1 | ▎ | 19 | #51 <a href="https://github.com/buzzySmile/qml-image-viewer">buzzySmile/qml-image-viewer</a> |
+| Twig | 1 | ▎ | 12 | #71 <a href="https://github.com/dan-metille/tailvite">dan-metille/tailvite</a> |
+| Java | 1 | ▎ | 11 | #76 <a href="https://github.com/alexcustos/linkasanote">alexcustos/linkasanote</a> |
 
 </details>
 
@@ -762,8 +763,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
+- 140 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

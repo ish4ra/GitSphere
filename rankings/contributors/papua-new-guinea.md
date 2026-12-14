@@ -593,21 +593,21 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/Ray743"><img src="https://avatars.githubusercontent.com/u/62842393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ray743"><b>Raynold Bobola</b></a><br><sub>&#64;Ray743 · 3 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/ctoti"><img src="https://avatars.githubusercontent.com/u/11497334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ctoti"><b>Cornelius Toti</b></a><br><sub>&#64;ctoti · 3 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">5</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/Ray743"><img src="https://avatars.githubusercontent.com/u/62842393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ray743"><b>Raynold Bobola</b></a><br><sub>&#64;Ray743 · 3 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -902,7 +902,7 @@
 | 7 | [Wellington Taureka](https://github.com/BruinGrowly) <sub>&#64;BruinGrowly</sub> | **1** | #14 |
 | 8 | [Gabriel Baje](https://github.com/lordgabriel98) <sub>&#64;lordgabriel98</sub> | **1** | #34 |
 | 9 | [Hosea Wartabar Kolis](https://github.com/JHEK675) <sub>&#64;JHEK675</sub> | **1** | #46 |
-| 10 | [Cornelius Toti](https://github.com/ctoti) <sub>&#64;ctoti</sub> | **1** | #64 |
+| 10 | [Cornelius Toti](https://github.com/ctoti) <sub>&#64;ctoti</sub> | **1** | #65 |
 
 </details>
 

@@ -530,21 +530,21 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/depanama89"><img src="https://avatars.githubusercontent.com/u/86042670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/depanama89"><b>Patrick Kudiatu</b></a><br><sub>&#64;depanama89 · 5 followers</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">95</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/Jospin6"><img src="https://avatars.githubusercontent.com/u/136075041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jospin6"><b>Jospin Ndagano</b></a><br><sub>&#64;Jospin6 · 10 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">95</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/depanama89"><img src="https://avatars.githubusercontent.com/u/86042670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/depanama89"><b>Patrick Kudiatu</b></a><br><sub>&#64;depanama89 · 5 followers</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">83</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -674,6 +674,15 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/KitwanaSh"><img src="https://avatars.githubusercontent.com/u/89312811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KitwanaSh"><b>Kitwana S. Ezechiel</b></a><br><sub>&#64;KitwanaSh · 9 followers</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">45</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/vincejs77"><img src="https://avatars.githubusercontent.com/u/45207292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vincejs77"><b>Vincent ASANI</b></a><br><sub>&#64;vincejs77 · 26 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">53</td>
@@ -682,7 +691,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/kalemadaniel"><img src="https://avatars.githubusercontent.com/u/51014164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalemadaniel"><b>Kalema Daniel Jonathan</b></a><br><sub>&#64;kalemadaniel · 30 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">46</td>
@@ -691,7 +700,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Bienfait-ijambo"><img src="https://avatars.githubusercontent.com/u/83658692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bienfait-ijambo"><b>Bienfait-Ijambo</b></a><br><sub>&#64;Bienfait-ijambo · 35 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">38</td>
@@ -700,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/hktom"><img src="https://avatars.githubusercontent.com/u/26512879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hktom"><b>Tom Hikari</b></a><br><sub>&#64;hktom · 100 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">13</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/claudeKayumba"><img src="https://avatars.githubusercontent.com/u/37214944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claudeKayumba"><b>Claude Ben Kayumba (Systo)</b></a><br><sub>&#64;claudeKayumba · 11 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">58</td>
@@ -718,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Gigiledixneuf"><img src="https://avatars.githubusercontent.com/u/172293236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gigiledixneuf"><b>Guerchom &quot;Gigi&quot; kubaluka</b></a><br><sub>&#64;Gigiledixneuf · 12 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">37</td>
@@ -727,22 +736,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/crudbrain"><img src="https://avatars.githubusercontent.com/u/89693650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crudbrain"><b>Kahindo Lwanzo Alfred</b></a><br><sub>&#64;crudbrain · 1 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">54</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/KitwanaSh"><img src="https://avatars.githubusercontent.com/u/89312811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KitwanaSh"><b>Kitwana S. Ezechiel</b></a><br><sub>&#64;KitwanaSh · 9 followers</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">45</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -1019,7 +1019,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Tom Hikari](https://github.com/hktom) <sub>&#64;hktom</sub> | **24** | #76 |
+| 🥇 | [Tom Hikari](https://github.com/hktom) <sub>&#64;hktom</sub> | **24** | #77 |
 | 🥈 | [Tacite WAKILONGO](https://github.com/Tacite243) <sub>&#64;Tacite243</sub> | **18** | #17 |
 | 🥉 | [Victoire Bake](https://github.com/vickbk) <sub>&#64;vickbk</sub> | **17** | #2 |
 | 4 | [Birusha Ndegeya](https://github.com/BirushaNdegeya) <sub>&#64;BirushaNdegeya</sub> | **16** | #29 |

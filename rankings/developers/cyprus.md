@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/protesilaos"><img src="https://avatars.githubusercontent.com/u/12828033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/protesilaos"><b>Protesilaos</b></a><br><sub>&#64;protesilaos</sub></td>
-<td align="right"><b>1,396</b></td>
+<td align="right"><b>1,395</b></td>
 <td align="right">160</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/GrigoriiTarasov"><img src="https://avatars.githubusercontent.com/u/20603530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GrigoriiTarasov"><b>GrigoriiTarasov</b></a><br><sub>&#64;GrigoriiTarasov</sub></td>
+<td><a href="https://github.com/unsaldemircioglu"><img src="https://avatars.githubusercontent.com/u/142059934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unsaldemircioglu"><b>Ünsal Demircioğlu</b></a><br><sub>&#64;unsaldemircioglu</sub></td>
 <td align="right"><b>336</b></td>
-<td align="right">10</td>
-<td><sub>Cyprus, Limassol</sub></td>
+<td align="right">125</td>
+<td><sub>Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/unsaldemircioglu"><img src="https://avatars.githubusercontent.com/u/142059934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unsaldemircioglu"><b>Ünsal Demircioğlu</b></a><br><sub>&#64;unsaldemircioglu</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">125</td>
-<td><sub>Cyprus</sub></td>
+<td><a href="https://github.com/GrigoriiTarasov"><img src="https://avatars.githubusercontent.com/u/20603530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GrigoriiTarasov"><b>GrigoriiTarasov</b></a><br><sub>&#64;GrigoriiTarasov</sub></td>
+<td align="right"><b>335</b></td>
+<td align="right">10</td>
+<td><sub>Cyprus, Limassol</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>

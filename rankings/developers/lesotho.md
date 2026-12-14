@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../lesotho.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 566</sub> | <a href="../contributors/lesotho.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
+| <a href="../lesotho.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 567</sub> | <a href="../contributors/lesotho.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>566</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>567</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LS.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–566
+### Ranks 101–567
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1119,101 +1119,102 @@
 | 477 | [jale-maker](https://github.com/jale-maker) <sub>&#64;jale-maker</sub> | **0** | 0 | <sub>Lesotho</sub> |
 | 478 | [Joalane Makaka](https://github.com/joalane-dev) <sub>&#64;joalane-dev</sub> | **0** | 0 | <sub>Maseru Lesotho</sub> |
 | 479 | [Kabeli Mefane](https://github.com/Kabeli) <sub>&#64;Kabeli</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 480 | [khasane](https://github.com/khasane) <sub>&#64;khasane</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 481 | [Khothatso Chaka](https://github.com/khothatsochaka12345-max) <sub>&#64;khothatsochaka12345-max</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 482 | [Khotso Moji](https://github.com/khotso-moji) <sub>&#64;khotso-moji</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
-| 483 | [Kali Thaane](https://github.com/kthaane) <sub>&#64;kthaane</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 484 | [Leche Ntepe](https://github.com/lechentepe) <sub>&#64;lechentepe</sub> | **0** | 0 | <sub>Maseru Lesotho</sub> |
-| 485 | [Lekhele Samo](https://github.com/LekheleSamo) <sub>&#64;LekheleSamo</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 486 | [leoservers](https://github.com/leoservers) <sub>&#64;leoservers</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 487 | [Jone Poosho](https://github.com/Leposhela) <sub>&#64;Leposhela</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 488 | [Lereko Seholoholo](https://github.com/lerekorex) <sub>&#64;lerekorex</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 489 | [Letsoako Lekoro](https://github.com/letsoakol) <sub>&#64;letsoakol</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 490 | [Loop](https://github.com/looptheother) <sub>&#64;looptheother</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 491 | [Mabeisi Mafata](https://github.com/mabeisimafata-a11y) <sub>&#64;mabeisimafata-a11y</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 492 | [Ratjomose Machema](https://github.com/Machema) <sub>&#64;Machema</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 493 | [Makhaba Sennane](https://github.com/MakhabaS) <sub>&#64;MakhabaS</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 494 | [Makhaola Tsilo](https://github.com/makhaola-nizz) <sub>&#64;makhaola-nizz</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
-| 495 | [Makhotso Akhosi](https://github.com/makhotsoakhosi-bit) <sub>&#64;makhotsoakhosi-bit</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 496 | [Rosina Lephole Mpakanyane](https://github.com/malizy142-gif) <sub>&#64;malizy142-gif</sub> | **0** | 0 | <sub>MORIJA, LESOTHO</sub> |
-| 497 | [Malotiverse](https://github.com/Malotiverse) <sub>&#64;Malotiverse</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 498 | [Maneo Mapharisa](https://github.com/ManeoMapharisa) <sub>&#64;ManeoMapharisa</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 499 | [Katleho](https://github.com/Manonhla) <sub>&#64;Manonhla</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 500 | [Maoala Mpiti](https://github.com/Maoala) <sub>&#64;Maoala</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 480 | [Khahliso Maphathe](https://github.com/kaymapzy) <sub>&#64;kaymapzy</sub> | **0** | 0 | <sub>Thaba Tseka</sub> |
+| 481 | [khasane](https://github.com/khasane) <sub>&#64;khasane</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 482 | [Khothatso Chaka](https://github.com/khothatsochaka12345-max) <sub>&#64;khothatsochaka12345-max</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 483 | [Khotso Moji](https://github.com/khotso-moji) <sub>&#64;khotso-moji</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
+| 484 | [Kali Thaane](https://github.com/kthaane) <sub>&#64;kthaane</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 485 | [Leche Ntepe](https://github.com/lechentepe) <sub>&#64;lechentepe</sub> | **0** | 0 | <sub>Maseru Lesotho</sub> |
+| 486 | [Lekhele Samo](https://github.com/LekheleSamo) <sub>&#64;LekheleSamo</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 487 | [leoservers](https://github.com/leoservers) <sub>&#64;leoservers</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 488 | [Jone Poosho](https://github.com/Leposhela) <sub>&#64;Leposhela</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 489 | [Lereko Seholoholo](https://github.com/lerekorex) <sub>&#64;lerekorex</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 490 | [Letsoako Lekoro](https://github.com/letsoakol) <sub>&#64;letsoakol</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 491 | [Loop](https://github.com/looptheother) <sub>&#64;looptheother</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 492 | [Mabeisi Mafata](https://github.com/mabeisimafata-a11y) <sub>&#64;mabeisimafata-a11y</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 493 | [Ratjomose Machema](https://github.com/Machema) <sub>&#64;Machema</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 494 | [Makhaba Sennane](https://github.com/MakhabaS) <sub>&#64;MakhabaS</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 495 | [Makhaola Tsilo](https://github.com/makhaola-nizz) <sub>&#64;makhaola-nizz</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
+| 496 | [Makhotso Akhosi](https://github.com/makhotsoakhosi-bit) <sub>&#64;makhotsoakhosi-bit</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 497 | [Rosina Lephole Mpakanyane](https://github.com/malizy142-gif) <sub>&#64;malizy142-gif</sub> | **0** | 0 | <sub>MORIJA, LESOTHO</sub> |
+| 498 | [Malotiverse](https://github.com/Malotiverse) <sub>&#64;Malotiverse</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 499 | [Maneo Mapharisa](https://github.com/ManeoMapharisa) <sub>&#64;ManeoMapharisa</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 500 | [Katleho](https://github.com/Manonhla) <sub>&#64;Manonhla</sub> | **0** | 0 | <sub>Lesotho</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 501–566</b></summary>
+<summary><b>Ranks 501–567</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Motja Maome](https://github.com/maomemotja) <sub>&#64;maomemotja</sub> | **0** | 0 | <sub>Maputsoe, St Monicas</sub> |
-| 502 | [Martin Khasane](https://github.com/martinkhasane) <sub>&#64;martinkhasane</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
-| 503 | [Mathemohapi](https://github.com/Mathemohapi) <sub>&#64;Mathemohapi</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
-| 504 | [Matsepo Hlanyane](https://github.com/Matsepo) <sub>&#64;Matsepo</sub> | **0** | 0 | <sub>Maseru Lesotho</sub> |
-| 505 | [Suzan&amp;Glamour](https://github.com/metsingmafusi2-beep) <sub>&#64;metsingmafusi2-beep</sub> | **0** | 0 | <sub>Maseru,Lesotho</sub> |
-| 506 | [Lethata Tsephe](https://github.com/MKABABA) <sub>&#64;MKABABA</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 507 | [Maphale Thulo](https://github.com/MmekeLs) <sub>&#64;MmekeLs</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
-| 508 | [Mojakisane1](https://github.com/Mojakisane1) <sub>&#64;Mojakisane1</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 509 | [Lefa](https://github.com/mole2mole) <sub>&#64;mole2mole</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 510 | [Sello&#95;David](https://github.com/Monoane2020) <sub>&#64;Monoane2020</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 511 | [Mpho Cecilia Moorosi](https://github.com/Moorosimpho6) <sub>&#64;Moorosimpho6</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 512 | [MorganMat](https://github.com/MorganMat) <sub>&#64;MorganMat</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 513 | [MORONGOE RAKOBELI](https://github.com/morongoe) <sub>&#64;morongoe</sub> | **0** | 0 | <sub>Maseru Lesotho</sub> |
-| 514 | [Mosebo khomari](https://github.com/mosebo) <sub>&#64;mosebo</sub> | **0** | 0 | <sub>Mafeteng Lesotho</sub> |
-| 515 | [Lebohang Moshengu](https://github.com/Moshengu) <sub>&#64;Moshengu</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 516 | [Mpinane Lehloenya](https://github.com/Mpinane0901) <sub>&#64;Mpinane0901</sub> | **0** | 0 | <sub>Ha-Thetsane, Lesia, Maseru Leso…</sub> |
-| 517 | [Nosi Chefane](https://github.com/Mr-Chefane) <sub>&#64;Mr-Chefane</sub> | **0** | 0 | <sub>Maseru Lesotho</sub> |
-| 518 | [Maboletsi](https://github.com/mtoloane) <sub>&#64;mtoloane</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 519 | [Musta Mind](https://github.com/MustaMind) <sub>&#64;MustaMind</sub> | **0** | 0 | <sub>Hlotse, Leribe</sub> |
-| 520 | [Naeoreia Nteso](https://github.com/NaeoreiaNteso) <sub>&#64;NaeoreiaNteso</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
-| 521 | [Khothalang Rampa](https://github.com/Ndeshi-02) <sub>&#64;Ndeshi-02</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 522 | [Neo Ramohlabi](https://github.com/neoramohlabi) <sub>&#64;neoramohlabi</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
-| 523 | [Neo Kolobe](https://github.com/nkolobe) <sub>&#64;nkolobe</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 524 | [Nthabiseng Matjama](https://github.com/Nthatha) <sub>&#64;Nthatha</sub> | **0** | 0 | <sub>Lesotho, Maseru</sub> |
-| 525 | [Obaid Chaudhry](https://github.com/Obaidch) <sub>&#64;Obaidch</sub> | **0** | 0 | <sub>Lesotho, Southern Africa</sub> |
-| 526 | [Pearl Codes](https://github.com/PearlCodes88) <sub>&#64;PearlCodes88</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 527 | [Phomane](https://github.com/PhomzaClemens) <sub>&#64;PhomzaClemens</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 528 | [Pitso Alexis Makoetje](https://github.com/PITSOALEXISMAKOETJE) <sub>&#64;PITSOALEXISMAKOETJE</sub> | **0** | 0 | <sub>Mazenod,Maseru</sub> |
-| 529 | [PitsoTsepo](https://github.com/PitsoTsepo) <sub>&#64;PitsoTsepo</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 530 | [Pitty89](https://github.com/pitty89) <sub>&#64;pitty89</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 531 | [football-edge-intelligence](https://github.com/pmosala115-alt) <sub>&#64;pmosala115-alt</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 532 | [Rapelang Polane](https://github.com/polane2024) <sub>&#64;polane2024</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 533 | [Pulane Ramohanoe](https://github.com/PulaneVeronica1) <sub>&#64;PulaneVeronica1</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 534 | [Qenewe Cynthia Maqekoane](https://github.com/Qenewe) <sub>&#64;Qenewe</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 535 | [Matela Ramakhula](https://github.com/ra1234567890) <sub>&#64;ra1234567890</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
-| 536 | [Motlatsi Motebang](https://github.com/Rabohlale) <sub>&#64;Rabohlale</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 537 | [Ralejoe](https://github.com/Ralejoe) <sub>&#64;Ralejoe</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
-| 538 | [Razna Rasool Manzir](https://github.com/Razna94) <sub>&#64;Razna94</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 539 | [Renang Motlohi](https://github.com/renangMotlohi) <sub>&#64;renangMotlohi</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 540 | [Rorisang-Lesaoana](https://github.com/Rorisang-Lesaoana) <sub>&#64;Rorisang-Lesaoana</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
-| 541 | [Sebabatso Mohapi](https://github.com/SebabatsoMohapi) <sub>&#64;SebabatsoMohapi</sub> | **0** | 0 | <sub>Maseru lesotho</sub> |
-| 542 | [Sebolelo](https://github.com/Sebolelo) <sub>&#64;Sebolelo</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 543 | [Seisa](https://github.com/Seisa) <sub>&#64;Seisa</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 544 | [Tsotetsi lebetloane](https://github.com/Sekcee) <sub>&#64;Sekcee</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 545 | [shaki-rah](https://github.com/shaki-rah) <sub>&#64;shaki-rah</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 546 | [Lineo Moshoeshoe](https://github.com/shweshwed) <sub>&#64;shweshwed</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
-| 547 | [Simione](https://github.com/sim-ls) <sub>&#64;sim-ls</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 548 | [sir-mo471](https://github.com/sir-mo471) <sub>&#64;sir-mo471</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 549 | [soun-co](https://github.com/soun-co) <sub>&#64;soun-co</sub> | **0** | 0 | <sub>lesotho</sub> |
-| 550 | [hypersperg5000](https://github.com/sperg5000) <sub>&#64;sperg5000</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 551 | [Stephen Thabantsho](https://github.com/Stephen-thab) <sub>&#64;Stephen-thab</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 552 | [Stephen&#95;code](https://github.com/stephenramalingoana-cloud) <sub>&#64;stephenramalingoana-cloud</sub> | **0** | 0 | <sub>Maseru,Lesotho</sub> |
-| 553 | [tcrabele](https://github.com/tcrabele) <sub>&#64;tcrabele</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 554 | [Teboho Leholi](https://github.com/teboho-lhl) <sub>&#64;teboho-lhl</sub> | **0** | 0 | <sub>Maseru - Lesotho</sub> |
-| 555 | [Thabang](https://github.com/ThabangSeola) <sub>&#64;ThabangSeola</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 556 | [Thabiso Lehloka](https://github.com/ThabisoLehloka) <sub>&#64;ThabisoLehloka</sub> | **0** | 0 | <sub>Maseru Lesotho</sub> |
-| 557 | [Relebohile Sebeso](https://github.com/TheMadala) <sub>&#64;TheMadala</sub> | **0** | 0 | <sub>Mafeteng, Lesotho</sub> |
-| 558 | [Thembile8](https://github.com/Thembile8) <sub>&#64;Thembile8</sub> | **0** | 0 | <sub>lesotho</sub> |
-| 559 | [Tholoana017](https://github.com/tholoana017) <sub>&#64;tholoana017</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 560 | [Tlotliso John](https://github.com/tlotl) <sub>&#64;tlotl</sub> | **0** | 0 | <sub>Maseru</sub> |
-| 561 | [Tokelo Foso](https://github.com/tokelofoso) <sub>&#64;tokelofoso</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
-| 562 | [T.Ramainoane](https://github.com/TRamainoane) <sub>&#64;TRamainoane</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
-| 563 | [Ranganai Turugare](https://github.com/tranganai) <sub>&#64;tranganai</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 564 | [Tsepang Tlali](https://github.com/Tsepzas) <sub>&#64;Tsepzas</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 565 | [Tsepo Leponesa](https://github.com/tshepo-lang) <sub>&#64;tshepo-lang</sub> | **0** | 0 | <sub>Lesotho</sub> |
-| 566 | [Yvonne](https://github.com/Yvonne563) <sub>&#64;Yvonne563</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 501 | [Maoala Mpiti](https://github.com/Maoala) <sub>&#64;Maoala</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 502 | [Motja Maome](https://github.com/maomemotja) <sub>&#64;maomemotja</sub> | **0** | 0 | <sub>Maputsoe, St Monicas</sub> |
+| 503 | [Martin Khasane](https://github.com/martinkhasane) <sub>&#64;martinkhasane</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
+| 504 | [Mathemohapi](https://github.com/Mathemohapi) <sub>&#64;Mathemohapi</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
+| 505 | [Matsepo Hlanyane](https://github.com/Matsepo) <sub>&#64;Matsepo</sub> | **0** | 0 | <sub>Maseru Lesotho</sub> |
+| 506 | [Suzan&amp;Glamour](https://github.com/metsingmafusi2-beep) <sub>&#64;metsingmafusi2-beep</sub> | **0** | 0 | <sub>Maseru,Lesotho</sub> |
+| 507 | [Lethata Tsephe](https://github.com/MKABABA) <sub>&#64;MKABABA</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 508 | [Maphale Thulo](https://github.com/MmekeLs) <sub>&#64;MmekeLs</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
+| 509 | [Mojakisane1](https://github.com/Mojakisane1) <sub>&#64;Mojakisane1</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 510 | [Lefa](https://github.com/mole2mole) <sub>&#64;mole2mole</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 511 | [Sello&#95;David](https://github.com/Monoane2020) <sub>&#64;Monoane2020</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 512 | [Mpho Cecilia Moorosi](https://github.com/Moorosimpho6) <sub>&#64;Moorosimpho6</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 513 | [MorganMat](https://github.com/MorganMat) <sub>&#64;MorganMat</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 514 | [MORONGOE RAKOBELI](https://github.com/morongoe) <sub>&#64;morongoe</sub> | **0** | 0 | <sub>Maseru Lesotho</sub> |
+| 515 | [Mosebo khomari](https://github.com/mosebo) <sub>&#64;mosebo</sub> | **0** | 0 | <sub>Mafeteng Lesotho</sub> |
+| 516 | [Lebohang Moshengu](https://github.com/Moshengu) <sub>&#64;Moshengu</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 517 | [Mpinane Lehloenya](https://github.com/Mpinane0901) <sub>&#64;Mpinane0901</sub> | **0** | 0 | <sub>Ha-Thetsane, Lesia, Maseru Leso…</sub> |
+| 518 | [Nosi Chefane](https://github.com/Mr-Chefane) <sub>&#64;Mr-Chefane</sub> | **0** | 0 | <sub>Maseru Lesotho</sub> |
+| 519 | [Maboletsi](https://github.com/mtoloane) <sub>&#64;mtoloane</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 520 | [Musta Mind](https://github.com/MustaMind) <sub>&#64;MustaMind</sub> | **0** | 0 | <sub>Hlotse, Leribe</sub> |
+| 521 | [Naeoreia Nteso](https://github.com/NaeoreiaNteso) <sub>&#64;NaeoreiaNteso</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
+| 522 | [Khothalang Rampa](https://github.com/Ndeshi-02) <sub>&#64;Ndeshi-02</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 523 | [Neo Ramohlabi](https://github.com/neoramohlabi) <sub>&#64;neoramohlabi</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
+| 524 | [Neo Kolobe](https://github.com/nkolobe) <sub>&#64;nkolobe</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 525 | [Nthabiseng Matjama](https://github.com/Nthatha) <sub>&#64;Nthatha</sub> | **0** | 0 | <sub>Lesotho, Maseru</sub> |
+| 526 | [Obaid Chaudhry](https://github.com/Obaidch) <sub>&#64;Obaidch</sub> | **0** | 0 | <sub>Lesotho, Southern Africa</sub> |
+| 527 | [Pearl Codes](https://github.com/PearlCodes88) <sub>&#64;PearlCodes88</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 528 | [Phomane](https://github.com/PhomzaClemens) <sub>&#64;PhomzaClemens</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 529 | [Pitso Alexis Makoetje](https://github.com/PITSOALEXISMAKOETJE) <sub>&#64;PITSOALEXISMAKOETJE</sub> | **0** | 0 | <sub>Mazenod,Maseru</sub> |
+| 530 | [PitsoTsepo](https://github.com/PitsoTsepo) <sub>&#64;PitsoTsepo</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 531 | [Pitty89](https://github.com/pitty89) <sub>&#64;pitty89</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 532 | [football-edge-intelligence](https://github.com/pmosala115-alt) <sub>&#64;pmosala115-alt</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 533 | [Rapelang Polane](https://github.com/polane2024) <sub>&#64;polane2024</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 534 | [Pulane Ramohanoe](https://github.com/PulaneVeronica1) <sub>&#64;PulaneVeronica1</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 535 | [Qenewe Cynthia Maqekoane](https://github.com/Qenewe) <sub>&#64;Qenewe</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 536 | [Matela Ramakhula](https://github.com/ra1234567890) <sub>&#64;ra1234567890</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
+| 537 | [Motlatsi Motebang](https://github.com/Rabohlale) <sub>&#64;Rabohlale</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 538 | [Ralejoe](https://github.com/Ralejoe) <sub>&#64;Ralejoe</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
+| 539 | [Razna Rasool Manzir](https://github.com/Razna94) <sub>&#64;Razna94</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 540 | [Renang Motlohi](https://github.com/renangMotlohi) <sub>&#64;renangMotlohi</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 541 | [Rorisang-Lesaoana](https://github.com/Rorisang-Lesaoana) <sub>&#64;Rorisang-Lesaoana</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
+| 542 | [Sebabatso Mohapi](https://github.com/SebabatsoMohapi) <sub>&#64;SebabatsoMohapi</sub> | **0** | 0 | <sub>Maseru lesotho</sub> |
+| 543 | [Sebolelo](https://github.com/Sebolelo) <sub>&#64;Sebolelo</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 544 | [Seisa](https://github.com/Seisa) <sub>&#64;Seisa</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 545 | [Tsotetsi lebetloane](https://github.com/Sekcee) <sub>&#64;Sekcee</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 546 | [shaki-rah](https://github.com/shaki-rah) <sub>&#64;shaki-rah</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 547 | [Lineo Moshoeshoe](https://github.com/shweshwed) <sub>&#64;shweshwed</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
+| 548 | [Simione](https://github.com/sim-ls) <sub>&#64;sim-ls</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 549 | [sir-mo471](https://github.com/sir-mo471) <sub>&#64;sir-mo471</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 550 | [soun-co](https://github.com/soun-co) <sub>&#64;soun-co</sub> | **0** | 0 | <sub>lesotho</sub> |
+| 551 | [hypersperg5000](https://github.com/sperg5000) <sub>&#64;sperg5000</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 552 | [Stephen Thabantsho](https://github.com/Stephen-thab) <sub>&#64;Stephen-thab</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 553 | [Stephen&#95;code](https://github.com/stephenramalingoana-cloud) <sub>&#64;stephenramalingoana-cloud</sub> | **0** | 0 | <sub>Maseru,Lesotho</sub> |
+| 554 | [tcrabele](https://github.com/tcrabele) <sub>&#64;tcrabele</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 555 | [Teboho Leholi](https://github.com/teboho-lhl) <sub>&#64;teboho-lhl</sub> | **0** | 0 | <sub>Maseru - Lesotho</sub> |
+| 556 | [Thabang](https://github.com/ThabangSeola) <sub>&#64;ThabangSeola</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 557 | [Thabiso Lehloka](https://github.com/ThabisoLehloka) <sub>&#64;ThabisoLehloka</sub> | **0** | 0 | <sub>Maseru Lesotho</sub> |
+| 558 | [Relebohile Sebeso](https://github.com/TheMadala) <sub>&#64;TheMadala</sub> | **0** | 0 | <sub>Mafeteng, Lesotho</sub> |
+| 559 | [Thembile8](https://github.com/Thembile8) <sub>&#64;Thembile8</sub> | **0** | 0 | <sub>lesotho</sub> |
+| 560 | [Tholoana017](https://github.com/tholoana017) <sub>&#64;tholoana017</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 561 | [Tlotliso John](https://github.com/tlotl) <sub>&#64;tlotl</sub> | **0** | 0 | <sub>Maseru</sub> |
+| 562 | [Tokelo Foso](https://github.com/tokelofoso) <sub>&#64;tokelofoso</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
+| 563 | [T.Ramainoane](https://github.com/TRamainoane) <sub>&#64;TRamainoane</sub> | **0** | 0 | <sub>Maseru, Lesotho</sub> |
+| 564 | [Ranganai Turugare](https://github.com/tranganai) <sub>&#64;tranganai</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 565 | [Tsepang Tlali](https://github.com/Tsepzas) <sub>&#64;Tsepzas</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 566 | [Tsepo Leponesa](https://github.com/tshepo-lang) <sub>&#64;tshepo-lang</sub> | **0** | 0 | <sub>Lesotho</sub> |
+| 567 | [Yvonne](https://github.com/Yvonne563) <sub>&#64;Yvonne563</sub> | **0** | 0 | <sub>Lesotho</sub> |
 
 </details>
 
@@ -1239,8 +1240,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 566 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 19 of 47 in round 1.
+- Organizations are excluded. 567 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 22 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

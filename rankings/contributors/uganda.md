@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 949</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 90</sub> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 951</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 90</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -126,11 +126,11 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Hussseinkizz"><img src="https://avatars.githubusercontent.com/u/59565430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hussseinkizz"><b>Hussein Kizz ★</b></a><br><sub>&#64;Hussseinkizz · 128 followers</sub></td>
-<td align="right"><b>1,029</b></td>
-<td align="right">982</td>
-<td align="right">13</td>
+<td align="right"><b>1,063</b></td>
+<td align="right">1,022</td>
+<td align="right">8</td>
 <td align="right">1</td>
-<td align="right">22</td>
+<td align="right">20</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/KubanjaElijahEldred"><img src="https://avatars.githubusercontent.com/u/185238919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KubanjaElijahEldred"><b>KUBANJA ELIJAH ELDRED</b></a><br><sub>&#64;KubanjaElijahEldred · 323 followers</sub></td>
+<td><a href="https://github.com/KubanjaElijahEldred"><img src="https://avatars.githubusercontent.com/u/185238919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KubanjaElijahEldred"><b>KUBANJA ELIJAH ELDRED</b></a><br><sub>&#64;KubanjaElijahEldred · 321 followers</sub></td>
 <td align="right"><b>787</b></td>
 <td align="right">542</td>
 <td align="right">186</td>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/kidde60"><img src="https://avatars.githubusercontent.com/u/95461386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kidde60"><b>GEORGE WILLIAM KIDDE</b></a><br><sub>&#64;kidde60 · 317 followers</sub></td>
+<td><a href="https://github.com/kidde60"><img src="https://avatars.githubusercontent.com/u/95461386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kidde60"><b>GEORGE WILLIAM KIDDE</b></a><br><sub>&#64;kidde60 · 320 followers</sub></td>
 <td align="right"><b>382</b></td>
 <td align="right">374</td>
 <td align="right">1</td>
@@ -288,8 +288,8 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Bkroland19"><img src="https://avatars.githubusercontent.com/u/65455750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bkroland19"><b>Bukenya Kizza Roland</b></a><br><sub>&#64;Bkroland19 · 157 followers</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">206</td>
+<td align="right"><b>245</b></td>
+<td align="right">213</td>
 <td align="right">25</td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Fresh-Teacher"><img src="https://avatars.githubusercontent.com/u/98003374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fresh-Teacher"><b>Fresh Teacher</b></a><br><sub>&#64;Fresh-Teacher · 326 followers</sub></td>
+<td><a href="https://github.com/Fresh-Teacher"><img src="https://avatars.githubusercontent.com/u/98003374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fresh-Teacher"><b>Fresh Teacher</b></a><br><sub>&#64;Fresh-Teacher · 323 followers</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">195</td>
 <td align="right">2</td>
@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/muganga-charles"><img src="https://avatars.githubusercontent.com/u/104686307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muganga-charles"><b>Muganga Charles</b></a><br><sub>&#64;muganga-charles · 329 followers</sub></td>
+<td><a href="https://github.com/muganga-charles"><img src="https://avatars.githubusercontent.com/u/104686307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muganga-charles"><b>Muganga Charles</b></a><br><sub>&#64;muganga-charles · 330 followers</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">74</td>
 <td align="right">25</td>
@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/aivan2798"><img src="https://avatars.githubusercontent.com/u/77699614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivan2798"><b>aivan2798</b></a><br><sub>&#64;aivan2798 · 319 followers</sub></td>
+<td><a href="https://github.com/aivan2798"><img src="https://avatars.githubusercontent.com/u/77699614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivan2798"><b>aivan2798</b></a><br><sub>&#64;aivan2798 · 318 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
 <td align="right">0</td>
@@ -888,7 +888,7 @@
 | 6 | [Hassan Bahati](https://github.com/HassanBahati) <sub>&#64;HassanBahati</sub> | **32** | #16 |
 | 7 | [Perez Chris](https://github.com/PerezChris99) <sub>&#64;PerezChris99</sub> | **24** | #2 |
 | 8 | [Hassan Kibirige](https://github.com/has2k1) <sub>&#64;has2k1</sub> | **24** | #4 |
-| 9 | [Hussein Kizz ★](https://github.com/Hussseinkizz) <sub>&#64;Hussseinkizz</sub> | **22** | #12 |
+| 9 | [Hussein Kizz ★](https://github.com/Hussseinkizz) <sub>&#64;Hussseinkizz</sub> | **20** | #12 |
 | 10 | [KUBANJA ELIJAH ELDRED](https://github.com/KubanjaElijahEldred) <sub>&#64;KubanjaElijahEldred</sub> | **12** | #14 |
 
 </details>
@@ -897,7 +897,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 148 of 949 discovered developers (801 awaiting measurement).
+- **Measured:** 148 of 951 discovered developers (803 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 169 in round 1.

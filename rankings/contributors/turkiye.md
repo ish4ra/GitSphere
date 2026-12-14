@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;131k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;132k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TR.json">JSON</a>
 
 </div>
 
@@ -99,11 +99,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/onuralpszr"><img src="https://avatars.githubusercontent.com/u/1688848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onuralpszr"><b>Onuralp SEZER</b></a><br><sub>&#64;onuralpszr · 844 followers</sub></td>
-<td align="right"><b>4,260</b></td>
-<td align="right">2,650</td>
-<td align="right">987</td>
-<td align="right">494</td>
-<td align="right">71</td>
+<td align="right"><b>4,380</b></td>
+<td align="right">2,747</td>
+<td align="right">998</td>
+<td align="right">502</td>
+<td align="right">68</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -450,11 +450,11 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/VB10"><img src="https://avatars.githubusercontent.com/u/17102578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VB10"><b>Veli Bacik</b></a><br><sub>&#64;VB10 · 3,433 followers</sub></td>
-<td align="right"><b>495</b></td>
-<td align="right">295</td>
-<td align="right">50</td>
+<td align="right"><b>521</b></td>
+<td align="right">315</td>
+<td align="right">54</td>
 <td align="right">64</td>
-<td align="right">74</td>
+<td align="right">75</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/sineld"><img src="https://avatars.githubusercontent.com/u/445349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sineld"><b>Sinan Eldem</b></a><br><sub>&#64;sineld · 311 followers</sub></td>
+<td><a href="https://github.com/sineld"><img src="https://avatars.githubusercontent.com/u/445349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sineld"><b>Sinan Eldem</b></a><br><sub>&#64;sineld · 310 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">61</td>
 <td align="right">38</td>
@@ -981,7 +981,7 @@
 | 🥇 | [Kaan Karaca](https://github.com/h4yfans) <sub>&#64;h4yfans</sub> | **4,413** | #1 |
 | 🥈 | [Leonid Bugaev](https://github.com/buger) <sub>&#64;buger</sub> | **1,734** | #11 |
 | 🥉 | [Mehmet Cevheri BOZOGLAN](https://github.com/cevheri) <sub>&#64;cevheri</sub> | **1,541** | #4 |
-| 4 | [Onuralp SEZER](https://github.com/onuralpszr) <sub>&#64;onuralpszr</sub> | **987** | #9 |
+| 4 | [Onuralp SEZER](https://github.com/onuralpszr) <sub>&#64;onuralpszr</sub> | **998** | #9 |
 | 5 | [Ülgen Sarıkavak](https://github.com/ulgens) <sub>&#64;ulgens</sub> | **808** | #14 |
 | 6 | [Kadir Nar](https://github.com/kadirnar) <sub>&#64;kadirnar</sub> | **599** | #13 |
 | 7 | [Arda TANRIKULU](https://github.com/ardatan) <sub>&#64;ardatan</sub> | **596** | #16 |
@@ -996,7 +996,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Onuralp SEZER](https://github.com/onuralpszr) <sub>&#64;onuralpszr</sub> | **494** | #9 |
+| 🥇 | [Onuralp SEZER](https://github.com/onuralpszr) <sub>&#64;onuralpszr</sub> | **502** | #9 |
 | 🥈 | [Arda TANRIKULU](https://github.com/ardatan) <sub>&#64;ardatan</sub> | **433** | #16 |
 | 🥉 | [Mehmet Cevheri BOZOGLAN](https://github.com/cevheri) <sub>&#64;cevheri</sub> | **428** | #4 |
 | 4 | [&amp;](https://github.com/erhant) <sub>&#64;erhant</sub> | **270** | #28 |

@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/aaronpowell"><img src="https://avatars.githubusercontent.com/u/434140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaronpowell"><b>Aaron Powell</b></a><br><sub>&#64;aaronpowell · 1,537 followers</sub></td>
+<td><a href="https://github.com/aaronpowell"><img src="https://avatars.githubusercontent.com/u/434140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaronpowell"><b>Aaron Powell</b></a><br><sub>&#64;aaronpowell · 1,538 followers</sub></td>
 <td align="right"><b>4,094</b></td>
 <td align="right">1,922</td>
 <td align="right">473</td>
@@ -413,21 +413,21 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/martinthomson"><img src="https://avatars.githubusercontent.com/u/67641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinthomson"><b>Martin Thomson</b></a><br><sub>&#64;martinthomson · 600 followers</sub></td>
+<td align="right"><b>2,182</b></td>
+<td align="right">1,079</td>
+<td align="right">324</td>
+<td align="right">544</td>
+<td align="right">205</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/AshKyd"><img src="https://avatars.githubusercontent.com/u/49600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AshKyd"><b>Ash Kyd</b></a><br><sub>&#64;AshKyd · 171 followers</sub></td>
 <td align="right"><b>2,176</b></td>
 <td align="right">1,958</td>
 <td align="right">129</td>
 <td align="right">60</td>
 <td align="right">9</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/martinthomson"><img src="https://avatars.githubusercontent.com/u/67641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinthomson"><b>Martin Thomson</b></a><br><sub>&#64;martinthomson · 600 followers</sub></td>
-<td align="right"><b>2,116</b></td>
-<td align="right">1,030</td>
-<td align="right">300</td>
-<td align="right">541</td>
-<td align="right">216</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/SimonBiggs"><img src="https://avatars.githubusercontent.com/u/6559099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimonBiggs"><b>Simon Biggs</b></a><br><sub>&#64;SimonBiggs · 327 followers</sub></td>
+<td><a href="https://github.com/SimonBiggs"><img src="https://avatars.githubusercontent.com/u/6559099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimonBiggs"><b>Simon Biggs</b></a><br><sub>&#64;SimonBiggs · 328 followers</sub></td>
 <td align="right"><b>2,102</b></td>
 <td align="right">2,097</td>
 <td align="right">1</td>
@@ -476,7 +476,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/Rosuav"><img src="https://avatars.githubusercontent.com/u/640535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rosuav"><b>Chris Angelico</b></a><br><sub>&#64;Rosuav · 336 followers</sub></td>
+<td><a href="https://github.com/Rosuav"><img src="https://avatars.githubusercontent.com/u/640535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rosuav"><b>Chris Angelico</b></a><br><sub>&#64;Rosuav · 337 followers</sub></td>
 <td align="right"><b>1,960</b></td>
 <td align="right">1,931</td>
 <td align="right">15</td>
@@ -710,7 +710,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/bjeanes"><img src="https://avatars.githubusercontent.com/u/2560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bjeanes"><b>Bo Jeanes</b></a><br><sub>&#64;bjeanes · 293 followers</sub></td>
+<td><a href="https://github.com/bjeanes"><img src="https://avatars.githubusercontent.com/u/2560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bjeanes"><b>Bo Jeanes</b></a><br><sub>&#64;bjeanes · 292 followers</sub></td>
 <td align="right"><b>934</b></td>
 <td align="right">908</td>
 <td align="right">7</td>
@@ -957,7 +957,7 @@
 | 121 | [Glenn &#39;devalias&#39; Grant](https://github.com/0xdevalias) <sub>&#64;0xdevalias</sub> | **235** | 109 | 8 | 1 | 95 |
 | 122 | [Jess Telford](https://github.com/jesstelford) <sub>&#64;jesstelford</sub> | **232** | 143 | 75 | 2 | 2 |
 | 123 | [Xavier Shay](https://github.com/xaviershay) <sub>&#64;xaviershay</sub> | **231** | 209 | 6 | 0 | 10 |
-| 124 | [Anthony Shaw](https://github.com/tonybaloney) <sub>&#64;tonybaloney</sub> | **219** | 101 | 48 | 23 | 21 |
+| 124 | [Anthony Shaw](https://github.com/tonybaloney) <sub>&#64;tonybaloney</sub> | **217** | 102 | 44 | 22 | 24 |
 | 125 | [Gayan Hewa](https://github.com/gayanhewa) <sub>&#64;gayanhewa</sub> | **209** | 181 | 8 | 0 | 2 |
 | 126 | [Adrian Lanzafame](https://github.com/lanzafame) <sub>&#64;lanzafame</sub> | **202** | 68 | 85 | 41 | 7 |
 | 127 | [Wei Zhu](https://github.com/yesmeck) <sub>&#64;yesmeck</sub> | **198** | 156 | 21 | 0 | 6 |
@@ -1006,9 +1006,9 @@
 | 170 | [Alex Ghiculescu](https://github.com/ghiculescu) <sub>&#64;ghiculescu</sub> | **19** | 5 | 3 | 4 | 4 |
 | 171 | [Eugene Ware](https://github.com/eugeneware) <sub>&#64;eugeneware</sub> | **19** | 2 | 6 | 1 | 4 |
 | 172 | [Katie B](https://github.com/roachhd) <sub>&#64;roachhd</sub> | **18** | 7 | 0 | 0 | 0 |
-| 173 | [Hailey Somerville](https://github.com/haileys) <sub>&#64;haileys</sub> | **17** | 6 | 2 | 0 | 2 |
-| 174 | [Glenn Sarti](https://github.com/glennsarti) <sub>&#64;glennsarti</sub> | **16** | 15 | 0 | 0 | 1 |
-| 175 | [Steve Mao](https://github.com/stevemao) <sub>&#64;stevemao</sub> | **16** | 14 | 0 | 0 | 1 |
+| 173 | [Glenn Sarti](https://github.com/glennsarti) <sub>&#64;glennsarti</sub> | **16** | 15 | 0 | 0 | 1 |
+| 174 | [Steve Mao](https://github.com/stevemao) <sub>&#64;stevemao</sub> | **16** | 14 | 0 | 0 | 1 |
+| 175 | [Hailey Somerville](https://github.com/haileys) <sub>&#64;haileys</sub> | **16** | 6 | 2 | 0 | 2 |
 | 176 | [anh-vunguyen](https://github.com/anh-vunguyen) <sub>&#64;anh-vunguyen</sub> | **12** | 10 | 0 | 0 | 0 |
 | 177 | [Dennis O&#39;Keeffe](https://github.com/okeeffed) <sub>&#64;okeeffed</sub> | **11** | 7 | 4 | 0 | 0 |
 | 178 | [Basarat Ali Syed](https://github.com/basarat) <sub>&#64;basarat</sub> | **8** | 7 | 0 | 0 | 0 |
@@ -1058,7 +1058,7 @@
 | 7 | [Mitch Denny](https://github.com/mitchdenny) <sub>&#64;mitchdenny</sub> | **785** | #32 |
 | 8 | [Michael Neale](https://github.com/michaelneale) <sub>&#64;michaelneale</sub> | **775** | #16 |
 | 9 | [Olivier Lamy](https://github.com/olamy) <sub>&#64;olamy</sub> | **614** | #63 |
-| 10 | [Martin Thomson](https://github.com/martinthomson) <sub>&#64;martinthomson</sub> | **541** | #45 |
+| 10 | [Martin Thomson](https://github.com/martinthomson) <sub>&#64;martinthomson</sub> | **544** | #44 |
 
 </details>
 

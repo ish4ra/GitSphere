@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 935</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 148</sub> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 938</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 148</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -350,6 +350,15 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/dnth"><img src="https://avatars.githubusercontent.com/u/6821286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnth"><b>Dickson Neoh</b></a><br><sub>&#64;dnth · 293 followers</sub></td>
+<td align="right"><b>520</b></td>
+<td align="right">80</td>
+<td align="right">364</td>
+<td align="right">2</td>
+<td align="right">58</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/irfancoder"><img src="https://avatars.githubusercontent.com/u/23192852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irfancoder"><b>Irfan Ismail</b></a><br><sub>&#64;irfancoder · 112 followers</sub></td>
 <td align="right"><b>499</b></td>
 <td align="right">249</td>
@@ -358,7 +367,7 @@
 <td align="right">48</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/flanfly"><img src="https://avatars.githubusercontent.com/u/5614769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flanfly"><b>Kai Michaelis</b></a><br><sub>&#64;flanfly · 124 followers</sub></td>
 <td align="right"><b>477</b></td>
 <td align="right">475</td>
@@ -367,22 +376,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/larryTheCoder"><img src="https://avatars.githubusercontent.com/u/15889642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larryTheCoder"><b>Amir Muazzam</b></a><br><sub>&#64;larryTheCoder · 106 followers</sub></td>
 <td align="right"><b>469</b></td>
 <td align="right">465</td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/dnth"><img src="https://avatars.githubusercontent.com/u/6821286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnth"><b>Dickson Neoh</b></a><br><sub>&#64;dnth · 295 followers</sub></td>
-<td align="right"><b>456</b></td>
-<td align="right">77</td>
-<td align="right">329</td>
-<td align="right">2</td>
-<td align="right">31</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -996,7 +996,7 @@
 | 🥈 | [zernonia](https://github.com/zernonia) <sub>&#64;zernonia</sub> | **432** | #13 |
 | 🥉 | [Mior Muhammad Zaki](https://github.com/crynobone) <sub>&#64;crynobone</sub> | **397** | #9 |
 | 4 | [Leonardo Losoviz](https://github.com/leoloso) <sub>&#64;leoloso</sub> | **376** | #1 |
-| 5 | [Dickson Neoh](https://github.com/dnth) <sub>&#64;dnth</sub> | **329** | #40 |
+| 5 | [Dickson Neoh](https://github.com/dnth) <sub>&#64;dnth</sub> | **364** | #37 |
 | 6 | [Khairi Adnan](https://github.com/mkhairi) <sub>&#64;mkhairi</sub> | **292** | #19 |
 | 7 | [Bjorn Lu](https://github.com/bluwy) <sub>&#64;bluwy</sub> | **279** | #10 |
 | 8 | [Wan Zulkarnain](https://github.com/wzul) <sub>&#64;wzul</sub> | **269** | #8 |
@@ -1019,7 +1019,7 @@
 | 7 | [Farhan Syah](https://github.com/farhan-syah) <sub>&#64;farhan-syah</sub> | **38** | #2 |
 | 8 | [Fareez Iqmal](https://github.com/iqfareez) <sub>&#64;iqfareez</sub> | **36** | #17 |
 | 9 | [Afif Maahi](https://github.com/Kiyoraka) <sub>&#64;Kiyoraka</sub> | **30** | #7 |
-| 10 | [Irfan Ismail](https://github.com/irfancoder) <sub>&#64;irfancoder</sub> | **26** | #37 |
+| 10 | [Irfan Ismail](https://github.com/irfancoder) <sub>&#64;irfancoder</sub> | **26** | #38 |
 
 </details>
 
@@ -1036,8 +1036,8 @@
 | 6 | [RC Chuah](https://github.com/rc-chuah) <sub>&#64;rc-chuah</sub> | **105** | #15 |
 | 7 | [Afrie Irham](https://github.com/afrieirham) <sub>&#64;afrieirham</sub> | **99** | #27 |
 | 8 | [Nash Muhandes](https://github.com/nashmuhandes) <sub>&#64;nashmuhandes</sub> | **68** | #50 |
-| 9 | [Ris Peng](https://github.com/RisPNG) <sub>&#64;RisPNG</sub> | **52** | #14 |
-| 10 | [Farhan Syah](https://github.com/farhan-syah) <sub>&#64;farhan-syah</sub> | **51** | #2 |
+| 9 | [Dickson Neoh](https://github.com/dnth) <sub>&#64;dnth</sub> | **58** | #37 |
+| 10 | [Ris Peng](https://github.com/RisPNG) <sub>&#64;RisPNG</sub> | **52** | #14 |
 
 </details>
 
@@ -1045,7 +1045,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 935 discovered developers (770 awaiting measurement).
+- **Measured:** 165 of 938 discovered developers (773 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

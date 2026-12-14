@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/terasakisatoshi"><img src="https://avatars.githubusercontent.com/u/16760547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terasakisatoshi"><b>Satoshi Terasaki</b></a><br><sub>&#64;terasakisatoshi · 326 followers</sub></td>
+<td><a href="https://github.com/terasakisatoshi"><img src="https://avatars.githubusercontent.com/u/16760547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terasakisatoshi"><b>Satoshi Terasaki</b></a><br><sub>&#64;terasakisatoshi · 324 followers</sub></td>
 <td align="right"><b>8,845</b></td>
 <td align="right">5,306</td>
 <td align="right">2,077</td>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/EdamAme-x"><img src="https://avatars.githubusercontent.com/u/121654029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdamAme-x"><b>えだまめ</b></a><br><sub>&#64;EdamAme-x · 335 followers</sub></td>
+<td><a href="https://github.com/EdamAme-x"><img src="https://avatars.githubusercontent.com/u/121654029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdamAme-x"><b>えだまめ</b></a><br><sub>&#64;EdamAme-x · 334 followers</sub></td>
 <td align="right"><b>6,961</b></td>
 <td align="right">6,004</td>
 <td align="right">723</td>
@@ -279,11 +279,11 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/tkoyama010"><img src="https://avatars.githubusercontent.com/u/7513610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkoyama010"><b>Tetsuo Koyama</b></a><br><sub>&#64;tkoyama010 · 376 followers</sub></td>
-<td align="right"><b>6,854</b></td>
-<td align="right">3,489</td>
-<td align="right">1,239</td>
-<td align="right">1,607</td>
-<td align="right">401</td>
+<td align="right"><b>6,803</b></td>
+<td align="right">3,468</td>
+<td align="right">1,243</td>
+<td align="right">1,576</td>
+<td align="right">399</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/hfu"><img src="https://avatars.githubusercontent.com/u/18297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hfu"><b>Hidenori</b></a><br><sub>&#64;hfu · 187 followers</sub></td>
+<td><a href="https://github.com/hfu"><img src="https://avatars.githubusercontent.com/u/18297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hfu"><b>Hidenori</b></a><br><sub>&#64;hfu · 188 followers</sub></td>
 <td align="right"><b>6,757</b></td>
 <td align="right">6,272</td>
 <td align="right">135</td>
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/udzura"><img src="https://avatars.githubusercontent.com/u/91011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/udzura"><b>Kondo Uchio</b></a><br><sub>&#64;udzura · 330 followers</sub></td>
+<td><a href="https://github.com/udzura"><img src="https://avatars.githubusercontent.com/u/91011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/udzura"><b>Kondo Uchio</b></a><br><sub>&#64;udzura · 329 followers</sub></td>
 <td align="right"><b>2,674</b></td>
 <td align="right">2,232</td>
 <td align="right">358</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/elzup"><img src="https://avatars.githubusercontent.com/u/2284908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elzup"><b>elzup</b></a><br><sub>&#64;elzup · 164 followers</sub></td>
+<td><a href="https://github.com/elzup"><img src="https://avatars.githubusercontent.com/u/2284908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elzup"><b>elzup</b></a><br><sub>&#64;elzup · 162 followers</sub></td>
 <td align="right"><b>2,355</b></td>
 <td align="right">2,107</td>
 <td align="right">194</td>
@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/Narazaka"><img src="https://avatars.githubusercontent.com/u/1712548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Narazaka"><b>Narazaka</b></a><br><sub>&#64;Narazaka · 148 followers</sub></td>
+<td><a href="https://github.com/Narazaka"><img src="https://avatars.githubusercontent.com/u/1712548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Narazaka"><b>Narazaka</b></a><br><sub>&#64;Narazaka · 147 followers</sub></td>
 <td align="right"><b>2,017</b></td>
 <td align="right">1,836</td>
 <td align="right">40</td>
@@ -719,7 +719,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/moznion"><img src="https://avatars.githubusercontent.com/u/1422834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moznion"><b>moznion</b></a><br><sub>&#64;moznion · 319 followers</sub></td>
+<td><a href="https://github.com/moznion"><img src="https://avatars.githubusercontent.com/u/1422834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moznion"><b>moznion</b></a><br><sub>&#64;moznion · 318 followers</sub></td>
 <td align="right"><b>1,721</b></td>
 <td align="right">1,250</td>
 <td align="right">382</td>
@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/willnet"><img src="https://avatars.githubusercontent.com/u/82371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willnet"><b>Shinichi Maeshima</b></a><br><sub>&#64;willnet · 286 followers</sub></td>
+<td><a href="https://github.com/willnet"><img src="https://avatars.githubusercontent.com/u/82371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willnet"><b>Shinichi Maeshima</b></a><br><sub>&#64;willnet · 285 followers</sub></td>
 <td align="right"><b>1,224</b></td>
 <td align="right">836</td>
 <td align="right">262</td>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/int128"><img src="https://avatars.githubusercontent.com/u/321266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/int128"><b>Hidetake Iwata</b></a><br><sub>&#64;int128 · 287 followers</sub></td>
+<td><a href="https://github.com/int128"><img src="https://avatars.githubusercontent.com/u/321266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/int128"><b>Hidetake Iwata</b></a><br><sub>&#64;int128 · 286 followers</sub></td>
 <td align="right"><b>1,155</b></td>
 <td align="right">599</td>
 <td align="right">486</td>
@@ -944,9 +944,9 @@
 | 108 | [Hironao OTSUBO](https://github.com/motemen) <sub>&#64;motemen</sub> | **923** | 811 | 81 | 12 | 11 |
 | 109 | [Sora Morimoto](https://github.com/smorimoto) <sub>&#64;smorimoto</sub> | **916** | 528 | 213 | 98 | 49 |
 | 110 | [mono — Masayuki Ono](https://github.com/mono0926) <sub>&#64;mono0926</sub> | **887** | 750 | 68 | 1 | 60 |
-| 111 | [Shingo Sato](https://github.com/sugarshin) <sub>&#64;sugarshin</sub> | **878** | 788 | 83 | 1 | 2 |
-| 112 | [Hiroshi Yoshioka](https://github.com/hyoshioka0128) <sub>&#64;hyoshioka0128</sub> | **870** | 384 | 442 | 1 | 30 |
-| 113 | [Daijiro Wachi](https://github.com/watilde) <sub>&#64;watilde</sub> | **864** | 616 | 146 | 42 | 17 |
+| 111 | [Daijiro Wachi](https://github.com/watilde) <sub>&#64;watilde</sub> | **882** | 639 | 144 | 41 | 17 |
+| 112 | [Shingo Sato](https://github.com/sugarshin) <sub>&#64;sugarshin</sub> | **878** | 788 | 83 | 1 | 2 |
+| 113 | [Hiroshi Yoshioka](https://github.com/hyoshioka0128) <sub>&#64;hyoshioka0128</sub> | **870** | 384 | 442 | 1 | 30 |
 | 114 | [Taichi FURUHASHI](https://github.com/mapconcierge) <sub>&#64;mapconcierge</sub> | **857** | 627 | 37 | 0 | 132 |
 | 115 | [Linda&#95;pp](https://github.com/rhysd) <sub>&#64;rhysd</sub> | **854** | 761 | 23 | 44 | 17 |
 | 116 | [JJ](https://github.com/konojunya) <sub>&#64;konojunya</sub> | **824** | 531 | 257 | 1 | 11 |
@@ -994,7 +994,7 @@
 | 158 | [Geonwoo Kim](https://github.com/GeonwooVincentKim) <sub>&#64;GeonwooVincentKim</sub> | **59** | 49 | 1 | 0 | 0 |
 | 159 | [Tianchi Huang](https://github.com/godka) <sub>&#64;godka</sub> | **24** | 16 | 2 | 0 | 0 |
 | 160 | [ikeryou](https://github.com/ikeryou) <sub>&#64;ikeryou</sub> | **23** | 12 | 0 | 0 | 0 |
-| 161 | [Tamerlan Satualdypov](https://github.com/onl1ner) <sub>&#64;onl1ner</sub> | **18** | 16 | 0 | 0 | 2 |
+| 161 | [Tamerlan Satualdypov](https://github.com/onl1ner) <sub>&#64;onl1ner</sub> | **19** | 16 | 0 | 0 | 2 |
 | 162 | [S. Suzuki](https://github.com/terrierscript) <sub>&#64;terrierscript</sub> | **14** | 12 | 1 | 0 | 0 |
 | 163 | [kobiad&#95;ros](https://github.com/Koras02) <sub>&#64;Koras02</sub> | **13** | 10 | 3 | 0 | 0 |
 | 164 | [kaiinui](https://github.com/kaiinui) <sub>&#64;kaiinui</sub> | **7** | 2 | 1 | 0 | 3 |
@@ -1030,7 +1030,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Akihiro Suda](https://github.com/AkihiroSuda) <sub>&#64;AkihiroSuda</sub> | **1,920** | #45 |
-| 🥈 | [Tetsuo Koyama](https://github.com/tkoyama010) <sub>&#64;tkoyama010</sub> | **1,607** | #29 |
+| 🥈 | [Tetsuo Koyama](https://github.com/tkoyama010) <sub>&#64;tkoyama010</sub> | **1,576** | #29 |
 | 🥉 | [Yusuke Nakamura](https://github.com/unasuke) <sub>&#64;unasuke</sub> | **1,359** | #43 |
 | 4 | [Sutou Kouhei](https://github.com/kou) <sub>&#64;kou</sub> | **1,264** | #42 |
 | 5 | [Yudai Takada](https://github.com/ydah) <sub>&#64;ydah</sub> | **973** | #5 |
@@ -1056,7 +1056,7 @@
 | 7 | [Jesse Katsumata](https://github.com/Naturalclar) <sub>&#64;Naturalclar</sub> | **843** | #53 |
 | 8 | [Kentaro Wada](https://github.com/wkentaro) <sub>&#64;wkentaro</sub> | **605** | #13 |
 | 9 | [Hiroshi Ogawa](https://github.com/hi-ogawa) <sub>&#64;hi-ogawa</sub> | **539** | #37 |
-| 10 | [Tetsuo Koyama](https://github.com/tkoyama010) <sub>&#64;tkoyama010</sub> | **401** | #29 |
+| 10 | [Tetsuo Koyama](https://github.com/tkoyama010) <sub>&#64;tkoyama010</sub> | **399** | #29 |
 
 </details>
 
@@ -1064,7 +1064,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 1,761 discovered developers (1,591 awaiting measurement).
+- **Measured:** 170 of 1,760 discovered developers (1,590 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 162 in round 1.

@@ -125,12 +125,12 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/sdroege"><img src="https://avatars.githubusercontent.com/u/301846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdroege"><b>Sebastian Dröge</b></a><br><sub>&#64;sdroege · 474 followers</sub></td>
-<td align="right"><b>3,617</b></td>
-<td align="right">3,090</td>
-<td align="right">188</td>
-<td align="right">267</td>
-<td align="right">55</td>
+<td><a href="https://github.com/sdroege"><img src="https://avatars.githubusercontent.com/u/301846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdroege"><b>Sebastian Dröge</b></a><br><sub>&#64;sdroege · 473 followers</sub></td>
+<td align="right"><b>3,734</b></td>
+<td align="right">3,173</td>
+<td align="right">195</td>
+<td align="right">290</td>
+<td align="right">59</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -270,9 +270,9 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/a8anassis"><img src="https://avatars.githubusercontent.com/u/17526425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a8anassis"><b>Athanassios Androutsos</b></a><br><sub>&#64;a8anassis · 409 followers</sub></td>
-<td align="right"><b>1,657</b></td>
-<td align="right">1,600</td>
-<td align="right">3</td>
+<td align="right"><b>1,670</b></td>
+<td align="right">1,610</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/berkus"><img src="https://avatars.githubusercontent.com/u/80306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berkus"><b>Berkus Decker</b></a><br><sub>&#64;berkus · 293 followers</sub></td>
+<td><a href="https://github.com/berkus"><img src="https://avatars.githubusercontent.com/u/80306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berkus"><b>Berkus Decker</b></a><br><sub>&#64;berkus · 292 followers</sub></td>
 <td align="right"><b>848</b></td>
 <td align="right">735</td>
 <td align="right">45</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/Acherontas"><img src="https://avatars.githubusercontent.com/u/145214445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acherontas"><b>Acherontas</b></a><br><sub>&#64;Acherontas · 310 followers</sub></td>
+<td><a href="https://github.com/Acherontas"><img src="https://avatars.githubusercontent.com/u/145214445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acherontas"><b>Acherontas</b></a><br><sub>&#64;Acherontas · 318 followers</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">178</td>
 <td align="right">0</td>
@@ -1027,7 +1027,7 @@
 | 4 | [Tasos Katsoulas](https://github.com/akatsoulas) <sub>&#64;akatsoulas</sub> | **469** | #26 |
 | 5 | [Stavros](https://github.com/steveiliop56) <sub>&#64;steveiliop56</sub> | **360** | #34 |
 | 6 | [Thodoris Greasidis](https://github.com/thgreasi) <sub>&#64;thgreasi</sub> | **336** | #42 |
-| 7 | [Sebastian Dröge](https://github.com/sdroege) <sub>&#64;sdroege</sub> | **267** | #12 |
+| 7 | [Sebastian Dröge](https://github.com/sdroege) <sub>&#64;sdroege</sub> | **290** | #12 |
 | 8 | [Kostis (Octopus Deploy)](https://github.com/kostis-codefresh) <sub>&#64;kostis-codefresh</sub> | **262** | #6 |
 | 9 | [Theodore Tsirpanis](https://github.com/teo-tsirpanis) <sub>&#64;teo-tsirpanis</sub> | **192** | #47 |
 | 10 | [Hlöðver Sigurðsson](https://github.com/hlolli) <sub>&#64;hlolli</sub> | **179** | #10 |

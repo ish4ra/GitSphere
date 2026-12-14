@@ -603,8 +603,8 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/zidhuss"><img src="https://avatars.githubusercontent.com/u/6363984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zidhuss"><b>Hussein Al Abry</b></a><br><sub>&#64;zidhuss · 78 followers</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">59</td>
+<td align="right"><b>63</b></td>
+<td align="right">58</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>

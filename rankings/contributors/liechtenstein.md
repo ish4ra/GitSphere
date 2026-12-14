@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟡 288</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 79</sub> |
+| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟢 288</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 79</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -71,9 +71,9 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/PhilippHGerber"><img src="https://avatars.githubusercontent.com/u/6642798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhilippHGerber"><b>Philipp H. Gerber</b></a><br><sub>&#64;PhilippHGerber · 14 followers</sub></td>
-<td align="right"><b>594</b></td>
-<td align="right">574</td>
+<td><a href="https://github.com/PhilippHGerber"><img src="https://avatars.githubusercontent.com/u/6642798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhilippHGerber"><b>Philipp H. Gerber</b></a><br><sub>&#64;PhilippHGerber · 13 followers</sub></td>
+<td align="right"><b>577</b></td>
+<td align="right">557</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">13</td>
@@ -801,7 +801,7 @@
 - **Measured:** 167 of 288 discovered developers (121 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 23 of 24 in round 1.
+- **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

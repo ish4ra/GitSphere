@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZW.json">JSON</a>
 
 </div>
 
@@ -62,15 +62,24 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/zinyando"><img src="https://avatars.githubusercontent.com/u/806774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zinyando"><b>Lennex Zinyando</b></a><br><sub>&#64;zinyando · 124 followers</sub></td>
-<td align="right"><b>1,909</b></td>
-<td align="right">1,662</td>
-<td align="right">247</td>
+<td><a href="https://github.com/zinyando"><img src="https://avatars.githubusercontent.com/u/806774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zinyando"><b>Lennex Zinyando</b></a><br><sub>&#64;zinyando · 123 followers</sub></td>
+<td align="right"><b>1,947</b></td>
+<td align="right">1,686</td>
+<td align="right">261</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/DonnC"><img src="https://avatars.githubusercontent.com/u/47761288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DonnC"><b>Donald Chinhuru</b></a><br><sub>&#64;DonnC · 168 followers</sub></td>
+<td align="right"><b>1,045</b></td>
+<td align="right">830</td>
+<td align="right">184</td>
+<td align="right">0</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/phoscoder"><img src="https://avatars.githubusercontent.com/u/42911769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phoscoder"><b>Victor Phos</b></a><br><sub>&#64;phoscoder · 58 followers</sub></td>
 <td align="right"><b>965</b></td>
 <td align="right">862</td>
@@ -79,7 +88,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/YassinAliYassin"><img src="https://avatars.githubusercontent.com/u/117162331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YassinAliYassin"><b>Yassin Ali</b></a><br><sub>&#64;YassinAliYassin · 0 followers</sub></td>
 <td align="right"><b>952</b></td>
 <td align="right">833</td>
@@ -88,22 +97,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sehmaluva"><b>Malvin T. Machingura</b></a><br><sub>&#64;sehmaluva · 1,296 followers</sub></td>
 <td align="right"><b>866</b></td>
 <td align="right">536</td>
 <td align="right">71</td>
 <td align="right">192</td>
 <td align="right">50</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/DonnC"><img src="https://avatars.githubusercontent.com/u/47761288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DonnC"><b>Donald Chinhuru</b></a><br><sub>&#64;DonnC · 168 followers</sub></td>
-<td align="right"><b>721</b></td>
-<td align="right">549</td>
-<td align="right">139</td>
-<td align="right">0</td>
-<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -135,11 +135,11 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/hbutau"><img src="https://avatars.githubusercontent.com/u/12784229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hbutau"><b>Humphrey Butau</b></a><br><sub>&#64;hbutau · 53 followers</sub></td>
-<td align="right"><b>439</b></td>
+<td align="right"><b>434</b></td>
 <td align="right">319</td>
 <td align="right">1</td>
-<td align="right">1</td>
-<td align="right">114</td>
+<td align="right">0</td>
+<td align="right">111</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -950,13 +950,13 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ngonidzashe Mangudya](https://github.com/iamngoni) <sub>&#64;iamngoni</sub> | **686** | #2 |
-| 🥈 | [Lennex Zinyando](https://github.com/zinyando) <sub>&#64;zinyando</sub> | **247** | #5 |
-| 🥉 | [Michael Ragu](https://github.com/Michael-Craft01) <sub>&#64;Michael-Craft01</sub> | **140** | #11 |
-| 4 | [Donald Chinhuru](https://github.com/DonnC) <sub>&#64;DonnC</sub> | **139** | #9 |
+| 🥈 | [Lennex Zinyando](https://github.com/zinyando) <sub>&#64;zinyando</sub> | **261** | #5 |
+| 🥉 | [Donald Chinhuru](https://github.com/DonnC) <sub>&#64;DonnC</sub> | **184** | #6 |
+| 4 | [Michael Ragu](https://github.com/Michael-Craft01) <sub>&#64;Michael-Craft01</sub> | **140** | #11 |
 | 5 | [Kin Leon Zinzombe](https://github.com/codewithkin) <sub>&#64;codewithkin</sub> | **115** | #1 |
-| 6 | [Yassin Ali](https://github.com/YassinAliYassin) <sub>&#64;YassinAliYassin</sub> | **104** | #7 |
-| 7 | [Malvin T. Machingura](https://github.com/sehmaluva) <sub>&#64;sehmaluva</sub> | **71** | #8 |
-| 8 | [Victor Phos](https://github.com/phoscoder) <sub>&#64;phoscoder</sub> | **69** | #6 |
+| 6 | [Yassin Ali](https://github.com/YassinAliYassin) <sub>&#64;YassinAliYassin</sub> | **104** | #8 |
+| 7 | [Malvin T. Machingura](https://github.com/sehmaluva) <sub>&#64;sehmaluva</sub> | **71** | #9 |
+| 8 | [Victor Phos](https://github.com/phoscoder) <sub>&#64;phoscoder</sub> | **69** | #7 |
 | 9 | [Andile Jaden Mbele](https://github.com/xeroxzen) <sub>&#64;xeroxzen</sub> | **60** | #10 |
 | 10 | [Munyaradzi Chigangawa](https://github.com/mchigangawa) <sub>&#64;mchigangawa</sub> | **56** | #22 |
 
@@ -967,16 +967,16 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Malvin T. Machingura](https://github.com/sehmaluva) <sub>&#64;sehmaluva</sub> | **192** | #8 |
+| 🥇 | [Malvin T. Machingura](https://github.com/sehmaluva) <sub>&#64;sehmaluva</sub> | **192** | #9 |
 | 🥈 | [Ngonidzashe Mangudya](https://github.com/iamngoni) <sub>&#64;iamngoni</sub> | **7** | #2 |
 | 🥉 | [Madzinga Theophelos Munashe](https://github.com/Muna18madzinga) <sub>&#64;Muna18madzinga</sub> | **2** | #15 |
 | 4 | [Danai Mlambo](https://github.com/Danai-Mlambo) <sub>&#64;Danai-Mlambo</sub> | **2** | #61 |
 | 5 | [meraki 🐦⬛](https://github.com/prjctimg) <sub>&#64;prjctimg</sub> | **1** | #4 |
-| 6 | [Humphrey Butau](https://github.com/hbutau) <sub>&#64;hbutau</sub> | **1** | #13 |
-| 7 | [Lestiwege Mufutumari](https://github.com/mlestiwege-maker) <sub>&#64;mlestiwege-maker</sub> | **1** | #27 |
-| 8 | [Tadiwanashe Zvidza](https://github.com/TadiwanasheZvidzaRodney) <sub>&#64;TadiwanasheZvidzaRodney</sub> | **1** | #28 |
-| 9 | [Mayibongwe Khumalo](https://github.com/mayibongwekhumalo1) <sub>&#64;mayibongwekhumalo1</sub> | **1** | #50 |
-| 10 | [Chitsidzo Varaidzo Nemazuwa](https://github.com/chits-nema) <sub>&#64;chits-nema</sub> | **1** | #60 |
+| 6 | [Lestiwege Mufutumari](https://github.com/mlestiwege-maker) <sub>&#64;mlestiwege-maker</sub> | **1** | #27 |
+| 7 | [Tadiwanashe Zvidza](https://github.com/TadiwanasheZvidzaRodney) <sub>&#64;TadiwanasheZvidzaRodney</sub> | **1** | #28 |
+| 8 | [Mayibongwe Khumalo](https://github.com/mayibongwekhumalo1) <sub>&#64;mayibongwekhumalo1</sub> | **1** | #50 |
+| 9 | [Chitsidzo Varaidzo Nemazuwa](https://github.com/chits-nema) <sub>&#64;chits-nema</sub> | **1** | #60 |
+| 10 | [Brighton](https://github.com/brighton0102) <sub>&#64;brighton0102</sub> | **1** | #66 |
 
 </details>
 
@@ -986,12 +986,12 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ngonidzashe Mangudya](https://github.com/iamngoni) <sub>&#64;iamngoni</sub> | **212** | #2 |
-| 🥈 | [Humphrey Butau](https://github.com/hbutau) <sub>&#64;hbutau</sub> | **114** | #13 |
-| 🥉 | [Malvin T. Machingura](https://github.com/sehmaluva) <sub>&#64;sehmaluva</sub> | **50** | #8 |
+| 🥈 | [Humphrey Butau](https://github.com/hbutau) <sub>&#64;hbutau</sub> | **111** | #13 |
+| 🥉 | [Malvin T. Machingura](https://github.com/sehmaluva) <sub>&#64;sehmaluva</sub> | **50** | #9 |
 | 4 | [Andile Jaden Mbele](https://github.com/xeroxzen) <sub>&#64;xeroxzen</sub> | **23** | #10 |
 | 5 | [meraki 🐦⬛](https://github.com/prjctimg) <sub>&#64;prjctimg</sub> | **20** | #4 |
-| 6 | [Donald Chinhuru](https://github.com/DonnC) <sub>&#64;DonnC</sub> | **16** | #9 |
-| 7 | [Victor Phos](https://github.com/phoscoder) <sub>&#64;phoscoder</sub> | **10** | #6 |
+| 6 | [Donald Chinhuru](https://github.com/DonnC) <sub>&#64;DonnC</sub> | **14** | #6 |
+| 7 | [Victor Phos](https://github.com/phoscoder) <sub>&#64;phoscoder</sub> | **10** | #7 |
 | 8 | [Tanaka Chinengundu](https://github.com/TaqsBlaze) <sub>&#64;TaqsBlaze</sub> | **9** | #14 |
 | 9 | [Ronald Munjoma](https://github.com/ronna) <sub>&#64;ronna</sub> | **8** | #83 |
 | 10 | [Mayibongwe Khumalo](https://github.com/mayibongwekhumalo1) <sub>&#64;mayibongwekhumalo1</sub> | **7** | #50 |

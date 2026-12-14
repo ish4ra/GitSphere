@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 25</sub> | <a href="./developers/turks-caicos-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 35</sub></a> | <a href="./contributors/turks-caicos-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 50</sub> | <a href="./developers/turks-caicos-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 35</sub></a> | <a href="./contributors/turks-caicos-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>25</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;111 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>50</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;151 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TC.json">JSON</a>
 
 </div>
 
@@ -31,167 +31,342 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/flask-gunicorn"><b>doobeh/flask-gunicorn</b></a><br><sub>Flask-Gunicorn replaces the default &#96;flask run&#96; web server with gunicorn.</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/scudbot"><b>doobeh/scudbot</b></a><br><sub>IRC log bot with web interface</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><img src="https://github.com/haktanpolatt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haktanpolatt/INF443_21401926_21401933_21401934"><b>haktanpolatt/INF443&#95;21401926&#95;21401933&#95;21401934</b></a><br><sub>INF443 Distributed Systems Project</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
+<td align="right">5</td>
 <td><img src="https://github.com/ga5t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ga5t/contrib-pool-3-359"><b>ga5t/contrib-pool-3-359</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">6</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/jqPlotTest"><b>doobeh/jqPlotTest</b></a><br><sub>Example of using getJSON with jqPlot, fed from a Flask Python service.</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/flask-lister"><b>doobeh/flask-lister</b></a><br><sub>Simple password-protected Flask app for listing and serving files within a directory.</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/pinboarder"><b>doobeh/pinboarder</b></a><br><sub>A simple blogging system based off Pinboard bookmarks.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/Tasheka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tasheka/Bootstrap-Project"><b>Tasheka/Bootstrap-Project</b></a><br><sub>This project is a clone of the Newsweek webpage using Bootstrap.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">10</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/micro_inventory"><b>doobeh/micro&#95;inventory</b></a><br><sub>Quick Inventory System</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><img src="https://github.com/madusankap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madusankap/turing"><b>madusankap/turing</b></a><br><sub>copy of wso2 turing</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">12</td>
 <td><img src="https://github.com/anayadoraelk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anayadoraelk/anayadoraelk"><b>anayadoraelk/anayadoraelk</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">13</td>
 <td><img src="https://github.com/aquaeliakruger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aquaeliakruger/aquaeliakruger"><b>aquaeliakruger/aquaeliakruger</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">14</td>
 <td><img src="https://github.com/bdanny2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bdanny2/TypingTutor"><b>bdanny2/TypingTutor</b></a><br><sub>Typing tutor practice set up using Python</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">15</td>
 <td><img src="https://github.com/BuritoGrizon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BuritoGrizon/django-activity-stream"><b>BuritoGrizon/django-activity-stream</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">16</td>
 <td><img src="https://github.com/CFBlacdragoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CFBlacdragoon/xamarin-forms-samples"><b>CFBlacdragoon/xamarin-forms-samples</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">11</td>
-<td><img src="https://github.com/DovanoKM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DovanoKM/hello-world"><b>DovanoKM/hello-world</b></a><br><sub>This is my first repository project. I am new to Github</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><img src="https://github.com/frn-development.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frn-development/Messager-bot"><b>frn-development/Messager-bot</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><img src="https://github.com/head-dunce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/head-dunce/parcelpirate"><b>head-dunce/parcelpirate</b></a><br><sub>A web site that helps keep track of freight forwarding shipments for those of us who live on a remote island.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><img src="https://github.com/johnwuelk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnwuelk/tigrinya.net"><b>johnwuelk/tigrinya.net</b></a><br><sub>The Readers&#39; Playhouse</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><img src="https://github.com/KINGJP500.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KINGJP500/property-clone"><b>KINGJP500/property-clone</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Ruby</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/MJennings97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MJennings97/hairenvy"><b>MJennings97/hairenvy</b></a><br><sub>Hair Envy Website for Merlissa Francis</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>CSS</td>
-</tr>
-<tr>
 <td align="right">17</td>
-<td><img src="https://github.com/Nabla20.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nabla20/CHAMPINsum"><b>Nabla20/CHAMPINsum</b></a></td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/cardcat"><b>doobeh/cardcat</b></a><br><sub>Categorize tagged emails.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/omerpinar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omerpinar/dartflutter"><b>omerpinar/dartflutter</b></a><br><sub>weekly dart examples</sub></td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/customtags"><b>doobeh/customtags</b></a><br><sub>Simple web interface that takes a description, product number (12 digits or less) and creates a user-specified number o…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/PPHconsultancy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PPHconsultancy/PPH-consultancy-website"><b>PPHconsultancy/PPH-consultancy-website</b></a></td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/doobeh"><b>doobeh/doobeh</b></a><br><sub>profile</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/Quidni-Group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Quidni-Group/wundergun"><b>Quidni-Group/wundergun</b></a><br><sub>Wundergun — Dad vs. the flies</sub></td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/ergo"><b>doobeh/ergo</b></a><br><sub>personal website.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/formflow"><b>doobeh/formflow</b></a><br><sub>Quick form/tailwind macro example</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><img src="https://github.com/RoyJax579.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoyJax579/Python"><b>RoyJax579/Python</b></a><br><sub>Learning to code in python</sub></td>
+<td align="right">22</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/friday"><b>doobeh/friday</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">22</td>
-<td><img src="https://github.com/SCATPACKH3M1392.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SCATPACKH3M1392/BLACKCHARG3R"><b>SCATPACKH3M1392/BLACKCHARG3R</b></a><br><sub>Simple Webproxy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">23</td>
-<td><img src="https://github.com/sudonpm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudonpm/rnpopulate"><b>sudonpm/rnpopulate</b></a><br><sub>Script to automate tasks when creating a new React Native Project.</sub></td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/homework"><b>doobeh/homework</b></a><br><sub>Project to use as a base for building a paired client.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/jsonpinger"><b>doobeh/jsonpinger</b></a><br><sub>ping -&gt; json log</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/jsonvault"><b>doobeh/jsonvault</b></a><br><sub>Little JSON storage endpoints. Dump JSON into it, to do something with later.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/kumquat"><b>doobeh/kumquat</b></a><br><sub>A simple theme for pelican.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/learningppb"><b>doobeh/learningppb</b></a><br><sub>Learning PPB</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/lektor-gist"><b>doobeh/lektor-gist</b></a><br><sub>Easily embed gist code in your articles</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/nxlinassi"><b>doobeh/nxlinassi</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/origin"><b>doobeh/origin</b></a><br><sub>A decent foundation</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/progcom_orm"><b>doobeh/progcom&#95;orm</b></a><br><sub>Fiddling with ORM Translation of &#96;progcom&#96; project.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/pycon-talk-report"><b>doobeh/pycon-talk-report</b></a><br><sub>A downloader and basic vote/reviewer ranking for the Pycon review committee.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/redux"><b>doobeh/redux</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/trickle_reader"><b>doobeh/trickle&#95;reader</b></a><br><sub>Read ISS45 Trickle file-- just a doodle.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/ynabtc"><b>doobeh/ynabtc</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/DovanoKM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DovanoKM/hello-world"><b>DovanoKM/hello-world</b></a><br><sub>This is my first repository project. I am new to Github</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/frn-development.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frn-development/Messager-bot"><b>frn-development/Messager-bot</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/head-dunce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/head-dunce/parcelpirate"><b>head-dunce/parcelpirate</b></a><br><sub>A web site that helps keep track of freight forwarding shipments for those of us who live on a remote island.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/johnwuelk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnwuelk/tigrinya.net"><b>johnwuelk/tigrinya.net</b></a><br><sub>The Readers&#39; Playhouse</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/KINGJP500.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KINGJP500/property-clone"><b>KINGJP500/property-clone</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/MJennings97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MJennings97/hairenvy"><b>MJennings97/hairenvy</b></a><br><sub>Hair Envy Website for Merlissa Francis</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/Nabla20.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nabla20/CHAMPINsum"><b>Nabla20/CHAMPINsum</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/omerpinar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omerpinar/dartflutter"><b>omerpinar/dartflutter</b></a><br><sub>weekly dart examples</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/PPHconsultancy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PPHconsultancy/PPH-consultancy-website"><b>PPHconsultancy/PPH-consultancy-website</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/Quidni-Group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Quidni-Group/wundergun"><b>Quidni-Group/wundergun</b></a><br><sub>Wundergun — Dad vs. the flies</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/RoyJax579.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoyJax579/Python"><b>RoyJax579/Python</b></a><br><sub>Learning to code in python</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/SCATPACKH3M1392.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SCATPACKH3M1392/BLACKCHARG3R"><b>SCATPACKH3M1392/BLACKCHARG3R</b></a><br><sub>Simple Webproxy</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/sudonpm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudonpm/rnpopulate"><b>sudonpm/rnpopulate</b></a><br><sub>Script to automate tasks when creating a new React Native Project.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/TargonYazilim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TargonYazilim/VSSApi"><b>TargonYazilim/VSSApi</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">50</td>
 <td><img src="https://github.com/techpreneur02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techpreneur02/theme"><b>techpreneur02/theme</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -203,20 +378,20 @@
 ## 🧩 By language
 
 <details>
-<summary><b>10 languages</b> — led by No language detected (8 repositories)</summary>
+<summary><b>10 languages</b> — led by Python (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 8 | ████████ | 5 | #3 <a href="https://github.com/ga5t/contrib-pool-3-359">ga5t/contrib-pool-3-359</a> |
-| HTML | 6 | ██████ | 2 | #4 <a href="https://github.com/Tasheka/Bootstrap-Project">Tasheka/Bootstrap-Project</a> |
-| Python | 3 | ███ | 97 | #1 <a href="https://github.com/doobeh/Flask-S3-Uploader">doobeh/Flask-S3-Uploader</a> |
-| PHP | 2 | ██ | 0 | #13 <a href="https://github.com/head-dunce/parcelpirate">head-dunce/parcelpirate</a> |
-| Svelte | 1 | █ | 6 | #2 <a href="https://github.com/haktanpolatt/INF443_21401926_21401933_21401934">haktanpolatt/INF443&#95;21401926&#95;21401933&#95;2…</a> |
-| Java | 1 | █ | 1 | #5 <a href="https://github.com/madusankap/turing">madusankap/turing</a> |
-| C# | 1 | █ | 0 | #24 <a href="https://github.com/TargonYazilim/VSSApi">TargonYazilim/VSSApi</a> |
-| CSS | 1 | █ | 0 | #16 <a href="https://github.com/MJennings97/hairenvy">MJennings97/hairenvy</a> |
-| JavaScript | 1 | █ | 0 | #12 <a href="https://github.com/frn-development/Messager-bot">frn-development/Messager-bot</a> |
-| Ruby | 1 | █ | 0 | #15 <a href="https://github.com/KINGJP500/property-clone">KINGJP500/property-clone</a> |
+| Python | 17 | ████████ | 126 | #1 <a href="https://github.com/doobeh/Flask-S3-Uploader">doobeh/Flask-S3-Uploader</a> |
+| No language detected | 11 | █████▏ | 7 | #5 <a href="https://github.com/ga5t/contrib-pool-3-359">ga5t/contrib-pool-3-359</a> |
+| HTML | 9 | ████▎ | 2 | #9 <a href="https://github.com/Tasheka/Bootstrap-Project">Tasheka/Bootstrap-Project</a> |
+| JavaScript | 5 | ██▍ | 9 | #3 <a href="https://github.com/doobeh/scudbot">doobeh/scudbot</a> |
+| CSS | 2 | █ | 0 | #20 <a href="https://github.com/doobeh/ergo">doobeh/ergo</a> |
+| PHP | 2 | █ | 0 | #38 <a href="https://github.com/head-dunce/parcelpirate">head-dunce/parcelpirate</a> |
+| Svelte | 1 | ▌ | 6 | #4 <a href="https://github.com/haktanpolatt/INF443_21401926_21401933_21401934">haktanpolatt/INF443&#95;21401926&#95;21401933&#95;2…</a> |
+| Java | 1 | ▌ | 1 | #11 <a href="https://github.com/madusankap/turing">madusankap/turing</a> |
+| C# | 1 | ▌ | 0 | #49 <a href="https://github.com/TargonYazilim/VSSApi">TargonYazilim/VSSApi</a> |
+| Ruby | 1 | ▌ | 0 | #40 <a href="https://github.com/KINGJP500/property-clone">KINGJP500/property-clone</a> |
 
 </details>
 
@@ -225,8 +400,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 25 attributed candidates are tracked.
-- 28 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 50 attributed candidates are tracked.
+- 27 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

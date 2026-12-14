@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/alguerocode"><img src="https://avatars.githubusercontent.com/u/75932477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alguerocode"><b>salah alhashmi</b></a><br><sub>&#64;alguerocode</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">54</td>
-<td><sub>oman</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/daniyalmehmood"><img src="https://avatars.githubusercontent.com/u/43728164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daniyalmehmood"><b>Muhammad Daniyal Mehmood</b></a><br><sub>&#64;daniyalmehmood</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">10</td>
 <td><sub>Oman</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/alguerocode"><img src="https://avatars.githubusercontent.com/u/75932477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alguerocode"><b>salah alhashmi</b></a><br><sub>&#64;alguerocode</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">54</td>
+<td><sub>oman</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>

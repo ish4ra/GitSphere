@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Bleu-Yves-Sopoude"><img src="https://avatars.githubusercontent.com/u/101183454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bleu-Yves-Sopoude"><b>Bleu Yves Sopoude</b></a><br><sub>&#64;Bleu-Yves-Sopoude</sub></td>
-<td align="right"><b>283</b></td>
+<td align="right"><b>281</b></td>
 <td align="right">74</td>
 <td><sub>Ivory Coast</sub></td>
 </tr>

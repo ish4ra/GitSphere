@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 538</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 126</sub> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 655</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 126</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -278,6 +278,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/Patrizio-programs"><img src="https://avatars.githubusercontent.com/u/73086462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patrizio-programs"><b>PatrizioTheDev</b></a><br><sub>&#64;Patrizio-programs · 4 followers</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">181</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/denisdbell"><img src="https://avatars.githubusercontent.com/u/5603822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denisdbell"><b>Denis Bell</b></a><br><sub>&#64;denisdbell · 10 followers</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">175</td>
@@ -286,7 +295,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
+<td><a href="https://github.com/chadstewart"><img src="https://avatars.githubusercontent.com/u/11777161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chadstewart"><b>Chad Rhonan Stewart</b></a><br><sub>&#64;chadstewart · 132 followers</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">158</td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/sultanofcardio"><img src="https://avatars.githubusercontent.com/u/14842108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sultanofcardio"><b>Kenroy Gobourne</b></a><br><sub>&#64;sultanofcardio · 22 followers</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">164</td>
@@ -295,7 +313,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">33</td>
 <td><a href="https://github.com/hakeem-jc"><img src="https://avatars.githubusercontent.com/u/16729206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hakeem-jc"><b>Hakeem Clarke</b></a><br><sub>&#64;hakeem-jc · 10 followers</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">167</td>
@@ -304,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">34</td>
 <td><a href="https://github.com/IceDragon200"><img src="https://avatars.githubusercontent.com/u/1649873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IceDragon200"><b>Corey Powell</b></a><br><sub>&#64;IceDragon200 · 53 followers</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">146</td>
@@ -313,31 +331,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">35</td>
 <td><a href="https://github.com/jordanliu"><img src="https://avatars.githubusercontent.com/u/9423525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jordanliu"><b>Jordan Liu</b></a><br><sub>&#64;jordanliu · 95 followers</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">146</td>
 <td align="right">5</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/Patrizio-programs"><img src="https://avatars.githubusercontent.com/u/73086462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patrizio-programs"><b>PatrizioTheDev</b></a><br><sub>&#64;Patrizio-programs · 4 followers</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">152</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/chadstewart"><img src="https://avatars.githubusercontent.com/u/11777161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chadstewart"><b>Chad Rhonan Stewart</b></a><br><sub>&#64;chadstewart · 133 followers</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">120</td>
-<td align="right">17</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1023,7 +1023,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 169 of 538 discovered developers (369 awaiting measurement).
+- **Measured:** 169 of 655 discovered developers (486 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 70 in round 1.

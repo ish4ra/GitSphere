@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/nibzard"><img src="https://avatars.githubusercontent.com/u/6250945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nibzard"><b>Nikola Balic</b></a><br><sub>&#64;nibzard · 315 followers</sub></td>
+<td><a href="https://github.com/nibzard"><img src="https://avatars.githubusercontent.com/u/6250945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nibzard"><b>Nikola Balic</b></a><br><sub>&#64;nibzard · 314 followers</sub></td>
 <td align="right"><b>6,413</b></td>
 <td align="right">5,919</td>
 <td align="right">354</td>
@@ -522,10 +522,10 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/mpetrunic"><img src="https://avatars.githubusercontent.com/u/8836210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mpetrunic"><b>Marin Petrunić</b></a><br><sub>&#64;mpetrunic · 128 followers</sub></td>
-<td align="right"><b>265</b></td>
+<td align="right"><b>267</b></td>
 <td align="right">81</td>
-<td align="right">26</td>
-<td align="right">100</td>
+<td align="right">27</td>
+<td align="right">98</td>
 <td align="right">55</td>
 </tr>
 <tr>
@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/hermanzdosilovic"><img src="https://avatars.githubusercontent.com/u/7927278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hermanzdosilovic"><b>Herman Zvonimir Došilović</b></a><br><sub>&#64;hermanzdosilovic · 285 followers</sub></td>
+<td><a href="https://github.com/hermanzdosilovic"><img src="https://avatars.githubusercontent.com/u/7927278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hermanzdosilovic"><b>Herman Zvonimir Došilović</b></a><br><sub>&#64;hermanzdosilovic · 284 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">134</td>
 <td align="right">0</td>
@@ -955,10 +955,10 @@
 | 119 | [Branko Ajzele](https://github.com/brankoajzele) <sub>&#64;brankoajzele</sub> | **21** | 13 | 0 | 0 | 0 |
 | 120 | [Mario Loncarek](https://github.com/marioloncarek) <sub>&#64;marioloncarek</sub> | **21** | 13 | 2 | 0 | 4 |
 | 121 | [Domagoj Štrekelj](https://github.com/dstrekelj) <sub>&#64;dstrekelj</sub> | **20** | 18 | 0 | 0 | 0 |
-| 122 | [Sandro Lovnički](https://github.com/slovnicki) <sub>&#64;slovnicki</sub> | **20** | 14 | 1 | 3 | 0 |
-| 123 | [Nikola](https://github.com/NikolaCunovic) <sub>&#64;NikolaCunovic</sub> | **19** | 13 | 0 | 0 | 0 |
-| 124 | [Marin Benčević](https://github.com/marinbenc) <sub>&#64;marinbenc</sub> | **17** | 16 | 0 | 0 | 0 |
-| 125 | [Igor](https://github.com/igorantolic) <sub>&#64;igorantolic</sub> | **17** | 10 | 0 | 1 | 1 |
+| 122 | [Nikola](https://github.com/NikolaCunovic) <sub>&#64;NikolaCunovic</sub> | **19** | 13 | 0 | 0 | 0 |
+| 123 | [Marin Benčević](https://github.com/marinbenc) <sub>&#64;marinbenc</sub> | **17** | 16 | 0 | 0 | 0 |
+| 124 | [Igor](https://github.com/igorantolic) <sub>&#64;igorantolic</sub> | **17** | 10 | 0 | 1 | 1 |
+| 125 | [Sandro Lovnički](https://github.com/slovnicki) <sub>&#64;slovnicki</sub> | **14** | 11 | 0 | 1 | 0 |
 | 126 | [Marko Bonaći](https://github.com/mbonaci) <sub>&#64;mbonaci</sub> | **14** | 11 | 1 | 2 | 0 |
 | 127 | [Filip Babic](https://github.com/filbabic) <sub>&#64;filbabic</sub> | **14** | 9 | 2 | 1 | 0 |
 | 128 | [Marin Oršić](https://github.com/orsic) <sub>&#64;orsic</sub> | **14** | 4 | 1 | 0 | 2 |
@@ -1017,7 +1017,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mihovil Ilakovac](https://github.com/infomiho) <sub>&#64;infomiho</sub> | **232** | #10 |
 | 🥈 | [Ante Barić](https://github.com/capJavert) <sub>&#64;capJavert</sub> | **149** | #23 |
-| 🥉 | [Marin Petrunić](https://github.com/mpetrunic) <sub>&#64;mpetrunic</sub> | **100** | #56 |
+| 🥉 | [Marin Petrunić](https://github.com/mpetrunic) <sub>&#64;mpetrunic</sub> | **98** | #56 |
 | 4 | [Fran Zekan](https://github.com/Zeko369) <sub>&#64;Zeko369</sub> | **72** | #33 |
 | 5 | [Robert Marko](https://github.com/robimarko) <sub>&#64;robimarko</sub> | **69** | #29 |
 | 6 | [Denis Žoljom](https://github.com/dingo-d) <sub>&#64;dingo-d</sub> | **66** | #72 |
@@ -1050,7 +1050,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 182 of 1,277 discovered developers (1,095 awaiting measurement).
+- **Measured:** 182 of 1,278 discovered developers (1,096 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 145 in round 1.

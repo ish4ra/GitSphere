@@ -521,19 +521,19 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/KayLemba"><img src="https://avatars.githubusercontent.com/u/79506105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KayLemba"><b>Kalolo Chola Lemba</b></a><br><sub>&#64;KayLemba · 113 followers</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">43</td>
-<td align="right">8</td>
+<td><a href="https://github.com/Aaron28Zulu"><img src="https://avatars.githubusercontent.com/u/131490784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aaron28Zulu"><b>Aaron Zulu</b></a><br><sub>&#64;Aaron28Zulu · 1 followers</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">57</td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/Aaron28Zulu"><img src="https://avatars.githubusercontent.com/u/131490784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aaron28Zulu"><b>Aaron Zulu</b></a><br><sub>&#64;Aaron28Zulu · 1 followers</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">57</td>
-<td align="right">16</td>
+<td><a href="https://github.com/KayLemba"><img src="https://avatars.githubusercontent.com/u/79506105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KayLemba"><b>Kalolo Chola Lemba</b></a><br><sub>&#64;KayLemba · 112 followers</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">42</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -917,10 +917,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/geraldmaboshe"><img src="https://avatars.githubusercontent.com/u/41299580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geraldmaboshe"><b>Gerald Maboshe</b></a><br><sub>&#64;geraldmaboshe · 116 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">3</td>
-<td align="right">2</td>
+<td><a href="https://github.com/twmbx"><img src="https://avatars.githubusercontent.com/u/536306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twmbx"><b>Twaambo Haamucenje</b></a><br><sub>&#64;twmbx · 108 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">7</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -934,15 +934,15 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Twaambo Haamucenje](https://github.com/twmbx) <sub>&#64;twmbx</sub> | **7** | 7 | 0 | 0 | 0 |
-| 102 | [Daniel Ng&#96;andu](https://github.com/DanielNgandu) <sub>&#64;DanielNgandu</sub> | **7** | 5 | 0 | 0 | 0 |
-| 103 | [Unova-CS](https://github.com/Unova-CS) <sub>&#64;Unova-CS</sub> | **7** | 5 | 0 | 0 | 0 |
-| 104 | [Christopher Chilengwe](https://github.com/Christopher-Chilengwe) <sub>&#64;Christopher-Chilengwe</sub> | **7** | 4 | 0 | 0 | 0 |
+| 101 | [Daniel Ng&#96;andu](https://github.com/DanielNgandu) <sub>&#64;DanielNgandu</sub> | **7** | 5 | 0 | 0 | 0 |
+| 102 | [Unova-CS](https://github.com/Unova-CS) <sub>&#64;Unova-CS</sub> | **7** | 5 | 0 | 0 | 0 |
+| 103 | [Christopher Chilengwe](https://github.com/Christopher-Chilengwe) <sub>&#64;Christopher-Chilengwe</sub> | **7** | 4 | 0 | 0 | 0 |
+| 104 | [Gerald Maboshe](https://github.com/geraldmaboshe) <sub>&#64;geraldmaboshe</sub> | **7** | 2 | 2 | 0 | 0 |
 | 105 | [Daryl Lukas](https://github.com/daryllukas) <sub>&#64;daryllukas</sub> | **5** | 4 | 0 | 0 | 0 |
 | 106 | [Bupe Kolosa](https://github.com/bupe1800) <sub>&#64;bupe1800</sub> | **5** | 4 | 0 | 0 | 0 |
-| 107 | [Elijah Chileshe](https://github.com/ElijahChileshe) <sub>&#64;ElijahChileshe</sub> | **4** | 3 | 0 | 0 | 0 |
-| 108 | [julius chibaye](https://github.com/muscode101) <sub>&#64;muscode101</sub> | **4** | 2 | 2 | 0 | 0 |
-| 109 | [Charles Bwalya Chisanga](https://github.com/cbchisanga) <sub>&#64;cbchisanga</sub> | **4** | 0 | 0 | 0 | 0 |
+| 107 | [Charles Bwalya Chisanga](https://github.com/cbchisanga) <sub>&#64;cbchisanga</sub> | **5** | 0 | 0 | 0 | 0 |
+| 108 | [Elijah Chileshe](https://github.com/ElijahChileshe) <sub>&#64;ElijahChileshe</sub> | **4** | 3 | 0 | 0 | 0 |
+| 109 | [julius chibaye](https://github.com/muscode101) <sub>&#64;muscode101</sub> | **4** | 2 | 2 | 0 | 0 |
 | 110 | [Brian Michelo](https://github.com/michelobrian) <sub>&#64;michelobrian</sub> | **4** | 0 | 0 | 0 | 0 |
 | 111 | [David Mphande](https://github.com/Heiteinany18) <sub>&#64;Heiteinany18</sub> | **3** | 2 | 0 | 0 | 0 |
 | 112 | [Alick Nyirenda](https://github.com/Beardless-sheik) <sub>&#64;Beardless-sheik</sub> | **3** | 1 | 1 | 0 | 0 |

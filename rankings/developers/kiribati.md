@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../kiribati.md">⭐<br><sub>Repositories</sub><br><sub>🟡 24</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 39</sub> | <a href="../contributors/kiribati.md">🔥<br><sub>Contributors</sub><br><sub>🟡 16</sub></a> |
+| <a href="../kiribati.md">⭐<br><sub>Repositories</sub><br><sub>🟡 24</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 40</sub> | <a href="../contributors/kiribati.md">🔥<br><sub>Contributors</sub><br><sub>🟡 16</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>39</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;48 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>40</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;48 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KI.json">JSON</a>
 
 </div>
 
@@ -248,48 +248,55 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/jormguy"><img src="https://avatars.githubusercontent.com/u/171606591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jormguy"><b>jorm</b></a><br><sub>&#64;jormguy</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>kiribati banana village</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/kazik7"><img src="https://avatars.githubusercontent.com/u/29501452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kazik7"><b>k7</b></a><br><sub>&#64;kazik7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kiribati</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/kiatoakiakia"><img src="https://avatars.githubusercontent.com/u/213584312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiatoakiakia"><b>Kiatoa Kiakia</b></a><br><sub>&#64;kiatoakiakia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kiribati</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/MLHRD"><img src="https://avatars.githubusercontent.com/u/1719949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MLHRD"><b>Lachlan Simpson</b></a><br><sub>&#64;MLHRD</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kiribati</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/noelptrck"><img src="https://avatars.githubusercontent.com/u/101297443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noelptrck"><b>Noel Patrick</b></a><br><sub>&#64;noelptrck</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Teabike College, Kiribati</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/ooo101"><img src="https://avatars.githubusercontent.com/u/106482545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ooo101"><b>feathers&#95;mccrow</b></a><br><sub>&#64;ooo101</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kiribati</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/tbenitera"><img src="https://avatars.githubusercontent.com/u/76924618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tbenitera"><b>Tabokai Benitera</b></a><br><sub>&#64;tbenitera</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kiribati</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/xyyv"><img src="https://avatars.githubusercontent.com/u/243378136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xyyv"><b>cq</b></a><br><sub>&#64;xyyv</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -303,8 +310,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 39 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 27 of 30 in round 1.
+- Organizations are excluded. 40 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 30 of 30 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

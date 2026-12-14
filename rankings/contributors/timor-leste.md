@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 26</sub></a> | <a href="../developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 216</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 65</sub> |
+| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 55</sub></a> | <a href="../developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 216</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 65</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/abindacarmo"><img src="https://avatars.githubusercontent.com/u/216846468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abindacarmo"><b>Brigida de Carvalho Carmo</b></a><br><sub>&#64;abindacarmo · 9 followers</sub></td>
-<td align="right"><b>1,129</b></td>
-<td align="right">798</td>
-<td align="right">169</td>
+<td align="right"><b>1,144</b></td>
+<td align="right">811</td>
+<td align="right">171</td>
 <td align="right">86</td>
 <td align="right">53</td>
 </tr>
@@ -251,18 +251,18 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/bmzashura"><img src="https://avatars.githubusercontent.com/u/42881594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmzashura"><b>Bemis Huntala</b></a><br><sub>&#64;bmzashura · 6 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">20</td>
+<td><a href="https://github.com/bramefendi15-ai"><img src="https://avatars.githubusercontent.com/u/306640651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bramefendi15-ai"><b>bintang efendi</b></a><br><sub>&#64;bramefendi15-ai · 0 followers</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/bramefendi15-ai"><img src="https://avatars.githubusercontent.com/u/306640651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bramefendi15-ai"><b>bintang efendi</b></a><br><sub>&#64;bramefendi15-ai · 0 followers</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">23</td>
+<td><a href="https://github.com/bmzashura"><img src="https://avatars.githubusercontent.com/u/42881594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmzashura"><b>Bemis Huntala</b></a><br><sub>&#64;bmzashura · 6 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -622,7 +622,7 @@
 | 🥇 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **387** | #4 |
 | 🥈 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **335** | #1 |
 | 🥉 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **173** | #3 |
-| 4 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **169** | #5 |
+| 4 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **171** | #5 |
 | 5 | [Florentino Pinto](https://github.com/Floren-pinto) <sub>&#64;Floren-pinto</sub> | **38** | #12 |
 | 6 | [Onorio de Jesus Afonso](https://github.com/marobo) <sub>&#64;marobo</sub> | **36** | #8 |
 | 7 | [Hugo Moniz do Rego](https://github.com/hugomonizdorego) <sub>&#64;hugomonizdorego</sub> | **32** | #15 |

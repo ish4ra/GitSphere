@@ -180,11 +180,11 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/syntrydy"><img src="https://avatars.githubusercontent.com/u/7513418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syntrydy"><b>gasmyr</b></a><br><sub>&#64;syntrydy · 5 followers</sub></td>
-<td align="right"><b>910</b></td>
-<td align="right">465</td>
-<td align="right">210</td>
-<td align="right">12</td>
-<td align="right">184</td>
+<td align="right"><b>890</b></td>
+<td align="right">458</td>
+<td align="right">202</td>
+<td align="right">10</td>
+<td align="right">180</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/kenrique100"><img src="https://avatars.githubusercontent.com/u/72971484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenrique100"><b>Kenrique &#95;Ngwa</b></a><br><sub>&#64;kenrique100 · 287 followers</sub></td>
+<td><a href="https://github.com/kenrique100"><img src="https://avatars.githubusercontent.com/u/72971484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenrique100"><b>Kenrique &#95;Ngwa</b></a><br><sub>&#64;kenrique100 · 286 followers</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">184</td>
 <td align="right">10</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/wisdom2608"><img src="https://avatars.githubusercontent.com/u/166314552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisdom2608"><b>Julius</b></a><br><sub>&#64;wisdom2608 · 292 followers</sub></td>
+<td><a href="https://github.com/wisdom2608"><img src="https://avatars.githubusercontent.com/u/166314552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisdom2608"><b>Julius</b></a><br><sub>&#64;wisdom2608 · 293 followers</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">60</td>
 <td align="right">0</td>
@@ -1004,9 +1004,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Awambeng](https://github.com/Awambeng) <sub>&#64;Awambeng</sub> | **225** | #12 |
 | 🥈 | [Alchemy Codes](https://github.com/Kanjo-Elkamira-Ndi) <sub>&#64;Kanjo-Elkamira-Ndi</sub> | **223** | #6 |
-| 🥉 | [gasmyr](https://github.com/syntrydy) <sub>&#64;syntrydy</sub> | **210** | #18 |
-| 4 | [JU-NINE NGU CHO](https://github.com/chojuninengu) <sub>&#64;chojuninengu</sub> | **208** | #3 |
-| 5 | [arielpetit](https://github.com/Arielpetit) <sub>&#64;Arielpetit</sub> | **203** | #7 |
+| 🥉 | [JU-NINE NGU CHO](https://github.com/chojuninengu) <sub>&#64;chojuninengu</sub> | **208** | #3 |
+| 4 | [arielpetit](https://github.com/Arielpetit) <sub>&#64;Arielpetit</sub> | **203** | #7 |
+| 5 | [gasmyr](https://github.com/syntrydy) <sub>&#64;syntrydy</sub> | **202** | #18 |
 | 6 | [Assah Bismark](https://github.com/AssahBismarkabah) <sub>&#64;AssahBismarkabah</sub> | **178** | #9 |
 | 7 | [Fonyuy Gita](https://github.com/iws3) <sub>&#64;iws3</sub> | **166** | #1 |
 | 8 | [NJI HALLE CHO-NKWENTI](https://github.com/nHallecn) <sub>&#64;nHallecn</sub> | **129** | #16 |
@@ -1039,7 +1039,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [JU-NINE NGU CHO](https://github.com/chojuninengu) <sub>&#64;chojuninengu</sub> | **204** | #3 |
-| 🥈 | [gasmyr](https://github.com/syntrydy) <sub>&#64;syntrydy</sub> | **184** | #18 |
+| 🥈 | [gasmyr](https://github.com/syntrydy) <sub>&#64;syntrydy</sub> | **180** | #18 |
 | 🥉 | [arielpetit](https://github.com/Arielpetit) <sub>&#64;Arielpetit</sub> | **171** | #7 |
 | 4 | [Awambeng](https://github.com/Awambeng) <sub>&#64;Awambeng</sub> | **167** | #12 |
 | 5 | [AKANA SIGNING JOSIAS AARON](https://github.com/Josiasange37) <sub>&#64;Josiasange37</sub> | **127** | #8 |

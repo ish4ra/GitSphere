@@ -449,6 +449,15 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/unlight"><img src="https://avatars.githubusercontent.com/u/301732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unlight"><b>Roman Vasilev</b></a><br><sub>&#64;unlight · 212 followers</sub></td>
+<td align="right"><b>488</b></td>
+<td align="right">459</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/ufocoder"><img src="https://avatars.githubusercontent.com/u/2094547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ufocoder"><b>Sergey</b></a><br><sub>&#64;ufocoder · 279 followers</sub></td>
 <td align="right"><b>443</b></td>
 <td align="right">436</td>
@@ -457,22 +466,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/mitian233"><img src="https://avatars.githubusercontent.com/u/13678847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitian233"><b>Mikan Harada</b></a><br><sub>&#64;mitian233 · 136 followers</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">359</td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/unlight"><img src="https://avatars.githubusercontent.com/u/301732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unlight"><b>Roman Vasilev</b></a><br><sub>&#64;unlight · 213 followers</sub></td>
-<td align="right"><b>425</b></td>
-<td align="right">397</td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -719,6 +719,15 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/artbear"><img src="https://avatars.githubusercontent.com/u/2920817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artbear"><b>Artur Ayukhanov</b></a><br><sub>&#64;artbear · 249 followers</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">75</td>
+<td align="right">52</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/khusnetdinov"><img src="https://avatars.githubusercontent.com/u/3524630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khusnetdinov"><b>Marat Khusnetdinov</b></a><br><sub>&#64;khusnetdinov · 252 followers</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">143</td>
@@ -727,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/artikus11"><img src="https://avatars.githubusercontent.com/u/16116688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artikus11"><b>Artem Abramovich</b></a><br><sub>&#64;artikus11 · 150 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">146</td>
@@ -736,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/meteoritt"><img src="https://avatars.githubusercontent.com/u/1287586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meteoritt"><b>Sergey Chudakov</b></a><br><sub>&#64;meteoritt · 141 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">111</td>
@@ -745,22 +754,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/antirek"><img src="https://avatars.githubusercontent.com/u/324436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antirek"><b>Dmitriev Sergey</b></a><br><sub>&#64;antirek · 206 followers</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">76</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">14</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/artbear"><img src="https://avatars.githubusercontent.com/u/2920817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artbear"><b>Artur Ayukhanov</b></a><br><sub>&#64;artbear · 249 followers</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">57</td>
-<td align="right">39</td>
-<td align="right">0</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -1034,7 +1034,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 1,338 discovered developers (1,181 awaiting measurement).
+- **Measured:** 157 of 1,342 discovered developers (1,185 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 200 in round 1.

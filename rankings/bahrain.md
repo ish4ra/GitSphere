@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BH.json">JSON</a>
 
 </div>
 
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/i3sam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/i3sam/OrbitDrop"><b>i3sam/OrbitDrop</b></a><br><sub>Drag files in Windows Explorer, tap Shift, and pick an action from a radial wheel at your cursor. Convert, edit and man…</sub></td>
-<td align="right"><b>85</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
@@ -374,353 +374,353 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/ShiftCalendar"><b>iTroy0/ShiftCalendar</b></a><br><sub>Free shift calendar for Android. Pick your rotation (2-2-2, 4-on 4-off, Panama, DuPont, Continental and more) and see e…</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/Muzzy73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muzzy73/rclone_integration"><b>Muzzy73/rclone&#95;integration</b></a><br><sub>Frappe integration with Rclone</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
+<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/Keyhole"><b>iTroy0/Keyhole</b></a><br><sub>Fast, exact inference for mixture-of-experts models bigger than your GPU: experts split across VRAM, RAM and SSD, at 4…</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">2</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/AliYusuf95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliYusuf95/manager.io"><b>AliYusuf95/manager.io</b></a><br><sub>Containerized Manager.io Server. Manager is accounting software. Updated daily with GitHub actions with versions tag</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">55</td>
 <td><img src="https://github.com/a7md0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a7md0/WakeDevice"><b>a7md0/WakeDevice</b></a><br><sub>ESP32 device to forward Wake-On-LAN packets to Local-Area-Network from MQTT messages</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">56</td>
 <td><img src="https://github.com/kelvindecosta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kelvindecosta/tubby"><b>kelvindecosta/tubby</b></a><br><sub>:house&#95;with&#95;garden: A utility for the Genshin Impact Housing system</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><img src="https://github.com/mansourcodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mansourcodes/country-databases"><b>mansourcodes/country-databases</b></a><br><sub>Country Names / Phone Codes / Currency Codes</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">29</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">58</td>
 <td><img src="https://github.com/waelisa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waelisa/Transmission-seedbox"><b>waelisa/Transmission-seedbox</b></a><br><sub>Install script for Transmission seedbox</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">59</td>
 <td><img src="https://github.com/imcr1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imcr1/TiktokDL-APP"><b>imcr1/TiktokDL-APP</b></a><br><sub>A modern and user-friendly Flutter application that allows you to download TikTok videos without watermark. Built with…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><img src="https://github.com/AHMED-ABDULLA-BH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHMED-ABDULLA-BH/nawaos"><b>AHMED-ABDULLA-BH/nawaos</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">61</td>
 <td><img src="https://github.com/a7md0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a7md0/InstagramDMCleaner"><b>a7md0/InstagramDMCleaner</b></a> <sub>archived</sub><br><sub>Instagram direct messages cleaner</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>AutoHotkey</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Manikarthi-vaiha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manikarthi-vaiha/MovieMVVM"><b>Manikarthi-vaiha/MovieMVVM</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><img src="https://github.com/jiludkumar-therealone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiludkumar-therealone/starship-viewport"><b>jiludkumar-therealone/starship-viewport</b></a><br><sub>High-performance Windows starship forward viewport screensaver featuring 3D relativistic star travel, custom helm contr…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">64</td>
 <td><img src="https://github.com/khalilcodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khalilcodes/d3-next-example"><b>khalilcodes/d3-next-example</b></a><br><sub>An implementation of d3 hierarchical force directed graph in Nextjs</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">65</td>
 <td><img src="https://github.com/s-sadiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s-sadiq/filament-gmap-location-picker"><b>s-sadiq/filament-gmap-location-picker</b></a> <sub>archived</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">66</td>
 <td><img src="https://github.com/anamorph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anamorph/licorice"><b>anamorph/licorice</b></a><br><sub>A minimal, clean photo gallery for the cloud</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
 <td><img src="https://github.com/isados.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isados/M5Stack-Car"><b>isados/M5Stack-Car</b></a><br><sub>A car controlled by an M5Stack-Core watch.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><img src="https://github.com/KTanAug21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KTanAug21/fly.io-livewire-snippets"><b>KTanAug21/fly.io-livewire-snippets</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/albinzayedrawan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/albinzayedrawan/The-Blooming-Boutique"><b>albinzayedrawan/The-Blooming-Boutique</b></a><br><sub>An online flower shop via an iOS mobile application using SwiftUI.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><img src="https://github.com/naweed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naweed/WeeklyXamarin"><b>naweed/WeeklyXamarin</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/NOT-LT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NOT-LT/Instagram-MediaDownloader"><b>NOT-LT/Instagram-MediaDownloader</b></a><br><sub>An Instagram chat bot that enables users to download posts (photos/videos) and stories effortlessly via Instagram Direc…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/waelisa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waelisa/pi-hole-full-Installation-with-dns"><b>waelisa/pi-hole-full-Installation-with-dns</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/walidshaari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walidshaari/katacoda-scenarios"><b>walidshaari/katacoda-scenarios</b></a><br><sub>Katacoda Scenarios</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Exortix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Exortix/exortix-anime"><b>Exortix/exortix-anime</b></a><br><sub>An anime streaming website</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/naweed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naweed/Data_Diff"><b>naweed/Data&#95;Diff</b></a><br><sub>Compare data between two SQL tables with same structure and find differences</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/anshulsingh8101.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anshulsingh8101/Cotton-Disease-Prediction-web_app-Transfer-learning"><b>anshulsingh8101/Cotton-Disease-Prediction-web&#95;app-Transfer-learning</b></a><br><sub>Using transfer learning to predict if there exists a cotton disease in the plant or not. The best were the inceptionv3…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
+<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/arcdps_individual_dps"><b>iTroy0/arcdps&#95;individual&#95;dps</b></a><br><sub>ArcDPS extension that restores individual combat time after the April 14, 2026 arcdps update collapsed every fight stat…</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/Msr7799.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Msr7799/Atlas-AI"><b>Msr7799/Atlas-AI</b></a><br><sub>Cross-platform Flutter AI chat application for Android, Linux, and Windows. Features a fine-tuned agent capable of trai…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Fat7i2017.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fat7i2017/pullframe-releases"><b>Fat7i2017/pullframe-releases</b></a><br><sub>Official PullFrame macOS downloads and release notes.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/naweed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naweed/XGENO.DBMapper"><b>naweed/XGENO.DBMapper</b></a><br><sub>A simple Micro ORM for .NET</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><img src="https://github.com/waelisa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waelisa/Raspberry-Pi-Pi-hole-Debian-Ultra-Script"><b>waelisa/Raspberry-Pi-Pi-hole-Debian-Ultra-Script</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><img src="https://github.com/iamohdisa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamohdisa/laravel-settings"><b>iamohdisa/laravel-settings</b></a><br><sub>App &amp; Models Settings for Laravel</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/madhusaran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madhusaran/cypress-temp-sms"><b>madhusaran/cypress-temp-sms</b></a><br><sub>To perform SMS testing in Cypress.io</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Noplace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noplace/PsxEmu"><b>Noplace/PsxEmu</b></a><br><sub>Playstation Emulator</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ibnkan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibnkan/policecheckpoints"><b>ibnkan/policecheckpoints</b></a><br><sub>Map with real-time twitter updates of police check points around Bahrain</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/martourez21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martourez21/otter-streams"><b>martourez21/otter-streams</b></a><br><sub>Otter Streams enables seamless integration of machine learning models into Apache Flink streaming pipelines.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/naweed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naweed/File2SQL"><b>naweed/File2SQL</b></a><br><sub>File&#64;SQL</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/abdelhakiam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdelhakiam/odoo-17-enterprise"><b>abdelhakiam/odoo-17-enterprise</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/mufarrah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mufarrah/context-engineering-template"><b>mufarrah/context-engineering-template</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/waelisa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waelisa/update-script-for-DirectAdmin"><b>waelisa/update-script-for-DirectAdmin</b></a> <sub>archived</sub><br><sub>Update script for DirectAdmin</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/a-elradi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-elradi/senior-saad-skill"><b>a-elradi/senior-saad-skill</b></a><br><sub>Elite Claude Code skill for full system architecture &amp; design</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/PayTabsLLC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PayTabsLLC/expressmagento2"><b>PayTabsLLC/expressmagento2</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Ali-Ysf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ali-Ysf/Cinema"><b>Ali-Ysf/Cinema</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/bader1919.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bader1919/n8n-claude-prompt-system"><b>bader1919/n8n-claude-prompt-system</b></a><br><sub>Centralized prompt template and variable management system for n8n workflows with Claude AI integration. Features dynam…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/martonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martonz/pms5003-MicroPython"><b>martonz/pms5003-MicroPython</b></a><br><sub>PMS5003 with MicroPython on ESP32</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/naweed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naweed/Weekly_MAUI_App"><b>naweed/Weekly&#95;MAUI&#95;App</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/almahoozi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almahoozi/trace"><b>almahoozi/trace</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/naweed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naweed/XGENO.DBHelpers"><b>naweed/XGENO.DBHelpers</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Omix01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Omix01/mongodb-to-sql-adapter-api"><b>Omix01/mongodb-to-sql-adapter-api</b></a><br><sub>A scalable, database-agnostic API to replace MongoDB Data API with a SQL backend. Works with PostgreSQL, MySQL, SQLite,…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/plusmnt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plusmnt/bahrain-tech-resource"><b>plusmnt/bahrain-tech-resource</b></a><br><sub>List of online services that can be used by developers in Bahrain.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/imohd23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imohd23/Terraws-script"><b>imohd23/Terraws-script</b></a><br><sub>This repo made to support this article, New Documentation is coming</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">19</td>
-<td>HCL</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/moebqr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moebqr/ST2195-Programming-for-Data-Science"><b>moebqr/ST2195-Programming-for-Data-Science</b></a><br><sub>Notes for University of London ST2195 Programming for Data Science Module.</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/naweed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naweed/SeriesTrackerV3"><b>naweed/SeriesTrackerV3</b></a><br><sub>Source Code for https://www.microsoft.com/en-us/p/series-tracker/9nblggh3slj9</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -728,32 +728,33 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by C# (19 repositories)</summary>
+<summary><b>23 languages</b> — led by C# (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| C# | 19 | ████████ | 1.3k | #4 <a href="https://github.com/naweed/MauiTubePlayer">naweed/MauiTubePlayer</a> |
-| No language detected | 13 | █████▌ | 3.1k | #2 <a href="https://github.com/venomous0x/WhatsAPI">venomous0x/WhatsAPI</a> |
-| Python | 11 | ████▋ | 383 | #11 <a href="https://github.com/kelvindecosta/picharsso">kelvindecosta/picharsso</a> |
-| JavaScript | 11 | ████▋ | 174 | #16 <a href="https://github.com/FnrDev/slash-commands">FnrDev/slash-commands</a> |
-| Shell | 7 | ███ | 4.7k | #1 <a href="https://github.com/walidshaari/Kubernetes-Certified-Administrator">walidshaari/Kubernetes-Certified-Admini…</a> |
-| PHP | 6 | ██▌ | 78 | #25 <a href="https://github.com/iamohd-zz/laravel-settings">iamohd-zz/laravel-settings</a> |
-| Dart | 6 | ██▌ | 76 | #32 <a href="https://github.com/sayed3li97/Flutter-Firestore-CRUD">sayed3li97/Flutter-Firestore-CRUD</a> |
-| C++ | 4 | █▋ | 246 | #6 <a href="https://github.com/a7md0/WakeOnLan">a7md0/WakeOnLan</a> |
-| C | 3 | █▎ | 94 | #24 <a href="https://github.com/sfoulad/midad-by-foulad">sfoulad/midad-by-foulad</a> |
-| HTML | 3 | █▎ | 35 | #39 <a href="https://github.com/xCuzSkillz/MusicBot-Premium-Website">xCuzSkillz/MusicBot-Premium-Website</a> |
-| Swift | 3 | █▎ | 29 | #44 <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI">ihamadfuad/AppStoreReviewsAPI</a> |
+| C# | 18 | ████████ | 1.3k | #4 <a href="https://github.com/naweed/MauiTubePlayer">naweed/MauiTubePlayer</a> |
+| No language detected | 13 | █████▊ | 3.1k | #2 <a href="https://github.com/venomous0x/WhatsAPI">venomous0x/WhatsAPI</a> |
+| Python | 11 | ████▉ | 383 | #11 <a href="https://github.com/kelvindecosta/picharsso">kelvindecosta/picharsso</a> |
+| JavaScript | 11 | ████▉ | 174 | #16 <a href="https://github.com/FnrDev/slash-commands">FnrDev/slash-commands</a> |
+| Shell | 7 | ███▏ | 4.7k | #1 <a href="https://github.com/walidshaari/Kubernetes-Certified-Administrator">walidshaari/Kubernetes-Certified-Admini…</a> |
+| PHP | 6 | ██▋ | 78 | #25 <a href="https://github.com/iamohd-zz/laravel-settings">iamohd-zz/laravel-settings</a> |
+| Dart | 6 | ██▋ | 76 | #32 <a href="https://github.com/sayed3li97/Flutter-Firestore-CRUD">sayed3li97/Flutter-Firestore-CRUD</a> |
+| C++ | 5 | ██▎ | 252 | #6 <a href="https://github.com/a7md0/WakeOnLan">a7md0/WakeOnLan</a> |
+| C | 3 | █▍ | 94 | #24 <a href="https://github.com/sfoulad/midad-by-foulad">sfoulad/midad-by-foulad</a> |
+| HTML | 3 | █▍ | 35 | #39 <a href="https://github.com/xCuzSkillz/MusicBot-Premium-Website">xCuzSkillz/MusicBot-Premium-Website</a> |
+| Swift | 3 | █▍ | 29 | #44 <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI">ihamadfuad/AppStoreReviewsAPI</a> |
 | Java | 2 | ▉ | 52 | #22 <a href="https://github.com/a7madev/AndroidGlobalUtils">a7madev/AndroidGlobalUtils</a> |
 | Go | 2 | ▉ | 16 | #47 <a href="https://github.com/eslam-allam/spring-initializer-go">eslam-allam/spring-initializer-go</a> |
-| Jupyter Notebook | 2 | ▉ | 9 | #74 <a href="https://github.com/anshulsingh8101/Cotton-Disease-Prediction-web_app-Transfer-learning">anshulsingh8101/Cotton-Disease-Predicti…</a> |
-| AGS Script | 1 | ▍ | 2.1k | #3 <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist">walidshaari/Certified-Kubernetes-Securi…</a> |
-| Objective-C | 1 | ▍ | 57 | #15 <a href="https://github.com/ExTBH/JodelEmproved">ExTBH/JodelEmproved</a> |
-| Solidity | 1 | ▍ | 22 | #31 <a href="https://github.com/nomanhaq/ReadingMaterial">nomanhaq/ReadingMaterial</a> |
-| Perl | 1 | ▍ | 16 | #37 <a href="https://github.com/sayedather/bootimg_tools">sayedather/bootimg&#95;tools</a> |
-| Dockerfile | 1 | ▍ | 10 | #52 <a href="https://github.com/AliYusuf95/manager.io">AliYusuf95/manager.io</a> |
-| AutoHotkey | 1 | ▍ | 8 | #59 <a href="https://github.com/a7md0/InstagramDMCleaner">a7md0/InstagramDMCleaner</a> |
-| Lua | 1 | ▍ | 4 | #90 <a href="https://github.com/Ali-Ysf/Cinema">Ali-Ysf/Cinema</a> |
-| HCL | 1 | ▍ | 3 | #98 <a href="https://github.com/imohd23/Terraws-script">imohd23/Terraws-script</a> |
+| AGS Script | 1 | ▌ | 2.1k | #3 <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist">walidshaari/Certified-Kubernetes-Securi…</a> |
+| Objective-C | 1 | ▌ | 57 | #15 <a href="https://github.com/ExTBH/JodelEmproved">ExTBH/JodelEmproved</a> |
+| Solidity | 1 | ▌ | 22 | #31 <a href="https://github.com/nomanhaq/ReadingMaterial">nomanhaq/ReadingMaterial</a> |
+| Perl | 1 | ▌ | 16 | #37 <a href="https://github.com/sayedather/bootimg_tools">sayedather/bootimg&#95;tools</a> |
+| Dockerfile | 1 | ▌ | 10 | #54 <a href="https://github.com/AliYusuf95/manager.io">AliYusuf95/manager.io</a> |
+| Rust | 1 | ▌ | 10 | #53 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
+| TypeScript | 1 | ▌ | 10 | #51 <a href="https://github.com/iTroy0/ShiftCalendar">iTroy0/ShiftCalendar</a> |
+| AutoHotkey | 1 | ▌ | 8 | #61 <a href="https://github.com/a7md0/InstagramDMCleaner">a7md0/InstagramDMCleaner</a> |
+| Jupyter Notebook | 1 | ▌ | 6 | #76 <a href="https://github.com/anshulsingh8101/Cotton-Disease-Prediction-web_app-Transfer-learning">anshulsingh8101/Cotton-Disease-Predicti…</a> |
+| Lua | 1 | ▌ | 4 | #93 <a href="https://github.com/Ali-Ysf/Cinema">Ali-Ysf/Cinema</a> |
 
 </details>
 
@@ -762,8 +763,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 145 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
+- 143 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 18 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

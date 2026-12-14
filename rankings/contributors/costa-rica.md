@@ -323,21 +323,21 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/AndrewJey"><img src="https://avatars.githubusercontent.com/u/8399156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewJey"><b>Andrés Joseph Jiménez Leandro</b></a><br><sub>&#64;AndrewJey · 77 followers</sub></td>
+<td align="right"><b>320</b></td>
+<td align="right">247</td>
+<td align="right">69</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/brolag"><img src="https://avatars.githubusercontent.com/u/1393385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brolag"><b>Alfredo Bonilla</b></a><br><sub>&#64;brolag · 205 followers</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">258</td>
 <td align="right">36</td>
 <td align="right">0</td>
 <td align="right">12</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/AndrewJey"><img src="https://avatars.githubusercontent.com/u/8399156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewJey"><b>Andrés Joseph Jiménez Leandro</b></a><br><sub>&#64;AndrewJey · 79 followers</sub></td>
-<td align="right"><b>313</b></td>
-<td align="right">241</td>
-<td align="right">68</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">36</td>

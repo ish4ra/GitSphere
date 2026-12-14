@@ -872,20 +872,20 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/AbdouNavaa"><img src="https://avatars.githubusercontent.com/u/120788273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdouNavaa"><b>Abdrazagh babana</b></a><br><sub>&#64;AbdouNavaa · 3 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/osidenna"><img src="https://avatars.githubusercontent.com/u/110124031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osidenna"><b>Oumoukelthoum Sidenna</b></a><br><sub>&#64;osidenna · 9 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/AbdouNavaa"><img src="https://avatars.githubusercontent.com/u/120788273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdouNavaa"><b>Abdrazagh babana</b></a><br><sub>&#64;AbdouNavaa · 3 followers</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -988,7 +988,7 @@
 | 🥉 | [FOFANA BAKARY](https://github.com/FOFANA12) <sub>&#64;FOFANA12</sub> | **2** | #17 |
 | 4 | [Elhadj Malick Ndiaye](https://github.com/Th3-attacker) <sub>&#64;Th3-attacker</sub> | **1** | #2 |
 | 5 | [Amar](https://github.com/aadeina) <sub>&#64;aadeina</sub> | **1** | #22 |
-| 6 | [Oumoukelthoum Sidenna](https://github.com/osidenna) <sub>&#64;osidenna</sub> | **1** | #96 |
+| 6 | [Oumoukelthoum Sidenna](https://github.com/osidenna) <sub>&#64;osidenna</sub> | **1** | #95 |
 
 </details>
 

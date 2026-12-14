@@ -5,7 +5,7 @@
 "country": {"code":"LA","name":"Laos","slug":"laos"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":112,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":24,"terms":112,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMzcyODA4MDE=","name":"opensoldat","nameWithOwner":"opensoldat/opensoldat","url":"https://github.com/opensoldat/opensoldat","description":"OpenSoldat is a unique 2D (side-view) multiplayer action game","stars":1472,"forks":99,"primaryLanguage":"Pascal","license":{"spdxId":"MIT"},"createdAt":"2018-06-13T23:04:38Z","pushedAt":"2026-10-18T14:53:58Z","archived":false,"owner":{"login":"opensoldat","name":"opensoldat","type":"Organization","url":"https://github.com/opensoldat","location":"ctf_Laos","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNzU4NDU2Njg=","name":"kernel_samsung_universal7885","nameWithOwner":"topser9/kernel_samsung_universal7885","url":"https://github.com/topser9/kernel_samsung_universal7885","description":"Kernel source for the Samsung Galaxy A10/A10e/A20/A20e/A30/A30s/A40/M10s/M20/M30/Tab A 8.0 universal7885 ONEUI3 Overclock cpu and Gpu","stars":31,"forks":17,"primaryLanguage":"C","license":{"spdxId":"NOASSERTION"},"createdAt":"2021-06-10T22:34:01Z","pushedAt":"2022-04-04T21:12:14Z","archived":false,"owner":{"login":"topser9","name":"Top","type":"User","url":"https://github.com/topser9","location":"Lao People's Democratic Republic","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOGe-5aw","name":"Java-HW3","nameWithOwner":"OudonePKL/Java-HW3","url":"https://github.com/OudonePKL/Java-HW3","description":"My Java and Python projects","stars":1,"forks":0,"primaryLanguage":"Java","license":null,"createdAt":"2021-12-05T10:57:32Z","pushedAt":"2021-12-05T11:02:23Z","archived":false,"owner":{"login":"OudonePKL","name":"Oudone Phengkhamlar","type":"User","url":"https://github.com/OudonePKL","location":"Vientiane, Laos","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDONJpvWA","name":"Ounalom400","nameWithOwner":"Ounalom400/Ounalom400","url":"https://github.com/Ounalom400/Ounalom400","description":"Config files for my GitHub profile.","stars":1,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2024-11-03T03:21:11Z","pushedAt":"2024-11-03T03:21:11Z","archived":false,"owner":{"login":"Ounalom400","name":"Jonhny","type":"User","url":"https://github.com/Ounalom400","location":"Laos","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "d64373e1332b3287",
-"updatedAt": "2026-12-13T22:43:05.912Z",
+"contentHash": "0415941ab897ef37",
+"updatedAt": "2026-12-14T01:10:59.084Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-13T22:43:05.912Z"
+"generatedAt": "2026-12-14T01:10:59.084Z"
 }

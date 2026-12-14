@@ -197,6 +197,15 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/fraineralex"><img src="https://avatars.githubusercontent.com/u/89224196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fraineralex"><b>Frainer Encarnación</b></a><br><sub>&#64;fraineralex · 93 followers</sub></td>
+<td align="right"><b>591</b></td>
+<td align="right">527</td>
+<td align="right">50</td>
+<td align="right">1</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/hjmnz-dev"><img src="https://avatars.githubusercontent.com/u/161862580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hjmnz-dev"><b>Hamsell Jiménez</b></a><br><sub>&#64;hjmnz-dev · 2 followers</sub></td>
 <td align="right"><b>560</b></td>
 <td align="right">427</td>
@@ -205,22 +214,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><a href="https://github.com/mcmchris"><img src="https://avatars.githubusercontent.com/u/49886387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcmchris"><b>Christopher Méndez</b></a><br><sub>&#64;mcmchris · 65 followers</sub></td>
+<td align="right">22</td>
+<td><a href="https://github.com/mcmchris"><img src="https://avatars.githubusercontent.com/u/49886387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcmchris"><b>Christopher Méndez</b></a><br><sub>&#64;mcmchris · 66 followers</sub></td>
 <td align="right"><b>487</b></td>
 <td align="right">413</td>
 <td align="right">38</td>
 <td align="right">30</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/fraineralex"><img src="https://avatars.githubusercontent.com/u/89224196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fraineralex"><b>Frainer Encarnación</b></a><br><sub>&#64;fraineralex · 95 followers</sub></td>
-<td align="right"><b>441</b></td>
-<td align="right">387</td>
-<td align="right">41</td>
-<td align="right">1</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -1005,7 +1005,7 @@
 | 🥉 | [Jadhiel Vélez](https://github.com/Jadhielv) <sub>&#64;Jadhielv</sub> | **280** | #10 |
 | 4 | [Joel Alberto B.V.](https://github.com/JoelAlBenitez) <sub>&#64;JoelAlBenitez</sub> | **61** | #16 |
 | 5 | [Alan Hamlett](https://github.com/alanhamlett) <sub>&#64;alanhamlett</sub> | **40** | #8 |
-| 6 | [Christopher Méndez](https://github.com/mcmchris) <sub>&#64;mcmchris</sub> | **30** | #21 |
+| 6 | [Christopher Méndez](https://github.com/mcmchris) <sub>&#64;mcmchris</sub> | **30** | #22 |
 | 7 | [Ricardo Fernández Serrata](https://github.com/Rudxain) <sub>&#64;Rudxain</sub> | **29** | #13 |
 | 8 | [Jesus Guerrero Álvarez](https://github.com/jesusantguerrero) <sub>&#64;jesusantguerrero</sub> | **28** | #2 |
 | 9 | [Javis V. Pérez](https://github.com/javisperez) <sub>&#64;javisperez</sub> | **27** | #42 |

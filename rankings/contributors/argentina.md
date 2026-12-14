@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/sammwyy"><img src="https://avatars.githubusercontent.com/u/44925968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammwyy"><b>Sammwy</b></a><br><sub>&#64;sammwyy · 2,747 followers</sub></td>
+<td><a href="https://github.com/sammwyy"><img src="https://avatars.githubusercontent.com/u/44925968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammwyy"><b>Sammwy</b></a><br><sub>&#64;sammwyy · 2,748 followers</sub></td>
 <td align="right"><b>4,219</b></td>
 <td align="right">3,875</td>
 <td align="right">265</td>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/abr4xas"><img src="https://avatars.githubusercontent.com/u/405484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abr4xas"><b>ángel</b></a><br><sub>&#64;abr4xas · 251 followers</sub></td>
+<td><a href="https://github.com/abr4xas"><img src="https://avatars.githubusercontent.com/u/405484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abr4xas"><b>ángel</b></a><br><sub>&#64;abr4xas · 250 followers</sub></td>
 <td align="right"><b>593</b></td>
 <td align="right">531</td>
 <td align="right">48</td>
@@ -585,10 +585,10 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/bcardiff"><img src="https://avatars.githubusercontent.com/u/459923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bcardiff"><b>Brian J. Cardiff</b></a><br><sub>&#64;bcardiff · 266 followers</sub></td>
-<td align="right"><b>407</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">366</td>
 <td align="right">8</td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td align="right">4</td>
 </tr>
 <tr>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/ItsIgnacioPortal"><img src="https://avatars.githubusercontent.com/u/46269721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ItsIgnacioPortal"><b>Ignacio J. Perez Portal</b></a><br><sub>&#64;ItsIgnacioPortal · 325 followers</sub></td>
+<td><a href="https://github.com/ItsIgnacioPortal"><img src="https://avatars.githubusercontent.com/u/46269721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ItsIgnacioPortal"><b>Ignacio J. Perez Portal</b></a><br><sub>&#64;ItsIgnacioPortal · 327 followers</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">137</td>
 <td align="right">5</td>

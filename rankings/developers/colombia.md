@@ -381,22 +381,22 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/arcibyte"><img src="https://avatars.githubusercontent.com/u/71716787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arcibyte"><b>Jhon Arciniegas</b></a><br><sub>&#64;arcibyte</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">24</td>
-<td><sub>🇨🇴</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/MichellMurallas"><img src="https://avatars.githubusercontent.com/u/96792398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichellMurallas"><b>Miguel Angel</b></a><br><sub>&#64;MichellMurallas</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">37</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
+<td align="right">53</td>
+<td><a href="https://github.com/arcibyte"><img src="https://avatars.githubusercontent.com/u/71716787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arcibyte"><b>Jhon Arciniegas</b></a><br><sub>&#64;arcibyte</sub></td>
+<td align="right"><b>319</b></td>
+<td align="right">24</td>
+<td><sub>🇨🇴</sub></td>
+</tr>
+<tr>
 <td align="right">54</td>
 <td><a href="https://github.com/davidjose47sudo"><img src="https://avatars.githubusercontent.com/u/78758821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidjose47sudo"><b>David Silva</b></a><br><sub>&#64;davidjose47sudo</sub></td>
-<td align="right"><b>313</b></td>
+<td align="right"><b>311</b></td>
 <td align="right">16</td>
 <td><sub>Barranquilla</sub></td>
 </tr>
@@ -423,31 +423,31 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/vtamara"><img src="https://avatars.githubusercontent.com/u/701221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtamara"><b>Vladimir Támara Patiño</b></a><br><sub>&#64;vtamara</sub></td>
-<td align="right"><b>290</b></td>
-<td align="right">310</td>
-<td><sub>Bogotá, Colombia</sub></td>
+<td><a href="https://github.com/marcos-rg"><img src="https://avatars.githubusercontent.com/u/138086115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcos-rg"><b>Marcos Reyes</b></a><br><sub>&#64;marcos-rg</sub></td>
+<td align="right"><b>293</b></td>
+<td align="right">8</td>
+<td><sub>Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/AnderssonProgramming"><img src="https://avatars.githubusercontent.com/u/158221956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnderssonProgramming"><b>ander-ECI</b></a><br><sub>&#64;AnderssonProgramming</sub></td>
-<td align="right"><b>288</b></td>
-<td align="right">85</td>
-<td><sub>Bogotá</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/CarlosMendez1997Col"><img src="https://avatars.githubusercontent.com/u/132113522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlosMendez1997Col"><b>Carlos Mendez</b></a><br><sub>&#64;CarlosMendez1997Col</sub></td>
-<td align="right"><b>287</b></td>
+<td align="right"><b>290</b></td>
 <td align="right">24</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
+<td align="right">60</td>
+<td><a href="https://github.com/vtamara"><img src="https://avatars.githubusercontent.com/u/701221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtamara"><b>Vladimir Támara Patiño</b></a><br><sub>&#64;vtamara</sub></td>
+<td align="right"><b>286</b></td>
+<td align="right">310</td>
+<td><sub>Bogotá, Colombia</sub></td>
+</tr>
+<tr>
 <td align="right">61</td>
-<td><a href="https://github.com/marcos-rg"><img src="https://avatars.githubusercontent.com/u/138086115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcos-rg"><b>Marcos Reyes</b></a><br><sub>&#64;marcos-rg</sub></td>
-<td align="right"><b>284</b></td>
-<td align="right">8</td>
-<td><sub>Colombia</sub></td>
+<td><a href="https://github.com/AnderssonProgramming"><img src="https://avatars.githubusercontent.com/u/158221956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnderssonProgramming"><b>ander-ECI</b></a><br><sub>&#64;AnderssonProgramming</sub></td>
+<td align="right"><b>286</b></td>
+<td align="right">85</td>
+<td><sub>Bogotá</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -1635,27 +1635,27 @@
 | 977 | [Sebastian Duque Gutierrez](https://github.com/sebastiandg7) <sub>&#64;sebastiandg7</sub> | **35** | 0 | <sub>Cali, Colombia</sub> |
 | 978 | [Jeyfred Calderon Cortes](https://github.com/jeyfredc) <sub>&#64;jeyfredc</sub> | **34** | 0 | <sub>Bogotá, Colombia</sub> |
 | 979 | [Camilo Orrego](https://github.com/baldore) <sub>&#64;baldore</sub> | **33** | 49 | <sub>Medellín, Colombia</sub> |
-| 980 | [Aviv Cohen](https://github.com/colocohen) <sub>&#64;colocohen</sub> | **33** | 0 | <sub>Colombia</sub> |
-| 981 | [Santiago](https://github.com/Glazzes) <sub>&#64;Glazzes</sub> | **33** | 0 | <sub>Colombia</sub> |
-| 982 | [Miguel Carrero](https://github.com/devMiguelCarrero) <sub>&#64;devMiguelCarrero</sub> | **32** | 0 | <sub>Bogota, Colombia</sub> |
-| 983 | [Felipe Uribe](https://github.com/wfpaisa) <sub>&#64;wfpaisa</sub> | **32** | 0 | <sub>Colombia</sub> |
-| 984 | [Javier Santiago Lozano](https://github.com/jasalo) <sub>&#64;jasalo</sub> | **31** | 15 | <sub>Bogotá, Colombia</sub> |
-| 985 | [Lewis Yuburi](https://github.com/lewyuburi) <sub>&#64;lewyuburi</sub> | **31** | 15 | <sub>Bogotá, CO</sub> |
-| 986 | [diego0020](https://github.com/diego0020) <sub>&#64;diego0020</sub> | **31** | 0 | <sub>Bogotá</sub> |
-| 987 | [Jorge Andrés](https://github.com/jamflux) <sub>&#64;jamflux</sub> | **31** | 0 | <sub>Colombia</sub> |
-| 988 | [Mario Alvarez](https://github.com/MrDavidAlv) <sub>&#64;MrDavidAlv</sub> | **31** | 0 | <sub>Bogotá DC</sub> |
-| 989 | [jrdnjhnstn](https://github.com/nine7nine) <sub>&#64;nine7nine</sub> | **31** | 0 | <sub>Bogotá, Colombia</sub> |
-| 990 | [Orlando Vargas](https://github.com/Nojipiz) <sub>&#64;Nojipiz</sub> | **31** | 0 | <sub>Colombia</sub> |
-| 991 | [Jonathan Andrés Pardo](https://github.com/stormtrooper96) <sub>&#64;stormtrooper96</sub> | **31** | 0 | <sub>Bogotá, Colombia</sub> |
-| 992 | [Santiago Montoya A.](https://github.com/xantiagoma) <sub>&#64;xantiagoma</sub> | **31** | 0 | <sub>Medellín, Colombia</sub> |
-| 993 | [Mr Faber SanZ](https://github.com/FaberSanZ) <sub>&#64;FaberSanZ</sub> | **30** | 0 | <sub>Colombia</sub> |
-| 994 | [Franco Franks](https://github.com/francot514) <sub>&#64;francot514</sub> | **30** | 0 | <sub>Colombia</sub> |
-| 995 | [Felipe Suárez](https://github.com/suarezafelipe) <sub>&#64;suarezafelipe</sub> | **29** | 22 | <sub>Colombia</sub> |
-| 996 | [Fabian Leon](https://github.com/shontauro-zz) <sub>&#64;shontauro-zz</sub> | **29** | 0 | <sub>Bogota D.C</sub> |
-| 997 | [Sebastian Velandia](https://github.com/ssoulless) <sub>&#64;ssoulless</sub> | **28** | 39 | <sub>Armenia Quindío Colombia</sub> |
-| 998 | [Juan Esteban Aristizabal](https://github.com/jearistiz) <sub>&#64;jearistiz</sub> | **28** | 0 | <sub>Medellín, Colombia</sub> |
-| 999 | [Julian Pulgarín](https://github.com/jpulgarin) <sub>&#64;jpulgarin</sub> | **27** | 10 | <sub>Medellín, Antioquia</sub> |
-| 1000 | [Λdrian Q](https://github.com/adrianengine) <sub>&#64;adrianengine</sub> | **27** | 0 | <sub>Bogotá, Colombia</sub> |
+| 980 | [Carlos López](https://github.com/clouby) <sub>&#64;clouby</sub> | **33** | 0 | <sub>Rionegro, Colombia</sub> |
+| 981 | [Aviv Cohen](https://github.com/colocohen) <sub>&#64;colocohen</sub> | **33** | 0 | <sub>Colombia</sub> |
+| 982 | [Santiago](https://github.com/Glazzes) <sub>&#64;Glazzes</sub> | **33** | 0 | <sub>Colombia</sub> |
+| 983 | [Miguel Carrero](https://github.com/devMiguelCarrero) <sub>&#64;devMiguelCarrero</sub> | **32** | 0 | <sub>Bogota, Colombia</sub> |
+| 984 | [Felipe Uribe](https://github.com/wfpaisa) <sub>&#64;wfpaisa</sub> | **32** | 0 | <sub>Colombia</sub> |
+| 985 | [Javier Santiago Lozano](https://github.com/jasalo) <sub>&#64;jasalo</sub> | **31** | 15 | <sub>Bogotá, Colombia</sub> |
+| 986 | [Lewis Yuburi](https://github.com/lewyuburi) <sub>&#64;lewyuburi</sub> | **31** | 15 | <sub>Bogotá, CO</sub> |
+| 987 | [diego0020](https://github.com/diego0020) <sub>&#64;diego0020</sub> | **31** | 0 | <sub>Bogotá</sub> |
+| 988 | [Jorge Andrés](https://github.com/jamflux) <sub>&#64;jamflux</sub> | **31** | 0 | <sub>Colombia</sub> |
+| 989 | [Mario Alvarez](https://github.com/MrDavidAlv) <sub>&#64;MrDavidAlv</sub> | **31** | 0 | <sub>Bogotá DC</sub> |
+| 990 | [jrdnjhnstn](https://github.com/nine7nine) <sub>&#64;nine7nine</sub> | **31** | 0 | <sub>Bogotá, Colombia</sub> |
+| 991 | [Orlando Vargas](https://github.com/Nojipiz) <sub>&#64;Nojipiz</sub> | **31** | 0 | <sub>Colombia</sub> |
+| 992 | [Jonathan Andrés Pardo](https://github.com/stormtrooper96) <sub>&#64;stormtrooper96</sub> | **31** | 0 | <sub>Bogotá, Colombia</sub> |
+| 993 | [Santiago Montoya A.](https://github.com/xantiagoma) <sub>&#64;xantiagoma</sub> | **31** | 0 | <sub>Medellín, Colombia</sub> |
+| 994 | [Mr Faber SanZ](https://github.com/FaberSanZ) <sub>&#64;FaberSanZ</sub> | **30** | 0 | <sub>Colombia</sub> |
+| 995 | [Franco Franks](https://github.com/francot514) <sub>&#64;francot514</sub> | **30** | 0 | <sub>Colombia</sub> |
+| 996 | [Felipe Suárez](https://github.com/suarezafelipe) <sub>&#64;suarezafelipe</sub> | **29** | 22 | <sub>Colombia</sub> |
+| 997 | [Rafael Angulo](https://github.com/rafgui12) <sub>&#64;rafgui12</sub> | **29** | 0 | <sub>Bogota, Colombia</sub> |
+| 998 | [Fabian Leon](https://github.com/shontauro-zz) <sub>&#64;shontauro-zz</sub> | **29** | 0 | <sub>Bogota D.C</sub> |
+| 999 | [Sebastian Velandia](https://github.com/ssoulless) <sub>&#64;ssoulless</sub> | **28** | 39 | <sub>Armenia Quindío Colombia</sub> |
+| 1000 | [Jhoan M.](https://github.com/devjhoan) <sub>&#64;devjhoan</sub> | **28** | 0 | <sub>Colombia</sub> |
 
 </details>
 
@@ -1666,17 +1666,17 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Bogotá | 114 | ████████ | #15 <a href="https://github.com/jcvar">&#64;jcvar</a> |
-| Medellín | 92 | ██████▌ | #1 <a href="https://github.com/elyxdev">&#64;elyxdev</a> |
-| Medellin | 63 | ████▍ | #12 <a href="https://github.com/vanessamarely">&#64;vanessamarely</a> |
-| Bogota | 47 | ███▎ | #6 <a href="https://github.com/juandc">&#64;juandc</a> |
-| Cali | 47 | ███▎ | #73 <a href="https://github.com/iris9112">&#64;iris9112</a> |
-| Barranquilla | 38 | ██▋ | #54 <a href="https://github.com/davidjose47sudo">&#64;davidjose47sudo</a> |
+| Bogotá | 113 | ████████ | #15 <a href="https://github.com/jcvar">&#64;jcvar</a> |
+| Medellín | 90 | ██████▍ | #1 <a href="https://github.com/elyxdev">&#64;elyxdev</a> |
+| Medellin | 63 | ████▌ | #12 <a href="https://github.com/vanessamarely">&#64;vanessamarely</a> |
+| Bogota | 48 | ███▍ | #6 <a href="https://github.com/juandc">&#64;juandc</a> |
+| Cali | 47 | ███▍ | #73 <a href="https://github.com/iris9112">&#64;iris9112</a> |
+| Barranquilla | 38 | ██▊ | #54 <a href="https://github.com/davidjose47sudo">&#64;davidjose47sudo</a> |
 | Medellín - Colombia | 17 | █▎ | #42 <a href="https://github.com/alexlondon07">&#64;alexlondon07</a> |
 | Bogotá - Colombia | 15 | █ | #17 <a href="https://github.com/Fhernd">&#64;Fhernd</a> |
 | Manizales | 10 | ▊ | #27 <a href="https://github.com/DragonJAR">&#64;DragonJAR</a> |
 | Bucaramanga | 10 | ▊ | #40 <a href="https://github.com/judlup">&#64;judlup</a> |
-| Pereira | 8 | ▌ | #140 <a href="https://github.com/josefdc">&#64;josefdc</a> |
+| Pereira | 8 | ▋ | #140 <a href="https://github.com/josefdc">&#64;josefdc</a> |
 | Cartagena | 6 | ▍ | #263 <a href="https://github.com/jairoserrano">&#64;jairoserrano</a> |
 | Cali - Colombia | 6 | ▍ | #281 <a href="https://github.com/agzsoftsi">&#64;agzsoftsi</a> |
 | ATL | 5 | ▍ | #78 <a href="https://github.com/gpadak">&#64;gpadak</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

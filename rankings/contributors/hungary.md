@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/l1x"><img src="https://avatars.githubusercontent.com/u/20079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l1x"><b>Istvan</b></a><br><sub>&#64;l1x · 145 followers</sub></td>
+<td><a href="https://github.com/l1x"><img src="https://avatars.githubusercontent.com/u/20079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l1x"><b>Istvan</b></a><br><sub>&#64;l1x · 143 followers</sub></td>
 <td align="right"><b>4,265</b></td>
 <td align="right">3,545</td>
 <td align="right">255</td>
@@ -458,6 +458,15 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/bonifaido"><img src="https://avatars.githubusercontent.com/u/23779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonifaido"><b>Nándor István Krácser</b></a><br><sub>&#64;bonifaido · 127 followers</sub></td>
+<td align="right"><b>398</b></td>
+<td align="right">284</td>
+<td align="right">82</td>
+<td align="right">18</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/z4kn4fein"><img src="https://avatars.githubusercontent.com/u/13772020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z4kn4fein"><b>Peter Csajtai</b></a><br><sub>&#64;z4kn4fein · 30 followers</sub></td>
 <td align="right"><b>396</b></td>
 <td align="right">193</td>
@@ -466,7 +475,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/encse"><img src="https://avatars.githubusercontent.com/u/6275775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encse"><b>Dávid Németh Cs.</b></a><br><sub>&#64;encse · 96 followers</sub></td>
 <td align="right"><b>395</b></td>
 <td align="right">383</td>
@@ -475,7 +484,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/DaWe35"><img src="https://avatars.githubusercontent.com/u/10603822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaWe35"><b>DaWe</b></a><br><sub>&#64;DaWe35 · 131 followers</sub></td>
 <td align="right"><b>383</b></td>
 <td align="right">353</td>
@@ -484,22 +493,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/gasparnagy"><img src="https://avatars.githubusercontent.com/u/144701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gasparnagy"><b>Gáspár Nagy</b></a><br><sub>&#64;gasparnagy · 208 followers</sub></td>
 <td align="right"><b>383</b></td>
 <td align="right">230</td>
 <td align="right">36</td>
 <td align="right">53</td>
 <td align="right">44</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/bonifaido"><img src="https://avatars.githubusercontent.com/u/23779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonifaido"><b>Nándor István Krácser</b></a><br><sub>&#64;bonifaido · 127 followers</sub></td>
-<td align="right"><b>353</b></td>
-<td align="right">261</td>
-<td align="right">64</td>
-<td align="right">15</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/lazarv"><img src="https://avatars.githubusercontent.com/u/1749493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazarv"><b>Viktor Lázár</b></a><br><sub>&#64;lazarv · 60 followers</sub></td>
+<td><a href="https://github.com/lazarv"><img src="https://avatars.githubusercontent.com/u/1749493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazarv"><b>Viktor Lázár</b></a><br><sub>&#64;lazarv · 59 followers</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">156</td>
 <td align="right">68</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/Gargaj"><img src="https://avatars.githubusercontent.com/u/1702533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gargaj"><b>Gargaj</b></a><br><sub>&#64;Gargaj · 317 followers</sub></td>
+<td><a href="https://github.com/Gargaj"><img src="https://avatars.githubusercontent.com/u/1702533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gargaj"><b>Gargaj</b></a><br><sub>&#64;Gargaj · 318 followers</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">155</td>
 <td align="right">9</td>
@@ -909,10 +909,10 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/viktorbenei"><img src="https://avatars.githubusercontent.com/u/430618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viktorbenei"><b>Viktor Benei</b></a><br><sub>&#64;viktorbenei · 122 followers</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">39</td>
-<td align="right">28</td>
-<td align="right">14</td>
+<td align="right"><b>87</b></td>
+<td align="right">43</td>
+<td align="right">29</td>
+<td align="right">11</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1053,7 +1053,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 1,275 discovered developers (1,105 awaiting measurement).
+- **Measured:** 170 of 1,279 discovered developers (1,109 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

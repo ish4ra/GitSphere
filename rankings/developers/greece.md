@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/sdroege"><img src="https://avatars.githubusercontent.com/u/301846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdroege"><b>Sebastian Dröge</b></a><br><sub>&#64;sdroege</sub></td>
-<td align="right"><b>474</b></td>
+<td align="right"><b>473</b></td>
 <td align="right">208</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/Trinityyi"><img src="https://avatars.githubusercontent.com/u/13429517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trinityyi"><b>Isabelle Viktoria Maciohsek</b></a><br><sub>&#64;Trinityyi</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>332</b></td>
 <td align="right">14</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/stjordanis"><img src="https://avatars.githubusercontent.com/u/4212985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stjordanis"><b>STYLIANOS IORDANIS</b></a><br><sub>&#64;stjordanis</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>325</b></td>
 <td align="right">28,833</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -473,30 +473,30 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/G-MAKROGLOU"><img src="https://avatars.githubusercontent.com/u/40071184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/G-MAKROGLOU"><b>George Makroglou</b></a><br><sub>&#64;G-MAKROGLOU</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>324</b></td>
 <td align="right">12</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/Acherontas"><img src="https://avatars.githubusercontent.com/u/145214445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acherontas"><b>Acherontas</b></a><br><sub>&#64;Acherontas</sub></td>
+<td align="right"><b>318</b></td>
+<td align="right">79</td>
+<td><sub>Greece Ελλαδα</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/iridakos"><img src="https://avatars.githubusercontent.com/u/9477868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iridakos"><b>Lazarus Lazaridis</b></a><br><sub>&#64;iridakos</sub></td>
 <td align="right"><b>316</b></td>
 <td align="right">31</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/mactsouk"><img src="https://avatars.githubusercontent.com/u/5994571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mactsouk"><b>Mihalis Tsoukalos</b></a><br><sub>&#64;mactsouk</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">99</td>
 <td><sub>Greece</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/Acherontas"><img src="https://avatars.githubusercontent.com/u/145214445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acherontas"><b>Acherontas</b></a><br><sub>&#64;Acherontas</sub></td>
-<td align="right"><b>310</b></td>
-<td align="right">79</td>
-<td><sub>Greece Ελλαδα</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/mariabarkouzou"><img src="https://avatars.githubusercontent.com/u/76062682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariabarkouzou"><b>Maria Barkouzou</b></a><br><sub>&#64;mariabarkouzou</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">151</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -528,17 +528,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/berkus"><img src="https://avatars.githubusercontent.com/u/80306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berkus"><b>Berkus Decker</b></a><br><sub>&#64;berkus</sub></td>
-<td align="right"><b>293</b></td>
-<td align="right">461</td>
-<td><sub>Cydonia, Mars</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/VisualEhrmanntraut"><img src="https://avatars.githubusercontent.com/u/30368284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VisualEhrmanntraut"><b>Visual Ehrmanntraut</b></a><br><sub>&#64;VisualEhrmanntraut</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">6</td>
 <td><sub>Athens, Greece</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/berkus"><img src="https://avatars.githubusercontent.com/u/80306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berkus"><b>Berkus Decker</b></a><br><sub>&#64;berkus</sub></td>
+<td align="right"><b>292</b></td>
+<td align="right">461</td>
+<td><sub>Cydonia, Mars</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>

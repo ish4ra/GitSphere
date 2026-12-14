@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/lbgm"><img src="https://avatars.githubusercontent.com/u/92580505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lbgm"><b>Balthazar DOSSOU</b></a><br><sub>&#64;lbgm · 26 followers</sub></td>
+<td><a href="https://github.com/lbgm"><img src="https://avatars.githubusercontent.com/u/92580505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lbgm"><b>Balthazar DOSSOU</b></a><br><sub>&#64;lbgm · 25 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">21</td>
 <td align="right">1</td>

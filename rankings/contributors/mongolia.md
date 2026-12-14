@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/themuuln"><img src="https://avatars.githubusercontent.com/u/75017829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themuuln"><b>themuuln</b></a><br><sub>&#64;themuuln · 41 followers</sub></td>
-<td align="right"><b>1,571</b></td>
-<td align="right">1,536</td>
-<td align="right">10</td>
+<td align="right"><b>1,589</b></td>
+<td align="right">1,542</td>
+<td align="right">21</td>
 <td align="right">0</td>
 <td align="right">5</td>
 </tr>
@@ -170,15 +170,6 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Syntax404-coder"><img src="https://avatars.githubusercontent.com/u/111761717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Syntax404-coder"><b>Domenic Taganahan</b></a><br><sub>&#64;Syntax404-coder · 3 followers</sub></td>
-<td align="right"><b>295</b></td>
-<td align="right">275</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/unobatbayar"><img src="https://avatars.githubusercontent.com/u/38866249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unobatbayar"><b>Usukhbayar Batbayar</b></a><br><sub>&#64;unobatbayar · 45 followers</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">256</td>
@@ -187,7 +178,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Batbileg247"><img src="https://avatars.githubusercontent.com/u/242314794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Batbileg247"><b>Batbileg</b></a><br><sub>&#64;Batbileg247 · 3 followers</sub></td>
 <td align="right"><b>278</b></td>
 <td align="right">123</td>
@@ -196,7 +187,7 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/mchigm"><img src="https://avatars.githubusercontent.com/u/91188641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mchigm"><b>Yueming CHEN</b></a><br><sub>&#64;mchigm · 59 followers</sub></td>
 <td align="right"><b>277</b></td>
 <td align="right">194</td>
@@ -205,13 +196,22 @@
 <td align="right">33</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot · 391 followers</sub></td>
 <td align="right"><b>276</b></td>
 <td align="right">234</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">14</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/Syntax404-coder"><img src="https://avatars.githubusercontent.com/u/111761717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Syntax404-coder"><b>Domenic Taganahan</b></a><br><sub>&#64;Syntax404-coder · 3 followers</sub></td>
+<td align="right"><b>272</b></td>
+<td align="right">258</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -969,7 +969,7 @@
 | 7 | [Erkhes](https://github.com/Erxsss) <sub>&#64;Erxsss</sub> | **48** | #12 |
 | 8 | [Yako](https://github.com/EnvyGod-dev) <sub>&#64;EnvyGod-dev</sub> | **47** | #47 |
 | 9 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **46** | #30 |
-| 10 | [Batbileg](https://github.com/Batbileg247) <sub>&#64;Batbileg247</sub> | **44** | #19 |
+| 10 | [Batbileg](https://github.com/Batbileg247) <sub>&#64;Batbileg247</sub> | **44** | #18 |
 
 </details>
 
@@ -978,12 +978,12 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Batbileg](https://github.com/Batbileg247) <sub>&#64;Batbileg247</sub> | **73** | #19 |
+| 🥇 | [Batbileg](https://github.com/Batbileg247) <sub>&#64;Batbileg247</sub> | **73** | #18 |
 | 🥈 | [mf](https://github.com/bsunduibazrr) <sub>&#64;bsunduibazrr</sub> | **43** | #2 |
 | 🥉 | [B ZOLBAYAR](https://github.com/Zolb646) <sub>&#64;Zolb646</sub> | **42** | #6 |
 | 4 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **38** | #30 |
 | 5 | [Turtuvshin Byambaa](https://github.com/tortuvshin) <sub>&#64;tortuvshin</sub> | **28** | #1 |
-| 6 | [Yueming CHEN](https://github.com/mchigm) <sub>&#64;mchigm</sub> | **11** | #20 |
+| 6 | [Yueming CHEN](https://github.com/mchigm) <sub>&#64;mchigm</sub> | **11** | #19 |
 | 7 | [Temuulen](https://github.com/battulgamulen-png) <sub>&#64;battulgamulen-png</sub> | **7** | #32 |
 | 8 | [khangaikhuu](https://github.com/khangaikhuu) <sub>&#64;khangaikhuu</sub> | **5** | #23 |
 | 9 | [badral](https://github.com/Badralbb) <sub>&#64;Badralbb</sub> | **3** | #37 |
@@ -1004,7 +1004,7 @@
 | 6 | [Turtuvshin Byambaa](https://github.com/tortuvshin) <sub>&#64;tortuvshin</sub> | **49** | #1 |
 | 7 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **38** | #30 |
 | 8 | [Monho12](https://github.com/Monho12) <sub>&#64;Monho12</sub> | **35** | #22 |
-| 9 | [Yueming CHEN](https://github.com/mchigm) <sub>&#64;mchigm</sub> | **33** | #20 |
+| 9 | [Yueming CHEN](https://github.com/mchigm) <sub>&#64;mchigm</sub> | **33** | #19 |
 | 10 | [Temuulen](https://github.com/battulgamulen-png) <sub>&#64;battulgamulen-png</sub> | **28** | #32 |
 
 </details>

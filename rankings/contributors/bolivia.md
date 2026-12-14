@@ -63,11 +63,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ggonzalez94"><img src="https://avatars.githubusercontent.com/u/17907743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggonzalez94"><b>Gustavo Gonzalez</b></a><br><sub>&#64;ggonzalez94 · 60 followers</sub></td>
-<td align="right"><b>1,280</b></td>
-<td align="right">802</td>
-<td align="right">292</td>
-<td align="right">112</td>
-<td align="right">56</td>
+<td align="right"><b>1,224</b></td>
+<td align="right">795</td>
+<td align="right">273</td>
+<td align="right">95</td>
+<td align="right">43</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/kapit4n"><img src="https://avatars.githubusercontent.com/u/277572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kapit4n"><b>Luis Arce</b></a><br><sub>&#64;kapit4n · 287 followers</sub></td>
+<td><a href="https://github.com/kapit4n"><img src="https://avatars.githubusercontent.com/u/277572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kapit4n"><b>Luis Arce</b></a><br><sub>&#64;kapit4n · 286 followers</sub></td>
 <td align="right"><b>655</b></td>
 <td align="right">642</td>
 <td align="right">5</td>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/Snifer"><img src="https://avatars.githubusercontent.com/u/1558379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snifer"><b>Snifer</b></a><br><sub>&#64;Snifer · 295 followers</sub></td>
+<td><a href="https://github.com/Snifer"><img src="https://avatars.githubusercontent.com/u/1558379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snifer"><b>Snifer</b></a><br><sub>&#64;Snifer · 296 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">83</td>
 <td align="right">3</td>
@@ -967,8 +967,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Gustavo Gonzalez](https://github.com/ggonzalez94) <sub>&#64;ggonzalez94</sub> | **292** | #5 |
-| 🥈 | [Samuel Loza Ramirez](https://github.com/samuelloza) <sub>&#64;samuelloza</sub> | **276** | #4 |
+| 🥇 | [Samuel Loza Ramirez](https://github.com/samuelloza) <sub>&#64;samuelloza</sub> | **276** | #4 |
+| 🥈 | [Gustavo Gonzalez](https://github.com/ggonzalez94) <sub>&#64;ggonzalez94</sub> | **273** | #5 |
 | 🥉 | [Nicolas Molina Monroy](https://github.com/nicobytes) <sub>&#64;nicobytes</sub> | **166** | #6 |
 | 4 | [Henrique Alvarez Corrales](https://github.com/ArtesanoWeb) <sub>&#64;ArtesanoWeb</sub> | **91** | #19 |
 | 5 | [Oscar Franco](https://github.com/ospfranco) <sub>&#64;ospfranco</sub> | **86** | #11 |
@@ -986,7 +986,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Nicolas Molina Monroy](https://github.com/nicobytes) <sub>&#64;nicobytes</sub> | **124** | #6 |
-| 🥈 | [Gustavo Gonzalez](https://github.com/ggonzalez94) <sub>&#64;ggonzalez94</sub> | **112** | #5 |
+| 🥈 | [Gustavo Gonzalez](https://github.com/ggonzalez94) <sub>&#64;ggonzalez94</sub> | **95** | #5 |
 | 🥉 | [David Callizaya](https://github.com/caleeli) <sub>&#64;caleeli</sub> | **74** | #20 |
 | 4 | [Sergio Alejandro Ribera Costa](https://github.com/SergioRibera) <sub>&#64;SergioRibera</sub> | **47** | #2 |
 | 5 | [Luishiño](https://github.com/Pericena) <sub>&#64;Pericena</sub> | **25** | #22 |
@@ -1007,7 +1007,7 @@
 | 🥈 | [Yerko](https://github.com/YerkoQT) <sub>&#64;YerkoQT</sub> | **90** | #25 |
 | 🥉 | [Henrique Alvarez Corrales](https://github.com/ArtesanoWeb) <sub>&#64;ArtesanoWeb</sub> | **84** | #19 |
 | 4 | [Ernesto Rivera](https://github.com/rivera-ernesto) <sub>&#64;rivera-ernesto</sub> | **81** | #23 |
-| 5 | [Gustavo Gonzalez](https://github.com/ggonzalez94) <sub>&#64;ggonzalez94</sub> | **56** | #5 |
+| 5 | [Gustavo Gonzalez](https://github.com/ggonzalez94) <sub>&#64;ggonzalez94</sub> | **43** | #5 |
 | 6 | [Snifer](https://github.com/Snifer) <sub>&#64;Snifer</sub> | **35** | #37 |
 | 7 | [Ignacio Sanga Olmos](https://github.com/elnachto) <sub>&#64;elnachto</sub> | **21** | #26 |
 | 8 | [Mario-César](https://github.com/mariocesar) <sub>&#64;mariocesar</sub> | **15** | #8 |

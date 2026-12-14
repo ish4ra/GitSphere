@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 24</sub> | <a href="./developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟡 39</sub></a> | <a href="./contributors/kiribati.md">🔥<br><sub>Contributors</sub><br><sub>🟡 16</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 24</sub> | <a href="./developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟡 40</sub></a> | <a href="./contributors/kiribati.md">🔥<br><sub>Contributors</sub><br><sub>🟡 16</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -220,7 +220,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 24 attributed candidates are tracked.
 - 29 multi-repository owners are queued for expansion.
-- **Location discovery:** term 27 of 30 in round 1.
+- **Location discovery:** term 30 of 30 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

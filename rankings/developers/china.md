@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaolai"><b>xiaolai</b></a><br><sub>&#64;xiaolai</sub></td>
-<td align="right"><b>24,365</b></td>
+<td align="right"><b>24,366</b></td>
 <td align="right">197</td>
 <td><sub>beijing</sub></td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/vinceliuice"><img src="https://avatars.githubusercontent.com/u/7604295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinceliuice"><b>Vince</b></a><br><sub>&#64;vinceliuice</sub></td>
-<td align="right"><b>5,720</b></td>
+<td align="right"><b>5,722</b></td>
 <td align="right">75</td>
 <td><sub>PingXiang / JiangXi / China</sub></td>
 </tr>
@@ -745,7 +745,7 @@
 | 111 | [Blankj](https://github.com/Blankj) <sub>&#64;Blankj</sub> | **4,826** | 44 | <sub>Hangzhou</sub> |
 | 112 | [Yi Shen](https://github.com/pissang) <sub>&#64;pissang</sub> | **4,753** | 99 | <sub>Shanghai, China</sub> |
 | 113 | [Barret李靖](https://github.com/barretlee) <sub>&#64;barretlee</sub> | **4,704** | 92 | <sub>Hangzhou,China</sub> |
-| 114 | [HE Shi-Jun](https://github.com/hax) <sub>&#64;hax</sub> | **4,696** | 200 | <sub>Shanghai, China</sub> |
+| 114 | [HE Shi-Jun](https://github.com/hax) <sub>&#64;hax</sub> | **4,695** | 200 | <sub>Shanghai, China</sub> |
 | 115 | [lucifer](https://github.com/azl397985856) <sub>&#64;azl397985856</sub> | **4,682** | 153 | <sub>China</sub> |
 | 116 | [Android轮子哥](https://github.com/getActivity) <sub>&#64;getActivity</sub> | **4,609** | 34 | <sub>Guangzhou,China</sub> |
 | 117 | [Lei Xiaohua](https://github.com/leixiaohua1020) <sub>&#64;leixiaohua1020</sub> | **4,564** | 30 | <sub>China</sub> |
@@ -780,7 +780,7 @@
 | 146 | [Casa Taloyum](https://github.com/casatwy) <sub>&#64;casatwy</sub> | **3,739** | 33 | <sub>shanghai, china</sub> |
 | 147 | [Feng Lele](https://github.com/candycat1992) <sub>&#64;candycat1992</sub> | **3,736** | 15 | <sub>Shanghai, China</sub> |
 | 148 | [Yiming Cui](https://github.com/ymcui) <sub>&#64;ymcui</sub> | **3,735** | 29 | <sub>Beijing, China</sub> |
-| 149 | [xtaci](https://github.com/xtaci) <sub>&#64;xtaci</sub> | **3,691** | 135 | <sub>Chengdu, China</sub> |
+| 149 | [xtaci](https://github.com/xtaci) <sub>&#64;xtaci</sub> | **3,692** | 135 | <sub>Chengdu, China</sub> |
 | 150 | [codefollower](https://github.com/codefollower) <sub>&#64;codefollower</sub> | **3,670** | 6 | <sub>Gui Lin, China</sub> |
 | 151 | [markzhai](https://github.com/markzhai) <sub>&#64;markzhai</sub> | **3,557** | 64 | <sub>Shanghai China</sub> |
 | 152 | [brightmart](https://github.com/brightmart) <sub>&#64;brightmart</sub> | **3,539** | 40 | <sub>hangzhou,china</sub> |
@@ -1088,8 +1088,8 @@
 | 446 | [maiyang](https://github.com/yangwenmai) <sub>&#64;yangwenmai</sub> | **1,526** | 205 | <sub>Shenzhen, China</sub> |
 | 447 | [Chen](https://github.com/jiegec) <sub>&#64;jiegec</sub> | **1,524** | 357 | <sub>Beijing, China</sub> |
 | 448 | [伊撒尔](https://github.com/yisar) <sub>&#64;yisar</sub> | **1,521** | 274 | <sub>Shanghai</sub> |
-| 449 | [Qiangning Hong](https://github.com/hongqn) <sub>&#64;hongqn</sub> | **1,519** | 92 | <sub>Beijing, China</sub> |
-| 450 | [codeskyblue](https://github.com/codeskyblue) <sub>&#64;codeskyblue</sub> | **1,518** | 303 | <sub>Hangzhou China</sub> |
+| 449 | [codeskyblue](https://github.com/codeskyblue) <sub>&#64;codeskyblue</sub> | **1,519** | 303 | <sub>Hangzhou China</sub> |
+| 450 | [Qiangning Hong](https://github.com/hongqn) <sub>&#64;hongqn</sub> | **1,519** | 92 | <sub>Beijing, China</sub> |
 | 451 | [nekocode](https://github.com/nekocode) <sub>&#64;nekocode</sub> | **1,515** | 93 | <sub>Guangdong, China</sub> |
 | 452 | [高云 墨智](https://github.com/nuysoft) <sub>&#64;nuysoft</sub> | **1,511** | 12 | <sub>HangZhou, China</sub> |
 | 453 | [土豆](https://github.com/lihengming) <sub>&#64;lihengming</sub> | **1,502** | 24 | <sub>China</sub> |

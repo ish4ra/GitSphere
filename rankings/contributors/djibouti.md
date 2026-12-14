@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/ali12mou"><img src="https://avatars.githubusercontent.com/u/106056450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali12mou"><b>geosom tech</b></a><br><sub>&#64;ali12mou · 0 followers</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">86</td>
+<td align="right"><b>108</b></td>
+<td align="right">97</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

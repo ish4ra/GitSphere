@@ -665,15 +665,6 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/LindaDubeCodes"><img src="https://avatars.githubusercontent.com/u/108057969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LindaDubeCodes"><b>Linda Dube</b></a><br><sub>&#64;LindaDubeCodes · 1 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/anarhiangoodman"><img src="https://avatars.githubusercontent.com/u/182719646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anarhiangoodman"><b>anarhiangoodman</b></a><br><sub>&#64;anarhiangoodman · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
@@ -682,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Buhlebethu-Mkhonta"><img src="https://avatars.githubusercontent.com/u/42354841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Buhlebethu-Mkhonta"><b>Buhlebethu Mkhonta</b></a><br><sub>&#64;Buhlebethu-Mkhonta · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
@@ -691,7 +682,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/patiesoft"><img src="https://avatars.githubusercontent.com/u/30736117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patiesoft"><b>Phathizwe Vilakazi</b></a><br><sub>&#64;patiesoft · 5 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -700,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/kingMasombuka"><img src="https://avatars.githubusercontent.com/u/26737952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingMasombuka"><b>Senzo Ncongwane</b></a><br><sub>&#64;kingMasombuka · 2 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -709,7 +700,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Sdingo"><img src="https://avatars.githubusercontent.com/u/121217853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sdingo"><b>Phiwokuhle Sdingo Kunene</b></a><br><sub>&#64;Sdingo · 1 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -718,11 +709,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/thinkermsandi"><img src="https://avatars.githubusercontent.com/u/30494888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thinkermsandi"><b>Sandile Dlamini</b></a><br><sub>&#64;thinkermsandi · 6 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/LindaDubeCodes"><img src="https://avatars.githubusercontent.com/u/108057969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LindaDubeCodes"><b>Linda Dube</b></a><br><sub>&#64;LindaDubeCodes · 1 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -934,7 +934,7 @@
 | 7 | [Sandile Dlamini](https://github.com/sandiledlaminia) <sub>&#64;sandiledlaminia</sub> | **11** | #32 |
 | 8 | [Vuyolwethu dlamini](https://github.com/kings12344) <sub>&#64;kings12344</sub> | **10** | #7 |
 | 9 | [Siyabonga Msibi](https://github.com/msibi-ignitious) <sub>&#64;msibi-ignitious</sub> | **10** | #25 |
-| 10 | [Linda Dube](https://github.com/LindaDubeCodes) <sub>&#64;LindaDubeCodes</sub> | **5** | #72 |
+| 10 | [Menzi Khumalo](https://github.com/M0NST312) <sub>&#64;M0NST312</sub> | **4** | #20 |
 
 </details>
 

@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/longsizhuo"><img src="https://avatars.githubusercontent.com/u/114939201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longsizhuo"><b>Siz Long</b></a><br><sub>&#64;longsizhuo · 137 followers</sub></td>
-<td align="right"><b>2,727</b></td>
-<td align="right">2,017</td>
-<td align="right">566</td>
+<td align="right"><b>2,781</b></td>
+<td align="right">2,052</td>
+<td align="right">580</td>
 <td align="right">66</td>
-<td align="right">60</td>
+<td align="right">64</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -710,7 +710,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/rigred"><img src="https://avatars.githubusercontent.com/u/5716332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rigred"><b>Rigo Reddig</b></a><br><sub>&#64;rigred · 34 followers</sub></td>
+<td><a href="https://github.com/rigred"><img src="https://avatars.githubusercontent.com/u/5716332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rigred"><b>Rigo Reddig</b></a><br><sub>&#64;rigred · 33 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">18</td>
 <td align="right">0</td>
@@ -737,18 +737,18 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/Fessynam"><img src="https://avatars.githubusercontent.com/u/115454702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fessynam"><b>Festus Alpheus</b></a><br><sub>&#64;Fessynam · 15 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">11</td>
+<td><a href="https://github.com/jpandeinge"><img src="https://avatars.githubusercontent.com/u/17166397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpandeinge"><b>Joseph Mwatukange</b></a><br><sub>&#64;jpandeinge · 18 followers</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/jpandeinge"><img src="https://avatars.githubusercontent.com/u/17166397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpandeinge"><b>Joseph Mwatukange</b></a><br><sub>&#64;jpandeinge · 19 followers</sub></td>
+<td><a href="https://github.com/Fessynam"><img src="https://avatars.githubusercontent.com/u/115454702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fessynam"><b>Festus Alpheus</b></a><br><sub>&#64;Fessynam · 15 followers</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">7</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -962,7 +962,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Martin Mukoya](https://github.com/dikuwa) <sub>&#64;dikuwa</sub> | **1,499** | #1 |
-| 🥈 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **566** | #2 |
+| 🥈 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **580** | #2 |
 | 🥉 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **104** | #3 |
 | 4 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **96** | #5 |
 | 5 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **66** | #10 |
@@ -1000,7 +1000,7 @@
 | 🥇 | [Martin Mukoya](https://github.com/dikuwa) <sub>&#64;dikuwa</sub> | **471** | #1 |
 | 🥈 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **254** | #5 |
 | 🥉 | [Luke Cloete](https://github.com/LukeCloete) <sub>&#64;LukeCloete</sub> | **66** | #16 |
-| 4 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **60** | #2 |
+| 4 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **64** | #2 |
 | 5 | [Michael Sekhubede](https://github.com/sekhubede) <sub>&#64;sekhubede</sub> | **52** | #27 |
 | 6 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **43** | #3 |
 | 7 | [Mbaunguraije Tjikuzu](https://github.com/mtjikuzu) <sub>&#64;mtjikuzu</sub> | **33** | #23 |

@@ -661,66 +661,66 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/Chapa-Et.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chapa-Et/ethiopianlogos"><b>Chapa-Et/ethiopianlogos</b></a><br><sub>This is an open-source project for downloading free, high-quality vector logos of Ethiopian companies.</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">56</td>
+<td>SCSS</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/Rick1330.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rick1330/ibex-harness"><b>Rick1330/ibex-harness</b></a><br><sub>Open-source, self-hosted memory and context infrastructure for AI agents.</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/dunyety.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dunyety/calculateLinux-os"><b>dunyety/calculateLinux-os</b></a></td>
 <td align="right"><b>58</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/balewgize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balewgize/background-remover"><b>balewgize/background-remover</b></a><br><sub>Remove background from images using pre-trained ML models.</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">20</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/yaredow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yaredow/next-starter"><b>yaredow/next-starter</b></a><br><sub>A feature rich Next.js starter template</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/php-to-do-list"><b>codingWithElias/php-to-do-list</b></a><br><sub>PHP (PDO), MYSQL and JQuery AJAX Full Project from Scratch.</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">57</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/online-book-store"><b>codingWithElias/online-book-store</b></a><br><sub>Online Book Store - Full PHP &amp; MYSQL Project</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">38</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/hawire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hawire/Xubuntu-OS-24.04"><b>hawire/Xubuntu-OS-24.04</b></a></td>
 <td align="right"><b>54</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/0xfke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xfke/Malware-Detection-and-Analysis-using-Machine-Learning"><b>0xfke/Malware-Detection-and-Analysis-using-Machine-Learning</b></a><br><sub>Malware🦠 Detection and Analysis using Machine Learning (MDAML) is designed to provide users with an intuitive interfac…</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">21</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/awesome-ethiopian-startup-guide"><b>frectonz/awesome-ethiopian-startup-guide</b></a> <sub>archived</sub><br><sub>Information for ethiopian startups</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">15</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by C (16 repositories)</summary>
+<summary><b>20 languages</b> — led by C (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -737,7 +737,7 @@
 | PHP | 13 | ██████▌ | 1.1k | #16 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
 | Python | 11 | █████▌ | 2.6k | #5 <a href="https://github.com/adilmohak/django-lms">adilmohak/django-lms</a> |
 | TypeScript | 10 | █████ | 1.1k | #11 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
-| No language detected | 9 | ████▌ | 798 | #14 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
+| No language detected | 8 | ████ | 746 | #14 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | Rust | 5 | ██▌ | 5.1k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
 | C++ | 5 | ██▌ | 314 | #72 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | JavaScript | 4 | ██ | 360 | #19 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
@@ -750,7 +750,8 @@
 | Elm | 1 | ▌ | 89 | #41 <a href="https://github.com/frectonz/octopod">frectonz/octopod</a> |
 | HTML | 1 | ▌ | 77 | #50 <a href="https://github.com/Ab-Abu-21/OSSP_Project">Ab-Abu-21/OSSP&#95;Project</a> |
 | Shell | 1 | ▌ | 59 | #90 <a href="https://github.com/hmhard/ethiopian-books">hmhard/ethiopian-books</a> |
-| Jupyter Notebook | 1 | ▌ | 52 | #99 <a href="https://github.com/0xfke/Malware-Detection-and-Analysis-using-Machine-Learning">0xfke/Malware-Detection-and-Analysis-us…</a> |
+| SCSS | 1 | ▌ | 58 | #92 <a href="https://github.com/Chapa-Et/ethiopianlogos">Chapa-Et/ethiopianlogos</a> |
+| Jupyter Notebook | 1 | ▌ | 52 | #100 <a href="https://github.com/0xfke/Malware-Detection-and-Analysis-using-Machine-Learning">0xfke/Malware-Detection-and-Analysis-us…</a> |
 
 </details>
 
@@ -760,7 +761,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 52 stars; 150 attributed candidates are tracked.
-- 134 multi-repository owners are queued for expansion.
+- 126 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

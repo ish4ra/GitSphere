@@ -341,6 +341,15 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/nolash"><img src="https://avatars.githubusercontent.com/u/9886925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nolash"><b>lash</b></a><br><sub>&#64;nolash · 70 followers</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">148</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/exequiel-miranda"><img src="https://avatars.githubusercontent.com/u/94820436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exequiel-miranda"><b>Exequiel Miranda</b></a><br><sub>&#64;exequiel-miranda · 124 followers</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">127</td>
@@ -349,7 +358,7 @@
 <td align="right">17</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Kevenaxel"><img src="https://avatars.githubusercontent.com/u/172056009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kevenaxel"><b>KevenFlores</b></a><br><sub>&#64;Kevenaxel · 1 followers</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">124</td>
@@ -358,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/tigranbs"><img src="https://avatars.githubusercontent.com/u/3198658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tigranbs"><b>Tigran Bayburtsyan</b></a><br><sub>&#64;tigranbs · 115 followers</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">120</td>
@@ -367,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/RoDev307"><img src="https://avatars.githubusercontent.com/u/136877656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoDev307"><b>Rodrigo Avelar</b></a><br><sub>&#64;RoDev307 · 0 followers</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">136</td>
@@ -376,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/DimitriHX"><img src="https://avatars.githubusercontent.com/u/143970599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DimitriHX"><b>DimitriUnix</b></a><br><sub>&#64;DimitriHX · 0 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">126</td>
@@ -385,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/stnguyen90"><img src="https://avatars.githubusercontent.com/u/1477010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stnguyen90"><b>Steven Nguyen</b></a><br><sub>&#64;stnguyen90 · 351 followers</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">51</td>
@@ -394,22 +403,13 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/MelvinAguilar"><img src="https://avatars.githubusercontent.com/u/90595158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelvinAguilar"><b>Melvin Aguilar</b></a><br><sub>&#64;MelvinAguilar · 489 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">103</td>
 <td align="right">13</td>
 <td align="right">29</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/nolash"><img src="https://avatars.githubusercontent.com/u/9886925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nolash"><b>lash</b></a><br><sub>&#64;nolash · 70 followers</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">123</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -996,9 +996,9 @@
 | 🥈 | [Kevin Aleman](https://github.com/KevLehman) <sub>&#64;KevLehman</sub> | **537** | #6 |
 | 🥉 | [Esun Kim](https://github.com/veblush) <sub>&#64;veblush</sub> | **110** | #11 |
 | 4 | [Mike Jumper](https://github.com/mike-jumper) <sub>&#64;mike-jumper</sub> | **53** | #30 |
-| 5 | [Steven Nguyen](https://github.com/stnguyen90) <sub>&#64;stnguyen90</sub> | **41** | #41 |
+| 5 | [Steven Nguyen](https://github.com/stnguyen90) <sub>&#64;stnguyen90</sub> | **41** | #42 |
 | 6 | [Mars Hall](https://github.com/mars) <sub>&#64;mars</sub> | **38** | #47 |
-| 7 | [Melvin Aguilar](https://github.com/MelvinAguilar) <sub>&#64;MelvinAguilar</sub> | **29** | #42 |
+| 7 | [Melvin Aguilar](https://github.com/MelvinAguilar) <sub>&#64;MelvinAguilar</sub> | **29** | #43 |
 | 8 | [Anthony Short](https://github.com/anthonyshort) <sub>&#64;anthonyshort</sub> | **25** | #27 |
 | 9 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **14** | #7 |
 | 10 | [Vladimir Jimenez](https://github.com/allejo) <sub>&#64;allejo</sub> | **14** | #22 |

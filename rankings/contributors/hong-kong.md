@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/raphaelmansuy"><img src="https://avatars.githubusercontent.com/u/1003084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelmansuy"><b>Raphael MANSUY</b></a><br><sub>&#64;raphaelmansuy · 331 followers</sub></td>
+<td><a href="https://github.com/raphaelmansuy"><img src="https://avatars.githubusercontent.com/u/1003084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelmansuy"><b>Raphael MANSUY</b></a><br><sub>&#64;raphaelmansuy · 330 followers</sub></td>
 <td align="right"><b>3,585</b></td>
 <td align="right">3,139</td>
 <td align="right">350</td>
@@ -116,9 +116,9 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/wonglok"><img src="https://avatars.githubusercontent.com/u/4082826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wonglok"><b>Wong Lok</b></a><br><sub>&#64;wonglok · 124 followers</sub></td>
-<td align="right"><b>2,858</b></td>
-<td align="right">2,835</td>
+<td><a href="https://github.com/wonglok"><img src="https://avatars.githubusercontent.com/u/4082826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wonglok"><b>Wong Lok</b></a><br><sub>&#64;wonglok · 123 followers</sub></td>
+<td align="right"><b>2,837</b></td>
+<td align="right">2,816</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/makerjackie"><img src="https://avatars.githubusercontent.com/u/18050469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makerjackie"><b>MakerJackie</b></a><br><sub>&#64;makerjackie · 287 followers</sub></td>
+<td><a href="https://github.com/makerjackie"><img src="https://avatars.githubusercontent.com/u/18050469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makerjackie"><b>MakerJackie</b></a><br><sub>&#64;makerjackie · 288 followers</sub></td>
 <td align="right"><b>2,594</b></td>
 <td align="right">2,492</td>
 <td align="right">53</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/leokwsw"><img src="https://avatars.githubusercontent.com/u/9302503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leokwsw"><b>Leo Wu</b></a><br><sub>&#64;leokwsw · 114 followers</sub></td>
+<td><a href="https://github.com/leokwsw"><img src="https://avatars.githubusercontent.com/u/9302503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leokwsw"><b>Leo Wu</b></a><br><sub>&#64;leokwsw · 113 followers</sub></td>
 <td align="right"><b>1,179</b></td>
 <td align="right">1,142</td>
 <td align="right">14</td>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/skylee03"><img src="https://avatars.githubusercontent.com/u/24489025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skylee03"><b>Yang Ming-Tian</b></a><br><sub>&#64;skylee03 · 301 followers</sub></td>
+<td><a href="https://github.com/skylee03"><img src="https://avatars.githubusercontent.com/u/24489025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skylee03"><b>Yang Ming-Tian</b></a><br><sub>&#64;skylee03 · 300 followers</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">99</td>
 <td align="right">67</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/HViktorTsoi"><img src="https://avatars.githubusercontent.com/u/25725035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HViktorTsoi"><b>KINO</b></a><br><sub>&#64;HViktorTsoi · 323 followers</sub></td>
+<td><a href="https://github.com/HViktorTsoi"><img src="https://avatars.githubusercontent.com/u/25725035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HViktorTsoi"><b>KINO</b></a><br><sub>&#64;HViktorTsoi · 324 followers</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">121</td>
 <td align="right">92</td>
@@ -1055,7 +1055,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 172 of 1,321 discovered developers (1,149 awaiting measurement).
+- **Measured:** 172 of 1,322 discovered developers (1,150 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

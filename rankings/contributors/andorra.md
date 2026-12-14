@@ -143,6 +143,15 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/kopenkinda"><img src="https://avatars.githubusercontent.com/u/32075406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kopenkinda"><b>Kopenkin Dmitrii</b></a><br><sub>&#64;kopenkinda · 29 followers</sub></td>
+<td align="right"><b>696</b></td>
+<td align="right">614</td>
+<td align="right">48</td>
+<td align="right">0</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/l3wi"><img src="https://avatars.githubusercontent.com/u/1716917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l3wi"><b>Lewis Freiberg</b></a><br><sub>&#64;l3wi · 85 followers</sub></td>
 <td align="right"><b>680</b></td>
 <td align="right">583</td>
@@ -151,22 +160,13 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/afmanu"><img src="https://avatars.githubusercontent.com/u/78539103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afmanu"><b>Manuel Álvarez Fernández</b></a><br><sub>&#64;afmanu · 1 followers</sub></td>
 <td align="right"><b>646</b></td>
 <td align="right">619</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/kopenkinda"><img src="https://avatars.githubusercontent.com/u/32075406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kopenkinda"><b>Kopenkin Dmitrii</b></a><br><sub>&#64;kopenkinda · 29 followers</sub></td>
-<td align="right"><b>610</b></td>
-<td align="right">551</td>
-<td align="right">26</td>
-<td align="right">0</td>
-<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -530,10 +530,10 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/joor0x"><img src="https://avatars.githubusercontent.com/u/95317818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joor0x"><b>Josep Oriol Carné</b></a><br><sub>&#64;joor0x · 17 followers</sub></td>
-<td align="right"><b>44</b></td>
+<td><a href="https://github.com/joor0x"><img src="https://avatars.githubusercontent.com/u/95317818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joor0x"><b>Josep Oriol Carné</b></a><br><sub>&#64;joor0x · 16 followers</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">6</td>
 <td align="right">5</td>
-<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">13</td>
 </tr>
@@ -1011,7 +1011,7 @@
 | 5 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **45** | #4 |
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **40** | #8 |
 | 7 | [estemobs](https://github.com/Estemobs) <sub>&#64;Estemobs</sub> | **22** | #9 |
-| 8 | [Kopenkin Dmitrii](https://github.com/kopenkinda) <sub>&#64;kopenkinda</sub> | **15** | #16 |
+| 8 | [Kopenkin Dmitrii](https://github.com/kopenkinda) <sub>&#64;kopenkinda</sub> | **15** | #14 |
 | 9 | [Josep Oriol Carné](https://github.com/joor0x) <sub>&#64;joor0x</sub> | **13** | #57 |
 | 10 | [aseques](https://github.com/aseques) <sub>&#64;aseques</sub> | **12** | #77 |
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>171</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;408k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>171</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;410k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DE.json">JSON</a>
 
 </div>
 
@@ -107,6 +107,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/koppor"><img src="https://avatars.githubusercontent.com/u/1366654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koppor"><b>Oliver Kopp</b></a><br><sub>&#64;koppor · 527 followers</sub></td>
+<td align="right"><b>9,481</b></td>
+<td align="right">7,276</td>
+<td align="right">1,270</td>
+<td align="right">442</td>
+<td align="right">401</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/fingolfin"><img src="https://avatars.githubusercontent.com/u/241512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fingolfin"><b>Max Horn</b></a><br><sub>&#64;fingolfin · 295 followers</sub></td>
 <td align="right"><b>8,701</b></td>
 <td align="right">4,472</td>
@@ -115,22 +124,13 @@
 <td align="right">337</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/rhuss"><img src="https://avatars.githubusercontent.com/u/99080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhuss"><b>Roland Huss</b></a><br><sub>&#64;rhuss · 439 followers</sub></td>
 <td align="right"><b>8,694</b></td>
 <td align="right">7,969</td>
 <td align="right">325</td>
 <td align="right">87</td>
 <td align="right">244</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/koppor"><img src="https://avatars.githubusercontent.com/u/1366654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koppor"><b>Oliver Kopp</b></a><br><sub>&#64;koppor · 527 followers</sub></td>
-<td align="right"><b>8,280</b></td>
-<td align="right">6,043</td>
-<td align="right">1,251</td>
-<td align="right">468</td>
-<td align="right">428</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -180,11 +180,11 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Apollon77"><img src="https://avatars.githubusercontent.com/u/11976694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Apollon77"><b>Ingo Fischer</b></a><br><sub>&#64;Apollon77 · 351 followers</sub></td>
-<td align="right"><b>5,509</b></td>
-<td align="right">2,272</td>
-<td align="right">1,656</td>
-<td align="right">1,369</td>
-<td align="right">183</td>
+<td align="right"><b>5,546</b></td>
+<td align="right">2,361</td>
+<td align="right">1,755</td>
+<td align="right">1,211</td>
+<td align="right">191</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/OskarStark"><img src="https://avatars.githubusercontent.com/u/995707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OskarStark"><b>Oskar Stark</b></a><br><sub>&#64;OskarStark · 327 followers</sub></td>
+<td><a href="https://github.com/OskarStark"><img src="https://avatars.githubusercontent.com/u/995707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OskarStark"><b>Oskar Stark</b></a><br><sub>&#64;OskarStark · 328 followers</sub></td>
 <td align="right"><b>2,391</b></td>
 <td align="right">1,580</td>
 <td align="right">281</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/matthiasbeyer"><img src="https://avatars.githubusercontent.com/u/427866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matthiasbeyer"><b>Matthias Beyer</b></a><br><sub>&#64;matthiasbeyer · 308 followers</sub></td>
+<td><a href="https://github.com/matthiasbeyer"><img src="https://avatars.githubusercontent.com/u/427866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matthiasbeyer"><b>Matthias Beyer</b></a><br><sub>&#64;matthiasbeyer · 307 followers</sub></td>
 <td align="right"><b>1,562</b></td>
 <td align="right">513</td>
 <td align="right">148</td>
@@ -836,7 +836,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/saschanaz"><img src="https://avatars.githubusercontent.com/u/3396686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saschanaz"><b>Kagami Sascha Rosylight</b></a><br><sub>&#64;saschanaz · 307 followers</sub></td>
+<td><a href="https://github.com/saschanaz"><img src="https://avatars.githubusercontent.com/u/3396686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saschanaz"><b>Kagami Sascha Rosylight</b></a><br><sub>&#64;saschanaz · 308 followers</sub></td>
 <td align="right"><b>1,016</b></td>
 <td align="right">699</td>
 <td align="right">96</td>
@@ -1020,8 +1020,8 @@
 | 🥉 | [Lars Moelleken](https://github.com/voku) <sub>&#64;voku</sub> | **2,997** | #7 |
 | 4 | [Markus Mayer](https://github.com/sunsided) <sub>&#64;sunsided</sub> | **2,764** | #5 |
 | 5 | [kristof kaehler](https://github.com/baby636) <sub>&#64;baby636</sub> | **2,707** | #42 |
-| 6 | [Max Horn](https://github.com/fingolfin) <sub>&#64;fingolfin</sub> | **2,612** | #10 |
-| 7 | [Ingo Fischer](https://github.com/Apollon77) <sub>&#64;Apollon77</sub> | **1,656** | #18 |
+| 6 | [Max Horn](https://github.com/fingolfin) <sub>&#64;fingolfin</sub> | **2,612** | #11 |
+| 7 | [Ingo Fischer](https://github.com/Apollon77) <sub>&#64;Apollon77</sub> | **1,755** | #18 |
 | 8 | [Kolja](https://github.com/razzeee) <sub>&#64;razzeee</sub> | **1,503** | #25 |
 | 9 | [Jan-Otto Kröpke](https://github.com/jkroepke) <sub>&#64;jkroepke</sub> | **1,492** | #23 |
 | 10 | [Manuel Rüger](https://github.com/mrueg) <sub>&#64;mrueg</sub> | **1,395** | #24 |
@@ -1034,10 +1034,10 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Björn Grüning](https://github.com/bgruening) <sub>&#64;bgruening</sub> | **3,065** | #15 |
-| 🥈 | [Ingo Fischer](https://github.com/Apollon77) <sub>&#64;Apollon77</sub> | **1,369** | #18 |
-| 🥉 | [Soner](https://github.com/shyim) <sub>&#64;shyim</sub> | **1,263** | #14 |
-| 4 | [Max Horn](https://github.com/fingolfin) <sub>&#64;fingolfin</sub> | **1,251** | #10 |
-| 5 | [Bluefox](https://github.com/GermanBluefox) <sub>&#64;GermanBluefox</sub> | **1,214** | #8 |
+| 🥈 | [Soner](https://github.com/shyim) <sub>&#64;shyim</sub> | **1,263** | #14 |
+| 🥉 | [Max Horn](https://github.com/fingolfin) <sub>&#64;fingolfin</sub> | **1,251** | #11 |
+| 4 | [Bluefox](https://github.com/GermanBluefox) <sub>&#64;GermanBluefox</sub> | **1,214** | #8 |
+| 5 | [Ingo Fischer](https://github.com/Apollon77) <sub>&#64;Apollon77</sub> | **1,211** | #18 |
 | 6 | [Uwe L. Korn](https://github.com/xhochy) <sub>&#64;xhochy</sub> | **1,162** | #19 |
 | 7 | [Orhun Parmaksız](https://github.com/orhun) <sub>&#64;orhun</sub> | **1,103** | #26 |
 | 8 | [Evgeni Golov](https://github.com/evgeni) <sub>&#64;evgeni</sub> | **1,017** | #40 |

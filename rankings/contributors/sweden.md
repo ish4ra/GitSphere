@@ -126,11 +126,11 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/PEZ"><img src="https://avatars.githubusercontent.com/u/30010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PEZ"><b>Peter Strömberg</b></a><br><sub>&#64;PEZ · 455 followers</sub></td>
-<td align="right"><b>5,978</b></td>
-<td align="right">5,760</td>
+<td align="right"><b>5,887</b></td>
+<td align="right">5,672</td>
 <td align="right">66</td>
 <td align="right">40</td>
-<td align="right">93</td>
+<td align="right">90</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/fltman"><img src="https://avatars.githubusercontent.com/u/102783063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fltman"><b>Anders Bjarby</b></a><br><sub>&#64;fltman · 290 followers</sub></td>
+<td><a href="https://github.com/fltman"><img src="https://avatars.githubusercontent.com/u/102783063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fltman"><b>Anders Bjarby</b></a><br><sub>&#64;fltman · 292 followers</sub></td>
 <td align="right"><b>2,653</b></td>
 <td align="right">2,560</td>
 <td align="right">5</td>
@@ -350,21 +350,21 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/killercup"><img src="https://avatars.githubusercontent.com/u/20063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/killercup"><b>Pascal Hertleif</b></a><br><sub>&#64;killercup · 971 followers</sub></td>
+<td align="right"><b>2,488</b></td>
+<td align="right">2,340</td>
+<td align="right">129</td>
+<td align="right">1</td>
+<td align="right">17</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/KATT"><img src="https://avatars.githubusercontent.com/u/459267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KATT"><b>Alex / KATT</b></a><br><sub>&#64;KATT · 3,149 followers</sub></td>
 <td align="right"><b>2,479</b></td>
 <td align="right">1,186</td>
 <td align="right">1,183</td>
 <td align="right">96</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/killercup"><img src="https://avatars.githubusercontent.com/u/20063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/killercup"><b>Pascal Hertleif</b></a><br><sub>&#64;killercup · 972 followers</sub></td>
-<td align="right"><b>2,414</b></td>
-<td align="right">2,274</td>
-<td align="right">121</td>
-<td align="right">1</td>
-<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/bittin"><img src="https://avatars.githubusercontent.com/u/43197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bittin"><b>Luna Jernberg</b></a><br><sub>&#64;bittin · 271 followers</sub></td>
+<td><a href="https://github.com/bittin"><img src="https://avatars.githubusercontent.com/u/43197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bittin"><b>Luna Jernberg</b></a><br><sub>&#64;bittin · 270 followers</sub></td>
 <td align="right"><b>745</b></td>
 <td align="right">517</td>
 <td align="right">113</td>
@@ -719,7 +719,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/korken89"><img src="https://avatars.githubusercontent.com/u/913109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korken89"><b>Emil Fresk</b></a><br><sub>&#64;korken89 · 308 followers</sub></td>
+<td><a href="https://github.com/korken89"><img src="https://avatars.githubusercontent.com/u/913109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korken89"><b>Emil Fresk</b></a><br><sub>&#64;korken89 · 307 followers</sub></td>
 <td align="right"><b>659</b></td>
 <td align="right">409</td>
 <td align="right">114</td>
@@ -746,6 +746,15 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/haf"><img src="https://avatars.githubusercontent.com/u/193115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haf"><b>Henrik Feldt</b></a><br><sub>&#64;haf · 365 followers</sub></td>
+<td align="right"><b>560</b></td>
+<td align="right">348</td>
+<td align="right">171</td>
+<td align="right">2</td>
+<td align="right">16</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/satansdeer"><img src="https://avatars.githubusercontent.com/u/450319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/satansdeer"><b>Maksim Ivanov</b></a><br><sub>&#64;satansdeer · 1,060 followers</sub></td>
 <td align="right"><b>552</b></td>
 <td align="right">388</td>
@@ -754,7 +763,7 @@
 <td align="right">94</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/larsbrinkhoff"><img src="https://avatars.githubusercontent.com/u/775050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larsbrinkhoff"><b>Lars Brinkhoff</b></a><br><sub>&#64;larsbrinkhoff · 708 followers</sub></td>
 <td align="right"><b>515</b></td>
 <td align="right">416</td>
@@ -763,22 +772,13 @@
 <td align="right">23</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/gaqzi"><img src="https://avatars.githubusercontent.com/u/18167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaqzi"><b>Björn Andersson</b></a><br><sub>&#64;gaqzi · 107 followers</sub></td>
 <td align="right"><b>511</b></td>
 <td align="right">504</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/haf"><img src="https://avatars.githubusercontent.com/u/193115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haf"><b>Henrik Feldt</b></a><br><sub>&#64;haf · 365 followers</sub></td>
-<td align="right"><b>500</b></td>
-<td align="right">314</td>
-<td align="right">152</td>
-<td align="right">2</td>
-<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/kbeckmann"><img src="https://avatars.githubusercontent.com/u/3134352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kbeckmann"><b>Konrad Beckmann</b></a><br><sub>&#64;kbeckmann · 297 followers</sub></td>
+<td><a href="https://github.com/kbeckmann"><img src="https://avatars.githubusercontent.com/u/3134352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kbeckmann"><b>Konrad Beckmann</b></a><br><sub>&#64;kbeckmann · 296 followers</sub></td>
 <td align="right"><b>464</b></td>
 <td align="right">457</td>
 <td align="right">3</td>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/Marwes"><img src="https://avatars.githubusercontent.com/u/957312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marwes"><b>Markus Westerlind</b></a><br><sub>&#64;Marwes · 322 followers</sub></td>
+<td><a href="https://github.com/Marwes"><img src="https://avatars.githubusercontent.com/u/957312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marwes"><b>Markus Westerlind</b></a><br><sub>&#64;Marwes · 324 followers</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">186</td>
 <td align="right">27</td>
@@ -1002,7 +1002,7 @@
 | 5 | [hamed](https://github.com/HamedMP) <sub>&#64;HamedMP</sub> | **1,922** | #10 |
 | 6 | [Lukas Klingsbo](https://github.com/spydon) <sub>&#64;spydon</sub> | **1,622** | #14 |
 | 7 | [Kristoffer Carlsson](https://github.com/KristofferC) <sub>&#64;KristofferC</sub> | **1,216** | #28 |
-| 8 | [Alex / KATT](https://github.com/KATT) <sub>&#64;KATT</sub> | **1,183** | #37 |
+| 8 | [Alex / KATT](https://github.com/KATT) <sub>&#64;KATT</sub> | **1,183** | #38 |
 | 9 | [enoch85](https://github.com/enoch85) <sub>&#64;enoch85</sub> | **1,157** | #21 |
 | 10 | [Tobbe Lundberg](https://github.com/Tobbe) <sub>&#64;Tobbe</sub> | **1,036** | #25 |
 

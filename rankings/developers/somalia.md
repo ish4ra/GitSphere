@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/MohamedAbdiaziz"><img src="https://avatars.githubusercontent.com/u/86708771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedAbdiaziz"><b>Mohamed Abdiaziz</b></a><br><sub>&#64;MohamedAbdiaziz</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>326</b></td>
 <td align="right">54</td>
 <td><sub>Somalia</sub></td>
 </tr>
@@ -423,31 +423,31 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/Abdullahi-abdiaziz"><img src="https://avatars.githubusercontent.com/u/91767628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdullahi-abdiaziz"><b>eng kawte</b></a><br><sub>&#64;Abdullahi-abdiaziz</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">102</td>
-<td><sub>Galkacio somalia</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/aaqyaar"><img src="https://avatars.githubusercontent.com/u/98351506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaqyaar"><b>Abdisamed Mohamed</b></a><br><sub>&#64;aaqyaar</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">78</td>
 <td><sub>Mogadishu, Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/imNaasir"><img src="https://avatars.githubusercontent.com/u/126061344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imNaasir"><b>Abdinasir Yasin Bashir</b></a><br><sub>&#64;imNaasir</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">35</td>
 <td><sub>somalia</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/mohaaosman"><img src="https://avatars.githubusercontent.com/u/21177710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohaaosman"><b>Mohamed Osman</b></a><br><sub>&#64;mohaaosman</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">6</td>
 <td><sub>Mogadishu, Somalia</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/Abdullahi-abdiaziz"><img src="https://avatars.githubusercontent.com/u/91767628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdullahi-abdiaziz"><b>eng kawte</b></a><br><sub>&#64;Abdullahi-abdiaziz</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">102</td>
+<td><sub>Galkacio somalia</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

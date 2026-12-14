@@ -377,21 +377,21 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/robbytrujillo"><img src="https://avatars.githubusercontent.com/u/42326213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robbytrujillo"><b>Robby Ilhamkusuma</b></a><br><sub>&#64;robbytrujillo · 271 followers</sub></td>
-<td align="right"><b>1,226</b></td>
-<td align="right">1,170</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/raihan71"><img src="https://avatars.githubusercontent.com/u/31585789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raihan71"><b>Raihan Nismara</b></a><br><sub>&#64;raihan71 · 184 followers</sub></td>
 <td align="right"><b>1,196</b></td>
 <td align="right">74</td>
 <td align="right">1,093</td>
 <td align="right">1</td>
 <td align="right">8</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/robbytrujillo"><img src="https://avatars.githubusercontent.com/u/42326213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robbytrujillo"><b>Robby Ilhamkusuma</b></a><br><sub>&#64;robbytrujillo · 269 followers</sub></td>
+<td align="right"><b>1,173</b></td>
+<td align="right">1,120</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -539,15 +539,6 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/abdshomad"><img src="https://avatars.githubusercontent.com/u/15354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdshomad"><b>Abd Shomad</b></a><br><sub>&#64;abdshomad · 132 followers</sub></td>
-<td align="right"><b>564</b></td>
-<td align="right">482</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/aancw"><img src="https://avatars.githubusercontent.com/u/6284204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aancw"><b>Aan</b></a><br><sub>&#64;aancw · 408 followers</sub></td>
 <td align="right"><b>547</b></td>
 <td align="right">496</td>
@@ -556,7 +547,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Yonle"><img src="https://avatars.githubusercontent.com/u/63401712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yonle"><b>Adrian O. (Yonle)</b></a><br><sub>&#64;Yonle · 167 followers</sub></td>
 <td align="right"><b>545</b></td>
 <td align="right">506</td>
@@ -565,7 +556,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/null2264"><img src="https://avatars.githubusercontent.com/u/46041660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/null2264"><b>Ahmad Ansori Palembani</b></a><br><sub>&#64;null2264 · 130 followers</sub></td>
 <td align="right"><b>542</b></td>
 <td align="right">503</td>
@@ -574,7 +565,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/rmndkyl"><img src="https://avatars.githubusercontent.com/u/99118244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmndkyl"><b>Mandaa</b></a><br><sub>&#64;rmndkyl · 183 followers</sub></td>
 <td align="right"><b>522</b></td>
 <td align="right">441</td>
@@ -583,13 +574,22 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/pojokcodeid"><img src="https://avatars.githubusercontent.com/u/68836805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pojokcodeid"><b>Asep Komarudin</b></a><br><sub>&#64;pojokcodeid · 106 followers</sub></td>
 <td align="right"><b>492</b></td>
 <td align="right">470</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/abdshomad"><img src="https://avatars.githubusercontent.com/u/15354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdshomad"><b>Abd Shomad</b></a><br><sub>&#64;abdshomad · 131 followers</sub></td>
+<td align="right"><b>482</b></td>
+<td align="right">396</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/hansputera"><img src="https://avatars.githubusercontent.com/u/47862061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hansputera"><b>Hanif Dwy Putra S</b></a><br><sub>&#64;hansputera · 316 followers</sub></td>
+<td><a href="https://github.com/hansputera"><img src="https://avatars.githubusercontent.com/u/47862061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hansputera"><b>Hanif Dwy Putra S</b></a><br><sub>&#64;hansputera · 315 followers</sub></td>
 <td align="right"><b>433</b></td>
 <td align="right">354</td>
 <td align="right">11</td>
@@ -683,7 +683,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/refeed"><img src="https://avatars.githubusercontent.com/u/20320125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/refeed"><b>Rafid Aslam</b></a><br><sub>&#64;refeed · 107 followers</sub></td>
+<td><a href="https://github.com/refeed"><img src="https://avatars.githubusercontent.com/u/20320125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/refeed"><b>Rafid Aslam</b></a><br><sub>&#64;refeed · 106 followers</sub></td>
 <td align="right"><b>324</b></td>
 <td align="right">106</td>
 <td align="right">80</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/yudhaislamisulistya"><img src="https://avatars.githubusercontent.com/u/64766649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yudhaislamisulistya"><b>Yudha Islami Sulistya</b></a><br><sub>&#64;yudhaislamisulistya · 321 followers</sub></td>
+<td><a href="https://github.com/yudhaislamisulistya"><img src="https://avatars.githubusercontent.com/u/64766649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yudhaislamisulistya"><b>Yudha Islami Sulistya</b></a><br><sub>&#64;yudhaislamisulistya · 319 followers</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">212</td>
 <td align="right">1</td>
@@ -1003,7 +1003,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Abdul Malik Ikhsan](https://github.com/samsonasik) <sub>&#64;samsonasik</sub> | **1,821** | #5 |
 | 🥈 | [Muhammad Sobri Maulana](https://github.com/sobri3195) <sub>&#64;sobri3195</sub> | **1,561** | #6 |
-| 🥉 | [Raihan Nismara](https://github.com/raihan71) <sub>&#64;raihan71</sub> | **1,093** | #41 |
+| 🥉 | [Raihan Nismara](https://github.com/raihan71) <sub>&#64;raihan71</sub> | **1,093** | #40 |
 | 4 | [Ilham Ramadhan](https://github.com/ilramdhan) <sub>&#64;ilramdhan</sub> | **1,045** | #9 |
 | 5 | [Go Frendi Gunawan](https://github.com/goFrendiAsgard) <sub>&#64;goFrendiAsgard</sub> | **1,021** | #7 |
 | 6 | [M Nindra Zaka](https://github.com/mnindrazaka) <sub>&#64;mnindrazaka</sub> | **801** | #37 |
@@ -1054,7 +1054,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 169 of 1,304 discovered developers (1,135 awaiting measurement).
+- **Measured:** 169 of 1,335 discovered developers (1,166 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 183 in round 1.

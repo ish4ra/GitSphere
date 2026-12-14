@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../western-sahara.md">⭐<br><sub>Repositories</sub><br><sub>🟡 24</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 22</sub> | <a href="../contributors/western-sahara.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
+| <a href="../western-sahara.md">⭐<br><sub>Repositories</sub><br><sub>🟡 49</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 22</sub> | <a href="../contributors/western-sahara.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

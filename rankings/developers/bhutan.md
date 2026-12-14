@@ -332,38 +332,38 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/ugyenn-tsheringg"><img src="https://avatars.githubusercontent.com/u/120896400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ugyenn-tsheringg"><b>Ugyen Tshering</b></a><br><sub>&#64;ugyenn-tsheringg</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">38</td>
-<td><sub>Babesa,Thimphu, Bhutan</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/dorji-dev"><img src="https://avatars.githubusercontent.com/u/139944071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dorji-dev"><b>Dorji Tshering</b></a><br><sub>&#64;dorji-dev</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">23</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/ecentric-ngn"><img src="https://avatars.githubusercontent.com/u/50990971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ecentric-ngn"><b>ecentric-ngn</b></a><br><sub>&#64;ecentric-ngn</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td><sub>Thimphu</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/kinleyd"><img src="https://avatars.githubusercontent.com/u/1420223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinleyd"><b>kinleyd</b></a><br><sub>&#64;kinleyd</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/CoderKinley"><img src="https://avatars.githubusercontent.com/u/87054251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoderKinley"><b>Kinley Penjor</b></a><br><sub>&#64;CoderKinley</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">42</td>
 <td><sub>Bhutan</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/ugyenn-tsheringg"><img src="https://avatars.githubusercontent.com/u/120896400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ugyenn-tsheringg"><b>Ugyen Tshering</b></a><br><sub>&#64;ugyenn-tsheringg</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">38</td>
+<td><sub>Babesa,Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>

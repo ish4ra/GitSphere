@@ -472,255 +472,255 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/RivierGrullon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RivierGrullon/kirby-epic-yarn-recomp"><b>RivierGrullon/kirby-epic-yarn-recomp</b></a><br><sub>Native recompilation for Kirby&#39;s Epic Yarn (RK5E01). Requires your own game dump.</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/javisperez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javisperez/vuetranslate"><b>javisperez/vuetranslate</b></a><br><sub>VueJS plugin for translations</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">18</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/venturachrisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/venturachrisdev/djurl"><b>venturachrisdev/djurl</b></a><br><sub>Simple yet helpful library for writing Django urls by an easy, short and intuitive way.</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/ymigval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ymigval/laravel-model-cache"><b>ymigval/laravel-model-cache</b></a><br><sub>Laravel Model Cache is an efficient and easy-to-implement caching solution for Laravel Eloquent models. It provides aut…</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">8</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/valentineg8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valentineg8/FreshApp"><b>valentineg8/FreshApp</b></a></td>
 <td align="right"><b>75</b></td>
 <td align="right">24</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Z3r0J.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Z3r0J/nodejs-clean-architecture"><b>Z3r0J/nodejs-clean-architecture</b></a><br><sub>Nodejs Clean Architecture starter project, Using Express + Typeorm</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/javisperez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javisperez/vuelongpress"><b>javisperez/vuelongpress</b></a><br><sub>Confirmation button for sensitive action, which requires to be hold for an amount of seconds</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">9</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Animetailapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Animetailapp/AniTail"><b>Animetailapp/AniTail</b></a></td>
 <td align="right"><b>74</b></td>
 <td align="right">5</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/ToolbarItemBadgeSample"><b>CrossGeeks/ToolbarItemBadgeSample</b></a><br><sub>Sample shows how to add a badge to ToolBarItems in Xamarin Forms for iOS and Android</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">30</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/sgermosen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgermosen/PocketDex"><b>sgermosen/PocketDex</b></a><br><sub>This is a demo Project of a sample of a pokedex, on this sample, you have: &#42;Backend: Where you create your pokemons, up…</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">43</td>
 <td>Assembly</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/JossyDevers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JossyDevers/cron-expression-input"><b>JossyDevers/cron-expression-input</b></a><br><sub>Cron UI: Input component to generate cron expressions easily and intuitively</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">26</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/rmariuzzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmariuzzo/markdown-swagger"><b>rmariuzzo/markdown-swagger</b></a><br><sub>Generate API docs from Swagger file into markdown file.</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/developersdo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developersdo/opensource"><b>developersdo/opensource</b></a><br><sub>🔦 Discover the open source ecosystem related to the Dominican Republic!</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">38</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/AzurePushNotificationPlugin"><b>CrossGeeks/AzurePushNotificationPlugin</b></a><br><sub>Azure Push Notification Plugin for Xamarin iOS and Android</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">28</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/luismts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luismts/ValidationRulesPlugin"><b>luismts/ValidationRulesPlugin</b></a><br><sub>Create and validate property rules for all your Xamarin and Windows apps and improve the quality of your data.</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">25</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Jadhielv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jadhielv/ITL"><b>Jadhielv/ITL</b></a><br><sub>Sample Web API implementation with .NET Core and DDD using Clean Architecture.</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">15</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/rmariuzzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmariuzzo/laravel-localization-loader"><b>rmariuzzo/laravel-localization-loader</b></a><br><sub>Laravel Localization loader for webpack. Convert Laravel Translation strings to JavaScript Objects.</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/ricardo-rod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricardo-rod/sdd-engram-plugin"><b>ricardo-rod/sdd-engram-plugin</b></a><br><sub>Interactive SDD model selection and profile management for opencode</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/piXelicidio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piXelicidio/pxMaxScript"><b>piXelicidio/pxMaxScript</b></a><br><sub>Time-Saving MaxScript Tools and Tricks - From my personal workflow jungle</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">12</td>
 <td>MAXScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/FileUploaderPlugin"><b>CrossGeeks/FileUploaderPlugin</b></a><br><sub>Simple cross platform plugin to upload files.</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">27</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/PaymentUISample"><b>CrossGeeks/PaymentUISample</b></a></td>
 <td align="right"><b>63</b></td>
 <td align="right">38</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/developersdo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developersdo/learning"><b>developersdo/learning</b></a><br><sub>Lista de recursos de aprendizaje recomendados por la comunidad de devs.do</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">39</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/lrojas94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lrojas94/react-timeslot-calendar"><b>lrojas94/react-timeslot-calendar</b></a><br><sub>A calendar component which allows users to select and reserve available timeslots so that they can setup a meeting and/…</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">32</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/gauris26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gauris26/flutter_animarker"><b>gauris26/flutter&#95;animarker</b></a><br><sub>Sometimes you need more than place a marker in the maps, you required a smoothly through Google Maps canvas.</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">51</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/lab-cosmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lab-cosmo/atomistic-cookbook"><b>lab-cosmo/atomistic-cookbook</b></a><br><sub>A collection of simulation recipes for the atomic-scale modeling of materials and molecules</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/lab-cosmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lab-cosmo/flashmd"><b>lab-cosmo/flashmd</b></a><br><sub>A universal ML model to predict molecular dynamics trajectories with long time steps</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/PabloOyarzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PabloOyarzo/poka-yoke_rxtx"><b>PabloOyarzo/poka-yoke&#95;rxtx</b></a><br><sub>Footprint for KiCAD for Rx/Tx ports.</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/valentineg8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valentineg8/FashionStore"><b>valentineg8/FashionStore</b></a></td>
 <td align="right"><b>59</b></td>
 <td align="right">18</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
+<td><img src="https://github.com/gavilanch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gavilanch/React-and-ASP.NET-Core"><b>gavilanch/React-and-ASP.NET-Core</b></a></td>
+<td align="right"><b>58</b></td>
+<td align="right">36</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/aljavier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aljavier/exploit_laravel_cve-2018-15133"><b>aljavier/exploit&#95;laravel&#95;cve-2018-15133</b></a><br><sub>Exploit for Laravel Remote Code Execution with API&#95;KEY (CVE-2018-15133)</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">15</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/mcmchris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcmchris/mcm-android-auto-uno-q"><b>mcmchris/mcm-android-auto-uno-q</b></a><br><sub>Wireless Android Auto with the Arduino UNO Q</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">7</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/rdelrosario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdelrosario/ChatUIXForms"><b>rdelrosario/ChatUIXForms</b></a></td>
 <td align="right"><b>57</b></td>
 <td align="right">36</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
 <td><img src="https://github.com/avbdr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avbdr/php-bootstrap-form"><b>avbdr/php-bootstrap-form</b></a><br><sub>Continuation of php-form-builder-class (PFBC) development as a fork. Docs (http://smarttechdo.com/~avb/pfbc/)</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">34</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/itsalb3rt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsalb3rt/savycart-app"><b>itsalb3rt/savycart-app</b></a><br><sub>Track personal purchases, No more paper and pencil to go to the supermarket 🏬</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">14</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/DannyFeliz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DannyFeliz/Datos-Rep-Dom"><b>DannyFeliz/Datos-Rep-Dom</b></a><br><sub>Provincias, Municipios y Sectores de República Dominicana en formato JSON y SQL</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/GlitchyPSIX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GlitchyPSIX/VEGASRPC"><b>GlitchyPSIX/VEGASRPC</b></a><br><sub>Discord Rich Presence for VEGAS Pro</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">4</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/robertlluberes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlluberes/SisVentas"><b>robertlluberes/SisVentas</b></a><br><sub>Learning project: C# Windows Forms sales and inventory system using layered architecture, ADO.NET and SQL Server.</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">27</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/rmariuzzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmariuzzo/github-banner"><b>rmariuzzo/github-banner</b></a><br><sub>⚡️ Generate a GitHub banner for your repo!</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">11</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/edgarnadal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edgarnadal/vue-tidyroutes"><b>edgarnadal/vue-tidyroutes</b></a><br><sub>Tidy routes definitions across your entire project</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">2</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/eduardoejp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eduardoejp/clj-orient"><b>eduardoejp/clj-orient</b></a><br><sub>Wrapper for the OrientDB Native APIs. It supports version 1.1 of the APIs.</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">14</td>
-<td>Clojure</td>
 </tr>
 </tbody>
 </table>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>25 languages</b> — led by C# (31 repositories)</summary>
+<summary><b>24 languages</b> — led by C# (30 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| C# | 31 | ████████ | 4.6k | #6 <a href="https://github.com/juliourena/SharpNoPSExec">juliourena/SharpNoPSExec</a> |
-| JavaScript | 16 | ████▏ | 3.8k | #2 <a href="https://github.com/adonismendozaperez/33-js-conceptos">adonismendozaperez/33-js-conceptos</a> |
-| Python | 11 | ██▉ | 4.2k | #1 <a href="https://github.com/KevRojo/Dulus">KevRojo/Dulus</a> |
-| TypeScript | 8 | ██▏ | 1.9k | #4 <a href="https://github.com/crewdevio/Trex">crewdevio/Trex</a> |
-| Vue | 4 | █ | 1.0k | #3 <a href="https://github.com/javisperez/tailwindcolorshades">javisperez/tailwindcolorshades</a> |
+| C# | 30 | ████████ | 4.5k | #6 <a href="https://github.com/juliourena/SharpNoPSExec">juliourena/SharpNoPSExec</a> |
+| JavaScript | 14 | ███▊ | 3.7k | #2 <a href="https://github.com/adonismendozaperez/33-js-conceptos">adonismendozaperez/33-js-conceptos</a> |
+| Python | 12 | ███▎ | 4.2k | #1 <a href="https://github.com/KevRojo/Dulus">KevRojo/Dulus</a> |
+| TypeScript | 9 | ██▍ | 2.0k | #4 <a href="https://github.com/crewdevio/Trex">crewdevio/Trex</a> |
+| Vue | 4 | █▏ | 1.0k | #3 <a href="https://github.com/javisperez/tailwindcolorshades">javisperez/tailwindcolorshades</a> |
+| C++ | 4 | █▏ | 328 | #52 <a href="https://github.com/lab-cosmo/sphericart">lab-cosmo/sphericart</a> |
 | Go | 3 | ▊ | 911 | #5 <a href="https://github.com/xhit/go-simple-mail">xhit/go-simple-mail</a> |
 | PHP | 3 | ▊ | 736 | #8 <a href="https://github.com/rmariuzzo/Laravel-JS-Localization">rmariuzzo/Laravel-JS-Localization</a> |
 | No language detected | 3 | ▊ | 260 | #37 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |
 | Shell | 2 | ▌ | 672 | #12 <a href="https://github.com/edwin170/downr1n">edwin170/downr1n</a> |
 | Lua | 2 | ▌ | 302 | #31 <a href="https://github.com/piXelicidio/locas-ants">piXelicidio/locas-ants</a> |
-| C++ | 2 | ▌ | 188 | #52 <a href="https://github.com/lab-cosmo/sphericart">lab-cosmo/sphericart</a> |
 | Dart | 2 | ▌ | 186 | #41 <a href="https://github.com/Gr3gorywolf/Yamata-launcher">Gr3gorywolf/Yamata-launcher</a> |
 | HTML | 1 | ▎ | 376 | #11 <a href="https://github.com/sgermosen/DocumentosUniversitarios">sgermosen/DocumentosUniversitarios</a> |
 | PowerShell | 1 | ▎ | 183 | #28 <a href="https://github.com/juliourena/plaintext">juliourena/plaintext</a> |
@@ -753,10 +753,9 @@
 | Elixir | 1 | ▎ | 95 | #57 <a href="https://github.com/elixirprogrammer/InstagramClonePETAL">elixirprogrammer/InstagramClonePETAL</a> |
 | MQL5 | 1 | ▎ | 86 | #60 <a href="https://github.com/carlosrod723/MQL5-Trading-Bot">carlosrod723/MQL5-Trading-Bot</a> |
 | VBA | 1 | ▎ | 84 | #63 <a href="https://github.com/ws-garcia/VBA-CSV-interface">ws-garcia/VBA-CSV-interface</a> |
-| Kotlin | 1 | ▎ | 74 | #71 <a href="https://github.com/Animetailapp/AniTail">Animetailapp/AniTail</a> |
-| Assembly | 1 | ▎ | 72 | #73 <a href="https://github.com/sgermosen/PocketDex">sgermosen/PocketDex</a> |
-| MAXScript | 1 | ▎ | 65 | #82 <a href="https://github.com/piXelicidio/pxMaxScript">piXelicidio/pxMaxScript</a> |
-| Clojure | 1 | ▎ | 48 | #100 <a href="https://github.com/eduardoejp/clj-orient">eduardoejp/clj-orient</a> |
+| Kotlin | 1 | ▎ | 74 | #72 <a href="https://github.com/Animetailapp/AniTail">Animetailapp/AniTail</a> |
+| Assembly | 1 | ▎ | 72 | #74 <a href="https://github.com/sgermosen/PocketDex">sgermosen/PocketDex</a> |
+| MAXScript | 1 | ▎ | 65 | #83 <a href="https://github.com/piXelicidio/pxMaxScript">piXelicidio/pxMaxScript</a> |
 
 </details>
 
@@ -765,8 +764,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 48 stars; 150 attributed candidates are tracked.
-- 130 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 53 stars; 150 attributed candidates are tracked.
+- 122 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

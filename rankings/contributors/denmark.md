@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/neoneye"><img src="https://avatars.githubusercontent.com/u/147971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neoneye"><b>Simon Strandgaard</b></a><br><sub>&#64;neoneye · 323 followers</sub></td>
+<td><a href="https://github.com/neoneye"><img src="https://avatars.githubusercontent.com/u/147971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neoneye"><b>Simon Strandgaard</b></a><br><sub>&#64;neoneye · 322 followers</sub></td>
 <td align="right"><b>12,027</b></td>
 <td align="right">11,414</td>
 <td align="right">463</td>
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/chhoumann"><img src="https://avatars.githubusercontent.com/u/29108628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chhoumann"><b>Christian Bager Bach Houmann</b></a><br><sub>&#64;chhoumann · 312 followers</sub></td>
+<td><a href="https://github.com/chhoumann"><img src="https://avatars.githubusercontent.com/u/29108628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chhoumann"><b>Christian Bager Bach Houmann</b></a><br><sub>&#64;chhoumann · 311 followers</sub></td>
 <td align="right"><b>3,889</b></td>
 <td align="right">2,165</td>
 <td align="right">1,314</td>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/simonklee"><img src="https://avatars.githubusercontent.com/u/52795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonklee"><b>Simon Klee</b></a><br><sub>&#64;simonklee · 290 followers</sub></td>
+<td><a href="https://github.com/simonklee"><img src="https://avatars.githubusercontent.com/u/52795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonklee"><b>Simon Klee</b></a><br><sub>&#64;simonklee · 298 followers</sub></td>
 <td align="right"><b>2,472</b></td>
 <td align="right">1,310</td>
 <td align="right">972</td>
@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/rookasrudzianskas"><img src="https://avatars.githubusercontent.com/u/38469892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rookasrudzianskas"><b>Rokas Rudzianskas</b></a><br><sub>&#64;rookasrudzianskas · 284 followers</sub></td>
+<td><a href="https://github.com/rookasrudzianskas"><img src="https://avatars.githubusercontent.com/u/38469892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rookasrudzianskas"><b>Rokas Rudzianskas</b></a><br><sub>&#64;rookasrudzianskas · 283 followers</sub></td>
 <td align="right"><b>1,837</b></td>
 <td align="right">1,812</td>
 <td align="right">1</td>
@@ -620,21 +620,21 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/Midnighter"><img src="https://avatars.githubusercontent.com/u/135653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Midnighter"><b>Moritz E. Beber</b></a><br><sub>&#64;Midnighter · 128 followers</sub></td>
+<td align="right"><b>884</b></td>
+<td align="right">570</td>
+<td align="right">67</td>
+<td align="right">203</td>
+<td align="right">28</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/MarcSkovMadsen"><img src="https://avatars.githubusercontent.com/u/42288570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcSkovMadsen"><b>Marc Skov Madsen</b></a><br><sub>&#64;MarcSkovMadsen · 569 followers</sub></td>
 <td align="right"><b>818</b></td>
 <td align="right">496</td>
 <td align="right">132</td>
 <td align="right">34</td>
 <td align="right">154</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/Midnighter"><img src="https://avatars.githubusercontent.com/u/135653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Midnighter"><b>Moritz E. Beber</b></a><br><sub>&#64;Midnighter · 128 followers</sub></td>
-<td align="right"><b>815</b></td>
-<td align="right">520</td>
-<td align="right">63</td>
-<td align="right">190</td>
-<td align="right">28</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -872,7 +872,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/KristofferStrube"><img src="https://avatars.githubusercontent.com/u/11569642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KristofferStrube"><b>Kristoffer Strube</b></a><br><sub>&#64;KristofferStrube · 319 followers</sub></td>
+<td><a href="https://github.com/KristofferStrube"><img src="https://avatars.githubusercontent.com/u/11569642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KristofferStrube"><b>Kristoffer Strube</b></a><br><sub>&#64;KristofferStrube · 320 followers</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">236</td>
 <td align="right">27</td>
@@ -943,7 +943,7 @@
 | 107 | [Murat Kilic](https://github.com/muratkilic1978) <sub>&#64;muratkilic1978</sub> | **197** | 115 | 0 | 0 | 0 |
 | 108 | [Jens Egholm Pedersen](https://github.com/Jegp) <sub>&#64;Jegp</sub> | **193** | 105 | 25 | 49 | 10 |
 | 109 | [Petter A. Urkedal](https://github.com/paurkedal) <sub>&#64;paurkedal</sub> | **184** | 163 | 12 | 4 | 4 |
-| 110 | [Rasmus Schultz](https://github.com/mindplay-dk) <sub>&#64;mindplay-dk</sub> | **183** | 6 | 11 | 2 | 136 |
+| 110 | [Rasmus Schultz](https://github.com/mindplay-dk) <sub>&#64;mindplay-dk</sub> | **180** | 6 | 11 | 2 | 134 |
 | 111 | [Christian Winther](https://github.com/jippi) <sub>&#64;jippi</sub> | **170** | 102 | 20 | 4 | 37 |
 | 112 | [Kenneth Rohde Christiansen](https://github.com/kenchris) <sub>&#64;kenchris</sub> | **169** | 100 | 37 | 10 | 12 |
 | 113 | [Daniel Schierbeck](https://github.com/dasch) <sub>&#64;dasch</sub> | **164** | 125 | 24 | 9 | 2 |
@@ -1073,7 +1073,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 183 of 1,361 discovered developers (1,178 awaiting measurement).
+- **Measured:** 183 of 1,364 discovered developers (1,181 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

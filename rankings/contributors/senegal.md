@@ -134,21 +134,21 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/dickoa"><img src="https://avatars.githubusercontent.com/u/500140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dickoa"><b>Ahmadou Dicko</b></a><br><sub>&#64;dickoa · 173 followers</sub></td>
+<td align="right"><b>409</b></td>
+<td align="right">406</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniasse"><b>Adama Niasse</b></a><br><sub>&#64;aniasse · 87 followers</sub></td>
 <td align="right"><b>386</b></td>
 <td align="right">316</td>
 <td align="right">24</td>
 <td align="right">0</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/dickoa"><img src="https://avatars.githubusercontent.com/u/500140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dickoa"><b>Ahmadou Dicko</b></a><br><sub>&#64;dickoa · 173 followers</sub></td>
-<td align="right"><b>373</b></td>
-<td align="right">370</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -350,20 +350,20 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/gaye-lamine"><img src="https://avatars.githubusercontent.com/u/159743488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaye-lamine"><b>Lamine Gaye</b></a><br><sub>&#64;gaye-lamine · 10 followers</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">21</td>
-<td align="right">54</td>
-<td align="right">1</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/takanome-dev"><img src="https://avatars.githubusercontent.com/u/79809121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/takanome-dev"><b>El Hadji Malick Seck</b></a><br><sub>&#64;takanome-dev · 195 followers</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">90</td>
 <td align="right">37</td>
 <td align="right">3</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/gaye-lamine"><img src="https://avatars.githubusercontent.com/u/159743488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaye-lamine"><b>Lamine Gaye</b></a><br><sub>&#64;gaye-lamine · 10 followers</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">19</td>
+<td align="right">54</td>
+<td align="right">1</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -908,19 +908,19 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/katakeynii"><img src="https://avatars.githubusercontent.com/u/6898114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katakeynii"><b>Mohamed Camara GUEYE</b></a><br><sub>&#64;katakeynii · 29 followers</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">12</td>
+<td><a href="https://github.com/thiere18"><img src="https://avatars.githubusercontent.com/u/53997377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thiere18"><b>Thierno Ibrahima Lo</b></a><br><sub>&#64;thiere18 · 16 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/thiere18"><img src="https://avatars.githubusercontent.com/u/53997377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thiere18"><b>Thierno Ibrahima Lo</b></a><br><sub>&#64;thiere18 · 16 followers</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">13</td>
-<td align="right">0</td>
+<td><a href="https://github.com/ridwanediallo"><img src="https://avatars.githubusercontent.com/u/89228743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ridwanediallo"><b>Ridwan Diallo</b></a><br><sub>&#64;ridwanediallo · 150 followers</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">6</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -934,8 +934,8 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Ridwan Diallo](https://github.com/ridwanediallo) <sub>&#64;ridwanediallo</sub> | **13** | 6 | 3 | 0 | 0 |
-| 102 | [Adama Ndour](https://github.com/adamavip) <sub>&#64;adamavip</sub> | **13** | 5 | 1 | 0 | 0 |
+| 101 | [Adama Ndour](https://github.com/adamavip) <sub>&#64;adamavip</sub> | **13** | 5 | 1 | 0 | 0 |
+| 102 | [Mohamed Camara GUEYE](https://github.com/katakeynii) <sub>&#64;katakeynii</sub> | **12** | 10 | 0 | 0 | 0 |
 | 103 | [Kayode Adechinan](https://github.com/kayode-adechinan) <sub>&#64;kayode-adechinan</sub> | **12** | 0 | 0 | 0 | 0 |
 | 104 | [mamadou SY](https://github.com/dmx1254) <sub>&#64;dmx1254</sub> | **11** | 11 | 0 | 0 | 0 |
 | 105 | [LebzoDev](https://github.com/LebzoDev) <sub>&#64;LebzoDev</sub> | **11** | 9 | 0 | 0 | 0 |
@@ -999,7 +999,7 @@
 | 🥈 | [Daouda BA](https://github.com/daoodaba975) <sub>&#64;daoodaba975</sub> | **15** | #29 |
 | 🥉 | [Franchis Janel MOKOMBA](https://github.com/pro12x) <sub>&#64;pro12x</sub> | **9** | #34 |
 | 4 | [Ibrahima Gabar Diop](https://github.com/Gblack98) <sub>&#64;Gblack98</sub> | **8** | #10 |
-| 5 | [El Hadji Malick Seck](https://github.com/takanome-dev) <sub>&#64;takanome-dev</sub> | **3** | #38 |
+| 5 | [El Hadji Malick Seck](https://github.com/takanome-dev) <sub>&#64;takanome-dev</sub> | **3** | #37 |
 | 6 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **1** | #1 |
 | 7 | [Alpha Diop](https://github.com/khossdev) <sub>&#64;khossdev</sub> | **1** | #7 |
 | 8 | [zlorg](https://github.com/zlorgoncho1) <sub>&#64;zlorgoncho1</sub> | **1** | #18 |

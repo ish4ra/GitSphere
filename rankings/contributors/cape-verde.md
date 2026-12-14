@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Benjaminsoosay"><img src="https://avatars.githubusercontent.com/u/210160654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benjaminsoosay"><b>Benjamin C. Soosay Iwuchukwu</b></a><br><sub>&#64;Benjaminsoosay · 2 followers</sub></td>
-<td align="right"><b>550</b></td>
-<td align="right">436</td>
-<td align="right">16</td>
+<td align="right"><b>546</b></td>
+<td align="right">435</td>
+<td align="right">15</td>
 <td align="right">0</td>
 <td align="right">63</td>
 </tr>
@@ -80,6 +80,15 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/NunoLima10"><img src="https://avatars.githubusercontent.com/u/84800684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NunoLima10"><b>Nuno Lima</b></a><br><sub>&#64;NunoLima10 · 76 followers</sub></td>
+<td align="right"><b>509</b></td>
+<td align="right">356</td>
+<td align="right">144</td>
+<td align="right">1</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/cnnmon"><img src="https://avatars.githubusercontent.com/u/20329981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cnnmon"><b>tiffany</b></a><br><sub>&#64;cnnmon · 151 followers</sub></td>
 <td align="right"><b>441</b></td>
 <td align="right">433</td>
@@ -88,20 +97,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
-<td><a href="https://github.com/NunoLima10"><img src="https://avatars.githubusercontent.com/u/84800684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NunoLima10"><b>Nuno Lima</b></a><br><sub>&#64;NunoLima10 · 76 followers</sub></td>
-<td align="right"><b>415</b></td>
-<td align="right">306</td>
-<td align="right">105</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">9</td>
 <td><a href="https://github.com/jotap1101"><img src="https://avatars.githubusercontent.com/u/101819753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jotap1101"><b>João</b></a><br><sub>&#64;jotap1101 · 65 followers</sub></td>
-<td align="right"><b>303</b></td>
-<td align="right">295</td>
-<td align="right">1</td>
+<td align="right"><b>340</b></td>
+<td align="right">328</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -971,7 +971,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Maksim Soltan](https://github.com/Gonzih) <sub>&#64;Gonzih</sub> | **815** | #1 |
-| 🥈 | [Nuno Lima](https://github.com/NunoLima10) <sub>&#64;NunoLima10</sub> | **105** | #8 |
+| 🥈 | [Nuno Lima](https://github.com/NunoLima10) <sub>&#64;NunoLima10</sub> | **144** | #7 |
 | 🥉 | [Brocy Centeio](https://github.com/Brocy) <sub>&#64;Brocy</sub> | **74** | #10 |
 | 4 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **70** | #3 |
 | 5 | [Arthur Henrique](https://github.com/arthurhenrique) <sub>&#64;arthurhenrique</sub> | **42** | #25 |
@@ -979,7 +979,7 @@
 | 7 | [Marcos Gomes](https://github.com/Maky189) <sub>&#64;Maky189</sub> | **29** | #12 |
 | 8 | [Rodney Folz](https://github.com/folz) <sub>&#64;folz</sub> | **26** | #48 |
 | 9 | [Marovski](https://github.com/marovski) <sub>&#64;marovski</sub> | **17** | #23 |
-| 10 | [Benjamin C. Soosay Iwuchukwu](https://github.com/Benjaminsoosay) <sub>&#64;Benjaminsoosay</sub> | **16** | #5 |
+| 10 | [Tiago](https://github.com/TiagoDongo) <sub>&#64;TiagoDongo</sub> | **16** | #22 |
 
 </details>
 
@@ -996,8 +996,8 @@
 | 6 | [Marcos Gomes](https://github.com/Maky189) <sub>&#64;Maky189</sub> | **2** | #12 |
 | 7 | [Tiago](https://github.com/TiagoDongo) <sub>&#64;TiagoDongo</sub> | **2** | #22 |
 | 8 | [Haisheng](https://github.com/freizl) <sub>&#64;freizl</sub> | **2** | #31 |
-| 9 | [tiffany](https://github.com/cnnmon) <sub>&#64;cnnmon</sub> | **1** | #7 |
-| 10 | [Nuno Lima](https://github.com/NunoLima10) <sub>&#64;NunoLima10</sub> | **1** | #8 |
+| 9 | [Nuno Lima](https://github.com/NunoLima10) <sub>&#64;NunoLima10</sub> | **1** | #7 |
+| 10 | [tiffany](https://github.com/cnnmon) <sub>&#64;cnnmon</sub> | **1** | #8 |
 
 </details>
 
@@ -1012,10 +1012,10 @@
 | 4 | [Birewa Audrey AMONA](https://github.com/Dreykovic) <sub>&#64;Dreykovic</sub> | **26** | #2 |
 | 5 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **15** | #3 |
 | 6 | [Nelson Djony Ramalho Alves Oliveira](https://github.com/netchon) <sub>&#64;netchon</sub> | **7** | #98 |
-| 7 | [Héricles Lima](https://github.com/hericlesLima) <sub>&#64;hericlesLima</sub> | **5** | #103 |
-| 8 | [Marco Soares](https://github.com/Sengeki1) <sub>&#64;Sengeki1</sub> | **4** | #61 |
-| 9 | [Marcos Gomes](https://github.com/Maky189) <sub>&#64;Maky189</sub> | **3** | #12 |
-| 10 | [Haisheng](https://github.com/freizl) <sub>&#64;freizl</sub> | **2** | #31 |
+| 7 | [Nuno Lima](https://github.com/NunoLima10) <sub>&#64;NunoLima10</sub> | **5** | #7 |
+| 8 | [Héricles Lima](https://github.com/hericlesLima) <sub>&#64;hericlesLima</sub> | **5** | #103 |
+| 9 | [Marco Soares](https://github.com/Sengeki1) <sub>&#64;Sengeki1</sub> | **4** | #61 |
+| 10 | [Marcos Gomes](https://github.com/Maky189) <sub>&#64;Maky189</sub> | **3** | #12 |
 
 </details>
 

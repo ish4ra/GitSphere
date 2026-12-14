@@ -252,7 +252,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/charlieboi0"><img src="https://avatars.githubusercontent.com/u/70406184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charlieboi0"><b>charlieboi</b></a><br><sub>&#64;charlieboi0 · 2 followers</sub></td>
-<td align="right"><b>54</b></td>
+<td align="right"><b>55</b></td>
 <td align="right">48</td>
 <td align="right">1</td>
 <td align="right">0</td>

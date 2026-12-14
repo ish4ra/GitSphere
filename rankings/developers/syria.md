@@ -38,17 +38,17 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/SedrAlex"><img src="https://avatars.githubusercontent.com/u/145951659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SedrAlex"><b>Sedra Mhanna</b></a><br><sub>&#64;SedrAlex</sub></td>
-<td align="right"><b>318</b></td>
-<td align="right">49</td>
-<td><sub>Damascus, Syria</sub></td>
+<td><a href="https://github.com/WaelTarabishi"><img src="https://avatars.githubusercontent.com/u/110033974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelTarabishi"><b>Wael Tarabishi</b></a><br><sub>&#64;WaelTarabishi</sub></td>
+<td align="right"><b>313</b></td>
+<td align="right">61</td>
+<td><sub>Syria</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/WaelTarabishi"><img src="https://avatars.githubusercontent.com/u/110033974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelTarabishi"><b>Wael Tarabishi</b></a><br><sub>&#64;WaelTarabishi</sub></td>
+<td><a href="https://github.com/SedrAlex"><img src="https://avatars.githubusercontent.com/u/145951659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SedrAlex"><b>Sedra Mhanna</b></a><br><sub>&#64;SedrAlex</sub></td>
 <td align="right"><b>310</b></td>
-<td align="right">61</td>
-<td><sub>Syria</sub></td>
+<td align="right">49</td>
+<td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/Yassin522"><img src="https://avatars.githubusercontent.com/u/88105077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yassin522"><b>Yassin Abdulmahdi</b></a><br><sub>&#64;Yassin522</sub></td>
 <td align="right"><b>148</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><sub>Syria</sub></td>
 </tr>
 <tr>
@@ -1492,7 +1492,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Damascus | 152 | ████████ | #3 <a href="https://github.com/SedrAlex">&#64;SedrAlex</a> |
+| Damascus | 152 | ████████ | #4 <a href="https://github.com/SedrAlex">&#64;SedrAlex</a> |
 | Aleppo | 21 | █▏ | #6 <a href="https://github.com/Loay-zeid">&#64;Loay-zeid</a> |
 | Damascus - Syria | 13 | ▋ | #53 <a href="https://github.com/MohammedAbdelkarem">&#64;MohammedAbdelkarem</a> |
 | Damascus-Syria | 12 | ▋ | #70 <a href="https://github.com/k-alaya9">&#64;k-alaya9</a> |

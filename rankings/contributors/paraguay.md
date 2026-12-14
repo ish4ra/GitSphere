@@ -251,21 +251,21 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/garyservin"><img src="https://avatars.githubusercontent.com/u/475165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garyservin"><b>Gary Servin</b></a><br><sub>&#64;garyservin · 154 followers</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">39</td>
+<td align="right">32</td>
+<td align="right">78</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/replay"><img src="https://avatars.githubusercontent.com/u/195371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/replay"><b>Mauro Stettler</b></a><br><sub>&#64;replay · 105 followers</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">39</td>
 <td align="right">43</td>
 <td align="right">63</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/garyservin"><img src="https://avatars.githubusercontent.com/u/475165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garyservin"><b>Gary Servin</b></a><br><sub>&#64;garyservin · 154 followers</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">38</td>
-<td align="right">31</td>
-<td align="right">77</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -324,10 +324,10 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/aVolpe"><img src="https://avatars.githubusercontent.com/u/1097701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aVolpe"><b>Arturo Volpe</b></a><br><sub>&#64;aVolpe · 84 followers</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">95</td>
-<td align="right">32</td>
-<td align="right">2</td>
+<td align="right"><b>131</b></td>
+<td align="right">96</td>
+<td align="right">34</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -970,7 +970,7 @@
 | 7 | [Martin Abente Lahaye](https://github.com/tchx84) <sub>&#64;tchx84</sub> | **79** | #15 |
 | 8 | [Christian Melgarejo](https://github.com/cmelgarejo) <sub>&#64;cmelgarejo</sub> | **62** | #14 |
 | 9 | [manucastelnovo](https://github.com/manucastelnovo) <sub>&#64;manucastelnovo</sub> | **44** | #16 |
-| 10 | [Mauro Stettler](https://github.com/replay) <sub>&#64;replay</sub> | **43** | #26 |
+| 10 | [Mauro Stettler](https://github.com/replay) <sub>&#64;replay</sub> | **43** | #27 |
 
 </details>
 
@@ -982,8 +982,8 @@
 | 🥇 | [Matías Insaurralde](https://github.com/matiasinsaurralde) <sub>&#64;matiasinsaurralde</sub> | **165** | #4 |
 | 🥈 | [Marcelo Elizeche Landó](https://github.com/melizeche) <sub>&#64;melizeche</sub> | **108** | #7 |
 | 🥉 | [Martin Abente Lahaye](https://github.com/tchx84) <sub>&#64;tchx84</sub> | **103** | #15 |
-| 4 | [Gary Servin](https://github.com/garyservin) <sub>&#64;garyservin</sub> | **77** | #27 |
-| 5 | [Mauro Stettler](https://github.com/replay) <sub>&#64;replay</sub> | **63** | #26 |
+| 4 | [Gary Servin](https://github.com/garyservin) <sub>&#64;garyservin</sub> | **78** | #26 |
+| 5 | [Mauro Stettler](https://github.com/replay) <sub>&#64;replay</sub> | **63** | #27 |
 | 6 | [Amédée DERA](https://github.com/a-dera) <sub>&#64;a-dera</sub> | **10** | #63 |
 | 7 | [Dominator008](https://github.com/Dominator008) <sub>&#64;Dominator008</sub> | **7** | #69 |
 | 8 | [Mathias Grimm](https://github.com/mathiasgrimm) <sub>&#64;mathiasgrimm</sub> | **4** | #5 |

@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/kopenkinda"><img src="https://avatars.githubusercontent.com/u/32075406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kopenkinda"><b>Kopenkin Dmitrii</b></a><br><sub>&#64;kopenkinda</sub></td>
 <td align="right"><b>29</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/joor0x"><img src="https://avatars.githubusercontent.com/u/95317818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joor0x"><b>Josep Oriol Carné</b></a><br><sub>&#64;joor0x</sub></td>
-<td align="right"><b>17</b></td>
+<td align="right"><b>16</b></td>
 <td align="right">50</td>
 <td><sub>Andorra</sub></td>
 </tr>

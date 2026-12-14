@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/Bewinxed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bewinxed/jevgpt"><b>Bewinxed/jevgpt</b></a><br><sub>A chatbot built on a model that cannot generate text (TypeSafe AI&#39;s Jev, driven autoregressively)</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/Aliskhan7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aliskhan7/sphere"><b>Aliskhan7/sphere</b></a></td>
 <td align="right"><b>31</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/tanweerdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanweerdev/fat_ecto"><b>tanweerdev/fat&#95;ecto</b></a><br><sub>Query mechanism for Ecto</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">4</td>
 <td>Elixir</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/DeepBlocker"><b>qcri/DeepBlocker</b></a><br><sub>Repository for performing Blocking using Deep Learning based on the paper &quot;Deep Learning for Blocking in Entity Matchin…</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">15</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,32 +728,32 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by TypeScript (25 repositories)</summary>
+<summary><b>22 languages</b> — led by TypeScript (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 25 | ████████ | 2.2k | #8 <a href="https://github.com/Abrar74774/FossFLOW">Abrar74774/FossFLOW</a> |
-| Python | 12 | ███▉ | 926 | #12 <a href="https://github.com/qcri/codebadger">qcri/codebadger</a> |
-| C++ | 9 | ██▉ | 1.9k | #1 <a href="https://github.com/Offensive-Panda/ShadowDumper">Offensive-Panda/ShadowDumper</a> |
-| Jupyter Notebook | 7 | ██▎ | 705 | #6 <a href="https://github.com/Samimust/predictive-maintenance">Samimust/predictive-maintenance</a> |
-| JavaScript | 7 | ██▎ | 648 | #18 <a href="https://github.com/alotaiba/FlyJSONP">alotaiba/FlyJSONP</a> |
+| TypeScript | 26 | ████████ | 2.3k | #8 <a href="https://github.com/Abrar74774/FossFLOW">Abrar74774/FossFLOW</a> |
+| Python | 11 | ███▍ | 896 | #12 <a href="https://github.com/qcri/codebadger">qcri/codebadger</a> |
+| C++ | 9 | ██▊ | 1.9k | #1 <a href="https://github.com/Offensive-Panda/ShadowDumper">Offensive-Panda/ShadowDumper</a> |
+| Jupyter Notebook | 7 | ██▏ | 705 | #6 <a href="https://github.com/Samimust/predictive-maintenance">Samimust/predictive-maintenance</a> |
+| JavaScript | 7 | ██▏ | 648 | #18 <a href="https://github.com/alotaiba/FlyJSONP">alotaiba/FlyJSONP</a> |
 | HTML | 6 | █▉ | 536 | #17 <a href="https://github.com/andrewheiss/ath-quarto">andrewheiss/ath-quarto</a> |
 | R | 6 | █▉ | 431 | #19 <a href="https://github.com/andrewheiss/quarto-wordcount">andrewheiss/quarto-wordcount</a> |
 | Java | 6 | █▉ | 401 | #30 <a href="https://github.com/qcri-social/AIDR">qcri-social/AIDR</a> |
-| No language detected | 5 | █▋ | 312 | #27 <a href="https://github.com/andrewheiss/ME-GIS">andrewheiss/ME-GIS</a> |
-| Kotlin | 3 | █ | 602 | #7 <a href="https://github.com/myofficework000/Jetpack-Compose-All-in-one-Guide">myofficework000/Jetpack-Compose-All-in-…</a> |
-| PHP | 3 | █ | 147 | #51 <a href="https://github.com/iamwebwiz/staff-management-system">iamwebwiz/staff-management-system</a> |
-| Go | 1 | ▍ | 311 | #3 <a href="https://github.com/yusuf-musleh/mmar">yusuf-musleh/mmar</a> |
-| Typst | 1 | ▍ | 293 | #5 <a href="https://github.com/andrewheiss/hikmah-academic-quarto">andrewheiss/hikmah-academic-quarto</a> |
-| PowerShell | 1 | ▍ | 111 | #26 <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script">Mohamed-Zeghlache/AD-Assessment-PowerSh…</a> |
-| Dart | 1 | ▍ | 74 | #42 <a href="https://github.com/aadilkhalifa/virtual-try-on">aadilkhalifa/virtual-try-on</a> |
-| CSS | 1 | ▍ | 65 | #47 <a href="https://github.com/andrewheiss/Global-Pandoc-files">andrewheiss/Global-Pandoc-files</a> |
-| TeX | 1 | ▍ | 64 | #49 <a href="https://github.com/andrewheiss/portable-pandoc-magic">andrewheiss/portable-pandoc-magic</a> |
-| C# | 1 | ▍ | 56 | #60 <a href="https://github.com/nirzaf/merconiq">nirzaf/merconiq</a> |
-| C | 1 | ▍ | 39 | #85 <a href="https://github.com/kattaliraees/flutter_esp32_ble_ota">kattaliraees/flutter&#95;esp32&#95;ble&#95;ota</a> |
-| HCL | 1 | ▍ | 38 | #86 <a href="https://github.com/elorm116/devsecops-pipeline">elorm116/devsecops-pipeline</a> |
-| Lua | 1 | ▍ | 33 | #94 <a href="https://github.com/qcri/DeepER">qcri/DeepER</a> |
-| Elixir | 1 | ▍ | 31 | #99 <a href="https://github.com/tanweerdev/fat_ecto">tanweerdev/fat&#95;ecto</a> |
+| No language detected | 5 | █▌ | 312 | #27 <a href="https://github.com/andrewheiss/ME-GIS">andrewheiss/ME-GIS</a> |
+| Kotlin | 3 | ▉ | 602 | #7 <a href="https://github.com/myofficework000/Jetpack-Compose-All-in-one-Guide">myofficework000/Jetpack-Compose-All-in-…</a> |
+| PHP | 3 | ▉ | 147 | #51 <a href="https://github.com/iamwebwiz/staff-management-system">iamwebwiz/staff-management-system</a> |
+| Go | 1 | ▎ | 311 | #3 <a href="https://github.com/yusuf-musleh/mmar">yusuf-musleh/mmar</a> |
+| Typst | 1 | ▎ | 293 | #5 <a href="https://github.com/andrewheiss/hikmah-academic-quarto">andrewheiss/hikmah-academic-quarto</a> |
+| PowerShell | 1 | ▎ | 111 | #26 <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script">Mohamed-Zeghlache/AD-Assessment-PowerSh…</a> |
+| Dart | 1 | ▎ | 74 | #42 <a href="https://github.com/aadilkhalifa/virtual-try-on">aadilkhalifa/virtual-try-on</a> |
+| CSS | 1 | ▎ | 65 | #47 <a href="https://github.com/andrewheiss/Global-Pandoc-files">andrewheiss/Global-Pandoc-files</a> |
+| TeX | 1 | ▎ | 64 | #49 <a href="https://github.com/andrewheiss/portable-pandoc-magic">andrewheiss/portable-pandoc-magic</a> |
+| C# | 1 | ▎ | 56 | #60 <a href="https://github.com/nirzaf/merconiq">nirzaf/merconiq</a> |
+| C | 1 | ▎ | 39 | #85 <a href="https://github.com/kattaliraees/flutter_esp32_ble_ota">kattaliraees/flutter&#95;esp32&#95;ble&#95;ota</a> |
+| HCL | 1 | ▎ | 38 | #86 <a href="https://github.com/elorm116/devsecops-pipeline">elorm116/devsecops-pipeline</a> |
+| Lua | 1 | ▎ | 33 | #94 <a href="https://github.com/qcri/DeepER">qcri/DeepER</a> |
+| Elixir | 1 | ▎ | 31 | #100 <a href="https://github.com/tanweerdev/fat_ecto">tanweerdev/fat&#95;ecto</a> |
 
 </details>
 
@@ -762,8 +762,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 30 stars; 150 attributed candidates are tracked.
-- 138 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 31 stars; 150 attributed candidates are tracked.
+- 128 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LT.json">JSON</a>
 
 </div>
 
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/curse-manipulation"><img src="https://avatars.githubusercontent.com/u/153243731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/curse-manipulation"><b>law</b></a><br><sub>&#64;curse-manipulation</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>303</b></td>
 <td align="right">1</td>
 <td><sub>dei was here ;3 and big pimp daddy zyn (hmu) an…</sub></td>
 </tr>
@@ -157,16 +157,16 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/pbrilius"><img src="https://avatars.githubusercontent.com/u/8288767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pbrilius"><b>Povilas Brilius</b></a><br><sub>&#64;pbrilius</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">75</td>
+<td><a href="https://github.com/Nedomas"><img src="https://avatars.githubusercontent.com/u/1877286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nedomas"><b>Domas Bitvinskas</b></a><br><sub>&#64;Nedomas</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">189</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/Nedomas"><img src="https://avatars.githubusercontent.com/u/1877286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nedomas"><b>Domas Bitvinskas</b></a><br><sub>&#64;Nedomas</sub></td>
+<td><a href="https://github.com/pbrilius"><img src="https://avatars.githubusercontent.com/u/8288767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pbrilius"><b>Povilas Brilius</b></a><br><sub>&#64;pbrilius</sub></td>
 <td align="right"><b>205</b></td>
-<td align="right">189</td>
+<td align="right">75</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
@@ -1236,168 +1236,168 @@
 | 586 | [Arturas](https://github.com/aarrtturas) <sub>&#64;aarrtturas</sub> | **15** | 9 | <sub>Lithuania</sub> |
 | 587 | [Mykolas Grinevičius](https://github.com/maikis) <sub>&#64;maikis</sub> | **15** | 9 | <sub>Vilnius, Lithuania</sub> |
 | 588 | [Aleksandras Terechovas](https://github.com/alxtrkhv) <sub>&#64;alxtrkhv</sub> | **15** | 7 | <sub>Vilnius, Lithuania</sub> |
-| 589 | [Mantas Miežinas](https://github.com/miezis) <sub>&#64;miezis</sub> | **15** | 6 | <sub>Kaunas, Lithuania</sub> |
-| 590 | [Ignas Urba](https://github.com/ignasurba) <sub>&#64;ignasurba</sub> | **15** | 5 | <sub>Vilnius, Lithuania</sub> |
-| 591 | [Irma Rasikaite](https://github.com/moriko) <sub>&#64;moriko</sub> | **15** | 5 | <sub>Vilnius, Lithuania</sub> |
-| 592 | [Vytenis Sidabras](https://github.com/VytenisSidabras) <sub>&#64;VytenisSidabras</sub> | **15** | 5 | <sub>Vilnius, Lithuania</sub> |
-| 593 | [Domantas](https://github.com/Doomann) <sub>&#64;Doomann</sub> | **15** | 4 | <sub>Lithuania, Vilnius</sub> |
-| 594 | [Daniil Pyšniak](https://github.com/dpk125) <sub>&#64;dpk125</sub> | **15** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 595 | [Monika Pudlovskytė](https://github.com/pudlovskyte) <sub>&#64;pudlovskyte</sub> | **15** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 596 | [Benas Mandravickas](https://github.com/benmandr) <sub>&#64;benmandr</sub> | **15** | 2 | <sub>Kaunas, Lithuania</sub> |
-| 597 | [Dimitrijus Stepanov](https://github.com/dmtrjs) <sub>&#64;dmtrjs</sub> | **15** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 598 | [Rima](https://github.com/RimaSem) <sub>&#64;RimaSem</sub> | **15** | 1 | <sub>Klaipėda, Lithuania / Remote</sub> |
-| 599 | [Daniil Yarmalkevich](https://github.com/ypldan) <sub>&#64;ypldan</sub> | **15** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 600 | [Marius](https://github.com/recallfx) <sub>&#64;recallfx</sub> | **14** | 74 | <sub>Vilnius, Lithuania</sub> |
-| 601 | [Mantas Kaveckas](https://github.com/mantaskaveckas) <sub>&#64;mantaskaveckas</sub> | **14** | 65 | <sub>Kaunas, Lithuania</sub> |
-| 602 | [Juozas Polikevičius](https://github.com/Onixaz) <sub>&#64;Onixaz</sub> | **14** | 64 | <sub>Vilnius, Lithuania</sub> |
-| 603 | [Lukas Šupienis](https://github.com/lukassup) <sub>&#64;lukassup</sub> | **14** | 59 | <sub>Lithuania</sub> |
-| 604 | [Paulius Lapienis](https://github.com/Foxicution) <sub>&#64;Foxicution</sub> | **14** | 47 | <sub>Kaunas, Lithuania</sub> |
-| 605 | [EshanSengupta](https://github.com/atpugneSnahsE) <sub>&#64;atpugneSnahsE</sub> | **14** | 44 | <sub>Lithuania</sub> |
-| 606 | [Rytis Augustauskas](https://github.com/rytisss) <sub>&#64;rytisss</sub> | **14** | 32 | <sub>Kaunas, Lithuania</sub> |
-| 607 | [Simonas](https://github.com/simposk) <sub>&#64;simposk</sub> | **14** | 28 | <sub>Kaunas, Lithuania</sub> |
-| 608 | [Yegor Levandovskyi](https://github.com/levandovsky) <sub>&#64;levandovsky</sub> | **14** | 26 | <sub>Vilnius, Lithuania</sub> |
-| 609 | [Matas Valkūnas](https://github.com/Matulanas) <sub>&#64;Matulanas</sub> | **14** | 15 | <sub>Lithuania</sub> |
-| 610 | [Tautvydas Andrikys](https://github.com/esminis) <sub>&#64;esminis</sub> | **14** | 11 | <sub>Lithuania, Vilnius</sub> |
-| 611 | [Vytautas Preiksaitis](https://github.com/Loruz) <sub>&#64;Loruz</sub> | **14** | 10 | <sub>Klaipeda, Lithuania</sub> |
-| 612 | [Rokas](https://github.com/Rokiis1) <sub>&#64;Rokiis1</sub> | **14** | 10 | <sub>Lithuania/Vilnius</sub> |
-| 613 | [Simonas Rupšys](https://github.com/simonasr) <sub>&#64;simonasr</sub> | **14** | 10 | <sub>Lithuania</sub> |
-| 614 | [Astrida Jablonskytė](https://github.com/astridaaa) <sub>&#64;astridaaa</sub> | **14** | 9 | <sub>Vilnius, Lithuania</sub> |
-| 615 | [Aurimas Lickus](https://github.com/aurisl) <sub>&#64;aurisl</sub> | **14** | 6 | <sub>Vilnius, Lithuania</sub> |
-| 616 | [Jonas Danila](https://github.com/kriakiku) <sub>&#64;kriakiku</sub> | **14** | 6 | <sub>Vilnius, Lithuania</sub> |
-| 617 | [Rafael](https://github.com/Rafael-os) <sub>&#64;Rafael-os</sub> | **14** | 4 | <sub>Kaunas, Lithuania</sub> |
-| 618 | [Gustas Savickas](https://github.com/djsawicko) <sub>&#64;djsawicko</sub> | **14** | 2 | <sub>Lithuania</sub> |
-| 619 | [Arturas Kuznecovas](https://github.com/Arturas-K) <sub>&#64;Arturas-K</sub> | **14** | 1 | <sub>Lithuania</sub> |
-| 620 | [Simonas](https://github.com/stsimonas) <sub>&#64;stsimonas</sub> | **14** | 1 | <sub>Lithuania</sub> |
-| 621 | [Raimondas Pomarnacki](https://github.com/raimapo) <sub>&#64;raimapo</sub> | **14** | 0 | <sub>VIlnius, Lithuania</sub> |
-| 622 | [Audrius Karabanovas](https://github.com/shivas) <sub>&#64;shivas</sub> | **13** | 51 | <sub>Vilnius, Lithuania</sub> |
-| 623 | [hal9000cc](https://github.com/hal9000cc) <sub>&#64;hal9000cc</sub> | **13** | 0 | <sub>Vilnius, Lithuania</sub> |
-| 624 | [Ignas](https://github.com/Hoffs) <sub>&#64;Hoffs</sub> | **12** | 60 | <sub>Lithuania</sub> |
-| 625 | [Rokas Kašinskas](https://github.com/kasinskas) <sub>&#64;kasinskas</sub> | **12** | 0 | <sub>Lithuania</sub> |
-| 626 | [Sergej Kravcenko](https://github.com/Codewaves) <sub>&#64;Codewaves</sub> | **11** | 25 | <sub>Lithuania</sub> |
-| 627 | [Mantas Skripkauskas](https://github.com/m5kr1pka) <sub>&#64;m5kr1pka</sub> | **11** | 11 | <sub>Vilnius, Lithuania</sub> |
-| 628 | [Marius](https://github.com/Dissimilis) <sub>&#64;Dissimilis</sub> | **11** | 0 | <sub>Vilnius, Lithuania</sub> |
-| 629 | [Leo](https://github.com/leodeim) <sub>&#64;leodeim</sub> | **11** | 0 | <sub>Lithuania</sub> |
-| 630 | [MariusAlch](https://github.com/MariusAlch) <sub>&#64;MariusAlch</sub> | **11** | 0 | <sub>Vilnius, Lithuania</sub> |
-| 631 | [Rimantas Zukaitis](https://github.com/RimantasZ) <sub>&#64;RimantasZ</sub> | **11** | 0 | <sub>Vilnius</sub> |
-| 632 | [Darius Sabaliauskas](https://github.com/Jamagas) <sub>&#64;Jamagas</sub> | **10** | 19 | <sub>Vilnius, Lithuania</sub> |
-| 633 | [Augustas Budnikas](https://github.com/augisbud) <sub>&#64;augisbud</sub> | **10** | 15 | <sub>Vilnius, Lithuania</sub> |
-| 634 | [Karolis Astrauka](https://github.com/astrauka) <sub>&#64;astrauka</sub> | **10** | 0 | <sub>Vilnius, Lithuania</sub> |
-| 635 | [Gediminas Bačkevičius](https://github.com/gedbac) <sub>&#64;gedbac</sub> | **10** | 0 | <sub>Lithuania</sub> |
-| 636 | [Artur Subotkevič](https://github.com/subotkevic) <sub>&#64;subotkevic</sub> | **10** | 0 | <sub>Vilnius, Lithuania</sub> |
-| 637 | [Tadas Razmislavicius](https://github.com/tadasr) <sub>&#64;tadasr</sub> | **10** | 0 | <sub>Vilnius, Lithuania</sub> |
-| 638 | [Obydux](https://github.com/Obydux) <sub>&#64;Obydux</sub> | **9** | 13 | <sub>Lithuania</sub> |
-| 639 | [Aivaras Sevelevicius](https://github.com/asev) <sub>&#64;asev</sub> | **9** | 0 | <sub>Vilnius</sub> |
-| 640 | [kasp3r](https://github.com/kasp3r) <sub>&#64;kasp3r</sub> | **9** | 0 | <sub>Lithuania</sub> |
-| 641 | [Martynas Pocius](https://github.com/martasp) <sub>&#64;martasp</sub> | **8** | 34 | <sub>Lithuania</sub> |
-| 642 | [Vladislav Zhukov](https://github.com/zhukic) <sub>&#64;zhukic</sub> | **8** | 19 | <sub>Vilnius, Lithuania</sub> |
-| 643 | [Benas Ragauskas](https://github.com/Benas09) <sub>&#64;Benas09</sub> | **8** | 8 | <sub>Lithuania</sub> |
-| 644 | [Tadas Danielius](https://github.com/tadasdanielius) <sub>&#64;tadasdanielius</sub> | **8** | 0 | <sub>Vilnius, Lithuania</sub> |
-| 645 | [ulti](https://github.com/Up05) <sub>&#64;Up05</sub> | **8** | 0 | <sub>Lithuania</sub> |
-| 646 | [Claud](https://github.com/6ftClaud) <sub>&#64;6ftClaud</sub> | **7** | 0 | <sub>Lithuania</sub> |
-| 647 | [Yevhen Kolomeiko](https://github.com/Sad-Soul-Eater) <sub>&#64;Sad-Soul-Eater</sub> | **7** | 0 | <sub>Vilnius, Lithuania</sub> |
-| 648 | [Grantas Gadliauskas](https://github.com/grantas33) <sub>&#64;grantas33</sub> | **6** | 0 | <sub>Lithuania, Kaunas</sub> |
-| 649 | [Karolis](https://github.com/K3ntas) <sub>&#64;K3ntas</sub> | **6** | 0 | <sub>Vilnius</sub> |
-| 650 | [zukaitis](https://github.com/zukaitis) <sub>&#64;zukaitis</sub> | **6** | 0 | <sub>Lithuania</sub> |
-| 651 | [Vladas Maksimkinas](https://github.com/LittleTrickster) <sub>&#64;LittleTrickster</sub> | **5** | 9 | <sub>Lithuania</sub> |
-| 652 | [GedasFX](https://github.com/GedasFX) <sub>&#64;GedasFX</sub> | **5** | 0 | <sub>Kaunas, Lithuania</sub> |
-| 653 | [Ramojus Lapinskas](https://github.com/ramojus) <sub>&#64;ramojus</sub> | **5** | 0 | <sub>Vilnius, Lithuania</sub> |
-| 654 | [Mindaugas Šėmys](https://github.com/msemys) <sub>&#64;msemys</sub> | **4** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 655 | [Dovi](https://github.com/dovker) <sub>&#64;dovker</sub> | **4** | 0 | <sub>Vilnius, Lithuania</sub> |
-| 656 | [Mindaugas Kasparavičius](https://github.com/mindaugaskasp) <sub>&#64;mindaugaskasp</sub> | **4** | 0 | <sub>Lithuania</sub> |
-| 657 | [Gintas Z.](https://github.com/gintasz) <sub>&#64;gintasz</sub> | **3** | 0 | <sub>Lithuania, Vilnius</sub> |
-| 658 | [Karolis Nagys](https://github.com/thameeeh) <sub>&#64;thameeeh</sub> | **1** | 5 | <sub>Lithuania</sub> |
-| 659 | [Ausra](https://github.com/Ausra) <sub>&#64;Ausra</sub> | **1** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 660 | [keverza](https://github.com/keverza) <sub>&#64;keverza</sub> | **1** | 4 | <sub>Lithuania</sub> |
-| 661 | [Arnas](https://github.com/Arnelioo) <sub>&#64;Arnelioo</sub> | **1** | 3 | <sub>Lithuania</sub> |
-| 662 | [Edgaras Mickus](https://github.com/edgmic) <sub>&#64;edgmic</sub> | **1** | 3 | <sub>Lithuania</sub> |
-| 663 | [KatsiarynaMizhuryna](https://github.com/KatsiarynaMizhuryna) <sub>&#64;KatsiarynaMizhuryna</sub> | **0** | 35 | <sub>Vilnius, Lithuania</sub> |
-| 664 | [Dovile](https://github.com/doadom5) <sub>&#64;doadom5</sub> | **0** | 13 | <sub>lithuania</sub> |
-| 665 | [Night Owl Coder](https://github.com/asfer00786) <sub>&#64;asfer00786</sub> | **0** | 12 | <sub>Vilnius, Lithuania</sub> |
-| 666 | [Arminas Griesius](https://github.com/ArminasGriesius) <sub>&#64;ArminasGriesius</sub> | **0** | 11 | <sub>Vilnius, Lithuania</sub> |
-| 667 | [SandraMarciukaitiene](https://github.com/SandraMarciukaitiene) <sub>&#64;SandraMarciukaitiene</sub> | **0** | 10 | <sub>Lithuania</sub> |
-| 668 | [Vitalijus Trainys](https://github.com/tvitas) <sub>&#64;tvitas</sub> | **0** | 10 | <sub>Lithuania</sub> |
-| 669 | [Robertas](https://github.com/4tunea) <sub>&#64;4tunea</sub> | **0** | 5 | <sub>Lithuania, Kaunas</sub> |
-| 670 | [Albert](https://github.com/albertbarkovski) <sub>&#64;albertbarkovski</sub> | **0** | 5 | <sub>Vilnius, Lithuania</sub> |
-| 671 | [Grafas](https://github.com/Dara0002) <sub>&#64;Dara0002</sub> | **0** | 5 | <sub>Lithuania</sub> |
-| 672 | [Gvidas](https://github.com/disusen) <sub>&#64;disusen</sub> | **0** | 5 | <sub>Kaunas, Lithuania</sub> |
-| 673 | [Gleb-Kosachov](https://github.com/Gleb-Kosachov) <sub>&#64;Gleb-Kosachov</sub> | **0** | 5 | <sub>Lithuania</sub> |
-| 674 | [Mrudhukoushik&#95;Gandi](https://github.com/Koushik-Gandi) <sub>&#64;Koushik-Gandi</sub> | **0** | 5 | <sub>Vilnius, Lithuania</sub> |
-| 675 | [Gediminas Žebrovskis](https://github.com/01E0E1) <sub>&#64;01E0E1</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 676 | [ALEKSANDR CUCHRIAJEV](https://github.com/Acoptex) <sub>&#64;Acoptex</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 677 | [AgentCoconut](https://github.com/AgentCoconut) <sub>&#64;AgentCoconut</sub> | **0** | 4 | <sub>Kaunas, Lithuania.</sub> |
-| 678 | [Agne Pyrantaite](https://github.com/agne29) <sub>&#64;agne29</sub> | **0** | 4 | <sub>Kaunas, Lithuania</sub> |
-| 679 | [Aleksas Pielikis](https://github.com/aleksasp) <sub>&#64;aleksasp</sub> | **0** | 4 | <sub>vilnius, lithuania</sub> |
-| 680 | [Anastasiya T](https://github.com/AnastasiyaTur) <sub>&#64;AnastasiyaTur</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 681 | [Andrius Buivydas](https://github.com/andriusbuivydas) <sub>&#64;andriusbuivydas</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 682 | [Andy](https://github.com/Andy2510) <sub>&#64;Andy2510</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 683 | [UAB Latgala](https://github.com/AnyIdeasAds) <sub>&#64;AnyIdeasAds</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 684 | [Agnius Pazecka](https://github.com/ap0026) <sub>&#64;ap0026</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 685 | [Aras Butauskas](https://github.com/arasbutauskas) <sub>&#64;arasbutauskas</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 686 | [Ineta](https://github.com/armanaviciute) <sub>&#64;armanaviciute</sub> | **0** | 4 | <sub>Lithuania, Vilnius</sub> |
-| 687 | [Arminas Grigalius](https://github.com/arminas) <sub>&#64;arminas</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 688 | [Arsen Arn](https://github.com/ArsenArn) <sub>&#64;ArsenArn</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 689 | [Arthur](https://github.com/ArthurMolo) <sub>&#64;ArthurMolo</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 690 | [ggm](https://github.com/ArturasJancis) <sub>&#64;ArturasJancis</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 691 | [Adomas Skliutas](https://github.com/ASkliutas) <sub>&#64;ASkliutas</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 692 | [Augustinas](https://github.com/augustinas-banikonis) <sub>&#64;augustinas-banikonis</sub> | **0** | 4 | <sub>Kaunas, Lithuania</sub> |
-| 693 | [Augustas Zaltauskas](https://github.com/augzal) <sub>&#64;augzal</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 694 | [av34as](https://github.com/av34as) <sub>&#64;av34as</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 695 | [b1cloud](https://github.com/b1cloud) <sub>&#64;b1cloud</sub> | **0** | 4 | <sub>Klaipeda, Lithuania</sub> |
-| 696 | [Balis Susnys](https://github.com/Balisz) <sub>&#64;Balisz</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 697 | [Bekhzod](https://github.com/bekkho) <sub>&#64;bekkho</sub> | **0** | 4 | <sub>Kaunas, Lithuania</sub> |
-| 698 | [Birute Lauzonyte](https://github.com/birutelauzonyte) <sub>&#64;birutelauzonyte</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 699 | [Allan Bjerrum](https://github.com/bjalas) <sub>&#64;bjalas</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 700 | [BlueElixir](https://github.com/BlueElixir) <sub>&#64;BlueElixir</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 701 | [Tomas Bumbulis](https://github.com/BurningMAAN) <sub>&#64;BurningMAAN</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 702 | [Martynas Zaloga](https://github.com/cellardoor2627) <sub>&#64;cellardoor2627</sub> | **0** | 4 | <sub>Vilnius Lithuania</sub> |
-| 703 | [Gia Vitkute](https://github.com/codingnomadgirl) <sub>&#64;codingnomadgirl</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 704 | [Danielius](https://github.com/danielius1grigalis) <sub>&#64;danielius1grigalis</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 705 | [Darius Vileikis](https://github.com/darioskis) <sub>&#64;darioskis</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 706 | [Denis Dissonance](https://github.com/den258258) <sub>&#64;den258258</sub> | **0** | 4 | <sub>lithuania</sub> |
-| 707 | [Viljamas](https://github.com/Diegas) <sub>&#64;Diegas</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 708 | [Dmitrijus](https://github.com/Dmitrijus9001) <sub>&#64;Dmitrijus9001</sub> | **0** | 4 | <sub>Vilnius, Lithuania.</sub> |
-| 709 | [Gintarė](https://github.com/doaqj-wkd) <sub>&#64;doaqj-wkd</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 710 | [Domas Piragius](https://github.com/DomasPiragius) <sub>&#64;DomasPiragius</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 711 | [Domcxz](https://github.com/Domcxz) <sub>&#64;Domcxz</sub> | **0** | 4 | <sub>Vilnius (Lithuania)</sub> |
-| 712 | [Georgij M](https://github.com/este-microondas) <sub>&#64;este-microondas</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 713 | [GoKarolis](https://github.com/GoKarolis) <sub>&#64;GoKarolis</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 714 | [HellDuke](https://github.com/HellDuke) <sub>&#64;HellDuke</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 715 | [Kami](https://github.com/KA-MIS) <sub>&#64;KA-MIS</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 716 | [Mindaugas Karla](https://github.com/mindaugas-karla) <sub>&#64;mindaugas-karla</sub> | **0** | 4 | <sub>Lithuania, Vilnius</sub> |
-| 717 | [motiejuskasp](https://github.com/motiejuskasp) <sub>&#64;motiejuskasp</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 718 | [Vladimir](https://github.com/Mucson) <sub>&#64;Mucson</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 719 | [Robertas Nikiferovičius](https://github.com/Roobke) <sub>&#64;Roobke</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 720 | [iscodingstillcool](https://github.com/sadenis23) <sub>&#64;sadenis23</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 721 | [Edward](https://github.com/Tarantulo) <sub>&#64;Tarantulo</sub> | **0** | 4 | <sub>Kaunas, Lithuania</sub> |
-| 722 | [Tauras Aleksandravičius](https://github.com/taurasale) <sub>&#64;taurasale</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 723 | [Edvinas Urbonas](https://github.com/TerribleOP) <sub>&#64;TerribleOP</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 724 | [TrsutNFT](https://github.com/trustnftOfficial) <sub>&#64;trustnftOfficial</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 725 | [Domas](https://github.com/xrva) <sub>&#64;xrva</sub> | **0** | 4 | <sub>Lithuania</sub> |
-| 726 | [Agne Varanauskiene](https://github.com/agnevar) <sub>&#64;agnevar</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 727 | [Agnė](https://github.com/Agniii) <sub>&#64;Agniii</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 728 | [Aivarasz](https://github.com/Aivaraz) <sub>&#64;Aivaraz</sub> | **0** | 3 | <sub>Klaipėda, Lithuania</sub> |
-| 729 | [Aliaksandr Naumkin](https://github.com/AliaksandrNaumkin) <sub>&#64;AliaksandrNaumkin</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 730 | [Augustas Lingys](https://github.com/ALingys) <sub>&#64;ALingys</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 731 | [alvile](https://github.com/alviju) <sub>&#64;alviju</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 732 | [Anastasija Židovlenkova](https://github.com/anastasija-z) <sub>&#64;anastasija-z</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 733 | [andr0genas](https://github.com/andr0genas) <sub>&#64;andr0genas</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 734 | [Andrelissss](https://github.com/Andrelissss) <sub>&#64;Andrelissss</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 735 | [Andrius Burba](https://github.com/Andrius-Burba) <sub>&#64;Andrius-Burba</sub> | **0** | 3 | <sub>Varėna, Lithuania</sub> |
-| 736 | [Andrius](https://github.com/AndriusV4) <sub>&#64;AndriusV4</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 737 | [Andrzej Sokolowski](https://github.com/andsok2) <sub>&#64;andsok2</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 738 | [anonimo](https://github.com/anonimo9) <sub>&#64;anonimo9</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 739 | [Justinas Sapezinskas](https://github.com/Apentacon-zz) <sub>&#64;Apentacon-zz</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 740 | [Arnas Kasparas](https://github.com/Ar0) <sub>&#64;Ar0</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 741 | [Audrius](https://github.com/Aruidas) <sub>&#64;Aruidas</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 742 | [Arūnas Franckevičius](https://github.com/arunasf) <sub>&#64;arunasf</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 743 | [Arūnas Pikelis](https://github.com/arunciss) <sub>&#64;arunciss</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 744 | [Augustas Krasauskas](https://github.com/AugustasKras) <sub>&#64;AugustasKras</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 745 | [Dr. Augustas Vaitkevičius](https://github.com/AugVait) <sub>&#64;AugVait</sub> | **0** | 3 | <sub>Vinius, Lithuania</sub> |
-| 746 | [Vytenis](https://github.com/auxtheias) <sub>&#64;auxtheias</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 747 | [Baltramiejus Grite](https://github.com/baltramiejusgrite) <sub>&#64;baltramiejusgrite</sub> | **0** | 3 | <sub>Lithuania, Vilnius</sub> |
-| 748 | [Darius Kirna](https://github.com/BangisBanginis) <sub>&#64;BangisBanginis</sub> | **0** | 3 | <sub>Kaunas, Lithuania</sub> |
-| 749 | [Mikhail](https://github.com/baseptr) <sub>&#64;baseptr</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 750 | [BeemoCoder](https://github.com/BeemoCoder) <sub>&#64;BeemoCoder</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 589 | [Ignas Urba](https://github.com/ignasurba) <sub>&#64;ignasurba</sub> | **15** | 5 | <sub>Vilnius, Lithuania</sub> |
+| 590 | [Irma Rasikaite](https://github.com/moriko) <sub>&#64;moriko</sub> | **15** | 5 | <sub>Vilnius, Lithuania</sub> |
+| 591 | [Vytenis Sidabras](https://github.com/VytenisSidabras) <sub>&#64;VytenisSidabras</sub> | **15** | 5 | <sub>Vilnius, Lithuania</sub> |
+| 592 | [Domantas](https://github.com/Doomann) <sub>&#64;Doomann</sub> | **15** | 4 | <sub>Lithuania, Vilnius</sub> |
+| 593 | [Daniil Pyšniak](https://github.com/dpk125) <sub>&#64;dpk125</sub> | **15** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 594 | [Monika Pudlovskytė](https://github.com/pudlovskyte) <sub>&#64;pudlovskyte</sub> | **15** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 595 | [Benas Mandravickas](https://github.com/benmandr) <sub>&#64;benmandr</sub> | **15** | 2 | <sub>Kaunas, Lithuania</sub> |
+| 596 | [Dimitrijus Stepanov](https://github.com/dmtrjs) <sub>&#64;dmtrjs</sub> | **15** | 2 | <sub>Vilnius, Lithuania</sub> |
+| 597 | [Rima](https://github.com/RimaSem) <sub>&#64;RimaSem</sub> | **15** | 1 | <sub>Klaipėda, Lithuania / Remote</sub> |
+| 598 | [Daniil Yarmalkevich](https://github.com/ypldan) <sub>&#64;ypldan</sub> | **15** | 1 | <sub>Vilnius, Lithuania</sub> |
+| 599 | [Andrius K](https://github.com/akrisiun) <sub>&#64;akrisiun</sub> | **14** | 144 | <sub>Kaunas, Lithuania</sub> |
+| 600 | [Dainius](https://github.com/dainiuxt) <sub>&#64;dainiuxt</sub> | **14** | 93 | <sub>Lithuania, KLP</sub> |
+| 601 | [Marius](https://github.com/recallfx) <sub>&#64;recallfx</sub> | **14** | 74 | <sub>Vilnius, Lithuania</sub> |
+| 602 | [Mantas Kaveckas](https://github.com/mantaskaveckas) <sub>&#64;mantaskaveckas</sub> | **14** | 65 | <sub>Kaunas, Lithuania</sub> |
+| 603 | [Juozas Polikevičius](https://github.com/Onixaz) <sub>&#64;Onixaz</sub> | **14** | 64 | <sub>Vilnius, Lithuania</sub> |
+| 604 | [Lukas Šupienis](https://github.com/lukassup) <sub>&#64;lukassup</sub> | **14** | 59 | <sub>Lithuania</sub> |
+| 605 | [Baha Celik](https://github.com/p3rc1va1) <sub>&#64;p3rc1va1</sub> | **14** | 54 | <sub>Vilnius, Lithuania</sub> |
+| 606 | [Dovydas Venckus](https://github.com/dovydasvenckus) <sub>&#64;dovydasvenckus</sub> | **14** | 49 | <sub>Vilnius, Lithuania</sub> |
+| 607 | [Paulius Lapienis](https://github.com/Foxicution) <sub>&#64;Foxicution</sub> | **14** | 47 | <sub>Kaunas, Lithuania</sub> |
+| 608 | [EshanSengupta](https://github.com/atpugneSnahsE) <sub>&#64;atpugneSnahsE</sub> | **14** | 44 | <sub>Lithuania</sub> |
+| 609 | [Artūras Sotničenko](https://github.com/tuturis) <sub>&#64;tuturis</sub> | **14** | 44 | <sub>Lithuania</sub> |
+| 610 | [Valdas Rapsevicius](https://github.com/valdasraps) <sub>&#64;valdasraps</sub> | **14** | 35 | <sub>Vilnius, Lithuania</sub> |
+| 611 | [Gabriele Jan](https://github.com/janusonyte) <sub>&#64;janusonyte</sub> | **14** | 32 | <sub>Šiauliai, Lithuania</sub> |
+| 612 | [Rytis Augustauskas](https://github.com/rytisss) <sub>&#64;rytisss</sub> | **14** | 32 | <sub>Kaunas, Lithuania</sub> |
+| 613 | [Ignas Pangonis](https://github.com/ignaspangonis) <sub>&#64;ignaspangonis</sub> | **14** | 28 | <sub>Vilnius, Lithuania</sub> |
+| 614 | [Simonas](https://github.com/simposk) <sub>&#64;simposk</sub> | **14** | 28 | <sub>Kaunas, Lithuania</sub> |
+| 615 | [Tomas](https://github.com/hitman99) <sub>&#64;hitman99</sub> | **14** | 26 | <sub>Lithuania, Kaunas</sub> |
+| 616 | [Yegor Levandovskyi](https://github.com/levandovsky) <sub>&#64;levandovsky</sub> | **14** | 26 | <sub>Vilnius, Lithuania</sub> |
+| 617 | [Raimondas Pomarnacki](https://github.com/raimapo) <sub>&#64;raimapo</sub> | **14** | 18 | <sub>VIlnius, Lithuania</sub> |
+| 618 | [Rokas Sondaras](https://github.com/VeryFastSnail) <sub>&#64;VeryFastSnail</sub> | **14** | 16 | <sub>Lithuania</sub> |
+| 619 | [Matas Valkūnas](https://github.com/Matulanas) <sub>&#64;Matulanas</sub> | **14** | 15 | <sub>Lithuania</sub> |
+| 620 | [Justinas](https://github.com/JustPause) <sub>&#64;JustPause</sub> | **14** | 13 | <sub>Lithuania</sub> |
+| 621 | [Justas Raudonius](https://github.com/justrau) <sub>&#64;justrau</sub> | **14** | 12 | <sub>Lithuania</sub> |
+| 622 | [Mykolas Raižys](https://github.com/rmykolas) <sub>&#64;rmykolas</sub> | **14** | 12 | <sub>Vilnius, Lithuania</sub> |
+| 623 | [Tautvydas Andrikys](https://github.com/esminis) <sub>&#64;esminis</sub> | **14** | 11 | <sub>Lithuania, Vilnius</sub> |
+| 624 | [Vytautas Preiksaitis](https://github.com/Loruz) <sub>&#64;Loruz</sub> | **14** | 10 | <sub>Klaipeda, Lithuania</sub> |
+| 625 | [Rokas](https://github.com/Rokiis1) <sub>&#64;Rokiis1</sub> | **14** | 10 | <sub>Lithuania/Vilnius</sub> |
+| 626 | [Simonas Rupšys](https://github.com/simonasr) <sub>&#64;simonasr</sub> | **14** | 10 | <sub>Lithuania</sub> |
+| 627 | [Astrida Jablonskytė](https://github.com/astridaaa) <sub>&#64;astridaaa</sub> | **14** | 9 | <sub>Vilnius, Lithuania</sub> |
+| 628 | [Evaldas Užkuras](https://github.com/EvaldasUzkuras) <sub>&#64;EvaldasUzkuras</sub> | **14** | 9 | <sub>Lithuania, Kaunas</sub> |
+| 629 | [Tichij](https://github.com/Tichij) <sub>&#64;Tichij</sub> | **14** | 7 | <sub>Lithuania</sub> |
+| 630 | [Jonas Danila](https://github.com/kriakiku) <sub>&#64;kriakiku</sub> | **14** | 6 | <sub>Vilnius, Lithuania</sub> |
+| 631 | [Mantas Miežinas](https://github.com/miezis) <sub>&#64;miezis</sub> | **14** | 6 | <sub>Kaunas, Lithuania</sub> |
+| 632 | [Rafael](https://github.com/Rafael-os) <sub>&#64;Rafael-os</sub> | **14** | 4 | <sub>Kaunas, Lithuania</sub> |
+| 633 | [Gustas Savickas](https://github.com/djsawicko) <sub>&#64;djsawicko</sub> | **14** | 2 | <sub>Lithuania</sub> |
+| 634 | [Arturas Kuznecovas](https://github.com/Arturas-K) <sub>&#64;Arturas-K</sub> | **14** | 1 | <sub>Lithuania</sub> |
+| 635 | [Gailius Kazlauskas](https://github.com/gaikaz) <sub>&#64;gaikaz</sub> | **14** | 1 | <sub>Lithuania</sub> |
+| 636 | [Simonas](https://github.com/stsimonas) <sub>&#64;stsimonas</sub> | **14** | 1 | <sub>Lithuania</sub> |
+| 637 | [Ana Višnevskaja](https://github.com/anavisnia) <sub>&#64;anavisnia</sub> | **13** | 84 | <sub>Vilnius, Lithuania</sub> |
+| 638 | [Rytis Grincevičius](https://github.com/grinry) <sub>&#64;grinry</sub> | **13** | 66 | <sub>Vilnius, Lithuania</sub> |
+| 639 | [Kyryl Lebedenko](https://github.com/Swanchick) <sub>&#64;Swanchick</sub> | **13** | 60 | <sub>Vilnius, Lithuania</sub> |
+| 640 | [Matas Mažeika](https://github.com/matasmazeikaa) <sub>&#64;matasmazeikaa</sub> | **13** | 58 | <sub>Lithuania</sub> |
+| 641 | [Aurelijus Banelis](https://github.com/aurelijusb) <sub>&#64;aurelijusb</sub> | **13** | 51 | <sub>Lithuania</sub> |
+| 642 | [Audrius Karabanovas](https://github.com/shivas) <sub>&#64;shivas</sub> | **13** | 51 | <sub>Vilnius, Lithuania</sub> |
+| 643 | [Muzaffar](https://github.com/muzaffartaghiyev) <sub>&#64;muzaffartaghiyev</sub> | **13** | 48 | <sub>Vilnius,Lithuania</sub> |
+| 644 | [Crypto Tygas](https://github.com/tygas) <sub>&#64;tygas</sub> | **13** | 46 | <sub>Lithuania, Kaunas</sub> |
+| 645 | [Alvydas Vitkauskas](https://github.com/avitkauskas) <sub>&#64;avitkauskas</sub> | **13** | 44 | <sub>Vilnius, Lithuania</sub> |
+| 646 | [Yury Zhykharka](https://github.com/YuryHouse) <sub>&#64;YuryHouse</sub> | **13** | 42 | <sub>Vilnius, Lithuania</sub> |
+| 647 | [Žygimantas Gatelis](https://github.com/zygisx) <sub>&#64;zygisx</sub> | **13** | 40 | <sub>Vilnius, Lithuania</sub> |
+| 648 | [Andriy Rukas](https://github.com/Andrukas8) <sub>&#64;Andrukas8</sub> | **13** | 38 | <sub>Lithuania</sub> |
+| 649 | [Jurgis Bridžius](https://github.com/bridzius) <sub>&#64;bridzius</sub> | **13** | 36 | <sub>Vilnius, Lithuania</sub> |
+| 650 | [Kristupas Stumbrys](https://github.com/Kristonitas) <sub>&#64;Kristonitas</sub> | **13** | 35 | <sub>Vilnius, Lithuania</sub> |
+| 651 | [Tomas Brazys](https://github.com/deees) <sub>&#64;deees</sub> | **13** | 33 | <sub>Lithuania</sub> |
+| 652 | [Benas Budrys](https://github.com/BenasB) <sub>&#64;BenasB</sub> | **13** | 31 | <sub>Lithuania</sub> |
+| 653 | [rokas tamosiunas](https://github.com/trokas) <sub>&#64;trokas</sub> | **13** | 29 | <sub>Lithuania</sub> |
+| 654 | [Deividas Strioga](https://github.com/deividasstr) <sub>&#64;deividasstr</sub> | **13** | 26 | <sub>Vilnius, Lithuania</sub> |
+| 655 | [Aivaras](https://github.com/acenkus) <sub>&#64;acenkus</sub> | **13** | 25 | <sub>Vilnius, Lithuania</sub> |
+| 656 | [Kestutis Kurienius](https://github.com/KurKestutis) <sub>&#64;KurKestutis</sub> | **13** | 23 | <sub>Vilnius, Lithuania</sub> |
+| 657 | [Justinas](https://github.com/BosonicJustin) <sub>&#64;BosonicJustin</sub> | **13** | 17 | <sub>Vilnius, Lithuania</sub> |
+| 658 | [Md Yousuf Ali Rafi](https://github.com/yousuf-ali-rafi) <sub>&#64;yousuf-ali-rafi</sub> | **13** | 17 | <sub>Vilnius, Lithuania</sub> |
+| 659 | [Elvinas Žukauskas](https://github.com/m1zukash1) <sub>&#64;m1zukash1</sub> | **13** | 16 | <sub>Lithuania, Vilnius</sub> |
+| 660 | [Tomas Bartkus](https://github.com/SteelzZ) <sub>&#64;SteelzZ</sub> | **13** | 16 | <sub>Lithuania</sub> |
+| 661 | [Lukas](https://github.com/Dambre) <sub>&#64;Dambre</sub> | **13** | 15 | <sub>Lithuania</sub> |
+| 662 | [hal9000cc](https://github.com/hal9000cc) <sub>&#64;hal9000cc</sub> | **13** | 15 | <sub>Vilnius, Lithuania</sub> |
+| 663 | [Markas Cherry](https://github.com/MarkasCherry) <sub>&#64;MarkasCherry</sub> | **13** | 15 | <sub>Lithuania</sub> |
+| 664 | [Julius](https://github.com/Jul1us5) <sub>&#64;Jul1us5</sub> | **13** | 12 | <sub>Lithuania</sub> |
+| 665 | [Edvinas Aržatskis](https://github.com/arzatskis) <sub>&#64;arzatskis</sub> | **13** | 10 | <sub>Vilnius, Lithuania</sub> |
+| 666 | [Nathan Jay Baker](https://github.com/HeeeyNathan) <sub>&#64;HeeeyNathan</sub> | **13** | 10 | <sub>Vilnius, Lithuania</sub> |
+| 667 | [Flavia Maciulevicius](https://github.com/FlaviaTaynara) <sub>&#64;FlaviaTaynara</sub> | **13** | 9 | <sub>Lithuania</sub> |
+| 668 | [Mikhail Prosmitskiy](https://github.com/imikailoby) <sub>&#64;imikailoby</sub> | **13** | 9 | <sub>Vilnius, Lithuania</sub> |
+| 669 | [Justinas Teselis](https://github.com/justinnas) <sub>&#64;justinnas</sub> | **13** | 8 | <sub>Lithuania</sub> |
+| 670 | [Joseph Artsimovich](https://github.com/Tulon) <sub>&#64;Tulon</sub> | **13** | 8 | <sub>Lithuania</sub> |
+| 671 | [Laurynas Gadliauskas](https://github.com/laurynasgadl) <sub>&#64;laurynasgadl</sub> | **13** | 7 | <sub>Vilnius, Lithuania</sub> |
+| 672 | [Aurimas Lickus](https://github.com/aurisl) <sub>&#64;aurisl</sub> | **13** | 6 | <sub>Vilnius, Lithuania</sub> |
+| 673 | [Vytautas Krakauskas](https://github.com/vytautas) <sub>&#64;vytautas</sub> | **13** | 6 | <sub>Lithuania</sub> |
+| 674 | [Roman](https://github.com/212850a) <sub>&#64;212850a</sub> | **13** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 675 | [Mantas Tumenas](https://github.com/MantasTumenas) <sub>&#64;MantasTumenas</sub> | **13** | 4 | <sub>Lithuania</sub> |
+| 676 | [Domas Pozniakas](https://github.com/pozniakas) <sub>&#64;pozniakas</sub> | **13** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 677 | [Gediminas Bagdonas](https://github.com/GediminasB) <sub>&#64;GediminasB</sub> | **13** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 678 | [Eglė Gedgaudaitė](https://github.com/egleged) <sub>&#64;egleged</sub> | **13** | 2 | <sub>Lithuania</sub> |
+| 679 | [Ernestas Narmontas](https://github.com/enarmontas) <sub>&#64;enarmontas</sub> | **13** | 2 | <sub>Vilnius, Lithuania</sub> |
+| 680 | [Karolis Kazlauskis](https://github.com/kazlauskis) <sub>&#64;kazlauskis</sub> | **13** | 2 | <sub>Lithuania</sub> |
+| 681 | [Martynas Padarauskas](https://github.com/Sxoo) <sub>&#64;Sxoo</sub> | **13** | 2 | <sub>Lithuania</sub> |
+| 682 | [Aleksandras](https://github.com/Alexandre887) <sub>&#64;Alexandre887</sub> | **13** | 1 | <sub>Lithuania</sub> |
+| 683 | [Povilas](https://github.com/Nostromo-618) <sub>&#64;Nostromo-618</sub> | **13** | 1 | <sub>Lithuania</sub> |
+| 684 | [Andrius](https://github.com/andriussev) <sub>&#64;andriussev</sub> | **13** | 0 | <sub>Lithuania</sub> |
+| 685 | [Audrius Kažukauskas](https://github.com/audriusk) <sub>&#64;audriusk</sub> | **13** | 0 | <sub>Klaipėda, Lithuania</sub> |
+| 686 | [Den](https://github.com/denisix) <sub>&#64;denisix</sub> | **12** | 79 | <sub>Lithuania, Vilnius</sub> |
+| 687 | [Sigita](https://github.com/Si-ghub) <sub>&#64;Si-ghub</sub> | **12** | 66 | <sub>Vilnius, Lithuania</sub> |
+| 688 | [Paulius Rimgaila](https://github.com/user1990) <sub>&#64;user1990</sub> | **12** | 66 | <sub>Kaunas, Lithuania</sub> |
+| 689 | [Andrey](https://github.com/jekyll2014) <sub>&#64;jekyll2014</sub> | **12** | 64 | <sub>Lithuania, Vilnius</sub> |
+| 690 | [Ignas](https://github.com/Hoffs) <sub>&#64;Hoffs</sub> | **12** | 60 | <sub>Lithuania</sub> |
+| 691 | [Simas Janusas](https://github.com/SimasJan) <sub>&#64;SimasJan</sub> | **12** | 55 | <sub>Vilnius, Lithuania</sub> |
+| 692 | [Gytis Karčiauskas](https://github.com/gyKa) <sub>&#64;gyKa</sub> | **12** | 54 | <sub>Vilnius, Lithuania</sub> |
+| 693 | [Virginijus Magelinskas](https://github.com/vmag) <sub>&#64;vmag</sub> | **12** | 54 | <sub>Kaunas, Lithuania</sub> |
+| 694 | [Aivaras Voveris](https://github.com/farico) <sub>&#64;farico</sub> | **12** | 53 | <sub>Vilnius, Lithuania</sub> |
+| 695 | [Yevhenii](https://github.com/ugened47) <sub>&#64;ugened47</sub> | **12** | 51 | <sub>Lithuania</sub> |
+| 696 | [Aze](https://github.com/azegas) <sub>&#64;azegas</sub> | **12** | 49 | <sub>Lithuania</sub> |
+| 697 | [Martynas Kadiša](https://github.com/martynaskadisa) <sub>&#64;martynaskadisa</sub> | **12** | 47 | <sub>Lithuania</sub> |
+| 698 | [Evgeniy Terekhin](https://github.com/verrchu) <sub>&#64;verrchu</sub> | **12** | 46 | <sub>Vilnius, Lithuania</sub> |
+| 699 | [Kostas Manionis](https://github.com/kostasmanionis) <sub>&#64;kostasmanionis</sub> | **12** | 41 | <sub>Vilnius, Lithuania</sub> |
+| 700 | [Vladimir Karin](https://github.com/VladimirKarin) <sub>&#64;VladimirKarin</sub> | **12** | 34 | <sub>Lithuania, Klaipeda</sub> |
+| 701 | [Lukas Neverauskis](https://github.com/lukasnee) <sub>&#64;lukasnee</sub> | **12** | 32 | <sub>Lithuania, Vilnius</sub> |
+| 702 | [Andrius Miasnikovas](https://github.com/andriusm) <sub>&#64;andriusm</sub> | **12** | 31 | <sub>Lithuania</sub> |
+| 703 | [vzurauskas](https://github.com/vzurauskas) <sub>&#64;vzurauskas</sub> | **12** | 31 | <sub>Vilnius, Lithuania</sub> |
+| 704 | [Marius Grigaitis](https://github.com/marltu) <sub>&#64;marltu</sub> | **12** | 29 | <sub>Lithuania</sub> |
+| 705 | [Valentinas Kaminskas](https://github.com/valentk777) <sub>&#64;valentk777</sub> | **12** | 29 | <sub>Lithuania, Vilnius</sub> |
+| 706 | [Arnas Udovič](https://github.com/zordsdavini) <sub>&#64;zordsdavini</sub> | **12** | 29 | <sub>Vilnius, Lithuania</sub> |
+| 707 | [Rokas Kašinskas](https://github.com/kasinskas) <sub>&#64;kasinskas</sub> | **12** | 28 | <sub>Lithuania</sub> |
+| 708 | [Tadas Valiukas](https://github.com/tadovas) <sub>&#64;tadovas</sub> | **12** | 27 | <sub>Lithuania</sub> |
+| 709 | [Ilja Hrozau](https://github.com/grozail) <sub>&#64;grozail</sub> | **12** | 25 | <sub>Kaunas, Kauno, Lithuania</sub> |
+| 710 | [Giedre Bielske](https://github.com/giedrebi) <sub>&#64;giedrebi</sub> | **12** | 24 | <sub>Klaipeda, Lithuania</sub> |
+| 711 | [Piero de Salvia](https://github.com/pierods) <sub>&#64;pierods</sub> | **12** | 23 | <sub>Vilnius, Lithuania</sub> |
+| 712 | [Ovidijus Stankaitis](https://github.com/OvidijusStankaitis) <sub>&#64;OvidijusStankaitis</sub> | **12** | 22 | <sub>Vilnius, Lithuania</sub> |
+| 713 | [Robertas](https://github.com/zamblauskas) <sub>&#64;zamblauskas</sub> | **12** | 22 | <sub>Vilnius, Lithuania</sub> |
+| 714 | [Giedrius Slavinskas](https://github.com/gdrius) <sub>&#64;gdrius</sub> | **12** | 20 | <sub>Kaunas, Lithuania</sub> |
+| 715 | [Artūras Pikšrys](https://github.com/arturaspiksrys) <sub>&#64;arturaspiksrys</sub> | **12** | 19 | <sub>Vilnius, Lithuania</sub> |
+| 716 | [Eimantas Likas](https://github.com/eimantaaas) <sub>&#64;eimantaaas</sub> | **12** | 19 | <sub>Vilnius, Lithuania</sub> |
+| 717 | [Gediminas Rimša](https://github.com/grimsa) <sub>&#64;grimsa</sub> | **12** | 18 | <sub>Vilnius, Lithuania</sub> |
+| 718 | [Pavelas](https://github.com/Pavelas) <sub>&#64;Pavelas</sub> | **12** | 18 | <sub>Vilnius, Lithuania</sub> |
+| 719 | [Kotryna Šlepetytė](https://github.com/sniegapele) <sub>&#64;sniegapele</sub> | **12** | 17 | <sub>Vilnius, Lithuania</sub> |
+| 720 | [Tomas Leonavičius](https://github.com/Toxicom) <sub>&#64;Toxicom</sub> | **12** | 17 | <sub>Kaunas, Lithuania</sub> |
+| 721 | [Maxim](https://github.com/maxqwerty) <sub>&#64;maxqwerty</sub> | **12** | 16 | <sub>Lithuania</sub> |
+| 722 | [Laurynas Tretjakovas](https://github.com/n3ziniuka5) <sub>&#64;n3ziniuka5</sub> | **12** | 15 | <sub>Lithuania</sub> |
+| 723 | [BeNikis](https://github.com/BeNikis) <sub>&#64;BeNikis</sub> | **12** | 14 | <sub>Vilnius , Lithuania</sub> |
+| 724 | [Denis Goloborodko](https://github.com/goldena) <sub>&#64;goldena</sub> | **12** | 14 | <sub>Lithuania</sub> |
+| 725 | [Darius Kucinskas](https://github.com/dkucinskas) <sub>&#64;dkucinskas</sub> | **12** | 12 | <sub>Kaunas, Lithuania</sub> |
+| 726 | [Mantas Siukstas](https://github.com/MantasTech) <sub>&#64;MantasTech</sub> | **12** | 12 | <sub>Vilnius, Lithuania</sub> |
+| 727 | [Valeriia Vaganova](https://github.com/RogueCookie) <sub>&#64;RogueCookie</sub> | **12** | 12 | <sub>Lithuania</sub> |
+| 728 | [RXD/TXD](https://github.com/rxdtxd) <sub>&#64;rxdtxd</sub> | **12** | 12 | <sub>Vilnius, Lithuania</sub> |
+| 729 | [splexas](https://github.com/splexas) <sub>&#64;splexas</sub> | **12** | 12 | <sub>Lithuania</sub> |
+| 730 | [Mažvydas Skuodas](https://github.com/wanis) <sub>&#64;wanis</sub> | **12** | 12 | <sub>Lithuania</sub> |
+| 731 | [kestas](https://github.com/superboxes) <sub>&#64;superboxes</sub> | **12** | 11 | <sub>Lithuania</sub> |
+| 732 | [Dainius Daukševičius](https://github.com/Dainius14) <sub>&#64;Dainius14</sub> | **12** | 9 | <sub>Lithuania</sub> |
+| 733 | [Hermis Kasperavičius](https://github.com/hermis501) <sub>&#64;hermis501</sub> | **12** | 9 | <sub>Lithuania</sub> |
+| 734 | [Miglius Alaburda](https://github.com/miglius) <sub>&#64;miglius</sub> | **12** | 9 | <sub>Vilnius, Lithuania</sub> |
+| 735 | [Dalius Pamedytis](https://github.com/daliuspamedytis1393) <sub>&#64;daliuspamedytis1393</sub> | **12** | 7 | <sub>Vilnius, Lithuania</sub> |
+| 736 | [Virtouzo](https://github.com/Virtouzo) <sub>&#64;Virtouzo</sub> | **12** | 7 | <sub>Lithuania</sub> |
+| 737 | [Alaksandr Lavončyk](https://github.com/lavoncyk) <sub>&#64;lavoncyk</sub> | **12** | 6 | <sub>Vilnius, Lithuania</sub> |
+| 738 | [Tomas B.](https://github.com/toxic) <sub>&#64;toxic</sub> | **12** | 6 | <sub>Vilnius, Lithuania</sub> |
+| 739 | [Vilius](https://github.com/viliuspovilaika) <sub>&#64;viliuspovilaika</sub> | **12** | 6 | <sub>Lithuania</sub> |
+| 740 | [Laurynas Ragauskas](https://github.com/laurynasra) <sub>&#64;laurynasra</sub> | **12** | 5 | <sub>Vilnius, Lithuania</sub> |
+| 741 | [Liutauras Januškas](https://github.com/liutaurasjanuskas) <sub>&#64;liutaurasjanuskas</sub> | **12** | 5 | <sub>Lithuania</sub> |
+| 742 | [Edvinas Balčiūnas](https://github.com/edvinasba1) <sub>&#64;edvinasba1</sub> | **12** | 4 | <sub>Lithuania</sub> |
+| 743 | [Saulius Mačiulis](https://github.com/sauliusm) <sub>&#64;sauliusm</sub> | **12** | 2 | <sub>Vilnius, Lithuania</sub> |
+| 744 | [Regijus Borodinas](https://github.com/RegijusBorodinas) <sub>&#64;RegijusBorodinas</sub> | **12** | 1 | <sub>Lithuania</sub> |
+| 745 | [Arturas Raizys](https://github.com/arturas-raizys) <sub>&#64;arturas-raizys</sub> | **12** | 0 | <sub>Lithuania</sub> |
+| 746 | [Dovydas Mikalauskas](https://github.com/D0vydas) <sub>&#64;D0vydas</sub> | **12** | 0 | <sub>Vilnius, Lithuania</sub> |
+| 747 | [Martynas](https://github.com/MartynasKupsys) <sub>&#64;MartynasKupsys</sub> | **12** | 0 | <sub>Lithuania</sub> |
+| 748 | [Paulius Kašiuba](https://github.com/PauliusKK) <sub>&#64;PauliusKK</sub> | **12** | 0 | <sub>Vilnius, Lithuania</sub> |
+| 749 | [Rokas Baršauskas](https://github.com/rokbar) <sub>&#64;rokbar</sub> | **12** | 0 | <sub>Vilnius, Lithuania</sub> |
+| 750 | [VU Cyberthon 2023](https://github.com/vucyberthon) <sub>&#64;vucyberthon</sub> | **12** | 0 | <sub>Kaunas, Lithuania</sub> |
 
 </details>
 
@@ -1406,270 +1406,271 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Tauras Strukas](https://github.com/bovineCossack) <sub>&#64;bovineCossack</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 752 | [Alvita Ieva](https://github.com/bumberwoman) <sub>&#64;bumberwoman</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 753 | [Dima Choock](https://github.com/Choock) <sub>&#64;Choock</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 754 | [CodebyA](https://github.com/CodebyA) <sub>&#64;CodebyA</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 755 | [Danielius Gaurilčikas](https://github.com/Daniel-ius) <sub>&#64;Daniel-ius</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 756 | [Darius Andzevičius](https://github.com/dariusandz) <sub>&#64;dariusandz</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 757 | [Darya](https://github.com/dashaaagulevuch) <sub>&#64;dashaaagulevuch</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 758 | [David Samraj](https://github.com/Davidsamraj) <sub>&#64;Davidsamraj</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 759 | [Darius Lingė](https://github.com/degamalt) <sub>&#64;degamalt</sub> | **0** | 3 | <sub>Kaunas, Lithuania</sub> |
-| 760 | [Dmitrijus Mariničevas](https://github.com/dmarinichevas) <sub>&#64;dmarinichevas</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 761 | [Donatas Martišius](https://github.com/dmartisius) <sub>&#64;dmartisius</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 762 | [Jonas Vyšniauskas](https://github.com/Dogdoberis) <sub>&#64;Dogdoberis</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 763 | [Edmundas Drūteika](https://github.com/edmundas04) <sub>&#64;edmundas04</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 764 | [Egidijus Letukas](https://github.com/egidijusletukas) <sub>&#64;egidijusletukas</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 765 | [Elijus Gustys](https://github.com/elijusgust) <sub>&#64;elijusgust</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 766 | [Giedrius Stan](https://github.com/giedriusStan) <sub>&#64;giedriusStan</sub> | **0** | 3 | <sub>Kaunas, Lithuania</sub> |
-| 767 | [Vitaly](https://github.com/Gillmog) <sub>&#64;Gillmog</sub> | **0** | 3 | <sub>Lithuania, Vilnius</sub> |
-| 768 | [Gufiukas](https://github.com/Gufiukas) <sub>&#64;Gufiukas</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 769 | [Humsas](https://github.com/Humsas) <sub>&#64;Humsas</sub> | **0** | 3 | <sub>Lithuania, Kaunas</sub> |
-| 770 | [Jonas Liubinas](https://github.com/jonasliu95) <sub>&#64;jonasliu95</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 771 | [Dmitrij](https://github.com/McDimaD) <sub>&#64;McDimaD</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 772 | [Pavel Jakovlev](https://github.com/Nezhull) <sub>&#64;Nezhull</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 773 | [Rokas](https://github.com/pricindalas) <sub>&#64;pricindalas</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 774 | [Dominykas Vilimas](https://github.com/ramiax) <sub>&#64;ramiax</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 775 | [Martynas Skirmantas](https://github.com/Reaper1121) <sub>&#64;Reaper1121</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 776 | [Retro](https://github.com/RetroDriveXD) <sub>&#64;RetroDriveXD</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 777 | [Simonas](https://github.com/Ruokis3) <sub>&#64;Ruokis3</sub> | **0** | 3 | <sub>Kaunas, Lithuania</sub> |
-| 778 | [Mantvydas](https://github.com/Sketisxd) <sub>&#64;Sketisxd</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 779 | [Tautvydas Vaizgela](https://github.com/TautvydasVaizgela) <sub>&#64;TautvydasVaizgela</sub> | **0** | 3 | <sub>Lithuania, Kaunas</sub> |
-| 780 | [Krouny](https://github.com/tomasss888) <sub>&#64;tomasss888</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 781 | [Valentinas Kriaučiukas](https://github.com/valius-kria) <sub>&#64;valius-kria</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 782 | [Vira Terletska](https://github.com/viraterletska) <sub>&#64;viraterletska</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 783 | [Deividas Žukauskas](https://github.com/zukdeividas) <sub>&#64;zukdeividas</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 784 | [dodzee](https://github.com/zzyxd) <sub>&#64;zzyxd</sub> | **0** | 3 | <sub>Lithuania</sub> |
-| 785 | [0led22](https://github.com/0led22) <sub>&#64;0led22</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 786 | [Ignas](https://github.com/2gnas) <sub>&#64;2gnas</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 787 | [Martynas](https://github.com/343milius) <sub>&#64;343milius</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 788 | [Cloud](https://github.com/610uD) <sub>&#64;610uD</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 789 | [Aleh Hramovich](https://github.com/9inebar) <sub>&#64;9inebar</sub> | **0** | 2 | <sub>Lithuania, Vilnius</sub> |
-| 790 | [global](https://github.com/A1PH4CH) <sub>&#64;A1PH4CH</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 791 | [Adithya Reddy](https://github.com/adithyareddye) <sub>&#64;adithyareddye</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 792 | [Aidas Sai](https://github.com/aidassiaulys) <sub>&#64;aidassiaulys</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 793 | [Atviro kodo sprendimai](https://github.com/aksprendimai) <sub>&#64;aksprendimai</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 794 | [Aleksandr Venom](https://github.com/al-venom) <sub>&#64;al-venom</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 795 | [Aleksandr Kreminskij](https://github.com/alekremi) <sub>&#64;alekremi</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 796 | [AleksasRusnak](https://github.com/AleksasRusnak) <sub>&#64;AleksasRusnak</sub> | **0** | 2 | <sub>Lithuania, Vilnius</sub> |
-| 797 | [Alexander Poteriachin](https://github.com/alexander-poteriachin) <sub>&#64;alexander-poteriachin</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 798 | [Alexey Belozerov](https://github.com/AlexeyBelowzero) <sub>&#64;AlexeyBelowzero</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 799 | [Liudmila Ant](https://github.com/alyuda) <sub>&#64;alyuda</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 800 | [Andrius Vitkauskas](https://github.com/anandi108) <sub>&#64;anandi108</sub> | **0** | 2 | <sub>Kaunas, Lithuania</sub> |
-| 801 | [Ando](https://github.com/andomiam) <sub>&#64;andomiam</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 802 | [Andrei Vatsenko](https://github.com/AndreiV01N) <sub>&#64;AndreiV01N</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 803 | [Andriy Filatov](https://github.com/Andriy-Filatov-EPAM) <sub>&#64;Andriy-Filatov-EPAM</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 804 | [Andrius](https://github.com/andrysta) <sub>&#64;andrysta</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 805 | [Antanas Stan](https://github.com/AnStan) <sub>&#64;AnStan</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 806 | [Justinas](https://github.com/Apentacon) <sub>&#64;Apentacon</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 807 | [Artūras Varkavičius](https://github.com/apmyp4uk-ctrl) <sub>&#64;apmyp4uk-ctrl</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 808 | [Arian](https://github.com/arianl) <sub>&#64;arianl</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 809 | [Artiom Rosov](https://github.com/ArtiomR) <sub>&#64;ArtiomR</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 810 | [Artūras](https://github.com/arTsTtar) <sub>&#64;arTsTtar</sub> | **0** | 2 | <sub>Lithuania Vilnius</sub> |
-| 811 | [Arūnas Fortūnas](https://github.com/Arunas-Fortunas) <sub>&#64;Arunas-Fortunas</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 812 | [Arune Jasiulionyte](https://github.com/AruneDaria) <sub>&#64;AruneDaria</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 813 | [AruneSip](https://github.com/AruneSip) <sub>&#64;AruneSip</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 814 | [Kosmonautas](https://github.com/askosmonautas) <sub>&#64;askosmonautas</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 815 | [Asta Prišmontienė](https://github.com/AstaPrismontiene) <sub>&#64;AstaPrismontiene</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 816 | [AstaTech](https://github.com/AstaTech) <sub>&#64;AstaTech</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 817 | [Tomas](https://github.com/astratom) <sub>&#64;astratom</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 818 | [Audrius Domarkas](https://github.com/audrius-cpu) <sub>&#64;audrius-cpu</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 819 | [Audrius Sadaunykas](https://github.com/audriussad) <sub>&#64;audriussad</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 820 | [Augustas Žvirblis](https://github.com/augustaszvi) <sub>&#64;augustaszvi</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 821 | [Augustinas Boka](https://github.com/augustinasboka) <sub>&#64;augustinasboka</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 822 | [Aure](https://github.com/AuraxoGT) <sub>&#64;AuraxoGT</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 823 | [Aurimas](https://github.com/auriseu) <sub>&#64;auriseu</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 824 | [Dominykas](https://github.com/BaseDot) <sub>&#64;BaseDot</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 825 | [Bleda](https://github.com/bledatunay) <sub>&#64;bledatunay</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 826 | [BlindJesus](https://github.com/Blind-Jesus) <sub>&#64;Blind-Jesus</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 827 | [Gvidas Sniolis](https://github.com/brainpow3r) <sub>&#64;brainpow3r</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 828 | [BrianMoT](https://github.com/BrianMoTi) <sub>&#64;BrianMoTi</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 829 | [Gytautas Buivydas](https://github.com/Caiptain1) <sub>&#64;Caiptain1</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 830 | [Camilius](https://github.com/Camilius) <sub>&#64;Camilius</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 831 | [Arminas Arlauskas](https://github.com/Cepsbi007) <sub>&#64;Cepsbi007</sub> | **0** | 2 | <sub>Kaunas, Lithuania</sub> |
-| 832 | [Charl](https://github.com/CharlEther) <sub>&#64;CharlEther</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 833 | [Clepter](https://github.com/ClepterLT) <sub>&#64;ClepterLT</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 834 | [Šarūnas](https://github.com/corvidrune) <sub>&#64;corvidrune</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 835 | [Dainius Armonas](https://github.com/dainiusarmonas) <sub>&#64;dainiusarmonas</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 836 | [Dainius Luzan](https://github.com/dainiusluzan) <sub>&#64;dainiusluzan</sub> | **0** | 2 | <sub>Kaunas, Lithuania</sub> |
-| 837 | [Dalius Butrimas](https://github.com/dalbut) <sub>&#64;dalbut</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 838 | [Dalius Burokas](https://github.com/daliusbu) <sub>&#64;daliusbu</sub> | **0** | 2 | <sub>Kaunas, Lithuania</sub> |
-| 839 | [Daniel](https://github.com/daniel0ku) <sub>&#64;daniel0ku</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 840 | [Darius](https://github.com/darijuxs) <sub>&#64;darijuxs</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 841 | [Darius](https://github.com/Dariusss99) <sub>&#64;Dariusss99</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 842 | [Darius](https://github.com/dariusviciulis) <sub>&#64;dariusviciulis</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 843 | [Darjuš Rackevič](https://github.com/darjus01) <sub>&#64;darjus01</sub> | **0** | 2 | <sub>Lithuania, Vilnius</sub> |
-| 844 | [Daumantas](https://github.com/Daumis) <sub>&#64;Daumis</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 845 | [deejeexo](https://github.com/deejeexo) <sub>&#64;deejeexo</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 846 | [Deepak Sabu](https://github.com/deepaksabu10) <sub>&#64;deepaksabu10</sub> | **0** | 2 | <sub>Klaipeda, Lithuania</sub> |
-| 847 | [Deividas Gudaitis](https://github.com/DeividasGudaitis) <sub>&#64;DeividasGudaitis</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 848 | [Andrius](https://github.com/demon5470) <sub>&#64;demon5470</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 849 | [Deividas](https://github.com/Dev1s) <sub>&#64;Dev1s</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 850 | [CreativeIT developer](https://github.com/devcreativeit) <sub>&#64;devcreativeit</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 851 | [Konradas](https://github.com/devkbnkz) <sub>&#64;devkbnkz</sub> | **0** | 2 | <sub>Lithuania, Kaunas</sub> |
-| 852 | [Marlin](https://github.com/DevMarlin) <sub>&#64;DevMarlin</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 853 | [Aldeminas](https://github.com/DiabloDx) <sub>&#64;DiabloDx</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 854 | [Dingau](https://github.com/Dingau) <sub>&#64;Dingau</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 855 | [Dovydas Miknys](https://github.com/dmiknys) <sub>&#64;dmiknys</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 856 | [Dmitrij72](https://github.com/Dmitrij72) <sub>&#64;Dmitrij72</sub> | **0** | 2 | <sub>lithuania</sub> |
-| 857 | [Domas](https://github.com/dom-ar) <sub>&#64;dom-ar</sub> | **0** | 2 | <sub>Lithuania, Kaunas</sub> |
-| 858 | [Dominykas Misiūnas](https://github.com/Domcem) <sub>&#64;Domcem</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 859 | [Modestas](https://github.com/druckis3000) <sub>&#64;druckis3000</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 860 | [Edvinas Balčiūnas](https://github.com/EdvinasBa) <sub>&#64;EdvinasBa</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 861 | [ES](https://github.com/erikasup) <sub>&#64;erikasup</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 862 | [Rasa](https://github.com/evolutionofweb) <sub>&#64;evolutionofweb</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 863 | [Darius Jakaitis](https://github.com/flusity) <sub>&#64;flusity</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 864 | [Greta Limanauskienė](https://github.com/GretaLim) <sub>&#64;GretaLim</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 865 | [Paulius](https://github.com/Hambave) <sub>&#64;Hambave</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 866 | [Justinas](https://github.com/JDanisa) <sub>&#64;JDanisa</sub> | **0** | 2 | <sub>Kaunas, Lithuania</sub> |
-| 867 | [jul1us8](https://github.com/jul1us8) <sub>&#64;jul1us8</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 868 | [Linas Pagirys](https://github.com/linaslp) <sub>&#64;linaslp</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 869 | [N1ght](https://github.com/nxghtmane) <sub>&#64;nxghtmane</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 870 | [Povilas Balanda](https://github.com/PovilasBalanda) <sub>&#64;PovilasBalanda</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 871 | [Romani Kochoi](https://github.com/rkochoi) <sub>&#64;rkochoi</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 872 | [Rolandas](https://github.com/RolikDoesMinecraft) <sub>&#64;RolikDoesMinecraft</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 873 | [Rytis](https://github.com/ryam2000) <sub>&#64;ryam2000</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 874 | [digital&#95;Insanity](https://github.com/Slashas632) <sub>&#64;Slashas632</sub> | **0** | 2 | <sub>Kaunas, Lithuania</sub> |
-| 875 | [Valdemaras](https://github.com/thevaldemaras) <sub>&#64;thevaldemaras</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 876 | [Andrii](https://github.com/Tkechenko-dev) <sub>&#64;Tkechenko-dev</sub> | **0** | 2 | <sub>Vilnius, Lithuania</sub> |
-| 877 | [Daumantas Drukteinis](https://github.com/WTPP) <sub>&#64;WTPP</sub> | **0** | 2 | <sub>Kaunas, Lithuania</sub> |
-| 878 | [Tadas Skeberdis](https://github.com/xmajin) <sub>&#64;xmajin</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 879 | [xwrldy](https://github.com/xwrldy) <sub>&#64;xwrldy</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 880 | [David](https://github.com/ZeroLotus) <sub>&#64;ZeroLotus</sub> | **0** | 2 | <sub>Lithuania</sub> |
-| 881 | [Evening](https://github.com/AbusedEve) <sub>&#64;AbusedEve</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 882 | [Aivaras Ceikauskas](https://github.com/aceikauskas) <sub>&#64;aceikauskas</sub> | **0** | 1 | <sub>Lithuania, Vilnius</sub> |
-| 883 | [ArturasLT](https://github.com/acio23) <sub>&#64;acio23</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 884 | [AcoptexTrainings](https://github.com/AcoptexTrainings) <sub>&#64;AcoptexTrainings</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 885 | [Acticas](https://github.com/acticas) <sub>&#64;acticas</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 886 | [Adolfas Šajauka](https://github.com/Adolfasas) <sub>&#64;Adolfasas</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 887 | [AfroArts Market Place](https://github.com/afroarts2022) <sub>&#64;afroarts2022</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 888 | [Agnius](https://github.com/agniusgr) <sub>&#64;agniusgr</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 889 | [Agrochema](https://github.com/AgrochemaIT) <sub>&#64;AgrochemaIT</sub> | **0** | 1 | <sub>Lithuania, Jonava</sub> |
-| 890 | [Aiste](https://github.com/aissim) <sub>&#64;aissim</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 891 | [Aistis](https://github.com/AistisXD) <sub>&#64;AistisXD</sub> | **0** | 1 | <sub>Kaunas, Lithuania</sub> |
-| 892 | [Marija](https://github.com/AJIram04) <sub>&#64;AJIram04</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 893 | [Aliaksandr Kudzelka](https://github.com/akudzelka) <sub>&#64;akudzelka</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 894 | [Aleksandras Zagorskas](https://github.com/alekorskas) <sub>&#64;alekorskas</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 895 | [Algis](https://github.com/algvns) <sub>&#64;algvns</sub> | **0** | 1 | <sub>Kaunas, Lithuania</sub> |
-| 896 | [Alius Zigmantas](https://github.com/aliius) <sub>&#64;aliius</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 897 | [Alvydas Budrys](https://github.com/AlvyB) <sub>&#64;AlvyB</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 898 | [Maluks](https://github.com/amalukas) <sub>&#64;amalukas</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 899 | [Amandas Lukosius](https://github.com/AmandasLukosius) <sub>&#64;AmandasLukosius</sub> | **0** | 1 | <sub>Lithuania, Vilnius</sub> |
-| 900 | [Amandas](https://github.com/AmandasPlls) <sub>&#64;AmandasPlls</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 901 | [Ana Manso Fernández](https://github.com/anamanso) <sub>&#64;anamanso</sub> | **0** | 1 | <sub>Klaipeda,Lithuania</sub> |
-| 902 | [Anastasiia Kakovkina](https://github.com/Anastasiia9996) <sub>&#64;Anastasiia9996</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 903 | [Smart Contract Developer](https://github.com/andreser123) <sub>&#64;andreser123</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 904 | [Andrey Shilov](https://github.com/AndreyMakhanko) <sub>&#64;AndreyMakhanko</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 905 | [Andri Prabowo](https://github.com/andriprabowoo) <sub>&#64;andriprabowoo</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 906 | [Vytenis Povilas Andriukaitis](https://github.com/andriukaitis2019) <sub>&#64;andriukaitis2019</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 907 | [Andrius Paurys](https://github.com/andrius-paurys) <sub>&#64;andrius-paurys</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 908 | [Andrius Balčikonis](https://github.com/andriusbalcikonis) <sub>&#64;andriusbalcikonis</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 909 | [Andrius Kulikauskas](https://github.com/AndriusKulikauskas) <sub>&#64;AndriusKulikauskas</sub> | **0** | 1 | <sub>Eiciunai, Alytaus raj, Lithuania</sub> |
-| 910 | [Ramunė](https://github.com/Animu88) <sub>&#64;Animu88</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 911 | [Mantas &#39;anonimno&#39; G.](https://github.com/anonimnos) <sub>&#64;anonimnos</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 912 | [arbubelis](https://github.com/arbubelis) <sub>&#64;arbubelis</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 913 | [OrMeNoob](https://github.com/areyou-stupid) <sub>&#64;areyou-stupid</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 914 | [Rita](https://github.com/arlauskiene) <sub>&#64;arlauskiene</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 915 | [Arminas Zilionis](https://github.com/ArminasZi) <sub>&#64;ArminasZi</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 916 | [Armanda](https://github.com/armsad23) <sub>&#64;armsad23</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 917 | [Arnas Bertulis](https://github.com/arnasbertulis) <sub>&#64;arnasbertulis</sub> | **0** | 1 | <sub>Kaunas, Lithuania</sub> |
-| 918 | [Arturas IL](https://github.com/Arturas23) <sub>&#64;Arturas23</sub> | **0** | 1 | <sub>Kaunas, Lithuania</sub> |
-| 919 | [Arturas Sabalys](https://github.com/ArturasSab) <sub>&#64;ArturasSab</sub> | **0** | 1 | <sub>Lithuania — Vilnius</sub> |
-| 920 | [Matas Asačiovas](https://github.com/asatamas) <sub>&#64;asatamas</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 921 | [Petras](https://github.com/asdsaddulesgar) <sub>&#64;asdsaddulesgar</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 922 | [Marius](https://github.com/asholtek) <sub>&#64;asholtek</sub> | **0** | 1 | <sub>Lithuania, Panevezys</sub> |
-| 923 | [Asta Vale](https://github.com/AstaVale366) <sub>&#64;AstaVale366</sub> | **0** | 1 | <sub>Klaipėda, Lithuania</sub> |
-| 924 | [ponasniekas](https://github.com/AtvirasAlus) <sub>&#64;AtvirasAlus</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 925 | [Augustas](https://github.com/augustas999) <sub>&#64;augustas999</sub> | **0** | 1 | <sub>Kaunas, LITHUANIA</sub> |
-| 926 | [Augustas Navickas](https://github.com/augustasn) <sub>&#64;augustasn</sub> | **0** | 1 | <sub>Klaipeda, Lithuania</sub> |
-| 927 | [Augustinas](https://github.com/augustinasgr) <sub>&#64;augustinasgr</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 928 | [Augustas Isajenka](https://github.com/Augustus52) <sub>&#64;Augustus52</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 929 | [Aurelija Kuncevičiūtė](https://github.com/aurelijakunceviciute) <sub>&#64;aurelijakunceviciute</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 930 | [Aura](https://github.com/aurikea) <sub>&#64;aurikea</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 931 | [Aurimas Žarskis](https://github.com/AurimasZarskis) <sub>&#64;AurimasZarskis</sub> | **0** | 1 | <sub>Lithuania, Kaunas</sub> |
-| 932 | [Aurimas](https://github.com/aurisss) <sub>&#64;aurisss</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 933 | [Aušra Želvytė](https://github.com/ausrazel) <sub>&#64;ausrazel</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 934 | [Austėja Baranauskaitė](https://github.com/AustejaBa) <sub>&#64;AustejaBa</sub> | **0** | 1 | <sub>Kaunas, Lithuania</sub> |
-| 935 | [Andrey Karpushenko](https://github.com/Azenies) <sub>&#64;Azenies</sub> | **0** | 1 | <sub>Kaunas, Lithuania</sub> |
-| 936 | [BadFoxer](https://github.com/BadFoxer) <sub>&#64;BadFoxer</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 937 | [Lukas](https://github.com/bagusislukas) <sub>&#64;bagusislukas</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 938 | [Jolanta](https://github.com/balejol) <sub>&#64;balejol</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 939 | [Baltic.Fund](https://github.com/BalticFund) <sub>&#64;BalticFund</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 940 | [Balys Brazauskas](https://github.com/BalysB) <sub>&#64;BalysB</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 941 | [Rugile Baniulyte](https://github.com/baniu01) <sub>&#64;baniu01</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 942 | [bankeris](https://github.com/bankeris) <sub>&#64;bankeris</sub> | **0** | 1 | <sub>Lithuania, Vilnius</sub> |
-| 943 | [Barokas](https://github.com/barokasltu) <sub>&#64;barokasltu</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 944 | [Vilmantas Grockis](https://github.com/BB5176) <sub>&#64;BB5176</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 945 | [Justin](https://github.com/bcRD) <sub>&#64;bcRD</sub> | **0** | 1 | <sub>Lithuania/Chicago</sub> |
-| 946 | [Berta](https://github.com/bertamat) <sub>&#64;bertamat</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 947 | [Mindaugas Veckys](https://github.com/Biesass) <sub>&#64;Biesass</sub> | **0** | 1 | <sub>Lithuania, Kaunas</sub> |
-| 948 | [Vasilijus Zorinas](https://github.com/BigBadVas) <sub>&#64;BigBadVas</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 949 | [Siegfried](https://github.com/BihelS) <sub>&#64;BihelS</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 950 | [Viiciius](https://github.com/bl4ckm4ss) <sub>&#64;bl4ckm4ss</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 951 | [Martynas Ratkevičius](https://github.com/Boleris) <sub>&#64;Boleris</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 952 | [Budd Dwyer](https://github.com/Budd-Dwyer) <sub>&#64;Budd-Dwyer</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 953 | [Trevor Hugh](https://github.com/calabar1977) <sub>&#64;calabar1977</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 954 | [Camlocus](https://github.com/camlocus) <sub>&#64;camlocus</sub> | **0** | 1 | <sub>V. Nagevičiaus g. 3, LT-08237 V…</sub> |
-| 955 | [Zilvinas](https://github.com/canoki) <sub>&#64;canoki</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 956 | [Cartel](https://github.com/CarT3L) <sub>&#64;CarT3L</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 957 | [Arijus Blaviesciunas](https://github.com/Casterminion) <sub>&#64;Casterminion</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 958 | [Ceindly](https://github.com/Ceindly) <sub>&#64;Ceindly</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 959 | [Domantas](https://github.com/cepdom) <sub>&#64;cepdom</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 960 | [RAIMOND](https://github.com/CeRbEr1US) <sub>&#64;CeRbEr1US</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 961 | [CeSuX](https://github.com/CeSuX) <sub>&#64;CeSuX</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 962 | [Monalisa Agbata](https://github.com/ChinwenduMonalisa) <sub>&#64;ChinwenduMonalisa</sub> | **0** | 1 | <sub>vytauto str33, Vilnius Lithuania</sub> |
-| 963 | [cikuraku](https://github.com/cikuraku) <sub>&#64;cikuraku</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 964 | [Ernestas](https://github.com/Cizzus) <sub>&#64;Cizzus</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 965 | [Darius Ramasauskas](https://github.com/cj-darius-ramasauskas) <sub>&#64;cj-darius-ramasauskas</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 966 | [Mindaugas Milinavičius](https://github.com/clustspace) <sub>&#64;clustspace</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 967 | [CodeIgniter Lietuva](https://github.com/codeigniterLT) <sub>&#64;codeigniterLT</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 968 | [Saulius J.](https://github.com/comr4de) <sub>&#64;comr4de</sub> | **0** | 1 | <sub>Kaunas, Lithuania</sub> |
-| 969 | [Audrius](https://github.com/cygonas) <sub>&#64;cygonas</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 970 | [Dainius](https://github.com/Dainius99) <sub>&#64;Dainius99</sub> | **0** | 1 | <sub>Lithuania, Vilnius</sub> |
-| 971 | [Dainius Stankevicius](https://github.com/daista) <sub>&#64;daista</sub> | **0** | 1 | <sub>Kaunas, Lithuania</sub> |
-| 972 | [Dalius](https://github.com/DaliusC) <sub>&#64;DaliusC</sub> | **0** | 1 | <sub>Kaunas, Lithuania</sub> |
-| 973 | [Nojus Dapkus](https://github.com/dapkaus) <sub>&#64;dapkaus</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 974 | [Darius](https://github.com/DariusII) <sub>&#64;DariusII</sub> | **0** | 1 | <sub>Kaunas, Lithuania</sub> |
-| 975 | [Darius Navickas](https://github.com/dariusnavickas) <sub>&#64;dariusnavickas</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 976 | [Deividas Šipelis](https://github.com/DarkForrestInProgramming) <sub>&#64;DarkForrestInProgramming</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 977 | [Darius](https://github.com/darvisEOStinkle) <sub>&#64;darvisEOStinkle</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 978 | [DataDonatas](https://github.com/DataDonatas) <sub>&#64;DataDonatas</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 979 | [DataHOST Lithuania](https://github.com/datahostlt) <sub>&#64;datahostlt</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 980 | [Andrius Popliauskas](https://github.com/datandrius) <sub>&#64;datandrius</sub> | **0** | 1 | <sub>Kaunas, Lithuania</sub> |
-| 981 | [DatJest](https://github.com/DatJest) <sub>&#64;DatJest</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 982 | [Daumantas Automation](https://github.com/Daumantelis) <sub>&#64;Daumantelis</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 983 | [Raimundas](https://github.com/DeathAngell) <sub>&#64;DeathAngell</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 984 | [Deividas Varanka](https://github.com/DeividasVa) <sub>&#64;DeividasVa</sub> | **0** | 1 | <sub>Lithuania, Vilnius</sub> |
-| 985 | [Deividas](https://github.com/DeivJack) <sub>&#64;DeivJack</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 986 | [DevDonatas](https://github.com/DevDonatas) <sub>&#64;DevDonatas</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 987 | [Dalia Grendaitė](https://github.com/dfrgttn) <sub>&#64;dfrgttn</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 988 | [BARANKA](https://github.com/Diggeris) <sub>&#64;Diggeris</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 989 | [dmgmints](https://github.com/dmgmints) <sub>&#64;dmgmints</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 990 | [Domantas Bartusis](https://github.com/DomantasBartusis) <sub>&#64;DomantasBartusis</sub> | **0** | 1 | <sub>Kretinga, Lithuania</sub> |
-| 991 | [Domantas](https://github.com/DomantasSau) <sub>&#64;DomantasSau</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 992 | [Erika Radziulyte](https://github.com/erikaradziulyte) <sub>&#64;erikaradziulyte</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 993 | [Hleb Piatrou](https://github.com/hlebpiatrou) <sub>&#64;hlebpiatrou</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 994 | [Justinas Jankevicius](https://github.com/JustasJJ) <sub>&#64;JustasJJ</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 995 | [Yehor Soloviov](https://github.com/kanuie) <sub>&#64;kanuie</sub> | **0** | 1 | <sub>Vilnius, Lithuania</sub> |
-| 996 | [Karolis Kirkliauskas](https://github.com/karoliskirkliauskas) <sub>&#64;karoliskirkliauskas</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 997 | [Kipras](https://github.com/Kiprasas) <sub>&#64;Kiprasas</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 998 | [lrasimas](https://github.com/lrasimas) <sub>&#64;lrasimas</sub> | **0** | 1 | <sub>Kaunas, Lithuania</sub> |
-| 999 | [Max](https://github.com/maxywell) <sub>&#64;maxywell</sub> | **0** | 1 | <sub>Lithuania</sub> |
-| 1000 | [Sabas](https://github.com/pasitaiko) <sub>&#64;pasitaiko</sub> | **0** | 1 | <sub>Lithuania</sub> |
+| 751 | [Mohamed Youssef](https://github.com/MohamedAhmed122) <sub>&#64;MohamedAhmed122</sub> | **11** | 127 | <sub>Vilnius, Lithuania</sub> |
+| 752 | [anba8005](https://github.com/anba8005) <sub>&#64;anba8005</sub> | **11** | 123 | <sub>Vilnius, Lithuania</sub> |
+| 753 | [remisb](https://github.com/remisb) <sub>&#64;remisb</sub> | **11** | 106 | <sub>Lithuania</sub> |
+| 754 | [Andrius Urbonas](https://github.com/Urbbiz) <sub>&#64;Urbbiz</sub> | **11** | 82 | <sub>Lithuania, Vilnius</sub> |
+| 755 | [Aleksandr Andreichenko](https://github.com/Andreichenko) <sub>&#64;Andreichenko</sub> | **11** | 74 | <sub>Lithuania, Vilnius</sub> |
+| 756 | [M0dii](https://github.com/M0diis) <sub>&#64;M0diis</sub> | **11** | 67 | <sub>Kaunas, Lithuania</sub> |
+| 757 | [Juozas Rastenis](https://github.com/ankeris) <sub>&#64;ankeris</sub> | **11** | 65 | <sub>Lithuania</sub> |
+| 758 | [Mantas Kantautas](https://github.com/mkantautas) <sub>&#64;mkantautas</sub> | **11** | 63 | <sub>Lithuania</sub> |
+| 759 | [Oscar](https://github.com/Oscar-Sherelis) <sub>&#64;Oscar-Sherelis</sub> | **11** | 56 | <sub>Lithuania</sub> |
+| 760 | [Laura Stasiule](https://github.com/Lamista) <sub>&#64;Lamista</sub> | **11** | 50 | <sub>Vilnius, Lithuania</sub> |
+| 761 | [zahrablend](https://github.com/zahrablend) <sub>&#64;zahrablend</sub> | **11** | 48 | <sub>Vilnius, Lithuania</sub> |
+| 762 | [Arnas Smicius](https://github.com/ArnasSmicius) <sub>&#64;ArnasSmicius</sub> | **11** | 47 | <sub>Lithuania</sub> |
+| 763 | [Mike Turchunovich](https://github.com/Mixser) <sub>&#64;Mixser</sub> | **11** | 46 | <sub>Lithuania</sub> |
+| 764 | [Vaidas Žilionis](https://github.com/zilionis) <sub>&#64;zilionis</sub> | **11** | 46 | <sub>Vilnius, Lithuania</sub> |
+| 765 | [Marius](https://github.com/Dissimilis) <sub>&#64;Dissimilis</sub> | **11** | 43 | <sub>Vilnius, Lithuania</sub> |
+| 766 | [Naujasdizainas](https://github.com/naujasdizainas) <sub>&#64;naujasdizainas</sub> | **11** | 40 | <sub>Lithuania</sub> |
+| 767 | [Darius](https://github.com/darles) <sub>&#64;darles</sub> | **11** | 39 | <sub>Lithuania</sub> |
+| 768 | [Marius Grigaitis](https://github.com/mariusgrigaitis) <sub>&#64;mariusgrigaitis</sub> | **11** | 39 | <sub>Vilnius, Lithuania</sub> |
+| 769 | [blaztoma](https://github.com/blaztoma) <sub>&#64;blaztoma</sub> | **11** | 37 | <sub>Lithuania</sub> |
+| 770 | [Shankhadeep Ghoshal](https://github.com/shankhadeep-ghoshal) <sub>&#64;shankhadeep-ghoshal</sub> | **11** | 37 | <sub>Kaunas, Lithuania</sub> |
+| 771 | [Heorhi Lukyanau](https://github.com/Dissfall) <sub>&#64;Dissfall</sub> | **11** | 36 | <sub>Lithuania</sub> |
+| 772 | [Anastasiya Omak](https://github.com/StasyaOmak) <sub>&#64;StasyaOmak</sub> | **11** | 34 | <sub>Lithuania, Vilnius</sub> |
+| 773 | [Justas Glodenis](https://github.com/JustoSenka) <sub>&#64;JustoSenka</sub> | **11** | 33 | <sub>Lithuania</sub> |
+| 774 | [Jokūbas Toločka](https://github.com/JokubasTolocka) <sub>&#64;JokubasTolocka</sub> | **11** | 32 | <sub>Lithuania</sub> |
+| 775 | [Gediminas](https://github.com/geedium) <sub>&#64;geedium</sub> | **11** | 31 | <sub>Lithuania</sub> |
+| 776 | [Simas Abramovas](https://github.com/absimas) <sub>&#64;absimas</sub> | **11** | 30 | <sub>Lithuania</sub> |
+| 777 | [Mohammed Kassim](https://github.com/kassim206) <sub>&#64;kassim206</sub> | **11** | 29 | <sub>Lithuania</sub> |
+| 778 | [Aleksandra Kondratjeva](https://github.com/artnaxel) <sub>&#64;artnaxel</sub> | **11** | 26 | <sub>Lithuania</sub> |
+| 779 | [Sergej Kravcenko](https://github.com/Codewaves) <sub>&#64;Codewaves</sub> | **11** | 25 | <sub>Lithuania</sub> |
+| 780 | [Justas Butkus](https://github.com/jbutkus) <sub>&#64;jbutkus</sub> | **11** | 25 | <sub>Vilnius, Lithuania</sub> |
+| 781 | [Juozas Vainauskas](https://github.com/JuozasVainauskas) <sub>&#64;JuozasVainauskas</sub> | **11** | 24 | <sub>Vilnius, Lithuania</sub> |
+| 782 | [Lukas Šitkus](https://github.com/Sitkus) <sub>&#64;Sitkus</sub> | **11** | 24 | <sub>Vilnius, Lithuania</sub> |
+| 783 | [Mantas Rukuiža](https://github.com/rukuiza) <sub>&#64;rukuiza</sub> | **11** | 23 | <sub>Lithuania</sub> |
+| 784 | [Mohamed Arkik](https://github.com/DivineSean) <sub>&#64;DivineSean</sub> | **11** | 22 | <sub>Vilnius, Vilniaus, Lithuania</sub> |
+| 785 | [Benas Nekrošius](https://github.com/benNek) <sub>&#64;benNek</sub> | **11** | 21 | <sub>Kaunas, Lithuania</sub> |
+| 786 | [Kipras Mancevičius](https://github.com/kipras) <sub>&#64;kipras</sub> | **11** | 21 | <sub>Lithuania</sub> |
+| 787 | [Gvidas Sibirskis](https://github.com/gvisis) <sub>&#64;gvisis</sub> | **11** | 20 | <sub>Vilnius, Lithuania</sub> |
+| 788 | [Kasparas Mickevičius](https://github.com/termjs) <sub>&#64;termjs</sub> | **11** | 19 | <sub>Lithuania</sub> |
+| 789 | [Justinas Staskevičius](https://github.com/justinas2314) <sub>&#64;justinas2314</sub> | **11** | 18 | <sub>Lithuania</sub> |
+| 790 | [Oleksii Silchenko](https://github.com/WhatTheTea) <sub>&#64;WhatTheTea</sub> | **11** | 18 | <sub>Kaunas, Lithuania</sub> |
+| 791 | [Elvinas Valenas](https://github.com/elvinasv) <sub>&#64;elvinasv</sub> | **11** | 16 | <sub>Vilnius, Lithuania</sub> |
+| 792 | [Viktoras Karcikovas](https://github.com/Karcikovas) <sub>&#64;Karcikovas</sub> | **11** | 16 | <sub>Vilnius, Lithuania</sub> |
+| 793 | [Logo252](https://github.com/Logo252) <sub>&#64;Logo252</sub> | **11** | 16 | <sub>Lithuania, Vilnius</sub> |
+| 794 | [Nikita Svesnikov](https://github.com/nitruxa) <sub>&#64;nitruxa</sub> | **11** | 16 | <sub>Lithuania</sub> |
+| 795 | [Deniza](https://github.com/Deminalla) <sub>&#64;Deminalla</sub> | **11** | 14 | <sub>Lithuania</sub> |
+| 796 | [Leo](https://github.com/leodeim) <sub>&#64;leodeim</sub> | **11** | 14 | <sub>Lithuania</sub> |
+| 797 | [Mantas Skripkauskas](https://github.com/m5kr1pka) <sub>&#64;m5kr1pka</sub> | **11** | 11 | <sub>Vilnius, Lithuania</sub> |
+| 798 | [Vladas Tamošaitis](https://github.com/TamoshaytisV) <sub>&#64;TamoshaytisV</sub> | **11** | 11 | <sub>Vilnius, Lithuania</sub> |
+| 799 | [Henrik Korkuc](https://github.com/singler) <sub>&#64;singler</sub> | **11** | 10 | <sub>Lithuania</sub> |
+| 800 | [Tadas Barzdžius](https://github.com/retrry) <sub>&#64;retrry</sub> | **11** | 9 | <sub>Vilnius, Lithuania</sub> |
+| 801 | [Ruslanas Sobolevas](https://github.com/sruslanas) <sub>&#64;sruslanas</sub> | **11** | 8 | <sub>Lithuania</sub> |
+| 802 | [Povilas Liubauskas](https://github.com/povi) <sub>&#64;povi</sub> | **11** | 7 | <sub>Vilnius, Lithuania</sub> |
+| 803 | [Jonas Jasas](https://github.com/jonas-jasas) <sub>&#64;jonas-jasas</sub> | **11** | 6 | <sub>Vilnius, Lithuania</sub> |
+| 804 | [MariusAlch](https://github.com/MariusAlch) <sub>&#64;MariusAlch</sub> | **11** | 6 | <sub>Vilnius, Lithuania</sub> |
+| 805 | [Augustas Cirba](https://github.com/augustas2) <sub>&#64;augustas2</sub> | **11** | 5 | <sub>Vilnius, Lithuania</sub> |
+| 806 | [Vytautas M.](https://github.com/balu-lt) <sub>&#64;balu-lt</sub> | **11** | 5 | <sub>Lithuania</sub> |
+| 807 | [Eimantas Jazonis](https://github.com/Eimisas) <sub>&#64;Eimisas</sub> | **11** | 5 | <sub>Lithuania</sub> |
+| 808 | [Giedrius Navickas](https://github.com/giedrius-N) <sub>&#64;giedrius-N</sub> | **11** | 5 | <sub>Kaunas, Lithuania</sub> |
+| 809 | [Lukas Andriejunas](https://github.com/lukasandr) <sub>&#64;lukasandr</sub> | **11** | 5 | <sub>Vilnius, Lithuania</sub> |
+| 810 | [MH rasė](https://github.com/marihuanosrase) <sub>&#64;marihuanosrase</sub> | **11** | 5 | <sub>Lithuania</sub> |
+| 811 | [Ivan Katunou](https://github.com/NavitaK) <sub>&#64;NavitaK</sub> | **11** | 5 | <sub>Vilnius, Lithuania</sub> |
+| 812 | [PsychoHashMap](https://github.com/PsychoHashMap) <sub>&#64;PsychoHashMap</sub> | **11** | 5 | <sub>Lithuania</sub> |
+| 813 | [Audrius Brazauskas](https://github.com/Audrius) <sub>&#64;Audrius</sub> | **11** | 4 | <sub>Kaunas, Lithuania</sub> |
+| 814 | [Aurimas Šeputis](https://github.com/rbviz) <sub>&#64;rbviz</sub> | **11** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 815 | [clawtrample](https://github.com/clawtrample) <sub>&#64;clawtrample</sub> | **11** | 3 | <sub>Lithuania</sub> |
+| 816 | [VytasM](https://github.com/VytasMule) <sub>&#64;VytasMule</sub> | **11** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 817 | [Vytautas Aukstikalnis](https://github.com/brain5ide) <sub>&#64;brain5ide</sub> | **11** | 2 | <sub>Lithuania</sub> |
+| 818 | [Vaidotas Bučinskas](https://github.com/vaidotasbucinskas) <sub>&#64;vaidotasbucinskas</sub> | **11** | 2 | <sub>Kaunas, Lithuania</sub> |
+| 819 | [Darius G.](https://github.com/dariusshop) <sub>&#64;dariusshop</sub> | **11** | 0 | <sub>Lithuania</sub> |
+| 820 | [Paul Ks](https://github.com/paulks-software) <sub>&#64;paulks-software</sub> | **11** | 0 | <sub>Lithuania, Vilnius</sub> |
+| 821 | [Piotr Cybulskij](https://github.com/piotrcybulskij) <sub>&#64;piotrcybulskij</sub> | **11** | 0 | <sub>Lithuania</sub> |
+| 822 | [Rimantas Zukaitis](https://github.com/RimantasZ) <sub>&#64;RimantasZ</sub> | **11** | 0 | <sub>Vilnius</sub> |
+| 823 | [Tadas A.](https://github.com/TadasAnd) <sub>&#64;TadasAnd</sub> | **11** | 0 | <sub>Lithuania</sub> |
+| 824 | [Alexander Sologub](https://github.com/marvelousNinja) <sub>&#64;marvelousNinja</sub> | **10** | 88 | <sub>Vilnius, Lithuania</sub> |
+| 825 | [Denis Lisunov](https://github.com/NorthOC) <sub>&#64;NorthOC</sub> | **10** | 52 | <sub>Utena, Lithuania</sub> |
+| 826 | [Juozapas](https://github.com/juozapas) <sub>&#64;juozapas</sub> | **10** | 43 | <sub>Vilnius, Lithuania</sub> |
+| 827 | [Audrius](https://github.com/audkar) <sub>&#64;audkar</sub> | **10** | 40 | <sub>Lithuania</sub> |
+| 828 | [Šaltanovas Aivaras](https://github.com/saltanovas) <sub>&#64;saltanovas</sub> | **10** | 26 | <sub>Vilnius, Lithuania</sub> |
+| 829 | [Evaldas](https://github.com/EvaldasBurlingis) <sub>&#64;EvaldasBurlingis</sub> | **10** | 25 | <sub>Kaunas, Lithuania</sub> |
+| 830 | [Darius Pėža](https://github.com/Dariusp) <sub>&#64;Dariusp</sub> | **10** | 23 | <sub>Lithuania</sub> |
+| 831 | [Povilas Daukintis](https://github.com/pdaukintis) <sub>&#64;pdaukintis</sub> | **10** | 21 | <sub>Vilnius, Lithuania</sub> |
+| 832 | [Darius Sabaliauskas](https://github.com/Jamagas) <sub>&#64;Jamagas</sub> | **10** | 19 | <sub>Vilnius, Lithuania</sub> |
+| 833 | [edast](https://github.com/edast) <sub>&#64;edast</sub> | **10** | 18 | <sub>Lithuania</sub> |
+| 834 | [ARMCODE](https://github.com/ARMC0DE) <sub>&#64;ARMC0DE</sub> | **10** | 17 | <sub>Lithuania, Vilnius</sub> |
+| 835 | [Egidijus](https://github.com/egisz) <sub>&#64;egisz</sub> | **10** | 17 | <sub>Kaunas, Lithuania</sub> |
+| 836 | [PovilasK](https://github.com/PovilasKud) <sub>&#64;PovilasKud</sub> | **10** | 17 | <sub>Lithuania</sub> |
+| 837 | [Augustas Budnikas](https://github.com/augisbud) <sub>&#64;augisbud</sub> | **10** | 15 | <sub>Vilnius, Lithuania</sub> |
+| 838 | [Ernestas Kardzys](https://github.com/ernestaskardzys) <sub>&#64;ernestaskardzys</sub> | **10** | 14 | <sub>Lithuania</sub> |
+| 839 | [Adam](https://github.com/AdomceXD) <sub>&#64;AdomceXD</sub> | **10** | 12 | <sub>Lithuania</sub> |
+| 840 | [Victor Grinchik](https://github.com/grinchik) <sub>&#64;grinchik</sub> | **10** | 11 | <sub>Vilnius, Lithuania</sub> |
+| 841 | [Lukas Bludnickas](https://github.com/wexiumx) <sub>&#64;wexiumx</sub> | **10** | 10 | <sub>Lithuania, Vilnius</sub> |
+| 842 | [AcoptexCom](https://github.com/AcoptexCom) <sub>&#64;AcoptexCom</sub> | **10** | 9 | <sub>Lithuania</sub> |
+| 843 | [korovkincode](https://github.com/korovkincode) <sub>&#64;korovkincode</sub> | **10** | 9 | <sub>Vilnius, Lithuania</sub> |
+| 844 | [Titas Tupinis](https://github.com/gamblingcrow) <sub>&#64;gamblingcrow</sub> | **10** | 7 | <sub>Lithuania</sub> |
+| 845 | [Hollow](https://github.com/SebasHollow) <sub>&#64;SebasHollow</sub> | **10** | 6 | <sub>Lithuania</sub> |
+| 846 | [Benas](https://github.com/buyBread) <sub>&#64;buyBread</sub> | **10** | 3 | <sub>Lithuania</sub> |
+| 847 | [Danielius Ritvas](https://github.com/DanielRitvas) <sub>&#64;DanielRitvas</sub> | **10** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 848 | [Dima Doroshev](https://github.com/pomidoroshev) <sub>&#64;pomidoroshev</sub> | **10** | 3 | <sub>Lithuania</sub> |
+| 849 | [Simon](https://github.com/pysupremacy) <sub>&#64;pysupremacy</sub> | **10** | 3 | <sub>Lithuania</sub> |
+| 850 | [Algirdas Medeikis](https://github.com/AlgirdasMedeikis) <sub>&#64;AlgirdasMedeikis</sub> | **10** | 2 | <sub>Lithuania</sub> |
+| 851 | [Igor Lukjanov](https://github.com/anonsas) <sub>&#64;anonsas</sub> | **10** | 2 | <sub>Lithuania</sub> |
+| 852 | [Pavel Žuravskij](https://github.com/pavelzhuravskiy) <sub>&#64;pavelzhuravskiy</sub> | **10** | 2 | <sub>Vilnius, Lithuania</sub> |
+| 853 | [Karolis Astrauka](https://github.com/astrauka) <sub>&#64;astrauka</sub> | **10** | 0 | <sub>Vilnius, Lithuania</sub> |
+| 854 | [Gediminas Bačkevičius](https://github.com/gedbac) <sub>&#64;gedbac</sub> | **10** | 0 | <sub>Lithuania</sub> |
+| 855 | [Artur Subotkevič](https://github.com/subotkevic) <sub>&#64;subotkevic</sub> | **10** | 0 | <sub>Vilnius, Lithuania</sub> |
+| 856 | [Tadas Razmislavicius](https://github.com/tadasr) <sub>&#64;tadasr</sub> | **10** | 0 | <sub>Vilnius, Lithuania</sub> |
+| 857 | [Obydux](https://github.com/Obydux) <sub>&#64;Obydux</sub> | **9** | 13 | <sub>Lithuania</sub> |
+| 858 | [Aivaras Sevelevicius](https://github.com/asev) <sub>&#64;asev</sub> | **9** | 0 | <sub>Vilnius</sub> |
+| 859 | [kasp3r](https://github.com/kasp3r) <sub>&#64;kasp3r</sub> | **9** | 0 | <sub>Lithuania</sub> |
+| 860 | [Martynas Pocius](https://github.com/martasp) <sub>&#64;martasp</sub> | **8** | 34 | <sub>Lithuania</sub> |
+| 861 | [Vladislav Zhukov](https://github.com/zhukic) <sub>&#64;zhukic</sub> | **8** | 19 | <sub>Vilnius, Lithuania</sub> |
+| 862 | [Benas Ragauskas](https://github.com/Benas09) <sub>&#64;Benas09</sub> | **8** | 8 | <sub>Lithuania</sub> |
+| 863 | [Tadas Danielius](https://github.com/tadasdanielius) <sub>&#64;tadasdanielius</sub> | **8** | 0 | <sub>Vilnius, Lithuania</sub> |
+| 864 | [ulti](https://github.com/Up05) <sub>&#64;Up05</sub> | **8** | 0 | <sub>Lithuania</sub> |
+| 865 | [Claud](https://github.com/6ftClaud) <sub>&#64;6ftClaud</sub> | **7** | 0 | <sub>Lithuania</sub> |
+| 866 | [Yevhen Kolomeiko](https://github.com/Sad-Soul-Eater) <sub>&#64;Sad-Soul-Eater</sub> | **7** | 0 | <sub>Vilnius, Lithuania</sub> |
+| 867 | [Grantas Gadliauskas](https://github.com/grantas33) <sub>&#64;grantas33</sub> | **6** | 0 | <sub>Lithuania, Kaunas</sub> |
+| 868 | [Karolis](https://github.com/K3ntas) <sub>&#64;K3ntas</sub> | **6** | 0 | <sub>Vilnius</sub> |
+| 869 | [zukaitis](https://github.com/zukaitis) <sub>&#64;zukaitis</sub> | **6** | 0 | <sub>Lithuania</sub> |
+| 870 | [Vladas Maksimkinas](https://github.com/LittleTrickster) <sub>&#64;LittleTrickster</sub> | **5** | 9 | <sub>Lithuania</sub> |
+| 871 | [GedasFX](https://github.com/GedasFX) <sub>&#64;GedasFX</sub> | **5** | 0 | <sub>Kaunas, Lithuania</sub> |
+| 872 | [Ramojus Lapinskas](https://github.com/ramojus) <sub>&#64;ramojus</sub> | **5** | 0 | <sub>Vilnius, Lithuania</sub> |
+| 873 | [Mindaugas Šėmys](https://github.com/msemys) <sub>&#64;msemys</sub> | **4** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 874 | [Dovi](https://github.com/dovker) <sub>&#64;dovker</sub> | **4** | 0 | <sub>Vilnius, Lithuania</sub> |
+| 875 | [Mindaugas Kasparavičius](https://github.com/mindaugaskasp) <sub>&#64;mindaugaskasp</sub> | **4** | 0 | <sub>Lithuania</sub> |
+| 876 | [Gintas Z.](https://github.com/gintasz) <sub>&#64;gintasz</sub> | **3** | 0 | <sub>Lithuania, Vilnius</sub> |
+| 877 | [kdik](https://github.com/kdik) <sub>&#64;kdik</sub> | **3** | 0 | <sub>Vilnius, Lithuania</sub> |
+| 878 | [Karolis Nagys](https://github.com/thameeeh) <sub>&#64;thameeeh</sub> | **1** | 5 | <sub>Lithuania</sub> |
+| 879 | [Ausra](https://github.com/Ausra) <sub>&#64;Ausra</sub> | **1** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 880 | [keverza](https://github.com/keverza) <sub>&#64;keverza</sub> | **1** | 4 | <sub>Lithuania</sub> |
+| 881 | [Arnas](https://github.com/Arnelioo) <sub>&#64;Arnelioo</sub> | **1** | 3 | <sub>Lithuania</sub> |
+| 882 | [Edgaras Mickus](https://github.com/edgmic) <sub>&#64;edgmic</sub> | **1** | 3 | <sub>Lithuania</sub> |
+| 883 | [KatsiarynaMizhuryna](https://github.com/KatsiarynaMizhuryna) <sub>&#64;KatsiarynaMizhuryna</sub> | **0** | 35 | <sub>Vilnius, Lithuania</sub> |
+| 884 | [Dovile](https://github.com/doadom5) <sub>&#64;doadom5</sub> | **0** | 13 | <sub>lithuania</sub> |
+| 885 | [Night Owl Coder](https://github.com/asfer00786) <sub>&#64;asfer00786</sub> | **0** | 12 | <sub>Vilnius, Lithuania</sub> |
+| 886 | [Arminas Griesius](https://github.com/ArminasGriesius) <sub>&#64;ArminasGriesius</sub> | **0** | 11 | <sub>Vilnius, Lithuania</sub> |
+| 887 | [SandraMarciukaitiene](https://github.com/SandraMarciukaitiene) <sub>&#64;SandraMarciukaitiene</sub> | **0** | 10 | <sub>Lithuania</sub> |
+| 888 | [Vitalijus Trainys](https://github.com/tvitas) <sub>&#64;tvitas</sub> | **0** | 10 | <sub>Lithuania</sub> |
+| 889 | [Robertas](https://github.com/4tunea) <sub>&#64;4tunea</sub> | **0** | 5 | <sub>Lithuania, Kaunas</sub> |
+| 890 | [Albert](https://github.com/albertbarkovski) <sub>&#64;albertbarkovski</sub> | **0** | 5 | <sub>Vilnius, Lithuania</sub> |
+| 891 | [Grafas](https://github.com/Dara0002) <sub>&#64;Dara0002</sub> | **0** | 5 | <sub>Lithuania</sub> |
+| 892 | [Gvidas](https://github.com/disusen) <sub>&#64;disusen</sub> | **0** | 5 | <sub>Kaunas, Lithuania</sub> |
+| 893 | [Gleb-Kosachov](https://github.com/Gleb-Kosachov) <sub>&#64;Gleb-Kosachov</sub> | **0** | 5 | <sub>Lithuania</sub> |
+| 894 | [Mrudhukoushik&#95;Gandi](https://github.com/Koushik-Gandi) <sub>&#64;Koushik-Gandi</sub> | **0** | 5 | <sub>Vilnius, Lithuania</sub> |
+| 895 | [Gediminas Žebrovskis](https://github.com/01E0E1) <sub>&#64;01E0E1</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 896 | [ALEKSANDR CUCHRIAJEV](https://github.com/Acoptex) <sub>&#64;Acoptex</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 897 | [AgentCoconut](https://github.com/AgentCoconut) <sub>&#64;AgentCoconut</sub> | **0** | 4 | <sub>Kaunas, Lithuania.</sub> |
+| 898 | [Agne Pyrantaite](https://github.com/agne29) <sub>&#64;agne29</sub> | **0** | 4 | <sub>Kaunas, Lithuania</sub> |
+| 899 | [Aleksas Pielikis](https://github.com/aleksasp) <sub>&#64;aleksasp</sub> | **0** | 4 | <sub>vilnius, lithuania</sub> |
+| 900 | [Anastasiya T](https://github.com/AnastasiyaTur) <sub>&#64;AnastasiyaTur</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 901 | [Andrius Buivydas](https://github.com/andriusbuivydas) <sub>&#64;andriusbuivydas</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 902 | [Andy](https://github.com/Andy2510) <sub>&#64;Andy2510</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 903 | [UAB Latgala](https://github.com/AnyIdeasAds) <sub>&#64;AnyIdeasAds</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 904 | [Agnius Pazecka](https://github.com/ap0026) <sub>&#64;ap0026</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 905 | [Aras Butauskas](https://github.com/arasbutauskas) <sub>&#64;arasbutauskas</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 906 | [Ineta](https://github.com/armanaviciute) <sub>&#64;armanaviciute</sub> | **0** | 4 | <sub>Lithuania, Vilnius</sub> |
+| 907 | [Arminas Grigalius](https://github.com/arminas) <sub>&#64;arminas</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 908 | [Arsen Arn](https://github.com/ArsenArn) <sub>&#64;ArsenArn</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 909 | [Arthur](https://github.com/ArthurMolo) <sub>&#64;ArthurMolo</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 910 | [ggm](https://github.com/ArturasJancis) <sub>&#64;ArturasJancis</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 911 | [Adomas Skliutas](https://github.com/ASkliutas) <sub>&#64;ASkliutas</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 912 | [Augustinas](https://github.com/augustinas-banikonis) <sub>&#64;augustinas-banikonis</sub> | **0** | 4 | <sub>Kaunas, Lithuania</sub> |
+| 913 | [Augustas Zaltauskas](https://github.com/augzal) <sub>&#64;augzal</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 914 | [av34as](https://github.com/av34as) <sub>&#64;av34as</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 915 | [b1cloud](https://github.com/b1cloud) <sub>&#64;b1cloud</sub> | **0** | 4 | <sub>Klaipeda, Lithuania</sub> |
+| 916 | [Balis Susnys](https://github.com/Balisz) <sub>&#64;Balisz</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 917 | [Bekhzod](https://github.com/bekkho) <sub>&#64;bekkho</sub> | **0** | 4 | <sub>Kaunas, Lithuania</sub> |
+| 918 | [Birute Lauzonyte](https://github.com/birutelauzonyte) <sub>&#64;birutelauzonyte</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 919 | [Allan Bjerrum](https://github.com/bjalas) <sub>&#64;bjalas</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 920 | [BlueElixir](https://github.com/BlueElixir) <sub>&#64;BlueElixir</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 921 | [Tomas Bumbulis](https://github.com/BurningMAAN) <sub>&#64;BurningMAAN</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 922 | [Martynas Zaloga](https://github.com/cellardoor2627) <sub>&#64;cellardoor2627</sub> | **0** | 4 | <sub>Vilnius Lithuania</sub> |
+| 923 | [Gia Vitkute](https://github.com/codingnomadgirl) <sub>&#64;codingnomadgirl</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 924 | [Danielius](https://github.com/danielius1grigalis) <sub>&#64;danielius1grigalis</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 925 | [Darius Vileikis](https://github.com/darioskis) <sub>&#64;darioskis</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 926 | [Denis Dissonance](https://github.com/den258258) <sub>&#64;den258258</sub> | **0** | 4 | <sub>lithuania</sub> |
+| 927 | [Viljamas](https://github.com/Diegas) <sub>&#64;Diegas</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 928 | [Dmitrijus](https://github.com/Dmitrijus9001) <sub>&#64;Dmitrijus9001</sub> | **0** | 4 | <sub>Vilnius, Lithuania.</sub> |
+| 929 | [Gintarė](https://github.com/doaqj-wkd) <sub>&#64;doaqj-wkd</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 930 | [Domas Piragius](https://github.com/DomasPiragius) <sub>&#64;DomasPiragius</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 931 | [Domcxz](https://github.com/Domcxz) <sub>&#64;Domcxz</sub> | **0** | 4 | <sub>Vilnius (Lithuania)</sub> |
+| 932 | [Georgij M](https://github.com/este-microondas) <sub>&#64;este-microondas</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 933 | [GoKarolis](https://github.com/GoKarolis) <sub>&#64;GoKarolis</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 934 | [HellDuke](https://github.com/HellDuke) <sub>&#64;HellDuke</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 935 | [Kami](https://github.com/KA-MIS) <sub>&#64;KA-MIS</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 936 | [Mindaugas Karla](https://github.com/mindaugas-karla) <sub>&#64;mindaugas-karla</sub> | **0** | 4 | <sub>Lithuania, Vilnius</sub> |
+| 937 | [motiejuskasp](https://github.com/motiejuskasp) <sub>&#64;motiejuskasp</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 938 | [Vladimir](https://github.com/Mucson) <sub>&#64;Mucson</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 939 | [Robertas Nikiferovičius](https://github.com/Roobke) <sub>&#64;Roobke</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 940 | [iscodingstillcool](https://github.com/sadenis23) <sub>&#64;sadenis23</sub> | **0** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 941 | [Edward](https://github.com/Tarantulo) <sub>&#64;Tarantulo</sub> | **0** | 4 | <sub>Kaunas, Lithuania</sub> |
+| 942 | [Tauras Aleksandravičius](https://github.com/taurasale) <sub>&#64;taurasale</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 943 | [Edvinas Urbonas](https://github.com/TerribleOP) <sub>&#64;TerribleOP</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 944 | [TrsutNFT](https://github.com/trustnftOfficial) <sub>&#64;trustnftOfficial</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 945 | [Domas](https://github.com/xrva) <sub>&#64;xrva</sub> | **0** | 4 | <sub>Lithuania</sub> |
+| 946 | [Agne Varanauskiene](https://github.com/agnevar) <sub>&#64;agnevar</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 947 | [Agnė](https://github.com/Agniii) <sub>&#64;Agniii</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 948 | [Aivarasz](https://github.com/Aivaraz) <sub>&#64;Aivaraz</sub> | **0** | 3 | <sub>Klaipėda, Lithuania</sub> |
+| 949 | [Aliaksandr Naumkin](https://github.com/AliaksandrNaumkin) <sub>&#64;AliaksandrNaumkin</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 950 | [Augustas Lingys](https://github.com/ALingys) <sub>&#64;ALingys</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 951 | [alvile](https://github.com/alviju) <sub>&#64;alviju</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 952 | [Anastasija Židovlenkova](https://github.com/anastasija-z) <sub>&#64;anastasija-z</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 953 | [andr0genas](https://github.com/andr0genas) <sub>&#64;andr0genas</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 954 | [Andrelissss](https://github.com/Andrelissss) <sub>&#64;Andrelissss</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 955 | [Andrius Burba](https://github.com/Andrius-Burba) <sub>&#64;Andrius-Burba</sub> | **0** | 3 | <sub>Varėna, Lithuania</sub> |
+| 956 | [Andrius](https://github.com/AndriusV4) <sub>&#64;AndriusV4</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 957 | [Andrzej Sokolowski](https://github.com/andsok2) <sub>&#64;andsok2</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 958 | [anonimo](https://github.com/anonimo9) <sub>&#64;anonimo9</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 959 | [Justinas Sapezinskas](https://github.com/Apentacon-zz) <sub>&#64;Apentacon-zz</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 960 | [Arnas Kasparas](https://github.com/Ar0) <sub>&#64;Ar0</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 961 | [Audrius](https://github.com/Aruidas) <sub>&#64;Aruidas</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 962 | [Arūnas Franckevičius](https://github.com/arunasf) <sub>&#64;arunasf</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 963 | [Arūnas Pikelis](https://github.com/arunciss) <sub>&#64;arunciss</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 964 | [Augustas Krasauskas](https://github.com/AugustasKras) <sub>&#64;AugustasKras</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 965 | [Dr. Augustas Vaitkevičius](https://github.com/AugVait) <sub>&#64;AugVait</sub> | **0** | 3 | <sub>Vinius, Lithuania</sub> |
+| 966 | [Vytenis](https://github.com/auxtheias) <sub>&#64;auxtheias</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 967 | [Baltramiejus Grite](https://github.com/baltramiejusgrite) <sub>&#64;baltramiejusgrite</sub> | **0** | 3 | <sub>Lithuania, Vilnius</sub> |
+| 968 | [Darius Kirna](https://github.com/BangisBanginis) <sub>&#64;BangisBanginis</sub> | **0** | 3 | <sub>Kaunas, Lithuania</sub> |
+| 969 | [Mikhail](https://github.com/baseptr) <sub>&#64;baseptr</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 970 | [BeemoCoder](https://github.com/BeemoCoder) <sub>&#64;BeemoCoder</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 971 | [Tauras Strukas](https://github.com/bovineCossack) <sub>&#64;bovineCossack</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 972 | [Alvita Ieva](https://github.com/bumberwoman) <sub>&#64;bumberwoman</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 973 | [Dima Choock](https://github.com/Choock) <sub>&#64;Choock</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 974 | [CodebyA](https://github.com/CodebyA) <sub>&#64;CodebyA</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 975 | [Danielius Gaurilčikas](https://github.com/Daniel-ius) <sub>&#64;Daniel-ius</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 976 | [Darius Andzevičius](https://github.com/dariusandz) <sub>&#64;dariusandz</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 977 | [Darya](https://github.com/dashaaagulevuch) <sub>&#64;dashaaagulevuch</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 978 | [David Samraj](https://github.com/Davidsamraj) <sub>&#64;Davidsamraj</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 979 | [Darius Lingė](https://github.com/degamalt) <sub>&#64;degamalt</sub> | **0** | 3 | <sub>Kaunas, Lithuania</sub> |
+| 980 | [Dmitrijus Mariničevas](https://github.com/dmarinichevas) <sub>&#64;dmarinichevas</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 981 | [Donatas Martišius](https://github.com/dmartisius) <sub>&#64;dmartisius</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 982 | [Jonas Vyšniauskas](https://github.com/Dogdoberis) <sub>&#64;Dogdoberis</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 983 | [Edmundas Drūteika](https://github.com/edmundas04) <sub>&#64;edmundas04</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 984 | [Egidijus Letukas](https://github.com/egidijusletukas) <sub>&#64;egidijusletukas</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 985 | [Elijus Gustys](https://github.com/elijusgust) <sub>&#64;elijusgust</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 986 | [Giedrius Stan](https://github.com/giedriusStan) <sub>&#64;giedriusStan</sub> | **0** | 3 | <sub>Kaunas, Lithuania</sub> |
+| 987 | [Vitaly](https://github.com/Gillmog) <sub>&#64;Gillmog</sub> | **0** | 3 | <sub>Lithuania, Vilnius</sub> |
+| 988 | [Gufiukas](https://github.com/Gufiukas) <sub>&#64;Gufiukas</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 989 | [Humsas](https://github.com/Humsas) <sub>&#64;Humsas</sub> | **0** | 3 | <sub>Lithuania, Kaunas</sub> |
+| 990 | [Jonas Liubinas](https://github.com/jonasliu95) <sub>&#64;jonasliu95</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 991 | [Dmitrij](https://github.com/McDimaD) <sub>&#64;McDimaD</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 992 | [Pavel Jakovlev](https://github.com/Nezhull) <sub>&#64;Nezhull</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 993 | [Rokas](https://github.com/pricindalas) <sub>&#64;pricindalas</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 994 | [Dominykas Vilimas](https://github.com/ramiax) <sub>&#64;ramiax</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 995 | [Martynas Skirmantas](https://github.com/Reaper1121) <sub>&#64;Reaper1121</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 996 | [Retro](https://github.com/RetroDriveXD) <sub>&#64;RetroDriveXD</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 997 | [Simonas](https://github.com/Ruokis3) <sub>&#64;Ruokis3</sub> | **0** | 3 | <sub>Kaunas, Lithuania</sub> |
+| 998 | [Mantvydas](https://github.com/Sketisxd) <sub>&#64;Sketisxd</sub> | **0** | 3 | <sub>Lithuania</sub> |
+| 999 | [Tautvydas Vaizgela](https://github.com/TautvydasVaizgela) <sub>&#64;TautvydasVaizgela</sub> | **0** | 3 | <sub>Lithuania, Kaunas</sub> |
+| 1000 | [Krouny](https://github.com/tomasss888) <sub>&#64;tomasss888</sub> | **0** | 3 | <sub>Vilnius, Lithuania</sub> |
 
 </details>
 
 ## 📍 By city
 
 <details>
-<summary><b>Top 4 cities</b> — from the location developers write on their profiles</summary>
+<summary><b>Top 5 cities</b> — from the location developers write on their profiles</summary>
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Vilnius | 392 | ████████ | #1 <a href="https://github.com/PovilasKorop">&#64;PovilasKorop</a> |
-| Kaunas | 83 | █▊ | #2 <a href="https://github.com/aras-p">&#64;aras-p</a> |
-| Klaipeda | 9 | ▏ | #150 <a href="https://github.com/fosron">&#64;fosron</a> |
+| Vilnius | 429 | ████████ | #1 <a href="https://github.com/PovilasKorop">&#64;PovilasKorop</a> |
+| Kaunas | 80 | █▌ | #2 <a href="https://github.com/aras-p">&#64;aras-p</a> |
 | Klaipėda | 8 | ▏ | #82 <a href="https://github.com/osvaldasvalutis">&#64;osvaldasvalutis</a> |
+| Klaipeda | 7 | ▏ | #150 <a href="https://github.com/fosron">&#64;fosron</a> |
+| Šiauliai | 3 | ▏ | #8 <a href="https://github.com/rokups">&#64;rokups</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1680,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,011 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,231 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

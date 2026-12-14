@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/atageldi194229"><img src="https://avatars.githubusercontent.com/u/75357565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atageldi194229"><b>Atageldi</b></a><br><sub>&#64;atageldi194229 · 63 followers</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">366</td>
+<td align="right"><b>365</b></td>
+<td align="right">365</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

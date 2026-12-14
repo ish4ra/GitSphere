@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Dandush03"><img src="https://avatars.githubusercontent.com/u/51087936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dandush03"><b>Daniel Laloush</b></a><br><sub>&#64;Dandush03 · 68 followers</sub></td>
-<td align="right"><b>1,212</b></td>
-<td align="right">1,174</td>
-<td align="right">34</td>
+<td align="right"><b>1,221</b></td>
+<td align="right">1,181</td>
+<td align="right">36</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -494,7 +494,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/muniter"><img src="https://avatars.githubusercontent.com/u/9699804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muniter"><b>Javier Lopez</b></a><br><sub>&#64;muniter · 60 followers</sub></td>
+<td><a href="https://github.com/muniter"><img src="https://avatars.githubusercontent.com/u/9699804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muniter"><b>Javier Lopez</b></a><br><sub>&#64;muniter · 61 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">36</td>
 <td align="right">7</td>

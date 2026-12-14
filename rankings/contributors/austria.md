@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>187</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;271k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>187</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;272k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AT.json">JSON</a>
 
 </div>
 
@@ -35,21 +35,21 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><a href="https://github.com/phax"><img src="https://avatars.githubusercontent.com/u/196219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phax"><b>Philip Helger</b></a><br><sub>&#64;phax · 449 followers</sub></td>
+<td align="right"><b>12,553</b></td>
+<td align="right">12,055</td>
+<td align="right">105</td>
+<td align="right">27</td>
+<td align="right">309</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><a href="https://github.com/bitranox"><img src="https://avatars.githubusercontent.com/u/8355239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bitranox"><b>Robert Nowotny</b></a><br><sub>&#64;bitranox · 13 followers</sub></td>
 <td align="right"><b>11,545</b></td>
 <td align="right">11,338</td>
 <td align="right">124</td>
 <td align="right">0</td>
 <td align="right">36</td>
-</tr>
-<tr>
-<td align="right">🥉</td>
-<td><a href="https://github.com/phax"><img src="https://avatars.githubusercontent.com/u/196219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phax"><b>Philip Helger</b></a><br><sub>&#64;phax · 449 followers</sub></td>
-<td align="right"><b>11,216</b></td>
-<td align="right">10,772</td>
-<td align="right">91</td>
-<td align="right">26</td>
-<td align="right">269</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -656,6 +656,15 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/amannn"><img src="https://avatars.githubusercontent.com/u/4038316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amannn"><b>Jan Amann</b></a><br><sub>&#64;amannn · 431 followers</sub></td>
+<td align="right"><b>874</b></td>
+<td align="right">413</td>
+<td align="right">300</td>
+<td align="right">98</td>
+<td align="right">13</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/philipp-spiess"><img src="https://avatars.githubusercontent.com/u/458591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philipp-spiess"><b>Philipp Spiess</b></a><br><sub>&#64;philipp-spiess · 702 followers</sub></td>
 <td align="right"><b>869</b></td>
 <td align="right">827</td>
@@ -664,22 +673,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/andriisoldatenko"><img src="https://avatars.githubusercontent.com/u/1374633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andriisoldatenko"><b>Andrii Soldatenko</b></a><br><sub>&#64;andriisoldatenko · 187 followers</sub></td>
 <td align="right"><b>846</b></td>
 <td align="right">182</td>
 <td align="right">136</td>
 <td align="right">511</td>
 <td align="right">13</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/amannn"><img src="https://avatars.githubusercontent.com/u/4038316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amannn"><b>Jan Amann</b></a><br><sub>&#64;amannn · 431 followers</sub></td>
-<td align="right"><b>819</b></td>
-<td align="right">374</td>
-<td align="right">284</td>
-<td align="right">96</td>
-<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -755,6 +755,15 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/manveru"><img src="https://avatars.githubusercontent.com/u/3507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manveru"><b>Michael Fellinger</b></a><br><sub>&#64;manveru · 291 followers</sub></td>
+<td align="right"><b>660</b></td>
+<td align="right">627</td>
+<td align="right">25</td>
+<td align="right">4</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/Danielku15"><img src="https://avatars.githubusercontent.com/u/674916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danielku15"><b>Daniel Kuschny</b></a><br><sub>&#64;Danielku15 · 129 followers</sub></td>
 <td align="right"><b>640</b></td>
 <td align="right">405</td>
@@ -763,22 +772,13 @@
 <td align="right">62</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/rhcarvalho"><img src="https://avatars.githubusercontent.com/u/88819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhcarvalho"><b>Rodolfo Carvalho</b></a><br><sub>&#64;rhcarvalho · 148 followers</sub></td>
 <td align="right"><b>639</b></td>
 <td align="right">479</td>
 <td align="right">105</td>
 <td align="right">28</td>
 <td align="right">22</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/manveru"><img src="https://avatars.githubusercontent.com/u/3507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manveru"><b>Michael Fellinger</b></a><br><sub>&#64;manveru · 292 followers</sub></td>
-<td align="right"><b>610</b></td>
-<td align="right">585</td>
-<td align="right">17</td>
-<td align="right">4</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -1072,8 +1072,8 @@
 | 🥉 | [geoHeil](https://github.com/geoHeil) <sub>&#64;geoHeil</sub> | **879** | #15 |
 | 4 | [Martin Leitner-Ankerl](https://github.com/martinus) <sub>&#64;martinus</sub> | **794** | #10 |
 | 5 | [Jonas Kamsker](https://github.com/JKamsker) <sub>&#64;JKamsker</sub> | **527** | #1 |
-| 6 | [Chris L.](https://github.com/stylesuxx) <sub>&#64;stylesuxx</sub> | **270** | #45 |
-| 7 | [Philip Helger](https://github.com/phax) <sub>&#64;phax</sub> | **269** | #3 |
+| 6 | [Philip Helger](https://github.com/phax) <sub>&#64;phax</sub> | **309** | #2 |
+| 7 | [Chris L.](https://github.com/stylesuxx) <sub>&#64;stylesuxx</sub> | **270** | #45 |
 | 8 | [Cahya Wirawan](https://github.com/cahya-wirawan) <sub>&#64;cahya-wirawan</sub> | **269** | #21 |
 | 9 | [danirukun](https://github.com/danirukun) <sub>&#64;danirukun</sub> | **246** | #46 |
 | 10 | [Viktor Hofer](https://github.com/ViktorHofer) <sub>&#64;ViktorHofer</sub> | **208** | #25 |

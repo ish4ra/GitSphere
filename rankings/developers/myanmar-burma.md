@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 293</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 103</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 293</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 102</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/arkarmin-gg"><img src="https://avatars.githubusercontent.com/u/134714087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arkarmin-gg"><b>Arkar Min</b></a><br><sub>&#64;arkarmin-gg</sub></td>
-<td align="right"><b>300</b></td>
-<td align="right">261</td>
-<td><sub>Yangon</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/sanlinhtik3"><img src="https://avatars.githubusercontent.com/u/73860592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanlinhtik3"><b>San Lin Htike</b></a><br><sub>&#64;sanlinhtik3</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">75</td>
 <td><sub>Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/arkarmin-gg"><img src="https://avatars.githubusercontent.com/u/134714087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arkarmin-gg"><b>Arkar Min</b></a><br><sub>&#64;arkarmin-gg</sub></td>
+<td align="right"><b>297</b></td>
+<td align="right">261</td>
+<td><sub>Yangon</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/r1skkam"><img src="https://avatars.githubusercontent.com/u/58542375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r1skkam"><b>Kam Khan Sang</b></a><br><sub>&#64;r1skkam</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">134</td>
-<td><sub>Yangon, Myanmar (Burma)</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/ronaldaug"><img src="https://avatars.githubusercontent.com/u/33022876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronaldaug"><b>Ronald</b></a><br><sub>&#64;ronaldaug</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">0</td>
 <td><sub>Taunggyi, Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/r1skkam"><img src="https://avatars.githubusercontent.com/u/58542375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r1skkam"><b>Kam Khan Sang</b></a><br><sub>&#64;r1skkam</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">134</td>
+<td><sub>Yangon, Myanmar (Burma)</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

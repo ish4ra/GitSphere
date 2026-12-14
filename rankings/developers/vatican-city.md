@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../vatican-city.md">⭐<br><sub>Repositories</sub><br><sub>🟡 55</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 100</sub> | <a href="../contributors/vatican-city.md">🔥<br><sub>Contributors</sub><br><sub>🟢 42</sub></a> |
+| <a href="../vatican-city.md">⭐<br><sub>Repositories</sub><br><sub>🟡 66</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 100</sub> | <a href="../contributors/vatican-city.md">🔥<br><sub>Contributors</sub><br><sub>🟢 42</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

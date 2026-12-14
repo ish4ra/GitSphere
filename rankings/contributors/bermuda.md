@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/Tsuey"><img src="https://avatars.githubusercontent.com/u/71397129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsuey"><b>Steve</b></a><br><sub>&#64;Tsuey · 96 followers</sub></td>
+<td><a href="https://github.com/Tsuey"><img src="https://avatars.githubusercontent.com/u/71397129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsuey"><b>Steve</b></a><br><sub>&#64;Tsuey · 88 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">10</td>
 <td align="right">0</td>
@@ -305,15 +305,6 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/augustoproiete"><img src="https://avatars.githubusercontent.com/u/177608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/augustoproiete"><b>Augusto Proiete</b></a><br><sub>&#64;augustoproiete · 328 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">17</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/Inkiy"><img src="https://avatars.githubusercontent.com/u/32448767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Inkiy"><b>Inkiy</b></a><br><sub>&#64;Inkiy · 5 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">29</td>
@@ -322,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/dbactual"><img src="https://avatars.githubusercontent.com/u/1450054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbactual"><b>Dave Berton</b></a><br><sub>&#64;dbactual · 3 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">11</td>
@@ -331,7 +322,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Mongol18fg"><img src="https://avatars.githubusercontent.com/u/168813714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mongol18fg"><b>-=W3IrD&#95;M&#64;&#64;N=-</b></a><br><sub>&#64;Mongol18fg · 0 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">29</td>
@@ -340,13 +331,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/galhals"><img src="https://avatars.githubusercontent.com/u/43718755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galhals"><b>galhals</b></a><br><sub>&#64;galhals · 0 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">28</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/augustoproiete"><img src="https://avatars.githubusercontent.com/u/177608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/augustoproiete"><b>Augusto Proiete</b></a><br><sub>&#64;augustoproiete · 328 followers</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">14</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -755,7 +755,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **160** | #4 |
-| 🥈 | [Augusto Proiete](https://github.com/augustoproiete) <sub>&#64;augustoproiete</sub> | **17** | #32 |
+| 🥈 | [Augusto Proiete](https://github.com/augustoproiete) <sub>&#64;augustoproiete</sub> | **14** | #36 |
 | 🥉 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **10** | #11 |
 | 4 | [DesktopECHO](https://github.com/DesktopECHO) <sub>&#64;DesktopECHO</sub> | **1** | #3 |
 | 5 | [404name](https://github.com/404name) <sub>&#64;404name</sub> | **1** | #23 |

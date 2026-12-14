@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/jorgeAML"><img src="https://avatars.githubusercontent.com/u/20332148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgeAML"><b>Jorge aml</b></a><br><sub>&#64;jorgeAML</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">53</td>
-<td><sub>Guatemala</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/taro-0"><img src="https://avatars.githubusercontent.com/u/5248306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taro-0"><b>Estuardo Díaz</b></a><br><sub>&#64;taro-0</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">106</td>
 <td><sub>Quetzaltenango, Guatemala</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/jorgeAML"><img src="https://avatars.githubusercontent.com/u/20332148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgeAML"><b>Jorge aml</b></a><br><sub>&#64;jorgeAML</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">53</td>
+<td><sub>Guatemala</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>

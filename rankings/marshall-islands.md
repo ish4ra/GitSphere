@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/marshall-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 39</sub></a> | <a href="./contributors/marshall-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 8</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/marshall-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 40</sub></a> | <a href="./contributors/marshall-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 8</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -318,409 +318,409 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/jfhs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jfhs/ida-ppc64-gdb-debugger"><b>jfhs/ida-ppc64-gdb-debugger</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/jfhs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jfhs/openplayer"><b>jfhs/openplayer</b></a><br><sub>Каждому хостингу по аудиоплееру</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">10</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/mtnCapital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtnCapital/mtncapital.xyz"><b>mtnCapital/mtncapital.xyz</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">46</td>
 <td><img src="https://github.com/trinity-tech-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinity-tech-io/feeds-capsule"><b>trinity-tech-io/feeds-capsule</b></a><br><sub>(Deprecated) Feeds Capsule is a decentralized social platform application where users remain in full control of their o…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><img src="https://github.com/FxDAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxDAO/FxDAO-SC"><b>FxDAO/FxDAO-SC</b></a><br><sub>Smart Contracts for the https://fxdao.io protocol</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/SM_DIYBOT"><b>Charles-Hello/SM&#95;DIYBOT</b></a><br><sub>自己的人形bot</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><img src="https://github.com/hraqe-pro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hraqe-pro/TCPTutorial"><b>hraqe-pro/TCPTutorial</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">50</td>
 <td><img src="https://github.com/Naville.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naville/QRCDecryptor"><b>Naville/QRCDecryptor</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">51</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/conversational-agent"><b>hashgraph-online/conversational-agent</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/Study_Shell"><b>Charles-Hello/Study&#95;Shell</b></a><br><sub>学习shell</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">53</td>
 <td><img src="https://github.com/djan-guy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djan-guy/Django-Tutorial"><b>djan-guy/Django-Tutorial</b></a><br><sub>Django Start to Finish</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">54</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-claude-skills"><b>hashgraph-online/hol-claude-skills</b></a><br><sub>Claude Code slash commands for Universal AI Agent Discovery - search 59,000+ agents, resolve UAIDs, chat with AI agents…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Synbo-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Synbo-Tech/Data"><b>Synbo-Tech/Data</b></a><br><sub>Please submit the project&#39;s fundraising information here before uploading it on-chain. This helps users store and track…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">56</td>
 <td><img src="https://github.com/jkeliman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkeliman/kingdom-study-tools-for-obsidian"><b>jkeliman/kingdom-study-tools-for-obsidian</b></a><br><sub>Markdown based Holy Bible, Strong&#39;s Hebrew/Greek Lexicons, and 1828 Noah Webster&#39;s American DIctionary, created for the…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><img src="https://github.com/feedsnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/feedsnetwork/FeedsDWebApp"><b>feedsnetwork/FeedsDWebApp</b></a><br><sub>Feeds is a new, decentralized social platform where users remain in full control of generated data.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/OnePlus_replace_quicksearchbox_searchEVO"><b>Charles-Hello/OnePlus&#95;replace&#95;quicksearchbox&#95;searchEVO</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">59</td>
 <td><img src="https://github.com/deltav-deltaverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deltav-deltaverse/DeltaVerse"><b>deltav-deltaverse/DeltaVerse</b></a><br><sub>True DELTA VERSE — Self-Verifying NFTs with Three Layers of Truth</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/ai-sdk-registry-broker"><b>hashgraph-online/ai-sdk-registry-broker</b></a><br><sub>Vercel AI SDK tools for Universal AI Agent Discovery - 59,000+ agents across NANDA, MCP, A2A, Virtuals &#124; https://hol.org</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">61</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/registry-broker-codex-plugin"><b>hashgraph-online/registry-broker-codex-plugin</b></a><br><sub>Codex plugin and MCP server for summoning Registry Broker specialists from inside OpenAI Codex.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">62</td>
 <td><img src="https://github.com/bonq-ch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bonq-ch/ui-sample"><b>bonq-ch/ui-sample</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/devtools-detecter-pages"><b>Charles-Hello/devtools-detecter-pages</b></a><br><sub>DevTools performance timing detection demo based on MHuiG devtools-detecter 1.3.2</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Chemix-Eco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chemix-Eco/ChemixLaunch"><b>Chemix-Eco/ChemixLaunch</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">65</td>
 <td><img src="https://github.com/djan-goon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djan-goon/Fitness-thing"><b>djan-goon/Fitness-thing</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">66</td>
 <td><img src="https://github.com/GhostXByMcafee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GhostXByMcafee/ghostx-coin"><b>GhostXByMcafee/ghostx-coin</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/context-graph-benchmark"><b>hashgraph-online/context-graph-benchmark</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/cve-2026-142748-nemesiis-iis-rce"><b>hashgraph-online/cve-2026-142748-nemesiis-iis-rce</b></a><br><sub>Defensive notes for CVE-2026-142748 (NemesIIS, .NET Framework on IIS, exploited): patch KBs, machine key rotation, dete…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hcs-7-toolkit"><b>hashgraph-online/hcs-7-toolkit</b></a><br><sub>A TypeScript bridge for integrating WebAssembly modules with HCS-7 topics on the Hedera network. This package provides…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-claude-md"><b>hashgraph-online/hol-claude-md</b></a><br><sub>CLAUDE.md templates for Hashgraph Online development - Claude Code guidelines for AI agent projects &#124; https://hol.org</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-cursorrules"><b>hashgraph-online/hol-cursorrules</b></a><br><sub>Cursor AI rules for Hashgraph Online development - TypeScript SDK, Registry Broker, AI agents on Hedera &#124; https://hol.o…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/trust-adapter-layer-wg"><b>hashgraph-online/trust-adapter-layer-wg</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
+<td><img src="https://github.com/jfhs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jfhs/1tv_plugin"><b>jfhs/1tv&#95;plugin</b></a><br><sub>Serviio plugin for 1tv.ru videoarchive online content</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/jfhs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jfhs/eventedjs"><b>jfhs/eventedjs</b></a><br><sub>Small library to make simple evented io between server and client</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/jfhs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jfhs/php-jass-parser"><b>jfhs/php-jass-parser</b></a><br><sub>JASS parser for PHP</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/jfhs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jfhs/simple-gallery"><b>jfhs/simple-gallery</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/TheErebusProject.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheErebusProject/ErebusMarketplaceScript"><b>TheErebusProject/ErebusMarketplaceScript</b></a><br><sub>Erebus Marketplace Script is a monero-only, privacy first marketplace application. Erebus Marketplace Script is an upda…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">78</td>
 <td><img src="https://github.com/usrlibzy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usrlibzy/w5100s-verilog"><b>usrlibzy/w5100s-verilog</b></a><br><sub>W5100S Driver on FPGA Platform.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Verilog</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Naville.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naville/Naville"><b>Naville/Naville</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">80</td>
 <td><img src="https://github.com/IOTAContentCreatorDAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IOTAContentCreatorDAO/discord-ultimate-price-bot"><b>IOTAContentCreatorDAO/discord-ultimate-price-bot</b></a><br><sub>WIP: IOTA Server&#39;s New Price Bot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">81</td>
 <td><img src="https://github.com/pythonkwaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pythonkwaj/python_basics_with_jupyter"><b>pythonkwaj/python&#95;basics&#95;with&#95;jupyter</b></a><br><sub>A gentle introduction to Jupyter Notebooks and Python</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">82</td>
 <td><img src="https://github.com/tasdao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tasdao/digest"><b>tasdao/digest</b></a><br><sub>Ape Society Digest</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">83</td>
 <td><img src="https://github.com/AGON-Markets.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AGON-Markets/agon-markets.github.io"><b>AGON-Markets/agon-markets.github.io</b></a><br><sub>AGON litepaper — on-chain sports betting &amp; an open AI Agent Arena on Base. Public testnet, pre-token. Canonical: agon.m…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">84</td>
 <td><img src="https://github.com/AHALIA-COMPUTER-SOCIETY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHALIA-COMPUTER-SOCIETY/.github"><b>AHALIA-COMPUTER-SOCIETY/.github</b></a> <sub>archived</sub><br><sub>just a readme.md</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">85</td>
 <td><img src="https://github.com/baolood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baolood/project-anchor"><b>baolood/project-anchor</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">86</td>
 <td><img src="https://github.com/bloodangelbourne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bloodangelbourne/bloodangelbourne"><b>bloodangelbourne/bloodangelbourne</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">87</td>
 <td><img src="https://github.com/broomredzilla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/broomredzilla/broomredzilla"><b>broomredzilla/broomredzilla</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">88</td>
 <td><img src="https://github.com/cakespolbatona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cakespolbatona/cakespolbatona"><b>cakespolbatona/cakespolbatona</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">89</td>
 <td><img src="https://github.com/casanovacoolboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casanovacoolboy/casanovacoolboy"><b>casanovacoolboy/casanovacoolboy</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/apptv"><b>Charles-Hello/apptv</b></a><br><sub>遥控器</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/BewlyCatControl"><b>Charles-Hello/BewlyCatControl</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/blog"><b>Charles-Hello/blog</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/CertificateManager"><b>Charles-Hello/CertificateManager</b></a><br><sub>用来解决root android证书挂载的问题。</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/Charles-Hello"><b>Charles-Hello/Charles-Hello</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/Charles-Hello.github.io"><b>Charles-Hello/Charles-Hello.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/duckmail"><b>Charles-Hello/duckmail</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/mtproxy"><b>Charles-Hello/mtproxy</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/patient-rice-d06c"><b>Charles-Hello/patient-rice-d06c</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/test_"><b>Charles-Hello/test&#95;</b></a><br><sub>测试</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/vue_blog"><b>Charles-Hello/vue&#95;blog</b></a><br><sub>demo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/wechat_backup"><b>Charles-Hello/wechat&#95;backup</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/xianbao"><b>Charles-Hello/xianbao</b></a><br><sub>push</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/cryptortrust.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptortrust/WBIBToken"><b>cryptortrust/WBIBToken</b></a><br><sub>Wrapped Blockchain Investor Bearer Token (ERC20)</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Solidity</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/CyberPunkIndia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberPunkIndia/Hackathon1.1"><b>CyberPunkIndia/Hackathon1.1</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Dark-Captcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Captcha/.github"><b>Dark-Captcha/.github</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/disasterboyximik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disasterboyximik/disasterboyximik"><b>disasterboyximik/disasterboyximik</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,28 +728,29 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by No language detected (31 repositories)</summary>
+<summary><b>19 languages</b> — led by No language detected (27 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 31 | ████████ | 668 | #6 <a href="https://github.com/P20-ORG/P-20-Blockchain">P20-ORG/P-20-Blockchain</a> |
-| TypeScript | 16 | ████▏ | 1.8k | #2 <a href="https://github.com/hashgraph-online/standards-sdk">hashgraph-online/standards-sdk</a> |
-| Python | 13 | ███▍ | 3.2k | #1 <a href="https://github.com/hashgraph-online/awesome-codex-plugins">hashgraph-online/awesome-codex-plugins</a> |
-| JavaScript | 9 | ██▍ | 210 | #11 <a href="https://github.com/hashgraph-online/skill-publish">hashgraph-online/skill-publish</a> |
-| C++ | 6 | █▌ | 303 | #10 <a href="https://github.com/portable-lce/portable-lce">portable-lce/portable-lce</a> |
-| HTML | 5 | █▎ | 1 | #63 <a href="https://github.com/djan-goon/Fitness-thing">djan-goon/Fitness-thing</a> |
-| Objective-C | 4 | █ | 83 | #14 <a href="https://github.com/Naville/WallpaperKit">Naville/WallpaperKit</a> |
-| Rust | 3 | ▊ | 1.2k | #4 <a href="https://github.com/hashgraph-online/hol-guard">hashgraph-online/hol-guard</a> |
-| Solidity | 3 | ▊ | 2 | #57 <a href="https://github.com/deltav-deltaverse/DeltaVerse">deltav-deltaverse/DeltaVerse</a> |
-| C | 2 | ▌ | 81 | #13 <a href="https://github.com/Naville/MobileGestaltHooking">Naville/MobileGestaltHooking</a> |
+| No language detected | 27 | ████████ | 669 | #6 <a href="https://github.com/P20-ORG/P-20-Blockchain">P20-ORG/P-20-Blockchain</a> |
+| TypeScript | 16 | ████▊ | 1.8k | #2 <a href="https://github.com/hashgraph-online/standards-sdk">hashgraph-online/standards-sdk</a> |
+| Python | 13 | ███▉ | 3.2k | #1 <a href="https://github.com/hashgraph-online/awesome-codex-plugins">hashgraph-online/awesome-codex-plugins</a> |
+| JavaScript | 9 | ██▋ | 210 | #11 <a href="https://github.com/hashgraph-online/skill-publish">hashgraph-online/skill-publish</a> |
+| C++ | 7 | ██▏ | 307 | #10 <a href="https://github.com/portable-lce/portable-lce">portable-lce/portable-lce</a> |
+| HTML | 5 | █▌ | 1 | #65 <a href="https://github.com/djan-goon/Fitness-thing">djan-goon/Fitness-thing</a> |
+| Objective-C | 4 | █▏ | 83 | #14 <a href="https://github.com/Naville/WallpaperKit">Naville/WallpaperKit</a> |
+| PHP | 4 | █▏ | 6 | #44 <a href="https://github.com/jfhs/openplayer">jfhs/openplayer</a> |
+| Rust | 3 | ▉ | 1.2k | #4 <a href="https://github.com/hashgraph-online/hol-guard">hashgraph-online/hol-guard</a> |
+| C | 2 | ▋ | 81 | #13 <a href="https://github.com/Naville/MobileGestaltHooking">Naville/MobileGestaltHooking</a> |
+| Solidity | 2 | ▋ | 2 | #59 <a href="https://github.com/deltav-deltaverse/DeltaVerse">deltav-deltaverse/DeltaVerse</a> |
 | Go | 1 | ▎ | 325 | #7 <a href="https://github.com/hashgraph-online/standards-sdk-go">hashgraph-online/standards-sdk-go</a> |
 | Logos | 1 | ▎ | 4 | #39 <a href="https://github.com/Naville/XAPFree">Naville/XAPFree</a> |
-| Blade | 1 | ▎ | 1 | #71 <a href="https://github.com/TheErebusProject/ErebusMarketplaceScript">TheErebusProject/ErebusMarketplaceScript</a> |
-| Java | 1 | ▎ | 1 | #56 <a href="https://github.com/Charles-Hello/OnePlus_replace_quicksearchbox_searchEVO">Charles-Hello/OnePlus&#95;replace&#95;quicksear…</a> |
-| Verilog | 1 | ▎ | 1 | #72 <a href="https://github.com/usrlibzy/w5100s-verilog">usrlibzy/w5100s-verilog</a> |
-| C# | 1 | ▎ | 0 | #74 <a href="https://github.com/IOTAContentCreatorDAO/discord-ultimate-price-bot">IOTAContentCreatorDAO/discord-ultimate-…</a> |
-| Jupyter Notebook | 1 | ▎ | 0 | #75 <a href="https://github.com/pythonkwaj/python_basics_with_jupyter">pythonkwaj/python&#95;basics&#95;with&#95;jupyter</a> |
-| Vue | 1 | ▎ | 0 | #94 <a href="https://github.com/Charles-Hello/vue_blog">Charles-Hello/vue&#95;blog</a> |
+| Blade | 1 | ▎ | 1 | #77 <a href="https://github.com/TheErebusProject/ErebusMarketplaceScript">TheErebusProject/ErebusMarketplaceScript</a> |
+| Java | 1 | ▎ | 1 | #58 <a href="https://github.com/Charles-Hello/OnePlus_replace_quicksearchbox_searchEVO">Charles-Hello/OnePlus&#95;replace&#95;quicksear…</a> |
+| Verilog | 1 | ▎ | 1 | #78 <a href="https://github.com/usrlibzy/w5100s-verilog">usrlibzy/w5100s-verilog</a> |
+| C# | 1 | ▎ | 0 | #80 <a href="https://github.com/IOTAContentCreatorDAO/discord-ultimate-price-bot">IOTAContentCreatorDAO/discord-ultimate-…</a> |
+| Jupyter Notebook | 1 | ▎ | 0 | #81 <a href="https://github.com/pythonkwaj/python_basics_with_jupyter">pythonkwaj/python&#95;basics&#95;with&#95;jupyter</a> |
+| Vue | 1 | ▎ | 0 | #100 <a href="https://github.com/Charles-Hello/vue_blog">Charles-Hello/vue&#95;blog</a> |
 
 </details>
 
@@ -758,9 +759,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 116 attributed candidates are tracked.
-- 52 multi-repository owners are queued for expansion.
-- **Location discovery:** term 27 of 62 in round 1.
+- **Cutoff:** the last listed repository has 0 stars; 129 attributed candidates are tracked.
+- 51 multi-repository owners are queued for expansion.
+- **Location discovery:** term 30 of 62 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

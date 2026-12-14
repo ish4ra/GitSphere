@@ -234,11 +234,11 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/martin-g"><img src="https://avatars.githubusercontent.com/u/232002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martin-g"><b>Martin Grigorov</b></a><br><sub>&#64;martin-g · 314 followers</sub></td>
-<td align="right"><b>1,482</b></td>
-<td align="right">460</td>
-<td align="right">142</td>
-<td align="right">845</td>
-<td align="right">28</td>
+<td align="right"><b>1,411</b></td>
+<td align="right">445</td>
+<td align="right">141</td>
+<td align="right">791</td>
+<td align="right">29</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -405,9 +405,9 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/valo"><img src="https://avatars.githubusercontent.com/u/47639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valo"><b>Valentin Mihov</b></a><br><sub>&#64;valo · 189 followers</sub></td>
-<td align="right"><b>778</b></td>
-<td align="right">564</td>
-<td align="right">140</td>
+<td align="right"><b>782</b></td>
+<td align="right">555</td>
+<td align="right">153</td>
 <td align="right">63</td>
 <td align="right">1</td>
 </tr>
@@ -684,8 +684,8 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/iproduct"><img src="https://avatars.githubusercontent.com/u/8014435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iproduct"><b>Trayan Iliev</b></a><br><sub>&#64;iproduct · 285 followers</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">291</td>
+<td align="right"><b>268</b></td>
+<td align="right">268</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1033,8 +1033,8 @@
 | 🥇 | [Rumen Damyanov](https://github.com/RumenDamyanov) <sub>&#64;RumenDamyanov</sub> | **1,840** | #9 |
 | 🥈 | [Georgi Gerganov](https://github.com/ggerganov) <sub>&#64;ggerganov</sub> | **1,804** | #7 |
 | 🥉 | [Nikolay Vitkov](https://github.com/Lightning00Blade) <sub>&#64;Lightning00Blade</sub> | **891** | #14 |
-| 4 | [Martin Grigorov](https://github.com/martin-g) <sub>&#64;martin-g</sub> | **845** | #24 |
-| 5 | [Mihail Stoykov](https://github.com/mstoykov) <sub>&#64;mstoykov</sub> | **796** | #22 |
+| 4 | [Mihail Stoykov](https://github.com/mstoykov) <sub>&#64;mstoykov</sub> | **796** | #22 |
+| 5 | [Martin Grigorov](https://github.com/martin-g) <sub>&#64;martin-g</sub> | **791** | #24 |
 | 6 | [Bobby Iliev](https://github.com/bobbyiliev) <sub>&#64;bobbyiliev</sub> | **671** | #13 |
 | 7 | [Alexander Todorov](https://github.com/atodorov) <sub>&#64;atodorov</sub> | **505** | #18 |
 | 8 | [Ismail Alidzhikov](https://github.com/ialidzhikov) <sub>&#64;ialidzhikov</sub> | **422** | #36 |

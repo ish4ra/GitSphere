@@ -611,20 +611,20 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/ipmanlk"><img src="https://avatars.githubusercontent.com/u/13213457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ipmanlk"><b>Navinda Dissanayake</b></a><br><sub>&#64;ipmanlk · 124 followers</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">196</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/Sasitha-Ruvin"><img src="https://avatars.githubusercontent.com/u/143161107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sasitha-Ruvin"><b>Sasitha Ruvin</b></a><br><sub>&#64;Sasitha-Ruvin · 152 followers</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">194</td>
 <td align="right">14</td>
 <td align="right">1</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/ipmanlk"><img src="https://avatars.githubusercontent.com/u/13213457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ipmanlk"><b>Navinda Dissanayake</b></a><br><sub>&#64;ipmanlk · 124 followers</sub></td>
-<td align="right"><b>214</b></td>
-<td align="right">192</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/RavinduRB"><img src="https://avatars.githubusercontent.com/u/167113225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RavinduRB"><b>Ravindu Bandara</b></a><br><sub>&#64;RavinduRB · 331 followers</sub></td>
+<td><a href="https://github.com/RavinduRB"><img src="https://avatars.githubusercontent.com/u/167113225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RavinduRB"><b>Ravindu Bandara</b></a><br><sub>&#64;RavinduRB · 335 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">116</td>
 <td align="right">0</td>
@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/UvinduBro"><img src="https://avatars.githubusercontent.com/u/118661330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UvinduBro"><b>Uvindu Rajapakshe</b></a><br><sub>&#64;UvinduBro · 42 followers</sub></td>
+<td><a href="https://github.com/UvinduBro"><img src="https://avatars.githubusercontent.com/u/118661330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UvinduBro"><b>Uvindu Rajapakshe</b></a><br><sub>&#64;UvinduBro · 43 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">84</td>
 <td align="right">22</td>
@@ -936,13 +936,13 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Denver Shenal](https://github.com/Paradox2405) <sub>&#64;Paradox2405</sub> | **66** | 38 | 26 | 0 | 0 |
 | 102 | [Dasun Pamod](https://github.com/dasunpamod) <sub>&#64;dasunpamod</sub> | **60** | 52 | 0 | 0 | 0 |
-| 103 | [Lahiru Udawaththa](https://github.com/lahiruroot) <sub>&#64;lahiruroot</sub> | **56** | 31 | 15 | 0 | 5 |
-| 104 | [Lakshan Chamoditha Perera](https://github.com/Lakshan-Chamoditha-Perera) <sub>&#64;Lakshan-Chamoditha-Perera</sub> | **55** | 52 | 0 | 0 | 0 |
-| 105 | [Dinesh Piyasamara](https://github.com/dineshpiyasamara) <sub>&#64;dineshpiyasamara</sub> | **55** | 48 | 1 | 0 | 0 |
-| 106 | [Thirosh Madhusha](https://github.com/ThiroshMadhusha) <sub>&#64;ThiroshMadhusha</sub> | **54** | 54 | 0 | 0 | 0 |
-| 107 | [Suran Sandeepa](https://github.com/SuranSandeepa) <sub>&#64;SuranSandeepa</sub> | **54** | 48 | 0 | 0 | 0 |
-| 108 | [Dimuth De Zoysa](https://github.com/GH0STH4CKER) <sub>&#64;GH0STH4CKER</sub> | **53** | 46 | 0 | 0 | 1 |
-| 109 | [Nimsara De Zoysa](https://github.com/nimdz) <sub>&#64;nimdz</sub> | **48** | 36 | 8 | 0 | 0 |
+| 103 | [Lakshan Chamoditha Perera](https://github.com/Lakshan-Chamoditha-Perera) <sub>&#64;Lakshan-Chamoditha-Perera</sub> | **55** | 52 | 0 | 0 | 0 |
+| 104 | [Dinesh Piyasamara](https://github.com/dineshpiyasamara) <sub>&#64;dineshpiyasamara</sub> | **55** | 48 | 1 | 0 | 0 |
+| 105 | [Thirosh Madhusha](https://github.com/ThiroshMadhusha) <sub>&#64;ThiroshMadhusha</sub> | **54** | 54 | 0 | 0 | 0 |
+| 106 | [Suran Sandeepa](https://github.com/SuranSandeepa) <sub>&#64;SuranSandeepa</sub> | **54** | 48 | 0 | 0 | 0 |
+| 107 | [Dimuth De Zoysa](https://github.com/GH0STH4CKER) <sub>&#64;GH0STH4CKER</sub> | **53** | 46 | 0 | 0 | 1 |
+| 108 | [Nimsara De Zoysa](https://github.com/nimdz) <sub>&#64;nimdz</sub> | **48** | 36 | 8 | 0 | 0 |
+| 109 | [Lahiru Udawaththa](https://github.com/lahiruroot) <sub>&#64;lahiruroot</sub> | **48** | 30 | 16 | 0 | 0 |
 | 110 | [Kaveesha Gimhana](https://github.com/KaveeshaG) <sub>&#64;KaveeshaG</sub> | **44** | 34 | 4 | 0 | 0 |
 | 111 | [Isuru Alagiyawanna](https://github.com/machinelearningzuu) <sub>&#64;machinelearningzuu</sub> | **43** | 39 | 0 | 0 | 0 |
 | 112 | [Ratheshan Sathiyamoorthy](https://github.com/Ratheshan03) <sub>&#64;Ratheshan03</sub> | **43** | 38 | 4 | 0 | 0 |
@@ -962,7 +962,7 @@
 | 126 | [Rukshan J. Senanayaka](https://github.com/RukshanJS) <sub>&#64;RukshanJS</sub> | **20** | 16 | 0 | 0 | 0 |
 | 127 | [Chalani Rajapaksha](https://github.com/chalaniS) <sub>&#64;chalaniS</sub> | **19** | 14 | 0 | 0 | 0 |
 | 128 | [Dileepa Bandara](https://github.com/dileepadev-old) <sub>&#64;dileepadev-old</sub> | **17** | 15 | 0 | 1 | 0 |
-| 129 | [Chanaka Fernando](https://github.com/chanakaudaya) <sub>&#64;chanakaudaya</sub> | **13** | 11 | 0 | 0 | 0 |
+| 129 | [Chanaka Fernando](https://github.com/chanakaudaya) <sub>&#64;chanakaudaya</sub> | **17** | 13 | 0 | 0 | 0 |
 | 130 | [Akshitha Sriyanjith](https://github.com/Akshisriyan) <sub>&#64;Akshisriyan</sub> | **12** | 8 | 0 | 0 | 1 |
 | 131 | [Nadeera Sampath](https://github.com/Nadeera3784) <sub>&#64;Nadeera3784</sub> | **12** | 2 | 3 | 0 | 2 |
 | 132 | [Rukmal Weerawarana](https://github.com/rukmal) <sub>&#64;rukmal</sub> | **11** | 11 | 0 | 0 | 0 |
@@ -1041,7 +1041,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 1,188 discovered developers (1,033 awaiting measurement).
+- **Measured:** 155 of 1,300 discovered developers (1,145 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 95 in round 1.

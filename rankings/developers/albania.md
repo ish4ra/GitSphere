@@ -451,16 +451,16 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/ezekaj"><img src="https://avatars.githubusercontent.com/u/109224674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezekaj"><b>Elvi Zekaj</b></a><br><sub>&#64;ezekaj</sub></td>
+<td><a href="https://github.com/EndiMimini"><img src="https://avatars.githubusercontent.com/u/80917936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EndiMimini"><b>Endi Mimini</b></a><br><sub>&#64;EndiMimini</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">64</td>
+<td align="right">54</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/EndiMimini"><img src="https://avatars.githubusercontent.com/u/80917936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EndiMimini"><b>Endi Mimini</b></a><br><sub>&#64;EndiMimini</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">54</td>
+<td><a href="https://github.com/ezekaj"><img src="https://avatars.githubusercontent.com/u/109224674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezekaj"><b>Elvi Zekaj</b></a><br><sub>&#64;ezekaj</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">64</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>

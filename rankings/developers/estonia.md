@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/cool-japan"><img src="https://avatars.githubusercontent.com/u/75523087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cool-japan"><b>KitaSan</b></a><br><sub>&#64;cool-japan</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">57</td>
+<td align="right"><b>335</b></td>
+<td align="right">58</td>
 <td><sub>Estonia</sub></td>
 </tr>
 <tr>

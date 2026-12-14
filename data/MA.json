@@ -5,7 +5,7 @@
 "country": {"code":"MA","name":"Morocco","slug":"morocco"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":210,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":105,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":173,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":210,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":173,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDORh2H-Q","name":"PLFM_RADAR","nameWithOwner":"NawfalMotii79/PLFM_RADAR","url":"https://github.com/NawfalMotii79/PLFM_RADAR","description":"Open-source, low-cost 10.5 GHz PLFM phased array RADAR system","stars":27657,"forks":6170,"primaryLanguage":"PLSQL","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-03-08T23:20:58Z","pushedAt":"2026-12-09T00:51:43Z","archived":false,"owner":{"login":"NawfalMotii79","name":null,"type":"User","url":"https://github.com/NawfalMotii79","location":"Casablanca, MOROCCO","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk4OTg2Nzcz","name":"stackedit","nameWithOwner":"benweet/stackedit","url":"https://github.com/benweet/stackedit","description":"In-browser Markdown editor","stars":23120,"forks":2816,"primaryLanguage":"JavaScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2013-03-24T13:46:06Z","pushedAt":"2023-07-04T16:12:06Z","archived":false,"owner":{"login":"benweet","name":"Benoit Schweblin","type":"User","url":"https://github.com/benweet","location":"Marrakech, Morocco","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJa-dpQ","name":"PE-Obfuscator","nameWithOwner":"SaadAhla/PE-Obfuscator","url":"https://github.com/SaadAhla/PE-Obfuscator","description":"PE obfuscator with Evasion in mind","stars":211,"forks":41,"primaryLanguage":"C","license":null,"createdAt":"2023-04-25T04:00:15Z","pushedAt":"2023-04-25T04:58:12Z","archived":false,"owner":{"login":"SaadAhla","name":"SaadAhla","type":"User","url":"https://github.com/SaadAhla","location":"Morocco","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzNzQyMDk3MzY=","name":"HTTP-CUSTOM-HEADERS-VPN","nameWithOwner":"abdoxfox/HTTP-CUSTOM-HEADERS-VPN","url":"https://github.com/abdoxfox/HTTP-CUSTOM-HEADERS-VPN","description":"http ssl ssh tunneling vpn for android and linux devices","stars":210,"forks":117,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2021-06-05T20:49:57Z","pushedAt":"2025-06-25T01:37:09Z","archived":false,"owner":{"login":"abdoxfox","name":"abdoxfox","type":"User","url":"https://github.com/abdoxfox","location":"Morocco","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "e63f70086ad0fbf7",
-"updatedAt": "2026-12-13T23:31:21.105Z",
+"contentHash": "a0eae1fa02da0541",
+"updatedAt": "2026-12-14T01:10:59.084Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T23:31:21.105Z"
+"generatedAt": "2026-12-14T01:10:59.084Z"
 }

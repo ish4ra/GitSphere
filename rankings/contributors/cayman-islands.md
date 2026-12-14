@@ -359,6 +359,15 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/BaltasarAroso"><img src="https://avatars.githubusercontent.com/u/32339441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaltasarAroso"><b>Baltasar Aroso</b></a><br><sub>&#64;BaltasarAroso · 10 followers</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">9</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/aramir"><img src="https://avatars.githubusercontent.com/u/2984000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aramir"><b>Anton Parygin</b></a><br><sub>&#64;aramir · 2 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">8</td>
@@ -367,20 +376,11 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/MattDeFox"><img src="https://avatars.githubusercontent.com/u/96014086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MattDeFox"><b>Matt Fox</b></a><br><sub>&#64;MattDeFox · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">11</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/BaltasarAroso"><img src="https://avatars.githubusercontent.com/u/32339441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaltasarAroso"><b>Baltasar Aroso</b></a><br><sub>&#64;BaltasarAroso · 10 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">7</td>
-<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -717,7 +717,7 @@
 | 6 | [Damola Olutoke](https://github.com/Adedamola18) <sub>&#64;Adedamola18</sub> | **3** | #12 |
 | 7 | [Mohit Talniya](https://github.com/SuperMohit) <sub>&#64;SuperMohit</sub> | **2** | #19 |
 | 8 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **1** | #2 |
-| 9 | [Anton Parygin](https://github.com/aramir) <sub>&#64;aramir</sub> | **1** | #38 |
+| 9 | [Anton Parygin](https://github.com/aramir) <sub>&#64;aramir</sub> | **1** | #39 |
 | 10 | [Alessandro Di Felice](https://github.com/difelice) <sub>&#64;difelice</sub> | **1** | #51 |
 
 </details>
@@ -734,7 +734,7 @@
 | 5 | [Kryptonian](https://github.com/0xKryptonian) <sub>&#64;0xKryptonian</sub> | **10** | #15 |
 | 6 | [James Tarr](https://github.com/tarrific) <sub>&#64;tarrific</sub> | **7** | #44 |
 | 7 | [Adam Masters](https://github.com/AdamMasters) <sub>&#64;AdamMasters</sub> | **6** | #31 |
-| 8 | [Anton Parygin](https://github.com/aramir) <sub>&#64;aramir</sub> | **3** | #38 |
+| 8 | [Anton Parygin](https://github.com/aramir) <sub>&#64;aramir</sub> | **3** | #39 |
 | 9 | [Zach Smith](https://github.com/southeelgordmxo) <sub>&#64;southeelgordmxo</sub> | **2** | #7 |
 | 10 | [George Roff](https://github.com/marine-ecologist) <sub>&#64;marine-ecologist</sub> | **2** | #17 |
 
@@ -747,7 +747,7 @@
 - **Measured:** 183 of 306 discovered developers (123 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 22 of 67 in round 1.
+- **Location discovery:** term 25 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
