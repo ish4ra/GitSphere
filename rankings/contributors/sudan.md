@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/breezyx28"><img src="https://avatars.githubusercontent.com/u/39964741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/breezyx28"><b>Mohamed Ahmed (Kat)</b></a><br><sub>&#64;breezyx28 · 7 followers</sub></td>
-<td align="right"><b>411</b></td>
-<td align="right">390</td>
+<td align="right"><b>405</b></td>
+<td align="right">385</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -728,18 +728,18 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/Buidlender"><img src="https://avatars.githubusercontent.com/u/65054182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Buidlender"><b>Buidlender</b></a><br><sub>&#64;Buidlender · 3 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">8</td>
+<td><a href="https://github.com/munzir1996"><img src="https://avatars.githubusercontent.com/u/22343486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munzir1996"><b>M.Mukhtar96</b></a><br><sub>&#64;munzir1996 · 34 followers</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/munzir1996"><img src="https://avatars.githubusercontent.com/u/22343486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munzir1996"><b>M.Mukhtar96</b></a><br><sub>&#64;munzir1996 · 34 followers</sub></td>
+<td><a href="https://github.com/Buidlender"><img src="https://avatars.githubusercontent.com/u/65054182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Buidlender"><b>Buidlender</b></a><br><sub>&#64;Buidlender · 3 followers</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">9</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

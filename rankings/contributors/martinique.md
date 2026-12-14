@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/kodzukye"><img src="https://avatars.githubusercontent.com/u/192614765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kodzukye"><b>Jayyy ⋆˚✿˖°</b></a><br><sub>&#64;kodzukye · 3 followers</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">74</td>
+<td align="right"><b>81</b></td>
+<td align="right">71</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">4</td>

@@ -189,8 +189,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Anivia1337"><img src="https://avatars.githubusercontent.com/u/102522579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anivia1337"><b>Me</b></a><br><sub>&#64;Anivia1337 · 3 followers</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">82</td>
+<td align="right"><b>103</b></td>
+<td align="right">86</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -896,7 +896,7 @@
 - **Measured:** 188 of 374 discovered developers (186 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 26 of 48 in round 1.
+- **Location discovery:** term 29 of 48 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

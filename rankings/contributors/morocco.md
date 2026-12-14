@@ -19,16 +19,16 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>28 Nov 2025</b> to <b>28 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/lfarssi"><img src="https://avatars.githubusercontent.com/u/119127725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lfarssi"><b>MOHAMED EL FARSSI</b></a><br><sub>&#64;lfarssi · 111 followers</sub></td>
-<td align="right"><b>12,837</b></td>
-<td align="right">12,801</td>
+<td><a href="https://github.com/lfarssi"><img src="https://avatars.githubusercontent.com/u/119127725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lfarssi"><b>MOHAMED EL FARSSI</b></a><br><sub>&#64;lfarssi · 110 followers</sub></td>
+<td align="right"><b>12,885</b></td>
+<td align="right">12,848</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/Douirat"><img src="https://avatars.githubusercontent.com/u/150545510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Douirat"><b>Bennacer Douirat</b></a><br><sub>&#64;Douirat · 204 followers</sub></td>
+<td><a href="https://github.com/Douirat"><img src="https://avatars.githubusercontent.com/u/150545510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Douirat"><b>Bennacer Douirat</b></a><br><sub>&#64;Douirat · 212 followers</sub></td>
 <td align="right"><b>1,318</b></td>
 <td align="right">1,288</td>
 <td align="right">10</td>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/EL-HOUSS-BRAHIM"><img src="https://avatars.githubusercontent.com/u/87819687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EL-HOUSS-BRAHIM"><b>𝓑𝓻𝓪𝓗𝓸</b></a><br><sub>&#64;EL-HOUSS-BRAHIM · 211 followers</sub></td>
+<td><a href="https://github.com/EL-HOUSS-BRAHIM"><img src="https://avatars.githubusercontent.com/u/87819687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EL-HOUSS-BRAHIM"><b>𝓑𝓻𝓪𝓗𝓸</b></a><br><sub>&#64;EL-HOUSS-BRAHIM · 209 followers</sub></td>
 <td align="right"><b>509</b></td>
 <td align="right">505</td>
 <td align="right">1</td>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/khaldi-med"><img src="https://avatars.githubusercontent.com/u/55020677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaldi-med"><b>Mohamed Khaldi</b></a><br><sub>&#64;khaldi-med · 205 followers</sub></td>
+<td><a href="https://github.com/khaldi-med"><img src="https://avatars.githubusercontent.com/u/55020677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaldi-med"><b>Mohamed Khaldi</b></a><br><sub>&#64;khaldi-med · 208 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">44</td>
 <td align="right">0</td>
@@ -809,7 +809,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/ET-TOUNANI"><img src="https://avatars.githubusercontent.com/u/74843162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ET-TOUNANI"><b>2nani</b></a><br><sub>&#64;ET-TOUNANI · 201 followers</sub></td>
+<td><a href="https://github.com/ET-TOUNANI"><img src="https://avatars.githubusercontent.com/u/74843162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ET-TOUNANI"><b>2nani</b></a><br><sub>&#64;ET-TOUNANI · 200 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">23</td>
 <td align="right">4</td>

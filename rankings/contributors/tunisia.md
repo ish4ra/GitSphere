@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/WaelHammali"><img src="https://avatars.githubusercontent.com/u/281763475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelHammali"><b>Wael Hammali</b></a><br><sub>&#64;WaelHammali · 192 followers</sub></td>
+<td><a href="https://github.com/WaelHammali"><img src="https://avatars.githubusercontent.com/u/281763475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelHammali"><b>Wael Hammali</b></a><br><sub>&#64;WaelHammali · 196 followers</sub></td>
 <td align="right"><b>642</b></td>
 <td align="right">613</td>
 <td align="right">8</td>
@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/Nessrine88"><img src="https://avatars.githubusercontent.com/u/127935111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nessrine88"><b>Nessrine Macherki</b></a><br><sub>&#64;Nessrine88 · 159 followers</sub></td>
+<td><a href="https://github.com/Nessrine88"><img src="https://avatars.githubusercontent.com/u/127935111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nessrine88"><b>Nessrine Macherki</b></a><br><sub>&#64;Nessrine88 · 158 followers</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">219</td>
 <td align="right">11</td>
@@ -557,20 +557,20 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/X-SLAYER"><img src="https://avatars.githubusercontent.com/u/22800380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/X-SLAYER"><b>Iheb Briki</b></a><br><sub>&#64;X-SLAYER · 646 followers</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">84</td>
-<td align="right">14</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/korbirayen"><img src="https://avatars.githubusercontent.com/u/182502525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korbirayen"><b>Rayen Korbi</b></a><br><sub>&#64;korbirayen · 387 followers</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">80</td>
 <td align="right">3</td>
 <td align="right">3</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/X-SLAYER"><img src="https://avatars.githubusercontent.com/u/22800380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/X-SLAYER"><b>Iheb Briki</b></a><br><sub>&#64;X-SLAYER · 646 followers</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">76</td>
+<td align="right">14</td>
+<td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/allalakhayri"><img src="https://avatars.githubusercontent.com/u/90345147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allalakhayri"><b>ALLALA Mohamed Khayri</b></a><br><sub>&#64;allalakhayri · 194 followers</sub></td>
+<td><a href="https://github.com/allalakhayri"><img src="https://avatars.githubusercontent.com/u/90345147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allalakhayri"><b>ALLALA Mohamed Khayri</b></a><br><sub>&#64;allalakhayri · 193 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">36</td>
 <td align="right">0</td>
@@ -1021,7 +1021,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 150 of 1,252 discovered developers (1,102 awaiting measurement).
+- **Measured:** 150 of 1,253 discovered developers (1,103 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

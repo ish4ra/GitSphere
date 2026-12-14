@@ -144,14 +144,23 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Dastanbekov"><img src="https://avatars.githubusercontent.com/u/189884705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dastanbekov"><b>Aitmyrza Dastanbekov</b></a><br><sub>&#64;Dastanbekov · 0 followers</sub></td>
-<td align="right"><b>423</b></td>
-<td align="right">378</td>
+<td align="right"><b>416</b></td>
+<td align="right">372</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/Nurbolottop"><img src="https://avatars.githubusercontent.com/u/108578199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nurbolottop"><b>Нурболот</b></a><br><sub>&#64;Nurbolottop · 54 followers</sub></td>
+<td align="right"><b>393</b></td>
+<td align="right">385</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/esen"><img src="https://avatars.githubusercontent.com/u/150481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esen"><b>Esenbek Kydyr uulu</b></a><br><sub>&#64;esen · 48 followers</sub></td>
 <td align="right"><b>350</b></td>
 <td align="right">161</td>
@@ -160,7 +169,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/AdiletG"><img src="https://avatars.githubusercontent.com/u/99714671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdiletG"><b>Adilet Gainazarov</b></a><br><sub>&#64;AdiletG · 2 followers</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">277</td>
@@ -169,7 +178,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Mardon-programm"><img src="https://avatars.githubusercontent.com/u/190729212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mardon-programm"><b>Mardon-programm</b></a><br><sub>&#64;Mardon-programm · 0 followers</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">287</td>
@@ -178,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/bekrahoon"><img src="https://avatars.githubusercontent.com/u/146942992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekrahoon"><b>Bekrahun</b></a><br><sub>&#64;bekrahoon · 1 followers</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">261</td>
@@ -187,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/sattarzhanovdev"><img src="https://avatars.githubusercontent.com/u/94684582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sattarzhanovdev"><b>Daniel Sattarzhanov</b></a><br><sub>&#64;sattarzhanovdev · 16 followers</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">247</td>
@@ -196,20 +205,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/DanilkaCrazy"><img src="https://avatars.githubusercontent.com/u/95550202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanilkaCrazy"><b>Danil</b></a><br><sub>&#64;DanilkaCrazy · 3 followers</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">243</td>
 <td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/Nurbolottop"><img src="https://avatars.githubusercontent.com/u/108578199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nurbolottop"><b>Нурболот</b></a><br><sub>&#64;Nurbolottop · 54 followers</sub></td>
-<td align="right"><b>265</b></td>
-<td align="right">258</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -701,18 +701,18 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/gantu"><img src="https://avatars.githubusercontent.com/u/122715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gantu"><b>Mirlan Ipasov</b></a><br><sub>&#64;gantu · 45 followers</sub></td>
+<td><a href="https://github.com/5ekastanx"><img src="https://avatars.githubusercontent.com/u/177409030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5ekastanx"><b>bekastan</b></a><br><sub>&#64;5ekastanx · 105 followers</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">5</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/5ekastanx"><img src="https://avatars.githubusercontent.com/u/177409030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5ekastanx"><b>bekastan</b></a><br><sub>&#64;5ekastanx · 106 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">9</td>
+<td><a href="https://github.com/gantu"><img src="https://avatars.githubusercontent.com/u/122715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gantu"><b>Mirlan Ipasov</b></a><br><sub>&#64;gantu · 45 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -960,7 +960,7 @@
 | 🥉 | [Evgeny Dontsov](https://github.com/dontsovcmc) <sub>&#64;dontsovcmc</sub> | **340** | #3 |
 | 4 | [Aleksei](https://github.com/AlekseiChirkov) <sub>&#64;AlekseiChirkov</sub> | **175** | #5 |
 | 5 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **145** | #6 |
-| 6 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **75** | #15 |
+| 6 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **75** | #16 |
 | 7 | [Dmitry Shihovtsev](https://github.com/soffokl) <sub>&#64;soffokl</sub> | **40** | #28 |
 | 8 | [Basil Sh.](https://github.com/bashu) <sub>&#64;bashu</sub> | **36** | #9 |
 | 9 | [Rinat](https://github.com/rinatwebric) <sub>&#64;rinatwebric</sub> | **33** | #13 |
@@ -973,7 +973,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **108** | #15 |
+| 🥇 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **108** | #16 |
 | 🥈 | [Sergey Biryukov](https://github.com/SergeyBiryukov) <sub>&#64;SergeyBiryukov</sub> | **50** | #10 |
 | 🥉 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **30** | #2 |
 | 4 | [Dmitry Shihovtsev](https://github.com/soffokl) <sub>&#64;soffokl</sub> | **25** | #28 |
@@ -997,7 +997,7 @@
 | 5 | [Dan](https://github.com/Dasakami) <sub>&#64;Dasakami</sub> | **16** | #29 |
 | 6 | [Basil Sh.](https://github.com/bashu) <sub>&#64;bashu</sub> | **14** | #9 |
 | 7 | [murat](https://github.com/jumasheff) <sub>&#64;jumasheff</sub> | **11** | #32 |
-| 8 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **6** | #15 |
+| 8 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **6** | #16 |
 | 9 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **5** | #2 |
 | 10 | [Aleksandr Sobolev](https://github.com/s0b0lev) <sub>&#64;s0b0lev</sub> | **5** | #24 |
 

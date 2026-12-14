@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/youcefbt-dz"><img src="https://avatars.githubusercontent.com/u/208335054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youcefbt-dz"><b>YOUCEF BOUTEMEDJET</b></a><br><sub>&#64;youcefbt-dz · 201 followers</sub></td>
+<td><a href="https://github.com/youcefbt-dz"><img src="https://avatars.githubusercontent.com/u/208335054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youcefbt-dz"><b>YOUCEF BOUTEMEDJET</b></a><br><sub>&#64;youcefbt-dz · 202 followers</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">292</td>
 <td align="right">2</td>
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/RahilGhanem"><img src="https://avatars.githubusercontent.com/u/146113919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahilGhanem"><b>Ghanem Rahil</b></a><br><sub>&#64;RahilGhanem · 197 followers</sub></td>
+<td><a href="https://github.com/RahilGhanem"><img src="https://avatars.githubusercontent.com/u/146113919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahilGhanem"><b>Ghanem Rahil</b></a><br><sub>&#64;RahilGhanem · 204 followers</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">114</td>
 <td align="right">1</td>
@@ -530,6 +530,15 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/djoudi"><img src="https://avatars.githubusercontent.com/u/152725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djoudi"><b>Abdelouahab Djoudi</b></a><br><sub>&#64;djoudi · 105 followers</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">56</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/raianeyahiaoui"><img src="https://avatars.githubusercontent.com/u/156843344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raianeyahiaoui"><b>Raiane Yahiaoui</b></a><br><sub>&#64;raianeyahiaoui · 0 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">76</td>
@@ -538,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/elhadjx"><img src="https://avatars.githubusercontent.com/u/36198012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhadjx"><b>Hadj H.</b></a><br><sub>&#64;elhadjx · 1,226 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">74</td>
@@ -547,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/linuxscout"><img src="https://avatars.githubusercontent.com/u/450792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxscout"><b>Taha Zerrouki (طه زروقي )</b></a><br><sub>&#64;linuxscout · 1,446 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">48</td>
@@ -556,7 +565,7 @@
 <td align="right">21</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/hibounashi"><img src="https://avatars.githubusercontent.com/u/107880774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hibounashi"><b>hiba&#95;neh</b></a><br><sub>&#64;hibounashi · 103 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">68</td>
@@ -565,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/WalaEddine01"><img src="https://avatars.githubusercontent.com/u/135642375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WalaEddine01"><b>Wala Eddine</b></a><br><sub>&#64;WalaEddine01 · 227 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">44</td>
@@ -574,21 +583,12 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Bendz07"><img src="https://avatars.githubusercontent.com/u/138626004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bendz07"><b>Bennadji Abdelali</b></a><br><sub>&#64;Bendz07 · 259 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">61</td>
 <td align="right">2</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/djoudi"><img src="https://avatars.githubusercontent.com/u/152725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djoudi"><b>Abdelouahab Djoudi</b></a><br><sub>&#64;djoudi · 105 followers</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">46</td>
-<td align="right">2</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -836,7 +836,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/selma-Bentaiba"><img src="https://avatars.githubusercontent.com/u/99991684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selma-Bentaiba"><b>Selma</b></a><br><sub>&#64;selma-Bentaiba · 190 followers</sub></td>
+<td><a href="https://github.com/selma-Bentaiba"><img src="https://avatars.githubusercontent.com/u/99991684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selma-Bentaiba"><b>Selma</b></a><br><sub>&#64;selma-Bentaiba · 191 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">17</td>
 <td align="right">6</td>
@@ -854,7 +854,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/BelkacemYerfa"><img src="https://avatars.githubusercontent.com/u/106016365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BelkacemYerfa"><b>Yerfa Belkacem</b></a><br><sub>&#64;BelkacemYerfa · 194 followers</sub></td>
+<td><a href="https://github.com/BelkacemYerfa"><img src="https://avatars.githubusercontent.com/u/106016365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BelkacemYerfa"><b>Yerfa Belkacem</b></a><br><sub>&#64;BelkacemYerfa · 192 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">13</td>
 <td align="right">5</td>
@@ -1036,10 +1036,10 @@
 | 4 | [bentafat wail](https://github.com/wailbentafat) <sub>&#64;wailbentafat</sub> | **131** | #5 |
 | 5 | [Brahim](https://github.com/boussadjra) <sub>&#64;boussadjra</sub> | **33** | #8 |
 | 6 | [GATTAL Hamza](https://github.com/hmzgtl16) <sub>&#64;hmzgtl16</sub> | **21** | #32 |
-| 7 | [Taha Zerrouki (طه زروقي )](https://github.com/linuxscout) <sub>&#64;linuxscout</sub> | **21** | #59 |
+| 7 | [Taha Zerrouki (طه زروقي )](https://github.com/linuxscout) <sub>&#64;linuxscout</sub> | **21** | #60 |
 | 8 | [Moussaab Badla](https://github.com/MoussaabBadla) <sub>&#64;MoussaabBadla</sub> | **20** | #25 |
 | 9 | [Salah Zeghdani](https://github.com/hexxt-git) <sub>&#64;hexxt-git</sub> | **17** | #18 |
-| 10 | [Wala Eddine](https://github.com/WalaEddine01) <sub>&#64;WalaEddine01</sub> | **15** | #61 |
+| 10 | [Wala Eddine](https://github.com/WalaEddine01) <sub>&#64;WalaEddine01</sub> | **15** | #62 |
 
 </details>
 
@@ -1047,7 +1047,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 189 of 1,271 discovered developers (1,082 awaiting measurement).
+- **Measured:** 189 of 1,273 discovered developers (1,084 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

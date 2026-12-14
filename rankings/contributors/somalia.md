@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 730</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 119</sub> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 730</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 118</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>119</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SO.json">JSON</a>
 
 </div>
 
@@ -197,18 +197,18 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/Ashakour1"><img src="https://avatars.githubusercontent.com/u/116094561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashakour1"><b>A.shakour Mohammed</b></a><br><sub>&#64;Ashakour1 · 55 followers</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">217</td>
+<td><a href="https://github.com/abdikadirqulle"><img src="https://avatars.githubusercontent.com/u/121563789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdikadirqulle"><b>Abdikadir qulle</b></a><br><sub>&#64;abdikadirqulle · 13 followers</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">234</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/abdikadirqulle"><img src="https://avatars.githubusercontent.com/u/121563789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdikadirqulle"><b>Abdikadir qulle</b></a><br><sub>&#64;abdikadirqulle · 13 followers</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">212</td>
+<td><a href="https://github.com/Ashakour1"><img src="https://avatars.githubusercontent.com/u/116094561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashakour1"><b>A.shakour Mohammed</b></a><br><sub>&#64;Ashakour1 · 54 followers</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">222</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–119
+### Ranks 101–118
 
 <details>
-<summary><b>Ranks 101–119</b></summary>
+<summary><b>Ranks 101–118</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -948,11 +948,10 @@
 | 112 | [Nasro Muuse](https://github.com/Nasrah-muse) <sub>&#64;Nasrah-muse</sub> | **1** | 1 | 0 | 0 | 0 |
 | 113 | [Mohamed Abdullahi Hassan](https://github.com/zayidmohamedy) <sub>&#64;zayidmohamedy</sub> | **1** | 1 | 0 | 0 | 0 |
 | 114 | [Abdirahman SayidAli mohamed](https://github.com/Xasiliye) <sub>&#64;Xasiliye</sub> | **1** | 1 | 0 | 0 | 0 |
-| 115 | [Abdirahman Baabale](https://github.com/baabale) <sub>&#64;baabale</sub> | **1** | 0 | 0 | 0 | 1 |
-| 116 | [Fahad M. A. Albasrawie](https://github.com/fahad-albasrawie) <sub>&#64;fahad-albasrawie</sub> | **1** | 0 | 0 | 0 | 0 |
-| 117 | [amein abdi](https://github.com/ameinabdi) <sub>&#64;ameinabdi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 118 | [Hinda-Abdullahi](https://github.com/HindaAbdullahi) <sub>&#64;HindaAbdullahi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 119 | [Abdillahi Osman](https://github.com/Hajiabdi213) <sub>&#64;Hajiabdi213</sub> | **1** | 0 | 0 | 0 | 0 |
+| 115 | [Fahad M. A. Albasrawie](https://github.com/fahad-albasrawie) <sub>&#64;fahad-albasrawie</sub> | **1** | 0 | 0 | 0 | 0 |
+| 116 | [amein abdi](https://github.com/ameinabdi) <sub>&#64;ameinabdi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 117 | [Hinda-Abdullahi](https://github.com/HindaAbdullahi) <sub>&#64;HindaAbdullahi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 118 | [Abdillahi Osman](https://github.com/Hajiabdi213) <sub>&#64;Hajiabdi213</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

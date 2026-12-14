@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/CharbelNohra"><img src="https://avatars.githubusercontent.com/u/165386261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CharbelNohra"><b>Charbel Nohra</b></a><br><sub>&#64;CharbelNohra</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">17</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>

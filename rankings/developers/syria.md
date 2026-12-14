@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/nawrzqal"><img src="https://avatars.githubusercontent.com/u/109527937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nawrzqal"><b>nawrz qal</b></a><br><sub>&#64;nawrzqal</sub></td>
-<td align="right"><b>199</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">19</td>
 <td><sub>syria</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/simabilony"><img src="https://avatars.githubusercontent.com/u/115995955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simabilony"><b>Sima Bilony</b></a><br><sub>&#64;simabilony</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">45</td>
 <td><sub>Syria/Aleppo</sub></td>
 </tr>
@@ -325,24 +325,24 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/amurru"><img src="https://avatars.githubusercontent.com/u/680105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amurru"><b>Ammar Zerouk</b></a><br><sub>&#64;amurru</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">49</td>
-<td><sub>Syria</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/ashraftryfie"><img src="https://avatars.githubusercontent.com/u/108266434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashraftryfie"><b>Ashraf Tryfie</b></a><br><sub>&#64;ashraftryfie</sub></td>
-<td align="right"><b>53</b></td>
+<td align="right"><b>54</b></td>
 <td align="right">41</td>
 <td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Abdalrahman-Alhamod"><img src="https://avatars.githubusercontent.com/u/137921143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdalrahman-Alhamod"><b>Abdalrahman Alhamod</b></a><br><sub>&#64;Abdalrahman-Alhamod</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">29</td>
 <td><sub>Damascus, Syria</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/amurru"><img src="https://avatars.githubusercontent.com/u/680105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amurru"><b>Ammar Zerouk</b></a><br><sub>&#64;amurru</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">49</td>
+<td><sub>Syria</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>

@@ -262,7 +262,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/GravielPV"><img src="https://avatars.githubusercontent.com/u/197443180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GravielPV"><b>Graviel Peralta Vásquez</b></a><br><sub>&#64;GravielPV · 0 followers</sub></td>
 <td align="right"><b>287</b></td>
-<td align="right">237</td>
+<td align="right">239</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">19</td>
@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/Hanuel08"><img src="https://avatars.githubusercontent.com/u/142633691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanuel08"><b>Hanuel Martínez</b></a><br><sub>&#64;Hanuel08 · 182 followers</sub></td>
+<td><a href="https://github.com/Hanuel08"><img src="https://avatars.githubusercontent.com/u/142633691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanuel08"><b>Hanuel Martínez</b></a><br><sub>&#64;Hanuel08 · 192 followers</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">218</td>
 <td align="right">2</td>
@@ -431,15 +431,6 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/vivgui"><img src="https://avatars.githubusercontent.com/u/7389358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vivgui"><b>Vivian Guillen</b></a><br><sub>&#64;vivgui · 77 followers</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">100</td>
-<td align="right">24</td>
-<td align="right">0</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/RaptorX"><img src="https://avatars.githubusercontent.com/u/328761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaptorX"><b>Isaias Baez</b></a><br><sub>&#64;RaptorX · 93 followers</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">112</td>
@@ -448,7 +439,7 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/ming-tsai"><img src="https://avatars.githubusercontent.com/u/37890026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ming-tsai"><b>Ming Tsai</b></a><br><sub>&#64;ming-tsai · 109 followers</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">85</td>
@@ -457,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/rmariuzzo"><img src="https://avatars.githubusercontent.com/u/439839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmariuzzo"><b>Rubens Mariuzzo</b></a><br><sub>&#64;rmariuzzo · 425 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">120</td>
@@ -466,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/vacax"><img src="https://avatars.githubusercontent.com/u/4897458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vacax"><b>Carlos Camacho</b></a><br><sub>&#64;vacax · 120 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">84</td>
@@ -475,7 +466,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/Bencosme039498"><img src="https://avatars.githubusercontent.com/u/102877991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bencosme039498"><b>Juan Alejandro BENCOSME DIAZ</b></a><br><sub>&#64;Bencosme039498 · 3 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">90</td>
@@ -484,7 +475,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/eduardotejeda"><img src="https://avatars.githubusercontent.com/u/30300333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eduardotejeda"><b>Eduardo Tejeda</b></a><br><sub>&#64;eduardotejeda · 105 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">113</td>
@@ -493,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/ElvisGarcia009"><img src="https://avatars.githubusercontent.com/u/190746316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElvisGarcia009"><b>Elvis García</b></a><br><sub>&#64;ElvisGarcia009 · 1 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">95</td>
@@ -502,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/elvladi15"><img src="https://avatars.githubusercontent.com/u/53945940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elvladi15"><b>Vladimir Francisco Díaz</b></a><br><sub>&#64;elvladi15 · 0 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">110</td>
@@ -511,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/eduardoejp"><img src="https://avatars.githubusercontent.com/u/245700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eduardoejp"><b>Eduardo Julián</b></a><br><sub>&#64;eduardoejp · 93 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">107</td>
@@ -520,7 +511,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/dev-ittechca-com"><img src="https://avatars.githubusercontent.com/u/117565373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-ittechca-com"><b>git-ittechca-com</b></a><br><sub>&#64;dev-ittechca-com · 45 followers</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">1</td>
@@ -529,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/OctAg0nO"><img src="https://avatars.githubusercontent.com/u/651542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OctAg0nO"><b>Rodolfo Rodriguez Girbes</b></a><br><sub>&#64;OctAg0nO · 53 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">0</td>
@@ -538,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/ecreeth"><img src="https://avatars.githubusercontent.com/u/20761166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ecreeth"><b>Luis Canario</b></a><br><sub>&#64;ecreeth · 60 followers</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">96</td>
@@ -547,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/lewandy"><img src="https://avatars.githubusercontent.com/u/26756070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lewandy"><b>Lewandy Dilone</b></a><br><sub>&#64;lewandy · 62 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">96</td>
@@ -556,13 +547,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/html-lab-rd"><img src="https://avatars.githubusercontent.com/u/219486514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/html-lab-rd"><b>Html Lab 🧪</b></a><br><sub>&#64;html-lab-rd · 0 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">93</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/vivgui"><img src="https://avatars.githubusercontent.com/u/7389358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vivgui"><b>Vivian Guillen</b></a><br><sub>&#64;vivgui · 77 followers</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">54</td>
+<td align="right">24</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">61</td>

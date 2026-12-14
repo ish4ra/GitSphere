@@ -180,7 +180,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/nadjeguehi"><img src="https://avatars.githubusercontent.com/u/248391842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadjeguehi"><b>Nadjé</b></a><br><sub>&#64;nadjeguehi · 0 followers</sub></td>
-<td align="right"><b>74</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">62</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -641,29 +641,29 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/EngAndres"><img src="https://avatars.githubusercontent.com/u/5447614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EngAndres"><b>Carlos Andres Sierra</b></a><br><sub>&#64;EngAndres</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">7</td>
 <td><sub>Bogota D.C., Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/marcewp15"><img src="https://avatars.githubusercontent.com/u/55101396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcewp15"><b>Marcela Sánchez</b></a><br><sub>&#64;marcewp15</sub></td>
+<td><a href="https://github.com/AlejoCNYT"><img src="https://avatars.githubusercontent.com/u/89206637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlejoCNYT"><b>Daniel Alejandro AV☄️</b></a><br><sub>&#64;AlejoCNYT</sub></td>
 <td align="right"><b>208</b></td>
+<td align="right">118</td>
+<td><sub>Colombia &#124; LATAM • Cyberspace</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/marcewp15"><img src="https://avatars.githubusercontent.com/u/55101396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcewp15"><b>Marcela Sánchez</b></a><br><sub>&#64;marcewp15</sub></td>
+<td align="right"><b>207</b></td>
 <td align="right">37</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/fhernanb"><img src="https://avatars.githubusercontent.com/u/5994282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fhernanb"><b>Freddy Hernández</b></a><br><sub>&#64;fhernanb</sub></td>
 <td align="right"><b>206</b></td>
 <td align="right">87</td>
-<td><sub>Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/jcduro"><img src="https://avatars.githubusercontent.com/u/69373493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcduro"><b>JUAN CARLOS</b></a><br><sub>&#64;jcduro</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">35</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
@@ -675,16 +675,16 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/AlejoCNYT"><img src="https://avatars.githubusercontent.com/u/89206637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlejoCNYT"><b>Daniel Alejandro AV☄️</b></a><br><sub>&#64;AlejoCNYT</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">118</td>
-<td><sub>Colombia &#124; LATAM • Cyberspace</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/carogomezt"><img src="https://avatars.githubusercontent.com/u/17128791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carogomezt"><b>Carolina Gómez Trejos</b></a><br><sub>&#64;carogomezt</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">51</td>
+<td><sub>Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/jcduro"><img src="https://avatars.githubusercontent.com/u/69373493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcduro"><b>JUAN CARLOS</b></a><br><sub>&#64;jcduro</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">35</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/pedroacosta04"><img src="https://avatars.githubusercontent.com/u/167545086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedroacosta04"><b>Pedro Acosta</b></a><br><sub>&#64;pedroacosta04</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">6</td>
-<td><sub>bogotá</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/juanramirezc2"><img src="https://avatars.githubusercontent.com/u/4117152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanramirezc2"><b>Juan Ramirez</b></a><br><sub>&#64;juanramirezc2</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">27</td>
 <td><sub>Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/pedroacosta04"><img src="https://avatars.githubusercontent.com/u/167545086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedroacosta04"><b>Pedro Acosta</b></a><br><sub>&#64;pedroacosta04</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">6</td>
+<td><sub>bogotá</sub></td>
 </tr>
 </tbody>
 </table>
@@ -800,7 +800,7 @@
 | 166 | [Manuel Zapata](https://github.com/manuelzapata) <sub>&#64;manuelzapata</sub> | **147** | 27 | <sub>Colombia</sub> |
 | 167 | [Angel Sanchez Tenjo](https://github.com/AngelSanchezT) <sub>&#64;AngelSanchezT</sub> | **146** | 51 | <sub>Bogota, Colombia</sub> |
 | 168 | [Santiago García](https://github.com/santigarcor) <sub>&#64;santigarcor</sub> | **146** | 10 | <sub>Medellín, Colombia</sub> |
-| 169 | [Ana María López Moreno](https://github.com/darkanita) <sub>&#64;darkanita</sub> | **145** | 145 | <sub>Medellin</sub> |
+| 169 | [Ana María López Moreno](https://github.com/darkanita) <sub>&#64;darkanita</sub> | **144** | 145 | <sub>Medellin</sub> |
 | 170 | [Victor Manuel Gonzalez Buitrago](https://github.com/Victorgonbu) <sub>&#64;Victorgonbu</sub> | **144** | 60 | <sub>Colombia</sub> |
 | 171 | [Carlos Chaparro](https://github.com/Carchaloneo22) <sub>&#64;Carchaloneo22</sub> | **143** | 88 | <sub>Colombia</sub> |
 | 172 | [Eduard Fernando Martinez Gonzalez](https://github.com/eduard-martinez) <sub>&#64;eduard-martinez</sub> | **143** | 70 | <sub>Cali, Colombia</sub> |
@@ -1649,13 +1649,13 @@
 | 991 | [Mario Alvarez](https://github.com/MrDavidAlv) <sub>&#64;MrDavidAlv</sub> | **31** | 0 | <sub>Bogotá DC</sub> |
 | 992 | [jrdnjhnstn](https://github.com/nine7nine) <sub>&#64;nine7nine</sub> | **31** | 0 | <sub>Bogotá, Colombia</sub> |
 | 993 | [Orlando Vargas](https://github.com/Nojipiz) <sub>&#64;Nojipiz</sub> | **31** | 0 | <sub>Colombia</sub> |
-| 994 | [Jonathan Andrés Pardo](https://github.com/stormtrooper96) <sub>&#64;stormtrooper96</sub> | **31** | 0 | <sub>Bogotá, Colombia</sub> |
-| 995 | [Santiago Montoya A.](https://github.com/xantiagoma) <sub>&#64;xantiagoma</sub> | **31** | 0 | <sub>Medellín, Colombia</sub> |
-| 996 | [Mr Faber SanZ](https://github.com/FaberSanZ) <sub>&#64;FaberSanZ</sub> | **30** | 0 | <sub>Colombia</sub> |
-| 997 | [Franco Franks](https://github.com/francot514) <sub>&#64;francot514</sub> | **30** | 0 | <sub>Colombia</sub> |
-| 998 | [Felipe Suárez](https://github.com/suarezafelipe) <sub>&#64;suarezafelipe</sub> | **29** | 22 | <sub>Colombia</sub> |
-| 999 | [Rafael Angulo](https://github.com/rafgui12) <sub>&#64;rafgui12</sub> | **29** | 0 | <sub>Bogota, Colombia</sub> |
-| 1000 | [Fabian Leon](https://github.com/shontauro-zz) <sub>&#64;shontauro-zz</sub> | **29** | 0 | <sub>Bogota D.C</sub> |
+| 994 | [Pedro Alejandro González](https://github.com/pepisg) <sub>&#64;pepisg</sub> | **31** | 0 | <sub>Colombia</sub> |
+| 995 | [Jonathan Andrés Pardo](https://github.com/stormtrooper96) <sub>&#64;stormtrooper96</sub> | **31** | 0 | <sub>Bogotá, Colombia</sub> |
+| 996 | [Santiago Montoya A.](https://github.com/xantiagoma) <sub>&#64;xantiagoma</sub> | **31** | 0 | <sub>Medellín, Colombia</sub> |
+| 997 | [Mr Faber SanZ](https://github.com/FaberSanZ) <sub>&#64;FaberSanZ</sub> | **30** | 0 | <sub>Colombia</sub> |
+| 998 | [Franco Franks](https://github.com/francot514) <sub>&#64;francot514</sub> | **30** | 0 | <sub>Colombia</sub> |
+| 999 | [Felipe Suárez](https://github.com/suarezafelipe) <sub>&#64;suarezafelipe</sub> | **29** | 22 | <sub>Colombia</sub> |
+| 1000 | [Rafael Angulo](https://github.com/rafgui12) <sub>&#64;rafgui12</sub> | **29** | 0 | <sub>Bogota, Colombia</sub> |
 
 </details>
 

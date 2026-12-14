@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/brolag"><img src="https://avatars.githubusercontent.com/u/1393385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brolag"><b>Alfredo Bonilla</b></a><br><sub>&#64;brolag</sub></td>
-<td align="right"><b>205</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">144</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -339,44 +339,44 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/rcstr"><img src="https://avatars.githubusercontent.com/u/532402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcstr"><b>Rommel Castro</b></a><br><sub>&#64;rcstr</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">39</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/jchassoul"><img src="https://avatars.githubusercontent.com/u/874267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jchassoul"><b>Jean Chassoul</b></a><br><sub>&#64;jchassoul</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">8</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/salazarsebas"><img src="https://avatars.githubusercontent.com/u/112297389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salazarsebas"><b>Sebastián Salazar Solano</b></a><br><sub>&#64;salazarsebas</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">149</td>
 <td><sub>Cartago, Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/maRce10"><img src="https://avatars.githubusercontent.com/u/13245502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maRce10"><b>Marcelo Araya-Salas</b></a><br><sub>&#64;maRce10</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">104</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/madprops"><img src="https://avatars.githubusercontent.com/u/206498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madprops"><b>madprops</b></a><br><sub>&#64;madprops</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">103</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/danielcdz"><img src="https://avatars.githubusercontent.com/u/66186331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielcdz"><b>Daniel C</b></a><br><sub>&#64;danielcdz</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">68</td>
+<td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/rcstr"><img src="https://avatars.githubusercontent.com/u/532402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcstr"><b>Rommel Castro</b></a><br><sub>&#64;rcstr</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">39</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
@@ -1669,7 +1669,7 @@
 | San José | 82 | ████████ | #17 <a href="https://github.com/fabianabarca">&#64;fabianabarca</a> |
 | San Jose | 65 | ██████▍ | #12 <a href="https://github.com/dryajov">&#64;dryajov</a> |
 | Heredia | 27 | ██▋ | #37 <a href="https://github.com/xe-nvdk">&#64;xe-nvdk</a> |
-| Cartago | 21 | ██ | #48 <a href="https://github.com/salazarsebas">&#64;salazarsebas</a> |
+| Cartago | 21 | ██ | #47 <a href="https://github.com/salazarsebas">&#64;salazarsebas</a> |
 | Alajuela | 14 | █▍ | #14 <a href="https://github.com/Crisrod0912">&#64;Crisrod0912</a> |
 | Liberia | 11 | █▏ | #763 <a href="https://github.com/yubank98">&#64;yubank98</a> |
 | San Carlos | 10 | █ | #112 <a href="https://github.com/nahum0804">&#64;nahum0804</a> |

@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/cuevaio"><img src="https://avatars.githubusercontent.com/u/83598208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuevaio"><b>anthony</b></a><br><sub>&#64;cuevaio · 130 followers</sub></td>
-<td align="right"><b>5,441</b></td>
-<td align="right">4,304</td>
-<td align="right">593</td>
+<td align="right"><b>5,458</b></td>
+<td align="right">4,320</td>
+<td align="right">594</td>
 <td align="right">49</td>
 <td align="right">431</td>
 </tr>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/csswoman"><img src="https://avatars.githubusercontent.com/u/50956366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csswoman"><b>Karla Agraz</b></a><br><sub>&#64;csswoman · 193 followers</sub></td>
+<td><a href="https://github.com/csswoman"><img src="https://avatars.githubusercontent.com/u/50956366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csswoman"><b>Karla Agraz</b></a><br><sub>&#64;csswoman · 192 followers</sub></td>
 <td align="right"><b>610</b></td>
 <td align="right">592</td>
 <td align="right">9</td>
@@ -809,6 +809,15 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/FraGoTe"><img src="https://avatars.githubusercontent.com/u/1095778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FraGoTe"><b>Francis Gonzales</b></a><br><sub>&#64;FraGoTe · 108 followers</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">30</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/matiskay"><img src="https://avatars.githubusercontent.com/u/203321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiskay"><b>Edgar Marca</b></a><br><sub>&#64;matiskay · 100 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">15</td>
@@ -817,7 +826,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/ghondar"><img src="https://avatars.githubusercontent.com/u/6628637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghondar"><b>Anthony Bryan Gavilan Vinces</b></a><br><sub>&#64;ghondar · 104 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">32</td>
@@ -826,20 +835,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/brian-emarquez"><img src="https://avatars.githubusercontent.com/u/11839204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brian-emarquez"><b>Brian Marquez Inca Roca</b></a><br><sub>&#64;brian-emarquez · 222 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">25</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/FraGoTe"><img src="https://avatars.githubusercontent.com/u/1095778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FraGoTe"><b>Francis Gonzales</b></a><br><sub>&#64;FraGoTe · 108 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">29</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -881,7 +881,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/LuiggiVela"><img src="https://avatars.githubusercontent.com/u/131617006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuiggiVela"><b>Luiggi Vela</b></a><br><sub>&#64;LuiggiVela · 191 followers</sub></td>
+<td><a href="https://github.com/LuiggiVela"><img src="https://avatars.githubusercontent.com/u/131617006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuiggiVela"><b>Luiggi Vela</b></a><br><sub>&#64;LuiggiVela · 196 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">12</td>
 <td align="right">0</td>
@@ -979,7 +979,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Eliaz Bobadilla](https://github.com/UltiRequiem) <sub>&#64;UltiRequiem</sub> | **718** | #3 |
 | 🥈 | [bastndev](https://github.com/bastndev) <sub>&#64;bastndev</sub> | **608** | #12 |
-| 🥉 | [anthony](https://github.com/cuevaio) <sub>&#64;cuevaio</sub> | **593** | #4 |
+| 🥉 | [anthony](https://github.com/cuevaio) <sub>&#64;cuevaio</sub> | **594** | #4 |
 | 4 | [Jhon Samuel](https://github.com/jhonsferg) <sub>&#64;jhonsferg</sub> | **446** | #2 |
 | 5 | [Alain](https://github.com/alainm23) <sub>&#64;alainm23</sub> | **227** | #25 |
 | 6 | [Melvin López](https://github.com/Lamk-S) <sub>&#64;Lamk-S</sub> | **184** | #13 |
@@ -1030,7 +1030,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 160 of 1,286 discovered developers (1,126 awaiting measurement).
+- **Measured:** 160 of 1,288 discovered developers (1,128 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 118 in round 1.

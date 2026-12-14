@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Wilfred"><img src="https://avatars.githubusercontent.com/u/70800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilfred"><b>Wilfred Hughes</b></a><br><sub>&#64;Wilfred · 1,255 followers</sub></td>
+<td><a href="https://github.com/Wilfred"><img src="https://avatars.githubusercontent.com/u/70800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilfred"><b>Wilfred Hughes</b></a><br><sub>&#64;Wilfred · 1,254 followers</sub></td>
 <td align="right"><b>2,951</b></td>
 <td align="right">1,924</td>
 <td align="right">915</td>
@@ -585,9 +585,9 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/petems"><img src="https://avatars.githubusercontent.com/u/1064715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petems"><b>Peter Souter</b></a><br><sub>&#64;petems · 145 followers</sub></td>
-<td align="right"><b>1,165</b></td>
-<td align="right">806</td>
-<td align="right">258</td>
+<td align="right"><b>1,175</b></td>
+<td align="right">812</td>
+<td align="right">260</td>
 <td align="right">5</td>
 <td align="right">49</td>
 </tr>
@@ -665,7 +665,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/stain"><img src="https://avatars.githubusercontent.com/u/253413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stain"><b>Stian Soiland-Reyes</b></a><br><sub>&#64;stain · 203 followers</sub></td>
+<td><a href="https://github.com/stain"><img src="https://avatars.githubusercontent.com/u/253413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stain"><b>Stian Soiland-Reyes</b></a><br><sub>&#64;stain · 202 followers</sub></td>
 <td align="right"><b>873</b></td>
 <td align="right">674</td>
 <td align="right">141</td>
@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/dexit"><img src="https://avatars.githubusercontent.com/u/6205151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dexit"><b>Rihards Mantejs</b></a><br><sub>&#64;dexit · 198 followers</sub></td>
+<td><a href="https://github.com/dexit"><img src="https://avatars.githubusercontent.com/u/6205151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dexit"><b>Rihards Mantejs</b></a><br><sub>&#64;dexit · 197 followers</sub></td>
 <td align="right"><b>873</b></td>
 <td align="right">577</td>
 <td align="right">220</td>
@@ -711,11 +711,11 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/salaboy"><img src="https://avatars.githubusercontent.com/u/271966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salaboy"><b>salaboy</b></a><br><sub>&#64;salaboy · 890 followers</sub></td>
-<td align="right"><b>763</b></td>
-<td align="right">485</td>
-<td align="right">124</td>
-<td align="right">54</td>
-<td align="right">51</td>
+<td align="right"><b>744</b></td>
+<td align="right">479</td>
+<td align="right">118</td>
+<td align="right">52</td>
+<td align="right">48</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -937,7 +937,7 @@
 | 101 | [Umar Hansa](https://github.com/umaar) <sub>&#64;umaar</sub> | **214** | 105 | 34 | 71 | 0 |
 | 102 | [Vinay Sajip](https://github.com/vsajip) <sub>&#64;vsajip</sub> | **177** | 100 | 1 | 33 | 3 |
 | 103 | [Enrico Rossini](https://github.com/erossini) <sub>&#64;erossini</sub> | **175** | 147 | 3 | 0 | 4 |
-| 104 | [Matt DesLauriers](https://github.com/mattdesl) <sub>&#64;mattdesl</sub> | **149** | 114 | 31 | 0 | 0 |
+| 104 | [Matt DesLauriers](https://github.com/mattdesl) <sub>&#64;mattdesl</sub> | **152** | 116 | 32 | 0 | 0 |
 | 105 | [Paco](https://github.com/pakoito) <sub>&#64;pakoito</sub> | **145** | 137 | 0 | 0 | 0 |
 | 106 | [Edward Betts](https://github.com/EdwardBetts) <sub>&#64;EdwardBetts</sub> | **129** | 85 | 16 | 0 | 12 |
 | 107 | [Bankole Samsudeen](https://github.com/auspicie) <sub>&#64;auspicie</sub> | **128** | 27 | 0 | 0 | 0 |
@@ -948,13 +948,13 @@
 | 112 | [CodeMaster7000](https://github.com/CodeMaster7000) <sub>&#64;CodeMaster7000</sub> | **109** | 92 | 7 | 5 | 0 |
 | 113 | [Phil Hawksworth](https://github.com/philhawksworth) <sub>&#64;philhawksworth</sub> | **95** | 40 | 10 | 38 | 0 |
 | 114 | [Andrea Crotti](https://github.com/AndreaCrotti) <sub>&#64;AndreaCrotti</sub> | **94** | 90 | 3 | 0 | 1 |
-| 115 | [Jason Frame](https://github.com/jaz303) <sub>&#64;jaz303</sub> | **68** | 65 | 0 | 0 | 1 |
-| 116 | [Monty Anderson](https://github.com/montyanderson) <sub>&#64;montyanderson</sub> | **64** | 40 | 7 | 1 | 1 |
-| 117 | [John Ifeanyi Nwanosike](https://github.com/johnnwanosike1) <sub>&#64;johnnwanosike1</sub> | **64** | 32 | 0 | 0 | 0 |
-| 118 | [Amit Kumar Jaiswal](https://github.com/amitkumarj441) <sub>&#64;amitkumarj441</sub> | **62** | 60 | 0 | 0 | 1 |
-| 119 | [Sardar Mudassar Ali Khan](https://github.com/SardarMudassarAliKhan) <sub>&#64;SardarMudassarAliKhan</sub> | **56** | 37 | 0 | 0 | 0 |
-| 120 | [James Rawlings](https://github.com/rawlingsj) <sub>&#64;rawlingsj</sub> | **55** | 3 | 28 | 22 | 0 |
-| 121 | [Anyeh Sam Nditah](https://github.com/Nditah) <sub>&#64;Nditah</sub> | **50** | 22 | 3 | 0 | 0 |
+| 115 | [Anyeh Sam Nditah](https://github.com/Nditah) <sub>&#64;Nditah</sub> | **73** | 24 | 3 | 0 | 0 |
+| 116 | [Jason Frame](https://github.com/jaz303) <sub>&#64;jaz303</sub> | **68** | 65 | 0 | 0 | 1 |
+| 117 | [Monty Anderson](https://github.com/montyanderson) <sub>&#64;montyanderson</sub> | **64** | 40 | 7 | 1 | 1 |
+| 118 | [John Ifeanyi Nwanosike](https://github.com/johnnwanosike1) <sub>&#64;johnnwanosike1</sub> | **64** | 32 | 0 | 0 | 0 |
+| 119 | [Amit Kumar Jaiswal](https://github.com/amitkumarj441) <sub>&#64;amitkumarj441</sub> | **62** | 60 | 0 | 0 | 1 |
+| 120 | [Sardar Mudassar Ali Khan](https://github.com/SardarMudassarAliKhan) <sub>&#64;SardarMudassarAliKhan</sub> | **56** | 37 | 0 | 0 | 0 |
+| 121 | [James Rawlings](https://github.com/rawlingsj) <sub>&#64;rawlingsj</sub> | **55** | 3 | 28 | 22 | 0 |
 | 122 | [Andre Alves Garzia](https://github.com/soapdog) <sub>&#64;soapdog</sub> | **46** | 30 | 0 | 0 | 3 |
 | 123 | [Sam Joseph](https://github.com/tansaku) <sub>&#64;tansaku</sub> | **42** | 33 | 3 | 0 | 2 |
 | 124 | [ImpactFrames](https://github.com/if-ai) <sub>&#64;if-ai</sub> | **42** | 3 | 2 | 0 | 0 |
@@ -1036,7 +1036,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 144 of 1,937 discovered developers (1,793 awaiting measurement).
+- **Measured:** 144 of 1,936 discovered developers (1,792 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 192 in round 1.

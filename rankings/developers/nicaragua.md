@@ -381,16 +381,16 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/LuisHCK"><img src="https://avatars.githubusercontent.com/u/5175137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisHCK"><b>Luis J. Centeno</b></a><br><sub>&#64;LuisHCK</sub></td>
+<td><a href="https://github.com/FSSRepo"><img src="https://avatars.githubusercontent.com/u/57494570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FSSRepo"><b>Nobody</b></a><br><sub>&#64;FSSRepo</sub></td>
 <td align="right"><b>37</b></td>
-<td align="right">75</td>
+<td align="right">24</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/FSSRepo"><img src="https://avatars.githubusercontent.com/u/57494570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FSSRepo"><b>Nobody</b></a><br><sub>&#64;FSSRepo</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">24</td>
+<td><a href="https://github.com/LuisHCK"><img src="https://avatars.githubusercontent.com/u/5175137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisHCK"><b>Luis J. Centeno</b></a><br><sub>&#64;LuisHCK</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">75</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>

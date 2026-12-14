@@ -476,7 +476,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/agusibrahim"><img src="https://avatars.githubusercontent.com/u/5948377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agusibrahim"><b>Agus Ibrahim</b></a><br><sub>&#64;agusibrahim · 212 followers</sub></td>
+<td><a href="https://github.com/agusibrahim"><img src="https://avatars.githubusercontent.com/u/5948377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agusibrahim"><b>Agus Ibrahim</b></a><br><sub>&#64;agusibrahim · 211 followers</sub></td>
 <td align="right"><b>804</b></td>
 <td align="right">760</td>
 <td align="right">2</td>
@@ -540,9 +540,9 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/aancw"><img src="https://avatars.githubusercontent.com/u/6284204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aancw"><b>Aan</b></a><br><sub>&#64;aancw · 408 followers</sub></td>
-<td align="right"><b>547</b></td>
-<td align="right">496</td>
-<td align="right">17</td>
+<td align="right"><b>572</b></td>
+<td align="right">521</td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">6</td>
 </tr>
@@ -603,8 +603,8 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/junwatu"><img src="https://avatars.githubusercontent.com/u/948279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/junwatu"><b>Equan P.</b></a><br><sub>&#64;junwatu · 234 followers</sub></td>
-<td align="right"><b>459</b></td>
-<td align="right">405</td>
+<td align="right"><b>458</b></td>
+<td align="right">399</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -674,9 +674,9 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/veendysuseno"><img src="https://avatars.githubusercontent.com/u/41382844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veendysuseno"><b>veendysuseno</b></a><br><sub>&#64;veendysuseno · 150 followers</sub></td>
-<td align="right"><b>339</b></td>
-<td align="right">239</td>
+<td><a href="https://github.com/veendysuseno"><img src="https://avatars.githubusercontent.com/u/41382844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veendysuseno"><b>veendysuseno</b></a><br><sub>&#64;veendysuseno · 161 followers</sub></td>
+<td align="right"><b>354</b></td>
+<td align="right">254</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -949,7 +949,7 @@
 | 113 | [Hafiz Ramadhan™](https://github.com/rmdhfz) <sub>&#64;rmdhfz</sub> | **76** | 66 | 0 | 0 | 1 |
 | 114 | [Dhiya Reksa Kusumojati Brameswanto](https://github.com/dhiyo7) <sub>&#64;dhiyo7</sub> | **71** | 64 | 3 | 0 | 0 |
 | 115 | [Gede Lumbung](https://github.com/gedelumbung) <sub>&#64;gedelumbung</sub> | **70** | 66 | 1 | 0 | 0 |
-| 116 | [Muhmmad Ubaydillah](https://github.com/ubay887) <sub>&#64;ubay887</sub> | **64** | 53 | 0 | 0 | 2 |
+| 116 | [Muhmmad Ubaydillah](https://github.com/ubay887) <sub>&#64;ubay887</sub> | **67** | 56 | 0 | 0 | 2 |
 | 117 | [Restu Wahyu Saputra](https://github.com/restuwahyu13) <sub>&#64;restuwahyu13</sub> | **60** | 39 | 19 | 0 | 0 |
 | 118 | [Deddy Ratnanto](https://github.com/drat) <sub>&#64;drat</sub> | **60** | 22 | 0 | 0 | 0 |
 | 119 | [Saiful Bahri](https://github.com/bahrie127) <sub>&#64;bahrie127</sub> | **59** | 54 | 0 | 0 | 0 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>734</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>734</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MZ.json">JSON</a>
 
 </div>
 
@@ -66,16 +66,16 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/eltonlaice"><img src="https://avatars.githubusercontent.com/u/8969075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eltonlaice"><b>Elton</b></a><br><sub>&#64;eltonlaice</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">5</td>
+<td><a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnaldo-tomo"><b>Arnaldo tomo</b></a><br><sub>&#64;arnaldo-tomo</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">137</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnaldo-tomo"><b>Arnaldo tomo</b></a><br><sub>&#64;arnaldo-tomo</sub></td>
+<td><a href="https://github.com/eltonlaice"><img src="https://avatars.githubusercontent.com/u/8969075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eltonlaice"><b>Elton</b></a><br><sub>&#64;eltonlaice</sub></td>
 <td align="right"><b>196</b></td>
-<td align="right">137</td>
+<td align="right">5</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/inkomomutane"><img src="https://avatars.githubusercontent.com/u/57417802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inkomomutane"><b>Nelson Alexandre Mutane</b></a><br><sub>&#64;inkomomutane</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">79</td>
-<td><sub>Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/Rubalaine"><img src="https://avatars.githubusercontent.com/u/43747467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rubalaine"><b>Kelven Rubalaine</b></a><br><sub>&#64;Rubalaine</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">66</td>
 <td><sub>Beira,Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/inkomomutane"><img src="https://avatars.githubusercontent.com/u/57417802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inkomomutane"><b>Nelson Alexandre Mutane</b></a><br><sub>&#64;inkomomutane</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">79</td>
+<td><sub>Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>

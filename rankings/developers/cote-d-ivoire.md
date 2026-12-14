@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/edyxem"><img src="https://avatars.githubusercontent.com/u/201569224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edyxem"><b>Emmanuel Tossou</b></a><br><sub>&#64;edyxem</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>207</b></td>
 <td align="right">27</td>
 <td><sub>Bonoua, Cote d&#39;Ivoire</sub></td>
 </tr>
@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/philemongloblehi"><img src="https://avatars.githubusercontent.com/u/20558479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philemongloblehi"><b>PHILEMON GLOBLEHI</b></a><br><sub>&#64;philemongloblehi</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">116</td>
-<td><sub>Ivory Coast</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/karimalik"><img src="https://avatars.githubusercontent.com/u/40320510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karimalik"><b>Karim Kompissi</b></a><br><sub>&#64;karimalik</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">88</td>
 <td><sub>Abidjan, Côte d&#39;ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/philemongloblehi"><img src="https://avatars.githubusercontent.com/u/20558479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philemongloblehi"><b>PHILEMON GLOBLEHI</b></a><br><sub>&#64;philemongloblehi</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">116</td>
+<td><sub>Ivory Coast</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -255,24 +255,24 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/Moh7ven"><img src="https://avatars.githubusercontent.com/u/105179084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moh7ven"><b>Mohamed SANGARE</b></a><br><sub>&#64;Moh7ven</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">121</td>
-<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/yobright"><img src="https://avatars.githubusercontent.com/u/35266427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yobright"><b>Gérald M&#39;Bahia</b></a><br><sub>&#64;yobright</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">75</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/MamadouKernel"><img src="https://avatars.githubusercontent.com/u/120653410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamadouKernel"><b>Konate Mamadou</b></a><br><sub>&#64;MamadouKernel</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">245</td>
 <td><sub>Abidjan, Côte d&#39;ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/Moh7ven"><img src="https://avatars.githubusercontent.com/u/105179084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moh7ven"><b>Mohamed SANGARE</b></a><br><sub>&#64;Moh7ven</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">121</td>
+<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>

@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/PerezChris99"><img src="https://avatars.githubusercontent.com/u/48088622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerezChris99"><b>Perez Chris</b></a><br><sub>&#64;PerezChris99 · 200 followers</sub></td>
+<td><a href="https://github.com/PerezChris99"><img src="https://avatars.githubusercontent.com/u/48088622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerezChris99"><b>Perez Chris</b></a><br><sub>&#64;PerezChris99 · 202 followers</sub></td>
 <td align="right"><b>5,369</b></td>
 <td align="right">4,670</td>
 <td align="right">620</td>
@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Kaweesi-Matia"><img src="https://avatars.githubusercontent.com/u/71219070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaweesi-Matia"><b>Kaweesi Matia</b></a><br><sub>&#64;Kaweesi-Matia · 102 followers</sub></td>
-<td align="right"><b>1,194</b></td>
-<td align="right">1,150</td>
+<td align="right"><b>1,142</b></td>
+<td align="right">1,098</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/ceasor-elvis"><img src="https://avatars.githubusercontent.com/u/155080563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceasor-elvis"><b>Elvis Joseph Kawalya</b></a><br><sub>&#64;ceasor-elvis · 219 followers</sub></td>
+<td><a href="https://github.com/ceasor-elvis"><img src="https://avatars.githubusercontent.com/u/155080563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceasor-elvis"><b>Elvis Joseph Kawalya</b></a><br><sub>&#64;ceasor-elvis · 210 followers</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">144</td>
 <td align="right">19</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/rukundob451"><img src="https://avatars.githubusercontent.com/u/67878128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rukundob451"><b>Benjamin Rukundo</b></a><br><sub>&#64;rukundob451 · 130 followers</sub></td>
+<td><a href="https://github.com/rukundob451"><img src="https://avatars.githubusercontent.com/u/67878128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rukundob451"><b>Benjamin Rukundo</b></a><br><sub>&#64;rukundob451 · 129 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>

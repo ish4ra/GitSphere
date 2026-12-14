@@ -719,15 +719,6 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/andyvand"><img src="https://avatars.githubusercontent.com/u/9953113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andyvand"><b>Andy Vandijck</b></a><br><sub>&#64;andyvand · 108 followers</sub></td>
-<td align="right"><b>773</b></td>
-<td align="right">700</td>
-<td align="right">36</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/Djohnnie"><img src="https://avatars.githubusercontent.com/u/7031043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djohnnie"><b>Johnny Hooyberghs</b></a><br><sub>&#64;Djohnnie · 347 followers</sub></td>
 <td align="right"><b>760</b></td>
 <td align="right">699</td>
@@ -736,13 +727,22 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/mikekestemont"><img src="https://avatars.githubusercontent.com/u/4376879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikekestemont"><b>Mike Kestemont</b></a><br><sub>&#64;mikekestemont · 139 followers</sub></td>
 <td align="right"><b>732</b></td>
 <td align="right">696</td>
 <td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/andyvand"><img src="https://avatars.githubusercontent.com/u/9953113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andyvand"><b>Andy Vandijck</b></a><br><sub>&#64;andyvand · 108 followers</sub></td>
+<td align="right"><b>732</b></td>
+<td align="right">661</td>
+<td align="right">36</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -782,21 +782,21 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/timdeschryver"><img src="https://avatars.githubusercontent.com/u/28659384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timdeschryver"><b>Tim Deschryver</b></a><br><sub>&#64;timdeschryver · 819 followers</sub></td>
-<td align="right"><b>569</b></td>
-<td align="right">281</td>
-<td align="right">106</td>
-<td align="right">154</td>
-<td align="right">25</td>
+<td><a href="https://github.com/lefred"><img src="https://avatars.githubusercontent.com/u/609675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lefred"><b>Frédéric Descamps</b></a><br><sub>&#64;lefred · 256 followers</sub></td>
+<td align="right"><b>570</b></td>
+<td align="right">480</td>
+<td align="right">14</td>
+<td align="right">9</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/lefred"><img src="https://avatars.githubusercontent.com/u/609675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lefred"><b>Frédéric Descamps</b></a><br><sub>&#64;lefred · 256 followers</sub></td>
-<td align="right"><b>559</b></td>
-<td align="right">473</td>
-<td align="right">12</td>
-<td align="right">9</td>
-<td align="right">8</td>
+<td><a href="https://github.com/timdeschryver"><img src="https://avatars.githubusercontent.com/u/28659384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timdeschryver"><b>Tim Deschryver</b></a><br><sub>&#64;timdeschryver · 819 followers</sub></td>
+<td align="right"><b>548</b></td>
+<td align="right">268</td>
+<td align="right">97</td>
+<td align="right">155</td>
+<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -977,7 +977,7 @@
 | 141 | [Thomas Coopman](https://github.com/tcoopman) <sub>&#64;tcoopman</sub> | **59** | 46 | 2 | 0 | 8 |
 | 142 | [redfast00](https://github.com/redfast00) <sub>&#64;redfast00</sub> | **59** | 26 | 4 | 2 | 22 |
 | 143 | [Robin Herbots](https://github.com/RobinHerbots) <sub>&#64;RobinHerbots</sub> | **55** | 41 | 0 | 6 | 1 |
-| 144 | [Corentin Leruth](https://github.com/tatchi) <sub>&#64;tatchi</sub> | **53** | 21 | 21 | 3 | 1 |
+| 144 | [Corentin Leruth](https://github.com/tatchi) <sub>&#64;tatchi</sub> | **55** | 22 | 22 | 3 | 1 |
 | 145 | [goffinet](https://github.com/goffinet) <sub>&#64;goffinet</sub> | **52** | 45 | 3 | 0 | 0 |
 | 146 | [Glenn Versweyveld](https://github.com/Depechie) <sub>&#64;Depechie</sub> | **47** | 18 | 4 | 0 | 12 |
 | 147 | [bartbutenaers](https://github.com/bartbutenaers) <sub>&#64;bartbutenaers</sub> | **46** | 5 | 5 | 0 | 17 |
@@ -998,7 +998,7 @@
 | 162 | [Ruben Vermeersch](https://github.com/rubenv) <sub>&#64;rubenv</sub> | **20** | 13 | 3 | 0 | 1 |
 | 163 | [Moandji Ezana](https://github.com/mwanji) <sub>&#64;mwanji</sub> | **16** | 16 | 0 | 0 | 0 |
 | 164 | [Jasper De Moor](https://github.com/DeMoorJasper) <sub>&#64;DeMoorJasper</sub> | **16** | 6 | 5 | 2 | 0 |
-| 165 | [Simon Menke](https://github.com/fd) <sub>&#64;fd</sub> | **15** | 2 | 0 | 12 | 0 |
+| 165 | [Simon Menke](https://github.com/fd) <sub>&#64;fd</sub> | **16** | 3 | 1 | 11 | 0 |
 | 166 | [BILLXZY1215](https://github.com/BILLXZY1215) <sub>&#64;BILLXZY1215</sub> | **13** | 4 | 0 | 0 | 1 |
 | 167 | [Kurt De Greeff](https://github.com/KurtDeGreeff) <sub>&#64;KurtDeGreeff</sub> | **13** | 0 | 0 | 0 | 12 |
 | 168 | [Jan vStone](https://github.com/vStone) <sub>&#64;vStone</sub> | **12** | 4 | 5 | 0 | 3 |
@@ -1074,7 +1074,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 1,334 discovered developers (1,146 awaiting measurement).
+- **Measured:** 188 of 1,381 discovered developers (1,193 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

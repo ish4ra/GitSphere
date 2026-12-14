@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/Dnuns"><img src="https://avatars.githubusercontent.com/u/51808846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dnuns"><b>David Nunes</b></a><br><sub>&#64;Dnuns</sub></td>
-<td align="right"><b>211</b></td>
-<td align="right">19</td>
-<td><sub>Cape Verde</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/Gonzih"><img src="https://avatars.githubusercontent.com/u/266275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gonzih"><b>Maksim Soltan</b></a><br><sub>&#64;Gonzih</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">453</td>
 <td><sub>SF, CA</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/Dnuns"><img src="https://avatars.githubusercontent.com/u/51808846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dnuns"><b>David Nunes</b></a><br><sub>&#64;Dnuns</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">19</td>
+<td><sub>Cape Verde</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/cnnmon"><img src="https://avatars.githubusercontent.com/u/20329981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cnnmon"><b>tiffany</b></a><br><sub>&#64;cnnmon</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>149</b></td>
 <td align="right">37</td>
 <td><sub>sf, ca</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/AgdaScript"><img src="https://avatars.githubusercontent.com/u/176329945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AgdaScript"><b>Agda Lopes</b></a><br><sub>&#64;AgdaScript</sub></td>
-<td align="right"><b>51</b></td>
+<td align="right"><b>49</b></td>
 <td align="right">21</td>
 <td><sub>Santiago, Cabo Verde</sub></td>
 </tr>

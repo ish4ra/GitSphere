@@ -918,9 +918,9 @@
 | 276 | [Stephane Etienne](https://github.com/Stephen707) <sub>&#64;Stephen707</sub> | **1** | 27 | <sub>Port-au-Prince, Haiti</sub> |
 | 277 | [Blessed Wing Technology](https://github.com/blessedwingtech) <sub>&#64;blessedwingtech</sub> | **1** | 25 | <sub>Haiti</sub> |
 | 278 | [Christopher Paulemon](https://github.com/christoPaul-cell) <sub>&#64;christoPaul-cell</sub> | **1** | 19 | <sub>Petion-ville,Port-au-prince,Hai…</sub> |
-| 279 | [Eernst&#95;](https://github.com/Tonton-ios) <sub>&#64;Tonton-ios</sub> | **1** | 18 | <sub>HAITI</sub> |
-| 280 | [Jonel Francois](https://github.com/Joffra) <sub>&#64;Joffra</sub> | **1** | 17 | <sub>Haiti</sub> |
-| 281 | [Rock Khyshnert](https://github.com/Rocky1324) <sub>&#64;Rocky1324</sub> | **1** | 17 | <sub>Haiti</sub> |
+| 279 | [Rock Khyshnert](https://github.com/Rocky1324) <sub>&#64;Rocky1324</sub> | **1** | 18 | <sub>Haiti</sub> |
+| 280 | [Eernst&#95;](https://github.com/Tonton-ios) <sub>&#64;Tonton-ios</sub> | **1** | 18 | <sub>HAITI</sub> |
+| 281 | [Jonel Francois](https://github.com/Joffra) <sub>&#64;Joffra</sub> | **1** | 17 | <sub>Haiti</sub> |
 | 282 | [Rood-Hymbert Saintil](https://github.com/RoodHym) <sub>&#64;RoodHym</sub> | **1** | 17 | <sub>Haiti</sub> |
 | 283 | [Wisly CLERVILUS](https://github.com/wclervilus) <sub>&#64;wclervilus</sub> | **1** | 17 | <sub>Haiti</sub> |
 | 284 | [Frantzso Laguerre](https://github.com/frantzsolaguerre17) <sub>&#64;frantzsolaguerre17</sub> | **1** | 16 | <sub>Port-au-prince - Haiti</sub> |

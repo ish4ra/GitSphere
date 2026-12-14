@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/ibrahimkelly"><img src="https://avatars.githubusercontent.com/u/94073143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimkelly"><b>I-K(&#42;&#42;&#42;)Y</b></a><br><sub>&#64;ibrahimkelly · 204 followers</sub></td>
+<td><a href="https://github.com/ibrahimkelly"><img src="https://avatars.githubusercontent.com/u/94073143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimkelly"><b>I-K(&#42;&#42;&#42;)Y</b></a><br><sub>&#64;ibrahimkelly · 196 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">5</td>
 <td align="right">1</td>
@@ -943,10 +943,10 @@
 | 107 | [Isac Diakité](https://github.com/isacdiakit3) <sub>&#64;isacdiakit3</sub> | **4** | 0 | 0 | 0 | 1 |
 | 108 | [Aboubacar DJENIKA](https://github.com/geekdjenika) <sub>&#64;geekdjenika</sub> | **3** | 2 | 0 | 1 | 0 |
 | 109 | [Abasse Maiga](https://github.com/RootAba) <sub>&#64;RootAba</sub> | **3** | 2 | 0 | 0 | 0 |
-| 110 | [Mohamed El Béchir](https://github.com/Mohamedelbechir) <sub>&#64;Mohamedelbechir</sub> | **3** | 0 | 0 | 0 | 1 |
-| 111 | [Munjata KEITA](https://github.com/munjata) <sub>&#64;munjata</sub> | **2** | 1 | 1 | 0 | 0 |
-| 112 | [Souleymane Bore](https://github.com/sbore669) <sub>&#64;sbore669</sub> | **2** | 1 | 0 | 0 | 0 |
-| 113 | [Amagaraï Guindo](https://github.com/Amagarai) <sub>&#64;Amagarai</sub> | **2** | 1 | 0 | 0 | 0 |
+| 110 | [Amagaraï Guindo](https://github.com/Amagarai) <sub>&#64;Amagarai</sub> | **3** | 2 | 0 | 0 | 0 |
+| 111 | [Mohamed El Béchir](https://github.com/Mohamedelbechir) <sub>&#64;Mohamedelbechir</sub> | **3** | 0 | 0 | 0 | 1 |
+| 112 | [Munjata KEITA](https://github.com/munjata) <sub>&#64;munjata</sub> | **2** | 1 | 1 | 0 | 0 |
+| 113 | [Souleymane Bore](https://github.com/sbore669) <sub>&#64;sbore669</sub> | **2** | 1 | 0 | 0 | 0 |
 | 114 | [Moussa Coulibaly](https://github.com/Mooussa) <sub>&#64;Mooussa</sub> | **2** | 1 | 0 | 0 | 0 |
 | 115 | [Aboubacar Barry](https://github.com/aboucodeur) <sub>&#64;aboucodeur</sub> | **2** | 1 | 0 | 0 | 0 |
 | 116 | [Malamine Diabira](https://github.com/Malamine-Diabira) <sub>&#64;Malamine-Diabira</sub> | **2** | 0 | 0 | 0 | 0 |

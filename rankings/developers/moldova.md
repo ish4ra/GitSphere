@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/gvvynplaine"><img src="https://avatars.githubusercontent.com/u/42943189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gvvynplaine"><b>Roman</b></a><br><sub>&#64;gvvynplaine</sub></td>
-<td align="right"><b>193</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">492</td>
 <td><sub>Moldova, Tiraspol</sub></td>
 </tr>

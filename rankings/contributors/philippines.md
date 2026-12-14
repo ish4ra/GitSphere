@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/vezaynk"><img src="https://avatars.githubusercontent.com/u/10255546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vezaynk"><b>Slava Knyazev</b></a><br><sub>&#64;vezaynk · 76 followers</sub></td>
+<td><a href="https://github.com/vezaynk"><img src="https://avatars.githubusercontent.com/u/10255546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vezaynk"><b>Slava Knyazev</b></a><br><sub>&#64;vezaynk · 77 followers</sub></td>
 <td align="right"><b>3,292</b></td>
 <td align="right">2,580</td>
 <td align="right">605</td>
@@ -197,21 +197,21 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/khianvictorycalderon"><img src="https://avatars.githubusercontent.com/u/65080565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khianvictorycalderon"><b>Khian Victory D. Calderon</b></a><br><sub>&#64;khianvictorycalderon · 103 followers</sub></td>
-<td align="right"><b>2,496</b></td>
-<td align="right">2,185</td>
-<td align="right">178</td>
-<td align="right">5</td>
-<td align="right">35</td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/Blankeos"><img src="https://avatars.githubusercontent.com/u/38070918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blankeos"><b>Carlo Taleon</b></a><br><sub>&#64;Blankeos · 183 followers</sub></td>
 <td align="right"><b>2,469</b></td>
 <td align="right">2,252</td>
 <td align="right">89</td>
 <td align="right">14</td>
 <td align="right">55</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/khianvictorycalderon"><img src="https://avatars.githubusercontent.com/u/65080565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khianvictorycalderon"><b>Khian Victory D. Calderon</b></a><br><sub>&#64;khianvictorycalderon · 101 followers</sub></td>
+<td align="right"><b>2,412</b></td>
+<td align="right">2,117</td>
+<td align="right">168</td>
+<td align="right">5</td>
+<td align="right">34</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/michaeljymsgutierrez"><img src="https://avatars.githubusercontent.com/u/19644179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeljymsgutierrez"><b>Chael Gutierrez</b></a><br><sub>&#64;michaeljymsgutierrez · 211 followers</sub></td>
+<td><a href="https://github.com/michaeljymsgutierrez"><img src="https://avatars.githubusercontent.com/u/19644179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeljymsgutierrez"><b>Chael Gutierrez</b></a><br><sub>&#64;michaeljymsgutierrez · 209 followers</sub></td>
 <td align="right"><b>1,535</b></td>
 <td align="right">610</td>
 <td align="right">355</td>
@@ -854,7 +854,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/VeoScript"><img src="https://avatars.githubusercontent.com/u/26340308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VeoScript"><b>Jerome Villaruel</b></a><br><sub>&#64;VeoScript · 195 followers</sub></td>
+<td><a href="https://github.com/VeoScript"><img src="https://avatars.githubusercontent.com/u/26340308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VeoScript"><b>Jerome Villaruel</b></a><br><sub>&#64;VeoScript · 194 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">78</td>
 <td align="right">43</td>

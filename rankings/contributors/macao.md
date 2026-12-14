@@ -207,11 +207,11 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/weng-pang"><img src="https://avatars.githubusercontent.com/u/7587960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weng-pang"><b>Weng Long Pang</b></a><br><sub>&#64;weng-pang · 3 followers</sub></td>
-<td align="right"><b>513</b></td>
-<td align="right">7</td>
+<td align="right"><b>531</b></td>
+<td align="right">6</td>
 <td align="right">10</td>
 <td align="right">1</td>
-<td align="right">491</td>
+<td align="right">510</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -323,21 +323,21 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/FinalDes"><img src="https://avatars.githubusercontent.com/u/1146609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FinalDes"><b>Alexandre Alonso</b></a><br><sub>&#64;FinalDes · 15 followers</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">177</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/LockedFlysher"><img src="https://avatars.githubusercontent.com/u/84385418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LockedFlysher"><b>SunnyPea</b></a><br><sub>&#64;LockedFlysher · 29 followers</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">155</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">7</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/FinalDes"><img src="https://avatars.githubusercontent.com/u/1146609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FinalDes"><b>Alexandre Alonso</b></a><br><sub>&#64;FinalDes · 15 followers</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">165</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1016,7 +1016,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Weng Long Pang](https://github.com/weng-pang) <sub>&#64;weng-pang</sub> | **491** | #21 |
+| 🥇 | [Weng Long Pang](https://github.com/weng-pang) <sub>&#64;weng-pang</sub> | **510** | #21 |
 | 🥈 | [Elder Ryan](https://github.com/RyanKung) <sub>&#64;RyanKung</sub> | **405** | #3 |
 | 🥉 | [peterchang](https://github.com/wahengchang) <sub>&#64;wahengchang</sub> | **95** | #12 |
 | 4 | [Yuzhang Zhong](https://github.com/yuzhang-zhong) <sub>&#64;yuzhang-zhong</sub> | **90** | #15 |

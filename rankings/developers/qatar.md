@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>852</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>852</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/QA.json">JSON</a>
 
 </div>
 
@@ -248,23 +248,23 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/abdulwaarith0"><img src="https://avatars.githubusercontent.com/u/90446405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulwaarith0"><b>Abdulwaarith</b></a><br><sub>&#64;abdulwaarith0</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">46</td>
+<td><sub>Doha, Qatar</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/Samimust"><img src="https://avatars.githubusercontent.com/u/7847576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samimust"><b>Sami Mustafa</b></a><br><sub>&#64;Samimust</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">24</td>
 <td><sub>Qatar</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/murka"><img src="https://avatars.githubusercontent.com/u/41015519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/murka"><b>Danil Shaymurzin</b></a><br><sub>&#64;murka</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">51</td>
-<td><sub>Doha, Qatar</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/abdulwaarith0"><img src="https://avatars.githubusercontent.com/u/90446405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulwaarith0"><b>Abdulwaarith</b></a><br><sub>&#64;abdulwaarith0</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">46</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
@@ -1304,7 +1304,7 @@
 | 654 | [VijeshMPerumbala](https://github.com/vijeshmperumbala) <sub>&#64;vijeshmperumbala</sub> | **1** | 20 | <sub>Doha, Qatar</sub> |
 | 655 | [Henergyque](https://github.com/Henergyque) <sub>&#64;Henergyque</sub> | **1** | 19 | <sub>Qatar - Doha</sub> |
 | 656 | [Madhav Ganesh](https://github.com/madhavgan) <sub>&#64;madhavgan</sub> | **1** | 19 | <sub>Doha Qatar</sub> |
-| 657 | [Awab Rehman](https://github.com/Xset-Gg) <sub>&#64;Xset-Gg</sub> | **1** | 17 | <sub>Qatar</sub> |
+| 657 | [Awab Rehman](https://github.com/Xset-Gg) <sub>&#64;Xset-Gg</sub> | **1** | 18 | <sub>Qatar</sub> |
 | 658 | [Odul Kuyulu](https://github.com/odulkuyulu) <sub>&#64;odulkuyulu</sub> | **1** | 15 | <sub>Doha,Qatar</sub> |
 | 659 | [Rameel Khan](https://github.com/rameelkhan) <sub>&#64;rameelkhan</sub> | **1** | 15 | <sub>Qatar</sub> |
 | 660 | [Joshua Shalim](https://github.com/JoshuaShalim) <sub>&#64;JoshuaShalim</sub> | **1** | 13 | <sub>Doha, Qatar</sub> |

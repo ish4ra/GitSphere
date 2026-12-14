@@ -6,9 +6,9 @@
 "terms": {"count":118,"fingerprint":"118:ea80250f"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Botswana","kind":"users","queue":[{"metric":[0,5],"created":null,"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:53:16.279Z","stats":{"splits":24,"leaves":24,"pages":36}},
+"active": {"term":"Botswana","kind":"users","queue":[{"metric":[0,5],"created":null,"cursor":"Y3Vyc29yOjg1MA==","page":18,"retrieved":850,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:53:16.279Z","stats":{"splits":24,"leaves":24,"pages":42}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":60,"pages":36,"accounts":687},
+"stats": {"requests":66,"pages":42,"accounts":987},
 "updatedAt": "2026-11-22T10:53:16.279Z"
 }

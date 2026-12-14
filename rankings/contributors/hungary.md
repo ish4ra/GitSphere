@@ -134,15 +134,6 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Relintai"><img src="https://avatars.githubusercontent.com/u/16229538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Relintai"><b>Péter Magyar</b></a><br><sub>&#64;Relintai · 115 followers</sub></td>
-<td align="right"><b>1,636</b></td>
-<td align="right">1,636</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/azazdeaz"><img src="https://avatars.githubusercontent.com/u/2298371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azazdeaz"><b>András Polgár</b></a><br><sub>&#64;azazdeaz · 122 followers</sub></td>
 <td align="right"><b>1,592</b></td>
 <td align="right">1,123</td>
@@ -151,7 +142,7 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/tevelee"><img src="https://avatars.githubusercontent.com/u/443078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tevelee"><b>Laszlo Teveli</b></a><br><sub>&#64;tevelee · 158 followers</sub></td>
 <td align="right"><b>1,517</b></td>
 <td align="right">1,494</td>
@@ -160,11 +151,20 @@
 <td align="right">1</td>
 </tr>
 <tr>
+<td align="right">15</td>
+<td><a href="https://github.com/Relintai"><img src="https://avatars.githubusercontent.com/u/16229538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Relintai"><b>Péter Magyar</b></a><br><sub>&#64;Relintai · 115 followers</sub></td>
+<td align="right"><b>1,515</b></td>
+<td align="right">1,515</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">16</td>
 <td><a href="https://github.com/kszucs"><img src="https://avatars.githubusercontent.com/u/961747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kszucs"><b>Krisztián Szűcs</b></a><br><sub>&#64;kszucs · 236 followers</sub></td>
-<td align="right"><b>1,491</b></td>
-<td align="right">1,309</td>
-<td align="right">94</td>
+<td align="right"><b>1,498</b></td>
+<td align="right">1,313</td>
+<td align="right">97</td>
 <td align="right">46</td>
 <td align="right">21</td>
 </tr>
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/acud"><img src="https://avatars.githubusercontent.com/u/12988138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acud"><b>acud</b></a><br><sub>&#64;acud · 191 followers</sub></td>
+<td><a href="https://github.com/acud"><img src="https://avatars.githubusercontent.com/u/12988138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acud"><b>acud</b></a><br><sub>&#64;acud · 190 followers</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">194</td>
 <td align="right">59</td>
@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Jackneill"><img src="https://avatars.githubusercontent.com/u/451076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jackneill"><b>Márk Bartos</b></a><br><sub>&#64;Jackneill · 196 followers</sub></td>
+<td><a href="https://github.com/Jackneill"><img src="https://avatars.githubusercontent.com/u/451076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jackneill"><b>Márk Bartos</b></a><br><sub>&#64;Jackneill · 194 followers</sub></td>
 <td align="right"><b>336</b></td>
 <td align="right">321</td>
 <td align="right">5</td>
@@ -1053,7 +1053,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 1,285 discovered developers (1,115 awaiting measurement).
+- **Measured:** 170 of 1,286 discovered developers (1,116 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

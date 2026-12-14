@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/cj13579"><img src="https://avatars.githubusercontent.com/u/1965454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cj13579"><b>Christopher Blake</b></a><br><sub>&#64;cj13579 · 12 followers</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">57</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/404name"><img src="https://avatars.githubusercontent.com/u/56631419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/404name"><b>404name</b></a><br><sub>&#64;404name · 192 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">45</td>
@@ -232,20 +241,11 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/blancobercial"><img src="https://avatars.githubusercontent.com/u/48219176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blancobercial"><b>Leocadio Blanco-Bercial</b></a><br><sub>&#64;blancobercial · 15 followers</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">61</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/cj13579"><img src="https://avatars.githubusercontent.com/u/1965454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cj13579"><b>Christopher Blake</b></a><br><sub>&#64;cj13579 · 12 followers</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">51</td>
-<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -638,6 +638,15 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/Venderbad"><img src="https://avatars.githubusercontent.com/u/70248957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Venderbad"><b>Zed L</b></a><br><sub>&#64;Venderbad · 35 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/2048li"><img src="https://avatars.githubusercontent.com/u/7392383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2048li"><b>shentanli</b></a><br><sub>&#64;2048li · 12 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -646,7 +655,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/albertfracea"><img src="https://avatars.githubusercontent.com/u/252498584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albertfracea"><b>Alberto</b></a><br><sub>&#64;albertfracea · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -655,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/DeclanJM"><img src="https://avatars.githubusercontent.com/u/82425277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeclanJM"><b>Declan McLaughlin</b></a><br><sub>&#64;DeclanJM · 9 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -664,20 +673,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/cpedro"><img src="https://avatars.githubusercontent.com/u/4924103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cpedro"><b>Chris Pedro</b></a><br><sub>&#64;cpedro · 2 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/Venderbad"><img src="https://avatars.githubusercontent.com/u/70248957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Venderbad"><b>Zed L</b></a><br><sub>&#64;Venderbad · 35 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -758,7 +758,7 @@
 | 🥈 | [Augusto Proiete](https://github.com/augustoproiete) <sub>&#64;augustoproiete</sub> | **14** | #36 |
 | 🥉 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **10** | #11 |
 | 4 | [DesktopECHO](https://github.com/DesktopECHO) <sub>&#64;DesktopECHO</sub> | **1** | #3 |
-| 5 | [404name](https://github.com/404name) <sub>&#64;404name</sub> | **1** | #23 |
+| 5 | [404name](https://github.com/404name) <sub>&#64;404name</sub> | **1** | #24 |
 
 </details>
 

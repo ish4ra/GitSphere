@@ -72,29 +72,29 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/bllbtnd"><img src="https://avatars.githubusercontent.com/u/61012751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bllbtnd"><b>Balla Botond</b></a><br><sub>&#64;bllbtnd · 7 followers</sub></td>
-<td align="right"><b>751</b></td>
-<td align="right">712</td>
+<td align="right"><b>693</b></td>
+<td align="right">655</td>
 <td align="right">7</td>
 <td align="right">9</td>
-<td align="right">3</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/craigiswayne"><img src="https://avatars.githubusercontent.com/u/5500952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craigiswayne"><b>Craig Wayne</b></a><br><sub>&#64;craigiswayne · 13 followers</sub></td>
-<td align="right"><b>688</b></td>
-<td align="right">578</td>
-<td align="right">97</td>
-<td align="right">7</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/bazauto"><img src="https://avatars.githubusercontent.com/u/5323468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bazauto"><b>Paul Barrett</b></a><br><sub>&#64;bazauto · 1 followers</sub></td>
 <td align="right"><b>684</b></td>
 <td align="right">310</td>
 <td align="right">207</td>
 <td align="right">0</td>
 <td align="right">161</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/craigiswayne"><img src="https://avatars.githubusercontent.com/u/5500952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craigiswayne"><b>Craig Wayne</b></a><br><sub>&#64;craigiswayne · 13 followers</sub></td>
+<td align="right"><b>648</b></td>
+<td align="right">556</td>
+<td align="right">84</td>
+<td align="right">4</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -890,8 +890,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mark Rodman](https://github.com/PurpleSentinel) <sub>&#64;PurpleSentinel</sub> | **346** | #2 |
-| 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **207** | #8 |
-| 🥉 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **97** | #7 |
+| 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **207** | #7 |
+| 🥉 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **84** | #8 |
 | 4 | [MDysangco](https://github.com/MDysangco) <sub>&#64;MDysangco</sub> | **54** | #22 |
 | 5 | [Matt Wilson](https://github.com/mattwilson02) <sub>&#64;mattwilson02</sub> | **48** | #14 |
 | 6 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **43** | #5 |
@@ -909,7 +909,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Jason Callister](https://github.com/manxjason) <sub>&#64;manxjason</sub> | **15** | #63 |
 | 🥈 | [Balla Botond](https://github.com/bllbtnd) <sub>&#64;bllbtnd</sub> | **9** | #6 |
-| 🥉 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **7** | #7 |
+| 🥉 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **4** | #8 |
 | 4 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **2** | #5 |
 | 5 | [Maycon Douglas](https://github.com/mayconht) <sub>&#64;mayconht</sub> | **2** | #40 |
 | 6 | [Artem Loenko](https://github.com/dive) <sub>&#64;dive</sub> | **1** | #12 |
@@ -925,7 +925,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mark Rodman](https://github.com/PurpleSentinel) <sub>&#64;PurpleSentinel</sub> | **306** | #2 |
-| 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **161** | #8 |
+| 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **161** | #7 |
 | 🥉 | [Shane Wilson](https://github.com/shanewilson02) <sub>&#64;shanewilson02</sub> | **24** | #30 |
 | 4 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **23** | #13 |
 | 5 | [Andrew Martin](https://github.com/AndrewIOM) <sub>&#64;AndrewIOM</sub> | **21** | #19 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 480</sub></a> | <a href="./contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 119</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 534</sub></a> | <a href="./contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 119</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -304,423 +304,423 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/3D-Renderer-Graphics-with-python-"><b>Josephbakulikira/3D-Renderer-Graphics-with-python-</b></a></td>
+<td><img src="https://github.com/enoren5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enoren5/tarot_juicer"><b>enoren5/tarot&#95;juicer</b></a><br><sub>Random tarot card generator + rudimentary Django CMS</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/3D-Renderer-Graphics-with-python-"><b>Josephbakulikira/3D-Renderer-Graphics-with-python-</b></a></td>
+<td align="right"><b>11</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/RayMarching-pyopengl-and-2d-visualization"><b>Josephbakulikira/RayMarching-pyopengl-and-2d-visualization</b></a><br><sub>Ray Marching with python</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Simple-Falling-Sand"><b>Josephbakulikira/Simple-Falling-Sand</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/catalogue-produits"><b>Osiris-Balonga/catalogue-produits</b></a><br><sub>Catalogue de produits responsive avec filtres, tri et thèmes clair et sombre</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/countries-explorer"><b>Osiris-Balonga/countries-explorer</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/sleirsgoevyhost702"><b>chronoss09/sleirsgoevyhost702</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/4D-hypercube-with-pygame-aka-tesseract"><b>Josephbakulikira/4D-hypercube-with-pygame-aka-tesseract</b></a><br><sub>4D hypercube with pygame</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Hilbert-Curve-space-filling-with-pygame"><b>Josephbakulikira/Hilbert-Curve-space-filling-with-pygame</b></a><br><sub>Hilbert Curve Fractal with pygame (python)</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/leloeduk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leloeduk/trouvemoi"><b>leloeduk/trouvemoi</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/3d-bmi-calculator"><b>Osiris-Balonga/3d-bmi-calculator</b></a><br><sub>Responsive BMI calculator with an adaptive 3D mannequin</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/blog-article"><b>Osiris-Balonga/blog-article</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/cinema-website"><b>Osiris-Balonga/cinema-website</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/dashboard-admin"><b>Osiris-Balonga/dashboard-admin</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/DevSetup"><b>Osiris-Balonga/DevSetup</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/galerie-grid"><b>Osiris-Balonga/galerie-grid</b></a><br><sub>Responsive CSS Grid landscape gallery component</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/lernn-mobile-demo"><b>Osiris-Balonga/lernn-mobile-demo</b></a><br><sub>Démonstration statique de l’espace élève Lernn Mobile</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/modulo-quest"><b>Osiris-Balonga/modulo-quest</b></a><br><sub>Une expérience pédagogique gamifiée pour apprendre FizzBuzz et réviser les tables de multiplication.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/navbar-responsive"><b>Osiris-Balonga/navbar-responsive</b></a><br><sub>Responsive Flexbox navbar component without JavaScript</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/porfolio"><b>Osiris-Balonga/porfolio</b></a><br><sub>Responsive bilingual portfolio built with semantic HTML and modern CSS.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/product-card"><b>Osiris-Balonga/product-card</b></a><br><sub>NOIR product cards page built with HTML and CSS</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/responsive-profile-page"><b>Osiris-Balonga/responsive-profile-page</b></a><br><sub>Responsive profile page built with HTML and CSS</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/restaurant"><b>Osiris-Balonga/restaurant</b></a><br><sub>Restaurant menu project for Akieni Academy Phase 2</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/tandem"><b>Osiris-Balonga/tandem</b></a><br><sub>Tableau collaboratif responsive de suivi des tâches et des livrables d&#39;un sprint</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/tokeyi-html-to-design-temp"><b>Osiris-Balonga/tokeyi-html-to-design-temp</b></a><br><sub>Temporary Tokeyi HTML/CSS prototype for html.to.design import</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/trello-cli"><b>Osiris-Balonga/trello-cli</b></a><br><sub>Manage your Trello cards from the terminal. Create, move, and track tasks without leaving your development environment.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/utils-lib"><b>Osiris-Balonga/utils-lib</b></a><br><sub>Forge JS, une bibliothèque pédagogique de 10 fonctions JavaScript avec documentation interactive.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Styven-Emmanuel-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Styven-Emmanuel-Dev/Base-WhatsAppBot"><b>Styven-Emmanuel-Dev/Base-WhatsAppBot</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/DanKyungu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanKyungu/OverSheet"><b>DanKyungu/OverSheet</b></a><br><sub>OverSheet is a beautiful and fluent native platforms bottom sheet with a straigthforward implementation</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Chess-AI-pygame-Minimax-"><b>Josephbakulikira/Chess-AI-pygame-Minimax-</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/caddy-ja3ja4"><b>josuebrunel/caddy-ja3ja4</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/clausify"><b>josuebrunel/clausify</b></a><br><sub>Turn your url query string into sql where clause</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/Osiris-Balonga"><b>Osiris-Balonga/Osiris-Balonga</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/Theme-muOS-Goose"><b>chronoss09/Theme-muOS-Goose</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/algodata"><b>josuebrunel/algodata</b></a><br><sub>My repo about Datastructure and Algorithms</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/sportdropin"><b>josuebrunel/sportdropin</b></a> <sub>archived</sub><br><sub>A simple application to list and manage sports drop-ins</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/housing-landing-page"><b>Osiris-Balonga/housing-landing-page</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Astar-visualization-python"><b>Josephbakulikira/Astar-visualization-python</b></a><br><sub>Astar Visualization with pygame python</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/GoldHen"><b>chronoss09/GoldHen</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Flocking-Boid---Quadtree-Space-Partitioning"><b>Josephbakulikira/Flocking-Boid---Quadtree-Space-Partitioning</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/Trimui-Smart-Pro-Themes"><b>chronoss09/Trimui-Smart-Pro-Themes</b></a><br><sub>Compilation des thèmes pour les consoles Trimui Smart Pro et Trimui Brick et à utilisé avec le Custom Firmware NextUI</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/persona"><b>Osiris-Balonga/persona</b></a><br><sub>API for coherent fictional people and synthetic portraits</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/destino92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/destino92/freelance"><b>destino92/freelance</b></a><br><sub>Freelance marketplace web application for digital services. Built with ruby on rails and advanced UI/UX</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">13</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Lissajous-Curve-Table"><b>Josephbakulikira/Lissajous-Curve-Table</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/picodaisy"><b>josuebrunel/picodaisy</b></a><br><sub>PicoCSS turned into DaisyUI</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/bim-g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bim-g/wepesi-router"><b>bim-g/wepesi-router</b></a><br><sub>Simple and lightweight php module to write clean route of a web application</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Fourier-Series-with-python-pygame-"><b>Josephbakulikira/Fourier-Series-with-python-pygame-</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/Retro-Bulle-Vita"><b>chronoss09/Retro-Bulle-Vita</b></a><br><sub>Play Game Boy game directly on your Livearea</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/Scrappy-XML-Template"><b>chronoss09/Scrappy-XML-Template</b></a><br><sub>XML file to use on muOS theme with Scrappy</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/JBixx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JBixx/Mon-coin-BZ-PN"><b>JBixx/Mon-coin-BZ-PN</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/glody007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glody007/agentic-memory-from-scratch"><b>glody007/agentic-memory-from-scratch</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Rajivhost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rajivhost/FunctionalDomainCentric"><b>Rajivhost/FunctionalDomainCentric</b></a><br><sub>Trying to implement clean architecture project.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
+<td><img src="https://github.com/alexandre-dev29.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexandre-dev29/community-blog"><b>alexandre-dev29/community-blog</b></a><br><sub>This is a blog template that can be used to help communities publish article and have controls on all the data</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/BenCodeurr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenCodeurr/flutter-app-store-review"><b>BenCodeurr/flutter-app-store-review</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
+<td><img src="https://github.com/holalt3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holalt3/contrib-pool-3-866"><b>holalt3/contrib-pool-3-866</b></a><br><sub>Auto-generated repo for contributions</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/2D-Raymarching-with-python-"><b>Josephbakulikira/2D-Raymarching-with-python-</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Poisson-disc-samplig-C-unity-"><b>Josephbakulikira/Poisson-disc-samplig-C-unity-</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/echowbt"><b>josuebrunel/echowbt</b></a><br><sub>A wrapper around httptest to test echo apps</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/spewe"><b>josuebrunel/spewe</b></a><br><sub>Just another lil Python Web Framework closer to a spew than a framework :smile: (Not on PyPi yet)</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/OrionWambert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OrionWambert/qdrant_hybrid_medicine_search"><b>OrionWambert/qdrant&#95;hybrid&#95;medicine&#95;search</b></a><br><sub>Hybrid semantic search for medicines using Qdrant, PubMedBERT embeddings, and BM25.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Stereographic-projection-pygame"><b>Josephbakulikira/Stereographic-projection-pygame</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">3</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/host75x"><b>chronoss09/host75x</b></a><br><sub>A new exploit PS4 by Sleirsgoevy for 7.50 users</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/BenCodeurr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenCodeurr/login_buttons"><b>BenCodeurr/login&#95;buttons</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>Dart</td>
 </tr>
 </tbody>
 </table>
@@ -732,18 +732,18 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 38 | ████████ | 754 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
-| JavaScript | 13 | ██▊ | 164 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
-| No language detected | 11 | ██▍ | 363 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
+| Python | 38 | ████████ | 761 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
+| No language detected | 12 | ██▌ | 368 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
+| JavaScript | 12 | ██▌ | 160 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
+| HTML | 10 | ██▏ | 90 | #52 <a href="https://github.com/Osiris-Balonga/blog-article">Osiris-Balonga/blog-article</a> |
 | CSS | 9 | █▉ | 97 | #33 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |
-| HTML | 9 | █▉ | 85 | #51 <a href="https://github.com/Osiris-Balonga/blog-article">Osiris-Balonga/blog-article</a> |
 | TypeScript | 6 | █▎ | 64 | #27 <a href="https://github.com/Osiris-Balonga/docn-ui">Osiris-Balonga/docn-ui</a> |
 | Go | 5 | █ | 98 | #4 <a href="https://github.com/josuebrunel/ezauth">josuebrunel/ezauth</a> |
-| C# | 3 | ▋ | 19 | #68 <a href="https://github.com/DanKyungu/OverSheet">DanKyungu/OverSheet</a> |
+| C# | 3 | ▋ | 19 | #69 <a href="https://github.com/DanKyungu/OverSheet">DanKyungu/OverSheet</a> |
 | PHP | 2 | ▍ | 20 | #38 <a href="https://github.com/lepresk/momo-api">lepresk/momo-api</a> |
-| Dart | 2 | ▍ | 14 | #49 <a href="https://github.com/leloeduk/trouvemoi">leloeduk/trouvemoi</a> |
 | Lua | 1 | ▎ | 29 | #14 <a href="https://github.com/chronoss09/Script-Mod-PS4">chronoss09/Script-Mod-PS4</a> |
-| Ruby | 1 | ▎ | 7 | #82 <a href="https://github.com/destino92/freelance">destino92/freelance</a> |
+| Dart | 1 | ▎ | 10 | #50 <a href="https://github.com/leloeduk/trouvemoi">leloeduk/trouvemoi</a> |
+| Ruby | 1 | ▎ | 7 | #83 <a href="https://github.com/destino92/freelance">destino92/freelance</a> |
 
 </details>
 
@@ -752,7 +752,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
 - 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 2 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

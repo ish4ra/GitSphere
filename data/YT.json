@@ -5,7 +5,7 @@
 "country": {"code":"YT","name":"Mayotte","slug":"mayotte"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":52,"candidates":50,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":26,"terms":56,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":52,"candidates":50,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":29,"terms":56,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk1MTQxMzkxOA==","name":"mega-structure","nameWithOwner":"ssrb/mega-structure","url":"https://github.com/ssrb/mega-structure","description":"A web based structure synthesizer","stars":18,"forks":3,"primaryLanguage":"TypeScript","license":null,"createdAt":"2016-02-10T01:22:18Z","pushedAt":"2024-09-11T06:26:33Z","archived":false,"owner":{"login":"ssrb","name":"Sebastian","type":"User","url":"https://github.com/ssrb","location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOQKOXWg","name":"contrib-pool-3-984","nameWithOwner":"nuthered/contrib-pool-3-984","url":"https://github.com/nuthered/contrib-pool-3-984","description":"Auto-generated repo for contributions","stars":5,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2025-10-27T17:59:40Z","pushedAt":"2025-10-27T18:02:19Z","archived":false,"owner":{"login":"nuthered","name":null,"type":"User","url":"https://github.com/nuthered","location":"East Kevinbury, Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -58,8 +58,8 @@
   {"rank":49,"id":"R_kgDORsRBjw","name":"portailV3","nameWithOwner":"w6srgsssbs-ai/portailV3","url":"https://github.com/w6srgsssbs-ai/portailV3","description":"Portail de Mayotte Digital Press","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-03-20T14:28:56Z","pushedAt":"2026-03-20T14:28:57Z","archived":false,"owner":{"login":"w6srgsssbs-ai","name":"ALTER6","type":"User","url":"https://github.com/w6srgsssbs-ai","location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":50,"id":"R_kgDOKKpk_Q","name":"sayna-Commentinternetfonctionne-Entrainementnternet","nameWithOwner":"ysirus/sayna-Commentinternetfonctionne-Entrainementnternet","url":"https://github.com/ysirus/sayna-Commentinternetfonctionne-Entrainementnternet","description":"Entraînement sur les bases d’internet","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2023-08-23T19:23:43Z","pushedAt":"2023-08-23T19:54:51Z","archived":false,"owner":{"login":"ysirus","name":"student sayna","type":"User","url":"https://github.com/ysirus","location":"mayotte","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "1f85716a769ad90a",
-"updatedAt": "2026-12-13T22:43:05.912Z",
+"contentHash": "1134c0ca3bd83217",
+"updatedAt": "2026-12-14T03:21:01.734Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-13T22:43:05.912Z"
+"generatedAt": "2026-12-14T03:21:01.734Z"
 }

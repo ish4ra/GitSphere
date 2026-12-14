@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 7</sub> | <a href="./developers/u-s-outlying-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 16</sub></a> | <a href="./contributors/u-s-outlying-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 3</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 10</sub> | <a href="./developers/u-s-outlying-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 16</sub></a> | <a href="./contributors/u-s-outlying-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 3</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>7</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>10</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;33 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UM.json">JSON</a>
 
 </div>
 
@@ -59,17 +59,38 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><img src="https://github.com/realjarvis69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realjarvis69/SteamARMtargz"><b>realjarvis69/SteamARMtargz</b></a><br><sub>github repo for pulling steam arm</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><img src="https://github.com/Doge-Linux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Doge-Linux/Doge-Logos"><b>Doge-Linux/Doge-Logos</b></a><br><sub>Doge Linux logos and Background</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><img src="https://github.com/IiDxmon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IiDxmon/Yinn"><b>IiDxmon/Yinn</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/realjarvis69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realjarvis69/NintenDeck-TDP-Plugin"><b>realjarvis69/NintenDeck-TDP-Plugin</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/realjarvis69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realjarvis69/ReleaseTheDeckFiles"><b>realjarvis69/ReleaseTheDeckFiles</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -77,13 +98,13 @@
 ## 🧩 By language
 
 <details>
-<summary><b>3 languages</b> — led by Python (3 repositories)</summary>
+<summary><b>3 languages</b> — led by Python (5 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 3 | ████████ | 29 | #1 <a href="https://github.com/realjarvis69/NintenDeck">realjarvis69/NintenDeck</a> |
-| No language detected | 3 | ████████ | 1 | #5 <a href="https://github.com/RanchoSM/CTSDirectlinkLibrary">RanchoSM/CTSDirectlinkLibrary</a> |
-| Java | 1 | ██▋ | 2 | #3 <a href="https://github.com/mijail73/Introduccion-al-Desarrollo-de-Programas-con-Java">mijail73/Introduccion-al-Desarrollo-de-…</a> |
+| Python | 5 | ████████ | 29 | #1 <a href="https://github.com/realjarvis69/NintenDeck">realjarvis69/NintenDeck</a> |
+| No language detected | 4 | ██████▍ | 2 | #5 <a href="https://github.com/RanchoSM/CTSDirectlinkLibrary">RanchoSM/CTSDirectlinkLibrary</a> |
+| Java | 1 | █▋ | 2 | #3 <a href="https://github.com/mijail73/Introduccion-al-Desarrollo-de-Programas-con-Java">mijail73/Introduccion-al-Desarrollo-de-…</a> |
 
 </details>
 
@@ -92,8 +113,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 7 attributed candidates are tracked.
-- 26 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 10 attributed candidates are tracked.
+- 25 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

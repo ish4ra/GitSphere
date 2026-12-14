@@ -81,9 +81,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/kaelthasmanu"><img src="https://avatars.githubusercontent.com/u/39976595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaelthasmanu"><b>Manuel Gorrin</b></a><br><sub>&#64;kaelthasmanu · 28 followers</sub></td>
-<td align="right"><b>2,024</b></td>
-<td align="right">1,913</td>
-<td align="right">74</td>
+<td align="right"><b>2,046</b></td>
+<td align="right">1,931</td>
+<td align="right">78</td>
 <td align="right">1</td>
 <td align="right">10</td>
 </tr>
@@ -233,21 +233,21 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/aprezcuba24"><img src="https://avatars.githubusercontent.com/u/1106566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aprezcuba24"><b>Renier Ricardo Figueredo</b></a><br><sub>&#64;aprezcuba24 · 13 followers</sub></td>
+<td align="right"><b>534</b></td>
+<td align="right">526</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/KevPatterson"><img src="https://avatars.githubusercontent.com/u/130841385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevPatterson"><b>Kevin Reinaldo Patterson Forján</b></a><br><sub>&#64;KevPatterson · 4 followers</sub></td>
 <td align="right"><b>518</b></td>
 <td align="right">496</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/aprezcuba24"><img src="https://avatars.githubusercontent.com/u/1106566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aprezcuba24"><b>Renier Ricardo Figueredo</b></a><br><sub>&#64;aprezcuba24 · 13 followers</sub></td>
-<td align="right"><b>513</b></td>
-<td align="right">506</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -521,6 +521,15 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/stdevPavelmc"><img src="https://avatars.githubusercontent.com/u/42220093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stdevPavelmc"><b>Pavel Milanes (CO7WT)</b></a><br><sub>&#64;stdevPavelmc · 74 followers</sub></td>
+<td align="right"><b>263</b></td>
+<td align="right">237</td>
+<td align="right">5</td>
+<td align="right">1</td>
+<td align="right">12</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/herbertDev12"><img src="https://avatars.githubusercontent.com/u/168047070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/herbertDev12"><b>Herbert L. Navarro</b></a><br><sub>&#64;herbertDev12 · 135 followers</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">229</td>
@@ -529,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/pedrocastellanos"><img src="https://avatars.githubusercontent.com/u/53188140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrocastellanos"><b>Pedro Castellanos Alonso</b></a><br><sub>&#64;pedrocastellanos · 9 followers</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">233</td>
@@ -538,22 +547,13 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/NightWalkAX"><img src="https://avatars.githubusercontent.com/u/92989582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NightWalkAX"><b>Jose Yoel</b></a><br><sub>&#64;NightWalkAX · 3 followers</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">234</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/stdevPavelmc"><img src="https://avatars.githubusercontent.com/u/42220093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stdevPavelmc"><b>Pavel Milanes (CO7WT)</b></a><br><sub>&#64;stdevPavelmc · 74 followers</sub></td>
-<td align="right"><b>235</b></td>
-<td align="right">213</td>
-<td align="right">5</td>
-<td align="right">1</td>
-<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1018,7 +1018,7 @@
 | 7 | [Daniel Imbert](https://github.com/danielitoCode) <sub>&#64;danielitoCode</sub> | **131** | #8 |
 | 8 | [Cristian Manuel de León Monzón](https://github.com/Tnoob-dev) <sub>&#64;Tnoob-dev</sub> | **122** | #35 |
 | 9 | [Jossué Arteche Muñoz](https://github.com/CfM47) <sub>&#64;CfM47</sub> | **86** | #31 |
-| 10 | [Manuel Gorrin](https://github.com/kaelthasmanu) <sub>&#64;kaelthasmanu</sub> | **74** | #7 |
+| 10 | [Manuel Gorrin](https://github.com/kaelthasmanu) <sub>&#64;kaelthasmanu</sub> | **78** | #7 |
 
 </details>
 

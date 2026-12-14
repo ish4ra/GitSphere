@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/neicore"><img src="https://avatars.githubusercontent.com/u/28825727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neicore"><b>neicore</b></a><br><sub>&#64;neicore · 144 followers</sub></td>
+<td align="right"><b>503</b></td>
+<td align="right">352</td>
+<td align="right">139</td>
+<td align="right">9</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/kadefue"><img src="https://avatars.githubusercontent.com/u/2801614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kadefue"><b>kadeghe G Fue</b></a><br><sub>&#64;kadefue · 93 followers</sub></td>
 <td align="right"><b>491</b></td>
 <td align="right">467</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/neicore"><img src="https://avatars.githubusercontent.com/u/28825727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neicore"><b>neicore</b></a><br><sub>&#64;neicore · 145 followers</sub></td>
-<td align="right"><b>487</b></td>
-<td align="right">339</td>
-<td align="right">135</td>
-<td align="right">9</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -953,7 +953,7 @@
 | 🥇 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **219** | #2 |
 | 🥈 | [Mwijay Davie](https://github.com/mwijay12) <sub>&#64;mwijay12</sub> | **217** | #6 |
 | 🥉 | [Shadrackovsky](https://github.com/zuck30) <sub>&#64;zuck30</sub> | **171** | #3 |
-| 4 | [neicore](https://github.com/neicore) <sub>&#64;neicore</sub> | **135** | #12 |
+| 4 | [neicore](https://github.com/neicore) <sub>&#64;neicore</sub> | **139** | #11 |
 | 5 | [&#64;EdwinPNchia](https://github.com/Edwingudfriend) <sub>&#64;Edwingudfriend</sub> | **135** | #23 |
 | 6 | [Bennett Benedict](https://github.com/BaharaJr) <sub>&#64;BaharaJr</sub> | **107** | #18 |
 | 7 | [Gift Nnko](https://github.com/nnkogift) <sub>&#64;nnkogift</sub> | **87** | #16 |
@@ -971,7 +971,7 @@
 | 🥇 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **43** | #2 |
 | 🥈 | [Emmanuel Evance](https://github.com/mtuchi) <sub>&#64;mtuchi</sub> | **39** | #28 |
 | 🥉 | [Joseph Chingalo](https://github.com/chingalo) <sub>&#64;chingalo</sub> | **24** | #9 |
-| 4 | [neicore](https://github.com/neicore) <sub>&#64;neicore</sub> | **9** | #12 |
+| 4 | [neicore](https://github.com/neicore) <sub>&#64;neicore</sub> | **9** | #11 |
 | 5 | [Gift Nnko](https://github.com/nnkogift) <sub>&#64;nnkogift</sub> | **9** | #16 |
 | 6 | [Dadi Nasser Utenga](https://github.com/dadyutenga) <sub>&#64;dadyutenga</sub> | **3** | #7 |
 | 7 | [Eddie Gulay](https://github.com/eddiegulay) <sub>&#64;eddiegulay</sub> | **3** | #20 |
@@ -995,7 +995,7 @@
 | 7 | [Hemed Lungo](https://github.com/Heed725) <sub>&#64;Heed725</sub> | **5** | #8 |
 | 8 | [Gift Nnko](https://github.com/nnkogift) <sub>&#64;nnkogift</sub> | **5** | #16 |
 | 9 | [Athanas McElson](https://github.com/athanas-mcelson) <sub>&#64;athanas-mcelson</sub> | **5** | #82 |
-| 10 | [kadeghe G Fue](https://github.com/kadefue) <sub>&#64;kadefue</sub> | **4** | #11 |
+| 10 | [kadeghe G Fue](https://github.com/kadefue) <sub>&#64;kadefue</sub> | **4** | #12 |
 
 </details>
 

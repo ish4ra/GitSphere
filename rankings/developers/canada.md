@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/standardgalactic"><img src="https://avatars.githubusercontent.com/u/43516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/standardgalactic"><b>Cogito Ergo Sum</b></a><br><sub>&#64;standardgalactic</sub></td>
-<td align="right"><b>34,138</b></td>
-<td align="right">24,835</td>
+<td align="right"><b>34,170</b></td>
+<td align="right">24,854</td>
 <td><sub>Canada</sub></td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/jennybc"><img src="https://avatars.githubusercontent.com/u/599454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jennybc"><b>Jennifer (Jenny) Bryan</b></a><br><sub>&#64;jennybc</sub></td>
-<td align="right"><b>5,701</b></td>
+<td align="right"><b>5,700</b></td>
 <td align="right">278</td>
 <td><sub>Vancouver, BC, Canada</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/brentvatne"><img src="https://avatars.githubusercontent.com/u/90494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brentvatne"><b>Brent Vatne</b></a><br><sub>&#64;brentvatne</sub></td>
-<td align="right"><b>4,542</b></td>
+<td align="right"><b>4,541</b></td>
 <td align="right">654</td>
 <td><sub>Vancouver, Canada</sub></td>
 </tr>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/nicobailon"><img src="https://avatars.githubusercontent.com/u/2958133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicobailon"><b>Nico Bailon</b></a><br><sub>&#64;nicobailon</sub></td>
-<td align="right"><b>2,228</b></td>
-<td align="right">139</td>
-<td><sub>Vancouver, BC</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/daattali"><img src="https://avatars.githubusercontent.com/u/952340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daattali"><b>Dean Attali</b></a><br><sub>&#64;daattali</sub></td>
 <td align="right"><b>2,228</b></td>
 <td align="right">68</td>
 <td><sub>Toronto</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/nicobailon"><img src="https://avatars.githubusercontent.com/u/2958133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicobailon"><b>Nico Bailon</b></a><br><sub>&#64;nicobailon</sub></td>
+<td align="right"><b>2,227</b></td>
+<td align="right">139</td>
+<td><sub>Vancouver, BC</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/brianleroux"><img src="https://avatars.githubusercontent.com/u/990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianleroux"><b>Brian LeRoux</b></a><br><sub>&#64;brianleroux</sub></td>
-<td align="right"><b>1,915</b></td>
+<td align="right"><b>1,914</b></td>
 <td align="right">390</td>
 <td><sub>Canada</sub></td>
 </tr>

@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/standardgalactic"><img src="https://avatars.githubusercontent.com/u/43516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/standardgalactic"><b>Cogito Ergo Sum</b></a><br><sub>&#64;standardgalactic · 34,138 followers</sub></td>
+<td><a href="https://github.com/standardgalactic"><img src="https://avatars.githubusercontent.com/u/43516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/standardgalactic"><b>Cogito Ergo Sum</b></a><br><sub>&#64;standardgalactic · 34,170 followers</sub></td>
 <td align="right"><b>29,024</b></td>
 <td align="right">28,844</td>
 <td align="right">36</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/brentvatne"><img src="https://avatars.githubusercontent.com/u/90494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brentvatne"><b>Brent Vatne</b></a><br><sub>&#64;brentvatne · 4,542 followers</sub></td>
+<td><a href="https://github.com/brentvatne"><img src="https://avatars.githubusercontent.com/u/90494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brentvatne"><b>Brent Vatne</b></a><br><sub>&#64;brentvatne · 4,541 followers</sub></td>
 <td align="right"><b>2,422</b></td>
 <td align="right">1,838</td>
 <td align="right">381</td>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/jennybc"><img src="https://avatars.githubusercontent.com/u/599454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jennybc"><b>Jennifer (Jenny) Bryan</b></a><br><sub>&#64;jennybc · 5,701 followers</sub></td>
+<td><a href="https://github.com/jennybc"><img src="https://avatars.githubusercontent.com/u/599454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jennybc"><b>Jennifer (Jenny) Bryan</b></a><br><sub>&#64;jennybc · 5,700 followers</sub></td>
 <td align="right"><b>2,251</b></td>
 <td align="right">1,895</td>
 <td align="right">121</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/douglas"><img src="https://avatars.githubusercontent.com/u/411301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/douglas"><b>Douglas Soares de Andrade</b></a><br><sub>&#64;douglas · 214 followers</sub></td>
+<td><a href="https://github.com/douglas"><img src="https://avatars.githubusercontent.com/u/411301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/douglas"><b>Douglas Soares de Andrade</b></a><br><sub>&#64;douglas · 213 followers</sub></td>
 <td align="right"><b>1,424</b></td>
 <td align="right">1,288</td>
 <td align="right">32</td>
@@ -746,21 +746,21 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/aminya"><img src="https://avatars.githubusercontent.com/u/16418197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aminya"><b>Amin Ya</b></a><br><sub>&#64;aminya · 362 followers</sub></td>
+<td align="right"><b>901</b></td>
+<td align="right">637</td>
+<td align="right">98</td>
+<td align="right">101</td>
+<td align="right">26</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/ruyadorno"><img src="https://avatars.githubusercontent.com/u/220900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruyadorno"><b>Ruy Adorno</b></a><br><sub>&#64;ruyadorno · 938 followers</sub></td>
 <td align="right"><b>895</b></td>
 <td align="right">385</td>
 <td align="right">89</td>
 <td align="right">371</td>
 <td align="right">23</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/aminya"><img src="https://avatars.githubusercontent.com/u/16418197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aminya"><b>Amin Ya</b></a><br><sub>&#64;aminya · 362 followers</sub></td>
-<td align="right"><b>842</b></td>
-<td align="right">585</td>
-<td align="right">94</td>
-<td align="right">99</td>
-<td align="right">26</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -917,12 +917,12 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/jimpick"><img src="https://avatars.githubusercontent.com/u/20886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jimpick"><b>Jim Pick</b></a><br><sub>&#64;jimpick · 429 followers</sub></td>
-<td align="right"><b>395</b></td>
-<td align="right">366</td>
+<td><a href="https://github.com/ScorpiusDraconis83"><img src="https://avatars.githubusercontent.com/u/119265324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScorpiusDraconis83"><b>Fred A Rojas Machuca</b></a><br><sub>&#64;ScorpiusDraconis83 · 132 followers</sub></td>
+<td align="right"><b>412</b></td>
+<td align="right">359</td>
+<td align="right">0</td>
 <td align="right">1</td>
 <td align="right">0</td>
-<td align="right">25</td>
 </tr>
 </tbody>
 </table>
@@ -934,8 +934,8 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Ehsan Karim](https://github.com/ehsanx) <sub>&#64;ehsanx</sub> | **384** | 351 | 5 | 0 | 0 |
-| 102 | [Fred A Rojas Machuca](https://github.com/ScorpiusDraconis83) <sub>&#64;ScorpiusDraconis83</sub> | **382** | 325 | 0 | 1 | 0 |
+| 101 | [Jim Pick](https://github.com/jimpick) <sub>&#64;jimpick</sub> | **395** | 366 | 1 | 0 | 25 |
+| 102 | [Ehsan Karim](https://github.com/ehsanx) <sub>&#64;ehsanx</sub> | **384** | 351 | 5 | 0 | 0 |
 | 103 | [Raydelto Hernandez](https://github.com/raydelto) <sub>&#64;raydelto</sub> | **373** | 92 | 157 | 59 | 8 |
 | 104 | [Simon MacDonald](https://github.com/macdonst) <sub>&#64;macdonst</sub> | **357** | 171 | 69 | 105 | 4 |
 | 105 | [Eric Greeff](https://github.com/modster) <sub>&#64;modster</sub> | **356** | 307 | 2 | 1 | 9 |
@@ -951,7 +951,7 @@
 | 115 | [Eyal Toledano](https://github.com/eyaltoledano) <sub>&#64;eyaltoledano</sub> | **296** | 183 | 71 | 21 | 12 |
 | 116 | [phil](https://github.com/uniphil) <sub>&#64;uniphil</sub> | **290** | 255 | 10 | 5 | 16 |
 | 117 | [Stewart Lynch](https://github.com/StewartLynch) <sub>&#64;StewartLynch</sub> | **282** | 222 | 0 | 0 | 0 |
-| 118 | [Pritesh Patel](https://github.com/pritamworld) <sub>&#64;pritamworld</sub> | **272** | 232 | 14 | 5 | 2 |
+| 118 | [Pritesh Patel](https://github.com/pritamworld) <sub>&#64;pritamworld</sub> | **278** | 238 | 14 | 5 | 2 |
 | 119 | [Datt Goswami](https://github.com/dattgoswami) <sub>&#64;dattgoswami</sub> | **245** | 209 | 1 | 0 | 0 |
 | 120 | [Emily Marigold Klassen](https://github.com/forivall) <sub>&#64;forivall</sub> | **242** | 179 | 18 | 4 | 21 |
 | 121 | [Pei JIA](https://github.com/jiapei100) <sub>&#64;jiapei100</sub> | **216** | 213 | 1 | 0 | 1 |

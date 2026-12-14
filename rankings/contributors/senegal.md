@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/khossdev"><img src="https://avatars.githubusercontent.com/u/90140491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khossdev"><b>Alpha Diop</b></a><br><sub>&#64;khossdev · 48 followers</sub></td>
+<td><a href="https://github.com/khossdev"><img src="https://avatars.githubusercontent.com/u/90140491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khossdev"><b>Alpha Diop</b></a><br><sub>&#64;khossdev · 47 followers</sub></td>
 <td align="right"><b>748</b></td>
 <td align="right">600</td>
 <td align="right">112</td>
@@ -89,15 +89,6 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/bngesp"><img src="https://avatars.githubusercontent.com/u/12564865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bngesp"><b>bassirou ngom</b></a><br><sub>&#64;bngesp · 45 followers</sub></td>
-<td align="right"><b>575</b></td>
-<td align="right">569</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/dofbi"><img src="https://avatars.githubusercontent.com/u/84446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dofbi"><b>dofbi.eth</b></a><br><sub>&#64;dofbi · 188 followers</sub></td>
 <td align="right"><b>573</b></td>
 <td align="right">414</td>
@@ -106,13 +97,22 @@
 <td align="right">35</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gblack98"><b>Ibrahima Gabar Diop</b></a><br><sub>&#64;Gblack98 · 90 followers</sub></td>
 <td align="right"><b>571</b></td>
 <td align="right">435</td>
 <td align="right">32</td>
 <td align="right">8</td>
 <td align="right">65</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/bngesp"><img src="https://avatars.githubusercontent.com/u/12564865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bngesp"><b>bassirou ngom</b></a><br><sub>&#64;bngesp · 45 followers</sub></td>
+<td align="right"><b>491</b></td>
+<td align="right">485</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -865,8 +865,8 @@
 <td align="right">94</td>
 <td><a href="https://github.com/sir-kain"><img src="https://avatars.githubusercontent.com/u/8977909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sir-kain"><b>Ahmadou Waly NDIAYE</b></a><br><sub>&#64;sir-kain · 38 followers</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">13</td>
-<td align="right">0</td>
+<td align="right">12</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -982,7 +982,7 @@
 | 🥉 | [Seydina Mouhamet BANE](https://github.com/SeydinaBANE) <sub>&#64;SeydinaBANE</sub> | **130** | #4 |
 | 4 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **112** | #1 |
 | 5 | [Alpha Diop](https://github.com/khossdev) <sub>&#64;khossdev</sub> | **112** | #7 |
-| 6 | [dofbi.eth](https://github.com/dofbi) <sub>&#64;dofbi</sub> | **109** | #9 |
+| 6 | [dofbi.eth](https://github.com/dofbi) <sub>&#64;dofbi</sub> | **109** | #8 |
 | 7 | [Lucien](https://github.com/codeurluce) <sub>&#64;codeurluce</sub> | **92** | #16 |
 | 8 | [Seydina Limamou Laye Yade](https://github.com/seydinalimamoulayeyade) <sub>&#64;seydinalimamoulayeyade</sub> | **77** | #5 |
 | 9 | [Abda Lodj](https://github.com/Abdalodj) <sub>&#64;Abdalodj</sub> | **62** | #50 |
@@ -998,7 +998,7 @@
 | 🥇 | [Ibrahima G. Coulibaly](https://github.com/iib0011) <sub>&#64;iib0011</sub> | **28** | #3 |
 | 🥈 | [Daouda BA](https://github.com/daoodaba975) <sub>&#64;daoodaba975</sub> | **15** | #29 |
 | 🥉 | [Franchis Janel MOKOMBA](https://github.com/pro12x) <sub>&#64;pro12x</sub> | **9** | #34 |
-| 4 | [Ibrahima Gabar Diop](https://github.com/Gblack98) <sub>&#64;Gblack98</sub> | **8** | #10 |
+| 4 | [Ibrahima Gabar Diop](https://github.com/Gblack98) <sub>&#64;Gblack98</sub> | **8** | #9 |
 | 5 | [El Hadji Malick Seck](https://github.com/takanome-dev) <sub>&#64;takanome-dev</sub> | **2** | #41 |
 | 6 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **1** | #1 |
 | 7 | [Alpha Diop](https://github.com/khossdev) <sub>&#64;khossdev</sub> | **1** | #7 |
@@ -1013,10 +1013,10 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ibrahima Gabar Diop](https://github.com/Gblack98) <sub>&#64;Gblack98</sub> | **65** | #10 |
+| 🥇 | [Ibrahima Gabar Diop](https://github.com/Gblack98) <sub>&#64;Gblack98</sub> | **65** | #9 |
 | 🥈 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **52** | #1 |
 | 🥉 | [Ibrahima G. Coulibaly](https://github.com/iib0011) <sub>&#64;iib0011</sub> | **35** | #3 |
-| 4 | [dofbi.eth](https://github.com/dofbi) <sub>&#64;dofbi</sub> | **35** | #9 |
+| 4 | [dofbi.eth](https://github.com/dofbi) <sub>&#64;dofbi</sub> | **35** | #8 |
 | 5 | [Jonathan Musa NDAO](https://github.com/jmndao) <sub>&#64;jmndao</sub> | **23** | #56 |
 | 6 | [Seydina Limamou Laye Yade](https://github.com/seydinalimamoulayeyade) <sub>&#64;seydinalimamoulayeyade</sub> | **22** | #5 |
 | 7 | [Até Tougué Aristide](https://github.com/atetheone) <sub>&#64;atetheone</sub> | **12** | #35 |

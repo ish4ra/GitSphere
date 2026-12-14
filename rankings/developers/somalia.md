@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 730</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 119</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 730</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -319,8 +319,8 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/Ashakour1"><img src="https://avatars.githubusercontent.com/u/116094561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashakour1"><b>A.shakour Mohammed</b></a><br><sub>&#64;Ashakour1</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">71</td>
+<td align="right"><b>54</b></td>
+<td align="right">72</td>
 <td><sub>Somalia-Mogadishu</sub></td>
 </tr>
 <tr>

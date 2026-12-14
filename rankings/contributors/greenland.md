@@ -224,18 +224,18 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/Lamtipul"><img src="https://avatars.githubusercontent.com/u/196826531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamtipul"><b>Lâm</b></a><br><sub>&#64;Lamtipul · 1 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">26</td>
+<td><a href="https://github.com/AllanFinnich"><img src="https://avatars.githubusercontent.com/u/10040553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AllanFinnich"><b>Allan Finnich</b></a><br><sub>&#64;AllanFinnich · 2 followers</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/AllanFinnich"><img src="https://avatars.githubusercontent.com/u/10040553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AllanFinnich"><b>Allan Finnich</b></a><br><sub>&#64;AllanFinnich · 2 followers</sub></td>
+<td><a href="https://github.com/Lamtipul"><img src="https://avatars.githubusercontent.com/u/196826531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamtipul"><b>Lâm</b></a><br><sub>&#64;Lamtipul · 1 followers</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">20</td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

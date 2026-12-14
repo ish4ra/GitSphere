@@ -242,15 +242,6 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/VonHeikemen"><img src="https://avatars.githubusercontent.com/u/20980671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VonHeikemen"><b>Heiker</b></a><br><sub>&#64;VonHeikemen · 218 followers</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">195</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/AlexR1712"><img src="https://avatars.githubusercontent.com/u/8460736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexR1712"><b>Alexander J. Rodriguez D.</b></a><br><sub>&#64;AlexR1712 · 230 followers</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">150</td>
@@ -259,13 +250,22 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/KellbisJ"><img src="https://avatars.githubusercontent.com/u/106561967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KellbisJ"><b>Kellbis Salazar</b></a><br><sub>&#64;KellbisJ · 170 followers</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">176</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/VonHeikemen"><img src="https://avatars.githubusercontent.com/u/20980671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VonHeikemen"><b>Heiker</b></a><br><sub>&#64;VonHeikemen · 218 followers</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">177</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/thevacs"><img src="https://avatars.githubusercontent.com/u/8504550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thevacs"><b>Juan Rivas</b></a><br><sub>&#64;thevacs · 213 followers</sub></td>
+<td><a href="https://github.com/thevacs"><img src="https://avatars.githubusercontent.com/u/8504550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thevacs"><b>Juan Rivas</b></a><br><sub>&#64;thevacs · 210 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">31</td>
 <td align="right">0</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/MoonJeWoong"><img src="https://avatars.githubusercontent.com/u/31722737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoonJeWoong"><b>hiiro</b></a><br><sub>&#64;MoonJeWoong · 116 followers</sub></td>
+<td><a href="https://github.com/MoonJeWoong"><img src="https://avatars.githubusercontent.com/u/31722737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoonJeWoong"><b>hiiro</b></a><br><sub>&#64;MoonJeWoong · 115 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">21</td>
 <td align="right">1</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/mvortizr"><img src="https://avatars.githubusercontent.com/u/25888607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvortizr"><b>María V.</b></a><br><sub>&#64;mvortizr · 135 followers</sub></td>
+<td><a href="https://github.com/mvortizr"><img src="https://avatars.githubusercontent.com/u/25888607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvortizr"><b>María V.</b></a><br><sub>&#64;mvortizr · 134 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td align="right">0</td>

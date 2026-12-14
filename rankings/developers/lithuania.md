@@ -185,16 +185,16 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/ErikasRamaneckas"><img src="https://avatars.githubusercontent.com/u/88393745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErikasRamaneckas"><b>Erikas Ramaneckas</b></a><br><sub>&#64;ErikasRamaneckas</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">1</td>
+<td><a href="https://github.com/Miceuz"><img src="https://avatars.githubusercontent.com/u/533263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miceuz"><b>Albertas Mickėnas</b></a><br><sub>&#64;Miceuz</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">105</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/Miceuz"><img src="https://avatars.githubusercontent.com/u/533263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miceuz"><b>Albertas Mickėnas</b></a><br><sub>&#64;Miceuz</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">105</td>
+<td><a href="https://github.com/ErikasRamaneckas"><img src="https://avatars.githubusercontent.com/u/88393745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErikasRamaneckas"><b>Erikas Ramaneckas</b></a><br><sub>&#64;ErikasRamaneckas</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">1</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
@@ -304,16 +304,16 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/maksim-volkmann"><img src="https://avatars.githubusercontent.com/u/15999593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maksim-volkmann"><b>Maksim</b></a><br><sub>&#64;maksim-volkmann</sub></td>
+<td><a href="https://github.com/viliusle"><img src="https://avatars.githubusercontent.com/u/3708786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viliusle"><b>Vilius</b></a><br><sub>&#64;viliusle</sub></td>
 <td align="right"><b>131</b></td>
-<td align="right">55</td>
+<td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/viliusle"><img src="https://avatars.githubusercontent.com/u/3708786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viliusle"><b>Vilius</b></a><br><sub>&#64;viliusle</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">4</td>
+<td><a href="https://github.com/maksim-volkmann"><img src="https://avatars.githubusercontent.com/u/15999593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maksim-volkmann"><b>Maksim</b></a><br><sub>&#64;maksim-volkmann</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">55</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>

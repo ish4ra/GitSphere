@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/raphaelmansuy"><img src="https://avatars.githubusercontent.com/u/1003084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelmansuy"><b>Raphael MANSUY</b></a><br><sub>&#64;raphaelmansuy · 330 followers</sub></td>
-<td align="right"><b>3,585</b></td>
-<td align="right">3,139</td>
-<td align="right">350</td>
-<td align="right">19</td>
-<td align="right">46</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/dirkarnez"><img src="https://avatars.githubusercontent.com/u/26408605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dirkarnez"><b>Dirk Arnez</b></a><br><sub>&#64;dirkarnez · 398 followers</sub></td>
 <td align="right"><b>3,573</b></td>
 <td align="right">3,505</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/raphaelmansuy"><img src="https://avatars.githubusercontent.com/u/1003084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelmansuy"><b>Raphael MANSUY</b></a><br><sub>&#64;raphaelmansuy · 330 followers</sub></td>
+<td align="right"><b>3,464</b></td>
+<td align="right">3,037</td>
+<td align="right">338</td>
+<td align="right">14</td>
+<td align="right">45</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/DrEden33773"><img src="https://avatars.githubusercontent.com/u/96013437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrEden33773"><b>Eden Wang</b></a><br><sub>&#64;DrEden33773 · 111 followers</sub></td>
+<td><a href="https://github.com/DrEden33773"><img src="https://avatars.githubusercontent.com/u/96013437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrEden33773"><b>Eden Wang</b></a><br><sub>&#64;DrEden33773 · 114 followers</sub></td>
 <td align="right"><b>1,517</b></td>
 <td align="right">1,151</td>
 <td align="right">284</td>
@@ -269,21 +269,21 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/knocte"><img src="https://avatars.githubusercontent.com/u/331303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knocte"><b>Andres G. Aragoneses</b></a><br><sub>&#64;knocte · 105 followers</sub></td>
+<td align="right"><b>1,505</b></td>
+<td align="right">1,011</td>
+<td align="right">269</td>
+<td align="right">87</td>
+<td align="right">120</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/wingkwong"><img src="https://avatars.githubusercontent.com/u/35857179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wingkwong"><b>wkw</b></a><br><sub>&#64;wingkwong · 873 followers</sub></td>
 <td align="right"><b>1,505</b></td>
 <td align="right">898</td>
 <td align="right">491</td>
 <td align="right">97</td>
 <td align="right">9</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/knocte"><img src="https://avatars.githubusercontent.com/u/331303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knocte"><b>Andres G. Aragoneses</b></a><br><sub>&#64;knocte · 105 followers</sub></td>
-<td align="right"><b>1,452</b></td>
-<td align="right">967</td>
-<td align="right">259</td>
-<td align="right">88</td>
-<td align="right">120</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -1006,11 +1006,11 @@
 | 🥈 | [SummerSec](https://github.com/SummerSec) <sub>&#64;SummerSec</sub> | **748** | #2 |
 | 🥉 | [Wenbo Lyu](https://github.com/SpatLyu) <sub>&#64;SpatLyu</sub> | **674** | #3 |
 | 4 | [kf](https://github.com/7kfpun) <sub>&#64;7kfpun</sub> | **555** | #30 |
-| 5 | [wkw](https://github.com/wingkwong) <sub>&#64;wingkwong</sub> | **491** | #28 |
+| 5 | [wkw](https://github.com/wingkwong) <sub>&#64;wingkwong</sub> | **491** | #29 |
 | 6 | [Kelly Peilin Chan](https://github.com/mr-kelly) <sub>&#64;mr-kelly</sub> | **448** | #19 |
 | 7 | [Max](https://github.com/maxvint) <sub>&#64;maxvint</sub> | **412** | #33 |
 | 8 | [Luke Lau](https://github.com/lukel97) <sub>&#64;lukel97</sub> | **391** | #22 |
-| 9 | [Raphael MANSUY](https://github.com/raphaelmansuy) <sub>&#64;raphaelmansuy</sub> | **350** | #6 |
+| 9 | [Raphael MANSUY](https://github.com/raphaelmansuy) <sub>&#64;raphaelmansuy</sub> | **338** | #7 |
 | 10 | [Johnson Chu](https://github.com/johnsoncodehk) <sub>&#64;johnsoncodehk</sub> | **335** | #12 |
 
 </details>
@@ -1027,8 +1027,8 @@
 | 5 | [Robert Gabriel Jakabosky](https://github.com/Neopallium) <sub>&#64;Neopallium</sub> | **162** | #37 |
 | 6 | [kf](https://github.com/7kfpun) <sub>&#64;7kfpun</sub> | **142** | #30 |
 | 7 | [Argo Zhang](https://github.com/ArgoZhang) <sub>&#64;ArgoZhang</sub> | **98** | #9 |
-| 8 | [wkw](https://github.com/wingkwong) <sub>&#64;wingkwong</sub> | **97** | #28 |
-| 9 | [Andres G. Aragoneses](https://github.com/knocte) <sub>&#64;knocte</sub> | **88** | #29 |
+| 8 | [wkw](https://github.com/wingkwong) <sub>&#64;wingkwong</sub> | **97** | #29 |
+| 9 | [Andres G. Aragoneses](https://github.com/knocte) <sub>&#64;knocte</sub> | **87** | #28 |
 | 10 | [Andelf](https://github.com/andelf) <sub>&#64;andelf</sub> | **79** | #24 |
 
 </details>
@@ -1040,12 +1040,12 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Argo Zhang](https://github.com/ArgoZhang) <sub>&#64;ArgoZhang</sub> | **968** | #9 |
 | 🥈 | [SummerSec](https://github.com/SummerSec) <sub>&#64;SummerSec</sub> | **398** | #2 |
-| 🥉 | [Andres G. Aragoneses](https://github.com/knocte) <sub>&#64;knocte</sub> | **120** | #29 |
+| 🥉 | [Andres G. Aragoneses](https://github.com/knocte) <sub>&#64;knocte</sub> | **120** | #28 |
 | 4 | [David Liu](https://github.com/davidkhala) <sub>&#64;davidkhala</sub> | **105** | #31 |
 | 5 | [Max](https://github.com/maxvint) <sub>&#64;maxvint</sub> | **92** | #33 |
 | 6 | [Elliot](https://github.com/elliothux) <sub>&#64;elliothux</sub> | **78** | #27 |
 | 7 | [Kris Stern](https://github.com/krisstern) <sub>&#64;krisstern</sub> | **66** | #18 |
-| 8 | [Raphael MANSUY](https://github.com/raphaelmansuy) <sub>&#64;raphaelmansuy</sub> | **46** | #6 |
+| 8 | [Raphael MANSUY](https://github.com/raphaelmansuy) <sub>&#64;raphaelmansuy</sub> | **45** | #7 |
 | 9 | [Daniel Howe](https://github.com/dhowe) <sub>&#64;dhowe</sub> | **45** | #56 |
 | 10 | [Johnson Chu](https://github.com/johnsoncodehk) <sub>&#64;johnsoncodehk</sub> | **44** | #12 |
 

@@ -360,364 +360,364 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/boolaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boolaz/mm2doku"><b>boolaz/mm2doku</b></a><br><sub>Converts freemind maps to dokuwiki syntax</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/iho-ohi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iho-ohi/S130PT"><b>iho-ohi/S130PT</b></a><br><sub>A repository of the work S-130 Project Team to develop its Product Specification and Data Sets.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/aplatoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aplatoff/10e15"><b>aplatoff/10e15</b></a><br><sub>One Quadrillion Checkboxes</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/iho-ohi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iho-ohi/NCWG_Baseline-Symbol"><b>iho-ohi/NCWG&#95;Baseline-Symbol</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/iho-ohi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iho-ohi/S-102-Portrayal-Catalogue"><b>iho-ohi/S-102-Portrayal-Catalogue</b></a> <sub>archived</sub><br><sub>S-102 Github repository for developing and maintaining S-102 Portrayal Catalogue</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/kiminmonaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiminmonaco/ClaudeBar"><b>kiminmonaco/ClaudeBar</b></a><br><sub>🔍 Monitor AI coding assistant usage with ClaudeBar, a macOS menu bar app that helps you track quotas for Claude, Codex…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/LovelessCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LovelessCodes/elysia-better-auth"><b>LovelessCodes/elysia-better-auth</b></a><br><sub>🦊 Elysia x Better Auth: Seamlessly integrate powerful authentication with Elysia, Better-Auth and Drizzle ORM. Secure,…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/LovelessCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LovelessCodes/sveltekit-better-auth"><b>LovelessCodes/sveltekit-better-auth</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/melROLL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melROLL/Lutherie_3D"><b>melROLL/Lutherie&#95;3D</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/openrasta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openrasta/openrasta-caching"><b>openrasta/openrasta-caching</b></a><br><sub>Caching package for OpenRasta</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/iho-ohi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iho-ohi/S-124-Product-Specification-Development"><b>iho-ohi/S-124-Product-Specification-Development</b></a><br><sub>S-124-Product-Specification-Development Collaboration space for IHO Nautical Information Provision Working Group for th…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/bait-archived.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bait-archived/ExploitsX"><b>bait-archived/ExploitsX</b></a> <sub>archived</sub><br><sub>ExploitsX is a top-of-the-line constantly updated exploit fixer focused on patching bugs, lag glitches, and crash glitc…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/co-stig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/co-stig/jira-vba"><b>co-stig/jira-vba</b></a><br><sub>Simple VBA API for Atlassian Jira</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Visual Basic</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/iho-ohi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iho-ohi/NIPWG-general"><b>iho-ohi/NIPWG-general</b></a><br><sub>A NIPWG - gernal GitHub repository for general NIPWG cocntent</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/monacocoin-net.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monacocoin-net/monoeci-core-OLD"><b>monacocoin-net/monoeci-core-OLD</b></a><br><sub>New version (MonacoCoin Projet ) XMCC</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">7</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/jz222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jz222/go-cron-job-microservice"><b>jz222/go-cron-job-microservice</b></a><br><sub>A microservice for cron jobs written in Go with the Gin HTTP framework and MongoDB implementation.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/iho-ohi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iho-ohi/S-131-Product-Specification-Development"><b>iho-ohi/S-131-Product-Specification-Development</b></a><br><sub>Collaboration space for IHO Nautical Information Provision Working Group for the development of S-131 Product Specifica…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/iho-ohi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iho-ohi/S-100UML"><b>iho-ohi/S-100UML</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/jz222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jz222/go-graphql-api-template"><b>jz222/go-graphql-api-template</b></a><br><sub>A GraphQL server with JWT authentication and MongoDB implementation written in Go.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/NicoBocq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NicoBocq/cvite"><b>NicoBocq/cvite</b></a><br><sub>&#91;WIP&#93; Resume builder made with Vue3, Tailwind, Headless UI and PdfMake</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/SettingsGPT-4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SettingsGPT-4/my-ai-snapchat-jailbreak"><b>SettingsGPT-4/my-ai-snapchat-jailbreak</b></a><br><sub>Here are prompts to jailbreak the new Snapchat’s AI Bot.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/openrasta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openrasta/openrasta-codecs-webforms"><b>openrasta/openrasta-codecs-webforms</b></a><br><sub>WebForms support for openrasta</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/jz222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jz222/svelte-lazy-image-loader"><b>jz222/svelte-lazy-image-loader</b></a><br><sub>Shows a loading animation while loading an image.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/FSM"><b>Orion98MC/FSM</b></a><br><sub>A very lightweight Finite State Machine in ObjC using blocks</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/iho-ohi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iho-ohi/DQWG"><b>iho-ohi/DQWG</b></a><br><sub>ENC Validation Checks</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/linux-ur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linux-ur/discord-script"><b>linux-ur/discord-script</b></a><br><sub>Discord Quest Scirpt for make infinite quest</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Nikodeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nikodeam/Gematria"><b>Nikodeam/Gematria</b></a><br><sub>Gematria is an environment to locally run multiple LLMs capable of chatting with multiple other and users on Discord, w…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/Trout"><b>Orion98MC/Trout</b></a><br><sub>TROUT is a Tiny ROUTer in PHP (php router)</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/davidovg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidovg/Programming-Books"><b>davidovg/Programming-Books</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/MaximeDebarbat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaximeDebarbat/Dolphin"><b>MaximeDebarbat/Dolphin</b></a><br><sub>Dolphin is a python toolkit meant to speed up inference of TensorRT by providing CUDA-Accelerated processing.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/MCCGalleryView"><b>Orion98MC/MCCGalleryView</b></a><br><sub>The simplest Gallery ScrollView Class for iOS 4+</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/miOStuff"><b>Orion98MC/miOStuff</b></a><br><sub>Cocoa stuff I made and find useful for iOS development</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/LovelessCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LovelessCodes/SurfsUp"><b>LovelessCodes/SurfsUp</b></a><br><sub>3. Semester - Datamatiker Projekt</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/Boxes"><b>Orion98MC/Boxes</b></a><br><sub>A Ruby on Rails plugin to add CMS ability with Apotomo</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Vxsilisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vxsilisk/Flexxe"><b>Vxsilisk/Flexxe</b></a><br><sub>Website technology fingerprinter for Python — WAFs/security, e-commerce, payment processors, CMS, frameworks, analytics…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/jz222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jz222/logowl-adapter-browser"><b>jz222/logowl-adapter-browser</b></a><br><sub>Adapter to monitor websites and web application front-ends.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Bitpolar-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bitpolar-Tech/module-sort-catalog-widget"><b>Bitpolar-Tech/module-sort-catalog-widget</b></a><br><sub>Magento 2 module that adds the ability to sort a catalog widget by a product attribute.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/HedgeQuantX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HedgeQuantX/aptos"><b>HedgeQuantX/aptos</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
+<td><img src="https://github.com/boolaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boolaz/BooLiteDump"><b>boolaz/BooLiteDump</b></a><br><sub>Searches and dumps SQLite databases into plain text CSV files</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/jz222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jz222/clamav-api"><b>jz222/clamav-api</b></a><br><sub>A stateless Go server utilizing ClamAV to scan files sent by HTTP request.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/jz222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jz222/react-hooks-identicons"><b>jz222/react-hooks-identicons</b></a><br><sub>An identicon component for React.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/jz222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jz222/svelte-native-drag-and-drop"><b>jz222/svelte-native-drag-and-drop</b></a><br><sub>Demonstrates how native drag an drop can be achieved in Svelte.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/matteodevenuto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matteodevenuto/omarchy-calendar-clock"><b>matteodevenuto/omarchy-calendar-clock</b></a><br><sub>Omarchy clock widget with integrated iCalendar calendar feeds (month grid, upcoming events, per-calendar colors)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>QML</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/MCCProgressView"><b>Orion98MC/MCCProgressView</b></a><br><sub>A Simple Customizable ProgressView UI Element with progress Animation (iOS)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Akira98000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akira98000/Akira98000"><b>Akira98000/Akira98000</b></a><br><sub>Le markdown de mon profil Github</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/alekzandev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alekzandev/mlflow-aws-terraform"><b>alekzandev/mlflow-aws-terraform</b></a><br><sub>Deploy MLflow serverless with Terraform in AWS</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HCL</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/brighteyekid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brighteyekid/Pavitra-OS"><b>brighteyekid/Pavitra-OS</b></a><br><sub>Pavitra OS is a custom Linux operating system based on Debian 12 (Bookworm) that lets you run applications from four ec…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/openrasta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openrasta/owin"><b>openrasta/owin</b></a><br><sub>Stuff</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/MCCURLConnection"><b>Orion98MC/MCCURLConnection</b></a><br><sub>MCCURLConnection is a Very Lightweight Queued NSURLConnection with Callback Blocks for iOS4+ and OSX 10.6+</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/oa_list"><b>Orion98MC/oa&#95;list</b></a><br><sub>OAList widget</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/oa_notes"><b>Orion98MC/oa&#95;notes</b></a><br><sub>OANotes</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/rodriguezarthur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodriguezarthur/EquiTone"><b>rodriguezarthur/EquiTone</b></a><br><sub>Rebalance the skin-tone distribution of a video dataset without touching the motion. SAM 2 + CIELAB.</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/scribelia-anthony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scribelia-anthony/annoying-aup-filter"><b>scribelia-anthony/annoying-aup-filter</b></a><br><sub>HTTP proxy + web UI between Claude Code and api.anthropic.com. Auto-retries AUP refusals on a fallback model so you don…</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/silvainfm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silvainfm/claude-skills"><b>silvainfm/claude-skills</b></a><br><sub>Claude Skills made and used</sub></td>
+<td><img src="https://github.com/rodriguezarthur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodriguezarthur/EquiTone"><b>rodriguezarthur/EquiTone</b></a><br><sub>Rebalance the skin-tone distribution of a video dataset without touching the motion. SAM 2 + CIELAB.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -733,29 +733,29 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 21 | ████████ | 337 | #8 <a href="https://github.com/openrasta/openrasta">openrasta/openrasta</a> |
-| Python | 10 | ███▊ | 524 | #1 <a href="https://github.com/flowkeeper-org/fk-desktop">flowkeeper-org/fk-desktop</a> |
+| Python | 11 | ████▎ | 533 | #1 <a href="https://github.com/flowkeeper-org/fk-desktop">flowkeeper-org/fk-desktop</a> |
 | JavaScript | 9 | ███▍ | 295 | #5 <a href="https://github.com/Orion98MC/node_rrd">Orion98MC/node&#95;rrd</a> |
 | HTML | 8 | ███ | 86 | #19 <a href="https://github.com/iho-ohi/S100Resources">iho-ohi/S100Resources</a> |
 | C# | 7 | ██▋ | 299 | #2 <a href="https://github.com/openrasta/archived-openrasta-legacy">openrasta/archived-openrasta-legacy</a> |
 | Lua | 7 | ██▋ | 171 | #12 <a href="https://github.com/iho-ohi/S-101_Portrayal-Catalogue">iho-ohi/S-101&#95;Portrayal-Catalogue</a> |
-| Go | 5 | █▉ | 177 | #3 <a href="https://github.com/jz222/logowl">jz222/logowl</a> |
 | TypeScript | 5 | █▉ | 174 | #6 <a href="https://github.com/LovelessCodes/hono-better-auth">LovelessCodes/hono-better-auth</a> |
-| Objective-C | 5 | █▉ | 19 | #71 <a href="https://github.com/Orion98MC/FSM">Orion98MC/FSM</a> |
+| Objective-C | 5 | █▉ | 19 | #72 <a href="https://github.com/Orion98MC/FSM">Orion98MC/FSM</a> |
+| Go | 4 | █▌ | 174 | #3 <a href="https://github.com/jz222/logowl">jz222/logowl</a> |
 | Java | 3 | █▏ | 61 | #15 <a href="https://github.com/mortii/Minesweeper">mortii/Minesweeper</a> |
 | PHP | 3 | █▏ | 19 | #44 <a href="https://github.com/RelevanceDigital/wp-bs-starter-theme">RelevanceDigital/wp-bs-starter-theme</a> |
 | Shell | 2 | ▊ | 25 | #35 <a href="https://github.com/JohannWojciech/Prolog">JohannWojciech/Prolog</a> |
 | CSS | 2 | ▊ | 22 | #37 <a href="https://github.com/axgmc/formalize.css">axgmc/formalize.css</a> |
 | C++ | 2 | ▊ | 16 | #45 <a href="https://github.com/RouquinBlanc/ArduinOregon">RouquinBlanc/ArduinOregon</a> |
-| Ruby | 2 | ▊ | 7 | #81 <a href="https://github.com/Orion98MC/Boxes">Orion98MC/Boxes</a> |
+| Ruby | 2 | ▊ | 7 | #82 <a href="https://github.com/Orion98MC/Boxes">Orion98MC/Boxes</a> |
 | Standard ML | 1 | ▍ | 38 | #16 <a href="https://github.com/iho-ohi/S-101-Test-Datasets">iho-ohi/S-101-Test-Datasets</a> |
 | MATLAB | 1 | ▍ | 21 | #25 <a href="https://github.com/iho-ohi/98-interoperability">iho-ohi/98-interoperability</a> |
 | Perl | 1 | ▍ | 16 | #29 <a href="https://github.com/vjandrea/php-qt">vjandrea/php-qt</a> |
 | XSLT | 1 | ▍ | 16 | #28 <a href="https://github.com/iho-ohi/S-129-Project_Team_Workspace">iho-ohi/S-129-Project&#95;Team&#95;Workspace</a> |
-| Swift | 1 | ▍ | 8 | #53 <a href="https://github.com/kiminmonaco/ClaudeBar">kiminmonaco/ClaudeBar</a> |
-| Visual Basic | 1 | ▍ | 7 | #60 <a href="https://github.com/co-stig/jira-vba">co-stig/jira-vba</a> |
-| Vue | 1 | ▍ | 6 | #67 <a href="https://github.com/NicoBocq/cvite">NicoBocq/cvite</a> |
-| HCL | 1 | ▍ | 3 | #92 <a href="https://github.com/alekzandev/mlflow-aws-terraform">alekzandev/mlflow-aws-terraform</a> |
-| QML | 1 | ▍ | 3 | #89 <a href="https://github.com/matteodevenuto/omarchy-calendar-clock">matteodevenuto/omarchy-calendar-clock</a> |
+| Swift | 1 | ▍ | 8 | #54 <a href="https://github.com/kiminmonaco/ClaudeBar">kiminmonaco/ClaudeBar</a> |
+| Visual Basic | 1 | ▍ | 7 | #61 <a href="https://github.com/co-stig/jira-vba">co-stig/jira-vba</a> |
+| Vue | 1 | ▍ | 6 | #68 <a href="https://github.com/NicoBocq/cvite">NicoBocq/cvite</a> |
+| HCL | 1 | ▍ | 3 | #94 <a href="https://github.com/alekzandev/mlflow-aws-terraform">alekzandev/mlflow-aws-terraform</a> |
+| QML | 1 | ▍ | 3 | #91 <a href="https://github.com/matteodevenuto/omarchy-calendar-clock">matteodevenuto/omarchy-calendar-clock</a> |
 
 </details>
 
@@ -765,7 +765,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- 141 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

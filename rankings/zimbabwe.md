@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 837</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 105</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 105</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZW.json">JSON</a>
 
 </div>
 
@@ -297,430 +297,430 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/brendmung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brendmung/AbodeLLM"><b>brendmung/AbodeLLM</b></a><br><sub>AbodeLLM is an offline AI assistant built for Android devices, powered by various compact language models. It runs enti…</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/zim-bot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zim-bot/zimbot-v2"><b>zim-bot/zimbot-v2</b></a><br><sub>whatsapp bot with cool features behold the new</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">118</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/alistairholmes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alistairholmes/flutter_login_kit"><b>alistairholmes/flutter&#95;login&#95;kit</b></a><br><sub>:fire:Flutter Firebase Login starter template:fire:</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">9</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/AyuGram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyuGram/Languages"><b>AyuGram/Languages</b></a></td>
 <td align="right"><b>31</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/crewai_chat_ui"><b>zinyando/crewai&#95;chat&#95;ui</b></a><br><sub>A package that allows users to chat with their crews in a UI</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Cod3Uchiha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cod3Uchiha/Manjiro-Sano-md"><b>Cod3Uchiha/Manjiro-Sano-md</b></a><br><sub>Whatsapp bot created by Takudzwa Mlambo,famously known as Cod3Uchiha, The bot is based on Manjiro-Sano AKA Mikey From t…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">38</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/kudapara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kudapara/assignme"><b>kudapara/assignme</b></a><br><sub>Are you also tired of missing assignment deadlines, assignme could be the tool for you</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/sehmaluva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sehmaluva/student-fest"><b>sehmaluva/student-fest</b></a><br><sub>Beginner-friendly introduction to coding and open source experience with coding challenges &amp; real world projects</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/michaeldera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaeldera/edliz"><b>michaeldera/edliz</b></a><br><sub>This 7th essential medicines list and standard treatment guidelines for the most common health conditions in Zimbabwe h…</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-rte-extensions"><b>Ju99ernaut/grapesjs-rte-extensions</b></a><br><sub>Extends the grapesjs built-in rich text editor</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/ivanov660.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanov660/SimpleDataManager"><b>ivanov660/SimpleDataManager</b></a><br><sub>Простой менеджер данных</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/nketabaptistchurch"><b>tonderaikawere/nketabaptistchurch</b></a><br><sub>Nketa 8 Baptist Church Community Hub is a modern, responsive church website for Nketa 8 Baptist Church that is located…</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/raczw"><b>tonderaikawere/raczw</b></a><br><sub>Redemption Apostolic Church (RAC) Website is a modern church website built with Next.js App Router, React, TailwindCSS,…</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/whitelionslegacies"><b>tonderaikawere/whitelionslegacies</b></a><br><sub>React website for White Lions Legacies: car listings, blog, cart &amp; checkout.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-script-editor"><b>Ju99ernaut/grapesjs-script-editor</b></a><br><sub>Edit or attach script to selected component</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">55</td>
 <td><img src="https://github.com/phoscoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phoscoder/wa-cloud-api"><b>phoscoder/wa-cloud-api</b></a><br><sub>Is an unofficial Javascript wrapper for the Whatsapp Cloud API</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">56</td>
 <td><img src="https://github.com/kudzaiprichard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kudzaiprichard/passport-verification-api"><b>kudzaiprichard/passport-verification-api</b></a><br><sub>Passport document verifications using machine learning python sklearn</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">57</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/sidecup-family-golf"><b>tonderaikawere/sidecup-family-golf</b></a><br><sub>A responsive frontend mockup inspired by the visual style and layout of the Sidcup Family Golf website, rebuilt as a mo…</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/akstar"><b>tonderaikawere/akstar</b></a><br><sub>Premium AK STAR restaurant landing page built with Next.js + Tailwind, statically exported and served by a lightweight…</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/aplusdrivingschoolzw"><b>tonderaikawere/aplusdrivingschoolzw</b></a></td>
+<td align="right"><b>27</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/aplusdrivingtests"><b>tonderaikawere/aplusdrivingtests</b></a></td>
+<td align="right"><b>27</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/eatwell"><b>tonderaikawere/eatwell</b></a><br><sub>EatWell - A modern, responsive restaurant website built with Next.js and Tailwind CSS. Features an interactive gallery,…</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/jumpstart"><b>tonderaikawere/jumpstart</b></a><br><sub>Jump Start is a mental health movement empowering communities through workshops, resources, and support.</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/serch"><b>tonderaikawere/serch</b></a><br><sub>Serch is a role-based SEO training and digital marketing platform.</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/shaldeen-portfolio"><b>tonderaikawere/shaldeen-portfolio</b></a><br><sub>The official personal portfolio of Shaldeen Dube Kawere, Co-Founder &amp; CEO of Kawerify Tech. Built with React 19, TypeSc…</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/micpana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micpana/AI-Powered-Skin-Facial-Condition-Diagnosis-Mobile-Application"><b>micpana/AI-Powered-Skin-Facial-Condition-Diagnosis-Mobile-Application</b></a><br><sub>Cross-platform mobile app that detects facial skin type and conditions using AI. Recommends skincare products based on…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">66</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/zim-nike"><b>tonderaikawere/zim-nike</b></a><br><sub>A modern, fully functional e-commerce website inspired by Nike&#39;s design language. Built with React, TypeScript, and Tai…</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/favourpreschool"><b>tonderaikawere/favourpreschool</b></a></td>
+<td align="right"><b>26</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/fresh-nest-pos"><b>tonderaikawere/fresh-nest-pos</b></a><br><sub>A modern, high-performance Point of Sale (POS) and Inventory Management System designed specifically for real-world ret…</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/tonde-portfolio"><b>tonderaikawere/tonde-portfolio</b></a><br><sub>A personal portfolio showcasing some of my projects, skills, and achievements in software development, design, and tech…</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/Bells-bubbles"><b>tonderaikawere/Bells-bubbles</b></a></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/bright-masaire"><b>tonderaikawere/bright-masaire</b></a></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/byo-chat-dev"><b>tonderaikawere/byo-chat-dev</b></a><br><sub>Byo Chat Dev (BCD) is a modern ChatGPT-style desktop AI chatbot for software developers, built in Python + PyQt6, with…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/chicken-inn-byo"><b>tonderaikawere/chicken-inn-byo</b></a><br><sub>This is a learning project created by Tonde to demonstrate modern web development skills. It&#39;s a complete redesign of t…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/dumisa-mthombeni"><b>tonderaikawere/dumisa-mthombeni</b></a></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/flo.order"><b>tonderaikawere/flo.order</b></a><br><sub>A professional website for downloading the Flo-Orders mobile application for Android and iOS devices. Built with React,…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/floenergyzw"><b>tonderaikawere/floenergyzw</b></a><br><sub>FLO Energy Zimbabwe is a modern, responsive fuels-and-energy website built for showcasing the company’s services, locat…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/fresh-nest"><b>tonderaikawere/fresh-nest</b></a><br><sub>Fresh Nest &#124; A premium, full-stack organic food marketplace built with Flask. Features 100+ items, dynamic Light/Dark/S…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/mweya"><b>tonderaikawere/mweya</b></a><br><sub>Mweya Green Energy website built with React + TypeScript + Vite, brand-consistent pages, project portfolio, and a dashb…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/my-treasure-hunt"><b>tonderaikawere/my-treasure-hunt</b></a><br><sub>A photorealistic top-down exploration game featuring procedural city generation, dynamic thief AI, and progressive leve…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/nature-zim"><b>tonderaikawere/nature-zim</b></a><br><sub>A comprehensive Flask web application showcasing Zimbabwe&#39;s incredible natural heritage through interactive learning ex…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/python-learning"><b>tonderaikawere/python-learning</b></a><br><sub>This is a modern Python-only desktop learning app built with tkinter/ttk. It includes structured tutorials (core + stdl…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/siyabonga-sibanda"><b>tonderaikawere/siyabonga-sibanda</b></a></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/tonde-calculator"><b>tonderaikawere/tonde-calculator</b></a><br><sub>This project is a responsive scientific calculator built with Python + Flask (no Streamlit). It runs as a small web app…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/zara-byo"><b>tonderaikawere/zara-byo</b></a><br><sub>A modern, sustainability-focused website showcasing ZARA&#39;s environmental and social commitments through their Trust Cen…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/kinetiframe"><b>DonnC/kinetiframe</b></a><br><sub>Free, open-source 2D animation studio for Android: frame-by-frame drawing, rigged actors, recorded performances and cam…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">10</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">86</td>
 <td><img src="https://github.com/digreatbrian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digreatbrian/buildozer-action"><b>digreatbrian/buildozer-action</b></a><br><sub>Action to build Kivy App to APK</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">28</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">87</td>
 <td><img src="https://github.com/paynow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paynow/Paynow-Java-SDK"><b>paynow/Paynow-Java-SDK</b></a><br><sub>Java SDK for Zimbabwe&#39;s leading payments gateway, Paynow</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">18</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">88</td>
 <td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/awesome-crewai"><b>zinyando/awesome-crewai</b></a><br><sub>A list of CrewAI resources</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">18</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Ngonie-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ngonie-x/todo-application-kivymd"><b>Ngonie-x/todo-application-kivymd</b></a><br><sub>A simple todo application made using kivymd</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">90</td>
 <td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/wallet-app-redesign"><b>DonnC/wallet-app-redesign</b></a><br><sub>bank wallet app redesign in flutter dart</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">11</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">91</td>
 <td><img src="https://github.com/PhilemonChiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilemonChiro/obsidian-notekeeper"><b>PhilemonChiro/obsidian-notekeeper</b></a><br><sub>A Google Keep-style masonry card view for your Obsidian vault.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">92</td>
 <td><img src="https://github.com/terencetachiona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terencetachiona/Machine-Learning-Python-Cookbook"><b>terencetachiona/Machine-Learning-Python-Cookbook</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">14</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">93</td>
 <td><img src="https://github.com/alecmus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alecmus/pc_info"><b>alecmus/pc&#95;info</b></a><br><sub>View essential pc specs in a snap</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">94</td>
+<td><img src="https://github.com/kudzaiprichard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kudzaiprichard/spring-realestate-api"><b>kudzaiprichard/spring-realestate-api</b></a><br><sub>Real-estate restful API with java spring boot and MySQL</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">5</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/AyuGram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyuGram/.github"><b>AyuGram/.github</b></a><br><sub>👻</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">96</td>
+<td><img src="https://github.com/Ntee-j01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ntee-j01/NTEEJ-MD"><b>Ntee-j01/NTEEJ-MD</b></a><br><sub>Revolutionize your WhatsApp interactions with Nteej&#39;s advanced bot, featuring a robust library that injects excitement…</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">56</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/alistairholmes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alistairholmes/devjournal"><b>alistairholmes/devjournal</b></a><br><sub>Dev Journal is a note taking app made for the 7 days of code challenge for the first phase of the ALC with Google Schol…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-svg-editor"><b>Ju99ernaut/grapesjs-svg-editor</b></a><br><sub>Method-Draw intergration into grapesjs</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">8</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">99</td>
 <td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/ai-friend-chatbot"><b>zinyando/ai-friend-chatbot</b></a><br><sub>AI friend chatbot built with AutoGen and Mem0</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">100</td>
 <td><img src="https://github.com/chiroro-jr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chiroro-jr/pencil-design-skill"><b>chiroro-jr/pencil-design-skill</b></a> <sub>archived</sub><br><sub>Agent skill for designing UIs in Pencil (.pen files) and generating production code (React/Next.js + Tailwind v4 + shad…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/tusomx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tusomx/ecocash"><b>tusomx/ecocash</b></a><br><sub>Ruby library for EcoCash API</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">13</td>
-<td>Ruby</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/alistairholmes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alistairholmes/flutter-appwrite-login"><b>alistairholmes/flutter-appwrite-login</b></a><br><sub>Flutter Appwrite Backend Service Login Starter template</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">9</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/PraiseTechzw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PraiseTechzw/autopilot-cli"><b>PraiseTechzw/autopilot-cli</b></a><br><sub>Intelligent Git automation CLI that auto-commits and pushes your code so you can focus on building.</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">2</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/chinyavadav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinyavadav/Employee-Tracking-System"><b>chinyavadav/Employee-Tracking-System</b></a><br><sub>Employee Tracking System is a Human Resources Management App used to track the exact location of an employee on duty in…</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">12</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/the-detective-game"><b>zinyando/the-detective-game</b></a><br><sub>A detective game built with NextJS and Mastra</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">6</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/TaqsBlaze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TaqsBlaze/amen-cli"><b>TaqsBlaze/amen-cli</b></a><br><sub>A python web Application Scaffolding tool Inspired by the Laravel artisan tool</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">2</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/Loydtafireyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loydtafireyi/blog-magazine"><b>Loydtafireyi/blog-magazine</b></a><br><sub>Blog and magazine Full Web App with Laravel VUE, &amp; Bootstrap</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">5</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/Amen-Musingarimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amen-Musingarimi/todo-app"><b>Amen-Musingarimi/todo-app</b></a><br><sub>This is a to-do application that allows users to set their goals and mark or delete them when they completed the goal.…</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/rally-discordbot-dashboard"><b>Ju99ernaut/rally-discordbot-dashboard</b></a><br><sub>Dashboard for managing rally.io discord bot</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">13</td>
-<td>Vue</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/e-shop-bot"><b>DonnC/e-shop-bot</b></a><br><sub>e-shop whatsapp bot template</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">12</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/paynow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paynow/Paynow-PHP-SDK"><b>paynow/Paynow-PHP-SDK</b></a></td>
-<td align="right"><b>15</b></td>
-<td align="right">8</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/Hot-Recharge-ZW"><b>DonnC/Hot-Recharge-ZW</b></a><br><sub>perform hot-recharge services with hot-recharge python library</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">3</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/cubic-bezier"><b>Ju99ernaut/cubic-bezier</b></a><br><sub>Cubic bezier curve editor</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">3</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/2kDarki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2kDarki/codex-mem"><b>2kDarki/codex-mem</b></a><br><sub>A Codex plugin that automatically captures everything Codex does during your coding sessions, compresses it with AI (us…</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/phoscoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phoscoder/laratron"><b>phoscoder/laratron</b></a><br><sub>Making Laravel desktop application using Electron Js(For MAC OS)</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">1</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/hmncube.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hmncube/JuiceMe"><b>hmncube/JuiceMe</b></a><br><sub>Android app using computer vision to read text from a recharge card and recharge the airtime.</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">0</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/mrxdking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrxdking/LITE-XD"><b>mrxdking/LITE-XD</b></a><br><sub>A WhatsApp base bot by Malvin King, fork ,star, edit as u wish....</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">27</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/paynow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paynow/Paynow-Python-SDK"><b>paynow/Paynow-Python-SDK</b></a></td>
-<td align="right"><b>14</b></td>
-<td align="right">13</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/phoscoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phoscoder/zimra-fdms-mock-server"><b>phoscoder/zimra-fdms-mock-server</b></a><br><sub>Is a mock server for the Zimra FDMS API</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/Ngonie-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ngonie-x/kivymd_todo_and_workout_app"><b>Ngonie-x/kivymd&#95;todo&#95;and&#95;workout&#95;app</b></a><br><sub>To do and workout application created using kivymd and python</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/sanchotech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanchotech/SANCHO-XMD"><b>sanchotech/SANCHO-XMD</b></a><br><sub>SANCHO-XMD is a dynamic WhatsApp bot designed to provide instant assistance and personalized services to users. It is e…</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">26</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/lordskyzw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordskyzw/zimra-public"><b>lordskyzw/zimra-public</b></a><br><sub>python library for using ZIMRA&#39;s FDMS API</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">11</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/shannonchimutengo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shannonchimutengo/demo-online-banking"><b>shannonchimutengo/demo-online-banking</b></a><br><sub>demo-online-banking</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">8</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/ivanov660.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanov660/scripts-for-testing-1c"><b>ivanov660/scripts-for-testing-1c</b></a><br><sub>Скрипты для тестирования 1С</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">3</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/chikondot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chikondot/janusSIPclient"><b>chikondot/janusSIPclient</b></a><br><sub>Example SIP implementation of a WebRTC client connecting to a Janus Server</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">2</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/tanaka-mambinge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanaka-mambinge/x-post-saver"><b>tanaka-mambinge/x-post-saver</b></a></td>
-<td align="right"><b>13</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/irmhonde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/irmhonde/shades-of-purple-theme"><b>irmhonde/shades-of-purple-theme</b></a><br><sub>Shades of purple theme for Zed.</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/mrxdking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrxdking/starcore-session"><b>mrxdking/starcore-session</b></a><br><sub>𝖲𝗍𝖺𝗋𝖼𝗈𝗋𝖾 𝖲𝖾𝗌𝗌𝗂𝗈𝗇 is a high-performance session generator designed to streamline session management for B…</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">33</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/josemukorivo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josemukorivo/josemukorivo.com"><b>josemukorivo/josemukorivo.com</b></a><br><sub>Personal Website for Joseph Mukorivo built with Next.js, Tailwind and Vercel.</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">10</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/food_app"><b>DonnC/food&#95;app</b></a><br><sub>a full-stack flutter food mobile app with flutter, momentum state-management and aqueduct server</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">8</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-blockly"><b>Ju99ernaut/grapesjs-blockly</b></a><br><sub>Blockly intergration for grapesjs</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">4</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/hubertnare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hubertnare/notion-clone-strapi-backend"><b>hubertnare/notion-clone-strapi-backend</b></a></td>
-<td align="right"><b>12</b></td>
-<td align="right">2</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,27 +728,25 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by JavaScript (31 repositories)</summary>
+<summary><b>15 languages</b> — led by JavaScript (28 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 31 | ████████ | 3.3k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
-| Python | 15 | ███▉ | 1.1k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
-| TypeScript | 15 | ███▉ | 688 | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
-| No language detected | 12 | ███▏ | 945 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
-| Dart | 7 | █▊ | 207 | #26 <a href="https://github.com/DonnC/log_book">DonnC/log&#95;book</a> |
-| HTML | 4 | █ | 178 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
-| PHP | 3 | ▊ | 241 | #4 <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce">Loydtafireyi/ZimCart-Laravel-Ecommerce</a> |
-| Jupyter Notebook | 2 | ▌ | 47 | #53 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |
-| Java | 2 | ▌ | 42 | #57 <a href="https://github.com/paynow/Paynow-Java-SDK">paynow/Paynow-Java-SDK</a> |
-| Kotlin | 2 | ▌ | 39 | #55 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
+| JavaScript | 28 | ████████ | 3.3k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
+| TypeScript | 28 | ████████ | 1.1k | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
+| Python | 12 | ███▍ | 1.1k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
+| No language detected | 11 | ███▏ | 953 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
+| HTML | 5 | █▍ | 216 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
+| Dart | 4 | █▏ | 164 | #26 <a href="https://github.com/DonnC/log_book">DonnC/log&#95;book</a> |
+| Java | 3 | ▉ | 62 | #87 <a href="https://github.com/paynow/Paynow-Java-SDK">paynow/Paynow-Java-SDK</a> |
+| Jupyter Notebook | 2 | ▋ | 47 | #56 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |
+| PHP | 1 | ▎ | 210 | #4 <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce">Loydtafireyi/ZimCart-Laravel-Ecommerce</a> |
 | 1C Enterprise | 1 | ▎ | 116 | #14 <a href="https://github.com/ivanov660/TestingTool-3">ivanov660/TestingTool-3</a> |
 | Shell | 1 | ▎ | 61 | #25 <a href="https://github.com/phoscoder/uncle-spufus">phoscoder/uncle-spufus</a> |
 | C# | 1 | ▎ | 48 | #31 <a href="https://github.com/dubezOniner/Deep-QLearning-Demo-csharp">dubezOniner/Deep-QLearning-Demo-csharp</a> |
-| C++ | 1 | ▎ | 20 | #63 <a href="https://github.com/alecmus/pc_info">alecmus/pc&#95;info</a> |
-| Ruby | 1 | ▎ | 18 | #69 <a href="https://github.com/tusomx/ecocash">tusomx/ecocash</a> |
-| C | 1 | ▎ | 15 | #83 <a href="https://github.com/phoscoder/laratron">phoscoder/laratron</a> |
-| Vue | 1 | ▎ | 15 | #77 <a href="https://github.com/Ju99ernaut/rally-discordbot-dashboard">Ju99ernaut/rally-discordbot-dashboard</a> |
+| CSS | 1 | ▎ | 27 | #64 <a href="https://github.com/tonderaikawere/shaldeen-portfolio">tonderaikawere/shaldeen-portfolio</a> |
+| Kotlin | 1 | ▎ | 24 | #85 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
+| C++ | 1 | ▎ | 20 | #93 <a href="https://github.com/alecmus/pc_info">alecmus/pc&#95;info</a> |
 
 </details>
 
@@ -757,8 +755,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 12 stars; 150 attributed candidates are tracked.
-- 129 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
+- 121 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

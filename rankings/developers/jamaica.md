@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/michaelmior"><img src="https://avatars.githubusercontent.com/u/82501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelmior"><b>Michael Mior</b></a><br><sub>&#64;michaelmior</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">256</td>
 <td><sub>Penfield, New York</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/olusiekwin"><img src="https://avatars.githubusercontent.com/u/85841088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olusiekwin"><b>Gramm</b></a><br><sub>&#64;olusiekwin</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">134</td>
 <td><sub>kingston, JM</sub></td>
 </tr>

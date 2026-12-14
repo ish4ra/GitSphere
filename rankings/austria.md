@@ -424,8 +424,8 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/mitsuhiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitsuhiko/agent-stuff"><b>mitsuhiko/agent-stuff</b></a><br><sub>These are commands I use with agents, mostly Claude</sub></td>
-<td align="right"><b>3,249</b></td>
-<td align="right">238</td>
+<td align="right"><b>3,252</b></td>
+<td align="right">239</td>
 <td>TypeScript</td>
 </tr>
 <tr>

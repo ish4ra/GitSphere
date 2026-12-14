@@ -810,27 +810,27 @@
 | 176 | [Mikael Svenson](https://github.com/wobba) <sub>&#64;wobba</sub> | **218** | 46 | <sub>Norway</sub> |
 | 177 | [Kristofer Giltvedt Selbekk](https://github.com/selbekk) <sub>&#64;selbekk</sub> | **215** | 168 | <sub>Oslo, Norway</sub> |
 | 178 | [Sverre Johansen](https://github.com/sverrejoh) <sub>&#64;sverrejoh</sub> | **215** | 95 | <sub>Oslo, Norway</sub> |
-| 179 | [Ulf Lilleengen](https://github.com/lulf) <sub>&#64;lulf</sub> | **214** | 198 | <sub>Norway</sub> |
-| 180 | [Issaaf Kattan](https://github.com/issaafalkattan) <sub>&#64;issaafalkattan</sub> | **214** | 14 | <sub>Oslo, Norway</sub> |
+| 179 | [Issaaf Kattan](https://github.com/issaafalkattan) <sub>&#64;issaafalkattan</sub> | **214** | 14 | <sub>Oslo, Norway</sub> |
+| 180 | [Ulf Lilleengen](https://github.com/lulf) <sub>&#64;lulf</sub> | **213** | 198 | <sub>Norway</sub> |
 | 181 | [wvengen](https://github.com/wvengen) <sub>&#64;wvengen</sub> | **212** | 78 | <sub>Norway</sub> |
 | 182 | [Fred Carlsen](https://github.com/sjelfull) <sub>&#64;sjelfull</sub> | **211** | 164 | <sub>Oslo</sub> |
-| 183 | [Alf-André Walla](https://github.com/fwsGonzo) <sub>&#64;fwsGonzo</sub> | **211** | 132 | <sub>Norway</sub> |
-| 184 | [Daniel Fjeldstad](https://github.com/w3bdesign) <sub>&#64;w3bdesign</sub> | **211** | 109 | <sub>Norway</sub> |
-| 185 | [Vegard m&#39;Bendiktsen](https://github.com/glitchdetector) <sub>&#64;glitchdetector</sub> | **211** | 67 | <sub>My Basement, Norway</sub> |
-| 186 | [André Pedersen](https://github.com/andreped) <sub>&#64;andreped</sub> | **210** | 387 | <sub>Trondheim, Norway</sub> |
+| 183 | [Daniel Fjeldstad](https://github.com/w3bdesign) <sub>&#64;w3bdesign</sub> | **211** | 110 | <sub>Norway</sub> |
+| 184 | [Vegard m&#39;Bendiktsen](https://github.com/glitchdetector) <sub>&#64;glitchdetector</sub> | **211** | 67 | <sub>My Basement, Norway</sub> |
+| 185 | [André Pedersen](https://github.com/andreped) <sub>&#64;andreped</sub> | **210** | 387 | <sub>Trondheim, Norway</sub> |
+| 186 | [Alf-André Walla](https://github.com/fwsGonzo) <sub>&#64;fwsGonzo</sub> | **210** | 132 | <sub>Norway</sub> |
 | 187 | [Jonas Follesø](https://github.com/follesoe) <sub>&#64;follesoe</sub> | **210** | 105 | <sub>Trondheim, Norway</sub> |
 | 188 | [David J. M. Karlsen](https://github.com/davidkarlsen) <sub>&#64;davidkarlsen</sub> | **208** | 246 | <sub>Bergen, Norway</sub> |
-| 189 | [Geir Isene](https://github.com/isene) <sub>&#64;isene</sub> | **208** | 194 | <sub>Oslo, Norway</sub> |
-| 190 | [Asbjørn Ulsberg](https://github.com/asbjornu) <sub>&#64;asbjornu</sub> | **208** | 187 | <sub>Oslo, Norway</sub> |
+| 189 | [Geir Isene](https://github.com/isene) <sub>&#64;isene</sub> | **208** | 195 | <sub>Oslo, Norway</sub> |
+| 190 | [Asbjørn Ulsberg](https://github.com/asbjornu) <sub>&#64;asbjornu</sub> | **207** | 187 | <sub>Oslo, Norway</sub> |
 | 191 | [Rolf Erik Lekang](https://github.com/relekang) <sub>&#64;relekang</sub> | **207** | 170 | <sub>Norway</sub> |
-| 192 | [Athanasia Monika Mowinckel](https://github.com/drmowinckels) <sub>&#64;drmowinckels</sub> | **206** | 78 | <sub>Oslo, Norway</sub> |
-| 193 | [Robin Burchell](https://github.com/rburchell) <sub>&#64;rburchell</sub> | **205** | 53 | <sub>Norway</sub> |
-| 194 | [Yaman Umuroglu](https://github.com/maltanar) <sub>&#64;maltanar</sub> | **204** | 70 | <sub>Trondheim, NO</sub> |
+| 192 | [Athanasia Monika Mowinckel](https://github.com/drmowinckels) <sub>&#64;drmowinckels</sub> | **206** | 79 | <sub>Oslo, Norway</sub> |
+| 193 | [dockien](https://github.com/BasedScience) <sub>&#64;BasedScience</sub> | **206** | 3 | <sub>Tromsø, Norway</sub> |
+| 194 | [Robin Burchell](https://github.com/rburchell) <sub>&#64;rburchell</sub> | **205** | 53 | <sub>Norway</sub> |
 | 195 | [Leon Sandøy](https://github.com/lemonsaurus) <sub>&#64;lemonsaurus</sub> | **204** | 26 | <sub>Norway</sub> |
 | 196 | [Erlend Oftedal](https://github.com/eoftedal) <sub>&#64;eoftedal</sub> | **203** | 108 | <sub>Oslo, Norway</sub> |
-| 197 | [Lars T Hansen](https://github.com/lars-t-hansen) <sub>&#64;lars-t-hansen</sub> | **202** | 38 | <sub>Oslo, Norway</sub> |
-| 198 | [Malware](https://github.com/malware-dev) <sub>&#64;malware-dev</sub> | **202** | 16 | <sub>Norway</sub> |
-| 199 | [dockien](https://github.com/BasedScience) <sub>&#64;BasedScience</sub> | **201** | 3 | <sub>Tromsø, Norway</sub> |
+| 197 | [Yaman Umuroglu](https://github.com/maltanar) <sub>&#64;maltanar</sub> | **203** | 70 | <sub>Trondheim, NO</sub> |
+| 198 | [Lars T Hansen](https://github.com/lars-t-hansen) <sub>&#64;lars-t-hansen</sub> | **202** | 38 | <sub>Oslo, Norway</sub> |
+| 199 | [Malware](https://github.com/malware-dev) <sub>&#64;malware-dev</sub> | **202** | 16 | <sub>Norway</sub> |
 | 200 | [Pavel Korolev](https://github.com/borodust) <sub>&#64;borodust</sub> | **200** | 212 | <sub>Norge</sub> |
 | 201 | [Chris Magnussen](https://github.com/ChrisRM) <sub>&#64;ChrisRM</sub> | **200** | 2 | <sub>Norway</sub> |
 | 202 | [Kasra Khosravi](https://github.com/kasrakhosravi) <sub>&#64;kasrakhosravi</sub> | **199** | 94 | <sub>Oslo</sub> |
@@ -850,7 +850,7 @@
 | 216 | [Robin Heggelund Hansen](https://github.com/robinheghan) <sub>&#64;robinheghan</sub> | **181** | 32 | <sub>Norway</sub> |
 | 217 | [Alexander Alemayhu](https://github.com/aalemayhu) <sub>&#64;aalemayhu</sub> | **180** | 164 | <sub>Oslo, Norway</sub> |
 | 218 | [Håvard Fossli](https://github.com/hfossli) <sub>&#64;hfossli</sub> | **180** | 102 | <sub>Oslo, Norway</sub> |
-| 219 | [Asbjorn Enge](https://github.com/asbjornenge) <sub>&#64;asbjornenge</sub> | **178** | 267 | <sub>Norway</sub> |
+| 219 | [Asbjorn Enge](https://github.com/asbjornenge) <sub>&#64;asbjornenge</sub> | **177** | 267 | <sub>Norway</sub> |
 | 220 | [Jan Egil Ring](https://github.com/janegilring) <sub>&#64;janegilring</sub> | **177** | 122 | <sub>Norway</sub> |
 | 221 | [Tor Arne Vestbø](https://github.com/torarnv) <sub>&#64;torarnv</sub> | **176** | 98 | <sub>Oslo, Norway</sub> |
 | 222 | [Suyog Jadhav](https://github.com/IAmSuyogJadhav) <sub>&#64;IAmSuyogJadhav</sub> | **176** | 86 | <sub>Tromsø, Norway</sub> |
@@ -958,11 +958,11 @@
 | 316 | [Alexander Staubo](https://github.com/atombender) <sub>&#64;atombender</sub> | **131** | 114 | <sub>Oslo, Norway</sub> |
 | 317 | [Thomas](https://github.com/trgwii) <sub>&#64;trgwii</sub> | **131** | 102 | <sub>Norway</sub> |
 | 318 | [Ivar Conradi Østhus](https://github.com/ivarconr) <sub>&#64;ivarconr</sub> | **131** | 89 | <sub>Oslo, Norway</sub> |
-| 319 | [Stig Kleppe-Jørgensen](https://github.com/stigkj) <sub>&#64;stigkj</sub> | **130** | 268 | <sub>Oslo, Norway</sub> |
-| 320 | [Jostein Kjønigsen](https://github.com/josteink) <sub>&#64;josteink</sub> | **130** | 131 | <sub>Skjetten, Norway</sub> |
-| 321 | [Raymond Julin](https://github.com/nervetattoo) <sub>&#64;nervetattoo</sub> | **130** | 81 | <sub>Bergen, Norway</sub> |
-| 322 | [Asbjørn Ottesen Steinskog](https://github.com/Assios) <sub>&#64;Assios</sub> | **130** | 59 | <sub>Oslo</sub> |
-| 323 | [Sven Anders Robbestad](https://github.com/robbestad) <sub>&#64;robbestad</sub> | **130** | 23 | <sub>Hokksund</sub> |
+| 319 | [Jostein Kjønigsen](https://github.com/josteink) <sub>&#64;josteink</sub> | **130** | 131 | <sub>Skjetten, Norway</sub> |
+| 320 | [Raymond Julin](https://github.com/nervetattoo) <sub>&#64;nervetattoo</sub> | **130** | 81 | <sub>Bergen, Norway</sub> |
+| 321 | [Asbjørn Ottesen Steinskog](https://github.com/Assios) <sub>&#64;Assios</sub> | **130** | 59 | <sub>Oslo</sub> |
+| 322 | [Sven Anders Robbestad](https://github.com/robbestad) <sub>&#64;robbestad</sub> | **130** | 23 | <sub>Hokksund</sub> |
+| 323 | [Stig Kleppe-Jørgensen](https://github.com/stigkj) <sub>&#64;stigkj</sub> | **129** | 268 | <sub>Oslo, Norway</sub> |
 | 324 | [Bjørn Fjukstad](https://github.com/fjukstad) <sub>&#64;fjukstad</sub> | **129** | 97 | <sub>Tromsø, Norway</sub> |
 | 325 | [Erlend E. Aasland](https://github.com/erlend-aasland) <sub>&#64;erlend-aasland</sub> | **129** | 31 | <sub>Sandnes, Norway</sub> |
 | 326 | [Sigve Nakken](https://github.com/sigven) <sub>&#64;sigven</sub> | **129** | 30 | <sub>Oslo, Norway</sub> |

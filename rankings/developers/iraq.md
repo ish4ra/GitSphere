@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Aziz-AXG"><img src="https://avatars.githubusercontent.com/u/74980212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziz-AXG"><b>Aziz falah</b></a><br><sub>&#64;Aziz-AXG</sub></td>
-<td align="right"><b>3,591</b></td>
+<td align="right"><b>3,590</b></td>
 <td align="right">23</td>
 <td><sub>Baghdad, Iraq</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/TARQkop"><img src="https://avatars.githubusercontent.com/u/210092720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TARQkop"><b>TARIQ</b></a><br><sub>&#64;TARQkop</sub></td>
-<td align="right"><b>211</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">28</td>
 <td><sub>IRAQ</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Om4r-007"><img src="https://avatars.githubusercontent.com/u/138994630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Om4r-007"><b>Omar Imad</b></a><br><sub>&#64;Om4r-007</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">8</td>
 <td><sub>Baghdad / Iraq</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/khaledDiZ"><img src="https://avatars.githubusercontent.com/u/37052052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledDiZ"><b>Khaled Breaker</b></a><br><sub>&#64;khaledDiZ</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">43</td>
 <td><sub>Baghdad</sub></td>
 </tr>
@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/ultradevx"><img src="https://avatars.githubusercontent.com/u/77267002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ultradevx"><b>Mohammed Khalid</b></a><br><sub>&#64;ultradevx</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">27</td>
+<td><sub>Iraq, Krd, Erbil</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/Gruce"><img src="https://avatars.githubusercontent.com/u/5357529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gruce"><b>Hasan Alkarnosy</b></a><br><sub>&#64;Gruce</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">43</td>
 <td><sub>Iraq, Basra</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/ultradevx"><img src="https://avatars.githubusercontent.com/u/77267002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ultradevx"><b>Mohammed Khalid</b></a><br><sub>&#64;ultradevx</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">27</td>
-<td><sub>Iraq, Krd, Erbil</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>

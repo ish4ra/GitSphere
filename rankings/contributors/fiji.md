@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/SMani0547"><img src="https://avatars.githubusercontent.com/u/166791610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SMani0547"><b>Shiva Mani Goundar</b></a><br><sub>&#64;SMani0547 · 19 followers</sub></td>
-<td align="right"><b>438</b></td>
-<td align="right">367</td>
+<td align="right"><b>434</b></td>
+<td align="right">365</td>
 <td align="right">46</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -521,6 +521,15 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/Nshcn"><img src="https://avatars.githubusercontent.com/u/20952266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nshcn"><b>Bill Zhan</b></a><br><sub>&#64;Nshcn · 2 followers</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/xiamulo"><img src="https://avatars.githubusercontent.com/u/47745636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiamulo"><b>Gin Group</b></a><br><sub>&#64;xiamulo · 2 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
@@ -529,7 +538,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Kushal5"><img src="https://avatars.githubusercontent.com/u/17171560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kushal5"><b>Kush</b></a><br><sub>&#64;Kushal5 · 11 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">11</td>
@@ -538,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/pzypxh"><img src="https://avatars.githubusercontent.com/u/35051409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pzypxh"><b>James Pang</b></a><br><sub>&#64;pzypxh · 8 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
@@ -547,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/csc792463339"><img src="https://avatars.githubusercontent.com/u/14361365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csc792463339"><b>csc</b></a><br><sub>&#64;csc792463339 · 1 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
@@ -556,7 +565,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/liliagrisina"><img src="https://avatars.githubusercontent.com/u/129134174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liliagrisina"><b>Lilias</b></a><br><sub>&#64;liliagrisina · 0 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
@@ -565,19 +574,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/2602lim"><img src="https://avatars.githubusercontent.com/u/29473037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2602lim"><b>lvhongjie</b></a><br><sub>&#64;2602lim · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/Nshcn"><img src="https://avatars.githubusercontent.com/u/20952266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nshcn"><b>Bill Zhan</b></a><br><sub>&#64;Nshcn · 2 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -994,7 +994,7 @@
 | 🥈 | [VanTam](https://github.com/VanTam-CN) <sub>&#64;VanTam-CN</sub> | **22** | #15 |
 | 🥉 | [xubo](https://github.com/helloxubo) <sub>&#64;helloxubo</sub> | **14** | #36 |
 | 4 | [Cooper](https://github.com/Amdeo) <sub>&#64;Amdeo</sub> | **5** | #1 |
-| 5 | [Gin Group](https://github.com/xiamulo) <sub>&#64;xiamulo</sub> | **5** | #56 |
+| 5 | [Gin Group](https://github.com/xiamulo) <sub>&#64;xiamulo</sub> | **5** | #57 |
 | 6 | [Rudr Prasad](https://github.com/rudrprasad05) <sub>&#64;rudrprasad05</sub> | **4** | #12 |
 | 7 | [phpoh](https://github.com/phpoh) <sub>&#64;phpoh</sub> | **4** | #14 |
 | 8 | [Mike Wojcik](https://github.com/panyy0) <sub>&#64;panyy0</sub> | **4** | #42 |

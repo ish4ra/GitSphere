@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 785</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 149</sub> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 149</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -378,11 +378,11 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/versecafe"><img src="https://avatars.githubusercontent.com/u/147033096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/versecafe"><b>versecafe</b></a><br><sub>&#64;versecafe · 59 followers</sub></td>
-<td align="right"><b>262</b></td>
-<td align="right">93</td>
-<td align="right">90</td>
-<td align="right">11</td>
-<td align="right">50</td>
+<td align="right"><b>254</b></td>
+<td align="right">91</td>
+<td align="right">88</td>
+<td align="right">10</td>
+<td align="right">49</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -485,19 +485,19 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/DrBrad"><img src="https://avatars.githubusercontent.com/u/20123198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrBrad"><b>Brad</b></a><br><sub>&#64;DrBrad · 64 followers</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">174</td>
-<td align="right">2</td>
+<td><a href="https://github.com/fengxiaocan"><img src="https://avatars.githubusercontent.com/u/20093555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fengxiaocan"><b>Noah</b></a><br><sub>&#64;fengxiaocan · 3 followers</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">167</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/fengxiaocan"><img src="https://avatars.githubusercontent.com/u/20093555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fengxiaocan"><b>Noah</b></a><br><sub>&#64;fengxiaocan · 3 followers</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">167</td>
-<td align="right">0</td>
+<td><a href="https://github.com/DrBrad"><img src="https://avatars.githubusercontent.com/u/20123198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrBrad"><b>Brad</b></a><br><sub>&#64;DrBrad · 64 followers</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">166</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1002,7 +1002,7 @@
 | 7 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **128** | #16 |
 | 8 | [Tetstack](https://github.com/PicasoTheDeal) <sub>&#64;PicasoTheDeal</sub> | **122** | #2 |
 | 9 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **112** | #9 |
-| 10 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **90** | #40 |
+| 10 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **88** | #40 |
 
 </details>
 
@@ -1020,7 +1020,7 @@
 | 7 | [Pavel Kasila](https://github.com/pkasila) <sub>&#64;pkasila</sub> | **16** | #41 |
 | 8 | [nvk](https://github.com/nvk) <sub>&#64;nvk</sub> | **14** | #11 |
 | 9 | [Kavish](https://github.com/kabbagepatch) <sub>&#64;kabbagepatch</sub> | **12** | #26 |
-| 10 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **11** | #40 |
+| 10 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **10** | #40 |
 
 </details>
 
@@ -1036,7 +1036,7 @@
 | 5 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **76** | #6 |
 | 6 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **63** | #5 |
 | 7 | [Joel Cato](https://github.com/joelcato) <sub>&#64;joelcato</sub> | **62** | #58 |
-| 8 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **50** | #40 |
+| 8 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **49** | #40 |
 | 9 | [Penguin](https://github.com/PenguinDOOM) <sub>&#64;PenguinDOOM</sub> | **47** | #17 |
 | 10 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **39** | #1 |
 
@@ -1046,7 +1046,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 785 discovered developers (597 awaiting measurement).
+- **Measured:** 188 of 1,019 discovered developers (831 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 14 in round 1.

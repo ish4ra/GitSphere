@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/stdevPavelmc"><img src="https://avatars.githubusercontent.com/u/42220093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stdevPavelmc"><b>Pavel Milanes (CO7WT)</b></a><br><sub>&#64;stdevPavelmc</sub></td>
 <td align="right"><b>74</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><sub>Camagüey, Cuba</sub></td>
 </tr>
 <tr>
@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><a href="https://github.com/kaelthasmanu"><img src="https://avatars.githubusercontent.com/u/39976595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaelthasmanu"><b>Manuel Gorrin</b></a><br><sub>&#64;kaelthasmanu</sub></td>
 <td align="right"><b>28</b></td>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>

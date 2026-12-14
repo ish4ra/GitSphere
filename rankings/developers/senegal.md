@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/eliaswalyba"><img src="https://avatars.githubusercontent.com/u/19255763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliaswalyba"><b>Elias W. BA</b></a><br><sub>&#64;eliaswalyba</sub></td>
-<td align="right"><b>212</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">50</td>
 <td><sub>Dakar, Sénégal</sub></td>
 </tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/khossdev"><img src="https://avatars.githubusercontent.com/u/90140491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khossdev"><b>Alpha Diop</b></a><br><sub>&#64;khossdev</sub></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">77</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>

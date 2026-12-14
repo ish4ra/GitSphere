@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mayonorris"><img src="https://avatars.githubusercontent.com/u/78285134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayonorris"><b>Mayo Takémsi Norris KADANGA</b></a><br><sub>&#64;mayonorris</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">37</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
@@ -325,24 +325,24 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/JosephESSEY"><img src="https://avatars.githubusercontent.com/u/147409350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JosephESSEY"><b>Joseph ESSEY</b></a><br><sub>&#64;JosephESSEY</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">48</td>
-<td><sub>Lomé, Togo</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/bilclever"><img src="https://avatars.githubusercontent.com/u/153348076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilclever"><b>sanoussi bilale</b></a><br><sub>&#64;bilclever</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">16</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/PALOUKI"><img src="https://avatars.githubusercontent.com/u/161507086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PALOUKI"><b>PALOUKI SOBO Eham Godbless</b></a><br><sub>&#64;PALOUKI</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">54</td>
 <td><sub>Lomé-Togo</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/JosephESSEY"><img src="https://avatars.githubusercontent.com/u/147409350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JosephESSEY"><b>Joseph ESSEY</b></a><br><sub>&#64;JosephESSEY</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">48</td>
+<td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -409,80 +409,80 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Ygryan360"><img src="https://avatars.githubusercontent.com/u/139383014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ygryan360"><b>Rayane</b></a><br><sub>&#64;Ygryan360</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">24</td>
-<td><sub>Lomé, Togo</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/elnomanu13"><img src="https://avatars.githubusercontent.com/u/151750692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elnomanu13"><b>Emmanuel Nono Komivi KOWOUVI (Alias: elnomanu13)</b></a><br><sub>&#64;elnomanu13</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">7</td>
 <td><sub>TOGO</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/charlesdzadu"><img src="https://avatars.githubusercontent.com/u/63238348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charlesdzadu"><b>Charles DZADU</b></a><br><sub>&#64;charlesdzadu</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">92</td>
 <td><sub>Lomé - Togo</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/stephanekuma"><img src="https://avatars.githubusercontent.com/u/49621914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephanekuma"><b>Stéphane Kuma</b></a><br><sub>&#64;stephanekuma</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">52</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/JeanKouss"><img src="https://avatars.githubusercontent.com/u/70731505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeanKouss"><b>Ekoé Jean</b></a><br><sub>&#64;JeanKouss</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">45</td>
 <td><sub>Lomé,Togo</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/kodjosama"><img src="https://avatars.githubusercontent.com/u/5296904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kodjosama"><b>Kodjo Edem A.</b></a><br><sub>&#64;kodjosama</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">27</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Borisw123"><img src="https://avatars.githubusercontent.com/u/75643057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Borisw123"><b>Koffi Boris Gilbride WOGLO</b></a><br><sub>&#64;Borisw123</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">14</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Einswilli"><img src="https://avatars.githubusercontent.com/u/61468993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Einswilli"><b>#Einswilli</b></a><br><sub>&#64;Einswilli</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td><sub>Lomé</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/tiger-githubb"><img src="https://avatars.githubusercontent.com/u/98205891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiger-githubb"><b>KARBOU Aristide</b></a><br><sub>&#64;tiger-githubb</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">116</td>
 <td><sub>Lomé-Togo</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/nehiyr-ben-elohim"><img src="https://avatars.githubusercontent.com/u/23082831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nehiyr-ben-elohim"><b>POTCHONA Essosolam justin (Nehiyr)</b></a><br><sub>&#64;nehiyr-ben-elohim</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">31</td>
 <td><sub>Lomé Togo</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/ojotemi"><img src="https://avatars.githubusercontent.com/u/44756140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ojotemi"><b>Abdel Matyne</b></a><br><sub>&#64;ojotemi</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">31</td>
 <td><sub>Lomé, TOGO</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/Ygryan360"><img src="https://avatars.githubusercontent.com/u/139383014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ygryan360"><b>Rayane</b></a><br><sub>&#64;Ygryan360</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">24</td>
+<td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>

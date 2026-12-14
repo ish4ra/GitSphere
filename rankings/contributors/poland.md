@@ -81,11 +81,11 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/twardoch"><img src="https://avatars.githubusercontent.com/u/519108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twardoch"><b>Adam Twardoch</b></a><br><sub>&#64;twardoch · 243 followers</sub></td>
-<td align="right"><b>6,235</b></td>
-<td align="right">6,174</td>
+<td align="right"><b>6,207</b></td>
+<td align="right">6,149</td>
 <td align="right">13</td>
 <td align="right">0</td>
-<td align="right">12</td>
+<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -315,11 +315,11 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/wmertens"><img src="https://avatars.githubusercontent.com/u/54934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wmertens"><b>Wout Mertens</b></a><br><sub>&#64;wmertens · 181 followers</sub></td>
-<td align="right"><b>1,958</b></td>
-<td align="right">1,466</td>
-<td align="right">175</td>
-<td align="right">249</td>
-<td align="right">49</td>
+<td align="right"><b>1,987</b></td>
+<td align="right">1,490</td>
+<td align="right">176</td>
+<td align="right">243</td>
+<td align="right">58</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -774,10 +774,10 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/janisozaur"><img src="https://avatars.githubusercontent.com/u/550290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janisozaur"><b>Michał Janiszewski</b></a><br><sub>&#64;janisozaur · 103 followers</sub></td>
-<td align="right"><b>470</b></td>
-<td align="right">190</td>
+<td align="right"><b>467</b></td>
+<td align="right">189</td>
 <td align="right">146</td>
-<td align="right">89</td>
+<td align="right">87</td>
 <td align="right">18</td>
 </tr>
 <tr>
@@ -961,7 +961,7 @@
 | 125 | [Andrzej Śliwa](https://github.com/andrzejsliwa) <sub>&#64;andrzejsliwa</sub> | **81** | 68 | 0 | 0 | 0 |
 | 126 | [Vitaly Shukela](https://github.com/vi) <sub>&#64;vi</sub> | **79** | 36 | 1 | 1 | 38 |
 | 127 | [hanks](https://github.com/hanks-zyh) <sub>&#64;hanks-zyh</sub> | **64** | 57 | 2 | 0 | 0 |
-| 128 | [Mariusz Nowak](https://github.com/medikoo) <sub>&#64;medikoo</sub> | **58** | 46 | 1 | 0 | 7 |
+| 128 | [Mariusz Nowak](https://github.com/medikoo) <sub>&#64;medikoo</sub> | **61** | 48 | 1 | 1 | 7 |
 | 129 | [Krzysztof Magosa](https://github.com/krzysztof-magosa) <sub>&#64;krzysztof-magosa</sub> | **56** | 46 | 0 | 0 | 3 |
 | 130 | [Karol Majek](https://github.com/karolmajek) <sub>&#64;karolmajek</sub> | **48** | 43 | 0 | 0 | 3 |
 | 131 | [Marek Goldmann](https://github.com/goldmann) <sub>&#64;goldmann</sub> | **46** | 23 | 3 | 14 | 2 |

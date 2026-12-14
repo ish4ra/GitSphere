@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟡 825</sub></a> | <a href="./contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 100</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟡 826</sub></a> | <a href="./contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 100</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -409,318 +409,318 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/srix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srix/pytamil"><b>srix/pytamil</b></a><br><sub>பைந்தமிழ் (pytamil) library is intended to be used in analysis of tamil literary work. A wealth of knowledge is hidden…</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">10</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-couchbase-plugin"><b>triniwiz/nativescript-couchbase-plugin</b></a></td>
 <td align="right"><b>53</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/Awesome-Mint-Setup"><b>trinib/Awesome-Mint-Setup</b></a><br><sub>😎 Awesome setup for Linux Mint Cinnamon (Ubuntu)</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-stripe"><b>triniwiz/nativescript-stripe</b></a></td>
 <td align="right"><b>48</b></td>
 <td align="right">32</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/IWhoI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IWhoI/SubnauticaVREnhancements"><b>IWhoI/SubnauticaVREnhancements</b></a><br><sub>Code for the Subnautica VR Enhancements Mod</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-splashscreen"><b>triniwiz/nativescript-splashscreen</b></a></td>
 <td align="right"><b>46</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-image-cache-it"><b>triniwiz/nativescript-image-cache-it</b></a><br><sub>Image caching plugin for nativescript</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">20</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/callmenick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmenick/Slack-CSS-Logo"><b>callmenick/Slack-CSS-Logo</b></a><br><sub>Slack animating logo built with only CSS</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">29</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-videorecorder"><b>triniwiz/nativescript-videorecorder</b></a><br><sub>:video&#95;camera: NativeScript plugin for Video Recording . :video&#95;camera:</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">27</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-webrtc"><b>triniwiz/nativescript-webrtc</b></a></td>
 <td align="right"><b>42</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-toasty"><b>triniwiz/nativescript-toasty</b></a><br><sub>:bread: NativeScript toast plugin :bread:</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/callmenick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmenick/Flexbox-Examples"><b>callmenick/Flexbox-Examples</b></a><br><sub>Some layout demos built with flexbox.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">20</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/creativenull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creativenull/nvim-config"><b>creativenull/nvim-config</b></a> <sub>archived</sub><br><sub>My neovim config in lua that I use to experiment new features and plugins</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/dwayne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwayne/elm-conduit"><b>dwayne/elm-conduit</b></a><br><sub>Conduit, an Elm SPA for RealWorld&#39;s Medium.com clone.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">1</td>
 <td>Elm</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/uwidcit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uwidcit/flaskmvc"><b>uwidcit/flaskmvc</b></a><br><sub>A template for flask applications structured in the Model View Controller pattern.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">273</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/dwayne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwayne/elm-2048"><b>dwayne/elm-2048</b></a><br><sub>A 2048 clone written in Elm.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">1</td>
 <td>Elm</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-accordion"><b>triniwiz/nativescript-accordion</b></a></td>
 <td align="right"><b>38</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/ArmstrongSubero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArmstrongSubero/RISCV-Embedded"><b>ArmstrongSubero/RISCV-Embedded</b></a><br><sub>Software and Projects for the RISC-V Embedded Group specifically the CH32V Microcontrollers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-youtubeplayer"><b>triniwiz/nativescript-youtubeplayer</b></a></td>
 <td align="right"><b>34</b></td>
 <td align="right">18</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-downloader"><b>triniwiz/nativescript-downloader</b></a></td>
 <td align="right"><b>33</b></td>
 <td align="right">18</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/chrisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisdev/pinax-theme-foundation"><b>chrisdev/pinax-theme-foundation</b></a><br><sub>pinax theme based on Foundation by zurb</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/ArmstrongSubero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArmstrongSubero/rvcircuit-studio"><b>ArmstrongSubero/rvcircuit-studio</b></a><br><sub>Desktop CircuitPython IDE with debugger, serial REPL, plotter, and library manager</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/itstargetconfirmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itstargetconfirmed/flash-loan-sample"><b>itstargetconfirmed/flash-loan-sample</b></a><br><sub>A sample implementation of a flash loan provider and flash loan user using Fake USDT.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">20</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-canvas-plugin"><b>triniwiz/nativescript-canvas-plugin</b></a> <sub>archived</sub><br><sub>The source is now managed at https://github.com/NativeScript/canvas</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/KevinGirardx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevinGirardx/qb-radialmenu"><b>KevinGirardx/qb-radialmenu</b></a><br><sub>Edit of qb-radialmenu</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">14</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/chrisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisdev/django-flatpages-x"><b>chrisdev/django-flatpages-x</b></a><br><sub>Some basic extensions for django.contrib.flatpages to allow for features such as meta tags and images</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/capacitor-image-cache"><b>triniwiz/capacitor-image-cache</b></a></td>
 <td align="right"><b>29</b></td>
 <td align="right">10</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Somi-Project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Somi-Project/Somi"><b>Somi-Project/Somi</b></a><br><sub>Local-first AI agent framework with GUI, memory, web search, personality constructs, speech i/o, tools, skills, CLI &amp; T…</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Snickdx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Snickdx/pwadocs"><b>Snickdx/pwadocs</b></a><br><sub>Turn your mkdocs site into a PWA</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">5</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/KevinGirardx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevinGirardx/kevin-weaponscratch"><b>KevinGirardx/kevin-weaponscratch</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">11</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/fitcomtt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fitcomtt/parse-starter"><b>fitcomtt/parse-starter</b></a><br><sub>Ionic Parse Starter</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/wyntonfranklin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wyntonfranklin/simple-file-server"><b>wyntonfranklin/simple-file-server</b></a><br><sub>A php files server without a database. Easily share your pictures and documents.</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">7</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/ArmstrongSubero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArmstrongSubero/dabao-sdk"><b>ArmstrongSubero/dabao-sdk</b></a><br><sub>Bare metal C SDK for the Baochip-1x RISC-V SoC</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">6</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/KevinGirardx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevinGirardx/kevin-storageunits"><b>KevinGirardx/kevin-storageunits</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">3</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/capacitor-downloader"><b>triniwiz/capacitor-downloader</b></a></td>
 <td align="right"><b>24</b></td>
 <td align="right">19</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/JadeOfMaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JadeOfMaar/SterlingSystems"><b>JadeOfMaar/SterlingSystems</b></a><br><sub>A very large KSP mod. Similar scope to Far Future Tech or KSP Interstellar</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-mason"><b>triniwiz/nativescript-mason</b></a><br><sub>Web layout for NativeScript: flexbox, grid and HTML-like native elements on iOS, Android, Windows and Linux, powered by…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/godlyranchdressing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godlyranchdressing/retrowave-theme"><b>godlyranchdressing/retrowave-theme</b></a></td>
 <td align="right"><b>24</b></td>
 <td align="right">4</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-three"><b>triniwiz/nativescript-three</b></a> <sub>archived</sub><br><sub>The source is now managed at https://github.com/NativeScript/canvas</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-popup"><b>triniwiz/nativescript-popup</b></a></td>
 <td align="right"><b>22</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-pusher"><b>triniwiz/nativescript-pusher</b></a><br><sub>Pusher SDK for NativeScript</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/dwayne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwayne/elm-7guis"><b>dwayne/elm-7guis</b></a><br><sub>7GUIs in Elm.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">3</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/msanatan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msanatan/django_graphql_movies"><b>msanatan/django&#95;graphql&#95;movies</b></a> <sub>archived</sub><br><sub>An example GraphQL API built with Django and Graphene</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-star-ratings"><b>triniwiz/nativescript-star-ratings</b></a><br><sub>NativeScript star ratings UI component plugin.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/callmenick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmenick/CSS-Presentation"><b>callmenick/CSS-Presentation</b></a><br><sub>My CSS presentation (demos included), that I gave at Hack Reactor</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">4</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/godlyranchdressing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godlyranchdressing/Adwaita-Slim"><b>godlyranchdressing/Adwaita-Slim</b></a><br><sub>Slim Adwaita.</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">3</td>
-<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -733,8 +733,8 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 16 | ████████ | 894 | #21 <a href="https://github.com/hyusap/deconstructor">hyusap/deconstructor</a> |
-| CSS | 13 | ██████▌ | 1.8k | #13 <a href="https://github.com/callmenick/Animating-Hamburger-Icons">callmenick/Animating-Hamburger-Icons</a> |
-| Python | 12 | ██████ | 2.1k | #8 <a href="https://github.com/chrisdev/django-pandas">chrisdev/django-pandas</a> |
+| Python | 13 | ██████▌ | 2.1k | #8 <a href="https://github.com/chrisdev/django-pandas">chrisdev/django-pandas</a> |
+| CSS | 12 | ██████ | 1.8k | #13 <a href="https://github.com/callmenick/Animating-Hamburger-Icons">callmenick/Animating-Hamburger-Icons</a> |
 | Go | 7 | ███▌ | 36k | #1 <a href="https://github.com/labstack/echo">labstack/echo</a> |
 | JavaScript | 7 | ███▌ | 713 | #17 <a href="https://github.com/nimit95/Real-world-Design-Patterns-Node-JS">nimit95/Real-world-Design-Patterns-Node…</a> |
 | Lua | 7 | ███▌ | 582 | #19 <a href="https://github.com/creativenull/efmls-configs-nvim">creativenull/efmls-configs-nvim</a> |
@@ -743,9 +743,9 @@
 | C | 4 | ██ | 232 | #37 <a href="https://github.com/ArmstrongSubero/PIC16-Projects">ArmstrongSubero/PIC16-Projects</a> |
 | HTML | 4 | ██ | 140 | #46 <a href="https://github.com/fromdev/tools">fromdev/tools</a> |
 | C# | 3 | █▌ | 180 | #32 <a href="https://github.com/foohyfooh/PKHeXPluginPile">foohyfooh/PKHeXPluginPile</a> |
-| Java | 3 | █▌ | 98 | #61 <a href="https://github.com/triniwiz/nativescript-image-cache-it">triniwiz/nativescript-image-cache-it</a> |
+| Java | 3 | █▌ | 98 | #62 <a href="https://github.com/triniwiz/nativescript-image-cache-it">triniwiz/nativescript-image-cache-it</a> |
 | No language detected | 2 | █ | 4.5k | #3 <a href="https://github.com/trinib/Linux-Bash-Commands">trinib/Linux-Bash-Commands</a> |
-| Elm | 2 | █ | 81 | #68 <a href="https://github.com/dwayne/elm-conduit">dwayne/elm-conduit</a> |
+| Elm | 2 | █ | 81 | #69 <a href="https://github.com/dwayne/elm-conduit">dwayne/elm-conduit</a> |
 | Ruby | 1 | ▌ | 1.2k | #6 <a href="https://github.com/inket/update_xcode_plugins">inket/update&#95;xcode&#95;plugins</a> |
 | YAML | 1 | ▌ | 908 | #7 <a href="https://github.com/trinib/AdGuard-WireGuard-Unbound-DNScrypt">trinib/AdGuard-WireGuard-Unbound-DNScry…</a> |
 | Objective-C | 1 | ▌ | 619 | #9 <a href="https://github.com/inket/Autoclick">inket/Autoclick</a> |
@@ -754,9 +754,9 @@
 | Haskell | 1 | ▌ | 93 | #34 <a href="https://github.com/dwayne/haskell-programming">dwayne/haskell-programming</a> |
 | Jupyter Notebook | 1 | ▌ | 68 | #48 <a href="https://github.com/aaanthonyyy/CircuitNet">aaanthonyyy/CircuitNet</a> |
 | Elixir | 1 | ▌ | 62 | #50 <a href="https://github.com/matteing/opal">matteing/opal</a> |
-| Solidity | 1 | ▌ | 31 | #77 <a href="https://github.com/itstargetconfirmed/flash-loan-sample">itstargetconfirmed/flash-loan-sample</a> |
-| PHP | 1 | ▌ | 25 | #86 <a href="https://github.com/wyntonfranklin/simple-file-server">wyntonfranklin/simple-file-server</a> |
-| Rust | 1 | ▌ | 24 | #91 <a href="https://github.com/triniwiz/nativescript-mason">triniwiz/nativescript-mason</a> |
+| Solidity | 1 | ▌ | 31 | #78 <a href="https://github.com/itstargetconfirmed/flash-loan-sample">itstargetconfirmed/flash-loan-sample</a> |
+| PHP | 1 | ▌ | 25 | #87 <a href="https://github.com/wyntonfranklin/simple-file-server">wyntonfranklin/simple-file-server</a> |
+| Rust | 1 | ▌ | 24 | #92 <a href="https://github.com/triniwiz/nativescript-mason">triniwiz/nativescript-mason</a> |
 
 </details>
 
@@ -766,7 +766,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
-- 136 multi-repository owners are queued for expansion.
+- 130 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

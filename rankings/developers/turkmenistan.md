@@ -136,16 +136,16 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Kesha005"><img src="https://avatars.githubusercontent.com/u/106481430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kesha005"><b>Kerimberdi Saparow</b></a><br><sub>&#64;Kesha005</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">38</td>
+<td><a href="https://github.com/vbauerster"><img src="https://avatars.githubusercontent.com/u/2206533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vbauerster"><b>Vladimir Bauer</b></a><br><sub>&#64;vbauerster</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">144</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/vbauerster"><img src="https://avatars.githubusercontent.com/u/2206533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vbauerster"><b>Vladimir Bauer</b></a><br><sub>&#64;vbauerster</sub></td>
+<td><a href="https://github.com/Kesha005"><img src="https://avatars.githubusercontent.com/u/106481430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kesha005"><b>Kerimberdi Saparow</b></a><br><sub>&#64;Kesha005</sub></td>
 <td align="right"><b>65</b></td>
-<td align="right">144</td>
+<td align="right">38</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
@@ -220,17 +220,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/pmuhammedov"><img src="https://avatars.githubusercontent.com/u/78790183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmuhammedov"><b>Pena Muhammedov</b></a><br><sub>&#64;pmuhammedov</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">41</td>
-<td><sub>Ashgabat, Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/orazgulcayew"><img src="https://avatars.githubusercontent.com/u/97003268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazgulcayew"><b>Oraz Gulchayev</b></a><br><sub>&#64;orazgulcayew</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">48</td>
 <td><sub>Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/pmuhammedov"><img src="https://avatars.githubusercontent.com/u/78790183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmuhammedov"><b>Pena Muhammedov</b></a><br><sub>&#64;pmuhammedov</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">41</td>
+<td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>

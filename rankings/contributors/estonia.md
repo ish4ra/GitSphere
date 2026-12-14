@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;171k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;172k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
 
 </div>
 
@@ -90,19 +90,19 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Param-Harrison"><img src="https://avatars.githubusercontent.com/u/2607519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Param-Harrison"><b>Paramanantham Harrison</b></a><br><sub>&#64;Param-Harrison · 103 followers</sub></td>
-<td align="right"><b>4,423</b></td>
-<td align="right">2,208</td>
-<td align="right">953</td>
+<td align="right"><b>5,229</b></td>
+<td align="right">2,703</td>
+<td align="right">1,206</td>
 <td align="right">6</td>
-<td align="right">1,193</td>
+<td align="right">1,248</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Gizmotronn"><img src="https://avatars.githubusercontent.com/u/31812229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gizmotronn"><b>Liam Martin</b></a><br><sub>&#64;Gizmotronn · 111 followers</sub></td>
-<td align="right"><b>3,394</b></td>
-<td align="right">2,859</td>
-<td align="right">357</td>
-<td align="right">115</td>
+<td align="right"><b>3,567</b></td>
+<td align="right">3,002</td>
+<td align="right">388</td>
+<td align="right">118</td>
 <td align="right">47</td>
 </tr>
 <tr>
@@ -306,11 +306,11 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/stefanoamorelli"><img src="https://avatars.githubusercontent.com/u/10986064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanoamorelli"><b>Stefano Amorelli</b></a><br><sub>&#64;stefanoamorelli · 115 followers</sub></td>
-<td align="right"><b>852</b></td>
-<td align="right">539</td>
-<td align="right">129</td>
+<td align="right"><b>843</b></td>
+<td align="right">540</td>
+<td align="right">126</td>
 <td align="right">113</td>
-<td align="right">17</td>
+<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/antonarhipov"><img src="https://avatars.githubusercontent.com/u/177047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonarhipov"><b>Anton Arhipov</b></a><br><sub>&#64;antonarhipov · 630 followers</sub></td>
+<td><a href="https://github.com/antonarhipov"><img src="https://avatars.githubusercontent.com/u/177047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonarhipov"><b>Anton Arhipov</b></a><br><sub>&#64;antonarhipov · 631 followers</sub></td>
 <td align="right"><b>665</b></td>
 <td align="right">628</td>
 <td align="right">5</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/joe-bell"><img src="https://avatars.githubusercontent.com/u/7349341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joe-bell"><b>Joe Bell</b></a><br><sub>&#64;joe-bell · 1,032 followers</sub></td>
+<td><a href="https://github.com/joe-bell"><img src="https://avatars.githubusercontent.com/u/7349341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joe-bell"><b>Joe Bell</b></a><br><sub>&#64;joe-bell · 1,033 followers</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">171</td>
 <td align="right">139</td>
@@ -994,8 +994,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Ersin KOÇ](https://github.com/ersinkoc) <sub>&#64;ersinkoc</sub> | **4,285** | #1 |
 | 🥈 | [Rasmus Widing](https://github.com/Wirasm) <sub>&#64;Wirasm</sub> | **3,210** | #2 |
-| 🥉 | [Kateryna](https://github.com/krambertech) <sub>&#64;krambertech</sub> | **1,084** | #18 |
-| 4 | [Paramanantham Harrison](https://github.com/Param-Harrison) <sub>&#64;Param-Harrison</sub> | **953** | #8 |
+| 🥉 | [Paramanantham Harrison](https://github.com/Param-Harrison) <sub>&#64;Param-Harrison</sub> | **1,206** | #8 |
+| 4 | [Kateryna](https://github.com/krambertech) <sub>&#64;krambertech</sub> | **1,084** | #18 |
 | 5 | [Thomas Klemm](https://github.com/thomasklemm) <sub>&#64;thomasklemm</sub> | **793** | #4 |
 | 6 | [Iman Tumorang](https://github.com/bxcodec) <sub>&#64;bxcodec</sub> | **768** | #5 |
 | 7 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **733** | #12 |
@@ -1019,7 +1019,7 @@
 | 7 | [Rasmus Widing](https://github.com/Wirasm) <sub>&#64;Wirasm</sub> | **172** | #2 |
 | 8 | [Simmo Saan](https://github.com/sim642) <sub>&#64;sim642</sub> | **169** | #23 |
 | 9 | [Denys Smirnov](https://github.com/dennwc) <sub>&#64;dennwc</sub> | **119** | #55 |
-| 10 | [Liam Martin](https://github.com/Gizmotronn) <sub>&#64;Gizmotronn</sub> | **115** | #9 |
+| 10 | [Liam Martin](https://github.com/Gizmotronn) <sub>&#64;Gizmotronn</sub> | **118** | #9 |
 
 </details>
 
@@ -1029,7 +1029,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Rasmus Widing](https://github.com/Wirasm) <sub>&#64;Wirasm</sub> | **2,689** | #2 |
-| 🥈 | [Paramanantham Harrison](https://github.com/Param-Harrison) <sub>&#64;Param-Harrison</sub> | **1,193** | #8 |
+| 🥈 | [Paramanantham Harrison](https://github.com/Param-Harrison) <sub>&#64;Param-Harrison</sub> | **1,248** | #8 |
 | 🥉 | [Aleksei Lutkov](https://github.com/allut) <sub>&#64;allut</sub> | **654** | #22 |
 | 4 | [Pearu Peterson](https://github.com/pearu) <sub>&#64;pearu</sub> | **316** | #15 |
 | 5 | [Ersin KOÇ](https://github.com/ersinkoc) <sub>&#64;ersinkoc</sub> | **219** | #1 |
@@ -1045,7 +1045,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 179 of 1,235 discovered developers (1,056 awaiting measurement).
+- **Measured:** 179 of 1,237 discovered developers (1,058 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

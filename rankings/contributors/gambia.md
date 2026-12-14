@@ -143,19 +143,19 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/Juniorbarry26"><img src="https://avatars.githubusercontent.com/u/165874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juniorbarry26"><b>Alsainey Barry</b></a><br><sub>&#64;Juniorbarry26 · 9 followers</sub></td>
-<td align="right"><b>228</b></td>
-<td align="right">170</td>
-<td align="right">47</td>
+<td><a href="https://github.com/Ass-Gaye"><img src="https://avatars.githubusercontent.com/u/204865216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ass-Gaye"><b>Ass&#95;Gaye</b></a><br><sub>&#64;Ass-Gaye · 3 followers</sub></td>
+<td align="right"><b>219</b></td>
+<td align="right">195</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Ass-Gaye"><img src="https://avatars.githubusercontent.com/u/204865216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ass-Gaye"><b>Ass&#95;Gaye</b></a><br><sub>&#64;Ass-Gaye · 3 followers</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">195</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Juniorbarry26"><img src="https://avatars.githubusercontent.com/u/165874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juniorbarry26"><b>Alsainey Barry</b></a><br><sub>&#64;Juniorbarry26 · 9 followers</sub></td>
+<td align="right"><b>212</b></td>
+<td align="right">158</td>
+<td align="right">44</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -170,18 +170,18 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/assanlaye"><img src="https://avatars.githubusercontent.com/u/187187735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assanlaye"><b>Alassan Saine</b></a><br><sub>&#64;assanlaye · 4 followers</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">161</td>
+<td><a href="https://github.com/solomon344"><img src="https://avatars.githubusercontent.com/u/98554795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solomon344"><b>Solomon Williams</b></a><br><sub>&#64;solomon344 · 2 followers</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">159</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/solomon344"><img src="https://avatars.githubusercontent.com/u/98554795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solomon344"><b>Solomon Williams</b></a><br><sub>&#64;solomon344 · 2 followers</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">144</td>
+<td><a href="https://github.com/assanlaye"><img src="https://avatars.githubusercontent.com/u/187187735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assanlaye"><b>Alassan Saine</b></a><br><sub>&#64;assanlaye · 4 followers</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">161</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -351,8 +351,8 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/fiture99"><img src="https://avatars.githubusercontent.com/u/50606948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fiture99"><b>Lamin Jawneh</b></a><br><sub>&#64;fiture99 · 1 followers</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">66</td>
+<td align="right"><b>73</b></td>
+<td align="right">65</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -960,7 +960,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Saul Zayn](https://github.com/ZaynSaul) <sub>&#64;ZaynSaul</sub> | **187** | #2 |
-| 🥈 | [Alsainey Barry](https://github.com/Juniorbarry26) <sub>&#64;Juniorbarry26</sub> | **47** | #14 |
+| 🥈 | [Alsainey Barry](https://github.com/Juniorbarry26) <sub>&#64;Juniorbarry26</sub> | **44** | #15 |
 | 🥉 | [ebrima touray](https://github.com/touraye) <sub>&#64;touraye</sub> | **42** | #10 |
 | 4 | [Musa Jawo](https://github.com/Musbi8788) <sub>&#64;Musbi8788</sub> | **32** | #16 |
 | 5 | [Momodou khan](https://github.com/khanmomodou101) <sub>&#64;khanmomodou101</sub> | **26** | #12 |

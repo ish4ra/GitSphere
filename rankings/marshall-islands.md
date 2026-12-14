@@ -591,136 +591,136 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/PasarProtocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PasarProtocol/PasarDAssist"><b>PasarProtocol/PasarDAssist</b></a><br><sub>Pasar decentralized assist service that keeps listening events from the contract on ESC chain and organize the NFTs dat…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/PasarProtocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PasarProtocol/PasarDAssist-Deprecated"><b>PasarProtocol/PasarDAssist-Deprecated</b></a><br><sub>Pasar decentralized assist service that keeps listening events from the contract on ESC chain and organize the NFTs dat…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/PasarProtocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PasarProtocol/PasarDocs"><b>PasarProtocol/PasarDocs</b></a><br><sub>The collection of introduction and guiance documents related to Pasar dentralized marketplace</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/PasarProtocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PasarProtocol/PasarSDK"><b>PasarProtocol/PasarSDK</b></a><br><sub>Pasar SDK is the set of service APIs provided from Pasar platform and can be integrated into any NFT project website.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/tasdao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tasdao/digest"><b>tasdao/digest</b></a><br><sub>Ape Society Digest</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">87</td>
 <td><img src="https://github.com/AGON-Markets.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AGON-Markets/agon-markets.github.io"><b>AGON-Markets/agon-markets.github.io</b></a><br><sub>AGON litepaper — on-chain sports betting &amp; an open AI Agent Arena on Base. Public testnet, pre-token. Canonical: agon.m…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">88</td>
 <td><img src="https://github.com/AHALIA-COMPUTER-SOCIETY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHALIA-COMPUTER-SOCIETY/.github"><b>AHALIA-COMPUTER-SOCIETY/.github</b></a> <sub>archived</sub><br><sub>just a readme.md</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">89</td>
 <td><img src="https://github.com/baolood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baolood/project-anchor"><b>baolood/project-anchor</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/bloodangelbourne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bloodangelbourne/bloodangelbourne"><b>bloodangelbourne/bloodangelbourne</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/broomredzilla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/broomredzilla/broomredzilla"><b>broomredzilla/broomredzilla</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/cakespolbatona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cakespolbatona/cakespolbatona"><b>cakespolbatona/cakespolbatona</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
 <td><img src="https://github.com/casanovacoolboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casanovacoolboy/casanovacoolboy"><b>casanovacoolboy/casanovacoolboy</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/apptv"><b>Charles-Hello/apptv</b></a><br><sub>遥控器</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/BewlyCatControl"><b>Charles-Hello/BewlyCatControl</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/blog"><b>Charles-Hello/blog</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/CertificateManager"><b>Charles-Hello/CertificateManager</b></a><br><sub>用来解决root android证书挂载的问题。</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/Charles-Hello"><b>Charles-Hello/Charles-Hello</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/Charles-Hello.github.io"><b>Charles-Hello/Charles-Hello.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/duckmail"><b>Charles-Hello/duckmail</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/mtproxy"><b>Charles-Hello/mtproxy</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/patient-rice-d06c"><b>Charles-Hello/patient-rice-d06c</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/test_"><b>Charles-Hello/test&#95;</b></a><br><sub>测试</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/vue_blog"><b>Charles-Hello/vue&#95;blog</b></a><br><sub>demo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Vue</td>
 </tr>
 </tbody>
 </table>
@@ -728,18 +728,18 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by No language detected (27 repositories)</summary>
+<summary><b>18 languages</b> — led by No language detected (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 27 | ████████ | 669 | #6 <a href="https://github.com/P20-ORG/P-20-Blockchain">P20-ORG/P-20-Blockchain</a> |
-| TypeScript | 16 | ████▊ | 1.8k | #2 <a href="https://github.com/hashgraph-online/standards-sdk">hashgraph-online/standards-sdk</a> |
-| Python | 13 | ███▉ | 3.2k | #1 <a href="https://github.com/hashgraph-online/awesome-codex-plugins">hashgraph-online/awesome-codex-plugins</a> |
-| JavaScript | 9 | ██▋ | 210 | #11 <a href="https://github.com/hashgraph-online/skill-publish">hashgraph-online/skill-publish</a> |
+| No language detected | 26 | ████████ | 669 | #6 <a href="https://github.com/P20-ORG/P-20-Blockchain">P20-ORG/P-20-Blockchain</a> |
+| TypeScript | 17 | █████▎ | 1.8k | #2 <a href="https://github.com/hashgraph-online/standards-sdk">hashgraph-online/standards-sdk</a> |
+| Python | 12 | ███▊ | 3.2k | #1 <a href="https://github.com/hashgraph-online/awesome-codex-plugins">hashgraph-online/awesome-codex-plugins</a> |
+| JavaScript | 11 | ███▍ | 210 | #11 <a href="https://github.com/hashgraph-online/skill-publish">hashgraph-online/skill-publish</a> |
 | C++ | 7 | ██▏ | 307 | #10 <a href="https://github.com/portable-lce/portable-lce">portable-lce/portable-lce</a> |
 | HTML | 5 | █▌ | 1 | #65 <a href="https://github.com/djan-goon/Fitness-thing">djan-goon/Fitness-thing</a> |
-| Objective-C | 4 | █▏ | 83 | #14 <a href="https://github.com/Naville/WallpaperKit">Naville/WallpaperKit</a> |
-| PHP | 4 | █▏ | 6 | #44 <a href="https://github.com/jfhs/openplayer">jfhs/openplayer</a> |
+| Objective-C | 4 | █▎ | 83 | #14 <a href="https://github.com/Naville/WallpaperKit">Naville/WallpaperKit</a> |
+| PHP | 4 | █▎ | 6 | #44 <a href="https://github.com/jfhs/openplayer">jfhs/openplayer</a> |
 | Rust | 3 | ▉ | 1.2k | #4 <a href="https://github.com/hashgraph-online/hol-guard">hashgraph-online/hol-guard</a> |
 | C | 2 | ▋ | 81 | #13 <a href="https://github.com/Naville/MobileGestaltHooking">Naville/MobileGestaltHooking</a> |
 | Solidity | 2 | ▋ | 2 | #59 <a href="https://github.com/deltav-deltaverse/DeltaVerse">deltav-deltaverse/DeltaVerse</a> |
@@ -750,7 +750,6 @@
 | Verilog | 1 | ▎ | 1 | #78 <a href="https://github.com/usrlibzy/w5100s-verilog">usrlibzy/w5100s-verilog</a> |
 | C# | 1 | ▎ | 0 | #80 <a href="https://github.com/IOTAContentCreatorDAO/discord-ultimate-price-bot">IOTAContentCreatorDAO/discord-ultimate-…</a> |
 | Jupyter Notebook | 1 | ▎ | 0 | #81 <a href="https://github.com/pythonkwaj/python_basics_with_jupyter">pythonkwaj/python&#95;basics&#95;with&#95;jupyter</a> |
-| Vue | 1 | ▎ | 0 | #100 <a href="https://github.com/Charles-Hello/vue_blog">Charles-Hello/vue&#95;blog</a> |
 
 </details>
 
@@ -759,8 +758,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 129 attributed candidates are tracked.
-- 51 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 133 attributed candidates are tracked.
+- 50 multi-repository owners are queued for expansion.
 - **Location discovery:** term 30 of 62 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

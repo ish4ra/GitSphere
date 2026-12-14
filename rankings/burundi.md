@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟡 626</sub></a> | <a href="./contributors/burundi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟡 682</sub></a> | <a href="./contributors/burundi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;326 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;327 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BI.json">JSON</a>
 
 </div>
 
@@ -577,147 +577,147 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/Schamgar45.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Schamgar45/Medicare_app"><b>Schamgar45/Medicare&#95;app</b></a><br><sub>Medicare helps you manage appointments, prescriptions, and medical records in one secure place. Get reminders, track we…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/sopranoelfuego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sopranoelfuego/next-apollo-graphql-crud"><b>sopranoelfuego/next-apollo-graphql-crud</b></a><br><sub>simple taskmanagment jst crud operations using graphql and mysql database</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Souverain08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Souverain08/Resto_Site_Html_And_Css"><b>Souverain08/Resto&#95;Site&#95;Html&#95;And&#95;Css</b></a><br><sub>RESTO</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/dukizwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dukizwe/darcyDev"><b>dukizwe/darcyDev</b></a><br><sub>My portfolio</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Kubwubuntu-Beracca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kubwubuntu-Beracca/flutter_small_boutique_isar_db"><b>Kubwubuntu-Beracca/flutter&#95;small&#95;boutique&#95;isar&#95;db</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ngchrbn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngchrbn/Dates-Detection"><b>ngchrbn/Dates-Detection</b></a><br><sub>A program that uses regex to detect dates from a file and validate if the dates are legit(ex: February can have 28 days…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/RundiDevCommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RundiDevCommunity/ibisokozo-app"><b>RundiDevCommunity/ibisokozo-app</b></a><br><sub>The application of a kirundi game called ibisokozo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Toussaint-Coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Toussaint-Coder/bujamovies"><b>Toussaint-Coder/bujamovies</b></a><br><sub>movies web app</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Yuliyusi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yuliyusi/challenge"><b>Yuliyusi/challenge</b></a><br><sub>All change</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/132737li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/132737li/Ltn"><b>132737li/Ltn</b></a><br><sub>Mini-site de salutation romantique</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/4thanase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4thanase/RPG-Game"><b>4thanase/RPG-Game</b></a><br><sub>Javascript RPG Game</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/67788804.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/67788804/67788804"><b>67788804/67788804</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/72worthyTh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/72worthyTh/crud_ajax"><b>72worthyTh/crud&#95;ajax</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Hack</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/A-Prudence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/A-Prudence/Projet1"><b>A-Prudence/Projet1</b></a><br><sub>Projet1 is a project using bootstrap.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Abra-Niyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abra-Niyo/secure_capture-Pro"><b>Abra-Niyo/secure&#95;capture-Pro</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Aenzbistore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aenzbistore/erp-pos-hotel-system-go"><b>Aenzbistore/erp-pos-hotel-system-go</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ahishakiyeyv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahishakiyeyv/PlannApp"><b>ahishakiyeyv/PlannApp</b></a><br><sub>This is a static flutter app that helps student to See today’s classes, View weekly schedule, See assignment list, View…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/alanirishura-lgtm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alanirishura-lgtm/Hospital-multiservice-System-Server--"><b>alanirishura-lgtm/Hospital-multiservice-System-Server--</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Albert68-al.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Albert68-al/meci-privacy"><b>Albert68-al/meci-privacy</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Alimasi-severin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alimasi-severin/Alimasi-severin"><b>Alimasi-severin/Alimasi-severin</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/alipax-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alipax-dev/alipax-website"><b>alipax-dev/alipax-website</b></a><br><sub>Official website of ALIPAX ---- Digital soulutions, software engineering, web deveopement , and technology innovation.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/amazedarc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amazedarc/tgms"><b>amazedarc/tgms</b></a><br><sub>Tour-Guide management system Restful API</sub></td>
+<td><img src="https://github.com/alipax-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alipax-dev/alipax-website"><b>alipax-dev/alipax-website</b></a><br><sub>Official website of ALIPAX ---- Digital soulutions, software engineering, web deveopement , and technology innovation.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -728,28 +728,28 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by Python (18 repositories)</summary>
+<summary><b>18 languages</b> — led by Python (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 18 | ████████ | 80 | #1 <a href="https://github.com/alidi-hassani/IMEI-Tracker">alidi-hassani/IMEI-Tracker</a> |
-| No language detected | 16 | ███████▏ | 49 | #3 <a href="https://github.com/Ijwi-ry-Ikirundi-AI/burundi-geo-data">Ijwi-ry-Ikirundi-AI/burundi-geo-data</a> |
-| JavaScript | 14 | ██████▎ | 50 | #6 <a href="https://github.com/joffreynk/loaderboard">joffreynk/loaderboard</a> |
-| HTML | 12 | █████▍ | 36 | #5 <a href="https://github.com/Ace7260/vente_tickets">Ace7260/vente&#95;tickets</a> |
-| Dart | 8 | ███▌ | 22 | #13 <a href="https://github.com/Janeirohurley/umuragizi">Janeirohurley/umuragizi</a> |
-| Java | 7 | ███▏ | 17 | #36 <a href="https://github.com/angelokezimana/spring-boot-angular-starter-kit">angelokezimana/spring-boot-angular-star…</a> |
-| TypeScript | 6 | ██▋ | 19 | #8 <a href="https://github.com/muco-rolle/mucotresor.com">muco-rolle/mucotresor.com</a> |
-| Vue | 5 | ██▎ | 12 | #27 <a href="https://github.com/JovinMtl/GeFar">JovinMtl/GeFar</a> |
-| PHP | 4 | █▊ | 7 | #53 <a href="https://github.com/Akanyaburunga/kazinduzi_backend">Akanyaburunga/kazinduzi&#95;backend</a> |
+| Python | 19 | ████████ | 82 | #1 <a href="https://github.com/alidi-hassani/IMEI-Tracker">alidi-hassani/IMEI-Tracker</a> |
+| No language detected | 16 | ██████▊ | 49 | #3 <a href="https://github.com/Ijwi-ry-Ikirundi-AI/burundi-geo-data">Ijwi-ry-Ikirundi-AI/burundi-geo-data</a> |
+| JavaScript | 14 | █████▉ | 50 | #6 <a href="https://github.com/joffreynk/loaderboard">joffreynk/loaderboard</a> |
+| HTML | 11 | ████▋ | 35 | #5 <a href="https://github.com/Ace7260/vente_tickets">Ace7260/vente&#95;tickets</a> |
+| Dart | 8 | ███▍ | 22 | #13 <a href="https://github.com/Janeirohurley/umuragizi">Janeirohurley/umuragizi</a> |
+| Java | 7 | ███ | 17 | #36 <a href="https://github.com/angelokezimana/spring-boot-angular-starter-kit">angelokezimana/spring-boot-angular-star…</a> |
+| TypeScript | 6 | ██▌ | 19 | #8 <a href="https://github.com/muco-rolle/mucotresor.com">muco-rolle/mucotresor.com</a> |
+| Vue | 5 | ██▏ | 12 | #27 <a href="https://github.com/JovinMtl/GeFar">JovinMtl/GeFar</a> |
+| PHP | 4 | █▋ | 7 | #53 <a href="https://github.com/Akanyaburunga/kazinduzi_backend">Akanyaburunga/kazinduzi&#95;backend</a> |
 | CSS | 2 | ▉ | 7 | #19 <a href="https://github.com/ntzwilly/capstone-html-css-javascript">ntzwilly/capstone-html-css-javascript</a> |
-| Ruby | 1 | ▌ | 7 | #9 <a href="https://github.com/Guy-Gustave/cap-twitter">Guy-Gustave/cap-twitter</a> |
-| MATLAB | 1 | ▌ | 6 | #16 <a href="https://github.com/TonyBimenyi/MFASMC-Containmemnt-Control">TonyBimenyi/MFASMC-Containmemnt-Control</a> |
-| C++ | 1 | ▌ | 4 | #23 <a href="https://github.com/low-quality-pasta/neutron-nation-has-scammed-gaby">low-quality-pasta/neutron-nation-has-sc…</a> |
-| Rust | 1 | ▌ | 4 | #21 <a href="https://github.com/XPTOOLS/clawcode">XPTOOLS/clawcode</a> |
-| Blade | 1 | ▌ | 2 | #54 <a href="https://github.com/Ambaza-Marcelo/hotel-management-system">Ambaza-Marcelo/hotel-management-system</a> |
-| Kotlin | 1 | ▌ | 2 | #65 <a href="https://github.com/GDSC-Bujumbura-International-University/Recyclr-Draft">GDSC-Bujumbura-International-University…</a> |
-| Hack | 1 | ▌ | 1 | #91 <a href="https://github.com/72worthyTh/crud_ajax">72worthyTh/crud&#95;ajax</a> |
-| SCSS | 1 | ▌ | 1 | #82 <a href="https://github.com/dukizwe/darcyDev">dukizwe/darcyDev</a> |
+| Ruby | 1 | ▍ | 7 | #9 <a href="https://github.com/Guy-Gustave/cap-twitter">Guy-Gustave/cap-twitter</a> |
+| MATLAB | 1 | ▍ | 6 | #16 <a href="https://github.com/TonyBimenyi/MFASMC-Containmemnt-Control">TonyBimenyi/MFASMC-Containmemnt-Control</a> |
+| C++ | 1 | ▍ | 4 | #23 <a href="https://github.com/low-quality-pasta/neutron-nation-has-scammed-gaby">low-quality-pasta/neutron-nation-has-sc…</a> |
+| Rust | 1 | ▍ | 4 | #21 <a href="https://github.com/XPTOOLS/clawcode">XPTOOLS/clawcode</a> |
+| Blade | 1 | ▍ | 2 | #54 <a href="https://github.com/Ambaza-Marcelo/hotel-management-system">Ambaza-Marcelo/hotel-management-system</a> |
+| Kotlin | 1 | ▍ | 2 | #65 <a href="https://github.com/GDSC-Bujumbura-International-University/Recyclr-Draft">GDSC-Bujumbura-International-University…</a> |
+| Hack | 1 | ▍ | 1 | #92 <a href="https://github.com/72worthyTh/crud_ajax">72worthyTh/crud&#95;ajax</a> |
+| SCSS | 1 | ▍ | 1 | #83 <a href="https://github.com/dukizwe/darcyDev">dukizwe/darcyDev</a> |
 
 </details>
 
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 22 of 33 in round 1.
+- **Location discovery:** term 23 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

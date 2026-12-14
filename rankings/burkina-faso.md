@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 95</sub> | <a href="./developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 713</sub></a> | <a href="./contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 713</sub></a> | <a href="./contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>95</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Lua &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Lua &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BF.json">JSON</a>
 
 </div>
 
@@ -115,574 +115,609 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><img src="https://github.com/ArielShadrac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArielShadrac/Tigmi"><b>ArielShadrac/Tigmi</b></a><br><sub>Awesome Burkina Faso Open Source Projects</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">8</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/komet"><b>jomvick/komet</b></a><br><sub>Komet — native control plane for coding agents. One Rust binary drives Claude Code, Codex, Cursor, Copilot, Cline, Grok…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
+<td><img src="https://github.com/bsrodrigue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bsrodrigue/buildshare"><b>bsrodrigue/buildshare</b></a><br><sub>A full-stack system that lets development teams upload APK binaries, organize them by project, and distribute versioned…</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/springdocs-mcp"><b>tky0065/springdocs-mcp</b></a><br><sub>Un serveur Model Context Protocol (MCP) public qui donne accès à toute la documentation Spring Boot</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">6</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Binary-Heaps"><b>Yonaba/Binary-Heaps</b></a><br><sub>Implementation of binary heaps data structure in pure Lua</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">10</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">19</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/FloodFill"><b>Yonaba/FloodFill</b></a><br><sub>Various floodfill algorithms implementation</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">3</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">20</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Steering-Behaviors"><b>Yonaba/Steering-Behaviors</b></a><br><sub>Steering behaviors algorithms for autonomously moving agents and flocks implemented in Lua</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">8</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">21</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/broad-phase-algorithms"><b>Yonaba/broad-phase-algorithms</b></a><br><sub>Lua Implementation of space-partitioning techniques for broad-phase collision detection</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">22</td>
+<td><img src="https://github.com/bsrodrigue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bsrodrigue/dreamproxy"><b>bsrodrigue/dreamproxy</b></a><br><sub>Simple HTTP Reverse Proxy and Web Server in Go</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">1</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/guard.lua"><b>Yonaba/guard.lua</b></a><br><sub>Minimalistic library providing Elixir-style guards for Lua</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">24</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/tuple.lua"><b>Yonaba/tuple.lua</b></a><br><sub>Minimal implementation of ordered n-tuples class in Lua</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">25</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Jumper-Benchmark"><b>Yonaba/Jumper-Benchmark</b></a><br><sub>Benchmark tests for the pathfinding library Jumper featuring 2012 GPPC map set</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">26</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/dijkstra-map"><b>Yonaba/dijkstra-map</b></a><br><sub>Demo illustrating the use of dijkstra map for turn-based pathfinding for multi agents on weighted grids</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">27</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Jumper-Examples"><b>Yonaba/Jumper-Examples</b></a><br><sub>Demos and examples of use for the pathfinding library Jumper with various Lua frameworks and game engines</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Raytracer"><b>Yonaba/Raytracer</b></a><br><sub>A basic raytracer written in Lua</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">29</td>
 <td><img src="https://github.com/ouedyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouedyan/nextjs-template"><b>ouedyan/nextjs-template</b></a><br><sub>Enterprise-ready Next.js 14 template with App Router, React Server Components, TypeScript, and comprehensive tooling fo…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">30</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/pascal-exercises"><b>Yonaba/pascal-exercises</b></a><br><sub>Collection of maths problems implemented in pascal programming language for learning purposes</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">31</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/character-physics-demo"><b>Yonaba/character-physics-demo</b></a><br><sub>A technical demo (made with Löve2D) implementing physics-based movement and jump with various time integration methods</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Java-samples"><b>Yonaba/Java-samples</b></a><br><sub>Collection of Java snippets implemented for learning purposes</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/yonaba.github.com"><b>Yonaba/yonaba.github.com</b></a><br><sub>Personal DevBlog Pages</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">34</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/kadi"><b>faso-dev/kadi</b></a><br><sub>Kadi is a command line tool for managing Python packages. It allows you to easily add, update, upgrade, and remove pack…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">35</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/hono-mvc"><b>faso-dev/hono-mvc</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">36</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/smfony-orange-money-custom-serveur-api"><b>faso-dev/smfony-orange-money-custom-serveur-api</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">37</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/uplink-psp"><b>Yonaba/uplink-psp</b></a><br><sub>A small clone of Uplink Hacker Elite written in Lua for PSP</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">38</td>
 <td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/compa"><b>jomvick/compa</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/luigi-world"><b>Yonaba/luigi-world</b></a><br><sub>An old and minimalist platformer game with Luigi written in Lua for PSP</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Starz-Puzzle"><b>Yonaba/Starz-Puzzle</b></a><br><sub>A small Lua puzzle game written for the sake of LÖVE</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">41</td>
+<td><img src="https://github.com/bsrodrigue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bsrodrigue/vidyalog"><b>bsrodrigue/vidyalog</b></a><br><sub>Simple CLI-based videogame backlog app</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/PiL3"><b>Yonaba/PiL3</b></a><br><sub>Going through the exercices of the book Programming in Lua, Third Ed.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">43</td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/spring-boot-starter-auth"><b>tky0065/spring-boot-starter-auth</b></a><br><sub>dependance d&#39;authentication et d&#39;autorisation dependance spring boot</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">3</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/phone-number-checker"><b>faso-dev/phone-number-checker</b></a><br><sub>This package is used to validate the telephone numbers of the countries taken into account. It also makes it possible t…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/30logclasscommons"><b>Yonaba/30logclasscommons</b></a><br><sub>Plugin for compatibility between 30log and Class-commons</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/smallpt-lua"><b>Yonaba/smallpt-lua</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">47</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/code-labs"><b>faso-dev/code-labs</b></a><br><sub>This repo contains all the code-labs I made. For more information, please follow the README of each code-lab</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">48</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/paginator"><b>faso-dev/paginator</b></a><br><sub>A simple helper to generate and display pagination navigation links</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">49</td>
 <td><img src="https://github.com/ouedyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouedyan/turkish-banks-detection-formatting-utils"><b>ouedyan/turkish-banks-detection-formatting-utils</b></a><br><sub>Project demonstrating credit card related detection and formatting algorithms.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">50</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/SOR"><b>Yonaba/SOR</b></a><br><sub>Library for solving linear equation system using Successive Over Relaxation method</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">51</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/aqilas-sms-sdk"><b>faso-dev/aqilas-sms-sdk</b></a><br><sub>An unofficial sdk to conciliate AQILAS SMS REST API integration in php project by providing a set of classes and functi…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">52</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/faso-dev"><b>faso-dev/faso-dev</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">53</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/vue-chat"><b>faso-dev/vue-chat</b></a><br><sub>A litle chat with vuejs, vuetify, vue-router, vuex, socket.io, node js, express js</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">54</td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/cortex"><b>tky0065/cortex</b></a><br><sub>Cortex is an agentic CLI written in Rust that simulates a full software development company. You give it a natural-lang…</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/ArielShadrac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArielShadrac/IOAI26"><b>ArielShadrac/IOAI26</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">4</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/file-explorer"><b>faso-dev/file-explorer</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">57</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/flutter-weight-tracker"><b>faso-dev/flutter-weight-tracker</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">58</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/intellia"><b>faso-dev/intellia</b></a><br><sub>This is small project of AI CHAT bot that uses Mistral AI under the hood to help users to improve theirs skills in Angu…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">59</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/IT2-Librairies-PHP"><b>faso-dev/IT2-Librairies-PHP</b></a><br><sub>Une petite librairie en PHP pour vous aider à mettre en place un site web qui nécessite une mise en place de session, d…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">60</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/js-turn-game-pad"><b>faso-dev/js-turn-game-pad</b></a><br><sub>Le but du jeu est de s&#39;initier en javaScript en adoptant des bonnes pratiques de codages, mais aussi dans le but de val…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">61</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/simple-curl-client"><b>faso-dev/simple-curl-client</b></a><br><sub>A small client that wrap curl for get and post request</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">62</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/visa-checkout-sdk"><b>faso-dev/visa-checkout-sdk</b></a><br><sub>This is a PHP library for the Visa Checkout API. It allows you to integrate Visa Checkout into your PHP application and…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">63</td>
 <td><img src="https://github.com/prototypeX-sys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prototypeX-sys/Cyberia-Project"><b>prototypeX-sys/Cyberia-Project</b></a><br><sub>prototypeX-sys/Cyberia-Project</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">64</td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/spring-api-generator"><b>tky0065/spring-api-generator</b></a><br><sub>Spring Code Generator is aplugin that automatically generates a complete Spring application structure from JPA entities…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/mtoore"><b>faso-dev/mtoore</b></a><br><sub>facebook bot messenger</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">66</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/pyloquent"><b>faso-dev/pyloquent</b></a><br><sub>Pyloquent est une bibliothèque Python conçue pour fournir une interface de modélisation et d&#39;interrogation des bases de…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">67</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/systeme-de-likes-en-php"><b>faso-dev/systeme-de-likes-en-php</b></a><br><sub>Juste un petit système de like en php. Cet petit tuto disponible sur mon blog, vous montre comment créer un système de…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">68</td>
+<td><img src="https://github.com/bsrodrigue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bsrodrigue/bsrodrigue"><b>bsrodrigue/bsrodrigue</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/bsrodrigue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bsrodrigue/fakeredis"><b>bsrodrigue/fakeredis</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/bsrodrigue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bsrodrigue/rapid_shooter"><b>bsrodrigue/rapid&#95;shooter</b></a><br><sub>Simple game based on NieR:Automata haccking phases</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/OC_Systeme_de_like_unlike_php"><b>faso-dev/OC&#95;Systeme&#95;de&#95;like&#95;unlike&#95;php</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">72</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/oc-p8"><b>faso-dev/oc-p8</b></a><br><sub>OC-P8</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">73</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/osc-orm"><b>faso-dev/osc-orm</b></a><br><sub>This is a little orm or query Builder for PHP MySql.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">74</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/rapid-qrcode"><b>faso-dev/rapid-qrcode</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">75</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/saflan-sdk"><b>faso-dev/saflan-sdk</b></a><br><sub>An unofficial sdk to conciliate SAFLAN REST API integration in php project by providing a set of classes and functions…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">76</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/symfony-ecommerce-formation"><b>faso-dev/symfony-ecommerce-formation</b></a><br><sub>Projet contenant le code source de la formation &quot;Création d&#39;un site e-commerce sous symfony en 24H CHRONO&quot;</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">77</td>
 <td><img src="https://github.com/ouedyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouedyan/go-mod-helper"><b>ouedyan/go-mod-helper</b></a><br><sub>Go Mod Helper Intellij plugin repo</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">78</td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/go-starter-kit"><b>tky0065/go-starter-kit</b></a><br><sub>Un outil CLI puissant pour générer des projets Go prêts pour la production en quelques secondes.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/65257576.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/65257576/Site-web-Nexus-Maths"><b>65257576/Site-web-Nexus-Maths</b></a><br><sub>Il s&#39;agit ici du code source (html, css et JS du site web officielle de Nexus Maths, ommunauté de jeunes passionés par…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">80</td>
 <td><img src="https://github.com/abouattara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abouattara/suivi-de-candidatures"><b>abouattara/suivi-de-candidatures</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">81</td>
+<td><img src="https://github.com/ArielShadrac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArielShadrac/AfricaTechUpTour-DataScience-Specialisation-2025-2026"><b>ArielShadrac/AfricaTechUpTour-DataScience-Specialisation-2025-2026</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/bsrodrigue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bsrodrigue/memscan"><b>bsrodrigue/memscan</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/electron-skype"><b>faso-dev/electron-skype</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">84</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/laraflan"><b>faso-dev/laraflan</b></a><br><sub>A package to facilitate saflan-sdk for laravel</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">85</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/ojspock"><b>faso-dev/ojspock</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">86</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/rapid-qrcode-api"><b>faso-dev/rapid-qrcode-api</b></a><br><sub>A small implementation of qr code verification with a server</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/amadetraore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amadetraore/AT-TECH-"><b>amadetraore/AT-TECH-</b></a><br><sub>Recyclage des plastiques</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/EricDabone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EricDabone/DenBalo-project"><b>EricDabone/DenBalo-project</b></a><br><sub>Tableau de bord interactif dédié au suivi des échantillons biologiques, des femmes enceintes et de leurs nouveau-nés. I…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>R</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/iscolafia55-ux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iscolafia55-ux/OUATT_COLLECTION-"><b>iscolafia55-ux/OUATT&#95;COLLECTION-</b></a><br><sub>Ventes de vêtements très stylé</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/customer-churn-ai"><b>jomvick/customer-churn-ai</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/customer-segmentation-ai"><b>jomvick/customer-segmentation-ai</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/jomvick"><b>jomvick/jomvick</b></a><br><sub>GitHub profile README</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/Nayatext"><b>jomvick/Nayatext</b></a><br><sub>Autocomplétion française avec modèles de langage et démo Streamlit</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/Nerwaya-Pro-releases"><b>jomvick/Nerwaya-Pro-releases</b></a><br><sub>Fichiers d&#39;installation Nerwaya Pro (APK Android + EXE Windows)</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/real-estate-pricing-ai"><b>jomvick/real-estate-pricing-ai</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/week-04-smart-attendance"><b>jomvick/week-04-smart-attendance</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/week-05-ai-content-analyzer"><b>jomvick/week-05-ai-content-analyzer</b></a><br><sub>AI Content Analyzer — Week 5 Capstone (Afynix Digital): NLP preprocessing, sentiment analysis, TF-IDF keywords</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/joycetoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joycetoe/AutoPortfolio-Generator"><b>joycetoe/AutoPortfolio-Generator</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/lgndKid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lgndKid/baraka-e-hub"><b>lgndKid/baraka-e-hub</b></a><br><sub>E-Baraka est un projet visant à fédérer les talents tech de l&#39;écosystème autour d&#39;une marque, puis à transformer cette…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/omzakrevo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omzakrevo/parkfaso-plaques"><b>omzakrevo/parkfaso-plaques</b></a><br><sub>PARKFASO - reconnaissance des immatriculations</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/ouattaraamadou406.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouattaraamadou406/choosealicense"><b>ouattaraamadou406/choosealicense</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Ruby</td>
-</tr>
-<tr>
 <td align="right">87</td>
-<td><img src="https://github.com/ouedyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouedyan/digiterra-data-visualization-task"><b>ouedyan/digiterra-data-visualization-task</b></a><br><sub>Digiterra data visualization task</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/ouedyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouedyan/resume"><b>ouedyan/resume</b></a><br><sub>Multilingual production resume and localized PDF generator for resume.ouedyan.dev</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/oumbarry3000-create.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oumbarry3000-create/permigo-android"><b>oumbarry3000-create/permigo-android</b></a><br><sub>PermiGo - application Android (APK)</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/Phantome01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Phantome01/AUBE-NOUVELLE-UNIVERSITY"><b>Phantome01/AUBE-NOUVELLE-UNIVERSITY</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/powerexpertconnect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/powerexpertconnect/powerexpets-sitep"><b>powerexpertconnect/powerexpets-sitep</b></a><br><sub>Site vitrine</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/SergeAlain96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergeAlain96/portfolio-marina-birba"><b>SergeAlain96/portfolio-marina-birba</b></a></td>
-<td align="right"><b>0</b></td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/ai-agent"><b>tky0065/ai-agent</b></a><br><sub>AI Agent spring ai vaadin + taillwind css</sub></td>
+<td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
+<td align="right">88</td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/api-generator-plugin"><b>tky0065/api-generator-plugin</b></a><br><sub>Un plugin IntelliJ IDEA qui accélère le développement backend en générant automatiquement une API CRUD complète à parti…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/enokMethode"><b>tky0065/enokMethode</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/flull-stack-app-spring-boot-vaadin"><b>tky0065/flull-stack-app-spring-boot-vaadin</b></a><br><sub>Application full stack avec spring boot vaadin hilla react, spring security et nextui avec taillwind css</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/flutter-codegen"><b>tky0065/flutter-codegen</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/go-ms"><b>tky0065/go-ms</b></a><br><sub>Go microservices learning project (monorepo)</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Go</td>
+</tr>
+<tr>
 <td align="right">93</td>
-<td><img src="https://github.com/Siedou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Siedou/Rapport_CIBiG"><b>Siedou/Rapport&#95;CIBiG</b></a><br><sub>This repository contains rapport</sub></td>
-<td align="right"><b>0</b></td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/helix"><b>tky0065/helix</b></a><br><sub>Helix — Go backend framework inspired by Spring Boot</sub></td>
+<td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/syounoussa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syounoussa/github-final-project"><b>syounoussa/github-final-project</b></a></td>
-<td align="right"><b>0</b></td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/rbs"><b>tky0065/rbs</b></a><br><sub>rbs — générateur de projets Rust : Axum, SeaORM, utoipa, PostgreSQL.</sub></td>
+<td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>Shell</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/UrbanStyleBF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UrbanStyleBF/UrbanStyleBF"><b>UrbanStyleBF/UrbanStyleBF</b></a></td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/spring-boot-graphql-autogen"><b>tky0065/spring-boot-graphql-autogen</b></a><br><sub>Spring Boot GraphQL Auto-Generator est une bibliothèque qui révolutionne votre développement GraphQL en générant automa…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/spring-boot-migration-starter"><b>tky0065/spring-boot-migration-starter</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/springflow"><b>tky0065/springflow</b></a><br><sub>SpringFlow est une bibliothèque Spring Boot qui automatise la création de repositories, services, controllers REST, DTO…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/spring-fullstack-speed"><b>tky0065/spring-fullstack-speed</b></a><br><sub>SFS est un générateur de code CLI qui permette de créer rapidement des applications web fullstack Spring Boot comme bac…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>EJS</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/Abdine24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdine24/HomeManage"><b>Abdine24/HomeManage</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/amadetraore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amadetraore/AT-TECH-"><b>amadetraore/AT-TECH-</b></a><br><sub>Recyclage des plastiques</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -693,29 +728,30 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by Lua (25 repositories)</summary>
+<summary><b>20 languages</b> — led by Lua (25 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Lua | 25 | ████████ | 2.3k | #1 <a href="https://github.com/Yonaba/Jumper">Yonaba/Jumper</a> |
 | PHP | 15 | ████▊ | 77 | #13 <a href="https://github.com/faso-dev/orange-money-burkina-sdk">faso-dev/orange-money-burkina-sdk</a> |
-| No language detected | 14 | ████▌ | 445 | #4 <a href="https://github.com/Yonaba/awesome-one-person-games">Yonaba/awesome-one-person-games</a> |
-| Python | 11 | ███▌ | 91 | #7 <a href="https://github.com/jomvick/design-oracle">jomvick/design-oracle</a> |
-| TypeScript | 7 | ██▎ | 21 | #25 <a href="https://github.com/ouedyan/nextjs-template">ouedyan/nextjs-template</a> |
-| Dart | 4 | █▎ | 55 | #9 <a href="https://github.com/ouedyan/flutter-mobile-app-template">ouedyan/flutter-mobile-app-template</a> |
-| CSS | 4 | █▎ | 10 | #29 <a href="https://github.com/Yonaba/yonaba.github.com">Yonaba/yonaba.github.com</a> |
-| JavaScript | 3 | █ | 123 | #5 <a href="https://github.com/Sopur/Discord-user-bots">Sopur/Discord-user-bots</a> |
-| Shell | 2 | ▋ | 7 | #30 <a href="https://github.com/faso-dev/kadi">faso-dev/kadi</a> |
-| Rust | 1 | ▍ | 26 | #14 <a href="https://github.com/jomvick/komet">jomvick/komet</a> |
-| Pascal | 1 | ▍ | 9 | #26 <a href="https://github.com/Yonaba/pascal-exercises">Yonaba/pascal-exercises</a> |
-| Java | 1 | ▍ | 7 | #28 <a href="https://github.com/Yonaba/Java-samples">Yonaba/Java-samples</a> |
-| SCSS | 1 | ▍ | 4 | #41 <a href="https://github.com/faso-dev/code-labs">faso-dev/code-labs</a> |
-| Vue | 1 | ▍ | 4 | #47 <a href="https://github.com/faso-dev/vue-chat">faso-dev/vue-chat</a> |
-| HTML | 1 | ▍ | 2 | #60 <a href="https://github.com/faso-dev/oc-p8">faso-dev/oc-p8</a> |
-| Kotlin | 1 | ▍ | 2 | #65 <a href="https://github.com/ouedyan/go-mod-helper">ouedyan/go-mod-helper</a> |
-| Jupyter Notebook | 1 | ▍ | 0 | #80 <a href="https://github.com/jomvick/real-estate-pricing-ai">jomvick/real-estate-pricing-ai</a> |
-| R | 1 | ▍ | 0 | #73 <a href="https://github.com/EricDabone/DenBalo-project">EricDabone/DenBalo-project</a> |
-| Ruby | 1 | ▍ | 0 | #86 <a href="https://github.com/ouattaraamadou406/choosealicense">ouattaraamadou406/choosealicense</a> |
+| No language detected | 10 | ███▎ | 448 | #4 <a href="https://github.com/Yonaba/awesome-one-person-games">Yonaba/awesome-one-person-games</a> |
+| Python | 7 | ██▎ | 99 | #7 <a href="https://github.com/jomvick/design-oracle">jomvick/design-oracle</a> |
+| Java | 7 | ██▎ | 17 | #32 <a href="https://github.com/Yonaba/Java-samples">Yonaba/Java-samples</a> |
+| TypeScript | 6 | █▉ | 70 | #16 <a href="https://github.com/bsrodrigue/buildshare">bsrodrigue/buildshare</a> |
+| JavaScript | 4 | █▎ | 125 | #5 <a href="https://github.com/Sopur/Discord-user-bots">Sopur/Discord-user-bots</a> |
+| Dart | 3 | █ | 55 | #9 <a href="https://github.com/ouedyan/flutter-mobile-app-template">ouedyan/flutter-mobile-app-template</a> |
+| HTML | 3 | █ | 32 | #14 <a href="https://github.com/ArielShadrac/Tigmi">ArielShadrac/Tigmi</a> |
+| Rust | 3 | █ | 31 | #15 <a href="https://github.com/jomvick/komet">jomvick/komet</a> |
+| CSS | 3 | █ | 10 | #33 <a href="https://github.com/Yonaba/yonaba.github.com">Yonaba/yonaba.github.com</a> |
+| Go | 2 | ▋ | 17 | #22 <a href="https://github.com/bsrodrigue/dreamproxy">bsrodrigue/dreamproxy</a> |
+| Shell | 2 | ▋ | 8 | #34 <a href="https://github.com/faso-dev/kadi">faso-dev/kadi</a> |
+| Jupyter Notebook | 2 | ▋ | 4 | #55 <a href="https://github.com/ArielShadrac/IOAI26">ArielShadrac/IOAI26</a> |
+| Kotlin | 2 | ▋ | 4 | #64 <a href="https://github.com/tky0065/spring-api-generator">tky0065/spring-api-generator</a> |
+| C | 2 | ▋ | 3 | #70 <a href="https://github.com/bsrodrigue/rapid_shooter">bsrodrigue/rapid&#95;shooter</a> |
+| Pascal | 1 | ▍ | 9 | #30 <a href="https://github.com/Yonaba/pascal-exercises">Yonaba/pascal-exercises</a> |
+| SCSS | 1 | ▍ | 4 | #47 <a href="https://github.com/faso-dev/code-labs">faso-dev/code-labs</a> |
+| Vue | 1 | ▍ | 4 | #53 <a href="https://github.com/faso-dev/vue-chat">faso-dev/vue-chat</a> |
+| EJS | 1 | ▍ | 0 | #98 <a href="https://github.com/tky0065/spring-fullstack-speed">tky0065/spring-fullstack-speed</a> |
 
 </details>
 
@@ -724,9 +760,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 95 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
-- **Location discovery:** term 22 of 115 in round 1.
+- **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
+- 143 multi-repository owners are queued for expansion.
+- **Location discovery:** term 25 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

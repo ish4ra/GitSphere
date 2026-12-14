@@ -117,9 +117,9 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/jgmdev"><img src="https://avatars.githubusercontent.com/u/1702572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgmdev"><b>Jefferson González</b></a><br><sub>&#64;jgmdev · 105 followers</sub></td>
-<td align="right"><b>1,222</b></td>
-<td align="right">915</td>
-<td align="right">267</td>
+<td align="right"><b>1,204</b></td>
+<td align="right">900</td>
+<td align="right">261</td>
 <td align="right">9</td>
 <td align="right">24</td>
 </tr>
@@ -395,7 +395,16 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/joeykrug"><img src="https://avatars.githubusercontent.com/u/5925937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joeykrug"><b>Joseph Krug</b></a><br><sub>&#64;joeykrug · 206 followers</sub></td>
+<td><a href="https://github.com/danysantiago"><img src="https://avatars.githubusercontent.com/u/1844995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danysantiago"><b>Daniel Santiago</b></a><br><sub>&#64;danysantiago · 148 followers</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">131</td>
+<td align="right">2</td>
+<td align="right">4</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/joeykrug"><img src="https://avatars.githubusercontent.com/u/5925937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joeykrug"><b>Joseph Krug</b></a><br><sub>&#64;joeykrug · 207 followers</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">22</td>
 <td align="right">39</td>
@@ -403,21 +412,12 @@
 <td align="right">71</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/bambidlc"><img src="https://avatars.githubusercontent.com/u/22861516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bambidlc"><b>Jabes De La Cruz</b></a><br><sub>&#64;bambidlc · 0 followers</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">126</td>
 <td align="right">6</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/danysantiago"><img src="https://avatars.githubusercontent.com/u/1844995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danysantiago"><b>Daniel Santiago</b></a><br><sub>&#64;danysantiago · 147 followers</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">125</td>
-<td align="right">2</td>
-<td align="right">3</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -952,7 +952,7 @@
 | 🥇 | [John Anderson](https://github.com/sontek) <sub>&#64;sontek</sub> | **3,140** | #1 |
 | 🥈 | [Raúl Negrón-Otero](https://github.com/rnegron) <sub>&#64;rnegron</sub> | **1,167** | #3 |
 | 🥉 | [Théophile Delmas](https://github.com/thdelmas) <sub>&#64;thdelmas</sub> | **442** | #9 |
-| 4 | [Jefferson González](https://github.com/jgmdev) <sub>&#64;jgmdev</sub> | **267** | #11 |
+| 4 | [Jefferson González](https://github.com/jgmdev) <sub>&#64;jgmdev</sub> | **261** | #11 |
 | 5 | [Dylan Barrell](https://github.com/dylanb) <sub>&#64;dylanb</sub> | **216** | #13 |
 | 6 | [Jonathan Colon](https://github.com/rebelinux) <sub>&#64;rebelinux</sub> | **202** | #5 |
 | 7 | [Victor Sanchez](https://github.com/juaniquillo) <sub>&#64;juaniquillo</sub> | **200** | #8 |
@@ -989,7 +989,7 @@
 | 🥈 | [Alianis Reyes Reyes](https://github.com/alianisreyesr) <sub>&#64;alianisreyesr</sub> | **181** | #14 |
 | 🥉 | [Dylan Barrell](https://github.com/dylanb) <sub>&#64;dylanb</sub> | **121** | #13 |
 | 4 | [Jorge A Ortiz](https://github.com/jorgeortiz41) <sub>&#64;jorgeortiz41</sub> | **89** | #24 |
-| 5 | [Joseph Krug](https://github.com/joeykrug) <sub>&#64;joeykrug</sub> | **71** | #42 |
+| 5 | [Joseph Krug](https://github.com/joeykrug) <sub>&#64;joeykrug</sub> | **71** | #43 |
 | 6 | [Jonathan Colon](https://github.com/rebelinux) <sub>&#64;rebelinux</sub> | **38** | #5 |
 | 7 | [Jaime Vélez](https://github.com/Sacarianos) <sub>&#64;Sacarianos</sub> | **31** | #25 |
 | 8 | [Jaxel Rojas Lopez](https://github.com/Jaxelr) <sub>&#64;Jaxelr</sub> | **30** | #12 |

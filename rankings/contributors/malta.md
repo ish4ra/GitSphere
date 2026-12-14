@@ -108,11 +108,11 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/dalerank"><img src="https://avatars.githubusercontent.com/u/918081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalerank"><b>dalerank</b></a><br><sub>&#64;dalerank · 146 followers</sub></td>
-<td align="right"><b>873</b></td>
-<td align="right">710</td>
+<td align="right"><b>797</b></td>
+<td align="right">625</td>
 <td align="right">49</td>
-<td align="right">13</td>
-<td align="right">85</td>
+<td align="right">14</td>
+<td align="right">90</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -998,7 +998,7 @@
 | 🥈 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **251** | #3 |
 | 🥉 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **248** | #6 |
 | 4 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **215** | #2 |
-| 5 | [dalerank](https://github.com/dalerank) <sub>&#64;dalerank</sub> | **85** | #10 |
+| 5 | [dalerank](https://github.com/dalerank) <sub>&#64;dalerank</sub> | **90** | #10 |
 | 6 | [Filippo Sallemi](https://github.com/tonyputi) <sub>&#64;tonyputi</sub> | **84** | #11 |
 | 7 | [Kevin Busuttil](https://github.com/KevinBusuttil) <sub>&#64;KevinBusuttil</sub> | **77** | #4 |
 | 8 | [Terran](https://github.com/terranc) <sub>&#64;terranc</sub> | **57** | #5 |

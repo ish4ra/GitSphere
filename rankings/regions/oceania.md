@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <b>🌏 Oceania</b> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./oceania.md#-top-repositories-in-oceania">⭐<br><sub>Repositories</sub><br><sub>1,448 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-developers-in-oceania">👥<br><sub>Developers</sub><br><sub>4,577 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-contributors-in-oceania">🔥<br><sub>Contributors</sub><br><sub>916 ranked · 28 countries</sub></a> |
+| <a href="./oceania.md#-top-repositories-in-oceania">⭐<br><sub>Repositories</sub><br><sub>1,471 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-developers-in-oceania">👥<br><sub>Developers</sub><br><sub>4,577 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-contributors-in-oceania">🔥<br><sub>Contributors</sub><br><sub>916 ranked · 28 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -47,7 +47,7 @@
 | 7 | <img src="https://avatars.githubusercontent.com/u/346999?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/jph00"><b>Jeremy Howard</b></a> <sub>&#64;jph00</sub> | <b>7,792</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/8456633?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield"><b>Jesse Duffield</b></a> <sub>&#64;jesseduffield</sub> | <b>7,090</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/7171?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/davecheney"><b>Dave Cheney</b></a> <sub>&#64;davecheney</sub> | <b>6,969</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/74385?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/rstacruz"><b>Rico Sta. Cruz</b></a> <sub>&#64;rstacruz</sub> | <b>6,739</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/74385?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/rstacruz"><b>Rico Sta. Cruz</b></a> <sub>&#64;rstacruz</sub> | <b>6,738</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 
 ### 🔥 Top contributors in Oceania
 
@@ -85,7 +85,7 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 | 🇫🇯 <a href="../fiji.md">Fiji</a> | 🟡 <a href="../fiji.md">100</a> | 2.7k | 🟡 <a href="../developers/fiji.md">621</a> | 🟡 <a href="../contributors/fiji.md">117</a> |
 | 🇳🇨 <a href="../new-caledonia.md">New Caledonia</a> | 🟡 <a href="../new-caledonia.md">100</a> | 2.1k | 🟡 <a href="../developers/new-caledonia.md">320</a> | 🟡 <a href="../contributors/new-caledonia.md">83</a> |
 | 🇸🇧 <a href="../solomon-islands.md">Solomon Islands</a> | 🟡 <a href="../solomon-islands.md">96</a> | 468 | 🟡 <a href="../developers/solomon-islands.md">95</a> | 🟡 <a href="../contributors/solomon-islands.md">25</a> |
-| 🇵🇬 <a href="../papua-new-guinea.md">Papua New Guinea</a> | 🟡 <a href="../papua-new-guinea.md">100</a> | 114 | 🟡 <a href="../developers/papua-new-guinea.md">556</a> | 🟡 <a href="../contributors/papua-new-guinea.md">92</a> |
+| 🇵🇬 <a href="../papua-new-guinea.md">Papua New Guinea</a> | 🟡 <a href="../papua-new-guinea.md">100</a> | 201 | 🟡 <a href="../developers/papua-new-guinea.md">556</a> | 🟡 <a href="../contributors/papua-new-guinea.md">92</a> |
 | 🇻🇺 <a href="../vanuatu.md">Vanuatu</a> | 🟡 <a href="../vanuatu.md">68</a> | 52 | 🟡 <a href="../developers/vanuatu.md">80</a> | 🟡 <a href="../contributors/vanuatu.md">20</a> |
 
 ### Micronesia
@@ -95,7 +95,7 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 | 🇲🇭 <a href="../marshall-islands.md">Marshall Islands</a> | 🟡 <a href="../marshall-islands.md">100</a> | 7.8k | 🟡 <a href="../developers/marshall-islands.md">40</a> | 🟡 <a href="../contributors/marshall-islands.md">8</a> |
 | 🇫🇲 <a href="../micronesia.md">Micronesia</a> | 🟡 <a href="../micronesia.md">21</a> | 183 | 🟡 <a href="../developers/micronesia.md">27</a> | 🟡 <a href="../contributors/micronesia.md">6</a> |
 | 🇬🇺 <a href="../guam.md">Guam</a> | 🟡 <a href="../guam.md">100</a> | 62 | 🟡 <a href="../developers/guam.md">183</a> | 🟡 <a href="../contributors/guam.md">35</a> |
-| 🇺🇲 <a href="../u-s-outlying-islands.md">U.S. Outlying Islands</a> | 🟡 <a href="../u-s-outlying-islands.md">7</a> | 32 | 🟢 <a href="../developers/u-s-outlying-islands.md">16</a> | 🟢 <a href="../contributors/u-s-outlying-islands.md">3</a> |
+| 🇺🇲 <a href="../u-s-outlying-islands.md">U.S. Outlying Islands</a> | 🟡 <a href="../u-s-outlying-islands.md">10</a> | 33 | 🟢 <a href="../developers/u-s-outlying-islands.md">16</a> | 🟢 <a href="../contributors/u-s-outlying-islands.md">3</a> |
 | 🇲🇵 <a href="../northern-mariana-islands.md">Northern Mariana Islands</a> | 🟡 <a href="../northern-mariana-islands.md">19</a> | 17 | 🟢 <a href="../developers/northern-mariana-islands.md">18</a> | 🟢 <a href="../contributors/northern-mariana-islands.md">5</a> |
 | 🇳🇷 <a href="../nauru.md">Nauru</a> | 🟡 <a href="../nauru.md">13</a> | 16 | 🟢 <a href="../developers/nauru.md">15</a> | 🟢 <a href="../contributors/nauru.md">4</a> |
 | 🇵🇼 <a href="../palau.md">Palau</a> | 🟡 <a href="../palau.md">17</a> | 15 | 🟡 <a href="../developers/palau.md">17</a> | 🟡 <a href="../contributors/palau.md">4</a> |
@@ -105,14 +105,14 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇦🇸 <a href="../american-samoa.md">American Samoa</a> | 🟡 <a href="../american-samoa.md">78</a> | 40k | 🟡 <a href="../developers/american-samoa.md">29</a> | 🟡 <a href="../contributors/american-samoa.md">13</a> |
-| 🇵🇫 <a href="../french-polynesia.md">French Polynesia</a> | 🟡 <a href="../french-polynesia.md">100</a> | 1.6k | 🟡 <a href="../developers/french-polynesia.md">172</a> | 🟡 <a href="../contributors/french-polynesia.md">51</a> |
+| 🇦🇸 <a href="../american-samoa.md">American Samoa</a> | 🟡 <a href="../american-samoa.md">80</a> | 40k | 🟡 <a href="../developers/american-samoa.md">29</a> | 🟡 <a href="../contributors/american-samoa.md">13</a> |
+| 🇵🇫 <a href="../french-polynesia.md">French Polynesia</a> | 🟡 <a href="../french-polynesia.md">100</a> | 1.8k | 🟡 <a href="../developers/french-polynesia.md">172</a> | 🟡 <a href="../contributors/french-polynesia.md">51</a> |
 | 🇹🇴 <a href="../tonga.md">Tonga</a> | 🟡 <a href="../tonga.md">46</a> | 1.1k | 🟡 <a href="../developers/tonga.md">115</a> | 🟡 <a href="../contributors/tonga.md">38</a> |
 | 🇹🇰 <a href="../tokelau.md">Tokelau</a> | 🟡 <a href="../tokelau.md">35</a> | 250 | 🟢 <a href="../developers/tokelau.md">13</a> | 🟢 <a href="../contributors/tokelau.md">4</a> |
 | 🇵🇳 <a href="../pitcairn-islands.md">Pitcairn Islands</a> | 🟡 <a href="../pitcairn-islands.md">6</a> | 59 | 🟢 <a href="../developers/pitcairn-islands.md">16</a> | 🟢 <a href="../contributors/pitcairn-islands.md">2</a> |
+| 🇨🇰 <a href="../cook-islands.md">Cook Islands</a> | 🟡 <a href="../cook-islands.md">48</a> | 53 | 🟢 <a href="../developers/cook-islands.md">34</a> | 🟡 <a href="../contributors/cook-islands.md">10</a> |
 | 🇼🇸 <a href="../samoa.md">Samoa</a> | 🟡 <a href="../samoa.md">37</a> | 43 | 🟡 <a href="../developers/samoa.md">45</a> | 🟡 <a href="../contributors/samoa.md">18</a> |
-| 🇹🇻 <a href="../tuvalu.md">Tuvalu</a> | 🟡 <a href="../tuvalu.md">21</a> | 39 | 🟢 <a href="../developers/tuvalu.md">25</a> | 🟢 <a href="../contributors/tuvalu.md">7</a> |
-| 🇨🇰 <a href="../cook-islands.md">Cook Islands</a> | 🟡 <a href="../cook-islands.md">32</a> | 38 | 🟢 <a href="../developers/cook-islands.md">34</a> | 🟡 <a href="../contributors/cook-islands.md">10</a> |
+| 🇹🇻 <a href="../tuvalu.md">Tuvalu</a> | 🟡 <a href="../tuvalu.md">23</a> | 39 | 🟢 <a href="../developers/tuvalu.md">25</a> | 🟢 <a href="../contributors/tuvalu.md">7</a> |
 | 🇳🇺 <a href="../niue.md">Niue</a> | 🟡 <a href="../niue.md">10</a> | 11 | 🟢 <a href="../developers/niue.md">15</a> | 🟢 <a href="../contributors/niue.md">1</a> |
 | 🇼🇫 <a href="../wallis-futuna.md">Wallis &amp; Futuna</a> | 🟡 <a href="../wallis-futuna.md">7</a> | — | 🟢 <a href="../developers/wallis-futuna.md">9</a> | 🟢 <a href="../contributors/wallis-futuna.md">1</a> |
 

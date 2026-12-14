@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/HoussemDellai"><img src="https://avatars.githubusercontent.com/u/6548359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HoussemDellai"><b>Houssem Dellai</b></a><br><sub>&#64;HoussemDellai</sub></td>
-<td align="right"><b>3,518</b></td>
+<td align="right"><b>3,517</b></td>
 <td align="right">229</td>
 <td><sub>Paris</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/mblondel"><img src="https://avatars.githubusercontent.com/u/233706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mblondel"><b>Mathieu Blondel</b></a><br><sub>&#64;mblondel</sub></td>
-<td align="right"><b>2,585</b></td>
+<td align="right"><b>2,584</b></td>
 <td align="right">23</td>
 <td><sub>Paris, France</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/romainfrancois"><img src="https://avatars.githubusercontent.com/u/2625526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romainfrancois"><b>Romain François</b></a><br><sub>&#64;romainfrancois</sub></td>
-<td align="right"><b>2,511</b></td>
+<td align="right"><b>2,510</b></td>
 <td align="right">409</td>
 <td><sub>Montpellier, France</sub></td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/Calinou"><img src="https://avatars.githubusercontent.com/u/180032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Calinou"><b>Hugo Locurcio</b></a><br><sub>&#64;Calinou</sub></td>
-<td align="right"><b>1,667</b></td>
+<td align="right"><b>1,668</b></td>
 <td align="right">701</td>
 <td><sub>Troyes, France</sub></td>
 </tr>
@@ -796,7 +796,7 @@
 | 162 | [Gabz](https://github.com/gabinschiro) <sub>&#64;gabinschiro</sub> | **958** | 2 | <sub>France</sub> |
 | 163 | [Antonio Ribeiro](https://github.com/antonioribeiro) <sub>&#64;antonioribeiro</sub> | **956** | 275 | <sub>Paris, France</sub> |
 | 164 | [Jean-François Puget](https://github.com/jfpuget) <sub>&#64;jfpuget</sub> | **956** | 23 | <sub>Nice area, France</sub> |
-| 165 | [Elie Michel](https://github.com/eliemichel) <sub>&#64;eliemichel</sub> | **954** | 194 | <sub>Paris</sub> |
+| 165 | [Elie Michel](https://github.com/eliemichel) <sub>&#64;eliemichel</sub> | **953** | 194 | <sub>Paris</sub> |
 | 166 | [Jason CHAMPAGNE](https://github.com/jasonchampagne) <sub>&#64;jasonchampagne</sub> | **953** | 15 | <sub>France</sub> |
 | 167 | [lroudge](https://github.com/lroudge) <sub>&#64;lroudge</sub> | **949** | 20 | <sub>Paris</sub> |
 | 168 | [Ahmed BESBES](https://github.com/ahmedbesbes) <sub>&#64;ahmedbesbes</sub> | **944** | 80 | <sub>Paris - France</sub> |

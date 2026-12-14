@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gustavoguanabara"><img src="https://avatars.githubusercontent.com/u/8683378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a><br><sub>&#64;gustavoguanabara</sub></td>
-<td align="right"><b>118,681</b></td>
+<td align="right"><b>118,688</b></td>
 <td align="right">16</td>
 <td><sub>Rio de Janeiro, Brazil</sub></td>
 </tr>
@@ -872,7 +872,7 @@
 | 238 | [Marcus Vinicius](https://github.com/vininjr) <sub>&#64;vininjr</sub> | **1,098** | 31 | <sub>Fortaleza - CE</sub> |
 | 239 | [RafaelPrincival](https://github.com/RafaelPrincival) <sub>&#64;RafaelPrincival</sub> | **1,092** | 38 | <sub>Curitiba Brasil</sub> |
 | 240 | [Francielle Dellamora](https://github.com/dellamora) <sub>&#64;dellamora</sub> | **1,091** | 56 | <sub>Florianópolis</sub> |
-| 241 | [Lucas Teske](https://github.com/racerxdl) <sub>&#64;racerxdl</sub> | **1,071** | 297 | <sub>São Paulo, SP, Brasil</sub> |
+| 241 | [Lucas Teske](https://github.com/racerxdl) <sub>&#64;racerxdl</sub> | **1,070** | 297 | <sub>São Paulo, SP, Brasil</sub> |
 | 242 | [Nathally Souza](https://github.com/nathsouzadev) <sub>&#64;nathsouzadev</sub> | **1,068** | 100 | <sub>São Paulo, SP</sub> |
 | 243 | [Pachi Parra](https://github.com/pachicodes) <sub>&#64;pachicodes</sub> | **1,065** | 86 | <sub>Brasil</sub> |
 | 244 | [Luciano dii Souza](https://github.com/lucianodiisouza) <sub>&#64;lucianodiisouza</sub> | **1,064** | 281 | <sub>Belo Horizonte</sub> |
@@ -1058,8 +1058,8 @@
 | 416 | [Leonardo Scorza](https://github.com/leonardoscorza) <sub>&#64;leonardoscorza</sub> | **713** | 74 | <sub>Brazil</sub> |
 | 417 | [sabrina](https://github.com/mrsrina) <sub>&#64;mrsrina</sub> | **712** | 52 | <sub>Brazil</sub> |
 | 418 | [William Constantinov](https://github.com/HakaCode) <sub>&#64;HakaCode</sub> | **710** | 106 | <sub>Maringá,PR, Brazil</sub> |
-| 419 | [Jonas Galvez](https://github.com/galvez) <sub>&#64;galvez</sub> | **708** | 95 | <sub>Barretos, Brazil</sub> |
-| 420 | [César Canal](https://github.com/cesarvcanal) <sub>&#64;cesarvcanal</sub> | **708** | 8 | <sub>Minas Gerais, Brasil</sub> |
+| 419 | [César Canal](https://github.com/cesarvcanal) <sub>&#64;cesarvcanal</sub> | **708** | 8 | <sub>Minas Gerais, Brasil</sub> |
+| 420 | [Jonas Galvez](https://github.com/galvez) <sub>&#64;galvez</sub> | **707** | 95 | <sub>Barretos, Brazil</sub> |
 | 421 | [Henrique Eduardo Souza](https://github.com/hsouzaeduardo) <sub>&#64;hsouzaeduardo</sub> | **704** | 135 | <sub>Osasco-SP</sub> |
 | 422 | [Arnaldo Cícero Bezerra](https://github.com/arnaldotecadm) <sub>&#64;arnaldotecadm</sub> | **704** | 43 | <sub>Brasil</sub> |
 | 423 | [Násser Yousef Ali](https://github.com/nyousefali) <sub>&#64;nyousefali</sub> | **704** | 4 | <sub>Brasília, Brazil</sub> |

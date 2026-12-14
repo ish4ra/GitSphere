@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56 · 2,064 followers</sub></td>
+<td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56 · 2,063 followers</sub></td>
 <td align="right"><b>11,010</b></td>
 <td align="right">8,096</td>
 <td align="right">1,500</td>
@@ -152,21 +152,21 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Zamanof"><img src="https://avatars.githubusercontent.com/u/123265575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zamanof"><b>Nadir Zamanov</b></a><br><sub>&#64;Zamanof · 103 followers</sub></td>
-<td align="right"><b>517</b></td>
-<td align="right">481</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/fazilmemmedzade"><img src="https://avatars.githubusercontent.com/u/193615185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fazilmemmedzade"><b>Fazil Məmmədzadə</b></a><br><sub>&#64;fazilmemmedzade · 167 followers</sub></td>
 <td align="right"><b>513</b></td>
 <td align="right">457</td>
 <td align="right">33</td>
 <td align="right">0</td>
 <td align="right">3</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/Zamanof"><img src="https://avatars.githubusercontent.com/u/123265575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zamanof"><b>Nadir Zamanov</b></a><br><sub>&#64;Zamanof · 103 followers</sub></td>
+<td align="right"><b>508</b></td>
+<td align="right">474</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/quantferox"><img src="https://avatars.githubusercontent.com/u/280979109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quantferox"><b>Murad Gazymagomedov</b></a><br><sub>&#64;quantferox · 196 followers</sub></td>
+<td><a href="https://github.com/quantferox"><img src="https://avatars.githubusercontent.com/u/280979109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quantferox"><b>Murad Gazymagomedov</b></a><br><sub>&#64;quantferox · 194 followers</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">189</td>
 <td align="right">0</td>
@@ -620,9 +620,9 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/elmual"><img src="https://avatars.githubusercontent.com/u/60645247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmual"><b>Elmaddin Ahmadzada</b></a><br><sub>&#64;elmual · 103 followers</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">28</td>
+<td><a href="https://github.com/elmual"><img src="https://avatars.githubusercontent.com/u/60645247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmual"><b>Elmaddin Ahmadzada</b></a><br><sub>&#64;elmual · 102 followers</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">26</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -986,7 +986,7 @@
 | 6 | [Jeyhun Jeyhunzade](https://github.com/jeyhunjeyhunzade) <sub>&#64;jeyhunjeyhunzade</sub> | **60** | #38 |
 | 7 | [Elmar Farajov](https://github.com/elmarfarajov) <sub>&#64;elmarfarajov</sub> | **59** | #11 |
 | 8 | [Abdulla Abdullazade](https://github.com/abdullaabdullazade) <sub>&#64;abdullaabdullazade</sub> | **41** | #10 |
-| 9 | [Fazil Məmmədzadə](https://github.com/fazilmemmedzade) <sub>&#64;fazilmemmedzade</sub> | **33** | #16 |
+| 9 | [Fazil Məmmədzadə](https://github.com/fazilmemmedzade) <sub>&#64;fazilmemmedzade</sub> | **33** | #15 |
 | 10 | [Maharramoff](https://github.com/Maharramoff) <sub>&#64;Maharramoff</sub> | **32** | #51 |
 
 </details>
@@ -1031,7 +1031,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 1,239 discovered developers (1,051 awaiting measurement).
+- **Measured:** 188 of 1,300 discovered developers (1,112 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

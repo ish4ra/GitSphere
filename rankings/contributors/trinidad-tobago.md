@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟡 825</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 100</sub> |
+| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟡 826</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 100</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/creativenull"><img src="https://avatars.githubusercontent.com/u/3767728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/creativenull"><b>Arnold Chand</b></a><br><sub>&#64;creativenull · 69 followers</sub></td>
-<td align="right"><b>798</b></td>
-<td align="right">787</td>
+<td align="right"><b>750</b></td>
+<td align="right">739</td>
 <td align="right">3</td>
 <td align="right">5</td>
 <td align="right">1</td>
@@ -423,11 +423,11 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/karneaud"><img src="https://avatars.githubusercontent.com/u/2140016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karneaud"><b>Kendall Arneaud</b></a><br><sub>&#64;karneaud · 20 followers</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>60</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">50</td>
+<td align="right">52</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -973,7 +973,7 @@
 | 🥇 | [Aidan Pinard](https://github.com/jeiang) <sub>&#64;jeiang</sub> | **1,239** | #1 |
 | 🥈 | [Reza Rajan](https://github.com/rezarajan) <sub>&#64;rezarajan</sub> | **436** | #3 |
 | 🥉 | [Zetvue](https://github.com/Zetvue) <sub>&#64;Zetvue</sub> | **54** | #43 |
-| 4 | [Kendall Arneaud](https://github.com/karneaud) <sub>&#64;karneaud</sub> | **50** | #45 |
+| 4 | [Kendall Arneaud](https://github.com/karneaud) <sub>&#64;karneaud</sub> | **52** | #45 |
 | 5 | [Joseph Singh](https://github.com/joes9987) <sub>&#64;joes9987</sub> | **49** | #20 |
 | 6 | [Yuvraj Manoo](https://github.com/YuvrajM108) <sub>&#64;YuvrajM108</sub> | **40** | #50 |
 | 7 | [Rishi Latchmepersad](https://github.com/rishi-latchmepersad) <sub>&#64;rishi-latchmepersad</sub> | **21** | #9 |
@@ -987,7 +987,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 151 of 825 discovered developers (674 awaiting measurement).
+- **Measured:** 151 of 826 discovered developers (675 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 21 of 46 in round 1.

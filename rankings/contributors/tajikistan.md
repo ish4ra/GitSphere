@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/bekov0004"><img src="https://avatars.githubusercontent.com/u/116736021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekov0004"><b>Bekov Anushevon</b></a><br><sub>&#64;bekov0004 · 31 followers</sub></td>
+<td><a href="https://github.com/bekov0004"><img src="https://avatars.githubusercontent.com/u/116736021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekov0004"><b>Bekov Anushevon</b></a><br><sub>&#64;bekov0004 · 30 followers</sub></td>
 <td align="right"><b>990</b></td>
 <td align="right">983</td>
 <td align="right">2</td>
@@ -665,6 +665,15 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/Muhammad0602"><img src="https://avatars.githubusercontent.com/u/113791476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhammad0602"><b>Muhammad Davlatov</b></a><br><sub>&#64;Muhammad0602 · 32 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">19</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/Amir1github"><img src="https://avatars.githubusercontent.com/u/121044080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amir1github"><b>Amir</b></a><br><sub>&#64;Amir1github · 1 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">16</td>
@@ -673,7 +682,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/rabboni171"><img src="https://avatars.githubusercontent.com/u/137025659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rabboni171"><b>Rabboni Bafoev</b></a><br><sub>&#64;rabboni171 · 18 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">13</td>
@@ -682,7 +691,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
+<td><a href="https://github.com/komdil"><img src="https://avatars.githubusercontent.com/u/50167116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/komdil"><b>Dilshod Komilov</b></a><br><sub>&#64;komdil · 37 followers</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">5</td>
+<td align="right">1</td>
+<td align="right">9</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/Sekaiichi"><img src="https://avatars.githubusercontent.com/u/15075961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sekaiichi"><b>Mehrubon</b></a><br><sub>&#64;Sekaiichi · 25 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">5</td>
@@ -691,16 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
-<td><a href="https://github.com/komdil"><img src="https://avatars.githubusercontent.com/u/50167116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/komdil"><b>Dilshod Komilov</b></a><br><sub>&#64;komdil · 37 followers</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">3</td>
-<td align="right">1</td>
-<td align="right">9</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/brimmann"><img src="https://avatars.githubusercontent.com/u/58560473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brimmann"><b>Rashid</b></a><br><sub>&#64;brimmann · 6 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">15</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/kurushqosimi"><img src="https://avatars.githubusercontent.com/u/141029600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurushqosimi"><b>Kurush Qosimi</b></a><br><sub>&#64;kurushqosimi · 19 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
@@ -718,18 +727,9 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/S01eh"><img src="https://avatars.githubusercontent.com/u/195759651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/S01eh"><b>Muhammadsoleh Mahmadiev</b></a><br><sub>&#64;S01eh · 6 followers</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">13</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/Muhammad0602"><img src="https://avatars.githubusercontent.com/u/113791476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhammad0602"><b>Muhammad Davlatov</b></a><br><sub>&#64;Muhammad0602 · 32 followers</sub></td>
-<td align="right"><b>14</b></td>
 <td align="right">13</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -985,7 +985,7 @@
 | 🥉 | [Shekhov Ismoil](https://github.com/veyxov) <sub>&#64;veyxov</sub> | **4** | #2 |
 | 4 | [Fakhriddin](https://github.com/Fakhriddin3040) <sub>&#64;Fakhriddin3040</sub> | **3** | #23 |
 | 5 | [Ahmad](https://github.com/Dodikhudoev-Ahmad) <sub>&#64;Dodikhudoev-Ahmad</sub> | **2** | #12 |
-| 6 | [Rabboni Bafoev](https://github.com/rabboni171) <sub>&#64;rabboni171</sub> | **2** | #73 |
+| 6 | [Rabboni Bafoev](https://github.com/rabboni171) <sub>&#64;rabboni171</sub> | **2** | #74 |
 | 7 | [Abubakr](https://github.com/siddikmeo7) <sub>&#64;siddikmeo7</sub> | **1** | #11 |
 | 8 | [Абубакр Акрамов](https://github.com/abushShooh) <sub>&#64;abushShooh</sub> | **1** | #14 |
 | 9 | [Abdughafur Khujzoda](https://github.com/Abdughafur) <sub>&#64;Abdughafur</sub> | **1** | #19 |
@@ -1007,7 +1007,7 @@
 | 7 | [Abdughafur Khujzoda](https://github.com/Abdughafur) <sub>&#64;Abdughafur</sub> | **3** | #19 |
 | 8 | [urunov](https://github.com/urunov-fedya) <sub>&#64;urunov-fedya</sub> | **3** | #54 |
 | 9 | [Daler](https://github.com/bdaler) <sub>&#64;bdaler</sub> | **2** | #71 |
-| 10 | [Dilshod Komilov](https://github.com/komdil) <sub>&#64;komdil</sub> | **2** | #75 |
+| 10 | [Ardasher Bobokalonov](https://github.com/millordd) <sub>&#64;millordd</sub> | **2** | #107 |
 
 </details>
 

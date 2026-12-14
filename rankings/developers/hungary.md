@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/konisan1111"><img src="https://avatars.githubusercontent.com/u/137056695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konisan1111"><b>Koni</b></a><br><sub>&#64;konisan1111</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">14</td>
 <td><sub>Hungary, Debrecen.</sub></td>
 </tr>
@@ -423,22 +423,22 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/Jackneill"><img src="https://avatars.githubusercontent.com/u/451076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jackneill"><b>Márk Bartos</b></a><br><sub>&#64;Jackneill</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">20</td>
-<td><sub>Budapest, Hungary</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/gidano"><img src="https://avatars.githubusercontent.com/u/4068977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gidano"><b>gidano</b></a><br><sub>&#64;gidano</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">13</td>
 <td><sub>Hungary</sub></td>
 </tr>
 <tr>
+<td align="right">59</td>
+<td><a href="https://github.com/Jackneill"><img src="https://avatars.githubusercontent.com/u/451076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jackneill"><b>Márk Bartos</b></a><br><sub>&#64;Jackneill</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">20</td>
+<td><sub>Budapest, Hungary</sub></td>
+</tr>
+<tr>
 <td align="right">60</td>
 <td><a href="https://github.com/acud"><img src="https://avatars.githubusercontent.com/u/12988138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acud"><b>acud</b></a><br><sub>&#64;acud</sub></td>
-<td align="right"><b>191</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">105</td>
 <td><sub>erd</sub></td>
 </tr>
@@ -746,8 +746,8 @@
 | 112 | [Laszlo Fogas](https://github.com/laszlocph) <sub>&#64;laszlocph</sub> | **117** | 108 | <sub>Budapest</sub> |
 | 113 | [Raffy E.](https://github.com/Raffy27) <sub>&#64;Raffy27</sub> | **117** | 20 | <sub>Hungary</sub> |
 | 114 | [Péter Magyar](https://github.com/Relintai) <sub>&#64;Relintai</sub> | **115** | 120 | <sub>Hungary</sub> |
-| 115 | [Ömer Halit Cinar](https://github.com/omerhalid) <sub>&#64;omerhalid</sub> | **115** | 67 | <sub>Budapest</sub> |
-| 116 | [Márk Magyar](https://github.com/xHeaven) <sub>&#64;xHeaven</sub> | **115** | 56 | <sub>Budapest, Hungary</sub> |
+| 115 | [Márk Magyar](https://github.com/xHeaven) <sub>&#64;xHeaven</sub> | **115** | 56 | <sub>Budapest, Hungary</sub> |
+| 116 | [Ömer Halit Cinar](https://github.com/omerhalid) <sub>&#64;omerhalid</sub> | **114** | 67 | <sub>Budapest</sub> |
 | 117 | [Englert Ervin Brunó](https://github.com/englert) <sub>&#64;englert</sub> | **113** | 141 | <sub>Budapest</sub> |
 | 118 | [Gábor Vecsei](https://github.com/gaborvecsei) <sub>&#64;gaborvecsei</sub> | **111** | 80 | <sub>Budapest</sub> |
 | 119 | [ImreSamu](https://github.com/ImreSamu) <sub>&#64;ImreSamu</sub> | **111** | 70 | <sub>Budapest, Hungary</sub> |
@@ -907,16 +907,16 @@
 | 265 | [Márton Sági](https://github.com/martonsagi) <sub>&#64;martonsagi</sub> | **58** | 29 | <sub>Hungary</sub> |
 | 266 | [albert](https://github.com/skidoodle) <sub>&#64;skidoodle</sub> | **58** | 23 | <sub>Hungary</sub> |
 | 267 | [Laszlo Merczel](https://github.com/TheTinkerDad) <sub>&#64;TheTinkerDad</sub> | **58** | 19 | <sub>Szeged, Hungary</sub> |
-| 268 | [Tibor Lorántfy](https://github.com/tlorantfy) <sub>&#64;tlorantfy</sub> | **58** | 4 | <sub>Budapest, Hungary</sub> |
-| 269 | [Adrien Foulon](https://github.com/Tofandel) <sub>&#64;Tofandel</sub> | **57** | 229 | <sub>Budapest, Hungary</sub> |
-| 270 | [Daniel Darabos](https://github.com/darabos) <sub>&#64;darabos</sub> | **57** | 96 | <sub>Budapest, Hungary</sub> |
-| 271 | [Bence Eros](https://github.com/erosb) <sub>&#64;erosb</sub> | **57** | 96 | <sub>Hungary, Debrecen</sub> |
-| 272 | [Janos Hardi](https://github.com/yaanno) <sub>&#64;yaanno</sub> | **57** | 64 | <sub>Budapest, Hungary</sub> |
-| 273 | [Tamás Bálint Misius](https://github.com/LBPHacker) <sub>&#64;LBPHacker</sub> | **57** | 32 | <sub>Budapest, Hungary</sub> |
-| 274 | [Csaba Szugyiczki](https://github.com/szugyi) <sub>&#64;szugyi</sub> | **57** | 24 | <sub>Budapest, Hungary</sub> |
-| 275 | [Tamás Michelberger](https://github.com/tmichel) <sub>&#64;tmichel</sub> | **57** | 22 | <sub>Hungary</sub> |
-| 276 | [Antal K.](https://github.com/antal-k) <sub>&#64;antal-k</sub> | **57** | 21 | <sub>Hungary</sub> |
-| 277 | [Máté Kovács-Nagy](https://github.com/knagymate) <sub>&#64;knagymate</sub> | **57** | 13 | <sub>Hungary</sub> |
+| 268 | [Adrien Foulon](https://github.com/Tofandel) <sub>&#64;Tofandel</sub> | **57** | 229 | <sub>Budapest, Hungary</sub> |
+| 269 | [Daniel Darabos](https://github.com/darabos) <sub>&#64;darabos</sub> | **57** | 96 | <sub>Budapest, Hungary</sub> |
+| 270 | [Bence Eros](https://github.com/erosb) <sub>&#64;erosb</sub> | **57** | 96 | <sub>Hungary, Debrecen</sub> |
+| 271 | [Janos Hardi](https://github.com/yaanno) <sub>&#64;yaanno</sub> | **57** | 64 | <sub>Budapest, Hungary</sub> |
+| 272 | [Tamás Bálint Misius](https://github.com/LBPHacker) <sub>&#64;LBPHacker</sub> | **57** | 32 | <sub>Budapest, Hungary</sub> |
+| 273 | [Csaba Szugyiczki](https://github.com/szugyi) <sub>&#64;szugyi</sub> | **57** | 24 | <sub>Budapest, Hungary</sub> |
+| 274 | [Tamás Michelberger](https://github.com/tmichel) <sub>&#64;tmichel</sub> | **57** | 22 | <sub>Hungary</sub> |
+| 275 | [Antal K.](https://github.com/antal-k) <sub>&#64;antal-k</sub> | **57** | 21 | <sub>Hungary</sub> |
+| 276 | [Máté Kovács-Nagy](https://github.com/knagymate) <sub>&#64;knagymate</sub> | **57** | 13 | <sub>Hungary</sub> |
+| 277 | [Tibor Lorántfy](https://github.com/tlorantfy) <sub>&#64;tlorantfy</sub> | **57** | 4 | <sub>Budapest, Hungary</sub> |
 | 278 | [Gergely Szabo](https://github.com/gergelyszabo94) <sub>&#64;gergelyszabo94</sub> | **57** | 3 | <sub>Budapest, Hungary</sub> |
 | 279 | [D. Nagy Gergő](https://github.com/iamgergo) <sub>&#64;iamgergo</sub> | **57** | 2 | <sub>Hungary</sub> |
 | 280 | [Gábor Plesz](https://github.com/gplesz) <sub>&#64;gplesz</sub> | **56** | 99 | <sub>Budapest, Hungary</sub> |
@@ -1509,153 +1509,153 @@
 | 851 | [Géza Búza](https://github.com/elvetemedve) <sub>&#64;elvetemedve</sub> | **11** | 0 | <sub>Hungary</sub> |
 | 852 | [Balázs Püspök-Kiss](https://github.com/HLCaptain) <sub>&#64;HLCaptain</sub> | **11** | 0 | <sub>Hungary</sub> |
 | 853 | [Daniel Sipka](https://github.com/no1msd) <sub>&#64;no1msd</sub> | **11** | 0 | <sub>Budapest, Hungary</sub> |
-| 854 | [Balázs Ádám Toldi](https://github.com/Bazsalanszky) <sub>&#64;Bazsalanszky</sub> | **10** | 0 | <sub>Budapest, Hungary</sub> |
-| 855 | [Bálint Erdősi](https://github.com/berdosi) <sub>&#64;berdosi</sub> | **10** | 0 | <sub>Budapest, HU</sub> |
-| 856 | [Erdős Gábor](https://github.com/gerdos) <sub>&#64;gerdos</sub> | **10** | 0 | <sub>Hungary, Budapest</sub> |
-| 857 | [Csaba Kertész](https://github.com/kecsap) <sub>&#64;kecsap</sub> | **10** | 0 | <sub>Budapest</sub> |
-| 858 | [Sz. Kristóf](https://github.com/littletof) <sub>&#64;littletof</sub> | **10** | 0 | <sub>Hungary</sub> |
-| 859 | [Máté](https://github.com/mkisantal) <sub>&#64;mkisantal</sub> | **10** | 0 | <sub>Budapest</sub> |
-| 860 | [Levente Hunyadi](https://github.com/hunyadi) <sub>&#64;hunyadi</sub> | **9** | 25 | <sub>Budapest, Hungary</sub> |
-| 861 | [János Somogyi](https://github.com/somogyijanos) <sub>&#64;somogyijanos</sub> | **9** | 7 | <sub>Budapest, Hungary</sub> |
-| 862 | [Menyhért Hegedűs](https://github.com/hmenyus) <sub>&#64;hmenyus</sub> | **9** | 2 | <sub>Budapest</sub> |
-| 863 | [Gábor Angyal](https://github.com/agabor) <sub>&#64;agabor</sub> | **9** | 0 | <sub>Pecs, Hungary</sub> |
-| 864 | [fszontagh](https://github.com/fszontagh) <sub>&#64;fszontagh</sub> | **9** | 0 | <sub>Hungary</sub> |
-| 865 | [György Katona](https://github.com/georgekatona) <sub>&#64;georgekatona</sub> | **9** | 0 | <sub>Budapest</sub> |
-| 866 | [Jozsef Hocza](https://github.com/hocza) <sub>&#64;hocza</sub> | **9** | 0 | <sub>Europe, Hungary</sub> |
-| 867 | [Ferenc Nánási](https://github.com/husudosu) <sub>&#64;husudosu</sub> | **9** | 0 | <sub>Hungary</sub> |
-| 868 | [Patrik Purgai](https://github.com/Mrpatekful) <sub>&#64;Mrpatekful</sub> | **9** | 0 | <sub>Budapest</sub> |
-| 869 | [Zsolt Tövis](https://github.com/toviszsolt) <sub>&#64;toviszsolt</sub> | **9** | 0 | <sub>Budapest, HU</sub> |
-| 870 | [András Nemes](https://github.com/nemesa) <sub>&#64;nemesa</sub> | **8** | 19 | <sub>Hungary</sub> |
-| 871 | [Bence Sipka](https://github.com/Sipkab) <sub>&#64;Sipkab</sub> | **8** | 9 | <sub>Hungary</sub> |
-| 872 | [Kende Détár](https://github.com/detarkende) <sub>&#64;detarkende</sub> | **8** | 7 | <sub>Szeged, HU</sub> |
-| 873 | [pg1](https://github.com/pg1) <sub>&#64;pg1</sub> | **8** | 4 | <sub>Budapest</sub> |
-| 874 | [Aron Soos](https://github.com/doficia) <sub>&#64;doficia</sub> | **8** | 0 | <sub>Hungary</sub> |
-| 875 | [Feriman](https://github.com/Feriman22) <sub>&#64;Feriman22</sub> | **8** | 0 | <sub>Budapest, Hungary</sub> |
-| 876 | [FlyinPancake](https://github.com/FlyinPancake) <sub>&#64;FlyinPancake</sub> | **8** | 0 | <sub>Budapest</sub> |
-| 877 | [Ervin, Jung](https://github.com/jungervin) <sub>&#64;jungervin</sub> | **8** | 0 | <sub>Hungary</sub> |
-| 878 | [Gábor Pribék](https://github.com/kapor00) <sub>&#64;kapor00</sub> | **8** | 0 | <sub>Budapest</sub> |
-| 879 | [Kis Krisztián](https://github.com/Phreshhh) <sub>&#64;Phreshhh</sub> | **8** | 0 | <sub>Budapest, Hungary</sub> |
-| 880 | [Gábor Tolnai](https://github.com/tolnai) <sub>&#64;tolnai</sub> | **8** | 0 | <sub>Hungary</sub> |
-| 881 | [Zsolt Szatmári](https://github.com/zsszatmari) <sub>&#64;zsszatmari</sub> | **7** | 23 | <sub>Budapest, Hungary</sub> |
-| 882 | [bajankristof](https://github.com/bajankristof) <sub>&#64;bajankristof</sub> | **7** | 21 | <sub>Hungary</sub> |
-| 883 | [Dávid Kocsis](https://github.com/kocsis1david) <sub>&#64;kocsis1david</sub> | **7** | 18 | <sub>Budapest</sub> |
-| 884 | [Mark Surmann](https://github.com/MiniApollo) <sub>&#64;MiniApollo</sub> | **7** | 10 | <sub>Hungary</sub> |
-| 885 | [Adrian Bukros](https://github.com/adrianbukros) <sub>&#64;adrianbukros</sub> | **7** | 7 | <sub>Budapest</sub> |
-| 886 | [TMD44](https://github.com/TMD44) <sub>&#64;TMD44</sub> | **7** | 6 | <sub>Hungary</sub> |
-| 887 | [Victoare](https://github.com/Victoare) <sub>&#64;Victoare</sub> | **7** | 6 | <sub>Budapest, Hungary</sub> |
-| 888 | [Dobos Ádám Zoltán](https://github.com/dobiadi) <sub>&#64;dobiadi</sub> | **7** | 0 | <sub>Hungary</sub> |
-| 889 | [Adam Kecskes](https://github.com/K-Adam) <sub>&#64;K-Adam</sub> | **7** | 0 | <sub>Hungary</sub> |
-| 890 | [Peter Cs. Forro](https://github.com/pforro) <sub>&#64;pforro</sub> | **7** | 0 | <sub>Budapest, Hungary</sub> |
-| 891 | [Sabolch Varga](https://github.com/sabolch) <sub>&#64;sabolch</sub> | **7** | 0 | <sub>Hungary</sub> |
-| 892 | [Viktor Hajer](https://github.com/viktorhajer) <sub>&#64;viktorhajer</sub> | **7** | 0 | <sub>Szeged, Hungary</sub> |
-| 893 | [Soma Zsják](https://github.com/sanraith) <sub>&#64;sanraith</sub> | **6** | 27 | <sub>Hungary</sub> |
-| 894 | [Rácz Zalán](https://github.com/racz16) <sub>&#64;racz16</sub> | **6** | 19 | <sub>Hungary</sub> |
-| 895 | [Jeardey](https://github.com/Jeardey) <sub>&#64;Jeardey</sub> | **6** | 14 | <sub>Budapest, Hungary</sub> |
-| 896 | [Balázs Eszes](https://github.com/c4deszes) <sub>&#64;c4deszes</sub> | **6** | 0 | <sub>Budapest, Hungary</sub> |
-| 897 | [Steve Lillis](https://github.com/SteveLillis) <sub>&#64;SteveLillis</sub> | **6** | 0 | <sub>Budapest, Magyarorszag</sub> |
-| 898 | [Istvan Szana](https://github.com/szana8) <sub>&#64;szana8</sub> | **6** | 0 | <sub>Hungary, Debrecen</sub> |
-| 899 | [Boros Máté](https://github.com/qwadrox) <sub>&#64;qwadrox</sub> | **5** | 34 | <sub>Hungary</sub> |
-| 900 | [KRISTOF](https://github.com/ayyo42069) <sub>&#64;ayyo42069</sub> | **5** | 15 | <sub>Hungary</sub> |
-| 901 | [Dr. Kovács Gábor](https://github.com/gabor-kovacs) <sub>&#64;gabor-kovacs</sub> | **5** | 13 | <sub>Budapest</sub> |
-| 902 | [Andras7](https://github.com/Andras7) <sub>&#64;Andras7</sub> | **5** | 2 | <sub>Budapest</sub> |
-| 903 | [Ádám Stark](https://github.com/adamstark1) <sub>&#64;adamstark1</sub> | **5** | 0 | <sub>Hungary</sub> |
-| 904 | [Richard Szita](https://github.com/ronyka77) <sub>&#64;ronyka77</sub> | **5** | 0 | <sub>Hatvan</sub> |
-| 905 | [Krisztian Sztojanov](https://github.com/szkrisz) <sub>&#64;szkrisz</sub> | **5** | 0 | <sub>HUNGARY</sub> |
-| 906 | [Laszlo Zeke](https://github.com/lzeke0) <sub>&#64;lzeke0</sub> | **4** | 1 | <sub>Hungary</sub> |
-| 907 | [Zsolt Burzas](https://github.com/burzaszsolt) <sub>&#64;burzaszsolt</sub> | **4** | 0 | <sub>Szeged, Hungary</sub> |
-| 908 | [Daniel Gergely](https://github.com/gergelydaniel) <sub>&#64;gergelydaniel</sub> | **4** | 0 | <sub>Budapest, Hungary</sub> |
-| 909 | [KZ](https://github.com/korandiz) <sub>&#64;korandiz</sub> | **4** | 0 | <sub>Budapest, HU</sub> |
-| 910 | [T. Csaba](https://github.com/kyletaylor94) <sub>&#64;kyletaylor94</sub> | **4** | 0 | <sub>Dunakeszi, Hungary</sub> |
-| 911 | [Aron Berenyi](https://github.com/numeroflip) <sub>&#64;numeroflip</sub> | **4** | 0 | <sub>Hungary</sub> |
-| 912 | [octehren](https://github.com/octehren) <sub>&#64;octehren</sub> | **4** | 0 | <sub>Budapest</sub> |
-| 913 | [Krisztián Peőcz](https://github.com/pkrisz99) <sub>&#64;pkrisz99</sub> | **4** | 0 | <sub>Budapest</sub> |
-| 914 | [Soma Somorjai](https://github.com/Somafet) <sub>&#64;Somafet</sub> | **4** | 0 | <sub>Budapest</sub> |
-| 915 | [Zoltan](https://github.com/tssajo) <sub>&#64;tssajo</sub> | **4** | 0 | <sub>Budapest, Hungary</sub> |
-| 916 | [Bak Gergely](https://github.com/weyh) <sub>&#64;weyh</sub> | **4** | 0 | <sub>Hungary</sub> |
-| 917 | [ZS](https://github.com/ZsBT) <sub>&#64;ZsBT</sub> | **4** | 0 | <sub>Hungary</sub> |
-| 918 | [Gerner Péter](https://github.com/petergerner) <sub>&#64;petergerner</sub> | **3** | 8 | <sub>Budapest</sub> |
-| 919 | [Ákos Turi](https://github.com/akosturi) <sub>&#64;akosturi</sub> | **3** | 0 | <sub>Hungary</sub> |
-| 920 | [Vilmos Lányi](https://github.com/DinkeyKing) <sub>&#64;DinkeyKing</sub> | **3** | 0 | <sub>Hungary</sub> |
-| 921 | [ModernMusician](https://github.com/ModernMube) <sub>&#64;ModernMube</sub> | **2** | 6 | <sub>Hungary</sub> |
-| 922 | [Máté Eke](https://github.com/MateEke) <sub>&#64;MateEke</sub> | **2** | 0 | <sub>Budapest</sub> |
-| 923 | [Csarnó Tamás](https://github.com/TopiCsarno) <sub>&#64;TopiCsarno</sub> | **2** | 0 | <sub>Budapest</sub> |
-| 924 | [zemendaniel](https://github.com/zemendaniel) <sub>&#64;zemendaniel</sub> | **2** | 0 | <sub>Hungary</sub> |
-| 925 | [kantorge](https://github.com/kantorge) <sub>&#64;kantorge</sub> | **1** | 12 | <sub>Hungary</sub> |
-| 926 | [Kristof Cseh](https://github.com/csekri) <sub>&#64;csekri</sub> | **1** | 7 | <sub>Szeged</sub> |
-| 927 | [István Elek](https://github.com/istvan-elek) <sub>&#64;istvan-elek</sub> | **1** | 4 | <sub>Budapest, Hungary</sub> |
-| 928 | [Máté Rangics](https://github.com/mrangics) <sub>&#64;mrangics</sub> | **1** | 4 | <sub>Hungary, Székesfehérvár</sub> |
-| 929 | [Ferenc Gályász](https://github.com/fgalyasz) <sub>&#64;fgalyasz</sub> | **1** | 3 | <sub>Szigetszentmiklós, Hungary</sub> |
-| 930 | [Molnár Zsolt](https://github.com/ZsoltMolnarrr) <sub>&#64;ZsoltMolnarrr</sub> | **0** | 59 | <sub>Budapest</sub> |
-| 931 | [iamblghadam](https://github.com/adamblgh) <sub>&#64;adamblgh</sub> | **0** | 18 | <sub>Hungary</sub> |
-| 932 | [Krisztián Fülöp](https://github.com/fulopxx) <sub>&#64;fulopxx</sub> | **0** | 7 | <sub>Budapest, Hungary</sub> |
-| 933 | [Zoltán Gubics](https://github.com/gubicsz) <sub>&#64;gubicsz</sub> | **0** | 6 | <sub>Hungary, Budapest</sub> |
-| 934 | [SirMephistoPheles666](https://github.com/MephistoPheles666) <sub>&#64;MephistoPheles666</sub> | **0** | 6 | <sub>Hungary</sub> |
-| 935 | [Jalal](https://github.com/Al-Afandi) <sub>&#64;Al-Afandi</sub> | **0** | 5 | <sub>Hungary-Budapest</sub> |
-| 936 | [Aminjon Ergashev](https://github.com/ameenjon) <sub>&#64;ameenjon</sub> | **0** | 5 | <sub>Miskolc, Hungary</sub> |
-| 937 | [Ronald Sendula](https://github.com/bright-scripts) <sub>&#64;bright-scripts</sub> | **0** | 5 | <sub>Hungary</sub> |
-| 938 | [Budavári Márk](https://github.com/budavarimark) <sub>&#64;budavarimark</sub> | **0** | 5 | <sub>Hungary</sub> |
-| 939 | [Kovács Anna](https://github.com/kovacsanna77) <sub>&#64;kovacsanna77</sub> | **0** | 5 | <sub>hungary</sub> |
-| 940 | [Csaba](https://github.com/abcs) <sub>&#64;abcs</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 941 | [Adam Berczi](https://github.com/AdamBerczi) <sub>&#64;AdamBerczi</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 942 | [Magyar Dávid](https://github.com/aether-fox) <sub>&#64;aether-fox</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 943 | [szasza](https://github.com/aha-m) <sub>&#64;aha-m</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 944 | [Lakatos, Attila](https://github.com/alakatos) <sub>&#64;alakatos</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 945 | [Amit (Kumar) Tanwar](https://github.com/amtanwar) <sub>&#64;amtanwar</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 946 | [Babós, András](https://github.com/andrasbabos) <sub>&#64;andrasbabos</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 947 | [Andrea Penso](https://github.com/AndrePens1991) <sub>&#64;AndrePens1991</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 948 | [Antonio Trujillo](https://github.com/antonio-tr) <sub>&#64;antonio-tr</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 949 | [Mark](https://github.com/archangel1991) <sub>&#64;archangel1991</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 950 | [Bence Bakó](https://github.com/bakobence) <sub>&#64;bakobence</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 951 | [Balczer Dominik](https://github.com/balczer-dominik) <sub>&#64;balczer-dominik</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 952 | [Balint Stellek](https://github.com/balintstellek) <sub>&#64;balintstellek</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 953 | [Horváth András](https://github.com/Bandinsky) <sub>&#64;Bandinsky</sub> | **0** | 4 | <sub>Paloznak, Hungary</sub> |
-| 954 | [barothiz](https://github.com/barothiz) <sub>&#64;barothiz</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 955 | [István Szabó](https://github.com/bgachip) <sub>&#64;bgachip</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 956 | [Balázs Varga](https://github.com/BlindingLight) <sub>&#64;BlindingLight</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 957 | [Balázs Ivony](https://github.com/blzs) <sub>&#64;blzs</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 958 | [Gabor Boglar](https://github.com/boglarg) <sub>&#64;boglarg</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 959 | [Borbás Tibor](https://github.com/borbastibor) <sub>&#64;borbastibor</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 960 | [Neondreams Lab](https://github.com/bredab) <sub>&#64;bredab</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 961 | [Bresalio Nagy](https://github.com/bresalio) <sub>&#64;bresalio</sub> | **0** | 4 | <sub>Miskolc (Hungary)</sub> |
-| 962 | [bsajtos](https://github.com/bsajtos) <sub>&#64;bsajtos</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 963 | [Birkás Zoltán](https://github.com/bzoli40) <sub>&#64;bzoli40</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 964 | [CozetteCuzi](https://github.com/CozetteCuzi) <sub>&#64;CozetteCuzi</sub> | **0** | 4 | <sub>Hungary, Budapest</sub> |
-| 965 | [Daniel Nagy](https://github.com/creckd) <sub>&#64;creckd</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 966 | [László Lovas](https://github.com/csizmadialj) <sub>&#64;csizmadialj</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 967 | [Mark Kalinovits](https://github.com/cxn-mkalinovits) <sub>&#64;cxn-mkalinovits</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 968 | [Nándor Kostyó-Pajer](https://github.com/d3relict) <sub>&#64;d3relict</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 969 | [marklekeny](https://github.com/dataedgehungary) <sub>&#64;dataedgehungary</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 970 | [Adam Fenyes](https://github.com/fenyesadam) <sub>&#64;fenyesadam</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 971 | [GaborHankoczi](https://github.com/GaborHankoczi) <sub>&#64;GaborHankoczi</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 972 | [Gabor Simon](https://github.com/gaborsimon) <sub>&#64;gaborsimon</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 973 | [geza3D](https://github.com/geza3D) <sub>&#64;geza3D</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 974 | [Geribajunior](https://github.com/GRBJNR) <sub>&#64;GRBJNR</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 975 | [Kiss Tamás](https://github.com/ifjkt) <sub>&#64;ifjkt</sub> | **0** | 4 | <sub>Nagykanizsa, Hungary</sub> |
-| 976 | [iszabi](https://github.com/iszabi) <sub>&#64;iszabi</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 977 | [Szabolcs Jaszberenyi](https://github.com/jaszberenyisz) <sub>&#64;jaszberenyisz</sub> | **0** | 4 | <sub>Hungary, Győr</sub> |
-| 978 | [Romhanyi Andras](https://github.com/kain00) <sub>&#64;kain00</sub> | **0** | 4 | <sub>Hungary, Budapest</sub> |
-| 979 | [István Kovács](https://github.com/kovihome) <sub>&#64;kovihome</sub> | **0** | 4 | <sub>Gyál, Hungary</sub> |
-| 980 | [Kubatov Tamás](https://github.com/kubatovtamas) <sub>&#64;kubatovtamas</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 981 | [Odin Ádám](https://github.com/lajtnajt) <sub>&#64;lajtnajt</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 982 | [laszloszolnoki](https://github.com/laszloszolnoki) <sub>&#64;laszloszolnoki</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 983 | [TB](https://github.com/ltb404) <sub>&#64;ltb404</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 984 | [Dániel Márta](https://github.com/martadaniel) <sub>&#64;martadaniel</sub> | **0** | 4 | <sub>Kecskemét, Hungary</sub> |
-| 985 | [medievalbullet](https://github.com/medievalbullet) <sub>&#64;medievalbullet</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 986 | [Varga Norbert](https://github.com/norby004) <sub>&#64;norby004</sub> | **0** | 4 | <sub>Hungary / Szeged</sub> |
-| 987 | [David Dora](https://github.com/nyerek01) <sub>&#64;nyerek01</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 988 | [Istvan Ozsvar](https://github.com/ozsvar66) <sub>&#64;ozsvar66</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 989 | [Adam Knapp](https://github.com/ppank5) <sub>&#64;ppank5</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 990 | [Peter Suhajda](https://github.com/suhhip) <sub>&#64;suhhip</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 991 | [Tibor Tanyi](https://github.com/tibortanyi) <sub>&#64;tibortanyi</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
-| 992 | [Gergely Bodnar](https://github.com/varnyu) <sub>&#64;varnyu</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 993 | [Zaki](https://github.com/zakimano) <sub>&#64;zakimano</sub> | **0** | 4 | <sub>Hungary</sub> |
-| 994 | [Turi Zoltán](https://github.com/zoltanturi89) <sub>&#64;zoltanturi89</sub> | **0** | 4 | <sub>Budapest,Hungary</sub> |
-| 995 | [11111010010](https://github.com/11111010010) <sub>&#64;11111010010</sub> | **0** | 3 | <sub>Hungary</sub> |
-| 996 | [Torák Máté](https://github.com/119simulation) <sub>&#64;119simulation</sub> | **0** | 3 | <sub>Hungary</sub> |
-| 997 | [Aaron Szaboo](https://github.com/AaronSzaboo) <sub>&#64;AaronSzaboo</sub> | **0** | 3 | <sub>Szombathely, Hungary</sub> |
-| 998 | [Gedeon Kristof](https://github.com/ablemor) <sub>&#64;ablemor</sub> | **0** | 3 | <sub>Hungary</sub> |
-| 999 | [Adam Nagy](https://github.com/AdamNagy) <sub>&#64;AdamNagy</sub> | **0** | 3 | <sub>Hungary</sub> |
-| 1000 | [Akos Csurai](https://github.com/akos-csurai) <sub>&#64;akos-csurai</sub> | **0** | 3 | <sub>Hungary</sub> |
+| 854 | [Gyula Zakor](https://github.com/zakorgy) <sub>&#64;zakorgy</sub> | **11** | 0 | <sub>Szeged, Hungary</sub> |
+| 855 | [Balázs Ádám Toldi](https://github.com/Bazsalanszky) <sub>&#64;Bazsalanszky</sub> | **10** | 0 | <sub>Budapest, Hungary</sub> |
+| 856 | [Bálint Erdősi](https://github.com/berdosi) <sub>&#64;berdosi</sub> | **10** | 0 | <sub>Budapest, HU</sub> |
+| 857 | [Erdős Gábor](https://github.com/gerdos) <sub>&#64;gerdos</sub> | **10** | 0 | <sub>Hungary, Budapest</sub> |
+| 858 | [Csaba Kertész](https://github.com/kecsap) <sub>&#64;kecsap</sub> | **10** | 0 | <sub>Budapest</sub> |
+| 859 | [Sz. Kristóf](https://github.com/littletof) <sub>&#64;littletof</sub> | **10** | 0 | <sub>Hungary</sub> |
+| 860 | [Máté](https://github.com/mkisantal) <sub>&#64;mkisantal</sub> | **10** | 0 | <sub>Budapest</sub> |
+| 861 | [Levente Hunyadi](https://github.com/hunyadi) <sub>&#64;hunyadi</sub> | **9** | 25 | <sub>Budapest, Hungary</sub> |
+| 862 | [János Somogyi](https://github.com/somogyijanos) <sub>&#64;somogyijanos</sub> | **9** | 7 | <sub>Budapest, Hungary</sub> |
+| 863 | [Menyhért Hegedűs](https://github.com/hmenyus) <sub>&#64;hmenyus</sub> | **9** | 2 | <sub>Budapest</sub> |
+| 864 | [Gábor Angyal](https://github.com/agabor) <sub>&#64;agabor</sub> | **9** | 0 | <sub>Pecs, Hungary</sub> |
+| 865 | [fszontagh](https://github.com/fszontagh) <sub>&#64;fszontagh</sub> | **9** | 0 | <sub>Hungary</sub> |
+| 866 | [György Katona](https://github.com/georgekatona) <sub>&#64;georgekatona</sub> | **9** | 0 | <sub>Budapest</sub> |
+| 867 | [Jozsef Hocza](https://github.com/hocza) <sub>&#64;hocza</sub> | **9** | 0 | <sub>Europe, Hungary</sub> |
+| 868 | [Ferenc Nánási](https://github.com/husudosu) <sub>&#64;husudosu</sub> | **9** | 0 | <sub>Hungary</sub> |
+| 869 | [Patrik Purgai](https://github.com/Mrpatekful) <sub>&#64;Mrpatekful</sub> | **9** | 0 | <sub>Budapest</sub> |
+| 870 | [Zsolt Tövis](https://github.com/toviszsolt) <sub>&#64;toviszsolt</sub> | **9** | 0 | <sub>Budapest, HU</sub> |
+| 871 | [András Nemes](https://github.com/nemesa) <sub>&#64;nemesa</sub> | **8** | 19 | <sub>Hungary</sub> |
+| 872 | [Bence Sipka](https://github.com/Sipkab) <sub>&#64;Sipkab</sub> | **8** | 9 | <sub>Hungary</sub> |
+| 873 | [Kende Détár](https://github.com/detarkende) <sub>&#64;detarkende</sub> | **8** | 7 | <sub>Szeged, HU</sub> |
+| 874 | [pg1](https://github.com/pg1) <sub>&#64;pg1</sub> | **8** | 4 | <sub>Budapest</sub> |
+| 875 | [Aron Soos](https://github.com/doficia) <sub>&#64;doficia</sub> | **8** | 0 | <sub>Hungary</sub> |
+| 876 | [Feriman](https://github.com/Feriman22) <sub>&#64;Feriman22</sub> | **8** | 0 | <sub>Budapest, Hungary</sub> |
+| 877 | [FlyinPancake](https://github.com/FlyinPancake) <sub>&#64;FlyinPancake</sub> | **8** | 0 | <sub>Budapest</sub> |
+| 878 | [Ervin, Jung](https://github.com/jungervin) <sub>&#64;jungervin</sub> | **8** | 0 | <sub>Hungary</sub> |
+| 879 | [Gábor Pribék](https://github.com/kapor00) <sub>&#64;kapor00</sub> | **8** | 0 | <sub>Budapest</sub> |
+| 880 | [Kis Krisztián](https://github.com/Phreshhh) <sub>&#64;Phreshhh</sub> | **8** | 0 | <sub>Budapest, Hungary</sub> |
+| 881 | [Gábor Tolnai](https://github.com/tolnai) <sub>&#64;tolnai</sub> | **8** | 0 | <sub>Hungary</sub> |
+| 882 | [Zsolt Szatmári](https://github.com/zsszatmari) <sub>&#64;zsszatmari</sub> | **7** | 23 | <sub>Budapest, Hungary</sub> |
+| 883 | [bajankristof](https://github.com/bajankristof) <sub>&#64;bajankristof</sub> | **7** | 21 | <sub>Hungary</sub> |
+| 884 | [Dávid Kocsis](https://github.com/kocsis1david) <sub>&#64;kocsis1david</sub> | **7** | 18 | <sub>Budapest</sub> |
+| 885 | [Mark Surmann](https://github.com/MiniApollo) <sub>&#64;MiniApollo</sub> | **7** | 10 | <sub>Hungary</sub> |
+| 886 | [Adrian Bukros](https://github.com/adrianbukros) <sub>&#64;adrianbukros</sub> | **7** | 7 | <sub>Budapest</sub> |
+| 887 | [TMD44](https://github.com/TMD44) <sub>&#64;TMD44</sub> | **7** | 6 | <sub>Hungary</sub> |
+| 888 | [Victoare](https://github.com/Victoare) <sub>&#64;Victoare</sub> | **7** | 6 | <sub>Budapest, Hungary</sub> |
+| 889 | [Dobos Ádám Zoltán](https://github.com/dobiadi) <sub>&#64;dobiadi</sub> | **7** | 0 | <sub>Hungary</sub> |
+| 890 | [Adam Kecskes](https://github.com/K-Adam) <sub>&#64;K-Adam</sub> | **7** | 0 | <sub>Hungary</sub> |
+| 891 | [Peter Cs. Forro](https://github.com/pforro) <sub>&#64;pforro</sub> | **7** | 0 | <sub>Budapest, Hungary</sub> |
+| 892 | [Sabolch Varga](https://github.com/sabolch) <sub>&#64;sabolch</sub> | **7** | 0 | <sub>Hungary</sub> |
+| 893 | [Viktor Hajer](https://github.com/viktorhajer) <sub>&#64;viktorhajer</sub> | **7** | 0 | <sub>Szeged, Hungary</sub> |
+| 894 | [Soma Zsják](https://github.com/sanraith) <sub>&#64;sanraith</sub> | **6** | 27 | <sub>Hungary</sub> |
+| 895 | [Rácz Zalán](https://github.com/racz16) <sub>&#64;racz16</sub> | **6** | 19 | <sub>Hungary</sub> |
+| 896 | [Jeardey](https://github.com/Jeardey) <sub>&#64;Jeardey</sub> | **6** | 14 | <sub>Budapest, Hungary</sub> |
+| 897 | [Balázs Eszes](https://github.com/c4deszes) <sub>&#64;c4deszes</sub> | **6** | 0 | <sub>Budapest, Hungary</sub> |
+| 898 | [Steve Lillis](https://github.com/SteveLillis) <sub>&#64;SteveLillis</sub> | **6** | 0 | <sub>Budapest, Magyarorszag</sub> |
+| 899 | [Istvan Szana](https://github.com/szana8) <sub>&#64;szana8</sub> | **6** | 0 | <sub>Hungary, Debrecen</sub> |
+| 900 | [Boros Máté](https://github.com/qwadrox) <sub>&#64;qwadrox</sub> | **5** | 34 | <sub>Hungary</sub> |
+| 901 | [KRISTOF](https://github.com/ayyo42069) <sub>&#64;ayyo42069</sub> | **5** | 15 | <sub>Hungary</sub> |
+| 902 | [Dr. Kovács Gábor](https://github.com/gabor-kovacs) <sub>&#64;gabor-kovacs</sub> | **5** | 13 | <sub>Budapest</sub> |
+| 903 | [Andras7](https://github.com/Andras7) <sub>&#64;Andras7</sub> | **5** | 2 | <sub>Budapest</sub> |
+| 904 | [Ádám Stark](https://github.com/adamstark1) <sub>&#64;adamstark1</sub> | **5** | 0 | <sub>Hungary</sub> |
+| 905 | [Richard Szita](https://github.com/ronyka77) <sub>&#64;ronyka77</sub> | **5** | 0 | <sub>Hatvan</sub> |
+| 906 | [Krisztian Sztojanov](https://github.com/szkrisz) <sub>&#64;szkrisz</sub> | **5** | 0 | <sub>HUNGARY</sub> |
+| 907 | [Laszlo Zeke](https://github.com/lzeke0) <sub>&#64;lzeke0</sub> | **4** | 1 | <sub>Hungary</sub> |
+| 908 | [Zsolt Burzas](https://github.com/burzaszsolt) <sub>&#64;burzaszsolt</sub> | **4** | 0 | <sub>Szeged, Hungary</sub> |
+| 909 | [Daniel Gergely](https://github.com/gergelydaniel) <sub>&#64;gergelydaniel</sub> | **4** | 0 | <sub>Budapest, Hungary</sub> |
+| 910 | [KZ](https://github.com/korandiz) <sub>&#64;korandiz</sub> | **4** | 0 | <sub>Budapest, HU</sub> |
+| 911 | [T. Csaba](https://github.com/kyletaylor94) <sub>&#64;kyletaylor94</sub> | **4** | 0 | <sub>Dunakeszi, Hungary</sub> |
+| 912 | [Aron Berenyi](https://github.com/numeroflip) <sub>&#64;numeroflip</sub> | **4** | 0 | <sub>Hungary</sub> |
+| 913 | [octehren](https://github.com/octehren) <sub>&#64;octehren</sub> | **4** | 0 | <sub>Budapest</sub> |
+| 914 | [Krisztián Peőcz](https://github.com/pkrisz99) <sub>&#64;pkrisz99</sub> | **4** | 0 | <sub>Budapest</sub> |
+| 915 | [Soma Somorjai](https://github.com/Somafet) <sub>&#64;Somafet</sub> | **4** | 0 | <sub>Budapest</sub> |
+| 916 | [Zoltan](https://github.com/tssajo) <sub>&#64;tssajo</sub> | **4** | 0 | <sub>Budapest, Hungary</sub> |
+| 917 | [Bak Gergely](https://github.com/weyh) <sub>&#64;weyh</sub> | **4** | 0 | <sub>Hungary</sub> |
+| 918 | [ZS](https://github.com/ZsBT) <sub>&#64;ZsBT</sub> | **4** | 0 | <sub>Hungary</sub> |
+| 919 | [Gerner Péter](https://github.com/petergerner) <sub>&#64;petergerner</sub> | **3** | 8 | <sub>Budapest</sub> |
+| 920 | [Ákos Turi](https://github.com/akosturi) <sub>&#64;akosturi</sub> | **3** | 0 | <sub>Hungary</sub> |
+| 921 | [Vilmos Lányi](https://github.com/DinkeyKing) <sub>&#64;DinkeyKing</sub> | **3** | 0 | <sub>Hungary</sub> |
+| 922 | [ModernMusician](https://github.com/ModernMube) <sub>&#64;ModernMube</sub> | **2** | 6 | <sub>Hungary</sub> |
+| 923 | [Máté Eke](https://github.com/MateEke) <sub>&#64;MateEke</sub> | **2** | 0 | <sub>Budapest</sub> |
+| 924 | [Csarnó Tamás](https://github.com/TopiCsarno) <sub>&#64;TopiCsarno</sub> | **2** | 0 | <sub>Budapest</sub> |
+| 925 | [zemendaniel](https://github.com/zemendaniel) <sub>&#64;zemendaniel</sub> | **2** | 0 | <sub>Hungary</sub> |
+| 926 | [kantorge](https://github.com/kantorge) <sub>&#64;kantorge</sub> | **1** | 12 | <sub>Hungary</sub> |
+| 927 | [Kristof Cseh](https://github.com/csekri) <sub>&#64;csekri</sub> | **1** | 7 | <sub>Szeged</sub> |
+| 928 | [István Elek](https://github.com/istvan-elek) <sub>&#64;istvan-elek</sub> | **1** | 4 | <sub>Budapest, Hungary</sub> |
+| 929 | [Máté Rangics](https://github.com/mrangics) <sub>&#64;mrangics</sub> | **1** | 4 | <sub>Hungary, Székesfehérvár</sub> |
+| 930 | [Ferenc Gályász](https://github.com/fgalyasz) <sub>&#64;fgalyasz</sub> | **1** | 3 | <sub>Szigetszentmiklós, Hungary</sub> |
+| 931 | [Molnár Zsolt](https://github.com/ZsoltMolnarrr) <sub>&#64;ZsoltMolnarrr</sub> | **0** | 59 | <sub>Budapest</sub> |
+| 932 | [iamblghadam](https://github.com/adamblgh) <sub>&#64;adamblgh</sub> | **0** | 18 | <sub>Hungary</sub> |
+| 933 | [Krisztián Fülöp](https://github.com/fulopxx) <sub>&#64;fulopxx</sub> | **0** | 7 | <sub>Budapest, Hungary</sub> |
+| 934 | [Zoltán Gubics](https://github.com/gubicsz) <sub>&#64;gubicsz</sub> | **0** | 6 | <sub>Hungary, Budapest</sub> |
+| 935 | [SirMephistoPheles666](https://github.com/MephistoPheles666) <sub>&#64;MephistoPheles666</sub> | **0** | 6 | <sub>Hungary</sub> |
+| 936 | [Jalal](https://github.com/Al-Afandi) <sub>&#64;Al-Afandi</sub> | **0** | 5 | <sub>Hungary-Budapest</sub> |
+| 937 | [Aminjon Ergashev](https://github.com/ameenjon) <sub>&#64;ameenjon</sub> | **0** | 5 | <sub>Miskolc, Hungary</sub> |
+| 938 | [Ronald Sendula](https://github.com/bright-scripts) <sub>&#64;bright-scripts</sub> | **0** | 5 | <sub>Hungary</sub> |
+| 939 | [Budavári Márk](https://github.com/budavarimark) <sub>&#64;budavarimark</sub> | **0** | 5 | <sub>Hungary</sub> |
+| 940 | [Kovács Anna](https://github.com/kovacsanna77) <sub>&#64;kovacsanna77</sub> | **0** | 5 | <sub>hungary</sub> |
+| 941 | [Csaba](https://github.com/abcs) <sub>&#64;abcs</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 942 | [Adam Berczi](https://github.com/AdamBerczi) <sub>&#64;AdamBerczi</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 943 | [Magyar Dávid](https://github.com/aether-fox) <sub>&#64;aether-fox</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 944 | [szasza](https://github.com/aha-m) <sub>&#64;aha-m</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 945 | [Lakatos, Attila](https://github.com/alakatos) <sub>&#64;alakatos</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 946 | [Amit (Kumar) Tanwar](https://github.com/amtanwar) <sub>&#64;amtanwar</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 947 | [Babós, András](https://github.com/andrasbabos) <sub>&#64;andrasbabos</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 948 | [Andrea Penso](https://github.com/AndrePens1991) <sub>&#64;AndrePens1991</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 949 | [Antonio Trujillo](https://github.com/antonio-tr) <sub>&#64;antonio-tr</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 950 | [Mark](https://github.com/archangel1991) <sub>&#64;archangel1991</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 951 | [Bence Bakó](https://github.com/bakobence) <sub>&#64;bakobence</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 952 | [Balczer Dominik](https://github.com/balczer-dominik) <sub>&#64;balczer-dominik</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 953 | [Balint Stellek](https://github.com/balintstellek) <sub>&#64;balintstellek</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 954 | [Horváth András](https://github.com/Bandinsky) <sub>&#64;Bandinsky</sub> | **0** | 4 | <sub>Paloznak, Hungary</sub> |
+| 955 | [barothiz](https://github.com/barothiz) <sub>&#64;barothiz</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 956 | [István Szabó](https://github.com/bgachip) <sub>&#64;bgachip</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 957 | [Balázs Varga](https://github.com/BlindingLight) <sub>&#64;BlindingLight</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 958 | [Balázs Ivony](https://github.com/blzs) <sub>&#64;blzs</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 959 | [Gabor Boglar](https://github.com/boglarg) <sub>&#64;boglarg</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 960 | [Borbás Tibor](https://github.com/borbastibor) <sub>&#64;borbastibor</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 961 | [Neondreams Lab](https://github.com/bredab) <sub>&#64;bredab</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 962 | [Bresalio Nagy](https://github.com/bresalio) <sub>&#64;bresalio</sub> | **0** | 4 | <sub>Miskolc (Hungary)</sub> |
+| 963 | [bsajtos](https://github.com/bsajtos) <sub>&#64;bsajtos</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 964 | [Birkás Zoltán](https://github.com/bzoli40) <sub>&#64;bzoli40</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 965 | [CozetteCuzi](https://github.com/CozetteCuzi) <sub>&#64;CozetteCuzi</sub> | **0** | 4 | <sub>Hungary, Budapest</sub> |
+| 966 | [Daniel Nagy](https://github.com/creckd) <sub>&#64;creckd</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 967 | [László Lovas](https://github.com/csizmadialj) <sub>&#64;csizmadialj</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 968 | [Mark Kalinovits](https://github.com/cxn-mkalinovits) <sub>&#64;cxn-mkalinovits</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 969 | [Nándor Kostyó-Pajer](https://github.com/d3relict) <sub>&#64;d3relict</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 970 | [marklekeny](https://github.com/dataedgehungary) <sub>&#64;dataedgehungary</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 971 | [Adam Fenyes](https://github.com/fenyesadam) <sub>&#64;fenyesadam</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 972 | [GaborHankoczi](https://github.com/GaborHankoczi) <sub>&#64;GaborHankoczi</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 973 | [Gabor Simon](https://github.com/gaborsimon) <sub>&#64;gaborsimon</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 974 | [geza3D](https://github.com/geza3D) <sub>&#64;geza3D</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 975 | [Geribajunior](https://github.com/GRBJNR) <sub>&#64;GRBJNR</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 976 | [Kiss Tamás](https://github.com/ifjkt) <sub>&#64;ifjkt</sub> | **0** | 4 | <sub>Nagykanizsa, Hungary</sub> |
+| 977 | [iszabi](https://github.com/iszabi) <sub>&#64;iszabi</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 978 | [Szabolcs Jaszberenyi](https://github.com/jaszberenyisz) <sub>&#64;jaszberenyisz</sub> | **0** | 4 | <sub>Hungary, Győr</sub> |
+| 979 | [Romhanyi Andras](https://github.com/kain00) <sub>&#64;kain00</sub> | **0** | 4 | <sub>Hungary, Budapest</sub> |
+| 980 | [István Kovács](https://github.com/kovihome) <sub>&#64;kovihome</sub> | **0** | 4 | <sub>Gyál, Hungary</sub> |
+| 981 | [Kubatov Tamás](https://github.com/kubatovtamas) <sub>&#64;kubatovtamas</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 982 | [Odin Ádám](https://github.com/lajtnajt) <sub>&#64;lajtnajt</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 983 | [laszloszolnoki](https://github.com/laszloszolnoki) <sub>&#64;laszloszolnoki</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 984 | [TB](https://github.com/ltb404) <sub>&#64;ltb404</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 985 | [Dániel Márta](https://github.com/martadaniel) <sub>&#64;martadaniel</sub> | **0** | 4 | <sub>Kecskemét, Hungary</sub> |
+| 986 | [medievalbullet](https://github.com/medievalbullet) <sub>&#64;medievalbullet</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 987 | [Varga Norbert](https://github.com/norby004) <sub>&#64;norby004</sub> | **0** | 4 | <sub>Hungary / Szeged</sub> |
+| 988 | [David Dora](https://github.com/nyerek01) <sub>&#64;nyerek01</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 989 | [Istvan Ozsvar](https://github.com/ozsvar66) <sub>&#64;ozsvar66</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 990 | [Adam Knapp](https://github.com/ppank5) <sub>&#64;ppank5</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 991 | [Peter Suhajda](https://github.com/suhhip) <sub>&#64;suhhip</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 992 | [Tibor Tanyi](https://github.com/tibortanyi) <sub>&#64;tibortanyi</sub> | **0** | 4 | <sub>Budapest, Hungary</sub> |
+| 993 | [Gergely Bodnar](https://github.com/varnyu) <sub>&#64;varnyu</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 994 | [Zaki](https://github.com/zakimano) <sub>&#64;zakimano</sub> | **0** | 4 | <sub>Hungary</sub> |
+| 995 | [Turi Zoltán](https://github.com/zoltanturi89) <sub>&#64;zoltanturi89</sub> | **0** | 4 | <sub>Budapest,Hungary</sub> |
+| 996 | [11111010010](https://github.com/11111010010) <sub>&#64;11111010010</sub> | **0** | 3 | <sub>Hungary</sub> |
+| 997 | [Torák Máté](https://github.com/119simulation) <sub>&#64;119simulation</sub> | **0** | 3 | <sub>Hungary</sub> |
+| 998 | [Aaron Szaboo](https://github.com/AaronSzaboo) <sub>&#64;AaronSzaboo</sub> | **0** | 3 | <sub>Szombathely, Hungary</sub> |
+| 999 | [Gedeon Kristof](https://github.com/ablemor) <sub>&#64;ablemor</sub> | **0** | 3 | <sub>Hungary</sub> |
+| 1000 | [Adam Nagy](https://github.com/AdamNagy) <sub>&#64;AdamNagy</sub> | **0** | 3 | <sub>Hungary</sub> |
 
 </details>
 
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Budapest | 452 | ████████ | #1 <a href="https://github.com/Jones-6199">&#64;Jones-6199</a> |
-| Szeged | 23 | ▍ | #89 <a href="https://github.com/renatahodovan">&#64;renatahodovan</a> |
+| Szeged | 24 | ▍ | #89 <a href="https://github.com/renatahodovan">&#64;renatahodovan</a> |
 | Debrecen | 15 | ▎ | #38 <a href="https://github.com/kocsismate">&#64;kocsismate</a> |
 | Pécs | 4 | ▏ | #322 <a href="https://github.com/wpmed92">&#64;wpmed92</a> |
 | Győr | 4 | ▏ | #392 <a href="https://github.com/imeszaros">&#64;imeszaros</a> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,285 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,286 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

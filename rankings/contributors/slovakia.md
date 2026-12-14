@@ -116,10 +116,10 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/mostypc123"><img src="https://avatars.githubusercontent.com/u/140317448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostypc123"><b>Juraj Kollár</b></a><br><sub>&#64;mostypc123 · 107 followers</sub></td>
-<td align="right"><b>1,501</b></td>
-<td align="right">1,340</td>
-<td align="right">87</td>
+<td><a href="https://github.com/mostypc123"><img src="https://avatars.githubusercontent.com/u/140317448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostypc123"><b>Juraj Kollár</b></a><br><sub>&#64;mostypc123 · 106 followers</sub></td>
+<td align="right"><b>1,461</b></td>
+<td align="right">1,300</td>
+<td align="right">88</td>
 <td align="right">5</td>
 <td align="right">25</td>
 </tr>
@@ -404,21 +404,21 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/samuelpatro"><img src="https://avatars.githubusercontent.com/u/3110002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelpatro"><b>Samuel</b></a><br><sub>&#64;samuelpatro · 126 followers</sub></td>
+<td align="right"><b>400</b></td>
+<td align="right">186</td>
+<td align="right">164</td>
+<td align="right">3</td>
+<td align="right">21</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/filiphric"><img src="https://avatars.githubusercontent.com/u/23213553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filiphric"><b>Filip Hric</b></a><br><sub>&#64;filiphric · 721 followers</sub></td>
 <td align="right"><b>395</b></td>
 <td align="right">304</td>
 <td align="right">42</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/samuelpatro"><img src="https://avatars.githubusercontent.com/u/3110002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelpatro"><b>Samuel</b></a><br><sub>&#64;samuelpatro · 126 followers</sub></td>
-<td align="right"><b>387</b></td>
-<td align="right">206</td>
-<td align="right">139</td>
-<td align="right">1</td>
-<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -934,8 +934,8 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Amos Bastian](https://github.com/amosbastian) <sub>&#64;amosbastian</sub> | **26** | 14 | 3 | 0 | 3 |
-| 102 | [Alailson](https://github.com/alailsonko) <sub>&#64;alailsonko</sub> | **25** | 18 | 5 | 0 | 0 |
+| 101 | [Alailson](https://github.com/alailsonko) <sub>&#64;alailsonko</sub> | **25** | 18 | 5 | 0 | 0 |
+| 102 | [Amos Bastian](https://github.com/amosbastian) <sub>&#64;amosbastian</sub> | **24** | 12 | 3 | 0 | 3 |
 | 103 | [its](https://github.com/itsgoingd) <sub>&#64;itsgoingd</sub> | **23** | 19 | 4 | 0 | 0 |
 | 104 | [Saso Kiselkov](https://github.com/skiselkov) <sub>&#64;skiselkov</sub> | **22** | 18 | 2 | 0 | 1 |
 | 105 | [Marek Suscak](https://github.com/mareksuscak) <sub>&#64;mareksuscak</sub> | **20** | 14 | 1 | 1 | 1 |

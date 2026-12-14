@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/ahmedtechm"><img src="https://avatars.githubusercontent.com/u/121158764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedtechm"><b>Ahmed ALAbri</b></a><br><sub>&#64;ahmedtechm</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">28</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>

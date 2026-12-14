@@ -72,7 +72,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/neowebsphere"><img src="https://avatars.githubusercontent.com/u/234758702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neowebsphere"><b>websphera</b></a><br><sub>&#64;neowebsphere · 1 followers</sub></td>
-<td align="right"><b>246</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">133</td>
 <td align="right">82</td>
 <td align="right">0</td>
@@ -269,6 +269,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/jyqalan"><img src="https://avatars.githubusercontent.com/u/7675267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jyqalan"><b>Dan Fu</b></a><br><sub>&#64;jyqalan · 1 followers</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/stevenh-winfrasoft"><img src="https://avatars.githubusercontent.com/u/178512905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevenh-winfrasoft"><b>Steven Hope</b></a><br><sub>&#64;stevenh-winfrasoft · 1 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">9</td>
@@ -277,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/digitalcentral"><img src="https://avatars.githubusercontent.com/u/34208186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digitalcentral"><b>Digital Central</b></a><br><sub>&#64;digitalcentral · 5 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">8</td>
@@ -286,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/EYAKENOCODE"><img src="https://avatars.githubusercontent.com/u/135286038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EYAKENOCODE"><b>ROBERT</b></a><br><sub>&#64;EYAKENOCODE · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
@@ -295,19 +304,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/AnonymousGhost-SC"><img src="https://avatars.githubusercontent.com/u/87562583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnonymousGhost-SC"><b>Adrian Noel</b></a><br><sub>&#64;AnonymousGhost-SC · 8 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/jyqalan"><img src="https://avatars.githubusercontent.com/u/7675267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jyqalan"><b>Dan Fu</b></a><br><sub>&#64;jyqalan · 1 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -556,171 +556,171 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/kerrongordon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kerrongordon/gibbon-docker"><b>kerrongordon/gibbon-docker</b></a><br><sub>Gibbon School Management System</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">8</td>
+<td>Dockerfile</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/aenerv7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aenerv7/Dox"><b>aenerv7/Dox</b></a><br><sub>自用网络工具</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/javicanton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javicanton/tecnicasavanzadas_2_UNIR"><b>javicanton/tecnicasavanzadas&#95;2&#95;UNIR</b></a><br><sub>Materiales de la asignatura de Técnicas Avanzadas para el Análisis de Datos Cuantitativos II</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/JuanIsernGhosn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuanIsernGhosn/homography-calibrator"><b>JuanIsernGhosn/homography-calibrator</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/bukosabino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bukosabino/python-good-practices"><b>bukosabino/python-good-practices</b></a><br><sub>Swiss army knife for Python good practices code style</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/yerasiito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yerasiito/Ingenieria-Informatica-UGR"><b>yerasiito/Ingenieria-Informatica-UGR</b></a><br><sub>Material del grado de Ingeniería Informática en la UGR</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/migarci2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/migarci2/firstframe"><b>migarci2/firstframe</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/voghDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voghDev/HelloKotlin"><b>voghDev/HelloKotlin</b></a><br><sub>Some learning and feature testing with the Kotlin language. Nothing serious.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/dmolina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmolina/cec2013single"><b>dmolina/cec2013single</b></a><br><sub>Package for using CEC&#39;2013 Real Single Objective Optimization in Python, deployed in pypi with the same name.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/aluque.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aluque/CloudScat.jl"><b>aluque/CloudScat.jl</b></a><br><sub>Cloud scattering of lightning optical radiation</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Julia</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/litozz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/litozz/Parallel-Genetic-Algorithm"><b>litozz/Parallel-Genetic-Algorithm</b></a><br><sub>Examples of parallelized genetic algorithms using DEAP</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/jmrobles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmrobles/mastodon-kubernetes"><b>jmrobles/mastodon-kubernetes</b></a><br><sub>Mastodon running on Kubernetes</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/untalfranfernandez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/untalfranfernandez/Swift-QR-Code-generator"><b>untalfranfernandez/Swift-QR-Code-generator</b></a><br><sub>Little Swift wrapper around https://github.com/nayuki/QR-Code-generator code.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/aleherse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleherse/TDD-by-example"><b>aleherse/TDD-by-example</b></a><br><sub>Exercises from Test Driven Development By Example in PHP</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/aluque.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aluque/grempy"><b>aluque/grempy</b></a><br><sub>GRanada ElectroMagnetic PYthon simulator</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/JoseAntonioLpz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoseAntonioLpz/lpzJS"><b>JoseAntonioLpz/lpzJS</b></a> <sub>archived</sub><br><sub>A library for JS</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/cecimerelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cecimerelo/UnAlgoritmoFeliz"><b>cecimerelo/UnAlgoritmoFeliz</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Julia</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/voghDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voghDev/Android-Studio-Templates"><b>voghDev/Android-Studio-Templates</b></a><br><sub>Android Studio templates for generating boilerplate code</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>FreeMarker</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/jose-016al.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jose-016al/Qtile"><b>jose-016al/Qtile</b></a><br><sub>Comparto mis configuraciones personalizadas de Qtile, un gestor de ventanas en Python, para que otros puedan adaptar su…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/dmolina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmolina/taller_pandoc"><b>dmolina/taller&#95;pandoc</b></a><br><sub>Taller de Pandoc</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Jerry-Master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jerry-Master/lung-tumour-study"><b>Jerry-Master/lung-tumour-study</b></a><br><sub>Github repository for my Bachelor&#39;s thesis. It is dedicated to study lung tumour through WSI.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/jmrobles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmrobles/all-ai-tools"><b>jmrobles/all-ai-tools</b></a><br><sub>AI Tool RAG System: LlamaIndex-powered discovery engine for AI tools with Telegram bot interface using NeMo Guardrails</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/JoseAlbDR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoseAlbDR/amplify-jsquiz"><b>JoseAlbDR/amplify-jsquiz</b></a><br><sub>JavaScript Quiz with variable number of questions and difficulty.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/pakitochus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pakitochus/chusocol"><b>pakitochus/chusocol</b></a><br><sub>A simple, comprehensive and free soundfont collection, focusing on realistic and playable acoustic and orchestral instr…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/SeanPrice13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeanPrice13/GTAVHUD-Helper"><b>SeanPrice13/GTAVHUD-Helper</b></a><br><sub>Controller/Gamepad/Joypad fix for DK22Pac GTAVHUD Weapon Wheel.</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>Lua</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by Python (21 repositories)</summary>
+<summary><b>25 languages</b> — led by Python (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -749,13 +749,14 @@
 | CSS | 2 | ▊ | 63 | #17 <a href="https://github.com/jose-016al/Hyprland">jose-016al/Hyprland</a> |
 | Dart | 2 | ▊ | 52 | #37 <a href="https://github.com/kerrongordon/covid19">kerrongordon/covid19</a> |
 | Objective-C | 2 | ▊ | 50 | #26 <a href="https://github.com/lupidan/UIKeyboardCoView">lupidan/UIKeyboardCoView</a> |
-| Lua | 2 | ▊ | 17 | #60 <a href="https://github.com/Miguevrgo/cppdoc">Miguevrgo/cppdoc</a> |
 | Go | 1 | ▍ | 47 | #21 <a href="https://github.com/jmrobles/h2go">jmrobles/h2go</a> |
 | MATLAB | 1 | ▍ | 36 | #30 <a href="https://github.com/josecamachop/MEDA-Toolbox">josecamachop/MEDA-Toolbox</a> |
 | ANTLR | 1 | ▍ | 13 | #55 <a href="https://github.com/klyone/HDLObf">klyone/HDLObf</a> |
+| Lua | 1 | ▍ | 12 | #60 <a href="https://github.com/Miguevrgo/cppdoc">Miguevrgo/cppdoc</a> |
 | Scala | 1 | ▍ | 9 | #65 <a href="https://github.com/saradelrio/Imb-sampling-ROS_and_RUS">saradelrio/Imb-sampling-ROS&#95;and&#95;RUS</a> |
-| Makefile | 1 | ▍ | 8 | #80 <a href="https://github.com/bukosabino/python-good-practices">bukosabino/python-good-practices</a> |
-| FreeMarker | 1 | ▍ | 5 | #93 <a href="https://github.com/voghDev/Android-Studio-Templates">voghDev/Android-Studio-Templates</a> |
+| Dockerfile | 1 | ▍ | 8 | #77 <a href="https://github.com/kerrongordon/gibbon-docker">kerrongordon/gibbon-docker</a> |
+| Makefile | 1 | ▍ | 8 | #81 <a href="https://github.com/bukosabino/python-good-practices">bukosabino/python-good-practices</a> |
+| FreeMarker | 1 | ▍ | 5 | #94 <a href="https://github.com/voghDev/Android-Studio-Templates">voghDev/Android-Studio-Templates</a> |
 
 </details>
 
@@ -765,7 +766,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
-- 131 multi-repository owners are queued for expansion.
+- 128 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 15 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

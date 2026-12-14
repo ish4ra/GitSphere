@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ldonis"><img src="https://avatars.githubusercontent.com/u/2887823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ldonis"><b>Luis Donis</b></a><br><sub>&#64;ldonis · 65 followers</sub></td>
-<td align="right"><b>1,272</b></td>
-<td align="right">1,272</td>
+<td align="right"><b>1,289</b></td>
+<td align="right">1,289</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

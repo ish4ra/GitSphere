@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 809</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 146</sub> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 993</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 146</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,11 +206,11 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/adincebic"><img src="https://avatars.githubusercontent.com/u/19636856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adincebic"><b>Adin Cebic</b></a><br><sub>&#64;adincebic · 18 followers</sub></td>
-<td align="right"><b>562</b></td>
-<td align="right">118</td>
-<td align="right">137</td>
-<td align="right">292</td>
+<td><a href="https://github.com/adincebic"><img src="https://avatars.githubusercontent.com/u/19636856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adincebic"><b>Adin Cebic</b></a><br><sub>&#64;adincebic · 19 followers</sub></td>
+<td align="right"><b>586</b></td>
+<td align="right">126</td>
+<td align="right">139</td>
+<td align="right">306</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -359,21 +359,21 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/miki995"><img src="https://avatars.githubusercontent.com/u/22272040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miki995"><b>Miroslav Maksimovic</b></a><br><sub>&#64;miki995 · 20 followers</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">215</td>
+<td align="right">8</td>
+<td align="right">2</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/bratpeki"><img src="https://avatars.githubusercontent.com/u/44314748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bratpeki"><b>Petar Katić</b></a><br><sub>&#64;bratpeki · 33 followers</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">158</td>
 <td align="right">5</td>
 <td align="right">40</td>
 <td align="right">7</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/miki995"><img src="https://avatars.githubusercontent.com/u/22272040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miki995"><b>Miroslav Maksimovic</b></a><br><sub>&#64;miki995 · 20 followers</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">206</td>
-<td align="right">6</td>
-<td align="right">1</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -504,7 +504,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/mirzap"><img src="https://avatars.githubusercontent.com/u/991967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirzap"><b>Mirza Pasic</b></a><br><sub>&#64;mirzap · 105 followers</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">102</td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -1010,14 +1010,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Benjamin Beganović](https://github.com/beganovich) <sub>&#64;beganovich</sub> | **397** | #10 |
 | 🥈 | [Denis Badurina](https://github.com/enisdenjo) <sub>&#64;enisdenjo</sub> | **359** | #13 |
-| 🥉 | [Adin Cebic](https://github.com/adincebic) <sub>&#64;adincebic</sub> | **292** | #21 |
+| 🥉 | [Adin Cebic](https://github.com/adincebic) <sub>&#64;adincebic</sub> | **306** | #21 |
 | 4 | [Haris Osmanagić](https://github.com/hariso) <sub>&#64;hariso</sub> | **171** | #23 |
 | 5 | [Asmir Avdicevic](https://github.com/Arqu) <sub>&#64;Arqu</sub> | **105** | #27 |
 | 6 | [Goran Jović](https://github.com/goran1010) <sub>&#64;goran1010</sub> | **82** | #6 |
 | 7 | [Aleksa Majkić](https://github.com/AleksaMCode) <sub>&#64;AleksaMCode</sub> | **78** | #8 |
 | 8 | [Tajib Smajlović](https://github.com/TajibSmajlovic) <sub>&#64;TajibSmajlovic</sub> | **77** | #17 |
 | 9 | [Hasan Smajlović](https://github.com/Hasan-Smajlovic) <sub>&#64;Hasan-Smajlovic</sub> | **65** | #33 |
-| 10 | [Petar Katić](https://github.com/bratpeki) <sub>&#64;bratpeki</sub> | **40** | #38 |
+| 10 | [Petar Katić](https://github.com/bratpeki) <sub>&#64;bratpeki</sub> | **40** | #39 |
 
 </details>
 
@@ -1043,7 +1043,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 809 discovered developers (624 awaiting measurement).
+- **Measured:** 185 of 993 discovered developers (808 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

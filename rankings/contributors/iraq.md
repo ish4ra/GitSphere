@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/TARQkop"><img src="https://avatars.githubusercontent.com/u/210092720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TARQkop"><b>TARIQ</b></a><br><sub>&#64;TARQkop · 211 followers</sub></td>
+<td><a href="https://github.com/TARQkop"><img src="https://avatars.githubusercontent.com/u/210092720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TARQkop"><b>TARIQ</b></a><br><sub>&#64;TARQkop · 212 followers</sub></td>
 <td align="right"><b>265</b></td>
 <td align="right">234</td>
 <td align="right">3</td>
@@ -89,6 +89,15 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/PawanOsman"><img src="https://avatars.githubusercontent.com/u/8727627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PawanOsman"><b>Pawan Osman</b></a><br><sub>&#64;PawanOsman · 518 followers</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">193</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/sajjad-salam"><img src="https://avatars.githubusercontent.com/u/110976991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sajjad-salam"><b>sajjad&#95;salam</b></a><br><sub>&#64;sajjad-salam · 2,984 followers</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">135</td>
@@ -97,22 +106,13 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/ZainabAlnajjar"><img src="https://avatars.githubusercontent.com/u/157504076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZainabAlnajjar"><b>Zainab Alnajjar</b></a><br><sub>&#64;ZainabAlnajjar · 58 followers</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">73</td>
 <td align="right">10</td>
 <td align="right">44</td>
 <td align="right">40</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/PawanOsman"><img src="https://avatars.githubusercontent.com/u/8727627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PawanOsman"><b>Pawan Osman</b></a><br><sub>&#64;PawanOsman · 518 followers</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">164</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -269,6 +269,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/Lu3ky13"><img src="https://avatars.githubusercontent.com/u/60549548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lu3ky13"><b>Lu3ky13</b></a><br><sub>&#64;Lu3ky13 · 160 followers</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">37</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/AmeerAmjed"><img src="https://avatars.githubusercontent.com/u/45900975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmeerAmjed"><b>Ameer Amjed</b></a><br><sub>&#64;AmeerAmjed · 115 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">40</td>
@@ -277,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Asiasama710"><img src="https://avatars.githubusercontent.com/u/105972942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asiasama710"><b>Asia sama</b></a><br><sub>&#64;Asiasama710 · 153 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">37</td>
@@ -286,20 +295,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/DT7A1"><img src="https://avatars.githubusercontent.com/u/138628750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DT7A1"><b>Hussein Ali</b></a><br><sub>&#64;DT7A1 · 0 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">37</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/Lu3ky13"><img src="https://avatars.githubusercontent.com/u/60549548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lu3ky13"><b>Lu3ky13</b></a><br><sub>&#64;Lu3ky13 · 160 followers</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">34</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/Aziz-AXG"><img src="https://avatars.githubusercontent.com/u/74980212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziz-AXG"><b>Aziz falah</b></a><br><sub>&#64;Aziz-AXG · 3,591 followers</sub></td>
+<td><a href="https://github.com/Aziz-AXG"><img src="https://avatars.githubusercontent.com/u/74980212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziz-AXG"><b>Aziz falah</b></a><br><sub>&#64;Aziz-AXG · 3,590 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">28</td>
 <td align="right">2</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/Om4r-007"><img src="https://avatars.githubusercontent.com/u/138994630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Om4r-007"><b>Omar Imad</b></a><br><sub>&#64;Om4r-007 · 200 followers</sub></td>
+<td><a href="https://github.com/Om4r-007"><img src="https://avatars.githubusercontent.com/u/138994630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Om4r-007"><b>Omar Imad</b></a><br><sub>&#64;Om4r-007 · 203 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
 <td align="right">0</td>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/khaledDiZ"><img src="https://avatars.githubusercontent.com/u/37052052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledDiZ"><b>Khaled Breaker</b></a><br><sub>&#64;khaledDiZ · 105 followers</sub></td>
+<td><a href="https://github.com/khaledDiZ"><img src="https://avatars.githubusercontent.com/u/37052052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledDiZ"><b>Khaled Breaker</b></a><br><sub>&#64;khaledDiZ · 104 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -956,12 +956,12 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Saif Aljanahi](https://github.com/1saifj) <sub>&#64;1saifj</sub> | **118** | #5 |
-| 🥈 | [sajjad&#95;salam](https://github.com/sajjad-salam) <sub>&#64;sajjad-salam</sub> | **25** | #8 |
+| 🥈 | [sajjad&#95;salam](https://github.com/sajjad-salam) <sub>&#64;sajjad-salam</sub> | **25** | #9 |
 | 🥉 | [Muhammed Baqer Ahmed](https://github.com/itsmbaqer) <sub>&#64;itsmbaqer</sub> | **21** | #13 |
 | 4 | [AbdulMuaz Aqeel](https://github.com/devmuaz) <sub>&#64;devmuaz</sub> | **16** | #3 |
 | 5 | [Mohammed Salah Mahdi](https://github.com/Mo7amedSMahdi) <sub>&#64;Mo7amedSMahdi</sub> | **16** | #26 |
 | 6 | [Ren Tatsumoto](https://github.com/tatsumoto-ren) <sub>&#64;tatsumoto-ren</sub> | **10** | #2 |
-| 7 | [Zainab Alnajjar](https://github.com/ZainabAlnajjar) <sub>&#64;ZainabAlnajjar</sub> | **10** | #9 |
+| 7 | [Zainab Alnajjar](https://github.com/ZainabAlnajjar) <sub>&#64;ZainabAlnajjar</sub> | **10** | #10 |
 | 8 | [Ari Karim](https://github.com/arikarim) <sub>&#64;arikarim</sub> | **7** | #57 |
 | 9 | [Ali Al-Karrar](https://github.com/9gkc) <sub>&#64;9gkc</sub> | **6** | #12 |
 | 10 | [Islam Raad](https://github.com/Islam-Raad-dev) <sub>&#64;Islam-Raad-dev</sub> | **5** | #1 |
@@ -973,10 +973,10 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Zainab Alnajjar](https://github.com/ZainabAlnajjar) <sub>&#64;ZainabAlnajjar</sub> | **44** | #9 |
+| 🥇 | [Zainab Alnajjar](https://github.com/ZainabAlnajjar) <sub>&#64;ZainabAlnajjar</sub> | **44** | #10 |
 | 🥈 | [Ren Tatsumoto](https://github.com/tatsumoto-ren) <sub>&#64;tatsumoto-ren</sub> | **8** | #2 |
 | 🥉 | [Brusk Awat](https://github.com/broosk1993) <sub>&#64;broosk1993</sub> | **8** | #38 |
-| 4 | [Asia sama](https://github.com/Asiasama710) <sub>&#64;Asiasama710</sub> | **5** | #29 |
+| 4 | [Asia sama](https://github.com/Asiasama710) <sub>&#64;Asiasama710</sub> | **5** | #30 |
 | 5 | [Mustafa Ahmed](https://github.com/su0f) <sub>&#64;su0f</sub> | **3** | #69 |
 | 6 | [alaa198011](https://github.com/alaa198011) <sub>&#64;alaa198011</sub> | **2** | #42 |
 | 7 | [Yousif N. Abbas](https://github.com/yousifnimah) <sub>&#64;yousifnimah</sub> | **1** | #41 |
@@ -991,9 +991,9 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Zainab Alnajjar](https://github.com/ZainabAlnajjar) <sub>&#64;ZainabAlnajjar</sub> | **40** | #9 |
+| 🥇 | [Zainab Alnajjar](https://github.com/ZainabAlnajjar) <sub>&#64;ZainabAlnajjar</sub> | **40** | #10 |
 | 🥈 | [Saif Aljanahi](https://github.com/1saifj) <sub>&#64;1saifj</sub> | **16** | #5 |
-| 🥉 | [sajjad&#95;salam](https://github.com/sajjad-salam) <sub>&#64;sajjad-salam</sub> | **13** | #8 |
+| 🥉 | [sajjad&#95;salam](https://github.com/sajjad-salam) <sub>&#64;sajjad-salam</sub> | **13** | #9 |
 | 4 | [Ren Tatsumoto](https://github.com/tatsumoto-ren) <sub>&#64;tatsumoto-ren</sub> | **4** | #2 |
 | 5 | [Hussein A. Al-hilaly](https://github.com/huseinst2004-dev) <sub>&#64;huseinst2004-dev</sub> | **3** | #14 |
 | 6 | [Msr My](https://github.com/MyaserAL-Healy) <sub>&#64;MyaserAL-Healy</sub> | **3** | #71 |

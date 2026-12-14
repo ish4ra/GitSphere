@@ -1447,8 +1447,8 @@
 | 789 | [Alvaro Tabora](https://github.com/alvarotabora) <sub>&#64;alvarotabora</sub> | **0** | 21 | <sub>Honduras</sub> |
 | 790 | [Bayron Ortiz](https://github.com/bortiz01) <sub>&#64;bortiz01</sub> | **0** | 21 | <sub>Honduras</sub> |
 | 791 | [Antony Leonel Acosta Granados](https://github.com/JackTony12) <sub>&#64;JackTony12</sub> | **0** | 21 | <sub>Honduras(HN)</sub> |
-| 792 | [LUIS BUZETA](https://github.com/luisbuzets) <sub>&#64;luisbuzets</sub> | **0** | 21 | <sub>Honduras</sub> |
-| 793 | [Juan Turcios](https://github.com/juan-turcios) <sub>&#64;juan-turcios</sub> | **0** | 20 | <sub>Honduras</sub> |
+| 792 | [Juan Turcios](https://github.com/juan-turcios) <sub>&#64;juan-turcios</sub> | **0** | 21 | <sub>Honduras</sub> |
+| 793 | [LUIS BUZETA](https://github.com/luisbuzets) <sub>&#64;luisbuzets</sub> | **0** | 21 | <sub>Honduras</sub> |
 | 794 | [Milovan Marrder](https://github.com/MilovanMarrder) <sub>&#64;MilovanMarrder</sub> | **0** | 20 | <sub>Tegucigalpa, Honduras</sub> |
 | 795 | [ORLANDO GOLDSTEIN](https://github.com/orlandogoldstein) <sub>&#64;orlandogoldstein</sub> | **0** | 20 | <sub>HONDURAS</sub> |
 | 796 | [Dani](https://github.com/DanielSanchez11) <sub>&#64;DanielSanchez11</sub> | **0** | 19 | <sub>Honduras</sub> |

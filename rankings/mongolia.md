@@ -626,101 +626,101 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/vonqo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vonqo/block_input"><b>vonqo/block&#95;input</b></a><br><sub>Flutter Plugin - Simple character blocked input that usually used for redeem/validation input.</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">1</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/erkhembayar-gantulga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erkhembayar-gantulga/buymeacoffee.mn"><b>erkhembayar-gantulga/buymeacoffee.mn</b></a><br><sub>Source code of buymeacoffee.mn</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/pomegranar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pomegranar/kitty-liquid-glass"><b>pomegranar/kitty-liquid-glass</b></a><br><sub>Just an icon for the Kitty Terminal made using Apple&#39;s Icon Composer app.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/sharavsambuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sharavsambuu/learning-drl"><b>sharavsambuu/learning-drl</b></a><br><sub>Personal Deep Reinforcement Learning exps.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/unobatbayar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unobatbayar/problem-solving"><b>unobatbayar/problem-solving</b></a><br><sub>Solving programming problems</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/zolbooo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zolbooo/re-devcontainer-features"><b>zolbooo/re-devcontainer-features</b></a><br><sub>Devcontainer features for reverse engineering</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/helicopteresdc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/helicopteresdc/BlackCat-Badge"><b>helicopteresdc/BlackCat-Badge</b></a><br><sub>Хар муур (BlackCat) Limited 30ш Badge-н жишээ код, Arduino сангийн функцууд, hardware documentation-г орууллаа</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/sharavsambuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sharavsambuu/Little-Python-Ball-Game"><b>sharavsambuu/Little-Python-Ball-Game</b></a><br><sub>My old physics ball game written around 2009.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/grove"><b>tortuvshin/grove</b></a><br><sub>Build a curated directory from Markdown files. An open-source Astro framework that publishes a searchable site, README…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ByamB4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByamB4/oyusec"><b>ByamB4/oyusec</b></a><br><sub>Make it better place to learn, practice, compete in security field in :mongolia:</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/AltangerelG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AltangerelG/react-mongol"><b>AltangerelG/react-mongol</b></a><br><sub>React primitives for traditional Mongolian script (ᠮᠣᠩᠭᠣᠯ ᠪᠢᠴᠢᠭ): vertical layout, mixed-script orientation, font detec…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/bilguun0203.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bilguun0203/mon-nlp"><b>bilguun0203/mon-nlp</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ByamB4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByamB4/MUST-Bachelor"><b>ByamB4/MUST-Bachelor</b></a><br><sub>Оюутан байх хугацаандаа хийсэн төсөл, бичсэн код, бие даалт зэргээ хадгалах хэрэгтэй нэгэнд нь хэрэг болох үүднээс оруу…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/DogFoxX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DogFoxX/tunein-gui"><b>DogFoxX/tunein-gui</b></a><br><sub>An unofficial GUI for TuneinCrew by FTIW</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Svelte</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/dukunuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dukunuu/pomodoro"><b>dukunuu/pomodoro</b></a><br><sub>Persistent focus timer with notes, reports, and Calendar/Whistler integrations — one shared core running on Omarchy, Wi…</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -733,8 +733,8 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 19 | ████████ | 1.7k | #4 <a href="https://github.com/intelligo-dev/intelligo">intelligo-dev/intelligo</a> |
+| Dart | 11 | ████▋ | 1.0k | #2 <a href="https://github.com/flow-mn/flow">flow-mn/flow</a> |
 | JavaScript | 11 | ████▋ | 474 | #10 <a href="https://github.com/tortuvshin/neuro">tortuvshin/neuro</a> |
-| Dart | 10 | ████▎ | 1.0k | #2 <a href="https://github.com/flow-mn/flow">flow-mn/flow</a> |
 | Java | 9 | ███▊ | 674 | #3 <a href="https://github.com/clearflask/clearflask">clearflask/clearflask</a> |
 | Python | 9 | ███▊ | 267 | #11 <a href="https://github.com/ByamB4/Common-CTF-Challenges">ByamB4/Common-CTF-Challenges</a> |
 | PHP | 6 | ██▌ | 183 | #13 <a href="https://github.com/tortuvshin/boxshop">tortuvshin/boxshop</a> |
@@ -747,14 +747,14 @@
 | HTML | 2 | ▉ | 46 | #32 <a href="https://github.com/Pekly/modern-html5-music-player">Pekly/modern-html5-music-player</a> |
 | CSS | 2 | ▉ | 29 | #52 <a href="https://github.com/tortuvshin/intelligo-game">tortuvshin/intelligo-game</a> |
 | Rust | 2 | ▉ | 20 | #70 <a href="https://github.com/orshih6/webmail">orshih6/webmail</a> |
-| C# | 2 | ▉ | 16 | #72 <a href="https://github.com/ebattulga/LongToMongolString">ebattulga/LongToMongolString</a> |
 | Astro | 1 | ▍ | 4.5k | #1 <a href="https://github.com/tortuvshin/open-apps">tortuvshin/open-apps</a> |
 | Ruby | 1 | ▍ | 59 | #21 <a href="https://github.com/ochko/markdoc">ochko/markdoc</a> |
 | ActionScript | 1 | ▍ | 35 | #28 <a href="https://github.com/dolgion1/FlashPunk-JRPG-Engine">dolgion1/FlashPunk-JRPG-Engine</a> |
 | Scheme | 1 | ▍ | 22 | #45 <a href="https://github.com/tortuvshin/intelligo-market">tortuvshin/intelligo-market</a> |
+| C# | 1 | ▍ | 10 | #72 <a href="https://github.com/ebattulga/LongToMongolString">ebattulga/LongToMongolString</a> |
 | C | 1 | ▍ | 7 | #81 <a href="https://github.com/je3f0o/42_piscine">je3f0o/42&#95;piscine</a> |
 | Haskell | 1 | ▍ | 7 | #86 <a href="https://github.com/TrueWarg/vorbild">TrueWarg/vorbild</a> |
-| Svelte | 1 | ▍ | 6 | #99 <a href="https://github.com/DogFoxX/tunein-gui">DogFoxX/tunein-gui</a> |
+| Svelte | 1 | ▍ | 6 | #100 <a href="https://github.com/DogFoxX/tunein-gui">DogFoxX/tunein-gui</a> |
 
 </details>
 
@@ -764,7 +764,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
-- 134 multi-repository owners are queued for expansion.
+- 130 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

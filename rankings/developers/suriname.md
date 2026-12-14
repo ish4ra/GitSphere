@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><a href="https://github.com/Ramon-Wong"><img src="https://avatars.githubusercontent.com/u/4106226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ramon-Wong"><b>RCN Wong</b></a><br><sub>&#64;Ramon-Wong</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><sub>Paramaribo</sub></td>
 </tr>
 <tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><a href="https://github.com/DeviousSiddy"><img src="https://avatars.githubusercontent.com/u/7382854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeviousSiddy"><b>DeviousSiddy</b></a><br><sub>&#64;DeviousSiddy</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>

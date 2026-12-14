@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 97</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 375</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 93</sub> |
+| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 375</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 93</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/puoch1of1"><img src="https://avatars.githubusercontent.com/u/136756243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/puoch1of1"><b>Puoch Mabor Makuei</b></a><br><sub>&#64;puoch1of1 · 8 followers</sub></td>
-<td align="right"><b>574</b></td>
-<td align="right">499</td>
+<td align="right"><b>563</b></td>
+<td align="right">490</td>
 <td align="right">56</td>
 <td align="right">4</td>
 <td align="right">1</td>
@@ -305,15 +305,6 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/JamesMayen"><img src="https://avatars.githubusercontent.com/u/122860076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamesMayen"><b>James Mayen</b></a><br><sub>&#64;JamesMayen · 12 followers</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">48</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/Akimdau"><img src="https://avatars.githubusercontent.com/u/163652224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akimdau"><b>Akim D. Malith</b></a><br><sub>&#64;Akimdau · 0 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">46</td>
@@ -322,10 +313,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Wai-Mike"><img src="https://avatars.githubusercontent.com/u/125540132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wai-Mike"><b>Wai Michael Kat</b></a><br><sub>&#64;Wai-Mike · 1 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">45</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/JamesMayen"><img src="https://avatars.githubusercontent.com/u/122860076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamesMayen"><b>James Mayen</b></a><br><sub>&#64;JamesMayen · 12 followers</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">39</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/riakizo"><img src="https://avatars.githubusercontent.com/u/111291699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riakizo"><b>Riak Isaac</b></a><br><sub>&#64;riakizo · 34 followers</sub></td>
+<td><a href="https://github.com/riakizo"><img src="https://avatars.githubusercontent.com/u/111291699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riakizo"><b>Riak Isaac</b></a><br><sub>&#64;riakizo · 33 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td align="right">0</td>

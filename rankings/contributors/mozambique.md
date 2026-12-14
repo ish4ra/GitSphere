@@ -377,9 +377,9 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/inkomomutane"><img src="https://avatars.githubusercontent.com/u/57417802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inkomomutane"><b>Nelson Alexandre Mutane</b></a><br><sub>&#64;inkomomutane · 34 followers</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">81</td>
+<td><a href="https://github.com/inkomomutane"><img src="https://avatars.githubusercontent.com/u/57417802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inkomomutane"><b>Nelson Alexandre Mutane</b></a><br><sub>&#64;inkomomutane · 33 followers</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">82</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -513,8 +513,8 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/Chilengue"><img src="https://avatars.githubusercontent.com/u/88107986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chilengue"><b>Jose Orlando Chilengue</b></a><br><sub>&#64;Chilengue · 4 followers</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">39</td>
+<td align="right"><b>47</b></td>
+<td align="right">38</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

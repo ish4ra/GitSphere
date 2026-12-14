@@ -416,17 +416,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/m3dora"><img src="https://avatars.githubusercontent.com/u/189401973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m3dora"><b>m3dora</b></a><br><sub>&#64;m3dora</sub></td>
-<td align="right"><b>210</b></td>
-<td align="right">4</td>
-<td><sub>Chile</sub></td>
+<td><a href="https://github.com/CleoMenezesJr"><img src="https://avatars.githubusercontent.com/u/54215258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CleoMenezesJr"><b>Cleo Menezes Jr.</b></a><br><sub>&#64;CleoMenezesJr</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">86</td>
+<td><sub>Viña del mar - Chile</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/CleoMenezesJr"><img src="https://avatars.githubusercontent.com/u/54215258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CleoMenezesJr"><b>Cleo Menezes Jr.</b></a><br><sub>&#64;CleoMenezesJr</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">85</td>
-<td><sub>Viña del mar - Chile</sub></td>
+<td><a href="https://github.com/m3dora"><img src="https://avatars.githubusercontent.com/u/189401973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m3dora"><b>m3dora</b></a><br><sub>&#64;m3dora</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">4</td>
+<td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -452,14 +452,14 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/gsanchezd"><img src="https://avatars.githubusercontent.com/u/539503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsanchezd"><b>Gonzalo Sánchez D</b></a><br><sub>&#64;gsanchezd</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">77</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/ProfeCalfun"><img src="https://avatars.githubusercontent.com/u/101536909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProfeCalfun"><b>ProfeChino</b></a><br><sub>&#64;ProfeCalfun</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">26</td>
 <td><sub>Puerto Montt, Chile</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/vicenteconejerosdelacruz"><img src="https://avatars.githubusercontent.com/u/10147674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vicenteconejerosdelacruz"><b>Vicente Conejeros de la Cruz</b></a><br><sub>&#64;vicenteconejerosdelacruz</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">10</td>
 <td><sub>Chile</sub></td>
 </tr>
@@ -501,22 +501,22 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/DerSarco"><img src="https://avatars.githubusercontent.com/u/64336008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DerSarco"><b>Carlos Muñoz</b></a><br><sub>&#64;DerSarco</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">61</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/jlobos"><img src="https://avatars.githubusercontent.com/u/11975868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlobos"><b>Lobito</b></a><br><sub>&#64;jlobos</sub></td>
+<td><a href="https://github.com/vinavfx"><img src="https://avatars.githubusercontent.com/u/40272695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinavfx"><b>Francisco Contreras</b></a><br><sub>&#64;vinavfx</sub></td>
 <td align="right"><b>193</b></td>
-<td align="right">46</td>
+<td align="right">15</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/vinavfx"><img src="https://avatars.githubusercontent.com/u/40272695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinavfx"><b>Francisco Contreras</b></a><br><sub>&#64;vinavfx</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">15</td>
+<td><a href="https://github.com/jlobos"><img src="https://avatars.githubusercontent.com/u/11975868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlobos"><b>Lobito</b></a><br><sub>&#64;jlobos</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">46</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><a href="https://github.com/vladimiracunadev-create"><img src="https://avatars.githubusercontent.com/u/244009933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladimiracunadev-create"><b>Vladimir Acuña Valdebenito DEV</b></a><br><sub>&#64;vladimiracunadev-create</sub></td>
 <td align="right"><b>153</b></td>
-<td align="right">150</td>
+<td align="right">151</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
@@ -801,10 +801,10 @@
 | 167 | [Niba](https://github.com/niba291) <sub>&#64;niba291</sub> | **105** | 21 | <sub>Chile</sub> |
 | 168 | [Grisuno](https://github.com/grisuno) <sub>&#64;grisuno</sub> | **104** | 173 | <sub>Santiago de chile</sub> |
 | 169 | [Gonzalo Fernández](https://github.com/VadokDev) <sub>&#64;VadokDev</sub> | **104** | 55 | <sub>Santiago, Chile</sub> |
-| 170 | [Andrés Ibáñez Ulloa](https://github.com/abdulaba) <sub>&#64;abdulaba</sub> | **103** | 144 | <sub>Chile</sub> |
-| 171 | [Sebastián A.](https://github.com/etra0) <sub>&#64;etra0</sub> | **103** | 109 | <sub>Chile</sub> |
-| 172 | [Raúl](https://github.com/raulghm) <sub>&#64;raulghm</sub> | **103** | 79 | <sub>Valdivia, Chile</sub> |
-| 173 | [Claudio Bustos](https://github.com/clbustos) <sub>&#64;clbustos</sub> | **103** | 60 | <sub>Chile</sub> |
+| 170 | [Sebastián A.](https://github.com/etra0) <sub>&#64;etra0</sub> | **103** | 109 | <sub>Chile</sub> |
+| 171 | [Raúl](https://github.com/raulghm) <sub>&#64;raulghm</sub> | **103** | 79 | <sub>Valdivia, Chile</sub> |
+| 172 | [Claudio Bustos](https://github.com/clbustos) <sub>&#64;clbustos</sub> | **103** | 60 | <sub>Chile</sub> |
+| 173 | [Andrés Ibáñez Ulloa](https://github.com/abdulaba) <sub>&#64;abdulaba</sub> | **101** | 144 | <sub>Chile</sub> |
 | 174 | [Miguel Higuera](https://github.com/MiguelHigueraDev) <sub>&#64;MiguelHigueraDev</sub> | **101** | 70 | <sub>Los Ángeles, Biobío, Chile</sub> |
 | 175 | [Tere Gonzalez](https://github.com/teregonzalez) <sub>&#64;teregonzalez</sub> | **101** | 29 | <sub>Santiago, Chile</sub> |
 | 176 | [Jairinho](https://github.com/tangzero) <sub>&#64;tangzero</sub> | **101** | 18 | <sub>Viña del Mar, Chile</sub> |

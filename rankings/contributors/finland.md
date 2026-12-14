@@ -467,21 +467,21 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/osdnk"><img src="https://avatars.githubusercontent.com/u/25709300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osdnk"><b>Michał Osadnik</b></a><br><sub>&#64;osdnk · 816 followers</sub></td>
+<td align="right"><b>949</b></td>
+<td align="right">652</td>
+<td align="right">241</td>
+<td align="right">27</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/tkurki"><img src="https://avatars.githubusercontent.com/u/1049678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkurki"><b>Teppo Kurki</b></a><br><sub>&#64;tkurki · 100 followers</sub></td>
 <td align="right"><b>949</b></td>
 <td align="right">539</td>
 <td align="right">119</td>
 <td align="right">218</td>
 <td align="right">64</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/osdnk"><img src="https://avatars.githubusercontent.com/u/25709300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osdnk"><b>Michał Osadnik</b></a><br><sub>&#64;osdnk · 817 followers</sub></td>
-<td align="right"><b>946</b></td>
-<td align="right">651</td>
-<td align="right">240</td>
-<td align="right">26</td>
-<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/stepankuzmin"><img src="https://avatars.githubusercontent.com/u/533564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepankuzmin"><b>Stepan Kuzmin</b></a><br><sub>&#64;stepankuzmin · 207 followers</sub></td>
+<td><a href="https://github.com/stepankuzmin"><img src="https://avatars.githubusercontent.com/u/533564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepankuzmin"><b>Stepan Kuzmin</b></a><br><sub>&#64;stepankuzmin · 205 followers</sub></td>
 <td align="right"><b>581</b></td>
 <td align="right">403</td>
 <td align="right">93</td>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/vtno"><img src="https://avatars.githubusercontent.com/u/2187352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtno"><b>Tino Thamjarat</b></a><br><sub>&#64;vtno · 118 followers</sub></td>
+<td><a href="https://github.com/vtno"><img src="https://avatars.githubusercontent.com/u/2187352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtno"><b>Tino Thamjarat</b></a><br><sub>&#64;vtno · 120 followers</sub></td>
 <td align="right"><b>467</b></td>
 <td align="right">306</td>
 <td align="right">147</td>
@@ -800,9 +800,9 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/miikka"><img src="https://avatars.githubusercontent.com/u/34607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miikka"><b>Miikka Koskinen</b></a><br><sub>&#64;miikka · 106 followers</sub></td>
-<td align="right"><b>380</b></td>
-<td align="right">341</td>
+<td><a href="https://github.com/miikka"><img src="https://avatars.githubusercontent.com/u/34607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miikka"><b>Miikka Koskinen</b></a><br><sub>&#64;miikka · 105 followers</sub></td>
+<td align="right"><b>378</b></td>
+<td align="right">339</td>
 <td align="right">13</td>
 <td align="right">5</td>
 <td align="right">12</td>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/jaywink"><img src="https://avatars.githubusercontent.com/u/1174866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaywink"><b>Jason Robinson</b></a><br><sub>&#64;jaywink · 207 followers</sub></td>
+<td><a href="https://github.com/jaywink"><img src="https://avatars.githubusercontent.com/u/1174866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaywink"><b>Jason Robinson</b></a><br><sub>&#64;jaywink · 206 followers</sub></td>
 <td align="right"><b>317</b></td>
 <td align="right">169</td>
 <td align="right">34</td>

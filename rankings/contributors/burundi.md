@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟡 626</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 139</sub> |
+| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟡 682</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 139</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -314,15 +314,6 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Arnauld-dev"><img src="https://avatars.githubusercontent.com/u/217293924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnauld-dev"><b>Aimé Arnauld IRANKUNDA</b></a><br><sub>&#64;Arnauld-dev · 3 followers</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">76</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/clevercreativeofficial"><img src="https://avatars.githubusercontent.com/u/107514372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clevercreativeofficial"><b>Clever Creative</b></a><br><sub>&#64;clevercreativeofficial · 7 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">99</td>
@@ -331,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Ahmadfils"><img src="https://avatars.githubusercontent.com/u/106875358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmadfils"><b>Ahmadfils</b></a><br><sub>&#64;Ahmadfils · 69 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">98</td>
@@ -340,7 +331,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/XPTOOLS"><img src="https://avatars.githubusercontent.com/u/213841893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XPTOOLS"><b>XP TOOLS</b></a><br><sub>&#64;XPTOOLS · 4 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">88</td>
@@ -349,11 +340,20 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/MaSanChan"><img src="https://avatars.githubusercontent.com/u/56146987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaSanChan"><b>Ma-San-Chan</b></a><br><sub>&#64;MaSanChan · 4 followers</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">98</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/Arnauld-dev"><img src="https://avatars.githubusercontent.com/u/217293924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnauld-dev"><b>Aimé Arnauld IRANKUNDA</b></a><br><sub>&#64;Arnauld-dev · 3 followers</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">63</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -494,6 +494,15 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/b3rking"><img src="https://avatars.githubusercontent.com/u/31207091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b3rking"><b>ISHIMWE Eschyle Bersy</b></a><br><sub>&#64;b3rking · 10 followers</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">52</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/257lad"><img src="https://avatars.githubusercontent.com/u/140239904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/257lad"><b>Isaac NDAYIZEYE</b></a><br><sub>&#64;257lad · 12 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">44</td>
@@ -502,7 +511,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/horimunana"><img src="https://avatars.githubusercontent.com/u/170372058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/horimunana"><b>Hori Munana</b></a><br><sub>&#64;horimunana · 1 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">32</td>
@@ -511,19 +520,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Cizawells"><img src="https://avatars.githubusercontent.com/u/40054711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cizawells"><b>ciza Wells</b></a><br><sub>&#64;Cizawells · 3 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">48</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/b3rking"><img src="https://avatars.githubusercontent.com/u/31207091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b3rking"><b>ISHIMWE Eschyle Bersy</b></a><br><sub>&#64;b3rking · 10 followers</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">49</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1023,8 +1023,8 @@
 | 5 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **2** | #75 |
 | 6 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **1** | #7 |
 | 7 | [Janeiro Hurley](https://github.com/Janeirohurley) <sub>&#64;Janeirohurley</sub> | **1** | #8 |
-| 8 | [Ahmadfils](https://github.com/Ahmadfils) <sub>&#64;Ahmadfils</sub> | **1** | #35 |
-| 9 | [XP TOOLS](https://github.com/XPTOOLS) <sub>&#64;XPTOOLS</sub> | **1** | #36 |
+| 8 | [Ahmadfils](https://github.com/Ahmadfils) <sub>&#64;Ahmadfils</sub> | **1** | #34 |
+| 9 | [XP TOOLS](https://github.com/XPTOOLS) <sub>&#64;XPTOOLS</sub> | **1** | #35 |
 | 10 | [sagintel](https://github.com/sagintel) <sub>&#64;sagintel</sub> | **1** | #40 |
 
 </details>
@@ -1033,10 +1033,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 626 discovered developers (441 awaiting measurement).
+- **Measured:** 185 of 682 discovered developers (497 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 22 of 33 in round 1.
+- **Location discovery:** term 23 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

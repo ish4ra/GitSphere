@@ -170,9 +170,9 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/pazteddy"><img src="https://avatars.githubusercontent.com/u/2751139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pazteddy"><b>Teddy Paz Muñoz</b></a><br><sub>&#64;pazteddy · 134 followers</sub></td>
-<td align="right"><b>470</b></td>
-<td align="right">464</td>
+<td><a href="https://github.com/pazteddy"><img src="https://avatars.githubusercontent.com/u/2751139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pazteddy"><b>Teddy Paz Muñoz</b></a><br><sub>&#64;pazteddy · 133 followers</sub></td>
+<td align="right"><b>465</b></td>
+<td align="right">457</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/Bryan-M-Almeida"><img src="https://avatars.githubusercontent.com/u/187692907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bryan-M-Almeida"><b>Bryan</b></a><br><sub>&#64;Bryan-M-Almeida · 207 followers</sub></td>
+<td><a href="https://github.com/Bryan-M-Almeida"><img src="https://avatars.githubusercontent.com/u/187692907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bryan-M-Almeida"><b>Bryan</b></a><br><sub>&#64;Bryan-M-Almeida · 199 followers</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">197</td>
 <td align="right">0</td>
@@ -314,15 +314,6 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/OmarRMC"><img src="https://avatars.githubusercontent.com/u/76457439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarRMC"><b>Omar R Mamani</b></a><br><sub>&#64;OmarRMC · 69 followers</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">125</td>
-<td align="right">23</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/AndreeAng"><img src="https://avatars.githubusercontent.com/u/58123107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreeAng"><b>Andree Angulo</b></a><br><sub>&#64;AndreeAng · 0 followers</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">131</td>
@@ -331,11 +322,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Dani3184"><img src="https://avatars.githubusercontent.com/u/178623702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dani3184"><b>Dani&#95;318</b></a><br><sub>&#64;Dani3184 · 0 followers</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">144</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/OmarRMC"><img src="https://avatars.githubusercontent.com/u/76457439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarRMC"><b>Omar R Mamani</b></a><br><sub>&#64;OmarRMC · 68 followers</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">120</td>
+<td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/vecalciskay"><img src="https://avatars.githubusercontent.com/u/173696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vecalciskay"><b>Vladimir</b></a><br><sub>&#64;vecalciskay · 66 followers</sub></td>
+<td><a href="https://github.com/vecalciskay"><img src="https://avatars.githubusercontent.com/u/173696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vecalciskay"><b>Vladimir</b></a><br><sub>&#64;vecalciskay · 65 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">76</td>
 <td align="right">0</td>
@@ -1020,7 +1020,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 1,055 discovered developers (870 awaiting measurement).
+- **Measured:** 185 of 1,300 discovered developers (1,115 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 125 in round 1.

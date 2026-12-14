@@ -324,8 +324,8 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/phunterlau"><img src="https://avatars.githubusercontent.com/u/1690881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phunterlau"><b>Hongliang Liu</b></a><br><sub>&#64;phunterlau · 595 followers</sub></td>
-<td align="right"><b>396</b></td>
-<td align="right">350</td>
+<td align="right"><b>397</b></td>
+<td align="right">351</td>
 <td align="right">33</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -512,6 +512,15 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/eirikurn"><img src="https://avatars.githubusercontent.com/u/115094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eirikurn"><b>Eiríkur Heiðar Nilsson</b></a><br><sub>&#64;eirikurn · 99 followers</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">17</td>
+<td align="right">17</td>
+<td align="right">110</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/valtyr"><img src="https://avatars.githubusercontent.com/u/3050355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valtyr"><b>Valtýr Örn Kjartansson</b></a><br><sub>&#64;valtyr · 60 followers</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">115</td>
@@ -520,22 +529,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/BjarniRunar"><img src="https://avatars.githubusercontent.com/u/3943592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BjarniRunar"><b>Bjarni Rúnar Einarsson</b></a><br><sub>&#64;BjarniRunar · 167 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">138</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/eirikurn"><img src="https://avatars.githubusercontent.com/u/115094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eirikurn"><b>Eiríkur Heiðar Nilsson</b></a><br><sub>&#64;eirikurn · 99 followers</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">17</td>
-<td align="right">16</td>
-<td align="right">103</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -585,9 +585,9 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/stebet"><img src="https://avatars.githubusercontent.com/u/661658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stebet"><b>Stefán Jökull Sigurðarson</b></a><br><sub>&#64;stebet · 88 followers</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">84</td>
-<td align="right">11</td>
+<td align="right"><b>112</b></td>
+<td align="right">82</td>
+<td align="right">9</td>
 <td align="right">7</td>
 <td align="right">7</td>
 </tr>
@@ -1000,7 +1000,7 @@
 | 5 | [Chris Troutner](https://github.com/christroutner) <sub>&#64;christroutner</sub> | **172** | #8 |
 | 6 | [Yann Vaillant](https://github.com/vayan) <sub>&#64;vayan</sub> | **125** | #58 |
 | 7 | [omg-xtao](https://github.com/omg-xtao) <sub>&#64;omg-xtao</sub> | **123** | #17 |
-| 8 | [Eiríkur Heiðar Nilsson](https://github.com/eirikurn) <sub>&#64;eirikurn</sub> | **103** | #57 |
+| 8 | [Eiríkur Heiðar Nilsson](https://github.com/eirikurn) <sub>&#64;eirikurn</sub> | **110** | #55 |
 | 9 | [Borgar](https://github.com/borgar) <sub>&#64;borgar</sub> | **55** | #23 |
 | 10 | [Egil Hansen](https://github.com/egil) <sub>&#64;egil</sub> | **41** | #11 |
 
@@ -1028,7 +1028,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 1,152 discovered developers (982 awaiting measurement).
+- **Measured:** 170 of 1,153 discovered developers (983 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 107 in round 1.

@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/NicoSerranoP"><img src="https://avatars.githubusercontent.com/u/38594836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NicoSerranoP"><b>Nico Serrano</b></a><br><sub>&#64;NicoSerranoP</sub></td>
 <td align="right"><b>93</b></td>
-<td align="right">49</td>
+<td align="right">45</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/RaulCoello"><img src="https://avatars.githubusercontent.com/u/107969032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaulCoello"><b>Raul D</b></a><br><sub>&#64;RaulCoello</sub></td>
-<td align="right"><b>85</b></td>
+<td align="right"><b>83</b></td>
 <td align="right">43</td>
 <td><sub>Ecuador</sub></td>
 </tr>

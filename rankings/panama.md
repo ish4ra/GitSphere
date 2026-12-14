@@ -500,226 +500,226 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/ArkoSammy12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArkoSammy12/jchip"><b>ArkoSammy12/jchip</b></a><br><sub>Multi-variant CHIP-8 interpreter and COSMAC-VIP emulator.</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/sigmaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaco/gamebryo-v3.2.0.661"><b>sigmaco/gamebryo-v3.2.0.661</b></a><br><sub>Gamebryo (LightSpeed) SDK 3.2.0.661 — PC-Windows</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">19</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/gsuscastellanosSC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsuscastellanosSC/TestingJava"><b>gsuscastellanosSC/TestingJava</b></a><br><sub>https://platzi.com/clases/testing-java/</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/calvinfroedge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calvinfroedge/CodeIgniter-Payments-Library"><b>calvinfroedge/CodeIgniter-Payments-Library</b></a><br><sub>Library for Supporting Multiple Payment Systems with CodeIgniter Reactor</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">8</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/sigmaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaco/rwsdk-v3.5-ps2"><b>sigmaco/rwsdk-v3.5-ps2</b></a><br><sub>RenderWare (Graphics) SDK 3.5.0.0 — PlayStation 2</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/reiern70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reiern70/antilia-bits"><b>reiern70/antilia-bits</b></a><br><sub>Small contributions to Wicket</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/jcsena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcsena/mean-relational"><b>jcsena/mean-relational</b></a><br><sub>M&#42;EAN (&#42;MySQL, Express, Angular, Node) - A Simple, Scalable and Easy starting point for javascript web development with…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/DottieDot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DottieDot/ScriptHookV-rs"><b>DottieDot/ScriptHookV-rs</b></a><br><sub>Rust bindings for ScriptHookV</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Dandush03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dandush03/FinalCapstone.BackEnd"><b>Dandush03/FinalCapstone.BackEnd</b></a><br><sub>This project is designed so you can keep your daily task like; working, sleeping, etc. and see a resume of your day.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/linkmoises.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkmoises/dnd-oneshots"><b>linkmoises/dnd-oneshots</b></a><br><sub>Compilación de One Shots para DnD 5e en español compilados con la plantilla de LaTeX</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Jcanotorr06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jcanotorr06/solid-marquee"><b>Jcanotorr06/solid-marquee</b></a><br><sub>A lightweight Solid component that utilizes the power of CSS animations to create silky smooth marquees.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/xiloss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiloss/harbor-workshop"><b>xiloss/harbor-workshop</b></a><br><sub>A workshop with Harbor registry</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">7</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/shogoki-vnz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shogoki-vnz/SynthRiders-CustomStages"><b>shogoki-vnz/SynthRiders-CustomStages</b></a><br><sub>Unity project template for the making of SynthRiders Custom Stages</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Commandtechno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Commandtechno/Scarbon"><b>Commandtechno/Scarbon</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
+<td><img src="https://github.com/neithanmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neithanmo/fluent-bit-rs"><b>neithanmo/fluent-bit-rs</b></a><br><sub>fluent-bit rust library to build plugins</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/calvinfroedge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calvinfroedge/node-jspdf"><b>calvinfroedge/node-jspdf</b></a><br><sub>jsPDF on the server.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">18</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/sigmaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaco/havok-v5.1.0r1-b2007.09.19"><b>sigmaco/havok-v5.1.0r1-b2007.09.19</b></a><br><sub>Havok SDK v5.1.0r1 (Public Release, 2007&#39;09&#39;19) — PC-Windows</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">7</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/sigmaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaco/milesss-v9.3b"><b>sigmaco/milesss-v9.3b</b></a><br><sub>Miles Sound System SDK 9.3b (2012&#39;12&#39;12)</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">6</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Yizack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yizack/embeddable-music-player"><b>Yizack/embeddable-music-player</b></a><br><sub>Embed a simple and beautiful HTML music player from local audio on your website using MediaElement.js and fast-average-…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">6</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Yizack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yizack/nuxt-twemoji"><b>Yizack/nuxt-twemoji</b></a><br><sub>Twemoji module for Nuxt. Render emojis as SVG elements or PNG images.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/quitmeyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quitmeyer/Semi-Automatic-Filmmaking"><b>quitmeyer/Semi-Automatic-Filmmaking</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Roeefl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Roeefl/vue-github-corners"><b>Roeefl/vue-github-corners</b></a><br><sub>Tholman&#39;s popular github-corners for VueJS</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/calvinfroedge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calvinfroedge/react-redux-workbench"><b>calvinfroedge/react-redux-workbench</b></a><br><sub>A starting point for creating React components, including babel, webpack, mocha tests, redux, hot reloads, etc.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Wolfant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wolfant/ansible-jbossCli"><b>Wolfant/ansible-jbossCli</b></a><br><sub>Jboss cli module for ansible</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ahmedrangel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedrangel/animeav1-api"><b>ahmedrangel/animeav1-api</b></a><br><sub>Unofficial AnimeAV1 REST API</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/gllona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gllona/crudder"><b>gllona/crudder</b></a><br><sub>php/codeigniter flexible CRUD plug-in for web application</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">6</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/PinePad79.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PinePad79/pcapng"><b>PinePad79/pcapng</b></a><br><sub>PCAPNG for Wireshark Analyst Workshop</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/dioris-moreno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dioris-moreno/ari-typescript-examples"><b>dioris-moreno/ari-typescript-examples</b></a><br><sub>Asterisk REST interface TypeScript Examples</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Dandush03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dandush03/Microvers-RoR-Capstone"><b>Dandush03/Microvers-RoR-Capstone</b></a><br><sub>Twitter-like page, based on Gregoire Vella&#39;s design. on this page, you will be able to appreciate a user validation wit…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/vizctas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vizctas/jujostream"><b>vizctas/jujostream</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Dandush03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dandush03/Microverse-JS-Capstone"><b>Dandush03/Microverse-JS-Capstone</b></a><br><sub>My First Game with WebGL and Phaser, a good game with a nice intuitive UI, this game keeps track of an API and show the…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Dandush03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dandush03/FinalCapstone.FrontEnd"><b>Dandush03/FinalCapstone.FrontEnd</b></a><br><sub>This project is designed so you can keep your daily task like; working, sleeping, etc. and see a resume of your day.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/abdelgmartinezl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdelgmartinezl/uip-pc2"><b>abdelgmartinezl/uip-pc2</b></a><br><sub>Material de apoyo para el curso: &quot;Programación de Computadoras II&quot;</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">24</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Yizack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yizack/yeezac"><b>Yizack/yeezac</b></a> <sub>archived</sub><br><sub>(DESCONTINUADO) Crear bot de música para discord con Node.js en español. (Youtube y SoundCloud)</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 </tbody>
@@ -728,20 +728,20 @@
 ## 🧩 By language
 
 <details>
-<summary><b>25 languages</b> — led by JavaScript (23 repositories)</summary>
+<summary><b>25 languages</b> — led by JavaScript (22 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 23 | ████████ | 1.1k | #6 <a href="https://github.com/ahmedrangel/instagram-media-scraper">ahmedrangel/instagram-media-scraper</a> |
-| TypeScript | 14 | ████▉ | 7.1k | #1 <a href="https://github.com/vAPI-Network/vapi-network">vAPI-Network/vapi-network</a> |
-| No language detected | 9 | ███▏ | 682 | #3 <a href="https://github.com/migueesc123/PowerBIRESTAPI">migueesc123/PowerBIRESTAPI</a> |
-| C++ | 9 | ███▏ | 263 | #32 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
-| PHP | 7 | ██▍ | 603 | #4 <a href="https://github.com/calvinfroedge/codeigniter-payments">calvinfroedge/codeigniter-payments</a> |
-| C | 7 | ██▍ | 310 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
-| Python | 4 | █▍ | 205 | #18 <a href="https://github.com/muniter/halinuxcompanion">muniter/halinuxcompanion</a> |
-| Java | 4 | █▍ | 122 | #28 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
-| Ruby | 3 | █ | 150 | #13 <a href="https://github.com/Dandush03/pg_rls">Dandush03/pg&#95;rls</a> |
-| Rust | 3 | █ | 114 | #24 <a href="https://github.com/juanra/audiobook-forge">juanra/audiobook-forge</a> |
+| JavaScript | 22 | ████████ | 1.1k | #6 <a href="https://github.com/ahmedrangel/instagram-media-scraper">ahmedrangel/instagram-media-scraper</a> |
+| TypeScript | 14 | █████▏ | 7.1k | #1 <a href="https://github.com/vAPI-Network/vapi-network">vAPI-Network/vapi-network</a> |
+| No language detected | 9 | ███▎ | 682 | #3 <a href="https://github.com/migueesc123/PowerBIRESTAPI">migueesc123/PowerBIRESTAPI</a> |
+| C++ | 9 | ███▎ | 263 | #32 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
+| PHP | 7 | ██▌ | 603 | #4 <a href="https://github.com/calvinfroedge/codeigniter-payments">calvinfroedge/codeigniter-payments</a> |
+| C | 7 | ██▌ | 310 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
+| Python | 4 | █▌ | 205 | #18 <a href="https://github.com/muniter/halinuxcompanion">muniter/halinuxcompanion</a> |
+| Java | 4 | █▌ | 130 | #28 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
+| Rust | 4 | █▌ | 129 | #24 <a href="https://github.com/juanra/audiobook-forge">juanra/audiobook-forge</a> |
+| Ruby | 3 | █▏ | 150 | #13 <a href="https://github.com/Dandush03/pg_rls">Dandush03/pg&#95;rls</a> |
 | Swift | 2 | ▊ | 354 | #5 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |
 | HTML | 2 | ▊ | 68 | #38 <a href="https://github.com/CMBill/lxgw-wenkai-web">CMBill/lxgw-wenkai-web</a> |
 | Cuda | 1 | ▍ | 365 | #2 <a href="https://github.com/florianmattana/sass-king">florianmattana/sass-king</a> |
@@ -753,10 +753,10 @@
 | Kotlin | 1 | ▍ | 33 | #52 <a href="https://github.com/kingg22/ktorgen">kingg22/ktorgen</a> |
 | Dart | 1 | ▍ | 23 | #63 <a href="https://github.com/globalmpc/rwa-kit-flutter">globalmpc/rwa-kit-flutter</a> |
 | PLSQL | 1 | ▍ | 20 | #66 <a href="https://github.com/aldocano29/AmandaDocxPrinter">aldocano29/AmandaDocxPrinter</a> |
-| TeX | 1 | ▍ | 16 | #77 <a href="https://github.com/linkmoises/dnd-oneshots">linkmoises/dnd-oneshots</a> |
-| C# | 1 | ▍ | 15 | #80 <a href="https://github.com/shogoki-vnz/SynthRiders-CustomStages">shogoki-vnz/SynthRiders-CustomStages</a> |
-| Shell | 1 | ▍ | 15 | #79 <a href="https://github.com/xiloss/harbor-workshop">xiloss/harbor-workshop</a> |
-| CSS | 1 | ▍ | 14 | #85 <a href="https://github.com/Yizack/embeddable-music-player">Yizack/embeddable-music-player</a> |
+| TeX | 1 | ▍ | 16 | #78 <a href="https://github.com/linkmoises/dnd-oneshots">linkmoises/dnd-oneshots</a> |
+| C# | 1 | ▍ | 15 | #81 <a href="https://github.com/shogoki-vnz/SynthRiders-CustomStages">shogoki-vnz/SynthRiders-CustomStages</a> |
+| Shell | 1 | ▍ | 15 | #80 <a href="https://github.com/xiloss/harbor-workshop">xiloss/harbor-workshop</a> |
+| CSS | 1 | ▍ | 14 | #87 <a href="https://github.com/Yizack/embeddable-music-player">Yizack/embeddable-music-player</a> |
 
 </details>
 
@@ -765,8 +765,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 12 stars; 150 attributed candidates are tracked.
-- 127 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 13 stars; 150 attributed candidates are tracked.
+- 121 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

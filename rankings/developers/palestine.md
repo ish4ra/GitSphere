@@ -81,14 +81,14 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/ibrahim-sisar"><img src="https://avatars.githubusercontent.com/u/180776661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahim-sisar"><b>ibrahim abu al roos</b></a><br><sub>&#64;ibrahim-sisar</sub></td>
-<td align="right"><b>207</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">25</td>
 <td><sub>Gaza,Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/SarahAbuirmeileh"><img src="https://avatars.githubusercontent.com/u/127017088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SarahAbuirmeileh"><b>Sarah Abu Irmeileh</b></a><br><sub>&#64;SarahAbuirmeileh</sub></td>
-<td align="right"><b>205</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">29</td>
 <td><sub>Palestine</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/abasjr"><img src="https://avatars.githubusercontent.com/u/36306922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abasjr"><b>Abas D. Baskoro</b></a><br><sub>&#64;abasjr</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">50</td>
 <td><sub>Al Quds, Palestine</sub></td>
 </tr>
@@ -1504,18 +1504,18 @@
 | 846 | [KonaN](https://github.com/KKonaNN) <sub>&#64;KKonaNN</sub> | **0** | 19 | <sub>Palestine</sub> |
 | 847 | [Motaz HM](https://github.com/motazhaj) <sub>&#64;motazhaj</sub> | **0** | 19 | <sub>Palestine</sub> |
 | 848 | [Omar Alhato](https://github.com/OmarAlhato) <sub>&#64;OmarAlhato</sub> | **0** | 19 | <sub>Palestine</sub> |
-| 849 | [Dev.Dia El-Din A. Habib](https://github.com/AbuAmin222) <sub>&#64;AbuAmin222</sub> | **0** | 18 | <sub>Gaza City - Gaza Strip- Palesti…</sub> |
-| 850 | [artygamesnoorgaming3268](https://github.com/artygamesnoorgaming3268) <sub>&#64;artygamesnoorgaming3268</sub> | **0** | 18 | <sub>Beit Liqya, Palestine</sub> |
-| 851 | [Fawzi Qeshta](https://github.com/FawziQeshta) <sub>&#64;FawziQeshta</sub> | **0** | 18 | <sub>Gaza - Palestine</sub> |
-| 852 | [khaffash](https://github.com/khaffash) <sub>&#64;khaffash</sub> | **0** | 18 | <sub>Gaza-Palestine</sub> |
-| 853 | [majd jihad](https://github.com/majdjihad) <sub>&#64;majdjihad</sub> | **0** | 18 | <sub>Palestine-Gaza</sub> |
-| 854 | [Mo&#39;tasem Ayyash](https://github.com/motasemay) <sub>&#64;motasemay</sub> | **0** | 18 | <sub>Salfit - Palestine</sub> |
-| 855 | [Yousef Seifan](https://github.com/Yousefms123) <sub>&#64;Yousefms123</sub> | **0** | 18 | <sub>Palestine</sub> |
-| 856 | [Abdullah Abu Shamluh](https://github.com/abdullah-m-sh) <sub>&#64;abdullah-m-sh</sub> | **0** | 17 | <sub>Palestine - Gaza</sub> |
-| 857 | [Eslam Rami Hassan Madhoun](https://github.com/eslammadhoun) <sub>&#64;eslammadhoun</sub> | **0** | 17 | <sub>Gaza - Palestine</sub> |
-| 858 | [Leen Imad Batta](https://github.com/leenimad) <sub>&#64;leenimad</sub> | **0** | 17 | <sub>Palestine</sub> |
-| 859 | [sojod talaat](https://github.com/sojodtalaat) <sub>&#64;sojodtalaat</sub> | **0** | 17 | <sub>Palestine-Gaza</sub> |
-| 860 | [Zaid Ardah](https://github.com/zaidardah) <sub>&#64;zaidardah</sub> | **0** | 17 | <sub>Palestine - Jenin</sub> |
+| 849 | [Zaid Ardah](https://github.com/zaidardah) <sub>&#64;zaidardah</sub> | **0** | 19 | <sub>Palestine - Jenin</sub> |
+| 850 | [Dev.Dia El-Din A. Habib](https://github.com/AbuAmin222) <sub>&#64;AbuAmin222</sub> | **0** | 18 | <sub>Gaza City - Gaza Strip- Palesti…</sub> |
+| 851 | [artygamesnoorgaming3268](https://github.com/artygamesnoorgaming3268) <sub>&#64;artygamesnoorgaming3268</sub> | **0** | 18 | <sub>Beit Liqya, Palestine</sub> |
+| 852 | [Fawzi Qeshta](https://github.com/FawziQeshta) <sub>&#64;FawziQeshta</sub> | **0** | 18 | <sub>Gaza - Palestine</sub> |
+| 853 | [khaffash](https://github.com/khaffash) <sub>&#64;khaffash</sub> | **0** | 18 | <sub>Gaza-Palestine</sub> |
+| 854 | [majd jihad](https://github.com/majdjihad) <sub>&#64;majdjihad</sub> | **0** | 18 | <sub>Palestine-Gaza</sub> |
+| 855 | [Mo&#39;tasem Ayyash](https://github.com/motasemay) <sub>&#64;motasemay</sub> | **0** | 18 | <sub>Salfit - Palestine</sub> |
+| 856 | [Yousef Seifan](https://github.com/Yousefms123) <sub>&#64;Yousefms123</sub> | **0** | 18 | <sub>Palestine</sub> |
+| 857 | [Abdullah Abu Shamluh](https://github.com/abdullah-m-sh) <sub>&#64;abdullah-m-sh</sub> | **0** | 17 | <sub>Palestine - Gaza</sub> |
+| 858 | [Eslam Rami Hassan Madhoun](https://github.com/eslammadhoun) <sub>&#64;eslammadhoun</sub> | **0** | 17 | <sub>Gaza - Palestine</sub> |
+| 859 | [Leen Imad Batta](https://github.com/leenimad) <sub>&#64;leenimad</sub> | **0** | 17 | <sub>Palestine</sub> |
+| 860 | [sojod talaat](https://github.com/sojodtalaat) <sub>&#64;sojodtalaat</sub> | **0** | 17 | <sub>Palestine-Gaza</sub> |
 | 861 | [Asma Bzoor](https://github.com/assma122) <sub>&#64;assma122</sub> | **0** | 16 | <sub>Jenin, Palestine</sub> |
 | 862 | [Fadi AbuSaada](https://github.com/Eng2Fadi) <sub>&#64;Eng2Fadi</sub> | **0** | 16 | <sub>Palestine- Gaza</sub> |
 | 863 | [EzEldeen A. Y. Mushtaha](https://github.com/ezmu) <sub>&#64;ezmu</sub> | **0** | 16 | <sub>Gaza, Palestine</sub> |

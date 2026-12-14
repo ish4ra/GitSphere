@@ -35,9 +35,9 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/olusiekwin"><img src="https://avatars.githubusercontent.com/u/85841088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olusiekwin"><b>Gramm</b></a><br><sub>&#64;olusiekwin · 108 followers</sub></td>
-<td align="right"><b>6,500</b></td>
-<td align="right">6,493</td>
+<td><a href="https://github.com/olusiekwin"><img src="https://avatars.githubusercontent.com/u/85841088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olusiekwin"><b>Gramm</b></a><br><sub>&#64;olusiekwin · 106 followers</sub></td>
+<td align="right"><b>5,843</b></td>
+<td align="right">5,838</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/michaelmior"><img src="https://avatars.githubusercontent.com/u/82501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelmior"><b>Michael Mior</b></a><br><sub>&#64;michaelmior · 196 followers</sub></td>
+<td><a href="https://github.com/michaelmior"><img src="https://avatars.githubusercontent.com/u/82501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelmior"><b>Michael Mior</b></a><br><sub>&#64;michaelmior · 195 followers</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">257</td>
 <td align="right">9</td>

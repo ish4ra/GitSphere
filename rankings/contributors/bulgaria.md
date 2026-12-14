@@ -260,10 +260,10 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/grenade"><img src="https://avatars.githubusercontent.com/u/111819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grenade"><b>rob thijssen</b></a><br><sub>&#64;grenade · 104 followers</sub></td>
-<td align="right"><b>1,250</b></td>
-<td align="right">1,223</td>
-<td align="right">7</td>
+<td><a href="https://github.com/grenade"><img src="https://avatars.githubusercontent.com/u/111819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grenade"><b>rob thijssen</b></a><br><sub>&#64;grenade · 103 followers</sub></td>
+<td align="right"><b>1,259</b></td>
+<td align="right">1,231</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">6</td>
 </tr>
@@ -665,21 +665,21 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/itay-grudev"><img src="https://avatars.githubusercontent.com/u/2123767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itay-grudev"><b>Itay Grudev</b></a><br><sub>&#64;itay-grudev · 111 followers</sub></td>
+<td align="right"><b>307</b></td>
+<td align="right">160</td>
+<td align="right">35</td>
+<td align="right">92</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/abuseofnotation"><img src="https://avatars.githubusercontent.com/u/4872512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abuseofnotation"><b>Jencel</b></a><br><sub>&#64;abuseofnotation · 152 followers</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">296</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/itay-grudev"><img src="https://avatars.githubusercontent.com/u/2123767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itay-grudev"><b>Itay Grudev</b></a><br><sub>&#64;itay-grudev · 112 followers</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">157</td>
-<td align="right">26</td>
-<td align="right">92</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/tiaguouzumaron"><img src="https://avatars.githubusercontent.com/u/23107058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiaguouzumaron"><b>volatile.trace</b></a><br><sub>&#64;tiaguouzumaron · 106 followers</sub></td>
+<td><a href="https://github.com/tiaguouzumaron"><img src="https://avatars.githubusercontent.com/u/23107058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiaguouzumaron"><b>volatile.trace</b></a><br><sub>&#64;tiaguouzumaron · 27 followers</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">173</td>
 <td align="right">4</td>
@@ -917,12 +917,12 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/MayaLekova"><img src="https://avatars.githubusercontent.com/u/1190845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MayaLekova"><b>Maya Lekova</b></a><br><sub>&#64;MayaLekova · 97 followers</sub></td>
+<td><a href="https://github.com/mitio"><img src="https://avatars.githubusercontent.com/u/129307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitio"><b>Dimitar Dimitrov</b></a><br><sub>&#64;mitio · 244 followers</sub></td>
 <td align="right"><b>98</b></td>
-<td align="right">79</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">8</td>
+<td align="right">80</td>
+<td align="right">7</td>
+<td align="right">3</td>
+<td align="right">3</td>
 </tr>
 </tbody>
 </table>
@@ -934,16 +934,16 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Vladimir Angelov](https://github.com/vangelov) <sub>&#64;vangelov</sub> | **93** | 86 | 0 | 0 | 2 |
-| 102 | [Kiril Vladimirov](https://github.com/vladimiroff) <sub>&#64;vladimiroff</sub> | **89** | 87 | 0 | 0 | 0 |
-| 103 | [Slavomir Kaslev](https://github.com/skaslev) <sub>&#64;skaslev</sub> | **85** | 26 | 27 | 30 | 0 |
-| 104 | [Kiril Kirkov](https://github.com/kirilkirkov) <sub>&#64;kirilkirkov</sub> | **80** | 77 | 0 | 0 | 0 |
-| 105 | [Venelin Valkov](https://github.com/curiousily) <sub>&#64;curiousily</sub> | **79** | 73 | 4 | 0 | 0 |
-| 106 | [Ivanka Todorova](https://github.com/fakeheal) <sub>&#64;fakeheal</sub> | **76** | 74 | 0 | 0 | 0 |
-| 107 | [Diyan Apostolov](https://github.com/DiyanApostolov) <sub>&#64;DiyanApostolov</sub> | **76** | 69 | 0 | 0 | 0 |
-| 108 | [M. Galib Uludag](https://github.com/mguludag) <sub>&#64;mguludag</sub> | **76** | 52 | 18 | 3 | 1 |
-| 109 | [Lilyana Klecharova](https://github.com/lyklecharova) <sub>&#64;lyklecharova</sub> | **75** | 67 | 5 | 0 | 0 |
-| 110 | [Dimitar Dimitrov](https://github.com/mitio) <sub>&#64;mitio</sub> | **74** | 61 | 2 | 3 | 3 |
+| 101 | [Maya Lekova](https://github.com/MayaLekova) <sub>&#64;MayaLekova</sub> | **98** | 79 | 6 | 0 | 8 |
+| 102 | [Vladimir Angelov](https://github.com/vangelov) <sub>&#64;vangelov</sub> | **93** | 86 | 0 | 0 | 2 |
+| 103 | [Kiril Vladimirov](https://github.com/vladimiroff) <sub>&#64;vladimiroff</sub> | **89** | 87 | 0 | 0 | 0 |
+| 104 | [Slavomir Kaslev](https://github.com/skaslev) <sub>&#64;skaslev</sub> | **85** | 26 | 27 | 30 | 0 |
+| 105 | [Kiril Kirkov](https://github.com/kirilkirkov) <sub>&#64;kirilkirkov</sub> | **80** | 77 | 0 | 0 | 0 |
+| 106 | [Venelin Valkov](https://github.com/curiousily) <sub>&#64;curiousily</sub> | **79** | 73 | 4 | 0 | 0 |
+| 107 | [Ivanka Todorova](https://github.com/fakeheal) <sub>&#64;fakeheal</sub> | **76** | 74 | 0 | 0 | 0 |
+| 108 | [Diyan Apostolov](https://github.com/DiyanApostolov) <sub>&#64;DiyanApostolov</sub> | **76** | 69 | 0 | 0 | 0 |
+| 109 | [M. Galib Uludag](https://github.com/mguludag) <sub>&#64;mguludag</sub> | **76** | 52 | 18 | 3 | 1 |
+| 110 | [Lilyana Klecharova](https://github.com/lyklecharova) <sub>&#64;lyklecharova</sub> | **75** | 67 | 5 | 0 | 0 |
 | 111 | [Radoslav Stankov](https://github.com/RStankov) <sub>&#64;RStankov</sub> | **72** | 54 | 10 | 6 | 0 |
 | 112 | [BulgPride](https://github.com/Dekryptor) <sub>&#64;Dekryptor</sub> | **72** | 20 | 3 | 0 | 0 |
 | 113 | [Nina Nikolova](https://github.com/NinaNikolova) <sub>&#64;NinaNikolova</sub> | **69** | 67 | 0 | 0 | 0 |

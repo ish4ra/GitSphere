@@ -129,24 +129,24 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/Hanuel08"><img src="https://avatars.githubusercontent.com/u/142633691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanuel08"><b>Hanuel Martínez</b></a><br><sub>&#64;Hanuel08</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">50</td>
+<td><sub>Republica Dominicana</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/vanesa"><img src="https://avatars.githubusercontent.com/u/9110008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanesa"><b>Vanesa</b></a><br><sub>&#64;vanesa</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">48</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/enelramon"><img src="https://avatars.githubusercontent.com/u/1383144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enelramon"><b>Enel Almonte</b></a><br><sub>&#64;enelramon</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">168</td>
 <td><sub>República Dominicana</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/Hanuel08"><img src="https://avatars.githubusercontent.com/u/142633691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanuel08"><b>Hanuel Martínez</b></a><br><sub>&#64;Hanuel08</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">49</td>
-<td><sub>Republica Dominicana</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>

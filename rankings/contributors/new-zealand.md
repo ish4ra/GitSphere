@@ -81,10 +81,10 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/tim-smart"><img src="https://avatars.githubusercontent.com/u/40680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tim-smart"><b>Tim</b></a><br><sub>&#64;tim-smart · 911 followers</sub></td>
-<td align="right"><b>9,540</b></td>
-<td align="right">6,222</td>
-<td align="right">2,521</td>
-<td align="right">753</td>
+<td align="right"><b>9,511</b></td>
+<td align="right">6,191</td>
+<td align="right">2,524</td>
+<td align="right">752</td>
 <td align="right">17</td>
 </tr>
 <tr>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/Zaneham"><img src="https://avatars.githubusercontent.com/u/222171382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zaneham"><b>Zane Hambly</b></a><br><sub>&#64;Zaneham · 210 followers</sub></td>
+<td><a href="https://github.com/Zaneham"><img src="https://avatars.githubusercontent.com/u/222171382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zaneham"><b>Zane Hambly</b></a><br><sub>&#64;Zaneham · 211 followers</sub></td>
 <td align="right"><b>1,790</b></td>
 <td align="right">1,295</td>
 <td align="right">185</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/don-smith"><img src="https://avatars.githubusercontent.com/u/228761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/don-smith"><b>Don Smith</b></a><br><sub>&#64;don-smith · 213 followers</sub></td>
+<td><a href="https://github.com/don-smith"><img src="https://avatars.githubusercontent.com/u/228761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/don-smith"><b>Don Smith</b></a><br><sub>&#64;don-smith · 212 followers</sub></td>
 <td align="right"><b>1,730</b></td>
 <td align="right">1,681</td>
 <td align="right">29</td>
@@ -522,10 +522,10 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/mwtoews"><img src="https://avatars.githubusercontent.com/u/895458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwtoews"><b>Mike Taves</b></a><br><sub>&#64;mwtoews · 177 followers</sub></td>
-<td align="right"><b>623</b></td>
-<td align="right">233</td>
-<td align="right">197</td>
-<td align="right">96</td>
+<td align="right"><b>677</b></td>
+<td align="right">256</td>
+<td align="right">218</td>
+<td align="right">97</td>
 <td align="right">34</td>
 </tr>
 <tr>
@@ -575,6 +575,15 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/timClicks"><img src="https://avatars.githubusercontent.com/u/27889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timClicks"><b>Tim McNamara</b></a><br><sub>&#64;timClicks · 794 followers</sub></td>
+<td align="right"><b>520</b></td>
+<td align="right">425</td>
+<td align="right">55</td>
+<td align="right">18</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/eggplantbren"><img src="https://avatars.githubusercontent.com/u/1578298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eggplantbren"><b>Brendon J. Brewer</b></a><br><sub>&#64;eggplantbren · 179 followers</sub></td>
 <td align="right"><b>515</b></td>
 <td align="right">500</td>
@@ -583,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/JBris"><img src="https://avatars.githubusercontent.com/u/16170973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JBris"><b>James Bristow</b></a><br><sub>&#64;JBris · 758 followers</sub></td>
 <td align="right"><b>510</b></td>
 <td align="right">396</td>
@@ -592,7 +601,7 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Arachnid"><img src="https://avatars.githubusercontent.com/u/17865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arachnid"><b>Nick Johnson</b></a><br><sub>&#64;Arachnid · 1,789 followers</sub></td>
 <td align="right"><b>485</b></td>
 <td align="right">308</td>
@@ -601,22 +610,13 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/ringerc"><img src="https://avatars.githubusercontent.com/u/274337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ringerc"><b>Craig Ringer</b></a><br><sub>&#64;ringerc · 145 followers</sub></td>
 <td align="right"><b>476</b></td>
 <td align="right">334</td>
 <td align="right">65</td>
 <td align="right">5</td>
 <td align="right">47</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/timClicks"><img src="https://avatars.githubusercontent.com/u/27889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timClicks"><b>Tim McNamara</b></a><br><sub>&#64;timClicks · 795 followers</sub></td>
-<td align="right"><b>469</b></td>
-<td align="right">400</td>
-<td align="right">43</td>
-<td align="right">14</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -992,7 +992,7 @@
 | 🥇 | [Josh Wulf](https://github.com/jwulf) <sub>&#64;jwulf</sub> | **4,371** | #1 |
 | 🥈 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **2,911** | #6 |
 | 🥉 | [Nathan Broadbent](https://github.com/ndbroadbent) <sub>&#64;ndbroadbent</sub> | **2,575** | #3 |
-| 4 | [Tim](https://github.com/tim-smart) <sub>&#64;tim-smart</sub> | **2,521** | #7 |
+| 4 | [Tim](https://github.com/tim-smart) <sub>&#64;tim-smart</sub> | **2,524** | #7 |
 | 5 | [Jesse Hills](https://github.com/jesserockz) <sub>&#64;jesserockz</sub> | **1,294** | #11 |
 | 6 | [Jake Barnby](https://github.com/abnegate) <sub>&#64;abnegate</sub> | **1,253** | #2 |
 | 7 | [Brian Thorne](https://github.com/hardbyte) <sub>&#64;hardbyte</sub> | **1,161** | #10 |
@@ -1011,7 +1011,7 @@
 | 🥈 | [Jesse Hills](https://github.com/jesserockz) <sub>&#64;jesserockz</sub> | **1,300** | #11 |
 | 🥉 | [Josh Wulf](https://github.com/jwulf) <sub>&#64;jwulf</sub> | **1,159** | #1 |
 | 4 | [Jake Barnby](https://github.com/abnegate) <sub>&#64;abnegate</sub> | **791** | #2 |
-| 5 | [Tim](https://github.com/tim-smart) <sub>&#64;tim-smart</sub> | **753** | #7 |
+| 5 | [Tim](https://github.com/tim-smart) <sub>&#64;tim-smart</sub> | **752** | #7 |
 | 6 | [Jay Harris](https://github.com/fallaciousreasoning) <sub>&#64;fallaciousreasoning</sub> | **650** | #30 |
 | 7 | [Kyle Den Hartog](https://github.com/kdenhartog) <sub>&#64;kdenhartog</sub> | **283** | #58 |
 | 8 | [Ben Hoyt](https://github.com/benhoyt) <sub>&#64;benhoyt</sub> | **266** | #68 |

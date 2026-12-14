@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/Sujan-shrestha7"><img src="https://avatars.githubusercontent.com/u/69748127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sujan-shrestha7"><b>Sujan Shrestha</b></a><br><sub>&#64;Sujan-shrestha7</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">42</td>
-<td><sub>kathmandu, Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/ashokpant"><img src="https://avatars.githubusercontent.com/u/1482925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashokpant"><b>Ashok Kumar Pant</b></a><br><sub>&#64;ashokpant</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">228</td>
 <td><sub>Kathmandu, Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/Sujan-shrestha7"><img src="https://avatars.githubusercontent.com/u/69748127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sujan-shrestha7"><b>Sujan Shrestha</b></a><br><sub>&#64;Sujan-shrestha7</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">42</td>
+<td><sub>kathmandu, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -507,29 +507,29 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/sugam-pokhrel"><img src="https://avatars.githubusercontent.com/u/114973396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sugam-pokhrel"><b>Sugam Pokhrel</b></a><br><sub>&#64;sugam-pokhrel</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">69</td>
-<td><sub>Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/theoctober19th"><img src="https://avatars.githubusercontent.com/u/25663267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theoctober19th"><b>Bikalpa Dhakal</b></a><br><sub>&#64;theoctober19th</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">110</td>
 <td><sub>Pokhara, Nepal</sub></td>
 </tr>
 <tr>
+<td align="right">71</td>
+<td><a href="https://github.com/sugam-pokhrel"><img src="https://avatars.githubusercontent.com/u/114973396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sugam-pokhrel"><b>Sugam Pokhrel</b></a><br><sub>&#64;sugam-pokhrel</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">69</td>
+<td><sub>Nepal</sub></td>
+</tr>
+<tr>
 <td align="right">72</td>
 <td><a href="https://github.com/meravi"><img src="https://avatars.githubusercontent.com/u/35109316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meravi"><b>Developer Ravi</b></a><br><sub>&#64;meravi</sub></td>
 <td align="right"><b>203</b></td>
-<td align="right">45</td>
+<td align="right">42</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/n1rjal"><img src="https://avatars.githubusercontent.com/u/60036262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n1rjal"><b>Nirjal Paudel</b></a><br><sub>&#64;n1rjal</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">95</td>
 <td><sub>Nepal</sub></td>
 </tr>

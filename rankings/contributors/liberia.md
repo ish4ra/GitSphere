@@ -324,8 +324,8 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/MorganTheTechEthusiast"><img src="https://avatars.githubusercontent.com/u/125667119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MorganTheTechEthusiast"><b>James Anointed Morgan Jr.</b></a><br><sub>&#64;MorganTheTechEthusiast · 20 followers</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">90</td>
+<td align="right"><b>88</b></td>
+<td align="right">87</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Edouble01"><img src="https://avatars.githubusercontent.com/u/289409814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouble01"><b>Emmanuel Khalifa</b></a><br><sub>&#64;Edouble01 · 9 followers</sub></td>
+<td><a href="https://github.com/Edouble01"><img src="https://avatars.githubusercontent.com/u/289409814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouble01"><b>Emmanuel Khalifa</b></a><br><sub>&#64;Edouble01 · 10 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">61</td>
 <td align="right">1</td>

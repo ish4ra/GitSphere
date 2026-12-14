@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/StevenKamwaza"><img src="https://avatars.githubusercontent.com/u/48084787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevenKamwaza"><b>Steven Kamwaza</b></a><br><sub>&#64;StevenKamwaza</sub></td>
-<td align="right"><b>1,434</b></td>
+<td align="right"><b>1,435</b></td>
 <td align="right">51</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -102,30 +102,30 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/macneil265"><img src="https://avatars.githubusercontent.com/u/33123884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macneil265"><b>Mac Neil</b></a><br><sub>&#64;macneil265</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">4</td>
 <td><sub>Lilongwe</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/PreciousNyasulu"><img src="https://avatars.githubusercontent.com/u/62704803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PreciousNyasulu"><b>Precious Nyasulu</b></a><br><sub>&#64;PreciousNyasulu</sub></td>
+<td><a href="https://github.com/i-christian"><img src="https://avatars.githubusercontent.com/u/111076892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i-christian"><b>Christian</b></a><br><sub>&#64;i-christian</sub></td>
 <td align="right"><b>201</b></td>
+<td align="right">34</td>
+<td><sub>Mzuzu, Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/PreciousNyasulu"><img src="https://avatars.githubusercontent.com/u/62704803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PreciousNyasulu"><b>Precious Nyasulu</b></a><br><sub>&#64;PreciousNyasulu</sub></td>
+<td align="right"><b>200</b></td>
 <td align="right">39</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/TgkCapture"><img src="https://avatars.githubusercontent.com/u/71700867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TgkCapture"><b>tgkcapture</b></a><br><sub>&#64;TgkCapture</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">41</td>
 <td><sub>Blantyre, Malawi.</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/i-christian"><img src="https://avatars.githubusercontent.com/u/111076892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i-christian"><b>Christian</b></a><br><sub>&#64;i-christian</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">34</td>
-<td><sub>Mzuzu, Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/darlingson"><img src="https://avatars.githubusercontent.com/u/62630338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darlingson"><b>Darlingson Makuwila</b></a><br><sub>&#64;darlingson</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">131</td>
 <td><sub>Chilomoni, Blantyre</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/ntumbuka"><img src="https://avatars.githubusercontent.com/u/14844142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntumbuka"><b>Walter Kaunda</b></a><br><sub>&#64;ntumbuka</sub></td>
-<td align="right"><b>94</b></td>
+<td align="right"><b>93</b></td>
 <td align="right">45</td>
 <td><sub>Zomba, Malawi</sub></td>
 </tr>
@@ -1406,7 +1406,7 @@
 | Zomba | 28 | █▌ | #32 <a href="https://github.com/ntumbuka">&#64;ntumbuka</a> |
 | Lilongwe Malawi | 18 | █ | #17 <a href="https://github.com/melodykellys">&#64;melodykellys</a> |
 | Blantyre Malawi | 17 | ▉ | #76 <a href="https://github.com/Takondwa-tebac">&#64;Takondwa-tebac</a> |
-| Mzuzu | 12 | ▋ | #15 <a href="https://github.com/i-christian">&#64;i-christian</a> |
+| Mzuzu | 12 | ▋ | #13 <a href="https://github.com/i-christian">&#64;i-christian</a> |
 | Mzuzu Malawi | 5 | ▎ | #29 <a href="https://github.com/Cod3ddy">&#64;Cod3ddy</a> |
 | University of Malawi | 4 | ▎ | #215 <a href="https://github.com/KondwaniChikaonda">&#64;KondwaniChikaonda</a> |
 

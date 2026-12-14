@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>151</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;304k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>151</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;306k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SE.json">JSON</a>
 
 </div>
 
@@ -99,9 +99,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/bbqsrc"><img src="https://avatars.githubusercontent.com/u/279099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbqsrc"><b>Brendan Molloy</b></a><br><sub>&#64;bbqsrc · 194 followers</sub></td>
-<td align="right"><b>7,339</b></td>
-<td align="right">7,227</td>
-<td align="right">82</td>
+<td align="right"><b>7,971</b></td>
+<td align="right">7,849</td>
+<td align="right">93</td>
 <td align="right">8</td>
 <td align="right">10</td>
 </tr>
@@ -269,6 +269,24 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/lawik"><img src="https://avatars.githubusercontent.com/u/1971237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lawik"><b>Lars Wikman</b></a><br><sub>&#64;lawik · 230 followers</sub></td>
+<td align="right"><b>3,527</b></td>
+<td align="right">2,409</td>
+<td align="right">591</td>
+<td align="right">242</td>
+<td align="right">192</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/khromov"><img src="https://avatars.githubusercontent.com/u/1207507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khromov"><b>Stanislav Khromov</b></a><br><sub>&#64;khromov · 426 followers</sub></td>
+<td align="right"><b>3,286</b></td>
+<td align="right">2,335</td>
+<td align="right">839</td>
+<td align="right">18</td>
+<td align="right">35</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/epatel"><img src="https://avatars.githubusercontent.com/u/81102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/epatel"><b>Edward Patel</b></a><br><sub>&#64;epatel · 125 followers</sub></td>
 <td align="right"><b>3,267</b></td>
 <td align="right">3,066</td>
@@ -277,7 +295,7 @@
 <td align="right">64</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">31</td>
 <td><a href="https://github.com/KristofferC"><img src="https://avatars.githubusercontent.com/u/1282691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KristofferC"><b>Kristoffer Carlsson</b></a><br><sub>&#64;KristofferC · 631 followers</sub></td>
 <td align="right"><b>3,120</b></td>
 <td align="right">1,556</td>
@@ -286,7 +304,7 @@
 <td align="right">131</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">32</td>
 <td><a href="https://github.com/AhsanAyaz"><img src="https://avatars.githubusercontent.com/u/9844254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhsanAyaz"><b>Muhammad Ahsan Ayaz</b></a><br><sub>&#64;AhsanAyaz · 1,680 followers</sub></td>
 <td align="right"><b>3,085</b></td>
 <td align="right">2,797</td>
@@ -295,7 +313,7 @@
 <td align="right">73</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">33</td>
 <td><a href="https://github.com/nevyn"><img src="https://avatars.githubusercontent.com/u/34791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nevyn"><b>Nevyn Bengtsson</b></a><br><sub>&#64;nevyn · 356 followers</sub></td>
 <td align="right"><b>3,015</b></td>
 <td align="right">2,663</td>
@@ -304,31 +322,13 @@
 <td align="right">73</td>
 </tr>
 <tr>
-<td align="right">32</td>
-<td><a href="https://github.com/lawik"><img src="https://avatars.githubusercontent.com/u/1971237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lawik"><b>Lars Wikman</b></a><br><sub>&#64;lawik · 230 followers</sub></td>
-<td align="right"><b>2,913</b></td>
-<td align="right">1,895</td>
-<td align="right">482</td>
-<td align="right">244</td>
-<td align="right">200</td>
-</tr>
-<tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/jpnurmi"><img src="https://avatars.githubusercontent.com/u/140617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpnurmi"><b>J-P Nurmi</b></a><br><sub>&#64;jpnurmi · 505 followers</sub></td>
 <td align="right"><b>2,895</b></td>
 <td align="right">1,262</td>
 <td align="right">847</td>
 <td align="right">716</td>
 <td align="right">43</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/khromov"><img src="https://avatars.githubusercontent.com/u/1207507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khromov"><b>Stanislav Khromov</b></a><br><sub>&#64;khromov · 426 followers</sub></td>
-<td align="right"><b>2,852</b></td>
-<td align="right">2,003</td>
-<td align="right">741</td>
-<td align="right">20</td>
-<td align="right">35</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -1002,7 +1002,7 @@
 | 5 | [hamed](https://github.com/HamedMP) <sub>&#64;HamedMP</sub> | **1,922** | #10 |
 | 6 | [Lukas Klingsbo](https://github.com/spydon) <sub>&#64;spydon</sub> | **1,622** | #15 |
 | 7 | [Samuel Kelemen](https://github.com/SCKelemen) <sub>&#64;SCKelemen</sub> | **1,496** | #12 |
-| 8 | [Kristoffer Carlsson](https://github.com/KristofferC) <sub>&#64;KristofferC</sub> | **1,216** | #29 |
+| 8 | [Kristoffer Carlsson](https://github.com/KristofferC) <sub>&#64;KristofferC</sub> | **1,216** | #31 |
 | 9 | [Alex / KATT](https://github.com/KATT) <sub>&#64;KATT</sub> | **1,183** | #39 |
 | 10 | [enoch85](https://github.com/enoch85) <sub>&#64;enoch85</sub> | **1,157** | #22 |
 
@@ -1015,7 +1015,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Lukas Klingsbo](https://github.com/spydon) <sub>&#64;spydon</sub> | **1,137** | #15 |
 | 🥈 | [Vadim Peretokin](https://github.com/vadi2) <sub>&#64;vadi2</sub> | **1,050** | #7 |
-| 🥉 | [J-P Nurmi](https://github.com/jpnurmi) <sub>&#64;jpnurmi</sub> | **716** | #33 |
+| 🥉 | [J-P Nurmi](https://github.com/jpnurmi) <sub>&#64;jpnurmi</sub> | **716** | #34 |
 | 4 | [Björn Ritzl](https://github.com/britzl) <sub>&#64;britzl</sub> | **437** | #55 |
 | 5 | [Daniel Bevenius](https://github.com/danbev) <sub>&#64;danbev</sub> | **433** | #57 |
 | 6 | [Phil Ewels](https://github.com/ewels) <sub>&#64;ewels</sub> | **407** | #18 |

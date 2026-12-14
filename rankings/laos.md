@@ -549,178 +549,178 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/Dorntk4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dorntk4/Dorntk4"><b>Dorntk4/Dorntk4</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/dekitproject.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dekitproject/dekitproject"><b>dekitproject/dekitproject</b></a><br><sub>This is my Github Profile</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/douangtavanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/douangtavanh/building-map-laos"><b>douangtavanh/building-map-laos</b></a><br><sub>Building Map of Laos in GeoJSON</sub></td>
+<td><img src="https://github.com/Dorntk4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dorntk4/Dorntk4"><b>Dorntk4/Dorntk4</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/douangtavanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/douangtavanh/building-map-laos"><b>douangtavanh/building-map-laos</b></a><br><sub>Building Map of Laos in GeoJSON</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/ecomore2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ecomore2/ghsl"><b>ecomore2/ghsl</b></a><br><sub>Global Human Settlement Layer data</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/grapongz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grapongz/SQLite_in_Android"><b>grapongz/SQLite&#95;in&#95;Android</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Hatsachan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hatsachan/Hatsachan"><b>Hatsachan/Hatsachan</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/huevangxp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huevangxp/huevangxp"><b>huevangxp/huevangxp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/iamsouliya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamsouliya/Gallery2"><b>iamsouliya/Gallery2</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/inthavongvls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inthavongvls/hello-world"><b>inthavongvls/hello-world</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/itne04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itne04/OverlayChat_Twitch"><b>itne04/OverlayChat&#95;Twitch</b></a><br><sub>A sleek, lightweight, and fully transparent Twitch chat overlay for single-monitor setups. Features custom channel badg…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/JarnGit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JarnGit/jarnyod-portfolio"><b>JarnGit/jarnyod-portfolio</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/JarnKet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JarnKet/odin-project-calculator"><b>JarnKet/odin-project-calculator</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Jonhny11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jonhny11/Jonhny"><b>Jonhny11/Jonhny</b></a><br><sub>The first time</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/jvongxay0308.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jvongxay0308/telbiz-go"><b>jvongxay0308/telbiz-go</b></a><br><sub>Telbiz-Go is Golang SDK for Telbiz</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/k4izokage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4izokage/dotfiles"><b>k4izokage/dotfiles</b></a><br><sub>My personal 🔧.files</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/khatthaphone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khatthaphone/Physix"><b>khatthaphone/Physix</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Kicks-Me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kicks-Me/test-movie-db"><b>Kicks-Me/test-movie-db</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/kidtikone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kidtikone/go-starter"><b>kidtikone/go-starter</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/konglaodev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/konglaodev/webbasic"><b>konglaodev/webbasic</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/KT246.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KT246/LaoSA"><b>KT246/LaoSA</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/lanuxos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lanuxos/pythonForBeginnersFromZero"><b>lanuxos/pythonForBeginnersFromZero</b></a><br><sub>Python for beginners from zero</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Laoapp-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laoapp-dev/mydictionary101"><b>Laoapp-dev/mydictionary101</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Lee-L33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lee-L33/lao-ferrari"><b>Lee-L33/lao-ferrari</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/lomondev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lomondev/arnfar-rag"><b>lomondev/arnfar-rag</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/MaiphanBK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaiphanBK/NFT-preview-card-component"><b>MaiphanBK/NFT-preview-card-component</b></a><br><sub>this for learning frontend only</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>SCSS</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/makerboxlao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/makerboxlao/training_resources"><b>makerboxlao/training&#95;resources</b></a><br><sub>A repository of data, presentations, and materials for the workshops given at the Makerbox Lao</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -752,7 +752,7 @@
 | MDX | 1 | ▍ | 2 | #50 <a href="https://github.com/soulinmaikadua/nkauj-astrojs">soulinmaikadua/nkauj-astrojs</a> |
 | PLpgSQL | 1 | ▍ | 2 | #37 <a href="https://github.com/tibeemts/laos_province_district_village">tibeemts/laos&#95;province&#95;district&#95;village</a> |
 | Solidity | 1 | ▍ | 2 | #38 <a href="https://github.com/Welnance/smart-contract">Welnance/smart-contract</a> |
-| SCSS | 1 | ▍ | 1 | #99 <a href="https://github.com/MaiphanBK/NFT-preview-card-component">MaiphanBK/NFT-preview-card-component</a> |
+| SCSS | 1 | ▍ | 1 | #100 <a href="https://github.com/MaiphanBK/NFT-preview-card-component">MaiphanBK/NFT-preview-card-component</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

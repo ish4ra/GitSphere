@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/jdvelasq"><img src="https://avatars.githubusercontent.com/u/8204100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdvelasq"><b>Juan David Velásquez-Henao</b></a><br><sub>&#64;jdvelasq · 541 followers</sub></td>
-<td align="right"><b>3,854</b></td>
-<td align="right">3,839</td>
+<td align="right"><b>3,846</b></td>
+<td align="right">3,831</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -306,9 +306,9 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/lporras"><img src="https://avatars.githubusercontent.com/u/232293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lporras"><b>Luis Alfredo Porras Páez</b></a><br><sub>&#64;lporras · 205 followers</sub></td>
-<td align="right"><b>544</b></td>
-<td align="right">395</td>
-<td align="right">119</td>
+<td align="right"><b>535</b></td>
+<td align="right">387</td>
+<td align="right">118</td>
 <td align="right">0</td>
 <td align="right">9</td>
 </tr>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/AlejoCNYT"><img src="https://avatars.githubusercontent.com/u/89206637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlejoCNYT"><b>Daniel Alejandro AV☄️</b></a><br><sub>&#64;AlejoCNYT · 205 followers</sub></td>
+<td><a href="https://github.com/AlejoCNYT"><img src="https://avatars.githubusercontent.com/u/89206637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlejoCNYT"><b>Daniel Alejandro AV☄️</b></a><br><sub>&#64;AlejoCNYT · 208 followers</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">201</td>
 <td align="right">12</td>
@@ -584,10 +584,10 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/darkanita"><img src="https://avatars.githubusercontent.com/u/2288860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkanita"><b>Ana María López Moreno</b></a><br><sub>&#64;darkanita · 145 followers</sub></td>
-<td align="right"><b>211</b></td>
-<td align="right">147</td>
-<td align="right">31</td>
+<td><a href="https://github.com/darkanita"><img src="https://avatars.githubusercontent.com/u/2288860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkanita"><b>Ana María López Moreno</b></a><br><sub>&#64;darkanita · 144 followers</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">152</td>
+<td align="right">33</td>
 <td align="right">2</td>
 <td align="right">0</td>
 </tr>

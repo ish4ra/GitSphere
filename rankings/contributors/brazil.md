@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/racerxdl"><img src="https://avatars.githubusercontent.com/u/578310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/racerxdl"><b>Lucas Teske</b></a><br><sub>&#64;racerxdl · 1,071 followers</sub></td>
+<td><a href="https://github.com/racerxdl"><img src="https://avatars.githubusercontent.com/u/578310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/racerxdl"><b>Lucas Teske</b></a><br><sub>&#64;racerxdl · 1,070 followers</sub></td>
 <td align="right"><b>945</b></td>
 <td align="right">512</td>
 <td align="right">241</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/leodutra"><img src="https://avatars.githubusercontent.com/u/444344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leodutra"><b>Leo Dutra</b></a><br><sub>&#64;leodutra · 179 followers</sub></td>
+<td><a href="https://github.com/leodutra"><img src="https://avatars.githubusercontent.com/u/444344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leodutra"><b>Leo Dutra</b></a><br><sub>&#64;leodutra · 177 followers</sub></td>
 <td align="right"><b>513</b></td>
 <td align="right">438</td>
 <td align="right">3</td>
@@ -872,7 +872,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/dayanruben"><img src="https://avatars.githubusercontent.com/u/6559692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dayanruben"><b>Dayan Ruben</b></a><br><sub>&#64;dayanruben · 171 followers</sub></td>
+<td><a href="https://github.com/dayanruben"><img src="https://avatars.githubusercontent.com/u/6559692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dayanruben"><b>Dayan Ruben</b></a><br><sub>&#64;dayanruben · 170 followers</sub></td>
 <td align="right"><b>248</b></td>
 <td align="right">82</td>
 <td align="right">43</td>
@@ -942,24 +942,24 @@
 | 106 | [Jeanne Franco](https://github.com/francojra) <sub>&#64;francojra</sub> | **163** | 149 | 4 | 0 | 3 |
 | 107 | [Andre Baltieri](https://github.com/andrebaltieri) <sub>&#64;andrebaltieri</sub> | **159** | 139 | 0 | 0 | 1 |
 | 108 | [LucasLeandro1204](https://github.com/LucasLeandro1204) <sub>&#64;LucasLeandro1204</sub> | **152** | 127 | 7 | 3 | 0 |
-| 109 | [Capi Huamani](https://github.com/barraponto) <sub>&#64;barraponto</sub> | **144** | 113 | 9 | 0 | 6 |
-| 110 | [Robson Antonio Lima Mendonça](https://github.com/robsonamendonca) <sub>&#64;robsonamendonca</sub> | **144** | 87 | 12 | 2 | 13 |
-| 111 | [Enieber Cunha](https://github.com/enieber) <sub>&#64;enieber</sub> | **144** | 78 | 30 | 0 | 13 |
+| 109 | [Rogerio Prado de Jesus](https://github.com/rogeriopradoj) <sub>&#64;rogeriopradoj</sub> | **146** | 116 | 19 | 0 | 6 |
+| 110 | [Capi Huamani](https://github.com/barraponto) <sub>&#64;barraponto</sub> | **144** | 113 | 9 | 0 | 6 |
+| 111 | [Robson Antonio Lima Mendonça](https://github.com/robsonamendonca) <sub>&#64;robsonamendonca</sub> | **144** | 87 | 12 | 2 | 13 |
 | 112 | [José de Jesus Filho](https://github.com/jjesusfilho) <sub>&#64;jjesusfilho</sub> | **135** | 123 | 2 | 0 | 2 |
 | 113 | [Renato Lucena](https://github.com/lucenarenato) <sub>&#64;lucenarenato</sub> | **131** | 91 | 7 | 0 | 0 |
 | 114 | [Rafael Fischer, PhD](https://github.com/fischerafael) <sub>&#64;fischerafael</sub> | **129** | 107 | 12 | 0 | 0 |
 | 115 | [André Laurentino Rodrigues](https://github.com/Andre-Rodrigues-Dev-Web) <sub>&#64;Andre-Rodrigues-Dev-Web</sub> | **127** | 98 | 8 | 0 | 0 |
 | 116 | [Carlos Guimaraes](https://github.com/sekmet) <sub>&#64;sekmet</sub> | **127** | 31 | 0 | 0 | 0 |
-| 117 | [Aeviles Aguiar](https://github.com/aevilesaguiar) <sub>&#64;aevilesaguiar</sub> | **121** | 118 | 0 | 0 | 0 |
-| 118 | [Elio Joly Botogoske](https://github.com/botogoske) <sub>&#64;botogoske</sub> | **120** | 79 | 1 | 0 | 0 |
-| 119 | [udhos](https://github.com/udhos) <sub>&#64;udhos</sub> | **119** | 54 | 11 | 0 | 33 |
-| 120 | [./SL](https://github.com/s3mPr1linux) <sub>&#64;s3mPr1linux</sub> | **116** | 44 | 2 | 0 | 0 |
-| 121 | [ScarletQuasar](https://github.com/scarletquasar) <sub>&#64;scarletquasar</sub> | **103** | 52 | 4 | 9 | 2 |
-| 122 | [Willian R Angelo](https://github.com/movibe) <sub>&#64;movibe</sub> | **100** | 77 | 15 | 0 | 0 |
-| 123 | [Thiago Magalhães](https://github.com/lagden) <sub>&#64;lagden</sub> | **98** | 89 | 3 | 0 | 0 |
-| 124 | [Luiz Augusto](https://github.com/luiz158) <sub>&#64;luiz158</sub> | **92** | 0 | 0 | 0 | 0 |
-| 125 | [Daniel Bruno](https://github.com/dsfb) <sub>&#64;dsfb</sub> | **91** | 23 | 9 | 0 | 4 |
-| 126 | [Rogerio Prado de Jesus](https://github.com/rogeriopradoj) <sub>&#64;rogeriopradoj</sub> | **90** | 76 | 4 | 0 | 6 |
+| 117 | [Enieber Cunha](https://github.com/enieber) <sub>&#64;enieber</sub> | **123** | 63 | 24 | 0 | 12 |
+| 118 | [Aeviles Aguiar](https://github.com/aevilesaguiar) <sub>&#64;aevilesaguiar</sub> | **121** | 118 | 0 | 0 | 0 |
+| 119 | [Elio Joly Botogoske](https://github.com/botogoske) <sub>&#64;botogoske</sub> | **120** | 79 | 1 | 0 | 0 |
+| 120 | [udhos](https://github.com/udhos) <sub>&#64;udhos</sub> | **119** | 54 | 11 | 0 | 33 |
+| 121 | [./SL](https://github.com/s3mPr1linux) <sub>&#64;s3mPr1linux</sub> | **116** | 44 | 2 | 0 | 0 |
+| 122 | [ScarletQuasar](https://github.com/scarletquasar) <sub>&#64;scarletquasar</sub> | **103** | 52 | 4 | 9 | 2 |
+| 123 | [Willian R Angelo](https://github.com/movibe) <sub>&#64;movibe</sub> | **100** | 77 | 15 | 0 | 0 |
+| 124 | [Thiago Magalhães](https://github.com/lagden) <sub>&#64;lagden</sub> | **98** | 89 | 3 | 0 | 0 |
+| 125 | [Luiz Augusto](https://github.com/luiz158) <sub>&#64;luiz158</sub> | **92** | 0 | 0 | 0 | 0 |
+| 126 | [Daniel Bruno](https://github.com/dsfb) <sub>&#64;dsfb</sub> | **91** | 23 | 9 | 0 | 4 |
 | 127 | [Gladson](https://github.com/gladson) <sub>&#64;gladson</sub> | **89** | 75 | 4 | 0 | 1 |
 | 128 | [Diego Ascanio Santos](https://github.com/DiegoAscanio) <sub>&#64;DiegoAscanio</sub> | **89** | 58 | 2 | 0 | 1 |
 | 129 | [Rafael Escrich](https://github.com/rafaelescrich) <sub>&#64;rafaelescrich</sub> | **89** | 46 | 6 | 0 | 0 |

@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <b>🌎 South America</b> · <a href="./oceania.md">🌏 Oceania</a> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./south-america.md#-top-repositories-in-south-america">⭐<br><sub>Repositories</sub><br><sub>1,285 ranked · 14 countries</sub></a> | <a href="./south-america.md#-top-developers-in-south-america">👥<br><sub>Developers</sub><br><sub>10,647 ranked · 14 countries</sub></a> | <a href="./south-america.md#-top-contributors-in-south-america">🔥<br><sub>Contributors</sub><br><sub>1,505 ranked · 14 countries</sub></a> |
+| <a href="./south-america.md#-top-repositories-in-south-america">⭐<br><sub>Repositories</sub><br><sub>1,285 ranked · 14 countries</sub></a> | <a href="./south-america.md#-top-developers-in-south-america">👥<br><sub>Developers</sub><br><sub>10,647 ranked · 14 countries</sub></a> | <a href="./south-america.md#-top-contributors-in-south-america">🔥<br><sub>Contributors</sub><br><sub>1,504 ranked · 14 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -38,7 +38,7 @@
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>118,681</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>118,688</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/54322854?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/rafaballerini"><b>Rafaella Ballerini</b></a> <sub>&#64;rafaballerini</sub> | <b>60,159</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/4248081?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/filipedeschamps"><b>Filipe Deschamps</b></a> <sub>&#64;filipedeschamps</sub> | <b>40,776</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/2254731?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/diego3g"><b>Diego Fernandes</b></a> <sub>&#64;diego3g</sub> | <b>32,775</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
@@ -57,12 +57,12 @@
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/411493?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/jeffersongoncalves"><b>Jefferson Gonçalves</b></a> <sub>&#64;jeffersongoncalves</sub> | <b>29,393</b> | 🇧🇷 <a href="../contributors/brazil.md">Brazil</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/892112?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/AndyIbanez"><b>Andy Ibanez</b></a> <sub>&#64;AndyIbanez</sub> | <b>25,110</b> | 🇧🇴 <a href="../contributors/bolivia.md">Bolivia</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/17727170?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ulises-jeremias"><b>Ulises Jeremias</b></a> <sub>&#64;ulises-jeremias</sub> | <b>21,978</b> | 🇦🇷 <a href="../contributors/argentina.md">Argentina</a> |
-| 5 | <img src="https://avatars.githubusercontent.com/u/515492?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/lnds"><b>Eduardo Díaz</b></a> <sub>&#64;lnds</sub> | <b>15,471</b> | 🇨🇱 <a href="../contributors/chile.md">Chile</a> |
-| 6 | <img src="https://avatars.githubusercontent.com/u/1097185?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/grisuno"><b>Grisuno</b></a> <sub>&#64;grisuno</sub> | <b>15,460</b> | 🇨🇱 <a href="../contributors/chile.md">Chile</a> |
+| 5 | <img src="https://avatars.githubusercontent.com/u/1097185?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/grisuno"><b>Grisuno</b></a> <sub>&#64;grisuno</sub> | <b>15,739</b> | 🇨🇱 <a href="../contributors/chile.md">Chile</a> |
+| 6 | <img src="https://avatars.githubusercontent.com/u/515492?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/lnds"><b>Eduardo Díaz</b></a> <sub>&#64;lnds</sub> | <b>15,471</b> | 🇨🇱 <a href="../contributors/chile.md">Chile</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/2373929?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gbrennon"><b>Glauber Brennon</b></a> <sub>&#64;gbrennon</sub> | <b>11,488</b> | 🇧🇷 <a href="../contributors/brazil.md">Brazil</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/2198466?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/kblok"><b>Darío Kondratiuk</b></a> <sub>&#64;kblok</sub> | <b>10,039</b> | 🇦🇷 <a href="../contributors/argentina.md">Argentina</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/3926350?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/montoyamoraga"><b>aarón montoya-moraga</b></a> <sub>&#64;montoyamoraga</sub> | <b>9,863</b> | 🇨🇱 <a href="../contributors/chile.md">Chile</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/950575?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ocefpaf"><b>Filipe</b></a> <sub>&#64;ocefpaf</sub> | <b>8,229</b> | 🇧🇷 <a href="../contributors/brazil.md">Brazil</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/675558?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/rowanseymour"><b>Rowan Seymour</b></a> <sub>&#64;rowanseymour</sub> | <b>8,450</b> | 🇪🇨 <a href="../contributors/ecuador.md">Ecuador</a> |
 
 ## 📋 Compare countries
 
@@ -81,8 +81,8 @@ Every country of South America side by side. Select a count to open that ranking
 | 🇻🇪 <a href="../venezuela.md">Venezuela</a> | 🟡 <a href="../venezuela.md">100</a> | 29k | 🟡 <a href="../developers/venezuela.md">1,000</a> | 🟡 <a href="../contributors/venezuela.md">79</a> |
 | 🇧🇴 <a href="../bolivia.md">Bolivia</a> | 🟡 <a href="../bolivia.md">100</a> | 16k | 🟡 <a href="../developers/bolivia.md">1,000</a> | 🟡 <a href="../contributors/bolivia.md">123</a> |
 | 🇬🇫 <a href="../french-guiana.md">French Guiana</a> | 🟡 <a href="../french-guiana.md">70</a> | 3.3k | 🟡 <a href="../developers/french-guiana.md">81</a> | 🟡 <a href="../contributors/french-guiana.md">32</a> |
-| 🇬🇾 <a href="../guyana.md">Guyana</a> | 🟡 <a href="../guyana.md">100</a> | 1.4k | 🟡 <a href="../developers/guyana.md">280</a> | 🟡 <a href="../contributors/guyana.md">81</a> |
-| 🇸🇷 <a href="../suriname.md">Suriname</a> | 🟡 <a href="../suriname.md">100</a> | 885 | 🟡 <a href="../developers/suriname.md">268</a> | 🟡 <a href="../contributors/suriname.md">73</a> |
+| 🇬🇾 <a href="../guyana.md">Guyana</a> | 🟡 <a href="../guyana.md">100</a> | 1.4k | 🟡 <a href="../developers/guyana.md">280</a> | 🟡 <a href="../contributors/guyana.md">80</a> |
+| 🇸🇷 <a href="../suriname.md">Suriname</a> | 🟡 <a href="../suriname.md">100</a> | 1.1k | 🟡 <a href="../developers/suriname.md">268</a> | 🟡 <a href="../contributors/suriname.md">73</a> |
 | 🇫🇰 <a href="../falkland-islands.md">Falkland Islands</a> | 🟡 <a href="../falkland-islands.md">15</a> | 6 | 🟢 <a href="../developers/falkland-islands.md">18</a> | 🟢 <a href="../contributors/falkland-islands.md">4</a> |
 
 

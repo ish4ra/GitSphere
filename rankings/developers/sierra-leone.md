@@ -930,7 +930,7 @@
 | 288 | [John Mark Fornah (Innovator)](https://github.com/innovator-creator) <sub>&#64;innovator-creator</sub> | **1** | 24 | <sub>Freetown, Sierra Leone</sub> |
 | 289 | [LUCKY](https://github.com/luckykargbo) <sub>&#64;luckykargbo</sub> | **1** | 22 | <sub>Sierra Leone</sub> |
 | 290 | [OKOM KAMARA](https://github.com/okomkamara001) <sub>&#64;okomkamara001</sub> | **1** | 22 | <sub>Sierra Leone</sub> |
-| 291 | [Eugene Jones](https://github.com/joneseugene) <sub>&#64;joneseugene</sub> | **1** | 19 | <sub>Freetown, Sierra Leone</sub> |
+| 291 | [Eugene Jones](https://github.com/joneseugene) <sub>&#64;joneseugene</sub> | **1** | 20 | <sub>Freetown, Sierra Leone</sub> |
 | 292 | [Jinjon](https://github.com/adewoleeugene) <sub>&#64;adewoleeugene</sub> | **1** | 17 | <sub>Freetown,Sierra Leone</sub> |
 | 293 | [Dev-Link Sl](https://github.com/devlinksl) <sub>&#64;devlinksl</sub> | **1** | 17 | <sub>Sierra Leone</sub> |
 | 294 | [Joel O.K Anthony](https://github.com/KusheYemi) <sub>&#64;KusheYemi</sub> | **1** | 17 | <sub>Freetown , Sierra Leone</sub> |

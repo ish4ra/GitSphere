@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/UltCombo"><img src="https://avatars.githubusercontent.com/u/2090712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UltCombo"><b>Fabricio Matte</b></a><br><sub>&#64;UltCombo</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">105</td>
 <td><sub>Cosmos</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanhuttemann"><b>Juan Hüttemann</b></a><br><sub>&#64;juanhuttemann</sub></td>
-<td align="right"><b>84</b></td>
+<td align="right"><b>83</b></td>
 <td align="right">65</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
@@ -598,23 +598,23 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/blasferna"><img src="https://avatars.githubusercontent.com/u/8385910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blasferna"><b>Blas Isaias Fernández</b></a><br><sub>&#64;blasferna</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">36</td>
-<td><sub>Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/enzoM97"><img src="https://avatars.githubusercontent.com/u/31116070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enzoM97"><b>Enzo Marecos</b></a><br><sub>&#64;enzoM97</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">33</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/cl0v"><img src="https://avatars.githubusercontent.com/u/22938764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cl0v"><b>Marcelo F. Viana</b></a><br><sub>&#64;cl0v</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">3</td>
+<td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/blasferna"><img src="https://avatars.githubusercontent.com/u/8385910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blasferna"><b>Blas Isaias Fernández</b></a><br><sub>&#64;blasferna</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">36</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>

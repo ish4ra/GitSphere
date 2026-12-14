@@ -288,7 +288,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/unjust26"><img src="https://avatars.githubusercontent.com/u/248025272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unjust26"><b>&#91;email&#93;</b></a><br><sub>&#64;unjust26 · 0 followers</sub></td>
-<td align="right"><b>61</b></td>
+<td align="right"><b>60</b></td>
 <td align="right">45</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -296,6 +296,15 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/snek5"><img src="https://avatars.githubusercontent.com/u/87108466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snek5"><b>Azim Anuar</b></a><br><sub>&#64;snek5 · 13 followers</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">42</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/hfzizz"><img src="https://avatars.githubusercontent.com/u/110881644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hfzizz"><b>Hafiz Izzuddin</b></a><br><sub>&#64;hfzizz · 5 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">41</td>
@@ -304,7 +313,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Hifdzullah"><img src="https://avatars.githubusercontent.com/u/36398754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hifdzullah"><b>Zul</b></a><br><sub>&#64;Hifdzullah · 1 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">52</td>
@@ -313,20 +322,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/scarliere"><img src="https://avatars.githubusercontent.com/u/52782459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scarliere"><b>Scarliere</b></a><br><sub>&#64;scarliere · 1 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">47</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/snek5"><img src="https://avatars.githubusercontent.com/u/87108466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snek5"><b>Azim Anuar</b></a><br><sub>&#64;snek5 · 13 followers</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">37</td>
-<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -793,7 +793,7 @@
 | 🥇 | [Prince Alip Robin Clinton (Mohamad Alip…](https://github.com/princealip211-sketch) <sub>&#64;princealip211-sketch</sub> | **15** | #19 |
 | 🥈 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **4** | #6 |
 | 🥉 | [Timothy Lim](https://github.com/thewheat) <sub>&#64;thewheat</sub> | **3** | #22 |
-| 4 | [Hafiz Izzuddin](https://github.com/hfzizz) <sub>&#64;hfzizz</sub> | **2** | #31 |
+| 4 | [Hafiz Izzuddin](https://github.com/hfzizz) <sub>&#64;hfzizz</sub> | **2** | #32 |
 | 5 | [Grey Matter Coffee Werks](https://github.com/greymattercoffeewerks) <sub>&#64;greymattercoffeewerks</sub> | **1** | #3 |
 | 6 | [Eddie](https://github.com/bumplzz69) <sub>&#64;bumplzz69</sub> | **1** | #9 |
 
@@ -824,7 +824,7 @@
 - **Measured:** 185 of 350 discovered developers (165 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 26 of 47 in round 1.
+- **Location discovery:** term 29 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

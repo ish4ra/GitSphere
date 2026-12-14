@@ -283,16 +283,16 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/nHallecn"><img src="https://avatars.githubusercontent.com/u/194891014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nHallecn"><b>NJI HALLE CHO-NKWENTI</b></a><br><sub>&#64;nHallecn</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">83</td>
+<td><a href="https://github.com/ngalamac"><img src="https://avatars.githubusercontent.com/u/101755007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngalamac"><b>Ngala Mac</b></a><br><sub>&#64;ngalamac</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">95</td>
 <td><sub>Yaounde, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/ngalamac"><img src="https://avatars.githubusercontent.com/u/101755007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngalamac"><b>Ngala Mac</b></a><br><sub>&#64;ngalamac</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">95</td>
+<td><a href="https://github.com/nHallecn"><img src="https://avatars.githubusercontent.com/u/194891014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nHallecn"><b>NJI HALLE CHO-NKWENTI</b></a><br><sub>&#64;nHallecn</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">83</td>
 <td><sub>Yaounde, Cameroon</sub></td>
 </tr>
 <tr>
@@ -318,24 +318,24 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awambeng"><b>Awambeng</b></a><br><sub>&#64;Awambeng</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">76</td>
-<td><sub>West, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/MATRIX30"><img src="https://avatars.githubusercontent.com/u/20840015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MATRIX30"><b>Tekoh Palma Achu</b></a><br><sub>&#64;MATRIX30</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">85</td>
 <td><sub>Bamenda - Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/elhmn"><img src="https://avatars.githubusercontent.com/u/5704817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhmn"><b>Boris Mbarga</b></a><br><sub>&#64;elhmn</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">88</td>
 <td><sub>Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awambeng"><b>Awambeng</b></a><br><sub>&#64;Awambeng</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">76</td>
+<td><sub>West, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -381,24 +381,24 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/bansikah22"><img src="https://avatars.githubusercontent.com/u/180421787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bansikah22"><b>Noel Bansikah</b></a><br><sub>&#64;bansikah22</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">79</td>
-<td><sub>Bangangte, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/emmanuellekamwa"><img src="https://avatars.githubusercontent.com/u/61285247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuellekamwa"><b>Kamwa Emmanuelle Alix</b></a><br><sub>&#64;emmanuellekamwa</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">77</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/wobyebakelvin"><img src="https://avatars.githubusercontent.com/u/78388156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wobyebakelvin"><b>Wobyeba Keven</b></a><br><sub>&#64;wobyebakelvin</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">0</td>
 <td><sub>Douala, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/bansikah22"><img src="https://avatars.githubusercontent.com/u/180421787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bansikah22"><b>Noel Bansikah</b></a><br><sub>&#64;bansikah22</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">80</td>
+<td><sub>Bangangte, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/maxim-eyengue"><img src="https://avatars.githubusercontent.com/u/74904516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxim-eyengue"><b>Maximilien Eyengue</b></a><br><sub>&#64;maxim-eyengue</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">14</td>
+<td><sub>Douala, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/NyuydineBill"><img src="https://avatars.githubusercontent.com/u/121938133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NyuydineBill"><b>Nyuydine Bill</b></a><br><sub>&#64;NyuydineBill</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">121</td>
 <td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/maxim-eyengue"><img src="https://avatars.githubusercontent.com/u/74904516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxim-eyengue"><b>Maximilien Eyengue</b></a><br><sub>&#64;maxim-eyengue</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">14</td>
-<td><sub>Douala, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>

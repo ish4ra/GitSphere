@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/hiteshchoudhary"><img src="https://avatars.githubusercontent.com/u/11613311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a><br><sub>&#64;hiteshchoudhary</sub></td>
-<td align="right"><b>61,936</b></td>
+<td align="right"><b>61,938</b></td>
 <td align="right">130</td>
 <td><sub>India</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/knadh"><img src="https://avatars.githubusercontent.com/u/547147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knadh"><b>Kailash Nadh</b></a><br><sub>&#64;knadh</sub></td>
-<td align="right"><b>14,269</b></td>
+<td align="right"><b>14,270</b></td>
 <td align="right">68</td>
 <td><sub>Bengaluru</sub></td>
 </tr>
@@ -897,7 +897,7 @@
 | 255 | [Himanshu Singh](https://github.com/hi-manshu) <sub>&#64;hi-manshu</sub> | **1,140** | 40 | <sub>India</sub> |
 | 256 | [Valaxy Technologies](https://github.com/ValaxyTech) <sub>&#64;ValaxyTech</sub> | **1,139** | 31 | <sub>Bangalore</sub> |
 | 257 | [Neeraj Singh](https://github.com/karma9874) <sub>&#64;karma9874</sub> | **1,139** | 19 | <sub>Bangalore, India</sub> |
-| 258 | [Fayaz Ahmed](https://github.com/fayazara) <sub>&#64;fayazara</sub> | **1,137** | 224 | <sub>Bengaluru, India</sub> |
+| 258 | [Fayaz Ahmed](https://github.com/fayazara) <sub>&#64;fayazara</sub> | **1,136** | 224 | <sub>Bengaluru, India</sub> |
 | 259 | [Olie Nath](https://github.com/olienath) <sub>&#64;olienath</sub> | **1,131** | 61 | <sub>India</sub> |
 | 260 | [Siddharth Shukla](https://github.com/siddharth277) <sub>&#64;siddharth277</sub> | **1,127** | 39 | <sub>Prayagraj , Uttar Pradesh</sub> |
 | 261 | [Nishant Mittal](https://github.com/nishantwrp) <sub>&#64;nishantwrp</sub> | **1,119** | 44 | <sub>India</sub> |
@@ -965,7 +965,7 @@
 | 323 | [Kuber Mehta](https://github.com/Kuberwastaken) <sub>&#64;Kuberwastaken</sub> | **967** | 315 | <sub>New Delhi, India</sub> |
 | 324 | [Rohan Verma](https://github.com/rhnvrm) <sub>&#64;rhnvrm</sub> | **967** | 234 | <sub>India</sub> |
 | 325 | [Abhijit Patil](https://github.com/abhi-patil20) <sub>&#64;abhi-patil20</sub> | **966** | 23 | <sub>Pune, Maharashtra</sub> |
-| 326 | [Udit Agarwal](https://github.com/anomaly2104) <sub>&#64;anomaly2104</sub> | **964** | 60 | <sub>India</sub> |
+| 326 | [Udit Agarwal](https://github.com/anomaly2104) <sub>&#64;anomaly2104</sub> | **965** | 60 | <sub>India</sub> |
 | 327 | [Arpit Singh](https://github.com/LSUDOKO) <sub>&#64;LSUDOKO</sub> | **957** | 178 | <sub>India</sub> |
 | 328 | [Thejesh GN](https://github.com/thejeshgn) <sub>&#64;thejeshgn</sub> | **956** | 333 | <sub>Bangalore, India</sub> |
 | 329 | [Anubhav Singh](https://github.com/xprilion) <sub>&#64;xprilion</sub> | **951** | 199 | <sub>India</sub> |
@@ -1172,7 +1172,7 @@
 | 522 | [Prathy](https://github.com/prathyyyyy) <sub>&#64;prathyyyyy</sub> | **656** | 21 | <sub>Tamilnadu , India</sub> |
 | 523 | [Vikash Kumar](https://github.com/iam-vikash) <sub>&#64;iam-vikash</sub> | **653** | 94 | <sub>Patna, Bihar</sub> |
 | 524 | [S Abhishek](https://github.com/a3X3k) <sub>&#64;a3X3k</sub> | **653** | 31 | <sub>India</sub> |
-| 525 | [Alagappan SP](https://github.com/alagappan567) <sub>&#64;alagappan567</sub> | **652** | 30 | <sub>Bengaluru</sub> |
+| 525 | [Alagappan SP](https://github.com/alagappan567) <sub>&#64;alagappan567</sub> | **653** | 30 | <sub>Bengaluru</sub> |
 | 526 | [Manikandan Raji](https://github.com/manikandanraji) <sub>&#64;manikandanraji</sub> | **650** | 7 | <sub>Chennai, India</sub> |
 | 527 | [Gaurav Arora](https://github.com/goru001) <sub>&#64;goru001</sub> | **648** | 40 | <sub>Bengaluru, India</sub> |
 | 528 | [Pulkit](https://github.com/pulkitxm) <sub>&#64;pulkitxm</sub> | **647** | 140 | <sub>Delhi, India</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,050 attributed developers are tracked; the cutoff is 404 followers.
+- Organizations are excluded. 2,051 attributed developers are tracked; the cutoff is 404 followers.
 - **Location discovery:** term 0 of 184 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

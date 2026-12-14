@@ -1108,8 +1108,8 @@
 | 466 | [Asmodee Digital](https://github.com/BrantSado) <sub>&#64;BrantSado</sub> | **0** | 26 | <sub>Skopje, North Macedonia</sub> |
 | 467 | [Shack-de-Shnaek](https://github.com/Shack-de-Shnaek) <sub>&#64;Shack-de-Shnaek</sub> | **0** | 24 | <sub>North Macedonia</sub> |
 | 468 | [Fat Halimi](https://github.com/fatxxj) <sub>&#64;fatxxj</sub> | **0** | 22 | <sub>Tetovo, North Macedonia</sub> |
-| 469 | [Ivan Delev](https://github.com/ID-DI) <sub>&#64;ID-DI</sub> | **0** | 20 | <sub>North Macedonia</sub> |
-| 470 | [Sanela Nikodinoska](https://github.com/sanelanikodinoska) <sub>&#64;sanelanikodinoska</sub> | **0** | 20 | <sub>North Macedonia</sub> |
+| 469 | [Sanela Nikodinoska](https://github.com/sanelanikodinoska) <sub>&#64;sanelanikodinoska</sub> | **0** | 21 | <sub>North Macedonia</sub> |
+| 470 | [Ivan Delev](https://github.com/ID-DI) <sub>&#64;ID-DI</sub> | **0** | 20 | <sub>North Macedonia</sub> |
 | 471 | [Kliment](https://github.com/Charllie88) <sub>&#64;Charllie88</sub> | **0** | 19 | <sub>Struga / North Macedonia</sub> |
 | 472 | [Leonor Lazami](https://github.com/leonorlazami) <sub>&#64;leonorlazami</sub> | **0** | 19 | <sub>Tetovo, North Macedonia</sub> |
 | 473 | [Tosho K.](https://github.com/tosek4) <sub>&#64;tosek4</sub> | **0** | 19 | <sub>North Macedonia</sub> |

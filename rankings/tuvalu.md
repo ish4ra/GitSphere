@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 21</sub> | <a href="./developers/tuvalu.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | <a href="./contributors/tuvalu.md">🔥<br><sub>Contributors</sub><br><sub>🟢 7</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 23</sub> | <a href="./developers/tuvalu.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | <a href="./contributors/tuvalu.md">🔥<br><sub>Contributors</sub><br><sub>🟢 7</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;39 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;39 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TV.json">JSON</a>
 
 </div>
 
@@ -136,34 +136,48 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/qaZmlP0111100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qaZmlP0111100/Objects-and-Data-Structures-Assessment-Test-1"><b>qaZmlP0111100/Objects-and-Data-Structures-Assessment-Test-1</b></a><br><sub>This is an assessment test result from my Python course. My errors and corrections are in here so as to remind me to im…</sub></td>
+<td><img src="https://github.com/maid-zone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maid-zone/.github"><b>maid-zone/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/ringfighting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ringfighting/ringfighting"><b>ringfighting/ringfighting</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/maid-zone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maid-zone/maid-zone.github.io"><b>maid-zone/maid-zone.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/s11253934-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s11253934-bit/PNMS2026s"><b>s11253934-bit/PNMS2026s</b></a><br><sub>I love GitHub</sub></td>
+<td><img src="https://github.com/qaZmlP0111100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qaZmlP0111100/Objects-and-Data-Structures-Assessment-Test-1"><b>qaZmlP0111100/Objects-and-Data-Structures-Assessment-Test-1</b></a><br><sub>This is an assessment test result from my Python course. My errors and corrections are in here so as to remind me to im…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/ringfighting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ringfighting/ringfighting"><b>ringfighting/ringfighting</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/s11253934-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s11253934-bit/PNMS2026s"><b>s11253934-bit/PNMS2026s</b></a><br><sub>I love GitHub</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/temapr0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/temapr0/UltraMiner-Max"><b>temapr0/UltraMiner-Max</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">23</td>
 <td><img src="https://github.com/weltkindpoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weltkindpoka/weltkindpoka"><b>weltkindpoka/weltkindpoka</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -175,13 +189,13 @@
 ## 🧩 By language
 
 <details>
-<summary><b>8 languages</b> — led by No language detected (12 repositories)</summary>
+<summary><b>8 languages</b> — led by No language detected (13 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 12 | ████████ | 2 | #4 <a href="https://github.com/CasualModernPGM/ModernMaps">CasualModernPGM/ModernMaps</a> |
-| HTML | 2 | █▍ | 7 | #2 <a href="https://github.com/xubeiyan/Nscripter2-API">xubeiyan/Nscripter2-API</a> |
-| JavaScript | 2 | █▍ | 1 | #6 <a href="https://github.com/enaros/cardgame">enaros/cardgame</a> |
+| No language detected | 13 | ████████ | 2 | #4 <a href="https://github.com/CasualModernPGM/ModernMaps">CasualModernPGM/ModernMaps</a> |
+| HTML | 3 | █▉ | 7 | #2 <a href="https://github.com/xubeiyan/Nscripter2-API">xubeiyan/Nscripter2-API</a> |
+| JavaScript | 2 | █▎ | 1 | #6 <a href="https://github.com/enaros/cardgame">enaros/cardgame</a> |
 | Go | 1 | ▋ | 27 | #1 <a href="https://github.com/maid-zone/soundcloak">maid-zone/soundcloak</a> |
 | C++ | 1 | ▋ | 1 | #3 <a href="https://github.com/Bubblingo0/http2socks5">Bubblingo0/http2socks5</a> |
 | GDScript | 1 | ▋ | 1 | #5 <a href="https://github.com/Dan-Creative/godot-3D-carousel-menu">Dan-Creative/godot-3D-carousel-menu</a> |
@@ -195,8 +209,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 21 attributed candidates are tracked.
-- 22 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 23 attributed candidates are tracked.
+- 21 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

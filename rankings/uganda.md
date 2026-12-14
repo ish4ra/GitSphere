@@ -584,143 +584,143 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/Ronlin1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ronlin1/2025"><b>Ronlin1/2025</b></a></td>
+<td align="right"><b>21</b></td>
+<td align="right">14</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/Hussseinkizz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hussseinkizz/regist"><b>Hussseinkizz/regist</b></a><br><sub>A declarative, human readable and friendly syntax sugar for regex.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/FREDVUNI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FREDVUNI/tailwind-react-landing"><b>FREDVUNI/tailwind-react-landing</b></a><br><sub>A react tailwind landing page for an education site</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/MichaelKasingye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MichaelKasingye/Jumia-clone"><b>MichaelKasingye/Jumia-clone</b></a><br><sub>Online shop web application Jumia clone (Front-end React-context API)</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/lib-api"><b>jod35/lib-api</b></a><br><sub>A simple book REST API for a Book management service built for a video on FastAPI, PostgreSQL and SQLModel.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/isaacpitwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isaacpitwa/flutter_google_maps"><b>isaacpitwa/flutter&#95;google&#95;maps</b></a><br><sub>Flutter google maps Example</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Build-And-Deploy-A-REST-API-With-Flask"><b>jod35/Build-And-Deploy-A-REST-API-With-Flask</b></a><br><sub>This is a repository for a playlist of videos where I teach building RESTful API with Flask and Flask extensions.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/SQLAlchemy-2.0-ORM"><b>jod35/SQLAlchemy-2.0-ORM</b></a><br><sub>This is code for a video I am making on SQLAlchemy 2.0 mainly covering the ORM.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/MUKE-coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUKE-coder/multi-step-form-with-redux-and-nextjs"><b>MUKE-coder/multi-step-form-with-redux-and-nextjs</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/JWT-Auth-for-Flask"><b>jod35/JWT-Auth-for-Flask</b></a><br><sub>A repo I wrote demostrating how to implement JWT Authentication for Flask REST APIs</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/KubanjaElijahEldred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KubanjaElijahEldred/student-management-application"><b>KubanjaElijahEldred/student-management-application</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
+<td><img src="https://github.com/Ronlin1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ronlin1/2024"><b>Ronlin1/2024</b></a><br><sub>My Opportunities, Hackathons, Tech Events Tracker Repo</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/MUKE-coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUKE-coder/flare-framework"><b>MUKE-coder/flare-framework</b></a><br><sub>Describe a resource once — Flare generates the table, REST API, validators and admin dashboard. Runs on Cloudflare Work…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/allannuwamanya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allannuwamanya/CS224N-Stanford-NLP-Study"><b>allannuwamanya/CS224N-Stanford-NLP-Study</b></a><br><sub>Stanford&#39;s CS224N: Natural Language Processing with Deep Learning (Winter/Spring 2024).</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/EGABO-TECH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EGABO-TECH/ESMS"><b>EGABO-TECH/ESMS</b></a><br><sub>A scalable, multi-tenant University Management System built with a modular layered architecture. Features robust RBAC,…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/OgenrwotAaron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OgenrwotAaron/HRMS"><b>OgenrwotAaron/HRMS</b></a><br><sub>Human Resource Management System</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">15</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/osckampala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osckampala/geonsanga"><b>osckampala/geonsanga</b></a><br><sub>A microservice to provide Ugandan based geolocation data</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/davidofug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidofug/Manual-Currency-Pricing-for-WooCommerce-Products-mcpwp"><b>davidofug/Manual-Currency-Pricing-for-WooCommerce-Products-mcpwp</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ikoote1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoote1/Portfolio-Setup"><b>ikoote1/Portfolio-Setup</b></a><br><sub>I designed my portfolio website to help display my finished projects to customs. User can create a profile, save progre…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/jeslor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeslor/jeslor"><b>jeslor/jeslor</b></a><br><sub>my profile</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/ace411.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ace411/Bingo-Framework"><b>ace411/Bingo-Framework</b></a><br><sub>MVC framework for PHP</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">4</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ace411.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ace411/php-trie-ext"><b>ace411/php-trie-ext</b></a><br><sub>Trie data structures for PHP</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">3</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -728,18 +728,18 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by Python (35 repositories)</summary>
+<summary><b>17 languages</b> — led by Python (35 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 35 | ████████ | 8.1k | #1 <a href="https://github.com/has2k1/plotnine">has2k1/plotnine</a> |
 | JavaScript | 15 | ███▍ | 824 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
-| PHP | 13 | ███ | 955 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
+| PHP | 12 | ██▊ | 939 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
 | TypeScript | 10 | ██▎ | 331 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
+| No language detected | 5 | █▏ | 196 | #41 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
 | HTML | 4 | ▉ | 258 | #17 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
 | C | 3 | ▋ | 272 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
 | Shell | 3 | ▋ | 210 | #16 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
-| No language detected | 3 | ▋ | 157 | #41 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
 | Go | 2 | ▌ | 291 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
 | C# | 2 | ▌ | 210 | #14 <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore">TimothyMeadows/reCAPTCHA.AspNetCore</a> |
 | Jupyter Notebook | 2 | ▌ | 189 | #15 <a href="https://github.com/has2k1/plotnine-examples">has2k1/plotnine-examples</a> |
@@ -747,9 +747,8 @@
 | Fortran | 1 | ▎ | 50 | #51 <a href="https://github.com/has2k1/scikit-misc">has2k1/scikit-misc</a> |
 | Rust | 1 | ▎ | 29 | #67 <a href="https://github.com/MartinKalema/horizontal-scaling-convex">MartinKalema/horizontal-scaling-convex</a> |
 | Kotlin | 1 | ▎ | 22 | #78 <a href="https://github.com/ojaynico/ojaynico-kotlin-react-native">ojaynico/ojaynico-kotlin-react-native</a> |
-| Dart | 1 | ▎ | 19 | #85 <a href="https://github.com/isaacpitwa/flutter_google_maps">isaacpitwa/flutter&#95;google&#95;maps</a> |
-| CSS | 1 | ▎ | 17 | #97 <a href="https://github.com/ikoote1/Portfolio-Setup">ikoote1/Portfolio-Setup</a> |
-| C++ | 1 | ▎ | 16 | #100 <a href="https://github.com/ace411/php-trie-ext">ace411/php-trie-ext</a> |
+| Dart | 1 | ▎ | 19 | #86 <a href="https://github.com/isaacpitwa/flutter_google_maps">isaacpitwa/flutter&#95;google&#95;maps</a> |
+| CSS | 1 | ▎ | 17 | #99 <a href="https://github.com/ikoote1/Portfolio-Setup">ikoote1/Portfolio-Setup</a> |
 
 </details>
 
@@ -759,7 +758,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 16 stars; 150 attributed candidates are tracked.
-- 122 multi-repository owners are queued for expansion.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

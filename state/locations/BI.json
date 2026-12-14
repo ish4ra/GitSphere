@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:51:11.568Z",
 "terms": {"count":33,"fingerprint":"33:eebb99c6"},
-"termIndex": 22,
-"specIndex": 0,
-"active": {"term":"Bujumbura","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-13T23:00:58.772Z","stats":{"pages":5}},
+"termIndex": 23,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":60,"pages":60,"accounts":837},
-"updatedAt": "2026-12-13T23:00:58.772Z"
+"stats": {"requests":66,"pages":66,"accounts":1042},
+"updatedAt": "2026-12-14T02:57:31.039Z"
 }

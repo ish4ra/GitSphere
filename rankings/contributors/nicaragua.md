@@ -80,21 +80,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/donmanueldev"><img src="https://avatars.githubusercontent.com/u/46093689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donmanueldev"><b>Manuel Duarte 🌋</b></a><br><sub>&#64;donmanueldev · 96 followers</sub></td>
+<td align="right"><b>1,125</b></td>
+<td align="right">904</td>
+<td align="right">199</td>
+<td align="right">0</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/Benchav"><img src="https://avatars.githubusercontent.com/u/146676177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benchav"><b>Joshua Chávez Lau</b></a><br><sub>&#64;Benchav · 4 followers</sub></td>
 <td align="right"><b>1,089</b></td>
 <td align="right">978</td>
 <td align="right">83</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/donmanueldev"><img src="https://avatars.githubusercontent.com/u/46093689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donmanueldev"><b>Manuel Duarte 🌋</b></a><br><sub>&#64;donmanueldev · 96 followers</sub></td>
-<td align="right"><b>1,065</b></td>
-<td align="right">911</td>
-<td align="right">131</td>
-<td align="right">0</td>
-<td align="right">13</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -117,9 +117,9 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/fernnwe"><img src="https://avatars.githubusercontent.com/u/165358619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fernnwe"><b>Fernando Aguirre</b></a><br><sub>&#64;fernnwe · 4 followers</sub></td>
-<td align="right"><b>650</b></td>
-<td align="right">619</td>
-<td align="right">17</td>
+<td align="right"><b>599</b></td>
+<td align="right">583</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -973,13 +973,13 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Carlos Hernandez](https://github.com/carlosrenatohr) <sub>&#64;carlosrenatohr</sub> | **452** | #5 |
-| 🥈 | [Geovanny Lacayo](https://github.com/glacayo) <sub>&#64;glacayo</sub> | **165** | #10 |
-| 🥉 | [Daniel Pérez Morales](https://github.com/D4nitrix13) <sub>&#64;D4nitrix13</sub> | **150** | #2 |
-| 4 | [Manuel Duarte 🌋](https://github.com/donmanueldev) <sub>&#64;donmanueldev</sub> | **131** | #8 |
+| 🥈 | [Manuel Duarte 🌋](https://github.com/donmanueldev) <sub>&#64;donmanueldev</sub> | **199** | #7 |
+| 🥉 | [Geovanny Lacayo](https://github.com/glacayo) <sub>&#64;glacayo</sub> | **165** | #10 |
+| 4 | [Daniel Pérez Morales](https://github.com/D4nitrix13) <sub>&#64;D4nitrix13</sub> | **150** | #2 |
 | 5 | [Cris Lottz](https://github.com/CrisLottz) <sub>&#64;CrisLottz</sub> | **112** | #15 |
 | 6 | [Bryan&#95;Alvarado](https://github.com/Bryan18-Alvarado) <sub>&#64;Bryan18-Alvarado</sub> | **101** | #9 |
 | 7 | [Maycoll Jaramillo](https://github.com/MaycollJaramillo01) <sub>&#64;MaycollJaramillo01</sub> | **95** | #3 |
-| 8 | [Joshua Chávez Lau](https://github.com/Benchav) <sub>&#64;Benchav</sub> | **83** | #7 |
+| 8 | [Joshua Chávez Lau](https://github.com/Benchav) <sub>&#64;Benchav</sub> | **83** | #8 |
 | 9 | [Alexander Sanchez](https://github.com/alexandersr92) <sub>&#64;alexandersr92</sub> | **69** | #18 |
 | 10 | [Franccesco Orozco](https://github.com/franccesco) <sub>&#64;franccesco</sub> | **64** | #39 |
 
@@ -1009,7 +1009,7 @@
 | 🥈 | [Geovanny Lacayo](https://github.com/glacayo) <sub>&#64;glacayo</sub> | **97** | #10 |
 | 🥉 | [Cris Lottz](https://github.com/CrisLottz) <sub>&#64;CrisLottz</sub> | **77** | #15 |
 | 4 | [Johan](https://github.com/johs7) <sub>&#64;johs7</sub> | **32** | #38 |
-| 5 | [Manuel Duarte 🌋](https://github.com/donmanueldev) <sub>&#64;donmanueldev</sub> | **13** | #8 |
+| 5 | [Manuel Duarte 🌋](https://github.com/donmanueldev) <sub>&#64;donmanueldev</sub> | **14** | #7 |
 | 6 | [Felix Icaza](https://github.com/felixicaza) <sub>&#64;felixicaza</sub> | **11** | #13 |
 | 7 | [Luis Cardoza Bird](https://github.com/Crdzbird) <sub>&#64;Crdzbird</sub> | **9** | #4 |
 | 8 | [Franccesco Orozco](https://github.com/franccesco) <sub>&#64;franccesco</sub> | **6** | #39 |

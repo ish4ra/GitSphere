@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/timClicks"><img src="https://avatars.githubusercontent.com/u/27889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timClicks"><b>Tim McNamara</b></a><br><sub>&#64;timClicks</sub></td>
-<td align="right"><b>795</b></td>
+<td align="right"><b>794</b></td>
 <td align="right">245</td>
 <td><sub>Wellington, New Zealand</sub></td>
 </tr>
@@ -762,15 +762,15 @@
 | 128 | [ShinChven ✨](https://github.com/ShinChven) <sub>&#64;ShinChven</sub> | **218** | 216 | <sub>Auckland, New Zealand</sub> |
 | 129 | [Eion Robb](https://github.com/EionRobb) <sub>&#64;EionRobb</sub> | **217** | 141 | <sub>Christchurch, New Zealand</sub> |
 | 130 | [Le Thu Nguyen](https://github.com/nglthu) <sub>&#64;nglthu</sub> | **214** | 167 | <sub>Auckland, NZ</sub> |
-| 131 | [Don Smith](https://github.com/don-smith) <sub>&#64;don-smith</sub> | **213** | 157 | <sub>Tākaka, NZ</sub> |
-| 132 | [Ralph Slooten](https://github.com/axllent) <sub>&#64;axllent</sub> | **213** | 71 | <sub>New Zealand</sub> |
+| 131 | [Ralph Slooten](https://github.com/axllent) <sub>&#64;axllent</sub> | **213** | 71 | <sub>New Zealand</sub> |
+| 132 | [Don Smith](https://github.com/don-smith) <sub>&#64;don-smith</sub> | **212** | 157 | <sub>Tākaka, NZ</sub> |
 | 133 | [Yan Li](https://github.com/eyeplum) <sub>&#64;eyeplum</sub> | **212** | 40 | <sub>Auckland, New Zealand</sub> |
-| 134 | [James](https://github.com/Taiko2k) <sub>&#64;Taiko2k</sub> | **211** | 16 | <sub>New Zealand</sub> |
-| 135 | [Zane Hambly](https://github.com/Zaneham) <sub>&#64;Zaneham</sub> | **210** | 110 | <sub>Auckland, New Zealand</sub> |
+| 134 | [Zane Hambly](https://github.com/Zaneham) <sub>&#64;Zaneham</sub> | **211** | 110 | <sub>Auckland, New Zealand</sub> |
+| 135 | [James](https://github.com/Taiko2k) <sub>&#64;Taiko2k</sub> | **211** | 16 | <sub>New Zealand</sub> |
 | 136 | [Andrew Chilton](https://github.com/chilts) <sub>&#64;chilts</sub> | **209** | 224 | <sub>Palmerston North, New Zealand</sub> |
-| 137 | [Rey](https://github.com/ElementZoom) <sub>&#64;ElementZoom</sub> | **206** | 5 | <sub>New Zealand</sub> |
+| 137 | [Rey](https://github.com/ElementZoom) <sub>&#64;ElementZoom</sub> | **206** | 6 | <sub>New Zealand</sub> |
 | 138 | [Nicolas Fauchereau](https://github.com/nicolasfauchereau) <sub>&#64;nicolasfauchereau</sub> | **205** | 83 | <sub>Wellington, Aotearoa (New Zeala…</sub> |
-| 139 | [Chuangbo Li](https://github.com/chuangbo) <sub>&#64;chuangbo</sub> | **205** | 41 | <sub>New Zealand</sub> |
+| 139 | [Chuangbo Li](https://github.com/chuangbo) <sub>&#64;chuangbo</sub> | **204** | 41 | <sub>New Zealand</sub> |
 | 140 | [jesselau76](https://github.com/jesselau76) <sub>&#64;jesselau76</sub> | **203** | 75 | <sub>New Zealand</sub> |
 | 141 | [Randy Reddig](https://github.com/ydnar) <sub>&#64;ydnar</sub> | **197** | 45 | <sub>California and New Zealand</sub> |
 | 142 | [Michael Dilger](https://github.com/mikedilger) <sub>&#64;mikedilger</sub> | **196** | 89 | <sub>New Zealand</sub> |
@@ -789,7 +789,7 @@
 | 155 | [Brendon J. Brewer](https://github.com/eggplantbren) <sub>&#64;eggplantbren</sub> | **179** | 165 | <sub>Auckland, New Zealand</sub> |
 | 156 | [Aaron Pearce](https://github.com/aaronpearce) <sub>&#64;aaronpearce</sub> | **178** | 36 | <sub>Rotorua, New Zealand</sub> |
 | 157 | [Hack the Clown](https://github.com/hacktheclown) <sub>&#64;hacktheclown</sub> | **178** | 4 | <sub>New Zealand</sub> |
-| 158 | [Mike Taves](https://github.com/mwtoews) <sub>&#64;mwtoews</sub> | **177** | 255 | <sub>Wellington, New Zealand</sub> |
+| 158 | [Mike Taves](https://github.com/mwtoews) <sub>&#64;mwtoews</sub> | **177** | 256 | <sub>Wellington, New Zealand</sub> |
 | 159 | [Jeff Hanson](https://github.com/jeffreyhanson) <sub>&#64;jeffreyhanson</sub> | **177** | 103 | <sub>Palmerston North, New Zealand</sub> |
 | 160 | [Will Rossiter](https://github.com/wilr) <sub>&#64;wilr</sub> | **175** | 34 | <sub>New Zealand</sub> |
 | 161 | [iforce2d](https://github.com/iforce2d) <sub>&#64;iforce2d</sub> | **175** | 24 | <sub>New Zealand</sub> |

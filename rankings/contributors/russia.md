@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>137</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;126k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>137</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;127k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RU.json">JSON</a>
 
 </div>
 
@@ -80,21 +80,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/patsevanton"><img src="https://avatars.githubusercontent.com/u/10828883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patsevanton"><b>Anton Patsev</b></a><br><sub>&#64;patsevanton · 139 followers</sub></td>
+<td align="right"><b>4,710</b></td>
+<td align="right">3,873</td>
+<td align="right">590</td>
+<td align="right">5</td>
+<td align="right">198</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/nin-jin"><img src="https://avatars.githubusercontent.com/u/442988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nin-jin"><b>nin-jin</b></a><br><sub>&#64;nin-jin · 251 followers</sub></td>
 <td align="right"><b>3,912</b></td>
 <td align="right">3,830</td>
 <td align="right">3</td>
 <td align="right">72</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/patsevanton"><img src="https://avatars.githubusercontent.com/u/10828883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patsevanton"><b>Anton Patsev</b></a><br><sub>&#64;patsevanton · 139 followers</sub></td>
-<td align="right"><b>3,864</b></td>
-<td align="right">3,341</td>
-<td align="right">368</td>
-<td align="right">5</td>
-<td align="right">110</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/maruki00"><img src="https://avatars.githubusercontent.com/u/23297924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maruki00"><b>maruki00</b></a><br><sub>&#64;maruki00 · 195 followers</sub></td>
+<td><a href="https://github.com/maruki00"><img src="https://avatars.githubusercontent.com/u/23297924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maruki00"><b>maruki00</b></a><br><sub>&#64;maruki00 · 194 followers</sub></td>
 <td align="right"><b>1,264</b></td>
 <td align="right">1,257</td>
 <td align="right">5</td>
@@ -948,15 +948,15 @@
 | 112 | [Vadim Kulibaba](https://github.com/recoilme) <sub>&#64;recoilme</sub> | **31** | 19 | 0 | 0 | 2 |
 | 113 | [Aleksander Milenkin](https://github.com/a-milenkin) <sub>&#64;a-milenkin</sub> | **29** | 20 | 1 | 0 | 0 |
 | 114 | [Valery Alikin](https://github.com/alikinvv) <sub>&#64;alikinvv</sub> | **27** | 26 | 0 | 0 | 0 |
-| 115 | [Vyacheslav Lapin](https://github.com/Vyacheslav-Lapin) <sub>&#64;Vyacheslav-Lapin</sub> | **27** | 22 | 0 | 0 | 1 |
-| 116 | [Vladimir Mikhailov](https://github.com/BeYkeRYkt) <sub>&#64;BeYkeRYkt</sub> | **26** | 25 | 1 | 0 | 0 |
-| 117 | [Konstantin Kornilov](https://github.com/kkorr) <sub>&#64;kkorr</sub> | **24** | 2 | 0 | 0 | 0 |
-| 118 | [Nicholas Freeman](https://github.com/nr-electronics) <sub>&#64;nr-electronics</sub> | **23** | 19 | 0 | 0 | 0 |
-| 119 | [Alexey Okhrimenko](https://github.com/obenjiro) <sub>&#64;obenjiro</sub> | **23** | 13 | 7 | 0 | 0 |
-| 120 | [Artem Seleznev](https://github.com/NameArtem) <sub>&#64;NameArtem</sub> | **23** | 13 | 0 | 0 | 0 |
-| 121 | [Gleb Mikheev](https://github.com/glebmachine) <sub>&#64;glebmachine</sub> | **23** | 8 | 9 | 0 | 1 |
-| 122 | [Oleg Strizhechenko](https://github.com/strizhechenko) <sub>&#64;strizhechenko</sub> | **21** | 11 | 3 | 0 | 6 |
-| 123 | [Alexey Kucherenko](https://github.com/killmenot) <sub>&#64;killmenot</sub> | **20** | 18 | 0 | 0 | 0 |
+| 115 | [Vladimir Mikhailov](https://github.com/BeYkeRYkt) <sub>&#64;BeYkeRYkt</sub> | **26** | 25 | 1 | 0 | 0 |
+| 116 | [Konstantin Kornilov](https://github.com/kkorr) <sub>&#64;kkorr</sub> | **24** | 2 | 0 | 0 | 0 |
+| 117 | [Nicholas Freeman](https://github.com/nr-electronics) <sub>&#64;nr-electronics</sub> | **23** | 19 | 0 | 0 | 0 |
+| 118 | [Alexey Okhrimenko](https://github.com/obenjiro) <sub>&#64;obenjiro</sub> | **23** | 13 | 7 | 0 | 0 |
+| 119 | [Artem Seleznev](https://github.com/NameArtem) <sub>&#64;NameArtem</sub> | **23** | 13 | 0 | 0 | 0 |
+| 120 | [Gleb Mikheev](https://github.com/glebmachine) <sub>&#64;glebmachine</sub> | **23** | 8 | 9 | 0 | 1 |
+| 121 | [Alexey Kucherenko](https://github.com/killmenot) <sub>&#64;killmenot</sub> | **22** | 19 | 1 | 0 | 0 |
+| 122 | [Vyacheslav Lapin](https://github.com/Vyacheslav-Lapin) <sub>&#64;Vyacheslav-Lapin</sub> | **21** | 18 | 0 | 0 | 1 |
+| 123 | [Oleg Strizhechenko](https://github.com/strizhechenko) <sub>&#64;strizhechenko</sub> | **21** | 11 | 3 | 0 | 6 |
 | 124 | [Konstantin Taranov](https://github.com/ktaranov) <sub>&#64;ktaranov</sub> | **17** | 7 | 0 | 0 | 0 |
 | 125 | [Aleksandr Stelmashenko](https://github.com/TerminusDeus) <sub>&#64;TerminusDeus</sub> | **14** | 0 | 0 | 0 | 12 |
 | 126 | [Vasily Kolesnikov](https://github.com/v-kolesnikov) <sub>&#64;v-kolesnikov</sub> | **12** | 12 | 0 | 0 | 0 |
@@ -988,9 +988,9 @@
 | 5 | [Malik Mukhametzyanov](https://github.com/T8RIN) <sub>&#64;T8RIN</sub> | **958** | #5 |
 | 6 | [Andrey Helldar](https://github.com/andrey-helldar) <sub>&#64;andrey-helldar</sub> | **784** | #2 |
 | 7 | [WofWca](https://github.com/WofWca) <sub>&#64;WofWca</sub> | **601** | #11 |
-| 8 | [vadv](https://github.com/vadv) <sub>&#64;vadv</sub> | **547** | #17 |
-| 9 | [K900](https://github.com/K900) <sub>&#64;K900</sub> | **475** | #13 |
-| 10 | [Anton Patsev](https://github.com/patsevanton) <sub>&#64;patsevanton</sub> | **368** | #8 |
+| 8 | [Anton Patsev](https://github.com/patsevanton) <sub>&#64;patsevanton</sub> | **590** | #7 |
+| 9 | [vadv](https://github.com/vadv) <sub>&#64;vadv</sub> | **547** | #17 |
+| 10 | [K900](https://github.com/K900) <sub>&#64;K900</sub> | **475** | #13 |
 
 </details>
 
@@ -1007,7 +1007,7 @@
 | 6 | [Vlad Shulcz](https://github.com/vshulcz) <sub>&#64;vshulcz</sub> | **114** | #1 |
 | 7 | [K900](https://github.com/K900) <sub>&#64;K900</sub> | **74** | #13 |
 | 8 | [Malik Mukhametzyanov](https://github.com/T8RIN) <sub>&#64;T8RIN</sub> | **72** | #5 |
-| 9 | [nin-jin](https://github.com/nin-jin) <sub>&#64;nin-jin</sub> | **72** | #7 |
+| 9 | [nin-jin](https://github.com/nin-jin) <sub>&#64;nin-jin</sub> | **72** | #8 |
 | 10 | [Vitaliy Novichkov](https://github.com/Wohlstand) <sub>&#64;Wohlstand</sub> | **35** | #28 |
 
 </details>
@@ -1021,9 +1021,9 @@
 | 🥈 | [Malik Mukhametzyanov](https://github.com/T8RIN) <sub>&#64;T8RIN</sub> | **854** | #5 |
 | 🥉 | [Максим Иванов](https://github.com/splincode) <sub>&#64;splincode</sub> | **243** | #4 |
 | 4 | [Vsevolod Strukchinsky](https://github.com/floatdrop) <sub>&#64;floatdrop</sub> | **221** | #6 |
-| 5 | [org](https://github.com/ogamespec) <sub>&#64;ogamespec</sub> | **175** | #14 |
-| 6 | [Vladimir Kutepov](https://github.com/frenzzy) <sub>&#64;frenzzy</sub> | **132** | #67 |
-| 7 | [Anton Patsev](https://github.com/patsevanton) <sub>&#64;patsevanton</sub> | **110** | #8 |
+| 5 | [Anton Patsev](https://github.com/patsevanton) <sub>&#64;patsevanton</sub> | **198** | #7 |
+| 6 | [org](https://github.com/ogamespec) <sub>&#64;ogamespec</sub> | **175** | #14 |
+| 7 | [Vladimir Kutepov](https://github.com/frenzzy) <sub>&#64;frenzzy</sub> | **132** | #67 |
 | 8 | [Ilshat Khamitov](https://github.com/EndyKaufman) <sub>&#64;EndyKaufman</sub> | **101** | #42 |
 | 9 | [Blueberryy](https://github.com/Blueberryy) <sub>&#64;Blueberryy</sub> | **97** | #57 |
 | 10 | [Dmitry Marov](https://github.com/dmarov) <sub>&#64;dmarov</sub> | **86** | #60 |

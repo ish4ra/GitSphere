@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 68</sub> | <a href="./developers/montserrat.md">👥<br><sub>Developers</sub><br><sub>🟢 20</sub></a> | <a href="./contributors/montserrat.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 69</sub> | <a href="./developers/montserrat.md">👥<br><sub>Developers</sub><br><sub>🟢 20</sub></a> | <a href="./contributors/montserrat.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>68</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;MoonScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>69</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;MoonScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MS.json">JSON</a>
 
 </div>
 
@@ -458,41 +458,48 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/MagicStarTrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MagicStarTrace/actions-mtz"><b>MagicStarTrace/actions-mtz</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/NeverPlayerG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NeverPlayerG/learnhaskell"><b>NeverPlayerG/learnhaskell</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/obsoleta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obsoleta/plumbicon"><b>obsoleta/plumbicon</b></a><br><sub>3 tubos de ensayo para un informe sobre la conexión entre viejos formatos de televisión, equipos obsoletos de transmisi…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/vanessaovmark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vanessaovmark/Web-Developer-Design"><b>vanessaovmark/Web-Developer-Design</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Vanya993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vanya993/Vanya993"><b>Vanya993/Vanya993</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/wake-up-sluts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wake-up-sluts/a"><b>wake-up-sluts/a</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/xiralinux-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiralinux-lab/linux-tools"><b>xiralinux-lab/linux-tools</b></a><br><sub>Small, practical Linux shell tools by Ben Santora, maker of xiralinux</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -504,7 +511,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>12 languages</b> — led by MoonScript (24 repositories)</summary>
+<summary><b>13 languages</b> — led by MoonScript (24 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -519,6 +526,7 @@
 | Astro | 1 | ▍ | 1 | #15 <a href="https://github.com/Become-Trainsgender-today/blog">Become-Trainsgender-today/blog</a> |
 | Lua | 1 | ▍ | 1 | #20 <a href="https://github.com/copcaress/LocalAction">copcaress/LocalAction</a> |
 | Java | 1 | ▍ | 0 | #24 <a href="https://github.com/SpicePayne/devops-group18">SpicePayne/devops-group18</a> |
+| JavaScript | 1 | ▍ | 0 | #63 <a href="https://github.com/MagicStarTrace/actions-mtz">MagicStarTrace/actions-mtz</a> |
 | Luau | 1 | ▍ | 0 | #40 <a href="https://github.com/Belkworks/flipt-roblox">Belkworks/flipt-roblox</a> |
 
 </details>
@@ -528,8 +536,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 68 attributed candidates are tracked.
-- 17 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 69 attributed candidates are tracked.
+- 16 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

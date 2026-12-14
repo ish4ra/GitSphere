@@ -556,171 +556,171 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/sinuoslabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sinuoslabs/laravel-notification-system"><b>sinuoslabs/laravel-notification-system</b></a><br><sub>Notification system design approach with laravel</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/agazinakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agazinakou/ionTwitter"><b>agazinakou/ionTwitter</b></a><br><sub>Displaying the Twitter Feed within Your Ionic 3 App</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/karimalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimalik/telegram-bot"><b>karimalik/telegram-bot</b></a><br><sub>telegram bot</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Laravel-CI-Dev-Space.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laravel-CI-Dev-Space/laravel-ci-platform"><b>Laravel-CI-Dev-Space/laravel-ci-platform</b></a><br><sub>Plateforme communautaire officielle de Laravel Côte d&#39;Ivoire — Forum, Blog, Événements, Job Board et Espace Admin. Buil…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Ultimatu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ultimatu/school_manager"><b>Ultimatu/school&#95;manager</b></a><br><sub>This is a school management system that allows the management of the school&#39;s actors such as the administration, teache…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/agazinakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agazinakou/ionFood"><b>agazinakou/ionFood</b></a><br><sub>GarbaMap is cool and fun. This is a mobile application for Android and iOS that simply displays all the garbaromes on a…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/moussaDoumbia9219.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moussaDoumbia9219/privia-academy"><b>moussaDoumbia9219/privia-academy</b></a><br><sub>a simple project that give you learning path to become a software engineer that can build apps like signal</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/rolandassale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rolandassale/laravel-cinetpay"><b>rolandassale/laravel-cinetpay</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/travyyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/travyyx/DailySparkles"><b>travyyx/DailySparkles</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/XpertizeOfficiel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XpertizeOfficiel/LOGIN_EP1"><b>XpertizeOfficiel/LOGIN&#95;EP1</b></a><br><sub>Ionic login ui</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/adrielzimbril.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrielzimbril/folio-landing"><b>adrielzimbril/folio-landing</b></a><br><sub>Day 12/30 of the AI-Generated Landing Page Challenge. Folio Landing is a conceptual creative director portfolio that pr…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/agazinakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agazinakou/eddy-ipsum"><b>agazinakou/eddy-ipsum</b></a><br><sub>Eddy malou fake text :D</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/agazinakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agazinakou/Nova"><b>agazinakou/Nova</b></a><br><sub>Simple. Useful. Efficient &amp; Free forever No Flash. No frameworks. Just 3kb gzipped</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/almamydev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almamydev/DORM"><b>almamydev/DORM</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/cetic-group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cetic-group/terraform-provider-mailu"><b>cetic-group/terraform-provider-mailu</b></a><br><sub>Mailu terraform provider</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Donutson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Donutson/Parkinson-dataset-analysis"><b>Donutson/Parkinson-dataset-analysis</b></a><br><sub>Simple analysis of parkinson disease for prediction (classification)</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/houssenedao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/houssenedao/upload-service"><b>houssenedao/upload-service</b></a><br><sub>Laravel service to upload, update and delete a file storage</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/legraxieux53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/legraxieux53/clever-ts-utilities"><b>legraxieux53/clever-ts-utilities</b></a><br><sub>This library is a set of typescript utilities to save time</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/mmddevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmddevs/yourhome"><b>mmddevs/yourhome</b></a><br><sub>Premium real estate agency website built with Next.js, React and TypeScript, featuring smooth GSAP scroll animations.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
+<td><img src="https://github.com/sinuoslabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sinuoslabs/twilio"><b>sinuoslabs/twilio</b></a><br><sub>Twilio channel for NestJS notification</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/toure5013.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toure5013/token_economy"><b>toure5013/token&#95;economy</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/yobright.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yobright/aws-architecture-examples"><b>yobright/aws-architecture-examples</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/hverby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hverby/piscine-go"><b>hverby/piscine-go</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">9</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Boanerges7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boanerges7/school_timetable"><b>Boanerges7/school&#95;timetable</b></a><br><sub>A script to create a school timetable.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Centonni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Centonni/kpakpato-api"><b>Centonni/kpakpato-api</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">4</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/fadex022.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadex022/k8s_on_prem_shell_script"><b>fadex022/k8s&#95;on&#95;prem&#95;shell&#95;script</b></a><br><sub>Mise en place d&#39;un cluster Kubernetes on-prem avec des scripts Shell (Ubuntu)</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td>Shell</td>
 </tr>
 </tbody>
 </table>
@@ -728,32 +728,32 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by TypeScript (22 repositories)</summary>
+<summary><b>22 languages</b> — led by TypeScript (23 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 22 | ████████ | 265 | #9 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
-| PHP | 13 | ████▊ | 294 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
-| JavaScript | 12 | ████▍ | 460 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
-| No language detected | 8 | ██▉ | 647 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
+| TypeScript | 23 | ████████ | 269 | #9 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
+| PHP | 14 | ████▉ | 299 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
+| JavaScript | 12 | ████▏ | 460 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
+| No language detected | 8 | ██▊ | 647 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
 | Python | 6 | ██▏ | 34 | #36 <a href="https://github.com/alzeph/django-forge-log">alzeph/django-forge-log</a> |
-| Java | 5 | █▉ | 511 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
-| Go | 5 | █▉ | 30 | #34 <a href="https://github.com/Ano2225/go-h2m-cli-convertor">Ano2225/go-h2m-cli-convertor</a> |
-| CSS | 4 | █▌ | 109 | #8 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
-| Jupyter Notebook | 3 | █▏ | 47 | #17 <a href="https://github.com/Mr-KAM/cartograpy">Mr-KAM/cartograpy</a> |
-| Dart | 3 | █▏ | 33 | #25 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |
-| HTML | 3 | █▏ | 24 | #40 <a href="https://github.com/lordkkjmix/parse-server-starter-ts">lordkkjmix/parse-server-starter-ts</a> |
-| Shell | 3 | █▏ | 22 | #27 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
+| Go | 5 | █▊ | 30 | #34 <a href="https://github.com/Ano2225/go-h2m-cli-convertor">Ano2225/go-h2m-cli-convertor</a> |
+| Java | 4 | █▍ | 508 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
+| CSS | 4 | █▍ | 109 | #8 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
+| Jupyter Notebook | 3 | █ | 47 | #17 <a href="https://github.com/Mr-KAM/cartograpy">Mr-KAM/cartograpy</a> |
+| Dart | 3 | █ | 33 | #25 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |
+| HTML | 3 | █ | 24 | #40 <a href="https://github.com/lordkkjmix/parse-server-starter-ts">lordkkjmix/parse-server-starter-ts</a> |
 | Vue | 2 | ▊ | 280 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
 | C | 2 | ▊ | 215 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
 | Kotlin | 2 | ▊ | 51 | #16 <a href="https://github.com/agnamc9/ArcsView">agnamc9/ArcsView</a> |
+| Shell | 2 | ▊ | 19 | #27 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
 | MDX | 1 | ▍ | 45 | #15 <a href="https://github.com/lomiafrica/lomi.">lomiafrica/lomi.</a> |
 | V | 1 | ▍ | 13 | #26 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
 | C++ | 1 | ▍ | 9 | #39 <a href="https://github.com/sanayasfp/WirelessAudioStream">sanayasfp/WirelessAudioStream</a> |
 | PowerShell | 1 | ▍ | 7 | #51 <a href="https://github.com/AngeTia/CheckUACBypass">AngeTia/CheckUACBypass</a> |
-| Blade | 1 | ▍ | 5 | #79 <a href="https://github.com/Laravel-CI-Dev-Space/laravel-ci-platform">Laravel-CI-Dev-Space/laravel-ci-platform</a> |
+| Blade | 1 | ▍ | 5 | #80 <a href="https://github.com/Laravel-CI-Dev-Space/laravel-ci-platform">Laravel-CI-Dev-Space/laravel-ci-platform</a> |
 | Svelte | 1 | ▍ | 5 | #75 <a href="https://github.com/juslin03/svelte-mongo-express-app">juslin03/svelte-mongo-express-app</a> |
-| SCSS | 1 | ▍ | 4 | #85 <a href="https://github.com/XpertizeOfficiel/LOGIN_EP1">XpertizeOfficiel/LOGIN&#95;EP1</a> |
+| SCSS | 1 | ▍ | 4 | #86 <a href="https://github.com/XpertizeOfficiel/LOGIN_EP1">XpertizeOfficiel/LOGIN&#95;EP1</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- 141 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

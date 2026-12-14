@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../cook-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 32</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 34</sub> | <a href="../contributors/cook-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
+| <a href="../cook-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 48</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 34</sub> | <a href="../contributors/cook-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

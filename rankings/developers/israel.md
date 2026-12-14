@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/elie222"><img src="https://avatars.githubusercontent.com/u/3090527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elie222"><b>Elie Steinbock</b></a><br><sub>&#64;elie222</sub></td>
-<td align="right"><b>3,171</b></td>
+<td align="right"><b>3,176</b></td>
 <td align="right">166</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
@@ -738,10 +738,10 @@
 | 104 | [ruben hassid](https://github.com/rubenhassid1) <sub>&#64;rubenhassid1</sub> | **215** | 18 | <sub>tel aviv, israel</sub> |
 | 105 | [Tomer Klein](https://github.com/t0mer) <sub>&#64;t0mer</sub> | **214** | 241 | <sub>Raanana, Israel</sub> |
 | 106 | [Elisha Hollander](https://github.com/donno2048) <sub>&#64;donno2048</sub> | **210** | 191 | <sub>Israel</sub> |
-| 107 | [BarPopko](https://github.com/BarPupko) <sub>&#64;BarPupko</sub> | **208** | 40 | <sub>Israel</sub> |
-| 108 | [Dima Krasner](https://github.com/dimkr) <sub>&#64;dimkr</sub> | **206** | 132 | <sub>Israel</sub> |
-| 109 | [Mattan S. Ben-Shachar](https://github.com/mattansb) <sub>&#64;mattansb</sub> | **206** | 30 | <sub>Israel</sub> |
-| 110 | [Michael Sutton](https://github.com/michaelsutton) <sub>&#64;michaelsutton</sub> | **204** | 25 | <sub>Israel</sub> |
+| 107 | [BarPopko](https://github.com/BarPupko) <sub>&#64;BarPupko</sub> | **210** | 40 | <sub>Israel</sub> |
+| 108 | [Mattan S. Ben-Shachar](https://github.com/mattansb) <sub>&#64;mattansb</sub> | **206** | 30 | <sub>Israel</sub> |
+| 109 | [Dima Krasner](https://github.com/dimkr) <sub>&#64;dimkr</sub> | **205** | 132 | <sub>Israel</sub> |
+| 110 | [Michael Sutton](https://github.com/michaelsutton) <sub>&#64;michaelsutton</sub> | **205** | 27 | <sub>Israel</sub> |
 | 111 | [Tamir Bahar](https://github.com/tmr232) <sub>&#64;tmr232</sub> | **202** | 179 | <sub>Israel</sub> |
 | 112 | [Mohammad Abu-Garbeyyeh](https://github.com/MohammadAG) <sub>&#64;MohammadAG</sub> | **198** | 122 | <sub>Jerusalem</sub> |
 | 113 | [Yuri](https://github.com/dorimanx) <sub>&#64;dorimanx</sub> | **195** | 54 | <sub>Israel.</sub> |
@@ -775,8 +775,8 @@
 | 141 | [Sagie Gur-Ari](https://github.com/sagiegurari) <sub>&#64;sagiegurari</sub> | **163** | 54 | <sub>Israel</sub> |
 | 142 | [Alon Valadji](https://github.com/alonronin) <sub>&#64;alonronin</sub> | **162** | 135 | <sub>Israel</sub> |
 | 143 | [Shay Ronen](https://github.com/TheSnowGuru) <sub>&#64;TheSnowGuru</sub> | **162** | 88 | <sub>Israel</sub> |
-| 144 | [Mosh Feu](https://github.com/moshfeu) <sub>&#64;moshfeu</sub> | **160** | 180 | <sub>Israel</sub> |
-| 145 | [Elie Gambache](https://github.com/kdroidFilter) <sub>&#64;kdroidFilter</sub> | **160** | 92 | <sub>Jerusalem Israel</sub> |
+| 144 | [Elie Gambache](https://github.com/kdroidFilter) <sub>&#64;kdroidFilter</sub> | **161** | 92 | <sub>Jerusalem Israel</sub> |
+| 145 | [Mosh Feu](https://github.com/moshfeu) <sub>&#64;moshfeu</sub> | **160** | 180 | <sub>Israel</sub> |
 | 146 | [Elon Gliksberg](https://github.com/elongl) <sub>&#64;elongl</sub> | **160** | 65 | <sub>Israel</sub> |
 | 147 | [Fil Sviatoslav 🇺🇦🇮🇱](https://github.com/filsv) <sub>&#64;filsv</sub> | **159** | 28 | <sub>Tel Aviv</sub> |
 | 148 | [Omri Bahumi](https://github.com/omribahumi) <sub>&#64;omribahumi</sub> | **158** | 29 | <sub>Israel</sub> |
@@ -1064,14 +1064,14 @@
 | 422 | [Yoav Lavi](https://github.com/yoav-lavi) <sub>&#64;yoav-lavi</sub> | **64** | 13 | <sub>Israel</sub> |
 | 423 | [Netanel Loyfer](https://github.com/nloyfer) <sub>&#64;nloyfer</sub> | **64** | 7 | <sub>Jerusalem, Israel</sub> |
 | 424 | [yair](https://github.com/5shekel) <sub>&#64;5shekel</sub> | **63** | 183 | <sub>Israel</sub> |
-| 425 | [Yaroslav](https://github.com/yaroslavyaroslav) <sub>&#64;yaroslavyaroslav</sub> | **63** | 48 | <sub>Haifa</sub> |
-| 426 | [Oren Damien Shomrai](https://github.com/cartmandos) <sub>&#64;cartmandos</sub> | **63** | 37 | <sub>Israel</sub> |
-| 427 | [Greg Rashkevitch](https://github.com/gregra81) <sub>&#64;gregra81</sub> | **63** | 34 | <sub>Tel-Aviv, Israel</sub> |
-| 428 | [Liav A.](https://github.com/supercomputer7) <sub>&#64;supercomputer7</sub> | **63** | 29 | <sub>Israel</sub> |
-| 429 | [Omri Bruchim](https://github.com/bruchim) <sub>&#64;bruchim</sub> | **63** | 16 | <sub>Tel Aviv , Israel</sub> |
-| 430 | [David Michaeli](https://github.com/meexmachina) <sub>&#64;meexmachina</sub> | **63** | 12 | <sub>Israel</sub> |
-| 431 | [The Dod](https://github.com/thedod) <sub>&#64;thedod</sub> | **62** | 100 | <sub>Israel</sub> |
-| 432 | [Shahar Evron](https://github.com/shevron) <sub>&#64;shevron</sub> | **62** | 63 | <sub>Israel</sub> |
+| 425 | [Oren Damien Shomrai](https://github.com/cartmandos) <sub>&#64;cartmandos</sub> | **63** | 37 | <sub>Israel</sub> |
+| 426 | [Greg Rashkevitch](https://github.com/gregra81) <sub>&#64;gregra81</sub> | **63** | 34 | <sub>Tel-Aviv, Israel</sub> |
+| 427 | [Liav A.](https://github.com/supercomputer7) <sub>&#64;supercomputer7</sub> | **63** | 29 | <sub>Israel</sub> |
+| 428 | [Omri Bruchim](https://github.com/bruchim) <sub>&#64;bruchim</sub> | **63** | 16 | <sub>Tel Aviv , Israel</sub> |
+| 429 | [David Michaeli](https://github.com/meexmachina) <sub>&#64;meexmachina</sub> | **63** | 12 | <sub>Israel</sub> |
+| 430 | [The Dod](https://github.com/thedod) <sub>&#64;thedod</sub> | **62** | 100 | <sub>Israel</sub> |
+| 431 | [Shahar Evron](https://github.com/shevron) <sub>&#64;shevron</sub> | **62** | 63 | <sub>Israel</sub> |
+| 432 | [Yaroslav](https://github.com/yaroslavyaroslav) <sub>&#64;yaroslavyaroslav</sub> | **62** | 48 | <sub>Haifa</sub> |
 | 433 | [Assaf Nativ](https://github.com/assafnativ) <sub>&#64;assafnativ</sub> | **62** | 31 | <sub>Tel-Aviv, Israel</sub> |
 | 434 | [Ran Ribenzaft](https://github.com/ranrib) <sub>&#64;ranrib</sub> | **62** | 29 | <sub>Tel Aviv, Israel</sub> |
 | 435 | [Chemi Atlow](https://github.com/atlowChemi) <sub>&#64;atlowChemi</sub> | **62** | 23 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,311 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 1,312 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

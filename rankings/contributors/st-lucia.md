@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/leadegroot"><img src="https://avatars.githubusercontent.com/u/18671341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leadegroot"><b>Lea de Groot</b></a><br><sub>&#64;leadegroot · 1 followers</sub></td>
-<td align="right"><b>759</b></td>
-<td align="right">759</td>
+<td align="right"><b>669</b></td>
+<td align="right">669</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -378,7 +378,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/iamJesusHusbands"><img src="https://avatars.githubusercontent.com/u/18147254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamJesusHusbands"><b>Jésus Husbands</b></a><br><sub>&#64;iamJesusHusbands · 0 followers</sub></td>
-<td align="right"><b>9</b></td>
+<td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

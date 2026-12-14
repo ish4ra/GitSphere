@@ -89,9 +89,9 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/cnnmon"><img src="https://avatars.githubusercontent.com/u/20329981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cnnmon"><b>tiffany</b></a><br><sub>&#64;cnnmon · 151 followers</sub></td>
-<td align="right"><b>441</b></td>
-<td align="right">433</td>
+<td><a href="https://github.com/cnnmon"><img src="https://avatars.githubusercontent.com/u/20329981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cnnmon"><b>tiffany</b></a><br><sub>&#64;cnnmon · 149 followers</sub></td>
+<td align="right"><b>426</b></td>
+<td align="right">419</td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/AgdaScript"><img src="https://avatars.githubusercontent.com/u/176329945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AgdaScript"><b>Agda Lopes</b></a><br><sub>&#64;AgdaScript · 51 followers</sub></td>
+<td><a href="https://github.com/AgdaScript"><img src="https://avatars.githubusercontent.com/u/176329945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AgdaScript"><b>Agda Lopes</b></a><br><sub>&#64;AgdaScript · 49 followers</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">177</td>
 <td align="right">7</td>
@@ -242,15 +242,6 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/arthurhenrique"><img src="https://avatars.githubusercontent.com/u/3329711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurhenrique"><b>Arthur Henrique</b></a><br><sub>&#64;arthurhenrique · 105 followers</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">71</td>
-<td align="right">42</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/Mell-B2"><img src="https://avatars.githubusercontent.com/u/304657841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mell-B2"><b>Melissa Baptista</b></a><br><sub>&#64;Mell-B2 · 30 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">106</td>
@@ -259,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/claudiojgtavares"><img src="https://avatars.githubusercontent.com/u/242111362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claudiojgtavares"><b>ClaudioTavares</b></a><br><sub>&#64;claudiojgtavares · 2 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">101</td>
@@ -268,11 +259,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/asemedo9715654"><img src="https://avatars.githubusercontent.com/u/11893157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asemedo9715654"><b>Angelo Semedo</b></a><br><sub>&#64;asemedo9715654 · 5 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">108</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/arthurhenrique"><img src="https://avatars.githubusercontent.com/u/3329711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurhenrique"><b>Arthur Henrique</b></a><br><sub>&#64;arthurhenrique · 105 followers</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">67</td>
+<td align="right">42</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -575,19 +575,19 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/NerdMaluk"><img src="https://avatars.githubusercontent.com/u/106412817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NerdMaluk"><b>iTz&#95;Nerd</b></a><br><sub>&#64;NerdMaluk · 2 followers</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">31</td>
-<td align="right">1</td>
+<td><a href="https://github.com/Korey0sh1"><img src="https://avatars.githubusercontent.com/u/111219686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Korey0sh1"><b>Korey0sh1</b></a><br><sub>&#64;Korey0sh1 · 21 followers</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">11</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/Korey0sh1"><img src="https://avatars.githubusercontent.com/u/111219686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Korey0sh1"><b>Korey0sh1</b></a><br><sub>&#64;Korey0sh1 · 21 followers</sub></td>
+<td><a href="https://github.com/NerdMaluk"><img src="https://avatars.githubusercontent.com/u/106412817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NerdMaluk"><b>iTz&#95;Nerd</b></a><br><sub>&#64;NerdMaluk · 2 followers</sub></td>
 <td align="right"><b>36</b></td>
-<td align="right">11</td>
-<td align="right">0</td>
+<td align="right">31</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -974,7 +974,7 @@
 | 🥈 | [Nuno Lima](https://github.com/NunoLima10) <sub>&#64;NunoLima10</sub> | **144** | #7 |
 | 🥉 | [Brocy Centeio](https://github.com/Brocy) <sub>&#64;Brocy</sub> | **74** | #10 |
 | 4 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **70** | #3 |
-| 5 | [Arthur Henrique](https://github.com/arthurhenrique) <sub>&#64;arthurhenrique</sub> | **42** | #25 |
+| 5 | [Arthur Henrique](https://github.com/arthurhenrique) <sub>&#64;arthurhenrique</sub> | **42** | #28 |
 | 6 | [Birewa Audrey AMONA](https://github.com/Dreykovic) <sub>&#64;Dreykovic</sub> | **41** | #2 |
 | 7 | [Marcos Gomes](https://github.com/Maky189) <sub>&#64;Maky189</sub> | **29** | #12 |
 | 8 | [Rodney Folz](https://github.com/folz) <sub>&#64;folz</sub> | **26** | #48 |

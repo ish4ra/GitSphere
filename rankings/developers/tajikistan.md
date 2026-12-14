@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/bekov0004"><img src="https://avatars.githubusercontent.com/u/116736021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekov0004"><b>Bekov Anushevon</b></a><br><sub>&#64;bekov0004</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">52</td>
-<td><sub>Tajikistan, Dushanbe</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/sc0der"><img src="https://avatars.githubusercontent.com/u/44986984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sc0der"><b>Sirius Sufiev</b></a><br><sub>&#64;sc0der</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">21</td>
 <td><sub>Tajikistan</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/bekov0004"><img src="https://avatars.githubusercontent.com/u/116736021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekov0004"><b>Bekov Anushevon</b></a><br><sub>&#64;bekov0004</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">52</td>
+<td><sub>Tajikistan, Dushanbe</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>

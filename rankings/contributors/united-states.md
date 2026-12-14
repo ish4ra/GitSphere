@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/triptych"><img src="https://avatars.githubusercontent.com/u/8691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/triptych"><b>Andrew Wooldridge</b></a><br><sub>&#64;triptych · 195 followers</sub></td>
+<td><a href="https://github.com/triptych"><img src="https://avatars.githubusercontent.com/u/8691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/triptych"><b>Andrew Wooldridge</b></a><br><sub>&#64;triptych · 194 followers</sub></td>
 <td align="right"><b>1,319</b></td>
 <td align="right">824</td>
 <td align="right">468</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/lwsinclair"><img src="https://avatars.githubusercontent.com/u/2829939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lwsinclair"><b>Lawrence Sinclair</b></a><br><sub>&#64;lwsinclair · 190 followers</sub></td>
+<td><a href="https://github.com/lwsinclair"><img src="https://avatars.githubusercontent.com/u/2829939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lwsinclair"><b>Lawrence Sinclair</b></a><br><sub>&#64;lwsinclair · 191 followers</sub></td>
 <td align="right"><b>1,084</b></td>
 <td align="right">181</td>
 <td align="right">802</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/jianshu93"><img src="https://avatars.githubusercontent.com/u/38149286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jianshu93"><b>Jianshu&#95;Zhao</b></a><br><sub>&#64;jianshu93 · 210 followers</sub></td>
+<td><a href="https://github.com/jianshu93"><img src="https://avatars.githubusercontent.com/u/38149286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jianshu93"><b>Jianshu&#95;Zhao</b></a><br><sub>&#64;jianshu93 · 208 followers</sub></td>
 <td align="right"><b>740</b></td>
 <td align="right">608</td>
 <td align="right">23</td>
@@ -719,9 +719,9 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/shyamalschandra"><img src="https://avatars.githubusercontent.com/u/9545735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shyamalschandra"><b>Shyamal Chandra &#124; (श्यामल चंद्र)</b></a><br><sub>&#64;shyamalschandra · 155 followers</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">179</td>
+<td><a href="https://github.com/shyamalschandra"><img src="https://avatars.githubusercontent.com/u/9545735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shyamalschandra"><b>Shyamal Chandra &#124; (श्यामल चंद्र)</b></a><br><sub>&#64;shyamalschandra · 154 followers</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">181</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">9</td>
@@ -809,7 +809,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/layzhi"><img src="https://avatars.githubusercontent.com/u/11969148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/layzhi"><b>layzhi</b></a><br><sub>&#64;layzhi · 207 followers</sub></td>
+<td><a href="https://github.com/layzhi"><img src="https://avatars.githubusercontent.com/u/11969148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/layzhi"><b>layzhi</b></a><br><sub>&#64;layzhi · 206 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">21</td>
 <td align="right">0</td>
@@ -872,15 +872,6 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/chrismoultonsf"><img src="https://avatars.githubusercontent.com/u/3803303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrismoultonsf"><b>Chris Moulton</b></a><br><sub>&#64;chrismoultonsf · 109 followers</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/jonschlinkert"><img src="https://avatars.githubusercontent.com/u/383994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonschlinkert"><b>Jon Schlinkert</b></a><br><sub>&#64;jonschlinkert · 4,983 followers</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">86</td>
@@ -889,7 +880,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/hbcbh1999"><img src="https://avatars.githubusercontent.com/u/1378193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hbcbh1999"><b>Hao Zhang</b></a><br><sub>&#64;hbcbh1999 · 138 followers</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">1</td>
@@ -898,7 +889,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/rwaldron"><img src="https://avatars.githubusercontent.com/u/27985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rwaldron"><b>Rick Waldron</b></a><br><sub>&#64;rwaldron · 4,577 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">55</td>
@@ -907,7 +898,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/brody2consult"><img src="https://avatars.githubusercontent.com/u/1559888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brody2consult"><b>&#64;brody2consult - Chris J. Brody</b></a><br><sub>&#64;brody2consult · 203 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">63</td>
@@ -916,13 +907,22 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/henryschreiner"><img src="https://avatars.githubusercontent.com/u/163771330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henryschreiner"><b>Henry Schreiner</b></a><br><sub>&#64;henryschreiner · 2,032 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">61</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/bgamari"><img src="https://avatars.githubusercontent.com/u/1010174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgamari"><b>Ben Gamari</b></a><br><sub>&#64;bgamari · 481 followers</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">71</td>
+<td align="right">6</td>
+<td align="right">1</td>
+<td align="right">1</td>
 </tr>
 </tbody>
 </table>
@@ -934,9 +934,9 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Ben Gamari](https://github.com/bgamari) <sub>&#64;bgamari</sub> | **85** | 71 | 6 | 1 | 1 |
-| 102 | [8 bit](https://github.com/8bitsats) <sub>&#64;8bitsats</sub> | **85** | 49 | 6 | 0 | 0 |
-| 103 | [Ewald Enzinger](https://github.com/entn-at) <sub>&#64;entn-at</sub> | **84** | 4 | 2 | 0 | 0 |
+| 101 | [8 bit](https://github.com/8bitsats) <sub>&#64;8bitsats</sub> | **85** | 49 | 6 | 0 | 0 |
+| 102 | [Ewald Enzinger](https://github.com/entn-at) <sub>&#64;entn-at</sub> | **84** | 4 | 2 | 0 | 0 |
+| 103 | [Chris Moulton](https://github.com/chrismoultonsf) <sub>&#64;chrismoultonsf</sub> | **81** | 0 | 0 | 0 | 0 |
 | 104 | [Vince Fulco--MarginLevers.com](https://github.com/weisisheng) <sub>&#64;weisisheng</sub> | **80** | 0 | 0 | 0 | 9 |
 | 105 | [Jeongwhan Choi](https://github.com/jeongwhanchoi) <sub>&#64;jeongwhanchoi</sub> | **79** | 49 | 1 | 0 | 0 |
 | 106 | [Libin Pan](https://github.com/libin) <sub>&#64;libin</sub> | **74** | 58 | 4 | 0 | 1 |
@@ -950,7 +950,7 @@
 | 114 | [&lt;jaxcoder /&gt;](https://github.com/codenamejason) <sub>&#64;codenamejason</sub> | **26** | 7 | 1 | 0 | 0 |
 | 115 | [Paul Hendricks](https://github.com/paulhendricks) <sub>&#64;paulhendricks</sub> | **25** | 6 | 12 | 0 | 4 |
 | 116 | [uvacoder](https://github.com/Uvacoder) <sub>&#64;Uvacoder</sub> | **25** | 3 | 0 | 0 | 5 |
-| 117 | [Devspace](https://github.com/blockspacer) <sub>&#64;blockspacer</sub> | **24** | 0 | 0 | 0 | 3 |
+| 117 | [Devspace](https://github.com/blockspacer) <sub>&#64;blockspacer</sub> | **25** | 0 | 0 | 0 | 3 |
 | 118 | [David Whitten](https://github.com/whitten) <sub>&#64;whitten</sub> | **18** | 10 | 2 | 0 | 0 |
 | 119 | [Greg Doud](https://github.com/gpdoud) <sub>&#64;gpdoud</sub> | **14** | 14 | 0 | 0 | 0 |
 | 120 | [Matt Sylvia](https://github.com/MSylvia) <sub>&#64;MSylvia</sub> | **13** | 1 | 1 | 0 | 0 |
@@ -1028,7 +1028,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 151 of 2,159 discovered developers (2,008 awaiting measurement).
+- **Measured:** 151 of 2,160 discovered developers (2,009 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

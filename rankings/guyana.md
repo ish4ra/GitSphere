@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guyana.md">👥<br><sub>Developers</sub><br><sub>🟡 280</sub></a> | <a href="./contributors/guyana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 81</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guyana.md">👥<br><sub>Developers</sub><br><sub>🟡 280</sub></a> | <a href="./contributors/guyana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 80</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -521,206 +521,206 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/MichaelATang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MichaelATang/SmartthingsDlink"><b>MichaelATang/SmartthingsDlink</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/NMelville2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NMelville2000/Shein_Data_Cleaning_Assignment"><b>NMelville2000/Shein&#95;Data&#95;Cleaning&#95;Assignment</b></a><br><sub>Individual Assignment</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/1-2cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1-2cloud/1-2cloud"><b>1-2cloud/1-2cloud</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/1mIcxn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mIcxn/AnimeHubGY"><b>1mIcxn/AnimeHubGY</b></a><br><sub>AnimeHub is a company located in the Berbice, Guyana. Due to increased demand for products AnimeHub decided to procure…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Aether686.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aether686/Aether686"><b>Aether686/Aether686</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/agatakramm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agatakramm/lcb-site"><b>agatakramm/lcb-site</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/akeemkip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akeemkip/akeemkip"><b>akeemkip/akeemkip</b></a><br><sub>My GitHub profile</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Alisha45.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alisha45/Alisha45"><b>Alisha45/Alisha45</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/amritaramnauth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amritaramnauth/ITE2200-lab-demonstrations-2021"><b>amritaramnauth/ITE2200-lab-demonstrations-2021</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/AndrewGY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrewGY/andrewgy.github.io"><b>AndrewGY/andrewgy.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/archangel5576.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/archangel5576/HMIS"><b>archangel5576/HMIS</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Arianne96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arianne96/mammal.RILLogging"><b>Arianne96/mammal.RILLogging</b></a><br><sub>This repository contains camera trap data used in the paper &quot;Keep calm and travel on – Exploring logging road use by te…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Avatarwhyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Avatarwhyte/remote-work-wellbeing-study"><b>Avatarwhyte/remote-work-wellbeing-study</b></a><br><sub>a research project structure for an HR study on remote works impact on employee well-being</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/barryedx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barryedx/TestGitHub"><b>barryedx/TestGitHub</b></a><br><sub>My First Git Repo!</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/basudevsingh18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/basudevsingh18/zara"><b>basudevsingh18/zara</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/bggiles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bggiles/CleaningDataAssignment"><b>bggiles/CleaningDataAssignment</b></a><br><sub>Assignment for Cleaning Data course</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Candaice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Candaice/coursea-test"><b>Candaice/coursea-test</b></a><br><sub>Coursra test repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/candident-cmyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/candident-cmyk/candident_scripts"><b>candident-cmyk/candident&#95;scripts</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/citboynick97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/citboynick97/ABOUT-ME"><b>citboynick97/ABOUT-ME</b></a><br><sub>My name is Nick I&#39;m 19 from Guyana. I&#39;m a second year Information Systems student in the University of Guyana. I&#39;m also…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/CJBhojedat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CJBhojedat/Assignment-2"><b>CJBhojedat/Assignment-2</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Cleadon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cleadon/farmers"><b>Cleadon/farmers</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ClivonIsaacs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClivonIsaacs/Frontend-Bootcamp"><b>ClivonIsaacs/Frontend-Bootcamp</b></a><br><sub>A fully responsive and modern Frontend Bootcamp landing page built with HTML5, Bootstrap 5, and Bootstrap Icons. This p…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Cmcos2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cmcos2005/Html123"><b>Cmcos2005/Html123</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/codedinnovations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedinnovations/coded_main"><b>codedinnovations/coded&#95;main</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/codingBaabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingBaabu/codingBaabu"><b>codingBaabu/codingBaabu</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/DarianYaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarianYaw/HelloWorldTest1"><b>DarianYaw/HelloWorldTest1</b></a><br><sub>Might Build a Website using claude</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/DarkNuggget.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarkNuggget/Tetri-Jump"><b>DarkNuggget/Tetri-Jump</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Dave-Singh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dave-Singh/dave-singh.github.io"><b>Dave-Singh/dave-singh.github.io</b></a><br><sub>Portfolio Website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/DavidR-IT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidR-IT/AssetManager"><b>DavidR-IT/AssetManager</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/derrickagdomar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/derrickagdomar/git-practice"><b>derrickagdomar/git-practice</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,19 +728,19 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by No language detected (30 repositories)</summary>
+<summary><b>20 languages</b> — led by No language detected (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 30 | ████████ | 32 | #18 <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5">zer0bytz/Beelink-SER5-Pro-MacOS15.5</a> |
-| Java | 14 | ███▊ | 238 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
-| Python | 10 | ██▋ | 27 | #20 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
-| HTML | 8 | ██▏ | 7 | #26 <a href="https://github.com/codedbychavez/react-docker-live-reload">codedbychavez/react-docker-live-reload</a> |
+| No language detected | 29 | ████████ | 32 | #18 <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5">zer0bytz/Beelink-SER5-Pro-MacOS15.5</a> |
+| Java | 14 | ███▉ | 238 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
+| Python | 10 | ██▊ | 27 | #20 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
+| HTML | 8 | ██▎ | 7 | #26 <a href="https://github.com/codedbychavez/react-docker-live-reload">codedbychavez/react-docker-live-reload</a> |
 | PHP | 7 | █▉ | 42 | #11 <a href="https://github.com/MichaelATang/CSE2102">MichaelATang/CSE2102</a> |
-| JavaScript | 6 | █▋ | 25 | #15 <a href="https://github.com/Alien-nick/UtilityTracker">Alien-nick/UtilityTracker</a> |
+| JavaScript | 7 | █▉ | 25 | #15 <a href="https://github.com/Alien-nick/UtilityTracker">Alien-nick/UtilityTracker</a> |
 | TypeScript | 5 | █▍ | 342 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
-| Dart | 3 | ▊ | 5 | #29 <a href="https://github.com/racMart00/patch_d2lod_1-14d">racMart00/patch&#95;d2lod&#95;1-14d</a> |
-| R | 3 | ▊ | 0 | #72 <a href="https://github.com/NMelville2000/Shein_Data_Cleaning_Assignment">NMelville2000/Shein&#95;Data&#95;Cleaning&#95;Assig…</a> |
+| Dart | 3 | ▉ | 5 | #29 <a href="https://github.com/racMart00/patch_d2lod_1-14d">racMart00/patch&#95;d2lod&#95;1-14d</a> |
+| R | 3 | ▉ | 0 | #73 <a href="https://github.com/NMelville2000/Shein_Data_Cleaning_Assignment">NMelville2000/Shein&#95;Data&#95;Cleaning&#95;Assig…</a> |
 | QML | 2 | ▌ | 263 | #1 <a href="https://github.com/LUCKYS1NGHH/ChillPill-Shell">LUCKYS1NGHH/ChillPill-Shell</a> |
 | C | 2 | ▌ | 67 | #8 <a href="https://github.com/WebPlatformForEmbedded/libwpe">WebPlatformForEmbedded/libwpe</a> |
 | CSS | 2 | ▌ | 3 | #40 <a href="https://github.com/DSTitan/E621-E926-Themes">DSTitan/E621-E926-Themes</a> |
@@ -761,7 +761,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- 147 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

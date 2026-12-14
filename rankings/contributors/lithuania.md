@@ -746,21 +746,21 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/stylemistake"><img src="https://avatars.githubusercontent.com/u/1516236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stylemistake"><b>Aleksej Komarov</b></a><br><sub>&#64;stylemistake · 102 followers</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">5</td>
-<td align="right">1</td>
-<td align="right">9</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/darioskis"><img src="https://avatars.githubusercontent.com/u/32499463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darioskis"><b>Darius Vileikis</b></a><br><sub>&#64;darioskis · 0 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">15</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/stylemistake"><img src="https://avatars.githubusercontent.com/u/1516236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stylemistake"><b>Aleksej Komarov</b></a><br><sub>&#64;stylemistake · 102 followers</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">5</td>
+<td align="right">1</td>
+<td align="right">8</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -791,6 +791,15 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/maksim-volkmann"><img src="https://avatars.githubusercontent.com/u/15999593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maksim-volkmann"><b>Maksim</b></a><br><sub>&#64;maksim-volkmann · 130 followers</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/albertbarkovski"><img src="https://avatars.githubusercontent.com/u/181886055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albertbarkovski"><b>Albert</b></a><br><sub>&#64;albertbarkovski · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">9</td>
@@ -799,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/emilis"><img src="https://avatars.githubusercontent.com/u/41564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emilis"><b>Emilis Dambauskas</b></a><br><sub>&#64;emilis · 77 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
@@ -808,7 +817,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/khadorkin"><img src="https://avatars.githubusercontent.com/u/895769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadorkin"><b>Dima Khadorkin</b></a><br><sub>&#64;khadorkin · 34 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
@@ -817,7 +826,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/pypt"><img src="https://avatars.githubusercontent.com/u/181949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pypt"><b>Linas Valiukas</b></a><br><sub>&#64;pypt · 64 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
@@ -826,7 +835,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/saulius"><img src="https://avatars.githubusercontent.com/u/13653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saulius"><b>Saulius Grigaliunas</b></a><br><sub>&#64;saulius · 64 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
@@ -835,7 +844,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/viliusle"><img src="https://avatars.githubusercontent.com/u/3708786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viliusle"><b>Vilius</b></a><br><sub>&#64;viliusle · 131 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
@@ -844,7 +853,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/karnauskas"><img src="https://avatars.githubusercontent.com/u/1094012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karnauskas"><b>Marius Karnauskas</b></a><br><sub>&#64;karnauskas · 80 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
@@ -853,7 +862,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/rendertom"><img src="https://avatars.githubusercontent.com/u/5024248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rendertom"><b>Tomas Šinkūnas</b></a><br><sub>&#64;rendertom · 126 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
@@ -862,19 +871,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/rolka"><img src="https://avatars.githubusercontent.com/u/1561437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rolka"><b>Rolandas</b></a><br><sub>&#64;rolka · 28 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><a href="https://github.com/maksim-volkmann"><img src="https://avatars.githubusercontent.com/u/15999593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maksim-volkmann"><b>Maksim</b></a><br><sub>&#64;maksim-volkmann · 131 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

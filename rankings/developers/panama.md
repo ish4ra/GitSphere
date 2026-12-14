@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><a href="https://github.com/kurai021"><img src="https://avatars.githubusercontent.com/u/1455724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurai021"><b>Richard Armuelles</b></a><br><sub>&#64;kurai021</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>

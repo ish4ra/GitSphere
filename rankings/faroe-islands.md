@@ -668,59 +668,59 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/argilzar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/argilzar/geekur"><b>argilzar/geekur</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/rhizashell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhizashell/seturprojekt"><b>rhizashell/seturprojekt</b></a><br><sub>Repository til KT verkætlan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/2014054.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2014054/2014054"><b>2014054/2014054</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/aui-arch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aui-arch/About-me"><b>aui-arch/About-me</b></a><br><sub>just a simple about me page</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">96</td>
-<td><img src="https://github.com/avn1694.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avn1694/flatfile-cms"><b>avn1694/flatfile-cms</b></a></td>
+<td><img src="https://github.com/argilzar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/argilzar/export-parquet"><b>argilzar/export-parquet</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/BeakSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BeakSoftware/laravel-audit-logging"><b>BeakSoftware/laravel-audit-logging</b></a><br><sub>Automatic audit logging for Laravel Eloquent models via a simple trait</sub></td>
+<td><img src="https://github.com/argilzar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/argilzar/flowcore-ais-decoder"><b>argilzar/flowcore-ais-decoder</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>PHP</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/BgAndreasen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BgAndreasen/ladim_helpers"><b>BgAndreasen/ladim&#95;helpers</b></a></td>
+<td><img src="https://github.com/argilzar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/argilzar/flowcore-generic-push"><b>argilzar/flowcore-generic-push</b></a><br><sub>Generic flowcore.io adapter that pushes data to an endpoint and returns the result</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/BitImpact-Studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitImpact-Studio/bitimpact-studio.github.io"><b>BitImpact-Studio/bitimpact-studio.github.io</b></a><br><sub>A repository of BitImpact Studio&#39;s website</sub></td>
+<td><img src="https://github.com/argilzar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/argilzar/flowcore-influx-adapter"><b>argilzar/flowcore-influx-adapter</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/BogiSyderbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BogiSyderbo/rogtop"><b>BogiSyderbo/rogtop</b></a><br><sub>Lightweight terminal telemetry, background logger, and crash forensics for AMD ASUS ROG laptops on Linux.</sub></td>
+<td><img src="https://github.com/argilzar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/argilzar/flowcore-payload-type-filter"><b>argilzar/flowcore-payload-type-filter</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Rust</td>
+<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,13 +733,13 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 18 | ████████ | 211 | #2 <a href="https://github.com/QODIO/selectator">QODIO/selectator</a> |
-| No language detected | 12 | █████▍ | 23 | #19 <a href="https://github.com/Brian-ED/awesome-bqn">Brian-ED/awesome-bqn</a> |
 | BQN | 11 | ████▉ | 84 | #3 <a href="https://github.com/Brian-ED/rayed-bqn">Brian-ED/rayed-bqn</a> |
-| Python | 11 | ████▉ | 24 | #22 <a href="https://github.com/TimonPeng/MSRxxx_track_reader-writer">TimonPeng/MSRxxx&#95;track&#95;reader-writer</a> |
-| Rust | 6 | ██▋ | 399 | #1 <a href="https://github.com/kruseio/hygg">kruseio/hygg</a> |
-| HTML | 5 | ██▎ | 60 | #4 <a href="https://github.com/QODIO/revealator">QODIO/revealator</a> |
-| TypeScript | 5 | ██▎ | 25 | #10 <a href="https://github.com/flowcore-io/luttaka-open">flowcore-io/luttaka-open</a> |
+| TypeScript | 11 | ████▉ | 25 | #10 <a href="https://github.com/flowcore-io/luttaka-open">flowcore-io/luttaka-open</a> |
+| Python | 10 | ████▌ | 24 | #22 <a href="https://github.com/TimonPeng/MSRxxx_track_reader-writer">TimonPeng/MSRxxx&#95;track&#95;reader-writer</a> |
+| No language detected | 10 | ████▌ | 23 | #19 <a href="https://github.com/Brian-ED/awesome-bqn">Brian-ED/awesome-bqn</a> |
+| Rust | 5 | ██▎ | 399 | #1 <a href="https://github.com/kruseio/hygg">kruseio/hygg</a> |
 | C# | 5 | ██▎ | 14 | #21 <a href="https://github.com/kruseio/CsTsTypeGen">kruseio/CsTsTypeGen</a> |
+| HTML | 4 | █▊ | 60 | #4 <a href="https://github.com/QODIO/revealator">QODIO/revealator</a> |
 | Shell | 2 | ▉ | 31 | #7 <a href="https://github.com/argilzar/vagrant-nzb">argilzar/vagrant-nzb</a> |
 | C | 2 | ▉ | 23 | #11 <a href="https://github.com/Brian-ED/c-header-to-bqn-ffi">Brian-ED/c-header-to-bqn-ffi</a> |
 | PowerShell | 2 | ▉ | 7 | #25 <a href="https://github.com/Rogn/copilot-cli-agent-observer">Rogn/copilot-cli-agent-observer</a> |
@@ -749,13 +749,13 @@
 | Jupyter Notebook | 2 | ▉ | 3 | #42 <a href="https://github.com/barbaroo/Machine-Learning">barbaroo/Machine-Learning</a> |
 | C++ | 2 | ▉ | 2 | #63 <a href="https://github.com/HaraldKal/hx_stomp_midi_footswitch">HaraldKal/hx&#95;stomp&#95;midi&#95;footswitch</a> |
 | Nix | 2 | ▉ | 2 | #73 <a href="https://github.com/Brian-ED/brian-finix-config">Brian-ED/brian-finix-config</a> |
-| PHP | 2 | ▉ | 2 | #46 <a href="https://github.com/hagstovan/drupal-px-web-graph-highcharts">hagstovan/drupal-px-web-graph-highcharts</a> |
 | Scala | 1 | ▌ | 12 | #13 <a href="https://github.com/ahjohannessen/sec">ahjohannessen/sec</a> |
 | Java | 1 | ▌ | 10 | #17 <a href="https://github.com/Brett2x/Minecraft-Hacked-Client-Tutorials">Brett2x/Minecraft-Hacked-Client-Tutoria…</a> |
 | Lua | 1 | ▌ | 6 | #26 <a href="https://github.com/Niflheimrx/surfkultur-surf">Niflheimrx/surfkultur-surf</a> |
 | Odin | 1 | ▌ | 6 | #28 <a href="https://github.com/Smilex/umka-lang-odin">Smilex/umka-lang-odin</a> |
 | Ruby | 1 | ▌ | 3 | #36 <a href="https://github.com/foroyskt/umset">foroyskt/umset</a> |
 | Kotlin | 1 | ▌ | 2 | #56 <a href="https://github.com/leveldowngames/app">leveldowngames/app</a> |
+| PHP | 1 | ▌ | 2 | #46 <a href="https://github.com/hagstovan/drupal-px-web-graph-highcharts">hagstovan/drupal-px-web-graph-highcharts</a> |
 | AL | 1 | ▌ | 1 | #85 <a href="https://github.com/Flakvard/BusinessCentralRandomizeItemNumber">Flakvard/BusinessCentralRandomizeItemNu…</a> |
 
 </details>
@@ -766,7 +766,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 115 multi-repository owners are queued for expansion.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 29 of 50 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

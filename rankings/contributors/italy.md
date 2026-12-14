@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>160</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;353k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>160</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;355k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IT.json">JSON</a>
 
 </div>
 
@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/mudler"><img src="https://avatars.githubusercontent.com/u/2420543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mudler"><b>Ettore Di Giacinto</b></a><br><sub>&#64;mudler · 2,667 followers</sub></td>
+<td align="right"><b>17,042</b></td>
+<td align="right">15,508</td>
+<td align="right">450</td>
+<td align="right">998</td>
+<td align="right">46</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/vjt"><img src="https://avatars.githubusercontent.com/u/14077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjt"><b>Marcello Barnaba</b></a><br><sub>&#64;vjt · 159 followers</sub></td>
 <td align="right"><b>15,564</b></td>
 <td align="right">12,677</td>
 <td align="right">1,297</td>
 <td align="right">2</td>
 <td align="right">1,509</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/mudler"><img src="https://avatars.githubusercontent.com/u/2420543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mudler"><b>Ettore Di Giacinto</b></a><br><sub>&#64;mudler · 2,667 followers</sub></td>
-<td align="right"><b>15,388</b></td>
-<td align="right">13,878</td>
-<td align="right">491</td>
-<td align="right">931</td>
-<td align="right">51</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -377,15 +377,6 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/DanySK"><img src="https://avatars.githubusercontent.com/u/1991673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanySK"><b>Danilo Pianini</b></a><br><sub>&#64;DanySK · 207 followers</sub></td>
-<td align="right"><b>1,878</b></td>
-<td align="right">1,522</td>
-<td align="right">282</td>
-<td align="right">14</td>
-<td align="right">30</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/danyspin97"><img src="https://avatars.githubusercontent.com/u/11873789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danyspin97"><b>Danilo Spinella</b></a><br><sub>&#64;danyspin97 · 161 followers</sub></td>
 <td align="right"><b>1,865</b></td>
 <td align="right">1,846</td>
@@ -394,13 +385,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">42</td>
-<td><a href="https://github.com/paolomainardi"><img src="https://avatars.githubusercontent.com/u/8747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paolomainardi"><b>Paolo Mainardi</b></a><br><sub>&#64;paolomainardi · 207 followers</sub></td>
+<td align="right">41</td>
+<td><a href="https://github.com/paolomainardi"><img src="https://avatars.githubusercontent.com/u/8747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paolomainardi"><b>Paolo Mainardi</b></a><br><sub>&#64;paolomainardi · 208 followers</sub></td>
 <td align="right"><b>1,838</b></td>
 <td align="right">787</td>
 <td align="right">597</td>
 <td align="right">100</td>
 <td align="right">339</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/DanySK"><img src="https://avatars.githubusercontent.com/u/1991673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanySK"><b>Danilo Pianini</b></a><br><sub>&#64;DanySK · 207 followers</sub></td>
+<td align="right"><b>1,805</b></td>
+<td align="right">1,448</td>
+<td align="right">279</td>
+<td align="right">12</td>
+<td align="right">30</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -882,10 +882,10 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/Slamdunk"><img src="https://avatars.githubusercontent.com/u/152236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Slamdunk"><b>Filippo Tessarotto</b></a><br><sub>&#64;Slamdunk · 180 followers</sub></td>
-<td align="right"><b>510</b></td>
-<td align="right">297</td>
-<td align="right">120</td>
-<td align="right">70</td>
+<td align="right"><b>502</b></td>
+<td align="right">299</td>
+<td align="right">117</td>
+<td align="right">63</td>
 <td align="right">17</td>
 </tr>
 <tr>
@@ -1011,7 +1011,7 @@
 | 5 | [Nicolò Boschi](https://github.com/nicoloboschi) <sub>&#64;nicoloboschi</sub> | **2,308** | #13 |
 | 6 | [Andrea Cosentino](https://github.com/oscerd) <sub>&#64;oscerd</sub> | **2,224** | #10 |
 | 7 | [Matteo Collina](https://github.com/mcollina) <sub>&#64;mcollina</sub> | **1,754** | #14 |
-| 8 | [Marcello Barnaba](https://github.com/vjt) <sub>&#64;vjt</sub> | **1,297** | #5 |
+| 8 | [Marcello Barnaba](https://github.com/vjt) <sub>&#64;vjt</sub> | **1,297** | #6 |
 | 9 | [Ruslan Magana Vsevolodovna](https://github.com/ruslanmv) <sub>&#64;ruslanmv</sub> | **1,162** | #23 |
 | 10 | [Marco Ieni](https://github.com/marcoieni) <sub>&#64;marcoieni</sub> | **1,113** | #21 |
 
@@ -1026,7 +1026,7 @@
 | 🥈 | [Matteo Collina](https://github.com/mcollina) <sub>&#64;mcollina</sub> | **2,434** | #14 |
 | 🥉 | [Giorgio Boa](https://github.com/gioboa) <sub>&#64;gioboa</sub> | **1,774** | #22 |
 | 4 | [Luigi Pinca](https://github.com/lpinca) <sub>&#64;lpinca</sub> | **1,029** | #63 |
-| 5 | [Ettore Di Giacinto](https://github.com/mudler) <sub>&#64;mudler</sub> | **931** | #6 |
+| 5 | [Ettore Di Giacinto](https://github.com/mudler) <sub>&#64;mudler</sub> | **998** | #5 |
 | 6 | [Nicolò Boschi](https://github.com/nicoloboschi) <sub>&#64;nicoloboschi</sub> | **750** | #13 |
 | 7 | [Paolo Patierno](https://github.com/ppatierno) <sub>&#64;ppatierno</sub> | **713** | #54 |
 | 8 | [Flavio Castelli](https://github.com/flavio) <sub>&#64;flavio</sub> | **698** | #24 |
@@ -1040,7 +1040,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Marcello Barnaba](https://github.com/vjt) <sub>&#64;vjt</sub> | **1,509** | #5 |
+| 🥇 | [Marcello Barnaba](https://github.com/vjt) <sub>&#64;vjt</sub> | **1,509** | #6 |
 | 🥈 | [fab](https://github.com/fabriziosalmi) <sub>&#64;fabriziosalmi</sub> | **1,254** | #3 |
 | 🥉 | [Sebastiano Poggi](https://github.com/rock3r) <sub>&#64;rock3r</sub> | **1,151** | #8 |
 | 4 | [Walter Perdan](https://github.com/kalwalt) <sub>&#64;kalwalt</sub> | **912** | #18 |

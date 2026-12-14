@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/binouze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binouze/HTMLBitmapFonts"><b>binouze/HTMLBitmapFonts</b></a><br><sub>Starling extension for using bitmap fonts with simplified html for styling texts</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">5</td>
+<td>ActionScript</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/multiple-website-domain-subdomain-nginx-with-SSL-vps"><b>eznix86/multiple-website-domain-subdomain-nginx-with-SSL-vps</b></a><br><sub>Documentation to host multiple websites, or subdomain on a VPS</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/xelab04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xelab04/KRaft"><b>xelab04/KRaft</b></a><br><sub>Run a serverless cloud on your own infrastructure.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/anubis-kubernetes-operator"><b>eznix86/anubis-kubernetes-operator</b></a><br><sub>Techaro&#39;s Anubis Firewall For Kubernetes</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">2</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/k3ii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k3ii/git-cz"><b>k3ii/git-cz</b></a><br><sub>A simple commitizen written in rust</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-YoloNasPose-Tensorrt"><b>yuvraj108c/ComfyUI-YoloNasPose-Tensorrt</b></a><br><sub>ComfyUI ultra fast (100+ FPS) pose estimation custom node</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/confuzeus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/confuzeus/simple-django"><b>confuzeus/simple-django</b></a><br><sub>Simple Django project template</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/rc0j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rc0j/Xtweaks-debloater"><b>rc0j/Xtweaks-debloater</b></a> <sub>archived</sub><br><sub>🦊 Xtweaks Deloater - A tool 🛠 for debloating your devices using ADB</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/veegishx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/veegishx/Alexi5"><b>veegishx/Alexi5</b></a><br><sub>A Discord Bot built using discordJS. Started as a joke for spamming memes. Branch &quot;v2&quot; is currently being used for acti…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/itsmetraw"><b>thatstraw/itsmetraw</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/chatgpt-search-suggestions-extension"><b>yuvraj108c/chatgpt-search-suggestions-extension</b></a><br><sub>A Chrome extension which provides google search suggestions to ChatGPT</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/mrugtangy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrugtangy/mbcchannels"><b>mrugtangy/mbcchannels</b></a><br><sub>Playlist for MBC Play Channels that can be used on any M3U-supported media player!</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/pest-plugin-testcontainers"><b>eznix86/pest-plugin-testcontainers</b></a><br><sub>Testing Containers the PestPHP Way</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/mscraftsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mscraftsman/devcon2019"><b>mscraftsman/devcon2019</b></a><br><sub>Website of Developers Conference 2019 in Mauritius</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">17</td>
-<td>Vue</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by Python (30 repositories)</summary>
+<summary><b>20 languages</b> — led by Python (30 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -741,16 +741,17 @@
 | Rust | 7 | █▉ | 413 | #13 <a href="https://github.com/rahul-thakoor/rust_gpiozero">rahul-thakoor/rust&#95;gpiozero</a> |
 | Go | 4 | █▏ | 418 | #11 <a href="https://github.com/eznix86/docker-registry-ui">eznix86/docker-registry-ui</a> |
 | TypeScript | 3 | ▊ | 97 | #40 <a href="https://github.com/yuvraj108c/instagram-publisher">yuvraj108c/instagram-publisher</a> |
-| Vue | 2 | ▌ | 175 | #20 <a href="https://github.com/J3-Tech/Vue-Tree-Navigation">J3-Tech/Vue-Tree-Navigation</a> |
 | Swift | 1 | ▎ | 356 | #5 <a href="https://github.com/SwiftArchitect/TGPControls">SwiftArchitect/TGPControls</a> |
 | HTML | 1 | ▎ | 277 | #8 <a href="https://github.com/Abdur-rahmaanJ/shopcube">Abdur-rahmaanJ/shopcube</a> |
 | Jupyter Notebook | 1 | ▎ | 231 | #14 <a href="https://github.com/yuvraj108c/4k-video-upscaler-colab">yuvraj108c/4k-video-upscaler-colab</a> |
+| Vue | 1 | ▎ | 158 | #20 <a href="https://github.com/J3-Tech/Vue-Tree-Navigation">J3-Tech/Vue-Tree-Navigation</a> |
 | Visual Basic | 1 | ▎ | 51 | #44 <a href="https://github.com/arwinneil/albanian-virus">arwinneil/albanian-virus</a> |
 | Dart | 1 | ▎ | 30 | #61 <a href="https://github.com/MaskyS/daily_steps">MaskyS/daily&#95;steps</a> |
 | Dockerfile | 1 | ▎ | 27 | #66 <a href="https://github.com/marclamberti/webinar-airflow-chart">marclamberti/webinar-airflow-chart</a> |
 | Jinja | 1 | ▎ | 23 | #77 <a href="https://github.com/eznix86/tailscale-derper-ansible">eznix86/tailscale-derper-ansible</a> |
 | Scala | 1 | ▎ | 22 | #79 <a href="https://github.com/krishnenc/akka-resque">krishnenc/akka-resque</a> |
-| Makefile | 1 | ▎ | 20 | #90 <a href="https://github.com/eznix86/anubis-kubernetes-operator">eznix86/anubis-kubernetes-operator</a> |
+| ActionScript | 1 | ▎ | 20 | #88 <a href="https://github.com/binouze/HTMLBitmapFonts">binouze/HTMLBitmapFonts</a> |
+| Makefile | 1 | ▎ | 20 | #91 <a href="https://github.com/eznix86/anubis-kubernetes-operator">eznix86/anubis-kubernetes-operator</a> |
 
 </details>
 
@@ -759,8 +760,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 17 stars; 150 attributed candidates are tracked.
-- 126 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 18 stars; 150 attributed candidates are tracked.
+- 119 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

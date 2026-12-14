@@ -91,7 +91,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/debugAyo"><img src="https://avatars.githubusercontent.com/u/209979037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debugAyo"><b>Ayomide Olajide</b></a><br><sub>&#64;debugAyo · 5 followers</sub></td>
 <td align="right"><b>332</b></td>
-<td align="right">287</td>
+<td align="right">289</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/Phnix01"><img src="https://avatars.githubusercontent.com/u/87599129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phnix01"><b>Omar Farouk</b></a><br><sub>&#64;Phnix01 · 1 followers</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">107</td>
+<td align="right"><b>123</b></td>
+<td align="right">120</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/sunnyforge"><img src="https://avatars.githubusercontent.com/u/34314456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunnyforge"><b>Dillon Witcher</b></a><br><sub>&#64;sunnyforge · 209 followers</sub></td>
+<td><a href="https://github.com/sunnyforge"><img src="https://avatars.githubusercontent.com/u/34314456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunnyforge"><b>Dillon Witcher</b></a><br><sub>&#64;sunnyforge · 211 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">14</td>
 <td align="right">6</td>

@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/ABDULKARIMALBAIK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ABDULKARIMALBAIK/business_light"><b>ABDULKARIMALBAIK/business&#95;light</b></a><br><sub>Flutter windows app help small business to manage their orders and employees with many of features will be useful in yo…</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">7</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/Zaid-Al-Habbal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zaid-Al-Habbal/cham-city-3D"><b>Zaid-Al-Habbal/cham-city-3D</b></a><br><sub>An open-source cross-platforms 3D simulation of Cham City Center, a mall located in Damascus, Syria.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">1</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/ABDULKARIMALBAIK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ABDULKARIMALBAIK/business_light"><b>ABDULKARIMALBAIK/business&#95;light</b></a><br><sub>Flutter windows app help small business to manage their orders and employees with many of features will be useful in yo…</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">7</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/EyasWannous.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EyasWannous/school_management_system_flutter"><b>EyasWannous/school&#95;management&#95;system&#95;flutter</b></a><br><sub>School management system app for teachers and students made using Flutter.</sub></td>
+<td><img src="https://github.com/nebrassy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nebrassy/device_xiaomi_alioth-TWRP"><b>nebrassy/device&#95;xiaomi&#95;alioth-TWRP</b></a></td>
 <td align="right"><b>21</b></td>
-<td align="right">5</td>
-<td>Dart</td>
+<td align="right">32</td>
+<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -736,20 +736,20 @@
 | No language detected | 13 | █████▌ | 1.3k | #3 <a href="https://github.com/glaucuslinux/glaucus">glaucuslinux/glaucus</a> |
 | JavaScript | 13 | █████▌ | 956 | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
 | TypeScript | 8 | ███▍ | 588 | #16 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
-| Dart | 8 | ███▍ | 399 | #15 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
 | HTML | 8 | ███▍ | 394 | #8 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |
+| Dart | 7 | ███ | 379 | #15 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
 | Blade | 6 | ██▌ | 201 | #51 <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_cars_ai_diagnoise">Eng-Hasan-Hajjar/laravel&#95;13&#95;cars&#95;ai&#95;dia…</a> |
 | C++ | 5 | ██▏ | 300 | #27 <a href="https://github.com/YamanQD/AntWare">YamanQD/AntWare</a> |
 | PHP | 5 | ██▏ | 154 | #49 <a href="https://github.com/Eng-Hasan-Hajjar/gg-repository-ERP-private">Eng-Hasan-Hajjar/gg-repository-ERP-priv…</a> |
 | Shell | 4 | █▋ | 356 | #10 <a href="https://github.com/firasuke/mussel">firasuke/mussel</a> |
 | NetLogo | 2 | ▉ | 66 | #71 <a href="https://github.com/Eng-Hasan-Hajjar/Simulating-Concurrent-and-Balanced-Forces-in-Dynamic-Systems-Using-NetLogo">Eng-Hasan-Hajjar/Simulating-Concurrent-…</a> |
+| Java | 2 | ▉ | 47 | #92 <a href="https://github.com/Blacktoviche/springboot-graphql-sqqr-jwt-demo">Blacktoviche/springboot-graphql-sqqr-jw…</a> |
 | Jupyter Notebook | 1 | ▍ | 4.3k | #1 <a href="https://github.com/evoiz/Agentic-Design-Patterns">evoiz/Agentic-Design-Patterns</a> |
 | Swift | 1 | ▍ | 173 | #7 <a href="https://github.com/musamatini/WarpKey">musamatini/WarpKey</a> |
 | Kotlin | 1 | ▍ | 106 | #14 <a href="https://github.com/osamaalek/Kiosk-Launcher">osamaalek/Kiosk-Launcher</a> |
 | Go | 1 | ▍ | 32 | #83 <a href="https://github.com/Red1C3/go-pong">Red1C3/go-pong</a> |
 | Tcl | 1 | ▍ | 32 | #77 <a href="https://github.com/Eng-Hasan-Hajjar/auto_py_to_exe">Eng-Hasan-Hajjar/auto&#95;py&#95;to&#95;exe</a> |
 | C# | 1 | ▍ | 29 | #86 <a href="https://github.com/omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven">omar-mahfouz/Evolution-of-Deep-Neural-N…</a> |
-| Java | 1 | ▍ | 26 | #92 <a href="https://github.com/Blacktoviche/springboot-graphql-sqqr-jwt-demo">Blacktoviche/springboot-graphql-sqqr-jw…</a> |
 | Makefile | 1 | ▍ | 25 | #94 <a href="https://github.com/nebrassy/device_xiaomi_vayu-TWRP">nebrassy/device&#95;xiaomi&#95;vayu-TWRP</a> |
 | PLpgSQL | 1 | ▍ | 24 | #97 <a href="https://github.com/ibrahimkarimeddin/postgres-extensions-pg_ttl">ibrahimkarimeddin/postgres-extensions-p…</a> |
 
@@ -761,7 +761,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
-- 118 multi-repository owners are queued for expansion.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

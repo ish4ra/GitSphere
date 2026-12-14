@@ -107,21 +107,21 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/veblush"><img src="https://avatars.githubusercontent.com/u/2793282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veblush"><b>Esun Kim</b></a><br><sub>&#64;veblush · 118 followers</sub></td>
+<td align="right"><b>853</b></td>
+<td align="right">360</td>
+<td align="right">365</td>
+<td align="right">121</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/auguwu"><img src="https://avatars.githubusercontent.com/u/27751995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/auguwu"><b>Chris (Noel)</b></a><br><sub>&#64;auguwu · 418 followers</sub></td>
 <td align="right"><b>842</b></td>
 <td align="right">800</td>
 <td align="right">12</td>
 <td align="right">5</td>
 <td align="right">21</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/veblush"><img src="https://avatars.githubusercontent.com/u/2793282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veblush"><b>Esun Kim</b></a><br><sub>&#64;veblush · 119 followers</sub></td>
-<td align="right"><b>838</b></td>
-<td align="right">358</td>
-<td align="right">362</td>
-<td align="right">110</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -603,8 +603,8 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/montanoo"><img src="https://avatars.githubusercontent.com/u/73325232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/montanoo"><b>Fernando Josué Montano</b></a><br><sub>&#64;montanoo · 49 followers</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">42</td>
+<td align="right"><b>55</b></td>
+<td align="right">43</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -917,12 +917,12 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/trejo08"><img src="https://avatars.githubusercontent.com/u/2290322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trejo08"><b>Juan Trejo</b></a><br><sub>&#64;trejo08 · 52 followers</sub></td>
+<td><a href="https://github.com/ricardoerl"><img src="https://avatars.githubusercontent.com/u/1808048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricardoerl"><b>Ricardo Ramírez</b></a><br><sub>&#64;ricardoerl · 123 followers</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">15</td>
-<td align="right">2</td>
+<td align="right">12</td>
+<td align="right">7</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 </tbody>
 </table>
@@ -934,10 +934,10 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Ricardo Ramírez](https://github.com/ricardoerl) <sub>&#64;ricardoerl</sub> | **21** | 12 | 7 | 0 | 0 |
-| 102 | [Pedro Gómez](https://github.com/petrlr14) <sub>&#64;petrlr14</sub> | **20** | 19 | 0 | 0 | 0 |
-| 103 | [Ricard0 Sosa](https://github.com/ricardo1604) <sub>&#64;ricardo1604</sub> | **20** | 16 | 0 | 0 | 0 |
-| 104 | [Wenhao Ding](https://github.com/GilgameshD) <sub>&#64;GilgameshD</sub> | **18** | 18 | 0 | 0 | 0 |
+| 101 | [Pedro Gómez](https://github.com/petrlr14) <sub>&#64;petrlr14</sub> | **20** | 19 | 0 | 0 | 0 |
+| 102 | [Ricard0 Sosa](https://github.com/ricardo1604) <sub>&#64;ricardo1604</sub> | **20** | 16 | 0 | 0 | 0 |
+| 103 | [Wenhao Ding](https://github.com/GilgameshD) <sub>&#64;GilgameshD</sub> | **18** | 18 | 0 | 0 | 0 |
+| 104 | [Juan Trejo](https://github.com/trejo08) <sub>&#64;trejo08</sub> | **18** | 14 | 1 | 0 | 1 |
 | 105 | [Daniel Rivera](https://github.com/DanielRivera03) <sub>&#64;DanielRivera03</sub> | **17** | 14 | 0 | 0 | 0 |
 | 106 | [JOSUE EMANUEL PASTIL SANDOVAL](https://github.com/josuebushmaster) <sub>&#64;josuebushmaster</sub> | **17** | 11 | 0 | 0 | 0 |
 | 107 | [Arely Viana](https://github.com/AreViana) <sub>&#64;AreViana</sub> | **15** | 14 | 0 | 0 | 0 |
@@ -977,7 +977,7 @@
 | 🥇 | [Kazuaki Matsuo](https://github.com/KazuCocoa) <sub>&#64;KazuCocoa</sub> | **1,042** | #2 |
 | 🥈 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **487** | #7 |
 | 🥉 | [Honghao](https://github.com/honghaoz) <sub>&#64;honghaoz</sub> | **375** | #8 |
-| 4 | [Esun Kim](https://github.com/veblush) <sub>&#64;veblush</sub> | **362** | #11 |
+| 4 | [Esun Kim](https://github.com/veblush) <sub>&#64;veblush</sub> | **365** | #10 |
 | 5 | [Kevin Aleman](https://github.com/KevLehman) <sub>&#64;KevLehman</sub> | **339** | #6 |
 | 6 | [Miguel Angel Escalante](https://github.com/Skalas) <sub>&#64;Skalas</sub> | **166** | #14 |
 | 7 | [Glenn Rempe](https://github.com/grempe) <sub>&#64;grempe</sub> | **163** | #12 |
@@ -994,7 +994,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Kazuaki Matsuo](https://github.com/KazuCocoa) <sub>&#64;KazuCocoa</sub> | **1,306** | #2 |
 | 🥈 | [Kevin Aleman](https://github.com/KevLehman) <sub>&#64;KevLehman</sub> | **537** | #6 |
-| 🥉 | [Esun Kim](https://github.com/veblush) <sub>&#64;veblush</sub> | **110** | #11 |
+| 🥉 | [Esun Kim](https://github.com/veblush) <sub>&#64;veblush</sub> | **121** | #10 |
 | 4 | [Mike Jumper](https://github.com/mike-jumper) <sub>&#64;mike-jumper</sub> | **53** | #30 |
 | 5 | [Steven Nguyen](https://github.com/stnguyen90) <sub>&#64;stnguyen90</sub> | **41** | #42 |
 | 6 | [Mars Hall](https://github.com/mars) <sub>&#64;mars</sub> | **38** | #47 |
@@ -1019,7 +1019,7 @@
 | 7 | [Fuji Nguyen](https://github.com/workcontrolgit) <sub>&#64;workcontrolgit</sub> | **50** | #4 |
 | 8 | [Thomas Farstrike](https://github.com/ThomasFarstrike) <sub>&#64;ThomasFarstrike</sub> | **46** | #1 |
 | 9 | [Pietro Zullo](https://github.com/pietrozullo) <sub>&#64;pietrozullo</sub> | **40** | #17 |
-| 10 | [Chris (Noel)](https://github.com/auguwu) <sub>&#64;auguwu</sub> | **21** | #10 |
+| 10 | [Chris (Noel)](https://github.com/auguwu) <sub>&#64;auguwu</sub> | **21** | #11 |
 
 </details>
 

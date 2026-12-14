@@ -89,18 +89,18 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/black-hatn"><img src="https://avatars.githubusercontent.com/u/192969117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/black-hatn"><b>Nourr</b></a><br><sub>&#64;black-hatn · 2 followers</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">186</td>
+<td><a href="https://github.com/IDontAName"><img src="https://avatars.githubusercontent.com/u/193642604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IDontAName"><b>IDontAName</b></a><br><sub>&#64;IDontAName · 1 followers</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">183</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/IDontAName"><img src="https://avatars.githubusercontent.com/u/193642604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IDontAName"><b>IDontAName</b></a><br><sub>&#64;IDontAName · 1 followers</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">178</td>
+<td><a href="https://github.com/black-hatn"><img src="https://avatars.githubusercontent.com/u/192969117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/black-hatn"><b>Nourr</b></a><br><sub>&#64;black-hatn · 2 followers</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">186</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -315,8 +315,8 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/mouazmikail"><img src="https://avatars.githubusercontent.com/u/45897030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouazmikail"><b>Mikail</b></a><br><sub>&#64;mouazmikail · 5 followers</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">32</td>
+<td align="right"><b>39</b></td>
+<td align="right">33</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

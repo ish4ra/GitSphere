@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/pinmonyvicheaa"><img src="https://avatars.githubusercontent.com/u/82379492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinmonyvicheaa"><b>Pin Monyvichea</b></a><br><sub>&#64;pinmonyvicheaa</sub></td>
-<td align="right"><b>213</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">28</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/samchanpanha"><img src="https://avatars.githubusercontent.com/u/35171053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samchanpanha"><b>samchanpanha</b></a><br><sub>&#64;samchanpanha</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">67</td>
-<td><sub>Phnom Penh</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/it-chhaya"><img src="https://avatars.githubusercontent.com/u/52463584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/it-chhaya"><b>Chan Chhaya</b></a><br><sub>&#64;it-chhaya</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">148</td>
 <td><sub>Toul Kork, Phnom Penh, Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/samchanpanha"><img src="https://avatars.githubusercontent.com/u/35171053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samchanpanha"><b>samchanpanha</b></a><br><sub>&#64;samchanpanha</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">67</td>
+<td><sub>Phnom Penh</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/somatra-dev"><img src="https://avatars.githubusercontent.com/u/240921024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/somatra-dev"><b>Chey Somatra</b></a><br><sub>&#64;somatra-dev</sub></td>
-<td align="right"><b>70</b></td>
+<td align="right"><b>71</b></td>
 <td align="right">75</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>

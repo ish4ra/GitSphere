@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>401</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>401</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GN.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Berrystatic"><img src="https://avatars.githubusercontent.com/u/258425046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Berrystatic"><b>𝑧𝑦𝑛 🍓. ❛</b></a><br><sub>&#64;Berrystatic</sub></td>
-<td align="right"><b>190</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">0</td>
 <td><sub>At spawn or with my friends/bf (灬^&#95;&#95;^灬)</sub></td>
 </tr>
@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><a href="https://github.com/Alfredveve"><img src="https://avatars.githubusercontent.com/u/128948530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfredveve"><b>BEAVOGUI</b></a><br><sub>&#64;Alfredveve</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Conakry, Kagbélen</sub></td>
 </tr>
 <tr>

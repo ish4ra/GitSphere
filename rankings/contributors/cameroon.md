@@ -125,12 +125,12 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awambeng"><b>Awambeng</b></a><br><sub>&#64;Awambeng · 116 followers</sub></td>
-<td align="right"><b>1,207</b></td>
-<td align="right">617</td>
-<td align="right">225</td>
-<td align="right">191</td>
-<td align="right">167</td>
+<td><a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awambeng"><b>Awambeng</b></a><br><sub>&#64;Awambeng · 111 followers</sub></td>
+<td align="right"><b>1,225</b></td>
+<td align="right">647</td>
+<td align="right">222</td>
+<td align="right">194</td>
+<td align="right">155</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -143,30 +143,30 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/bansikah22"><img src="https://avatars.githubusercontent.com/u/180421787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bansikah22"><b>Noel Bansikah</b></a><br><sub>&#64;bansikah22 · 97 followers</sub></td>
-<td align="right"><b>1,072</b></td>
-<td align="right">892</td>
-<td align="right">113</td>
-<td align="right">10</td>
-<td align="right">25</td>
+<td><a href="https://github.com/nHallecn"><img src="https://avatars.githubusercontent.com/u/194891014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nHallecn"><b>NJI HALLE CHO-NKWENTI</b></a><br><sub>&#64;nHallecn · 123 followers</sub></td>
+<td align="right"><b>1,127</b></td>
+<td align="right">927</td>
+<td align="right">139</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/bansikah22"><img src="https://avatars.githubusercontent.com/u/180421787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bansikah22"><b>Noel Bansikah</b></a><br><sub>&#64;bansikah22 · 90 followers</sub></td>
+<td align="right"><b>1,103</b></td>
+<td align="right">932</td>
+<td align="right">108</td>
+<td align="right">10</td>
+<td align="right">21</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/lele-maxwell"><img src="https://avatars.githubusercontent.com/u/180977993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lele-maxwell"><b>Lele Maxwell</b></a><br><sub>&#64;lele-maxwell · 154 followers</sub></td>
 <td align="right"><b>1,054</b></td>
 <td align="right">815</td>
 <td align="right">112</td>
 <td align="right">70</td>
 <td align="right">48</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/nHallecn"><img src="https://avatars.githubusercontent.com/u/194891014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nHallecn"><b>NJI HALLE CHO-NKWENTI</b></a><br><sub>&#64;nHallecn · 125 followers</sub></td>
-<td align="right"><b>1,034</b></td>
-<td align="right">847</td>
-<td align="right">129</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -1002,16 +1002,16 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Awambeng](https://github.com/Awambeng) <sub>&#64;Awambeng</sub> | **225** | #12 |
-| 🥈 | [Alchemy Codes](https://github.com/Kanjo-Elkamira-Ndi) <sub>&#64;Kanjo-Elkamira-Ndi</sub> | **223** | #6 |
+| 🥇 | [Alchemy Codes](https://github.com/Kanjo-Elkamira-Ndi) <sub>&#64;Kanjo-Elkamira-Ndi</sub> | **223** | #6 |
+| 🥈 | [Awambeng](https://github.com/Awambeng) <sub>&#64;Awambeng</sub> | **222** | #12 |
 | 🥉 | [JU-NINE NGU CHO](https://github.com/chojuninengu) <sub>&#64;chojuninengu</sub> | **208** | #3 |
 | 4 | [arielpetit](https://github.com/Arielpetit) <sub>&#64;Arielpetit</sub> | **203** | #7 |
 | 5 | [gasmyr](https://github.com/syntrydy) <sub>&#64;syntrydy</sub> | **202** | #18 |
 | 6 | [Assah Bismark](https://github.com/AssahBismarkabah) <sub>&#64;AssahBismarkabah</sub> | **178** | #9 |
 | 7 | [Fonyuy Gita](https://github.com/iws3) <sub>&#64;iws3</sub> | **168** | #1 |
-| 8 | [NJI HALLE CHO-NKWENTI](https://github.com/nHallecn) <sub>&#64;nHallecn</sub> | **129** | #16 |
+| 8 | [NJI HALLE CHO-NKWENTI](https://github.com/nHallecn) <sub>&#64;nHallecn</sub> | **139** | #14 |
 | 9 | [Chapdel KAMGA](https://github.com/chapdel) <sub>&#64;chapdel</sub> | **124** | #2 |
-| 10 | [Noel Bansikah](https://github.com/bansikah22) <sub>&#64;bansikah22</sub> | **113** | #14 |
+| 10 | [Lele Maxwell](https://github.com/lele-maxwell) <sub>&#64;lele-maxwell</sub> | **112** | #16 |
 
 </details>
 
@@ -1020,7 +1020,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Awambeng](https://github.com/Awambeng) <sub>&#64;Awambeng</sub> | **191** | #12 |
+| 🥇 | [Awambeng](https://github.com/Awambeng) <sub>&#64;Awambeng</sub> | **194** | #12 |
 | 🥈 | [JU-NINE NGU CHO](https://github.com/chojuninengu) <sub>&#64;chojuninengu</sub> | **177** | #3 |
 | 🥉 | [Boris Gautier](https://github.com/BorisGautier) <sub>&#64;BorisGautier</sub> | **116** | #21 |
 | 4 | [tegha-romeo](https://github.com/tegha-romeo) <sub>&#64;tegha-romeo</sub> | **103** | #40 |
@@ -1028,7 +1028,7 @@
 | 6 | [Blair Jersyer](https://github.com/Blair2004) <sub>&#64;Blair2004</sub> | **76** | #26 |
 | 7 | [Fonyuy Gita](https://github.com/iws3) <sub>&#64;iws3</sub> | **73** | #1 |
 | 8 | [Assah Bismark](https://github.com/AssahBismarkabah) <sub>&#64;AssahBismarkabah</sub> | **72** | #9 |
-| 9 | [Lele Maxwell](https://github.com/lele-maxwell) <sub>&#64;lele-maxwell</sub> | **70** | #15 |
+| 9 | [Lele Maxwell](https://github.com/lele-maxwell) <sub>&#64;lele-maxwell</sub> | **70** | #16 |
 | 10 | [&#64;Nkwenti &#64;Severian](https://github.com/Nkwenti-Severian-Ndongtsop) <sub>&#64;Nkwenti-Severian-Ndongtsop</sub> | **61** | #28 |
 
 </details>
@@ -1041,13 +1041,13 @@
 | 🥇 | [JU-NINE NGU CHO](https://github.com/chojuninengu) <sub>&#64;chojuninengu</sub> | **204** | #3 |
 | 🥈 | [gasmyr](https://github.com/syntrydy) <sub>&#64;syntrydy</sub> | **180** | #18 |
 | 🥉 | [arielpetit](https://github.com/Arielpetit) <sub>&#64;Arielpetit</sub> | **171** | #7 |
-| 4 | [Awambeng](https://github.com/Awambeng) <sub>&#64;Awambeng</sub> | **167** | #12 |
+| 4 | [Awambeng](https://github.com/Awambeng) <sub>&#64;Awambeng</sub> | **155** | #12 |
 | 5 | [AKANA SIGNING JOSIAS AARON](https://github.com/Josiasange37) <sub>&#64;Josiasange37</sub> | **127** | #8 |
 | 6 | [Assah Bismark](https://github.com/AssahBismarkabah) <sub>&#64;AssahBismarkabah</sub> | **114** | #9 |
 | 7 | [Fonyuy Gita](https://github.com/iws3) <sub>&#64;iws3</sub> | **82** | #1 |
 | 8 | [John mc knight liyou](https://github.com/Ghost590-beep) <sub>&#64;Ghost590-beep</sub> | **72** | #43 |
 | 9 | [Brady Fomegne](https://github.com/pythonbrad) <sub>&#64;pythonbrad</sub> | **65** | #10 |
-| 10 | [Lele Maxwell](https://github.com/lele-maxwell) <sub>&#64;lele-maxwell</sub> | **48** | #15 |
+| 10 | [Lele Maxwell](https://github.com/lele-maxwell) <sub>&#64;lele-maxwell</sub> | **48** | #16 |
 
 </details>
 

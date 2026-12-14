@@ -612,115 +612,115 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/phr3nzy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phr3nzy/dawai-landing"><b>phr3nzy/dawai-landing</b></a> <sub>archived</sub><br><sub>Landing page for Dawai</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/the94air.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the94air/scryll"><b>the94air/scryll</b></a><br><sub>🎾 JavaScript library for syncing two scrollbars with clear API</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Ahmedgadein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmedgadein/OrderX"><b>Ahmedgadein/OrderX</b></a><br><sub>A basic flutter E-Commerce with Firebase integration</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/attaryz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/attaryz/fastify-devtools"><b>attaryz/fastify-devtools</b></a><br><sub>Development tools plugin for Fastify with live request dashboard, replay capabilities, and metrics tracking.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/devmotheg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devmotheg/pixel-art-editor"><b>devmotheg/pixel-art-editor</b></a><br><sub>My 18th frontend project</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/fgscripts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fgscripts/sudoTermux"><b>fgscripts/sudoTermux</b></a><br><sub>Getting sudo privillege for Termux &quot;Android App&quot;</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
+<td><img src="https://github.com/phr3nzy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phr3nzy/fastify-threads"><b>phr3nzy/fastify-threads</b></a><br><sub>A Fastify plugin that exposes threads.js functionality</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/star4droid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/star4droid/DrawingView"><b>star4droid/DrawingView</b></a><br><sub>simple drawing view with ability to draw shapes and customize the view</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/wali-eldin-hassan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wali-eldin-hassan/smart-seeder"><b>wali-eldin-hassan/smart-seeder</b></a><br><sub>SmartSeeder – A PHP/Laravel package to generate realistic, localized fake data (Arabic names, Hijri dates, Saudi IBANs,…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/mutazhameed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mutazhameed/ToadCareers"><b>mutazhameed/ToadCareers</b></a><br><sub>Laravel 4 and Bootstrap careers/recruitment application</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/saeedo201.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saeedo201/Hack-Devices"><b>saeedo201/Hack-Devices</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/the94air.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the94air/formjs"><b>the94air/formjs</b></a> <sub>archived</sub><br><sub>This isn&#39;t maintained any more. Use Form Framework instead</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/aasim-omar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aasim-omar/vuetify-todo"><b>aasim-omar/vuetify-todo</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/amolood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amolood/TimeAgo"><b>amolood/TimeAgo</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/bokarios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bokarios/AfroPay-Project"><b>bokarios/AfroPay-Project</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/msshahata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msshahata/WhatsApp-USSD-Twillo-"><b>msshahata/WhatsApp-USSD-Twillo-</b></a><br><sub>This trail APP make you create Unstructured Supplementary Service Data (USSD) service through whatsapp using Twillo API</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/the94air.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the94air/simplogin"><b>the94air/simplogin</b></a> <sub>archived</sub><br><sub>Simple secure login &amp; register via php &amp; PDO &#91;DEPRECATED and not maintained&#93;. Try Slimo instead.</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ZuhairAhmed0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZuhairAhmed0/admin-dashboard"><b>ZuhairAhmed0/admin-dashboard</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,24 +728,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by PHP (16 repositories)</summary>
+<summary><b>20 languages</b> — led by PHP (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| PHP | 16 | ████████ | 234 | #5 <a href="https://github.com/the94air/laravel-ajax-crud">the94air/laravel-ajax-crud</a> |
-| No language detected | 12 | ██████ | 668 | #1 <a href="https://github.com/wadgamaraldeen/My-Hunting-Methodology-">wadgamaraldeen/My-Hunting-Methodology-</a> |
-| JavaScript | 12 | ██████ | 212 | #13 <a href="https://github.com/HussamAdil/Ayat">HussamAdil/Ayat</a> |
-| Python | 10 | █████ | 244 | #4 <a href="https://github.com/daemon-bixia/django-api-admin">daemon-bixia/django-api-admin</a> |
-| Go | 7 | ███▌ | 469 | #3 <a href="https://github.com/harranali/authority">harranali/authority</a> |
-| TypeScript | 7 | ███▌ | 52 | #31 <a href="https://github.com/oovaa/bro">oovaa/bro</a> |
-| Vue | 5 | ██▌ | 514 | #2 <a href="https://github.com/daemon-bixia/Avian-Template">daemon-bixia/Avian-Template</a> |
-| Java | 5 | ██▌ | 114 | #9 <a href="https://github.com/star4droid/Star2D">star4droid/Star2D</a> |
-| Shell | 5 | ██▌ | 52 | #34 <a href="https://github.com/semicode-ltd/scripts">semicode-ltd/scripts</a> |
-| CSS | 4 | ██ | 47 | #23 <a href="https://github.com/the94air/larastrator">the94air/larastrator</a> |
-| Dart | 4 | ██ | 31 | #44 <a href="https://github.com/amolood/Universal-Remote">amolood/Universal-Remote</a> |
-| Kotlin | 3 | █▌ | 21 | #53 <a href="https://github.com/kldMohammed/portfolio-kobweb">kldMohammed/portfolio-kobweb</a> |
-| Pascal | 2 | █ | 72 | #7 <a href="https://github.com/motaz/turbobird">motaz/turbobird</a> |
-| C# | 2 | █ | 26 | #33 <a href="https://github.com/BekoSan/ProductivityFunctions">BekoSan/ProductivityFunctions</a> |
+| PHP | 15 | ████████ | 230 | #5 <a href="https://github.com/the94air/laravel-ajax-crud">the94air/laravel-ajax-crud</a> |
+| JavaScript | 13 | ██████▉ | 217 | #13 <a href="https://github.com/HussamAdil/Ayat">HussamAdil/Ayat</a> |
+| No language detected | 12 | ██████▍ | 668 | #1 <a href="https://github.com/wadgamaraldeen/My-Hunting-Methodology-">wadgamaraldeen/My-Hunting-Methodology-</a> |
+| Python | 10 | █████▍ | 244 | #4 <a href="https://github.com/daemon-bixia/django-api-admin">daemon-bixia/django-api-admin</a> |
+| Go | 7 | ███▊ | 469 | #3 <a href="https://github.com/harranali/authority">harranali/authority</a> |
+| Vue | 6 | ███▎ | 519 | #2 <a href="https://github.com/daemon-bixia/Avian-Template">daemon-bixia/Avian-Template</a> |
+| TypeScript | 6 | ███▎ | 48 | #31 <a href="https://github.com/oovaa/bro">oovaa/bro</a> |
+| Java | 5 | ██▋ | 114 | #9 <a href="https://github.com/star4droid/Star2D">star4droid/Star2D</a> |
+| Shell | 5 | ██▋ | 52 | #34 <a href="https://github.com/semicode-ltd/scripts">semicode-ltd/scripts</a> |
+| CSS | 4 | ██▏ | 47 | #23 <a href="https://github.com/the94air/larastrator">the94air/larastrator</a> |
+| Dart | 4 | ██▏ | 31 | #44 <a href="https://github.com/amolood/Universal-Remote">amolood/Universal-Remote</a> |
+| Kotlin | 3 | █▋ | 21 | #53 <a href="https://github.com/kldMohammed/portfolio-kobweb">kldMohammed/portfolio-kobweb</a> |
+| Pascal | 2 | █▏ | 72 | #7 <a href="https://github.com/motaz/turbobird">motaz/turbobird</a> |
+| C# | 2 | █▏ | 26 | #33 <a href="https://github.com/BekoSan/ProductivityFunctions">BekoSan/ProductivityFunctions</a> |
 | Component Pascal | 1 | ▌ | 27 | #22 <a href="https://github.com/motaz/freespider">motaz/freespider</a> |
 | Blade | 1 | ▌ | 20 | #26 <a href="https://github.com/amolood/aseer-platform">amolood/aseer-platform</a> |
 | MATLAB | 1 | ▌ | 18 | #30 <a href="https://github.com/kakao-bits/Cognitive-Radio-Matched-Filter-SS">kakao-bits/Cognitive-Radio-Matched-Filt…</a> |
@@ -761,7 +761,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
-- 136 multi-repository owners are queued for expansion.
+- 134 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
