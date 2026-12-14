@@ -6,9 +6,9 @@
 "terms": {"count":16,"fingerprint":"16:a63d1537"},
 "termIndex": 1,
 "specIndex": 0,
-"active": {"term":"Macau","kind":"users","queue":[{"metric":[0,5],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-25T23:57:58.865Z","stats":{"splits":24,"leaves":24,"pages":28}},
+"active": {"term":"Macau","kind":"users","queue":[{"metric":[0,5],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-25T23:57:58.865Z","stats":{"splits":24,"leaves":24,"pages":34}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":60,"pages":36,"accounts":621},
+"stats": {"requests":66,"pages":42,"accounts":921},
 "updatedAt": "2026-11-25T23:57:58.865Z"
 }

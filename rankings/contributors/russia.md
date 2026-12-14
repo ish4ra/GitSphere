@@ -657,10 +657,10 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/kmike"><img src="https://avatars.githubusercontent.com/u/107893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmike"><b>Mikhail Korobov</b></a><br><sub>&#64;kmike · 1,191 followers</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">112</td>
-<td align="right">16</td>
-<td align="right">32</td>
+<td align="right"><b>191</b></td>
+<td align="right">117</td>
+<td align="right">21</td>
+<td align="right">31</td>
 <td align="right">8</td>
 </tr>
 <tr>
@@ -791,21 +791,21 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/AlexGyver"><img src="https://avatars.githubusercontent.com/u/21090953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexGyver"><b>Alex</b></a><br><sub>&#64;AlexGyver · 3,804 followers</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">99</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/ferrine"><img src="https://avatars.githubusercontent.com/u/11705326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferrine"><b>Maxim Kochurov</b></a><br><sub>&#64;ferrine · 245 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">82</td>
 <td align="right">17</td>
 <td align="right">1</td>
 <td align="right">6</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><a href="https://github.com/AlexGyver"><img src="https://avatars.githubusercontent.com/u/21090953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexGyver"><b>Alex</b></a><br><sub>&#64;AlexGyver · 3,804 followers</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">99</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">88</td>

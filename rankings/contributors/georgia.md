@@ -485,15 +485,6 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/pa7lux"><img src="https://avatars.githubusercontent.com/u/6544403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pa7lux"><b>Sasha Patlukh</b></a><br><sub>&#64;pa7lux · 120 followers</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">56</td>
-<td align="right">10</td>
-<td align="right">8</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/kristina-makalatia"><img src="https://avatars.githubusercontent.com/u/33975427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristina-makalatia"><b>Kristina</b></a><br><sub>&#64;kristina-makalatia · 474 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">59</td>
@@ -502,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/Yoh0xFF"><img src="https://avatars.githubusercontent.com/u/3826072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yoh0xFF"><b>Ioram Gordadze</b></a><br><sub>&#64;Yoh0xFF · 141 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">72</td>
@@ -511,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/DimiMikadze"><img src="https://avatars.githubusercontent.com/u/8871615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DimiMikadze"><b>Dimi Mikadze</b></a><br><sub>&#64;DimiMikadze · 279 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">73</td>
@@ -520,7 +511,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/valeri879"><img src="https://avatars.githubusercontent.com/u/6426966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valeri879"><b>Val Do</b></a><br><sub>&#64;valeri879 · 127 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">53</td>
@@ -529,7 +520,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/ZAlpaca"><img src="https://avatars.githubusercontent.com/u/169267185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZAlpaca"><b>Alpaca</b></a><br><sub>&#64;ZAlpaca · 120 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">56</td>
@@ -538,13 +529,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/alexeyinkin"><img src="https://avatars.githubusercontent.com/u/44893228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexeyinkin"><b>alexeyinkin</b></a><br><sub>&#64;alexeyinkin · 75 followers</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">49</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">6</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/pa7lux"><img src="https://avatars.githubusercontent.com/u/6544403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pa7lux"><b>Sasha Patlukh</b></a><br><sub>&#64;pa7lux · 120 followers</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">46</td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">59</td>

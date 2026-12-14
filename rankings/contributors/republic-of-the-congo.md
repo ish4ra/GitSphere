@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/Shadow8021"><img src="https://avatars.githubusercontent.com/u/116173539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shadow8021"><b>Red&#95;Sh&#64;dow</b></a><br><sub>&#64;Shadow8021 · 200 followers</sub></td>
+<td><a href="https://github.com/Shadow8021"><img src="https://avatars.githubusercontent.com/u/116173539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shadow8021"><b>Red&#95;Sh&#64;dow</b></a><br><sub>&#64;Shadow8021 · 201 followers</sub></td>
 <td align="right"><b>1,070</b></td>
 <td align="right">1,045</td>
 <td align="right">12</td>
@@ -710,15 +710,6 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/dieuveilmikengue"><img src="https://avatars.githubusercontent.com/u/131595937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dieuveilmikengue"><b>Dieuveil Mikengue</b></a><br><sub>&#64;dieuveilmikengue · 1 followers</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/saphirbleu"><img src="https://avatars.githubusercontent.com/u/186410760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saphirbleu"><b>Codexx Nova</b></a><br><sub>&#64;saphirbleu · 3 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">14</td>
@@ -727,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/richedmanonkouo"><img src="https://avatars.githubusercontent.com/u/147238437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richedmanonkouo"><b>Richedman ONKOUO</b></a><br><sub>&#64;richedmanonkouo · 1 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">10</td>
@@ -736,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/ariehmahoukou-web"><img src="https://avatars.githubusercontent.com/u/300129291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ariehmahoukou-web"><b>Isaïah.M.A.</b></a><br><sub>&#64;ariehmahoukou-web · 3 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
@@ -745,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/josuechampush-png"><img src="https://avatars.githubusercontent.com/u/246001588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josuechampush-png"><b>Josué Soumbou</b></a><br><sub>&#64;josuechampush-png · 1 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">11</td>
@@ -754,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Agb242"><img src="https://avatars.githubusercontent.com/u/94632582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agb242"><b>Mounka</b></a><br><sub>&#64;Agb242 · 4 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">8</td>
@@ -763,7 +754,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/BitoyaSteve"><img src="https://avatars.githubusercontent.com/u/204581610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BitoyaSteve"><b>BITOYA BEDEL</b></a><br><sub>&#64;BitoyaSteve · 0 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">7</td>
@@ -772,7 +763,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/messimbola54-collab"><img src="https://avatars.githubusercontent.com/u/249436641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/messimbola54-collab"><b>MESSI MBOLA</b></a><br><sub>&#64;messimbola54-collab · 1 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">7</td>
@@ -781,11 +772,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/skinuchiwa-star"><img src="https://avatars.githubusercontent.com/u/289978778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skinuchiwa-star"><b>jack l&#39;éventreur</b></a><br><sub>&#64;skinuchiwa-star · 0 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">5</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/dieuveilmikengue"><img src="https://avatars.githubusercontent.com/u/131595937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dieuveilmikengue"><b>Dieuveil Mikengue</b></a><br><sub>&#64;dieuveilmikengue · 1 followers</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">10</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

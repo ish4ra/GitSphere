@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../sint-maarten.md">⭐<br><sub>Repositories</sub><br><sub>🟡 23</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 27</sub> | <a href="../contributors/sint-maarten.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| <a href="../sint-maarten.md">⭐<br><sub>Repositories</sub><br><sub>🟡 31</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 27</sub> | <a href="../contributors/sint-maarten.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

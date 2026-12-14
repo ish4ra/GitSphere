@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/khr898.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khr898/ntfsmac"><b>khr898/ntfsmac</b></a><br><sub>NTFS read/write on Apple Silicon macOS — no kernel extension, no SIP modification.</sub></td>
-<td align="right"><b>664</b></td>
-<td align="right">22</td>
+<td align="right"><b>665</b></td>
+<td align="right">23</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/JavatoDev-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices"><b>JavatoDev-com/internet-banking-concept-microservices</b></a><br><sub>Internet Banking Concept Microservices</sub></td>
 <td align="right"><b>589</b></td>
-<td align="right">306</td>
+<td align="right">307</td>
 <td>Java</td>
 </tr>
 <tr>

@@ -225,8 +225,8 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/gabriel-fortin"><img src="https://avatars.githubusercontent.com/u/3948267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel-fortin"><b>Gabriel Fortin</b></a><br><sub>&#64;gabriel-fortin · 7 followers</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">184</td>
+<td align="right"><b>179</b></td>
+<td align="right">161</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">5</td>

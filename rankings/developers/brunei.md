@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>350</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>350</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BN.json">JSON</a>
 
 </div>
 
@@ -737,7 +737,7 @@
 | 103 | [Adib Syauqi](https://github.com/adib-syauqi) <sub>&#64;adib-syauqi</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
 | 104 | [Muhamad Sufi Sofri](https://github.com/Fiisof) <sub>&#64;Fiisof</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
 | 105 | [Izzan Kassim](https://github.com/IzzanK) <sub>&#64;IzzanK</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
-| 106 | [Jackphonics123](https://github.com/Jackphonics) <sub>&#64;Jackphonics</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
+| 106 | [KitsuneJackFan](https://github.com/Jackphonics) <sub>&#64;Jackphonics</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
 | 107 | [Amalina M.](https://github.com/mallyn-mohaimin) <sub>&#64;mallyn-mohaimin</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
 | 108 | [ProgresifEngineerIntern1](https://github.com/Muizz-Kasim) <sub>&#64;Muizz-Kasim</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |
 | 109 | [Safuraa Zali](https://github.com/safuraa-zali) <sub>&#64;safuraa-zali</sub> | **2** | 1 | <sub>Brunei Darussalam</sub> |

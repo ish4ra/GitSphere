@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/shams-imran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shams-imran/books"><b>shams-imran/books</b></a></td>
+<td align="right"><b>699</b></td>
+<td align="right">326</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/ShaifArfan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShaifArfan/one-page-website-html-css-project"><b>ShaifArfan/one-page-website-html-css-project</b></a><br><sub>This project is for html &amp; css practice. We made this for youtube tutorial purpose.</sub></td>
 <td align="right"><b>698</b></td>
 <td align="right">733</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/shams-imran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shams-imran/books"><b>shams-imran/books</b></a></td>
-<td align="right"><b>698</b></td>
-<td align="right">326</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/nadimtuhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadimtuhin/claude-token-optimizer"><b>nadimtuhin/claude-token-optimizer</b></a><br><sub>Cut the tokens Claude Code loads at session start. CLI that sets up a small CLAUDE.md with on-demand docs, measures sta…</sub></td>
-<td align="right"><b>684</b></td>
+<td align="right"><b>683</b></td>
 <td align="right">91</td>
 <td>JavaScript</td>
 </tr>
@@ -614,22 +614,22 @@
 <td align="right">85</td>
 <td><img src="https://github.com/MBSTUPC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MBSTUPC/tech-companies-in-bangladesh"><b>MBSTUPC/tech-companies-in-bangladesh</b></a><br><sub>List of tech companies to help developers to find job.</sub></td>
 <td align="right"><b>649</b></td>
-<td align="right">396</td>
+<td align="right">397</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/AHS12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHS12/thoth-blueprint"><b>AHS12/thoth-blueprint</b></a><br><sub>Free, unlimited, offline-first database diagram tool for SQL and NoSQL. Import a schema, edit it visually, and generate…</sub></td>
+<td align="right"><b>648</b></td>
+<td align="right">56</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/uideck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uideck/play-bootstrap"><b>uideck/play-bootstrap</b></a><br><sub>Free HTML Template for - Startup, SaaS, Business, App, and Software Website &amp; Landing Page. Play is 100% Free and Open-…</sub></td>
 <td align="right"><b>642</b></td>
 <td align="right">150</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/AHS12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHS12/thoth-blueprint"><b>AHS12/thoth-blueprint</b></a><br><sub>Free, unlimited, offline-first database diagram tool for SQL and NoSQL. Import a schema, edit it visually, and generate…</sub></td>
-<td align="right"><b>634</b></td>
-<td align="right">56</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -642,22 +642,22 @@
 <td align="right">89</td>
 <td><img src="https://github.com/PriontoAbdullah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PriontoAbdullah/Frontend-Interview-Preparation-for-Interns-and-Junior-Developers"><b>PriontoAbdullah/Frontend-Interview-Preparation-for-Interns-and-Junior-Developers</b></a><br><sub>🔥🚀 Here you will find all the materials required for a fresher front-end interview. 💡📚 A list of helpful front-end…</sub></td>
 <td align="right"><b>631</b></td>
-<td align="right">171</td>
+<td align="right">170</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/OpenBangla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenBangla/OpenBangla-Keyboard"><b>OpenBangla/OpenBangla-Keyboard</b></a><br><sub>An OpenSource, Unicode compliant Bengali Input Method</sub></td>
+<td align="right"><b>631</b></td>
+<td align="right">94</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/siambhau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siambhau/FreeFireApi"><b>siambhau/FreeFireApi</b></a><br><sub>Free Fire Centralized REST API — 34 endpoints across 19 groups. Player Info, JWT, Ban Check, Guild Tools, Bind/Unbind,…</sub></td>
 <td align="right"><b>631</b></td>
 <td align="right">70</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/OpenBangla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenBangla/OpenBangla-Keyboard"><b>OpenBangla/OpenBangla-Keyboard</b></a><br><sub>An OpenSource, Unicode compliant Bengali Input Method</sub></td>
-<td align="right"><b>628</b></td>
-<td align="right">94</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -690,14 +690,14 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/seeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seeam/Practical-Digital-Product-Design-2025-Free"><b>seeam/Practical-Digital-Product-Design-2025-Free</b></a><br><sub>A free version of my paid use interface and digital product design course in Bengali.</sub></td>
-<td align="right"><b>590</b></td>
-<td align="right">182</td>
+<td align="right"><b>589</b></td>
+<td align="right">181</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/kmhmubin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmhmubin/Face-Recognition-Attendance-System"><b>kmhmubin/Face-Recognition-Attendance-System</b></a><br><sub>Face Detection &#124; Recognition &#124; Attendance</sub></td>
-<td align="right"><b>586</b></td>
+<td align="right"><b>587</b></td>
 <td align="right">207</td>
 <td>Python</td>
 </tr>
@@ -749,7 +749,7 @@
 | Jupyter Notebook | 1 | ▍ | 3.2k | #10 <a href="https://github.com/darkprinx/break-the-ice-with-python">darkprinx/break-the-ice-with-python</a> |
 | Java | 1 | ▍ | 1.7k | #25 <a href="https://github.com/Agontuk/react-native-geolocation-service">Agontuk/react-native-geolocation-service</a> |
 | Rust | 1 | ▍ | 668 | #80 <a href="https://github.com/mdgaziur/findex">mdgaziur/findex</a> |
-| C++ | 1 | ▍ | 628 | #91 <a href="https://github.com/OpenBangla/OpenBangla-Keyboard">OpenBangla/OpenBangla-Keyboard</a> |
+| C++ | 1 | ▍ | 631 | #90 <a href="https://github.com/OpenBangla/OpenBangla-Keyboard">OpenBangla/OpenBangla-Keyboard</a> |
 
 </details>
 

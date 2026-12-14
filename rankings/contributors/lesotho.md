@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LS.json">JSON</a>
 
 </div>
 
@@ -62,6 +62,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/dev-penniel"><img src="https://avatars.githubusercontent.com/u/80741566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-penniel"><b>Penniel Mothae</b></a><br><sub>&#64;dev-penniel · 2 followers</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">220</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/Thato-Motseki"><img src="https://avatars.githubusercontent.com/u/222898877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thato-Motseki"><b>Thato Motseki</b></a><br><sub>&#64;Thato-Motseki · 7 followers</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">207</td>
@@ -70,7 +79,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/ntholi"><img src="https://avatars.githubusercontent.com/u/19797741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntholi"><b>Ntholi Nkhatho</b></a><br><sub>&#64;ntholi · 32 followers</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">222</td>
@@ -79,19 +88,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/LomNtetha"><img src="https://avatars.githubusercontent.com/u/67831973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LomNtetha"><b>Lumkile Ntetha</b></a><br><sub>&#64;LomNtetha · 211 followers</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">211</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/dev-penniel"><img src="https://avatars.githubusercontent.com/u/80741566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-penniel"><b>Penniel Mothae</b></a><br><sub>&#64;dev-penniel · 2 followers</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">195</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

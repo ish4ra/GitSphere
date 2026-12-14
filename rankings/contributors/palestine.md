@@ -243,8 +243,8 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/anasAboAli"><img src="https://avatars.githubusercontent.com/u/146858911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anasAboAli"><b>Anas Alhirthani</b></a><br><sub>&#64;anasAboAli · 0 followers</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">167</td>
+<td align="right"><b>199</b></td>
+<td align="right">163</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -404,15 +404,6 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/ameendababat"><img src="https://avatars.githubusercontent.com/u/61556082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameendababat"><b>Ameen Dababat</b></a><br><sub>&#64;ameendababat · 102 followers</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">64</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/Muna-Zeer"><img src="https://avatars.githubusercontent.com/u/92229018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muna-Zeer"><b>Muna Zeer</b></a><br><sub>&#64;Muna-Zeer · 0 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">57</td>
@@ -421,7 +412,7 @@
 <td align="right">14</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/leenimad"><img src="https://avatars.githubusercontent.com/u/95282984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leenimad"><b>Leen Imad Batta</b></a><br><sub>&#64;leenimad · 0 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">83</td>
@@ -430,7 +421,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/ezmu"><img src="https://avatars.githubusercontent.com/u/8163584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezmu"><b>EzEldeen A. Y. Mushtaha</b></a><br><sub>&#64;ezmu · 0 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">78</td>
@@ -439,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/Mohammed-raida2000"><img src="https://avatars.githubusercontent.com/u/112702389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-raida2000"><b>Mohammed</b></a><br><sub>&#64;Mohammed-raida2000 · 1 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">69</td>
@@ -448,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/islamalama22"><img src="https://avatars.githubusercontent.com/u/125394988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/islamalama22"><b>Islam Alama</b></a><br><sub>&#64;islamalama22 · 0 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">75</td>
@@ -457,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Ebrwa"><img src="https://avatars.githubusercontent.com/u/140380078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ebrwa"><b>Ibrahim Bileh</b></a><br><sub>&#64;Ebrwa · 0 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">59</td>
@@ -466,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/islamyasin07"><img src="https://avatars.githubusercontent.com/u/151960312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/islamyasin07"><b>Islam</b></a><br><sub>&#64;islamyasin07 · 4 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">62</td>
@@ -475,11 +466,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/maisamkhader363-a11y"><img src="https://avatars.githubusercontent.com/u/236195981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maisamkhader363-a11y"><b>Maisam khader</b></a><br><sub>&#64;maisamkhader363-a11y · 0 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">55</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/ameendababat"><img src="https://avatars.githubusercontent.com/u/61556082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameendababat"><b>Ameen Dababat</b></a><br><sub>&#64;ameendababat · 101 followers</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">52</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -988,7 +988,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ahmad Bamieh](https://github.com/Bamieh) <sub>&#64;Bamieh</sub> | **21** | #14 |
-| 🥈 | [Muna Zeer](https://github.com/Muna-Zeer) <sub>&#64;Muna-Zeer</sub> | **14** | #44 |
+| 🥈 | [Muna Zeer](https://github.com/Muna-Zeer) <sub>&#64;Muna-Zeer</sub> | **14** | #43 |
 | 🥉 | [Osama Qonaibe](https://github.com/Osama-Qonaibe) <sub>&#64;Osama-Qonaibe</sub> | **11** | #17 |
 | 4 | [iza](https://github.com/izadoesdev) <sub>&#64;izadoesdev</sub> | **4** | #3 |
 | 5 | [MrM8BRH](https://github.com/MrM8BRH) <sub>&#64;MrM8BRH</sub> | **4** | #12 |
@@ -1004,7 +1004,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 158 of 1,105 discovered developers (947 awaiting measurement).
+- **Measured:** 158 of 1,300 discovered developers (1,142 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 141 in round 1.

@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/l3lackcurtains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l3lackcurtains/flutter-for-wordpress-app"><b>l3lackcurtains/flutter-for-wordpress-app</b></a><br><sub>:jack&#95;o&#95;lantern: Cross-platform wordpress news app built with Flutter and WP REST API.</sub></td>
 <td align="right"><b>267</b></td>
-<td align="right">119</td>
+<td align="right">120</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/neplexlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neplexlabs/commandkit"><b>neplexlabs/commandkit</b></a><br><sub>The discord.js meta-framework with features such as AI-powered command handler, analytics, feature flags, and more</sub></td>
 <td align="right"><b>164</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/TimilsinaBimal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimilsinaBimal/Watchly"><b>TimilsinaBimal/Watchly</b></a><br><sub>Stremio and Nuvio addon for movie and series recommendation</sub></td>
 <td align="right"><b>163</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -760,7 +760,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 155 stars; 150 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

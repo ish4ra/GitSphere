@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
 
 </div>
 
@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/wol-fi"><img src="https://avatars.githubusercontent.com/u/89180710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wol-fi"><b>Wolfgang Schadner</b></a><br><sub>&#64;wol-fi · 19 followers</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">300</td>
+<td align="right"><b>307</b></td>
+<td align="right">301</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -215,21 +215,21 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/danheron"><img src="https://avatars.githubusercontent.com/u/51314385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danheron"><b>Dan Heron</b></a><br><sub>&#64;danheron · 30 followers</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">63</td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/shakespear95"><img src="https://avatars.githubusercontent.com/u/59427923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakespear95"><b>Shakespear Samu</b></a><br><sub>&#64;shakespear95 · 31 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">69</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/danheron"><img src="https://avatars.githubusercontent.com/u/51314385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danheron"><b>Dan Heron</b></a><br><sub>&#64;danheron · 30 followers</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">55</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -753,7 +753,7 @@
 | 6 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **52** | #8 |
 | 7 | [Felix Jankowski](https://github.com/FeeJai) <sub>&#64;FeeJai</sub> | **23** | #10 |
 | 8 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **17** | #16 |
-| 9 | [Dan Heron](https://github.com/danheron) <sub>&#64;danheron</sub> | **12** | #23 |
+| 9 | [Dan Heron](https://github.com/danheron) <sub>&#64;danheron</sub> | **15** | #22 |
 | 10 | [Colin Frick](https://github.com/ColinFrick) <sub>&#64;ColinFrick</sub> | **12** | #29 |
 
 </details>
@@ -788,9 +788,9 @@
 | 5 | [Philipp H. Gerber](https://github.com/PhilippHGerber) <sub>&#64;PhilippHGerber</sub> | **13** | #6 |
 | 6 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **11** | #8 |
 | 7 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **9** | #2 |
-| 8 | [Meret](https://github.com/meretracz) <sub>&#64;meretracz</sub> | **8** | #47 |
-| 9 | [Nicolas Eberle](https://github.com/archham) <sub>&#64;archham</sub> | **7** | #7 |
-| 10 | [Oscar Devos](https://github.com/oscardvs) <sub>&#64;oscardvs</sub> | **6** | #1 |
+| 8 | [Dan Heron](https://github.com/danheron) <sub>&#64;danheron</sub> | **8** | #22 |
+| 9 | [Meret](https://github.com/meretracz) <sub>&#64;meretracz</sub> | **8** | #47 |
+| 10 | [Nicolas Eberle](https://github.com/archham) <sub>&#64;archham</sub> | **7** | #7 |
 
 </details>
 

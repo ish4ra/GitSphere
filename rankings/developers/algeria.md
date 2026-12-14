@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/kh-mahmoud"><img src="https://avatars.githubusercontent.com/u/97807779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kh-mahmoud"><b>Khouchane Mahmoud</b></a><br><sub>&#64;kh-mahmoud</sub></td>
-<td align="right"><b>973</b></td>
+<td align="right"><b>972</b></td>
 <td align="right">54</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -220,38 +220,38 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/skuza-oss"><img src="https://avatars.githubusercontent.com/u/343916803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skuza-oss"><b>SKUZA</b></a><br><sub>&#64;skuza-oss</sub></td>
+<td align="right"><b>506</b></td>
+<td align="right">4</td>
+<td><sub>Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/cybdom"><img src="https://avatars.githubusercontent.com/u/6316995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cybdom"><b>Cybdom</b></a><br><sub>&#64;cybdom</sub></td>
 <td align="right"><b>503</b></td>
 <td align="right">64</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/moha999DJ"><img src="https://avatars.githubusercontent.com/u/69479417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moha999DJ"><b>Mohammed Djeouadi</b></a><br><sub>&#64;moha999DJ</sub></td>
 <td align="right"><b>500</b></td>
 <td align="right">7</td>
 <td><sub>algeria</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/M4sc3r4n0"><img src="https://avatars.githubusercontent.com/u/28754841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M4sc3r4n0"><b>Mascerano bachir</b></a><br><sub>&#64;M4sc3r4n0</sub></td>
 <td align="right"><b>493</b></td>
 <td align="right">11</td>
 <td><sub>algeria</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/01walid"><img src="https://avatars.githubusercontent.com/u/983020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/01walid"><b>Walid ZIOUCHE</b></a><br><sub>&#64;01walid</sub></td>
 <td align="right"><b>432</b></td>
 <td align="right">62</td>
 <td><sub>Annaba, Algeria</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/skuza-oss"><img src="https://avatars.githubusercontent.com/u/343916803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skuza-oss"><b>SKUZA</b></a><br><sub>&#64;skuza-oss</sub></td>
-<td align="right"><b>432</b></td>
-<td align="right">4</td>
-<td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -696,30 +696,30 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/mondher0"><img src="https://avatars.githubusercontent.com/u/110062316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mondher0"><b>mondher</b></a><br><sub>&#64;mondher0</sub></td>
+<td><a href="https://github.com/hexxt-git"><img src="https://avatars.githubusercontent.com/u/88392191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hexxt-git"><b>Salah Zeghdani</b></a><br><sub>&#64;hexxt-git</sub></td>
 <td align="right"><b>156</b></td>
+<td align="right">35</td>
+<td><sub>Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/mondher0"><img src="https://avatars.githubusercontent.com/u/110062316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mondher0"><b>mondher</b></a><br><sub>&#64;mondher0</sub></td>
+<td align="right"><b>155</b></td>
 <td align="right">49</td>
 <td><sub>Bejaia</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><a href="https://github.com/hexxt-git"><img src="https://avatars.githubusercontent.com/u/88392191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hexxt-git"><b>Salah Zeghdani</b></a><br><sub>&#64;hexxt-git</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">37</td>
-<td><sub>Algeria</sub></td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><a href="https://github.com/abderrahmaneMustapha"><img src="https://avatars.githubusercontent.com/u/34008130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abderrahmaneMustapha"><b>Toumi abderrahmane</b></a><br><sub>&#64;abderrahmaneMustapha</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">59</td>
+<td><a href="https://github.com/zakariahamdani1"><img src="https://avatars.githubusercontent.com/u/93337871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakariahamdani1"><b>Hamdani Zakaria</b></a><br><sub>&#64;zakariahamdani1</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">32</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Riadhcoding"><img src="https://avatars.githubusercontent.com/u/71737254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Riadhcoding"><b>Riadh Coding</b></a><br><sub>&#64;Riadhcoding</sub></td>
+<td><a href="https://github.com/abderrahmaneMustapha"><img src="https://avatars.githubusercontent.com/u/34008130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abderrahmaneMustapha"><b>Toumi abderrahmane</b></a><br><sub>&#64;abderrahmaneMustapha</sub></td>
 <td align="right"><b>153</b></td>
-<td align="right">40</td>
+<td align="right">59</td>
 <td><sub>Algeria</sub></td>
 </tr>
 </tbody>
@@ -732,13 +732,13 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Hamdani Zakaria](https://github.com/zakariahamdani1) <sub>&#64;zakariahamdani1</sub> | **153** | 32 | <sub>Algeria</sub> |
-| 102 | [Benlaiter Mohammed](https://github.com/MohammedBenlaiter) <sub>&#64;MohammedBenlaiter</sub> | **152** | 8 | <sub>Algeria, M&#39;sila</sub> |
+| 101 | [Riadh Coding](https://github.com/Riadhcoding) <sub>&#64;Riadhcoding</sub> | **153** | 40 | <sub>Algeria</sub> |
+| 102 | [Benlaiter Mohammed](https://github.com/MohammedBenlaiter) <sub>&#64;MohammedBenlaiter</sub> | **153** | 8 | <sub>Algeria, M&#39;sila</sub> |
 | 103 | [Nedjwa Bouraiou](https://github.com/nedjwab) <sub>&#64;nedjwab</sub> | **151** | 31 | <sub>constantine algeria</sub> |
 | 104 | [Baouche Iqbal](https://github.com/pentest30) <sub>&#64;pentest30</sub> | **150** | 333 | <sub>Algerie</sub> |
 | 105 | [Amel Khiri](https://github.com/algerina) <sub>&#64;algerina</sub> | **150** | 125 | <sub>Algeria</sub> |
-| 106 | [MHD](https://github.com/mhdcodes) <sub>&#64;mhdcodes</sub> | **150** | 18 | <sub>Algeria</sub> |
-| 107 | [Dhiya Kellouche](https://github.com/proXDhiya) <sub>&#64;proXDhiya</sub> | **149** | 31 | <sub>algeria-Chlef</sub> |
+| 106 | [MHD](https://github.com/mhdcodes) <sub>&#64;mhdcodes</sub> | **149** | 18 | <sub>Algeria</sub> |
+| 107 | [Dhiya Kellouche](https://github.com/proXDhiya) <sub>&#64;proXDhiya</sub> | **148** | 31 | <sub>algeria-Chlef</sub> |
 | 108 | [Habib ouldmoussa](https://github.com/Habibouldmoussa) <sub>&#64;Habibouldmoussa</sub> | **147** | 32 | <sub>Alger</sub> |
 | 109 | [Ahmed Yacine Bouchouareb](https://github.com/chechna9) <sub>&#64;chechna9</sub> | **146** | 45 | <sub>Algeria</sub> |
 | 110 | [Khaldi Ameur](https://github.com/KhaldiAmer) <sub>&#64;KhaldiAmer</sub> | **145** | 30 | <sub>Algeria</sub> |
@@ -1670,9 +1670,9 @@
 | Oran | 37 | ██▌ | #118 <a href="https://github.com/Mohammed-Benotmane">&#64;Mohammed-Benotmane</a> |
 | Setif | 13 | ▉ | #112 <a href="https://github.com/DinaTaklit">&#64;DinaTaklit</a> |
 | Constantine | 12 | ▊ | #20 <a href="https://github.com/nacerkraa">&#64;nacerkraa</a> |
-| Bejaia | 12 | ▊ | #97 <a href="https://github.com/mondher0">&#64;mondher0</a> |
+| Bejaia | 12 | ▊ | #98 <a href="https://github.com/mondher0">&#64;mondher0</a> |
 | Tiaret | 10 | ▋ | #9 <a href="https://github.com/Younes-Charfaoui">&#64;Younes-Charfaoui</a> |
-| Annaba | 10 | ▋ | #32 <a href="https://github.com/01walid">&#64;01walid</a> |
+| Annaba | 10 | ▋ | #33 <a href="https://github.com/01walid">&#64;01walid</a> |
 | Batna | 8 | ▌ | #283 <a href="https://github.com/BadreddineZatout">&#64;BadreddineZatout</a> |
 | Blida | 7 | ▌ | #140 <a href="https://github.com/akramex-dz">&#64;akramex-dz</a> |
 | Jijel | 6 | ▍ | #8 <a href="https://github.com/yasserbdj96">&#64;yasserbdj96</a> |

@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/ismoiloffS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoiloffS/EzSolver"><b>ismoiloffS/EzSolver</b></a><br><sub>Cloudflare Turnstile solver &amp; bypass — Python, real Chrome browser, no paid APIs. Local HTTP API service included. Auto…</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">40</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/Kitsune-App"><b>professorDeveloper/Kitsune-App</b></a><br><sub>An Android Anilist &amp; MAL client. Working With Apollo</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">8</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/ismoiloffS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoiloffS/EzSolver"><b>ismoiloffS/EzSolver</b></a><br><sub>Cloudflare Turnstile solver &amp; bypass — Python, real Chrome browser, no paid APIs. Local HTTP API service included. Auto…</sub></td>
-<td align="right"><b>170</b></td>
-<td align="right">39</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -376,14 +376,14 @@
 <td align="right">51</td>
 <td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/mukammal-bot-paid"><b>anvarnarz/mukammal-bot-paid</b></a><br><sub>Mukammal telegram bot kursi darslari</sub></td>
 <td align="right"><b>141</b></td>
-<td align="right">147</td>
+<td align="right">146</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/arch-dotfiles"><b>Andrey0189/arch-dotfiles</b></a><br><sub>A collection of my personal dotfiles for a consistent and beautiful Ayu-themed experience on Arch Linux with the Niri c…</sub></td>
 <td align="right"><b>140</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -395,17 +395,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/nickisnotgaara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickisnotgaara/ozon-parser"><b>nickisnotgaara/ozon-parser</b></a><br><sub>Ozon Parser - мощный инструмент для парсинга товаров с Ozon.ru. Извлекает данные о товарах, ценах и продавцах через API…</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">26</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/sozo"><b>professorDeveloper/sozo</b></a><br><sub>Sozo focuses on a cinematic mobile experience: fast browsing, clean visuals, smooth playback, and a layout that feels m…</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">16</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><img src="https://github.com/nickisnotgaara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickisnotgaara/ozon-parser"><b>nickisnotgaara/ozon-parser</b></a><br><sub>Ozon Parser - мощный инструмент для парсинга товаров с Ozon.ru. Извлекает данные о товарах, ценах и продавцах через API…</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">25</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -749,7 +749,7 @@
 | FreeBASIC | 2 | ▋ | 317 | #29 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Jupyter Notebook | 2 | ▋ | 244 | #43 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
 | Rust | 2 | ▋ | 235 | #49 <a href="https://github.com/kozalosev/DickGrowerBot">kozalosev/DickGrowerBot</a> |
-| Dart | 2 | ▋ | 212 | #54 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
+| Dart | 2 | ▋ | 212 | #55 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
 | C# | 2 | ▋ | 155 | #87 <a href="https://github.com/AntonovAnton/math.evaluation">AntonovAnton/math.evaluation</a> |
 | Ruby | 1 | ▎ | 287 | #24 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |
 | PLpgSQL | 1 | ▎ | 185 | #37 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |

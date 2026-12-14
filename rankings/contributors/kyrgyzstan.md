@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/rinatwebric"><img src="https://avatars.githubusercontent.com/u/258747231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rinatwebric"><b>Rinat</b></a><br><sub>&#64;rinatwebric · 1 followers</sub></td>
-<td align="right"><b>443</b></td>
-<td align="right">358</td>
+<td align="right"><b>460</b></td>
+<td align="right">374</td>
 <td align="right">33</td>
 <td align="right">0</td>
 <td align="right">0</td>

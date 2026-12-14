@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 61</sub> | <a href="./developers/caribbean-netherlands.md">👥<br><sub>Developers</sub><br><sub>🟢 48</sub></a> | <a href="./contributors/caribbean-netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 11</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 63</sub> | <a href="./developers/caribbean-netherlands.md">👥<br><sub>Developers</sub><br><sub>🟢 48</sub></a> | <a href="./contributors/caribbean-netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 11</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>61</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;442 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>63</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;450 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BQ.json">JSON</a>
 
 </div>
 
@@ -80,370 +80,384 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/misterdallas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misterdallas/TAK-Server-Certificate-Enrollment"><b>misterdallas/TAK-Server-Certificate-Enrollment</b></a><br><sub>A guide to enable certificate enrollment for your TAK Server.</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/postgres-fastapi-vite-react"><b>inversepolarity/postgres-fastapi-vite-react</b></a><br><sub>FASTAPI &#64;POSTGRES (&#64;SQLAlchemy, uvicorn) / &#64;REACT (VITE)</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/basic_finance"><b>IanLKaplan/basic&#95;finance</b></a><br><sub>This repository contains Python Jupyter notebooks for basic finance</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/more-adventofcode"><b>debruijn/more-adventofcode</b></a><br><sub>More solutions to the Advent of Code challenges</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/LambdaImageProcessing"><b>IanLKaplan/LambdaImageProcessing</b></a><br><sub>A set of Amazon Lambda Web Services functions to scale images, using the Java imgscalr library</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/lazy_fundamental_analyst"><b>IanLKaplan/lazy&#95;fundamental&#95;analyst</b></a><br><sub>A Python Notebook that explores the portfolios in Fred Piard&#39;s book &quot;The Lazy Fundamental Analyst&quot;</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/strapi-threejs-fullstack-showcase"><b>inversepolarity/strapi-threejs-fullstack-showcase</b></a><br><sub>fullstack showcase for 3D glb/glTF files</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/javaorc"><b>IanLKaplan/javaorc</b></a><br><sub>A Java library that makes writing and reading ORC files easy</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/Crossword"><b>inversepolarity/Crossword</b></a> <sub>archived</sub><br><sub>An SVG based crossword puzzle in React</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/CognitoDemoFreeMarker"><b>IanLKaplan/CognitoDemoFreeMarker</b></a><br><sub>This is a version of the CognitoDemo application that uses FreeMarker templates.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/semantic-uuid"><b>inversepolarity/semantic-uuid</b></a><br><sub>Transform UUIDs into memorable 4-square visual patterns with quantized colors and emojis.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/swwwcycle"><b>inversepolarity/swwwcycle</b></a><br><sub>custom wallpaper cycler for swww with tray controls</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/spring-boot-example"><b>IanLKaplan/spring-boot-example</b></a><br><sub>This repository contains a simple Spring Boot/Spring MVC example to help new Spring Boot users get started</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/booksearch"><b>IanLKaplan/booksearch</b></a><br><sub>This is a demonstration application that can build and search a database of information about books. The application us…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/nextris"><b>inversepolarity/nextris</b></a><br><sub>Tetris in Next.js / Typescript</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/CognitoDemoThymeleaf"><b>IanLKaplan/CognitoDemoThymeleaf</b></a><br><sub>This is the CognitoDemo application with web pages rewritten to use Thymeleaf templates, rather than the Java Server Pa…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/twelve_percent"><b>IanLKaplan/twelve&#95;percent</b></a><br><sub>This Jupyter notebook explores an investment algorithm described in David Alan Carter&#39;s book &quot;The 12% Solution&quot;</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/yes91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yes91/Slick2dRPGEngine"><b>yes91/Slick2dRPGEngine</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/cwiswell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwiswell/python_pluralsight_excercises"><b>cwiswell/python&#95;pluralsight&#95;excercises</b></a><br><sub>Random code snippets from pluralsight lessons</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/mern-redux-toolkit-auth"><b>inversepolarity/mern-redux-toolkit-auth</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/richpip"><b>inversepolarity/richpip</b></a> <sub>archived</sub><br><sub>De-Googled Picture-in-Picture with subtitle support</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/AgentsTrading.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AgentsTrading/gcli2api"><b>AgentsTrading/gcli2api</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/kanastar"><b>inversepolarity/kanastar</b></a><br><sub>container orchestration simplified</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/AugustusEngine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AugustusEngine/vast-gpu-market"><b>AugustusEngine/vast-gpu-market</b></a><br><sub>Toolchain for collecting and analyzing vast.ai GPU spot-market data: logger, feature pipeline, risk-scoring API, and ba…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/bandymedic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandymedic/cat-clicker"><b>bandymedic/cat-clicker</b></a><br><sub>Cat Clicker project for Udacity</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/athena_logs"><b>IanLKaplan/athena&#95;logs</b></a><br><sub>Java code to query and AWS Athena database of S3 web log data in ORC format.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/cash_trigger"><b>IanLKaplan/cash&#95;trigger</b></a><br><sub>This is a Python notebook that explores a stock market timing strategy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/ETF_Rotation"><b>IanLKaplan/ETF&#95;Rotation</b></a><br><sub>A second ETF Rotation investment model that uses sector rotation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/GalleryBuilder"><b>IanLKaplan/GalleryBuilder</b></a><br><sub>A Java application that will build static photo gallery HTML from Gallery directories</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/InvestmentStrategies"><b>IanLKaplan/InvestmentStrategies</b></a><br><sub>An exploration of various conservative investment strategies.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/LRUCache"><b>IanLKaplan/LRUCache</b></a><br><sub>A C++ generic Least Recently Used Cache</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/matrix"><b>IanLKaplan/matrix</b></a><br><sub>Matrix multiply app for Workstorm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/s3logreader"><b>IanLKaplan/s3logreader</b></a><br><sub>This application Apache ORC formatted files from Amazon Web Services S3 web log files (stored on S3).</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/S3Update"><b>IanLKaplan/S3Update</b></a><br><sub>A Java application that copies/updates files in an Amazon Web Services S3 bucket with files from a local directory tree.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/.github"><b>inversepolarity/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/awkword"><b>inversepolarity/awkword</b></a><br><sub>a markov chain based chatbot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Awk</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/babel-prop-name-value-shorthand"><b>inversepolarity/babel-prop-name-value-shorthand</b></a><br><sub>JSX shorthand babel plugin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/dartssh3"><b>inversepolarity/dartssh3</b></a><br><sub>dartssh2 with pointycastle 4.0.0 support</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/dom-broadcaster"><b>inversepolarity/dom-broadcaster</b></a><br><sub>Relays a live, structured view of a page&#39;s DOM/Devtools Console from the browser to a local server</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/ip"><b>inversepolarity/ip</b></a><br><sub>nobody&#39;s computer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/ip_theme"><b>inversepolarity/ip&#95;theme</b></a><br><sub>the inversepolarity theme for textmate/coderunner</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/LICENSE"><b>inversepolarity/LICENSE</b></a><br><sub>the inversepolarity license</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/multi-tenant-google-oauth2"><b>inversepolarity/multi-tenant-google-oauth2</b></a><br><sub>multi-tenant google oauth2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/pedal"><b>inversepolarity/pedal</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/tfhe-appleclang-prebuilt"><b>inversepolarity/tfhe-appleclang-prebuilt</b></a><br><sub>tfhe binaries on clang 15.0</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/Upstream"><b>inversepolarity/Upstream</b></a><br><sub>upstream is a game about a little cube trying to stay afloat and alive while on an infinite river in space</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/WASMonkey"><b>inversepolarity/WASMonkey</b></a><br><sub>Tempermonkey for WASM</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/x11-canvas"><b>inversepolarity/x11-canvas</b></a><br><sub>Linux GUI in a browser URL</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/zeroiseven"><b>inversepolarity/zeroiseven</b></a><br><sub>formal verification proving that zero is indeed, an even number</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Lean</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
+<td><img src="https://github.com/misterdallas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misterdallas/infra-tak-mcp"><b>misterdallas/infra-tak-mcp</b></a><br><sub>MCP server that drives an infra-TAK host: marketplace modules, Node-RED Admin API, MediaMTX, TAK video, and Docker.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/oliviervet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliviervet/DataScience"><b>oliviervet/DataScience</b></a><br><sub>DataScience Github notebook</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><img src="https://github.com/PickuphurenBonaire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PickuphurenBonaire/pickupbonaire"><b>PickuphurenBonaire/pickupbonaire</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">61</td>
 <td><img src="https://github.com/polamierzejewska.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polamierzejewska/machine-learning"><b>polamierzejewska/machine-learning</b></a><br><sub>Assignments for Fundamentals of Machine Learning</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">62</td>
 <td><img src="https://github.com/tgkinney1351.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tgkinney1351/tgkinney"><b>tgkinney1351/tgkinney</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><img src="https://github.com/TheCactusGuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheCactusGuy/enlive"><b>TheCactusGuy/enlive</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -461,17 +475,17 @@
 | :-- | --: | :-- | --: | :-- |
 | Java | 13 | ████████ | 73 | #4 <a href="https://github.com/IanLKaplan/CognitoDemo">IanLKaplan/CognitoDemo</a> |
 | JavaScript | 12 | ███████▍ | 85 | #3 <a href="https://github.com/inversepolarity/ZYT">inversepolarity/ZYT</a> |
-| No language detected | 8 | ████▉ | 119 | #1 <a href="https://github.com/IanLKaplan/matchingEngine">IanLKaplan/matchingEngine</a> |
+| No language detected | 9 | █████▌ | 127 | #1 <a href="https://github.com/IanLKaplan/matchingEngine">IanLKaplan/matchingEngine</a> |
 | Jupyter Notebook | 8 | ████▉ | 85 | #5 <a href="https://github.com/IanLKaplan/pairs_trading">IanLKaplan/pairs&#95;trading</a> |
-| Python | 5 | ███▏ | 3 | #19 <a href="https://github.com/inversepolarity/swwwcycle">inversepolarity/swwwcycle</a> |
+| Python | 6 | ███▊ | 3 | #20 <a href="https://github.com/inversepolarity/swwwcycle">inversepolarity/swwwcycle</a> |
 | Shell | 4 | ██▌ | 76 | #2 <a href="https://github.com/UncleJ4ck/CVE-2021-41091">UncleJ4ck/CVE-2021-41091</a> |
-| TypeScript | 3 | █▉ | 1 | #22 <a href="https://github.com/inversepolarity/nextris">inversepolarity/nextris</a> |
-| C++ | 2 | █▎ | 0 | #38 <a href="https://github.com/IanLKaplan/LRUCache">IanLKaplan/LRUCache</a> |
-| HTML | 2 | █▎ | 0 | #47 <a href="https://github.com/inversepolarity/ip">inversepolarity/ip</a> |
-| Awk | 1 | ▋ | 0 | #43 <a href="https://github.com/inversepolarity/awkword">inversepolarity/awkword</a> |
-| Dart | 1 | ▋ | 0 | #45 <a href="https://github.com/inversepolarity/dartssh3">inversepolarity/dartssh3</a> |
-| Go | 1 | ▋ | 0 | #30 <a href="https://github.com/inversepolarity/kanastar">inversepolarity/kanastar</a> |
-| Lean | 1 | ▋ | 0 | #56 <a href="https://github.com/inversepolarity/zeroiseven">inversepolarity/zeroiseven</a> |
+| TypeScript | 3 | █▉ | 1 | #23 <a href="https://github.com/inversepolarity/nextris">inversepolarity/nextris</a> |
+| C++ | 2 | █▎ | 0 | #39 <a href="https://github.com/IanLKaplan/LRUCache">IanLKaplan/LRUCache</a> |
+| HTML | 2 | █▎ | 0 | #48 <a href="https://github.com/inversepolarity/ip">inversepolarity/ip</a> |
+| Awk | 1 | ▋ | 0 | #44 <a href="https://github.com/inversepolarity/awkword">inversepolarity/awkword</a> |
+| Dart | 1 | ▋ | 0 | #46 <a href="https://github.com/inversepolarity/dartssh3">inversepolarity/dartssh3</a> |
+| Go | 1 | ▋ | 0 | #31 <a href="https://github.com/inversepolarity/kanastar">inversepolarity/kanastar</a> |
+| Lean | 1 | ▋ | 0 | #57 <a href="https://github.com/inversepolarity/zeroiseven">inversepolarity/zeroiseven</a> |
 
 </details>
 
@@ -480,8 +494,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 61 attributed candidates are tracked.
-- 27 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 63 attributed candidates are tracked.
+- 26 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

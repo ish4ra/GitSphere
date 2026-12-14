@@ -252,11 +252,11 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/kvnwolf"><img src="https://avatars.githubusercontent.com/u/3157426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kvnwolf"><b>Kevin Wolf</b></a><br><sub>&#64;kvnwolf · 137 followers</sub></td>
-<td align="right"><b>490</b></td>
-<td align="right">362</td>
-<td align="right">44</td>
+<td align="right"><b>507</b></td>
+<td align="right">376</td>
+<td align="right">45</td>
 <td align="right">0</td>
-<td align="right">73</td>
+<td align="right">74</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -332,6 +332,15 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/Benjamin-Solano"><img src="https://avatars.githubusercontent.com/u/71620534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benjamin-Solano"><b>Benjamín</b></a><br><sub>&#64;Benjamin-Solano · 90 followers</sub></td>
+<td align="right"><b>319</b></td>
+<td align="right">293</td>
+<td align="right">16</td>
+<td align="right">3</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/brolag"><img src="https://avatars.githubusercontent.com/u/1393385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brolag"><b>Alfredo Bonilla</b></a><br><sub>&#64;brolag · 204 followers</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">258</td>
@@ -340,21 +349,12 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/xandro2021"><img src="https://avatars.githubusercontent.com/u/88587370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xandro2021"><b>xandro2021</b></a><br><sub>&#64;xandro2021 · 108 followers</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">274</td>
 <td align="right">7</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/Benjamin-Solano"><img src="https://avatars.githubusercontent.com/u/71620534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benjamin-Solano"><b>Benjamín</b></a><br><sub>&#64;Benjamin-Solano · 91 followers</sub></td>
-<td align="right"><b>288</b></td>
-<td align="right">263</td>
-<td align="right">16</td>
-<td align="right">3</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -997,7 +997,7 @@
 | 🥈 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **994** | #6 |
 | 🥉 | [Freddy Montes](https://github.com/fmontes) <sub>&#64;fmontes</sub> | **182** | #8 |
 | 4 | [TÂCHES](https://github.com/glittercowboy) <sub>&#64;glittercowboy</sub> | **76** | #5 |
-| 5 | [Kevin Wolf](https://github.com/kvnwolf) <sub>&#64;kvnwolf</sub> | **73** | #26 |
+| 5 | [Kevin Wolf](https://github.com/kvnwolf) <sub>&#64;kvnwolf</sub> | **74** | #26 |
 | 6 | [Javier Tia](https://github.com/jetm) <sub>&#64;jetm</sub> | **54** | #3 |
 | 7 | [Leonardo Arias Fonseca](https://github.com/come-maiz) <sub>&#64;come-maiz</sub> | **51** | #50 |
 | 8 | [Ronny Freites](https://github.com/ronnycoding) <sub>&#64;ronnycoding</sub> | **47** | #45 |

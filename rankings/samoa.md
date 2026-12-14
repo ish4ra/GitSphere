@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 37</sub> | <a href="./developers/samoa.md">👥<br><sub>Developers</sub><br><sub>🟡 45</sub></a> | <a href="./contributors/samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 53</sub> | <a href="./developers/samoa.md">👥<br><sub>Developers</sub><br><sub>🟡 45</sub></a> | <a href="./contributors/samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>37</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;43 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/WS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>53</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;55 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/WS.json">JSON</a>
 
 </div>
 
@@ -45,237 +45,349 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/SteeringWheelUP70"><b>njustup70/SteeringWheelUP70</b></a><br><sub>南京理工大学UP70战队的舵轮代码</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><img src="https://github.com/Green-Ranger11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Green-Ranger11/toloa-ui"><b>Green-Ranger11/toloa-ui</b></a><br><sub>ui for toloa platform for regional organisations</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/frontaccounting"><b>genebarker/frontaccounting</b></a><br><sub>Accounting System on Debian with support for HTTP, HTTPS, and HSTS.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/slam_docker"><b>njustup70/slam&#95;docker</b></a><br><sub>收录除了ros2之外的所有slam或者定位算法</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><img src="https://github.com/tavitas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavitas/informdocs"><b>tavitas/informdocs</b></a><br><sub>Documentation site for the SPREP Inform project</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">9</td>
 <td><img src="https://github.com/ainsofs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ainsofs/presentations"><b>ainsofs/presentations</b></a><br><sub>Repo for presentations</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">10</td>
 <td><img src="https://github.com/Radr443.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Radr443/SSLChecker"><b>Radr443/SSLChecker</b></a><br><sub>I made this as i wanted to have my own terminal version of a SSL Checker. pwetty cool dude</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">11</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/docker"><b>njustup70/docker</b></a><br><sub>基础镜像</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">4</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/EleconLibs"><b>njustup70/EleconLibs</b></a><br><sub>Up70战队的电控开源驱动库</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/SPREP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SPREP/tms-mobile"><b>SPREP/tms-mobile</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">14</td>
 <td><img src="https://github.com/5thAttemptCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5thAttemptCode/Samoan_Fale--ReactThreeFiber_Blender"><b>5thAttemptCode/Samoan&#95;Fale--ReactThreeFiber&#95;Blender</b></a><br><sub>Integrate standard React buttons with a .gltf model in R3F</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">15</td>
 <td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/aoc"><b>duchonic/aoc</b></a><br><sub>adventofcode challenge</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">16</td>
 <td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/figma-fetch"><b>iwtem/figma-fetch</b></a><br><sub>根据指定 Figma 的页面，下载对应页面的 svg、png、jpg</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">17</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/nagisa_little_kit"><b>njustup70/nagisa&#95;little&#95;kit</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/raharinjatovo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raharinjatovo/n8n-mcp"><b>raharinjatovo/n8n-mcp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">19</td>
 <td><img src="https://github.com/Tui-Vao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tui-Vao/Vai-PBR"><b>Tui-Vao/Vai-PBR</b></a><br><sub>Minecraft water normals resource pack</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">20</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/KM2026_R2_Action"><b>njustup70/KM2026&#95;R2&#95;Action</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/vision_opencv"><b>njustup70/vision&#95;opencv</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/Alchemista.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alchemista/Labyrinthus"><b>Alchemista/Labyrinthus</b></a><br><sub>Labyrinthus network protocol</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">23</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/driverLogic"><b>njustup70/driverLogic</b></a><br><sub>驱动逻辑库</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/GeneralFramework_C"><b>njustup70/GeneralFramework&#95;C</b></a><br><sub>Up70战队通用框架——C板移植库</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/mujoco"><b>njustup70/mujoco</b></a><br><sub>mujoco底盘仿真</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/ahkeewan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahkeewan/ahkeewan.github.io"><b>ahkeewan/ahkeewan.github.io</b></a> <sub>archived</sub><br><sub>Art and science experiments</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">27</td>
 <td><img src="https://github.com/camemorningsun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camemorningsun/camemorningsun"><b>camemorningsun/camemorningsun</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Cidni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cidni/BlursApp-Ver"><b>Cidni/BlursApp-Ver</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">29</td>
 <td><img src="https://github.com/drake8c3cr0cc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drake8c3cr0cc/rscatter-plot"><b>drake8c3cr0cc/rscatter-plot</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">30</td>
 <td><img src="https://github.com/echosroot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/echosroot/echosroot"><b>echosroot/echosroot</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">31</td>
 <td><img src="https://github.com/fallenangelpoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fallenangelpoka/fallenangelpoka"><b>fallenangelpoka/fallenangelpoka</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">32</td>
 <td><img src="https://github.com/flowerslovernevrox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowerslovernevrox/flowerslovernevrox"><b>flowerslovernevrox/flowerslovernevrox</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">33</td>
 <td><img src="https://github.com/gusdafa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gusdafa/gusdafa"><b>gusdafa/gusdafa</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">34</td>
 <td><img src="https://github.com/Hamobcdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamobcdev/pacific-commerce-node"><b>Hamobcdev/pacific-commerce-node</b></a><br><sub>pdc e-commerce platform and payment gateway..</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">35</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/HI05R_-Odometer"><b>njustup70/HI05R&#95;-Odometer</b></a><br><sub>Odom里程计</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/KM2026_R1"><b>njustup70/KM2026&#95;R1</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/NJUST_UP70_R2_2024"><b>njustup70/NJUST&#95;UP70&#95;R2&#95;2024</b></a><br><sub>南京理工大学 UP70 机器人队 2024年 颗粒归仓 代码 R2机器人</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/RC2024_R1"><b>njustup70/RC2024&#95;R1</b></a><br><sub>2024年颗粒归仓R1代码存档</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/SteeringWheelDriver"><b>njustup70/SteeringWheelDriver</b></a><br><sub>Steering wheel driver code 2027</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/up70_vision"><b>njustup70/up70&#95;vision</b></a><br><sub>up70新视觉仓库</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/p2plv4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/p2plv4/svr"><b>p2plv4/svr</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Planeshiffhter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Planeshiffhter/README.md"><b>Planeshiffhter/README.md</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">43</td>
 <td><img src="https://github.com/quinnzqahys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quinnzqahys/blog-manager"><b>quinnzqahys/blog-manager</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">44</td>
 <td><img src="https://github.com/RichardVBoi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RichardVBoi/freelance"><b>RichardVBoi/freelance</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">45</td>
 <td><img src="https://github.com/rosethew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rosethew/dojo"><b>rosethew/dojo</b></a><br><sub>CoderDojo Repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">46</td>
 <td><img src="https://github.com/sgyoung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgyoung/PA_3"><b>sgyoung/PA&#95;3</b></a><br><sub>Homework</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">47</td>
 <td><img src="https://github.com/shadowmoonwalkman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadowmoonwalkman/shadowmoonwalkman"><b>shadowmoonwalkman/shadowmoonwalkman</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">48</td>
 <td><img src="https://github.com/shifu-lin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shifu-lin/shifu-lin"><b>shifu-lin/shifu-lin</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">49</td>
 <td><img src="https://github.com/TAEALII.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TAEALII/github-slideshow"><b>TAEALII/github-slideshow</b></a><br><sub>A robot powered training repository :robot:</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">50</td>
 <td><img src="https://github.com/Varmuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Varmuz/Varmuza_Test"><b>Varmuz/Varmuza&#95;Test</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Vodafone-Samoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vodafone-Samoa/joomla-docker"><b>Vodafone-Samoa/joomla-docker</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">52</td>
 <td><img src="https://github.com/wynnsamoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wynnsamoa/Wynn-Samoa-Mobile-Games"><b>wynnsamoa/Wynn-Samoa-Mobile-Games</b></a><br><sub>WynnSamoa Free Credit offers eligible players access to promotional rewards and special bonuses. Check the latest terms…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">53</td>
 <td><img src="https://github.com/xfy777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xfy777/fate"><b>xfy777/fate</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -287,20 +399,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>10 languages</b> — led by No language detected (17 repositories)</summary>
+<summary><b>11 languages</b> — led by No language detected (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 17 | ████████ | 4 | #7 <a href="https://github.com/ainsofs/presentations">ainsofs/presentations</a> |
-| JavaScript | 5 | ██▍ | 9 | #4 <a href="https://github.com/Green-Ranger11/toloa-ui">Green-Ranger11/toloa-ui</a> |
-| C++ | 3 | █▍ | 9 | #1 <a href="https://github.com/njustup70/Reactor70">njustup70/Reactor70</a> |
-| Python | 3 | █▍ | 2 | #8 <a href="https://github.com/Radr443/SSLChecker">Radr443/SSLChecker</a> |
-| HTML | 3 | █▍ | 0 | #16 <a href="https://github.com/ahkeewan/ahkeewan.github.io">ahkeewan/ahkeewan.github.io</a> |
-| Shell | 2 | █ | 4 | #5 <a href="https://github.com/genebarker/frontaccounting">genebarker/frontaccounting</a> |
+| No language detected | 17 | ████████ | 4 | #9 <a href="https://github.com/ainsofs/presentations">ainsofs/presentations</a> |
+| C++ | 8 | ███▊ | 14 | #1 <a href="https://github.com/njustup70/Reactor70">njustup70/Reactor70</a> |
+| C | 7 | ███▎ | 7 | #4 <a href="https://github.com/njustup70/SteeringWheelUP70">njustup70/SteeringWheelUP70</a> |
+| Python | 7 | ███▎ | 2 | #10 <a href="https://github.com/Radr443/SSLChecker">Radr443/SSLChecker</a> |
+| JavaScript | 5 | ██▍ | 9 | #5 <a href="https://github.com/Green-Ranger11/toloa-ui">Green-Ranger11/toloa-ui</a> |
+| HTML | 3 | █▍ | 0 | #26 <a href="https://github.com/ahkeewan/ahkeewan.github.io">ahkeewan/ahkeewan.github.io</a> |
+| Shell | 2 | █ | 4 | #6 <a href="https://github.com/genebarker/frontaccounting">genebarker/frontaccounting</a> |
 | PHP | 1 | ▌ | 7 | #2 <a href="https://github.com/sita-samoa/sita-membership">sita-samoa/sita-membership</a> |
 | Svelte | 1 | ▌ | 7 | #3 <a href="https://github.com/SamoaCodeHub/website">SamoaCodeHub/website</a> |
-| Dart | 1 | ▌ | 1 | #9 <a href="https://github.com/SPREP/tms-mobile">SPREP/tms-mobile</a> |
-| TypeScript | 1 | ▌ | 0 | #24 <a href="https://github.com/Hamobcdev/pacific-commerce-node">Hamobcdev/pacific-commerce-node</a> |
+| Dart | 1 | ▌ | 1 | #13 <a href="https://github.com/SPREP/tms-mobile">SPREP/tms-mobile</a> |
+| TypeScript | 1 | ▌ | 0 | #34 <a href="https://github.com/Hamobcdev/pacific-commerce-node">Hamobcdev/pacific-commerce-node</a> |
 
 </details>
 
@@ -309,8 +422,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 37 attributed candidates are tracked.
-- 38 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 53 attributed candidates are tracked.
+- 37 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 41 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

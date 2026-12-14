@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../suriname.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 268</sub> | <a href="../contributors/suriname.md">🔥<br><sub>Contributors</sub><br><sub>🟡 73</sub></a> |
+| <a href="../suriname.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 267</sub> | <a href="../contributors/suriname.md">🔥<br><sub>Contributors</sub><br><sub>🟡 72</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>268</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>267</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SR.json">JSON</a>
 
 </div>
 
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/MeABzZz"><img src="https://avatars.githubusercontent.com/u/73040345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeABzZz"><b>Maya Parbhoe</b></a><br><sub>&#64;MeABzZz</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
@@ -563,351 +563,350 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/bitqueenco"><img src="https://avatars.githubusercontent.com/u/141547988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bitqueenco"><b>biTQueen</b></a><br><sub>&#64;bitqueenco</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">15</td>
-<td><sub>Nieuw Nickerie, Suriname</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/p-febis"><img src="https://avatars.githubusercontent.com/u/126208408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p-febis"><b>p-febis</b></a><br><sub>&#64;p-febis</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">13</td>
 <td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/PHagoePrishaant"><img src="https://avatars.githubusercontent.com/u/72095023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PHagoePrishaant"><b>Prishaant Phagoe</b></a><br><sub>&#64;PHagoePrishaant</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">12</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/kinggoonforum"><img src="https://avatars.githubusercontent.com/u/25582301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinggoonforum"><b>kinggoonforum</b></a><br><sub>&#64;kinggoonforum</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
 <td><sub>Paramaribo</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/addiellucena94"><img src="https://avatars.githubusercontent.com/u/86170694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/addiellucena94"><b>Addiel</b></a><br><sub>&#64;addiellucena94</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/muskaanm4"><img src="https://avatars.githubusercontent.com/u/152725917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muskaanm4"><b>Muskaan Mahabier</b></a><br><sub>&#64;muskaanm4</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Suriname, Paramaribo</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/99syukhi"><img src="https://avatars.githubusercontent.com/u/218496615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/99syukhi"><b>Jo-Melly Amatbahrowi</b></a><br><sub>&#64;99syukhi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Nilkanth1999"><img src="https://avatars.githubusercontent.com/u/9991845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nilkanth1999"><b>Baidjoe Nilkanth</b></a><br><sub>&#64;Nilkanth1999</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Gelvano7"><img src="https://avatars.githubusercontent.com/u/195689655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gelvano7"><b>Gelvano Kwasie</b></a><br><sub>&#64;Gelvano7</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/ispDashboardcom"><img src="https://avatars.githubusercontent.com/u/123444607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ispDashboardcom"><b>ispDashboard.com</b></a><br><sub>&#64;ispDashboardcom</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/marvin-grunberg"><img src="https://avatars.githubusercontent.com/u/9952773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marvin-grunberg"><b>Marvin Grunberg</b></a><br><sub>&#64;marvin-grunberg</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Suriname, Paramaribo</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/StevenDanning"><img src="https://avatars.githubusercontent.com/u/168684734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevenDanning"><b>Steven Danning</b></a><br><sub>&#64;StevenDanning</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/jeadymesir"><img src="https://avatars.githubusercontent.com/u/152172021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeadymesir"><b>poek</b></a><br><sub>&#64;jeadymesir</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/RuuchAdh"><img src="https://avatars.githubusercontent.com/u/127802872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RuuchAdh"><b>Ruchika Adhin</b></a><br><sub>&#64;RuuchAdh</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/wortelv"><img src="https://avatars.githubusercontent.com/u/167071934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wortelv"><b>Verginia Wortel</b></a><br><sub>&#64;wortelv</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/EllyEllens"><img src="https://avatars.githubusercontent.com/u/150268047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EllyEllens"><b>Ielaiza Ellensburg</b></a><br><sub>&#64;EllyEllens</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">13</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/FrostiSR"><img src="https://avatars.githubusercontent.com/u/130609716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrostiSR"><b>Daniel dos Ramos</b></a><br><sub>&#64;FrostiSR</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">13</td>
 <td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/ShawnMeo"><img src="https://avatars.githubusercontent.com/u/153553004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShawnMeo"><b>Shawn</b></a><br><sub>&#64;ShawnMeo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">11</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/JoshuaVismale"><img src="https://avatars.githubusercontent.com/u/45201892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshuaVismale"><b>JoshuaVismale</b></a><br><sub>&#64;JoshuaVismale</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Suriname, Paramaribo</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/shenayasitaldien-creator"><img src="https://avatars.githubusercontent.com/u/254823125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shenayasitaldien-creator"><b>papaya</b></a><br><sub>&#64;shenayasitaldien-creator</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>suriname</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/SynoSoftware"><img src="https://avatars.githubusercontent.com/u/186799761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SynoSoftware"><b>Mario S.</b></a><br><sub>&#64;SynoSoftware</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/cyber-gin"><img src="https://avatars.githubusercontent.com/u/83444393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyber-gin"><b>Ginhinio Castelen</b></a><br><sub>&#64;cyber-gin</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/thboomsma"><img src="https://avatars.githubusercontent.com/u/6073400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thboomsma"><b>Theo Boomsma</b></a><br><sub>&#64;thboomsma</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Paramaribo - Suriname</sub></td>
 </tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/h010507"><img src="https://avatars.githubusercontent.com/u/205711354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h010507"><b>h010507</b></a><br><sub>&#64;h010507</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">7</td>
+<td><sub>Republic of Suriname</sub></td>
+</tr>
 </tbody>
 </table>
 
-### Ranks 101–268
+### Ranks 101–267
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [h010507](https://github.com/h010507) <sub>&#64;h010507</sub> | **1** | 7 | <sub>Republic of Suriname</sub> |
-| 102 | [professorX](https://github.com/haabo1996) <sub>&#64;haabo1996</sub> | **1** | 6 | <sub>paramaribo</sub> |
-| 103 | [Maarten Narain UNASAT](https://github.com/maartennarain) <sub>&#64;maartennarain</sub> | **1** | 6 | <sub>Paramaribo, uriname</sub> |
-| 104 | [Chenine Bipat](https://github.com/chenine-rgb) <sub>&#64;chenine-rgb</sub> | **1** | 5 | <sub>Suriname</sub> |
-| 105 | [R&amp;S Solutions 2025](https://github.com/MAVAwithJAVA) <sub>&#64;MAVAwithJAVA</sub> | **1** | 5 | <sub>Suriname, Paramribo</sub> |
-| 106 | [Eugenio Díaz](https://github.com/TechCheetah) <sub>&#64;TechCheetah</sub> | **1** | 5 | <sub>Paramaribo, Suriname</sub> |
-| 107 | [Kawiesh](https://github.com/kawiesh) <sub>&#64;kawiesh</sub> | **1** | 4 | <sub>Suriname</sub> |
-| 108 | [Suniel Rampadarath](https://github.com/srgith) <sub>&#64;srgith</sub> | **1** | 4 | <sub>Suriname</sub> |
-| 109 | [Fabian Jacott](https://github.com/doctorneon) <sub>&#64;doctorneon</sub> | **1** | 3 | <sub>Suriname</sub> |
-| 110 | [Travis Betterson](https://github.com/Travis-9) <sub>&#64;Travis-9</sub> | **1** | 3 | <sub>Paramaribo</sub> |
-| 111 | [Anthony Cordua](https://github.com/ancordua) <sub>&#64;ancordua</sub> | **1** | 2 | <sub>Paramaribo - Suriname</sub> |
-| 112 | [elirodval](https://github.com/elirodval) <sub>&#64;elirodval</sub> | **1** | 2 | <sub>Paramaribo, Suriname</sub> |
-| 113 | [Jamil Kasan](https://github.com/JamilKasan) <sub>&#64;JamilKasan</sub> | **1** | 2 | <sub>Suriname</sub> |
-| 114 | [Protrade International](https://github.com/ProtradeInternational) <sub>&#64;ProtradeInternational</sub> | **1** | 2 | <sub>Suriname</sub> |
-| 115 | [Giorgio](https://github.com/rokiyuri) <sub>&#64;rokiyuri</sub> | **1** | 2 | <sub>Suriname (South America)</sub> |
-| 116 | [Shivan Soeradj Angnoe](https://github.com/ShivanMavaCore369) <sub>&#64;ShivanMavaCore369</sub> | **1** | 2 | <sub>Paramaribo</sub> |
-| 117 | [Chervin Arno](https://github.com/chervinarno) <sub>&#64;chervinarno</sub> | **1** | 1 | <sub>Paramaribo, Suriname</sub> |
-| 118 | [codename-4885](https://github.com/codename-4885) <sub>&#64;codename-4885</sub> | **1** | 1 | <sub>Republic of Suriname</sub> |
-| 119 | [Carlos Wijders](https://github.com/cwijders) <sub>&#64;cwijders</sub> | **1** | 1 | <sub>Paramaribo, Suriname</sub> |
-| 120 | [Kloudxyz](https://github.com/kloudxyz) <sub>&#64;kloudxyz</sub> | **1** | 1 | <sub>Suriname</sub> |
-| 121 | [LordSMG](https://github.com/lordsmg21) <sub>&#64;lordsmg21</sub> | **1** | 1 | <sub>Paramaribo</sub> |
-| 122 | [Santosh Kanhaisingh](https://github.com/Santosh-Kanhaisingh) <sub>&#64;Santosh-Kanhaisingh</sub> | **1** | 1 | <sub>Suriname</sub> |
-| 123 | [Daniel Stewart](https://github.com/Sapiencethephilosopher) <sub>&#64;Sapiencethephilosopher</sub> | **1** | 1 | <sub>Paramaribo, Suriname</sub> |
-| 124 | [SuriHost](https://github.com/surihost) <sub>&#64;surihost</sub> | **1** | 1 | <sub>Suriname</sub> |
-| 125 | [Vanish Gajadhar Sukul](https://github.com/vanish-vvm) <sub>&#64;vanish-vvm</sub> | **1** | 1 | <sub>Paramaribo, Suriname</sub> |
-| 126 | [VirgAtm](https://github.com/VirgAtm) <sub>&#64;VirgAtm</sub> | **1** | 1 | <sub>Suriname</sub> |
-| 127 | [bombelman](https://github.com/bombelman) <sub>&#64;bombelman</sub> | **1** | 0 | <sub>Suriname</sub> |
-| 128 | [Jadon Wolfgang](https://github.com/Jadon-Wolfgang) <sub>&#64;Jadon-Wolfgang</sub> | **1** | 0 | <sub>suriname</sub> |
-| 129 | [Ryan Soemodihardjo](https://github.com/resvevo) <sub>&#64;resvevo</sub> | **1** | 0 | <sub>Suriname, South America</sub> |
-| 130 | [Sandrina Ramdhani](https://github.com/SandrinaRamdhani) <sub>&#64;SandrinaRamdhani</sub> | **1** | 0 | <sub>Suriname</sub> |
-| 131 | [inovatec suriname](https://github.com/silentonecodes) <sub>&#64;silentonecodes</sub> | **0** | 57 | <sub>suriname</sub> |
-| 132 | [Danick Toikromo](https://github.com/Danteh3-lab) <sub>&#64;Danteh3-lab</sub> | **0** | 24 | <sub>Suriname</sub> |
-| 133 | [hepimen](https://github.com/hepimen) <sub>&#64;hepimen</sub> | **0** | 21 | <sub>Suriname</sub> |
-| 134 | [Shiva Widjesh Bhaggan](https://github.com/widjesh) <sub>&#64;widjesh</sub> | **0** | 20 | <sub>Suriname</sub> |
-| 135 | [Zakkur Lie-A-Ling](https://github.com/Zakkur17) <sub>&#64;Zakkur17</sub> | **0** | 14 | <sub>Suriname</sub> |
-| 136 | [Jairaj Budhu](https://github.com/jairajbudhu) <sub>&#64;jairajbudhu</sub> | **0** | 13 | <sub>Suriname</sub> |
-| 137 | [mi-ann wirjosentono](https://github.com/mwirjo) <sub>&#64;mwirjo</sub> | **0** | 13 | <sub>Suriname</sub> |
-| 138 | [rudy ramdat](https://github.com/rudyramdat) <sub>&#64;rudyramdat</sub> | **0** | 12 | <sub>paramaribo</sub> |
-| 139 | [Ritesh Rajai](https://github.com/RomeoDelta91) <sub>&#64;RomeoDelta91</sub> | **0** | 9 | <sub>Suriname</sub> |
-| 140 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **0** | 9 | <sub>Paramaribo, Suriname</sub> |
-| 141 | [Shivam Dassasingh](https://github.com/ShivamDassa) <sub>&#64;ShivamDassa</sub> | **0** | 8 | <sub>Suriname</sub> |
-| 142 | [sarah](https://github.com/xsarr1) <sub>&#64;xsarr1</sub> | **0** | 8 | <sub>suriname</sub> |
-| 143 | [Michael](https://github.com/themike900) <sub>&#64;themike900</sub> | **0** | 7 | <sub>Paramaribo/Suriname</sub> |
-| 144 | [broamaproicecream](https://github.com/broamaproicecream) <sub>&#64;broamaproicecream</sub> | **0** | 6 | <sub>Suriname (SR)</sub> |
-| 145 | [Ariel C Tavarez](https://github.com/broly1987) <sub>&#64;broly1987</sub> | **0** | 6 | <sub>paramaribo</sub> |
-| 146 | [Dino Cramer](https://github.com/dcramere) <sub>&#64;dcramere</sub> | **0** | 6 | <sub>Suriname</sub> |
-| 147 | [Darren Danoe](https://github.com/FL7W) <sub>&#64;FL7W</sub> | **0** | 6 | <sub>Suriname</sub> |
-| 148 | [Moreno](https://github.com/morenoKerman) <sub>&#64;morenoKerman</sub> | **0** | 6 | <sub>Suriname</sub> |
-| 149 | [Fabian Jacott](https://github.com/fabianjacott) <sub>&#64;fabianjacott</sub> | **0** | 5 | <sub>Suriname</sub> |
-| 150 | [gooberskommunist](https://github.com/gooberskommunist) <sub>&#64;gooberskommunist</sub> | **0** | 5 | <sub>Suriname (SR)</sub> |
-| 151 | [Giovanni Sidoel](https://github.com/gsidoel) <sub>&#64;gsidoel</sub> | **0** | 5 | <sub>Paramaribo, Suriname</sub> |
-| 152 | [Phagoe Prishaant Vishaal](https://github.com/Prishaant) <sub>&#64;Prishaant</sub> | **0** | 5 | <sub>Suriname, Paramaribo</sub> |
-| 153 | [Wishaal Mathoera](https://github.com/Wishaal) <sub>&#64;Wishaal</sub> | **0** | 5 | <sub>Suriname</sub> |
-| 154 | [bambinafatlo](https://github.com/bambinafatlo) <sub>&#64;bambinafatlo</sub> | **0** | 4 | <sub>Suriname (SR)</sub> |
-| 155 | [bosspalladium](https://github.com/bosspalladium) <sub>&#64;bosspalladium</sub> | **0** | 4 | <sub>Suriname (SR)</sub> |
-| 156 | [kafumu](https://github.com/kafumu) <sub>&#64;kafumu</sub> | **0** | 4 | <sub>Suriname, South america</sub> |
-| 157 | [nethermasarukioto](https://github.com/nethermasarukioto) <sub>&#64;nethermasarukioto</sub> | **0** | 4 | <sub>Suriname (SR)</sub> |
-| 158 | [Plauto Rafael De Moura Da Silva](https://github.com/plauto-rafael) <sub>&#64;plauto-rafael</sub> | **0** | 4 | <sub>Paramaribo</sub> |
-| 159 | [Shakeel Ramdhiansing](https://github.com/Shwek07) <sub>&#64;Shwek07</sub> | **0** | 4 | <sub>Suriname</sub> |
-| 160 | [evanminecrafty](https://github.com/evanminecrafty) <sub>&#64;evanminecrafty</sub> | **0** | 3 | <sub>Suriname</sub> |
-| 161 | [Ryan Soemodihardjo](https://github.com/iamresvevo) <sub>&#64;iamresvevo</sub> | **0** | 3 | <sub>Suriname, South America</sub> |
-| 162 | [MarkFuljhari](https://github.com/MarkFuljhari) <sub>&#64;MarkFuljhari</sub> | **0** | 3 | <sub>Wanica, Suriname</sub> |
-| 163 | [Marlon Gemerts](https://github.com/mgemerts) <sub>&#64;mgemerts</sub> | **0** | 3 | <sub>Paramaribo, Suriname</sub> |
-| 164 | [pointanyzbagoc](https://github.com/pointanyzbagoc) <sub>&#64;pointanyzbagoc</sub> | **0** | 3 | <sub>Suriname (SR)</sub> |
-| 165 | [rwico](https://github.com/rico-hub) <sub>&#64;rico-hub</sub> | **0** | 3 | <sub>Paramaribo</sub> |
-| 166 | [TAD HQ](https://github.com/tadhq) <sub>&#64;tadhq</sub> | **0** | 3 | <sub>Suriname</sub> |
-| 167 | [Tim](https://github.com/Tim-Infinitri) <sub>&#64;Tim-Infinitri</sub> | **0** | 3 | <sub>Paramaribo, Suriname</sub> |
-| 168 | [Sushil Ramlal](https://github.com/Adventurekid14) <sub>&#64;Adventurekid14</sub> | **0** | 2 | <sub>Suriname</sub> |
-| 169 | [Spinmaster Ashray](https://github.com/ashrayspin) <sub>&#64;ashrayspin</sub> | **0** | 2 | <sub>Suriname-Paramaribo</sub> |
-| 170 | [Chesed Wolfjager](https://github.com/chesedwolfjager) <sub>&#64;chesedwolfjager</sub> | **0** | 2 | <sub>Wanica, Suriname</sub> |
-| 171 | [Darwin Font Suares](https://github.com/DarwinFontSuarez) <sub>&#64;DarwinFontSuarez</sub> | **0** | 2 | <sub>Suriname</sub> |
-| 172 | [Denzel Rasidin](https://github.com/denzllll) <sub>&#64;denzllll</sub> | **0** | 2 | <sub>Suriname</sub> |
-| 173 | [Ian Toppin](https://github.com/iantoppin95) <sub>&#64;iantoppin95</sub> | **0** | 2 | <sub>Suriname</sub> |
-| 174 | [Alexander.](https://github.com/ilixer2009) <sub>&#64;ilixer2009</sub> | **0** | 2 | <sub>Suriname, Paramaribo.</sub> |
-| 175 | [Ferrence Tjokrokario](https://github.com/itzzferry171-maker) <sub>&#64;itzzferry171-maker</sub> | **0** | 2 | <sub>Suriname, Wanica, Domburg</sub> |
-| 176 | [Laurin Saimbang](https://github.com/laurinsai) <sub>&#64;laurinsai</sub> | **0** | 2 | <sub>Suriname</sub> |
-| 177 | [nbadal263](https://github.com/nbadal263) <sub>&#64;nbadal263</sub> | **0** | 2 | <sub>Paramaribo</sub> |
-| 178 | [laurence](https://github.com/raymond-laurence-wolfgang) <sub>&#64;raymond-laurence-wolfgang</sub> | **0** | 2 | <sub>suriname</sub> |
-| 179 | [SuriRent N.V.](https://github.com/SuriRent) <sub>&#64;SuriRent</sub> | **0** | 2 | <sub>Paramaribo</sub> |
-| 180 | [Oscar](https://github.com/tropimes) <sub>&#64;tropimes</sub> | **0** | 2 | <sub>Suriname</sub> |
-| 181 | [AethiQs-Shiwani](https://github.com/AethiQs-Shiwani) <sub>&#64;AethiQs-Shiwani</sub> | **0** | 1 | <sub>Paramaribo, Suriname</sub> |
-| 182 | [Aiboi Systems](https://github.com/aiboi) <sub>&#64;aiboi</sub> | **0** | 1 | <sub>Suriname</sub> |
-| 183 | [Amit](https://github.com/Amitxyz) <sub>&#64;Amitxyz</sub> | **0** | 1 | <sub>Suriname</sub> |
-| 184 | [Charmain Rahan](https://github.com/Athena101700) <sub>&#64;Athena101700</sub> | **0** | 1 | <sub>Paramaribo</sub> |
-| 185 | [Atief Jokhoe](https://github.com/ATMJ22) <sub>&#64;ATMJ22</sub> | **0** | 1 | <sub>Paramaribo</sub> |
-| 186 | [davidmaxter69](https://github.com/davidmaxter69) <sub>&#64;davidmaxter69</sub> | **0** | 1 | <sub>Surinam</sub> |
-| 187 | [Denzel Rasidin](https://github.com/denzelRasidin) <sub>&#64;denzelRasidin</sub> | **0** | 1 | <sub>Suriname</sub> |
-| 188 | [DOUBLE T PHONE](https://github.com/doubletphone20) <sub>&#64;doubletphone20</sub> | **0** | 1 | <sub>Suriname</sub> |
-| 189 | [Horacio Stjeward](https://github.com/HoracioStjeward) <sub>&#64;HoracioStjeward</sub> | **0** | 1 | <sub>Suriname</sub> |
-| 190 | [Jorge Muyden](https://github.com/jmuyden-zz) <sub>&#64;jmuyden-zz</sub> | **0** | 1 | <sub>Suriname</sub> |
-| 191 | [Givaldo Santos Jr.](https://github.com/Jrkibe) <sub>&#64;Jrkibe</sub> | **0** | 1 | <sub>Suriname</sub> |
-| 192 | [suribet](https://github.com/LJCljc88) <sub>&#64;LJCljc88</sub> | **0** | 1 | <sub>suriname</sub> |
-| 193 | [Manuel Martinez](https://github.com/manumartinez9621-cmd) <sub>&#64;manumartinez9621-cmd</sub> | **0** | 1 | <sub>Paramaribo, Suriname</sub> |
-| 194 | [nicrod](https://github.com/niconez) <sub>&#64;niconez</sub> | **0** | 1 | <sub>Suriname</sub> |
-| 195 | [Nova React](https://github.com/nova-react) <sub>&#64;nova-react</sub> | **0** | 1 | <sub>Suriname</sub> |
-| 196 | [Oleysys Socarras Sosa](https://github.com/oleysys) <sub>&#64;oleysys</sub> | **0** | 1 | <sub>Paramaribo</sub> |
-| 197 | [LionGamerfx](https://github.com/pandagamerfx2748) <sub>&#64;pandagamerfx2748</sub> | **0** | 1 | <sub>Suriname</sub> |
-| 198 | [Danae Geal van Rijn](https://github.com/ScienceInnovation) <sub>&#64;ScienceInnovation</sub> | **0** | 1 | <sub>Suriname</sub> |
-| 199 | [Shari Barron](https://github.com/shariab) <sub>&#64;shariab</sub> | **0** | 1 | <sub>Suriname</sub> |
-| 200 | [Allcellspot](https://github.com/shawn7226791) <sub>&#64;shawn7226791</sub> | **0** | 1 | <sub>Suriname</sub> |
-| 201 | [Terence Hoefdraad](https://github.com/TerenceH) <sub>&#64;TerenceH</sub> | **0** | 1 | <sub>Paramaribo</sub> |
-| 202 | [TomDings](https://github.com/TomDings) <sub>&#64;TomDings</sub> | **0** | 1 | <sub>Suriname</sub> |
-| 203 | [Karin](https://github.com/Tsiusan) <sub>&#64;Tsiusan</sub> | **0** | 1 | <sub>Paramaribo, Suriname</sub> |
-| 204 | [Sidharta Prahladsingh](https://github.com/vvmsid) <sub>&#64;vvmsid</sub> | **0** | 1 | <sub>Paramaribo, Suriname</sub> |
-| 205 | [Yvan](https://github.com/yvanthecomputerguy) <sub>&#64;yvanthecomputerguy</sub> | **0** | 1 | <sub>Suriname</sub> |
-| 206 | [Ashray Baktawar](https://github.com/ashray13) <sub>&#64;ashray13</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 207 | [Tamore](https://github.com/AtomicToxin) <sub>&#64;AtomicToxin</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 208 | [Alex](https://github.com/AvVdeveloper) <sub>&#64;AvVdeveloper</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 209 | [Ashley](https://github.com/believeintheshield) <sub>&#64;believeintheshield</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 210 | [Cascade-Bourntech](https://github.com/Cascade-Bourntech) <sub>&#64;Cascade-Bourntech</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 211 | [cloudenginetech](https://github.com/cloudenginetech) <sub>&#64;cloudenginetech</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 212 | [Dillon](https://github.com/dlln-d) <sub>&#64;dlln-d</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
-| 213 | [Chaguil. Dw](https://github.com/Dwengichagui) <sub>&#64;Dwengichagui</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 214 | [Vorswijk](https://github.com/Fresje) <sub>&#64;Fresje</sub> | **0** | 0 | <sub>Paramaribo</sub> |
-| 215 | [Givaldo Santos Jr.](https://github.com/givaldoso) <sub>&#64;givaldoso</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 216 | [Halo6092](https://github.com/Halo6092) <sub>&#64;Halo6092</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 217 | [Helio Phoeli](https://github.com/heliophoeli) <sub>&#64;heliophoeli</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 218 | [Henk Ramnandanlal](https://github.com/Henkram) <sub>&#64;Henkram</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 219 | [HiLab](https://github.com/HKBLab) <sub>&#64;HKBLab</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 220 | [Ivayel Pawirodikromo](https://github.com/iamivayel) <sub>&#64;iamivayel</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
-| 221 | [iStudy Tech](https://github.com/istudytech70-wq) <sub>&#64;istudytech70-wq</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
-| 222 | [Stichting Itqon](https://github.com/ITQON) <sub>&#64;ITQON</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
-| 223 | [itwasur](https://github.com/itwasur72-cpu) <sub>&#64;itwasur72-cpu</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 224 | [JavaLoods Bar &amp; Kitchen](https://github.com/JavaLoods-sr) <sub>&#64;JavaLoods-sr</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 225 | [Jayniac](https://github.com/Jayniac) <sub>&#64;Jayniac</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 226 | [Jonathan Wong Swie San](https://github.com/jonathandwss) <sub>&#64;jonathandwss</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 227 | [Antonius](https://github.com/JungermanSu) <sub>&#64;JungermanSu</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 228 | [Justin Simson](https://github.com/justinsimson19) <sub>&#64;justinsimson19</sub> | **0** | 0 | <sub>Paramaribo</sub> |
-| 229 | [keithos](https://github.com/keithos) <sub>&#64;keithos</sub> | **0** | 0 | <sub>paramaribo, suriname</sub> |
-| 230 | [kishenie-vvm](https://github.com/kishenie-vvm) <sub>&#64;kishenie-vvm</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
-| 231 | [Kucing Saurus](https://github.com/kucingsaurus) <sub>&#64;kucingsaurus</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 232 | [Tojo Wilney Minio](https://github.com/lantikalang) <sub>&#64;lantikalang</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 233 | [linalina27](https://github.com/linalina27) <sub>&#64;linalina27</sub> | **0** | 0 | <sub>surinam</sub> |
-| 234 | [Luigi](https://github.com/lpunker) <sub>&#64;lpunker</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 235 | [Froku](https://github.com/makdonaldmariennio-glitch) <sub>&#64;makdonaldmariennio-glitch</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 236 | [Asma Noeraisjah Mertodikromo](https://github.com/MertoAsma) <sub>&#64;MertoAsma</sub> | **0** | 0 | <sub>Suriname, Paramaribo</sub> |
-| 237 | [Milton Kensenhuis](https://github.com/MiltonKensenhuis) <sub>&#64;MiltonKensenhuis</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
-| 238 | [Muskaan Mahabier - Assuria](https://github.com/mmahabier) <sub>&#64;mmahabier</sub> | **0** | 0 | <sub>Suriname, Paramaribo</sub> |
-| 239 | [Mmjake lethard](https://github.com/mmjlethardco) <sub>&#64;mmjlethardco</sub> | **0** | 0 | <sub>Patatastraat, Paramaribo, Surin…</sub> |
-| 240 | [Mohabier Sathinder](https://github.com/MohabierSathinder) <sub>&#64;MohabierSathinder</sub> | **0** | 0 | <sub>Suriname, wanica</sub> |
-| 241 | [Transportation Morales Morales N.V.](https://github.com/moralesmoralesnv) <sub>&#64;moralesmoralesnv</sub> | **0** | 0 | <sub>Paramaribo / Suriname</sub> |
-| 242 | [Mousche](https://github.com/Mousche) <sub>&#64;Mousche</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 243 | [Norally Tijtel](https://github.com/ntijtel) <sub>&#64;ntijtel</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
-| 244 | [PimKouwenberg](https://github.com/PimKouwenberg) <sub>&#64;PimKouwenberg</sub> | **0** | 0 | <sub>Paramaribo</sub> |
-| 245 | [Phill Tevreden](https://github.com/pmgteve) <sub>&#64;pmgteve</sub> | **0** | 0 | <sub>Paramaribo</sub> |
-| 246 | [pramlagan](https://github.com/pramlagan) <sub>&#64;pramlagan</sub> | **0** | 0 | <sub>suriname</sub> |
-| 247 | [Prince Joekoe](https://github.com/Prince05-Design) <sub>&#64;Prince05-Design</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 248 | [The Purdy Wijnerman](https://github.com/qwijnerman1995-boop) <sub>&#64;qwijnerman1995-boop</sub> | **0** | 0 | <sub>Paramaribo</sub> |
-| 249 | [Sandrina R. Ramdhani](https://github.com/RandjietaRamdhani) <sub>&#64;RandjietaRamdhani</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 250 | [Ranzo Badal](https://github.com/RanzoBadal) <sub>&#64;RanzoBadal</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
+| 101 | [professorX](https://github.com/haabo1996) <sub>&#64;haabo1996</sub> | **1** | 6 | <sub>paramaribo</sub> |
+| 102 | [Maarten Narain UNASAT](https://github.com/maartennarain) <sub>&#64;maartennarain</sub> | **1** | 6 | <sub>Paramaribo, uriname</sub> |
+| 103 | [Chenine Bipat](https://github.com/chenine-rgb) <sub>&#64;chenine-rgb</sub> | **1** | 5 | <sub>Suriname</sub> |
+| 104 | [R&amp;S Solutions 2025](https://github.com/MAVAwithJAVA) <sub>&#64;MAVAwithJAVA</sub> | **1** | 5 | <sub>Suriname, Paramribo</sub> |
+| 105 | [Eugenio Díaz](https://github.com/TechCheetah) <sub>&#64;TechCheetah</sub> | **1** | 5 | <sub>Paramaribo, Suriname</sub> |
+| 106 | [Kawiesh](https://github.com/kawiesh) <sub>&#64;kawiesh</sub> | **1** | 4 | <sub>Suriname</sub> |
+| 107 | [Suniel Rampadarath](https://github.com/srgith) <sub>&#64;srgith</sub> | **1** | 4 | <sub>Suriname</sub> |
+| 108 | [Fabian Jacott](https://github.com/doctorneon) <sub>&#64;doctorneon</sub> | **1** | 3 | <sub>Suriname</sub> |
+| 109 | [Travis Betterson](https://github.com/Travis-9) <sub>&#64;Travis-9</sub> | **1** | 3 | <sub>Paramaribo</sub> |
+| 110 | [Anthony Cordua](https://github.com/ancordua) <sub>&#64;ancordua</sub> | **1** | 2 | <sub>Paramaribo - Suriname</sub> |
+| 111 | [elirodval](https://github.com/elirodval) <sub>&#64;elirodval</sub> | **1** | 2 | <sub>Paramaribo, Suriname</sub> |
+| 112 | [Jamil Kasan](https://github.com/JamilKasan) <sub>&#64;JamilKasan</sub> | **1** | 2 | <sub>Suriname</sub> |
+| 113 | [Protrade International](https://github.com/ProtradeInternational) <sub>&#64;ProtradeInternational</sub> | **1** | 2 | <sub>Suriname</sub> |
+| 114 | [Giorgio](https://github.com/rokiyuri) <sub>&#64;rokiyuri</sub> | **1** | 2 | <sub>Suriname (South America)</sub> |
+| 115 | [Shivan Soeradj Angnoe](https://github.com/ShivanMavaCore369) <sub>&#64;ShivanMavaCore369</sub> | **1** | 2 | <sub>Paramaribo</sub> |
+| 116 | [Chervin Arno](https://github.com/chervinarno) <sub>&#64;chervinarno</sub> | **1** | 1 | <sub>Paramaribo, Suriname</sub> |
+| 117 | [codename-4885](https://github.com/codename-4885) <sub>&#64;codename-4885</sub> | **1** | 1 | <sub>Republic of Suriname</sub> |
+| 118 | [Carlos Wijders](https://github.com/cwijders) <sub>&#64;cwijders</sub> | **1** | 1 | <sub>Paramaribo, Suriname</sub> |
+| 119 | [Kloudxyz](https://github.com/kloudxyz) <sub>&#64;kloudxyz</sub> | **1** | 1 | <sub>Suriname</sub> |
+| 120 | [LordSMG](https://github.com/lordsmg21) <sub>&#64;lordsmg21</sub> | **1** | 1 | <sub>Paramaribo</sub> |
+| 121 | [Santosh Kanhaisingh](https://github.com/Santosh-Kanhaisingh) <sub>&#64;Santosh-Kanhaisingh</sub> | **1** | 1 | <sub>Suriname</sub> |
+| 122 | [Daniel Stewart](https://github.com/Sapiencethephilosopher) <sub>&#64;Sapiencethephilosopher</sub> | **1** | 1 | <sub>Paramaribo, Suriname</sub> |
+| 123 | [SuriHost](https://github.com/surihost) <sub>&#64;surihost</sub> | **1** | 1 | <sub>Suriname</sub> |
+| 124 | [Vanish Gajadhar Sukul](https://github.com/vanish-vvm) <sub>&#64;vanish-vvm</sub> | **1** | 1 | <sub>Paramaribo, Suriname</sub> |
+| 125 | [VirgAtm](https://github.com/VirgAtm) <sub>&#64;VirgAtm</sub> | **1** | 1 | <sub>Suriname</sub> |
+| 126 | [bombelman](https://github.com/bombelman) <sub>&#64;bombelman</sub> | **1** | 0 | <sub>Suriname</sub> |
+| 127 | [Jadon Wolfgang](https://github.com/Jadon-Wolfgang) <sub>&#64;Jadon-Wolfgang</sub> | **1** | 0 | <sub>suriname</sub> |
+| 128 | [Ryan Soemodihardjo](https://github.com/resvevo) <sub>&#64;resvevo</sub> | **1** | 0 | <sub>Suriname, South America</sub> |
+| 129 | [Sandrina Ramdhani](https://github.com/SandrinaRamdhani) <sub>&#64;SandrinaRamdhani</sub> | **1** | 0 | <sub>Suriname</sub> |
+| 130 | [inovatec suriname](https://github.com/silentonecodes) <sub>&#64;silentonecodes</sub> | **0** | 57 | <sub>suriname</sub> |
+| 131 | [Danick Toikromo](https://github.com/Danteh3-lab) <sub>&#64;Danteh3-lab</sub> | **0** | 24 | <sub>Suriname</sub> |
+| 132 | [hepimen](https://github.com/hepimen) <sub>&#64;hepimen</sub> | **0** | 21 | <sub>Suriname</sub> |
+| 133 | [Shiva Widjesh Bhaggan](https://github.com/widjesh) <sub>&#64;widjesh</sub> | **0** | 20 | <sub>Suriname</sub> |
+| 134 | [Zakkur Lie-A-Ling](https://github.com/Zakkur17) <sub>&#64;Zakkur17</sub> | **0** | 14 | <sub>Suriname</sub> |
+| 135 | [Jairaj Budhu](https://github.com/jairajbudhu) <sub>&#64;jairajbudhu</sub> | **0** | 13 | <sub>Suriname</sub> |
+| 136 | [mi-ann wirjosentono](https://github.com/mwirjo) <sub>&#64;mwirjo</sub> | **0** | 13 | <sub>Suriname</sub> |
+| 137 | [rudy ramdat](https://github.com/rudyramdat) <sub>&#64;rudyramdat</sub> | **0** | 12 | <sub>paramaribo</sub> |
+| 138 | [Ritesh Rajai](https://github.com/RomeoDelta91) <sub>&#64;RomeoDelta91</sub> | **0** | 9 | <sub>Suriname</sub> |
+| 139 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **0** | 9 | <sub>Paramaribo, Suriname</sub> |
+| 140 | [Shivam Dassasingh](https://github.com/ShivamDassa) <sub>&#64;ShivamDassa</sub> | **0** | 8 | <sub>Suriname</sub> |
+| 141 | [sarah](https://github.com/xsarr1) <sub>&#64;xsarr1</sub> | **0** | 8 | <sub>suriname</sub> |
+| 142 | [Michael](https://github.com/themike900) <sub>&#64;themike900</sub> | **0** | 7 | <sub>Paramaribo/Suriname</sub> |
+| 143 | [broamaproicecream](https://github.com/broamaproicecream) <sub>&#64;broamaproicecream</sub> | **0** | 6 | <sub>Suriname (SR)</sub> |
+| 144 | [Ariel C Tavarez](https://github.com/broly1987) <sub>&#64;broly1987</sub> | **0** | 6 | <sub>paramaribo</sub> |
+| 145 | [Dino Cramer](https://github.com/dcramere) <sub>&#64;dcramere</sub> | **0** | 6 | <sub>Suriname</sub> |
+| 146 | [Darren Danoe](https://github.com/FL7W) <sub>&#64;FL7W</sub> | **0** | 6 | <sub>Suriname</sub> |
+| 147 | [Moreno](https://github.com/morenoKerman) <sub>&#64;morenoKerman</sub> | **0** | 6 | <sub>Suriname</sub> |
+| 148 | [Fabian Jacott](https://github.com/fabianjacott) <sub>&#64;fabianjacott</sub> | **0** | 5 | <sub>Suriname</sub> |
+| 149 | [gooberskommunist](https://github.com/gooberskommunist) <sub>&#64;gooberskommunist</sub> | **0** | 5 | <sub>Suriname (SR)</sub> |
+| 150 | [Giovanni Sidoel](https://github.com/gsidoel) <sub>&#64;gsidoel</sub> | **0** | 5 | <sub>Paramaribo, Suriname</sub> |
+| 151 | [Phagoe Prishaant Vishaal](https://github.com/Prishaant) <sub>&#64;Prishaant</sub> | **0** | 5 | <sub>Suriname, Paramaribo</sub> |
+| 152 | [Wishaal Mathoera](https://github.com/Wishaal) <sub>&#64;Wishaal</sub> | **0** | 5 | <sub>Suriname</sub> |
+| 153 | [bambinafatlo](https://github.com/bambinafatlo) <sub>&#64;bambinafatlo</sub> | **0** | 4 | <sub>Suriname (SR)</sub> |
+| 154 | [bosspalladium](https://github.com/bosspalladium) <sub>&#64;bosspalladium</sub> | **0** | 4 | <sub>Suriname (SR)</sub> |
+| 155 | [kafumu](https://github.com/kafumu) <sub>&#64;kafumu</sub> | **0** | 4 | <sub>Suriname, South america</sub> |
+| 156 | [nethermasarukioto](https://github.com/nethermasarukioto) <sub>&#64;nethermasarukioto</sub> | **0** | 4 | <sub>Suriname (SR)</sub> |
+| 157 | [Plauto Rafael De Moura Da Silva](https://github.com/plauto-rafael) <sub>&#64;plauto-rafael</sub> | **0** | 4 | <sub>Paramaribo</sub> |
+| 158 | [Shakeel Ramdhiansing](https://github.com/Shwek07) <sub>&#64;Shwek07</sub> | **0** | 4 | <sub>Suriname</sub> |
+| 159 | [evanminecrafty](https://github.com/evanminecrafty) <sub>&#64;evanminecrafty</sub> | **0** | 3 | <sub>Suriname</sub> |
+| 160 | [Ryan Soemodihardjo](https://github.com/iamresvevo) <sub>&#64;iamresvevo</sub> | **0** | 3 | <sub>Suriname, South America</sub> |
+| 161 | [MarkFuljhari](https://github.com/MarkFuljhari) <sub>&#64;MarkFuljhari</sub> | **0** | 3 | <sub>Wanica, Suriname</sub> |
+| 162 | [Marlon Gemerts](https://github.com/mgemerts) <sub>&#64;mgemerts</sub> | **0** | 3 | <sub>Paramaribo, Suriname</sub> |
+| 163 | [pointanyzbagoc](https://github.com/pointanyzbagoc) <sub>&#64;pointanyzbagoc</sub> | **0** | 3 | <sub>Suriname (SR)</sub> |
+| 164 | [rwico](https://github.com/rico-hub) <sub>&#64;rico-hub</sub> | **0** | 3 | <sub>Paramaribo</sub> |
+| 165 | [TAD HQ](https://github.com/tadhq) <sub>&#64;tadhq</sub> | **0** | 3 | <sub>Suriname</sub> |
+| 166 | [Tim](https://github.com/Tim-Infinitri) <sub>&#64;Tim-Infinitri</sub> | **0** | 3 | <sub>Paramaribo, Suriname</sub> |
+| 167 | [Sushil Ramlal](https://github.com/Adventurekid14) <sub>&#64;Adventurekid14</sub> | **0** | 2 | <sub>Suriname</sub> |
+| 168 | [Spinmaster Ashray](https://github.com/ashrayspin) <sub>&#64;ashrayspin</sub> | **0** | 2 | <sub>Suriname-Paramaribo</sub> |
+| 169 | [Chesed Wolfjager](https://github.com/chesedwolfjager) <sub>&#64;chesedwolfjager</sub> | **0** | 2 | <sub>Wanica, Suriname</sub> |
+| 170 | [Darwin Font Suares](https://github.com/DarwinFontSuarez) <sub>&#64;DarwinFontSuarez</sub> | **0** | 2 | <sub>Suriname</sub> |
+| 171 | [Denzel Rasidin](https://github.com/denzllll) <sub>&#64;denzllll</sub> | **0** | 2 | <sub>Suriname</sub> |
+| 172 | [Ian Toppin](https://github.com/iantoppin95) <sub>&#64;iantoppin95</sub> | **0** | 2 | <sub>Suriname</sub> |
+| 173 | [Alexander.](https://github.com/ilixer2009) <sub>&#64;ilixer2009</sub> | **0** | 2 | <sub>Suriname, Paramaribo.</sub> |
+| 174 | [Ferrence Tjokrokario](https://github.com/itzzferry171-maker) <sub>&#64;itzzferry171-maker</sub> | **0** | 2 | <sub>Suriname, Wanica, Domburg</sub> |
+| 175 | [Laurin Saimbang](https://github.com/laurinsai) <sub>&#64;laurinsai</sub> | **0** | 2 | <sub>Suriname</sub> |
+| 176 | [nbadal263](https://github.com/nbadal263) <sub>&#64;nbadal263</sub> | **0** | 2 | <sub>Paramaribo</sub> |
+| 177 | [laurence](https://github.com/raymond-laurence-wolfgang) <sub>&#64;raymond-laurence-wolfgang</sub> | **0** | 2 | <sub>suriname</sub> |
+| 178 | [SuriRent N.V.](https://github.com/SuriRent) <sub>&#64;SuriRent</sub> | **0** | 2 | <sub>Paramaribo</sub> |
+| 179 | [Oscar](https://github.com/tropimes) <sub>&#64;tropimes</sub> | **0** | 2 | <sub>Suriname</sub> |
+| 180 | [AethiQs-Shiwani](https://github.com/AethiQs-Shiwani) <sub>&#64;AethiQs-Shiwani</sub> | **0** | 1 | <sub>Paramaribo, Suriname</sub> |
+| 181 | [Aiboi Systems](https://github.com/aiboi) <sub>&#64;aiboi</sub> | **0** | 1 | <sub>Suriname</sub> |
+| 182 | [Amit](https://github.com/Amitxyz) <sub>&#64;Amitxyz</sub> | **0** | 1 | <sub>Suriname</sub> |
+| 183 | [Charmain Rahan](https://github.com/Athena101700) <sub>&#64;Athena101700</sub> | **0** | 1 | <sub>Paramaribo</sub> |
+| 184 | [Atief Jokhoe](https://github.com/ATMJ22) <sub>&#64;ATMJ22</sub> | **0** | 1 | <sub>Paramaribo</sub> |
+| 185 | [davidmaxter69](https://github.com/davidmaxter69) <sub>&#64;davidmaxter69</sub> | **0** | 1 | <sub>Surinam</sub> |
+| 186 | [Denzel Rasidin](https://github.com/denzelRasidin) <sub>&#64;denzelRasidin</sub> | **0** | 1 | <sub>Suriname</sub> |
+| 187 | [DOUBLE T PHONE](https://github.com/doubletphone20) <sub>&#64;doubletphone20</sub> | **0** | 1 | <sub>Suriname</sub> |
+| 188 | [Horacio Stjeward](https://github.com/HoracioStjeward) <sub>&#64;HoracioStjeward</sub> | **0** | 1 | <sub>Suriname</sub> |
+| 189 | [Jorge Muyden](https://github.com/jmuyden-zz) <sub>&#64;jmuyden-zz</sub> | **0** | 1 | <sub>Suriname</sub> |
+| 190 | [Givaldo Santos Jr.](https://github.com/Jrkibe) <sub>&#64;Jrkibe</sub> | **0** | 1 | <sub>Suriname</sub> |
+| 191 | [suribet](https://github.com/LJCljc88) <sub>&#64;LJCljc88</sub> | **0** | 1 | <sub>suriname</sub> |
+| 192 | [Manuel Martinez](https://github.com/manumartinez9621-cmd) <sub>&#64;manumartinez9621-cmd</sub> | **0** | 1 | <sub>Paramaribo, Suriname</sub> |
+| 193 | [nicrod](https://github.com/niconez) <sub>&#64;niconez</sub> | **0** | 1 | <sub>Suriname</sub> |
+| 194 | [Nova React](https://github.com/nova-react) <sub>&#64;nova-react</sub> | **0** | 1 | <sub>Suriname</sub> |
+| 195 | [Oleysys Socarras Sosa](https://github.com/oleysys) <sub>&#64;oleysys</sub> | **0** | 1 | <sub>Paramaribo</sub> |
+| 196 | [LionGamerfx](https://github.com/pandagamerfx2748) <sub>&#64;pandagamerfx2748</sub> | **0** | 1 | <sub>Suriname</sub> |
+| 197 | [Danae Geal van Rijn](https://github.com/ScienceInnovation) <sub>&#64;ScienceInnovation</sub> | **0** | 1 | <sub>Suriname</sub> |
+| 198 | [Shari Barron](https://github.com/shariab) <sub>&#64;shariab</sub> | **0** | 1 | <sub>Suriname</sub> |
+| 199 | [Allcellspot](https://github.com/shawn7226791) <sub>&#64;shawn7226791</sub> | **0** | 1 | <sub>Suriname</sub> |
+| 200 | [Terence Hoefdraad](https://github.com/TerenceH) <sub>&#64;TerenceH</sub> | **0** | 1 | <sub>Paramaribo</sub> |
+| 201 | [TomDings](https://github.com/TomDings) <sub>&#64;TomDings</sub> | **0** | 1 | <sub>Suriname</sub> |
+| 202 | [Karin](https://github.com/Tsiusan) <sub>&#64;Tsiusan</sub> | **0** | 1 | <sub>Paramaribo, Suriname</sub> |
+| 203 | [Sidharta Prahladsingh](https://github.com/vvmsid) <sub>&#64;vvmsid</sub> | **0** | 1 | <sub>Paramaribo, Suriname</sub> |
+| 204 | [Yvan](https://github.com/yvanthecomputerguy) <sub>&#64;yvanthecomputerguy</sub> | **0** | 1 | <sub>Suriname</sub> |
+| 205 | [Ashray Baktawar](https://github.com/ashray13) <sub>&#64;ashray13</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 206 | [Tamore](https://github.com/AtomicToxin) <sub>&#64;AtomicToxin</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 207 | [Alex](https://github.com/AvVdeveloper) <sub>&#64;AvVdeveloper</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 208 | [Ashley](https://github.com/believeintheshield) <sub>&#64;believeintheshield</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 209 | [Cascade-Bourntech](https://github.com/Cascade-Bourntech) <sub>&#64;Cascade-Bourntech</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 210 | [cloudenginetech](https://github.com/cloudenginetech) <sub>&#64;cloudenginetech</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 211 | [Dillon](https://github.com/dlln-d) <sub>&#64;dlln-d</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
+| 212 | [Chaguil. Dw](https://github.com/Dwengichagui) <sub>&#64;Dwengichagui</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 213 | [Vorswijk](https://github.com/Fresje) <sub>&#64;Fresje</sub> | **0** | 0 | <sub>Paramaribo</sub> |
+| 214 | [Givaldo Santos Jr.](https://github.com/givaldoso) <sub>&#64;givaldoso</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 215 | [Halo6092](https://github.com/Halo6092) <sub>&#64;Halo6092</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 216 | [Helio Phoeli](https://github.com/heliophoeli) <sub>&#64;heliophoeli</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 217 | [Henk Ramnandanlal](https://github.com/Henkram) <sub>&#64;Henkram</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 218 | [HiLab](https://github.com/HKBLab) <sub>&#64;HKBLab</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 219 | [Ivayel Pawirodikromo](https://github.com/iamivayel) <sub>&#64;iamivayel</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
+| 220 | [iStudy Tech](https://github.com/istudytech70-wq) <sub>&#64;istudytech70-wq</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
+| 221 | [Stichting Itqon](https://github.com/ITQON) <sub>&#64;ITQON</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
+| 222 | [itwasur](https://github.com/itwasur72-cpu) <sub>&#64;itwasur72-cpu</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 223 | [JavaLoods Bar &amp; Kitchen](https://github.com/JavaLoods-sr) <sub>&#64;JavaLoods-sr</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 224 | [Jayniac](https://github.com/Jayniac) <sub>&#64;Jayniac</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 225 | [Jonathan Wong Swie San](https://github.com/jonathandwss) <sub>&#64;jonathandwss</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 226 | [Antonius](https://github.com/JungermanSu) <sub>&#64;JungermanSu</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 227 | [Justin Simson](https://github.com/justinsimson19) <sub>&#64;justinsimson19</sub> | **0** | 0 | <sub>Paramaribo</sub> |
+| 228 | [keithos](https://github.com/keithos) <sub>&#64;keithos</sub> | **0** | 0 | <sub>paramaribo, suriname</sub> |
+| 229 | [kishenie-vvm](https://github.com/kishenie-vvm) <sub>&#64;kishenie-vvm</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
+| 230 | [Kucing Saurus](https://github.com/kucingsaurus) <sub>&#64;kucingsaurus</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 231 | [Tojo Wilney Minio](https://github.com/lantikalang) <sub>&#64;lantikalang</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 232 | [linalina27](https://github.com/linalina27) <sub>&#64;linalina27</sub> | **0** | 0 | <sub>surinam</sub> |
+| 233 | [Luigi](https://github.com/lpunker) <sub>&#64;lpunker</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 234 | [Froku](https://github.com/makdonaldmariennio-glitch) <sub>&#64;makdonaldmariennio-glitch</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 235 | [Asma Noeraisjah Mertodikromo](https://github.com/MertoAsma) <sub>&#64;MertoAsma</sub> | **0** | 0 | <sub>Suriname, Paramaribo</sub> |
+| 236 | [Milton Kensenhuis](https://github.com/MiltonKensenhuis) <sub>&#64;MiltonKensenhuis</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
+| 237 | [Muskaan Mahabier - Assuria](https://github.com/mmahabier) <sub>&#64;mmahabier</sub> | **0** | 0 | <sub>Suriname, Paramaribo</sub> |
+| 238 | [Mmjake lethard](https://github.com/mmjlethardco) <sub>&#64;mmjlethardco</sub> | **0** | 0 | <sub>Patatastraat, Paramaribo, Surin…</sub> |
+| 239 | [Mohabier Sathinder](https://github.com/MohabierSathinder) <sub>&#64;MohabierSathinder</sub> | **0** | 0 | <sub>Suriname, wanica</sub> |
+| 240 | [Transportation Morales Morales N.V.](https://github.com/moralesmoralesnv) <sub>&#64;moralesmoralesnv</sub> | **0** | 0 | <sub>Paramaribo / Suriname</sub> |
+| 241 | [Mousche](https://github.com/Mousche) <sub>&#64;Mousche</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 242 | [Norally Tijtel](https://github.com/ntijtel) <sub>&#64;ntijtel</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
+| 243 | [PimKouwenberg](https://github.com/PimKouwenberg) <sub>&#64;PimKouwenberg</sub> | **0** | 0 | <sub>Paramaribo</sub> |
+| 244 | [Phill Tevreden](https://github.com/pmgteve) <sub>&#64;pmgteve</sub> | **0** | 0 | <sub>Paramaribo</sub> |
+| 245 | [pramlagan](https://github.com/pramlagan) <sub>&#64;pramlagan</sub> | **0** | 0 | <sub>suriname</sub> |
+| 246 | [Prince Joekoe](https://github.com/Prince05-Design) <sub>&#64;Prince05-Design</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 247 | [The Purdy Wijnerman](https://github.com/qwijnerman1995-boop) <sub>&#64;qwijnerman1995-boop</sub> | **0** | 0 | <sub>Paramaribo</sub> |
+| 248 | [Sandrina R. Ramdhani](https://github.com/RandjietaRamdhani) <sub>&#64;RandjietaRamdhani</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 249 | [Ranzo Badal](https://github.com/RanzoBadal) <sub>&#64;RanzoBadal</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
+| 250 | [Ravin](https://github.com/RavinTikai) <sub>&#64;RavinTikai</sub> | **0** | 0 | <sub>Suriname</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 251–268</b></summary>
+<summary><b>Ranks 251–267</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Ravin](https://github.com/RavinTikai) <sub>&#64;RavinTikai</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 252 | [remayo ritfeld](https://github.com/Remayo69) <sub>&#64;Remayo69</sub> | **0** | 0 | <sub>south America, Suriname,Paramar…</sub> |
-| 253 | [Replica17](https://github.com/Replica17) <sub>&#64;Replica17</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 254 | [Sander Sietsma](https://github.com/SanSiets73) <sub>&#64;SanSiets73</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
-| 255 | [saridjo](https://github.com/saridjo) <sub>&#64;saridjo</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 256 | [SDMO IT](https://github.com/sdmoit) <sub>&#64;sdmoit</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 257 | [Shailendra](https://github.com/Shailendraxyz) <sub>&#64;Shailendraxyz</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 258 | [Shreya](https://github.com/ShreyaSadhoe) <sub>&#64;ShreyaSadhoe</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 259 | [James](https://github.com/sioinn) <sub>&#64;sioinn</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 260 | [SkyHost](https://github.com/skyhost) <sub>&#64;skyhost</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 261 | [The Courier Six](https://github.com/TheCourierSix) <sub>&#64;TheCourierSix</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 262 | [The Math Bees](https://github.com/themathbees-Angela) <sub>&#64;themathbees-Angela</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 263 | [Tim](https://github.com/thoseinspace) <sub>&#64;thoseinspace</sub> | **0** | 0 | <sub>Paramaribo</sub> |
-| 264 | [Veditam Bishoen](https://github.com/VeditamB) <sub>&#64;VeditamB</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
-| 265 | [vil noordzee](https://github.com/vilnoord) <sub>&#64;vilnoord</sub> | **0** | 0 | <sub>paramaribo,suriname</sub> |
-| 266 | [Vivek Ramsodit](https://github.com/vivekunasat) <sub>&#64;vivekunasat</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 267 | [Datasur Software Development](https://github.com/WebDevDatasur) <sub>&#64;WebDevDatasur</sub> | **0** | 0 | <sub>Suriname</sub> |
-| 268 | [Merkhad Luigton](https://github.com/xiaofuse) <sub>&#64;xiaofuse</sub> | **0** | 0 | <sub>Suriname, Paramaribo</sub> |
+| 251 | [remayo ritfeld](https://github.com/Remayo69) <sub>&#64;Remayo69</sub> | **0** | 0 | <sub>south America, Suriname,Paramar…</sub> |
+| 252 | [Replica17](https://github.com/Replica17) <sub>&#64;Replica17</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 253 | [Sander Sietsma](https://github.com/SanSiets73) <sub>&#64;SanSiets73</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
+| 254 | [saridjo](https://github.com/saridjo) <sub>&#64;saridjo</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 255 | [SDMO IT](https://github.com/sdmoit) <sub>&#64;sdmoit</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 256 | [Shailendra](https://github.com/Shailendraxyz) <sub>&#64;Shailendraxyz</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 257 | [Shreya](https://github.com/ShreyaSadhoe) <sub>&#64;ShreyaSadhoe</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 258 | [James](https://github.com/sioinn) <sub>&#64;sioinn</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 259 | [SkyHost](https://github.com/skyhost) <sub>&#64;skyhost</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 260 | [The Courier Six](https://github.com/TheCourierSix) <sub>&#64;TheCourierSix</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 261 | [The Math Bees](https://github.com/themathbees-Angela) <sub>&#64;themathbees-Angela</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 262 | [Tim](https://github.com/thoseinspace) <sub>&#64;thoseinspace</sub> | **0** | 0 | <sub>Paramaribo</sub> |
+| 263 | [Veditam Bishoen](https://github.com/VeditamB) <sub>&#64;VeditamB</sub> | **0** | 0 | <sub>Paramaribo, Suriname</sub> |
+| 264 | [vil noordzee](https://github.com/vilnoord) <sub>&#64;vilnoord</sub> | **0** | 0 | <sub>paramaribo,suriname</sub> |
+| 265 | [Vivek Ramsodit](https://github.com/vivekunasat) <sub>&#64;vivekunasat</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 266 | [Datasur Software Development](https://github.com/WebDevDatasur) <sub>&#64;WebDevDatasur</sub> | **0** | 0 | <sub>Suriname</sub> |
+| 267 | [Merkhad Luigton](https://github.com/xiaofuse) <sub>&#64;xiaofuse</sub> | **0** | 0 | <sub>Suriname, Paramaribo</sub> |
 
 </details>
 
@@ -919,7 +918,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Paramaribo | 82 | ████████ | #4 <a href="https://github.com/nerkarso">&#64;nerkarso</a> |
-| Suriname (SR) | 6 | ▋ | #144 <a href="https://github.com/broamaproicecream">&#64;broamaproicecream</a> |
+| Suriname (SR) | 6 | ▋ | #143 <a href="https://github.com/broamaproicecream">&#64;broamaproicecream</a> |
 | Surinam | 3 | ▎ | #51 <a href="https://github.com/grupodelu">&#64;grupodelu</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -931,7 +930,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 268 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 267 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 26 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

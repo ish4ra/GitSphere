@@ -458,6 +458,15 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/devnoname120"><img src="https://avatars.githubusercontent.com/u/2824100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devnoname120"><b>Paul</b></a><br><sub>&#64;devnoname120 · 411 followers</sub></td>
+<td align="right"><b>1,454</b></td>
+<td align="right">982</td>
+<td align="right">272</td>
+<td align="right">58</td>
+<td align="right">57</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/FrancescoSaverioZuppichini"><img src="https://avatars.githubusercontent.com/u/15908060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancescoSaverioZuppichini"><b>Francesco Saverio Zuppichini</b></a><br><sub>&#64;FrancescoSaverioZuppichini · 1,300 followers</sub></td>
 <td align="right"><b>1,402</b></td>
 <td align="right">999</td>
@@ -466,22 +475,13 @@
 <td align="right">45</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/tiero"><img src="https://avatars.githubusercontent.com/u/3596602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiero"><b>Marco Argentieri</b></a><br><sub>&#64;tiero · 292 followers</sub></td>
 <td align="right"><b>1,402</b></td>
 <td align="right">855</td>
 <td align="right">371</td>
 <td align="right">75</td>
 <td align="right">84</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/devnoname120"><img src="https://avatars.githubusercontent.com/u/2824100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devnoname120"><b>Paul</b></a><br><sub>&#64;devnoname120 · 411 followers</sub></td>
-<td align="right"><b>1,396</b></td>
-<td align="right">944</td>
-<td align="right">265</td>
-<td align="right">45</td>
-<td align="right">57</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -557,12 +557,12 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/stapelberg"><img src="https://avatars.githubusercontent.com/u/55506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stapelberg"><b>Michael Stapelberg</b></a><br><sub>&#64;stapelberg · 1,741 followers</sub></td>
-<td align="right"><b>1,150</b></td>
-<td align="right">1,015</td>
-<td align="right">34</td>
-<td align="right">60</td>
-<td align="right">29</td>
+<td><a href="https://github.com/stapelberg"><img src="https://avatars.githubusercontent.com/u/55506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stapelberg"><b>Michael Stapelberg</b></a><br><sub>&#64;stapelberg · 1,740 followers</sub></td>
+<td align="right"><b>1,161</b></td>
+<td align="right">1,039</td>
+<td align="right">32</td>
+<td align="right">53</td>
+<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -729,11 +729,11 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/aymenfurter"><img src="https://avatars.githubusercontent.com/u/20464460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymenfurter"><b>Aymen</b></a><br><sub>&#64;aymenfurter · 186 followers</sub></td>
-<td align="right"><b>637</b></td>
-<td align="right">354</td>
-<td align="right">87</td>
+<td align="right"><b>627</b></td>
+<td align="right">338</td>
+<td align="right">92</td>
 <td align="right">109</td>
-<td align="right">59</td>
+<td align="right">60</td>
 </tr>
 <tr>
 <td align="right">80</td>

@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/glouppe"><img src="https://avatars.githubusercontent.com/u/477771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glouppe"><b>Gilles Louppe</b></a><br><sub>&#64;glouppe · 1,250 followers</sub></td>
+<td><a href="https://github.com/glouppe"><img src="https://avatars.githubusercontent.com/u/477771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glouppe"><b>Gilles Louppe</b></a><br><sub>&#64;glouppe · 1,249 followers</sub></td>
 <td align="right"><b>1,560</b></td>
 <td align="right">1,552</td>
 <td align="right">0</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/AndrewRadev"><img src="https://avatars.githubusercontent.com/u/124255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewRadev"><b>Andrew Radev</b></a><br><sub>&#64;AndrewRadev · 619 followers</sub></td>
+<td><a href="https://github.com/AndrewRadev"><img src="https://avatars.githubusercontent.com/u/124255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewRadev"><b>Andrew Radev</b></a><br><sub>&#64;AndrewRadev · 618 followers</sub></td>
 <td align="right"><b>592</b></td>
 <td align="right">542</td>
 <td align="right">28</td>
@@ -854,21 +854,21 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/gbaeke"><img src="https://avatars.githubusercontent.com/u/8395842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gbaeke"><b>Geert Baeke</b></a><br><sub>&#64;gbaeke · 201 followers</sub></td>
+<td align="right"><b>472</b></td>
+<td align="right">384</td>
+<td align="right">26</td>
+<td align="right">0</td>
+<td align="right">21</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/TimBroddin"><img src="https://avatars.githubusercontent.com/u/528287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TimBroddin"><b>Tim Broddin</b></a><br><sub>&#64;TimBroddin · 87 followers</sub></td>
 <td align="right"><b>469</b></td>
 <td align="right">420</td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/gbaeke"><img src="https://avatars.githubusercontent.com/u/8395842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gbaeke"><b>Geert Baeke</b></a><br><sub>&#64;gbaeke · 201 followers</sub></td>
-<td align="right"><b>439</b></td>
-<td align="right">357</td>
-<td align="right">26</td>
-<td align="right">0</td>
-<td align="right">19</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -974,8 +974,8 @@
 | 138 | [Jan Vandepitte](https://github.com/yenwel) <sub>&#64;yenwel</sub> | **91** | 76 | 11 | 0 | 0 |
 | 139 | [Dzhelianchyk](https://github.com/9elmaz9) <sub>&#64;9elmaz9</sub> | **85** | 79 | 0 | 0 | 0 |
 | 140 | [ghuysmans](https://github.com/ghuysmans) <sub>&#64;ghuysmans</sub> | **73** | 59 | 3 | 0 | 1 |
-| 141 | [Thomas Coopman](https://github.com/tcoopman) <sub>&#64;tcoopman</sub> | **59** | 46 | 2 | 0 | 8 |
-| 142 | [redfast00](https://github.com/redfast00) <sub>&#64;redfast00</sub> | **59** | 26 | 4 | 2 | 22 |
+| 141 | [redfast00](https://github.com/redfast00) <sub>&#64;redfast00</sub> | **59** | 26 | 4 | 2 | 22 |
+| 142 | [Thomas Coopman](https://github.com/tcoopman) <sub>&#64;tcoopman</sub> | **57** | 46 | 2 | 0 | 6 |
 | 143 | [Robin Herbots](https://github.com/RobinHerbots) <sub>&#64;RobinHerbots</sub> | **55** | 41 | 0 | 6 | 1 |
 | 144 | [Corentin Leruth](https://github.com/tatchi) <sub>&#64;tatchi</sub> | **55** | 22 | 22 | 3 | 1 |
 | 145 | [goffinet](https://github.com/goffinet) <sub>&#64;goffinet</sub> | **52** | 45 | 3 | 0 | 0 |
@@ -989,10 +989,10 @@
 | 153 | [Prince Krampah](https://github.com/Princekrampah) <sub>&#64;Princekrampah</sub> | **29** | 15 | 4 | 3 | 0 |
 | 154 | [David Delabassée](https://github.com/delabassee) <sub>&#64;delabassee</sub> | **27** | 21 | 1 | 4 | 0 |
 | 155 | [Shakil Ahmmed](https://github.com/ShakilAhmmed) <sub>&#64;ShakilAhmmed</sub> | **25** | 23 | 1 | 0 | 0 |
-| 156 | [Chris Browet](https://github.com/koying) <sub>&#64;koying</sub> | **24** | 7 | 4 | 0 | 7 |
-| 157 | [Geoffrey De Smet](https://github.com/ge0ffrey) <sub>&#64;ge0ffrey</sub> | **24** | 4 | 5 | 1 | 14 |
-| 158 | [paul van bladel](https://github.com/paulvanbladel) <sub>&#64;paulvanbladel</sub> | **23** | 17 | 0 | 1 | 3 |
-| 159 | [Casper Iversen](https://github.com/casperiv0) <sub>&#64;casperiv0</sub> | **23** | 11 | 8 | 2 | 0 |
+| 156 | [Geoffrey De Smet](https://github.com/ge0ffrey) <sub>&#64;ge0ffrey</sub> | **24** | 4 | 5 | 1 | 14 |
+| 157 | [paul van bladel](https://github.com/paulvanbladel) <sub>&#64;paulvanbladel</sub> | **23** | 17 | 0 | 1 | 3 |
+| 158 | [Casper Iversen](https://github.com/casperiv0) <sub>&#64;casperiv0</sub> | **23** | 11 | 8 | 2 | 0 |
+| 159 | [Chris Browet](https://github.com/koying) <sub>&#64;koying</sub> | **23** | 5 | 4 | 0 | 7 |
 | 160 | [Tim De Pauw](https://github.com/timdp) <sub>&#64;timdp</sub> | **21** | 12 | 5 | 0 | 0 |
 | 161 | [Nicolas Vanhoren](https://github.com/nicolas-van) <sub>&#64;nicolas-van</sub> | **20** | 19 | 1 | 0 | 0 |
 | 162 | [Ruben Vermeersch](https://github.com/rubenv) <sub>&#64;rubenv</sub> | **20** | 13 | 3 | 0 | 1 |

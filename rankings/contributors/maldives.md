@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/reseachrandomv"><img src="https://avatars.githubusercontent.com/u/336549507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reseachrandomv"><b>Fathimath Malaak Jaufar</b></a><br><sub>&#64;reseachrandomv · 9 followers</sub></td>
+<td><a href="https://github.com/reseachrandomv"><img src="https://avatars.githubusercontent.com/u/336549507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reseachrandomv"><b>Fathimath Malaak Jaufar</b></a><br><sub>&#64;reseachrandomv · 8 followers</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">242</td>
 <td align="right">21</td>
@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/WovenCoast"><img src="https://avatars.githubusercontent.com/u/44475239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WovenCoast"><b>FlameXode</b></a><br><sub>&#64;WovenCoast · 23 followers</sub></td>
+<td align="right"><b>257</b></td>
+<td align="right">249</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/xahiru"><img src="https://avatars.githubusercontent.com/u/766198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xahiru"><b>Ahmed Zahir</b></a><br><sub>&#64;xahiru · 45 followers</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">160</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/aliaafee"><img src="https://avatars.githubusercontent.com/u/25876409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliaafee"><b>Ali Aafee</b></a><br><sub>&#64;aliaafee · 13 followers</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">232</td>
@@ -241,21 +250,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/zxeenu"><img src="https://avatars.githubusercontent.com/u/51918847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zxeenu"><b>Ziaan</b></a><br><sub>&#64;zxeenu · 7 followers</sub></td>
 <td align="right"><b>227</b></td>
 <td align="right">217</td>
 <td align="right">2</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/WovenCoast"><img src="https://avatars.githubusercontent.com/u/44475239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WovenCoast"><b>FlameXode</b></a><br><sub>&#64;WovenCoast · 23 followers</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">208</td>
-<td align="right">1</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -431,21 +431,21 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/majudhu"><img src="https://avatars.githubusercontent.com/u/19705475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majudhu"><b>Majudhu</b></a><br><sub>&#64;majudhu · 34 followers</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">114</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/BlazeMV"><img src="https://avatars.githubusercontent.com/u/24711991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlazeMV"><b>Adam Dawood</b></a><br><sub>&#64;BlazeMV · 1 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">109</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">3</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/majudhu"><img src="https://avatars.githubusercontent.com/u/19705475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majudhu"><b>Majudhu</b></a><br><sub>&#64;majudhu · 35 followers</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">113</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/nafeef123"><img src="https://avatars.githubusercontent.com/u/73785016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nafeef123"><b>Mafeef123</b></a><br><sub>&#64;nafeef123 · 63 followers</sub></td>
+<td><a href="https://github.com/nafeef123"><img src="https://avatars.githubusercontent.com/u/73785016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nafeef123"><b>Mafeef123</b></a><br><sub>&#64;nafeef123 · 62 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td align="right">19</td>
@@ -975,7 +975,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **191** | #8 |
 | 🥈 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **158** | #5 |
-| 🥉 | [Ahmed Zahir](https://github.com/xahiru) <sub>&#64;xahiru</sub> | **62** | #23 |
+| 🥉 | [Ahmed Zahir](https://github.com/xahiru) <sub>&#64;xahiru</sub> | **62** | #24 |
 | 4 | [72](https://github.com/72sevenzy2) <sub>&#64;72sevenzy2</sub> | **53** | #3 |
 | 5 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **52** | #11 |
 | 6 | [Nattu Adnan](https://github.com/reallynattu) <sub>&#64;reallynattu</sub> | **47** | #54 |
@@ -1029,7 +1029,7 @@
 - **Measured:** 163 of 885 discovered developers (722 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 19 of 68 in round 1.
+- **Location discovery:** term 22 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

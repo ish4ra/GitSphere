@@ -539,15 +539,6 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/mystroken"><img src="https://avatars.githubusercontent.com/u/9021722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mystroken"><b>Mystro Ken</b></a><br><sub>&#64;mystroken · 140 followers</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">110</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/Rodrick124"><img src="https://avatars.githubusercontent.com/u/53835935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rodrick124"><b>ILUFUNG RODRICK YOUNYI</b></a><br><sub>&#64;Rodrick124 · 0 followers</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">78</td>
@@ -556,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Eyongkevin"><img src="https://avatars.githubusercontent.com/u/20579939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eyongkevin"><b>Eyong Kevin</b></a><br><sub>&#64;Eyongkevin · 50 followers</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">71</td>
@@ -565,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/brhms06"><img src="https://avatars.githubusercontent.com/u/154813969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brhms06"><b>0x Zeus</b></a><br><sub>&#64;brhms06 · 0 followers</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">93</td>
@@ -574,7 +565,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Emmanueltt21"><img src="https://avatars.githubusercontent.com/u/81640127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanueltt21"><b>Emmanuel Taah</b></a><br><sub>&#64;Emmanueltt21 · 0 followers</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">97</td>
@@ -583,11 +574,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Daniel-TheProgrammer"><img src="https://avatars.githubusercontent.com/u/60320246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daniel-TheProgrammer"><b>Nji Daniel</b></a><br><sub>&#64;Daniel-TheProgrammer · 226 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">83</td>
 <td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/mystroken"><img src="https://avatars.githubusercontent.com/u/9021722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mystroken"><b>Mystro Ken</b></a><br><sub>&#64;mystroken · 140 followers</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">95</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

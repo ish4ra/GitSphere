@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>517</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>517</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GE.json">JSON</a>
 
 </div>
 
@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/watscho"><img src="https://avatars.githubusercontent.com/u/35995947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/watscho"><b>vacho</b></a><br><sub>&#64;watscho</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">0</td>
-<td><sub>Tbilisi, Georgia.</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/ABGEO"><img src="https://avatars.githubusercontent.com/u/19558543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABGEO"><b>Temuri Takalandze</b></a><br><sub>&#64;ABGEO</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">0</td>
 <td><sub>Tbilisi, Georgia</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/watscho"><img src="https://avatars.githubusercontent.com/u/35995947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/watscho"><b>vacho</b></a><br><sub>&#64;watscho</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">0</td>
+<td><sub>Tbilisi, Georgia.</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -756,8 +756,8 @@
 | 122 | [Sandro Takaishvili](https://github.com/UnryzeC) <sub>&#64;UnryzeC</sub> | **41** | 11 | <sub>Georgia, Tbilisi</sub> |
 | 123 | [Ivan Dmitriev](https://github.com/idmitriev) <sub>&#64;idmitriev</sub> | **41** | 0 | <sub>Tbilisi</sub> |
 | 124 | [Georgii Bukharov](https://github.com/souljorje) <sub>&#64;souljorje</sub> | **41** | 0 | <sub>Tbilisi, Georgia</sub> |
-| 125 | [Dmitrii Shelomentsev](https://github.com/shelomentsevd) <sub>&#64;shelomentsevd</sub> | **40** | 47 | <sub>Tbilisi</sub> |
-| 126 | [Vladimir Kidiaev](https://github.com/krios2146) <sub>&#64;krios2146</sub> | **40** | 0 | <sub>Georgia, Tbilisi</sub> |
+| 125 | [Vladimir Kidiaev](https://github.com/krios2146) <sub>&#64;krios2146</sub> | **40** | 73 | <sub>Georgia, Tbilisi</sub> |
+| 126 | [Dmitrii Shelomentsev](https://github.com/shelomentsevd) <sub>&#64;shelomentsevd</sub> | **40** | 47 | <sub>Tbilisi</sub> |
 | 127 | [Giorgi Merabishvili](https://github.com/gmerabishvili) <sub>&#64;gmerabishvili</sub> | **38** | 7 | <sub>Tbilisi, Georgia</sub> |
 | 128 | [Goga Patarkatsishvili](https://github.com/entGriff) <sub>&#64;entGriff</sub> | **38** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 129 | [Mikhail Burshteyn](https://github.com/m-burst) <sub>&#64;m-burst</sub> | **38** | 0 | <sub>Tbilisi, Georgia</sub> |
@@ -778,7 +778,7 @@
 | 144 | [Shota Ioramashvili](https://github.com/ioramashvili) <sub>&#64;ioramashvili</sub> | **29** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 145 | [T0ha](https://github.com/T0ha) <sub>&#64;T0ha</sub> | **29** | 0 | <sub>Batumi, Georgia</sub> |
 | 146 | [RatiRukhadze](https://github.com/Heyosseus) <sub>&#64;Heyosseus</sub> | **28** | 0 | <sub>Tbilisi</sub> |
-| 147 | [Mikhail Mezyakov](https://github.com/aluminiumgeek) <sub>&#64;aluminiumgeek</sub> | **27** | 0 | <sub>Batumi, Georgia</sub> |
+| 147 | [Mikhail Mezyakov](https://github.com/aluminiumgeek) <sub>&#64;aluminiumgeek</sub> | **27** | 35 | <sub>Batumi, Georgia</sub> |
 | 148 | [Artur Babichev](https://github.com/softartdev) <sub>&#64;softartdev</sub> | **27** | 0 | <sub>Tbilisi</sub> |
 | 149 | [Mishiko Okropiridze](https://github.com/namper) <sub>&#64;namper</sub> | **26** | 80 | <sub>Tbilisi, Georgia (საქართველო)</sub> |
 | 150 | [Alex Antonov](https://github.com/asiniy) <sub>&#64;asiniy</sub> | **26** | 0 | <sub>Tbilisi, Georgia</sub> |

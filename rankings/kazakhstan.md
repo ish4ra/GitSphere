@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 574</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 96</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 577</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 96</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Madi-S.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Madi-S/Lead-Generation"><b>Madi-S/Lead-Generation</b></a><br><sub>Python script, which empowers people with no programming background to generate robust leads on a mass scale. This repo…</sub></td>
-<td align="right"><b>699</b></td>
+<td align="right"><b>701</b></td>
 <td align="right">113</td>
 <td>Python</td>
 </tr>
@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/it-projects-llc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/it-projects-llc/odoo-saas-tools"><b>it-projects-llc/odoo-saas-tools</b></a><br><sub>Odoo SaaS Tools — tools for SaaS Businesses. Sale and manage Odoo databases.</sub></td>
-<td align="right"><b>638</b></td>
-<td align="right">598</td>
+<td align="right"><b>637</b></td>
+<td align="right">599</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/vi-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vi-k/bubble"><b>vi-k/bubble</b></a><br><sub>Speech bubble for Flutter</sub></td>
 <td align="right"><b>268</b></td>
-<td align="right">59</td>
+<td align="right">58</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -494,8 +494,8 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/AGGIB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AGGIB/Stroq"><b>AGGIB/Stroq</b></a><br><sub>Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local ho…</sub></td>
-<td align="right"><b>263</b></td>
-<td align="right">23</td>
+<td align="right"><b>264</b></td>
+<td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>

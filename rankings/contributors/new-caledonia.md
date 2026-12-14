@@ -260,19 +260,19 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/angelkae7"><img src="https://avatars.githubusercontent.com/u/175461824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelkae7"><b>Angèle KALOI</b></a><br><sub>&#64;angelkae7 · 0 followers</sub></td>
+<td><a href="https://github.com/thomaswithlinux"><img src="https://avatars.githubusercontent.com/u/134589323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomaswithlinux"><b>Thomas</b></a><br><sub>&#64;thomaswithlinux · 0 followers</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">41</td>
-<td align="right">0</td>
+<td align="right">30</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/thomaswithlinux"><img src="https://avatars.githubusercontent.com/u/134589323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomaswithlinux"><b>Thomas</b></a><br><sub>&#64;thomaswithlinux · 0 followers</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">30</td>
-<td align="right">8</td>
+<td><a href="https://github.com/angelkae7"><img src="https://avatars.githubusercontent.com/u/175461824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelkae7"><b>Angèle KALOI</b></a><br><sub>&#64;angelkae7 · 0 followers</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">40</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -835,7 +835,7 @@
 - **Measured:** 159 of 320 discovered developers (161 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 23 of 65 in round 1.
+- **Location discovery:** term 26 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

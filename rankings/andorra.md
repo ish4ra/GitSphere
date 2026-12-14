@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus"><b>Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus</b></a><br><sub>Notes on enabling GPU-to-GPU (p2p) data exchange</sub></td>
-<td align="right"><b>296</b></td>
-<td align="right">37</td>
+<td align="right"><b>300</b></td>
+<td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>

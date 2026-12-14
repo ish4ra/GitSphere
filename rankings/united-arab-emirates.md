@@ -613,14 +613,14 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/QuantJourneyOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuantJourneyOrg/quantjourney-bt"><b>QuantJourneyOrg/quantjourney-bt</b></a><br><sub>QuantJourney Backtester</sub></td>
-<td align="right"><b>743</b></td>
+<td align="right"><b>744</b></td>
 <td align="right">274</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/acmbpdc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acmbpdc/openlib.cs"><b>acmbpdc/openlib.cs</b></a><br><sub>📚 A Collection of Free &amp; Open Resources for University Coursework in Computer Science.</sub></td>
-<td align="right"><b>741</b></td>
+<td align="right"><b>740</b></td>
 <td align="right">130</td>
 <td>Python</td>
 </tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/knqyf263.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knqyf263/go-plugin"><b>knqyf263/go-plugin</b></a><br><sub>Go Plugin System over WebAssembly</sub></td>
-<td align="right"><b>735</b></td>
+<td align="right"><b>736</b></td>
 <td align="right">40</td>
 <td>Go</td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/techwithtim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techwithtim/Sudoku-GUI-Solver"><b>techwithtim/Sudoku-GUI-Solver</b></a><br><sub>This is a sudoku solver using the backtracking algorithm. It includes a graphical GUI as well as a text based version.</sub></td>
-<td align="right"><b>721</b></td>
+<td align="right"><b>720</b></td>
 <td align="right">336</td>
 <td>Python</td>
 </tr>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/rinvex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rinvex/laravel-subscriptions"><b>rinvex/laravel-subscriptions</b></a> <sub>archived</sub><br><sub>⚠️ &#91;ABANDONED&#93; Rinvex Subscribable is a flexible plans and subscription management system for Laravel, with the require…</sub></td>
 <td align="right"><b>719</b></td>
-<td align="right">340</td>
+<td align="right">339</td>
 <td>PHP</td>
 </tr>
 <tr>

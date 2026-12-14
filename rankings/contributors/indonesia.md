@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>157</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;219k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ID.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>157</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;217k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ID.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Xnuvers007"><img src="https://avatars.githubusercontent.com/u/62522733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xnuvers007"><b>XnuxersXploitXen</b></a><br><sub>&#64;Xnuvers007 · 155 followers</sub></td>
-<td align="right"><b>28,686</b></td>
-<td align="right">28,641</td>
+<td align="right"><b>26,880</b></td>
+<td align="right">26,835</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/handiko"><img src="https://avatars.githubusercontent.com/u/16716900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/handiko"><b>Handiko Gesang</b></a><br><sub>&#64;handiko · 150 followers</sub></td>
+<td><a href="https://github.com/handiko"><img src="https://avatars.githubusercontent.com/u/16716900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/handiko"><b>Handiko Gesang</b></a><br><sub>&#64;handiko · 151 followers</sub></td>
 <td align="right"><b>455</b></td>
 <td align="right">381</td>
 <td align="right">0</td>
@@ -874,10 +874,10 @@
 <td align="right">95</td>
 <td><a href="https://github.com/r17x"><img src="https://avatars.githubusercontent.com/u/16365952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r17x"><b>RiN</b></a><br><sub>&#64;r17x · 897 followers</sub></td>
 <td align="right"><b>143</b></td>
-<td align="right">100</td>
+<td align="right">101</td>
 <td align="right">26</td>
 <td align="right">5</td>
-<td align="right">3</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">96</td>

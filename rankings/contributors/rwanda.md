@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/KWIZERA-CALEB"><img src="https://avatars.githubusercontent.com/u/146452204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KWIZERA-CALEB"><b>KWIZERA-CALEB</b></a><br><sub>&#64;KWIZERA-CALEB · 108 followers</sub></td>
+<td><a href="https://github.com/KWIZERA-CALEB"><img src="https://avatars.githubusercontent.com/u/146452204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KWIZERA-CALEB"><b>KWIZERA-CALEB</b></a><br><sub>&#64;KWIZERA-CALEB · 106 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">19</td>
 <td align="right">1</td>
@@ -701,6 +701,15 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/alexissengangabo07"><img src="https://avatars.githubusercontent.com/u/55744981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexissengangabo07"><b>Dr. Code</b></a><br><sub>&#64;alexissengangabo07 · 319 followers</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">13</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/stevenmukama"><img src="https://avatars.githubusercontent.com/u/57868344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevenmukama"><b>Mukama Steven</b></a><br><sub>&#64;stevenmukama · 79 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">21</td>
@@ -709,20 +718,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/NTAGOZERAKevin"><img src="https://avatars.githubusercontent.com/u/186942371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NTAGOZERAKevin"><b>NTAGOZERA Kevin</b></a><br><sub>&#64;NTAGOZERAKevin · 286 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">18</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/alexissengangabo07"><img src="https://avatars.githubusercontent.com/u/55744981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexissengangabo07"><b>Dr. Code</b></a><br><sub>&#64;alexissengangabo07 · 319 followers</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">12</td>
-<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

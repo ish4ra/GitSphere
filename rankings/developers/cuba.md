@@ -846,21 +846,21 @@
 | 212 | [Luis Guillermo Bultet Ibles](https://github.com/luisguillermobultetibles) <sub>&#64;luisguillermobultetibles</sub> | **14** | 3 | <sub>Cuba</sub> |
 | 213 | [Antoan Barrera González](https://github.com/SrAntoan) <sub>&#64;SrAntoan</sub> | **14** | 0 | <sub>La Habana, Cuba</sub> |
 | 214 | [Renier Ricardo Figueredo](https://github.com/aprezcuba24) <sub>&#64;aprezcuba24</sub> | **13** | 71 | <sub>Haban, Cuba</sub> |
-| 215 | [Rayner Alejandro Soto Martínez](https://github.com/RaynerSoto) <sub>&#64;RaynerSoto</sub> | **13** | 62 | <sub>Cuba</sub> |
-| 216 | [Josevdr95](https://github.com/josevdr95new) <sub>&#64;josevdr95new</sub> | **13** | 56 | <sub>Cuba</sub> |
-| 217 | [Osmani Rosado-Falcon](https://github.com/osmanirosado) <sub>&#64;osmanirosado</sub> | **13** | 27 | <sub>Cuba</sub> |
-| 218 | [Adrian Capote Quintana](https://github.com/AdriCQ) <sub>&#64;AdriCQ</sub> | **13** | 25 | <sub>Cienfuegos, Cuba</sub> |
-| 219 | [Hansel Blanco](https://github.com/hbm99) <sub>&#64;hbm99</sub> | **13** | 19 | <sub>Havana, Cuba</sub> |
-| 220 | [David Lam](https://github.com/dlampatricio) <sub>&#64;dlampatricio</sub> | **13** | 17 | <sub>Cienfuegos, Cuba</sub> |
-| 221 | [Manuel Vilas Valiente](https://github.com/manuelAW99) <sub>&#64;manuelAW99</sub> | **13** | 13 | <sub>Havana/Cuba</sub> |
-| 222 | [Amalia Rodríguez Sánchez](https://github.com/amaliezzz) <sub>&#64;amaliezzz</sub> | **13** | 12 | <sub>Santa Clara, Cuba</sub> |
-| 223 | [Manuel Montero Crespo](https://github.com/ManuelMC21) <sub>&#64;ManuelMC21</sub> | **13** | 10 | <sub>Cuba</sub> |
-| 224 | [Synoptic Edition of Book of the Dead Sp…](https://github.com/STaTbS21D) <sub>&#64;STaTbS21D</sub> | **13** | 2 | <sub>Báguanos, Holguín, Cuba</sub> |
-| 225 | [Jose](https://github.com/delmonte1986) <sub>&#64;delmonte1986</sub> | **13** | 0 | <sub>Cuba</sub> |
-| 226 | [Roberto Vega](https://github.com/H4XG0D) <sub>&#64;H4XG0D</sub> | **13** | 0 | <sub>Havana - Cuba</sub> |
-| 227 | [Maria Del Carmen Falcon](https://github.com/MariaDelCarmenFalcon) <sub>&#64;MariaDelCarmenFalcon</sub> | **13** | 0 | <sub>Cuba</sub> |
-| 228 | [Dayniel Martinez](https://github.com/SrDyw) <sub>&#64;SrDyw</sub> | **12** | 66 | <sub>Habana, Cuba</sub> |
-| 229 | [Yoel Benítez Fonseca](https://github.com/ybenitezf) <sub>&#64;ybenitezf</sub> | **12** | 66 | <sub>Camagüey, Cuba</sub> |
+| 215 | [Josevdr95](https://github.com/josevdr95new) <sub>&#64;josevdr95new</sub> | **13** | 56 | <sub>Cuba</sub> |
+| 216 | [Osmani Rosado-Falcon](https://github.com/osmanirosado) <sub>&#64;osmanirosado</sub> | **13** | 27 | <sub>Cuba</sub> |
+| 217 | [Adrian Capote Quintana](https://github.com/AdriCQ) <sub>&#64;AdriCQ</sub> | **13** | 25 | <sub>Cienfuegos, Cuba</sub> |
+| 218 | [Hansel Blanco](https://github.com/hbm99) <sub>&#64;hbm99</sub> | **13** | 19 | <sub>Havana, Cuba</sub> |
+| 219 | [David Lam](https://github.com/dlampatricio) <sub>&#64;dlampatricio</sub> | **13** | 17 | <sub>Cienfuegos, Cuba</sub> |
+| 220 | [Manuel Vilas Valiente](https://github.com/manuelAW99) <sub>&#64;manuelAW99</sub> | **13** | 13 | <sub>Havana/Cuba</sub> |
+| 221 | [Amalia Rodríguez Sánchez](https://github.com/amaliezzz) <sub>&#64;amaliezzz</sub> | **13** | 12 | <sub>Santa Clara, Cuba</sub> |
+| 222 | [Manuel Montero Crespo](https://github.com/ManuelMC21) <sub>&#64;ManuelMC21</sub> | **13** | 10 | <sub>Cuba</sub> |
+| 223 | [Synoptic Edition of Book of the Dead Sp…](https://github.com/STaTbS21D) <sub>&#64;STaTbS21D</sub> | **13** | 2 | <sub>Báguanos, Holguín, Cuba</sub> |
+| 224 | [Jose](https://github.com/delmonte1986) <sub>&#64;delmonte1986</sub> | **13** | 0 | <sub>Cuba</sub> |
+| 225 | [Roberto Vega](https://github.com/H4XG0D) <sub>&#64;H4XG0D</sub> | **13** | 0 | <sub>Havana - Cuba</sub> |
+| 226 | [Maria Del Carmen Falcon](https://github.com/MariaDelCarmenFalcon) <sub>&#64;MariaDelCarmenFalcon</sub> | **13** | 0 | <sub>Cuba</sub> |
+| 227 | [Dayniel Martinez](https://github.com/SrDyw) <sub>&#64;SrDyw</sub> | **12** | 66 | <sub>Habana, Cuba</sub> |
+| 228 | [Yoel Benítez Fonseca](https://github.com/ybenitezf) <sub>&#64;ybenitezf</sub> | **12** | 66 | <sub>Camagüey, Cuba</sub> |
+| 229 | [Rayner Alejandro Soto Martínez](https://github.com/RaynerSoto) <sub>&#64;RaynerSoto</sub> | **12** | 62 | <sub>Cuba</sub> |
 | 230 | [RazorPlay01](https://github.com/RazorPlay01) <sub>&#64;RazorPlay01</sub> | **12** | 54 | <sub>Cuba</sub> |
 | 231 | [Rafael Acosta Márquez](https://github.com/theGitNoob) <sub>&#64;theGitNoob</sub> | **12** | 48 | <sub>Havana, Cuba</sub> |
 | 232 | [Daniel](https://github.com/Dantescur) <sub>&#64;Dantescur</sub> | **12** | 38 | <sub>Cuba</sub> |
@@ -1608,7 +1608,7 @@
 | Holguín | 12 | ▊ | #16 <a href="https://github.com/saulin18">&#64;saulin18</a> |
 | Cienfuegos | 12 | ▊ | #67 <a href="https://github.com/cccaballero">&#64;cccaballero</a> |
 | Camagüey | 9 | ▌ | #20 <a href="https://github.com/stdevPavelmc">&#64;stdevPavelmc</a> |
-| Havana - Cuba | 9 | ▌ | #226 <a href="https://github.com/H4XG0D">&#64;H4XG0D</a> |
+| Havana - Cuba | 9 | ▌ | #225 <a href="https://github.com/H4XG0D">&#64;H4XG0D</a> |
 | Ciego de Ávila | 6 | ▍ | #356 <a href="https://github.com/yasmramos">&#64;yasmramos</a> |
 | Holguin | 4 | ▎ | #156 <a href="https://github.com/ijarndev">&#64;ijarndev</a> |
 | Habana Cuba | 4 | ▎ | #445 <a href="https://github.com/leo03c">&#64;leo03c</a> |

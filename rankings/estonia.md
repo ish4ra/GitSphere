@@ -410,8 +410,8 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/AI-Video-Factory"><b>ersinkoc/AI-Video-Factory</b></a><br><sub>AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review;…</sub></td>
-<td align="right"><b>858</b></td>
-<td align="right">134</td>
+<td align="right"><b>867</b></td>
+<td align="right">135</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/ali-zahedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ali-zahedi/az-iranian-bank-gateways"><b>ali-zahedi/az-iranian-bank-gateways</b></a><br><sub>درگاه اتصال به بانک های ایرانی ( درگاه پرداخت بانک ملی ایران،بانک سامان، بانک ملت، درگاه پرداخت زرین پال و ... ) با است…</sub></td>
-<td align="right"><b>621</b></td>
+<td align="right"><b>622</b></td>
 <td align="right">115</td>
 <td>Python</td>
 </tr>

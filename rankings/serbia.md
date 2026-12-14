@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 448</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 455</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/ognjengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ognjengt/founder-skills"><b>ognjengt/founder-skills</b></a><br><sub>Claude skills for founders</sub></td>
-<td align="right"><b>728</b></td>
+<td align="right"><b>732</b></td>
 <td align="right">105</td>
 <td>JavaScript</td>
 </tr>
@@ -507,29 +507,29 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/itechmeat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itechmeat/open-second-brain"><b>itechmeat/open-second-brain</b></a><br><sub>Shared memory 🧠 for your AI agents across every machine you use. A nightly 😴 dream pass turns repeated corrections in…</sub></td>
+<td align="right"><b>653</b></td>
+<td align="right">91</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/bobangajicsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobangajicsm/react-portfolio-website"><b>bobangajicsm/react-portfolio-website</b></a></td>
 <td align="right"><b>651</b></td>
 <td align="right">772</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/go-fitz"><b>gen2brain/go-fitz</b></a><br><sub>Golang wrapper for the MuPDF Fitz library</sub></td>
 <td align="right"><b>649</b></td>
 <td align="right">138</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/itechmeat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itechmeat/open-second-brain"><b>itechmeat/open-second-brain</b></a><br><sub>Local-first 🧠 memory for Hermes Agent that lives in your Obsidian vault and remembers project context. Nightly 😴 drea…</sub></td>
-<td align="right"><b>648</b></td>
-<td align="right">91</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">73</td>
 <td><img src="https://github.com/Vivify-Ideas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vivify-Ideas/nestjs-boilerplate"><b>Vivify-Ideas/nestjs-boilerplate</b></a><br><sub>NestJS Boilerplate 😻(Authentication, TypeORM, Configuration, Swagger)</sub></td>
-<td align="right"><b>646</b></td>
+<td align="right"><b>645</b></td>
 <td align="right">92</td>
 <td>TypeScript</td>
 </tr>
@@ -565,14 +565,14 @@
 <td align="right">78</td>
 <td><img src="https://github.com/Tenderly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tenderly/tenderly-cli"><b>Tenderly/tenderly-cli</b></a><br><sub>CLI tool for Smart Contract error tracking, monitoring and alerting.</sub></td>
 <td align="right"><b>590</b></td>
-<td align="right">187</td>
+<td align="right">188</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/stn1slv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stn1slv/awesome-integration"><b>stn1slv/awesome-integration</b></a><br><sub>A curated list of awesome system integration software and resources.</sub></td>
 <td align="right"><b>575</b></td>
-<td align="right">97</td>
+<td align="right">98</td>
 <td>Markdown</td>
 </tr>
 <tr>

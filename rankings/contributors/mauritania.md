@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/AymanMady"><img src="https://avatars.githubusercontent.com/u/126827455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AymanMady"><b>Bechir Mady</b></a><br><sub>&#64;AymanMady · 155 followers</sub></td>
+<td><a href="https://github.com/AymanMady"><img src="https://avatars.githubusercontent.com/u/126827455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AymanMady"><b>Bechir Mady</b></a><br><sub>&#64;AymanMady · 156 followers</sub></td>
 <td align="right"><b>466</b></td>
 <td align="right">429</td>
 <td align="right">11</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/medbbh"><img src="https://avatars.githubusercontent.com/u/97317844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medbbh"><b>Mohamed babah</b></a><br><sub>&#64;medbbh · 14 followers</sub></td>
+<td><a href="https://github.com/medbbh"><img src="https://avatars.githubusercontent.com/u/97317844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medbbh"><b>Mohamed babah</b></a><br><sub>&#64;medbbh · 13 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">46</td>
 <td align="right">0</td>
@@ -1017,7 +1017,7 @@
 - **Measured:** 164 of 365 discovered developers (201 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 26 of 104 in round 1.
+- **Location discovery:** term 29 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

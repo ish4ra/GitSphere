@@ -550,23 +550,23 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/sitiabdulaziz11"><img src="https://avatars.githubusercontent.com/u/113891119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitiabdulaziz11"><b>siti abdulaziz</b></a><br><sub>&#64;sitiabdulaziz11</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">44</td>
 <td><sub>Ethiopia, Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/vernu"><img src="https://avatars.githubusercontent.com/u/7479824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vernu"><b>vernu</b></a><br><sub>&#64;vernu</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">27</td>
+<td><sub>Addis Ababa, Ethiopia</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/lleull"><img src="https://avatars.githubusercontent.com/u/138756889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lleull"><b>Leul Mekonnen</b></a><br><sub>&#64;lleull</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">40</td>
 <td><sub>Addis Abeba, ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/vernu"><img src="https://avatars.githubusercontent.com/u/7479824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vernu"><b>vernu</b></a><br><sub>&#64;vernu</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">27</td>
-<td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -584,16 +584,16 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/betsegawlemma"><img src="https://avatars.githubusercontent.com/u/4020024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/betsegawlemma"><b>Betsegaw Lemma Amersho</b></a><br><sub>&#64;betsegawlemma</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">75</td>
+<td><a href="https://github.com/amranraja"><img src="https://avatars.githubusercontent.com/u/301527169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amranraja"><b>Zekaria M.</b></a><br><sub>&#64;amranraja</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">1</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/amranraja"><img src="https://avatars.githubusercontent.com/u/301527169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amranraja"><b>Zekaria M.</b></a><br><sub>&#64;amranraja</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">1</td>
+<td><a href="https://github.com/betsegawlemma"><img src="https://avatars.githubusercontent.com/u/4020024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/betsegawlemma"><b>Betsegaw Lemma Amersho</b></a><br><sub>&#64;betsegawlemma</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">75</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>

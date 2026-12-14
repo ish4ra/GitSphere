@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/TokenySolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenySolutions/T-REX"><b>TokenySolutions/T-REX</b></a> <sub>archived</sub><br><sub>T-REX is a suite of smart contracts implementing the EIP 3643 and developed by Tokeny to manage and transfer financial…</sub></td>
 <td align="right"><b>269</b></td>
-<td align="right">249</td>
+<td align="right">251</td>
 <td>Solidity</td>
 </tr>
 <tr>

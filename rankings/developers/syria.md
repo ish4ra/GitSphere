@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SY.json">JSON</a>
 
 </div>
 
@@ -186,8 +186,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Makihataima-Ken"><img src="https://avatars.githubusercontent.com/u/153117787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makihataima-Ken"><b>Ahmad Soud</b></a><br><sub>&#64;Makihataima-Ken</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">38</td>
+<td align="right"><b>109</b></td>
+<td align="right">39</td>
 <td><sub>Damascus</sub></td>
 </tr>
 <tr>

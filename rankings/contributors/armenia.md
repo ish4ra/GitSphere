@@ -305,21 +305,21 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/Hrant-Khachatrian"><img src="https://avatars.githubusercontent.com/u/933808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hrant-Khachatrian"><b>Hrant Khachatrian</b></a><br><sub>&#64;Hrant-Khachatrian · 176 followers</sub></td>
+<td align="right"><b>304</b></td>
+<td align="right">289</td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/dim-s"><img src="https://avatars.githubusercontent.com/u/1113915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dim-s"><b>Dmitrii Zaitsev</b></a><br><sub>&#64;dim-s · 111 followers</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">260</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/Hrant-Khachatrian"><img src="https://avatars.githubusercontent.com/u/933808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hrant-Khachatrian"><b>Hrant Khachatrian</b></a><br><sub>&#64;Hrant-Khachatrian · 176 followers</sub></td>
-<td align="right"><b>273</b></td>
-<td align="right">258</td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">34</td>

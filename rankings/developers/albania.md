@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>992</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>992</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AL.json">JSON</a>
 
 </div>
 
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/NiazMorshed2007"><img src="https://avatars.githubusercontent.com/u/77217706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiazMorshed2007"><b>Niaz Morshed</b></a><br><sub>&#64;NiazMorshed2007</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">61</td>
 <td><sub>Planet</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/jonatoni"><img src="https://avatars.githubusercontent.com/u/8283009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonatoni"><b>Jona Azizaj</b></a><br><sub>&#64;jonatoni</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">26</td>
 <td><sub>Albania</sub></td>
 </tr>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/james-see"><img src="https://avatars.githubusercontent.com/u/616585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/james-see"><b>JC</b></a><br><sub>&#64;james-see</sub></td>
 <td align="right"><b>155</b></td>
-<td align="right">193</td>
+<td align="right">195</td>
 <td><sub>Planet</sub></td>
 </tr>
 <tr>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/jp7677"><img src="https://avatars.githubusercontent.com/u/17219293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jp7677"><b>Jens Peters</b></a><br><sub>&#64;jp7677</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">0</td>
-<td><sub>CET/CEST</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/arnoldkenaci"><img src="https://avatars.githubusercontent.com/u/11477120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnoldkenaci"><b>Arnold Kenaci</b></a><br><sub>&#64;arnoldkenaci</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">17</td>
 <td><sub>Albania</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/jp7677"><img src="https://avatars.githubusercontent.com/u/17219293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jp7677"><b>Jens Peters</b></a><br><sub>&#64;jp7677</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">0</td>
+<td><sub>CET/CEST</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 823</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 109</sub> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 938</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 108</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>109</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PA.json">JSON</a>
 
 </div>
 
@@ -181,9 +181,9 @@
 <td align="right">18</td>
 <td><a href="https://github.com/Ginazai"><img src="https://avatars.githubusercontent.com/u/67808421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ginazai"><b>Rafael Caballero</b></a><br><sub>&#64;Ginazai · 3 followers</sub></td>
 <td align="right"><b>302</b></td>
-<td align="right">185</td>
-<td align="right">89</td>
-<td align="right">12</td>
+<td align="right">179</td>
+<td align="right">92</td>
+<td align="right">15</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -927,22 +927,21 @@
 </tbody>
 </table>
 
-### Ranks 101–109
+### Ranks 101–108
 
 <details>
-<summary><b>Ranks 101–109</b></summary>
+<summary><b>Ranks 101–108</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Axel Villalobos Cortés](https://github.com/axelvillalobos) <sub>&#64;axelvillalobos</sub> | **4** | 3 | 0 | 0 | 0 |
-| 102 | [Marlon Rodriguez Rivera](https://github.com/marlon7piri) <sub>&#64;marlon7piri</sub> | **4** | 3 | 0 | 0 | 0 |
-| 103 | [Hugo Aquino](https://github.com/HugoAquinoNavarrete) <sub>&#64;HugoAquinoNavarrete</sub> | **4** | 0 | 4 | 0 | 0 |
-| 104 | [Jamal Saied](https://github.com/jsaied99) <sub>&#64;jsaied99</sub> | **2** | 2 | 0 | 0 | 0 |
-| 105 | [Abraham R](https://github.com/Metsanpeitto) <sub>&#64;Metsanpeitto</sub> | **2** | 1 | 0 | 0 | 0 |
-| 106 | [Enier Arauz](https://github.com/ligmaster3) <sub>&#64;ligmaster3</sub> | **2** | 1 | 0 | 0 | 0 |
-| 107 | [Elmer Jaén](https://github.com/elmerjaen) <sub>&#64;elmerjaen</sub> | **2** | 1 | 0 | 0 | 0 |
-| 108 | [Maria Jose Medina](https://github.com/mariajosemv) <sub>&#64;mariajosemv</sub> | **1** | 0 | 0 | 0 | 0 |
-| 109 | [Alejandro Rodriguez Martinez](https://github.com/arodmar) <sub>&#64;arodmar</sub> | **1** | 0 | 0 | 0 | 0 |
+| 102 | [Hugo Aquino](https://github.com/HugoAquinoNavarrete) <sub>&#64;HugoAquinoNavarrete</sub> | **4** | 0 | 4 | 0 | 0 |
+| 103 | [Jamal Saied](https://github.com/jsaied99) <sub>&#64;jsaied99</sub> | **2** | 2 | 0 | 0 | 0 |
+| 104 | [Abraham R](https://github.com/Metsanpeitto) <sub>&#64;Metsanpeitto</sub> | **2** | 1 | 0 | 0 | 0 |
+| 105 | [Enier Arauz](https://github.com/ligmaster3) <sub>&#64;ligmaster3</sub> | **2** | 1 | 0 | 0 | 0 |
+| 106 | [Elmer Jaén](https://github.com/elmerjaen) <sub>&#64;elmerjaen</sub> | **2** | 1 | 0 | 0 | 0 |
+| 107 | [Maria Jose Medina](https://github.com/mariajosemv) <sub>&#64;mariajosemv</sub> | **1** | 0 | 0 | 0 | 0 |
+| 108 | [Alejandro Rodriguez Martinez](https://github.com/arodmar) <sub>&#64;arodmar</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -958,7 +957,7 @@
 | 🥉 | [Eliel García](https://github.com/notSoEliel) <sub>&#64;notSoEliel</sub> | **128** | #8 |
 | 4 | [eynhaender](https://github.com/eynhaender) <sub>&#64;eynhaender</sub> | **116** | #11 |
 | 5 | [Matt Berryhill](https://github.com/berryhill) <sub>&#64;berryhill</sub> | **108** | #12 |
-| 6 | [Rafael Caballero](https://github.com/Ginazai) <sub>&#64;Ginazai</sub> | **89** | #18 |
+| 6 | [Rafael Caballero](https://github.com/Ginazai) <sub>&#64;Ginazai</sub> | **92** | #18 |
 | 7 | [Ramon](https://github.com/ramonfabrega) <sub>&#64;ramonfabrega</sub> | **64** | #1 |
 | 8 | [Techno](https://github.com/Commandtechno) <sub>&#64;Commandtechno</sub> | **61** | #14 |
 | 9 | [Erick Agrazal](https://github.com/ErickAgrazal) <sub>&#64;ErickAgrazal</sub> | **52** | #33 |
@@ -973,7 +972,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Yizack Rangel](https://github.com/Yizack) <sub>&#64;Yizack</sub> | **238** | #2 |
 | 🥈 | [Jose Avila](https://github.com/jse-avl) <sub>&#64;jse-avl</sub> | **28** | #24 |
-| 🥉 | [Rafael Caballero](https://github.com/Ginazai) <sub>&#64;Ginazai</sub> | **12** | #18 |
+| 🥉 | [Rafael Caballero](https://github.com/Ginazai) <sub>&#64;Ginazai</sub> | **15** | #18 |
 | 4 | [Adrian](https://github.com/AdrianAAsoft) <sub>&#64;AdrianAAsoft</sub> | **9** | #23 |
 | 5 | [Eliel García](https://github.com/notSoEliel) <sub>&#64;notSoEliel</sub> | **3** | #8 |
 | 6 | [Erick Agrazal](https://github.com/ErickAgrazal) <sub>&#64;ErickAgrazal</sub> | **3** | #33 |
@@ -1006,7 +1005,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 823 discovered developers (664 awaiting measurement).
+- **Measured:** 159 of 938 discovered developers (779 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 81 in round 1.

@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/szhorvat"><img src="https://avatars.githubusercontent.com/u/1212871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szhorvat"><b>Szabolcs Horvát</b></a><br><sub>&#64;szhorvat · 218 followers</sub></td>
+<td><a href="https://github.com/szhorvat"><img src="https://avatars.githubusercontent.com/u/1212871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szhorvat"><b>Szabolcs Horvát</b></a><br><sub>&#64;szhorvat · 217 followers</sub></td>
 <td align="right"><b>631</b></td>
 <td align="right">400</td>
 <td align="right">163</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/mecid"><img src="https://avatars.githubusercontent.com/u/324372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mecid"><b>Majid Jabrayilov</b></a><br><sub>&#64;mecid · 2,116 followers</sub></td>
+<td><a href="https://github.com/mecid"><img src="https://avatars.githubusercontent.com/u/324372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mecid"><b>Majid Jabrayilov</b></a><br><sub>&#64;mecid · 2,115 followers</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">196</td>
 <td align="right">0</td>
@@ -952,12 +952,12 @@
 | 116 | [Russell Gill](https://github.com/0x43eba) <sub>&#64;0x43eba</sub> | **5** | 4 | 0 | 0 | 0 |
 | 117 | [The Beanstalks Project](https://github.com/pagekite) <sub>&#64;pagekite</sub> | **5** | 3 | 0 | 0 | 0 |
 | 118 | [Theódór Magnússon](https://github.com/teddimagg) <sub>&#64;teddimagg</sub> | **5** | 3 | 0 | 0 | 0 |
-| 119 | [celestialorb](https://github.com/celestialorb) <sub>&#64;celestialorb</sub> | **4** | 0 | 0 | 0 | 2 |
-| 120 | [CCP-Valcon](https://github.com/OliValur) <sub>&#64;OliValur</sub> | **4** | 0 | 0 | 4 | 0 |
-| 121 | [Aegir Thor](https://github.com/thorsteinsson) <sub>&#64;thorsteinsson</sub> | **3** | 0 | 1 | 0 | 0 |
-| 122 | [Helgi Helgason](https://github.com/HelgiHe) <sub>&#64;HelgiHe</sub> | **2** | 2 | 0 | 0 | 0 |
-| 123 | [mittons](https://github.com/mittons) <sub>&#64;mittons</sub> | **2** | 2 | 0 | 0 | 0 |
-| 124 | [Jóhannes Birgir Jensson](https://github.com/Stalfur) <sub>&#64;Stalfur</sub> | **2** | 1 | 0 | 0 | 1 |
+| 119 | [CCP-Valcon](https://github.com/OliValur) <sub>&#64;OliValur</sub> | **4** | 0 | 0 | 4 | 0 |
+| 120 | [Aegir Thor](https://github.com/thorsteinsson) <sub>&#64;thorsteinsson</sub> | **3** | 0 | 1 | 0 | 0 |
+| 121 | [Helgi Helgason](https://github.com/HelgiHe) <sub>&#64;HelgiHe</sub> | **2** | 2 | 0 | 0 | 0 |
+| 122 | [mittons](https://github.com/mittons) <sub>&#64;mittons</sub> | **2** | 2 | 0 | 0 | 0 |
+| 123 | [Jóhannes Birgir Jensson](https://github.com/Stalfur) <sub>&#64;Stalfur</sub> | **2** | 1 | 0 | 0 | 1 |
+| 124 | [celestialorb](https://github.com/celestialorb) <sub>&#64;celestialorb</sub> | **2** | 0 | 0 | 0 | 0 |
 | 125 | [Dalreen Soares](https://github.com/dalreensoares) <sub>&#64;dalreensoares</sub> | **2** | 0 | 1 | 0 | 0 |
 | 126 | [George Morosanu](https://github.com/GeorgeMorosanu) <sub>&#64;GeorgeMorosanu</sub> | **2** | 0 | 0 | 0 | 0 |
 | 127 | [Eldis Simone](https://github.com/sayapakailinuxpak) <sub>&#64;sayapakailinuxpak</sub> | **1** | 1 | 0 | 0 | 0 |
@@ -1028,7 +1028,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 1,298 discovered developers (1,128 awaiting measurement).
+- **Measured:** 170 of 1,299 discovered developers (1,129 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 107 in round 1.

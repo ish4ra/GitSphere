@@ -278,6 +278,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/Wraami"><img src="https://avatars.githubusercontent.com/u/83980439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wraami"><b>Wraami</b></a><br><sub>&#64;Wraami · 6 followers</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">43</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/EnochThurston42"><img src="https://avatars.githubusercontent.com/u/96479199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EnochThurston42"><b>Enoch Thurston</b></a><br><sub>&#64;EnochThurston42 · 3 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">11</td>
@@ -286,20 +295,11 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/caynetic"><img src="https://avatars.githubusercontent.com/u/230409794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caynetic"><b>Caynetic</b></a><br><sub>&#64;caynetic · 2 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">18</td>
 <td align="right">17</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/Wraami"><img src="https://avatars.githubusercontent.com/u/83980439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wraami"><b>Wraami</b></a><br><sub>&#64;Wraami · 6 followers</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">36</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -702,9 +702,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Lorant](https://github.com/lorant-one) <sub>&#64;lorant-one</sub> | **613** | #1 |
 | 🥈 | [samsam](https://github.com/itzzzryze) <sub>&#64;itzzzryze</sub> | **29** | #7 |
-| 🥉 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **23** | #29 |
+| 🥉 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **23** | #30 |
 | 4 | [Ty Wells](https://github.com/gtsbahamas) <sub>&#64;gtsbahamas</sub> | **18** | #5 |
-| 5 | [Caynetic](https://github.com/caynetic) <sub>&#64;caynetic</sub> | **17** | #30 |
+| 5 | [Caynetic](https://github.com/caynetic) <sub>&#64;caynetic</sub> | **17** | #31 |
 | 6 | [Just&#95;Nardo](https://github.com/justnardo) <sub>&#64;justnardo</sub> | **14** | #21 |
 | 7 | [Sam Sepiol](https://github.com/SamSepiol266) <sub>&#64;SamSepiol266</sub> | **10** | #20 |
 | 8 | [Gustavo Rodrigues](https://github.com/GustavoHRX) <sub>&#64;GustavoHRX</sub> | **3** | #18 |
@@ -730,7 +730,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Lorant](https://github.com/lorant-one) <sub>&#64;lorant-one</sub> | **19** | #1 |
 | 🥈 | [samsam](https://github.com/itzzzryze) <sub>&#64;itzzzryze</sub> | **13** | #7 |
-| 🥉 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **6** | #29 |
+| 🥉 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **6** | #30 |
 | 4 | [Cheng&#95;FANG](https://github.com/AmoyNo9) <sub>&#64;AmoyNo9</sub> | **5** | #56 |
 | 5 | [KSSOMSMIL3S](https://github.com/KSSOMSMIL3S) <sub>&#64;KSSOMSMIL3S</sub> | **3** | #44 |
 | 6 | [Just&#95;Nardo](https://github.com/justnardo) <sub>&#64;justnardo</sub> | **2** | #21 |

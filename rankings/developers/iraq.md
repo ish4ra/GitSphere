@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>470</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>470</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IQ.json">JSON</a>
 
 </div>
 
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/FardinRastakhiz"><img src="https://avatars.githubusercontent.com/u/11357723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FardinRastakhiz"><b>Fardin Rastakhiz</b></a><br><sub>&#64;FardinRastakhiz</sub></td>
-<td align="right"><b>316</b></td>
+<td align="right"><b>313</b></td>
 <td align="right">19</td>
 <td><sub>Iraq</sub></td>
 </tr>
@@ -742,7 +742,7 @@
 | 108 | [Khoshbin Ali Ahmed](https://github.com/Xoshbin) <sub>&#64;Xoshbin</sub> | **50** | 0 | <sub>Slemani</sub> |
 | 109 | [Meer Bahadin](https://github.com/meerbahadin) <sub>&#64;meerbahadin</sub> | **45** | 0 | <sub>Sulaymaniyah</sub> |
 | 110 | [OpenMOSE](https://github.com/OpenMOSE) <sub>&#64;OpenMOSE</sub> | **44** | 0 | <sub>Asian</sub> |
-| 111 | [Sehind Hemzani](https://github.com/sa4hnd) <sub>&#64;sa4hnd</sub> | **40** | 0 | <sub>Iraq</sub> |
+| 111 | [Sehind Hemzani](https://github.com/sa4hnd) <sub>&#64;sa4hnd</sub> | **41** | 0 | <sub>Iraq</sub> |
 | 112 | [RaF](https://github.com/raf-4) <sub>&#64;raf-4</sub> | **39** | 0 | <sub>iraq</sub> |
 | 113 | [Mohamad Oday](https://github.com/MohamadOday) <sub>&#64;MohamadOday</sub> | **38** | 0 | <sub>Iraq/Diyala</sub> |
 | 114 | [Osama](https://github.com/Osama96gi) <sub>&#64;Osama96gi</sub> | **36** | 0 | <sub>Ramadi City, Anbar - Iraq</sub> |

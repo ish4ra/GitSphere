@@ -5,7 +5,7 @@
 "country": {"code":"GP","name":"Guadeloupe","slug":"guadeloupe"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":142,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":25,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":141,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":25,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk3OTY3NjI2MQ==","name":"snowden-archive","nameWithOwner":"iamcryptoki/snowden-archive","url":"https://github.com/iamcryptoki/snowden-archive","description":"💥 A collection of all documents leaked by former NSA contractor and whistleblower Edward Snowden.","stars":1446,"forks":203,"primaryLanguage":null,"license":null,"createdAt":"2017-01-21T22:15:48Z","pushedAt":"2020-01-14T12:59:22Z","archived":false,"owner":{"login":"iamcryptoki","name":"Gael Gentil","type":"User","url":"https://github.com/iamcryptoki","location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMjE3MzYz","name":"twmn","nameWithOwner":"sboli/twmn","url":"https://github.com/sboli/twmn","description":"A notification system for tiling window managers","stars":533,"forks":46,"primaryLanguage":"C++","license":{"spdxId":"LGPL-3.0"},"createdAt":"2011-08-16T18:17:09Z","pushedAt":"2025-10-23T11:07:05Z","archived":false,"owner":{"login":"sboli","name":"Bolivar Stephen","type":"User","url":"https://github.com/sboli","location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOSvNutg","name":"komptia-client","nameWithOwner":"Devid-yl/komptia-client","url":"https://github.com/Devid-yl/komptia-client","description":"Plateforme web d'automatisation et d'analyse de données comptables, branchée sur une base SQL Server existante.","stars":0,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2026-06-02T17:52:45Z","pushedAt":"2026-06-12T20:44:35Z","archived":false,"owner":{"login":"Devid-yl","name":"David.yl","type":"User","url":"https://github.com/Devid-yl","location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNDM5OTg5NA==","name":"demo_git","nameWithOwner":"Dexter971/demo_git","url":"https://github.com/Dexter971/demo_git","description":"Une démo de git","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2014-09-24T03:48:07Z","pushedAt":"2014-09-24T04:06:44Z","archived":false,"owner":{"login":"Dexter971","name":null,"type":"User","url":"https://github.com/Dexter971","location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "84bcfd1d56e314fe",
-"updatedAt": "2026-12-14T04:49:30.392Z",
+"contentHash": "92dfbf07fb62cf4f",
+"updatedAt": "2026-12-14T14:40:15.518Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-14T04:49:30.392Z"
+"generatedAt": "2026-12-14T14:40:15.518Z"
 }

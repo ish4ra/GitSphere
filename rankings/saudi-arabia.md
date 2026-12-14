@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/zaidalyafeai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaidalyafeai/ml-projects"><b>zaidalyafeai/ml-projects</b></a><br><sub>Implementation of web friendly ML models using TensorFlow.js. pix2pix, face segmentation, fast style transfer and many…</sub></td>
-<td align="right"><b>662</b></td>
+<td align="right"><b>661</b></td>
 <td align="right">252</td>
 <td>JavaScript</td>
 </tr>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/SEAbdulbasit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEAbdulbasit/TravelApp-KMP"><b>SEAbdulbasit/TravelApp-KMP</b></a><br><sub>JetBrains Compose Multiplatform UI App (Android, iOS, Desktop, Web). MVVM - Kotlin MultiPlatform (KMP)</sub></td>
 <td align="right"><b>650</b></td>
-<td align="right">97</td>
+<td align="right">96</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | Python | 18 | ████████ | 8.3k | #3 <a href="https://github.com/Matrix07ksa/Brute_Force">Matrix07ksa/Brute&#95;Force</a> |
 | No language detected | 9 | ████ | 5.7k | #1 <a href="https://github.com/orangci/walls-catppuccin-mocha">orangci/walls-catppuccin-mocha</a> |
 | TypeScript | 9 | ████ | 3.0k | #8 <a href="https://github.com/REVENGE977/stremio-enhanced">REVENGE977/stremio-enhanced</a> |
-| JavaScript | 8 | ███▌ | 2.4k | #13 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |
+| JavaScript | 8 | ███▌ | 2.3k | #13 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |
 | Jupyter Notebook | 7 | ███▏ | 3.4k | #4 <a href="https://github.com/ialhashim/DenseDepth">ialhashim/DenseDepth</a> |
 | Kotlin | 7 | ███▏ | 3.2k | #5 <a href="https://github.com/SEAbdulbasit/MusicApp-KMP">SEAbdulbasit/MusicApp-KMP</a> |
 | PHP | 5 | ██▎ | 2.6k | #6 <a href="https://github.com/awssat/tailwindo">awssat/tailwindo</a> |

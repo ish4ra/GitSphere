@@ -291,15 +291,15 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/evanca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evanca/flutter-ai-rules"><b>evanca/flutter-ai-rules</b></a><br><sub>Flutter AI Skills and Rules for Claude, Codex, Cursor, and Other AI-Powered IDEs</sub></td>
-<td align="right"><b>678</b></td>
+<td align="right"><b>680</b></td>
 <td align="right">67</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/nuovo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuovo/spreadsheet-reader"><b>nuovo/spreadsheet-reader</b></a><br><sub>A PHP spreadsheet reader (Excel XLS and XLSX, OpenOffice ODS, and variously separated text files) with a singular goal…</sub></td>
-<td align="right"><b>663</b></td>
-<td align="right">481</td>
+<td align="right"><b>662</b></td>
+<td align="right">480</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/evanca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evanca/quick-portfolio"><b>evanca/quick-portfolio</b></a><br><sub>&#91;DISCONTINUED&#93; Use this template if you need a quick developer / data science portfolio! Based on a Minimal Jekyll them…</sub></td>
 <td align="right"><b>598</b></td>
-<td align="right">5,691</td>
+<td align="right">5,688</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/desktop-commander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desktop-commander/remote-desktop-commander"><b>desktop-commander/remote-desktop-commander</b></a><br><sub>Official remote MCP server for Desktop Commander — connect claude.ai, ChatGPT, Cursor and more to your own computer ove…</sub></td>
+<td align="right"><b>294</b></td>
+<td align="right">46</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/DeveloperMaris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeveloperMaris/ToolReleases"><b>DeveloperMaris/ToolReleases</b></a><br><sub>macOS application, which reads the public RSS feed from Apple and shows the latest Apple tool releases in a formatted l…</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">6</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/desktop-commander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desktop-commander/remote-desktop-commander"><b>desktop-commander/remote-desktop-commander</b></a><br><sub>Official remote MCP server for Desktop Commander — connect claude.ai, ChatGPT, Cursor and more to your own computer ove…</sub></td>
-<td align="right"><b>287</b></td>
-<td align="right">45</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -640,24 +640,24 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/sorokin-vladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorokin-vladimir/tele"><b>sorokin-vladimir/tele</b></a><br><sub>Telegram client for the terminal: a keyboard-first TUI, background daemon and a CLI, written in Go</sub></td>
+<td align="right"><b>279</b></td>
+<td align="right">41</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/ChiliLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChiliLabs/CHIOTPField"><b>ChiliLabs/CHIOTPField</b></a><br><sub>CHIOTPField is a set of textfields that can be used for One-time passwords, SMS codes, PIN codes, etc. Mady by &#64;ChiliLa…</sub></td>
 <td align="right"><b>279</b></td>
 <td align="right">19</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/server"><b>ONLYOFFICE/server</b></a><br><sub>The backend server software layer which is the part of ONLYOFFICE Document Server and is the base for all other compone…</sub></td>
 <td align="right"><b>278</b></td>
 <td align="right">371</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/sorokin-vladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorokin-vladimir/tele"><b>sorokin-vladimir/tele</b></a><br><sub>Telegram client for the terminal: a keyboard-first TUI, background daemon and a CLI, written in Go</sub></td>
-<td align="right"><b>275</b></td>
-<td align="right">40</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">92</td>

@@ -224,9 +224,9 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/khaledsafee43"><img src="https://avatars.githubusercontent.com/u/199389915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledsafee43"><b>khaledsaifee</b></a><br><sub>&#64;khaledsafee43 · 68 followers</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">190</td>
+<td><a href="https://github.com/khaledsafee43"><img src="https://avatars.githubusercontent.com/u/199389915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledsafee43"><b>khaledsaifee</b></a><br><sub>&#64;khaledsafee43 · 66 followers</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">192</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1031,7 +1031,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 191 of 1,213 discovered developers (1,022 awaiting measurement).
+- **Measured:** 191 of 1,214 discovered developers (1,023 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 171 in round 1.

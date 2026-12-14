@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mali.md">👥<br><sub>Developers</sub><br><sub>🟡 749</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 126</sub> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mali.md">👥<br><sub>Developers</sub><br><sub>🟡 774</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 126</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,19 +179,19 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/Abdoul03"><img src="https://avatars.githubusercontent.com/u/101934271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdoul03"><b>Abdoul Ibrahima Samaké</b></a><br><sub>&#64;Abdoul03 · 45 followers</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">181</td>
-<td align="right">7</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/mandjou-dama"><img src="https://avatars.githubusercontent.com/u/79732869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandjou-dama"><b>Mandjou Dama</b></a><br><sub>&#64;mandjou-dama · 9 followers</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">167</td>
 <td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/Abdoul03"><img src="https://avatars.githubusercontent.com/u/101934271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdoul03"><b>Abdoul Ibrahima Samaké</b></a><br><sub>&#64;Abdoul03 · 45 followers</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">164</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -890,15 +890,6 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/macktb"><img src="https://avatars.githubusercontent.com/u/42482243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macktb"><b>Mamadou Makadji DIARRA</b></a><br><sub>&#64;macktb · 7 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">6</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/CoulibalySourouga"><img src="https://avatars.githubusercontent.com/u/92475565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoulibalySourouga"><b>Sourouga Coulibaly</b></a><br><sub>&#64;CoulibalySourouga · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
@@ -907,7 +898,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Mamdy017"><img src="https://avatars.githubusercontent.com/u/107038833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamdy017"><b>Mamdy017</b></a><br><sub>&#64;Mamdy017 · 15 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -916,10 +907,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Seinkou"><img src="https://avatars.githubusercontent.com/u/95884086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seinkou"><b>Seinkou</b></a><br><sub>&#64;Seinkou · 4 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/FatouDev02"><img src="https://avatars.githubusercontent.com/u/104140386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FatouDev02"><b>FatouDev02</b></a><br><sub>&#64;FatouDev02 · 22 followers</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -934,11 +934,11 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [FatouDev02](https://github.com/FatouDev02) <sub>&#64;FatouDev02</sub> | **6** | 6 | 0 | 0 | 0 |
-| 102 | [sic-sic](https://github.com/sic-sic) <sub>&#64;sic-sic</sub> | **6** | 4 | 0 | 0 | 1 |
-| 103 | [adama-coulibaly](https://github.com/adama-coulibaly) <sub>&#64;adama-coulibaly</sub> | **6** | 2 | 0 | 0 | 0 |
-| 104 | [Ibrahim Bilaly Dicko](https://github.com/ddicko) <sub>&#64;ddicko</sub> | **5** | 4 | 0 | 0 | 0 |
-| 105 | [Souleymane Fomba](https://github.com/fombasouleymane) <sub>&#64;fombasouleymane</sub> | **5** | 4 | 0 | 0 | 0 |
+| 101 | [sic-sic](https://github.com/sic-sic) <sub>&#64;sic-sic</sub> | **6** | 4 | 0 | 0 | 1 |
+| 102 | [adama-coulibaly](https://github.com/adama-coulibaly) <sub>&#64;adama-coulibaly</sub> | **6** | 2 | 0 | 0 | 0 |
+| 103 | [Ibrahim Bilaly Dicko](https://github.com/ddicko) <sub>&#64;ddicko</sub> | **5** | 4 | 0 | 0 | 0 |
+| 104 | [Souleymane Fomba](https://github.com/fombasouleymane) <sub>&#64;fombasouleymane</sub> | **5** | 4 | 0 | 0 | 0 |
+| 105 | [Mamadou Makadji DIARRA](https://github.com/macktb) <sub>&#64;macktb</sub> | **4** | 4 | 0 | 0 | 0 |
 | 106 | [DIAKARIDIA KANTE](https://github.com/diackbuaer) <sub>&#64;diackbuaer</sub> | **4** | 2 | 0 | 0 | 0 |
 | 107 | [Isac Diakité](https://github.com/isacdiakit3) <sub>&#64;isacdiakit3</sub> | **4** | 0 | 0 | 0 | 1 |
 | 108 | [Aboubacar DJENIKA](https://github.com/geekdjenika) <sub>&#64;geekdjenika</sub> | **3** | 2 | 0 | 1 | 0 |
@@ -1023,10 +1023,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 749 discovered developers (585 awaiting measurement).
+- **Measured:** 164 of 774 discovered developers (610 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 18 of 80 in round 1.
+- **Location discovery:** term 21 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

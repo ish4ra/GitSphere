@@ -503,15 +503,6 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/ramirezsebas"><img src="https://avatars.githubusercontent.com/u/61977214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramirezsebas"><b>Matias Sebastian Ramirez Brizuela</b></a><br><sub>&#64;ramirezsebas · 127 followers</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">43</td>
-<td align="right">7</td>
-<td align="right">3</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/leodufer"><img src="https://avatars.githubusercontent.com/u/1529986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leodufer"><b>Oscar Duarte</b></a><br><sub>&#64;leodufer · 117 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">35</td>
@@ -520,7 +511,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/moios"><img src="https://avatars.githubusercontent.com/u/10282810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moios"><b>Moisés AT</b></a><br><sub>&#64;moios · 79 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">43</td>
@@ -529,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/alejandrafrancog"><img src="https://avatars.githubusercontent.com/u/118094313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejandrafrancog"><b>Alejandra Mariángel Franco González</b></a><br><sub>&#64;alejandrafrancog · 0 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">42</td>
@@ -538,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/biagiola"><img src="https://avatars.githubusercontent.com/u/41311088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biagiola"><b>David Biagiola</b></a><br><sub>&#64;biagiola · 585 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">51</td>
@@ -547,13 +538,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/andresgfuente"><img src="https://avatars.githubusercontent.com/u/89053781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresgfuente"><b>Andres Gomez de la Fuente</b></a><br><sub>&#64;andresgfuente · 0 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">31</td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/ramirezsebas"><img src="https://avatars.githubusercontent.com/u/61977214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramirezsebas"><b>Matias Sebastian Ramirez Brizuela</b></a><br><sub>&#64;ramirezsebas · 126 followers</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">40</td>
+<td align="right">6</td>
+<td align="right">2</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -987,8 +987,8 @@
 | 6 | [Amédée DERA](https://github.com/a-dera) <sub>&#64;a-dera</sub> | **9** | #67 |
 | 7 | [Dominator008](https://github.com/Dominator008) <sub>&#64;Dominator008</sub> | **7** | #69 |
 | 8 | [Mathias Grimm](https://github.com/mathiasgrimm) <sub>&#64;mathiasgrimm</sub> | **4** | #6 |
-| 9 | [Matias Sebastian Ramirez Brizuela](https://github.com/ramirezsebas) <sub>&#64;ramirezsebas</sub> | **3** | #54 |
-| 10 | [Kenny Meyer](https://github.com/kennym) <sub>&#64;kennym</sub> | **3** | #61 |
+| 9 | [Kenny Meyer](https://github.com/kennym) <sub>&#64;kennym</sub> | **3** | #61 |
+| 10 | [Julio Daniel Reyes](https://github.com/nemesiscodex) <sub>&#64;nemesiscodex</sub> | **2** | #11 |
 
 </details>
 
@@ -1014,7 +1014,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 1,117 discovered developers (960 awaiting measurement).
+- **Measured:** 157 of 1,300 discovered developers (1,143 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 113 in round 1.

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;245 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;245 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TO.json">JSON</a>
 
 </div>
 
@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/heberholanda"><img src="https://avatars.githubusercontent.com/u/715547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heberholanda"><b>Heber Holanda</b></a><br><sub>&#64;heberholanda</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">38</td>
+<td align="right">41</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>

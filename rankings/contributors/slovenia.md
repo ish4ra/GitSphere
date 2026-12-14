@@ -252,9 +252,9 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/gregorgatej"><img src="https://avatars.githubusercontent.com/u/127591904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gregorgatej"><b>Gregor Gatej</b></a><br><sub>&#64;gregorgatej · 0 followers</sub></td>
-<td align="right"><b>634</b></td>
-<td align="right">599</td>
-<td align="right">3</td>
+<td align="right"><b>630</b></td>
+<td align="right">593</td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -584,21 +584,21 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/gto76"><img src="https://avatars.githubusercontent.com/u/1396046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gto76"><b>Jure Šorn</b></a><br><sub>&#64;gto76 · 1,236 followers</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">93</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/Vanja-S"><img src="https://avatars.githubusercontent.com/u/64472202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vanja-S"><b>Vanja Stojanović</b></a><br><sub>&#64;Vanja-S · 4 followers</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">79</td>
 <td align="right">6</td>
 <td align="right">1</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/gto76"><img src="https://avatars.githubusercontent.com/u/1396046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gto76"><b>Jure Šorn</b></a><br><sub>&#64;gto76 · 1,236 followers</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">89</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1016,7 +1016,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 1,172 discovered developers (1,016 awaiting measurement).
+- **Measured:** 156 of 1,174 discovered developers (1,018 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 220 in round 1.

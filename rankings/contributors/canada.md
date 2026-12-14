@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/ingydotnet"><img src="https://avatars.githubusercontent.com/u/21826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ingydotnet"><b>Ingy döt Net</b></a><br><sub>&#64;ingydotnet · 1,022 followers</sub></td>
+<td><a href="https://github.com/ingydotnet"><img src="https://avatars.githubusercontent.com/u/21826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ingydotnet"><b>Ingy döt Net</b></a><br><sub>&#64;ingydotnet · 1,021 followers</sub></td>
 <td align="right"><b>4,777</b></td>
 <td align="right">4,406</td>
 <td align="right">142</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/brentvatne"><img src="https://avatars.githubusercontent.com/u/90494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brentvatne"><b>Brent Vatne</b></a><br><sub>&#64;brentvatne · 4,541 followers</sub></td>
+<td><a href="https://github.com/brentvatne"><img src="https://avatars.githubusercontent.com/u/90494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brentvatne"><b>Brent Vatne</b></a><br><sub>&#64;brentvatne · 4,540 followers</sub></td>
 <td align="right"><b>2,422</b></td>
 <td align="right">1,838</td>
 <td align="right">381</td>
@@ -946,20 +946,20 @@
 | 110 | [Steve Griffith](https://github.com/prof3ssorSt3v3) <sub>&#64;prof3ssorSt3v3</sub> | **320** | 241 | 1 | 11 | 0 |
 | 111 | [Joshua Nussbaum](https://github.com/joshnuss) <sub>&#64;joshnuss</sub> | **318** | 301 | 3 | 1 | 0 |
 | 112 | [Kate Hudson](https://github.com/k88hudson) <sub>&#64;k88hudson</sub> | **314** | 272 | 24 | 1 | 1 |
-| 113 | [cesine](https://github.com/cesine) <sub>&#64;cesine</sub> | **306** | 250 | 31 | 11 | 4 |
-| 114 | [Ginpei](https://github.com/ginpei) <sub>&#64;ginpei</sub> | **300** | 279 | 2 | 5 | 4 |
-| 115 | [Eyal Toledano](https://github.com/eyaltoledano) <sub>&#64;eyaltoledano</sub> | **296** | 183 | 71 | 21 | 12 |
-| 116 | [phil](https://github.com/uniphil) <sub>&#64;uniphil</sub> | **290** | 255 | 10 | 5 | 16 |
-| 117 | [Stewart Lynch](https://github.com/StewartLynch) <sub>&#64;StewartLynch</sub> | **282** | 222 | 0 | 0 | 0 |
-| 118 | [Pritesh Patel](https://github.com/pritamworld) <sub>&#64;pritamworld</sub> | **278** | 238 | 14 | 5 | 2 |
-| 119 | [Datt Goswami](https://github.com/dattgoswami) <sub>&#64;dattgoswami</sub> | **245** | 209 | 1 | 0 | 0 |
-| 120 | [Emily Marigold Klassen](https://github.com/forivall) <sub>&#64;forivall</sub> | **242** | 179 | 18 | 4 | 21 |
-| 121 | [Pei JIA](https://github.com/jiapei100) <sub>&#64;jiapei100</sub> | **216** | 213 | 1 | 0 | 1 |
-| 122 | [Marcus Edel](https://github.com/zoq) <sub>&#64;zoq</sub> | **206** | 84 | 63 | 56 | 0 |
-| 123 | [Ash Furrow](https://github.com/ashfurrow) <sub>&#64;ashfurrow</sub> | **188** | 124 | 37 | 19 | 4 |
-| 124 | [Magno Logan](https://github.com/magnologan) <sub>&#64;magnologan</sub> | **184** | 88 | 2 | 0 | 0 |
-| 125 | [radioblahaj](https://github.com/radioblahaj) <sub>&#64;radioblahaj</sub> | **173** | 153 | 15 | 1 | 0 |
-| 126 | [Burke Libbey](https://github.com/burke) <sub>&#64;burke</sub> | **165** | 99 | 39 | 12 | 0 |
+| 113 | [Ginpei](https://github.com/ginpei) <sub>&#64;ginpei</sub> | **300** | 279 | 2 | 5 | 4 |
+| 114 | [Eyal Toledano](https://github.com/eyaltoledano) <sub>&#64;eyaltoledano</sub> | **296** | 183 | 71 | 21 | 12 |
+| 115 | [phil](https://github.com/uniphil) <sub>&#64;uniphil</sub> | **290** | 255 | 10 | 5 | 16 |
+| 116 | [Stewart Lynch](https://github.com/StewartLynch) <sub>&#64;StewartLynch</sub> | **282** | 222 | 0 | 0 | 0 |
+| 117 | [Pritesh Patel](https://github.com/pritamworld) <sub>&#64;pritamworld</sub> | **278** | 238 | 14 | 5 | 2 |
+| 118 | [Datt Goswami](https://github.com/dattgoswami) <sub>&#64;dattgoswami</sub> | **245** | 209 | 1 | 0 | 0 |
+| 119 | [Emily Marigold Klassen](https://github.com/forivall) <sub>&#64;forivall</sub> | **242** | 179 | 18 | 4 | 21 |
+| 120 | [Pei JIA](https://github.com/jiapei100) <sub>&#64;jiapei100</sub> | **216** | 213 | 1 | 0 | 1 |
+| 121 | [Marcus Edel](https://github.com/zoq) <sub>&#64;zoq</sub> | **206** | 84 | 63 | 56 | 0 |
+| 122 | [Ash Furrow](https://github.com/ashfurrow) <sub>&#64;ashfurrow</sub> | **188** | 124 | 37 | 19 | 4 |
+| 123 | [Magno Logan](https://github.com/magnologan) <sub>&#64;magnologan</sub> | **184** | 88 | 2 | 0 | 0 |
+| 124 | [radioblahaj](https://github.com/radioblahaj) <sub>&#64;radioblahaj</sub> | **173** | 153 | 15 | 1 | 0 |
+| 125 | [Burke Libbey](https://github.com/burke) <sub>&#64;burke</sub> | **165** | 99 | 39 | 12 | 0 |
+| 126 | [cesine](https://github.com/cesine) <sub>&#64;cesine</sub> | **158** | 124 | 15 | 7 | 4 |
 | 127 | [Fanwang Meng](https://github.com/FanwangM) <sub>&#64;FanwangM</sub> | **148** | 104 | 25 | 14 | 3 |
 | 128 | [Peter Cai](https://github.com/PeterCxy) <sub>&#64;PeterCxy</sub> | **144** | 125 | 10 | 5 | 2 |
 | 129 | [Khaja Minhajuddin](https://github.com/minhajuddin) <sub>&#64;minhajuddin</sub> | **135** | 106 | 6 | 6 | 2 |
@@ -986,8 +986,8 @@
 | 150 | [Roger Stringer](https://github.com/freekrai) <sub>&#64;freekrai</sub> | **60** | 49 | 0 | 0 | 0 |
 | 151 | [Guillermo Iguaran](https://github.com/guilleiguaran) <sub>&#64;guilleiguaran</sub> | **59** | 51 | 1 | 7 | 0 |
 | 152 | [Andres Vargas](https://github.com/zodman) <sub>&#64;zodman</sub> | **53** | 16 | 9 | 1 | 8 |
-| 153 | [Gabriel Le Breton](https://github.com/GabLeRoux) <sub>&#64;GabLeRoux</sub> | **51** | 19 | 18 | 9 | 1 |
-| 154 | [Nhat Tran](https://github.com/nhat416) <sub>&#64;nhat416</sub> | **50** | 10 | 3 | 0 | 0 |
+| 153 | [Nhat Tran](https://github.com/nhat416) <sub>&#64;nhat416</sub> | **50** | 10 | 3 | 0 | 0 |
+| 154 | [Gabriel Le Breton](https://github.com/GabLeRoux) <sub>&#64;GabLeRoux</sub> | **49** | 19 | 18 | 8 | 1 |
 | 155 | [Shoubhik Bose](https://github.com/sbose78) <sub>&#64;sbose78</sub> | **43** | 28 | 4 | 1 | 3 |
 | 156 | [Tyler Weir](https://github.com/tjweir) <sub>&#64;tjweir</sub> | **38** | 11 | 4 | 0 | 3 |
 | 157 | [Kir Shatrov](https://github.com/kirs) <sub>&#64;kirs</sub> | **37** | 13 | 14 | 4 | 5 |

@@ -593,15 +593,6 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/RobertRozic"><img src="https://avatars.githubusercontent.com/u/5008325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobertRozic"><b>Robert Rozic</b></a><br><sub>&#64;RobertRozic · 59 followers</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">85</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/adnanrahic"><img src="https://avatars.githubusercontent.com/u/15029531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adnanrahic"><b>Adnan Rahić</b></a><br><sub>&#64;adnanrahic · 382 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">47</td>
@@ -610,7 +601,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Iris94"><img src="https://avatars.githubusercontent.com/u/101411053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iris94"><b>Hajrić Mirza</b></a><br><sub>&#64;Iris94 · 2 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">72</td>
@@ -619,13 +610,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/miroslavpopovic"><img src="https://avatars.githubusercontent.com/u/1155797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miroslavpopovic"><b>Miroslav Popovic</b></a><br><sub>&#64;miroslavpopovic · 127 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">51</td>
 <td align="right">24</td>
 <td align="right">0</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/RobertRozic"><img src="https://avatars.githubusercontent.com/u/5008325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobertRozic"><b>Robert Rozic</b></a><br><sub>&#64;RobertRozic · 59 followers</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">75</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">68</td>

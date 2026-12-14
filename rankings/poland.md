@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/pawelmalak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pawelmalak/flame"><b>pawelmalak/flame</b></a><br><sub>Flame is self-hosted startpage for your server. Easily manage your apps and bookmarks with built-in editors.</sub></td>
-<td align="right"><b>6,698</b></td>
+<td align="right"><b>6,700</b></td>
 <td align="right">366</td>
 <td>TypeScript</td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/lysyi3m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lysyi3m/macos-terminal-themes"><b>lysyi3m/macos-terminal-themes</b></a><br><sub>Color schemes for default macOS Terminal.app</sub></td>
-<td align="right"><b>6,594</b></td>
+<td align="right"><b>6,592</b></td>
 <td align="right">883</td>
 <td>Swift</td>
 </tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Kruszoneq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kruszoneq/macUSB"><b>Kruszoneq/macUSB</b></a><br><sub>The all-in-one bootable USB creator for Mac</sub></td>
-<td align="right"><b>3,533</b></td>
+<td align="right"><b>3,537</b></td>
 <td align="right">168</td>
 <td>Swift</td>
 </tr>
@@ -759,8 +759,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,533 stars; 150 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 3,537 stars; 150 attributed candidates are tracked.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

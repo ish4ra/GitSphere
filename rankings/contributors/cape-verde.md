@@ -360,8 +360,8 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/DenisSMorais2"><img src="https://avatars.githubusercontent.com/u/210998317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DenisSMorais2"><b>Dénis Morais</b></a><br><sub>&#64;DenisSMorais2 · 3 followers</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">65</td>
+<td align="right"><b>73</b></td>
+<td align="right">62</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -476,6 +476,15 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/ivan-moniz"><img src="https://avatars.githubusercontent.com/u/54800345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan-moniz"><b>Ivan</b></a><br><sub>&#64;ivan-moniz · 1 followers</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">43</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/danticraest"><img src="https://avatars.githubusercontent.com/u/205553946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danticraest"><b>&#64;da&#95;anticraest</b></a><br><sub>&#64;danticraest · 5 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">38</td>
@@ -484,22 +493,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/thisisleobro"><img src="https://avatars.githubusercontent.com/u/25367871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thisisleobro"><b>Leo Carvalho</b></a><br><sub>&#64;thisisleobro · 17 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">43</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/ivan-moniz"><img src="https://avatars.githubusercontent.com/u/54800345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan-moniz"><b>Ivan</b></a><br><sub>&#64;ivan-moniz · 1 followers</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">40</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">54</td>

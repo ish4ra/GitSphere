@@ -13,34 +13,34 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>170</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;446k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>170</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;447k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FR.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/samoht"><img src="https://avatars.githubusercontent.com/u/103693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samoht"><b>Thomas Gazagnaire</b></a><br><sub>&#64;samoht · 487 followers</sub></td>
+<td align="right"><b>23,277</b></td>
+<td align="right">19,293</td>
+<td align="right">3,783</td>
+<td align="right">11</td>
+<td align="right">156</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/benoittgt"><img src="https://avatars.githubusercontent.com/u/8417720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benoittgt"><b>Benoit Tigeot</b></a><br><sub>&#64;benoittgt · 199 followers</sub></td>
 <td align="right"><b>22,747</b></td>
 <td align="right">22,664</td>
 <td align="right">27</td>
 <td align="right">33</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">🥈</td>
-<td><a href="https://github.com/samoht"><img src="https://avatars.githubusercontent.com/u/103693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samoht"><b>Thomas Gazagnaire</b></a><br><sub>&#64;samoht · 487 followers</sub></td>
-<td align="right"><b>22,493</b></td>
-<td align="right">18,898</td>
-<td align="right">3,403</td>
-<td align="right">11</td>
-<td align="right">149</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/FGRibreau"><img src="https://avatars.githubusercontent.com/u/138050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FGRibreau"><b>Francois-Guillaume Ribreau</b></a><br><sub>&#64;FGRibreau · 818 followers</sub></td>
+<td><a href="https://github.com/FGRibreau"><img src="https://avatars.githubusercontent.com/u/138050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FGRibreau"><b>Francois-Guillaume Ribreau</b></a><br><sub>&#64;FGRibreau · 819 followers</sub></td>
 <td align="right"><b>17,871</b></td>
 <td align="right">17,702</td>
 <td align="right">118</td>
@@ -243,11 +243,11 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/mgcrea"><img src="https://avatars.githubusercontent.com/u/108273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgcrea"><b>Olivier Louvignes</b></a><br><sub>&#64;mgcrea · 839 followers</sub></td>
-<td align="right"><b>5,943</b></td>
-<td align="right">5,863</td>
-<td align="right">11</td>
+<td align="right"><b>6,181</b></td>
+<td align="right">6,101</td>
+<td align="right">10</td>
 <td align="right">0</td>
-<td align="right">4</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -782,21 +782,21 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/rmannibucau"><img src="https://avatars.githubusercontent.com/u/1249546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmannibucau"><b>Romain Manni-Bucau</b></a><br><sub>&#64;rmannibucau · 153 followers</sub></td>
+<td align="right"><b>1,177</b></td>
+<td align="right">548</td>
+<td align="right">251</td>
+<td align="right">277</td>
+<td align="right">47</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/Benjamin-Loison"><img src="https://avatars.githubusercontent.com/u/12752145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benjamin-Loison"><b>Benjamin Loison</b></a><br><sub>&#64;Benjamin-Loison · 153 followers</sub></td>
 <td align="right"><b>1,153</b></td>
 <td align="right">77</td>
 <td align="right">113</td>
 <td align="right">14</td>
 <td align="right">867</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/rmannibucau"><img src="https://avatars.githubusercontent.com/u/1249546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmannibucau"><b>Romain Manni-Bucau</b></a><br><sub>&#64;rmannibucau · 153 followers</sub></td>
-<td align="right"><b>1,125</b></td>
-<td align="right">527</td>
-<td align="right">242</td>
-<td align="right">264</td>
-<td align="right">39</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -1015,7 +1015,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Hervé Boutemy](https://github.com/hboutemy) <sub>&#64;hboutemy</sub> | **3,997** | #10 |
-| 🥈 | [Thomas Gazagnaire](https://github.com/samoht) <sub>&#64;samoht</sub> | **3,403** | #2 |
+| 🥈 | [Thomas Gazagnaire](https://github.com/samoht) <sub>&#64;samoht</sub> | **3,783** | #1 |
 | 🥉 | [Guillaume Nodet](https://github.com/gnodet) <sub>&#64;gnodet</sub> | **2,606** | #18 |
 | 4 | [Benjamin Cabé](https://github.com/kartben) <sub>&#64;kartben</sub> | **2,596** | #9 |
 | 5 | [CrazyMax](https://github.com/crazy-max) <sub>&#64;crazy-max</sub> | **2,271** | #5 |
@@ -1053,7 +1053,7 @@
 | 🥇 | [Ludovic Henry](https://github.com/luhenry) <sub>&#64;luhenry</sub> | **1,753** | #7 |
 | 🥈 | [Jerome Etienne](https://github.com/jeromeetienne) <sub>&#64;jeromeetienne</sub> | **1,524** | #23 |
 | 🥉 | [Amos Wenger](https://github.com/fasterthanlime) <sub>&#64;fasterthanlime</sub> | **961** | #3 |
-| 4 | [Benjamin Loison](https://github.com/Benjamin-Loison) <sub>&#64;Benjamin-Loison</sub> | **867** | #85 |
+| 4 | [Benjamin Loison](https://github.com/Benjamin-Loison) <sub>&#64;Benjamin-Loison</sub> | **867** | #86 |
 | 5 | [Bruno Verachten](https://github.com/gounthar) <sub>&#64;gounthar</sub> | **586** | #20 |
 | 6 | [Boulanouar Walid](https://github.com/walidboulanouar) <sub>&#64;walidboulanouar</sub> | **515** | #70 |
 | 7 | [Sylvestre Ledru](https://github.com/sylvestre) <sub>&#64;sylvestre</sub> | **497** | #14 |

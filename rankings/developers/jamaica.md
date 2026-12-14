@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/HotCakeX"><img src="https://avatars.githubusercontent.com/u/118815227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HotCakeX"><b>Violet Hansen</b></a><br><sub>&#64;HotCakeX</sub></td>
-<td align="right"><b>1,294</b></td>
+<td align="right"><b>1,301</b></td>
 <td align="right">8</td>
 <td><sub>Silent Hill</sub></td>
 </tr>
@@ -430,30 +430,30 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/michaeldehaney94"><img src="https://avatars.githubusercontent.com/u/42852447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeldehaney94"><b>Michael Dehaney</b></a><br><sub>&#64;michaeldehaney94</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">59</td>
-<td><sub>Kingston, Jamaica</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/absurdprofit"><img src="https://avatars.githubusercontent.com/u/50880261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/absurdprofit"><b>Nathan Handmade</b></a><br><sub>&#64;absurdprofit</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">47</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/shanoysinc"><img src="https://avatars.githubusercontent.com/u/10425073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shanoysinc"><b>Shanoy Sinclair</b></a><br><sub>&#64;shanoysinc</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">45</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/paradoxxjm"><img src="https://avatars.githubusercontent.com/u/406181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paradoxxjm"><b>Matthew McNaughton</b></a><br><sub>&#64;paradoxxjm</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">9</td>
+<td><sub>Kingston, Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/michaeldehaney94"><img src="https://avatars.githubusercontent.com/u/42852447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeldehaney94"><b>Michael Dehaney</b></a><br><sub>&#64;michaeldehaney94</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">59</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>

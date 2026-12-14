@@ -899,6 +899,15 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><a href="https://github.com/hams94"><img src="https://avatars.githubusercontent.com/u/32838730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hams94"><b>Hamidou Bah</b></a><br><sub>&#64;hams94 · 29 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/doumbouyarene"><img src="https://avatars.githubusercontent.com/u/9594641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doumbouyarene"><b>Doumbouya Rene Lancine</b></a><br><sub>&#64;doumbouyarene · 5 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -907,19 +916,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/Ibrahim-A-D"><img src="https://avatars.githubusercontent.com/u/70110172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ibrahim-A-D"><b>Ibrahima Assiatou Diallo</b></a><br><sub>&#64;Ibrahim-A-D · 3 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Ahmadou1714"><img src="https://avatars.githubusercontent.com/u/150744191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmadou1714"><b>Amadou Diarra</b></a><br><sub>&#64;Ahmadou1714 · 0 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -934,9 +934,9 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [SAYON](https://github.com/csvikrame) <sub>&#64;csvikrame</sub> | **2** | 1 | 0 | 0 | 0 |
-| 102 | [Diallo Mamadou](https://github.com/Mamadou-2) <sub>&#64;Mamadou-2</sub> | **2** | 1 | 0 | 0 | 0 |
-| 103 | [Hamidou Bah](https://github.com/hams94) <sub>&#64;hams94</sub> | **2** | 0 | 0 | 0 | 2 |
+| 101 | [Amadou Diarra](https://github.com/Ahmadou1714) <sub>&#64;Ahmadou1714</sub> | **2** | 2 | 0 | 0 | 0 |
+| 102 | [SAYON](https://github.com/csvikrame) <sub>&#64;csvikrame</sub> | **2** | 1 | 0 | 0 | 0 |
+| 103 | [Diallo Mamadou](https://github.com/Mamadou-2) <sub>&#64;Mamadou-2</sub> | **2** | 1 | 0 | 0 | 0 |
 | 104 | [easylinkguinea](https://github.com/easylinkguinea) <sub>&#64;easylinkguinea</sub> | **2** | 0 | 0 | 0 | 0 |
 | 105 | [MAMADOU DJOULDE BALDE](https://github.com/baldemamadoudioulde) <sub>&#64;baldemamadoudioulde</sub> | **1** | 1 | 0 | 0 | 0 |
 | 106 | [MhdBalde](https://github.com/Balday2) <sub>&#64;Balday2</sub> | **1** | 1 | 0 | 0 | 0 |
@@ -989,7 +989,7 @@
 | 4 | [Sita Bérété](https://github.com/sitatec) <sub>&#64;sitatec</sub> | **6** | #4 |
 | 5 | [Guy Olivier Millimouno](https://github.com/GYOM15) <sub>&#64;GYOM15</sub> | **3** | #3 |
 | 6 | [Evance Soumaoro](https://github.com/evanxg852000) <sub>&#64;evanxg852000</sub> | **3** | #66 |
-| 7 | [Hamidou Bah](https://github.com/hams94) <sub>&#64;hams94</sub> | **2** | #103 |
+| 7 | [Hamidou Bah](https://github.com/hams94) <sub>&#64;hams94</sub> | **2** | #98 |
 | 8 | [Ibrahima Sory Soumah](https://github.com/IbrahimaSS) <sub>&#64;IbrahimaSS</sub> | **1** | #5 |
 
 </details>

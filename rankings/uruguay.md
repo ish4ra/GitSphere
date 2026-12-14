@@ -311,24 +311,24 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/ignaciogarcia-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciogarcia-dev/walty"><b>ignaciogarcia-dev/walty</b></a><br><sub>On-chain crypto payment platform for individuals and businesses.</sub></td>
+<td align="right"><b>308</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/leopiney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leopiney/linus-torvalds-skills"><b>leopiney/linus-torvalds-skills</b></a><br><sub>A single CLAUDE.md file to improve Claude Code behavior, derived from Linus Torvalds&#39; observations on coding pitfalls.</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">12</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/maurocarrero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maurocarrero/sinon-jest-cheatsheet"><b>maurocarrero/sinon-jest-cheatsheet</b></a><br><sub>Some examples on how to achieve the same goal with either of both libraries: sinon and jest. Also some of those goals a…</sub></td>
 <td align="right"><b>302</b></td>
 <td align="right">26</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/ignaciogarcia-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciogarcia-dev/walty"><b>ignaciogarcia-dev/walty</b></a><br><sub>On-chain crypto payment platform for individuals and businesses.</sub></td>
-<td align="right"><b>301</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>

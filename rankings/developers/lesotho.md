@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>567</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>567</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LS.json">JSON</a>
 
 </div>
 
@@ -577,24 +577,24 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/dev-penniel"><img src="https://avatars.githubusercontent.com/u/80741566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-penniel"><b>Penniel Mothae</b></a><br><sub>&#64;dev-penniel</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">32</td>
+<td><sub>Lesotho, maseru</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/md5dalton"><img src="https://avatars.githubusercontent.com/u/90160065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/md5dalton"><b>Ntate Mpiti</b></a><br><sub>&#64;md5dalton</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">32</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/MotlatsiNthako"><img src="https://avatars.githubusercontent.com/u/86748457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MotlatsiNthako"><b>Motlatsi Nthako</b></a><br><sub>&#64;MotlatsiNthako</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">30</td>
 <td><sub>Leribe,Lesotho</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/dev-penniel"><img src="https://avatars.githubusercontent.com/u/80741566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-penniel"><b>Penniel Mothae</b></a><br><sub>&#64;dev-penniel</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">29</td>
-<td><sub>Lesotho, maseru</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>

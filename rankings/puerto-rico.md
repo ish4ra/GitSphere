@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 934</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 105</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 105</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/alifier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alifier/Restaurant_success_model"><b>alifier/Restaurant&#95;success&#95;model</b></a><br><sub>A model that predicts if a restaurant is going to fail within the next 4 years.</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">25</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/shawntabrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shawntabrizi/ethgraph"><b>shawntabrizi/ethgraph</b></a><br><sub>Create a graph of the ETH balance over time of an Ethereum address</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">18</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/ADAudit"><b>darkoperator/ADAudit</b></a><br><sub>Windows PowerShell module to help in the auditing of Active Directory environments.</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/shawntabrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shawntabrizi/awesome-polkadot"><b>shawntabrizi/awesome-polkadot</b></a><br><sub>An opinionated list of awesome resources in the Polkadot ecosystem.</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
+<td><img src="https://github.com/yencarnacion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yencarnacion/eddystone-url-calculator"><b>yencarnacion/eddystone-url-calculator</b></a><br><sub>This a javascript single page app that generates the Linux commands for broadcasting a URL as a Eddystone URL beacon.</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">9</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/derek-diaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/derek-diaz/Carto"><b>derek-diaz/Carto</b></a><br><sub>Carto is a lightweight inspector for exploring, publishing, and observing Zenoh data streams.</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/ooovenenoso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ooovenenoso/CHOCO-DUCKY-Software-Installation-with-Chocolatey"><b>ooovenenoso/CHOCO-DUCKY-Software-Installation-with-Chocolatey</b></a><br><sub>Automate software installation on Windows using Ducky Scripts with Chocolatey. These scripts leverage Ducky Script lang…</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">3</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/n6617x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n6617x/EasyInstallerV2"><b>n6617x/EasyInstallerV2</b></a><br><sub>EasyInstallerV2</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">38</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/scar"><b>EsotericSoftware/scar</b></a><br><sub>Java-based utilities for building and packaging Java applications</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">6</td>
-<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -728,35 +728,34 @@
 ## 🧩 By language
 
 <details>
-<summary><b>25 languages</b> — led by Python (15 repositories)</summary>
+<summary><b>24 languages</b> — led by JavaScript (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 15 | ████████ | 6.4k | #5 <a href="https://github.com/darkoperator/dnsrecon">darkoperator/dnsrecon</a> |
-| JavaScript | 15 | ████████ | 2.0k | #21 <a href="https://github.com/EsotericSoftware/spine-scripts">EsotericSoftware/spine-scripts</a> |
-| Java | 12 | ██████▍ | 5.6k | #7 <a href="https://github.com/EsotericSoftware/kryonet">EsotericSoftware/kryonet</a> |
-| No language detected | 11 | █████▉ | 4.1k | #6 <a href="https://github.com/WalterInSH/risk-management-note">WalterInSH/risk-management-note</a> |
-| Shell | 8 | ████▎ | 3.0k | #10 <a href="https://github.com/jgmdev/ddos-deflate">jgmdev/ddos-deflate</a> |
-| PowerShell | 7 | ███▊ | 2.3k | #9 <a href="https://github.com/darkoperator/Posh-SSH">darkoperator/Posh-SSH</a> |
-| Rust | 4 | ██▏ | 478 | #33 <a href="https://github.com/shawntabrizi/substrate-collectables-workshop">shawntabrizi/substrate-collectables-wor…</a> |
-| HTML | 3 | █▋ | 6.9k | #1 <a href="https://github.com/EsotericSoftware/kryo">EsotericSoftware/kryo</a> |
-| TypeScript | 3 | █▋ | 4.9k | #3 <a href="https://github.com/sodiray/radash">sodiray/radash</a> |
-| Ruby | 3 | █▋ | 753 | #20 <a href="https://github.com/darkoperator/Metasploit-Plugins">darkoperator/Metasploit-Plugins</a> |
-| PHP | 3 | █▋ | 309 | #41 <a href="https://github.com/gerardojbaez/laraplans">gerardojbaez/laraplans</a> |
-| CoffeeScript | 2 | █▏ | 782 | #12 <a href="https://github.com/elving/swag">elving/swag</a> |
-| Clojure | 2 | █▏ | 145 | #68 <a href="https://github.com/pkpkpk/cljs-node-io">pkpkpk/cljs-node-io</a> |
+| JavaScript | 16 | ████████ | 2.1k | #21 <a href="https://github.com/EsotericSoftware/spine-scripts">EsotericSoftware/spine-scripts</a> |
+| Python | 15 | ███████▌ | 6.4k | #5 <a href="https://github.com/darkoperator/dnsrecon">darkoperator/dnsrecon</a> |
+| Java | 11 | █████▌ | 5.6k | #7 <a href="https://github.com/EsotericSoftware/kryonet">EsotericSoftware/kryonet</a> |
+| No language detected | 11 | █████▌ | 4.1k | #6 <a href="https://github.com/WalterInSH/risk-management-note">WalterInSH/risk-management-note</a> |
+| Shell | 8 | ████ | 3.0k | #10 <a href="https://github.com/jgmdev/ddos-deflate">jgmdev/ddos-deflate</a> |
+| PowerShell | 7 | ███▌ | 2.3k | #9 <a href="https://github.com/darkoperator/Posh-SSH">darkoperator/Posh-SSH</a> |
+| Rust | 4 | ██ | 478 | #33 <a href="https://github.com/shawntabrizi/substrate-collectables-workshop">shawntabrizi/substrate-collectables-wor…</a> |
+| HTML | 3 | █▌ | 6.9k | #1 <a href="https://github.com/EsotericSoftware/kryo">EsotericSoftware/kryo</a> |
+| TypeScript | 3 | █▌ | 4.9k | #3 <a href="https://github.com/sodiray/radash">sodiray/radash</a> |
+| Ruby | 3 | █▌ | 753 | #20 <a href="https://github.com/darkoperator/Metasploit-Plugins">darkoperator/Metasploit-Plugins</a> |
+| PHP | 3 | █▌ | 309 | #41 <a href="https://github.com/gerardojbaez/laraplans">gerardojbaez/laraplans</a> |
+| CoffeeScript | 2 | █ | 782 | #12 <a href="https://github.com/elving/swag">elving/swag</a> |
+| Jupyter Notebook | 2 | █ | 207 | #47 <a href="https://github.com/vermouth1992/drl-portfolio-management">vermouth1992/drl-portfolio-management</a> |
+| Clojure | 2 | █ | 145 | #68 <a href="https://github.com/pkpkpk/cljs-node-io">pkpkpk/cljs-node-io</a> |
 | C++ | 1 | ▌ | 5.4k | #2 <a href="https://github.com/EsotericSoftware/spine-runtimes">EsotericSoftware/spine-runtimes</a> |
 | Lua | 1 | ▌ | 4.1k | #4 <a href="https://github.com/josean-dev/dev-environment-files">josean-dev/dev-environment-files</a> |
 | QML | 1 | ▌ | 628 | #13 <a href="https://github.com/Cuperino/QPrompt-Teleprompter">Cuperino/QPrompt-Teleprompter</a> |
 | Objective-C | 1 | ▌ | 533 | #19 <a href="https://github.com/gcollazo/mongodbapp">gcollazo/mongodbapp</a> |
 | Vim Script | 1 | ▌ | 330 | #28 <a href="https://github.com/FrenzyExists/aquarium-vim">FrenzyExists/aquarium-vim</a> |
-| Jupyter Notebook | 1 | ▌ | 156 | #47 <a href="https://github.com/vermouth1992/drl-portfolio-management">vermouth1992/drl-portfolio-management</a> |
 | C | 1 | ▌ | 144 | #51 <a href="https://github.com/EsotericSoftware/clippy">EsotericSoftware/clippy</a> |
 | CSS | 1 | ▌ | 140 | #53 <a href="https://github.com/FrenzyExists/dotfiles">FrenzyExists/dotfiles</a> |
 | Haxe | 1 | ▌ | 73 | #71 <a href="https://github.com/jegoyalu/jarisplayer">jegoyalu/jarisplayer</a> |
 | Groovy | 1 | ▌ | 59 | #86 <a href="https://github.com/mozart-analytics/sqsd">mozart-analytics/sqsd</a> |
 | Kotlin | 1 | ▌ | 58 | #89 <a href="https://github.com/danysantiago/hilt-install-binding">danysantiago/hilt-install-binding</a> |
-| C# | 1 | ▌ | 48 | #99 <a href="https://github.com/n6617x/EasyInstallerV2">n6617x/EasyInstallerV2</a> |
 
 </details>
 
@@ -765,7 +764,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 48 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 49 stars; 150 attributed candidates are tracked.
 - 123 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

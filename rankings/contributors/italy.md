@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/mcollina"><img src="https://avatars.githubusercontent.com/u/52195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcollina"><b>Matteo Collina</b></a><br><sub>&#64;mcollina · 11,512 followers</sub></td>
+<td><a href="https://github.com/mcollina"><img src="https://avatars.githubusercontent.com/u/52195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcollina"><b>Matteo Collina</b></a><br><sub>&#64;mcollina · 11,514 followers</sub></td>
 <td align="right"><b>7,278</b></td>
 <td align="right">2,787</td>
 <td align="right">1,754</td>
@@ -449,6 +449,15 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/drizzt"><img src="https://avatars.githubusercontent.com/u/211316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drizzt"><b>Timothy Mario Redaelli</b></a><br><sub>&#64;drizzt · 156 followers</sub></td>
+<td align="right"><b>1,596</b></td>
+<td align="right">1,456</td>
+<td align="right">80</td>
+<td align="right">1</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/depau"><img src="https://avatars.githubusercontent.com/u/1151321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/depau"><b>Davide Depau</b></a><br><sub>&#64;depau · 317 followers</sub></td>
 <td align="right"><b>1,594</b></td>
 <td align="right">1,544</td>
@@ -457,22 +466,13 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/paoloricciuti"><img src="https://avatars.githubusercontent.com/u/26281609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paoloricciuti"><b>Paolo Ricciuti</b></a><br><sub>&#64;paoloricciuti · 330 followers</sub></td>
 <td align="right"><b>1,580</b></td>
 <td align="right">1,057</td>
 <td align="right">253</td>
 <td align="right">195</td>
 <td align="right">44</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/drizzt"><img src="https://avatars.githubusercontent.com/u/211316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drizzt"><b>Timothy Mario Redaelli</b></a><br><sub>&#64;drizzt · 156 followers</sub></td>
-<td align="right"><b>1,565</b></td>
-<td align="right">1,432</td>
-<td align="right">70</td>
-<td align="right">1</td>
-<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -485,12 +485,12 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/3v1n0"><img src="https://avatars.githubusercontent.com/u/345675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3v1n0"><b>Marco Trevisan</b></a><br><sub>&#64;3v1n0 · 208 followers</sub></td>
-<td align="right"><b>1,532</b></td>
+<td><a href="https://github.com/3v1n0"><img src="https://avatars.githubusercontent.com/u/345675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3v1n0"><b>Marco Trevisan</b></a><br><sub>&#64;3v1n0 · 207 followers</sub></td>
+<td align="right"><b>1,543</b></td>
 <td align="right">1,105</td>
-<td align="right">169</td>
-<td align="right">156</td>
-<td align="right">73</td>
+<td align="right">172</td>
+<td align="right">157</td>
+<td align="right">80</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/evilsocket"><img src="https://avatars.githubusercontent.com/u/86922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evilsocket"><b>Simone Margaritelli</b></a><br><sub>&#64;evilsocket · 9,439 followers</sub></td>
+<td><a href="https://github.com/evilsocket"><img src="https://avatars.githubusercontent.com/u/86922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evilsocket"><b>Simone Margaritelli</b></a><br><sub>&#64;evilsocket · 9,438 followers</sub></td>
 <td align="right"><b>1,346</b></td>
 <td align="right">1,274</td>
 <td align="right">11</td>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/Fashad-Ahmed"><img src="https://avatars.githubusercontent.com/u/64021315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fashad-Ahmed"><b>Fashad Ahmed</b></a><br><sub>&#64;Fashad-Ahmed · 154 followers</sub></td>
+<td><a href="https://github.com/Fashad-Ahmed"><img src="https://avatars.githubusercontent.com/u/64021315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fashad-Ahmed"><b>Fashad Ahmed</b></a><br><sub>&#64;Fashad-Ahmed · 153 followers</sub></td>
 <td align="right"><b>714</b></td>
 <td align="right">658</td>
 <td align="right">35</td>
@@ -978,8 +978,8 @@
 | 142 | [Fabio Alessandro Locati](https://github.com/Fale) <sub>&#64;Fale</sub> | **46** | 27 | 6 | 3 | 6 |
 | 143 | [Paolo Carta](https://github.com/paolocarta) <sub>&#64;paolocarta</sub> | **37** | 33 | 2 | 0 | 1 |
 | 144 | [Francesco Di Donato](https://github.com/didof) <sub>&#64;didof</sub> | **37** | 28 | 0 | 1 | 0 |
-| 145 | [Dario Longobardi](https://github.com/kashimAstro) <sub>&#64;kashimAstro</sub> | **34** | 31 | 0 | 0 | 0 |
-| 146 | [angelodel80](https://github.com/angelodel80) <sub>&#64;angelodel80</sub> | **34** | 25 | 1 | 0 | 0 |
+| 145 | [angelodel80](https://github.com/angelodel80) <sub>&#64;angelodel80</sub> | **35** | 26 | 1 | 0 | 0 |
+| 146 | [Dario Longobardi](https://github.com/kashimAstro) <sub>&#64;kashimAstro</sub> | **34** | 31 | 0 | 0 | 0 |
 | 147 | [Enrico Murru](https://github.com/enreeco) <sub>&#64;enreeco</sub> | **27** | 21 | 6 | 0 | 0 |
 | 148 | [Antonio Petricca](https://github.com/antonio-petricca) <sub>&#64;antonio-petricca</sub> | **23** | 11 | 5 | 0 | 1 |
 | 149 | [Mauro Cicolella](https://github.com/mcicolella) <sub>&#64;mcicolella</sub> | **20** | 15 | 1 | 0 | 2 |

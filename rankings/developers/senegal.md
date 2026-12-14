@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/kasali"><img src="https://avatars.githubusercontent.com/u/37219446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasali"><b>kasali</b></a><br><sub>&#64;kasali</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">45</td>
 <td><sub>Dakar Sénégal</sub></td>
 </tr>
@@ -754,7 +754,7 @@
 | 120 | [Joan-Yves Darys ANGUILET](https://github.com/Darys21) <sub>&#64;Darys21</sub> | **26** | 37 | <sub>Dakar, Senegal</sub> |
 | 121 | [moussa sow dieme](https://github.com/Mafieuu) <sub>&#64;Mafieuu</sub> | **26** | 18 | <sub>senegal</sub> |
 | 122 | [ReddingCode](https://github.com/asseBadiane) <sub>&#64;asseBadiane</sub> | **25** | 112 | <sub>Senegal</sub> |
-| 123 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **25** | 103 | <sub>Senegal</sub> |
+| 123 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **25** | 106 | <sub>Senegal</sub> |
 | 124 | [Thierno](https://github.com/TiDev00) <sub>&#64;TiDev00</sub> | **25** | 71 | <sub>Dakar, Senegal</sub> |
 | 125 | [Cheikh Seck](https://github.com/kheuch2018) <sub>&#64;kheuch2018</sub> | **25** | 67 | <sub>Dakar, Senegal</sub> |
 | 126 | [Aliou Ba](https://github.com/aliou27) <sub>&#64;aliou27</sub> | **25** | 18 | <sub>Senegal</sub> |

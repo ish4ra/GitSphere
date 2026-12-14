@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟡 682</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 139</sub> |
+| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟡 681</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 139</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -269,6 +269,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/Ahmadfils"><img src="https://avatars.githubusercontent.com/u/106875358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmadfils"><b>Ahmadfils</b></a><br><sub>&#64;Ahmadfils · 69 followers</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">113</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/Leseul0-1"><img src="https://avatars.githubusercontent.com/u/209015416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leseul0-1"><b>Bonheur Chris S. ISHIMWE</b></a><br><sub>&#64;Leseul0-1 · 7 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">83</td>
@@ -277,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/TonyBimenyi"><img src="https://avatars.githubusercontent.com/u/83509726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TonyBimenyi"><b>TonyBimenyi</b></a><br><sub>&#64;TonyBimenyi · 32 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">106</td>
@@ -286,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Yanhozanam"><img src="https://avatars.githubusercontent.com/u/211491712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yanhozanam"><b>Yan Hozanam Mbonyumugisha</b></a><br><sub>&#64;Yanhozanam · 2 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">103</td>
@@ -295,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/JovinMtl"><img src="https://avatars.githubusercontent.com/u/57398530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JovinMtl"><b>Nsanzumukiza Thierry</b></a><br><sub>&#64;JovinMtl · 365 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">109</td>
@@ -304,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/ahishakiyeyv"><img src="https://avatars.githubusercontent.com/u/66433859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahishakiyeyv"><b>Yvan Igor AHISHAKIYE</b></a><br><sub>&#64;ahishakiyeyv · 42 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">95</td>
@@ -313,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Prince-NKURUNZIZA"><img src="https://avatars.githubusercontent.com/u/85906948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prince-NKURUNZIZA"><b>NKURUNZIZA Prince</b></a><br><sub>&#64;Prince-NKURUNZIZA · 6 followers</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">107</td>
@@ -322,22 +331,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/clevercreativeofficial"><img src="https://avatars.githubusercontent.com/u/107514372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clevercreativeofficial"><b>Clever Creative</b></a><br><sub>&#64;clevercreativeofficial · 7 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">99</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/Ahmadfils"><img src="https://avatars.githubusercontent.com/u/106875358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmadfils"><b>Ahmadfils</b></a><br><sub>&#64;Ahmadfils · 69 followers</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">98</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -899,15 +899,6 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/Ace7260"><img src="https://avatars.githubusercontent.com/u/83595479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ace7260"><b>Irakoze Eddy Nobel</b></a><br><sub>&#64;Ace7260 · 16 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><a href="https://github.com/gatarelib"><img src="https://avatars.githubusercontent.com/u/29035759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatarelib"><b>Gatare Libère</b></a><br><sub>&#64;gatarelib · 145 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
@@ -916,10 +907,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/chriscedrick"><img src="https://avatars.githubusercontent.com/u/111496502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chriscedrick"><b>Mugisho Lwango Cédric</b></a><br><sub>&#64;chriscedrick · 19 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/Ace7260"><img src="https://avatars.githubusercontent.com/u/83595479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ace7260"><b>Irakoze Eddy Nobel</b></a><br><sub>&#64;Ace7260 · 16 followers</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -990,8 +990,8 @@
 | 5 | [Franck Nsabimana](https://github.com/sgenlecroyant) <sub>&#64;sgenlecroyant</sub> | **29** | #45 |
 | 6 | [Jubu Niyoko Dev](https://github.com/JubuNiyokoDev) <sub>&#64;JubuNiyokoDev</sub> | **23** | #10 |
 | 7 | [Vital Zagabe Neophite](https://github.com/Ir-vital) <sub>&#64;Ir-vital</sub> | **12** | #73 |
-| 8 | [Bonheur Chris S. ISHIMWE](https://github.com/Leseul0-1) <sub>&#64;Leseul0-1</sub> | **8** | #28 |
-| 9 | [Yvan Igor AHISHAKIYE](https://github.com/ahishakiyeyv) <sub>&#64;ahishakiyeyv</sub> | **8** | #32 |
+| 8 | [Bonheur Chris S. ISHIMWE](https://github.com/Leseul0-1) <sub>&#64;Leseul0-1</sub> | **8** | #29 |
+| 9 | [Yvan Igor AHISHAKIYE](https://github.com/ahishakiyeyv) <sub>&#64;ahishakiyeyv</sub> | **8** | #33 |
 | 10 | [Irankunda Steve](https://github.com/irankunda-Steve) <sub>&#64;irankunda-Steve</sub> | **6** | #57 |
 
 </details>
@@ -1023,7 +1023,7 @@
 | 5 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **2** | #75 |
 | 6 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **1** | #7 |
 | 7 | [Janeiro Hurley](https://github.com/Janeirohurley) <sub>&#64;Janeirohurley</sub> | **1** | #8 |
-| 8 | [Ahmadfils](https://github.com/Ahmadfils) <sub>&#64;Ahmadfils</sub> | **1** | #35 |
+| 8 | [Ahmadfils](https://github.com/Ahmadfils) <sub>&#64;Ahmadfils</sub> | **1** | #28 |
 | 9 | [XP TOOLS](https://github.com/XPTOOLS) <sub>&#64;XPTOOLS</sub> | **1** | #36 |
 | 10 | [sagintel](https://github.com/sagintel) <sub>&#64;sagintel</sub> | **1** | #40 |
 
@@ -1033,7 +1033,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 682 discovered developers (497 awaiting measurement).
+- **Measured:** 185 of 681 discovered developers (496 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 23 of 33 in round 1.

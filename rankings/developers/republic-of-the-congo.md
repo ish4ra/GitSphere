@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>534</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>534</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CG.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Shadow8021"><img src="https://avatars.githubusercontent.com/u/116173539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shadow8021"><b>Red&#95;Sh&#64;dow</b></a><br><sub>&#64;Shadow8021</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">20</td>
 <td><sub>Congo, brazzaville</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/bim-g"><img src="https://avatars.githubusercontent.com/u/16068170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bim-g"><b>Boss</b></a><br><sub>&#64;bim-g</sub></td>
-<td align="right"><b>37</b></td>
+<td align="right"><b>38</b></td>
 <td align="right">52</td>
 <td><sub>Congo, Democratic Republic of, Goma</sub></td>
 </tr>

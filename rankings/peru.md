@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/soymichaelpacheco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soymichaelpacheco/flores-amarillas-tres"><b>soymichaelpacheco/flores-amarillas-tres</b></a><br><sub>PROYECTO 2: FLORES AMARILLAS</sub></td>
 <td align="right"><b>159</b></td>
-<td align="right">362</td>
+<td align="right">361</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -661,44 +661,44 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/whatslookup"><b>HackUnderway/whatslookup</b></a><br><sub>Herramienta de OSINT para WhatsApp que permite obtener fotos de perfil, ver cuentas Business, consultar estado e inform…</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">34</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/jpsca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpsca/sqla-wrapper"><b>jpsca/sqla-wrapper</b></a> <sub>archived</sub><br><sub>A friendly wrapper for modern SQLAlchemy and Alembic</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">32</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/next-nprogress"><b>sergiodxa/next-nprogress</b></a> <sub>archived</sub><br><sub>Next.js HOC to integrate NProgress inside your app</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/rcjuancarlosuwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rcjuancarlosuwu/flutter_movie_ticket"><b>rcjuancarlosuwu/flutter&#95;movie&#95;ticket</b></a><br><sub>Flutter Movie Tickets App with Animations</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">40</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/bzapata95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bzapata95/instagram-clone"><b>bzapata95/instagram-clone</b></a><br><sub>A Instagram clone with (Nodejs, Postgres, ReactJS, Styled components)</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">60</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/rafnixg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafnixg/rafnixg"><b>rafnixg/rafnixg</b></a><br><sub>Personal README for GitHub Profile</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">35</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">97</td>
-<td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/whatslookup"><b>HackUnderway/whatslookup</b></a><br><sub>Herramienta de OSINT para WhatsApp que permite obtener fotos de perfil, ver cuentas Business, consultar estado e inform…</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">34</td>
+<td><img src="https://github.com/rafnixg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafnixg/rafnixg"><b>rafnixg/rafnixg</b></a><br><sub>Personal README for GitHub Profile</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">35</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -766,7 +766,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 139 stars; 150 attributed candidates are tracked.
-- 124 multi-repository owners are queued for expansion.
+- 123 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

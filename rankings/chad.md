@@ -486,241 +486,241 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/leScythekill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leScythekill/WholesomeAutoQuest"><b>leScythekill/WholesomeAutoQuest</b></a><br><sub>Botbase for CopilotBuddy.</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/reestream"><b>RustLangES/reestream</b></a><br><sub>Stream Relay (Rtmp -&gt; Multiple Rtmp)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/koubra-gaby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koubra-gaby/Translate_Chadian_Arabic-French"><b>koubra-gaby/Translate&#95;Chadian&#95;Arabic-French</b></a><br><sub>Projet de NLP (traitement du langage naturel) pour construire un modèle de traduction Arabe Tchadien &lt;&gt; Français.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/LambSystems.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LambSystems/urbanlens"><b>LambSystems/urbanlens</b></a><br><sub>agentic urban heat analysis from satellite capture to thermal evidence, hotspot ranking, and planning recommendations</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/arte-rustlang-es"><b>RustLangES/arte-rustlang-es</b></a><br><sub>Banco de arte de la comunidad RustLang en Español</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/rust-for-go-devs"><b>RustLangES/rust-for-go-devs</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/FIT-prasata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FIT-prasata/IFJ-2022"><b>FIT-prasata/IFJ-2022</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
+<td><img src="https://github.com/malachieborohoul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malachieborohoul/animated-page-challenge"><b>malachieborohoul/animated-page-challenge</b></a><br><sub>An animated UI done with only HTML and CSS without javascript.</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/NecroClient.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NecroClient/Updater"><b>NecroClient/Updater</b></a><br><sub>Necro Client Mods Updater</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/cfworker-forms"><b>RustLangES/cfworker-forms</b></a><br><sub>Forms system for RustLangES</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/rust-peru"><b>RustLangES/rust-peru</b></a><br><sub>Website de la comunidad de Rust Peru</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/SwirlLang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SwirlLang/Swirl-vscode-extension"><b>SwirlLang/Swirl-vscode-extension</b></a><br><sub>Swirl language support for vscode</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Bobsinging.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bobsinging/bonkio"><b>Bobsinging/bonkio</b></a><br><sub>easy way to play bonkio if the link is blocked</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Chads-of-GH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chads-of-GH/HackWithACrew"><b>Chads-of-GH/HackWithACrew</b></a><br><sub>Hackathon Submission</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/cfworker-newsletter"><b>RustLangES/cfworker-newsletter</b></a><br><sub>Sistema de notificaciones por correo</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/dotnet-rust-example"><b>RustLangES/dotnet-rust-example</b></a><br><sub>Ejemplo de interoperabilidad entre dotnet y Rust</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/rust-embedded-book"><b>RustLangES/rust-embedded-book</b></a><br><sub>Documentation on how to use the Rust Programming Language to develop firmware for bare metal (microcontroller) devices</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/bibahorizonservices.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bibahorizonservices/BHS"><b>bibahorizonservices/BHS</b></a><br><sub>Site web de l&#39;agence de voyage Biba orizon Services (BHS)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Craftnite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Craftnite/Patcher"><b>Craftnite/Patcher</b></a><br><sub>Modify craftnite&#39;s game files.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/kisaigo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kisaigo/TDGS"><b>kisaigo/TDGS</b></a><br><sub>Système de design officiel pour les services numériques de l&#39;État du Tchad — tokens, composants accessibles WCAG AA, do…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>MDX</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
+<td><img src="https://github.com/malachieborohoul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malachieborohoul/accommodify"><b>malachieborohoul/accommodify</b></a><br><sub>Accommodify helps you find accommodations in Ngaoundéré with filters for price, location, and room type, plus an intera…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/malachieborohoul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malachieborohoul/mourinavent"><b>malachieborohoul/mourinavent</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/Moles-LLC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moles-LLC/gohut"><b>Moles-LLC/gohut</b></a><br><sub>The Hut for the Gopher</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/algoritmos-y-estructuras"><b>RustLangES/algoritmos-y-estructuras</b></a><br><sub>Algoritmos y Estructuras de Datos</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/resume"><b>RustLangES/resume</b></a><br><sub>Resumen de quienes somos como comunidad y que es Rust (Util para mostrar en eventos)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/zed-dotenv"><b>RustLangES/zed-dotenv</b></a><br><sub>Zed env variables plugin</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
 <td><img src="https://github.com/SanaaBH7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SanaaBH7/Anime-Quiz_Android-Kotlin-Game"><b>SanaaBH7/Anime-Quiz&#95;Android-Kotlin-Game</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Star1ex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Star1ex/starlex-site"><b>Star1ex/starlex-site</b></a><br><sub>Starlex - Co-op task manager with Markdown support</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">95</td>
 <td><img src="https://github.com/yayayou47.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yayayou47/two-feedback-vicsek"><b>yayayou47/two-feedback-vicsek</b></a><br><sub>Simulation code, analysis pipeline and manuscript companion for &#39;Density-gated noise rectification in a Vicsek-Couzin f…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">96</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/best-rustfmt-challenge"><b>RustLangES/best-rustfmt-challenge</b></a><br><sub>Make the best rustfmt config and win a prize</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
 <td><img src="https://github.com/bacharacherif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bacharacherif/tag-manag"><b>bacharacherif/tag-manag</b></a><br><sub>mon tag manage</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/alkhaliousmane142-svg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alkhaliousmane142-svg/africa-connect."><b>alkhaliousmane142-svg/africa-connect.</b></a><br><sub>africa-connect.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/asraaznarulrich-glitch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asraaznarulrich-glitch/proofly-trust-center-10"><b>asraaznarulrich-glitch/proofly-trust-center-10</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/balesco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balesco/sms_campaign_manager"><b>balesco/sms&#95;campaign&#95;manager</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/bambuk-AG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bambuk-AG/cat_links"><b>bambuk-AG/cat&#95;links</b></a><br><sub>cat&#95;links</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/ChatImproVR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChatImproVR/rust-opengl-openxr-example"><b>ChatImproVR/rust-opengl-openxr-example</b></a><br><sub>(WARNING WIP PROBABLY UB) A simple example rendering a triangle through either OpenXR or through a desktop window. Cros…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/chupacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chupacker/cpprunner.nvim"><b>chupacker/cpprunner.nvim</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Lua</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/daindombaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daindombaye/projet-briques-tchad-RABBE-MADJI-"><b>daindombaye/projet-briques-tchad-RABBE-MADJI-</b></a><br><sub>À N’Djamena, entreprise RABBE MADJI se spécialise dans la fabrication de briques solides et écologiques. Nous servons p…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -733,13 +733,13 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 23 | ████████ | 445 | #2 <a href="https://github.com/0xIntuition/chrome-extension">0xIntuition/chrome-extension</a> |
-| Rust | 22 | ███████▋ | 328 | #1 <a href="https://github.com/RustLangES/rust-book-es">RustLangES/rust-book-es</a> |
-| No language detected | 13 | ████▌ | 109 | #4 <a href="https://github.com/0xIntuition/intuition-whitepaper">0xIntuition/intuition-whitepaper</a> |
+| Rust | 21 | ███████▎ | 327 | #1 <a href="https://github.com/RustLangES/rust-book-es">RustLangES/rust-book-es</a> |
+| No language detected | 11 | ███▉ | 107 | #4 <a href="https://github.com/0xIntuition/intuition-whitepaper">0xIntuition/intuition-whitepaper</a> |
 | JavaScript | 9 | ███▏ | 118 | #7 <a href="https://github.com/fundingrate/tradingview-webhooks">fundingrate/tradingview-webhooks</a> |
+| Dart | 5 | █▊ | 21 | #28 <a href="https://github.com/malachieborohoul/mbschool">malachieborohoul/mbschool</a> |
 | Python | 4 | █▍ | 119 | #3 <a href="https://github.com/black-roland/homeassistant-microsoft-todo">black-roland/homeassistant-microsoft-to…</a> |
 | Solidity | 4 | █▍ | 38 | #17 <a href="https://github.com/0xIntuition/intuition-beta-contracts">0xIntuition/intuition-beta-contracts</a> |
-| Dart | 3 | █ | 17 | #28 <a href="https://github.com/malachieborohoul/mbschool">malachieborohoul/mbschool</a> |
-| HTML | 3 | █ | 9 | #48 <a href="https://github.com/ProdigyMathGameHacking/old-prodigypnp-website">ProdigyMathGameHacking/old-prodigypnp-w…</a> |
+| HTML | 4 | █▍ | 12 | #48 <a href="https://github.com/ProdigyMathGameHacking/old-prodigypnp-website">ProdigyMathGameHacking/old-prodigypnp-w…</a> |
 | Astro | 2 | ▊ | 19 | #19 <a href="https://github.com/RustLangES/rustlings-web">RustLangES/rustlings-web</a> |
 | Java | 2 | ▊ | 8 | #43 <a href="https://github.com/Floppinqq/floppaHack-src-git">Floppinqq/floppaHack-src-git</a> |
 | Jupyter Notebook | 2 | ▊ | 7 | #64 <a href="https://github.com/Roukhaya/DeepGlobe-Land-Cover-Classification-with-DeepLabV3-">Roukhaya/DeepGlobe-Land-Cover-Classific…</a> |
@@ -750,12 +750,12 @@
 | Pawn | 1 | ▍ | 9 | #30 <a href="https://github.com/leScythekill/samp-anti-airbreak">leScythekill/samp-anti-airbreak</a> |
 | Shell | 1 | ▍ | 5 | #51 <a href="https://github.com/adoumouangnamouemmanuel/alx-system_engineering-devops">adoumouangnamouemmanuel/alx-system&#95;engi…</a> |
 | CSS | 1 | ▍ | 4 | #61 <a href="https://github.com/0xIntuition/published-docs">0xIntuition/published-docs</a> |
-| C | 1 | ▍ | 3 | #72 <a href="https://github.com/FIT-prasata/IFJ-2022">FIT-prasata/IFJ-2022</a> |
-| Go | 1 | ▍ | 2 | #85 <a href="https://github.com/Moles-LLC/gohut">Moles-LLC/gohut</a> |
-| Kotlin | 1 | ▍ | 2 | #89 <a href="https://github.com/SanaaBH7/Anime-Quiz_Android-Kotlin-Game">SanaaBH7/Anime-Quiz&#95;Android-Kotlin-Game</a> |
-| MDX | 1 | ▍ | 2 | #84 <a href="https://github.com/kisaigo/TDGS">kisaigo/TDGS</a> |
-| Nix | 1 | ▍ | 2 | #79 <a href="https://github.com/RustLangES/cfworker-newsletter">RustLangES/cfworker-newsletter</a> |
-| Lua | 1 | ▍ | 1 | #99 <a href="https://github.com/chupacker/cpprunner.nvim">chupacker/cpprunner.nvim</a> |
+| C | 1 | ▍ | 3 | #73 <a href="https://github.com/FIT-prasata/IFJ-2022">FIT-prasata/IFJ-2022</a> |
+| C# | 1 | ▍ | 3 | #67 <a href="https://github.com/leScythekill/WholesomeAutoQuest">leScythekill/WholesomeAutoQuest</a> |
+| Go | 1 | ▍ | 2 | #89 <a href="https://github.com/Moles-LLC/gohut">Moles-LLC/gohut</a> |
+| Kotlin | 1 | ▍ | 2 | #93 <a href="https://github.com/SanaaBH7/Anime-Quiz_Android-Kotlin-Game">SanaaBH7/Anime-Quiz&#95;Android-Kotlin-Game</a> |
+| MDX | 1 | ▍ | 2 | #86 <a href="https://github.com/kisaigo/TDGS">kisaigo/TDGS</a> |
+| Nix | 1 | ▍ | 2 | #81 <a href="https://github.com/RustLangES/cfworker-newsletter">RustLangES/cfworker-newsletter</a> |
 
 </details>
 
@@ -765,7 +765,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 144 multi-repository owners are queued for expansion.
+- 142 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 74 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

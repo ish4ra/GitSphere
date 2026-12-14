@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;52k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;52k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CY.json">JSON</a>
 
 </div>
 
@@ -962,20 +962,20 @@
 | 320 | [Pavlo Batov](https://github.com/batovpasha) <sub>&#64;batovpasha</sub> | **27** | 37 | <sub>Cyprus, Limassol</sub> |
 | 321 | [Aleksandr Manichev](https://github.com/astronom) <sub>&#64;astronom</sub> | **27** | 34 | <sub>Limassol, Cyprus</sub> |
 | 322 | [Itaborala](https://github.com/Itaborala) <sub>&#64;Itaborala</sub> | **27** | 34 | <sub>Nicosia, Cyprus</sub> |
-| 323 | [Alex Fitiskin](https://github.com/afitiskin) <sub>&#64;afitiskin</sub> | **27** | 31 | <sub>Limassol</sub> |
-| 324 | [Dmitriy](https://github.com/dmitzsaz) <sub>&#64;dmitzsaz</sub> | **27** | 28 | <sub>Cyprus</sub> |
-| 325 | [Katerina Bletsch](https://github.com/seeforschauer) <sub>&#64;seeforschauer</sub> | **27** | 19 | <sub>Nicosia, Cyprus</sub> |
-| 326 | [Alexandros Florides](https://github.com/AlexFlorides) <sub>&#64;AlexFlorides</sub> | **27** | 16 | <sub>Cyprus</sub> |
-| 327 | [Nurlan Suyundukov](https://github.com/suyundukov) <sub>&#64;suyundukov</sub> | **27** | 15 | <sub>Limassol, Cyprus</sub> |
-| 328 | [Nikita Astashenko](https://github.com/nikbrain) <sub>&#64;nikbrain</sub> | **27** | 1 | <sub>Cyprus</sub> |
-| 329 | [Mike Xiangyu Liu](https://github.com/mikexyl) <sub>&#64;mikexyl</sub> | **26** | 264 | <sub>Nicosia, Cyprus</sub> |
-| 330 | [Alexandr Bogomyakov](https://github.com/house-of-vanity) <sub>&#64;house-of-vanity</sub> | **26** | 103 | <sub>Cyprus, Limassol</sub> |
-| 331 | [Lauren Molloy](https://github.com/LaurenAMolloy) <sub>&#64;LaurenAMolloy</sub> | **26** | 94 | <sub>Cyprus</sub> |
-| 332 | [Panayiotis Savva](https://github.com/psavva) <sub>&#64;psavva</sub> | **26** | 70 | <sub>Nicosia, Cyprus</sub> |
-| 333 | [Marios Sofokleous](https://github.com/PictureElement) <sub>&#64;PictureElement</sub> | **26** | 42 | <sub>Cyprus</sub> |
-| 334 | [Julian Engel](https://github.com/julianengel) <sub>&#64;julianengel</sub> | **26** | 36 | <sub>Cyprus</sub> |
-| 335 | [Angelos Kappos](https://github.com/adacapo21) <sub>&#64;adacapo21</sub> | **26** | 34 | <sub>Cyprus</sub> |
-| 336 | [Eugene ZenBerry](https://github.com/ZenBerry) <sub>&#64;ZenBerry</sub> | **26** | 33 | <sub>Cyprus</sub> |
+| 323 | [Dmitriy](https://github.com/dmitzsaz) <sub>&#64;dmitzsaz</sub> | **27** | 28 | <sub>Cyprus</sub> |
+| 324 | [Katerina Bletsch](https://github.com/seeforschauer) <sub>&#64;seeforschauer</sub> | **27** | 19 | <sub>Nicosia, Cyprus</sub> |
+| 325 | [Alexandros Florides](https://github.com/AlexFlorides) <sub>&#64;AlexFlorides</sub> | **27** | 16 | <sub>Cyprus</sub> |
+| 326 | [Nurlan Suyundukov](https://github.com/suyundukov) <sub>&#64;suyundukov</sub> | **27** | 15 | <sub>Limassol, Cyprus</sub> |
+| 327 | [Nikita Astashenko](https://github.com/nikbrain) <sub>&#64;nikbrain</sub> | **27** | 1 | <sub>Cyprus</sub> |
+| 328 | [Mike Xiangyu Liu](https://github.com/mikexyl) <sub>&#64;mikexyl</sub> | **26** | 264 | <sub>Nicosia, Cyprus</sub> |
+| 329 | [Alexandr Bogomyakov](https://github.com/house-of-vanity) <sub>&#64;house-of-vanity</sub> | **26** | 103 | <sub>Cyprus, Limassol</sub> |
+| 330 | [Lauren Molloy](https://github.com/LaurenAMolloy) <sub>&#64;LaurenAMolloy</sub> | **26** | 94 | <sub>Cyprus</sub> |
+| 331 | [Panayiotis Savva](https://github.com/psavva) <sub>&#64;psavva</sub> | **26** | 70 | <sub>Nicosia, Cyprus</sub> |
+| 332 | [Marios Sofokleous](https://github.com/PictureElement) <sub>&#64;PictureElement</sub> | **26** | 42 | <sub>Cyprus</sub> |
+| 333 | [Julian Engel](https://github.com/julianengel) <sub>&#64;julianengel</sub> | **26** | 36 | <sub>Cyprus</sub> |
+| 334 | [Angelos Kappos](https://github.com/adacapo21) <sub>&#64;adacapo21</sub> | **26** | 34 | <sub>Cyprus</sub> |
+| 335 | [Eugene ZenBerry](https://github.com/ZenBerry) <sub>&#64;ZenBerry</sub> | **26** | 33 | <sub>Cyprus</sub> |
+| 336 | [Alex Fitiskin](https://github.com/afitiskin) <sub>&#64;afitiskin</sub> | **26** | 31 | <sub>Limassol</sub> |
 | 337 | [Ahmet Akinsel](https://github.com/ahmetakinsel) <sub>&#64;ahmetakinsel</sub> | **26** | 27 | <sub>Nicosia, Cyprus</sub> |
 | 338 | [tabelsky](https://github.com/tabelsky) <sub>&#64;tabelsky</sub> | **26** | 25 | <sub>Cyprus</sub> |
 | 339 | [Petros Aristidou](https://github.com/apetros) <sub>&#64;apetros</sub> | **26** | 21 | <sub>Limassol, Cyprus</sub> |

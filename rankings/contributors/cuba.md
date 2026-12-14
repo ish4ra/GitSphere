@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Ruben0304"><img src="https://avatars.githubusercontent.com/u/98282371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ruben0304"><b>Ruben Hernandez</b></a><br><sub>&#64;Ruben0304 · 5 followers</sub></td>
-<td align="right"><b>885</b></td>
-<td align="right">871</td>
+<td align="right"><b>872</b></td>
+<td align="right">858</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/RaynerSoto"><img src="https://avatars.githubusercontent.com/u/113228881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaynerSoto"><b>Rayner Alejandro Soto Martínez</b></a><br><sub>&#64;RaynerSoto · 13 followers</sub></td>
+<td><a href="https://github.com/RaynerSoto"><img src="https://avatars.githubusercontent.com/u/113228881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaynerSoto"><b>Rayner Alejandro Soto Martínez</b></a><br><sub>&#64;RaynerSoto · 12 followers</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">167</td>
 <td align="right">5</td>
@@ -692,21 +692,21 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/cccaballero"><img src="https://avatars.githubusercontent.com/u/3727802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cccaballero"><b>Carlos Cesar Caballero Díaz</b></a><br><sub>&#64;cccaballero · 32 followers</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">73</td>
+<td align="right">39</td>
+<td align="right">0</td>
+<td align="right">39</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/AdrianRodriguezJorge"><img src="https://avatars.githubusercontent.com/u/139442845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdrianRodriguezJorge"><b>Adrián Rodríguez Jorge</b></a><br><sub>&#64;AdrianRodriguezJorge · 14 followers</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">143</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/cccaballero"><img src="https://avatars.githubusercontent.com/u/3727802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cccaballero"><b>Carlos Cesar Caballero Díaz</b></a><br><sub>&#64;cccaballero · 32 followers</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">69</td>
-<td align="right">38</td>
-<td align="right">0</td>
-<td align="right">38</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -1051,7 +1051,7 @@
 | 4 | [Armando](https://github.com/Armando284) <sub>&#64;Armando284</sub> | **70** | #36 |
 | 5 | [Antonio David Ruban Espinal](https://github.com/antoniodavid) <sub>&#64;antoniodavid</sub> | **58** | #18 |
 | 6 | [Yoel Benítez Fonseca](https://github.com/ybenitezf) <sub>&#64;ybenitezf</sub> | **40** | #42 |
-| 7 | [Carlos Cesar Caballero Díaz](https://github.com/cccaballero) <sub>&#64;cccaballero</sub> | **38** | #76 |
+| 7 | [Carlos Cesar Caballero Díaz](https://github.com/cccaballero) <sub>&#64;cccaballero</sub> | **39** | #75 |
 | 8 | [Rodny Estrada León](https://github.com/rodnye) <sub>&#64;rodnye</sub> | **33** | #9 |
 | 9 | [Oreste Barranco Hernández](https://github.com/orebarranco) <sub>&#64;orebarranco</sub> | **29** | #47 |
 | 10 | [Jossué Arteche Muñoz](https://github.com/CfM47) <sub>&#64;CfM47</sub> | **28** | #31 |

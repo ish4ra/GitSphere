@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GL.json">JSON</a>
 
 </div>
 
@@ -437,290 +437,290 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/Oqaasileriffik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oqaasileriffik/lt-course"><b>Oqaasileriffik/lt-course</b></a><br><sub>Language Technology Course at University of Greenland</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/WingWR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WingWR/A-ZeldaGame-Based-On-Awaken"><b>WingWR/A-ZeldaGame-Based-On-Awaken</b></a><br><sub>同济大学 软件学院 软件工程 程序设计范式 2024年秋</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/aantoooon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aantoooon/StageWallet"><b>aantoooon/StageWallet</b></a><br><sub>Professional StageWallet framework with StageWallet-optimized cloud-ready and enterprise intelligent-automation capabil…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/GuardAxis"><b>filzehoka/GuardAxis</b></a><br><sub>Professional GuardAxis solution with GuardAxis-optimized modern-design and enterprise intelligent-automation capabiliti…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/KeyGrid"><b>filzehoka/KeyGrid</b></a><br><sub>Comprehensive Hybrid Infrastructure Orchestrator for Auto-Scaling, Self-Healing Clusters and Intelligent Distributed Re…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/SafeFlow"><b>filzehoka/SafeFlow</b></a><br><sub>Professional SafeFlow engine with SafeFlow-optimized multi-cloud-deployment and enterprise auto-scaling capabilities</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/TrustPulse"><b>filzehoka/TrustPulse</b></a><br><sub>Professional TrustPulse framework with TrustPulse-optimized trustpulse-optimization and enterprise scalable-architectur…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/jacobmesier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jacobmesier/v310-hackintosh"><b>jacobmesier/v310-hackintosh</b></a><br><sub>Patches and tweaks to make hackintosh work on v310 15iKB.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
+<td><img src="https://github.com/ASGDLO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ASGDLO/Blockchain_fund_nft"><b>ASGDLO/Blockchain&#95;fund&#95;nft</b></a><br><sub>web3, blockchain hedge fund service with NFT</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/PennyHow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PennyHow/schengulator"><b>PennyHow/schengulator</b></a><br><sub>Schengulator is a tool to calculate how many days an individual has been in Schengen countries out of a specified 180-d…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><img src="https://github.com/polarstoat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polarstoat/spigot-updater"><b>polarstoat/spigot-updater</b></a><br><sub>Automatically create/update a Spigot Minecraft server on macOS</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/aantoooon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aantoooon/BitfinexW"><b>aantoooon/BitfinexW</b></a><br><sub>Ultra-Performant BitfinexWS Architecture for Multi-Asset Class Support and Advanced Order Book Management Federation</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/aantoooon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aantoooon/DemoFaucet"><b>aantoooon/DemoFaucet</b></a><br><sub>Professional DemoFaucet system with DemoFaucet-optimized cloud-ready and enterprise enterprise-grade capabilities</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/aantoooon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aantoooon/DevnetExplorer"><b>aantoooon/DevnetExplorer</b></a><br><sub>Professional DevnetExplorer infrastructure with DevnetExplorer-optimized devnetexplorer-optimization and enterprise ent…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/aantoooon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aantoooon/ExperimentalLedger"><b>aantoooon/ExperimentalLedger</b></a><br><sub>Professional ExperimentalLedger infrastructure with ExperimentalLedger-optimized scalable-architecture and enterprise c…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/aantoooon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aantoooon/GeminiR"><b>aantoooon/GeminiR</b></a><br><sub>PolyglotFabric for GeminiREST: Omnipathic, cloud-agnostic gateway orchestrator with autodiscovery and fault-tolerant mu…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/aantoooon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aantoooon/HuobiS"><b>aantoooon/HuobiS</b></a><br><sub>Digital Asset Frontier Gateway for High-Frequency Trading, RiskManagementAnalytics, and SmartOrderRouting Broker featur…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/aantoooon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aantoooon/MockingBridge"><b>aantoooon/MockingBridge</b></a><br><sub>Professional MockingBridge system with MockingBridge-optimized mockingbridge-optimization and enterprise enterprise-gra…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/aantoooon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aantoooon/ProofNode"><b>aantoooon/ProofNode</b></a><br><sub>Professional ProofNode solution with ProofNode-optimized enterprise-grade and enterprise scalable-architecture capabili…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/aantoooon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aantoooon/SimulationRunner"><b>aantoooon/SimulationRunner</b></a><br><sub>Professional SimulationRunner framework with SimulationRunner-optimized simulationrunner-optimization and enterprise cl…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/aantoooon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aantoooon/TestnetValidator"><b>aantoooon/TestnetValidator</b></a><br><sub>Intelligent TestnetValidator platform featuring enterprise-grade technology and advanced intelligent-automation for mod…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/aantoooon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aantoooon/TrialContract"><b>aantoooon/TrialContract</b></a><br><sub>Professional TrialContract trialcontract-engine with TrialContract-optimized scalable-architecture and enterprise cloud…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/crevasse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crevasse/readme"><b>crevasse/readme</b></a><br><sub>crevasse readme.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/ArtAxis"><b>filzehoka/ArtAxis</b></a><br><sub>Artificially-intelligent data brokerage empowers cloud-based ecosystems with intelligent, distributed architecture. pro…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/DecenRoot"><b>filzehoka/DecenRoot</b></a><br><sub>Ultra-responsive edge-computing fabric with self-healing capabilities, blockchain-integrated and highly available digit…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/GlitchMint"><b>filzehoka/GlitchMint</b></a><br><sub>Ultra-Fast, Context-Aware GlitchMint Framework Optimizes Predictive-Modeling for Scalable, Intelligent Distributed Syst…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/GuardBlock"><b>filzehoka/GuardBlock</b></a><br><sub>Professional GuardBlock system with GuardBlock-optimized modern-design and enterprise intelligent-automation capabiliti…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/GuardCore"><b>filzehoka/GuardCore</b></a><br><sub>Advanced GuardCore Architecture implementing Real-Time Capable Network Segmentation with enterprise-grade Predictive An…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/KeyAnchor"><b>filzehoka/KeyAnchor</b></a><br><sub>Decentralized, event-driven KeyAnchor automates auto-scaling, ensuring real-time responsiveness across a global, intell…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/NodeSpark"><b>filzehoka/NodeSpark</b></a><br><sub>Microservices-orchestrated, predictive-analytics enabled, auto-scaling NodeSpark platform. featuring event-driven capab…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/OracleHash"><b>filzehoka/OracleHash</b></a><br><sub>Professional OracleHash oraclehash-engine with OracleHash-optimized cloud-ready and enterprise modern-design capabiliti…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/OracleNode"><b>filzehoka/OracleNode</b></a><br><sub>Professional OracleNode platform with OracleNode-optimized intelligent-automation and enterprise modern-design capabili…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/ProtoGrid"><b>filzehoka/ProtoGrid</b></a><br><sub>Cloud-native ProtoGrid is an intelligent, self-healing, and highly scalable data processing grid controller.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/TrustGrid"><b>filzehoka/TrustGrid</b></a><br><sub>Professional TrustGrid solution with TrustGrid-optimized modern-design and enterprise scalable-architecture capabilities</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/filzehoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filzehoka/TrustPillar"><b>filzehoka/TrustPillar</b></a><br><sub>AI-driven TrustPillar ecosystem implementing self-healing event-driven architecture with enterprise-grade predictive an…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Jiiks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jiiks/PhotinoREST"><b>Jiiks/PhotinoREST</b></a><br><sub>Super simple REST api with automatic binding generation for PhotinoNET. https://www.tryphotino.io/</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/johan-ejstrud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johan-ejstrud/buffersam"><b>johan-ejstrud/buffersam</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Nelson-Cheung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nelson-Cheung/Research_Toolkit"><b>Nelson-Cheung/Research&#95;Toolkit</b></a><br><sub>自己写的科研工具或者是好用的开源软件介绍。</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Nelson-Cheung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nelson-Cheung/Zero"><b>Nelson-Cheung/Zero</b></a><br><sub>YatSenOS Version 2, based on Lichee RV Dock.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Jiiks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jiiks/ExampleRepository"><b>Jiiks/ExampleRepository</b></a><br><sub>BetterDiscord.net example repository</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/RNO-G.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RNO-G/mattak"><b>RNO-G/mattak</b></a><br><sub>RNO-G dataformats</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">3</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><img src="https://github.com/Jiiks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jiiks/TwitchVodTime"><b>Jiiks/TwitchVodTime</b></a><br><sub>Restore &quot;Copy video url at current time&quot; to Twitch.tv vods</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
+<td><img src="https://github.com/Oqaasileriffik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oqaasileriffik/nutserut-web"><b>Oqaasileriffik/nutserut-web</b></a><br><sub>Public interface for the Greenlandic-Danish machine translation</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Nelson-Cheung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nelson-Cheung/i686-compiler"><b>Nelson-Cheung/i686-compiler</b></a><br><sub>i686 Cross Compiler</sub></td>
+<td><img src="https://github.com/Jiiks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jiiks/ExampleRepository"><b>Jiiks/ExampleRepository</b></a><br><sub>BetterDiscord.net example repository</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>—</td>
+<td align="right">6</td>
+<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -728,26 +728,26 @@
 ## 🧩 By language
 
 <details>
-<summary><b>16 languages</b> — led by Python (22 repositories)</summary>
+<summary><b>16 languages</b> — led by Python (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 22 | ████████ | 1.1k | #2 <a href="https://github.com/Naxela/The_Lightmapper">Naxela/The&#95;Lightmapper</a> |
-| JavaScript | 20 | ███████▎ | 1.4k | #1 <a href="https://github.com/Jiiks/BetterDiscordApp">Jiiks/BetterDiscordApp</a> |
-| TypeScript | 16 | █████▉ | 98 | #8 <a href="https://github.com/aantoooon/TorusWallet">aantoooon/TorusWallet</a> |
-| PHP | 8 | ██▉ | 53 | #18 <a href="https://github.com/pierreminik/lisa-templates">pierreminik/lisa-templates</a> |
-| Go | 7 | ██▌ | 58 | #10 <a href="https://github.com/aantoooon/FortmaticAuth">aantoooon/FortmaticAuth</a> |
+| Python | 21 | ████████ | 1.1k | #2 <a href="https://github.com/Naxela/The_Lightmapper">Naxela/The&#95;Lightmapper</a> |
+| JavaScript | 20 | ███████▋ | 1.4k | #1 <a href="https://github.com/Jiiks/BetterDiscordApp">Jiiks/BetterDiscordApp</a> |
+| TypeScript | 17 | ██████▌ | 101 | #8 <a href="https://github.com/aantoooon/TorusWallet">aantoooon/TorusWallet</a> |
+| PHP | 8 | ███ | 53 | #18 <a href="https://github.com/pierreminik/lisa-templates">pierreminik/lisa-templates</a> |
+| Go | 7 | ██▋ | 58 | #10 <a href="https://github.com/aantoooon/FortmaticAuth">aantoooon/FortmaticAuth</a> |
 | C# | 5 | █▉ | 96 | #7 <a href="https://github.com/Jiiks/asar.net">Jiiks/asar.net</a> |
 | Rust | 5 | █▉ | 36 | #31 <a href="https://github.com/aantoooon/BinanceConnector">aantoooon/BinanceConnector</a> |
-| No language detected | 4 | █▌ | 24 | #21 <a href="https://github.com/Naxela/Armory_Digest">Naxela/Armory&#95;Digest</a> |
 | TeX | 3 | █▏ | 132 | #4 <a href="https://github.com/Nelson-Cheung/latex-book-template">Nelson-Cheung/latex-book-template</a> |
+| No language detected | 3 | █▏ | 22 | #21 <a href="https://github.com/Naxela/Armory_Digest">Naxela/Armory&#95;Digest</a> |
 | C | 2 | ▊ | 814 | #3 <a href="https://github.com/MicroPythonOS/MicroPythonOS">MicroPythonOS/MicroPythonOS</a> |
 | HTML | 2 | ▊ | 11 | #43 <a href="https://github.com/pragmaticpapers/pragmaticpapers.github.io">pragmaticpapers/pragmaticpapers.github.…</a> |
-| C++ | 2 | ▊ | 7 | #60 <a href="https://github.com/WingWR/A-ZeldaGame-Based-On-Awaken">WingWR/A-ZeldaGame-Based-On-Awaken</a> |
+| C++ | 2 | ▊ | 7 | #61 <a href="https://github.com/WingWR/A-ZeldaGame-Based-On-Awaken">WingWR/A-ZeldaGame-Based-On-Awaken</a> |
+| Shell | 2 | ▊ | 7 | #60 <a href="https://github.com/Oqaasileriffik/lt-course">Oqaasileriffik/lt-course</a> |
 | Roff | 1 | ▍ | 5 | #57 <a href="https://github.com/Nelson-Cheung/NeXon-OS">Nelson-Cheung/NeXon-OS</a> |
-| R | 1 | ▍ | 3 | #94 <a href="https://github.com/johan-ejstrud/buffersam">johan-ejstrud/buffersam</a> |
-| Shell | 1 | ▍ | 3 | #68 <a href="https://github.com/polarstoat/spigot-updater">polarstoat/spigot-updater</a> |
-| CSS | 1 | ▍ | 2 | #97 <a href="https://github.com/Jiiks/ExampleRepository">Jiiks/ExampleRepository</a> |
+| R | 1 | ▍ | 3 | #96 <a href="https://github.com/johan-ejstrud/buffersam">johan-ejstrud/buffersam</a> |
+| CSS | 1 | ▍ | 2 | #100 <a href="https://github.com/Jiiks/ExampleRepository">Jiiks/ExampleRepository</a> |
 
 </details>
 
@@ -757,7 +757,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 115 multi-repository owners are queued for expansion.
+- 113 multi-repository owners are queued for expansion.
 - **Location discovery:** term 31 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

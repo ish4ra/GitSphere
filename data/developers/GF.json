@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"partial","cutoffFollowers":0,"candidates":81,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":35,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjE3Nzk1ODQ1","login":"Equim-chan","name":"Equim","url":"https://github.com/Equim-chan","avatarUrl":"https://avatars.githubusercontent.com/u/17795845?s=80&v=4","followers":451,"publicRepos":84,"location":"GF(2)","attribution":{"confidence":"medium","evidence":"country-code"},"verifiedOn":"2026-12-13"},
+  {"rank":1,"id":"MDQ6VXNlcjE3Nzk1ODQ1","login":"Equim-chan","name":"Equim","url":"https://github.com/Equim-chan","avatarUrl":"https://avatars.githubusercontent.com/u/17795845?s=80&v=4","followers":451,"publicRepos":84,"location":"GF(2)","attribution":{"confidence":"medium","evidence":"country-code"},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"MDQ6VXNlcjk0ODIzOTU=","login":"Hanaasagi","name":null,"url":"https://github.com/Hanaasagi","avatarUrl":"https://avatars.githubusercontent.com/u/9482395?s=80&v=4","followers":447,"publicRepos":156,"location":"GF(2)","attribution":{"confidence":"medium","evidence":"country-code"},"verifiedOn":"2026-12-13"},
   {"rank":3,"id":"MDQ6VXNlcjE3NjAyMjA2","login":"roberthpereira","name":"Roberth Pereira","url":"https://github.com/roberthpereira","avatarUrl":"https://avatars.githubusercontent.com/u/17602206?s=80&v=4","followers":19,"publicRepos":11,"location":"French Guiana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":4,"id":"MDQ6VXNlcjU2MjUwMTQw","login":"Saint-Paulin","name":null,"url":"https://github.com/Saint-Paulin","avatarUrl":"https://avatars.githubusercontent.com/u/56250140?s=80&v=4","followers":7,"publicRepos":15,"location":"Kourou, french guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
@@ -41,7 +41,7 @@
   {"rank":32,"id":"U_kgDOCpbE9w","login":"drainerw","name":null,"url":"https://github.com/drainerw","avatarUrl":"https://avatars.githubusercontent.com/u/177652983?s=80&v=4","followers":1,"publicRepos":1,"location":"French Guiana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":33,"id":"U_kgDOCdZJow","login":"Nathanski973","name":"Nathan Morel","url":"https://github.com/Nathanski973","avatarUrl":"https://avatars.githubusercontent.com/u/165038499?s=80&v=4","followers":1,"publicRepos":1,"location":"French Guiana, Cayenne","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":34,"id":"MDQ6VXNlcjc1ODY4MQ==","login":"roberttouzard","name":"Robert TOUZARD","url":"https://github.com/roberttouzard","avatarUrl":"https://avatars.githubusercontent.com/u/758681?s=80&v=4","followers":1,"publicRepos":1,"location":"French Guiana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
-  {"rank":35,"id":"MDQ6VXNlcjQ3OTA1NTQ2","login":"rebbecaschloss","name":"Rebbeca Schloss","url":"https://github.com/rebbecaschloss","avatarUrl":"https://avatars.githubusercontent.com/u/47905546?s=80&v=4","followers":1,"publicRepos":0,"location":"Cayenne, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-07"},
+  {"rank":35,"id":"MDQ6VXNlcjQ3OTA1NTQ2","login":"rebbecaschloss","name":"Rebbeca Schloss","url":"https://github.com/rebbecaschloss","avatarUrl":"https://avatars.githubusercontent.com/u/47905546?s=80&v=4","followers":1,"publicRepos":0,"location":"Cayenne, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":36,"id":"MDQ6VXNlcjUwMjk1NTc3","login":"R3n1er","name":"Alban R3nR","url":"https://github.com/R3n1er","avatarUrl":"https://avatars.githubusercontent.com/u/50295577?s=80&v=4","followers":0,"publicRepos":31,"location":"Cayenne, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":37,"id":"U_kgDOBavmkw","login":"Malice0","name":"Malice","url":"https://github.com/Malice0","avatarUrl":"https://avatars.githubusercontent.com/u/95151763?s=80&v=4","followers":0,"publicRepos":27,"location":"Guyane française","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":38,"id":"U_kgDOB5BvMw","login":"mbwq","name":"josaphat.mauricio","url":"https://github.com/mbwq","avatarUrl":"https://avatars.githubusercontent.com/u/126906163?s=80&v=4","followers":0,"publicRepos":9,"location":"Guyane française","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -89,8 +89,8 @@
   {"rank":80,"id":"MDQ6VXNlcjI5ODM2MjA4","login":"t-launay","name":"Thierry Launay","url":"https://github.com/t-launay","avatarUrl":"https://avatars.githubusercontent.com/u/29836208?s=80&v=4","followers":0,"publicRepos":0,"location":"Cayenne, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-09"},
   {"rank":81,"id":"U_kgDODniKUg","login":"ygparker11-sys","name":"YG parker","url":"https://github.com/ygparker11-sys","avatarUrl":"https://avatars.githubusercontent.com/u/242780754?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint-Laurent-du-Maroni, Guyane française","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"}
 ],
-"contentHash": "dbc1ed9fd1294b3a",
-"updatedAt": "2026-12-14T04:04:14.373Z",
-"verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-14T04:04:14.373Z"
+"contentHash": "7b5cd0f9c8281175",
+"updatedAt": "2026-12-14T14:40:15.518Z",
+"verifiedOn": "2026-12-08",
+"generatedAt": "2026-12-14T14:40:15.518Z"
 }

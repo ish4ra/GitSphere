@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/train-llm-from-scratch"><b>FareedKhan-dev/train-llm-from-scratch</b></a><br><sub>A straightforward method for training your LLM, from downloading data to generating text.</sub></td>
-<td align="right"><b>13,428</b></td>
+<td align="right"><b>13,434</b></td>
 <td align="right">1,858</td>
 <td>Python</td>
 </tr>
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Turnitout-Humanizer"><b>AhmadHassan-BTed/Turnitout-Humanizer</b></a><br><sub>FREE FOREVER, NO LIMITS 100% Programmatic, Zero-AI Plagiarism Remover &amp; Similarity Evader. Bypass Turnitin, iThenticate…</sub></td>
-<td align="right"><b>13,077</b></td>
-<td align="right">377</td>
+<td align="right"><b>13,107</b></td>
+<td align="right">379</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/thsnkhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thsnkhn/harbor"><b>thsnkhn/harbor</b></a><br><sub>Beautiful native macOS download manager for direct links, magnets, and torrents.</sub></td>
+<td align="right"><b>838</b></td>
+<td align="right">34</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/quantumcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quantumcore/paradoxiaRAT"><b>quantumcore/paradoxiaRAT</b></a><br><sub>ParadoxiaRat : Native Windows Remote access Tool.</sub></td>
 <td align="right"><b>834</b></td>
 <td align="right">155</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/thsnkhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thsnkhn/harbor"><b>thsnkhn/harbor</b></a><br><sub>Beautiful native macOS download manager for direct links, magnets, and torrents.</sub></td>
-<td align="right"><b>823</b></td>
-<td align="right">34</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/mahrtayyab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahrtayyab/tweety"><b>mahrtayyab/tweety</b></a><br><sub>Twitter Scraper</sub></td>
-<td align="right"><b>674</b></td>
+<td align="right"><b>672</b></td>
 <td align="right">98</td>
 <td>Python</td>
 </tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/waseefakhtar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waseefakhtar/dose-android"><b>waseefakhtar/dose-android</b></a><br><sub>💊⏰ Dose is a medication reminder app for Android, built entirely using Kotlin and Jetpack Compose with MVVM + Clean Ar…</sub></td>
-<td align="right"><b>633</b></td>
+<td align="right"><b>634</b></td>
 <td align="right">107</td>
 <td>Kotlin</td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/Razee4315.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Razee4315/Paperling"><b>Razee4315/Paperling</b></a><br><sub>A minimal, distraction-free markdown editor built with Tauri, React, and TypeScript</sub></td>
-<td align="right"><b>609</b></td>
+<td align="right"><b>610</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>

@@ -63,10 +63,10 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ariannamethod"><img src="https://avatars.githubusercontent.com/u/211269477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ariannamethod"><b>Arianna Method</b></a><br><sub>&#64;ariannamethod · 112 followers</sub></td>
-<td align="right"><b>9,407</b></td>
-<td align="right">7,418</td>
-<td align="right">1,835</td>
-<td align="right">5</td>
+<td align="right"><b>9,461</b></td>
+<td align="right">7,439</td>
+<td align="right">1,869</td>
+<td align="right">4</td>
 <td align="right">52</td>
 </tr>
 <tr>
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/danielgindi"><img src="https://avatars.githubusercontent.com/u/366926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielgindi"><b>Daniel Cohen Gindi</b></a><br><sub>&#64;danielgindi · 1,461 followers</sub></td>
+<td><a href="https://github.com/danielgindi"><img src="https://avatars.githubusercontent.com/u/366926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielgindi"><b>Daniel Cohen Gindi</b></a><br><sub>&#64;danielgindi · 1,460 followers</sub></td>
 <td align="right"><b>550</b></td>
 <td align="right">541</td>
 <td align="right">7</td>
@@ -940,8 +940,8 @@
 | 104 | [Twentylives](https://github.com/20lives) <sub>&#64;20lives</sub> | **139** | 122 | 12 | 0 | 0 |
 | 105 | [Guy](https://github.com/guy-4444) <sub>&#64;guy-4444</sub> | **138** | 116 | 0 | 0 | 0 |
 | 106 | [Oren](https://github.com/orenyomtov) <sub>&#64;orenyomtov</sub> | **138** | 80 | 18 | 1 | 5 |
-| 107 | [Natan Rolnik](https://github.com/natanrolnik) <sub>&#64;natanrolnik</sub> | **137** | 100 | 18 | 5 | 2 |
-| 108 | [Beni Cherniavsky-Paskin](https://github.com/cben) <sub>&#64;cben</sub> | **135** | 97 | 9 | 5 | 16 |
+| 107 | [Beni Cherniavsky-Paskin](https://github.com/cben) <sub>&#64;cben</sub> | **135** | 97 | 9 | 5 | 16 |
+| 108 | [Natan Rolnik](https://github.com/natanrolnik) <sub>&#64;natanrolnik</sub> | **132** | 93 | 20 | 5 | 2 |
 | 109 | [Avrumy](https://github.com/vrumger) <sub>&#64;vrumger</sub> | **131** | 126 | 1 | 0 | 3 |
 | 110 | [Tomer Rosenfeld](https://github.com/rosenpin) <sub>&#64;rosenpin</sub> | **127** | 97 | 14 | 2 | 5 |
 | 111 | [Yosi Attias](https://github.com/yosiat) <sub>&#64;yosiat</sub> | **117** | 64 | 27 | 24 | 0 |
@@ -962,9 +962,9 @@
 | 126 | [Itay Shakury](https://github.com/itaysk) <sub>&#64;itaysk</sub> | **54** | 30 | 3 | 2 | 2 |
 | 127 | [Flafy](https://github.com/FlafyDev) <sub>&#64;FlafyDev</sub> | **49** | 36 | 2 | 1 | 4 |
 | 128 | [Meir Shamay](https://github.com/may215) <sub>&#64;may215</sub> | **45** | 30 | 0 | 0 | 2 |
-| 129 | [Haim Cohen](https://github.com/sk3pp3r) <sub>&#64;sk3pp3r</sub> | **42** | 33 | 4 | 0 | 2 |
-| 130 | [Udi Oron](https://github.com/nonZero) <sub>&#64;nonZero</sub> | **38** | 10 | 8 | 0 | 2 |
-| 131 | [Rotem Yaari](https://github.com/vmalloc) <sub>&#64;vmalloc</sub> | **37** | 32 | 4 | 1 | 0 |
+| 129 | [Rotem Yaari](https://github.com/vmalloc) <sub>&#64;vmalloc</sub> | **42** | 36 | 5 | 1 | 0 |
+| 130 | [Haim Cohen](https://github.com/sk3pp3r) <sub>&#64;sk3pp3r</sub> | **42** | 33 | 4 | 0 | 2 |
+| 131 | [Udi Oron](https://github.com/nonZero) <sub>&#64;nonZero</sub> | **38** | 10 | 8 | 0 | 2 |
 | 132 | [Rotem Reiss](https://github.com/rotemreiss) <sub>&#64;rotemreiss</sub> | **37** | 25 | 2 | 0 | 1 |
 | 133 | [Michael Alaev](https://github.com/Alaev) <sub>&#64;Alaev</sub> | **35** | 12 | 0 | 10 | 0 |
 | 134 | [Matan Yemini](https://github.com/MatanYemini) <sub>&#64;MatanYemini</sub> | **32** | 13 | 2 | 10 | 0 |
@@ -1005,7 +1005,7 @@
 | 🥈 | [Omer Cohen](https://github.com/omercnet) <sub>&#64;omercnet</sub> | **3,205** | #6 |
 | 🥉 | [Alexander Akait](https://github.com/alexander-akait) <sub>&#64;alexander-akait</sub> | **2,852** | #8 |
 | 4 | [Shay Palachy-Affek](https://github.com/shaypal5) <sub>&#64;shaypal5</sub> | **2,737** | #9 |
-| 5 | [Arianna Method](https://github.com/ariannamethod) <sub>&#64;ariannamethod</sub> | **1,835** | #5 |
+| 5 | [Arianna Method](https://github.com/ariannamethod) <sub>&#64;ariannamethod</sub> | **1,869** | #5 |
 | 6 | [Shai Almog](https://github.com/shai-almog) <sub>&#64;shai-almog</sub> | **1,468** | #16 |
 | 7 | [Elie Gambache](https://github.com/kdroidFilter) <sub>&#64;kdroidFilter</sub> | **1,400** | #3 |
 | 8 | [Liran Tal](https://github.com/lirantal) <sub>&#64;lirantal</sub> | **1,100** | #7 |
@@ -1054,7 +1054,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 166 of 1,337 discovered developers (1,171 awaiting measurement).
+- **Measured:** 166 of 1,338 discovered developers (1,172 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

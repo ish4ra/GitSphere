@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/sanemat"><img src="https://avatars.githubusercontent.com/u/75448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanemat"><b>Matt Murahashi Kenichi</b></a><br><sub>&#64;sanemat · 219 followers</sub></td>
+<td><a href="https://github.com/sanemat"><img src="https://avatars.githubusercontent.com/u/75448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanemat"><b>Matt Murahashi Kenichi</b></a><br><sub>&#64;sanemat · 218 followers</sub></td>
 <td align="right"><b>1,063</b></td>
 <td align="right">764</td>
 <td align="right">177</td>
@@ -899,8 +899,8 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/lampts"><img src="https://avatars.githubusercontent.com/u/656949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lampts"><b>Pham Thanh Lam</b></a><br><sub>&#64;lampts · 178 followers</sub></td>
-<td align="right"><b>48</b></td>
+<td><a href="https://github.com/lampts"><img src="https://avatars.githubusercontent.com/u/656949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lampts"><b>Pham Thanh Lam</b></a><br><sub>&#64;lampts · 179 followers</sub></td>
+<td align="right"><b>51</b></td>
 <td align="right">7</td>
 <td align="right">5</td>
 <td align="right">0</td>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;993 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;994 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FO.json">JSON</a>
 
 </div>
 
@@ -472,255 +472,255 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/suuunly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suuunly/qriffic"><b>suuunly/qriffic</b></a><br><sub>A 100% free and Open-Source QR Code generator, to combat the endless stream of QR code apps that lure you into paying f…</sub></td>
+<td><img src="https://github.com/samal-rasmussen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samal-rasmussen/smolrpc"><b>samal-rasmussen/smolrpc</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/suuunly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suuunly/qriffic"><b>suuunly/qriffic</b></a><br><sub>A 100% free and Open-Source QR Code generator, to combat the endless stream of QR code apps that lure you into paying f…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/thor-a.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thor-a/thors_dot_files"><b>thor-a/thors&#95;dot&#95;files</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/wentzlau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wentzlau/ha-mitt-sev"><b>wentzlau/ha-mitt-sev</b></a><br><sub>Home Assistent integration that fetches values from Mitt Sev api and expose them as sensors</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/flowcore-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowcore-io/flowcore-pathways"><b>flowcore-io/flowcore-pathways</b></a><br><sub>A Deno Library for creating Flowcore Pathways, simplifying the integration with the flowcore platform</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/fruimundur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fruimundur/econscious-project"><b>fruimundur/econscious-project</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/hermanwjacobsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hermanwjacobsen/hfortix-fortios"><b>hermanwjacobsen/hfortix-fortios</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/olavurmortensen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olavurmortensen/word_movers_distance"><b>olavurmortensen/word&#95;movers&#95;distance</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/flowcore-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowcore-io/data-pump"><b>flowcore-io/data-pump</b></a><br><sub>Data Pump Client</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/HaraldKal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HaraldKal/hx_stomp_midi_footswitch"><b>HaraldKal/hx&#95;stomp&#95;midi&#95;footswitch</b></a><br><sub>A DIY Midi footswitch pedal for the Line 6 HX Stomp</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
+<td><img src="https://github.com/jbiskur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbiskur/fv-react-engine"><b>jbiskur/fv-react-engine</b></a><br><sub>Software Engineering Degree React Game Engine Boilerplate</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/Marimuda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marimuda/maritime-trajectory-prediction"><b>Marimuda/maritime-trajectory-prediction</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/MaterBater.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaterBater/Azyre-Lite"><b>MaterBater/Azyre-Lite</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/techcare-fo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techcare-fo/google-drive-copy-files"><b>techcare-fo/google-drive-copy-files</b></a><br><sub>Script to copy large amounts of files in google drive, can be used to backup/copy from one account to another</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/ActionSourcesBug"><b>ahjohannessen/ActionSourcesBug</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/akka-persistence-playground"><b>ahjohannessen/akka-persistence-playground</b></a><br><sub>Playground for awesome cool stuff in Akka-Persistence</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/AkkaWorld"><b>ahjohannessen/AkkaWorld</b></a><br><sub>Playground for learning Akka</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/Coffee"><b>ahjohannessen/Coffee</b></a><br><sub>Experiments with node + coffeescript and .NET</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/eventsourcing-example"><b>ahjohannessen/eventsourcing-example</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/FubuMVC.Caching"><b>ahjohannessen/FubuMVC.Caching</b></a><br><sub>A bottle that gives you a little bit of caching</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/fubutransportation-spike"><b>ahjohannessen/fubutransportation-spike</b></a><br><sub>Proof of concept on using FubuMVC with messaging systems</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/ScalaTags"><b>ahjohannessen/ScalaTags</b></a><br><sub>Learning Scala by porting HtmlTags :)</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/spray-ba-singleton"><b>ahjohannessen/spray-ba-singleton</b></a><br><sub>Spray authentication state as a cluster-singleton with akka persistence and Apache Cassandra</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/akkernight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akkernight/Fear-the-unknown-working-title-"><b>akkernight/Fear-the-unknown-working-title-</b></a><br><sub>Dark themed game possibly to be made</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/avjacobsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avjacobsen/AzureDNS-Update-Public-IP"><b>avjacobsen/AzureDNS-Update-Public-IP</b></a><br><sub>Powershell script for AzureDNS to update a DNS A record to reflect the machine&#39;s current public IP</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/bartalclementsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bartalclementsen/GameJam2019"><b>bartalclementsen/GameJam2019</b></a><br><sub>Repository For FT Game Jam 2019</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Brett2x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brett2x/Brett2x"><b>Brett2x/Brett2x</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Brett2x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brett2x/Simple-Calculator"><b>Brett2x/Simple-Calculator</b></a><br><sub>feel free to make fun of the shitcode, there isn&#39;t really a purpose of this but I&#39;m just making random things.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Brett2x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brett2x/site"><b>Brett2x/site</b></a><br><sub>cool site</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/3d-text"><b>Brian-ED/3d-text</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>BQN</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/antlr-go"><b>Brian-ED/antlr-go</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/bqn-gen-llvm"><b>Brian-ED/bqn-gen-llvm</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/brian-finix-config"><b>Brian-ED/brian-finix-config</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/brian-nixos-config"><b>Brian-ED/brian-nixos-config</b></a><br><sub>My personal nixos config repository</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/CrossX"><b>Brian-ED/CrossX</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>BQN</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/DST-codes"><b>Brian-ED/DST-codes</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>BQN</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/formal-BQN"><b>Brian-ED/formal-BQN</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Agda</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/mathemagicians"><b>Brian-ED/mathemagicians</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -728,31 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by JavaScript (15 repositories)</summary>
+<summary><b>24 languages</b> — led by JavaScript (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 15 | ████████ | 210 | #2 <a href="https://github.com/QODIO/selectator">QODIO/selectator</a> |
-| Python | 11 | █████▉ | 27 | #23 <a href="https://github.com/TimonPeng/MSRxxx_track_reader-writer">TimonPeng/MSRxxx&#95;track&#95;reader-writer</a> |
-| BQN | 9 | ████▊ | 82 | #3 <a href="https://github.com/Brian-ED/rayed-bqn">Brian-ED/rayed-bqn</a> |
-| TypeScript | 8 | ████▎ | 39 | #10 <a href="https://github.com/flowcore-io/luttaka-open">flowcore-io/luttaka-open</a> |
-| No language detected | 8 | ████▎ | 22 | #20 <a href="https://github.com/Brian-ED/awesome-bqn">Brian-ED/awesome-bqn</a> |
-| C# | 8 | ████▎ | 17 | #22 <a href="https://github.com/kruseio/CsTsTypeGen">kruseio/CsTsTypeGen</a> |
-| Scala | 7 | ███▊ | 24 | #13 <a href="https://github.com/ahjohannessen/sec">ahjohannessen/sec</a> |
-| Rust | 5 | ██▋ | 399 | #1 <a href="https://github.com/kruseio/hygg">kruseio/hygg</a> |
-| HTML | 5 | ██▋ | 61 | #4 <a href="https://github.com/QODIO/revealator">QODIO/revealator</a> |
-| Java | 3 | █▋ | 13 | #18 <a href="https://github.com/Brett2x/Minecraft-Hacked-Client-Tutorials">Brett2x/Minecraft-Hacked-Client-Tutoria…</a> |
-| C | 2 | █▏ | 23 | #11 <a href="https://github.com/Brian-ED/c-header-to-bqn-ffi">Brian-ED/c-header-to-bqn-ffi</a> |
-| PowerShell | 2 | █▏ | 7 | #27 <a href="https://github.com/Rogn/copilot-cli-agent-observer">Rogn/copilot-cli-agent-observer</a> |
-| Go | 2 | █▏ | 6 | #31 <a href="https://github.com/BergurDavidsen/GoProjects">BergurDavidsen/GoProjects</a> |
-| AutoHotkey | 2 | █▏ | 5 | #40 <a href="https://github.com/Brian-ED/APL-keyboard-with-AutoHotKey">Brian-ED/APL-keyboard-with-AutoHotKey</a> |
-| Agda | 2 | █▏ | 3 | #59 <a href="https://github.com/Brian-ED/transitions-and-trees">Brian-ED/transitions-and-trees</a> |
-| C++ | 2 | █▏ | 2 | #73 <a href="https://github.com/HaraldKal/hx_stomp_midi_footswitch">HaraldKal/hx&#95;stomp&#95;midi&#95;footswitch</a> |
-| Nix | 2 | █▏ | 2 | #95 <a href="https://github.com/Brian-ED/brian-finix-config">Brian-ED/brian-finix-config</a> |
+| JavaScript | 16 | ████████ | 211 | #2 <a href="https://github.com/QODIO/selectator">QODIO/selectator</a> |
+| Python | 11 | █████▌ | 27 | #23 <a href="https://github.com/TimonPeng/MSRxxx_track_reader-writer">TimonPeng/MSRxxx&#95;track&#95;reader-writer</a> |
+| BQN | 9 | ████▌ | 82 | #3 <a href="https://github.com/Brian-ED/rayed-bqn">Brian-ED/rayed-bqn</a> |
+| TypeScript | 9 | ████▌ | 41 | #10 <a href="https://github.com/flowcore-io/luttaka-open">flowcore-io/luttaka-open</a> |
+| No language detected | 8 | ████ | 22 | #20 <a href="https://github.com/Brian-ED/awesome-bqn">Brian-ED/awesome-bqn</a> |
+| C# | 8 | ████ | 17 | #22 <a href="https://github.com/kruseio/CsTsTypeGen">kruseio/CsTsTypeGen</a> |
+| Scala | 7 | ███▌ | 24 | #13 <a href="https://github.com/ahjohannessen/sec">ahjohannessen/sec</a> |
+| Rust | 5 | ██▌ | 399 | #1 <a href="https://github.com/kruseio/hygg">kruseio/hygg</a> |
+| HTML | 4 | ██ | 60 | #4 <a href="https://github.com/QODIO/revealator">QODIO/revealator</a> |
+| Java | 3 | █▌ | 13 | #18 <a href="https://github.com/Brett2x/Minecraft-Hacked-Client-Tutorials">Brett2x/Minecraft-Hacked-Client-Tutoria…</a> |
+| C | 2 | █ | 23 | #11 <a href="https://github.com/Brian-ED/c-header-to-bqn-ffi">Brian-ED/c-header-to-bqn-ffi</a> |
+| PowerShell | 2 | █ | 7 | #27 <a href="https://github.com/Rogn/copilot-cli-agent-observer">Rogn/copilot-cli-agent-observer</a> |
+| Go | 2 | █ | 6 | #31 <a href="https://github.com/BergurDavidsen/GoProjects">BergurDavidsen/GoProjects</a> |
+| AutoHotkey | 2 | █ | 5 | #40 <a href="https://github.com/Brian-ED/APL-keyboard-with-AutoHotKey">Brian-ED/APL-keyboard-with-AutoHotKey</a> |
+| C++ | 2 | █ | 2 | #74 <a href="https://github.com/HaraldKal/hx_stomp_midi_footswitch">HaraldKal/hx&#95;stomp&#95;midi&#95;footswitch</a> |
+| Nix | 2 | █ | 2 | #97 <a href="https://github.com/Brian-ED/brian-finix-config">Brian-ED/brian-finix-config</a> |
 | Shell | 1 | ▌ | 30 | #7 <a href="https://github.com/argilzar/vagrant-nzb">argilzar/vagrant-nzb</a> |
 | Lua | 1 | ▌ | 6 | #28 <a href="https://github.com/Niflheimrx/surfkultur-surf">Niflheimrx/surfkultur-surf</a> |
 | Odin | 1 | ▌ | 6 | #30 <a href="https://github.com/Smilex/umka-lang-odin">Smilex/umka-lang-odin</a> |
 | Ruby | 1 | ▌ | 3 | #38 <a href="https://github.com/foroyskt/umset">foroyskt/umset</a> |
+| Agda | 1 | ▌ | 2 | #59 <a href="https://github.com/Brian-ED/transitions-and-trees">Brian-ED/transitions-and-trees</a> |
 | Jupyter Notebook | 1 | ▌ | 2 | #44 <a href="https://github.com/barbaroo/Machine-Learning">barbaroo/Machine-Learning</a> |
 | Kotlin | 1 | ▌ | 2 | #64 <a href="https://github.com/leveldowngames/app">leveldowngames/app</a> |
 | PHP | 1 | ▌ | 2 | #50 <a href="https://github.com/hagstovan/drupal-px-web-graph-highcharts">hagstovan/drupal-px-web-graph-highcharts</a> |
@@ -765,7 +765,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 111 multi-repository owners are queued for expansion.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 32 of 50 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

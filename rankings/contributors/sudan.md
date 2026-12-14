@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/hossamSharif"><img src="https://avatars.githubusercontent.com/u/59067177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hossamSharif"><b>Husameldin Hassan</b></a><br><sub>&#64;hossamSharif · 0 followers</sub></td>
-<td align="right"><b>1,078</b></td>
-<td align="right">1,057</td>
+<td align="right"><b>1,055</b></td>
+<td align="right">1,037</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -467,15 +467,6 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/yousifani16-source"><img src="https://avatars.githubusercontent.com/u/226441070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousifani16-source"><b>Ani1966</b></a><br><sub>&#64;yousifani16-source · 9 followers</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">6</td>
-<td align="right">8</td>
-<td align="right">4</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/vzool"><img src="https://avatars.githubusercontent.com/u/4952736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vzool"><b>Abdelaziz Elrashed</b></a><br><sub>&#64;vzool · 62 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">3</td>
@@ -484,7 +475,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/Musab333"><img src="https://avatars.githubusercontent.com/u/86167015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Musab333"><b>Musab Mohamed</b></a><br><sub>&#64;Musab333 · 1 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">42</td>
@@ -493,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/noor-tg"><img src="https://avatars.githubusercontent.com/u/60521739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noor-tg"><b>noor aldeen</b></a><br><sub>&#64;noor-tg · 37 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">19</td>
@@ -502,7 +493,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/asimsharf"><img src="https://avatars.githubusercontent.com/u/19869586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asimsharf"><b>Asim Abdelgadir</b></a><br><sub>&#64;asimsharf · 42 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">10</td>
@@ -511,13 +502,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/galalen"><img src="https://avatars.githubusercontent.com/u/16897043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galalen"><b>Mohammed Galalen</b></a><br><sub>&#64;galalen · 44 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">28</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/yousifani16-source"><img src="https://avatars.githubusercontent.com/u/226441070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousifani16-source"><b>Ani1966</b></a><br><sub>&#64;yousifani16-source · 9 followers</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">6</td>
+<td align="right">5</td>
+<td align="right">3</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/abdosaeedelhassan"><img src="https://avatars.githubusercontent.com/u/15355610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdosaeedelhassan"><b>Abdelrahman Saeed Elhassan</b></a><br><sub>&#64;abdosaeedelhassan · 9 followers</sub></td>
-<td align="right"><b>27</b></td>
+<td align="right"><b>28</b></td>
 <td align="right">2</td>
 <td align="right">12</td>
 <td align="right">0</td>
@@ -955,7 +955,7 @@
 | 🥇 | [abdulla bashir](https://github.com/3bdalla3adil) <sub>&#64;3bdalla3adil</sub> | **47** | #10 |
 | 🥈 | [ALi Abdellatif](https://github.com/249f) <sub>&#64;249f</sub> | **38** | #6 |
 | 🥉 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **34** | #2 |
-| 4 | [Asim Abdelgadir](https://github.com/asimsharf) <sub>&#64;asimsharf</sub> | **26** | #54 |
+| 4 | [Asim Abdelgadir](https://github.com/asimsharf) <sub>&#64;asimsharf</sub> | **26** | #53 |
 | 5 | [Osama Adil](https://github.com/phr3nzy) <sub>&#64;phr3nzy</sub> | **21** | #42 |
 | 6 | [Mohammed Saeed](https://github.com/MohdMuslim92) <sub>&#64;MohdMuslim92</sub> | **21** | #43 |
 | 7 | [Elmahdi Abdallh](https://github.com/almhdy24) <sub>&#64;almhdy24</sub> | **20** | #1 |
@@ -971,7 +971,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **13** | #2 |
-| 🥈 | [Ani1966](https://github.com/yousifani16-source) <sub>&#64;yousifani16-source</sub> | **4** | #50 |
+| 🥈 | [Ani1966](https://github.com/yousifani16-source) <sub>&#64;yousifani16-source</sub> | **3** | #55 |
 | 🥉 | [abdulla bashir](https://github.com/3bdalla3adil) <sub>&#64;3bdalla3adil</sub> | **1** | #10 |
 | 4 | [Majzoub Al siddig](https://github.com/majzoub-alsiddig) <sub>&#64;majzoub-alsiddig</sub> | **1** | #14 |
 | 5 | [Mohamed Sulieman Alomda](https://github.com/hamadax2) <sub>&#64;hamadax2</sub> | **1** | #20 |
@@ -989,7 +989,7 @@
 | 🥇 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **34** | #2 |
 | 🥈 | [shareef](https://github.com/sherif414) <sub>&#64;sherif414</sub> | **15** | #5 |
 | 🥉 | [Majzoub Al siddig](https://github.com/majzoub-alsiddig) <sub>&#64;majzoub-alsiddig</sub> | **9** | #14 |
-| 4 | [noor aldeen](https://github.com/noor-tg) <sub>&#64;noor-tg</sub> | **9** | #53 |
+| 4 | [noor aldeen](https://github.com/noor-tg) <sub>&#64;noor-tg</sub> | **9** | #52 |
 | 5 | [Mohamed Musa](https://github.com/cezaryt5) <sub>&#64;cezaryt5</sub> | **8** | #41 |
 | 6 | [Amar](https://github.com/Amar-Dev1) <sub>&#64;Amar-Dev1</sub> | **4** | #24 |
 | 7 | [kino / soro , FROGGYDUDE&#39;S NUMBER #1 GL…](https://github.com/sealsoro) <sub>&#64;sealsoro</sub> | **4** | #40 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 950</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 121</sub> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 121</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/kapsarovL"><img src="https://avatars.githubusercontent.com/u/83881182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kapsarovL"><b>Lazar Kapsarov</b></a><br><sub>&#64;kapsarovL · 33 followers</sub></td>
+<td><a href="https://github.com/kapsarovL"><img src="https://avatars.githubusercontent.com/u/83881182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kapsarovL"><b>Lazar Kapsarov</b></a><br><sub>&#64;kapsarovL · 31 followers</sub></td>
 <td align="right"><b>585</b></td>
 <td align="right">499</td>
 <td align="right">75</td>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/imperatormk"><img src="https://avatars.githubusercontent.com/u/23061008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imperatormk"><b>Darko</b></a><br><sub>&#64;imperatormk · 85 followers</sub></td>
+<td><a href="https://github.com/imperatormk"><img src="https://avatars.githubusercontent.com/u/23061008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imperatormk"><b>Darko</b></a><br><sub>&#64;imperatormk · 84 followers</sub></td>
 <td align="right"><b>443</b></td>
 <td align="right">328</td>
 <td align="right">67</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/TRkizaki"><img src="https://avatars.githubusercontent.com/u/58180720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TRkizaki"><b>Monchi</b></a><br><sub>&#64;TRkizaki · 43 followers</sub></td>
+<td><a href="https://github.com/TRkizaki"><img src="https://avatars.githubusercontent.com/u/58180720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TRkizaki"><b>Monchi</b></a><br><sub>&#64;TRkizaki · 41 followers</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">61</td>
 <td align="right">2</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/FlamurL"><img src="https://avatars.githubusercontent.com/u/75123450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FlamurL"><b>Flamur Limani</b></a><br><sub>&#64;FlamurL · 41 followers</sub></td>
+<td><a href="https://github.com/FlamurL"><img src="https://avatars.githubusercontent.com/u/75123450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FlamurL"><b>Flamur Limani</b></a><br><sub>&#64;FlamurL · 40 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">28</td>
 <td align="right">0</td>
@@ -937,10 +937,10 @@
 | 101 | [Marko Kermichiev](https://github.com/MarkoKermi) <sub>&#64;MarkoKermi</sub> | **5** | 5 | 0 | 0 | 0 |
 | 102 | [Kristijan Kocev](https://github.com/JustAnotherHeroRiding) <sub>&#64;JustAnotherHeroRiding</sub> | **4** | 4 | 0 | 0 | 0 |
 | 103 | [Ivanncho](https://github.com/Ivanncho) <sub>&#64;Ivanncho</sub> | **4** | 3 | 0 | 0 | 0 |
-| 104 | [NadicaJordanova](https://github.com/NadicaJordanova) <sub>&#64;NadicaJordanova</sub> | **4** | 1 | 0 | 0 | 0 |
-| 105 | [Jeton Thaçi](https://github.com/jeton-th) <sub>&#64;jeton-th</sub> | **3** | 2 | 0 | 0 | 0 |
-| 106 | [Jane](https://github.com/janepanov) <sub>&#64;janepanov</sub> | **3** | 2 | 0 | 0 | 0 |
-| 107 | [Nikola Laboski](https://github.com/NikolaLaboski) <sub>&#64;NikolaLaboski</sub> | **3** | 2 | 0 | 0 | 0 |
+| 104 | [Jeton Thaçi](https://github.com/jeton-th) <sub>&#64;jeton-th</sub> | **3** | 2 | 0 | 0 | 0 |
+| 105 | [Jane](https://github.com/janepanov) <sub>&#64;janepanov</sub> | **3** | 2 | 0 | 0 | 0 |
+| 106 | [Nikola Laboski](https://github.com/NikolaLaboski) <sub>&#64;NikolaLaboski</sub> | **3** | 2 | 0 | 0 | 0 |
+| 107 | [NadicaJordanova](https://github.com/NadicaJordanova) <sub>&#64;NadicaJordanova</sub> | **3** | 1 | 0 | 0 | 0 |
 | 108 | [Igor](https://github.com/igeto) <sub>&#64;igeto</sub> | **3** | 0 | 1 | 0 | 0 |
 | 109 | [Petar](https://github.com/Paceski) <sub>&#64;Paceski</sub> | **3** | 0 | 0 | 0 | 0 |
 | 110 | [Dimitar V.](https://github.com/DimitarDevP) <sub>&#64;DimitarDevP</sub> | **2** | 0 | 0 | 0 | 0 |
@@ -1018,7 +1018,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 158 of 950 discovered developers (792 awaiting measurement).
+- **Measured:** 158 of 1,017 discovered developers (859 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 1 of 142 in round 1.

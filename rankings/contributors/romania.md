@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>150</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;171k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>150</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;172k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RO.json">JSON</a>
 
 </div>
 
@@ -341,10 +341,10 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/lucianghinda"><img src="https://avatars.githubusercontent.com/u/1407869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucianghinda"><b>Lucian Ghinda</b></a><br><sub>&#64;lucianghinda · 157 followers</sub></td>
-<td align="right"><b>1,023</b></td>
-<td align="right">818</td>
-<td align="right">152</td>
+<td><a href="https://github.com/lucianghinda"><img src="https://avatars.githubusercontent.com/u/1407869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucianghinda"><b>Lucian Ghinda</b></a><br><sub>&#64;lucianghinda · 156 followers</sub></td>
+<td align="right"><b>1,137</b></td>
+<td align="right">913</td>
+<td align="right">170</td>
 <td align="right">1</td>
 <td align="right">9</td>
 </tr>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/gabimoncha"><img src="https://avatars.githubusercontent.com/u/39256258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabimoncha"><b>gabimoncha</b></a><br><sub>&#64;gabimoncha · 375 followers</sub></td>
+<td><a href="https://github.com/gabimoncha"><img src="https://avatars.githubusercontent.com/u/39256258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabimoncha"><b>gabimoncha</b></a><br><sub>&#64;gabimoncha · 377 followers</sub></td>
 <td align="right"><b>829</b></td>
 <td align="right">567</td>
 <td align="right">195</td>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/costinEEST"><img src="https://avatars.githubusercontent.com/u/3479248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/costinEEST"><b>Constantin Câmpean</b></a><br><sub>&#64;costinEEST · 150 followers</sub></td>
+<td><a href="https://github.com/costinEEST"><img src="https://avatars.githubusercontent.com/u/3479248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/costinEEST"><b>Constantin Câmpean</b></a><br><sub>&#64;costinEEST · 149 followers</sub></td>
 <td align="right"><b>604</b></td>
 <td align="right">564</td>
 <td align="right">3</td>
@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/andiradulescu"><img src="https://avatars.githubusercontent.com/u/76900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andiradulescu"><b>Andrei Radulescu</b></a><br><sub>&#64;andiradulescu · 124 followers</sub></td>
+<td><a href="https://github.com/andiradulescu"><img src="https://avatars.githubusercontent.com/u/76900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andiradulescu"><b>Andrei Radulescu</b></a><br><sub>&#64;andiradulescu · 123 followers</sub></td>
 <td align="right"><b>520</b></td>
 <td align="right">330</td>
 <td align="right">122</td>
@@ -755,21 +755,21 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/andreisilviudragnea"><img src="https://avatars.githubusercontent.com/u/8200650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreisilviudragnea"><b>Andrei Silviu Dragnea</b></a><br><sub>&#64;andreisilviudragnea · 107 followers</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">112</td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/ClimenteA"><img src="https://avatars.githubusercontent.com/u/9250009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ClimenteA"><b>Alin Climente</b></a><br><sub>&#64;ClimenteA · 111 followers</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">85</td>
 <td align="right">16</td>
 <td align="right">2</td>
 <td align="right">23</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/andreisilviudragnea"><img src="https://avatars.githubusercontent.com/u/8200650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreisilviudragnea"><b>Andrei Silviu Dragnea</b></a><br><sub>&#64;andreisilviudragnea · 108 followers</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">109</td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">84</td>

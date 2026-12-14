@@ -430,17 +430,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/didriksg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/didriksg/Crisp"><b>didriksg/Crisp</b></a><br><sub>Every display control macOS hides, in one menu bar app: sharp HiDPI/Retina scaling (no more blurry or tiny text), DDC b…</sub></td>
+<td align="right"><b>2,694</b></td>
+<td align="right">143</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/eidheim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eidheim/Simple-Web-Server"><b>eidheim/Simple-Web-Server</b></a> <sub>archived</sub><br><sub>A very simple, fast, multithreaded, platform independent HTTP and HTTPS server and client library implemented using C++…</sub></td>
 <td align="right"><b>2,690</b></td>
 <td align="right">766</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><img src="https://github.com/didriksg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/didriksg/Crisp"><b>didriksg/Crisp</b></a><br><sub>Every display control macOS hides, in one menu bar app: sharp HiDPI/Retina scaling (no more blurry or tiny text), DDC b…</sub></td>
-<td align="right"><b>2,674</b></td>
-<td align="right">142</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -690,8 +690,8 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/jenslys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jenslys/opencode-gemini-auth"><b>jenslys/opencode-gemini-auth</b></a><br><sub>Gemini auth plugin for opencode</sub></td>
-<td align="right"><b>1,778</b></td>
-<td align="right">116</td>
+<td align="right"><b>1,777</b></td>
+<td align="right">115</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,743 stars; 150 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

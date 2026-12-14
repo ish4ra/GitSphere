@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <b>🌎 South America</b> · <a href="./oceania.md">🌏 Oceania</a> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./south-america.md#-top-repositories-in-south-america">⭐<br><sub>Repositories</sub><br><sub>1,287 ranked · 14 countries</sub></a> | <a href="./south-america.md#-top-developers-in-south-america">👥<br><sub>Developers</sub><br><sub>10,647 ranked · 14 countries</sub></a> | <a href="./south-america.md#-top-contributors-in-south-america">🔥<br><sub>Contributors</sub><br><sub>1,504 ranked · 14 countries</sub></a> |
+| <a href="./south-america.md#-top-repositories-in-south-america">⭐<br><sub>Repositories</sub><br><sub>1,287 ranked · 14 countries</sub></a> | <a href="./south-america.md#-top-developers-in-south-america">👥<br><sub>Developers</sub><br><sub>10,646 ranked · 14 countries</sub></a> | <a href="./south-america.md#-top-contributors-in-south-america">🔥<br><sub>Contributors</sub><br><sub>1,503 ranked · 14 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -82,7 +82,7 @@ Every country of South America side by side. Select a count to open that ranking
 | 🇧🇴 <a href="../bolivia.md">Bolivia</a> | 🟡 <a href="../bolivia.md">100</a> | 16k | 🟡 <a href="../developers/bolivia.md">1,000</a> | 🟡 <a href="../contributors/bolivia.md">123</a> |
 | 🇬🇫 <a href="../french-guiana.md">French Guiana</a> | 🟡 <a href="../french-guiana.md">72</a> | 3.3k | 🟡 <a href="../developers/french-guiana.md">81</a> | 🟡 <a href="../contributors/french-guiana.md">32</a> |
 | 🇬🇾 <a href="../guyana.md">Guyana</a> | 🟡 <a href="../guyana.md">100</a> | 1.4k | 🟡 <a href="../developers/guyana.md">280</a> | 🟡 <a href="../contributors/guyana.md">80</a> |
-| 🇸🇷 <a href="../suriname.md">Suriname</a> | 🟡 <a href="../suriname.md">100</a> | 1.1k | 🟡 <a href="../developers/suriname.md">268</a> | 🟡 <a href="../contributors/suriname.md">73</a> |
+| 🇸🇷 <a href="../suriname.md">Suriname</a> | 🟡 <a href="../suriname.md">100</a> | 1.2k | 🟡 <a href="../developers/suriname.md">267</a> | 🟡 <a href="../contributors/suriname.md">72</a> |
 | 🇫🇰 <a href="../falkland-islands.md">Falkland Islands</a> | 🟡 <a href="../falkland-islands.md">15</a> | 6 | 🟢 <a href="../developers/falkland-islands.md">18</a> | 🟢 <a href="../contributors/falkland-islands.md">4</a> |
 
 

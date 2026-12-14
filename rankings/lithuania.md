@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/espkvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/espkvm/espkvm"><b>espkvm/espkvm</b></a><br><sub>IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS</sub></td>
-<td align="right"><b>762</b></td>
+<td align="right"><b>768</b></td>
 <td align="right">56</td>
 <td>C</td>
 </tr>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/ntacamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntacamp/404.notrollsallowed.com"><b>ntacamp/404.notrollsallowed.com</b></a><br><sub>404 Event Not Found</sub></td>
+<td align="right"><b>293</b></td>
+<td align="right">146</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/CreativeIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CreativeIT/getmdl-select"><b>CreativeIT/getmdl-select</b></a><br><sub>Select for material-design-lite</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">82</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/domasx2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/domasx2/sequelize-fixtures"><b>domasx2/sequelize-fixtures</b></a><br><sub>Load data from json, yaml or js to sequelize</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">81</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/mgedmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgedmin/check-manifest"><b>mgedmin/check-manifest</b></a><br><sub>Tool to check the completeness of MANIFEST.in for Python packages</sub></td>
-<td align="right"><b>293</b></td>
-<td align="right">49</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -736,18 +736,18 @@
 | PHP | 11 | ██████▊ | 9.7k | #10 <a href="https://github.com/DarkaOnLine/L5-Swagger">DarkaOnLine/L5-Swagger</a> |
 | C++ | 9 | █████▌ | 7.0k | #19 <a href="https://github.com/p12tic/libsimdpp">p12tic/libsimdpp</a> |
 | JavaScript | 8 | ████▉ | 5.7k | #6 <a href="https://github.com/viliusle/miniPaint">viliusle/miniPaint</a> |
-| Python | 8 | ████▉ | 4.8k | #23 <a href="https://github.com/ivelum/djangoql">ivelum/djangoql</a> |
 | Java | 7 | ████▎ | 5.9k | #17 <a href="https://github.com/rkkr/simple-keyboard">rkkr/simple-keyboard</a> |
+| Python | 7 | ████▎ | 4.5k | #23 <a href="https://github.com/ivelum/djangoql">ivelum/djangoql</a> |
 | Go | 6 | ███▊ | 14k | #2 <a href="https://github.com/DATA-DOG/go-sqlmock">DATA-DOG/go-sqlmock</a> |
 | No language detected | 5 | ███▏ | 2.1k | #39 <a href="https://github.com/podo/awesome-framer">podo/awesome-framer</a> |
 | Vue | 4 | ██▌ | 19k | #1 <a href="https://github.com/epicmaxco/vuestic-admin">epicmaxco/vuestic-admin</a> |
 | C# | 4 | ██▌ | 5.8k | #7 <a href="https://github.com/aras-p/UnityGaussianSplatting">aras-p/UnityGaussianSplatting</a> |
 | C | 3 | █▉ | 2.9k | #14 <a href="https://github.com/aras-p/glsl-optimizer">aras-p/glsl-optimizer</a> |
+| HTML | 3 | █▉ | 1.5k | #33 <a href="https://github.com/CreativeIT/material-dashboard-lite">CreativeIT/material-dashboard-lite</a> |
 | Nix | 3 | █▉ | 1.3k | #50 <a href="https://github.com/gytis-ivaskevicius/flake-utils-plus">gytis-ivaskevicius/flake-utils-plus</a> |
 | Rust | 3 | █▉ | 1.1k | #69 <a href="https://github.com/Nercury/rust-and-opengl-lessons">Nercury/rust-and-opengl-lessons</a> |
 | Dart | 2 | █▎ | 2.4k | #13 <a href="https://github.com/mkobuolys/flutter-design-patterns">mkobuolys/flutter-design-patterns</a> |
 | Swift | 2 | █▎ | 2.3k | #12 <a href="https://github.com/sauliusgrigaitis/Swifton">sauliusgrigaitis/Swifton</a> |
-| HTML | 2 | █▎ | 1.2k | #33 <a href="https://github.com/CreativeIT/material-dashboard-lite">CreativeIT/material-dashboard-lite</a> |
 | Lua | 2 | █▎ | 1.1k | #40 <a href="https://github.com/Insality/druid">Insality/druid</a> |
 | F# | 1 | ▋ | 1.0k | #28 <a href="https://github.com/razzmatazz/csharp-language-server">razzmatazz/csharp-language-server</a> |
 | Shell | 1 | ▋ | 628 | #37 <a href="https://github.com/schors/tgdante2">schors/tgdante2</a> |

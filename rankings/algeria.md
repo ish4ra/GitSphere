@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/codiume.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codiume/orbit"><b>codiume/orbit</b></a><br><sub>Collection of useful integrations &amp; components for the Astro ecosystem. ⭐️ Star to support our work!</sub></td>
-<td align="right"><b>629</b></td>
+<td align="right"><b>630</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
@@ -276,17 +276,17 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/skuza-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skuza-oss/downhill-revived"><b>skuza-oss/downhill-revived</b></a><br><sub>A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.</sub></td>
+<td align="right"><b>298</b></td>
+<td align="right">44</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/syvixor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syvixor/skills-icons"><b>syvixor/skills-icons</b></a><br><sub>showcase skills in projects or profiles effortlessly.</sub></td>
 <td align="right"><b>289</b></td>
 <td align="right">44</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/nferhat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nferhat/fht-compositor"><b>nferhat/fht-compositor</b></a><br><sub>A dynamic tiling Wayland compositor.</sub></td>
-<td align="right"><b>288</b></td>
-<td align="right">16</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/nferhat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nferhat/fht-compositor"><b>nferhat/fht-compositor</b></a><br><sub>A dynamic tiling Wayland compositor.</sub></td>
+<td align="right"><b>287</b></td>
+<td align="right">16</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/langgraph-email-automation"><b>kaymen99/langgraph-email-automation</b></a><br><sub>Multi AI agents for customer support email automation built with Langchain &amp; Langgraph</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">77</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/skuza-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skuza-oss/downhill-revived"><b>skuza-oss/downhill-revived</b></a><br><sub>A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.</sub></td>
-<td align="right"><b>280</b></td>
-<td align="right">43</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -570,7 +570,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/dzcode-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dzcode-io/dzcode.io"><b>dzcode-io/dzcode.io</b></a><br><sub>Website for the Algerian open-source community.</sub></td>
+<td><img src="https://github.com/dzcode-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dzcode-io/dzcode.io"><b>dzcode-io/dzcode.io</b></a> <sub>archived</sub><br><sub>Website for the Algerian open-source community.</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">46</td>
 <td>TypeScript</td>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/open-minds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-minds/awesome-openminds-team"><b>open-minds/awesome-openminds-team</b></a><br><sub>A Repository for students, geeks, programmers, and designers</sub></td>
 <td align="right"><b>133</b></td>
-<td align="right">85</td>
+<td align="right">84</td>
 <td>—</td>
 </tr>
 <tr>
@@ -749,8 +749,8 @@
 | Batchfile | 2 | ▋ | 286 | #71 <a href="https://github.com/haithamaouati/BW11">haithamaouati/BW11</a> |
 | GDScript | 1 | ▎ | 368 | #30 <a href="https://github.com/OBKF/Godot-Trail-System">OBKF/Godot-Trail-System</a> |
 | Pascal | 1 | ▎ | 319 | #34 <a href="https://github.com/sb53systems/G-Code-Flow-Temperature-Controller">sb53systems/G-Code-Flow-Temperature-Con…</a> |
-| Rust | 1 | ▎ | 288 | #38 <a href="https://github.com/nferhat/fht-compositor">nferhat/fht-compositor</a> |
-| C | 1 | ▎ | 280 | #41 <a href="https://github.com/skuza-oss/downhill-revived">skuza-oss/downhill-revived</a> |
+| C | 1 | ▎ | 298 | #37 <a href="https://github.com/skuza-oss/downhill-revived">skuza-oss/downhill-revived</a> |
+| Rust | 1 | ▎ | 287 | #40 <a href="https://github.com/nferhat/fht-compositor">nferhat/fht-compositor</a> |
 | C# | 1 | ▎ | 246 | #43 <a href="https://github.com/Khiro95/Awqat-Salaat">Khiro95/Awqat-Salaat</a> |
 | C++ | 1 | ▎ | 196 | #54 <a href="https://github.com/svoboda18/magiskboot">svoboda18/magiskboot</a> |
 | Solidity | 1 | ▎ | 168 | #65 <a href="https://github.com/kaymen99/aave-flashloan-arbitrage">kaymen99/aave-flashloan-arbitrage</a> |

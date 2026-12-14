@@ -341,21 +341,21 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/rikukissa"><img src="https://avatars.githubusercontent.com/u/1206987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rikukissa"><b>Riku Rouvila</b></a><br><sub>&#64;rikukissa · 195 followers</sub></td>
+<td align="right"><b>1,605</b></td>
+<td align="right">936</td>
+<td align="right">118</td>
+<td align="right">307</td>
+<td align="right">244</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/mmalmi"><img src="https://avatars.githubusercontent.com/u/2116445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmalmi"><b>Martti Malmi</b></a><br><sub>&#64;mmalmi · 509 followers</sub></td>
 <td align="right"><b>1,578</b></td>
 <td align="right">1,338</td>
 <td align="right">149</td>
 <td align="right">34</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/rikukissa"><img src="https://avatars.githubusercontent.com/u/1206987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rikukissa"><b>Riku Rouvila</b></a><br><sub>&#64;rikukissa · 195 followers</sub></td>
-<td align="right"><b>1,574</b></td>
-<td align="right">906</td>
-<td align="right">113</td>
-<td align="right">311</td>
-<td align="right">244</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/kijai"><img src="https://avatars.githubusercontent.com/u/40791699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kijai"><b>Jukka Seppänen</b></a><br><sub>&#64;kijai · 6,821 followers</sub></td>
+<td><a href="https://github.com/kijai"><img src="https://avatars.githubusercontent.com/u/40791699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kijai"><b>Jukka Seppänen</b></a><br><sub>&#64;kijai · 6,824 followers</sub></td>
 <td align="right"><b>1,343</b></td>
 <td align="right">1,056</td>
 <td align="right">215</td>
@@ -935,8 +935,8 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Juha Tauriainen](https://github.com/JuhQ) <sub>&#64;JuhQ</sub> | **298** | 237 | 27 | 3 | 0 |
-| 102 | [Varya Stepanova](https://github.com/varya) <sub>&#64;varya</sub> | **291** | 205 | 79 | 0 | 1 |
-| 103 | [Jeff Hammond](https://github.com/jeffhammond) <sub>&#64;jeffhammond</sub> | **282** | 195 | 40 | 9 | 29 |
+| 102 | [Jeff Hammond](https://github.com/jeffhammond) <sub>&#64;jeffhammond</sub> | **295** | 198 | 44 | 11 | 33 |
+| 103 | [Varya Stepanova](https://github.com/varya) <sub>&#64;varya</sub> | **291** | 205 | 79 | 0 | 1 |
 | 104 | [Pauli Jokela](https://github.com/Dids) <sub>&#64;Dids</sub> | **267** | 242 | 12 | 4 | 3 |
 | 105 | [Mikael Sand](https://github.com/msand) <sub>&#64;msand</sub> | **266** | 238 | 24 | 1 | 1 |
 | 106 | [Juha-Matti Santala](https://github.com/Hamatti) <sub>&#64;Hamatti</sub> | **254** | 179 | 61 | 1 | 3 |
@@ -1061,7 +1061,7 @@
 | 5 | [Asko Soukka](https://github.com/datakurre) <sub>&#64;datakurre</sub> | **280** | #12 |
 | 6 | [Onni Wahlberg](https://github.com/onnimonni) <sub>&#64;onnimonni</sub> | **271** | #23 |
 | 7 | [Steve Kemp](https://github.com/skx) <sub>&#64;skx</sub> | **261** | #22 |
-| 8 | [Riku Rouvila](https://github.com/rikukissa) <sub>&#64;rikukissa</sub> | **244** | #37 |
+| 8 | [Riku Rouvila](https://github.com/rikukissa) <sub>&#64;rikukissa</sub> | **244** | #36 |
 | 9 | [Sampo Kivistö](https://github.com/Havunen) <sub>&#64;Havunen</sub> | **178** | #29 |
 | 10 | [Jussi Kukkonen](https://github.com/jku) <sub>&#64;jku</sub> | **172** | #20 |
 

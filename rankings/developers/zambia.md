@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>875</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>875</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZM.json">JSON</a>
 
 </div>
 
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/kalumwe"><img src="https://avatars.githubusercontent.com/u/113726686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalumwe"><b>Kalumba Mweshi</b></a><br><sub>&#64;kalumwe</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">14</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/sjtgs"><img src="https://avatars.githubusercontent.com/u/7236041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sjtgs"><b>Joshua Chipile</b></a><br><sub>&#64;sjtgs</sub></td>
-<td align="right"><b>76</b></td>
+<td align="right"><b>77</b></td>
 <td align="right">69</td>
 <td><sub>ZAMBIA</sub></td>
 </tr>

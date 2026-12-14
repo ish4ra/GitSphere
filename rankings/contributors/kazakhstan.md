@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 574</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 96</sub> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 577</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 96</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/novakand"><img src="https://avatars.githubusercontent.com/u/45287302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novakand"><b>Andrey</b></a><br><sub>&#64;novakand · 153 followers</sub></td>
+<td><a href="https://github.com/novakand"><img src="https://avatars.githubusercontent.com/u/45287302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novakand"><b>Andrey</b></a><br><sub>&#64;novakand · 149 followers</sub></td>
 <td align="right"><b>511</b></td>
 <td align="right">493</td>
 <td align="right">0</td>
@@ -287,15 +287,6 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/milanjrodd"><img src="https://avatars.githubusercontent.com/u/121220673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milanjrodd"><b>Milan Rodd</b></a><br><sub>&#64;milanjrodd · 134 followers</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">251</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">9</td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/Fsoky"><img src="https://avatars.githubusercontent.com/u/61309653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fsoky"><b>DanIII ~</b></a><br><sub>&#64;Fsoky · 380 followers</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">256</td>
@@ -304,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/paulpogoda"><img src="https://avatars.githubusercontent.com/u/170966925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulpogoda"><b>Pavel Bannikov</b></a><br><sub>&#64;paulpogoda · 187 followers</sub></td>
 <td align="right"><b>258</b></td>
 <td align="right">204</td>
@@ -313,7 +304,7 @@
 <td align="right">29</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/dtuchs"><img src="https://avatars.githubusercontent.com/u/25635227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dtuchs"><b>Dmitrii Tuchs</b></a><br><sub>&#64;dtuchs · 225 followers</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">166</td>
@@ -322,7 +313,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/minmaxmean"><img src="https://avatars.githubusercontent.com/u/12575900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minmaxmean"><b>Alibek Manabayev</b></a><br><sub>&#64;minmaxmean · 63 followers</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">228</td>
@@ -331,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/exentrich"><img src="https://avatars.githubusercontent.com/u/1203812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exentrich"><b>Rustem Mussabekov</b></a><br><sub>&#64;exentrich · 584 followers</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">201</td>
@@ -340,7 +331,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/ibakirov"><img src="https://avatars.githubusercontent.com/u/7983476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibakirov"><b>Ilyas Bakirov (aka eRIC)</b></a><br><sub>&#64;ibakirov · 74 followers</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">199</td>
@@ -349,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/ykmnkmi"><img src="https://avatars.githubusercontent.com/u/53435297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ykmnkmi"><b>Olzhas Suleimen</b></a><br><sub>&#64;ykmnkmi · 423 followers</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">162</td>
@@ -358,13 +349,22 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/chillqoder"><img src="https://avatars.githubusercontent.com/u/256945164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chillqoder"><b>Constantine</b></a><br><sub>&#64;chillqoder · 116 followers</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">116</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/milanjrodd"><img src="https://avatars.githubusercontent.com/u/121220673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milanjrodd"><b>Milan Rodd</b></a><br><sub>&#64;milanjrodd · 134 followers</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">169</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -485,19 +485,19 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/Saveliy113"><img src="https://avatars.githubusercontent.com/u/114129917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saveliy113"><b>Saveliy Dmitriyev</b></a><br><sub>&#64;Saveliy113 · 240 followers</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">28</td>
-<td align="right">31</td>
+<td><a href="https://github.com/AslanAdamoff"><img src="https://avatars.githubusercontent.com/u/52778004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AslanAdamoff"><b>Aslan</b></a><br><sub>&#64;AslanAdamoff · 0 followers</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">62</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/AslanAdamoff"><img src="https://avatars.githubusercontent.com/u/52778004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AslanAdamoff"><b>Aslan</b></a><br><sub>&#64;AslanAdamoff · 0 followers</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">62</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Saveliy113"><img src="https://avatars.githubusercontent.com/u/114129917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saveliy113"><b>Saveliy Dmitriyev</b></a><br><sub>&#64;Saveliy113 · 240 followers</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">28</td>
+<td align="right">31</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/Rocknrostov"><img src="https://avatars.githubusercontent.com/u/84806966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rocknrostov"><b>CryptoBelka</b></a><br><sub>&#64;Rocknrostov · 118 followers</sub></td>
+<td><a href="https://github.com/Rocknrostov"><img src="https://avatars.githubusercontent.com/u/84806966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rocknrostov"><b>CryptoBelka</b></a><br><sub>&#64;Rocknrostov · 117 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/uroboros-st36"><img src="https://avatars.githubusercontent.com/u/230621597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uroboros-st36"><b>Serjik Akhmetov</b></a><br><sub>&#64;uroboros-st36 · 150 followers</sub></td>
+<td><a href="https://github.com/uroboros-st36"><img src="https://avatars.githubusercontent.com/u/230621597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uroboros-st36"><b>Serjik Akhmetov</b></a><br><sub>&#64;uroboros-st36 · 148 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -943,7 +943,7 @@
 | 7 | [Bogdan Shevchenko](https://github.com/ScriptedSnark) <sub>&#64;ScriptedSnark</sub> | **45** | #21 |
 | 8 | [Alisher A. Khassanov](https://github.com/khssnv) <sub>&#64;khssnv</sub> | **44** | #17 |
 | 9 | [Rodion Mostovoi](https://github.com/rodion-m) <sub>&#64;rodion-m</sub> | **34** | #10 |
-| 10 | [Pavel Bannikov](https://github.com/paulpogoda) <sub>&#64;paulpogoda</sub> | **29** | #32 |
+| 10 | [Pavel Bannikov](https://github.com/paulpogoda) <sub>&#64;paulpogoda</sub> | **29** | #31 |
 
 </details>
 
@@ -951,7 +951,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 167 of 574 discovered developers (407 awaiting measurement).
+- **Measured:** 167 of 577 discovered developers (410 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 2.

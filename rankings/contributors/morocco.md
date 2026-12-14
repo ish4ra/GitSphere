@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/IbLahlou"><img src="https://avatars.githubusercontent.com/u/105231126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IbLahlou"><b>Lahlou ibrahim</b></a><br><sub>&#64;IbLahlou · 152 followers</sub></td>
+<td><a href="https://github.com/IbLahlou"><img src="https://avatars.githubusercontent.com/u/105231126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IbLahlou"><b>Lahlou ibrahim</b></a><br><sub>&#64;IbLahlou · 149 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">109</td>
 <td align="right">1</td>
@@ -845,15 +845,6 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/khaouitiabdelhakim"><img src="https://avatars.githubusercontent.com/u/115430366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaouitiabdelhakim"><b>ABDELHAKIM KHAOUITI</b></a><br><sub>&#64;khaouitiabdelhakim · 151 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">22</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/DevOam"><img src="https://avatars.githubusercontent.com/u/114288376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevOam"><b>mohamed reda lakouas</b></a><br><sub>&#64;DevOam · 811 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">19</td>
@@ -862,7 +853,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/usrbinomarbash"><img src="https://avatars.githubusercontent.com/u/31806568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/usrbinomarbash"><b>Omar Belkady</b></a><br><sub>&#64;usrbinomarbash · 111 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">24</td>
@@ -871,11 +862,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/zHaytam"><img src="https://avatars.githubusercontent.com/u/34218324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zHaytam"><b>Haytam Zanid</b></a><br><sub>&#64;zHaytam · 155 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">22</td>
 <td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/khaouitiabdelhakim"><img src="https://avatars.githubusercontent.com/u/115430366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaouitiabdelhakim"><b>ABDELHAKIM KHAOUITI</b></a><br><sub>&#64;khaouitiabdelhakim · 151 followers</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">22</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

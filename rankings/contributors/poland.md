@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/mrexodia"><img src="https://avatars.githubusercontent.com/u/2458265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrexodia"><b>Duncan Ogilvie</b></a><br><sub>&#64;mrexodia · 4,077 followers</sub></td>
+<td><a href="https://github.com/mrexodia"><img src="https://avatars.githubusercontent.com/u/2458265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrexodia"><b>Duncan Ogilvie</b></a><br><sub>&#64;mrexodia · 4,076 followers</sub></td>
 <td align="right"><b>3,250</b></td>
 <td align="right">2,641</td>
 <td align="right">324</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/piomin"><img src="https://avatars.githubusercontent.com/u/2892502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piomin"><b>Piotr Mińkowski</b></a><br><sub>&#64;piomin · 2,959 followers</sub></td>
+<td><a href="https://github.com/piomin"><img src="https://avatars.githubusercontent.com/u/2892502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piomin"><b>Piotr Mińkowski</b></a><br><sub>&#64;piomin · 2,960 followers</sub></td>
 <td align="right"><b>1,884</b></td>
 <td align="right">1,513</td>
 <td align="right">123</td>
@@ -467,6 +467,15 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/MrCyjaneK"><img src="https://avatars.githubusercontent.com/u/20381330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrCyjaneK"><b>cyan</b></a><br><sub>&#64;MrCyjaneK · 189 followers</sub></td>
+<td align="right"><b>985</b></td>
+<td align="right">713</td>
+<td align="right">153</td>
+<td align="right">47</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/marcingrzejszczak"><img src="https://avatars.githubusercontent.com/u/3297437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcingrzejszczak"><b>Marcin Grzejszczak</b></a><br><sub>&#64;marcingrzejszczak · 894 followers</sub></td>
 <td align="right"><b>974</b></td>
 <td align="right">711</td>
@@ -475,22 +484,13 @@
 <td align="right">32</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/sulmar"><img src="https://avatars.githubusercontent.com/u/779025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sulmar"><b>Marcin Sulecki</b></a><br><sub>&#64;sulmar · 120 followers</sub></td>
 <td align="right"><b>906</b></td>
 <td align="right">816</td>
 <td align="right">8</td>
 <td align="right">1</td>
 <td align="right">56</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/MrCyjaneK"><img src="https://avatars.githubusercontent.com/u/20381330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrCyjaneK"><b>cyan</b></a><br><sub>&#64;MrCyjaneK · 189 followers</sub></td>
-<td align="right"><b>887</b></td>
-<td align="right">635</td>
-<td align="right">141</td>
-<td align="right">42</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -557,7 +557,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/mmalecki"><img src="https://avatars.githubusercontent.com/u/692459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmalecki"><b>Maciej Małecki</b></a><br><sub>&#64;mmalecki · 626 followers</sub></td>
+<td><a href="https://github.com/mmalecki"><img src="https://avatars.githubusercontent.com/u/692459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmalecki"><b>Maciej Małecki</b></a><br><sub>&#64;mmalecki · 625 followers</sub></td>
 <td align="right"><b>837</b></td>
 <td align="right">724</td>
 <td align="right">72</td>
@@ -963,11 +963,11 @@
 | 127 | [hanks](https://github.com/hanks-zyh) <sub>&#64;hanks-zyh</sub> | **64** | 57 | 2 | 0 | 0 |
 | 128 | [Mariusz Nowak](https://github.com/medikoo) <sub>&#64;medikoo</sub> | **61** | 48 | 1 | 1 | 7 |
 | 129 | [Krzysztof Magosa](https://github.com/krzysztof-magosa) <sub>&#64;krzysztof-magosa</sub> | **56** | 46 | 0 | 0 | 3 |
-| 130 | [Karol Majek](https://github.com/karolmajek) <sub>&#64;karolmajek</sub> | **48** | 43 | 0 | 0 | 3 |
-| 131 | [Marek Goldmann](https://github.com/goldmann) <sub>&#64;goldmann</sub> | **46** | 23 | 3 | 14 | 2 |
-| 132 | [Tomasz Lelek](https://github.com/tomekl007) <sub>&#64;tomekl007</sub> | **44** | 42 | 2 | 0 | 0 |
-| 133 | [Ozzy](https://github.com/pozgo) <sub>&#64;pozgo</sub> | **43** | 17 | 15 | 0 | 5 |
-| 134 | [Adam Stankiewicz](https://github.com/sheerun) <sub>&#64;sheerun</sub> | **41** | 35 | 3 | 0 | 0 |
+| 130 | [Marek Goldmann](https://github.com/goldmann) <sub>&#64;goldmann</sub> | **46** | 23 | 3 | 14 | 2 |
+| 131 | [Tomasz Lelek](https://github.com/tomekl007) <sub>&#64;tomekl007</sub> | **44** | 42 | 2 | 0 | 0 |
+| 132 | [Ozzy](https://github.com/pozgo) <sub>&#64;pozgo</sub> | **43** | 17 | 15 | 0 | 5 |
+| 133 | [Adam Stankiewicz](https://github.com/sheerun) <sub>&#64;sheerun</sub> | **41** | 35 | 3 | 0 | 0 |
+| 134 | [Karol Majek](https://github.com/karolmajek) <sub>&#64;karolmajek</sub> | **40** | 36 | 0 | 0 | 2 |
 | 135 | [Jacek Wielemborek](https://github.com/d33tah) <sub>&#64;d33tah</sub> | **36** | 26 | 10 | 0 | 0 |
 | 136 | [Rahman Usta](https://github.com/rahmanusta) <sub>&#64;rahmanusta</sub> | **32** | 25 | 0 | 2 | 0 |
 | 137 | [Michalina Sidor](https://github.com/Michcioperz) <sub>&#64;Michcioperz</sub> | **28** | 19 | 4 | 0 | 1 |
@@ -1046,7 +1046,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 1,302 discovered developers (1,143 awaiting measurement).
+- **Measured:** 159 of 1,437 discovered developers (1,278 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 170 in round 1.

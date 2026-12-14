@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/BMSVieira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BMSVieira/moovie.js"><b>BMSVieira/moovie.js</b></a><br><sub>Movie focused HTML5 Player</sub></td>
-<td align="right"><b>1,696</b></td>
+<td align="right"><b>1,695</b></td>
 <td align="right">135</td>
 <td>JavaScript</td>
 </tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,358 stars; 150 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

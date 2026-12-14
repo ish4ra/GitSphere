@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/glouppe"><img src="https://avatars.githubusercontent.com/u/477771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glouppe"><b>Gilles Louppe</b></a><br><sub>&#64;glouppe</sub></td>
-<td align="right"><b>1,250</b></td>
+<td align="right"><b>1,249</b></td>
 <td align="right">97</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/AndrewRadev"><img src="https://avatars.githubusercontent.com/u/124255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewRadev"><b>Andrew Radev</b></a><br><sub>&#64;AndrewRadev</sub></td>
-<td align="right"><b>619</b></td>
+<td align="right"><b>618</b></td>
 <td align="right">98</td>
 <td><sub>Leuven, Belgium</sub></td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/meyskens"><img src="https://avatars.githubusercontent.com/u/1625272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meyskens"><b>Maartje Eyskens</b></a><br><sub>&#64;meyskens</sub></td>
-<td align="right"><b>544</b></td>
+<td align="right"><b>543</b></td>
 <td align="right">369</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/nicoverbruggen"><img src="https://avatars.githubusercontent.com/u/3715845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicoverbruggen"><b>Nico Verbruggen</b></a><br><sub>&#64;nicoverbruggen</sub></td>
-<td align="right"><b>413</b></td>
+<td align="right"><b>414</b></td>
 <td align="right">82</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -905,14 +905,14 @@
 | 263 | [Liqian Ma](https://github.com/charliememory) <sub>&#64;charliememory</sub> | **158** | 36 | <sub>Belgium</sub> |
 | 264 | [Sebastiaan Luca](https://github.com/sebastiaanluca) <sub>&#64;sebastiaanluca</sub> | **157** | 48 | <sub>Antwerp, Belgium</sub> |
 | 265 | [Benjamin Henrion](https://github.com/zoobab) <sub>&#64;zoobab</sub> | **156** | 364 | <sub>Brussels, Belgium</sub> |
-| 266 | [Fabien Benetou](https://github.com/Utopiah) <sub>&#64;Utopiah</sub> | **155** | 158 | <sub>Brussels</sub> |
-| 267 | [Achraf Boutat](https://github.com/achrafbou1) <sub>&#64;achrafbou1</sub> | **155** | 29 | <sub>Belgium</sub> |
-| 268 | [Jan Potoms](https://github.com/Janpot) <sub>&#64;Janpot</sub> | **154** | 197 | <sub>Belgium</sub> |
-| 269 | [Alexander Barth](https://github.com/Alexander-Barth) <sub>&#64;Alexander-Barth</sub> | **154** | 98 | <sub>Liege, Belgium</sub> |
-| 270 | [ibalbaert](https://github.com/Ivo-Balbaert) <sub>&#64;Ivo-Balbaert</sub> | **154** | 88 | <sub>Belgium - Antwerp</sub> |
-| 271 | [Eric Kok](https://github.com/erickok) <sub>&#64;erickok</sub> | **154** | 35 | <sub>Leuven, Belgium</sub> |
-| 272 | [NicolasBouzin](https://github.com/NicolasBZN) <sub>&#64;NicolasBZN</sub> | **153** | 25 | <sub>Belgium</sub> |
-| 273 | [Stijn Debrouwere](https://github.com/debrouwere) <sub>&#64;debrouwere</sub> | **152** | 77 | <sub>Ghent, Belgium</sub> |
+| 266 | [Jan Potoms](https://github.com/Janpot) <sub>&#64;Janpot</sub> | **154** | 197 | <sub>Belgium</sub> |
+| 267 | [Fabien Benetou](https://github.com/Utopiah) <sub>&#64;Utopiah</sub> | **154** | 158 | <sub>Brussels</sub> |
+| 268 | [Alexander Barth](https://github.com/Alexander-Barth) <sub>&#64;Alexander-Barth</sub> | **154** | 98 | <sub>Liege, Belgium</sub> |
+| 269 | [ibalbaert](https://github.com/Ivo-Balbaert) <sub>&#64;Ivo-Balbaert</sub> | **154** | 88 | <sub>Belgium - Antwerp</sub> |
+| 270 | [Eric Kok](https://github.com/erickok) <sub>&#64;erickok</sub> | **154** | 35 | <sub>Leuven, Belgium</sub> |
+| 271 | [Stijn Debrouwere](https://github.com/debrouwere) <sub>&#64;debrouwere</sub> | **153** | 77 | <sub>Ghent, Belgium</sub> |
+| 272 | [Achraf Boutat](https://github.com/achrafbou1) <sub>&#64;achrafbou1</sub> | **153** | 29 | <sub>Belgium</sub> |
+| 273 | [NicolasBouzin](https://github.com/NicolasBZN) <sub>&#64;NicolasBZN</sub> | **153** | 25 | <sub>Belgium</sub> |
 | 274 | [Ben Lauwens](https://github.com/BenLauwens) <sub>&#64;BenLauwens</sub> | **152** | 28 | <sub>Brussels</sub> |
 | 275 | [Augustin Mauroy](https://github.com/AugustinMauroy) <sub>&#64;AugustinMauroy</sub> | **151** | 44 | <sub>Belguim 🇧🇪</sub> |
 | 276 | [Aad Versteden](https://github.com/madnificent) <sub>&#64;madnificent</sub> | **150** | 126 | <sub>Belgium</sub> |

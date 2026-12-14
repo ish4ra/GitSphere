@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AX.json">JSON</a>
 
 </div>
 
@@ -94,17 +94,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/danielkert-dev"><img src="https://avatars.githubusercontent.com/u/72834950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkert-dev"><b>Daniel Kert - Danke</b></a><br><sub>&#64;danielkert-dev</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">11</td>
-<td><sub>Åland</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/joakim-ha"><img src="https://avatars.githubusercontent.com/u/68053006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joakim-ha"><b>Joakim Isaksson</b></a><br><sub>&#64;joakim-ha</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
 <td><sub>Åland Islands</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><a href="https://github.com/danielkert-dev"><img src="https://avatars.githubusercontent.com/u/72834950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkert-dev"><b>Daniel Kert - Danke</b></a><br><sub>&#64;danielkert-dev</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">11</td>
+<td><sub>Åland</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>

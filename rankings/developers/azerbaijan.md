@@ -374,24 +374,24 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/WinChester1723"><img src="https://avatars.githubusercontent.com/u/70101584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WinChester1723"><b>Pasha</b></a><br><sub>&#64;WinChester1723</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">18</td>
-<td><sub>Baku, Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/nihatxp"><img src="https://avatars.githubusercontent.com/u/87497469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nihatxp"><b>Nihat Aliyev</b></a><br><sub>&#64;nihatxp</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">3</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/nihaddev"><img src="https://avatars.githubusercontent.com/u/61694826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nihaddev"><b>Nihad</b></a><br><sub>&#64;nihaddev</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">119</td>
 <td><sub>Azerbaijan, Baku</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/WinChester1723"><img src="https://avatars.githubusercontent.com/u/70101584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WinChester1723"><b>Pasha</b></a><br><sub>&#64;WinChester1723</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">18</td>
+<td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/abdullaabdullazade"><img src="https://avatars.githubusercontent.com/u/89068450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullaabdullazade"><b>Abdulla Abdullazade</b></a><br><sub>&#64;abdullaabdullazade</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">72</td>
+<td><sub>Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/rahimasalman"><img src="https://avatars.githubusercontent.com/u/64548507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahimasalman"><b>Rahima Salmanova</b></a><br><sub>&#64;rahimasalman</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">35</td>
 <td><sub>Baku, Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><a href="https://github.com/abdullaabdullazade"><img src="https://avatars.githubusercontent.com/u/89068450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullaabdullazade"><b>Abdulla Abdullazade</b></a><br><sub>&#64;abdullaabdullazade</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">72</td>
-<td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 33</sub> | <a href="./developers/bouvet-island.md">👥<br><sub>Developers</sub><br><sub>🟢 18</sub></a> | <a href="./contributors/bouvet-island.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 38</sub> | <a href="./developers/bouvet-island.md">👥<br><sub>Developers</sub><br><sub>🟢 18</sub></a> | <a href="./contributors/bouvet-island.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>33</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;138 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;144 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BV.json">JSON</a>
 
 </div>
 
@@ -59,195 +59,230 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><img src="https://github.com/PythonshellDebugwindow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PythonshellDebugwindow/circles"><b>PythonshellDebugwindow/circles</b></a><br><sub>The Circles esoteric programming language</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><img src="https://github.com/hexahigh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hexahigh/yapc"><b>hexahigh/yapc</b></a> <sub>archived</sub><br><sub>File sharing site inspired by pomf</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><img src="https://github.com/KirarinSnow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KirarinSnow/PyonScript"><b>KirarinSnow/PyonScript</b></a><br><sub>The PyonScript programming language.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><img src="https://github.com/nightwatchjs-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nightwatchjs-community/appium-nightwatch-examples"><b>nightwatchjs-community/appium-nightwatch-examples</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><img src="https://github.com/nightwatchjs-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nightwatchjs-community/cucumber-nightwatch"><b>nightwatchjs-community/cucumber-nightwatch</b></a><br><sub>Example for using Nightwatch.js with cucumber-js CLI</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><img src="https://github.com/nightwatchjs-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nightwatchjs-community/nightwatch-typescript-boilerplate"><b>nightwatchjs-community/nightwatch-typescript-boilerplate</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/nightwatchjs-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nightwatchjs-community/testing-library-example"><b>nightwatchjs-community/testing-library-example</b></a><br><sub>Test your React Components with Nightwatch and Testing Library</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/bijaybartaula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bijaybartaula/The-Optional-Disappointment"><b>bijaybartaula/The-Optional-Disappointment</b></a><br><sub>A thoughtful repository capturing the elegance of ambition tempered by reality. An enduring testament to the subtle gra…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/nightwatchjs-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nightwatchjs-community/jest-nightwatch-react"><b>nightwatchjs-community/jest-nightwatch-react</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
+<td><img src="https://github.com/PythonshellDebugwindow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PythonshellDebugwindow/communicare"><b>PythonshellDebugwindow/communicare</b></a><br><sub>A hackathon project to increase doctor efficiency using LLM-enhanced pre-appointment surveys.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/PythonshellDebugwindow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PythonshellDebugwindow/PerpendicularWayFromNode"><b>PythonshellDebugwindow/PerpendicularWayFromNode</b></a><br><sub>A plugin for JOSM</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/Blockchain707.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blockchain707/SharpPusher1"><b>Blockchain707/SharpPusher1</b></a><br><sub>A simple GUI to broadcast bitcoin transactions to the network.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">18</td>
 <td><img src="https://github.com/nightwatchjs-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nightwatchjs-community/examples-web-testing"><b>nightwatchjs-community/examples-web-testing</b></a><br><sub>Code repo for examples around web testing</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">19</td>
 <td><img src="https://github.com/anayadoramrdoors.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anayadoramrdoors/anayadoramrdoors"><b>anayadoramrdoors/anayadoramrdoors</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">20</td>
 <td><img src="https://github.com/atomicmaildev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atomicmaildev/chat0006y4"><b>atomicmaildev/chat0006y4</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">21</td>
 <td><img src="https://github.com/bode35210.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bode35210/500px-iOS-api"><b>bode35210/500px-iOS-api</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">22</td>
 <td><img src="https://github.com/chucklesjoseph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chucklesjoseph/chucklesjoseph"><b>chucklesjoseph/chucklesjoseph</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">23</td>
 <td><img src="https://github.com/heidaromrdemolol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heidaromrdemolol/heidaromrdemolol"><b>heidaromrdemolol/heidaromrdemolol</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">24</td>
 <td><img src="https://github.com/jojoramarmrdemolol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jojoramarmrdemolol/jojoramarmrdemolol"><b>jojoramarmrdemolol/jojoramarmrdemolol</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">25</td>
 <td><img src="https://github.com/mcpoweradeduck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcpoweradeduck/mcpoweradeduck"><b>mcpoweradeduck/mcpoweradeduck</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">26</td>
 <td><img src="https://github.com/N844AA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/N844AA/Stuxnet-Source-main"><b>N844AA/Stuxnet-Source-main</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">27</td>
 <td><img src="https://github.com/New0101.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/New0101/github"><b>New0101/github</b></a><br><sub>Публичный</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">28</td>
 <td><img src="https://github.com/nightwatchjs-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nightwatchjs-community/.github"><b>nightwatchjs-community/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">29</td>
 <td><img src="https://github.com/nightwatchjs-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nightwatchjs-community/jest-nightwatch-vue"><b>nightwatchjs-community/jest-nightwatch-vue</b></a><br><sub>Boilerplate project on how to integrated Nightwatch with Jest for testing of Vue3 components.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">30</td>
 <td><img src="https://github.com/nightwatchjs-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nightwatchjs-community/nightwatch-boilerplate-esm"><b>nightwatchjs-community/nightwatch-boilerplate-esm</b></a><br><sub>Nightwatch 2.0 boilerplate for ESM projects which runs the bundled examples in Github Actions against Google Chrome (us…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">31</td>
 <td><img src="https://github.com/nightwatchjs-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nightwatchjs-community/nightwatch-docker"><b>nightwatchjs-community/nightwatch-docker</b></a><br><sub>Docker setup for Nightwatch containerized versions of Chrome, Firefox and Edge on Linux.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">32</td>
 <td><img src="https://github.com/nightwatchjs-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nightwatchjs-community/nightwatch-example-nw"><b>nightwatchjs-community/nightwatch-example-nw</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">33</td>
 <td><img src="https://github.com/nightwatchjs-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nightwatchjs-community/nightwatch-v3-examples"><b>nightwatchjs-community/nightwatch-v3-examples</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">34</td>
 <td><img src="https://github.com/northprogibator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/northprogibator/northprogibator"><b>northprogibator/northprogibator</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">35</td>
 <td><img src="https://github.com/PixelTracksAlpaka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PixelTracksAlpaka/trackingRecHitChanges"><b>PixelTracksAlpaka/trackingRecHitChanges</b></a><br><sub>Temporary repo to keep the files changed in the RecHit section</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">36</td>
+<td><img src="https://github.com/PythonshellDebugwindow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PythonshellDebugwindow/chronologue"><b>PythonshellDebugwindow/chronologue</b></a><br><sub>A locally-hosted conlang creation platform.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/PythonshellDebugwindow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PythonshellDebugwindow/py-games"><b>PythonshellDebugwindow/py-games</b></a><br><sub>Various games programmed using Pygame.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/st3v3ballm3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st3v3ballm3r/bobo-finance"><b>st3v3ballm3r/bobo-finance</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -259,22 +294,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>12 languages</b> — led by JavaScript (14 repositories)</summary>
+<summary><b>14 languages</b> — led by JavaScript (14 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 14 | ████████ | 47 | #2 <a href="https://github.com/nightwatchjs-community/nightwatch-slack-reporter">nightwatchjs-community/nightwatch-slack…</a> |
-| No language detected | 9 | █████▏ | 1 | #12 <a href="https://github.com/bijaybartaula/The-Optional-Disappointment">bijaybartaula/The-Optional-Disappointme…</a> |
-| Python | 1 | ▋ | 82 | #1 <a href="https://github.com/KirarinSnow/Google-Code-Jam">KirarinSnow/Google-Code-Jam</a> |
-| Go | 1 | ▋ | 4 | #6 <a href="https://github.com/hexahigh/yapc">hexahigh/yapc</a> |
-| Shell | 1 | ▋ | 4 | #7 <a href="https://github.com/KirarinSnow/PyonScript">KirarinSnow/PyonScript</a> |
-| C | 1 | ▋ | 0 | #23 <a href="https://github.com/N844AA/Stuxnet-Source-main">N844AA/Stuxnet-Source-main</a> |
-| C# | 1 | ▋ | 0 | #14 <a href="https://github.com/Blockchain707/SharpPusher1">Blockchain707/SharpPusher1</a> |
-| C++ | 1 | ▋ | 0 | #32 <a href="https://github.com/PixelTracksAlpaka/trackingRecHitChanges">PixelTracksAlpaka/trackingRecHitChanges</a> |
-| Dockerfile | 1 | ▋ | 0 | #28 <a href="https://github.com/nightwatchjs-community/nightwatch-docker">nightwatchjs-community/nightwatch-docker</a> |
-| HTML | 1 | ▋ | 0 | #17 <a href="https://github.com/atomicmaildev/chat0006y4">atomicmaildev/chat0006y4</a> |
-| Objective-C | 1 | ▋ | 0 | #18 <a href="https://github.com/bode35210/500px-iOS-api">bode35210/500px-iOS-api</a> |
-| Solidity | 1 | ▋ | 0 | #33 <a href="https://github.com/st3v3ballm3r/bobo-finance">st3v3ballm3r/bobo-finance</a> |
+| No language detected | 9 | █████▏ | 1 | #13 <a href="https://github.com/bijaybartaula/The-Optional-Disappointment">bijaybartaula/The-Optional-Disappointme…</a> |
+| Python | 3 | █▊ | 86 | #1 <a href="https://github.com/KirarinSnow/Google-Code-Jam">KirarinSnow/Google-Code-Jam</a> |
+| TypeScript | 2 | █▏ | 1 | #15 <a href="https://github.com/PythonshellDebugwindow/communicare">PythonshellDebugwindow/communicare</a> |
+| Go | 1 | ▋ | 4 | #7 <a href="https://github.com/hexahigh/yapc">hexahigh/yapc</a> |
+| Shell | 1 | ▋ | 4 | #8 <a href="https://github.com/KirarinSnow/PyonScript">KirarinSnow/PyonScript</a> |
+| Java | 1 | ▋ | 1 | #16 <a href="https://github.com/PythonshellDebugwindow/PerpendicularWayFromNode">PythonshellDebugwindow/PerpendicularWay…</a> |
+| C | 1 | ▋ | 0 | #26 <a href="https://github.com/N844AA/Stuxnet-Source-main">N844AA/Stuxnet-Source-main</a> |
+| C# | 1 | ▋ | 0 | #17 <a href="https://github.com/Blockchain707/SharpPusher1">Blockchain707/SharpPusher1</a> |
+| C++ | 1 | ▋ | 0 | #35 <a href="https://github.com/PixelTracksAlpaka/trackingRecHitChanges">PixelTracksAlpaka/trackingRecHitChanges</a> |
+| Dockerfile | 1 | ▋ | 0 | #31 <a href="https://github.com/nightwatchjs-community/nightwatch-docker">nightwatchjs-community/nightwatch-docker</a> |
+| HTML | 1 | ▋ | 0 | #20 <a href="https://github.com/atomicmaildev/chat0006y4">atomicmaildev/chat0006y4</a> |
+| Objective-C | 1 | ▋ | 0 | #21 <a href="https://github.com/bode35210/500px-iOS-api">bode35210/500px-iOS-api</a> |
+| Solidity | 1 | ▋ | 0 | #38 <a href="https://github.com/st3v3ballm3r/bobo-finance">st3v3ballm3r/bobo-finance</a> |
 
 </details>
 
@@ -283,8 +320,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 33 attributed candidates are tracked.
-- 17 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 38 attributed candidates are tracked.
+- 16 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

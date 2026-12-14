@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FJ.json">JSON</a>
 
 </div>
 
@@ -500,227 +500,227 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/coderlfm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coderlfm/learnTs"><b>coderlfm/learnTs</b></a><br><sub>typescript 笔记</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/Geekmaxxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Geekmaxxer/GTA5NX-MG-Menu"><b>Geekmaxxer/GTA5NX-MG-Menu</b></a><br><sub>A simple mod menu SDK for the GTA 5-NX/Switch Port (SDK Requires GTA 5 SRC with Network Fix) Download Version: v1.0.8 (…</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>Scheme</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/LangfordKuo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LangfordKuo/AutoAntiCC"><b>LangfordKuo/AutoAntiCC</b></a><br><sub>通过实时监测服务器负载实现在被CC攻击时，自动调用CloudFlareAPI开盾防御CC攻击。</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/lxy2018.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxy2018/TencentCourse-Downloader"><b>lxy2018/TencentCourse-Downloader</b></a><br><sub>腾讯课堂视频下载，腾讯课堂模拟登陆，自动批量多线程下载</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
+<td><img src="https://github.com/anuraganands.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anuraganands/SMOTified-GAN_release_version"><b>anuraganands/SMOTified-GAN&#95;release&#95;version</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">4</td>
+<td>Scilab</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/open-source-force.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-source-force/Sprite-Deets-App"><b>open-source-force/Sprite-Deets-App</b></a><br><sub>A tool to assist editing sprite metadata for importing into any game engine.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">75</td>
 <td><img src="https://github.com/salamiGeek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salamiGeek/cppTest"><b>salamiGeek/cppTest</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">76</td>
 <td><img src="https://github.com/m986883511.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m986883511/KingGloryBrushCoins"><b>m986883511/KingGloryBrushCoins</b></a><br><sub>a easy scipt that can brush gold coins in king glory</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/c-Academic"><b>mucsbr/c-Academic</b></a><br><sub>啥都不是</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><img src="https://github.com/SMani0547.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SMani0547/PacMan"><b>SMani0547/PacMan</b></a><br><sub>COUNTERPOINT PAC-MAN ARCADE: a Pac-Man game with ghost AI, difficulty modes and a company leaderboard.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/TroveXsc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TroveXsc/grok-bot-free"><b>TroveXsc/grok-bot-free</b></a><br><sub>Use Grok Bot without sign-in, connect custom models, and run a self-hosted desktop with persistent workspaces. For lear…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/ArmancTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArmancTeam/spotiweb"><b>ArmancTeam/spotiweb</b></a><br><sub>Spotilol Android</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><img src="https://github.com/gurlan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gurlan/dream"><b>gurlan/dream</b></a><br><sub>算命小程序</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><img src="https://github.com/RaySharing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaySharing/GetHanziBihuaGIF"><b>RaySharing/GetHanziBihuaGIF</b></a><br><sub>Python获取百度汉语的汉字笔顺GIF动图</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/shadowzey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadowzey/MySite"><b>shadowzey/MySite</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
+<td><img src="https://github.com/Geekmaxxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Geekmaxxer/gta-radio-editor"><b>Geekmaxxer/gta-radio-editor</b></a><br><sub>A simple radio editor catered to GTA 5 ports that lets you swap tracks from hardcoded radio station .rpf files</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/huangyao110.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huangyao110/Petal_diseasa"><b>huangyao110/Petal&#95;diseasa</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">86</td>
 <td><img src="https://github.com/JonGates.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonGates/DesktopLife"><b>JonGates/DesktopLife</b></a><br><sub>Windows 10/11 insect screensaver &amp; desktop pets. Native .scr with dark/light themes, multi-monitor insects, and a mouse…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">87</td>
 <td><img src="https://github.com/m986883511.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m986883511/cc-aio"><b>m986883511/cc-aio</b></a><br><sub>PVE all in one快速部署</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">88</td>
 <td><img src="https://github.com/open-source-force.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-source-force/SaVaGe"><b>open-source-force/SaVaGe</b></a><br><sub>A repo for the Open Source Force logo</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">89</td>
+<td><img src="https://github.com/zhenttang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhenttang/yunkebaiban"><b>zhenttang/yunkebaiban</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/mengfanjie95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mengfanjie95/Documents"><b>mengfanjie95/Documents</b></a><br><sub>知识图谱相关论文分类汇总</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">91</td>
 <td><img src="https://github.com/lei1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lei1996/py-trader"><b>lei1996/py-trader</b></a><br><sub>马丁格尔币本位策略</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">92</td>
 <td><img src="https://github.com/SkylerSkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SkylerSkr/Skr3D"><b>SkylerSkr/Skr3D</b></a><br><sub>DDD+CQRS+Event</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">93</td>
 <td><img src="https://github.com/evesgf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evesgf/LarkBot"><b>evesgf/LarkBot</b></a><br><sub>练手用家用型机器人</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">94</td>
 <td><img src="https://github.com/open-source-force.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-source-force/osf-blog"><b>open-source-force/osf-blog</b></a><br><sub>A place for members of the Open Source Force community to publish articles.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">95</td>
 <td><img src="https://github.com/zionchao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zionchao/AutoPublish"><b>zionchao/AutoPublish</b></a><br><sub>互联网平台自动发布评论并截图</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">96</td>
 <td><img src="https://github.com/anav5704.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anav5704/websocket-live-cursors"><b>anav5704/websocket-live-cursors</b></a><br><sub>Real-time cursor sharing app - trying out web sockets</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">97</td>
 <td><img src="https://github.com/OneManJS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OneManJS/Lumora-WiKi"><b>OneManJS/Lumora-WiKi</b></a><br><sub>NextMediaHub使用说明</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">98</td>
 <td><img src="https://github.com/188867052.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/188867052/osharp-master_TEMP"><b>188867052/osharp-master&#95;TEMP</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">99</td>
 <td><img src="https://github.com/anav5704.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anav5704/anav.dev"><b>anav5704/anav.dev</b></a><br><sub>Personal website hosted on Oracle Cloud using Docker and GitLab CI</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>MDX</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/Arthur-cai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arthur-cai/Soft_I2C_Driver"><b>Arthur-cai/Soft&#95;I2C&#95;Driver</b></a><br><sub>软件模拟I2C驱动 - 支持时钟延展，400KHz</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/grey0758.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grey0758/codex-provider-switcher"><b>grey0758/codex-provider-switcher</b></a><br><sub>Focused macOS and Windows companion for switching Codex-compatible providers and models</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/JonGates.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonGates/opencc-windows"><b>JonGates/opencc-windows</b></a><br><sub>中文字体转换（繁体转简体，简体转繁体）</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/mjayeey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mjayeey/jira-gadget-intro"><b>mjayeey/jira-gadget-intro</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/my-project-droid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/my-project-droid/Hackbat-MultiToolhacking-OS1"><b>my-project-droid/Hackbat-MultiToolhacking-OS1</b></a><br><sub>An open-source multi-tool firmware for the RP2040 Hackbat. Unifies sub-1GHz RF (CC1101), NFC (PN532), BadUSB (HID), and…</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/open-source-force.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-source-force/osfguide"><b>open-source-force/osfguide</b></a></td>
+<td><img src="https://github.com/anuraganands.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anuraganands/Learn-CPP-in-2-Hours"><b>anuraganands/Learn-CPP-in-2-Hours</b></a><br><sub>YouTube Tutorial</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -728,33 +728,35 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by Python (22 repositories)</summary>
+<summary><b>25 languages</b> — led by Python (22 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 22 | ████████ | 590 | #4 <a href="https://github.com/mucsbr/amq2api">mucsbr/amq2api</a> |
-| C# | 15 | █████▌ | 244 | #9 <a href="https://github.com/188867052/MatrixAdmin">188867052/MatrixAdmin</a> |
-| No language detected | 10 | ███▋ | 68 | #33 <a href="https://github.com/JonGates/infobright">JonGates/infobright</a> |
-| Java | 8 | ██▉ | 205 | #7 <a href="https://github.com/LPTim/Stop-master">LPTim/Stop-master</a> |
-| TypeScript | 7 | ██▌ | 71 | #22 <a href="https://github.com/rht-fsang/ai-blog-public">rht-fsang/ai-blog-public</a> |
+| C# | 16 | █████▉ | 249 | #9 <a href="https://github.com/188867052/MatrixAdmin">188867052/MatrixAdmin</a> |
+| TypeScript | 9 | ███▎ | 82 | #22 <a href="https://github.com/rht-fsang/ai-blog-public">rht-fsang/ai-blog-public</a> |
+| No language detected | 9 | ███▎ | 64 | #33 <a href="https://github.com/JonGates/infobright">JonGates/infobright</a> |
+| Java | 7 | ██▌ | 201 | #7 <a href="https://github.com/LPTim/Stop-master">LPTim/Stop-master</a> |
 | JavaScript | 6 | ██▏ | 689 | #1 <a href="https://github.com/mucsbr/ppt-agent-workflow-san">mucsbr/ppt-agent-workflow-san</a> |
-| C | 4 | █▌ | 274 | #3 <a href="https://github.com/JonGates/jon">JonGates/jon</a> |
-| Rust | 4 | █▌ | 73 | #11 <a href="https://github.com/open-source-force/dyrah">open-source-force/dyrah</a> |
+| C | 3 | █▏ | 270 | #3 <a href="https://github.com/JonGates/jon">JonGates/jon</a> |
+| Rust | 3 | █▏ | 69 | #11 <a href="https://github.com/open-source-force/dyrah">open-source-force/dyrah</a> |
 | CSS | 3 | █▏ | 29 | #24 <a href="https://github.com/LangfordKuo/HomePage">LangfordKuo/HomePage</a> |
-| C++ | 3 | █▏ | 17 | #46 <a href="https://github.com/Geekmaxxer/ScriptHookV-NX">Geekmaxxer/ScriptHookV-NX</a> |
 | Kotlin | 2 | ▊ | 276 | #2 <a href="https://github.com/GeekTR/PrivacySpace">GeekTR/PrivacySpace</a> |
 | HTML | 2 | ▊ | 73 | #8 <a href="https://github.com/mucsbr/aliyun-captcha-fake">mucsbr/aliyun-captcha-fake</a> |
 | Jupyter Notebook | 2 | ▊ | 24 | #18 <a href="https://github.com/lb290/TYD_machine_learning">lb290/TYD&#95;machine&#95;learning</a> |
 | Lua | 2 | ▊ | 21 | #34 <a href="https://github.com/Supercca/Twitter_autoSignUp">Supercca/Twitter&#95;autoSignUp</a> |
 | MATLAB | 2 | ▊ | 15 | #52 <a href="https://github.com/ShiuKumar/OPTICAL">ShiuKumar/OPTICAL</a> |
+| C++ | 2 | ▊ | 13 | #46 <a href="https://github.com/Geekmaxxer/ScriptHookV-NX">Geekmaxxer/ScriptHookV-NX</a> |
 | Astro | 1 | ▍ | 17 | #25 <a href="https://github.com/anav5704/CS000">anav5704/CS000</a> |
 | Shell | 1 | ▍ | 15 | #28 <a href="https://github.com/mucsbr/BlockTheSpot-Mac-Arm">mucsbr/BlockTheSpot-Mac-Arm</a> |
 | Elixir | 1 | ▍ | 14 | #32 <a href="https://github.com/rsgrafx/TestingTalk">rsgrafx/TestingTalk</a> |
 | Dart | 1 | ▍ | 9 | #45 <a href="https://github.com/coderlfm/luckin-coffee">coderlfm/luckin-coffee</a> |
 | Svelte | 1 | ▍ | 9 | #44 <a href="https://github.com/anav5704/links.anav.dev">anav5704/links.anav.dev</a> |
-| Go | 1 | ▍ | 5 | #74 <a href="https://github.com/mucsbr/c-Academic">mucsbr/c-Academic</a> |
-| PHP | 1 | ▍ | 5 | #78 <a href="https://github.com/gurlan/dream">gurlan/dream</a> |
-| MDX | 1 | ▍ | 4 | #94 <a href="https://github.com/anav5704/anav.dev">anav5704/anav.dev</a> |
+| Scheme | 1 | ▍ | 6 | #70 <a href="https://github.com/Geekmaxxer/GTA5NX-MG-Menu">Geekmaxxer/GTA5NX-MG-Menu</a> |
+| Go | 1 | ▍ | 5 | #77 <a href="https://github.com/mucsbr/c-Academic">mucsbr/c-Academic</a> |
+| PHP | 1 | ▍ | 5 | #81 <a href="https://github.com/gurlan/dream">gurlan/dream</a> |
+| Scilab | 1 | ▍ | 5 | #73 <a href="https://github.com/anuraganands/SMOTified-GAN_release_version">anuraganands/SMOTified-GAN&#95;release&#95;vers…</a> |
+| MDX | 1 | ▍ | 4 | #99 <a href="https://github.com/anav5704/anav.dev">anav5704/anav.dev</a> |
 
 </details>
 
@@ -764,7 +766,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
-- 129 multi-repository owners are queued for expansion.
+- 121 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

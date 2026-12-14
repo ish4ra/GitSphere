@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/DuckDB.NET"><b>Giorgi/DuckDB.NET</b></a><br><sub>Bindings and ADO.NET Provider for DuckDB</sub></td>
-<td align="right"><b>736</b></td>
-<td align="right">99</td>
+<td align="right"><b>738</b></td>
+<td align="right">98</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -206,29 +206,29 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/watscho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watscho/express-mongodb-rest-api-boilerplate"><b>watscho/express-mongodb-rest-api-boilerplate</b></a><br><sub>A boilerplate for Node.js apps / Rest API / Authentication from scratch - express, mongodb (mongoose). Typescript</sub></td>
-<td align="right"><b>651</b></td>
-<td align="right">87</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><img src="https://github.com/themidnightgospel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themidnightgospel/Imposter"><b>themidnightgospel/Imposter</b></a><br><sub>Mocking library with the perfect balance of Performance and Intuitive API</sub></td>
-<td align="right"><b>650</b></td>
+<td align="right"><b>651</b></td>
 <td align="right">16</td>
 <td>C#</td>
 </tr>
 <tr>
+<td align="right">28</td>
+<td><img src="https://github.com/watscho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watscho/express-mongodb-rest-api-boilerplate"><b>watscho/express-mongodb-rest-api-boilerplate</b></a><br><sub>A boilerplate for Node.js apps / Rest API / Authentication from scratch - express, mongodb (mongoose). Typescript</sub></td>
+<td align="right"><b>650</b></td>
+<td align="right">87</td>
+<td>TypeScript</td>
+</tr>
+<tr>
 <td align="right">29</td>
 <td><img src="https://github.com/Nikita-Filonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nikita-Filonov/ai-review"><b>Nikita-Filonov/ai-review</b></a><br><sub>🚀 AI-powered code review tool for GitHub, GitLab, Bitbucket Cloud, Bitbucket Server, Azure DevOps and Gitea — built wi…</sub></td>
-<td align="right"><b>624</b></td>
+<td align="right"><b>623</b></td>
 <td align="right">107</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/Talkify"><b>tornikegomareli/Talkify</b></a><br><sub>Lightning-fast, free, local first voice dictation for macOS with on-device transcription</sub></td>
-<td align="right"><b>603</b></td>
+<td align="right"><b>604</b></td>
 <td align="right">41</td>
 <td>Swift</td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/ncherepashka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncherepashka/game-store"><b>ncherepashka/game-store</b></a></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>261</b></td>
 <td align="right">37</td>
 <td>TypeScript</td>
 </tr>

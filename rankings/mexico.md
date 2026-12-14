@@ -417,8 +417,8 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn"><b>luisbocanegra/plasma-smart-video-wallpaper-reborn</b></a><br><sub>Plasma 6 wallpaper plugin to play videos on your Desktop/Lock Screen.</sub></td>
-<td align="right"><b>652</b></td>
-<td align="right">45</td>
+<td align="right"><b>653</b></td>
+<td align="right">46</td>
 <td>QML</td>
 </tr>
 <tr>

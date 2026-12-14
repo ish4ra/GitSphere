@@ -476,7 +476,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/danielkert-dev"><img src="https://avatars.githubusercontent.com/u/72834950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkert-dev"><b>Daniel Kert - Danke</b></a><br><sub>&#64;danielkert-dev · 18 followers</sub></td>
+<td><a href="https://github.com/danielkert-dev"><img src="https://avatars.githubusercontent.com/u/72834950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkert-dev"><b>Daniel Kert - Danke</b></a><br><sub>&#64;danielkert-dev · 17 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

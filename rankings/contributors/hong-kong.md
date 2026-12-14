@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/shuakami"><img src="https://avatars.githubusercontent.com/u/149454909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shuakami"><b>速冻饺子</b></a><br><sub>&#64;shuakami · 156 followers</sub></td>
+<td><a href="https://github.com/shuakami"><img src="https://avatars.githubusercontent.com/u/149454909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shuakami"><b>速冻饺子</b></a><br><sub>&#64;shuakami · 157 followers</sub></td>
 <td align="right"><b>3,809</b></td>
 <td align="right">3,535</td>
 <td align="right">225</td>
@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/neozeed"><img src="https://avatars.githubusercontent.com/u/9031439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neozeed"><b>neozeed</b></a><br><sub>&#64;neozeed · 157 followers</sub></td>
+<td><a href="https://github.com/neozeed"><img src="https://avatars.githubusercontent.com/u/9031439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neozeed"><b>neozeed</b></a><br><sub>&#64;neozeed · 156 followers</sub></td>
 <td align="right"><b>352</b></td>
 <td align="right">313</td>
 <td align="right">1</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/dictcp"><img src="https://avatars.githubusercontent.com/u/1752436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dictcp"><b>Dick Tang</b></a><br><sub>&#64;dictcp · 156 followers</sub></td>
+<td><a href="https://github.com/dictcp"><img src="https://avatars.githubusercontent.com/u/1752436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dictcp"><b>Dick Tang</b></a><br><sub>&#64;dictcp · 154 followers</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">147</td>
 <td align="right">73</td>
@@ -939,9 +939,9 @@
 | 103 | [moononournation](https://github.com/moononournation) <sub>&#64;moononournation</sub> | **112** | 107 | 1 | 0 | 0 |
 | 104 | [rabbit520](https://github.com/rabbitLove520) <sub>&#64;rabbitLove520</sub> | **109** | 96 | 0 | 0 | 5 |
 | 105 | [Xingyi Yang](https://github.com/Adamdad) <sub>&#64;Adamdad</sub> | **108** | 107 | 0 | 0 | 0 |
-| 106 | [Chao YIN (尹超)](https://github.com/PointCloudYC) <sub>&#64;PointCloudYC</sub> | **104** | 80 | 0 | 0 | 0 |
-| 107 | [Keith Yeung](https://github.com/KiChjang) <sub>&#64;KiChjang</sub> | **103** | 60 | 17 | 10 | 0 |
-| 108 | [ChengYang Li](https://github.com/KevinLADLee) <sub>&#64;KevinLADLee</sub> | **102** | 62 | 12 | 0 | 1 |
+| 106 | [ChengYang Li](https://github.com/KevinLADLee) <sub>&#64;KevinLADLee</sub> | **108** | 70 | 13 | 0 | 1 |
+| 107 | [Chao YIN (尹超)](https://github.com/PointCloudYC) <sub>&#64;PointCloudYC</sub> | **104** | 80 | 0 | 0 | 0 |
+| 108 | [Keith Yeung](https://github.com/KiChjang) <sub>&#64;KiChjang</sub> | **103** | 60 | 17 | 10 | 0 |
 | 109 | [Kerrick Chan](https://github.com/kerrickchan) <sub>&#64;kerrickchan</sub> | **98** | 62 | 21 | 0 | 0 |
 | 110 | [Sida DAI](https://github.com/sddai) <sub>&#64;sddai</sub> | **84** | 3 | 1 | 0 | 1 |
 | 111 | [Sunny Deng](https://github.com/sunnyden) <sub>&#64;sunnyden</sub> | **82** | 52 | 3 | 3 | 15 |
@@ -959,9 +959,9 @@
 | 123 | [John Mak](https://github.com/JMVoid) <sub>&#64;JMVoid</sub> | **46** | 38 | 0 | 0 | 0 |
 | 124 | [Stewart Mackenzie](https://github.com/sjmackenzie) <sub>&#64;sjmackenzie</sub> | **44** | 38 | 4 | 0 | 0 |
 | 125 | [Donald Wu](https://github.com/yeukfei02) <sub>&#64;yeukfei02</sub> | **43** | 42 | 0 | 0 | 0 |
-| 126 | [HU, Pili](https://github.com/hupili) <sub>&#64;hupili</sub> | **40** | 30 | 6 | 2 | 0 |
-| 127 | [Jasonandjay](https://github.com/jasonandjay) <sub>&#64;jasonandjay</sub> | **39** | 1 | 25 | 1 | 2 |
-| 128 | [Kenta Iwasaki](https://github.com/lithdew) <sub>&#64;lithdew</sub> | **36** | 26 | 6 | 0 | 1 |
+| 126 | [Jasonandjay](https://github.com/jasonandjay) <sub>&#64;jasonandjay</sub> | **39** | 1 | 25 | 1 | 2 |
+| 127 | [Kenta Iwasaki](https://github.com/lithdew) <sub>&#64;lithdew</sub> | **36** | 26 | 6 | 0 | 1 |
+| 128 | [HU, Pili](https://github.com/hupili) <sub>&#64;hupili</sub> | **36** | 26 | 6 | 2 | 0 |
 | 129 | [Wei ZHANG](https://github.com/Charmve) <sub>&#64;Charmve</sub> | **33** | 18 | 5 | 1 | 0 |
 | 130 | [Junming Wang](https://github.com/jmwang0117) <sub>&#64;jmwang0117</sub> | **29** | 27 | 0 | 0 | 1 |
 | 131 | [Michael WU](https://github.com/mrcrow) <sub>&#64;mrcrow</sub> | **29** | 0 | 1 | 0 | 0 |

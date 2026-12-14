@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>365</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>365</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MR.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/AymanMady"><img src="https://avatars.githubusercontent.com/u/126827455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AymanMady"><b>Bechir Mady</b></a><br><sub>&#64;AymanMady</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">37</td>
 <td><sub>Nouakchott Mauritania</sub></td>
 </tr>
@@ -276,24 +276,24 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/medbbh"><img src="https://avatars.githubusercontent.com/u/97317844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medbbh"><b>Mohamed babah</b></a><br><sub>&#64;medbbh</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">29</td>
-<td><sub>Nouakchott-Mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/ahmed-cheikh"><img src="https://avatars.githubusercontent.com/u/12860696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-cheikh"><b>Ahmed Cheikh</b></a><br><sub>&#64;ahmed-cheikh</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/deidine"><img src="https://avatars.githubusercontent.com/u/92623952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deidine"><b>deidine/cheigeur</b></a><br><sub>&#64;deidine</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">82</td>
 <td><sub>mauritanie</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/medbbh"><img src="https://avatars.githubusercontent.com/u/97317844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medbbh"><b>Mohamed babah</b></a><br><sub>&#64;medbbh</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">29</td>
+<td><sub>Nouakchott-Mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -1036,7 +1036,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 365 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 26 of 104 in round 1.
+- **Location discovery:** term 29 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

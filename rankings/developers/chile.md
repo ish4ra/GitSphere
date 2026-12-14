@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/KrlitosForever"><img src="https://avatars.githubusercontent.com/u/7423579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrlitosForever"><b>Carlos Carrasco Varas</b></a><br><sub>&#64;KrlitosForever</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">24</td>
 <td><sub>Chile</sub></td>
 </tr>
@@ -734,7 +734,7 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Pedro](https://github.com/Doc94) <sub>&#64;Doc94</sub> | **152** | 100 | <sub>Santiago, Chile</sub> |
 | 102 | [Ignacio Palma](https://github.com/IgnacioPalma) <sub>&#64;IgnacioPalma</sub> | **152** | 38 | <sub>Chile</sub> |
-| 103 | [Yerko Palma](https://github.com/YerkoPalma) <sub>&#64;YerkoPalma</sub> | **151** | 117 | <sub>Chile</sub> |
+| 103 | [Yerko Palma](https://github.com/YerkoPalma) <sub>&#64;YerkoPalma</sub> | **150** | 117 | <sub>Chile</sub> |
 | 104 | [Álvaro Somoza](https://github.com/asomoza) <sub>&#64;asomoza</sub> | **149** | 21 | <sub>Santiago, Chile.</sub> |
 | 105 | [Israel Vera Barrientos](https://github.com/isravera) <sub>&#64;isravera</sub> | **149** | 4 | <sub>Puerto Montt, Chile</sub> |
 | 106 | [Felipe Bravo-Marquez](https://github.com/felipebravom) <sub>&#64;felipebravom</sub> | **148** | 23 | <sub>Santiago, Chile</sub> |
@@ -801,9 +801,9 @@
 | 167 | [Niba](https://github.com/niba291) <sub>&#64;niba291</sub> | **105** | 21 | <sub>Chile</sub> |
 | 168 | [Grisuno](https://github.com/grisuno) <sub>&#64;grisuno</sub> | **104** | 173 | <sub>Santiago de chile</sub> |
 | 169 | [Gonzalo Fernández](https://github.com/VadokDev) <sub>&#64;VadokDev</sub> | **104** | 55 | <sub>Santiago, Chile</sub> |
-| 170 | [Sebastián A.](https://github.com/etra0) <sub>&#64;etra0</sub> | **103** | 109 | <sub>Chile</sub> |
-| 171 | [Raúl](https://github.com/raulghm) <sub>&#64;raulghm</sub> | **103** | 79 | <sub>Valdivia, Chile</sub> |
-| 172 | [Claudio Bustos](https://github.com/clbustos) <sub>&#64;clbustos</sub> | **103** | 60 | <sub>Chile</sub> |
+| 170 | [Raúl](https://github.com/raulghm) <sub>&#64;raulghm</sub> | **103** | 79 | <sub>Valdivia, Chile</sub> |
+| 171 | [Claudio Bustos](https://github.com/clbustos) <sub>&#64;clbustos</sub> | **103** | 60 | <sub>Chile</sub> |
+| 172 | [Sebastián A.](https://github.com/etra0) <sub>&#64;etra0</sub> | **102** | 109 | <sub>Chile</sub> |
 | 173 | [Andrés Ibáñez Ulloa](https://github.com/abdulaba) <sub>&#64;abdulaba</sub> | **101** | 144 | <sub>Chile</sub> |
 | 174 | [Miguel Higuera](https://github.com/MiguelHigueraDev) <sub>&#64;MiguelHigueraDev</sub> | **101** | 70 | <sub>Los Ángeles, Biobío, Chile</sub> |
 | 175 | [Tere Gonzalez](https://github.com/teregonzalez) <sub>&#64;teregonzalez</sub> | **101** | 29 | <sub>Santiago, Chile</sub> |

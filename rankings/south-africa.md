@@ -284,14 +284,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/mvniekerk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvniekerk/tokio-cron-scheduler"><b>mvniekerk/tokio-cron-scheduler</b></a><br><sub>Schedule tasks on Tokio using cron-like annotation</sub></td>
-<td align="right"><b>746</b></td>
+<td align="right"><b>747</b></td>
 <td align="right">83</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/smarzban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smarzban/herdr-file-viewer"><b>smarzban/herdr-file-viewer</b></a><br><sub>A git-aware, read-only file viewer for herdr. Mouse friendly, keyboard-driven TUI: tree + content pane with diffs, rend…</sub></td>
-<td align="right"><b>739</b></td>
+<td align="right"><b>742</b></td>
 <td align="right">68</td>
 <td>Rust</td>
 </tr>

@@ -431,19 +431,19 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/OpenSrcerer"><img src="https://avatars.githubusercontent.com/u/46500918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OpenSrcerer"><b>Daniel Stefani</b></a><br><sub>&#64;OpenSrcerer · 49 followers</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">61</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/nikolliervin"><img src="https://avatars.githubusercontent.com/u/45341025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikolliervin"><b>undefined</b></a><br><sub>&#64;nikolliervin · 91 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">68</td>
 <td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/OpenSrcerer"><img src="https://avatars.githubusercontent.com/u/46500918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OpenSrcerer"><b>Daniel Stefani</b></a><br><sub>&#64;OpenSrcerer · 49 followers</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">61</td>
-<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/NiazMorshed2007"><img src="https://avatars.githubusercontent.com/u/77217706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiazMorshed2007"><b>Niaz Morshed</b></a><br><sub>&#64;NiazMorshed2007 · 209 followers</sub></td>
+<td><a href="https://github.com/NiazMorshed2007"><img src="https://avatars.githubusercontent.com/u/77217706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiazMorshed2007"><b>Niaz Morshed</b></a><br><sub>&#64;NiazMorshed2007 · 210 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">23</td>
 <td align="right">2</td>
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/jonatoni"><img src="https://avatars.githubusercontent.com/u/8283009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonatoni"><b>Jona Azizaj</b></a><br><sub>&#64;jonatoni · 157 followers</sub></td>
+<td><a href="https://github.com/jonatoni"><img src="https://avatars.githubusercontent.com/u/8283009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonatoni"><b>Jona Azizaj</b></a><br><sub>&#64;jonatoni · 156 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">11</td>
 <td align="right">1</td>

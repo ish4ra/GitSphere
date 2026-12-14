@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PY.json">JSON</a>
 
 </div>
 
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/ramirezsebas"><img src="https://avatars.githubusercontent.com/u/61977214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramirezsebas"><b>Matias Sebastian Ramirez Brizuela</b></a><br><sub>&#64;ramirezsebas</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">58</td>
 <td><sub>Fernando de la Mora, Central, Paraguay</sub></td>
 </tr>
@@ -1374,30 +1374,30 @@
 | 724 | [Miguel Belotto](https://github.com/miguel-belotto-ueno) <sub>&#64;miguel-belotto-ueno</sub> | **8** | 1 | <sub>Fernando de la Mora, Central, P…</sub> |
 | 725 | [Roberto Brusquetti](https://github.com/robrus) <sub>&#64;robrus</sub> | **8** | 1 | <sub>Paraguay</sub> |
 | 726 | [Juan Caimen](https://github.com/cone011) <sub>&#64;cone011</sub> | **7** | 88 | <sub>Asuncion,Paraguay</sub> |
-| 727 | [LuisSalgueiro](https://github.com/luissalgueiro) <sub>&#64;luissalgueiro</sub> | **7** | 40 | <sub>Asuncion-Paraguay</sub> |
-| 728 | [Juan Andrés González](https://github.com/JuanchoGonza98) <sub>&#64;JuanchoGonza98</sub> | **7** | 36 | <sub>Paraguay</sub> |
-| 729 | [Favio Cabral](https://github.com/faviocabral) <sub>&#64;faviocabral</sub> | **7** | 30 | <sub>Paraguay</sub> |
-| 730 | [Ivan Sanchez](https://github.com/Pyro1337) <sub>&#64;Pyro1337</sub> | **7** | 22 | <sub>Asuncion , Paraguay</sub> |
-| 731 | [Ruben Alvarenga](https://github.com/RubenAlvarenga) <sub>&#64;RubenAlvarenga</sub> | **7** | 21 | <sub>Asunción, Paraguay</sub> |
-| 732 | [Cristhian Traversi](https://github.com/cristtrav) <sub>&#64;cristtrav</sub> | **7** | 18 | <sub>Paraguay</sub> |
-| 733 | [Caleb Trepowski](https://github.com/calebtrepowski) <sub>&#64;calebtrepowski</sub> | **7** | 17 | <sub>Asuncion, Paraguay</sub> |
-| 734 | [Henrique Anzoátegui](https://github.com/Hdanzo) <sub>&#64;Hdanzo</sub> | **7** | 17 | <sub>Paraguay</sub> |
-| 735 | [Liz Antonella Duarte Calabrese](https://github.com/Antonella94duarte) <sub>&#64;Antonella94duarte</sub> | **7** | 15 | <sub>Asunción, Paraguay</sub> |
-| 736 | [Antonio Lopez](https://github.com/antoniolopez1) <sub>&#64;antoniolopez1</sub> | **7** | 15 | <sub>Encarnación, Paraguay</sub> |
-| 737 | [Ralf Waldukat](https://github.com/avion23) <sub>&#64;avion23</sub> | **7** | 15 | <sub>Asunción, Paraguay</sub> |
-| 738 | [David Matias Casco Lobos](https://github.com/matias-casco) <sub>&#64;matias-casco</sub> | **7** | 15 | <sub>Asunción, Paraguay</sub> |
-| 739 | [Maksim Zaitsev](https://github.com/7aitsev) <sub>&#64;7aitsev</sub> | **7** | 14 | <sub>Asunción, Paraguay</sub> |
-| 740 | [Iván](https://github.com/ivansosabz) <sub>&#64;ivansosabz</sub> | **7** | 14 | <sub>Coronel Oviedo - Paraguay</sub> |
-| 741 | [nickleiva](https://github.com/nickleiva) <sub>&#64;nickleiva</sub> | **7** | 14 | <sub>Caaguazú,Paraguay</sub> |
-| 742 | [Santiago](https://github.com/santiagoaguero) <sub>&#64;santiagoaguero</sub> | **7** | 14 | <sub>Paraguay</sub> |
-| 743 | [Marcelo Roncatto](https://github.com/mroncatto) <sub>&#64;mroncatto</sub> | **7** | 13 | <sub>Paraguay</sub> |
-| 744 | [Jose Cabrera](https://github.com/xJopar) <sub>&#64;xJopar</sub> | **7** | 11 | <sub>Fernando de la Mora, Paraguay</sub> |
-| 745 | [César Aponte](https://github.com/ceapo1905) <sub>&#64;ceapo1905</sub> | **7** | 10 | <sub>Paraguay</sub> |
-| 746 | [Saul Clavijo](https://github.com/sclavijo93) <sub>&#64;sclavijo93</sub> | **7** | 10 | <sub>Asuncion, Paraguay</sub> |
-| 747 | [Mario Moreno](https://github.com/marioungui) <sub>&#64;marioungui</sub> | **7** | 8 | <sub>Asunción, Paraguay</sub> |
-| 748 | [Christian von Lücken](https://github.com/clucken) <sub>&#64;clucken</sub> | **7** | 7 | <sub>Paraguay</sub> |
-| 749 | [Gilberto Ramos](https://github.com/giraam) <sub>&#64;giraam</sub> | **7** | 7 | <sub>Paraguay</sub> |
-| 750 | [Carmen Montiel](https://github.com/kimmonti) <sub>&#64;kimmonti</sub> | **7** | 7 | <sub>Asunción, Paraguay</sub> |
+| 727 | [Miguel Villalba](https://github.com/MikeRider27) <sub>&#64;MikeRider27</sub> | **7** | 75 | <sub>Paraguay, Asunción City</sub> |
+| 728 | [Esteban V.M.](https://github.com/esteban-vm) <sub>&#64;esteban-vm</sub> | **7** | 62 | <sub>Asunción, Paraguay</sub> |
+| 729 | [Martin Gonzalez](https://github.com/bocacha) <sub>&#64;bocacha</sub> | **7** | 47 | <sub>Encarnación - Paraguay</sub> |
+| 730 | [Carolina Rojas](https://github.com/carolrojascoll) <sub>&#64;carolrojascoll</sub> | **7** | 44 | <sub>Paraguay</sub> |
+| 731 | [Enrique Giménez](https://github.com/fenriquegimenez-zz) <sub>&#64;fenriquegimenez-zz</sub> | **7** | 44 | <sub>Asunción - Paraguay</sub> |
+| 732 | [Rodolfo (Rolf) Arce Sannemann](https://github.com/rodolfoarces) <sub>&#64;rodolfoarces</sub> | **7** | 41 | <sub>Asunción, Paraguay</sub> |
+| 733 | [LuisSalgueiro](https://github.com/luissalgueiro) <sub>&#64;luissalgueiro</sub> | **7** | 40 | <sub>Asuncion-Paraguay</sub> |
+| 734 | [Leonardo Medina](https://github.com/leonarmed) <sub>&#64;leonarmed</sub> | **7** | 39 | <sub>Paraguay</sub> |
+| 735 | [Juan Andrés González](https://github.com/JuanchoGonza98) <sub>&#64;JuanchoGonza98</sub> | **7** | 36 | <sub>Paraguay</sub> |
+| 736 | [William Eckerleben](https://github.com/weckerleben) <sub>&#64;weckerleben</sub> | **7** | 35 | <sub>Paraguay</sub> |
+| 737 | [Julio César Saucedo González](https://github.com/juliocsg) <sub>&#64;juliocsg</sub> | **7** | 34 | <sub>Paraguay</sub> |
+| 738 | [Nicolas Ayala](https://github.com/klitown) <sub>&#64;klitown</sub> | **7** | 34 | <sub>Paraguay</sub> |
+| 739 | [Lizandro Britto](https://github.com/LizandroGBritto) <sub>&#64;LizandroGBritto</sub> | **7** | 31 | <sub>Encarnación, Itapuá, Paraguay</sub> |
+| 740 | [Favio Cabral](https://github.com/faviocabral) <sub>&#64;faviocabral</sub> | **7** | 30 | <sub>Paraguay</sub> |
+| 741 | [Enrique Damian Suica](https://github.com/enridami) <sub>&#64;enridami</sub> | **7** | 24 | <sub>Paraguay</sub> |
+| 742 | [Gerardo Ocampos](https://github.com/AndrewOcamps) <sub>&#64;AndrewOcamps</sub> | **7** | 23 | <sub>Asunción, Paraguay</sub> |
+| 743 | [Ivan Sanchez](https://github.com/Pyro1337) <sub>&#64;Pyro1337</sub> | **7** | 22 | <sub>Asuncion , Paraguay</sub> |
+| 744 | [Ruben Alvarenga](https://github.com/RubenAlvarenga) <sub>&#64;RubenAlvarenga</sub> | **7** | 21 | <sub>Asunción, Paraguay</sub> |
+| 745 | [Victor Ayala Santacruz](https://github.com/vicdeveloperr) <sub>&#64;vicdeveloperr</sub> | **7** | 21 | <sub>Asunción, Paraguay</sub> |
+| 746 | [Víctor Rodas](https://github.com/VictorRodas99) <sub>&#64;VictorRodas99</sub> | **7** | 20 | <sub>Paraguay</sub> |
+| 747 | [Cristhian Traversi](https://github.com/cristtrav) <sub>&#64;cristtrav</sub> | **7** | 18 | <sub>Paraguay</sub> |
+| 748 | [-NiSep9-](https://github.com/nisep9) <sub>&#64;nisep9</sub> | **7** | 18 | <sub>South America, Paraguay</sub> |
+| 749 | [Raul Giucich](https://github.com/raulintosh) <sub>&#64;raulintosh</sub> | **7** | 18 | <sub>Asuncion, Paraguay</sub> |
+| 750 | [Caleb Trepowski](https://github.com/calebtrepowski) <sub>&#64;calebtrepowski</sub> | **7** | 17 | <sub>Asuncion, Paraguay</sub> |
 
 </details>
 
@@ -1406,256 +1406,256 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Victor Ramirez](https://github.com/vicram10) <sub>&#64;vicram10</sub> | **7** | 7 | <sub>Lambare - Paraguay</sub> |
-| 752 | [José Acosta](https://github.com/acrajovi) <sub>&#64;acrajovi</sub> | **7** | 6 | <sub>Paraguay</sub> |
-| 753 | [scode](https://github.com/bcodxs) <sub>&#64;bcodxs</sub> | **7** | 6 | <sub>Paraguay</sub> |
-| 754 | [Klemens Häckel](https://github.com/clickdimension) <sub>&#64;clickdimension</sub> | **7** | 5 | <sub>Paraguay</sub> |
-| 755 | [Fatima Mascheroni](https://github.com/fmasche) <sub>&#64;fmasche</sub> | **7** | 5 | <sub>Asunción, Paraguay</sub> |
-| 756 | [Esteban Lopez](https://github.com/istamw) <sub>&#64;istamw</sub> | **7** | 5 | <sub>Paraguay</sub> |
-| 757 | [Patricia Valdez](https://github.com/JanetteIsasa) <sub>&#64;JanetteIsasa</sub> | **7** | 4 | <sub>San Juan Bautista, Misiones - P…</sub> |
-| 758 | [Federico Acosta](https://github.com/fedechin) <sub>&#64;fedechin</sub> | **7** | 3 | <sub>Paraguay</sub> |
-| 759 | [Claudia Belén Lezcano](https://github.com/claudialezcano) <sub>&#64;claudialezcano</sub> | **7** | 2 | <sub>Paraguay</sub> |
-| 760 | [marcosdev.py](https://github.com/VallejosMarcos) <sub>&#64;VallejosMarcos</sub> | **7** | 2 | <sub>Paraguay</sub> |
-| 761 | [Eduardo Gustale](https://github.com/egustale) <sub>&#64;egustale</sub> | **7** | 1 | <sub>Asuncion, Paraguay</sub> |
-| 762 | [Marcelo Vega](https://github.com/marcelogonve) <sub>&#64;marcelogonve</sub> | **7** | 1 | <sub>Paraguay</sub> |
-| 763 | [ro man](https://github.com/netskol) <sub>&#64;netskol</sub> | **7** | 1 | <sub>Paraguay</sub> |
-| 764 | [˚ ༘ ೀ⋆｡˚](https://github.com/cocacolastikk) <sub>&#64;cocacolastikk</sub> | **7** | 0 | <sub>Paraguay (Esp/Eng)</sub> |
-| 765 | [Eric](https://github.com/ercrc) <sub>&#64;ercrc</sub> | **7** | 0 | <sub>Paraguay</sub> |
-| 766 | [Jorge Jara](https://github.com/JorgeJaraPY) <sub>&#64;JorgeJaraPY</sub> | **7** | 0 | <sub>Asunción-Paraguay</sub> |
-| 767 | [Laura](https://github.com/MaruL) <sub>&#64;MaruL</sub> | **7** | 0 | <sub>Paraguay</sub> |
-| 768 | [Alejandro](https://github.com/alecerosiete) <sub>&#64;alecerosiete</sub> | **5** | 21 | <sub>Asuncion, Paraguay</sub> |
-| 769 | [Ayala](https://github.com/Ayator) <sub>&#64;Ayator</sub> | **5** | 11 | <sub>Asunción, Paraguay</sub> |
-| 770 | [Edher Coronel](https://github.com/edhcoronel) <sub>&#64;edhcoronel</sub> | **5** | 4 | <sub>San Lorenzo, Paraguay</sub> |
-| 771 | [Alexis Bareiro](https://github.com/alexisbareiro94) <sub>&#64;alexisbareiro94</sub> | **4** | 31 | <sub>Luque - Paraguay</sub> |
-| 772 | [Alejandro](https://github.com/alesilvaa) <sub>&#64;alesilvaa</sub> | **4** | 28 | <sub>Paraguay</sub> |
-| 773 | [Matias Sanabria](https://github.com/matiasSanabria) <sub>&#64;matiasSanabria</sub> | **4** | 25 | <sub>Paraguay</sub> |
-| 774 | [Guilherme Gonzalez](https://github.com/guilherme-gonzalez) <sub>&#64;guilherme-gonzalez</sub> | **4** | 17 | <sub>Asuncion, Paraguay</sub> |
-| 775 | [Sergio Melgarejo](https://github.com/sergiomelgarejo) <sub>&#64;sergiomelgarejo</sub> | **4** | 17 | <sub>Paraguay</sub> |
-| 776 | [rudy vallejos](https://github.com/rudyvallejos) <sub>&#64;rudyvallejos</sub> | **4** | 10 | <sub>Paraguay</sub> |
-| 777 | [Cristhian Mendieta](https://github.com/cmendieta2311) <sub>&#64;cmendieta2311</sub> | **4** | 9 | <sub>Coronel Oviedo, Paraguay</sub> |
-| 778 | [Bruno Lird](https://github.com/BrunoLird) <sub>&#64;BrunoLird</sub> | **4** | 8 | <sub>Paraguay</sub> |
-| 779 | [Nicolás Montiel](https://github.com/nicolasmontielf) <sub>&#64;nicolasmontielf</sub> | **4** | 8 | <sub>Asunción - Paraguay</sub> |
-| 780 | [EMILIO GONZÁLEZ](https://github.com/emiliogobe3576) <sub>&#64;emiliogobe3576</sub> | **4** | 7 | <sub>CORONEL BOGADO, ITAPÚA, PARAGUAY</sub> |
-| 781 | [Erick Romero](https://github.com/eriick17) <sub>&#64;eriick17</sub> | **4** | 7 | <sub>Asunción, Paraguay.</sub> |
-| 782 | [Alejandro Duarte](https://github.com/AleDuarte20) <sub>&#64;AleDuarte20</sub> | **4** | 6 | <sub>Paraguay</sub> |
-| 783 | [Deliz Varela](https://github.com/DelizVarela) <sub>&#64;DelizVarela</sub> | **4** | 6 | <sub>Paraguay</sub> |
-| 784 | [Holy](https://github.com/HolyLu) <sub>&#64;HolyLu</sub> | **4** | 6 | <sub>Paraguay</sub> |
-| 785 | [Teresa Estigarribia](https://github.com/tereesti15) <sub>&#64;tereesti15</sub> | **4** | 5 | <sub>Paraguay</sub> |
-| 786 | [WALL-e](https://github.com/ValeSack) <sub>&#64;ValeSack</sub> | **4** | 5 | <sub>Paraguay/Ciudad del este</sub> |
-| 787 | [Alejandro Espinoza](https://github.com/alespinoza1) <sub>&#64;alespinoza1</sub> | **4** | 4 | <sub>Villa Elisa, Paraguay</sub> |
-| 788 | [Julien van Dorland](https://github.com/julienvandorland) <sub>&#64;julienvandorland</sub> | **4** | 4 | <sub>Paraguay</sub> |
-| 789 | [Osvaldo González](https://github.com/OsvaldoGonzalezPy) <sub>&#64;OsvaldoGonzalezPy</sub> | **4** | 4 | <sub>Central, Paraguay</sub> |
-| 790 | [Datalitica](https://github.com/Datalitica) <sub>&#64;Datalitica</sub> | **4** | 3 | <sub>Paraguay</sub> |
-| 791 | [Federico Martínez](https://github.com/fedemartinezs) <sub>&#64;fedemartinezs</sub> | **4** | 3 | <sub>Asunción, Paraguay</sub> |
-| 792 | [Fernando Arguello](https://github.com/fernandoarguello) <sub>&#64;fernandoarguello</sub> | **4** | 3 | <sub>Asunción/Paraguay</sub> |
-| 793 | [Fredy Barboza](https://github.com/fredybarboza) <sub>&#64;fredybarboza</sub> | **4** | 3 | <sub>Paraguay</sub> |
-| 794 | [Martín Ferrer Canese](https://github.com/MartinFerrer) <sub>&#64;MartinFerrer</sub> | **4** | 3 | <sub>Paraguay</sub> |
-| 795 | [Lucas Enmanuel Torres Amarilla](https://github.com/TurmeDev) <sub>&#64;TurmeDev</sub> | **4** | 3 | <sub>Paraguay</sub> |
-| 796 | [Wilmar Cesar Santos](https://github.com/wcs) <sub>&#64;wcs</sub> | **4** | 2 | <sub>Paraguay</sub> |
-| 797 | [Alicia Vera](https://github.com/alinvera) <sub>&#64;alinvera</sub> | **4** | 1 | <sub>San Lorenzo - Paraguay</sub> |
-| 798 | [Ángeles Benítez](https://github.com/angierojas02) <sub>&#64;angierojas02</sub> | **4** | 1 | <sub>Paraguay</sub> |
-| 799 | [Diogo Soares](https://github.com/diogocsoares) <sub>&#64;diogocsoares</sub> | **4** | 1 | <sub>Paraguay</sub> |
-| 800 | [GabIronman](https://github.com/gabpy) <sub>&#64;gabpy</sub> | **4** | 1 | <sub>Asuncion Paraguay</sub> |
-| 801 | [Pablo Gamarra](https://github.com/pablolgamarra) <sub>&#64;pablolgamarra</sub> | **3** | 27 | <sub>Paraguay</sub> |
-| 802 | [Cristian Añazco](https://github.com/Anhazco) <sub>&#64;Anhazco</sub> | **3** | 4 | <sub>Yhovy, Canindeyú, Paraguay.</sub> |
-| 803 | [Art Netsvetaev](https://github.com/netsvetaev) <sub>&#64;netsvetaev</sub> | **3** | 4 | <sub>Paraguay</sub> |
-| 804 | [Neyen Aponte](https://github.com/neyenaponte) <sub>&#64;neyenaponte</sub> | **3** | 4 | <sub>San Lorenzo - Paraguay</sub> |
-| 805 | [rainer010](https://github.com/rainer010) <sub>&#64;rainer010</sub> | **3** | 4 | <sub>Asunción, Paraguay</sub> |
-| 806 | [Alejandra Chavez](https://github.com/AleChavezF) <sub>&#64;AleChavezF</sub> | **3** | 3 | <sub>Paraguay</sub> |
-| 807 | [Alexis Cardozzo](https://github.com/AlexisCardozzo) <sub>&#64;AlexisCardozzo</sub> | **3** | 3 | <sub>ASUNCIÓN-PARAGUAY</sub> |
-| 808 | [Israel Brizuela](https://github.com/Bridua98) <sub>&#64;Bridua98</sub> | **3** | 3 | <sub>Caaguazú, Paraguay</sub> |
-| 809 | [Víctor Jara](https://github.com/javirapy) <sub>&#64;javirapy</sub> | **3** | 3 | <sub>Paraguay</sub> |
-| 810 | [Marcelo Acevedo](https://github.com/marcelodevelop) <sub>&#64;marcelodevelop</sub> | **3** | 3 | <sub>Asuncion, Paraguay</sub> |
-| 811 | [Nikon World](https://github.com/nikonpy) <sub>&#64;nikonpy</sub> | **3** | 3 | <sub>Paraguay</sub> |
-| 812 | [Richar Lin](https://github.com/Richar-Lin) <sub>&#64;Richar-Lin</sub> | **3** | 3 | <sub>Paraguay</sub> |
-| 813 | [Eduardo Canale](https://github.com/EduardoCanale) <sub>&#64;EduardoCanale</sub> | **3** | 2 | <sub>Asuncion Paraguay</sub> |
-| 814 | [El fotoliptófono -ruvaldese](https://github.com/fotoliptofono) <sub>&#64;fotoliptofono</sub> | **3** | 2 | <sub>Encarnación, Paraguay</sub> |
-| 815 | [Paragil](https://github.com/ParAgil) <sub>&#64;ParAgil</sub> | **3** | 2 | <sub>Paraguay</sub> |
-| 816 | [Alejandro Aquino](https://github.com/Alesito199) <sub>&#64;Alesito199</sub> | **3** | 1 | <sub>Paraguay</sub> |
-| 817 | [Ignacio Dobronich](https://github.com/ignaciodob) <sub>&#64;ignaciodob</sub> | **3** | 1 | <sub>Paraguay</sub> |
-| 818 | [MbareteBot](https://github.com/MbareteBot) <sub>&#64;MbareteBot</sub> | **3** | 1 | <sub>Paraguay</sub> |
-| 819 | [Agustin Recalde](https://github.com/Sligili) <sub>&#64;Sligili</sub> | **3** | 1 | <sub>Paraguay</sub> |
-| 820 | [AdrianSalvadorSilva](https://github.com/AdrianSalvadorSilva) <sub>&#64;AdrianSalvadorSilva</sub> | **2** | 4 | <sub>Paraguay</sub> |
-| 821 | [Augusto Servín](https://github.com/AGTO93) <sub>&#64;AGTO93</sub> | **2** | 4 | <sub>Asunción, Paraguay</sub> |
-| 822 | [Alan Ricardo Schwertner Pieske](https://github.com/alanpy) <sub>&#64;alanpy</sub> | **2** | 4 | <sub>Paraguay</sub> |
-| 823 | [Alvaro Cárdenas](https://github.com/Alvaruz) <sub>&#64;Alvaruz</sub> | **2** | 4 | <sub>Asunción, Paraguay</sub> |
-| 824 | [Axel](https://github.com/axel-medina) <sub>&#64;axel-medina</sub> | **2** | 4 | <sub>Paraguay</sub> |
-| 825 | [Alexis Cardenas](https://github.com/Axxeliz) <sub>&#64;Axxeliz</sub> | **2** | 4 | <sub>Paraguay</sub> |
-| 826 | [Daniel Villalobos](https://github.com/crunchover) <sub>&#64;crunchover</sub> | **2** | 4 | <sub>Paraguay</sub> |
-| 827 | [Cesar Saguier](https://github.com/csa1234) <sub>&#64;csa1234</sub> | **2** | 4 | <sub>Asuncion, Paraguay</sub> |
-| 828 | [Pablo Fernández](https://github.com/pablofernandez99) <sub>&#64;pablofernandez99</sub> | **2** | 4 | <sub>San Lorenzo - Paraguay</sub> |
-| 829 | [ɑCentauri](https://github.com/acentauripy) <sub>&#64;acentauripy</sub> | **2** | 3 | <sub>Paraguay</sub> |
-| 830 | [Agustina Oviedo Rojas](https://github.com/AgusOviedoR) <sub>&#64;AgusOviedoR</sub> | **2** | 3 | <sub>Asunción, Paraguay</sub> |
-| 831 | [Alexis Zarate](https://github.com/AleZix404) <sub>&#64;AleZix404</sub> | **2** | 3 | <sub>Paraguay</sub> |
-| 832 | [Antonio Portillo](https://github.com/aportillosoto) <sub>&#64;aportillosoto</sub> | **2** | 3 | <sub>Paraguay</sub> |
-| 833 | [Arnaldo Martinez](https://github.com/arnaldohpc) <sub>&#64;arnaldohpc</sub> | **2** | 3 | <sub>Asunción-Paraguay</sub> |
-| 834 | [Augusto](https://github.com/Augusto7gb) <sub>&#64;Augusto7gb</sub> | **2** | 3 | <sub>PARAGUAY</sub> |
-| 835 | [HugoA](https://github.com/byStackDev) <sub>&#64;byStackDev</sub> | **2** | 3 | <sub>Paraguay</sub> |
-| 836 | [Christian Lezcano](https://github.com/clezcano) <sub>&#64;clezcano</sub> | **2** | 3 | <sub>San Lorenzo, Paraguay</sub> |
-| 837 | [EnriqueDavidFer7](https://github.com/Enrique464) <sub>&#64;Enrique464</sub> | **2** | 3 | <sub>SAN LOREZO,PARAGUAY</sub> |
-| 838 | [Lorena Ibrahim](https://github.com/lorenaibrahim) <sub>&#64;lorenaibrahim</sub> | **2** | 3 | <sub>Paraguay</sub> |
-| 839 | [Pablo Andrés López Sánchez](https://github.com/pablolopez-dev) <sub>&#64;pablolopez-dev</sub> | **2** | 3 | <sub>Paraguay - Ciudad del Este</sub> |
-| 840 | [Andrés Benítez Aguilar](https://github.com/zethernet) <sub>&#64;zethernet</sub> | **2** | 3 | <sub>Paraguay</sub> |
-| 841 | [Axel Ferreira](https://github.com/axelampro) <sub>&#64;axelampro</sub> | **2** | 2 | <sub>Asunción, Paraguay</sub> |
-| 842 | [Rodrigo Garcete](https://github.com/garrodosm) <sub>&#64;garrodosm</sub> | **2** | 2 | <sub>Paraguay</sub> |
-| 843 | [Mi punto digital](https://github.com/mipuntodigital) <sub>&#64;mipuntodigital</sub> | **2** | 2 | <sub>Paraguay</sub> |
-| 844 | [patient](https://github.com/patient-c) <sub>&#64;patient-c</sub> | **2** | 2 | <sub>Paraguay</sub> |
-| 845 | [José Acuña](https://github.com/turtlesoftpy) <sub>&#64;turtlesoftpy</sub> | **2** | 2 | <sub>Paraguay</sub> |
-| 846 | [Angel Zeballos](https://github.com/AngelFZeballos) <sub>&#64;AngelFZeballos</sub> | **2** | 1 | <sub>Luque/Paraguay</sub> |
-| 847 | [José Emilio González](https://github.com/JoeDev) <sub>&#64;JoeDev</sub> | **2** | 1 | <sub>Asunción, Paraguay</sub> |
-| 848 | [Joel Cantero](https://github.com/joelveloper) <sub>&#64;joelveloper</sub> | **1** | 9 | <sub>Asunción, Paraguay</sub> |
-| 849 | [4l3dx](https://github.com/4l3dx) <sub>&#64;4l3dx</sub> | **1** | 5 | <sub>Paraguay</sub> |
-| 850 | [Alexander Olmedo](https://github.com/aleolmedo) <sub>&#64;aleolmedo</sub> | **1** | 4 | <sub>Asunción, Paraguay</sub> |
-| 851 | [Enmanuel Ocampos](https://github.com/EnmanuelOcampos) <sub>&#64;EnmanuelOcampos</sub> | **1** | 4 | <sub>San Lorenzo, Paraguay</sub> |
-| 852 | [Erica Sanabria](https://github.com/ericajsjsjs) <sub>&#64;ericajsjsjs</sub> | **1** | 3 | <sub>Paraguay</sub> |
-| 853 | [morki](https://github.com/MORKI211) <sub>&#64;MORKI211</sub> | **1** | 3 | <sub>Asunción, Paraguay</sub> |
-| 854 | [Jorge Antonio Cabrera Gonzalez](https://github.com/864222-jcabrera) <sub>&#64;864222-jcabrera</sub> | **1** | 2 | <sub>Ypacarai, Paraguay</sub> |
-| 855 | [Alejandro Sanabria Penayo](https://github.com/alesanabriap) <sub>&#64;alesanabriap</sub> | **1** | 2 | <sub>San Lorenzo, Paraguay</sub> |
-| 856 | [Arturo Noguera](https://github.com/arturonoguera) <sub>&#64;arturonoguera</sub> | **1** | 2 | <sub>Asunción, Paraguay</sub> |
-| 857 | [Jorge Bendahan](https://github.com/jbendahan) <sub>&#64;jbendahan</sub> | **1** | 2 | <sub>Asuncion, Paraguay</sub> |
-| 858 | [PmmR](https://github.com/pmmrpy) <sub>&#64;pmmrpy</sub> | **1** | 2 | <sub>Paraguay</sub> |
-| 859 | [Luis Morinigo](https://github.com/SadisticNight) <sub>&#64;SadisticNight</sub> | **1** | 2 | <sub>Paraguay</sub> |
-| 860 | [santig](https://github.com/santigonzalezv0) <sub>&#64;santigonzalezv0</sub> | **1** | 2 | <sub>Paraguay</sub> |
-| 861 | [Alexander Sens](https://github.com/sensalexander59) <sub>&#64;sensalexander59</sub> | **1** | 2 | <sub>Encarnación - Paraguay</sub> |
-| 862 | [Adrian Martinez](https://github.com/adrianosvaldomartinez) <sub>&#64;adrianosvaldomartinez</sub> | **1** | 1 | <sub>Asuncion Paraguay</sub> |
-| 863 | [Ivan Leguizamon](https://github.com/Aiivann) <sub>&#64;Aiivann</sub> | **1** | 1 | <sub>Paraguay</sub> |
-| 864 | [Alejandro Lopez](https://github.com/alejandr0k) <sub>&#64;alejandr0k</sub> | **1** | 1 | <sub>Ciudad del Esete Paraguay</sub> |
-| 865 | [Miguel Astorga](https://github.com/AstorgaMiguel) <sub>&#64;AstorgaMiguel</sub> | **1** | 1 | <sub>Paraguay</sub> |
-| 866 | [César Bordaberry](https://github.com/Borda04) <sub>&#64;Borda04</sub> | **1** | 1 | <sub>Asuncion-Paraguay</sub> |
-| 867 | [Fatima B. Rojas Escurra](https://github.com/Fatima6510) <sub>&#64;Fatima6510</sub> | **1** | 1 | <sub>Ciudad del Este, Paraguay 🇵🇾</sub> |
-| 868 | [syed faysal uddin ahmed](https://github.com/nsfashion) <sub>&#64;nsfashion</sub> | **1** | 1 | <sub>Avenida Las Acacias district Pu…</sub> |
-| 869 | [PuertoChenta](https://github.com/puertochenta) <sub>&#64;puertochenta</sub> | **1** | 1 | <sub>paraguay</sub> |
-| 870 | [Rubén 🤠](https://github.com/RumBem) <sub>&#64;RumBem</sub> | **1** | 1 | <sub>Paraguay</sub> |
-| 871 | [Luis Valdés](https://github.com/LuisValdesZero) <sub>&#64;LuisValdesZero</sub> | **0** | 168 | <sub>Paraguay</sub> |
-| 872 | [Ro1984Bi](https://github.com/Ro1984Bi) <sub>&#64;Ro1984Bi</sub> | **0** | 140 | <sub>Asuncion-Paraguay</sub> |
-| 873 | [Akshay Mohan](https://github.com/akshmohan) <sub>&#64;akshmohan</sub> | **0** | 80 | <sub>Paraguay</sub> |
-| 874 | [Daniel Maximiliano Gómez Cantero](https://github.com/danielgomezcantero) <sub>&#64;danielgomezcantero</sub> | **0** | 59 | <sub>Paraguay</sub> |
-| 875 | [Victor Romero](https://github.com/victor-romero-martinez) <sub>&#64;victor-romero-martinez</sub> | **0** | 54 | <sub>Paraguay</sub> |
-| 876 | [Francisco Riquelme](https://github.com/Franriquelme4) <sub>&#64;Franriquelme4</sub> | **0** | 42 | <sub>Capiata , Paraguay</sub> |
-| 877 | [Alexis Amir Giubi](https://github.com/delamente) <sub>&#64;delamente</sub> | **0** | 40 | <sub>Paraguay - Asunción</sub> |
-| 878 | [Eliseo Ocampos](https://github.com/roskoff) <sub>&#64;roskoff</sub> | **0** | 38 | <sub>Paraguay</sub> |
-| 879 | [Gustavo Fleitas](https://github.com/gustav018) <sub>&#64;gustav018</sub> | **0** | 37 | <sub>Paraguay</sub> |
-| 880 | [Alexis Arce](https://github.com/AlexArce2000) <sub>&#64;AlexArce2000</sub> | **0** | 36 | <sub>Paraguay</sub> |
-| 881 | [Oscar Bartolome Valdez Sarubbi](https://github.com/bartivs) <sub>&#64;bartivs</sub> | **0** | 33 | <sub>Paraguay</sub> |
-| 882 | [Danilo Mereles](https://github.com/DaniloMereles) <sub>&#64;DaniloMereles</sub> | **0** | 32 | <sub>Encarnacion, Paraguay</sub> |
-| 883 | [Emiliano Miranda](https://github.com/eemilianomiranda) <sub>&#64;eemilianomiranda</sub> | **0** | 25 | <sub>Encarnacion, Paraguay</sub> |
-| 884 | [Marcelo Cuba](https://github.com/marcelocuba10) <sub>&#64;marcelocuba10</sub> | **0** | 24 | <sub>Paraguay</sub> |
-| 885 | [Alan Ruiz](https://github.com/AlanRuiz01) <sub>&#64;AlanRuiz01</sub> | **0** | 23 | <sub>Paraguay</sub> |
-| 886 | [Néstor Benítez](https://github.com/nbenitz) <sub>&#64;nbenitz</sub> | **0** | 22 | <sub>Coronel Oviedo, Paraguay</sub> |
-| 887 | [Dani Veron](https://github.com/dannyverm) <sub>&#64;dannyverm</sub> | **0** | 21 | <sub>Paraguay</sub> |
-| 888 | [waytooeasy](https://github.com/waytooeasy) <sub>&#64;waytooeasy</sub> | **0** | 20 | <sub>Asuncion, Paraguay</sub> |
-| 889 | [Adolfo Velarde](https://github.com/aodlfvelarde) <sub>&#64;aodlfvelarde</sub> | **0** | 19 | <sub>Paraguay</sub> |
-| 890 | [Jose Ibañez](https://github.com/joseiba) <sub>&#64;joseiba</sub> | **0** | 19 | <sub>Paraguay</sub> |
-| 891 | [Acner Pinazo](https://github.com/acner999) <sub>&#64;acner999</sub> | **0** | 18 | <sub>Paraguay</sub> |
-| 892 | [Alberto Casco](https://github.com/casco-albert) <sub>&#64;casco-albert</sub> | **0** | 18 | <sub>Ciuadad del Este, Paraguay</sub> |
-| 893 | [Jose Chavez](https://github.com/Ing-chuck) <sub>&#64;Ing-chuck</sub> | **0** | 18 | <sub>Paraguay</sub> |
-| 894 | [Angel Vera Cubilla](https://github.com/AngelCub) <sub>&#64;AngelCub</sub> | **0** | 17 | <sub>Paraguay</sub> |
-| 895 | [Carlos René García Balladares](https://github.com/CarlosrGarciab) <sub>&#64;CarlosrGarciab</sub> | **0** | 17 | <sub>Paraguay, Asunción</sub> |
-| 896 | [marfig](https://github.com/marfig) <sub>&#64;marfig</sub> | **0** | 17 | <sub>San Lorenzo, Paraguay</sub> |
-| 897 | [Martín Tamay](https://github.com/martintamay) <sub>&#64;martintamay</sub> | **0** | 17 | <sub>Paraguay</sub> |
-| 898 | [Alejandra Mariángel Franco González](https://github.com/alejandrafrancog) <sub>&#64;alejandrafrancog</sub> | **0** | 16 | <sub>Asunción, Paraguay</sub> |
-| 899 | [Alicia Segovia](https://github.com/Alice0693) <sub>&#64;Alice0693</sub> | **0** | 14 | <sub>Paraguay</sub> |
-| 900 | [Giannina Ugarte](https://github.com/giaaugarte) <sub>&#64;giaaugarte</sub> | **0** | 14 | <sub>Asuncion,Paraguay</sub> |
-| 901 | [Lucas Heidebrecht Penner](https://github.com/lucasyoboy) <sub>&#64;lucasyoboy</sub> | **0** | 14 | <sub>Asuncion, Paraguay</sub> |
-| 902 | [Ronald Britez](https://github.com/ronaldgal) <sub>&#64;ronaldgal</sub> | **0** | 14 | <sub>Paraguay</sub> |
-| 903 | [Sebastian Zehner](https://github.com/sebastianzehner) <sub>&#64;sebastianzehner</sub> | **0** | 14 | <sub>Paraguay</sub> |
-| 904 | [Andres Gomez de la Fuente](https://github.com/andresgfuente) <sub>&#64;andresgfuente</sub> | **0** | 13 | <sub>Asuncion, Paraguay</sub> |
-| 905 | [Angelica Adorno](https://github.com/angyadorno) <sub>&#64;angyadorno</sub> | **0** | 13 | <sub>Paraguay</sub> |
-| 906 | [Patiño Vera César David](https://github.com/cesarpatino7) <sub>&#64;cesarpatino7</sub> | **0** | 13 | <sub>Paraguay</sub> |
-| 907 | [diegodov](https://github.com/diegodov) <sub>&#64;diegodov</sub> | **0** | 13 | <sub>Paraguay</sub> |
-| 908 | [Javier Sánchez](https://github.com/JavierS084) <sub>&#64;JavierS084</sub> | **0** | 13 | <sub>Encarnacion-Paraguay</sub> |
-| 909 | [Sebastian Langer](https://github.com/asdfsnlr) <sub>&#64;asdfsnlr</sub> | **0** | 12 | <sub>Paraguay</sub> |
-| 910 | [Renzo Eliezer](https://github.com/Eliezer1817) <sub>&#64;Eliezer1817</sub> | **0** | 12 | <sub>Paraguay</sub> |
-| 911 | [Marcelo Bazán](https://github.com/marcbaz123) <sub>&#64;marcbaz123</sub> | **0** | 12 | <sub>Paraguay</sub> |
-| 912 | [Mauricio Torales](https://github.com/mauritoralesc) <sub>&#64;mauritoralesc</sub> | **0** | 12 | <sub>Paraguay</sub> |
-| 913 | [Carlos Aguilar](https://github.com/Aguicarpy) <sub>&#64;Aguicarpy</sub> | **0** | 11 | <sub>Hernandarias, Paraguay</sub> |
-| 914 | [Alvaro Torales](https://github.com/alvarotorales) <sub>&#64;alvarotorales</sub> | **0** | 11 | <sub>Paraguay</sub> |
-| 915 | [amontania](https://github.com/amontania) <sub>&#64;amontania</sub> | **0** | 11 | <sub>Paraguay</sub> |
-| 916 | [arields](https://github.com/arields-py) <sub>&#64;arields-py</sub> | **0** | 11 | <sub>Asuncion, Paraguay</sub> |
-| 917 | [Franco Soilan](https://github.com/FrancoSoilan-DEV) <sub>&#64;FrancoSoilan-DEV</sub> | **0** | 11 | <sub>Asunción, Paraguay 🇵🇾</sub> |
-| 918 | [Alam B. Salgado](https://github.com/alamgbs) <sub>&#64;alamgbs</sub> | **0** | 10 | <sub>Asuncion, Paraguay</sub> |
-| 919 | [RobertM](https://github.com/robertdmr) <sub>&#64;robertdmr</sub> | **0** | 10 | <sub>Paraguay</sub> |
-| 920 | [Romina Rotela](https://github.com/romyro22) <sub>&#64;romyro22</sub> | **0** | 10 | <sub>Paraguay</sub> |
-| 921 | [todoescapeivan](https://github.com/todoescapeivan) <sub>&#64;todoescapeivan</sub> | **0** | 10 | <sub>Paraguay</sub> |
-| 922 | [Ariel Garcia](https://github.com/ArielG100) <sub>&#64;ArielG100</sub> | **0** | 9 | <sub>Paraguay</sub> |
-| 923 | [Edgar Elias](https://github.com/eliasedgar99) <sub>&#64;eliasedgar99</sub> | **0** | 9 | <sub>Paraguay</sub> |
-| 924 | [Fabrizio Villar](https://github.com/favillar16) <sub>&#64;favillar16</sub> | **0** | 9 | <sub>Coronel Oviedo, Paraguay</sub> |
-| 925 | [José Acuña](https://github.com/jaqnya) <sub>&#64;jaqnya</sub> | **0** | 9 | <sub>Paraguay</sub> |
-| 926 | [Juan Manuel Gonzalez Masulli](https://github.com/Juan-Gonzalez-M) <sub>&#64;Juan-Gonzalez-M</sub> | **0** | 9 | <sub>Asunción, Paraguay</sub> |
-| 927 | [Maria Victoria Riveros Cano](https://github.com/mavirc) <sub>&#64;mavirc</sub> | **0** | 9 | <sub>Paraguay</sub> |
-| 928 | [Robert Salinas](https://github.com/robert-salinas) <sub>&#64;robert-salinas</sub> | **0** | 9 | <sub>Paraguay</sub> |
-| 929 | [ThianR](https://github.com/ThianR) <sub>&#64;ThianR</sub> | **0** | 9 | <sub>Capiatá,Paraguay</sub> |
-| 930 | [Lucas](https://github.com/acostadlucas) <sub>&#64;acostadlucas</sub> | **0** | 8 | <sub>Asuncion, Paraguay</sub> |
-| 931 | [Carlos Ariel Chávez](https://github.com/Ajacxk) <sub>&#64;Ajacxk</sub> | **0** | 8 | <sub>Paraguay</sub> |
-| 932 | [Mauricio Nicolas Alfaro Torres](https://github.com/AlfaroT) <sub>&#64;AlfaroT</sub> | **0** | 8 | <sub>Paraguay</sub> |
-| 933 | [Mati](https://github.com/authmati) <sub>&#64;authmati</sub> | **0** | 8 | <sub>Asunción, Paraguay</sub> |
-| 934 | [Gustavo Rios Romero](https://github.com/gusriosromero) <sub>&#64;gusriosromero</sub> | **0** | 8 | <sub>Paraguay</sub> |
-| 935 | [MarkDev722](https://github.com/MarceloPY722) <sub>&#64;MarceloPY722</sub> | **0** | 8 | <sub>Capiata Paraguay</sub> |
-| 936 | [NICO&#95;GX](https://github.com/perrokaure) <sub>&#64;perrokaure</sub> | **0** | 8 | <sub>Paraguay</sub> |
-| 937 | [Nicolás Sánchez](https://github.com/sannicosan) <sub>&#64;sannicosan</sub> | **0** | 8 | <sub>Paraguay</sub> |
-| 938 | [Thesadboypy](https://github.com/Thesadboypy) <sub>&#64;Thesadboypy</sub> | **0** | 8 | <sub>Ciudad del Este - Paraguay</sub> |
-| 939 | [Adam Núñez](https://github.com/adamnunez96) <sub>&#64;adamnunez96</sub> | **0** | 7 | <sub>Asuncion, Paraguay</sub> |
-| 940 | [Alan Gwynn](https://github.com/alangwynn) <sub>&#64;alangwynn</sub> | **0** | 7 | <sub>Paraguay, Asuncion</sub> |
-| 941 | [Álvaro Duré](https://github.com/alvarodure) <sub>&#64;alvarodure</sub> | **0** | 7 | <sub>Paraguay</sub> |
-| 942 | [Anahi Candia S.](https://github.com/AnahiCandia) <sub>&#64;AnahiCandia</sub> | **0** | 7 | <sub>Hernandarias, Alto Paraná, Para…</sub> |
-| 943 | [Fabrizio Arriola](https://github.com/fabrizioarriolamedina-gif) <sub>&#64;fabrizioarriolamedina-gif</sub> | **0** | 7 | <sub>Paraguay, Asuncion</sub> |
-| 944 | [Mario Rodriguez](https://github.com/marior102) <sub>&#64;marior102</sub> | **0** | 7 | <sub>Paraguay</sub> |
-| 945 | [Juanfer Dominguez](https://github.com/Somnus-py) <sub>&#64;Somnus-py</sub> | **0** | 7 | <sub>Asunción - Paraguay</sub> |
-| 946 | [Lucas Leguizamon](https://github.com/1ucas1eguizam0n) <sub>&#64;1ucas1eguizam0n</sub> | **0** | 6 | <sub>San Juan Bautista, Misiones - P…</sub> |
-| 947 | [Abhishek Shah](https://github.com/ablishek) <sub>&#64;ablishek</sub> | **0** | 6 | <sub>Paraguay</sub> |
-| 948 | [Alan Fabricio Nuñez Vera](https://github.com/AlanFn) <sub>&#64;AlanFn</sub> | **0** | 6 | <sub>Asuncion, Paraguay</sub> |
-| 949 | [Alexandre Lobato](https://github.com/alexandresilvaaa) <sub>&#64;alexandresilvaaa</sub> | **0** | 6 | <sub>Paraguay</sub> |
-| 950 | [Alex Stockel](https://github.com/alexsto03ckel) <sub>&#64;alexsto03ckel</sub> | **0** | 6 | <sub>Asuncion, Paraguay</sub> |
-| 951 | [Anthony Drake](https://github.com/AntEDra) <sub>&#64;AntEDra</sub> | **0** | 6 | <sub>Paraguay</sub> |
-| 952 | [Arturo Estigarribia](https://github.com/arturoestigarribia) <sub>&#64;arturoestigarribia</sub> | **0** | 6 | <sub>Asunción, Paraguay</sub> |
-| 953 | [Jose Azuaga](https://github.com/azuaga7) <sub>&#64;azuaga7</sub> | **0** | 6 | <sub>Paraguay</sub> |
-| 954 | [BaezSoft](https://github.com/baezsoft) <sub>&#64;baezsoft</sub> | **0** | 6 | <sub>Paraguay</sub> |
-| 955 | [Donato G.](https://github.com/donapy) <sub>&#64;donapy</sub> | **0** | 6 | <sub>Paraguay</sub> |
-| 956 | [Enrique Emmanuel Rios Chyrnia](https://github.com/EnriqueRiosChyrnia) <sub>&#64;EnriqueRiosChyrnia</sub> | **0** | 6 | <sub>Paraguay</sub> |
-| 957 | [Javier Ferreira](https://github.com/ferregon) <sub>&#64;ferregon</sub> | **0** | 6 | <sub>paraguay</sub> |
-| 958 | [Juan Manuel Acosta Ramírez](https://github.com/locodxd) <sub>&#64;locodxd</sub> | **0** | 6 | <sub>Asunción, Paraguay</sub> |
-| 959 | [Martin Salcedo](https://github.com/martinsalcedoapps) <sub>&#64;martinsalcedoapps</sub> | **0** | 6 | <sub>Paraguay</sub> |
-| 960 | [Rodrigo Ponce](https://github.com/rodrigo-ponce) <sub>&#64;rodrigo-ponce</sub> | **0** | 6 | <sub>Paraguay</sub> |
-| 961 | [Matias Dev](https://github.com/14eagle) <sub>&#64;14eagle</sub> | **0** | 5 | <sub>Paraguay</sub> |
-| 962 | [Alejandro Florentín](https://github.com/aalejandroflorentin-beep) <sub>&#64;aalejandroflorentin-beep</sub> | **0** | 5 | <sub>Encarnación, Paraguay</sub> |
-| 963 | [Aaron Velazquez](https://github.com/Aaron-Velazquez) <sub>&#64;Aaron-Velazquez</sub> | **0** | 5 | <sub>Ciudad del Este, Paraguay</sub> |
-| 964 | [Adrian Sauer](https://github.com/adriansauer) <sub>&#64;adriansauer</sub> | **0** | 5 | <sub>Paraguay</sub> |
-| 965 | [Agustin Gonzalez](https://github.com/Agustin354) <sub>&#64;Agustin354</sub> | **0** | 5 | <sub>Paraguay</sub> |
-| 966 | [Aldo Torrecilla](https://github.com/AldoAlfredo) <sub>&#64;AldoAlfredo</sub> | **0** | 5 | <sub>Asuncion - Paraguay</sub> |
-| 967 | [Alejandro Portillo](https://github.com/alejandroportillo-py) <sub>&#64;alejandroportillo-py</sub> | **0** | 5 | <sub>Paraguay</sub> |
-| 968 | [Alvaro Paoli Sotelo](https://github.com/alpaoli433-jpg) <sub>&#64;alpaoli433-jpg</sub> | **0** | 5 | <sub>Caacupé, Paraguay</sub> |
-| 969 | [Andres Ferreira](https://github.com/AndreSelfless) <sub>&#64;AndreSelfless</sub> | **0** | 5 | <sub>Paraguay</sub> |
-| 970 | [AndrewL](https://github.com/AndresLedesma00123) <sub>&#64;AndresLedesma00123</sub> | **0** | 5 | <sub>Paraguay</sub> |
-| 971 | [Rocco Attademo](https://github.com/AttaRocco) <sub>&#64;AttaRocco</sub> | **0** | 5 | <sub>Asuncion, Paraguay</sub> |
-| 972 | [Alejandro Jeremias Villalba Vega](https://github.com/avillalbavv) <sub>&#64;avillalbavv</sub> | **0** | 5 | <sub>Paraguay</sub> |
-| 973 | [Bruno Candia (BCX)](https://github.com/B-CX) <sub>&#64;B-CX</sub> | **0** | 5 | <sub>Paraguay</sub> |
-| 974 | [Eladio Torales](https://github.com/bebeto23) <sub>&#64;bebeto23</sub> | **0** | 5 | <sub>paraguay</sub> |
-| 975 | [&#95;Gussq](https://github.com/gussq) <sub>&#64;gussq</sub> | **0** | 5 | <sub>Asunción, Paraguay</sub> |
-| 976 | [Marcos Alejandro Martínez Gaona](https://github.com/MarcMarTG) <sub>&#64;MarcMarTG</sub> | **0** | 5 | <sub>Paraguay</sub> |
-| 977 | [Ricardo Muñoz](https://github.com/rik44r) <sub>&#64;rik44r</sub> | **0** | 5 | <sub>San Lorenzo, Paraguay</sub> |
-| 978 | [Sebas](https://github.com/sebalopez1611) <sub>&#64;sebalopez1611</sub> | **0** | 5 | <sub>Asuncion, Paraguay</sub> |
-| 979 | [Stefan Sedlak](https://github.com/stefan-sedlak) <sub>&#64;stefan-sedlak</sub> | **0** | 5 | <sub>Paraguay</sub> |
-| 980 | [Mauricio Gonzalez](https://github.com/zothifX) <sub>&#64;zothifX</sub> | **0** | 5 | <sub>Paraguay</sub> |
-| 981 | [Alba O.](https://github.com/albie-89) <sub>&#64;albie-89</sub> | **0** | 4 | <sub>Paraguay</sub> |
-| 982 | [Alejandro Melgarejo](https://github.com/alejandromlzz) <sub>&#64;alejandromlzz</sub> | **0** | 4 | <sub>Paraguay</sub> |
-| 983 | [Alexis Morinigo](https://github.com/alexismorinigo) <sub>&#64;alexismorinigo</sub> | **0** | 4 | <sub>Ciudad del Este, Paraguay</sub> |
-| 984 | [Alejandro Agüero](https://github.com/alexsaynt) <sub>&#64;alexsaynt</sub> | **0** | 4 | <sub>San Antonio, Paraguay</sub> |
-| 985 | [Alfonso Medina](https://github.com/AlfonsoMedina) <sub>&#64;AlfonsoMedina</sub> | **0** | 4 | <sub>Asuncion - Paraguay</sub> |
-| 986 | [Mark](https://github.com/anderkennedy) <sub>&#64;anderkennedy</sub> | **0** | 4 | <sub>San Lorenzo Paraguay</sub> |
-| 987 | [Antonio Insfran](https://github.com/AntIns01) <sub>&#64;AntIns01</sub> | **0** | 4 | <sub>Paraguay</sub> |
-| 988 | [Dany Ferreira](https://github.com/atakasuki) <sub>&#64;atakasuki</sub> | **0** | 4 | <sub>Paraguay</sub> |
-| 989 | [Sawgore](https://github.com/ATellez22) <sub>&#64;ATellez22</sub> | **0** | 4 | <sub>Paraguay</sub> |
-| 990 | [Azarias Segovia](https://github.com/AzariasSegovia27) <sub>&#64;AzariasSegovia27</sub> | **0** | 4 | <sub>Ypacarai-Paraguay</sub> |
-| 991 | [Juan Ricart](https://github.com/cl-user) <sub>&#64;cl-user</sub> | **0** | 4 | <sub>Paraguay</sub> |
-| 992 | [Rinux](https://github.com/Rinuxpy) <sub>&#64;Rinuxpy</sub> | **0** | 4 | <sub>Ciudad del Este, Paraguay</sub> |
-| 993 | [Sebastian Vazquez](https://github.com/SebasVazquez) <sub>&#64;SebasVazquez</sub> | **0** | 4 | <sub>Asunción, Paraguay</sub> |
-| 994 | [A6U5T1NA P0NC3](https://github.com/Agustina-Ponce) <sub>&#64;Agustina-Ponce</sub> | **0** | 3 | <sub>Paraguay</sub> |
-| 995 | [Alan Lopez](https://github.com/alandlopezg) <sub>&#64;alandlopezg</sub> | **0** | 3 | <sub>Asunción, Paraguay.</sub> |
-| 996 | [Alan Lezcano](https://github.com/alanlezcanod) <sub>&#64;alanlezcanod</sub> | **0** | 3 | <sub>Paraguay</sub> |
-| 997 | [Alcides González](https://github.com/AlcidesGonzalezR) <sub>&#64;AlcidesGonzalezR</sub> | **0** | 3 | <sub>Asunción, Paraguay</sub> |
-| 998 | [alex dev](https://github.com/alex-arce-dev) <sub>&#64;alex-arce-dev</sub> | **0** | 3 | <sub>Paraguay</sub> |
-| 999 | [Alexis Irala Insfran](https://github.com/alexisirala94) <sub>&#64;alexisirala94</sub> | **0** | 3 | <sub>Paraguay</sub> |
-| 1000 | [Derlis Gonzalez](https://github.com/alternapy) <sub>&#64;alternapy</sub> | **0** | 3 | <sub>Paraguay</sub> |
+| 751 | [Henrique Anzoátegui](https://github.com/Hdanzo) <sub>&#64;Hdanzo</sub> | **7** | 17 | <sub>Paraguay</sub> |
+| 752 | [Liz Antonella Duarte Calabrese](https://github.com/Antonella94duarte) <sub>&#64;Antonella94duarte</sub> | **7** | 15 | <sub>Asunción, Paraguay</sub> |
+| 753 | [Antonio Lopez](https://github.com/antoniolopez1) <sub>&#64;antoniolopez1</sub> | **7** | 15 | <sub>Encarnación, Paraguay</sub> |
+| 754 | [Ralf Waldukat](https://github.com/avion23) <sub>&#64;avion23</sub> | **7** | 15 | <sub>Asunción, Paraguay</sub> |
+| 755 | [Lore Sanabria](https://github.com/Lore-code-dev) <sub>&#64;Lore-code-dev</sub> | **7** | 15 | <sub>Paraguay</sub> |
+| 756 | [David Matias Casco Lobos](https://github.com/matias-casco) <sub>&#64;matias-casco</sub> | **7** | 15 | <sub>Asunción, Paraguay</sub> |
+| 757 | [Maksim Zaitsev](https://github.com/7aitsev) <sub>&#64;7aitsev</sub> | **7** | 14 | <sub>Asunción, Paraguay</sub> |
+| 758 | [Christian Arce](https://github.com/christian-arce) <sub>&#64;christian-arce</sub> | **7** | 14 | <sub>Paraguay</sub> |
+| 759 | [Diego Portillo](https://github.com/diego-portillo) <sub>&#64;diego-portillo</sub> | **7** | 14 | <sub>Paraguay</sub> |
+| 760 | [intelligentdnb](https://github.com/intelligentdnb) <sub>&#64;intelligentdnb</sub> | **7** | 14 | <sub>Paraguay</sub> |
+| 761 | [Iván](https://github.com/ivansosabz) <sub>&#64;ivansosabz</sub> | **7** | 14 | <sub>Coronel Oviedo - Paraguay</sub> |
+| 762 | [Federico Javier Lopez Bertoni](https://github.com/lopezbertoni) <sub>&#64;lopezbertoni</sub> | **7** | 14 | <sub>Paraguay</sub> |
+| 763 | [nickleiva](https://github.com/nickleiva) <sub>&#64;nickleiva</sub> | **7** | 14 | <sub>Caaguazú,Paraguay</sub> |
+| 764 | [Santiago](https://github.com/santiagoaguero) <sub>&#64;santiagoaguero</sub> | **7** | 14 | <sub>Paraguay</sub> |
+| 765 | [Marcelo Roncatto](https://github.com/mroncatto) <sub>&#64;mroncatto</sub> | **7** | 13 | <sub>Paraguay</sub> |
+| 766 | [Jonathan Gimenez](https://github.com/jahk88) <sub>&#64;jahk88</sub> | **7** | 11 | <sub>Asunción - Paraguay</sub> |
+| 767 | [Jose Cabrera](https://github.com/xJopar) <sub>&#64;xJopar</sub> | **7** | 11 | <sub>Fernando de la Mora, Paraguay</sub> |
+| 768 | [Cristiano Boufleur](https://github.com/boufleur88) <sub>&#64;boufleur88</sub> | **7** | 10 | <sub>Santa Rita - Alto Parana - Para…</sub> |
+| 769 | [César Aponte](https://github.com/ceapo1905) <sub>&#64;ceapo1905</sub> | **7** | 10 | <sub>Paraguay</sub> |
+| 770 | [Pablo Ortega](https://github.com/ortegaps) <sub>&#64;ortegaps</sub> | **7** | 10 | <sub>Paraguay</sub> |
+| 771 | [Saul Clavijo](https://github.com/sclavijo93) <sub>&#64;sclavijo93</sub> | **7** | 10 | <sub>Asuncion, Paraguay</sub> |
+| 772 | [Bruno&#95;OM](https://github.com/BrunoL0M) <sub>&#64;BrunoL0M</sub> | **7** | 9 | <sub>Paraguay</sub> |
+| 773 | [Mario Moreno](https://github.com/marioungui) <sub>&#64;marioungui</sub> | **7** | 8 | <sub>Asunción, Paraguay</sub> |
+| 774 | [Christian von Lücken](https://github.com/clucken) <sub>&#64;clucken</sub> | **7** | 7 | <sub>Paraguay</sub> |
+| 775 | [Gilberto Ramos](https://github.com/giraam) <sub>&#64;giraam</sub> | **7** | 7 | <sub>Paraguay</sub> |
+| 776 | [Carmen Montiel](https://github.com/kimmonti) <sub>&#64;kimmonti</sub> | **7** | 7 | <sub>Asunción, Paraguay</sub> |
+| 777 | [Meli Bogado](https://github.com/meliam) <sub>&#64;meliam</sub> | **7** | 7 | <sub>Paraguay</sub> |
+| 778 | [Victor Ramirez](https://github.com/vicram10) <sub>&#64;vicram10</sub> | **7** | 7 | <sub>Lambare - Paraguay</sub> |
+| 779 | [José Acosta](https://github.com/acrajovi) <sub>&#64;acrajovi</sub> | **7** | 6 | <sub>Paraguay</sub> |
+| 780 | [scode](https://github.com/bcodxs) <sub>&#64;bcodxs</sub> | **7** | 6 | <sub>Paraguay</sub> |
+| 781 | [Klemens Häckel](https://github.com/clickdimension) <sub>&#64;clickdimension</sub> | **7** | 5 | <sub>Paraguay</sub> |
+| 782 | [Fatima Mascheroni](https://github.com/fmasche) <sub>&#64;fmasche</sub> | **7** | 5 | <sub>Asunción, Paraguay</sub> |
+| 783 | [Esteban Lopez](https://github.com/istamw) <sub>&#64;istamw</sub> | **7** | 5 | <sub>Paraguay</sub> |
+| 784 | [Juan Pane](https://github.com/juanpane) <sub>&#64;juanpane</sub> | **7** | 5 | <sub>Paraguay</sub> |
+| 785 | [Orlando Zelada](https://github.com/orlandozeta) <sub>&#64;orlandozeta</sub> | **7** | 5 | <sub>Paraguay</sub> |
+| 786 | [Patricia Valdez](https://github.com/JanetteIsasa) <sub>&#64;JanetteIsasa</sub> | **7** | 4 | <sub>San Juan Bautista, Misiones - P…</sub> |
+| 787 | [Walter Morales](https://github.com/RealWalt) <sub>&#64;RealWalt</sub> | **7** | 4 | <sub>Paraguay</sub> |
+| 788 | [Fabia Dahiana Nuñez Candia](https://github.com/Dahifabi) <sub>&#64;Dahifabi</sub> | **7** | 3 | <sub>Caacupe - Paraguay</sub> |
+| 789 | [David Daniel](https://github.com/david5) <sub>&#64;david5</sub> | **7** | 3 | <sub>Ciudad del Este, Paraguay</sub> |
+| 790 | [Federico Acosta](https://github.com/fedechin) <sub>&#64;fedechin</sub> | **7** | 3 | <sub>Paraguay</sub> |
+| 791 | [mil4grosrm](https://github.com/mil4grosrm) <sub>&#64;mil4grosrm</sub> | **7** | 3 | <sub>Paraguay</sub> |
+| 792 | [Claudia Belén Lezcano](https://github.com/claudialezcano) <sub>&#64;claudialezcano</sub> | **7** | 2 | <sub>Paraguay</sub> |
+| 793 | [Ronald Alexander Paniagua](https://github.com/Ramphire) <sub>&#64;Ramphire</sub> | **7** | 2 | <sub>Paraguay</sub> |
+| 794 | [marcosdev.py](https://github.com/VallejosMarcos) <sub>&#64;VallejosMarcos</sub> | **7** | 2 | <sub>Paraguay</sub> |
+| 795 | [Eduardo Gustale](https://github.com/egustale) <sub>&#64;egustale</sub> | **7** | 1 | <sub>Asuncion, Paraguay</sub> |
+| 796 | [Marcelo Vega](https://github.com/marcelogonve) <sub>&#64;marcelogonve</sub> | **7** | 1 | <sub>Paraguay</sub> |
+| 797 | [ro man](https://github.com/netskol) <sub>&#64;netskol</sub> | **7** | 1 | <sub>Paraguay</sub> |
+| 798 | [˚ ༘ ೀ⋆｡˚](https://github.com/cocacolastikk) <sub>&#64;cocacolastikk</sub> | **7** | 0 | <sub>Paraguay (Esp/Eng)</sub> |
+| 799 | [Eric](https://github.com/ercrc) <sub>&#64;ercrc</sub> | **7** | 0 | <sub>Paraguay</sub> |
+| 800 | [gp753](https://github.com/gp753) <sub>&#64;gp753</sub> | **7** | 0 | <sub>Paraguay</sub> |
+| 801 | [Jorge Jara](https://github.com/JorgeJaraPY) <sub>&#64;JorgeJaraPY</sub> | **7** | 0 | <sub>Asunción-Paraguay</sub> |
+| 802 | [Julia Talavera](https://github.com/julytalavera) <sub>&#64;julytalavera</sub> | **7** | 0 | <sub>Paraguay</sub> |
+| 803 | [Laura](https://github.com/MaruL) <sub>&#64;MaruL</sub> | **7** | 0 | <sub>Paraguay</sub> |
+| 804 | [Antonio Barrios](https://github.com/nfuegopy) <sub>&#64;nfuegopy</sub> | **6** | 90 | <sub>Paraguay</sub> |
+| 805 | [cvallory](https://github.com/carlvallory) <sub>&#64;carlvallory</sub> | **6** | 87 | <sub>Asuncion, Paraguay</sub> |
+| 806 | [Raquel Insfrán](https://github.com/raquelinsfran) <sub>&#64;raquelinsfran</sub> | **6** | 65 | <sub>Encarnación, Paraguay</sub> |
+| 807 | [Ronald Schneider - RSH Technologies](https://github.com/rshtechpy) <sub>&#64;rshtechpy</sub> | **6** | 57 | <sub>Paraguay</sub> |
+| 808 | [Ivan Martinez](https://github.com/pr4zka) <sub>&#64;pr4zka</sub> | **6** | 56 | <sub>Paraguay</sub> |
+| 809 | [Ciro Iriarte](https://github.com/ciroiriarte) <sub>&#64;ciroiriarte</sub> | **6** | 54 | <sub>Paraguay</sub> |
+| 810 | [Jorge Machuca](https://github.com/j-machuca) <sub>&#64;j-machuca</sub> | **6** | 48 | <sub>Asuncion,Paraguay</sub> |
+| 811 | [DarioGimenez03](https://github.com/degs03) <sub>&#64;degs03</sub> | **6** | 46 | <sub>Paraguay</sub> |
+| 812 | [Fabio Sosa](https://github.com/fesmpydev) <sub>&#64;fesmpydev</sub> | **6** | 42 | <sub>Paraguay</sub> |
+| 813 | [Mauricio Murdoch](https://github.com/Mauricioam) <sub>&#64;Mauricioam</sub> | **6** | 38 | <sub>Paraguay, Asuncion</sub> |
+| 814 | [Jorge Cáceres](https://github.com/jacaceresf) <sub>&#64;jacaceresf</sub> | **6** | 37 | <sub>Asunción - Paraguay</sub> |
+| 815 | [Santiago Benitez](https://github.com/santiguay) <sub>&#64;santiguay</sub> | **6** | 35 | <sub>Ciudad Del Este, Paraguay</sub> |
+| 816 | [Cristhian Acosta](https://github.com/acristhian1411) <sub>&#64;acristhian1411</sub> | **6** | 31 | <sub>Encarnación Paraguay</sub> |
+| 817 | [guillepaivag](https://github.com/guillepaivag) <sub>&#64;guillepaivag</sub> | **6** | 31 | <sub>Fernando de la Mora - Paraguay</sub> |
+| 818 | [Gustavo Lublin](https://github.com/guslublin) <sub>&#64;guslublin</sub> | **6** | 29 | <sub>San Lorenzo - Paraguay</sub> |
+| 819 | [Marcelo Morinigo](https://github.com/MarceloM47) <sub>&#64;MarceloM47</sub> | **6** | 29 | <sub>Paraguay</sub> |
+| 820 | [Moisés Romero](https://github.com/moisesromeropy) <sub>&#64;moisesromeropy</sub> | **6** | 25 | <sub>Encarnación, Paraguay</sub> |
+| 821 | [Mathías Cabrera](https://github.com/mathiascabrera) <sub>&#64;mathiascabrera</sub> | **6** | 24 | <sub>Asunción, Paraguay</sub> |
+| 822 | [José-Carlos Tello](https://github.com/JocTello) <sub>&#64;JocTello</sub> | **6** | 23 | <sub>Asunción - Paraguay</sub> |
+| 823 | [Jorge Tillería](https://github.com/tetotille) <sub>&#64;tetotille</sub> | **6** | 22 | <sub>Paraguay</sub> |
+| 824 | [Acner](https://github.com/acner) <sub>&#64;acner</sub> | **6** | 21 | <sub>Paraguay</sub> |
+| 825 | [Juan Acosta](https://github.com/juancosta001) <sub>&#64;juancosta001</sub> | **6** | 21 | <sub>Paraguay</sub> |
+| 826 | [Rui Segovia](https://github.com/Rui-s0s) <sub>&#64;Rui-s0s</sub> | **6** | 20 | <sub>Asuncion - Paraguay</sub> |
+| 827 | [Derlis Damian Meza Carballo](https://github.com/3lD4m14n) <sub>&#64;3lD4m14n</sub> | **6** | 19 | <sub>Paraguay</sub> |
+| 828 | [Federico Roman](https://github.com/dashpy) <sub>&#64;dashpy</sub> | **6** | 18 | <sub>Paraguay - Asuncion</sub> |
+| 829 | [Ginno Garcete](https://github.com/ginnogar) <sub>&#64;ginnogar</sub> | **6** | 18 | <sub>Paraguay</sub> |
+| 830 | [Mathias Ortiz](https://github.com/MathiasOrtiz) <sub>&#64;MathiasOrtiz</sub> | **6** | 16 | <sub>Central - Paraguay</sub> |
+| 831 | [Otamendy Napoles](https://github.com/Otamendy-N) <sub>&#64;Otamendy-N</sub> | **6** | 16 | <sub>Paraguay</sub> |
+| 832 | [Braian Miete](https://github.com/BrMiete) <sub>&#64;BrMiete</sub> | **6** | 15 | <sub>Itapúa, Paraguay</sub> |
+| 833 | [Eduardo Gómez](https://github.com/educardenas97) <sub>&#64;educardenas97</sub> | **6** | 15 | <sub>Paraguay</sub> |
+| 834 | [Jose Espinoza](https://github.com/JoseEspinozaF) <sub>&#64;JoseEspinozaF</sub> | **6** | 15 | <sub>Coronel Oviedo - Paraguay</sub> |
+| 835 | [Matias Medina](https://github.com/MatiasMedina02) <sub>&#64;MatiasMedina02</sub> | **6** | 13 | <sub>Encarnación, Paraguay</sub> |
+| 836 | [Nicolás Aguilera](https://github.com/nicoaguilerapy) <sub>&#64;nicoaguilerapy</sub> | **6** | 13 | <sub>CDE - Paraguay</sub> |
+| 837 | [Jaqueline Probst](https://github.com/jprobst) <sub>&#64;jprobst</sub> | **6** | 12 | <sub>Paraguay</sub> |
+| 838 | [Mansitoh](https://github.com/Mansitoh) <sub>&#64;Mansitoh</sub> | **6** | 12 | <sub>Paraguay</sub> |
+| 839 | [Paulino Rolon](https://github.com/paurolon) <sub>&#64;paurolon</sub> | **6** | 12 | <sub>Asunción, Paraguay</sub> |
+| 840 | [Rodrigo](https://github.com/romagal13) <sub>&#64;romagal13</sub> | **6** | 12 | <sub>Paraguay</sub> |
+| 841 | [Isaias Cáceres](https://github.com/icaceresc) <sub>&#64;icaceresc</sub> | **6** | 11 | <sub>Paraguay</sub> |
+| 842 | [Jara Network](https://github.com/jaranetwork) <sub>&#64;jaranetwork</sub> | **6** | 11 | <sub>Paraguay</sub> |
+| 843 | [Alexis Fernández](https://github.com/Alexfernan98) <sub>&#64;Alexfernan98</sub> | **6** | 10 | <sub>Paraguay</sub> |
+| 844 | [ArielBG1](https://github.com/ArielBG1) <sub>&#64;ArielBG1</sub> | **6** | 10 | <sub>Paraguay</sub> |
+| 845 | [Daniel Velázquez](https://github.com/dvelazquezl) <sub>&#64;dvelazquezl</sub> | **6** | 9 | <sub>Encarnación - Paraguay</sub> |
+| 846 | [Freddy Cabrera](https://github.com/Fredjhonas) <sub>&#64;Fredjhonas</sub> | **6** | 9 | <sub>Asunción, Paraguay</sub> |
+| 847 | [Fernando Servián](https://github.com/Naidess) <sub>&#64;Naidess</sub> | **6** | 9 | <sub>Paraguay</sub> |
+| 848 | [Eliaseecl](https://github.com/Eliaseecl) <sub>&#64;Eliaseecl</sub> | **6** | 8 | <sub>Coronel Oviedo, Paraguay</sub> |
+| 849 | [Enmanuel Rodriguez](https://github.com/Escrodri) <sub>&#64;Escrodri</sub> | **6** | 8 | <sub>Paraguay</sub> |
+| 850 | [Félix Gómez](https://github.com/feragome) <sub>&#64;feragome</sub> | **6** | 8 | <sub>Paraguay</sub> |
+| 851 | [Jorge Levera](https://github.com/jlevera) <sub>&#64;jlevera</sub> | **6** | 8 | <sub>Paraguay</sub> |
+| 852 | [Patrick](https://github.com/AstralisSomnium) <sub>&#64;AstralisSomnium</sub> | **6** | 7 | <sub>Asuncion, Paraguay</sub> |
+| 853 | [Claudia Valenzuela](https://github.com/claudiapy) <sub>&#64;claudiapy</sub> | **6** | 7 | <sub>Asunción, Paraguay</sub> |
+| 854 | [Cristhian Noguera](https://github.com/cristhnog) <sub>&#64;cristhnog</sub> | **6** | 7 | <sub>Paraguay</sub> |
+| 855 | [Juan Ber](https://github.com/JuanBer90) <sub>&#64;JuanBer90</sub> | **6** | 7 | <sub>Paraguay</sub> |
+| 856 | [Anthony Alvarez](https://github.com/anthonylilo) <sub>&#64;anthonylilo</sub> | **6** | 6 | <sub>Asunción-Paraguay</sub> |
+| 857 | [Fabián Martínez](https://github.com/fabianpy) <sub>&#64;fabianpy</sub> | **6** | 6 | <sub>Paraguay</sub> |
+| 858 | [Fabrizio Román](https://github.com/fabri10roman) <sub>&#64;fabri10roman</sub> | **6** | 6 | <sub>Paraguay</sub> |
+| 859 | [José Manuel Mc Langhlin Matienzo](https://github.com/jose-mclanghlin) <sub>&#64;jose-mclanghlin</sub> | **6** | 6 | <sub>Itauguá, Paraguay</sub> |
+| 860 | [Rodrigo Mendoza](https://github.com/RoKrypto) <sub>&#64;RoKrypto</sub> | **6** | 6 | <sub>Asunción, Paraguay</sub> |
+| 861 | [Willian Barreto](https://github.com/willybarret) <sub>&#64;willybarret</sub> | **6** | 6 | <sub>Paraguay</sub> |
+| 862 | [Gustavo J. Maciel](https://github.com/B0rrA) <sub>&#64;B0rrA</sub> | **6** | 5 | <sub>Luque, Paraguay</sub> |
+| 863 | [Joaquín Valdivieso](https://github.com/joaval96) <sub>&#64;joaval96</sub> | **6** | 5 | <sub>Luque, Paraguay</sub> |
+| 864 | [Alexis Giménez](https://github.com/alexisgimbae) <sub>&#64;alexisgimbae</sub> | **6** | 4 | <sub>Asunción - Paraguay</sub> |
+| 865 | [Yaninna Sosa](https://github.com/bethhv) <sub>&#64;bethhv</sub> | **6** | 4 | <sub>Paraguay</sub> |
+| 866 | [Carlos Urdapilleta](https://github.com/Curda27) <sub>&#64;Curda27</sub> | **6** | 4 | <sub>Asuncion, Paraguay.</sub> |
+| 867 | [Héctor Martínez Santacruz](https://github.com/hmartinezpy) <sub>&#64;hmartinezpy</sub> | **6** | 4 | <sub>Asunción, Paraguay</sub> |
+| 868 | [ORET Token](https://github.com/OREToken) <sub>&#64;OREToken</sub> | **6** | 4 | <sub>Paraguay</sub> |
+| 869 | [dramosort](https://github.com/dramosort) <sub>&#64;dramosort</sub> | **6** | 3 | <sub>paraguay</sub> |
+| 870 | [Oscar Alderete](https://github.com/Osukaru17) <sub>&#64;Osukaru17</sub> | **6** | 3 | <sub>Asunción, Paraguay</sub> |
+| 871 | [Ruben Oviedo](https://github.com/Rubencsku) <sub>&#64;Rubencsku</sub> | **6** | 3 | <sub>Paraguay</sub> |
+| 872 | [César](https://github.com/CesarRotela) <sub>&#64;CesarRotela</sub> | **6** | 2 | <sub>Paraguay</sub> |
+| 873 | [Marcos Benitez](https://github.com/markosbenitez) <sub>&#64;markosbenitez</sub> | **6** | 2 | <sub>Asunción, Paraguay</sub> |
+| 874 | [María Belén González](https://github.com/belugonza) <sub>&#64;belugonza</sub> | **6** | 1 | <sub>Paraguay</sub> |
+| 875 | [Dianita](https://github.com/dianitapy) <sub>&#64;dianitapy</sub> | **6** | 1 | <sub>Paraguay</sub> |
+| 876 | [Jorge Meza](https://github.com/jorgemeza00) <sub>&#64;jorgemeza00</sub> | **6** | 1 | <sub>Paraguay</sub> |
+| 877 | [Sebastián Almirón](https://github.com/sebastnalmiron) <sub>&#64;sebastnalmiron</sub> | **6** | 1 | <sub>Asunción, Paraguay</sub> |
+| 878 | [Oscar Alvarenga](https://github.com/oscardalvarenga) <sub>&#64;oscardalvarenga</sub> | **6** | 0 | <sub>Luque, Paraguay</sub> |
+| 879 | [Programacion.com.py](https://github.com/ProgComPy) <sub>&#64;ProgComPy</sub> | **6** | 0 | <sub>Paraguay</sub> |
+| 880 | [sosa6](https://github.com/sosa6) <sub>&#64;sosa6</sub> | **6** | 0 | <sub>Asunción, Paraguay</sub> |
+| 881 | [eCLUB PARAGUAY](https://github.com/waledsa) <sub>&#64;waledsa</sub> | **6** | 0 | <sub>Asunción, Paraguay</sub> |
+| 882 | [EvergardenZzz](https://github.com/Evergardenx) <sub>&#64;Evergardenx</sub> | **5** | 115 | <sub>Paraguay - Asunción</sub> |
+| 883 | [Ramiro Godoy](https://github.com/MiloGodoy) <sub>&#64;MiloGodoy</sub> | **5** | 95 | <sub>Asunción - Paraguay</sub> |
+| 884 | [Adrian Casco](https://github.com/AdrianCM21) <sub>&#64;AdrianCM21</sub> | **5** | 65 | <sub>Paraguay, Encarnación</sub> |
+| 885 | [Marco Encina](https://github.com/MarcoEncina) <sub>&#64;MarcoEncina</sub> | **5** | 60 | <sub>Villarrica, Paraguay</sub> |
+| 886 | [Ana Rotela](https://github.com/anarotela18) <sub>&#64;anarotela18</sub> | **5** | 59 | <sub>Paraguay</sub> |
+| 887 | [Pedro López](https://github.com/pdrok) <sub>&#64;pdrok</sub> | **5** | 59 | <sub>Ciudad del Este, Paraguay</sub> |
+| 888 | [Jaime Ferreira](https://github.com/jaimeferreira11) <sub>&#64;jaimeferreira11</sub> | **5** | 51 | <sub>Paraguay</sub> |
+| 889 | [Fabio Gonzalez](https://github.com/g0nzano) <sub>&#64;g0nzano</sub> | **5** | 48 | <sub>Pedro Juan Caballero-Paraguay</sub> |
+| 890 | [Hector Vieyra](https://github.com/vieyrapy) <sub>&#64;vieyrapy</sub> | **5** | 47 | <sub>Paraguay</sub> |
+| 891 | [Karina Estaba](https://github.com/karinaestaba) <sub>&#64;karinaestaba</sub> | **5** | 46 | <sub>Paraguay</sub> |
+| 892 | [Orlando](https://github.com/orlandoca) <sub>&#64;orlandoca</sub> | **5** | 37 | <sub>Paraguay</sub> |
+| 893 | [Matias Burgos](https://github.com/matibm) <sub>&#64;matibm</sub> | **5** | 32 | <sub>Asuncion, Paraguay</sub> |
+| 894 | [frnandmg.dev](https://github.com/frnandmg-dev) <sub>&#64;frnandmg-dev</sub> | **5** | 30 | <sub>Paraguay</sub> |
+| 895 | [Juan Ibarra Baez](https://github.com/juanbaez) <sub>&#64;juanbaez</sub> | **5** | 30 | <sub>Ciudad del Este - Paraguay</sub> |
+| 896 | [Juan Bernal](https://github.com/juazcode) <sub>&#64;juazcode</sub> | **5** | 28 | <sub>San lorenzo - Paraguay</sub> |
+| 897 | [Franbenz](https://github.com/franbenz) <sub>&#64;franbenz</sub> | **5** | 27 | <sub>Asunción, Paraguay</sub> |
+| 898 | [Alex](https://github.com/gersonalex) <sub>&#64;gersonalex</sub> | **5** | 27 | <sub>Fernando de la Mora - Paraguay</sub> |
+| 899 | [Josué Argaña Silguero](https://github.com/cripto-bot) <sub>&#64;cripto-bot</sub> | **5** | 23 | <sub>Paraguay</sub> |
+| 900 | [Adolfo La Torre](https://github.com/latorreadolfo) <sub>&#64;latorreadolfo</sub> | **5** | 23 | <sub>Paraguay</sub> |
+| 901 | [Junior](https://github.com/prahzera) <sub>&#64;prahzera</sub> | **5** | 23 | <sub>Paraguay</sub> |
+| 902 | [Samhamsam](https://github.com/Samhamsam) <sub>&#64;Samhamsam</sub> | **5** | 23 | <sub>Paraguay</sub> |
+| 903 | [Thomas Repka](https://github.com/Gateton) <sub>&#64;Gateton</sub> | **5** | 22 | <sub>Asuncion/Paraguay</sub> |
+| 904 | [Guillermo Sanchez](https://github.com/Guille-Sanchez) <sub>&#64;Guille-Sanchez</sub> | **5** | 22 | <sub>Paraguay</sub> |
+| 905 | [Mauricio López](https://github.com/Maurilopez04) <sub>&#64;Maurilopez04</sub> | **5** | 22 | <sub>Paraguay</sub> |
+| 906 | [Moisés Alvarenga](https://github.com/moises35) <sub>&#64;moises35</sub> | **5** | 22 | <sub>Asunción, Paraguay</sub> |
+| 907 | [Alejandro](https://github.com/alecerosiete) <sub>&#64;alecerosiete</sub> | **5** | 21 | <sub>Asuncion, Paraguay</sub> |
+| 908 | [Ricardo Torales](https://github.com/rtorales) <sub>&#64;rtorales</sub> | **5** | 21 | <sub>Paraguay</sub> |
+| 909 | [Fernando Vera](https://github.com/fershio20) <sub>&#64;fershio20</sub> | **5** | 20 | <sub>Paraguay</sub> |
+| 910 | [Joaquin Olivera](https://github.com/joaquinolivera) <sub>&#64;joaquinolivera</sub> | **5** | 20 | <sub>Asuncion, Paraguay</sub> |
+| 911 | [Carlos Riquelme](https://github.com/carlosriquelmecws) <sub>&#64;carlosriquelmecws</sub> | **5** | 18 | <sub>Asunción, Paraguay</sub> |
+| 912 | [Oscar Armoa](https://github.com/dev-44) <sub>&#64;dev-44</sub> | **5** | 18 | <sub>Asunción, Paraguay</sub> |
+| 913 | [Jorge Manuel Bello](https://github.com/jmbello) <sub>&#64;jmbello</sub> | **5** | 18 | <sub>Paraguay</sub> |
+| 914 | [Gustavo Galeano](https://github.com/ggaleanopy) <sub>&#64;ggaleanopy</sub> | **5** | 17 | <sub>Paraguay</sub> |
+| 915 | [Elias Espinola](https://github.com/CodeFpsDev) <sub>&#64;CodeFpsDev</sub> | **5** | 16 | <sub>Paraguay</sub> |
+| 916 | [José Daian Cabrera Rios](https://github.com/josedaian) <sub>&#64;josedaian</sub> | **5** | 16 | <sub>Asunción, Paraguay</sub> |
+| 917 | [Marcus Barbosa](https://github.com/marcusbtc) <sub>&#64;marcusbtc</sub> | **5** | 16 | <sub>Asunción, Paraguay</sub> |
+| 918 | [Nelson](https://github.com/nelsondspy) <sub>&#64;nelsondspy</sub> | **5** | 15 | <sub>Asunción- Paraguay</sub> |
+| 919 | [Enrique Benitez](https://github.com/apatuka) <sub>&#64;apatuka</sub> | **5** | 14 | <sub>Paraguay</sub> |
+| 920 | [Florencia Doval B.](https://github.com/FloppyDoval) <sub>&#64;FloppyDoval</sub> | **5** | 14 | <sub>Paraguay</sub> |
+| 921 | [Milagro Martino](https://github.com/milagromartino) <sub>&#64;milagromartino</sub> | **5** | 14 | <sub>Paraguay</sub> |
+| 922 | [Luis Leguizamón](https://github.com/LuisLeguizamon) <sub>&#64;LuisLeguizamon</sub> | **5** | 13 | <sub>Asunción, Paraguay</sub> |
+| 923 | [Diego Samaniego](https://github.com/ogaip) <sub>&#64;ogaip</sub> | **5** | 13 | <sub>Paraguay</sub> |
+| 924 | [Pablo González Santacruz](https://github.com/Squarepantspy) <sub>&#64;Squarepantspy</sub> | **5** | 13 | <sub>Paraguay</sub> |
+| 925 | [Emiliano Delgadillo](https://github.com/egdelgadillo) <sub>&#64;egdelgadillo</sub> | **5** | 12 | <sub>Paraguay</sub> |
+| 926 | [Ayala](https://github.com/Ayator) <sub>&#64;Ayator</sub> | **5** | 11 | <sub>Asunción, Paraguay</sub> |
+| 927 | [Eduardo Fleitas](https://github.com/eduardofleitass) <sub>&#64;eduardofleitass</sub> | **5** | 11 | <sub>Paraguay</sub> |
+| 928 | [Elena](https://github.com/elenazavala) <sub>&#64;elenazavala</sub> | **5** | 11 | <sub>Asunción, Paraguay</sub> |
+| 929 | [Jordan Mora](https://github.com/jmorakuebler) <sub>&#64;jmorakuebler</sub> | **5** | 11 | <sub>Asuncion, Paraguay</sub> |
+| 930 | [Leticia&#95;Andino](https://github.com/LetAndino) <sub>&#64;LetAndino</sub> | **5** | 11 | <sub>Villarrica - Paraguay</sub> |
+| 931 | [Atlom](https://github.com/atlom) <sub>&#64;atlom</sub> | **5** | 10 | <sub>Paraguay</sub> |
+| 932 | [mikedev93](https://github.com/mikedev93) <sub>&#64;mikedev93</sub> | **5** | 10 | <sub>Paraguay</sub> |
+| 933 | [Wildo Monges](https://github.com/wildomonges) <sub>&#64;wildomonges</sub> | **5** | 10 | <sub>Paraguay</sub> |
+| 934 | [Yuli](https://github.com/yuliviterbori) <sub>&#64;yuliviterbori</sub> | **5** | 10 | <sub>Paraguay</sub> |
+| 935 | [Edgardo Saul Armoa](https://github.com/Armoa) <sub>&#64;Armoa</sub> | **5** | 9 | <sub>Asuncion, Paraguay</sub> |
+| 936 | [Hugo Bobadilla](https://github.com/HugoAB) <sub>&#64;HugoAB</sub> | **5** | 9 | <sub>Paraguay</sub> |
+| 937 | [Andres](https://github.com/angoybu) <sub>&#64;angoybu</sub> | **5** | 8 | <sub>Paraguay</sub> |
+| 938 | [Ruben Dario Caceres Blanco](https://github.com/DarioBlanco26) <sub>&#64;DarioBlanco26</sub> | **5** | 8 | <sub>Asunción-Paraguay</sub> |
+| 939 | [Uliana](https://github.com/devaulyana) <sub>&#64;devaulyana</sub> | **5** | 8 | <sub>Asuncion, Paraguay</sub> |
+| 940 | [Kelly Acosta](https://github.com/KellyAcosta2005) <sub>&#64;KellyAcosta2005</sub> | **5** | 8 | <sub>Paraguay</sub> |
+| 941 | [Javier Bernal](https://github.com/WrathfulNico) <sub>&#64;WrathfulNico</sub> | **5** | 8 | <sub>Asunción, Paraguay</sub> |
+| 942 | [AtilioParedes](https://github.com/atilioparedes) <sub>&#64;atilioparedes</sub> | **5** | 7 | <sub>San Lorenzo, Paraguay</sub> |
+| 943 | [Julio Gimenez](https://github.com/Natsujmgl) <sub>&#64;Natsujmgl</sub> | **5** | 7 | <sub>San Antonio, Paraguay</sub> |
+| 944 | [Robert Galeano](https://github.com/rgfpy) <sub>&#64;rgfpy</sub> | **5** | 7 | <sub>Capiatá, Paraguay</sub> |
+| 945 | [Sebastian Gonzalez](https://github.com/sebagz96) <sub>&#64;sebagz96</sub> | **5** | 7 | <sub>Paraguay</sub> |
+| 946 | [Leonardo Conrado](https://github.com/c0nradLC) <sub>&#64;c0nradLC</sub> | **5** | 6 | <sub>Paraguay</sub> |
+| 947 | [SantiagoGM](https://github.com/GMSantiago-Dev) <sub>&#64;GMSantiago-Dev</sub> | **5** | 6 | <sub>Ciudad del Este, Alto Parana, P…</sub> |
+| 948 | [Horacio](https://github.com/horaul14) <sub>&#64;horaul14</sub> | **5** | 6 | <sub>Asunción, Paraguay</sub> |
+| 949 | [Paul G. Janzen](https://github.com/hosios) <sub>&#64;hosios</sub> | **5** | 6 | <sub>Filadelfia, Paraguay</sub> |
+| 950 | [Leois Linka](https://github.com/leois) <sub>&#64;leois</sub> | **5** | 6 | <sub>Paraguay</sub> |
+| 951 | [Pablo Castelnovo](https://github.com/pablonvz) <sub>&#64;pablonvz</sub> | **5** | 6 | <sub>Encarnación - Paraguay</sub> |
+| 952 | [Gisselle Gauto](https://github.com/gissegauto) <sub>&#64;gissegauto</sub> | **5** | 5 | <sub>Asuncion, Paraguay</sub> |
+| 953 | [Gustavo Rolón](https://github.com/grolon) <sub>&#64;grolon</sub> | **5** | 5 | <sub>Asunción, Paraguay</sub> |
+| 954 | [José Garcete](https://github.com/Jigaka) <sub>&#64;Jigaka</sub> | **5** | 5 | <sub>Paraguay</sub> |
+| 955 | [Letizzia Vargas](https://github.com/letizzia) <sub>&#64;letizzia</sub> | **5** | 5 | <sub>Paraguay</sub> |
+| 956 | [Martin Victor Antonio Martinez Paredes](https://github.com/martinpa13py) <sub>&#64;martinpa13py</sub> | **5** | 5 | <sub>Asuncion/Paraguay</sub> |
+| 957 | [Mauricio Maluff Masi](https://github.com/mmaluff) <sub>&#64;mmaluff</sub> | **5** | 5 | <sub>Asunción, Paraguay</sub> |
+| 958 | [Tomás Silgueira](https://github.com/tomassilgueira) <sub>&#64;tomassilgueira</sub> | **5** | 5 | <sub>San Antonio, Paraguay</sub> |
+| 959 | [Alejandro Villalba](https://github.com/AlejandroVillalba) <sub>&#64;AlejandroVillalba</sub> | **5** | 4 | <sub>Paraguay</sub> |
+| 960 | [David Saucedo](https://github.com/David-OFC) <sub>&#64;David-OFC</sub> | **5** | 4 | <sub>Asunción Paraguay</sub> |
+| 961 | [Diego](https://github.com/diegokc) <sub>&#64;diegokc</sub> | **5** | 4 | <sub>Paraguay</sub> |
+| 962 | [Edher Coronel](https://github.com/edhcoronel) <sub>&#64;edhcoronel</sub> | **5** | 4 | <sub>San Lorenzo, Paraguay</sub> |
+| 963 | [Lucas Centurión](https://github.com/lucasniveous) <sub>&#64;lucasniveous</sub> | **5** | 4 | <sub>Paraguay</sub> |
+| 964 | [Osvaldo Caje](https://github.com/ojcaje) <sub>&#64;ojcaje</sub> | **5** | 4 | <sub>Paraguay</sub> |
+| 965 | [Rodney Estigarribia](https://github.com/rodney-estigarribia) <sub>&#64;rodney-estigarribia</sub> | **5** | 4 | <sub>Paraguay</sub> |
+| 966 | [Fabian Cardozo](https://github.com/fabiancardozo99) <sub>&#64;fabiancardozo99</sub> | **5** | 3 | <sub>Asunción, Paraguay</sub> |
+| 967 | [Samuel](https://github.com/KuatiaCode) <sub>&#64;KuatiaCode</sub> | **5** | 3 | <sub>Paraguay</sub> |
+| 968 | [Emanuel Alejandro Maldonado](https://github.com/ManuXpy) <sub>&#64;ManuXpy</sub> | **5** | 3 | <sub>Paraguay</sub> |
+| 969 | [Diógenes Caraballo](https://github.com/DIOCaraballo) <sub>&#64;DIOCaraballo</sub> | **5** | 2 | <sub>Paraguay</sub> |
+| 970 | [Enrique Ibarra](https://github.com/eibarra0) <sub>&#64;eibarra0</sub> | **5** | 2 | <sub>Asuncion, Paraguay</sub> |
+| 971 | [Mauricio Cabañas](https://github.com/Mauricaba) <sub>&#64;Mauricaba</sub> | **5** | 2 | <sub>Ciudad del Este, Paraguay</sub> |
+| 972 | [SoftDev](https://github.com/softdevparaguay) <sub>&#64;softdevparaguay</sub> | **5** | 2 | <sub>Barrio La Victoria, Calle 3, Ci…</sub> |
+| 973 | [Crissoft](https://github.com/Crissoft) <sub>&#64;Crissoft</sub> | **5** | 1 | <sub>Horqueta - Paraguay</sub> |
+| 974 | [Daniel Insaurralde](https://github.com/danielinsaurralde) <sub>&#64;danielinsaurralde</sub> | **5** | 1 | <sub>Paraguay</sub> |
+| 975 | [Juraj](https://github.com/juraj-m) <sub>&#64;juraj-m</sub> | **5** | 1 | <sub>Yaguarón, Paraguay</sub> |
+| 976 | [Martin Irun](https://github.com/miruncoopex) <sub>&#64;miruncoopex</sub> | **5** | 1 | <sub>Asunción -Paraguay</sub> |
+| 977 | [Nicolás Pereyra Molinas](https://github.com/pereyra) <sub>&#64;pereyra</sub> | **5** | 1 | <sub>Paraguay</sub> |
+| 978 | [David Gaetán](https://github.com/davidegaetan) <sub>&#64;davidegaetan</sub> | **5** | 0 | <sub>San Lorenzo, Paraguay</sub> |
+| 979 | [G Digital &#124; .dev](https://github.com/itgdigitalpy) <sub>&#64;itgdigitalpy</sub> | **5** | 0 | <sub>Asunción Paraguay</sub> |
+| 980 | [Martin Irun](https://github.com/oasispy) <sub>&#64;oasispy</sub> | **5** | 0 | <sub>ASUNCIÓN PARAGUAY</sub> |
+| 981 | [Kenia Cantero](https://github.com/pipoletta) <sub>&#64;pipoletta</sub> | **5** | 0 | <sub>Paraguay</sub> |
+| 982 | [Alexis Bareiro](https://github.com/alexisbareiro94) <sub>&#64;alexisbareiro94</sub> | **4** | 31 | <sub>Luque - Paraguay</sub> |
+| 983 | [Alejandro](https://github.com/alesilvaa) <sub>&#64;alesilvaa</sub> | **4** | 28 | <sub>Paraguay</sub> |
+| 984 | [Matias Sanabria](https://github.com/matiasSanabria) <sub>&#64;matiasSanabria</sub> | **4** | 25 | <sub>Paraguay</sub> |
+| 985 | [Guilherme Gonzalez](https://github.com/guilherme-gonzalez) <sub>&#64;guilherme-gonzalez</sub> | **4** | 17 | <sub>Asuncion, Paraguay</sub> |
+| 986 | [Sergio Melgarejo](https://github.com/sergiomelgarejo) <sub>&#64;sergiomelgarejo</sub> | **4** | 17 | <sub>Paraguay</sub> |
+| 987 | [rudy vallejos](https://github.com/rudyvallejos) <sub>&#64;rudyvallejos</sub> | **4** | 10 | <sub>Paraguay</sub> |
+| 988 | [Cristhian Mendieta](https://github.com/cmendieta2311) <sub>&#64;cmendieta2311</sub> | **4** | 9 | <sub>Coronel Oviedo, Paraguay</sub> |
+| 989 | [Bruno Lird](https://github.com/BrunoLird) <sub>&#64;BrunoLird</sub> | **4** | 8 | <sub>Paraguay</sub> |
+| 990 | [Nicolás Montiel](https://github.com/nicolasmontielf) <sub>&#64;nicolasmontielf</sub> | **4** | 8 | <sub>Asunción - Paraguay</sub> |
+| 991 | [EMILIO GONZÁLEZ](https://github.com/emiliogobe3576) <sub>&#64;emiliogobe3576</sub> | **4** | 7 | <sub>CORONEL BOGADO, ITAPÚA, PARAGUAY</sub> |
+| 992 | [Erick Romero](https://github.com/eriick17) <sub>&#64;eriick17</sub> | **4** | 7 | <sub>Asunción, Paraguay.</sub> |
+| 993 | [Alejandro Duarte](https://github.com/AleDuarte20) <sub>&#64;AleDuarte20</sub> | **4** | 6 | <sub>Paraguay</sub> |
+| 994 | [Deliz Varela](https://github.com/DelizVarela) <sub>&#64;DelizVarela</sub> | **4** | 6 | <sub>Paraguay</sub> |
+| 995 | [Holy](https://github.com/HolyLu) <sub>&#64;HolyLu</sub> | **4** | 6 | <sub>Paraguay</sub> |
+| 996 | [Teresa Estigarribia](https://github.com/tereesti15) <sub>&#64;tereesti15</sub> | **4** | 5 | <sub>Paraguay</sub> |
+| 997 | [WALL-e](https://github.com/ValeSack) <sub>&#64;ValeSack</sub> | **4** | 5 | <sub>Paraguay/Ciudad del este</sub> |
+| 998 | [Alejandro Espinoza](https://github.com/alespinoza1) <sub>&#64;alespinoza1</sub> | **4** | 4 | <sub>Villa Elisa, Paraguay</sub> |
+| 999 | [Julien van Dorland](https://github.com/julienvandorland) <sub>&#64;julienvandorland</sub> | **4** | 4 | <sub>Paraguay</sub> |
+| 1000 | [Osvaldo González](https://github.com/OsvaldoGonzalezPy) <sub>&#64;OsvaldoGonzalezPy</sub> | **4** | 4 | <sub>Central, Paraguay</sub> |
 
 </details>
 
@@ -1666,21 +1666,21 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Asunción | 145 | ████████ | #3 <a href="https://github.com/biagiola">&#64;biagiola</a> |
-| Asuncion | 73 | ████ | #31 <a href="https://github.com/replay">&#64;replay</a> |
-| Asunción - Paraguay | 27 | █▌ | #19 <a href="https://github.com/garyservin">&#64;garyservin</a> |
-| Ciudad del Este | 15 | ▉ | #28 <a href="https://github.com/leodufer">&#64;leodufer</a> |
-| Encarnación | 13 | ▊ | #50 <a href="https://github.com/carloslugoo">&#64;carloslugoo</a> |
-| San Lorenzo | 12 | ▋ | #145 <a href="https://github.com/Eldonratzlaff">&#64;Eldonratzlaff</a> |
+| Asunción | 151 | ████████ | #3 <a href="https://github.com/biagiola">&#64;biagiola</a> |
+| Asuncion | 72 | ███▉ | #31 <a href="https://github.com/replay">&#64;replay</a> |
+| Asunción - Paraguay | 32 | █▊ | #19 <a href="https://github.com/garyservin">&#64;garyservin</a> |
+| Ciudad del Este | 16 | ▉ | #28 <a href="https://github.com/leodufer">&#64;leodufer</a> |
+| Encarnación | 15 | ▊ | #50 <a href="https://github.com/carloslugoo">&#64;carloslugoo</a> |
 | Cosmos | 11 | ▋ | #2 <a href="https://github.com/PavelDoGreat">&#64;PavelDoGreat</a> |
-| Asuncion - Paraguay | 11 | ▋ | #101 <a href="https://github.com/PyCeciliaReyes">&#64;PyCeciliaReyes</a> |
+| Luque | 11 | ▋ | #149 <a href="https://github.com/MatiasLGonzalez">&#64;MatiasLGonzalez</a> |
+| Asuncion - Paraguay | 10 | ▌ | #101 <a href="https://github.com/PyCeciliaReyes">&#64;PyCeciliaReyes</a> |
+| Encarnación - Paraguay | 9 | ▌ | #25 <a href="https://github.com/juancarlosmiranda">&#64;juancarlosmiranda</a> |
 | Ciudad del Este - Paraguay | 9 | ▌ | #59 <a href="https://github.com/rorogarcete">&#64;rorogarcete</a> |
-| Luque | 9 | ▌ | #149 <a href="https://github.com/MatiasLGonzalez">&#64;MatiasLGonzalez</a> |
-| Asunción-Paraguay | 8 | ▌ | #35 <a href="https://github.com/deniswou">&#64;deniswou</a> |
-| Encarnación - Paraguay | 7 | ▍ | #25 <a href="https://github.com/juancarlosmiranda">&#64;juancarlosmiranda</a> |
-| Coronel Oviedo | 7 | ▍ | #480 <a href="https://github.com/rociomtz9">&#64;rociomtz9</a> |
-| Encarnacion | 6 | ▍ | #97 <a href="https://github.com/queavos">&#64;queavos</a> |
-| San Lorenzo - Paraguay | 6 | ▍ | #142 <a href="https://github.com/diegostaPy">&#64;diegostaPy</a> |
+| San Lorenzo | 9 | ▌ | #145 <a href="https://github.com/Eldonratzlaff">&#64;Eldonratzlaff</a> |
+| Asunción-Paraguay | 8 | ▍ | #35 <a href="https://github.com/deniswou">&#64;deniswou</a> |
+| Asunción Paraguay | 6 | ▍ | #390 <a href="https://github.com/xreq403">&#64;xreq403</a> |
+| Coronel Oviedo | 6 | ▍ | #480 <a href="https://github.com/rociomtz9">&#64;rociomtz9</a> |
+| Fernando de la Mora | 5 | ▎ | #26 <a href="https://github.com/ramirezsebas">&#64;ramirezsebas</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,117 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

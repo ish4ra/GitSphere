@@ -98,21 +98,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/Makihataima-Ken"><img src="https://avatars.githubusercontent.com/u/153117787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makihataima-Ken"><b>Ahmad Soud</b></a><br><sub>&#64;Makihataima-Ken · 109 followers</sub></td>
+<td align="right"><b>566</b></td>
+<td align="right">531</td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/AmmarCodes"><img src="https://avatars.githubusercontent.com/u/351256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmmarCodes"><b>Ammar Alakkad</b></a><br><sub>&#64;AmmarCodes · 103 followers</sub></td>
 <td align="right"><b>544</b></td>
 <td align="right">500</td>
 <td align="right">19</td>
 <td align="right">6</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/Makihataima-Ken"><img src="https://avatars.githubusercontent.com/u/153117787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makihataima-Ken"><b>Ahmad Soud</b></a><br><sub>&#64;Makihataima-Ken · 112 followers</sub></td>
-<td align="right"><b>530</b></td>
-<td align="right">498</td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -242,21 +242,21 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/KingSlayer3x"><img src="https://avatars.githubusercontent.com/u/50849812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingSlayer3x"><b>Ali Alomar</b></a><br><sub>&#64;KingSlayer3x · 0 followers</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">161</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/Hosam-Zidany"><img src="https://avatars.githubusercontent.com/u/107244822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hosam-Zidany"><b>Hosam Zidany</b></a><br><sub>&#64;Hosam-Zidany · 0 followers</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">164</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/KingSlayer3x"><img src="https://avatars.githubusercontent.com/u/50849812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingSlayer3x"><b>Ali Alomar</b></a><br><sub>&#64;KingSlayer3x · 0 followers</sub></td>
-<td align="right"><b>176</b></td>
-<td align="right">158</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -979,7 +979,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Abdo](https://github.com/abdnh) <sub>&#64;abdnh</sub> | **410** | #1 |
-| 🥈 | [Ammar Alakkad](https://github.com/AmmarCodes) <sub>&#64;AmmarCodes</sub> | **6** | #9 |
+| 🥈 | [Ammar Alakkad](https://github.com/AmmarCodes) <sub>&#64;AmmarCodes</sub> | **6** | #10 |
 | 🥉 | [Ahmad Kharfan](https://github.com/AhmadKharfan) <sub>&#64;AhmadKharfan</sub> | **4** | #5 |
 | 4 | [HazemMeqdad](https://github.com/HazemMeqdad) <sub>&#64;HazemMeqdad</sub> | **4** | #75 |
 | 5 | [Mouayad Alhamwi](https://github.com/DMouayad) <sub>&#64;DMouayad</sub> | **3** | #14 |
@@ -1001,7 +1001,7 @@
 | 🥉 | [Mouayad Alhamwi](https://github.com/DMouayad) <sub>&#64;DMouayad</sub> | **19** | #14 |
 | 4 | [Ward Nakchbandi (Cosmic Fusion) (Cosmo)](https://github.com/CosmicFusion) <sub>&#64;CosmicFusion</sub> | **15** | #65 |
 | 5 | [asadeisa](https://github.com/asadeisa) <sub>&#64;asadeisa</sub> | **12** | #27 |
-| 6 | [Ammar Alakkad](https://github.com/AmmarCodes) <sub>&#64;AmmarCodes</sub> | **8** | #9 |
+| 6 | [Ammar Alakkad](https://github.com/AmmarCodes) <sub>&#64;AmmarCodes</sub> | **8** | #10 |
 | 7 | [Mohamad Bashir](https://github.com/moh-bash) <sub>&#64;moh-bash</sub> | **5** | #11 |
 | 8 | [Jamil Helal](https://github.com/jamilhelal37) <sub>&#64;jamilhelal37</sub> | **5** | #34 |
 | 9 | [Zaher Dirkey](https://github.com/zaher) <sub>&#64;zaher</sub> | **4** | #4 |

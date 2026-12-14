@@ -80,6 +80,15 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/JohannFonseca"><img src="https://avatars.githubusercontent.com/u/152025025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohannFonseca"><b>Johann Curry</b></a><br><sub>&#64;JohannFonseca · 3 followers</sub></td>
+<td align="right"><b>416</b></td>
+<td align="right">387</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/RA9"><img src="https://avatars.githubusercontent.com/u/20514920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RA9"><b>Carlos S. Nah</b></a><br><sub>&#64;RA9 · 101 followers</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">363</td>
@@ -88,17 +97,8 @@
 <td align="right">34</td>
 </tr>
 <tr>
-<td align="right">8</td>
-<td><a href="https://github.com/JohannFonseca"><img src="https://avatars.githubusercontent.com/u/152025025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohannFonseca"><b>Johann Curry</b></a><br><sub>&#64;JohannFonseca · 3 followers</sub></td>
-<td align="right"><b>374</b></td>
-<td align="right">346</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">9</td>
-<td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack · 154 followers</sub></td>
+<td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack · 153 followers</sub></td>
 <td align="right"><b>342</b></td>
 <td align="right">208</td>
 <td align="right">34</td>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Big-Logic"><img src="https://avatars.githubusercontent.com/u/96799441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Big-Logic"><b>Alfred Ngwayah</b></a><br><sub>&#64;Big-Logic · 3 followers</sub></td>
+<td><a href="https://github.com/Big-Logic"><img src="https://avatars.githubusercontent.com/u/96799441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Big-Logic"><b>Alfred Ngwayah</b></a><br><sub>&#64;Big-Logic · 2 followers</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">50</td>
 <td align="right">36</td>
@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Massaquoi716"><img src="https://avatars.githubusercontent.com/u/67973221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Massaquoi716"><b>Massaquoi L Dehmie</b></a><br><sub>&#64;Massaquoi716 · 156 followers</sub></td>
+<td><a href="https://github.com/Massaquoi716"><img src="https://avatars.githubusercontent.com/u/67973221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Massaquoi716"><b>Massaquoi L Dehmie</b></a><br><sub>&#64;Massaquoi716 · 149 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">34</td>
 <td align="right">1</td>
@@ -976,7 +976,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **12** | #5 |
 | 🥈 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **7** | #10 |
-| 🥉 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **3** | #7 |
+| 🥉 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **3** | #8 |
 | 4 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **1** | #33 |
 
 </details>
@@ -986,7 +986,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **34** | #7 |
+| 🥇 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **34** | #8 |
 | 🥈 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **14** | #5 |
 | 🥉 | [Pastoreekahk S Arthur](https://github.com/pastoreekahk96) <sub>&#64;pastoreekahk96</sub> | **9** | #15 |
 | 4 | [Chris Octavius](https://github.com/ChrisOctavius) <sub>&#64;ChrisOctavius</sub> | **9** | #62 |

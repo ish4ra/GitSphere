@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/merlos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/merlos/iOS-Open-GPX-Tracker"><b>merlos/iOS-Open-GPX-Tracker</b></a><br><sub>GPS Tracker app for iOS + WatchOS. Log your tracks without limits and share them; Open source GPX tracker app written i…</sub></td>
-<td align="right"><b>725</b></td>
+<td align="right"><b>726</b></td>
 <td align="right">162</td>
 <td>Swift</td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/peter-kimanzi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peter-kimanzi/food-ecommerce"><b>peter-kimanzi/food-ecommerce</b></a><br><sub>a website to sell food products</sub></td>
-<td align="right"><b>267</b></td>
+<td align="right"><b>266</b></td>
 <td align="right">49</td>
 <td>HTML</td>
 </tr>
@@ -743,14 +743,14 @@
 | Dart | 3 | █▊ | 1.1k | #21 <a href="https://github.com/jama5262/jiffy">jama5262/jiffy</a> |
 | C++ | 3 | █▊ | 738 | #57 <a href="https://github.com/fbiego/ESP32_BLE_OTA_Arduino">fbiego/ESP32&#95;BLE&#95;OTA&#95;Arduino</a> |
 | Shell | 2 | █▏ | 1.9k | #9 <a href="https://github.com/Benexl/yt-x">Benexl/yt-x</a> |
-| HTML | 2 | █▏ | 473 | #62 <a href="https://github.com/peter-kimanzi/food-ecommerce">peter-kimanzi/food-ecommerce</a> |
+| HTML | 2 | █▏ | 472 | #62 <a href="https://github.com/peter-kimanzi/food-ecommerce">peter-kimanzi/food-ecommerce</a> |
 | CSS | 2 | █▏ | 417 | #80 <a href="https://github.com/Rogendo/Mental-health-Chatbot">Rogendo/Mental-health-Chatbot</a> |
 | Ruby | 2 | █▏ | 383 | #87 <a href="https://github.com/akabiru/faker-bot">akabiru/faker-bot</a> |
 | Dockerfile | 1 | ▋ | 3.0k | #3 <a href="https://github.com/Dark-Xploit/CypherX">Dark-Xploit/CypherX</a> |
 | Jupyter Notebook | 1 | ▋ | 2.5k | #5 <a href="https://github.com/larymak/Python-project-Scripts">larymak/Python-project-Scripts</a> |
 | Assembly | 1 | ▋ | 1.2k | #11 <a href="https://github.com/alvin-tosh/Malware-Exhibit">alvin-tosh/Malware-Exhibit</a> |
 | PowerShell | 1 | ▋ | 789 | #15 <a href="https://github.com/Bananz0/GalaxyBookEnabler">Bananz0/GalaxyBookEnabler</a> |
-| Swift | 1 | ▋ | 725 | #16 <a href="https://github.com/merlos/iOS-Open-GPX-Tracker">merlos/iOS-Open-GPX-Tracker</a> |
+| Swift | 1 | ▋ | 726 | #16 <a href="https://github.com/merlos/iOS-Open-GPX-Tracker">merlos/iOS-Open-GPX-Tracker</a> |
 | C | 1 | ▋ | 564 | #24 <a href="https://github.com/fbiego/esp32-c3-mini">fbiego/esp32-c3-mini</a> |
 | AutoIt | 1 | ▋ | 449 | #29 <a href="https://github.com/V1V1/OffensiveAutoIt">V1V1/OffensiveAutoIt</a> |
 | Go | 1 | ▋ | 273 | #60 <a href="https://github.com/TralahM/blackhat-go">TralahM/blackhat-go</a> |

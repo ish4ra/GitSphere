@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/northernwolf00"><img src="https://avatars.githubusercontent.com/u/95754874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/northernwolf00"><b>Googa Dev</b></a><br><sub>&#64;northernwolf00 · 47 followers</sub></td>
+<td><a href="https://github.com/northernwolf00"><img src="https://avatars.githubusercontent.com/u/95754874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/northernwolf00"><b>Googa Dev</b></a><br><sub>&#64;northernwolf00 · 46 followers</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">244</td>
 <td align="right">40</td>

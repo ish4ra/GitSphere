@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../central-african-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟡 28</sub></a> | <a href="../developers/central-african-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 33</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 12</sub> |
+| <a href="../central-african-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟡 29</sub></a> | <a href="../developers/central-african-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 33</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 12</sub> |
 | :---: | :---: | :---: |
 
 </div>

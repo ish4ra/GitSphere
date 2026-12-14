@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/nadimtuhin"><img src="https://avatars.githubusercontent.com/u/3125771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadimtuhin"><b>Nadim Tuhin (Omar Faruque Tuhin)</b></a><br><sub>&#64;nadimtuhin · 178 followers</sub></td>
+<td><a href="https://github.com/nadimtuhin"><img src="https://avatars.githubusercontent.com/u/3125771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadimtuhin"><b>Nadim Tuhin (Omar Faruque Tuhin)</b></a><br><sub>&#64;nadimtuhin · 176 followers</sub></td>
 <td align="right"><b>2,602</b></td>
 <td align="right">2,140</td>
 <td align="right">219</td>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/hasinhayder"><img src="https://avatars.githubusercontent.com/u/490779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasinhayder"><b>Hasin Hayder</b></a><br><sub>&#64;hasinhayder · 6,439 followers</sub></td>
+<td><a href="https://github.com/hasinhayder"><img src="https://avatars.githubusercontent.com/u/490779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasinhayder"><b>Hasin Hayder</b></a><br><sub>&#64;hasinhayder · 6,440 followers</sub></td>
 <td align="right"><b>1,012</b></td>
 <td align="right">994</td>
 <td align="right">2</td>
@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/shamspias"><img src="https://avatars.githubusercontent.com/u/31501615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shamspias"><b>The Wandering Algorithm</b></a><br><sub>&#64;shamspias · 157 followers</sub></td>
+<td><a href="https://github.com/shamspias"><img src="https://avatars.githubusercontent.com/u/31501615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shamspias"><b>The Wandering Algorithm</b></a><br><sub>&#64;shamspias · 156 followers</sub></td>
 <td align="right"><b>747</b></td>
 <td align="right">693</td>
 <td align="right">44</td>
@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/raihanuldev"><img src="https://avatars.githubusercontent.com/u/109515629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raihanuldev"><b>Raihanul Islam</b></a><br><sub>&#64;raihanuldev · 151 followers</sub></td>
+<td><a href="https://github.com/raihanuldev"><img src="https://avatars.githubusercontent.com/u/109515629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raihanuldev"><b>Raihanul Islam</b></a><br><sub>&#64;raihanuldev · 150 followers</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">301</td>
 <td align="right">5</td>
@@ -728,15 +728,6 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/manjurulhoque"><img src="https://avatars.githubusercontent.com/u/15651792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manjurulhoque"><b>Manjurul Hoque Rumi</b></a><br><sub>&#64;manjurulhoque · 690 followers</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">247</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/abdulmazidakash"><img src="https://avatars.githubusercontent.com/u/148373644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulmazidakash"><b>Abdul Mazid Akash</b></a><br><sub>&#64;abdulmazidakash · 1,104 followers</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">239</td>
@@ -745,13 +736,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/noorjsdivs"><img src="https://avatars.githubusercontent.com/u/104062645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noorjsdivs"><b>Noor Mohammad</b></a><br><sub>&#64;noorjsdivs · 875 followers</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">229</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/manjurulhoque"><img src="https://avatars.githubusercontent.com/u/15651792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manjurulhoque"><b>Manjurul Hoque Rumi</b></a><br><sub>&#64;manjurulhoque · 692 followers</sub></td>
+<td align="right"><b>251</b></td>
+<td align="right">237</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -992,7 +992,7 @@
 | 156 | [Abdur Rahman Talha](https://github.com/AbdurrahmanTalha) <sub>&#64;AbdurrahmanTalha</sub> | **14** | 1 | 12 | 0 | 0 |
 | 157 | [Nurul Ferdous](https://github.com/dynamicguy) <sub>&#64;dynamicguy</sub> | **13** | 12 | 0 | 0 | 0 |
 | 158 | [Md Rokibul Hasan](https://github.com/hasan1119) <sub>&#64;hasan1119</sub> | **13** | 11 | 0 | 0 | 0 |
-| 159 | [Md. Mahamud Hasan](https://github.com/MahamudM90) <sub>&#64;MahamudM90</sub> | **11** | 7 | 0 | 0 | 0 |
+| 159 | [Md. Mahamud Hasan](https://github.com/MahamudM90) <sub>&#64;MahamudM90</sub> | **13** | 8 | 0 | 0 | 0 |
 | 160 | [Md Sabbir Rahman](https://github.com/Sabbir-Rahman) <sub>&#64;Sabbir-Rahman</sub> | **11** | 7 | 0 | 0 | 0 |
 | 161 | [Rabindra Nath Nandi](https://github.com/robi56) <sub>&#64;robi56</sub> | **10** | 6 | 0 | 0 | 1 |
 | 162 | [MH RONY](https://github.com/dev-mhrony) <sub>&#64;dev-mhrony</sub> | **6** | 5 | 0 | 0 | 0 |
@@ -1071,7 +1071,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 187 of 1,376 discovered developers (1,189 awaiting measurement).
+- **Measured:** 187 of 1,377 discovered developers (1,190 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 172 in round 2.

@@ -188,21 +188,21 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/honzajavorek"><img src="https://avatars.githubusercontent.com/u/283441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honzajavorek"><b>Honza Javorek</b></a><br><sub>&#64;honzajavorek · 315 followers</sub></td>
+<td align="right"><b>4,267</b></td>
+<td align="right">3,362</td>
+<td align="right">529</td>
+<td align="right">158</td>
+<td align="right">212</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/ondrejsika"><img src="https://avatars.githubusercontent.com/u/1665772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ondrejsika"><b>Ondrej Sika</b></a><br><sub>&#64;ondrejsika · 394 followers</sub></td>
 <td align="right"><b>4,150</b></td>
 <td align="right">4,045</td>
 <td align="right">20</td>
 <td align="right">0</td>
 <td align="right">70</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/honzajavorek"><img src="https://avatars.githubusercontent.com/u/283441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honzajavorek"><b>Honza Javorek</b></a><br><sub>&#64;honzajavorek · 315 followers</sub></td>
-<td align="right"><b>4,139</b></td>
-<td align="right">3,277</td>
-<td align="right">503</td>
-<td align="right">147</td>
-<td align="right">207</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/jpechane"><img src="https://avatars.githubusercontent.com/u/650600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpechane"><b>Jiri Pechanec</b></a><br><sub>&#64;jpechane · 154 followers</sub></td>
+<td><a href="https://github.com/jpechane"><img src="https://avatars.githubusercontent.com/u/650600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpechane"><b>Jiri Pechanec</b></a><br><sub>&#64;jpechane · 155 followers</sub></td>
 <td align="right"><b>2,283</b></td>
 <td align="right">376</td>
 <td align="right">197</td>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/jsafrane"><img src="https://avatars.githubusercontent.com/u/1745006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsafrane"><b>Jan Šafránek</b></a><br><sub>&#64;jsafrane · 153 followers</sub></td>
+<td><a href="https://github.com/jsafrane"><img src="https://avatars.githubusercontent.com/u/1745006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsafrane"><b>Jan Šafránek</b></a><br><sub>&#64;jsafrane · 154 followers</sub></td>
 <td align="right"><b>668</b></td>
 <td align="right">250</td>
 <td align="right">232</td>
@@ -934,18 +934,18 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Vladimír Urík](https://github.com/Vladimir-Urik) <sub>&#64;Vladimir-Urik</sub> | **412** | 397 | 2 | 2 | 3 |
-| 102 | [Luis Beltran](https://github.com/icebeam7) <sub>&#64;icebeam7</sub> | **412** | 334 | 1 | 1 | 3 |
-| 103 | [Jan Procházka](https://github.com/jprochazk) <sub>&#64;jprochazk</sub> | **411** | 289 | 49 | 26 | 33 |
-| 104 | [Petr Marek](https://github.com/mreq) <sub>&#64;mreq</sub> | **397** | 343 | 23 | 30 | 1 |
-| 105 | [Ondra Kupka](https://github.com/tchap) <sub>&#64;tchap</sub> | **394** | 142 | 172 | 60 | 2 |
-| 106 | [Instafluff](https://github.com/instafluff) <sub>&#64;instafluff</sub> | **364** | 359 | 1 | 0 | 1 |
-| 107 | [František Milt](https://github.com/TheLazyTomcat) <sub>&#64;TheLazyTomcat</sub> | **361** | 336 | 0 | 0 | 0 |
-| 108 | [Filip Troníček](https://github.com/filiptronicek) <sub>&#64;filiptronicek</sub> | **355** | 267 | 50 | 20 | 7 |
-| 109 | [Tomas Petricek](https://github.com/tpetricek) <sub>&#64;tpetricek</sub> | **342** | 337 | 0 | 0 | 2 |
-| 110 | [Filip Hracek](https://github.com/filiph) <sub>&#64;filiph</sub> | **339** | 294 | 2 | 0 | 32 |
-| 111 | [Jan Kuča](https://github.com/jankuca) <sub>&#64;jankuca</sub> | **310** | 259 | 47 | 1 | 0 |
-| 112 | [Filip Navara](https://github.com/filipnavara) <sub>&#64;filipnavara</sub> | **309** | 141 | 63 | 21 | 59 |
+| 101 | [Filip Navara](https://github.com/filipnavara) <sub>&#64;filipnavara</sub> | **426** | 233 | 85 | 20 | 60 |
+| 102 | [Vladimír Urík](https://github.com/Vladimir-Urik) <sub>&#64;Vladimir-Urik</sub> | **412** | 397 | 2 | 2 | 3 |
+| 103 | [Luis Beltran](https://github.com/icebeam7) <sub>&#64;icebeam7</sub> | **412** | 334 | 1 | 1 | 3 |
+| 104 | [Jan Procházka](https://github.com/jprochazk) <sub>&#64;jprochazk</sub> | **411** | 289 | 49 | 26 | 33 |
+| 105 | [Petr Marek](https://github.com/mreq) <sub>&#64;mreq</sub> | **397** | 343 | 23 | 30 | 1 |
+| 106 | [Ondra Kupka](https://github.com/tchap) <sub>&#64;tchap</sub> | **394** | 142 | 172 | 60 | 2 |
+| 107 | [Instafluff](https://github.com/instafluff) <sub>&#64;instafluff</sub> | **364** | 359 | 1 | 0 | 1 |
+| 108 | [František Milt](https://github.com/TheLazyTomcat) <sub>&#64;TheLazyTomcat</sub> | **361** | 336 | 0 | 0 | 0 |
+| 109 | [Filip Troníček](https://github.com/filiptronicek) <sub>&#64;filiptronicek</sub> | **355** | 267 | 50 | 20 | 7 |
+| 110 | [Tomas Petricek](https://github.com/tpetricek) <sub>&#64;tpetricek</sub> | **342** | 337 | 0 | 0 | 2 |
+| 111 | [Filip Hracek](https://github.com/filiph) <sub>&#64;filiph</sub> | **339** | 294 | 2 | 0 | 32 |
+| 112 | [Jan Kuča](https://github.com/jankuca) <sub>&#64;jankuca</sub> | **310** | 259 | 47 | 1 | 0 |
 | 113 | [Josef Pospíšil](https://github.com/pepe) <sub>&#64;pepe</sub> | **307** | 130 | 14 | 146 | 5 |
 | 114 | [Lucas Constantino Silva](https://github.com/lucasconstantino) <sub>&#64;lucasconstantino</sub> | **300** | 298 | 2 | 0 | 0 |
 | 115 | [Felix](https://github.com/Kubenew) <sub>&#64;Kubenew</sub> | **288** | 263 | 0 | 0 | 0 |
@@ -1078,7 +1078,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 183 of 1,564 discovered developers (1,381 awaiting measurement).
+- **Measured:** 183 of 1,556 discovered developers (1,373 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 1.

@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/noahgift"><img src="https://avatars.githubusercontent.com/u/58792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahgift"><b>Noah Gift</b></a><br><sub>&#64;noahgift · 3,414 followers</sub></td>
+<td><a href="https://github.com/noahgift"><img src="https://avatars.githubusercontent.com/u/58792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahgift"><b>Noah Gift</b></a><br><sub>&#64;noahgift · 3,415 followers</sub></td>
 <td align="right"><b>49,994</b></td>
 <td align="right">37,854</td>
 <td align="right">6,421</td>
@@ -171,10 +171,10 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/domenkozar"><img src="https://avatars.githubusercontent.com/u/126339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domenkozar"><b>Domen Kožar</b></a><br><sub>&#64;domenkozar · 1,105 followers</sub></td>
-<td align="right"><b>4,322</b></td>
-<td align="right">3,345</td>
-<td align="right">751</td>
-<td align="right">77</td>
+<td align="right"><b>4,490</b></td>
+<td align="right">3,445</td>
+<td align="right">812</td>
+<td align="right">84</td>
 <td align="right">91</td>
 </tr>
 <tr>
@@ -503,21 +503,21 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/nilp0inter"><img src="https://avatars.githubusercontent.com/u/1224006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nilp0inter"><b>Roberto Abdelkader Martínez Pérez</b></a><br><sub>&#64;nilp0inter · 132 followers</sub></td>
-<td align="right"><b>1,323</b></td>
-<td align="right">744</td>
-<td align="right">468</td>
-<td align="right">3</td>
-<td align="right">42</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/NghiaTranUIT"><img src="https://avatars.githubusercontent.com/u/5878421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NghiaTranUIT"><b>Noah Tran</b></a><br><sub>&#64;NghiaTranUIT · 1,544 followers</sub></td>
 <td align="right"><b>1,319</b></td>
 <td align="right">963</td>
 <td align="right">164</td>
 <td align="right">4</td>
 <td align="right">183</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/nilp0inter"><img src="https://avatars.githubusercontent.com/u/1224006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nilp0inter"><b>Roberto Abdelkader Martínez Pérez</b></a><br><sub>&#64;nilp0inter · 132 followers</sub></td>
+<td align="right"><b>1,280</b></td>
+<td align="right">744</td>
+<td align="right">426</td>
+<td align="right">3</td>
+<td align="right">42</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/sdesalas"><img src="https://avatars.githubusercontent.com/u/534414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdesalas"><b>Steven de Salas</b></a><br><sub>&#64;sdesalas · 153 followers</sub></td>
+<td><a href="https://github.com/sdesalas"><img src="https://avatars.githubusercontent.com/u/534414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdesalas"><b>Steven de Salas</b></a><br><sub>&#64;sdesalas · 152 followers</sub></td>
 <td align="right"><b>812</b></td>
 <td align="right">536</td>
 <td align="right">113</td>

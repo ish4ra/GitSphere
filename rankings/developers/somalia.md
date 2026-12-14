@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>730</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>730</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SO.json">JSON</a>
 
 </div>
 
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/najiibmohamed11"><img src="https://avatars.githubusercontent.com/u/114617596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/najiibmohamed11"><b>Abdinajib</b></a><br><sub>&#64;najiibmohamed11</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">66</td>
+<td align="right"><b>62</b></td>
+<td align="right">67</td>
 <td><sub>Mogadishu, Somalia</sub></td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/mohamed-tsx"><img src="https://avatars.githubusercontent.com/u/101191058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamed-tsx"><b>Mohamed M ali</b></a><br><sub>&#64;mohamed-tsx</sub></td>
-<td align="right"><b>44</b></td>
+<td align="right"><b>43</b></td>
 <td align="right">65</td>
 <td><sub>Mogadishu,Somalia</sub></td>
 </tr>

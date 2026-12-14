@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/arkntools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arkntools/arknights-toolbox"><b>arkntools/arknights-toolbox</b></a><br><sub>请前往 https://gitlab.com/arkntools/arknights-toolbox &#124; 🔨 Arknights Toolbox, all servers are supported. 明日方舟工具箱，全服支持</sub></td>
-<td align="right"><b>697</b></td>
+<td align="right"><b>696</b></td>
 <td align="right">77</td>
 <td>Vue</td>
 </tr>
@@ -354,8 +354,8 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/opencobra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opencobra/cobrapy"><b>opencobra/cobrapy</b></a><br><sub>COBRApy is a package for constraint-based modeling of metabolic networks.</sub></td>
-<td align="right"><b>603</b></td>
-<td align="right">251</td>
+<td align="right"><b>604</b></td>
+<td align="right">252</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/semver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semver/semver.org"><b>semver/semver.org</b></a><br><sub>Semantic Versioning spec and website</sub></td>
-<td align="right"><b>579</b></td>
-<td align="right">318</td>
-<td>SCSS</td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/tiny-compiler"><b>zakirullin/tiny-compiler</b></a><br><sub>A tiny compiler for a language featuring LL(2) grammar. With Lexer, Parser, ASM-like codegen and VM. Complex enough to…</sub></td>
 <td align="right"><b>579</b></td>
 <td align="right">44</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/semver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semver/semver.org"><b>semver/semver.org</b></a><br><sub>Semantic Versioning spec and website</sub></td>
+<td align="right"><b>578</b></td>
+<td align="right">318</td>
+<td>SCSS</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -750,8 +750,8 @@
 | Jupyter Notebook | 2 | █▎ | 920 | #61 <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts">alexanderskulikov/discrete-math-python-…</a> |
 | Shell | 2 | █▎ | 767 | #69 <a href="https://github.com/AdguardTeam/adguardcert">AdguardTeam/adguardcert</a> |
 | Swift | 1 | ▋ | 1.7k | #16 <a href="https://github.com/AdguardTeam/AdguardForiOS">AdguardTeam/AdguardForiOS</a> |
-| Vue | 1 | ▋ | 697 | #40 <a href="https://github.com/arkntools/arknights-toolbox">arkntools/arknights-toolbox</a> |
-| SCSS | 1 | ▋ | 579 | #50 <a href="https://github.com/semver/semver.org">semver/semver.org</a> |
+| Vue | 1 | ▋ | 696 | #40 <a href="https://github.com/arkntools/arknights-toolbox">arkntools/arknights-toolbox</a> |
+| SCSS | 1 | ▋ | 578 | #51 <a href="https://github.com/semver/semver.org">semver/semver.org</a> |
 | Lua | 1 | ▋ | 473 | #59 <a href="https://github.com/vladimir-kotikov/clink-completions">vladimir-kotikov/clink-completions</a> |
 | Groovy | 1 | ▋ | 385 | #80 <a href="https://github.com/jk1/Gradle-License-Report">jk1/Gradle-License-Report</a> |
 | Rich Text Format | 1 | ▋ | 335 | #97 <a href="https://github.com/nival/Blitzkrieg">nival/Blitzkrieg</a> |

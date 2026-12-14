@@ -36,7 +36,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/HawaKallon"><img src="https://avatars.githubusercontent.com/u/97176661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HawaKallon"><b>Hawa Kallon</b></a><br><sub>&#64;HawaKallon · 8 followers</sub></td>
-<td align="right"><b>2,103</b></td>
+<td align="right"><b>2,104</b></td>
 <td align="right">1,930</td>
 <td align="right">168</td>
 <td align="right">0</td>
@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/EmmanuelKeifala"><img src="https://avatars.githubusercontent.com/u/54929076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmmanuelKeifala"><b>Emmanuel Keifala</b></a><br><sub>&#64;EmmanuelKeifala · 6 followers</sub></td>
-<td align="right"><b>480</b></td>
-<td align="right">432</td>
+<td align="right"><b>454</b></td>
+<td align="right">406</td>
 <td align="right">25</td>
 <td align="right">1</td>
 <td align="right">12</td>

@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/azu"><img src="https://avatars.githubusercontent.com/u/19714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azu"><b>azu</b></a><br><sub>&#64;azu · 2,850 followers</sub></td>
+<td><a href="https://github.com/azu"><img src="https://avatars.githubusercontent.com/u/19714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azu"><b>azu</b></a><br><sub>&#64;azu · 2,851 followers</sub></td>
 <td align="right"><b>6,419</b></td>
 <td align="right">5,269</td>
 <td align="right">859</td>
@@ -441,15 +441,15 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/sevenc-nanashi"><img src="https://avatars.githubusercontent.com/u/59691627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sevenc-nanashi"><b>Nanashi.</b></a><br><sub>&#64;sevenc-nanashi · 429 followers</sub></td>
-<td align="right"><b>4,126</b></td>
-<td align="right">3,481</td>
-<td align="right">160</td>
-<td align="right">182</td>
-<td align="right">198</td>
+<td align="right"><b>4,090</b></td>
+<td align="right">3,448</td>
+<td align="right">155</td>
+<td align="right">187</td>
+<td align="right">196</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu · 41,008 followers</sub></td>
+<td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu · 41,009 followers</sub></td>
 <td align="right"><b>4,078</b></td>
 <td align="right">3,090</td>
 <td align="right">384</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/keijiro"><img src="https://avatars.githubusercontent.com/u/343936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keijiro"><b>Keijiro Takahashi</b></a><br><sub>&#64;keijiro · 23,995 followers</sub></td>
+<td><a href="https://github.com/keijiro"><img src="https://avatars.githubusercontent.com/u/343936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keijiro"><b>Keijiro Takahashi</b></a><br><sub>&#64;keijiro · 23,996 followers</sub></td>
 <td align="right"><b>2,786</b></td>
 <td align="right">2,711</td>
 <td align="right">8</td>
@@ -711,10 +711,10 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/moznion"><img src="https://avatars.githubusercontent.com/u/1422834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moznion"><b>moznion</b></a><br><sub>&#64;moznion · 318 followers</sub></td>
-<td align="right"><b>1,721</b></td>
-<td align="right">1,250</td>
-<td align="right">382</td>
-<td align="right">54</td>
+<td align="right"><b>1,845</b></td>
+<td align="right">1,366</td>
+<td align="right">391</td>
+<td align="right">53</td>
 <td align="right">8</td>
 </tr>
 <tr>
@@ -773,6 +773,15 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/runceel"><img src="https://avatars.githubusercontent.com/u/79868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/runceel"><b>Kazuki Ota</b></a><br><sub>&#64;runceel · 374 followers</sub></td>
+<td align="right"><b>1,502</b></td>
+<td align="right">679</td>
+<td align="right">470</td>
+<td align="right">7</td>
+<td align="right">274</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/tricknotes"><img src="https://avatars.githubusercontent.com/u/290782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tricknotes"><b>Ryunosuke Sato</b></a><br><sub>&#64;tricknotes · 296 followers</sub></td>
 <td align="right"><b>1,472</b></td>
 <td align="right">1,103</td>
@@ -781,22 +790,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/e-jigsaw"><img src="https://avatars.githubusercontent.com/u/557961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/e-jigsaw"><b>jigsaw</b></a><br><sub>&#64;e-jigsaw · 207 followers</sub></td>
 <td align="right"><b>1,448</b></td>
 <td align="right">1,200</td>
 <td align="right">237</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/runceel"><img src="https://avatars.githubusercontent.com/u/79868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/runceel"><b>Kazuki Ota</b></a><br><sub>&#64;runceel · 374 followers</sub></td>
-<td align="right"><b>1,446</b></td>
-<td align="right">657</td>
-<td align="right">455</td>
-<td align="right">6</td>
-<td align="right">261</td>
 </tr>
 <tr>
 <td align="right">87</td>

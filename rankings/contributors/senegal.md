@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;27k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SN.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/utachicodes"><img src="https://avatars.githubusercontent.com/u/147827751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utachicodes"><b>Abdoullah Ndao</b></a><br><sub>&#64;utachicodes · 25 followers</sub></td>
-<td align="right"><b>3,000</b></td>
-<td align="right">2,683</td>
-<td align="right">261</td>
+<td align="right"><b>3,941</b></td>
+<td align="right">3,281</td>
+<td align="right">472</td>
 <td align="right">0</td>
-<td align="right">3</td>
+<td align="right">125</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -692,15 +692,6 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/ouzdeville"><img src="https://avatars.githubusercontent.com/u/3715761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouzdeville"><b>ouzdeville</b></a><br><sub>&#64;ouzdeville · 50 followers</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">44</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/Bakarseck"><img src="https://avatars.githubusercontent.com/u/86267786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bakarseck"><b>Bakarseck</b></a><br><sub>&#64;Bakarseck · 99 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">41</td>
@@ -709,13 +700,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/esperaking81"><img src="https://avatars.githubusercontent.com/u/34925222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esperaking81"><b>Espéra AWO</b></a><br><sub>&#64;esperaking81 · 17 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">38</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/ouzdeville"><img src="https://avatars.githubusercontent.com/u/3715761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouzdeville"><b>ouzdeville</b></a><br><sub>&#64;ouzdeville · 50 followers</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">40</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -977,7 +977,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **261** | #2 |
+| 🥇 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **472** | #2 |
 | 🥈 | [Alassane Ndoye](https://github.com/aloundoye) <sub>&#64;aloundoye</sub> | **179** | #6 |
 | 🥉 | [Seydina Mouhamet BANE](https://github.com/SeydinaBANE) <sub>&#64;SeydinaBANE</sub> | **130** | #4 |
 | 4 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **112** | #1 |
@@ -1013,16 +1013,16 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ibrahima Gabar Diop](https://github.com/Gblack98) <sub>&#64;Gblack98</sub> | **65** | #9 |
-| 🥈 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **52** | #1 |
-| 🥉 | [Ibrahima G. Coulibaly](https://github.com/iib0011) <sub>&#64;iib0011</sub> | **35** | #3 |
-| 4 | [dofbi.eth](https://github.com/dofbi) <sub>&#64;dofbi</sub> | **35** | #8 |
-| 5 | [Jonathan Musa NDAO](https://github.com/jmndao) <sub>&#64;jmndao</sub> | **23** | #56 |
-| 6 | [Seydina Limamou Laye Yade](https://github.com/seydinalimamoulayeyade) <sub>&#64;seydinalimamoulayeyade</sub> | **22** | #5 |
-| 7 | [Até Tougué Aristide](https://github.com/atetheone) <sub>&#64;atetheone</sub> | **12** | #35 |
-| 8 | [Médoune Siby Georges Baldé](https://github.com/MedouneSGB) <sub>&#64;MedouneSGB</sub> | **10** | #12 |
-| 9 | [Lucien](https://github.com/codeurluce) <sub>&#64;codeurluce</sub> | **9** | #16 |
-| 10 | [zlorg](https://github.com/zlorgoncho1) <sub>&#64;zlorgoncho1</sub> | **9** | #18 |
+| 🥇 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **125** | #2 |
+| 🥈 | [Ibrahima Gabar Diop](https://github.com/Gblack98) <sub>&#64;Gblack98</sub> | **65** | #9 |
+| 🥉 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **52** | #1 |
+| 4 | [Ibrahima G. Coulibaly](https://github.com/iib0011) <sub>&#64;iib0011</sub> | **35** | #3 |
+| 5 | [dofbi.eth](https://github.com/dofbi) <sub>&#64;dofbi</sub> | **35** | #8 |
+| 6 | [Jonathan Musa NDAO](https://github.com/jmndao) <sub>&#64;jmndao</sub> | **23** | #56 |
+| 7 | [Seydina Limamou Laye Yade](https://github.com/seydinalimamoulayeyade) <sub>&#64;seydinalimamoulayeyade</sub> | **22** | #5 |
+| 8 | [Até Tougué Aristide](https://github.com/atetheone) <sub>&#64;atetheone</sub> | **12** | #35 |
+| 9 | [Médoune Siby Georges Baldé](https://github.com/MedouneSGB) <sub>&#64;MedouneSGB</sub> | **10** | #12 |
+| 10 | [Lucien](https://github.com/codeurluce) <sub>&#64;codeurluce</sub> | **9** | #16 |
 
 </details>
 

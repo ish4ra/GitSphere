@@ -377,18 +377,18 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/Thriple-T"><img src="https://avatars.githubusercontent.com/u/169518613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thriple-T"><b>Thant Thaw Tun</b></a><br><sub>&#64;Thriple-T · 5 followers</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">48</td>
+<td><a href="https://github.com/blurhyun"><img src="https://avatars.githubusercontent.com/u/168893534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blurhyun"><b>blurhyun</b></a><br><sub>&#64;blurhyun · 3 followers</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">44</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/itne04"><img src="https://avatars.githubusercontent.com/u/168893534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itne04"><b>ITNE</b></a><br><sub>&#64;itne04 · 3 followers</sub></td>
+<td><a href="https://github.com/Thriple-T"><img src="https://avatars.githubusercontent.com/u/169518613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thriple-T"><b>Thant Thaw Tun</b></a><br><sub>&#64;Thriple-T · 5 followers</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">40</td>
+<td align="right">48</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

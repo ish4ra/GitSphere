@@ -668,59 +668,59 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/GhostEsso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GhostEsso/Conference-page"><b>GhostEsso/Conference-page</b></a><br><sub>Crafted entirely from the ground up, this inaugural capstone project emerged during Module 1 of the Microverse Full-Sta…</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/RAMDISK-MAKER-AND-LOADER"><b>gsmadjaa05/RAMDISK-MAKER-AND-LOADER</b></a><br><sub>BASH SCRIPT FOR RAMDISK MAKING AND LOADER IN BASH MAC/LINU</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/HordRic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HordRic/meteo"><b>HordRic/meteo</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/Bookstore"><b>kosher9/Bookstore</b></a><br><sub>A book store that allows you to create a book with the title, author, and category. This is a react based project.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
+<td><img src="https://github.com/GhostEsso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GhostEsso/toDoList"><b>GhostEsso/toDoList</b></a><br><sub>Introducing To-Do List - a simple and efficient task management application. Stay organized and productive with this us…</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/Godark14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Godark14/compose-recomposition-auditor"><b>Godark14/compose-recomposition-auditor</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/apiProject"><b>kosher9/apiProject</b></a><br><sub>first api using golang</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/awesome_book"><b>kosher9/awesome&#95;book</b></a><br><sub>A workaround using ES6 and export/import features</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/bennu"><b>kosher9/bennu</b></a><br><sub>Application that will read the whatsapp history file</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/frontend2021"><b>kosher9/frontend2021</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -733,18 +733,18 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Dart | 18 | ████████ | 236 | #15 <a href="https://github.com/omarfarouk228/ventilator_animation">omarfarouk228/ventilator&#95;animation</a> |
-| JavaScript | 15 | ██████▋ | 194 | #8 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
+| JavaScript | 16 | ███████▏ | 200 | #8 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
 | No language detected | 12 | █████▍ | 170 | #7 <a href="https://github.com/jordanBuilder/bitcoin-bruteforce">jordanBuilder/bitcoin-bruteforce</a> |
 | Python | 7 | ███▏ | 200 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
 | TypeScript | 7 | ███▏ | 135 | #14 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
 | Kotlin | 6 | ██▋ | 72 | #13 <a href="https://github.com/Godark14/coroutine-leak-detector">Godark14/coroutine-leak-detector</a> |
-| Go | 6 | ██▋ | 59 | #34 <a href="https://github.com/Godwinh19/gotorch">Godwinh19/gotorch</a> |
-| HTML | 5 | ██▎ | 86 | #10 <a href="https://github.com/tchagau/Introduction-to-Data-Science-in-Python">tchagau/Introduction-to-Data-Science-in…</a> |
+| Go | 5 | ██▎ | 53 | #34 <a href="https://github.com/Godwinh19/gotorch">Godwinh19/gotorch</a> |
 | Java | 4 | █▊ | 105 | #6 <a href="https://github.com/HackermanMe/spring-flashapi">HackermanMe/spring-flashapi</a> |
+| HTML | 4 | █▊ | 80 | #10 <a href="https://github.com/tchagau/Introduction-to-Data-Science-in-Python">tchagau/Introduction-to-Data-Science-in…</a> |
 | C++ | 4 | █▊ | 53 | #23 <a href="https://github.com/omarfarouk228/flutter_bottle">omarfarouk228/flutter&#95;bottle</a> |
+| CSS | 4 | █▊ | 31 | #56 <a href="https://github.com/kosher9/portfolio">kosher9/portfolio</a> |
 | PHP | 4 | █▊ | 30 | #48 <a href="https://github.com/maxolex/Facemash">maxolex/Facemash</a> |
 | Shell | 3 | █▍ | 97 | #9 <a href="https://github.com/gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN">gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-…</a> |
-| CSS | 3 | █▍ | 25 | #56 <a href="https://github.com/kosher9/portfolio">kosher9/portfolio</a> |
 | C | 1 | ▌ | 236 | #1 <a href="https://github.com/Is-Daouda/is-Engine">Is-Daouda/is-Engine</a> |
 | GDScript | 1 | ▌ | 186 | #2 <a href="https://github.com/JeanKouss/godot-third-person-camera">JeanKouss/godot-third-person-camera</a> |
 | Rust | 1 | ▌ | 98 | #3 <a href="https://github.com/HACKER2025998/cvedeck">HACKER2025998/cvedeck</a> |
@@ -760,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
-- 120 multi-repository owners are queued for expansion.
+- 116 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 685</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 129</sub> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 850</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 129</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/histrio"><img src="https://avatars.githubusercontent.com/u/650369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/histrio"><b>Rinat Sabitov</b></a><br><sub>&#64;histrio · 30 followers</sub></td>
-<td align="right"><b>2,080</b></td>
-<td align="right">2,045</td>
-<td align="right">23</td>
-<td align="right">1</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/artempartos"><img src="https://avatars.githubusercontent.com/u/1943859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artempartos"><b>Artem Petrov</b></a><br><sub>&#64;artempartos · 27 followers</sub></td>
 <td align="right"><b>1,984</b></td>
 <td align="right">1,318</td>
 <td align="right">623</td>
 <td align="right">8</td>
 <td align="right">6</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/histrio"><img src="https://avatars.githubusercontent.com/u/650369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/histrio"><b>Rinat Sabitov</b></a><br><sub>&#64;histrio · 30 followers</sub></td>
+<td align="right"><b>1,967</b></td>
+<td align="right">1,936</td>
+<td align="right">18</td>
+<td align="right">2</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -974,7 +974,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Stevan Bogosavljević](https://github.com/stevyhacker) <sub>&#64;stevyhacker</sub> | **626** | #5 |
-| 🥈 | [Artem Petrov](https://github.com/artempartos) <sub>&#64;artempartos</sub> | **623** | #7 |
+| 🥈 | [Artem Petrov](https://github.com/artempartos) <sub>&#64;artempartos</sub> | **623** | #6 |
 | 🥉 | [Yurii Motov](https://github.com/YuriiMotov) <sub>&#64;YuriiMotov</sub> | **378** | #10 |
 | 4 | [Vladimir Zhilin](https://github.com/vzhn) <sub>&#64;vzhn</sub> | **272** | #23 |
 | 5 | [David](https://github.com/DavidGudovic) <sub>&#64;DavidGudovic</sub> | **236** | #18 |
@@ -1026,7 +1026,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 163 of 685 discovered developers (522 awaiting measurement).
+- **Measured:** 163 of 850 discovered developers (687 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 44 in round 1.

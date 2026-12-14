@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>440</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>440</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CV.json">JSON</a>
 
 </div>
 
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/ataber"><img src="https://avatars.githubusercontent.com/u/1509787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ataber"><b>Andrew Taber</b></a><br><sub>&#64;ataber</sub></td>
-<td align="right"><b>91</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">0</td>
 <td><sub>SF, CA</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/bmarini"><img src="https://avatars.githubusercontent.com/u/13173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmarini"><b>Ben Marini</b></a><br><sub>&#64;bmarini</sub></td>
-<td align="right"><b>55</b></td>
+<td align="right"><b>54</b></td>
 <td align="right">0</td>
 <td><sub>SF, CA</sub></td>
 </tr>

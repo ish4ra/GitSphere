@@ -80,10 +80,10 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/dadyutenga"><img src="https://avatars.githubusercontent.com/u/107155249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dadyutenga"><b>Dadi Nasser Utenga</b></a><br><sub>&#64;dadyutenga · 120 followers</sub></td>
-<td align="right"><b>1,293</b></td>
-<td align="right">1,193</td>
-<td align="right">66</td>
+<td><a href="https://github.com/dadyutenga"><img src="https://avatars.githubusercontent.com/u/107155249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dadyutenga"><b>Dadi Nasser Utenga</b></a><br><sub>&#64;dadyutenga · 122 followers</sub></td>
+<td align="right"><b>1,131</b></td>
+<td align="right">1,034</td>
+<td align="right">60</td>
 <td align="right">3</td>
 <td align="right">2</td>
 </tr>
@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/Kingbryden"><img src="https://avatars.githubusercontent.com/u/97206481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kingbryden"><b>Brian vicent kessy</b></a><br><sub>&#64;Kingbryden · 155 followers</sub></td>
+<td><a href="https://github.com/Kingbryden"><img src="https://avatars.githubusercontent.com/u/97206481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kingbryden"><b>Brian vicent kessy</b></a><br><sub>&#64;Kingbryden · 154 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -958,7 +958,7 @@
 | 6 | [Bennett Benedict](https://github.com/BaharaJr) <sub>&#64;BaharaJr</sub> | **107** | #18 |
 | 7 | [Gift Nnko](https://github.com/nnkogift) <sub>&#64;nnkogift</sub> | **87** | #16 |
 | 8 | [cleven](https://github.com/cleven12) <sub>&#64;cleven12</sub> | **70** | #1 |
-| 9 | [Dadi Nasser Utenga](https://github.com/dadyutenga) <sub>&#64;dadyutenga</sub> | **66** | #7 |
+| 9 | [Dadi Nasser Utenga](https://github.com/dadyutenga) <sub>&#64;dadyutenga</sub> | **60** | #7 |
 | 10 | [Joshua Mshana](https://github.com/joshuamshana) <sub>&#64;joshuamshana</sub> | **53** | #34 |
 
 </details>

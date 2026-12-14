@@ -134,6 +134,15 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/amiraliuks"><img src="https://avatars.githubusercontent.com/u/82006623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amiraliuks"><b>Amir Aliu</b></a><br><sub>&#64;amiraliuks · 14 followers</sub></td>
+<td align="right"><b>325</b></td>
+<td align="right">312</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/melosshabi"><img src="https://avatars.githubusercontent.com/u/84845228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melosshabi"><b>Melos Shabi</b></a><br><sub>&#64;melosshabi · 7 followers</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">255</td>
@@ -142,16 +151,16 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/AhmetNishefci"><img src="https://avatars.githubusercontent.com/u/85228867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmetNishefci"><b>Ahmet</b></a><br><sub>&#64;AhmetNishefci · 1 followers</sub></td>
-<td align="right"><b>288</b></td>
+<td align="right"><b>289</b></td>
 <td align="right">280</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/kujtimiihoxha"><img src="https://avatars.githubusercontent.com/u/14311743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kujtimiihoxha"><b>Kujtim Hoxha</b></a><br><sub>&#64;kujtimiihoxha · 597 followers</sub></td>
 <td align="right"><b>276</b></td>
 <td align="right">134</td>
@@ -160,22 +169,13 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/gegedobruna"><img src="https://avatars.githubusercontent.com/u/153127699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gegedobruna"><b>Gegë Dobruna</b></a><br><sub>&#64;gegedobruna · 9 followers</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">174</td>
 <td align="right">17</td>
 <td align="right">12</td>
 <td align="right">64</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/amiraliuks"><img src="https://avatars.githubusercontent.com/u/82006623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amiraliuks"><b>Amir Aliu</b></a><br><sub>&#64;amiraliuks · 14 followers</sub></td>
-<td align="right"><b>269</b></td>
-<td align="right">254</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/arddluma"><img src="https://avatars.githubusercontent.com/u/34317628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arddluma"><b>AArdian</b></a><br><sub>&#64;arddluma · 152 followers</sub></td>
+<td><a href="https://github.com/arddluma"><img src="https://avatars.githubusercontent.com/u/34317628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arddluma"><b>AArdian</b></a><br><sub>&#64;arddluma · 151 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">43</td>
 <td align="right">2</td>
@@ -972,13 +972,13 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Gezim Basha](https://github.com/gezibash) <sub>&#64;gezibash</sub> | **418** | #2 |
 | 🥈 | [Armend Ukëhaxhaj](https://github.com/armendu) <sub>&#64;armendu</sub> | **82** | #9 |
-| 🥉 | [Kujtim Hoxha](https://github.com/kujtimiihoxha) <sub>&#64;kujtimiihoxha</sub> | **74** | #15 |
+| 🥉 | [Kujtim Hoxha](https://github.com/kujtimiihoxha) <sub>&#64;kujtimiihoxha</sub> | **74** | #16 |
 | 4 | [Vigan Abdurrahmani](https://github.com/vigan-abd) <sub>&#64;vigan-abd</sub> | **73** | #1 |
 | 5 | [artshllaku](https://github.com/artshllk) <sub>&#64;artshllk</sub> | **59** | #8 |
 | 6 | [Taulant Haxhiu](https://github.com/T-h07) <sub>&#64;T-h07</sub> | **51** | #7 |
 | 7 | [Gentian Voca](https://github.com/VocaDev) <sub>&#64;VocaDev</sub> | **31** | #3 |
 | 8 | [Gzim Asani](https://github.com/GzimAsani) <sub>&#64;GzimAsani</sub> | **30** | #42 |
-| 9 | [Melos Shabi](https://github.com/melosshabi) <sub>&#64;melosshabi</sub> | **29** | #13 |
+| 9 | [Melos Shabi](https://github.com/melosshabi) <sub>&#64;melosshabi</sub> | **29** | #14 |
 | 10 | [Jeton Korenica](https://github.com/Jettonn) <sub>&#64;Jettonn</sub> | **27** | #43 |
 
 </details>
@@ -989,9 +989,9 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Vigan Abdurrahmani](https://github.com/vigan-abd) <sub>&#64;vigan-abd</sub> | **816** | #1 |
-| 🥈 | [Kujtim Hoxha](https://github.com/kujtimiihoxha) <sub>&#64;kujtimiihoxha</sub> | **57** | #15 |
+| 🥈 | [Kujtim Hoxha](https://github.com/kujtimiihoxha) <sub>&#64;kujtimiihoxha</sub> | **57** | #16 |
 | 🥉 | [Edison Alushaj](https://github.com/EdisonAlushaj) <sub>&#64;EdisonAlushaj</sub> | **15** | #41 |
-| 4 | [Gegë Dobruna](https://github.com/gegedobruna) <sub>&#64;gegedobruna</sub> | **12** | #16 |
+| 4 | [Gegë Dobruna](https://github.com/gegedobruna) <sub>&#64;gegedobruna</sub> | **12** | #17 |
 | 5 | [Gentrit Abazi](https://github.com/gentritabazi) <sub>&#64;gentritabazi</sub> | **5** | #32 |
 | 6 | [Egzon Arifi](https://github.com/EgzonArifi) <sub>&#64;EgzonArifi</sub> | **5** | #54 |
 | 7 | [Durim Kryeziu](https://github.com/durimkryeziu) <sub>&#64;durimkryeziu</sub> | **4** | #55 |
@@ -1009,7 +1009,7 @@
 | 🥇 | [Gezim Basha](https://github.com/gezibash) <sub>&#64;gezibash</sub> | **152** | #2 |
 | 🥈 | [Defrim Hasani](https://github.com/defrimhasani) <sub>&#64;defrimhasani</sub> | **78** | #37 |
 | 🥉 | [Johnson](https://github.com/Johnson-Berisha) <sub>&#64;Johnson-Berisha</sub> | **71** | #6 |
-| 4 | [Gegë Dobruna](https://github.com/gegedobruna) <sub>&#64;gegedobruna</sub> | **64** | #16 |
+| 4 | [Gegë Dobruna](https://github.com/gegedobruna) <sub>&#64;gegedobruna</sub> | **64** | #17 |
 | 5 | [Armend Ukëhaxhaj](https://github.com/armendu) <sub>&#64;armendu</sub> | **17** | #9 |
 | 6 | [Adnit Kamberi](https://github.com/adnit) <sub>&#64;adnit</sub> | **16** | #35 |
 | 7 | [Arber](https://github.com/arberiii) <sub>&#64;arberiii</sub> | **12** | #61 |

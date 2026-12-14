@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GG.json">JSON</a>
 
 </div>
 
@@ -311,23 +311,23 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/bkp7"><img src="https://avatars.githubusercontent.com/u/3868505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bkp7"><b>Barry Pitfield</b></a><br><sub>&#64;bkp7</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Guernsey</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/marcbeavan"><img src="https://avatars.githubusercontent.com/u/24995572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcbeavan"><b>Marc Beavan</b></a><br><sub>&#64;marcbeavan</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/nthomasgsy"><img src="https://avatars.githubusercontent.com/u/106185584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nthomasgsy"><b>Nathan Thomas</b></a><br><sub>&#64;nthomasgsy</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
+<td><sub>Guernsey</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/bkp7"><img src="https://avatars.githubusercontent.com/u/3868505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bkp7"><b>Barry Pitfield</b></a><br><sub>&#64;bkp7</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>

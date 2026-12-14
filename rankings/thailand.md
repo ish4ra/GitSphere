@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/jiangqizheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiangqizheng/vue2-MiniQQ"><b>jiangqizheng/vue2-MiniQQ</b></a><br><sub>基于vue2全家桶实现的，仿移动端QQ</sub></td>
-<td align="right"><b>714</b></td>
+<td align="right"><b>713</b></td>
 <td align="right">179</td>
 <td>Vue</td>
 </tr>
@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/andrei200287.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrei200287/SAVideoRangeSlider"><b>andrei200287/SAVideoRangeSlider</b></a><br><sub>iOS Video trim control</sub></td>
 <td align="right"><b>618</b></td>
-<td align="right">135</td>
+<td align="right">136</td>
 <td>Objective-C</td>
 </tr>
 <tr>

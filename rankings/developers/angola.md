@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AO.json">JSON</a>
 
 </div>
 
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/matiasdev30"><img src="https://avatars.githubusercontent.com/u/50122963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiasdev30"><b>mvnull</b></a><br><sub>&#64;matiasdev30</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">118</td>
+<td><sub>Luanda Angola</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/julianasoba"><img src="https://avatars.githubusercontent.com/u/73260408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julianasoba"><b>Juliana Soba</b></a><br><sub>&#64;julianasoba</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">5</td>
 <td><sub>Luanda, Angola</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/matiasdev30"><img src="https://avatars.githubusercontent.com/u/50122963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiasdev30"><b>mvnull</b></a><br><sub>&#64;matiasdev30</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">118</td>
-<td><sub>Luanda Angola</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1671,7 +1671,7 @@
 | Luanda - Angola | 32 | ▊ | #1 <a href="https://github.com/ismaely">&#64;ismaely</a> |
 | Angola-Luanda | 31 | ▊ | #37 <a href="https://github.com/DVS2000">&#64;DVS2000</a> |
 | Angola - Luanda | 18 | ▍ | #25 <a href="https://github.com/tavaresevaristo">&#64;tavaresevaristo</a> |
-| Luanda Angola | 11 | ▎ | #35 <a href="https://github.com/matiasdev30">&#64;matiasdev30</a> |
+| Luanda Angola | 11 | ▎ | #34 <a href="https://github.com/matiasdev30">&#64;matiasdev30</a> |
 | Talatona | 6 | ▏ | #55 <a href="https://github.com/Silvano-Paulino">&#64;Silvano-Paulino</a> |
 | Benguela | 6 | ▏ | #190 <a href="https://github.com/juliaokataleko">&#64;juliaokataleko</a> |
 | Huambo | 6 | ▏ | #211 <a href="https://github.com/ngomaf">&#64;ngomaf</a> |

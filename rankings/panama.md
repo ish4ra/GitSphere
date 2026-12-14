@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 823</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 109</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 938</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/migueesc123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/migueesc123/PowerBIRESTAPI"><b>migueesc123/PowerBIRESTAPI</b></a><br><sub>A Microsoft Power BI Data Connector or Power Query Connector for the Power BI REST API</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">85</td>
 <td>—</td>
 </tr>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Oil3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oil3/Webm-QuickLook-Plug-In"><b>Oil3/Webm-QuickLook-Plug-In</b></a><br><sub>Updated November 12th - The original free MacOS plugin to play .webm movies in Quick Look Preview.</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">4</td>
+<td align="right"><b>163</b></td>
+<td align="right">5</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 21 | ████████ | 1.1k | #6 <a href="https://github.com/ahmedrangel/instagram-media-scraper">ahmedrangel/instagram-media-scraper</a> |
 | TypeScript | 14 | █████▍ | 7.1k | #1 <a href="https://github.com/vAPI-Network/vapi-network">vAPI-Network/vapi-network</a> |
-| No language detected | 9 | ███▍ | 682 | #3 <a href="https://github.com/migueesc123/PowerBIRESTAPI">migueesc123/PowerBIRESTAPI</a> |
+| No language detected | 9 | ███▍ | 683 | #3 <a href="https://github.com/migueesc123/PowerBIRESTAPI">migueesc123/PowerBIRESTAPI</a> |
 | C++ | 9 | ███▍ | 263 | #32 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
 | PHP | 7 | ██▋ | 603 | #4 <a href="https://github.com/calvinfroedge/codeigniter-payments">calvinfroedge/codeigniter-payments</a> |
 | C | 7 | ██▋ | 310 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
@@ -742,7 +742,7 @@
 | Java | 4 | █▌ | 130 | #28 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
 | Rust | 4 | █▌ | 129 | #24 <a href="https://github.com/juanra/audiobook-forge">juanra/audiobook-forge</a> |
 | Ruby | 3 | █▏ | 150 | #13 <a href="https://github.com/Dandush03/pg_rls">Dandush03/pg&#95;rls</a> |
-| Swift | 2 | ▊ | 354 | #5 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |
+| Swift | 2 | ▊ | 355 | #5 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |
 | HTML | 2 | ▊ | 68 | #38 <a href="https://github.com/CMBill/lxgw-wenkai-web">CMBill/lxgw-wenkai-web</a> |
 | Shell | 2 | ▊ | 29 | #80 <a href="https://github.com/xiloss/harbor-workshop">xiloss/harbor-workshop</a> |
 | Cuda | 1 | ▍ | 365 | #2 <a href="https://github.com/florianmattana/sass-king">florianmattana/sass-king</a> |

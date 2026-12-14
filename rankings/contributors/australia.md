@@ -720,10 +720,10 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/jni"><img src="https://avatars.githubusercontent.com/u/492549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jni"><b>Juan Nunez-Iglesias</b></a><br><sub>&#64;jni · 417 followers</sub></td>
-<td align="right"><b>914</b></td>
-<td align="right">643</td>
+<td align="right"><b>902</b></td>
+<td align="right">633</td>
 <td align="right">40</td>
-<td align="right">148</td>
+<td align="right">146</td>
 <td align="right">61</td>
 </tr>
 <tr>

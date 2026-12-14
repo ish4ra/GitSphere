@@ -9,7 +9,7 @@ Discover the most-starred GitHub repositories by country.
 | ⭐<br><sub><b>Repositories</b></sub> | <a href="./developers/README.md">👥<br><sub>Developers</sub></a> | <a href="./contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **22,101** repositories ranked
+**250** countries and territories · **22,267** repositories ranked
 
 <sub>🟢 87 published · 🟡 163 provisional</sub>
 
@@ -75,39 +75,39 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 22 | 🇷🇼 [Rwanda](./rwanda.md) | 🟡 100 | 6.0k | <sub>DivinPrince/quickinbox · ★ 444</sub> |
 | 23 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 100 | 5.2k | <sub>DandelionSprout/adfilt · ★ 2.3k</sub> |
 | 24 | 🇳🇦 [Namibia](./namibia.md) | 🟡 100 | 4.2k | <sub>dolotech/ebook · ★ 2.1k</sub> |
-| 25 | 🇸🇴 [Somalia](./somalia.md) | 🟡 100 | 3.6k | <sub>Cabdulahi/pish · ★ 262</sub> |
+| 25 | 🇸🇴 [Somalia](./somalia.md) | 🟡 100 | 3.6k | <sub>Cabdulahi/pish · ★ 263</sub> |
 | 26 | 🇱🇾 [Libya](./libya.md) | 🟡 100 | 3.5k | <sub>mohn93/AdvancedPageControl · ★ 666</sub> |
-| 27 | 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟡 100 | 3.3k | <sub>Yonaba/Jumper · ★ 654</sub> |
-| 28 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 100 | 3.2k | <sub>finlandhl/kali-ios · ★ 490</sub> |
-| 29 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟡 100 | 3.1k | <sub>foocker/deeplearningtheory · ★ 279</sub> |
+| 27 | 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟡 100 | 3.4k | <sub>Yonaba/Jumper · ★ 654</sub> |
+| 28 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 100 | 3.3k | <sub>finlandhl/kali-ios · ★ 490</sub> |
+| 29 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟡 100 | 3.2k | <sub>foocker/deeplearningtheory · ★ 279</sub> |
 | 30 | 🇸🇩 [Sudan](./sudan.md) | 🟡 100 | 2.9k | <sub>wadgamaraldeen/My-Hunting-Methodolo… · ★ 457</sub> |
-| 31 | 🇷🇪 [Réunion](./reunion.md) | 🟡 100 | 2.6k | <sub>edouard-claude/snip · ★ 491</sub> |
-| 32 | 🇱🇷 [Liberia](./liberia.md) | 🟡 100 | 2.5k | <sub>JimmyLiang-lzm/biliDownloader&#95;GUI · ★ 867</sub> |
+| 31 | 🇷🇪 [Réunion](./reunion.md) | 🟡 100 | 2.7k | <sub>edouard-claude/snip · ★ 491</sub> |
+| 32 | 🇱🇷 [Liberia](./liberia.md) | 🟡 100 | 2.6k | <sub>JimmyLiang-lzm/biliDownloader&#95;GUI · ★ 867</sub> |
 | 33 | 🇹🇬 [Togo](./togo.md) | 🟡 100 | 2.1k | <sub>Is-Daouda/is-Engine · ★ 236</sub> |
 | 34 | 🇧🇼 [Botswana](./botswana.md) | 🟡 100 | 2.0k | <sub>darula-hpp/shimmer-from-structure · ★ 1.1k</sub> |
 | 35 | 🇲🇼 [Malawi](./malawi.md) | 🟡 100 | 1.9k | <sub>ngomile/anigrab · ★ 135</sub> |
-| 36 | 🇸🇨 [Seychelles](./seychelles.md) | 🟡 100 | 1.7k | <sub>BitMEX/api-connectors · ★ 906</sub> |
-| 37 | 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟡 100 | 1.7k | <sub>chronoss09/GoldHen-Cheats-PKG · ★ 155</sub> |
-| 38 | 🇨🇫 [Central African Republic](./central-african-republic.md) | 🟡 28 | 1.4k | <sub>xusenlin/vue-element-ui-admin · ★ 475</sub> |
+| 36 | 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟡 100 | 1.7k | <sub>chronoss09/GoldHen-Cheats-PKG · ★ 155</sub> |
+| 37 | 🇸🇨 [Seychelles](./seychelles.md) | 🟡 100 | 1.7k | <sub>BitMEX/api-connectors · ★ 906</sub> |
+| 38 | 🇨🇫 [Central African Republic](./central-african-republic.md) | 🟡 29 | 1.5k | <sub>xusenlin/vue-element-ui-admin · ★ 475</sub> |
 | 39 | 🇹🇩 [Chad](./chad.md) | 🟡 100 | 1.4k | <sub>RustLangES/rust-book-es · ★ 183</sub> |
 | 40 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟡 100 | 880 | <sub>gokoururi/homepage · ★ 132</sub> |
-| 41 | 🇲🇷 [Mauritania](./mauritania.md) | 🟡 100 | 862 | <sub>Ziyadsk/scc · ★ 123</sub> |
-| 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 670 | <sub>kodjodevf/d4rt · ★ 77</sub> |
+| 41 | 🇲🇷 [Mauritania](./mauritania.md) | 🟡 100 | 878 | <sub>Ziyadsk/scc · ★ 123</sub> |
+| 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 745 | <sub>kodjodevf/d4rt · ★ 77</sub> |
 | 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟡 63 | 618 | <sub>ntu-aris/MMAUD · ★ 299</sub> |
-| 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 564 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
-| 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 562 | <sub>tshakalekholoane/bat · ★ 378</sub> |
-| 46 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 414 | <sub>mkantem/tikzedt · ★ 26</sub> |
-| 47 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 366 | <sub>alidi-hassani/IMEI-Tracker · ★ 14</sub> |
-| 48 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟡 46 | 320 | <sub>silkjs/tedis · ★ 147</sub> |
-| 49 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 316 | <sub>jattanjie21/plan-and-build · ★ 18</sub> |
-| 50 | 🇸🇿 [Eswatini](./eswatini.md) | 🟡 100 | 232 | <sub>Njabulo240/InventorySystem · ★ 39</sub> |
+| 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 610 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
+| 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 568 | <sub>tshakalekholoane/bat · ★ 378</sub> |
+| 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 487 | <sub>alidi-hassani/IMEI-Tracker · ★ 14</sub> |
+| 47 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 465 | <sub>mkantem/tikzedt · ★ 26</sub> |
+| 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 330 | <sub>jattanjie21/plan-and-build · ★ 18</sub> |
+| 49 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟡 46 | 320 | <sub>silkjs/tedis · ★ 147</sub> |
+| 50 | 🇸🇿 [Eswatini](./eswatini.md) | 🟡 100 | 236 | <sub>Njabulo240/InventorySystem · ★ 39</sub> |
 | 51 | 🇬🇦 [Gabon](./gabon.md) | 🟡 100 | 227 | <sub>Mantas-2155X/illusion-wine-guide · ★ 58</sub> |
 | 52 | 🇪🇭 [Western Sahara](./western-sahara.md) | 🟡 67 | 144 | <sub>tecmie/rettiwt · ★ 71</sub> |
-| 53 | 🇸🇭 [St. Helena](./st-helena.md) | 🟡 62 | 103 | <sub>Gabegi/entity-framework-core-reposi… · ★ 34</sub> |
-| 54 | 🇩🇯 [Djibouti](./djibouti.md) | 🟡 100 | 58 | <sub>moustapha-aden/sakinah · ★ 10</sub> |
+| 53 | 🇩🇯 [Djibouti](./djibouti.md) | 🟡 100 | 116 | <sub>moustapha-aden/sakinah · ★ 10</sub> |
+| 54 | 🇸🇭 [St. Helena](./st-helena.md) | 🟡 68 | 112 | <sub>Gabegi/entity-framework-core-reposi… · ★ 34</sub> |
 | 55 | 🇾🇹 [Mayotte](./mayotte.md) | 🟡 62 | 49 | <sub>ssrb/mega-structure · ★ 18</sub> |
-| 56 | 🇰🇲 [Comoros](./comoros.md) | 🟡 47 | 26 | <sub>fazad-colab/MonQuizKivy · ★ 9</sub> |
-| 57 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟡 26 | 12 | <sub>nibblesoft/dictionary-thesaurus · ★ 9</sub> |
+| 56 | 🇰🇲 [Comoros](./comoros.md) | 🟡 51 | 27 | <sub>fazad-colab/MonQuizKivy · ★ 9</sub> |
+| 57 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟡 42 | 25 | <sub>nibblesoft/dictionary-thesaurus · ★ 9</sub> |
 | 58 | 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟡 18 | 9 | <sub>benildebonfim/Proj&#95;Apresentacao · ★ 2</sub> |
 | 59 | 🇪🇷 [Eritrea](./eritrea.md) | 🟡 22 | 8 | <sub>ituknown/GitBook · ★ 4</sub> |
 
@@ -159,15 +159,15 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 40 | 🇰🇵 [North Korea](./north-korea.md) | 🟡 100 | 10k | <sub>EwingYangs/awesome-open-gpt · ★ 6.1k</sub> |
 | 41 | 🇶🇦 [Qatar](./qatar.md) | 🟡 100 | 10k | <sub>Offensive-Panda/ShadowDumper · ★ 596</sub> |
 | 42 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 100 | 9.7k | <sub>tortuvshin/open-apps · ★ 4.5k</sub> |
-| 43 | 🇰🇬 [Kyrgyzstan](./kyrgyzstan.md) | 🟡 100 | 9.0k | <sub>eszdman/PhotonCamera · ★ 1.1k</sub> |
+| 43 | 🇰🇬 [Kyrgyzstan](./kyrgyzstan.md) | 🟡 100 | 9.1k | <sub>eszdman/PhotonCamera · ★ 1.1k</sub> |
 | 44 | 🇵🇸 [Palestine](./palestine.md) | 🟡 100 | 6.7k | <sub>skmail/responsive-viewer · ★ 847</sub> |
 | 45 | 🇾🇪 [Yemen](./yemen.md) | 🟡 100 | 5.3k | <sub>AhmedSaadi0/NibrasShell · ★ 786</sub> |
 | 46 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 100 | 4.2k | <sub>vbauerster/mpb · ★ 2.5k</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟡 100 | 1.8k | <sub>opensoldat/opensoldat · ★ 1.5k</sub> |
 | 48 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟡 100 | 1.4k | <sub>shukkkur/VolleyVision · ★ 343</sub> |
-| 49 | 🇧🇳 [Brunei](./brunei.md) | 🟡 100 | 815 | <sub>Qoyyuum/mcp-metatrader5-server · ★ 254</sub> |
-| 50 | 🇧🇹 [Bhutan](./bhutan.md) | 🟡 100 | 615 | <sub>bhutanio/anon.to · ★ 119</sub> |
-| 51 | 🇹🇱 [Timor-Leste](./timor-leste.md) | 🟡 85 | 383 | <sub>Akokonunes/Private-Nuclei-Templates · ★ 182</sub> |
+| 49 | 🇧🇳 [Brunei](./brunei.md) | 🟡 100 | 835 | <sub>Qoyyuum/mcp-metatrader5-server · ★ 254</sub> |
+| 50 | 🇧🇹 [Bhutan](./bhutan.md) | 🟡 100 | 626 | <sub>bhutanio/anon.to · ★ 119</sub> |
+| 51 | 🇹🇱 [Timor-Leste](./timor-leste.md) | 🟡 100 | 403 | <sub>Akokonunes/Private-Nuclei-Templates · ★ 182</sub> |
 
 ### 🌍 Europe
 
@@ -221,11 +221,11 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 44 | 🇽🇰 [Kosovo](./kosovo.md) | 🟡 100 | 7.2k | <sub>arddluma/awesome-list-rpc-nodes-pro… · ★ 918</sub> |
 | 45 | 🇯🇪 [Jersey](./jersey.md) | 🟡 100 | 6.1k | <sub>structurizr/java · ★ 1.1k</sub> |
 | 46 | 🇬🇬 [Guernsey](./guernsey.md) | 🟡 100 | 3.2k | <sub>tris203/precognition.nvim · ★ 1.4k</sub> |
-| 47 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟡 100 | 2.7k | <sub>mayabot/mynlp · ★ 686</sub> |
+| 47 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟡 100 | 2.8k | <sub>mayabot/mynlp · ★ 686</sub> |
 | 48 | 🇲🇨 [Monaco](./monaco.md) | 🟡 100 | 2.4k | <sub>flowkeeper-org/fk-desktop · ★ 274</sub> |
-| 49 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟡 100 | 1.6k | <sub>PrinsFrank/standards · ★ 489</sub> |
+| 49 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟡 100 | 1.7k | <sub>PrinsFrank/standards · ★ 489</sub> |
 | 50 | 🇸🇲 [San Marino](./san-marino.md) | 🟡 100 | 1.0k | <sub>Llandy3d/pytheus · ★ 96</sub> |
-| 51 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟡 100 | 993 | <sub>kruseio/hygg · ★ 365</sub> |
+| 51 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟡 100 | 994 | <sub>kruseio/hygg · ★ 365</sub> |
 | 52 | 🇻🇦 [Vatican City](./vatican-city.md) | 🟡 95 | 385 | <sub>Liturgical-Calendar/LiturgicalCalen… · ★ 115</sub> |
 
 ### 🌎 North America
@@ -247,30 +247,30 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 11 | 🇬🇹 [Guatemala](./guatemala.md) | 🟡 100 | 15k | <sub>robertodevs/flutter&#95;ecommerce&#95;templ… · ★ 1.6k</sub> |
 | 12 | 🇰🇾 [Cayman Islands](./cayman-islands.md) | 🟡 100 | 13k | <sub>gitcoinco/web · ★ 1.8k</sub> |
 | 13 | 🇵🇦 [Panama](./panama.md) | 🟡 100 | 12k | <sub>vAPI-Network/vapi-network · ★ 6.5k</sub> |
-| 14 | 🇭🇹 [Haiti](./haiti.md) | 🟡 100 | 9.3k | <sub>drgullin/icheck · ★ 7.3k</sub> |
+| 14 | 🇭🇹 [Haiti](./haiti.md) | 🟡 100 | 9.4k | <sub>drgullin/icheck · ★ 7.3k</sub> |
 | 15 | 🇧🇲 [Bermuda](./bermuda.md) | 🟡 100 | 8.4k | <sub>OwshenNetwork/owshen · ★ 2.0k</sub> |
 | 16 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟡 100 | 5.9k | <sub>cake-tech/cake&#95;wallet · ★ 2.1k</sub> |
 | 17 | 🇨🇺 [Cuba](./cuba.md) | 🟡 100 | 4.7k | <sub>swl-x/MystiQ · ★ 596</sub> |
 | 18 | 🇭🇳 [Honduras](./honduras.md) | 🟡 100 | 4.6k | <sub>Siumauricio/rippleui · ★ 1.0k</sub> |
 | 19 | 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 100 | 4.3k | <sub>miaru3d/FacebookBot · ★ 413</sub> |
-| 20 | 🇬🇱 [Greenland](./greenland.md) | 🟡 100 | 3.8k | <sub>Jiiks/BetterDiscordApp · ★ 1.3k</sub> |
+| 20 | 🇬🇱 [Greenland](./greenland.md) | 🟡 100 | 3.9k | <sub>Jiiks/BetterDiscordApp · ★ 1.3k</sub> |
 | 21 | 🇧🇧 [Barbados](./barbados.md) | 🟡 100 | 3.2k | <sub>kaku2015/ColorfulNews · ★ 1.3k</sub> |
 | 22 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟡 100 | 2.8k | <sub>justmoon/node-bignum · ★ 417</sub> |
 | 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟡 100 | 2.3k | <sub>iamcryptoki/snowden-archive · ★ 1.4k</sub> |
-| 24 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 891 | <sub>blazux/qwen3.8-Flash-DGX · ★ 565</sub> |
+| 24 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 917 | <sub>blazux/qwen3.8-Flash-DGX · ★ 565</sub> |
 | 25 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 823 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |
-| 26 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟡 82 | 803 | <sub>saveourtool/diktat · ★ 571</sub> |
-| 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 779 | <sub>XileHUD/poe&#95;overlay · ★ 153</sub> |
-| 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 765 | <sub>astros3x/Astri · ★ 131</sub> |
-| 29 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟡 61 | 442 | <sub>IanLKaplan/matchingEngine · ★ 119</sub> |
-| 30 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟡 100 | 301 | <sub>peakshift/bitcoin-ux · ★ 42</sub> |
-| 31 | 🇦🇼 [Aruba](./aruba.md) | 🟡 100 | 291 | <sub>heavenaruba/codified-prompt-rule-en… · ★ 122</sub> |
-| 32 | 🇲🇸 [Montserrat](./montserrat.md) | 🟡 69 | 213 | <sub>m3f157O/combine&#95;harvester · ★ 109</sub> |
+| 26 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟡 100 | 804 | <sub>saveourtool/diktat · ★ 571</sub> |
+| 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 791 | <sub>XileHUD/poe&#95;overlay · ★ 153</sub> |
+| 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 773 | <sub>astros3x/Astri · ★ 131</sub> |
+| 29 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟡 63 | 450 | <sub>IanLKaplan/matchingEngine · ★ 119</sub> |
+| 30 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟡 100 | 331 | <sub>peakshift/bitcoin-ux · ★ 42</sub> |
+| 31 | 🇦🇼 [Aruba](./aruba.md) | 🟡 100 | 296 | <sub>heavenaruba/codified-prompt-rule-en… · ★ 122</sub> |
+| 32 | 🇲🇸 [Montserrat](./montserrat.md) | 🟡 72 | 213 | <sub>m3f157O/combine&#95;harvester · ★ 109</sub> |
 | 33 | 🇹🇨 [Turks &amp; Caicos Islands](./turks-caicos-islands.md) | 🟡 50 | 151 | <sub>doobeh/Flask-S3-Uploader · ★ 97</sub> |
 | 34 | 🇻🇨 [St. Vincent &amp; Grenadines](./st-vincent-grenadines.md) | 🟡 88 | 145 | <sub>findonflow/find · ★ 33</sub> |
-| 35 | 🇩🇲 [Dominica](./dominica.md) | 🟡 70 | 68 | <sub>bigmountainideas/socializr · ★ 12</sub> |
+| 35 | 🇩🇲 [Dominica](./dominica.md) | 🟡 97 | 110 | <sub>bigmountainideas/socializr · ★ 12</sub> |
 | 36 | 🇦🇮 [Anguilla](./anguilla.md) | 🟡 31 | 58 | <sub>datahaven-net/epp-python-client · ★ 20</sub> |
-| 37 | 🇸🇽 [Sint Maarten](./sint-maarten.md) | 🟡 23 | 15 | <sub>SxMAbel/web&#95;vulnerabilities&#95;checker · ★ 7</sub> |
+| 37 | 🇸🇽 [Sint Maarten](./sint-maarten.md) | 🟡 31 | 29 | <sub>SxMAbel/web&#95;vulnerabilities&#95;checker · ★ 7</sub> |
 | 38 | 🇻🇮 [U.S. Virgin Islands](./u-s-virgin-islands.md) | 🟡 14 | 2 | <sub>CousinRicky/POV-SpectralRender-mods · ★ 2</sub> |
 | 39 | 🇲🇫 [St. Martin](./st-martin.md) | 🟡 6 | 1 | <sub>Active-Outre-Mer-Dev/sxm-quiz · ★ 1</sub> |
 | 40 | 🇧🇱 [St. Barthélemy](./st-barthelemy.md) | 🟡 4 | — | <sub>bambinafrankriver/bambinafrankriver · ★ 0</sub> |
@@ -294,7 +294,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 10 | 🇧🇴 [Bolivia](./bolivia.md) | 🟡 100 | 16k | <sub>ospfranco/sol · ★ 3.3k</sub> |
 | 11 | 🇬🇫 [French Guiana](./french-guiana.md) | 🟡 72 | 3.3k | <sub>Equim-chan/Mortal · ★ 1.6k</sub> |
 | 12 | 🇬🇾 [Guyana](./guyana.md) | 🟡 100 | 1.4k | <sub>LUCKYS1NGHH/ChillPill-Shell · ★ 244</sub> |
-| 13 | 🇸🇷 [Suriname](./suriname.md) | 🟡 100 | 1.1k | <sub>giannisanni/pulsar · ★ 242</sub> |
+| 13 | 🇸🇷 [Suriname](./suriname.md) | 🟡 100 | 1.2k | <sub>giannisanni/pulsar · ★ 242</sub> |
 | 14 | 🇫🇰 [Falkland Islands](./falkland-islands.md) | 🟡 15 | 6 | <sub>hewn-py/hewn · ★ 2</sub> |
 
 ### 🌏 Oceania
@@ -305,27 +305,27 @@ Countries are grouped by region and sorted by the combined stars of each country
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇦🇺 [Australia](./australia.md) | 🟢 100 | 1.4M | <sub>jesseduffield/lazygit · ★ 84k</sub> |
 | 2 | 🇳🇿 [New Zealand](./new-zealand.md) | 🟢 100 | 390k | <sub>portainer/portainer · ★ 39k</sub> |
-| 3 | 🇦🇸 [American Samoa](./american-samoa.md) | 🟡 90 | 40k | <sub>neoclide/coc.nvim · ★ 25k</sub> |
+| 3 | 🇦🇸 [American Samoa](./american-samoa.md) | 🟡 100 | 40k | <sub>neoclide/coc.nvim · ★ 25k</sub> |
 | 4 | 🇲🇭 [Marshall Islands](./marshall-islands.md) | 🟡 100 | 8.1k | <sub>hashgraph-online/awesome-codex-plug… · ★ 1.7k</sub> |
 | 5 | 🇨🇽 [Christmas Island](./christmas-island.md) | 🟡 100 | 2.8k | <sub>MateriiApps/OpenCord · ★ 1.3k</sub> |
-| 6 | 🇫🇯 [Fiji](./fiji.md) | 🟡 100 | 2.7k | <sub>mucsbr/ppt-agent-workflow-san · ★ 662</sub> |
-| 7 | 🇳🇨 [New Caledonia](./new-caledonia.md) | 🟡 100 | 2.2k | <sub>darwiin/yaac-another-awesome-cv · ★ 1.1k</sub> |
+| 6 | 🇫🇯 [Fiji](./fiji.md) | 🟡 100 | 2.8k | <sub>mucsbr/ppt-agent-workflow-san · ★ 662</sub> |
+| 7 | 🇳🇨 [New Caledonia](./new-caledonia.md) | 🟡 100 | 2.3k | <sub>darwiin/yaac-another-awesome-cv · ★ 1.1k</sub> |
 | 8 | 🇵🇫 [French Polynesia](./french-polynesia.md) | 🟡 100 | 1.8k | <sub>ch4mpy/spring-addons · ★ 673</sub> |
 | 9 | 🇹🇴 [Tonga](./tonga.md) | 🟡 48 | 1.1k | <sub>Cartus/Automated-Fact-Checking-Reso… · ★ 578</sub> |
-| 10 | 🇸🇧 [Solomon Islands](./solomon-islands.md) | 🟡 96 | 468 | <sub>h-a-s-k/clewd · ★ 127</sub> |
+| 10 | 🇸🇧 [Solomon Islands](./solomon-islands.md) | 🟡 100 | 469 | <sub>h-a-s-k/clewd · ★ 127</sub> |
 | 11 | 🇹🇰 [Tokelau](./tokelau.md) | 🟡 35 | 250 | <sub>duboviy/minicache · ★ 79</sub> |
-| 12 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟡 100 | 212 | <sub>n30dyn4m1c/gold-pro-scalper · ★ 39</sub> |
+| 12 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟡 100 | 228 | <sub>n30dyn4m1c/gold-pro-scalper · ★ 39</sub> |
 | 13 | 🇫🇲 [Micronesia](./micronesia.md) | 🟡 21 | 183 | <sub>MotherSphere/NIKKE-Launcher-Check · ★ 119</sub> |
 | 14 | 🇺🇲 [U.S. Outlying Islands](./u-s-outlying-islands.md) | 🟡 29 | 100 | <sub>realjarvis69/NintenDeck · ★ 24</sub> |
-| 15 | 🇬🇺 [Guam](./guam.md) | 🟡 100 | 62 | <sub>ThaumX/Accidental-Woman-Public · ★ 13</sub> |
+| 15 | 🇬🇺 [Guam](./guam.md) | 🟡 100 | 63 | <sub>ThaumX/Accidental-Woman-Public · ★ 13</sub> |
 | 16 | 🇵🇳 [Pitcairn Islands](./pitcairn-islands.md) | 🟡 6 | 59 | <sub>gsouf/google-url · ★ 57</sub> |
-| 17 | 🇨🇰 [Cook Islands](./cook-islands.md) | 🟡 48 | 53 | <sub>cacamelio/fatality-source-fixed · ★ 24</sub> |
-| 18 | 🇻🇺 [Vanuatu](./vanuatu.md) | 🟡 68 | 52 | <sub>alfnitacoder/FB-AutoPasswordGen-Bru… · ★ 31</sub> |
-| 19 | 🇼🇸 [Samoa](./samoa.md) | 🟡 37 | 43 | <sub>njustup70/Reactor70 · ★ 8</sub> |
-| 20 | 🇹🇻 [Tuvalu](./tuvalu.md) | 🟡 23 | 39 | <sub>maid-zone/soundcloak · ★ 27</sub> |
+| 17 | 🇼🇸 [Samoa](./samoa.md) | 🟡 53 | 55 | <sub>njustup70/Reactor70 · ★ 8</sub> |
+| 18 | 🇹🇻 [Tuvalu](./tuvalu.md) | 🟡 52 | 55 | <sub>maid-zone/soundcloak · ★ 27</sub> |
+| 19 | 🇨🇰 [Cook Islands](./cook-islands.md) | 🟡 48 | 53 | <sub>cacamelio/fatality-source-fixed · ★ 24</sub> |
+| 20 | 🇻🇺 [Vanuatu](./vanuatu.md) | 🟡 68 | 52 | <sub>alfnitacoder/FB-AutoPasswordGen-Bru… · ★ 31</sub> |
 | 21 | 🇳🇷 [Nauru](./nauru.md) | 🟡 39 | 22 | <sub>Melonbwead/lucky-zsh-theme · ★ 11</sub> |
-| 22 | 🇲🇵 [Northern Mariana Islands](./northern-mariana-islands.md) | 🟡 19 | 17 | <sub>raipay/chronik · ★ 5</sub> |
-| 23 | 🇵🇼 [Palau](./palau.md) | 🟡 17 | 15 | <sub>tekinged/missing · ★ 8</sub> |
+| 22 | 🇵🇼 [Palau](./palau.md) | 🟡 19 | 21 | <sub>tekinged/missing · ★ 8</sub> |
+| 23 | 🇲🇵 [Northern Mariana Islands](./northern-mariana-islands.md) | 🟡 19 | 17 | <sub>raipay/chronik · ★ 5</sub> |
 | 24 | 🇨🇨 [Cocos (Keeling) Islands](./cocos-keeling-islands.md) | 🟡 7 | 13 | <sub>rohwid/auto-nvidia-cuda-driver · ★ 6</sub> |
 | 25 | 🇳🇺 [Niue](./niue.md) | 🟡 10 | 11 | <sub>ggai3/contrib-pool-3-346 · ★ 5</sub> |
 | 26 | 🇰🇮 [Kiribati](./kiribati.md) | 🟡 24 | 10 | <sub>PAJO-egg/ancient&#95;defense · ★ 4</sub> |
@@ -341,7 +341,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 1 | 🇦🇶 [Antarctica](./antarctica.md) | 🟢 100 | 93k | <sub>MarlinFirmware/Marlin · ★ 18k</sub> |
 | 2 | 🇬🇸 [South Georgia &amp; South Sandwich Islands](./south-georgia-south-sandwich-islands.md) | 🟡 42 | 1.1k | <sub>Autossh/autossh · ★ 635</sub> |
 | 3 | 🇭🇲 [Heard &amp; McDonald Islands](./heard-mcdonald-islands.md) | 🟡 34 | 283 | <sub>WildChickenUniversity/WildChickenUn… · ★ 127</sub> |
-| 4 | 🇧🇻 [Bouvet Island](./bouvet-island.md) | 🟡 33 | 138 | <sub>KirarinSnow/Google-Code-Jam · ★ 82</sub> |
+| 4 | 🇧🇻 [Bouvet Island](./bouvet-island.md) | 🟡 38 | 144 | <sub>KirarinSnow/Google-Code-Jam · ★ 82</sub> |
 | 5 | 🇹🇫 [French Southern Territories](./french-southern-territories.md) | 🟡 39 | 74 | <sub>seeschloss/jus · ★ 17</sub> |
 
 ## 🔤 A–Z index

@@ -353,374 +353,374 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/twice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twice/sublimetext-rails-snippets"><b>twice/sublimetext-rails-snippets</b></a><br><sub>My rails related snippets for sublime text 2.</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/Abel-Moremi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abel-Moremi/covid-info-bw"><b>Abel-Moremi/covid-info-bw</b></a><br><sub>Progressive Web-app that shows data and information relating to Covid-19 in Botswana</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/kalungia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalungia/How-to-Install-Odoo-on-Ubuntu-20.04-LTS"><b>kalungia/How-to-Install-Odoo-on-Ubuntu-20.04-LTS</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/mitp0sh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitp0sh/gath"><b>mitp0sh/gath</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Goitseone-Themba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Goitseone-Themba/git-thing"><b>Goitseone-Themba/git-thing</b></a><br><sub>cli to manage a swarm of git profiles</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/mwmiller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwmiller/excon"><b>mwmiller/excon</b></a><br><sub>Identicons in Elixir</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/DevMunashe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevMunashe/Farmsyt"><b>DevMunashe/Farmsyt</b></a><br><sub>A Flutter based farm management tool to capture and receive farm data real-time</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/mwmiller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwmiller/mnemonex"><b>mwmiller/mnemonex</b></a><br><sub>Mnemonicode in Elixir</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/Chalebgwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalebgwa/kkfx"><b>Chalebgwa/kkfx</b></a><br><sub>forex app for kingofkingsforex.com using flutter</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Ed1ezac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ed1ezac/soul_mate"><b>Ed1ezac/soul&#95;mate</b></a><br><sub>A mobile dating app that suggests matches based on common interests.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/EngNormie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EngNormie/Projects-Portfolio"><b>EngNormie/Projects-Portfolio</b></a><br><sub>Portfolio of my selected projects in Data Science, Data Analysis, Artificial Intelligence, Business Process Automation,…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/mwmiller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwmiller/exoddic"><b>mwmiller/exoddic</b></a><br><sub>Odds handing for Elixir</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/mwmiller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwmiller/watusi"><b>mwmiller/watusi</b></a><br><sub>Elixir WAT to WASM</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>WebAssembly</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/SandileDesmondMfazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SandileDesmondMfazi/FB_Group_Posts_Scraper"><b>SandileDesmondMfazi/FB&#95;Group&#95;Posts&#95;Scraper</b></a><br><sub>Python script to scrape posts from the ConsumerWatchdogBW Facebook group. Extracts author, content, reactions, and comm…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/the-dezeray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-dezeray/harvest-engine"><b>the-dezeray/harvest-engine</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/WyvernPirate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WyvernPirate/Employee-Training-Portal"><b>WyvernPirate/Employee-Training-Portal</b></a><br><sub>Web application for automotive spare parts company&#39;s employee training portal</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/INNOVATION-CLUB-BIUST.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/INNOVATION-CLUB-BIUST/potatoes"><b>INNOVATION-CLUB-BIUST/potatoes</b></a><br><sub>the club website</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Kayne103.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kayne103/Ngaka473"><b>Kayne103/Ngaka473</b></a><br><sub>Doctor/patient management web app</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/NjabuloJf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NjabuloJf/Njabulo-Jb"><b>NjabuloJf/Njabulo-Jb</b></a><br><sub>Njabulo! That&#39;s a beautiful name. What&#39;s the bot&#39;s purpose? Customer support, entertainment, or something else? To get…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/anothermorena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anothermorena/COVID-19-CDD"><b>anothermorena/COVID-19-CDD</b></a><br><sub>This an attempt to find an FDA approved compound or molecule that will inhibit the function of SARS-CoV2.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/botswana-harvard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/botswana-harvard/dmis-astm"><b>botswana-harvard/dmis-astm</b></a><br><sub>Export result data from the DMIS LIS as ASTM.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/innovateium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/innovateium/paygate-js-demo"><b>innovateium/paygate-js-demo</b></a><br><sub>A quick Javascript demo of the PayGate payment gateway integration</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/MooketsiMagwaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MooketsiMagwaza/GlassHID"><b>MooketsiMagwaza/GlassHID</b></a><br><sub>Turn an Android phone into an offline Bluetooth keyboard, trackpad, media remote, and gamepad.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/programmergeek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/programmergeek/CSI315Assignment2"><b>programmergeek/CSI315Assignment2</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Segwabekgomotso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Segwabekgomotso/network-security-notes"><b>Segwabekgomotso/network-security-notes</b></a><br><sub>BSc Student in Network Security &amp; Computer Forensics &#124; Python, Linux, Networking, Digital Forensics &#124; Aspiring Cybersec…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/UnityNdimande.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UnityNdimande/BUAN-INNOVATIONS-AND-RESEARCH-SOCIETY-WEBSITE"><b>UnityNdimande/BUAN-INNOVATIONS-AND-RESEARCH-SOCIETY-WEBSITE</b></a><br><sub>BIRS</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/arnold402.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arnold402/DSI-Capstone-Project"><b>arnold402/DSI-Capstone-Project</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/AubreyOlefile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AubreyOlefile/VST-Audio-Releases"><b>AubreyOlefile/VST-Audio-Releases</b></a><br><sub>VST Audio Plugin For Unreal Engine 5 releases</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Blackytuvavwene.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blackytuvavwene/waterburg-safaris"><b>Blackytuvavwene/waterburg-safaris</b></a><br><sub>Waterburg Safaris website development project</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/ChinyangaTL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChinyangaTL/react-todo"><b>ChinyangaTL/react-todo</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Deirdre24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Deirdre24/Data-Analysis-Portfolio"><b>Deirdre24/Data-Analysis-Portfolio</b></a><br><sub>Portfolio</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/DippsDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DippsDev/AR-InvestTech"><b>DippsDev/AR-InvestTech</b></a><br><sub>Full-stack multi-strategy MetaTrader 5 trading system. Silver Bullet, Trendline, and Mutanabby run concurrently across…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/DippsDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DippsDev/balance-checker-bot"><b>DippsDev/balance-checker-bot</b></a><br><sub>Automated bots for monitoring balances</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/ditirodt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ditirodt/PyCon-Africa-Mole-National-Park"><b>ditirodt/PyCon-Africa-Mole-National-Park</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/godwillmonthe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godwillmonthe/BabyBuy"><b>godwillmonthe/BabyBuy</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/GoitsemangLebane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoitsemangLebane/Portfolio"><b>GoitsemangLebane/Portfolio</b></a><br><sub>My personal Portfolio Website</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/kabelolaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kabelolaw/Linear-Controller-for-Autonomous-Vehicle-Lane-Keeping-Matlab-Demonstration-linear-bicycle-model"><b>kabelolaw/Linear-Controller-for-Autonomous-Vehicle-Lane-Keeping-Matlab-Demonstration-linear-bicycle-model</b></a><br><sub>A EEEN 411 Assignment about Linear Controller for Autonomous Vehicle Lane-Keeping: Matlab/Simulink Demonstration – line…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/kgosipako419-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kgosipako419-oss/INDUSTRIAL-MACHINE-HEALTH-MONITORING-SYSTEM"><b>kgosipako419-oss/INDUSTRIAL-MACHINE-HEALTH-MONITORING-SYSTEM</b></a><br><sub>The project designs and simulates a complete end-to-end telemetry and remote monitoring system using Python, applied to…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/kingbaaitse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kingbaaitse/freight-rate-ml"><b>kingbaaitse/freight-rate-ml</b></a><br><sub>Freight rate prediction with LightGBM: 5.46% error on a time-forward holdout, with validation predictions, December lan…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Kobamo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kobamo/Credit-Risk-Analysis"><b>Kobamo/Credit-Risk-Analysis</b></a><br><sub>Credit risk analysis using the LASSO, Random Forests and the SMOTE technique for balancing</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/loag0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loag0/brAInwave"><b>loag0/brAInwave</b></a><br><sub>A smart study planner that uses AI and machine learning (buzzwords I know) to suggest optimal times for studying in ord…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/ManBizzy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ManBizzy/bocra-website"><b>ManBizzy/bocra-website</b></a><br><sub>A complete, modern, production-ready website for the Botswana Communications Regulatory Authority (BOCRA), featuring a…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/mwmiller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwmiller/equivalex"><b>mwmiller/equivalex</b></a><br><sub>Polymorphic constant time comparisons in Elixir</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/mwmiller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwmiller/highwire"><b>mwmiller/highwire</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/mwmiller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwmiller/lob_ex"><b>mwmiller/lob&#95;ex</b></a><br><sub>Length-Object-Binary (LOB) Packet Encoding (Elixir)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/mwmiller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwmiller/painstaking"><b>mwmiller/painstaking</b></a><br><sub>Bet stake sizing in Elixir</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/nbonolok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nbonolok/BoardGame"><b>nbonolok/BoardGame</b></a><br><sub>Mhele: African Strategic board game written entirely in Java ,This game can be played by 2 opponent with the aim of cap…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
+<td><img src="https://github.com/oarabilekoore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oarabilekoore/metro"><b>oarabilekoore/metro</b></a><br><sub>A state-managment, ui authoring plugin for DroidScript Hybrid.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/ofilemfetane10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ofilemfetane10/mds-clinical-care-burden"><b>ofilemfetane10/mds-clinical-care-burden</b></a><br><sub>Analysis of clinical care burden in U.S. nursing homes using CMS Minimum Data Set (MDS) frequency data. Explores state-…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Onkgopotse007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Onkgopotse007/Fate-Phantasm-BW-Ghost-touch"><b>Onkgopotse007/Fate-Phantasm-BW-Ghost-touch</b></a><br><sub>Introductory video here https://youtube.com/shorts/a34hN0pC3dg?feature=share</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/phakow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phakow/Re-mmogo-backend"><b>phakow/Re-mmogo-backend</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TSQL</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/PolaroidZone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PolaroidZone/YTFam"><b>PolaroidZone/YTFam</b></a><br><sub>Customized YouTube Clone using ejs, java script, node.js and mongoDB</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>EJS</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/programmer-kgotso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/programmer-kgotso/SuitCase"><b>programmer-kgotso/SuitCase</b></a><br><sub>Suitcase Appication with android studio</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/SirBarson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SirBarson/valentinebarson"><b>SirBarson/valentinebarson</b></a><br><sub>This is my personal website</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Tlotlo-pat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tlotlo-pat/Thothi_Botshelo_Water-Quality-of-Botswana-Dams"><b>Tlotlo-pat/Thothi&#95;Botshelo&#95;Water-Quality-of-Botswana-Dams</b></a><br><sub>A Node Red application to show water quality reports dashboard for Botswana Dams</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Elixir | 20 | ████████ | 117 | #8 <a href="https://github.com/mwmiller/ed25519_ex">mwmiller/ed25519&#95;ex</a> |
 | JavaScript | 11 | ████▍ | 189 | #4 <a href="https://github.com/NjabuloJ/Njabulo-Jb">NjabuloJ/Njabulo-Jb</a> |
-| No language detected | 11 | ████▍ | 72 | #9 <a href="https://github.com/kalungia/How-to-Install-ERPNext-on-Ubuntu-22.04-LTS">kalungia/How-to-Install-ERPNext-on-Ubun…</a> |
+| No language detected | 11 | ████▍ | 74 | #9 <a href="https://github.com/kalungia/How-to-Install-ERPNext-on-Ubuntu-22.04-LTS">kalungia/How-to-Install-ERPNext-on-Ubun…</a> |
 | Python | 11 | ████▍ | 39 | #22 <a href="https://github.com/twice/poodpy">twice/poodpy</a> |
 | TypeScript | 10 | ████ | 1.3k | #1 <a href="https://github.com/darula-hpp/shimmer-from-structure">darula-hpp/shimmer-from-structure</a> |
 | Jupyter Notebook | 8 | ███▎ | 27 | #16 <a href="https://github.com/BegangN/Phishing-Website-Detection-using-Machine-Learning">BegangN/Phishing-Website-Detection-usin…</a> |
@@ -745,14 +745,14 @@
 | Shell | 1 | ▍ | 93 | #3 <a href="https://github.com/Fuzzworth/alx_test_suite">Fuzzworth/alx&#95;test&#95;suite</a> |
 | ShaderLab | 1 | ▍ | 8 | #21 <a href="https://github.com/DogFingerStudios/saintaveline">DogFingerStudios/saintaveline</a> |
 | CSS | 1 | ▍ | 5 | #33 <a href="https://github.com/GovanDBT/Prep">GovanDBT/Prep</a> |
-| Vue | 1 | ▍ | 3 | #48 <a href="https://github.com/Abel-Moremi/covid-info-bw">Abel-Moremi/covid-info-bw</a> |
-| WebAssembly | 1 | ▍ | 3 | #59 <a href="https://github.com/mwmiller/watusi">mwmiller/watusi</a> |
-| C# | 1 | ▍ | 2 | #95 <a href="https://github.com/Onkgopotse007/Fate-Phantasm-BW-Ghost-touch">Onkgopotse007/Fate-Phantasm-BW-Ghost-to…</a> |
-| EJS | 1 | ▍ | 2 | #97 <a href="https://github.com/PolaroidZone/YTFam">PolaroidZone/YTFam</a> |
-| MATLAB | 1 | ▍ | 2 | #83 <a href="https://github.com/kabelolaw/Linear-Controller-for-Autonomous-Vehicle-Lane-Keeping-Matlab-Demonstration-linear-bicycle-model">kabelolaw/Linear-Controller-for-Autonom…</a> |
-| PHP | 1 | ▍ | 2 | #70 <a href="https://github.com/programmergeek/CSI315Assignment2">programmergeek/CSI315Assignment2</a> |
-| R | 1 | ▍ | 2 | #86 <a href="https://github.com/Kobamo/Credit-Risk-Analysis">Kobamo/Credit-Risk-Analysis</a> |
-| TSQL | 1 | ▍ | 2 | #96 <a href="https://github.com/phakow/Re-mmogo-backend">phakow/Re-mmogo-backend</a> |
+| Vue | 1 | ▍ | 3 | #49 <a href="https://github.com/Abel-Moremi/covid-info-bw">Abel-Moremi/covid-info-bw</a> |
+| WebAssembly | 1 | ▍ | 3 | #60 <a href="https://github.com/mwmiller/watusi">mwmiller/watusi</a> |
+| C# | 1 | ▍ | 2 | #97 <a href="https://github.com/Onkgopotse007/Fate-Phantasm-BW-Ghost-touch">Onkgopotse007/Fate-Phantasm-BW-Ghost-to…</a> |
+| EJS | 1 | ▍ | 2 | #99 <a href="https://github.com/PolaroidZone/YTFam">PolaroidZone/YTFam</a> |
+| MATLAB | 1 | ▍ | 2 | #84 <a href="https://github.com/kabelolaw/Linear-Controller-for-Autonomous-Vehicle-Lane-Keeping-Matlab-Demonstration-linear-bicycle-model">kabelolaw/Linear-Controller-for-Autonom…</a> |
+| PHP | 1 | ▍ | 2 | #71 <a href="https://github.com/programmergeek/CSI315Assignment2">programmergeek/CSI315Assignment2</a> |
+| R | 1 | ▍ | 2 | #87 <a href="https://github.com/Kobamo/Credit-Risk-Analysis">Kobamo/Credit-Risk-Analysis</a> |
+| TSQL | 1 | ▍ | 2 | #98 <a href="https://github.com/phakow/Re-mmogo-backend">phakow/Re-mmogo-backend</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- 139 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

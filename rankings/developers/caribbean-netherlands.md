@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../caribbean-netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 61</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 48</sub> | <a href="../contributors/caribbean-netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 11</sub></a> |
+| <a href="../caribbean-netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 63</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 48</sub> | <a href="../contributors/caribbean-netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 11</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>48</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;218 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>48</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;218 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BQ.json">JSON</a>
 
 </div>
 

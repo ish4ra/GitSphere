@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>151</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;306k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>151</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;313k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SE.json">JSON</a>
 
 </div>
 
@@ -35,21 +35,21 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/juliusmarminge"><img src="https://avatars.githubusercontent.com/u/51714798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliusmarminge"><b>Julius Marminge</b></a><br><sub>&#64;juliusmarminge · 4,355 followers</sub></td>
-<td align="right"><b>17,428</b></td>
-<td align="right">9,387</td>
-<td align="right">7,418</td>
-<td align="right">403</td>
-<td align="right">179</td>
+<td><a href="https://github.com/juliusmarminge"><img src="https://avatars.githubusercontent.com/u/51714798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliusmarminge"><b>Julius Marminge</b></a><br><sub>&#64;juliusmarminge · 4,360 followers</sub></td>
+<td align="right"><b>22,307</b></td>
+<td align="right">13,117</td>
+<td align="right">8,559</td>
+<td align="right">402</td>
+<td align="right">189</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jolars"><img src="https://avatars.githubusercontent.com/u/13087841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jolars"><b>Johan Larsson</b></a><br><sub>&#64;jolars · 147 followers</sub></td>
-<td align="right"><b>15,854</b></td>
-<td align="right">14,547</td>
-<td align="right">936</td>
-<td align="right">73</td>
-<td align="right">195</td>
+<td align="right"><b>17,394</b></td>
+<td align="right">16,020</td>
+<td align="right">1,010</td>
+<td align="right">70</td>
+<td align="right">192</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/fornwall"><img src="https://avatars.githubusercontent.com/u/277251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fornwall"><b>Fredrik Fornwall</b></a><br><sub>&#64;fornwall · 2,603 followers</sub></td>
+<td><a href="https://github.com/fornwall"><img src="https://avatars.githubusercontent.com/u/277251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fornwall"><b>Fredrik Fornwall</b></a><br><sub>&#64;fornwall · 2,602 followers</sub></td>
 <td align="right"><b>6,117</b></td>
 <td align="right">5,176</td>
 <td align="right">833</td>
@@ -611,21 +611,21 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/djui"><img src="https://avatars.githubusercontent.com/u/99752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djui"><b>Uwe Dauernheim</b></a><br><sub>&#64;djui · 117 followers</sub></td>
+<td align="right"><b>975</b></td>
+<td align="right">723</td>
+<td align="right">215</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/etnt"><img src="https://avatars.githubusercontent.com/u/5860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/etnt"><b>Torbjörn Törnkvist</b></a><br><sub>&#64;etnt · 163 followers</sub></td>
 <td align="right"><b>955</b></td>
 <td align="right">874</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">22</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/djui"><img src="https://avatars.githubusercontent.com/u/99752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djui"><b>Uwe Dauernheim</b></a><br><sub>&#64;djui · 117 followers</sub></td>
-<td align="right"><b>875</b></td>
-<td align="right">654</td>
-<td align="right">184</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -996,7 +996,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Max](https://github.com/onmax) <sub>&#64;onmax</sub> | **9,403** | #1 |
-| 🥈 | [Julius Marminge](https://github.com/juliusmarminge) <sub>&#64;juliusmarminge</sub> | **7,418** | #2 |
+| 🥈 | [Julius Marminge](https://github.com/juliusmarminge) <sub>&#64;juliusmarminge</sub> | **8,559** | #2 |
 | 🥉 | [Mattias Karlsson](https://github.com/devlead) <sub>&#64;devlead</sub> | **3,769** | #6 |
 | 4 | [Vadim Peretokin](https://github.com/vadi2) <sub>&#64;vadi2</sub> | **3,664** | #7 |
 | 5 | [hamed](https://github.com/HamedMP) <sub>&#64;HamedMP</sub> | **1,922** | #10 |
@@ -1019,7 +1019,7 @@
 | 4 | [Björn Ritzl](https://github.com/britzl) <sub>&#64;britzl</sub> | **437** | #55 |
 | 5 | [Daniel Bevenius](https://github.com/danbev) <sub>&#64;danbev</sub> | **433** | #57 |
 | 6 | [Phil Ewels](https://github.com/ewels) <sub>&#64;ewels</sub> | **407** | #18 |
-| 7 | [Julius Marminge](https://github.com/juliusmarminge) <sub>&#64;juliusmarminge</sub> | **403** | #2 |
+| 7 | [Julius Marminge](https://github.com/juliusmarminge) <sub>&#64;juliusmarminge</sub> | **402** | #2 |
 | 8 | [Olle Jonsson](https://github.com/olleolleolle) <sub>&#64;olleolleolle</sub> | **356** | #50 |
 | 9 | [Kévin Gomez](https://github.com/K-Phoen) <sub>&#64;K-Phoen</sub> | **304** | #60 |
 | 10 | [Joachim Wiberg](https://github.com/troglobit) <sub>&#64;troglobit</sub> | **295** | #27 |

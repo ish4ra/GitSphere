@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>618</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>618</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LA.json">JSON</a>
 
 </div>
 
@@ -790,7 +790,7 @@
 | 156 | [Phonekham](https://github.com/Phonekham) <sub>&#64;Phonekham</sub> | **3** | 103 | <sub>Vientiane/Laos</sub> |
 | 157 | [Nanthavath Vongsouna](https://github.com/Nanthavath) <sub>&#64;Nanthavath</sub> | **3** | 52 | <sub>Laos</sub> |
 | 158 | [Khampasith Chanthavong](https://github.com/mounoydev) <sub>&#64;mounoydev</sub> | **3** | 47 | <sub>Laos,Vientiane</sub> |
-| 159 | [ITNE](https://github.com/itne04) <sub>&#64;itne04</sub> | **3** | 38 | <sub>Laos</sub> |
+| 159 | [blurhyun](https://github.com/blurhyun) <sub>&#64;blurhyun</sub> | **3** | 39 | <sub>Laos</sub> |
 | 160 | [Kicks Me](https://github.com/Kicks-Me) <sub>&#64;Kicks-Me</sub> | **3** | 38 | <sub>Laos</sub> |
 | 161 | [Korivsed YOTSAIY](https://github.com/korvised) <sub>&#64;korvised</sub> | **3** | 33 | <sub>Vientiane, LAOS</sub> |
 | 162 | [Maxon Torres](https://github.com/maxontorres) <sub>&#64;maxontorres</sub> | **3** | 30 | <sub>Vientiane, Laos</sub> |

@@ -6,9 +6,9 @@
 "terms": {"count":44,"fingerprint":"44:eba96d2"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Montenegro","kind":"users","queue":[{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:47:32.384Z","stats":{"splits":26,"leaves":26,"pages":34}},
+"active": {"term":"Montenegro","kind":"users","queue":[{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:47:32.384Z","stats":{"splits":27,"leaves":27,"pages":39}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":60,"pages":34,"accounts":625},
+"stats": {"requests":66,"pages":39,"accounts":855},
 "updatedAt": "2026-11-23T12:47:32.384Z"
 }

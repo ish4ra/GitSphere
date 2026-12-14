@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟡 852</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 127</sub> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 127</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,6 +116,15 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/hamid-tlailia"><img src="https://avatars.githubusercontent.com/u/85803081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamid-tlailia"><b>Hamid Tlailia</b></a><br><sub>&#64;hamid-tlailia · 0 followers</sub></td>
+<td align="right"><b>654</b></td>
+<td align="right">498</td>
+<td align="right">125</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/kasif1234"><img src="https://avatars.githubusercontent.com/u/166394641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasif1234"><b>Mohammad Kashif</b></a><br><sub>&#64;kasif1234 · 3 followers</sub></td>
 <td align="right"><b>613</b></td>
 <td align="right">593</td>
@@ -124,20 +133,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/MohmedAlamen"><img src="https://avatars.githubusercontent.com/u/116463187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohmedAlamen"><b>Mohamed Alamen</b></a><br><sub>&#64;MohmedAlamen · 0 followers</sub></td>
 <td align="right"><b>590</b></td>
 <td align="right">579</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/hamid-tlailia"><img src="https://avatars.githubusercontent.com/u/85803081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamid-tlailia"><b>Hamid Tlailia</b></a><br><sub>&#64;hamid-tlailia · 0 followers</sub></td>
-<td align="right"><b>567</b></td>
-<td align="right">433</td>
-<td align="right">104</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/zahidchoudhury"><img src="https://avatars.githubusercontent.com/u/29434392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zahidchoudhury"><b>M Zahid Choudhury</b></a><br><sub>&#64;zahidchoudhury · 155 followers</sub></td>
+<td><a href="https://github.com/zahidchoudhury"><img src="https://avatars.githubusercontent.com/u/29434392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zahidchoudhury"><b>M Zahid Choudhury</b></a><br><sub>&#64;zahidchoudhury · 154 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">57</td>
 <td align="right">0</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/IamYeasinArafat"><img src="https://avatars.githubusercontent.com/u/142069632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IamYeasinArafat"><b>Yeasin Arafat Rafio</b></a><br><sub>&#64;IamYeasinArafat · 3 followers</sub></td>
+<td><a href="https://github.com/IamYeasinArafat"><img src="https://avatars.githubusercontent.com/u/142069632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IamYeasinArafat"><b>Yeasin Arafat Rafio</b></a><br><sub>&#64;IamYeasinArafat · 2 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">45</td>
 <td align="right">0</td>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/Xset-Gg"><img src="https://avatars.githubusercontent.com/u/256999975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xset-Gg"><b>Awab Rehman</b></a><br><sub>&#64;Xset-Gg · 1 followers</sub></td>
+<td><a href="https://github.com/Xset-Gg"><img src="https://avatars.githubusercontent.com/u/256999975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xset-Gg"><b>Awab Abdul Rehman</b></a><br><sub>&#64;Xset-Gg · 1 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">20</td>
 <td align="right">1</td>
@@ -975,7 +975,7 @@
 | 🥈 | [Tamer](https://github.com/Tamoura) <sub>&#64;Tamoura</sub> | **590** | #2 |
 | 🥉 | [M.F.M Fazrin](https://github.com/nirzaf) <sub>&#64;nirzaf</sub> | **528** | #1 |
 | 4 | [Abdalle Ali](https://github.com/Abdalestar) <sub>&#64;Abdalestar</sub> | **236** | #16 |
-| 5 | [Hamid Tlailia](https://github.com/hamid-tlailia) <sub>&#64;hamid-tlailia</sub> | **104** | #13 |
+| 5 | [Hamid Tlailia](https://github.com/hamid-tlailia) <sub>&#64;hamid-tlailia</sub> | **125** | #11 |
 | 6 | [Abdulwaarith](https://github.com/abdulwaarith0) <sub>&#64;abdulwaarith0</sub> | **96** | #5 |
 | 7 | [Akash G Krishnan](https://github.com/akashgk) <sub>&#64;akashgk</sub> | **62** | #23 |
 | 8 | [Muhammad Qazi](https://github.com/muhammadqazi) <sub>&#64;muhammadqazi</sub> | **60** | #6 |
@@ -1024,7 +1024,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 852 discovered developers (693 awaiting measurement).
+- **Measured:** 159 of 1,012 discovered developers (853 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 43 in round 1.

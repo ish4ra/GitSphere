@@ -153,11 +153,11 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Sn0wAlice"><img src="https://avatars.githubusercontent.com/u/38856824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sn0wAlice"><b>Alice Snow</b></a><br><sub>&#64;Sn0wAlice · 258 followers</sub></td>
-<td align="right"><b>1,037</b></td>
-<td align="right">1,000</td>
-<td align="right">12</td>
+<td align="right"><b>1,124</b></td>
+<td align="right">1,072</td>
+<td align="right">24</td>
 <td align="right">0</td>
-<td align="right">3</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/boringthegod"><img src="https://avatars.githubusercontent.com/u/43401595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boringthegod"><b>Pierre</b></a><br><sub>&#64;boringthegod · 158 followers</sub></td>
+<td><a href="https://github.com/boringthegod"><img src="https://avatars.githubusercontent.com/u/43401595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boringthegod"><b>Pierre</b></a><br><sub>&#64;boringthegod · 157 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">15</td>
 <td align="right">0</td>

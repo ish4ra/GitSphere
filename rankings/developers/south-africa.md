@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;106k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;106k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZA.json">JSON</a>
 
 </div>
 
@@ -749,29 +749,29 @@
 | 115 | [Jessel Sookha](https://github.com/jesselsookha) <sub>&#64;jesselsookha</sub> | **162** | 91 | <sub>Johannesburg</sub> |
 | 116 | [Nametsego&#39;](https://github.com/nametsego) <sub>&#64;nametsego</sub> | **160** | 100 | <sub>South Africa</sub> |
 | 117 | [Taliesin Beynon](https://github.com/taliesinb) <sub>&#64;taliesinb</sub> | **159** | 61 | <sub>Cape Town</sub> |
-| 118 | [Jacques Marneweck](https://github.com/jacques) <sub>&#64;jacques</sub> | **158** | 423 | <sub>Cape Town, South Africa</sub> |
-| 119 | [Papi](https://github.com/itsayopapi) <sub>&#64;itsayopapi</sub> | **158** | 84 | <sub>Pretoria</sub> |
-| 120 | [Khulyso John](https://github.com/KhulisoJohn) <sub>&#64;KhulisoJohn</sub> | **157** | 14 | <sub>Fripp, Limpopo</sub> |
-| 121 | [Lehlohonolo Radebe D](https://github.com/VaporFoxLash) <sub>&#64;VaporFoxLash</sub> | **156** | 88 | <sub>South Africa.</sub> |
-| 122 | [Richard Larkin](https://github.com/Zen-CODE) <sub>&#64;Zen-CODE</sub> | **155** | 11 | <sub>South Africa</sub> |
+| 118 | [Papi](https://github.com/itsayopapi) <sub>&#64;itsayopapi</sub> | **158** | 84 | <sub>Pretoria</sub> |
+| 119 | [Jacques Marneweck](https://github.com/jacques) <sub>&#64;jacques</sub> | **157** | 423 | <sub>Cape Town, South Africa</sub> |
+| 120 | [Lehlohonolo Radebe D](https://github.com/VaporFoxLash) <sub>&#64;VaporFoxLash</sub> | **156** | 88 | <sub>South Africa.</sub> |
+| 121 | [Richard Larkin](https://github.com/Zen-CODE) <sub>&#64;Zen-CODE</sub> | **155** | 11 | <sub>South Africa</sub> |
+| 122 | [tumi.jane](https://github.com/Boitumelo29) <sub>&#64;Boitumelo29</sub> | **154** | 63 | <sub>Gauteng</sub> |
 | 123 | [Greg Zaal](https://github.com/gregzaal) <sub>&#64;gregzaal</sub> | **154** | 22 | <sub>South Africa</sub> |
-| 124 | [Waqas Karim CCIE](https://github.com/waqaskarimccie) <sub>&#64;waqaskarimccie</sub> | **154** | 10 | <sub>Johannesburg, South Africa</sub> |
-| 125 | [tumi.jane](https://github.com/Boitumelo29) <sub>&#64;Boitumelo29</sub> | **152** | 63 | <sub>Gauteng</sub> |
-| 126 | [Dawie van Lill](https://github.com/DawievLill) <sub>&#64;DawievLill</sub> | **150** | 114 | <sub>Stellenbosch, South Africa</sub> |
-| 127 | [Anton Vinogradov](https://github.com/awinogradov) <sub>&#64;awinogradov</sub> | **150** | 64 | <sub>Cape Town</sub> |
-| 128 | [Matt Cohen](https://github.com/mattyza) <sub>&#64;mattyza</sub> | **150** | 44 | <sub>Cape Town, South Africa</sub> |
-| 129 | [Donald Mxolisi Mohlala](https://github.com/ByteBeem) <sub>&#64;ByteBeem</sub> | **149** | 143 | <sub>Lydenburg South Africa</sub> |
-| 130 | [Ronald Richman](https://github.com/RonRichman) <sub>&#64;RonRichman</sub> | **148** | 36 | <sub>Johannesburg, South Africa</sub> |
-| 131 | [Djalil Ayed](https://github.com/djalilayed) <sub>&#64;djalilayed</sub> | **148** | 9 | <sub>South Africa</sub> |
-| 132 | [Lawson Matutu](https://github.com/LawMashira) <sub>&#64;LawMashira</sub> | **147** | 28 | <sub>South Africa</sub> |
-| 133 | [Jacques Blom](https://github.com/jacques-blom) <sub>&#64;jacques-blom</sub> | **146** | 36 | <sub>Cape Town, South Africa</sub> |
-| 134 | [Weo Sikho Fuzile](https://github.com/red-outrunner) <sub>&#64;red-outrunner</sub> | **146** | 16 | <sub>East London, South Africa</sub> |
-| 135 | [Bilel Khlaifia](https://github.com/khlaifiabilel) <sub>&#64;khlaifiabilel</sub> | **144** | 270 | <sub>Cape Town, South Africa</sub> |
-| 136 | [Thembile M.](https://github.com/muhammadalkhaya) <sub>&#64;muhammadalkhaya</sub> | **144** | 1 | <sub>Polokwane, South Africa</sub> |
+| 124 | [Khulyso John](https://github.com/KhulisoJohn) <sub>&#64;KhulisoJohn</sub> | **154** | 14 | <sub>Fripp, Limpopo</sub> |
+| 125 | [Waqas Karim CCIE](https://github.com/waqaskarimccie) <sub>&#64;waqaskarimccie</sub> | **154** | 10 | <sub>Johannesburg, South Africa</sub> |
+| 126 | [Thembile M.](https://github.com/muhammadalkhaya) <sub>&#64;muhammadalkhaya</sub> | **151** | 1 | <sub>Polokwane, South Africa</sub> |
+| 127 | [Dawie van Lill](https://github.com/DawievLill) <sub>&#64;DawievLill</sub> | **150** | 114 | <sub>Stellenbosch, South Africa</sub> |
+| 128 | [Anton Vinogradov](https://github.com/awinogradov) <sub>&#64;awinogradov</sub> | **150** | 64 | <sub>Cape Town</sub> |
+| 129 | [Matt Cohen](https://github.com/mattyza) <sub>&#64;mattyza</sub> | **150** | 44 | <sub>Cape Town, South Africa</sub> |
+| 130 | [Donald Mxolisi Mohlala](https://github.com/ByteBeem) <sub>&#64;ByteBeem</sub> | **149** | 143 | <sub>Lydenburg South Africa</sub> |
+| 131 | [Djalil Ayed](https://github.com/djalilayed) <sub>&#64;djalilayed</sub> | **149** | 9 | <sub>South Africa</sub> |
+| 132 | [Ronald Richman](https://github.com/RonRichman) <sub>&#64;RonRichman</sub> | **148** | 36 | <sub>Johannesburg, South Africa</sub> |
+| 133 | [Lawson Matutu](https://github.com/LawMashira) <sub>&#64;LawMashira</sub> | **147** | 28 | <sub>South Africa</sub> |
+| 134 | [Jacques Blom](https://github.com/jacques-blom) <sub>&#64;jacques-blom</sub> | **146** | 36 | <sub>Cape Town, South Africa</sub> |
+| 135 | [Weo Sikho Fuzile](https://github.com/red-outrunner) <sub>&#64;red-outrunner</sub> | **146** | 16 | <sub>East London, South Africa</sub> |
+| 136 | [Bilel Khlaifia](https://github.com/khlaifiabilel) <sub>&#64;khlaifiabilel</sub> | **144** | 270 | <sub>Cape Town, South Africa</sub> |
 | 137 | [Minenhle Nkosi](https://github.com/MinenhleNkosi) <sub>&#64;MinenhleNkosi</sub> | **143** | 60 | <sub>Midrand, Gauteng</sub> |
 | 138 | [Mfumu Wealth Mabunda](https://github.com/TheOptimisticDev) <sub>&#64;TheOptimisticDev</sub> | **142** | 59 | <sub>Johannesburg</sub> |
 | 139 | [Mukwevho](https://github.com/GeredaDotNet) <sub>&#64;GeredaDotNet</sub> | **142** | 2 | <sub>Johannesburg</sub> |
-| 140 | [dunxen](https://github.com/dunxen) <sub>&#64;dunxen</sub> | **141** | 141 | <sub>South Africa</sub> |
+| 140 | [dunxen](https://github.com/dunxen) <sub>&#64;dunxen</sub> | **140** | 141 | <sub>South Africa</sub> |
 | 141 | [Kevin Kotze](https://github.com/KevinKotze) <sub>&#64;KevinKotze</sub> | **140** | 66 | <sub>Cape Town</sub> |
 | 142 | [Jon Calder](https://github.com/jonmcalder) <sub>&#64;jonmcalder</sub> | **138** | 167 | <sub>Cape Town, South Africa</sub> |
 | 143 | [Gift](https://github.com/GiftMothusi) <sub>&#64;GiftMothusi</sub> | **138** | 49 | <sub>South Africa</sub> |
@@ -1539,9 +1539,9 @@
 | 881 | [Angela Solomons](https://github.com/AngelaSolomons) <sub>&#64;AngelaSolomons</sub> | **31** | 4 | <sub>Cape Town, South Africa</sub> |
 | 882 | [Richwell Tinashe Mhere](https://github.com/EngrRichy) <sub>&#64;EngrRichy</sub> | **31** | 4 | <sub>south africa</sub> |
 | 883 | [Temba Mazingi](https://github.com/tembamazingi) <sub>&#64;tembamazingi</sub> | **31** | 1 | <sub>Johannesburg, South Africa</sub> |
-| 884 | [Peter Retief](https://github.com/peterretief) <sub>&#64;peterretief</sub> | **31** | 0 | <sub>Cape Town ZA</sub> |
-| 885 | [Aoweb tech](https://github.com/aowebtech13) <sub>&#64;aowebtech13</sub> | **30** | 137 | <sub>South Africa , Pretoria,Gauteng</sub> |
-| 886 | [Danie Roux](https://github.com/danieroux) <sub>&#64;danieroux</sub> | **30** | 94 | <sub>Gauteng, South Africa</sub> |
+| 884 | [Aoweb tech](https://github.com/aowebtech13) <sub>&#64;aowebtech13</sub> | **30** | 137 | <sub>South Africa , Pretoria,Gauteng</sub> |
+| 885 | [Danie Roux](https://github.com/danieroux) <sub>&#64;danieroux</sub> | **30** | 94 | <sub>Gauteng, South Africa</sub> |
+| 886 | [Peter Retief](https://github.com/peterretief) <sub>&#64;peterretief</sub> | **30** | 72 | <sub>Cape Town ZA</sub> |
 | 887 | [Johan Meiring](https://github.com/johanmeiring) <sub>&#64;johanmeiring</sub> | **30** | 63 | <sub>Pretoria, South Africa</sub> |
 | 888 | [Aidan Bailey](https://github.com/aidan-bailey) <sub>&#64;aidan-bailey</sub> | **30** | 53 | <sub>Cape Town, South Africa</sub> |
 | 889 | [Glen](https://github.com/glen-84) <sub>&#64;glen-84</sub> | **30** | 50 | <sub>Cape Town, South Africa</sub> |
@@ -1673,14 +1673,14 @@
 | Gauteng | 13 | ▌ | #76 <a href="https://github.com/Dumisani21">&#64;Dumisani21</a> |
 | Western Cape | 8 | ▎ | #17 <a href="https://github.com/mortolian">&#64;mortolian</a> |
 | Midrand | 7 | ▎ | #73 <a href="https://github.com/GregSithole">&#64;GregSithole</a> |
-| Stellenbosch | 6 | ▎ | #126 <a href="https://github.com/DawievLill">&#64;DawievLill</a> |
+| Stellenbosch | 6 | ▎ | #127 <a href="https://github.com/DawievLill">&#64;DawievLill</a> |
 | Cape Town South Africa | 4 | ▏ | #177 <a href="https://github.com/MarcoVCarreira">&#64;MarcoVCarreira</a> |
 | Sandton | 4 | ▏ | #253 <a href="https://github.com/gtchakama">&#64;gtchakama</a> |
 | Remote | 3 | ▏ | #34 <a href="https://github.com/mrackwitz">&#64;mrackwitz</a> |
 | Port Elizabeth | 3 | ▏ | #54 <a href="https://github.com/ChappyInnova">&#64;ChappyInnova</a> |
 | George | 3 | ▏ | #108 <a href="https://github.com/Louisvdw">&#64;Louisvdw</a> |
-| East London | 3 | ▏ | #134 <a href="https://github.com/red-outrunner">&#64;red-outrunner</a> |
-| Polokwane | 3 | ▏ | #136 <a href="https://github.com/muhammadalkhaya">&#64;muhammadalkhaya</a> |
+| Polokwane | 3 | ▏ | #126 <a href="https://github.com/muhammadalkhaya">&#64;muhammadalkhaya</a> |
+| East London | 3 | ▏ | #135 <a href="https://github.com/red-outrunner">&#64;red-outrunner</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

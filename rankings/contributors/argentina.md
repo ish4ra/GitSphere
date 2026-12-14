@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/xplshn"><img src="https://avatars.githubusercontent.com/u/114888778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xplshn"><b>Anto</b></a><br><sub>&#64;xplshn · 153 followers</sub></td>
+<td><a href="https://github.com/xplshn"><img src="https://avatars.githubusercontent.com/u/114888778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xplshn"><b>Anto</b></a><br><sub>&#64;xplshn · 152 followers</sub></td>
 <td align="right"><b>7,249</b></td>
 <td align="right">7,226</td>
 <td align="right">3</td>
@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/inkel"><img src="https://avatars.githubusercontent.com/u/108421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inkel"><b>Leandro López</b></a><br><sub>&#64;inkel · 151 followers</sub></td>
+<td><a href="https://github.com/inkel"><img src="https://avatars.githubusercontent.com/u/108421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inkel"><b>Leandro López</b></a><br><sub>&#64;inkel · 152 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">212</td>
 <td align="right">14</td>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/eugenioclrc"><img src="https://avatars.githubusercontent.com/u/332426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eugenioclrc"><b>Eugenio</b></a><br><sub>&#64;eugenioclrc · 272 followers</sub></td>
+<td><a href="https://github.com/eugenioclrc"><img src="https://avatars.githubusercontent.com/u/332426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eugenioclrc"><b>Eugenio</b></a><br><sub>&#64;eugenioclrc · 273 followers</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">286</td>
 <td align="right">1</td>
@@ -993,8 +993,8 @@
 | 157 | [Juan Manuel Pérez](https://github.com/finiteautomata) <sub>&#64;finiteautomata</sub> | **11** | 10 | 0 | 0 | 0 |
 | 158 | [Marcelo Zapaia](https://github.com/z3ia) <sub>&#64;z3ia</sub> | **11** | 9 | 0 | 0 | 0 |
 | 159 | [Manuel Cañizares](https://github.com/manuelczs) <sub>&#64;manuelczs</sub> | **10** | 3 | 0 | 0 | 0 |
-| 160 | [Pablo Fernandez](https://github.com/fernandezpablo85) <sub>&#64;fernandezpablo85</sub> | **9** | 4 | 1 | 0 | 1 |
-| 161 | [~lmn](https://github.com/lvm) <sub>&#64;lvm</sub> | **8** | 7 | 0 | 1 | 0 |
+| 160 | [~lmn](https://github.com/lvm) <sub>&#64;lvm</sub> | **8** | 7 | 0 | 1 | 0 |
+| 161 | [Pablo Fernandez](https://github.com/fernandezpablo85) <sub>&#64;fernandezpablo85</sub> | **7** | 2 | 1 | 0 | 1 |
 | 162 | [Ramiro Morales](https://github.com/ramiro) <sub>&#64;ramiro</sub> | **7** | 0 | 2 | 1 | 0 |
 | 163 | [Humberto Rivero](https://github.com/humbertodrc) <sub>&#64;humbertodrc</sub> | **5** | 0 | 0 | 0 | 0 |
 | 164 | [Gustavo A. Bastian](https://github.com/gustavobastian) <sub>&#64;gustavobastian</sub> | **4** | 0 | 1 | 0 | 0 |

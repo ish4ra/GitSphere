@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>306</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>306</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KY.json">JSON</a>
 
 </div>
 
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Galaxy-Crusader"><img src="https://avatars.githubusercontent.com/u/18381759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Galaxy-Crusader"><b>JORDAN</b></a><br><sub>&#64;Galaxy-Crusader</sub></td>
-<td align="right"><b>30</b></td>
+<td align="right"><b>29</b></td>
 <td align="right">12</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/tarrific"><img src="https://avatars.githubusercontent.com/u/42011007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarrific"><b>James Tarr</b></a><br><sub>&#64;tarrific</sub></td>
-<td align="right"><b>8</b></td>
+<td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>

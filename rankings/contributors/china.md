@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,178 followers</sub></td>
+<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,183 followers</sub></td>
 <td align="right"><b>7,264</b></td>
 <td align="right">5,462</td>
 <td align="right">1,301</td>
@@ -197,10 +197,10 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/xianyu110"><img src="https://avatars.githubusercontent.com/u/53889513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xianyu110"><b>Maynor</b></a><br><sub>&#64;xianyu110 · 372 followers</sub></td>
-<td align="right"><b>2,427</b></td>
-<td align="right">1,639</td>
-<td align="right">400</td>
+<td><a href="https://github.com/xianyu110"><img src="https://avatars.githubusercontent.com/u/53889513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xianyu110"><b>Maynor</b></a><br><sub>&#64;xianyu110 · 373 followers</sub></td>
+<td align="right"><b>2,404</b></td>
+<td align="right">1,614</td>
+<td align="right">403</td>
 <td align="right">0</td>
 <td align="right">302</td>
 </tr>
@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/oboard"><img src="https://avatars.githubusercontent.com/u/23210180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oboard"><b>oboard</b></a><br><sub>&#64;oboard · 150 followers</sub></td>
+<td><a href="https://github.com/oboard"><img src="https://avatars.githubusercontent.com/u/23210180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oboard"><b>oboard</b></a><br><sub>&#64;oboard · 149 followers</sub></td>
 <td align="right"><b>2,361</b></td>
 <td align="right">2,238</td>
 <td align="right">19</td>
@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/leoembeddeder"><img src="https://avatars.githubusercontent.com/u/150878188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leoembeddeder"><b>sensory</b></a><br><sub>&#64;leoembeddeder · 154 followers</sub></td>
+<td><a href="https://github.com/leoembeddeder"><img src="https://avatars.githubusercontent.com/u/150878188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leoembeddeder"><b>sensory</b></a><br><sub>&#64;leoembeddeder · 153 followers</sub></td>
 <td align="right"><b>1,220</b></td>
 <td align="right">28</td>
 <td align="right">4</td>
@@ -531,15 +531,15 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/hailiang-wang"><img src="https://avatars.githubusercontent.com/u/3538629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hailiang-wang"><b>Hai Liang W.</b></a><br><sub>&#64;hailiang-wang · 639 followers</sub></td>
-<td align="right"><b>403</b></td>
-<td align="right">316</td>
+<td align="right"><b>409</b></td>
+<td align="right">318</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">19</td>
+<td align="right">20</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/mxuexxmy"><img src="https://avatars.githubusercontent.com/u/45040969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mxuexxmy"><b>玄兴梦影</b></a><br><sub>&#64;mxuexxmy · 159 followers</sub></td>
+<td><a href="https://github.com/mxuexxmy"><img src="https://avatars.githubusercontent.com/u/45040969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mxuexxmy"><b>玄兴梦影</b></a><br><sub>&#64;mxuexxmy · 157 followers</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">295</td>
 <td align="right">3</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/belinwu"><img src="https://avatars.githubusercontent.com/u/3691385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/belinwu"><b>吴上阿吉</b></a><br><sub>&#64;belinwu · 154 followers</sub></td>
+<td><a href="https://github.com/belinwu"><img src="https://avatars.githubusercontent.com/u/3691385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/belinwu"><b>吴上阿吉</b></a><br><sub>&#64;belinwu · 153 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -900,7 +900,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/edwinyzh"><img src="https://avatars.githubusercontent.com/u/541197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwinyzh"><b>Edwin Yip</b></a><br><sub>&#64;edwinyzh · 217 followers</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>97</b></td>
 <td align="right">0</td>
 <td align="right">2</td>
 <td align="right">0</td>

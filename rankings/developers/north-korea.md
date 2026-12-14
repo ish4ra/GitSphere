@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>448</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>448</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KP.json">JSON</a>
 
 </div>
 
@@ -129,31 +129,31 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/The-Red-Serpent"><img src="https://avatars.githubusercontent.com/u/189882747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/The-Red-Serpent"><b>The&#95;Red&#95;Serpent</b></a><br><sub>&#64;The-Red-Serpent</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">27</td>
+<td><sub>Pyongyang, North Korea</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/AmbitiousJun"><img src="https://avatars.githubusercontent.com/u/82942584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmbitiousJun"><b>小陈</b></a><br><sub>&#64;AmbitiousJun</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Guang Dong</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/zhuchangwu"><img src="https://avatars.githubusercontent.com/u/45703210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhuchangwu"><b>赐我白日梦</b></a><br><sub>&#64;zhuchangwu</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Shan Dong Province</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/danilima8"><img src="https://avatars.githubusercontent.com/u/132920473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danilima8"><b>Daniele Lima</b></a><br><sub>&#64;danilima8</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td><sub>North Korea</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/The-Red-Serpent"><img src="https://avatars.githubusercontent.com/u/189882747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/The-Red-Serpent"><b>The&#95;Red&#95;Serpent</b></a><br><sub>&#64;The-Red-Serpent</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">27</td>
-<td><sub>Pyongyang, North Korea</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>

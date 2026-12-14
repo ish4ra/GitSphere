@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>786</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>786</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BT.json">JSON</a>
 
 </div>
 
@@ -73,17 +73,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/ugyentring"><img src="https://avatars.githubusercontent.com/u/113936347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ugyentring"><b>Ugyen Tshering</b></a><br><sub>&#64;ugyentring</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">25</td>
-<td><sub>Bhutan</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/bugloper"><img src="https://avatars.githubusercontent.com/u/92887110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bugloper"><b>Nima Yonten</b></a><br><sub>&#64;bugloper</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">113</td>
 <td><sub>Thimphu Babesa</sub></td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/ugyentring"><img src="https://avatars.githubusercontent.com/u/113936347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ugyentring"><b>Ugyen Tshering</b></a><br><sub>&#64;ugyentring</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">25</td>
+<td><sub>Bhutan</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -185,24 +185,24 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/devsangay"><img src="https://avatars.githubusercontent.com/u/173555607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devsangay"><b>Sangay Wangdi</b></a><br><sub>&#64;devsangay</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">3</td>
-<td><sub>Bhutan</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/khandudo"><img src="https://avatars.githubusercontent.com/u/70809089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khandudo"><b>Dorji Khandu</b></a><br><sub>&#64;khandudo</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/KuenzangChoden"><img src="https://avatars.githubusercontent.com/u/42109572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KuenzangChoden"><b>Kuenzang Choden</b></a><br><sub>&#64;KuenzangChoden</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td><sub>Thimphu, Bhutan</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/devsangay"><img src="https://avatars.githubusercontent.com/u/173555607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devsangay"><b>Sangay Wangdi</b></a><br><sub>&#64;devsangay</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">3</td>
+<td><sub>Bhutan</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><a href="https://github.com/grey300"><img src="https://avatars.githubusercontent.com/u/198583783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grey300"><b>Tshering Gyeltshen</b></a><br><sub>&#64;grey300</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">1</td>
+<td align="right">2</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
@@ -871,11 +871,11 @@
 | 237 | [Phurba](https://github.com/phur4life) <sub>&#64;phur4life</sub> | **1** | 5 | <sub>Thimphu, Bhutan</sub> |
 | 238 | [Thinley zangmo/12190090](https://github.com/Thinleyzangmo) <sub>&#64;Thinleyzangmo</sub> | **1** | 5 | <sub>Bhutan</sub> |
 | 239 | [Bikash Pradhan](https://github.com/vkaaspradhan) <sub>&#64;vkaaspradhan</sub> | **1** | 5 | <sub>Thimphu</sub> |
-| 240 | [Sangay Thinley](https://github.com/WhoisSangay) <sub>&#64;WhoisSangay</sub> | **1** | 5 | <sub>Bhutan</sub> |
-| 241 | [Cheki Lhamo](https://github.com/cheki20) <sub>&#64;cheki20</sub> | **1** | 4 | <sub>Mongar, Bhutan</sub> |
-| 242 | [Kushal Chhetri](https://github.com/Kushal-chhetri) <sub>&#64;Kushal-chhetri</sub> | **1** | 4 | <sub>GCIT,Mongar</sub> |
-| 243 | [Ngawang Chojey Rai](https://github.com/ngawangrai) <sub>&#64;ngawangrai</sub> | **1** | 4 | <sub>Bhutan</sub> |
-| 244 | [Tandin Wangyel](https://github.com/twangyel) <sub>&#64;twangyel</sub> | **1** | 4 | <sub>Bhutan</sub> |
+| 240 | [Cheki Lhamo](https://github.com/cheki20) <sub>&#64;cheki20</sub> | **1** | 4 | <sub>Mongar, Bhutan</sub> |
+| 241 | [Kushal Chhetri](https://github.com/Kushal-chhetri) <sub>&#64;Kushal-chhetri</sub> | **1** | 4 | <sub>GCIT,Mongar</sub> |
+| 242 | [Ngawang Chojey Rai](https://github.com/ngawangrai) <sub>&#64;ngawangrai</sub> | **1** | 4 | <sub>Bhutan</sub> |
+| 243 | [Tandin Wangyel](https://github.com/twangyel) <sub>&#64;twangyel</sub> | **1** | 4 | <sub>Bhutan</sub> |
+| 244 | [Sangay Thinley](https://github.com/WhoisSangay) <sub>&#64;WhoisSangay</sub> | **1** | 4 | <sub>Bhutan</sub> |
 | 245 | [Dorji Wangchuk](https://github.com/DorjiWk) <sub>&#64;DorjiWk</sub> | **1** | 3 | <sub>Bhutan</sub> |
 | 246 | [Eusang Lhaki Dorji](https://github.com/eusang) <sub>&#64;eusang</sub> | **1** | 3 | <sub>Thimphu</sub> |
 | 247 | [Jambay Jambay](https://github.com/Jambay2019) <sub>&#64;Jambay2019</sub> | **1** | 3 | <sub>Bhutan</sub> |

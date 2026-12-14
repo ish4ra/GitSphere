@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/h4yfans"><img src="https://avatars.githubusercontent.com/u/16527251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h4yfans"><b>Kaan Karaca</b></a><br><sub>&#64;h4yfans · 156 followers</sub></td>
+<td><a href="https://github.com/h4yfans"><img src="https://avatars.githubusercontent.com/u/16527251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h4yfans"><b>Kaan Karaca</b></a><br><sub>&#64;h4yfans · 155 followers</sub></td>
 <td align="right"><b>15,381</b></td>
 <td align="right">8,331</td>
 <td align="right">4,413</td>
@@ -251,11 +251,11 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/huseyinbabal"><img src="https://avatars.githubusercontent.com/u/1237982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseyinbabal"><b>Hüseyin BABAL</b></a><br><sub>&#64;huseyinbabal · 2,245 followers</sub></td>
-<td align="right"><b>1,413</b></td>
-<td align="right">1,047</td>
-<td align="right">187</td>
-<td align="right">33</td>
+<td><a href="https://github.com/huseyinbabal"><img src="https://avatars.githubusercontent.com/u/1237982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseyinbabal"><b>Hüseyin BABAL</b></a><br><sub>&#64;huseyinbabal · 2,246 followers</sub></td>
+<td align="right"><b>1,447</b></td>
+<td align="right">1,066</td>
+<td align="right">205</td>
+<td align="right">34</td>
 <td align="right">86</td>
 </tr>
 <tr>
@@ -459,8 +459,8 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/deepcloudlabs"><img src="https://avatars.githubusercontent.com/u/39096333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deepcloudlabs"><b>Binnur KURT</b></a><br><sub>&#64;deepcloudlabs · 203 followers</sub></td>
-<td align="right"><b>488</b></td>
-<td align="right">473</td>
+<td align="right"><b>494</b></td>
+<td align="right">478</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/MCKanpolat"><img src="https://avatars.githubusercontent.com/u/4288280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MCKanpolat"><b>Mehmet Can Kanpolat</b></a><br><sub>&#64;MCKanpolat · 159 followers</sub></td>
+<td><a href="https://github.com/MCKanpolat"><img src="https://avatars.githubusercontent.com/u/4288280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MCKanpolat"><b>Mehmet Can Kanpolat</b></a><br><sub>&#64;MCKanpolat · 158 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">118</td>
 <td align="right">11</td>

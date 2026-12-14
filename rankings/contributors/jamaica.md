@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/bertlandh"><img src="https://avatars.githubusercontent.com/u/27841491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bertlandh"><b>learnTechFoundation</b></a><br><sub>&#64;bertlandh · 10 followers</sub></td>
+<td align="right"><b>229</b></td>
+<td align="right">228</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/j0hnc0d3s"><img src="https://avatars.githubusercontent.com/u/125117844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j0hnc0d3s"><b>John</b></a><br><sub>&#64;j0hnc0d3s · 2 followers</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">210</td>
@@ -259,20 +268,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Cruelhelp"><img src="https://avatars.githubusercontent.com/u/157725990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cruelhelp"><b>Ruel</b></a><br><sub>&#64;Cruelhelp · 0 followers</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">191</td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/bertlandh"><img src="https://avatars.githubusercontent.com/u/27841491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bertlandh"><b>learnTechFoundation</b></a><br><sub>&#64;bertlandh · 10 followers</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">193</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -755,15 +755,6 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/michaeldehaney94"><img src="https://avatars.githubusercontent.com/u/42852447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeldehaney94"><b>Michael Dehaney</b></a><br><sub>&#64;michaeldehaney94 · 28 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/cliftonamccook"><img src="https://avatars.githubusercontent.com/u/56374673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cliftonamccook"><b>Clifton McCook</b></a><br><sub>&#64;cliftonamccook · 2 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
@@ -772,7 +763,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/tafari-876"><img src="https://avatars.githubusercontent.com/u/63197930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tafari-876"><b>Tafari Beckford</b></a><br><sub>&#64;tafari-876 · 1 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -781,7 +772,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/bombies"><img src="https://avatars.githubusercontent.com/u/63165287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bombies"><b>Ajani Green</b></a><br><sub>&#64;bombies · 7 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
@@ -790,7 +781,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/SammarieoBrown"><img src="https://avatars.githubusercontent.com/u/79159143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SammarieoBrown"><b>Sammarieo Brown</b></a><br><sub>&#64;SammarieoBrown · 9 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
@@ -799,7 +790,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/alexstewartja"><img src="https://avatars.githubusercontent.com/u/6935309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexstewartja"><b>Alex Stewart</b></a><br><sub>&#64;alexstewartja · 15 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
@@ -808,11 +799,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/robert903"><img src="https://avatars.githubusercontent.com/u/10853092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robert903"><b>Robert Richards</b></a><br><sub>&#64;robert903 · 4 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/michaeldehaney94"><img src="https://avatars.githubusercontent.com/u/42852447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeldehaney94"><b>Michael Dehaney</b></a><br><sub>&#64;michaeldehaney94 · 27 followers</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">8</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -179,8 +179,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/jackson-storm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackson-storm/DynamicNotch"><b>jackson-storm/DynamicNotch</b></a><br><sub>The native Dynamic Island and notch experience for macOS.</sub></td>
-<td align="right"><b>725</b></td>
-<td align="right">64</td>
+<td align="right"><b>732</b></td>
+<td align="right">67</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -214,8 +214,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Stiffstream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stiffstream/sobjectizer"><b>Stiffstream/sobjectizer</b></a><br><sub>An implementation of Actor, Publish-Subscribe, and CSP models in one rather small C++ framework. With performance, qual…</sub></td>
-<td align="right"><b>629</b></td>
-<td align="right">61</td>
+<td align="right"><b>630</b></td>
+<td align="right">62</td>
 <td>C++</td>
 </tr>
 <tr>

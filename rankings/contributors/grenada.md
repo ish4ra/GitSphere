@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/thebooort"><img src="https://avatars.githubusercontent.com/u/18428931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thebooort"><b>Bartolomé Ortiz</b></a><br><sub>&#64;thebooort · 65 followers</sub></td>
+<td><a href="https://github.com/thebooort"><img src="https://avatars.githubusercontent.com/u/18428931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thebooort"><b>Bartolomé Ortiz</b></a><br><sub>&#64;thebooort · 64 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">14</td>
 <td align="right">0</td>

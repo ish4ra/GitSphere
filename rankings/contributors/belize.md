@@ -359,6 +359,15 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/revworxai"><img src="https://avatars.githubusercontent.com/u/13527039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revworxai"><b>Dale Smith</b></a><br><sub>&#64;revworxai · 2 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">5</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/georgie75"><img src="https://avatars.githubusercontent.com/u/170389265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgie75"><b>George Abraham Kotch</b></a><br><sub>&#64;georgie75 · 0 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">25</td>
@@ -367,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/erichanson"><img src="https://avatars.githubusercontent.com/u/117281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erichanson"><b>Eric Hanson</b></a><br><sub>&#64;erichanson · 38 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">27</td>
@@ -376,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/GirlWhoCodes14"><img src="https://avatars.githubusercontent.com/u/82748504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GirlWhoCodes14"><b>Alexis Ayuso</b></a><br><sub>&#64;GirlWhoCodes14 · 1 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">25</td>
@@ -385,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/roock3r"><img src="https://avatars.githubusercontent.com/u/53707616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roock3r"><b>Cristian Silva</b></a><br><sub>&#64;roock3r · 5 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">21</td>
@@ -394,7 +403,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/Teeny-Sanguini"><img src="https://avatars.githubusercontent.com/u/31462174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Teeny-Sanguini"><b>Isieni Castro</b></a><br><sub>&#64;Teeny-Sanguini · 4 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">24</td>
@@ -403,22 +412,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Nikki204"><img src="https://avatars.githubusercontent.com/u/190514856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nikki204"><b>Nicole Burke</b></a><br><sub>&#64;Nikki204 · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/revworxai"><img src="https://avatars.githubusercontent.com/u/13527039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revworxai"><b>Dale Smith</b></a><br><sub>&#64;revworxai · 2 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">2</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">45</td>

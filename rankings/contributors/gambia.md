@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/gidavehub"><img src="https://avatars.githubusercontent.com/u/134180241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gidavehub"><b>Godswill Iyke Dave</b></a><br><sub>&#64;gidavehub · 4 followers</sub></td>
-<td align="right"><b>417</b></td>
-<td align="right">407</td>
+<td align="right"><b>378</b></td>
+<td align="right">368</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -125,21 +125,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/pabicamz"><img src="https://avatars.githubusercontent.com/u/150404491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pabicamz"><b>Karamo</b></a><br><sub>&#64;pabicamz · 33 followers</sub></td>
+<td align="right"><b>282</b></td>
+<td align="right">242</td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/khanmomodou101"><img src="https://avatars.githubusercontent.com/u/125766896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khanmomodou101"><b>Momodou khan</b></a><br><sub>&#64;khanmomodou101 · 4 followers</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">250</td>
 <td align="right">26</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/pabicamz"><img src="https://avatars.githubusercontent.com/u/150404491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pabicamz"><b>Karamo</b></a><br><sub>&#64;pabicamz · 33 followers</sub></td>
-<td align="right"><b>280</b></td>
-<td align="right">241</td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -963,12 +963,12 @@
 | 🥈 | [Alsainey Barry](https://github.com/Juniorbarry26) <sub>&#64;Juniorbarry26</sub> | **44** | #14 |
 | 🥉 | [ebrima touray](https://github.com/touraye) <sub>&#64;touraye</sub> | **42** | #11 |
 | 4 | [Musa Jawo](https://github.com/Musbi8788) <sub>&#64;Musbi8788</sub> | **32** | #15 |
-| 5 | [Momodou khan](https://github.com/khanmomodou101) <sub>&#64;khanmomodou101</sub> | **26** | #12 |
+| 5 | [Momodou khan](https://github.com/khanmomodou101) <sub>&#64;khanmomodou101</sub> | **26** | #13 |
 | 6 | [Yunusa Bah](https://github.com/YunusaBah) <sub>&#64;YunusaBah</sub> | **25** | #28 |
 | 7 | [Haruna A Baldeh](https://github.com/harunaabaldeh) <sub>&#64;harunaabaldeh</sub> | **24** | #24 |
 | 8 | [Dawda Börje Kujabi](https://github.com/Dawdaborje) <sub>&#64;Dawdaborje</sub> | **20** | #4 |
 | 9 | [Mamadou Bah](https://github.com/Mamadou8bah) <sub>&#64;Mamadou8bah</sub> | **17** | #3 |
-| 10 | [Karamo](https://github.com/pabicamz) <sub>&#64;pabicamz</sub> | **15** | #13 |
+| 10 | [Karamo](https://github.com/pabicamz) <sub>&#64;pabicamz</sub> | **16** | #12 |
 
 </details>
 
@@ -995,7 +995,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Karamo](https://github.com/pabicamz) <sub>&#64;pabicamz</sub> | **8** | #13 |
+| 🥇 | [Karamo](https://github.com/pabicamz) <sub>&#64;pabicamz</sub> | **8** | #12 |
 | 🥈 | [Abdoelnaser M Degoot](https://github.com/Degoot-AM) <sub>&#64;Degoot-AM</sub> | **8** | #21 |
 | 🥉 | [Touray Mahammed](https://github.com/medmaha) <sub>&#64;medmaha</sub> | **5** | #9 |
 | 4 | [Yunusa Bah](https://github.com/YunusaBah) <sub>&#64;YunusaBah</sub> | **2** | #28 |

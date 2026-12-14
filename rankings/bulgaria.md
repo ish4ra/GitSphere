@@ -676,8 +676,8 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Roobyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Roobyx/awesome-game-design"><b>Roobyx/awesome-game-design</b></a><br><sub>A comprehensive list of Game Design related learning materials, examples and tools.</sub></td>
-<td align="right"><b>734</b></td>
-<td align="right">59</td>
+<td align="right"><b>736</b></td>
+<td align="right">58</td>
 <td>—</td>
 </tr>
 <tr>

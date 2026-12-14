@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 90</sub> | <a href="./developers/american-samoa.md">👥<br><sub>Developers</sub><br><sub>🟡 29</sub></a> | <a href="./contributors/american-samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 13</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/american-samoa.md">👥<br><sub>Developers</sub><br><sub>🟡 29</sub></a> | <a href="./contributors/american-samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 13</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>90</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;40k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;40k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AS.json">JSON</a>
 
 </div>
 
@@ -311,346 +311,416 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-jest"><b>neoclide/coc-jest</b></a><br><sub>Jest extension for coc.nvim</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">13</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-r-lsp"><b>neoclide/coc-r-lsp</b></a><br><sub>R LSP Client for coc.nvim</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/gowvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gowvp/gb28181_web"><b>gowvp/gb28181&#95;web</b></a><br><sub>GB28181 - 2022 NVR &#124; ONVIF/RTMP/RTSP &#124; ZLMediaKit &#124; 本地 YOLO 检测 &#124; 私有部署支持 &#124; 这是网页版客户端。</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">45</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/pageforge"><b>devlive-community/pageforge</b></a><br><sub>PageForge 是一款现代化的静态页面生成与部署平台，为用户提供从创建到部署的一站式解决方案。通过 PageForge，您可以轻松构建并部署各类静态网站到 GitHub Pages。</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">46</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/knowforge"><b>devlive-community/knowforge</b></a><br><sub>An open-source, self-hosted platform for knowledge management and collaborative documentation</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/bucketforge"><b>devlive-community/bucketforge</b></a><br><sub>Cross-platform (desktop) multi-cloud storage manager — manage multiple cloud storage services such as Alibaba Cloud OSS…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Vpay-Collection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vpay-Collection/vpay-android"><b>Vpay-Collection/vpay-android</b></a><br><sub>vpay4 安卓监控客户端</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">8</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><img src="https://github.com/EchoAPI-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EchoAPI-Team/echoapi-for-vscode"><b>EchoAPI-Team/echoapi-for-vscode</b></a></td>
 <td align="right"><b>24</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">50</td>
 <td><img src="https://github.com/sockrockets.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sockrockets/sockrocket"><b>sockrockets/sockrocket</b></a><br><sub>Cross-platform Rust proxy client with native GUI, CLI, and AsusWRT-Merlin plugin. Supports Shadowsocks, VMess, VLess, T…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">51</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/toolforge"><b>devlive-community/toolforge</b></a><br><sub>A fast, secure, lightweight and pluggable desktop toolbox for developers and power users</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">52</td>
 <td><img src="https://github.com/gowvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gowvp/onvif"><b>gowvp/onvif</b></a><br><sub>full and enhanced onvif protocol stack in golang.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">53</td>
 <td><img src="https://github.com/EchoAPI-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EchoAPI-Team/echoapi-for-vscode-support"><b>EchoAPI-Team/echoapi-for-vscode-support</b></a><br><sub>EchoAPI for VS Code is a lightweight Rest API Client Extension for VS Code.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">54</td>
 <td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/awesome-tokenizers"><b>NLPOptimize/awesome-tokenizers</b></a><br><sub>A curated list of tokenizer libraries for blazing-fast NLP processing.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">55</td>
 <td><img src="https://github.com/mannheim-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mannheim-network/spacex"><b>mannheim-network/spacex</b></a><br><sub>The new generation of meta-universe web3.0 infrastructure, mannheim is a fast, distributed, and creator-friendly Blockc…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">56</td>
 <td><img src="https://github.com/mannheim-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mannheim-network/spacex-storage"><b>mannheim-network/spacex-storage</b></a><br><sub>Spacex Storage is an offchain storage work inspector of Mannheim Network running inside TEE enclave.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><img src="https://github.com/mannheim-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mannheim-network/spacex-script"><b>mannheim-network/spacex-script</b></a><br><sub>Official Spacex node service for running mannheim protocol</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">58</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/lightcall"><b>devlive-community/lightcall</b></a><br><sub>LightCall 是一个轻量级的声明式服务调用框架，让服务调用像写接口一样简单。通过简洁的注解方式，帮助开发者以最小的代价实现优雅的服务访问。</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">59</td>
 <td><img src="https://github.com/shimodocs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shimodocs/shimodocs"><b>shimodocs/shimodocs</b></a><br><sub>ShimoDocs is a self-hosted document collaboration suite for real-time docs, writers, sheets, presentations, forms, and…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/FormatFlex"><b>NLPOptimize/FormatFlex</b></a><br><sub>🚀 A flexible Python library for easy handling and conversion of Hierarchical, Tabular, and Serialized data formats.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">61</td>
+<td><img src="https://github.com/zhuhai-and.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhuhai-and/LV9AndroidWatch"><b>zhuhai-and/LV9AndroidWatch</b></a><br><sub>port lvgl9 on android and show watchface in the project</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">3</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/SafePointy"><b>Canonball90/SafePointy</b></a> <sub>archived</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/zhuhai-and.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhuhai-and/LVGL9AndroidDemo"><b>zhuhai-and/LVGL9AndroidDemo</b></a><br><sub>lvgl 9.2 port to android with SurfaceView draw</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">6</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/DockMaster-Pro"><b>devlive-community/DockMaster-Pro</b></a><br><sub>DockMaster Pro is a macOS Dock bar enhancement tool, aiming to upgrade the native Dock from an &quot;application launcher&quot; t…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">65</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Xipe.cc"><b>Canonball90/Xipe.cc</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/mannheim-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mannheim-network/spacex-api"><b>mannheim-network/spacex-api</b></a><br><sub>to provide Restful API for Spacex chain</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">67</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/russianware-src"><b>Canonball90/russianware-src</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/CueClient"><b>Canonball90/CueClient</b></a><br><sub>Cool Client for Cool People</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Safepoint2"><b>Canonball90/Safepoint2</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/SeleneLeak"><b>Canonball90/SeleneLeak</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/NLPOptimize"><b>NLPOptimize/NLPOptimize</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Vpay-Collection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vpay-Collection/vpay-sdk"><b>Vpay-Collection/vpay-sdk</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">73</td>
 <td><img src="https://github.com/mannheim-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mannheim-network/spacex-sdatamanager"><b>mannheim-network/spacex-sdatamanager</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">74</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Legendwarev3"><b>Canonball90/Legendwarev3</b></a><br><sub>src of Legendware v3</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/mockaroo"><b>devlive-community/mockaroo</b></a><br><sub>一个轻量级的 HTTP Mock 服务器，用于快速构建模拟数据接口，适用于前后端开发和接口测试场景。</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">76</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/MajikBase"><b>Canonball90/MajikBase</b></a><br><sub>cool base client</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Safepoint.club"><b>Canonball90/Safepoint.club</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Skidd.ed"><b>Canonball90/Skidd.ed</b></a><br><sub>Big Skid Client</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/signalforge"><b>devlive-community/signalforge</b></a><br><sub>A 股市场公告 + AI 解析 + 风险评分 + 量化交易建议平台。</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">80</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/fiveguysSrc"><b>Canonball90/fiveguysSrc</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/moloch.su"><b>Canonball90/moloch.su</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/SudoClientLeak"><b>Canonball90/SudoClientLeak</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/claude"><b>devlive-community/claude</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">84</td>
 <td><img src="https://github.com/mannheim-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mannheim-network/wiki"><b>mannheim-network/wiki</b></a><br><sub>spacex wiki</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">85</td>
 <td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/rainbow_logging"><b>NLPOptimize/rainbow&#95;logging</b></a><br><sub>🌈 A flexible and minimal Python logging utility that adds colorful, readable log output to your terminal.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">86</td>
 <td><img src="https://github.com/sockrockets.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sockrockets/sockrockets.github.io"><b>sockrockets/sockrockets.github.io</b></a><br><sub>Sockrocket official website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">87</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/MajikPlus"><b>Canonball90/MajikPlus</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/pipeforge"><b>devlive-community/pipeforge</b></a><br><sub>Pluggable distributed data integration platform</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">89</td>
 <td><img src="https://github.com/breepinkpiggys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/breepinkpiggys/breepinkpiggys"><b>breepinkpiggys/breepinkpiggys</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">90</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/1.19-client"><b>Canonball90/1.19-client</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/AnomalyMrHiggersEdition"><b>Canonball90/AnomalyMrHiggersEdition</b></a><br><sub>for friends</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Canonball90"><b>Canonball90/Canonball90</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Ice-Tea"><b>Canonball90/Ice-Tea</b></a><br><sub>1.8 Minecraft ghost client</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Spotify-clicker"><b>Canonball90/Spotify-clicker</b></a><br><sub>auto clicker that looks like spotify</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Token.Grabber"><b>Canonball90/Token.Grabber</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Vulcan"><b>Canonball90/Vulcan</b></a><br><sub>A w+2 skid but with added and recoded features :)</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Website"><b>Canonball90/Website</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Zori2.0"><b>Canonball90/Zori2.0</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/.github"><b>devlive-community/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">100</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/devforge"><b>devlive-community/devforge</b></a><br><sub>DevForge: a cross-platform IDE with a Rust core where every capability is a plugin. Java first.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/DockMasterPro"><b>devlive-community/DockMasterPro</b></a><br><sub>DockMaster Pro 是一款 macOS Dock 栏增强工具，目标是将原生 Dock 从「应用启动器」升级为「生产力中枢」。</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/playground.view-shadcn-ui.devlive.org"><b>devlive-community/playground.view-shadcn-ui.devlive.org</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/skills"><b>devlive-community/skills</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/studioforge"><b>devlive-community/studioforge</b></a><br><sub>基于 Schema 驱动的低代码平台。Figma 风格画布 + Ant Design 5.x 语义包装。</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/yuanmingyuan"><b>devlive-community/yuanmingyuan</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fulling-runtimes"><b>FullAgent/fulling-runtimes</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fulling-skills"><b>FullAgent/fulling-skills</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fullstack-runtime-builder"><b>FullAgent/fullstack-runtime-builder</b></a><br><sub>To build the fullstack Docker runtime</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/homepage"><b>FullAgent/homepage</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/https-example.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/https-example/sturdy-octo-tribble"><b>https-example/sturdy-octo-tribble</b></a><br><sub>sturdy-octo-tribble</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/.github"><b>NLPOptimize/.github</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/MJM"><b>NLPOptimize/MJM</b></a><br><sub>Moirai&#39;s Jackpot Machine</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/rainstormShi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rainstormShi/MemoAI-Releases"><b>rainstormShi/MemoAI-Releases</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/shimodocs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shimodocs/website"><b>shimodocs/website</b></a><br><sub>website</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/sweetypieredhulk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sweetypieredhulk/sweetypieredhulk"><b>sweetypieredhulk/sweetypieredhulk</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/Vpay-Collection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vpay-Collection/.github"><b>Vpay-Collection/.github</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/Vpay-Collection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vpay-Collection/vpay-webhook"><b>Vpay-Collection/vpay-webhook</b></a> <sub>archived</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -663,21 +733,21 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 33 | ████████ | 36k | #1 <a href="https://github.com/neoclide/coc.nvim">neoclide/coc.nvim</a> |
-| No language detected | 15 | ███▋ | 42 | #51 <a href="https://github.com/EchoAPI-Team/echoapi-for-vscode-support">EchoAPI-Team/echoapi-for-vscode-support</a> |
-| JavaScript | 8 | ██ | 641 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
-| Java | 6 | █▌ | 1.4k | #4 <a href="https://github.com/devlive-community/metaforge">devlive-community/metaforge</a> |
-| Python | 6 | █▌ | 138 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
-| Rust | 5 | █▎ | 76 | #45 <a href="https://github.com/devlive-community/bucketforge">devlive-community/bucketforge</a> |
+| Java | 18 | ████▍ | 1.4k | #4 <a href="https://github.com/devlive-community/metaforge">devlive-community/metaforge</a> |
+| No language detected | 16 | ███▉ | 42 | #53 <a href="https://github.com/EchoAPI-Team/echoapi-for-vscode-support">EchoAPI-Team/echoapi-for-vscode-support</a> |
+| JavaScript | 6 | █▌ | 641 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
+| Rust | 5 | █▎ | 76 | #47 <a href="https://github.com/devlive-community/bucketforge">devlive-community/bucketforge</a> |
+| Python | 4 | █ | 138 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
 | Go | 3 | ▊ | 876 | #6 <a href="https://github.com/gowvp/owl">gowvp/owl</a> |
+| C | 3 | ▊ | 16 | #61 <a href="https://github.com/zhuhai-and/LV9AndroidWatch">zhuhai-and/LV9AndroidWatch</a> |
 | C++ | 2 | ▌ | 467 | #10 <a href="https://github.com/NLPOptimize/flash-tokenizer">NLPOptimize/flash-tokenizer</a> |
 | Vim Script | 2 | ▌ | 344 | #17 <a href="https://github.com/neoclide/vim-jsx-improve">neoclide/vim-jsx-improve</a> |
 | Vue | 2 | ▌ | 303 | #30 <a href="https://github.com/devlive-community/view-shadcn-ui">devlive-community/view-shadcn-ui</a> |
-| Shell | 2 | ▌ | 10 | #55 <a href="https://github.com/mannheim-network/spacex-script">mannheim-network/spacex-script</a> |
-| PHP | 2 | ▌ | 3 | #62 <a href="https://github.com/Vpay-Collection/vpay-sdk">Vpay-Collection/vpay-sdk</a> |
-| Kotlin | 1 | ▎ | 24 | #46 <a href="https://github.com/Vpay-Collection/vpay-android">Vpay-Collection/vpay-android</a> |
-| HTML | 1 | ▎ | 5 | #59 <a href="https://github.com/devlive-community/DockMaster-Pro">devlive-community/DockMaster-Pro</a> |
-| CSS | 1 | ▎ | 1 | #69 <a href="https://github.com/sockrockets/sockrockets.github.io">sockrockets/sockrockets.github.io</a> |
-| Swift | 1 | ▎ | 0 | #74 <a href="https://github.com/devlive-community/DockMasterPro">devlive-community/DockMasterPro</a> |
+| CSS | 2 | ▌ | 1 | #86 <a href="https://github.com/sockrockets/sockrockets.github.io">sockrockets/sockrockets.github.io</a> |
+| Kotlin | 1 | ▎ | 24 | #48 <a href="https://github.com/Vpay-Collection/vpay-android">Vpay-Collection/vpay-android</a> |
+| Shell | 1 | ▎ | 10 | #57 <a href="https://github.com/mannheim-network/spacex-script">mannheim-network/spacex-script</a> |
+| HTML | 1 | ▎ | 5 | #64 <a href="https://github.com/devlive-community/DockMaster-Pro">devlive-community/DockMaster-Pro</a> |
+| PHP | 1 | ▎ | 3 | #72 <a href="https://github.com/Vpay-Collection/vpay-sdk">Vpay-Collection/vpay-sdk</a> |
 
 </details>
 
@@ -686,8 +756,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 90 attributed candidates are tracked.
-- 51 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 117 attributed candidates are tracked.
+- 49 multi-repository owners are queued for expansion.
 - **Location discovery:** term 31 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

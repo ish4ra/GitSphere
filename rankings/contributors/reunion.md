@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/komiifo"><img src="https://avatars.githubusercontent.com/u/59926617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/komiifo"><b>Jhonatan GALAIS</b></a><br><sub>&#64;komiifo · 1 followers</sub></td>
+<td><a href="https://github.com/komiifo"><img src="https://avatars.githubusercontent.com/u/59926617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/komiifo"><b>Jhonatan GALAIS</b></a><br><sub>&#64;komiifo · 2 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">15</td>
 <td align="right">0</td>

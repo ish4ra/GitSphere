@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 682</sub> | <a href="../contributors/burundi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
+| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 681</sub> | <a href="../contributors/burundi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>682</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
 
 </div>
 
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/arsou2015"><img src="https://avatars.githubusercontent.com/u/48396558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsou2015"><b>Arsene Nduwayo</b></a><br><sub>&#64;arsou2015</sub></td>
-<td align="right"><b>35</b></td>
+<td align="right"><b>33</b></td>
 <td align="right">2</td>
 <td><sub>Burundi</sub></td>
 </tr>
@@ -493,45 +493,45 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/albin488"><img src="https://avatars.githubusercontent.com/u/83889589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albin488"><b>albin tabara</b></a><br><sub>&#64;albin488</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">7</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/kulondwa"><img src="https://avatars.githubusercontent.com/u/87100963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kulondwa"><b>KulondwaLandry</b></a><br><sub>&#64;kulondwa</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">7</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/ubuviz"><img src="https://avatars.githubusercontent.com/u/44606662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ubuviz"><b>Ubuhinga bwa Vizion</b></a><br><sub>&#64;ubuviz</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">6</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/257lad"><img src="https://avatars.githubusercontent.com/u/140239904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/257lad"><b>Isaac NDAYIZEYE</b></a><br><sub>&#64;257lad</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">26</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/francisdanzo"><img src="https://avatars.githubusercontent.com/u/173243953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francisdanzo"><b>Francis Ndayubaha</b></a><br><sub>&#64;francisdanzo</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">18</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Matogota97"><img src="https://avatars.githubusercontent.com/u/70760266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matogota97"><b>MATOGOTA Hermes</b></a><br><sub>&#64;Matogota97</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">11</td>
 <td><sub>Bujumbura,Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/albin488"><img src="https://avatars.githubusercontent.com/u/83889589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albin488"><b>albin tabara</b></a><br><sub>&#64;albin488</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">7</td>
+<td><sub>burundi</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–682
+### Ranks 101–681
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -777,8 +777,8 @@
 | 143 | [Gustave Nzitunga](https://github.com/GunziThanzo) <sub>&#64;GunziThanzo</sub> | **5** | 16 | <sub>Burundi</sub> |
 | 144 | [Kweli](https://github.com/abdoulncuti14-ai) <sub>&#64;abdoulncuti14-ai</sub> | **5** | 12 | <sub>Burundi,Bujumbura</sub> |
 | 145 | [Chryssie Irishura](https://github.com/Ira-chryssie) <sub>&#64;Ira-chryssie</sub> | **5** | 11 | <sub>Bujumbura ,Burundi</sub> |
-| 146 | [ELOGE](https://github.com/EloM28) <sub>&#64;EloM28</sub> | **5** | 9 | <sub>BURUNDI</sub> |
-| 147 | [Alain Joel Kenese](https://github.com/joebdi) <sub>&#64;joebdi</sub> | **5** | 9 | <sub>bujumbura burundi</sub> |
+| 146 | [Alain Joel Kenese](https://github.com/joebdi) <sub>&#64;joebdi</sub> | **5** | 9 | <sub>bujumbura burundi</sub> |
+| 147 | [ELOGE](https://github.com/meloge1) <sub>&#64;meloge1</sub> | **5** | 8 | <sub>BURUNDI</sub> |
 | 148 | [Nihezagire Yvan](https://github.com/niyvan) <sub>&#64;niyvan</sub> | **5** | 8 | <sub>Burundi</sub> |
 | 149 | [Salim Ally Njopeka](https://github.com/salimnjopeka) <sub>&#64;salimnjopeka</sub> | **5** | 8 | <sub>Bujumbura-Burundi</sub> |
 | 150 | [Junior M Richard](https://github.com/Junior-M-Richard) <sub>&#64;Junior-M-Richard</sub> | **5** | 7 | <sub>Bujumbura/ Burundi</sub> |
@@ -841,47 +841,47 @@
 | 207 | [MANIMPA Tresor](https://github.com/MANIMPA) <sub>&#64;MANIMPA</sub> | **3** | 1 | <sub>Bujumbura</sub> |
 | 208 | [Manisha Abdullatif](https://github.com/tifmanisha) <sub>&#64;tifmanisha</sub> | **3** | 1 | <sub>Bujumbura,Burundi</sub> |
 | 209 | [GDSC - Bujumbura International Universi…](https://github.com/gdsc-biu) <sub>&#64;gdsc-biu</sub> | **3** | 0 | <sub>Bujumbura, Burundi</sub> |
-| 210 | [Link Iratanga](https://github.com/linkiratanga) <sub>&#64;linkiratanga</sub> | **3** | 0 | <sub>Burundi</sub> |
-| 211 | [Eloge NIYONKURU](https://github.com/niyonkue) <sub>&#64;niyonkue</sub> | **3** | 0 | <sub>Bujumbura, Burundi</sub> |
-| 212 | [semagwa](https://github.com/semagwa) <sub>&#64;semagwa</sub> | **3** | 0 | <sub>Burundi</sub> |
-| 213 | [Vovota](https://github.com/vovota) <sub>&#64;vovota</sub> | **3** | 0 | <sub>Bujumbura, Burundi</sub> |
-| 214 | [Eris Zoe](https://github.com/tom-cruiser) <sub>&#64;tom-cruiser</sub> | **2** | 64 | <sub>bujumbura</sub> |
-| 215 | [Ber30M](https://github.com/Ber30M) <sub>&#64;Ber30M</sub> | **2** | 29 | <sub>Bujumbura-Burundi</sub> |
-| 216 | [Napoléon SIMBANDUMWE](https://github.com/naposimba1) <sub>&#64;naposimba1</sub> | **2** | 28 | <sub>Bujumbura, Burundi</sub> |
-| 217 | [Niyomwungere Richard](https://github.com/Niyomwungere-Richard) <sub>&#64;Niyomwungere-Richard</sub> | **2** | 26 | <sub>Bujumbura</sub> |
-| 218 | [Théoneste Nizerimana](https://github.com/NizerImana) <sub>&#64;NizerImana</sub> | **2** | 17 | <sub>Bujumbura</sub> |
-| 219 | [ZealBabu](https://github.com/saidiniyonkuru) <sub>&#64;saidiniyonkuru</sub> | **2** | 17 | <sub>Burundi</sub> |
-| 220 | [MUKAMBA MWAMI Albert](https://github.com/Albert68-al) <sub>&#64;Albert68-al</sub> | **2** | 15 | <sub>Burundi/Bujumbura</sub> |
-| 221 | [Obed-Edom Nkezabahizi](https://github.com/mwambaro) <sub>&#64;mwambaro</sub> | **2** | 15 | <sub>Bujumbura-Burundi</sub> |
-| 222 | [Abdoul-razak Mwassa](https://github.com/dulladollar) <sub>&#64;dulladollar</sub> | **2** | 14 | <sub>burundi</sub> |
-| 223 | [Emmadiblo Uwizeyimana](https://github.com/emmadiblo257) <sub>&#64;emmadiblo257</sub> | **2** | 14 | <sub>Burundi</sub> |
-| 224 | [Shriver&#64;cyber](https://github.com/CyberShriver) <sub>&#64;CyberShriver</sub> | **2** | 13 | <sub>Bujumbura</sub> |
-| 225 | [heir](https://github.com/Heirbdi) <sub>&#64;Heirbdi</sub> | **2** | 13 | <sub>BUJUMBURA, BURUNDI</sub> |
-| 226 | [Yan Hozanam Mbonyumugisha](https://github.com/Yanhozanam) <sub>&#64;Yanhozanam</sub> | **2** | 12 | <sub>Burundi</sub> |
-| 227 | [iamNGT](https://github.com/iamNGT) <sub>&#64;iamNGT</sub> | **2** | 11 | <sub>Burundi</sub> |
-| 228 | [HAKIZIMANA Jean Claude](https://github.com/yohannesclaudealvin) <sub>&#64;yohannesclaudealvin</sub> | **2** | 11 | <sub>burundi</sub> |
-| 229 | [Merveu Bitangimana](https://github.com/MerveuBit) <sub>&#64;MerveuBit</sub> | **2** | 10 | <sub>Burundi</sub> |
-| 230 | [Sampras KUBUNTU](https://github.com/samk257) <sub>&#64;samk257</sub> | **2** | 10 | <sub>Bujumbura,Burundi</sub> |
-| 231 | [Benny KAZIMA](https://github.com/bennykazima) <sub>&#64;bennykazima</sub> | **2** | 9 | <sub>Bujumbura, Burundi</sub> |
-| 232 | [IRANGABIYE Chrétien Marcel](https://github.com/chretienMarcel) <sub>&#64;chretienMarcel</sub> | **2** | 9 | <sub>BURUNDI BUJUMBURA</sub> |
-| 233 | [Karyuryujean](https://github.com/Karyuryujean) <sub>&#64;Karyuryujean</sub> | **2** | 9 | <sub>Bujumbura-Burundi</sub> |
-| 234 | [Clayton Nouvel an ITERITEKA](https://github.com/Claytoncreator) <sub>&#64;Claytoncreator</sub> | **2** | 8 | <sub>Burundi,Bujumbura</sub> |
-| 235 | [Havyarimana Olly Jocks](https://github.com/havyarimanaollyjocks123-cmyk) <sub>&#64;havyarimanaollyjocks123-cmyk</sub> | **2** | 8 | <sub>Burundi</sub> |
-| 236 | [Habimana Y](https://github.com/HSlutions) <sub>&#64;HSlutions</sub> | **2** | 8 | <sub>Bujumbura</sub> |
-| 237 | [methode](https://github.com/Methode-ctrl) <sub>&#64;Methode-ctrl</sub> | **2** | 8 | <sub>gitega, Burundi</sub> |
-| 238 | [Gudra MakY](https://github.com/gudramakY) <sub>&#64;gudramakY</sub> | **2** | 7 | <sub>Bujumbura</sub> |
-| 239 | [carmeldon](https://github.com/Carmeldn) <sub>&#64;Carmeldn</sub> | **2** | 6 | <sub>Bujumbura-Burundi</sub> |
-| 240 | [farajampenda](https://github.com/farajampenda) <sub>&#64;farajampenda</sub> | **2** | 6 | <sub>bujumbura</sub> |
-| 241 | [Leohab](https://github.com/habiyakareleonard) <sub>&#64;habiyakareleonard</sub> | **2** | 6 | <sub>Bujumbura</sub> |
-| 242 | [Hicintuka didier](https://github.com/hicintuka) <sub>&#64;hicintuka</sub> | **2** | 6 | <sub>Bujumbura</sub> |
-| 243 | [Iradukunda Hussein CB](https://github.com/hussein257) <sub>&#64;hussein257</sub> | **2** | 6 | <sub>Gitega, Bujumbura, Burundi</sub> |
-| 244 | [kamanaurbain](https://github.com/kamanaurbain) <sub>&#64;kamanaurbain</sub> | **2** | 6 | <sub>Burundi</sub> |
-| 245 | [MICHAEL NDALE](https://github.com/michaelndale) <sub>&#64;michaelndale</sub> | **2** | 6 | <sub>RDC &amp; BURUNDI</sub> |
-| 246 | [PlacideDev](https://github.com/placideDev) <sub>&#64;placideDev</sub> | **2** | 6 | <sub>Bujumbura Burundi</sub> |
-| 247 | [Ndorere Jésus Marie](https://github.com/ndorerejesusmarie07) <sub>&#64;ndorerejesusmarie07</sub> | **2** | 5 | <sub>Bujumbura, Burundi</sub> |
-| 248 | [NISHIMWE Grâce](https://github.com/nishimwegrace) <sub>&#64;nishimwegrace</sub> | **2** | 5 | <sub>Burundi</sub> |
-| 249 | [ALUMA KITAMBALA](https://github.com/ALUMA-KITAMBALA) <sub>&#64;ALUMA-KITAMBALA</sub> | **2** | 4 | <sub>BUJUMBURA-BURUNDI</sub> |
-| 250 | [Jesse David NSENGIYUMVA](https://github.com/jessedavn1) <sub>&#64;jessedavn1</sub> | **2** | 4 | <sub>Bujumbura, Burundi</sub> |
+| 210 | [Eloge NIYONKURU](https://github.com/niyonkue) <sub>&#64;niyonkue</sub> | **3** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 211 | [semagwa](https://github.com/semagwa) <sub>&#64;semagwa</sub> | **3** | 0 | <sub>Burundi</sub> |
+| 212 | [Vovota](https://github.com/vovota) <sub>&#64;vovota</sub> | **3** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 213 | [Eris Zoe](https://github.com/tom-cruiser) <sub>&#64;tom-cruiser</sub> | **2** | 64 | <sub>bujumbura</sub> |
+| 214 | [Ber30M](https://github.com/Ber30M) <sub>&#64;Ber30M</sub> | **2** | 29 | <sub>Bujumbura-Burundi</sub> |
+| 215 | [Napoléon SIMBANDUMWE](https://github.com/naposimba1) <sub>&#64;naposimba1</sub> | **2** | 28 | <sub>Bujumbura, Burundi</sub> |
+| 216 | [Niyomwungere Richard](https://github.com/Niyomwungere-Richard) <sub>&#64;Niyomwungere-Richard</sub> | **2** | 26 | <sub>Bujumbura</sub> |
+| 217 | [Théoneste Nizerimana](https://github.com/NizerImana) <sub>&#64;NizerImana</sub> | **2** | 17 | <sub>Bujumbura</sub> |
+| 218 | [ZealBabu](https://github.com/saidiniyonkuru) <sub>&#64;saidiniyonkuru</sub> | **2** | 17 | <sub>Burundi</sub> |
+| 219 | [MUKAMBA MWAMI Albert](https://github.com/Albert68-al) <sub>&#64;Albert68-al</sub> | **2** | 15 | <sub>Burundi/Bujumbura</sub> |
+| 220 | [Obed-Edom Nkezabahizi](https://github.com/mwambaro) <sub>&#64;mwambaro</sub> | **2** | 15 | <sub>Bujumbura-Burundi</sub> |
+| 221 | [Abdoul-razak Mwassa](https://github.com/dulladollar) <sub>&#64;dulladollar</sub> | **2** | 14 | <sub>burundi</sub> |
+| 222 | [Emmadiblo Uwizeyimana](https://github.com/emmadiblo257) <sub>&#64;emmadiblo257</sub> | **2** | 14 | <sub>Burundi</sub> |
+| 223 | [Shriver&#64;cyber](https://github.com/CyberShriver) <sub>&#64;CyberShriver</sub> | **2** | 13 | <sub>Bujumbura</sub> |
+| 224 | [heir](https://github.com/Heirbdi) <sub>&#64;Heirbdi</sub> | **2** | 13 | <sub>BUJUMBURA, BURUNDI</sub> |
+| 225 | [Yan Hozanam Mbonyumugisha](https://github.com/Yanhozanam) <sub>&#64;Yanhozanam</sub> | **2** | 12 | <sub>Burundi</sub> |
+| 226 | [iamNGT](https://github.com/iamNGT) <sub>&#64;iamNGT</sub> | **2** | 11 | <sub>Burundi</sub> |
+| 227 | [HAKIZIMANA Jean Claude](https://github.com/yohannesclaudealvin) <sub>&#64;yohannesclaudealvin</sub> | **2** | 11 | <sub>burundi</sub> |
+| 228 | [Merveu Bitangimana](https://github.com/MerveuBit) <sub>&#64;MerveuBit</sub> | **2** | 10 | <sub>Burundi</sub> |
+| 229 | [Sampras KUBUNTU](https://github.com/samk257) <sub>&#64;samk257</sub> | **2** | 10 | <sub>Bujumbura,Burundi</sub> |
+| 230 | [Benny KAZIMA](https://github.com/bennykazima) <sub>&#64;bennykazima</sub> | **2** | 9 | <sub>Bujumbura, Burundi</sub> |
+| 231 | [IRANGABIYE Chrétien Marcel](https://github.com/chretienMarcel) <sub>&#64;chretienMarcel</sub> | **2** | 9 | <sub>BURUNDI BUJUMBURA</sub> |
+| 232 | [Karyuryujean](https://github.com/Karyuryujean) <sub>&#64;Karyuryujean</sub> | **2** | 9 | <sub>Bujumbura-Burundi</sub> |
+| 233 | [Clayton Nouvel an ITERITEKA](https://github.com/Claytoncreator) <sub>&#64;Claytoncreator</sub> | **2** | 8 | <sub>Burundi,Bujumbura</sub> |
+| 234 | [Havyarimana Olly Jocks](https://github.com/havyarimanaollyjocks123-cmyk) <sub>&#64;havyarimanaollyjocks123-cmyk</sub> | **2** | 8 | <sub>Burundi</sub> |
+| 235 | [Habimana Y](https://github.com/HSlutions) <sub>&#64;HSlutions</sub> | **2** | 8 | <sub>Bujumbura</sub> |
+| 236 | [methode](https://github.com/Methode-ctrl) <sub>&#64;Methode-ctrl</sub> | **2** | 8 | <sub>gitega, Burundi</sub> |
+| 237 | [Gudra MakY](https://github.com/gudramakY) <sub>&#64;gudramakY</sub> | **2** | 7 | <sub>Bujumbura</sub> |
+| 238 | [carmeldon](https://github.com/Carmeldn) <sub>&#64;Carmeldn</sub> | **2** | 6 | <sub>Bujumbura-Burundi</sub> |
+| 239 | [farajampenda](https://github.com/farajampenda) <sub>&#64;farajampenda</sub> | **2** | 6 | <sub>bujumbura</sub> |
+| 240 | [Leohab](https://github.com/habiyakareleonard) <sub>&#64;habiyakareleonard</sub> | **2** | 6 | <sub>Bujumbura</sub> |
+| 241 | [Hicintuka didier](https://github.com/hicintuka) <sub>&#64;hicintuka</sub> | **2** | 6 | <sub>Bujumbura</sub> |
+| 242 | [Iradukunda Hussein CB](https://github.com/hussein257) <sub>&#64;hussein257</sub> | **2** | 6 | <sub>Gitega, Bujumbura, Burundi</sub> |
+| 243 | [kamanaurbain](https://github.com/kamanaurbain) <sub>&#64;kamanaurbain</sub> | **2** | 6 | <sub>Burundi</sub> |
+| 244 | [MICHAEL NDALE](https://github.com/michaelndale) <sub>&#64;michaelndale</sub> | **2** | 6 | <sub>RDC &amp; BURUNDI</sub> |
+| 245 | [PlacideDev](https://github.com/placideDev) <sub>&#64;placideDev</sub> | **2** | 6 | <sub>Bujumbura Burundi</sub> |
+| 246 | [Ndorere Jésus Marie](https://github.com/ndorerejesusmarie07) <sub>&#64;ndorerejesusmarie07</sub> | **2** | 5 | <sub>Bujumbura, Burundi</sub> |
+| 247 | [NISHIMWE Grâce](https://github.com/nishimwegrace) <sub>&#64;nishimwegrace</sub> | **2** | 5 | <sub>Burundi</sub> |
+| 248 | [ALUMA KITAMBALA](https://github.com/ALUMA-KITAMBALA) <sub>&#64;ALUMA-KITAMBALA</sub> | **2** | 4 | <sub>BUJUMBURA-BURUNDI</sub> |
+| 249 | [Jesse David NSENGIYUMVA](https://github.com/jessedavn1) <sub>&#64;jessedavn1</sub> | **2** | 4 | <sub>Bujumbura, Burundi</sub> |
+| 250 | [NDENZAKO EUGENE](https://github.com/ndenzako) <sub>&#64;ndenzako</sub> | **2** | 4 | <sub>Bujumbura, Burundi</sub> |
 
 </details>
 
@@ -890,28 +890,28 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [NDENZAKO EUGENE](https://github.com/ndenzako) <sub>&#64;ndenzako</sub> | **2** | 4 | <sub>Bujumbura, Burundi</sub> |
-| 252 | [kabiro yves](https://github.com/Save4) <sub>&#64;Save4</sub> | **2** | 4 | <sub>Burundi</sub> |
-| 253 | [NDAYIRAGIJE Alain Fabrice](https://github.com/AlFebro211) <sub>&#64;AlFebro211</sub> | **2** | 3 | <sub>Burundi</sub> |
-| 254 | [Dieudonné Nizigiyimana](https://github.com/diegoBgd) <sub>&#64;diegoBgd</sub> | **2** | 3 | <sub>Bujumbura</sub> |
-| 255 | [MarvelGB](https://github.com/marvelgb) <sub>&#64;marvelgb</sub> | **2** | 3 | <sub>Bujumbura</sub> |
-| 256 | [rene](https://github.com/rene-mu) <sub>&#64;rene-mu</sub> | **2** | 3 | <sub>bujumbura</sub> |
-| 257 | [Fleury Banks](https://github.com/banks45) <sub>&#64;banks45</sub> | **2** | 2 | <sub>Burundi/Bujumbura/Kayanza</sub> |
-| 258 | [Lionel Arnaud Niyondiko](https://github.com/Lionel-Niyondiko) <sub>&#64;Lionel-Niyondiko</sub> | **2** | 2 | <sub>Bujumbura, Burundi</sub> |
-| 259 | [Mados Group](https://github.com/madosgroup) <sub>&#64;madosgroup</sub> | **2** | 2 | <sub>7, Avenue Espoir, Mutanga-Sud B…</sub> |
-| 260 | [Mworoha Br](https://github.com/mworoha) <sub>&#64;mworoha</sub> | **2** | 2 | <sub>Bujumbura Burundi</sub> |
-| 261 | [Aymard Ruyange Ndoricimpa](https://github.com/ndoriaymard) <sub>&#64;ndoriaymard</sub> | **2** | 2 | <sub>Burundi</sub> |
-| 262 | [Dan Karl](https://github.com/niydankarl) <sub>&#64;niydankarl</sub> | **2** | 2 | <sub>Burundi, Bujumbura</sub> |
-| 263 | [Sylva](https://github.com/SylvaMARHEGANE) <sub>&#64;SylvaMARHEGANE</sub> | **2** | 2 | <sub>Burundi-Bujumbura/Kigobe-Sud</sub> |
-| 264 | [Afriregister](https://github.com/Afriregister) <sub>&#64;Afriregister</sub> | **2** | 1 | <sub>157 Chaussee Prince Louis Rwaga…</sub> |
-| 265 | [Aouss](https://github.com/aouss01) <sub>&#64;aouss01</sub> | **2** | 1 | <sub>Remote · Global Vision &#124; Based…</sub> |
-| 266 | [Eddy-Juste BITAGOYE](https://github.com/Eddyjuste) <sub>&#64;Eddyjuste</sub> | **2** | 1 | <sub>Bujumbura</sub> |
-| 267 | [Advaxe Ndayisenga](https://github.com/nadvaxe) <sub>&#64;nadvaxe</sub> | **2** | 1 | <sub>Muyinga-Burundi</sub> |
-| 268 | [Amini Kayembe Victoire](https://github.com/shadmamba) <sub>&#64;shadmamba</sub> | **2** | 1 | <sub>Bujumbura/Burundi</sub> |
-| 269 | [Darcy Mwuhiro](https://github.com/wawundinyene) <sub>&#64;wawundinyene</sub> | **2** | 1 | <sub>Bujumbura</sub> |
-| 270 | [Amrani BUCUMI](https://github.com/Castamantha) <sub>&#64;Castamantha</sub> | **2** | 0 | <sub>Bujumbura</sub> |
-| 271 | [Free Tech Institute](https://github.com/Freetibdi) <sub>&#64;Freetibdi</sub> | **2** | 0 | <sub>Gitega-Burundi</sub> |
-| 272 | [Jean de Dieu Ntakirutimana](https://github.com/Jado4JC) <sub>&#64;Jado4JC</sub> | **2** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 251 | [kabiro yves](https://github.com/Save4) <sub>&#64;Save4</sub> | **2** | 4 | <sub>Burundi</sub> |
+| 252 | [NDAYIRAGIJE Alain Fabrice](https://github.com/AlFebro211) <sub>&#64;AlFebro211</sub> | **2** | 3 | <sub>Burundi</sub> |
+| 253 | [Dieudonné Nizigiyimana](https://github.com/diegoBgd) <sub>&#64;diegoBgd</sub> | **2** | 3 | <sub>Bujumbura</sub> |
+| 254 | [MarvelGB](https://github.com/marvelgb) <sub>&#64;marvelgb</sub> | **2** | 3 | <sub>Bujumbura</sub> |
+| 255 | [rene](https://github.com/rene-mu) <sub>&#64;rene-mu</sub> | **2** | 3 | <sub>bujumbura</sub> |
+| 256 | [Fleury Banks](https://github.com/banks45) <sub>&#64;banks45</sub> | **2** | 2 | <sub>Burundi/Bujumbura/Kayanza</sub> |
+| 257 | [Lionel Arnaud Niyondiko](https://github.com/Lionel-Niyondiko) <sub>&#64;Lionel-Niyondiko</sub> | **2** | 2 | <sub>Bujumbura, Burundi</sub> |
+| 258 | [Mados Group](https://github.com/madosgroup) <sub>&#64;madosgroup</sub> | **2** | 2 | <sub>7, Avenue Espoir, Mutanga-Sud B…</sub> |
+| 259 | [Mworoha Br](https://github.com/mworoha) <sub>&#64;mworoha</sub> | **2** | 2 | <sub>Bujumbura Burundi</sub> |
+| 260 | [Aymard Ruyange Ndoricimpa](https://github.com/ndoriaymard) <sub>&#64;ndoriaymard</sub> | **2** | 2 | <sub>Burundi</sub> |
+| 261 | [Dan Karl](https://github.com/niydankarl) <sub>&#64;niydankarl</sub> | **2** | 2 | <sub>Burundi, Bujumbura</sub> |
+| 262 | [Sylva](https://github.com/SylvaMARHEGANE) <sub>&#64;SylvaMARHEGANE</sub> | **2** | 2 | <sub>Burundi-Bujumbura/Kigobe-Sud</sub> |
+| 263 | [Afriregister](https://github.com/Afriregister) <sub>&#64;Afriregister</sub> | **2** | 1 | <sub>157 Chaussee Prince Louis Rwaga…</sub> |
+| 264 | [Aouss](https://github.com/aouss01) <sub>&#64;aouss01</sub> | **2** | 1 | <sub>Remote · Global Vision &#124; Based…</sub> |
+| 265 | [Eddy-Juste BITAGOYE](https://github.com/Eddyjuste) <sub>&#64;Eddyjuste</sub> | **2** | 1 | <sub>Bujumbura</sub> |
+| 266 | [Advaxe Ndayisenga](https://github.com/nadvaxe) <sub>&#64;nadvaxe</sub> | **2** | 1 | <sub>Muyinga-Burundi</sub> |
+| 267 | [Amini Kayembe Victoire](https://github.com/shadmamba) <sub>&#64;shadmamba</sub> | **2** | 1 | <sub>Bujumbura/Burundi</sub> |
+| 268 | [Darcy Mwuhiro](https://github.com/wawundinyene) <sub>&#64;wawundinyene</sub> | **2** | 1 | <sub>Bujumbura</sub> |
+| 269 | [Amrani BUCUMI](https://github.com/Castamantha) <sub>&#64;Castamantha</sub> | **2** | 0 | <sub>Bujumbura</sub> |
+| 270 | [Free Tech Institute](https://github.com/Freetibdi) <sub>&#64;Freetibdi</sub> | **2** | 0 | <sub>Gitega-Burundi</sub> |
+| 271 | [Jean de Dieu Ntakirutimana](https://github.com/Jado4JC) <sub>&#64;Jado4JC</sub> | **2** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 272 | [Link Iratanga](https://github.com/linkiratanga) <sub>&#64;linkiratanga</sub> | **2** | 0 | <sub>Burundi</sub> |
 | 273 | [TONY CARLIN HAKIZIMANA](https://github.com/tony-carlin) <sub>&#64;tony-carlin</sub> | **2** | 0 | <sub>Burundi</sub> |
 | 274 | [IRADUKUNDA Milor](https://github.com/Wandegepremier) <sub>&#64;Wandegepremier</sub> | **2** | 0 | <sub>Bujumbura</sub> |
 | 275 | [Aaron Ndihokubwayo](https://github.com/Aarondiho) <sub>&#64;Aarondiho</sub> | **1** | 30 | <sub>Bujumbura</sub> |
@@ -1028,308 +1028,307 @@
 | 386 | [MUHIRE](https://github.com/muhireAsyst) <sub>&#64;muhireAsyst</sub> | **1** | 0 | <sub>Bujumbura</sub> |
 | 387 | [Optimal digitizer](https://github.com/optimal-digitizer) <sub>&#64;optimal-digitizer</sub> | **1** | 0 | <sub>Bujumbura</sub> |
 | 388 | [Speedy](https://github.com/speedynkezimana) <sub>&#64;speedynkezimana</sub> | **1** | 0 | <sub>Bujumbura, Burundi</sub> |
-| 389 | [yvan.afrinai](https://github.com/yvanafrinai-create) <sub>&#64;yvanafrinai-create</sub> | **1** | 0 | <sub>BURUNDI</sub> |
-| 390 | [Jean Lionel](https://github.com/Jean-Lionel) <sub>&#64;Jean-Lionel</sub> | **0** | 162 | <sub>Bujumbura-Burundi</sub> |
-| 391 | [Abdoul Karim](https://github.com/Check-karim) <sub>&#64;Check-karim</sub> | **0** | 55 | <sub>BURUNDI,Bujumbura</sub> |
-| 392 | [Amos NDAYIKEZA](https://github.com/amosndayikeza-dev) <sub>&#64;amosndayikeza-dev</sub> | **0** | 43 | <sub>Bujumbura,Burundi</sub> |
-| 393 | [Olivier Rukabo](https://github.com/olivierAsyst) <sub>&#64;olivierAsyst</sub> | **0** | 32 | <sub>Bujumbura</sub> |
-| 394 | [Muco Tresor](https://github.com/Muco-Tresor) <sub>&#64;Muco-Tresor</sub> | **0** | 25 | <sub>Bujumbura</sub> |
-| 395 | [Dobingar Vincent](https://github.com/VincentDobingar) <sub>&#64;VincentDobingar</sub> | **0** | 24 | <sub>Burundi</sub> |
-| 396 | [Irankunda Steve](https://github.com/irankunda-Steve) <sub>&#64;irankunda-Steve</sub> | **0** | 21 | <sub>Burundi</sub> |
-| 397 | [NDIHOKUBWAYO Eric](https://github.com/CodeLearner2024) <sub>&#64;CodeLearner2024</sub> | **0** | 19 | <sub>Bujumbura, Burundi</sub> |
-| 398 | [Blaze RUMARIZA](https://github.com/BlazeRUMARIZA) <sub>&#64;BlazeRUMARIZA</sub> | **0** | 18 | <sub>Burundi</sub> |
-| 399 | [Willy Niyuru](https://github.com/Willy-Dev239) <sub>&#64;Willy-Dev239</sub> | **0** | 17 | <sub>Bujumbura, Burundi</sub> |
-| 400 | [Ndayikeze Apollinaire](https://github.com/Ndayike) <sub>&#64;Ndayike</sub> | **0** | 15 | <sub>Burundi</sub> |
-| 401 | [dellylehani](https://github.com/Delly17) <sub>&#64;Delly17</sub> | **0** | 13 | <sub>bujumbura</sub> |
-| 402 | [Mr Simon FodubuCommunity](https://github.com/Fod-Team) <sub>&#64;Fod-Team</sub> | **0** | 13 | <sub>Burundi</sub> |
-| 403 | [Moise Nsonsa](https://github.com/moise156) <sub>&#64;moise156</sub> | **0** | 12 | <sub>congo kinshasa mais actuellemen…</sub> |
-| 404 | [Audace Irivuzimana](https://github.com/Audaby) <sub>&#64;Audaby</sub> | **0** | 11 | <sub>Burundi</sub> |
-| 405 | [Manirambona](https://github.com/DieudonneManir) <sub>&#64;DieudonneManir</sub> | **0** | 11 | <sub>Bujumbura, Burundi</sub> |
-| 406 | [Eliel Dushime](https://github.com/duduel) <sub>&#64;duduel</sub> | **0** | 11 | <sub>Burundi</sub> |
-| 407 | [Ntwari Joshua](https://github.com/mufasa-cybercode) <sub>&#64;mufasa-cybercode</sub> | **0** | 11 | <sub>BURUNDI</sub> |
-| 408 | [François](https://github.com/Franc324) <sub>&#64;Franc324</sub> | **0** | 10 | <sub>Mutakura/Bujumbura-Mairie/Burun…</sub> |
-| 409 | [LucasTekno.dev](https://github.com/jeanluc-BIZIMANA) <sub>&#64;jeanluc-BIZIMANA</sub> | **0** | 10 | <sub>Burundi</sub> |
-| 410 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **0** | 10 | <sub>BUJUMBURA</sub> |
-| 411 | [NAHABAKOMEYE Hypolithe](https://github.com/Hypolityhe) <sub>&#64;Hypolityhe</sub> | **0** | 9 | <sub>Burundi</sub> |
-| 412 | [Daniel Bireke](https://github.com/DanielBireke) <sub>&#64;DanielBireke</sub> | **0** | 8 | <sub>bujumbura</sub> |
-| 413 | [Dusabe JC](https://github.com/dusabe1) <sub>&#64;dusabe1</sub> | **0** | 8 | <sub>Bujumbura</sub> |
-| 414 | [gaudev](https://github.com/gaudev-pro) <sub>&#64;gaudev-pro</sub> | **0** | 8 | <sub>bujumbura</sub> |
-| 415 | [NDIKURIYO Willy](https://github.com/ndiwi2013) <sub>&#64;ndiwi2013</sub> | **0** | 8 | <sub>Burundi bujumbura</sub> |
-| 416 | [Anzoiid](https://github.com/Anzoiid) <sub>&#64;Anzoiid</sub> | **0** | 7 | <sub>Bujumbura/Burundi</sub> |
-| 417 | [CHERISSA ITERITEKA](https://github.com/cherissaiteriteka32-netizen) <sub>&#64;cherissaiteriteka32-netizen</sub> | **0** | 7 | <sub>Burundi</sub> |
-| 418 | [Eloge Muhimpundu](https://github.com/elogemuhimpundu) <sub>&#64;elogemuhimpundu</sub> | **0** | 7 | <sub>Bujumbura</sub> |
-| 419 | [epaDev](https://github.com/epa5) <sub>&#64;epa5</sub> | **0** | 7 | <sub>Bujumbura</sub> |
-| 420 | [gadiel francky](https://github.com/gadiel-3) <sub>&#64;gadiel-3</sub> | **0** | 7 | <sub>bujumbura</sub> |
-| 421 | [REHEMA MUGISA](https://github.com/Jacob-zouma) <sub>&#64;Jacob-zouma</sub> | **0** | 7 | <sub>Bujumbura, Burundi</sub> |
-| 422 | [Manirambona fabrice](https://github.com/manirambonafabrice) <sub>&#64;manirambonafabrice</sub> | **0** | 7 | <sub>Bujumbura</sub> |
-| 423 | [Mukunde Bienvenu](https://github.com/mukunde800) <sub>&#64;mukunde800</sub> | **0** | 7 | <sub>Burundi</sub> |
-| 424 | [Gustave Niyonzima](https://github.com/niyo2014) <sub>&#64;niyo2014</sub> | **0** | 7 | <sub>Burundi</sub> |
-| 425 | [Ndabunguye merci](https://github.com/Rubn1) <sub>&#64;Rubn1</sub> | **0** | 7 | <sub>bujumbura</sub> |
-| 426 | [Aime Parfait HABONIMANA](https://github.com/habonimanaaimeparfait) <sub>&#64;habonimanaaimeparfait</sub> | **0** | 6 | <sub>Bujumbura</sub> |
-| 427 | [Elvis Igirimbabazi](https://github.com/igelv) <sub>&#64;igelv</sub> | **0** | 6 | <sub>Burundi, Bujumbura</sub> |
-| 428 | [Jean-luc Kashindi Nestor](https://github.com/jeanluckashindidev) <sub>&#64;jeanluckashindidev</sub> | **0** | 6 | <sub>Burundi, Bujumbura</sub> |
-| 429 | [NIYOKWIZERA JONATHAN](https://github.com/jonathann941) <sub>&#64;jonathann941</sub> | **0** | 6 | <sub>BUJUMBURA</sub> |
-| 430 | [KaO’sint](https://github.com/osint8002) <sub>&#64;osint8002</sub> | **0** | 6 | <sub>Bujumbura</sub> |
-| 431 | [Ruphin Deluna](https://github.com/Ruphin406) <sub>&#64;Ruphin406</sub> | **0** | 6 | <sub>Burundi</sub> |
-| 432 | [Augustin NDUWIMANA](https://github.com/aug-mx) <sub>&#64;aug-mx</sub> | **0** | 5 | <sub>Burundi</sub> |
-| 433 | [Hkl](https://github.com/BorisHkl) <sub>&#64;BorisHkl</sub> | **0** | 5 | <sub>Bujumbura, Burundi</sub> |
-| 434 | [Ismael Iradukunda](https://github.com/Lucky2574) <sub>&#64;Lucky2574</sub> | **0** | 5 | <sub>Bujumbura</sub> |
-| 435 | [Migadaro Studio™](https://github.com/MigadaroStudio) <sub>&#64;MigadaroStudio</sub> | **0** | 5 | <sub>Burundi</sub> |
-| 436 | [mikamulamba](https://github.com/mikamulamba) <sub>&#64;mikamulamba</sub> | **0** | 5 | <sub>Bujumbura cibitoke</sub> |
-| 437 | [Jean Bosco NDIHOKUBWAYO](https://github.com/NdihokubwayoJeanBosco) <sub>&#64;NdihokubwayoJeanBosco</sub> | **0** | 5 | <sub>Gitega, Burundi</sub> |
-| 438 | [Wilfried Irambona](https://github.com/wilirambona-byte) <sub>&#64;wilirambona-byte</sub> | **0** | 5 | <sub>Burundi</sub> |
-| 439 | [Rashidi Etabo](https://github.com/65520204) <sub>&#64;65520204</sub> | **0** | 4 | <sub>Bujumbura</sub> |
-| 440 | [Celestin](https://github.com/Celestin-Developper) <sub>&#64;Celestin-Developper</sub> | **0** | 4 | <sub>Burundi/Bujumbura/Ngagara Q3</sub> |
-| 441 | [cheilla-ahmed](https://github.com/cheilla-ahmed) <sub>&#64;cheilla-ahmed</sub> | **0** | 4 | <sub>Bujumbura</sub> |
-| 442 | [Chercy Itangiteka](https://github.com/chercify) <sub>&#64;chercify</sub> | **0** | 4 | <sub>Bujumbura,Burundi</sub> |
-| 443 | [frederic Mburunge](https://github.com/fmburunge) <sub>&#64;fmburunge</sub> | **0** | 4 | <sub>Bujumbura</sub> |
-| 444 | [Franck Junior MURERANTWARI](https://github.com/franckj-hub) <sub>&#64;franckj-hub</sub> | **0** | 4 | <sub>Burundi, Bujumbura</sub> |
-| 445 | [francoisrigo9-oss](https://github.com/francoisrigo9-oss) <sub>&#64;francoisrigo9-oss</sub> | **0** | 4 | <sub>Bujumbura</sub> |
-| 446 | [Ntwari Raoul](https://github.com/gazos-one) <sub>&#64;gazos-one</sub> | **0** | 4 | <sub>Bujumbura Burundi</sub> |
-| 447 | [Jean Arnaud Kira](https://github.com/Jkay21) <sub>&#64;Jkay21</sub> | **0** | 4 | <sub>Burundi-Bujumbura</sub> |
-| 448 | [Joelle](https://github.com/joenduwind) <sub>&#64;joenduwind</sub> | **0** | 4 | <sub>Bujumbura, Burund</sub> |
-| 449 | [Mar Ju Jax](https://github.com/juve257) <sub>&#64;juve257</sub> | **0** | 4 | <sub>Burundi</sub> |
-| 450 | [MUNEZERO Audry](https://github.com/MAudrry) <sub>&#64;MAudrry</sub> | **0** | 4 | <sub>Bujumbura, Burundi</sub> |
-| 451 | [Moses](https://github.com/MoseBlack) <sub>&#64;MoseBlack</sub> | **0** | 4 | <sub>Burundi</sub> |
-| 452 | [NTWARI Siempre](https://github.com/ntwari-siempre) <sub>&#64;ntwari-siempre</sub> | **0** | 4 | <sub>Bujumbura, Burundi</sub> |
-| 453 | [Schamgar Mbiya](https://github.com/Schamgar45) <sub>&#64;Schamgar45</sub> | **0** | 4 | <sub>Bujumbura/Burundi</sub> |
-| 454 | [Jean Camille SHAKA](https://github.com/shakajeancamille) <sub>&#64;shakajeancamille</sub> | **0** | 4 | <sub>Bujumbura</sub> |
-| 455 | [Stormzy](https://github.com/Staminator11) <sub>&#64;Staminator11</sub> | **0** | 4 | <sub>Bujumbura</sub> |
-| 456 | [NIYIBITANGA Trésor](https://github.com/Tresor-N02) <sub>&#64;Tresor-N02</sub> | **0** | 4 | <sub>Bujumbura</sub> |
-| 457 | [S.A.W TECH](https://github.com/Wahshiyu) <sub>&#64;Wahshiyu</sub> | **0** | 4 | <sub>Gitega burundi</sub> |
-| 458 | [Alain NGENZI](https://github.com/62389303) <sub>&#64;62389303</sub> | **0** | 3 | <sub>Burundi</sub> |
-| 459 | [AbaÉphraïm](https://github.com/abamushagalusa) <sub>&#64;abamushagalusa</sub> | **0** | 3 | <sub>Bujumbura</sub> |
-| 460 | [Luc](https://github.com/adequat-bi) <sub>&#64;adequat-bi</sub> | **0** | 3 | <sub>Burundi</sub> |
-| 461 | [Audace Niyonzima](https://github.com/audace1010) <sub>&#64;audace1010</sub> | **0** | 3 | <sub>Burundi</sub> |
-| 462 | [Japhet NSENGIYUMVA](https://github.com/basabegithub) <sub>&#64;basabegithub</sub> | **0** | 3 | <sub>Bujumbura , Burundi</sub> |
-| 463 | [Bushambale Kiroka Gloire](https://github.com/bushambalekiroka02-beep) <sub>&#64;bushambalekiroka02-beep</sub> | **0** | 3 | <sub>bujumbura</sub> |
-| 464 | [WorkSmart Technology](https://github.com/Calvinawa) <sub>&#64;Calvinawa</sub> | **0** | 3 | <sub>Bujumbura / Av. de l&#39;université</sub> |
-| 465 | [cardinalMansa](https://github.com/cardinalMansa) <sub>&#64;cardinalMansa</sub> | **0** | 3 | <sub>BUJUMBURA-BURUNDI</sub> |
-| 466 | [Cherrubin Key Batumubwira](https://github.com/Cherrubin) <sub>&#64;Cherrubin</sub> | **0** | 3 | <sub>Burundi</sub> |
-| 467 | [SADIKI Daniel](https://github.com/Daniel-bin-sadiki) <sub>&#64;Daniel-bin-sadiki</sub> | **0** | 3 | <sub>Bujumbura, Burundi</sub> |
-| 468 | [David NISHIMWE](https://github.com/Davidhaston) <sub>&#64;Davidhaston</sub> | **0** | 3 | <sub>BURUNDI</sub> |
-| 469 | [Don de Dieu Iradukunda](https://github.com/Domg14) <sub>&#64;Domg14</sub> | **0** | 3 | <sub>Bujumbura Burundi</sub> |
-| 470 | [Emilesong](https://github.com/emilesong) <sub>&#64;emilesong</sub> | **0** | 3 | <sub>Burundi</sub> |
-| 471 | [Kirandage Emmanuel](https://github.com/emmanuel1-dot) <sub>&#64;emmanuel1-dot</sub> | **0** | 3 | <sub>Bujumbura - Burundi</sub> |
-| 472 | [Jonathan NIYOKWIZERA](https://github.com/jona941) <sub>&#64;jona941</sub> | **0** | 3 | <sub>BUJUMBURA</sub> |
-| 473 | [Bebeto](https://github.com/mezimorel) <sub>&#64;mezimorel</sub> | **0** | 3 | <sub>J9FG+HFJ, 4ème Ave, Bujumbura,…</sub> |
-| 474 | [CHADRACK SHOP](https://github.com/nibituronsachadrack2005-source) <sub>&#64;nibituronsachadrack2005-source</sub> | **0** | 3 | <sub>bujumbura</sub> |
-| 475 | [Niyonzima King](https://github.com/niyonz) <sub>&#64;niyonz</sub> | **0** | 3 | <sub>Burundi</sub> |
-| 476 | [Niyubuntu0199](https://github.com/Niyubuntu0199) <sub>&#64;Niyubuntu0199</sub> | **0** | 3 | <sub>Bujumbura</sub> |
-| 477 | [NDASHUKIRA TUMANI Dieudonné](https://github.com/Ntdieu02) <sub>&#64;Ntdieu02</sub> | **0** | 3 | <sub>Burundi</sub> |
-| 478 | [peter-ISSA](https://github.com/peter-ISSA) <sub>&#64;peter-ISSA</sub> | **0** | 3 | <sub>Burundi</sub> |
-| 479 | [Thierry NIYOKWIZIGIRWA](https://github.com/ThierryStatPro111) <sub>&#64;ThierryStatPro111</sub> | **0** | 3 | <sub>BUJUMBURA-BURUNDI</sub> |
-| 480 | [Ababibe Arakaza](https://github.com/abaravel1) <sub>&#64;abaravel1</sub> | **0** | 2 | <sub>Bujumbura</sub> |
-| 481 | [Abraham Niyonyishu](https://github.com/Abra-Niyo) <sub>&#64;Abra-Niyo</sub> | **0** | 2 | <sub>Bujumbura</sub> |
-| 482 | [Alain Regis](https://github.com/alainregis) <sub>&#64;alainregis</sub> | **0** | 2 | <sub>Bujumbura</sub> |
-| 483 | [Ameer Bizimana](https://github.com/ameer786) <sub>&#64;ameer786</sub> | **0** | 2 | <sub>Burundi Makamba</sub> |
-| 484 | [arukundo159-blip](https://github.com/arukundo159-blip) <sub>&#64;arukundo159-blip</sub> | **0** | 2 | <sub>Bujumbura</sub> |
-| 485 | [Blaise Director](https://github.com/blaisenahishakiye8-art) <sub>&#64;blaisenahishakiye8-art</sub> | **0** | 2 | <sub>Burundi 🇧🇮 bujumbura</sub> |
-| 486 | [Burundi Optimization &amp; Intelligence (BO…](https://github.com/Boi2026) <sub>&#64;Boi2026</sub> | **0** | 2 | <sub>Burundi</sub> |
-| 487 | [Slenderman](https://github.com/Cemply) <sub>&#64;Cemply</sub> | **0** | 2 | <sub>Bujumbura</sub> |
-| 488 | [DIGITAL 4 AFRICA](https://github.com/D4-A) <sub>&#64;D4-A</sub> | **0** | 2 | <sub>Burundi</sub> |
-| 489 | [ALi Golden](https://github.com/danichatup-stack) <sub>&#64;danichatup-stack</sub> | **0** | 2 | <sub>Burundi, Bujumbura</sub> |
-| 490 | [Delice](https://github.com/delfirstkanega-alt) <sub>&#64;delfirstkanega-alt</sub> | **0** | 2 | <sub>bujumbura</sub> |
-| 491 | [DJUMA IDDY](https://github.com/DjumaIdd) <sub>&#64;DjumaIdd</sub> | **0** | 2 | <sub>BUJUMBURA</sub> |
-| 492 | [Eddy gael](https://github.com/eddygael) <sub>&#64;eddygael</sub> | **0** | 2 | <sub>Bujumbura</sub> |
-| 493 | [Mugisha Fleury](https://github.com/flymugisha) <sub>&#64;flymugisha</sub> | **0** | 2 | <sub>Burundi Bujumbura</sub> |
-| 494 | [Olivier HAKIZIMANA](https://github.com/hakiza1) <sub>&#64;hakiza1</sub> | **0** | 2 | <sub>BURUNDI</sub> |
-| 495 | [2saint&#95;coder](https://github.com/Iradukunda-toussaint) <sub>&#64;Iradukunda-toussaint</sub> | **0** | 2 | <sub>Bujumbura , Burundi</sub> |
-| 496 | [Iteriteka](https://github.com/iteritekajoelle8-rgb) <sub>&#64;iteritekajoelle8-rgb</sub> | **0** | 2 | <sub>Bujumbura burundi</sub> |
-| 497 | [MK](https://github.com/kelly674) <sub>&#64;kelly674</sub> | **0** | 2 | <sub>Bujumbura - Kibenga</sub> |
-| 498 | [KUDRA SHABANI](https://github.com/kudrashabani) <sub>&#64;kudrashabani</sub> | **0** | 2 | <sub>Bujumbura, BURUNDI</sub> |
-| 499 | [vovota devs](https://github.com/kwakuvovota) <sub>&#64;kwakuvovota</sub> | **0** | 2 | <sub>burundi</sub> |
-| 500 | [Kwizeraleo257](https://github.com/Kwizeraleo257) <sub>&#64;Kwizeraleo257</sub> | **0** | 2 | <sub>Gihosha , Bujumbura</sub> |
+| 389 | [Jean Lionel](https://github.com/Jean-Lionel) <sub>&#64;Jean-Lionel</sub> | **0** | 162 | <sub>Bujumbura-Burundi</sub> |
+| 390 | [Abdoul Karim](https://github.com/Check-karim) <sub>&#64;Check-karim</sub> | **0** | 55 | <sub>BURUNDI,Bujumbura</sub> |
+| 391 | [Amos NDAYIKEZA](https://github.com/amosndayikeza-dev) <sub>&#64;amosndayikeza-dev</sub> | **0** | 43 | <sub>Bujumbura,Burundi</sub> |
+| 392 | [Olivier Rukabo](https://github.com/olivierAsyst) <sub>&#64;olivierAsyst</sub> | **0** | 32 | <sub>Bujumbura</sub> |
+| 393 | [Muco Tresor](https://github.com/Muco-Tresor) <sub>&#64;Muco-Tresor</sub> | **0** | 25 | <sub>Bujumbura</sub> |
+| 394 | [Dobingar Vincent](https://github.com/VincentDobingar) <sub>&#64;VincentDobingar</sub> | **0** | 24 | <sub>Burundi</sub> |
+| 395 | [Irankunda Steve](https://github.com/irankunda-Steve) <sub>&#64;irankunda-Steve</sub> | **0** | 21 | <sub>Burundi</sub> |
+| 396 | [NDIHOKUBWAYO Eric](https://github.com/CodeLearner2024) <sub>&#64;CodeLearner2024</sub> | **0** | 19 | <sub>Bujumbura, Burundi</sub> |
+| 397 | [Blaze RUMARIZA](https://github.com/BlazeRUMARIZA) <sub>&#64;BlazeRUMARIZA</sub> | **0** | 18 | <sub>Burundi</sub> |
+| 398 | [Willy Niyuru](https://github.com/Willy-Dev239) <sub>&#64;Willy-Dev239</sub> | **0** | 17 | <sub>Bujumbura, Burundi</sub> |
+| 399 | [Ndayikeze Apollinaire](https://github.com/Ndayike) <sub>&#64;Ndayike</sub> | **0** | 15 | <sub>Burundi</sub> |
+| 400 | [dellylehani](https://github.com/Delly17) <sub>&#64;Delly17</sub> | **0** | 13 | <sub>bujumbura</sub> |
+| 401 | [Mr Simon FodubuCommunity](https://github.com/Fod-Team) <sub>&#64;Fod-Team</sub> | **0** | 13 | <sub>Burundi</sub> |
+| 402 | [Moise Nsonsa](https://github.com/moise156) <sub>&#64;moise156</sub> | **0** | 12 | <sub>congo kinshasa mais actuellemen…</sub> |
+| 403 | [Audace Irivuzimana](https://github.com/Audaby) <sub>&#64;Audaby</sub> | **0** | 11 | <sub>Burundi</sub> |
+| 404 | [Manirambona](https://github.com/DieudonneManir) <sub>&#64;DieudonneManir</sub> | **0** | 11 | <sub>Bujumbura, Burundi</sub> |
+| 405 | [Eliel Dushime](https://github.com/duduel) <sub>&#64;duduel</sub> | **0** | 11 | <sub>Burundi</sub> |
+| 406 | [Ntwari Joshua](https://github.com/mufasa-cybercode) <sub>&#64;mufasa-cybercode</sub> | **0** | 11 | <sub>BURUNDI</sub> |
+| 407 | [François](https://github.com/Franc324) <sub>&#64;Franc324</sub> | **0** | 10 | <sub>Mutakura/Bujumbura-Mairie/Burun…</sub> |
+| 408 | [LucasTekno.dev](https://github.com/jeanluc-BIZIMANA) <sub>&#64;jeanluc-BIZIMANA</sub> | **0** | 10 | <sub>Burundi</sub> |
+| 409 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **0** | 10 | <sub>BUJUMBURA</sub> |
+| 410 | [NAHABAKOMEYE Hypolithe](https://github.com/Hypolityhe) <sub>&#64;Hypolityhe</sub> | **0** | 9 | <sub>Burundi</sub> |
+| 411 | [Daniel Bireke](https://github.com/DanielBireke) <sub>&#64;DanielBireke</sub> | **0** | 8 | <sub>bujumbura</sub> |
+| 412 | [Dusabe JC](https://github.com/dusabe1) <sub>&#64;dusabe1</sub> | **0** | 8 | <sub>Bujumbura</sub> |
+| 413 | [gaudev](https://github.com/gaudev-pro) <sub>&#64;gaudev-pro</sub> | **0** | 8 | <sub>bujumbura</sub> |
+| 414 | [NDIKURIYO Willy](https://github.com/ndiwi2013) <sub>&#64;ndiwi2013</sub> | **0** | 8 | <sub>Burundi bujumbura</sub> |
+| 415 | [Anzoiid](https://github.com/Anzoiid) <sub>&#64;Anzoiid</sub> | **0** | 7 | <sub>Bujumbura/Burundi</sub> |
+| 416 | [CHERISSA ITERITEKA](https://github.com/cherissaiteriteka32-netizen) <sub>&#64;cherissaiteriteka32-netizen</sub> | **0** | 7 | <sub>Burundi</sub> |
+| 417 | [Eloge Muhimpundu](https://github.com/elogemuhimpundu) <sub>&#64;elogemuhimpundu</sub> | **0** | 7 | <sub>Bujumbura</sub> |
+| 418 | [epaDev](https://github.com/epa5) <sub>&#64;epa5</sub> | **0** | 7 | <sub>Bujumbura</sub> |
+| 419 | [gadiel francky](https://github.com/gadiel-3) <sub>&#64;gadiel-3</sub> | **0** | 7 | <sub>bujumbura</sub> |
+| 420 | [REHEMA MUGISA](https://github.com/Jacob-zouma) <sub>&#64;Jacob-zouma</sub> | **0** | 7 | <sub>Bujumbura, Burundi</sub> |
+| 421 | [Manirambona fabrice](https://github.com/manirambonafabrice) <sub>&#64;manirambonafabrice</sub> | **0** | 7 | <sub>Bujumbura</sub> |
+| 422 | [Mukunde Bienvenu](https://github.com/mukunde800) <sub>&#64;mukunde800</sub> | **0** | 7 | <sub>Burundi</sub> |
+| 423 | [Gustave Niyonzima](https://github.com/niyo2014) <sub>&#64;niyo2014</sub> | **0** | 7 | <sub>Burundi</sub> |
+| 424 | [Ndabunguye merci](https://github.com/Rubn1) <sub>&#64;Rubn1</sub> | **0** | 7 | <sub>bujumbura</sub> |
+| 425 | [Aime Parfait HABONIMANA](https://github.com/habonimanaaimeparfait) <sub>&#64;habonimanaaimeparfait</sub> | **0** | 6 | <sub>Bujumbura</sub> |
+| 426 | [Elvis Igirimbabazi](https://github.com/igelv) <sub>&#64;igelv</sub> | **0** | 6 | <sub>Burundi, Bujumbura</sub> |
+| 427 | [Jean-luc Kashindi Nestor](https://github.com/jeanluckashindidev) <sub>&#64;jeanluckashindidev</sub> | **0** | 6 | <sub>Burundi, Bujumbura</sub> |
+| 428 | [NIYOKWIZERA JONATHAN](https://github.com/jonathann941) <sub>&#64;jonathann941</sub> | **0** | 6 | <sub>BUJUMBURA</sub> |
+| 429 | [KaO’sint](https://github.com/osint8002) <sub>&#64;osint8002</sub> | **0** | 6 | <sub>Bujumbura</sub> |
+| 430 | [Ruphin Deluna](https://github.com/Ruphin406) <sub>&#64;Ruphin406</sub> | **0** | 6 | <sub>Burundi</sub> |
+| 431 | [Augustin NDUWIMANA](https://github.com/aug-mx) <sub>&#64;aug-mx</sub> | **0** | 5 | <sub>Burundi</sub> |
+| 432 | [Hkl](https://github.com/BorisHkl) <sub>&#64;BorisHkl</sub> | **0** | 5 | <sub>Bujumbura, Burundi</sub> |
+| 433 | [Ismael Iradukunda](https://github.com/Lucky2574) <sub>&#64;Lucky2574</sub> | **0** | 5 | <sub>Bujumbura</sub> |
+| 434 | [Migadaro Studio™](https://github.com/MigadaroStudio) <sub>&#64;MigadaroStudio</sub> | **0** | 5 | <sub>Burundi</sub> |
+| 435 | [mikamulamba](https://github.com/mikamulamba) <sub>&#64;mikamulamba</sub> | **0** | 5 | <sub>Bujumbura cibitoke</sub> |
+| 436 | [Jean Bosco NDIHOKUBWAYO](https://github.com/NdihokubwayoJeanBosco) <sub>&#64;NdihokubwayoJeanBosco</sub> | **0** | 5 | <sub>Gitega, Burundi</sub> |
+| 437 | [Wilfried Irambona](https://github.com/wilirambona-byte) <sub>&#64;wilirambona-byte</sub> | **0** | 5 | <sub>Burundi</sub> |
+| 438 | [Rashidi Etabo](https://github.com/65520204) <sub>&#64;65520204</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 439 | [Celestin](https://github.com/Celestin-Developper) <sub>&#64;Celestin-Developper</sub> | **0** | 4 | <sub>Burundi/Bujumbura/Ngagara Q3</sub> |
+| 440 | [cheilla-ahmed](https://github.com/cheilla-ahmed) <sub>&#64;cheilla-ahmed</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 441 | [Chercy Itangiteka](https://github.com/chercify) <sub>&#64;chercify</sub> | **0** | 4 | <sub>Bujumbura,Burundi</sub> |
+| 442 | [frederic Mburunge](https://github.com/fmburunge) <sub>&#64;fmburunge</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 443 | [Franck Junior MURERANTWARI](https://github.com/franckj-hub) <sub>&#64;franckj-hub</sub> | **0** | 4 | <sub>Burundi, Bujumbura</sub> |
+| 444 | [francoisrigo9-oss](https://github.com/francoisrigo9-oss) <sub>&#64;francoisrigo9-oss</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 445 | [Ntwari Raoul](https://github.com/gazos-one) <sub>&#64;gazos-one</sub> | **0** | 4 | <sub>Bujumbura Burundi</sub> |
+| 446 | [Jean Arnaud Kira](https://github.com/Jkay21) <sub>&#64;Jkay21</sub> | **0** | 4 | <sub>Burundi-Bujumbura</sub> |
+| 447 | [Joelle](https://github.com/joenduwind) <sub>&#64;joenduwind</sub> | **0** | 4 | <sub>Bujumbura, Burund</sub> |
+| 448 | [Mar Ju Jax](https://github.com/juve257) <sub>&#64;juve257</sub> | **0** | 4 | <sub>Burundi</sub> |
+| 449 | [MUNEZERO Audry](https://github.com/MAudrry) <sub>&#64;MAudrry</sub> | **0** | 4 | <sub>Bujumbura, Burundi</sub> |
+| 450 | [Moses](https://github.com/MoseBlack) <sub>&#64;MoseBlack</sub> | **0** | 4 | <sub>Burundi</sub> |
+| 451 | [NTWARI Siempre](https://github.com/ntwari-siempre) <sub>&#64;ntwari-siempre</sub> | **0** | 4 | <sub>Bujumbura, Burundi</sub> |
+| 452 | [Schamgar Mbiya](https://github.com/Schamgar45) <sub>&#64;Schamgar45</sub> | **0** | 4 | <sub>Bujumbura/Burundi</sub> |
+| 453 | [Jean Camille SHAKA](https://github.com/shakajeancamille) <sub>&#64;shakajeancamille</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 454 | [Stormzy](https://github.com/Staminator11) <sub>&#64;Staminator11</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 455 | [NIYIBITANGA Trésor](https://github.com/Tresor-N02) <sub>&#64;Tresor-N02</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 456 | [S.A.W TECH](https://github.com/Wahshiyu) <sub>&#64;Wahshiyu</sub> | **0** | 4 | <sub>Gitega burundi</sub> |
+| 457 | [Alain NGENZI](https://github.com/62389303) <sub>&#64;62389303</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 458 | [AbaÉphraïm](https://github.com/abamushagalusa) <sub>&#64;abamushagalusa</sub> | **0** | 3 | <sub>Bujumbura</sub> |
+| 459 | [Luc](https://github.com/adequat-bi) <sub>&#64;adequat-bi</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 460 | [Audace Niyonzima](https://github.com/audace1010) <sub>&#64;audace1010</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 461 | [Japhet NSENGIYUMVA](https://github.com/basabegithub) <sub>&#64;basabegithub</sub> | **0** | 3 | <sub>Bujumbura , Burundi</sub> |
+| 462 | [Bushambale Kiroka Gloire](https://github.com/bushambalekiroka02-beep) <sub>&#64;bushambalekiroka02-beep</sub> | **0** | 3 | <sub>bujumbura</sub> |
+| 463 | [WorkSmart Technology](https://github.com/Calvinawa) <sub>&#64;Calvinawa</sub> | **0** | 3 | <sub>Bujumbura / Av. de l&#39;université</sub> |
+| 464 | [cardinalMansa](https://github.com/cardinalMansa) <sub>&#64;cardinalMansa</sub> | **0** | 3 | <sub>BUJUMBURA-BURUNDI</sub> |
+| 465 | [Cherrubin Key Batumubwira](https://github.com/Cherrubin) <sub>&#64;Cherrubin</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 466 | [SADIKI Daniel](https://github.com/Daniel-bin-sadiki) <sub>&#64;Daniel-bin-sadiki</sub> | **0** | 3 | <sub>Bujumbura, Burundi</sub> |
+| 467 | [David NISHIMWE](https://github.com/Davidhaston) <sub>&#64;Davidhaston</sub> | **0** | 3 | <sub>BURUNDI</sub> |
+| 468 | [Don de Dieu Iradukunda](https://github.com/Domg14) <sub>&#64;Domg14</sub> | **0** | 3 | <sub>Bujumbura Burundi</sub> |
+| 469 | [Emilesong](https://github.com/emilesong) <sub>&#64;emilesong</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 470 | [Kirandage Emmanuel](https://github.com/emmanuel1-dot) <sub>&#64;emmanuel1-dot</sub> | **0** | 3 | <sub>Bujumbura - Burundi</sub> |
+| 471 | [Jonathan NIYOKWIZERA](https://github.com/jona941) <sub>&#64;jona941</sub> | **0** | 3 | <sub>BUJUMBURA</sub> |
+| 472 | [Bebeto](https://github.com/mezimorel) <sub>&#64;mezimorel</sub> | **0** | 3 | <sub>J9FG+HFJ, 4ème Ave, Bujumbura,…</sub> |
+| 473 | [CHADRACK SHOP](https://github.com/nibituronsachadrack2005-source) <sub>&#64;nibituronsachadrack2005-source</sub> | **0** | 3 | <sub>bujumbura</sub> |
+| 474 | [Niyonzima King](https://github.com/niyonz) <sub>&#64;niyonz</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 475 | [Niyubuntu0199](https://github.com/Niyubuntu0199) <sub>&#64;Niyubuntu0199</sub> | **0** | 3 | <sub>Bujumbura</sub> |
+| 476 | [NDASHUKIRA TUMANI Dieudonné](https://github.com/Ntdieu02) <sub>&#64;Ntdieu02</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 477 | [peter-ISSA](https://github.com/peter-ISSA) <sub>&#64;peter-ISSA</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 478 | [Thierry NIYOKWIZIGIRWA](https://github.com/ThierryStatPro111) <sub>&#64;ThierryStatPro111</sub> | **0** | 3 | <sub>BUJUMBURA-BURUNDI</sub> |
+| 479 | [Ababibe Arakaza](https://github.com/abaravel1) <sub>&#64;abaravel1</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 480 | [Abraham Niyonyishu](https://github.com/Abra-Niyo) <sub>&#64;Abra-Niyo</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 481 | [Alain Regis](https://github.com/alainregis) <sub>&#64;alainregis</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 482 | [Ameer Bizimana](https://github.com/ameer786) <sub>&#64;ameer786</sub> | **0** | 2 | <sub>Burundi Makamba</sub> |
+| 483 | [arukundo159-blip](https://github.com/arukundo159-blip) <sub>&#64;arukundo159-blip</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 484 | [Blaise Director](https://github.com/blaisenahishakiye8-art) <sub>&#64;blaisenahishakiye8-art</sub> | **0** | 2 | <sub>Burundi 🇧🇮 bujumbura</sub> |
+| 485 | [Burundi Optimization &amp; Intelligence (BO…](https://github.com/Boi2026) <sub>&#64;Boi2026</sub> | **0** | 2 | <sub>Burundi</sub> |
+| 486 | [Slenderman](https://github.com/Cemply) <sub>&#64;Cemply</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 487 | [DIGITAL 4 AFRICA](https://github.com/D4-A) <sub>&#64;D4-A</sub> | **0** | 2 | <sub>Burundi</sub> |
+| 488 | [ALi Golden](https://github.com/danichatup-stack) <sub>&#64;danichatup-stack</sub> | **0** | 2 | <sub>Burundi, Bujumbura</sub> |
+| 489 | [Delice](https://github.com/delfirstkanega-alt) <sub>&#64;delfirstkanega-alt</sub> | **0** | 2 | <sub>bujumbura</sub> |
+| 490 | [DJUMA IDDY](https://github.com/DjumaIdd) <sub>&#64;DjumaIdd</sub> | **0** | 2 | <sub>BUJUMBURA</sub> |
+| 491 | [Eddy gael](https://github.com/eddygael) <sub>&#64;eddygael</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 492 | [Mugisha Fleury](https://github.com/flymugisha) <sub>&#64;flymugisha</sub> | **0** | 2 | <sub>Burundi Bujumbura</sub> |
+| 493 | [Olivier HAKIZIMANA](https://github.com/hakiza1) <sub>&#64;hakiza1</sub> | **0** | 2 | <sub>BURUNDI</sub> |
+| 494 | [2saint&#95;coder](https://github.com/Iradukunda-toussaint) <sub>&#64;Iradukunda-toussaint</sub> | **0** | 2 | <sub>Bujumbura , Burundi</sub> |
+| 495 | [Iteriteka](https://github.com/iteritekajoelle8-rgb) <sub>&#64;iteritekajoelle8-rgb</sub> | **0** | 2 | <sub>Bujumbura burundi</sub> |
+| 496 | [MK](https://github.com/kelly674) <sub>&#64;kelly674</sub> | **0** | 2 | <sub>Bujumbura - Kibenga</sub> |
+| 497 | [KUDRA SHABANI](https://github.com/kudrashabani) <sub>&#64;kudrashabani</sub> | **0** | 2 | <sub>Bujumbura, BURUNDI</sub> |
+| 498 | [vovota devs](https://github.com/kwakuvovota) <sub>&#64;kwakuvovota</sub> | **0** | 2 | <sub>burundi</sub> |
+| 499 | [Kwizeraleo257](https://github.com/Kwizeraleo257) <sub>&#64;Kwizeraleo257</sub> | **0** | 2 | <sub>Gihosha , Bujumbura</sub> |
+| 500 | [Levy Gael](https://github.com/levygaeln-ux) <sub>&#64;levygaeln-ux</sub> | **0** | 2 | <sub>Bujumbura, Burundi</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 501–682</b></summary>
+<summary><b>Ranks 501–681</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Levy Gael](https://github.com/levygaeln-ux) <sub>&#64;levygaeln-ux</sub> | **0** | 2 | <sub>Bujumbura, Burundi</sub> |
-| 502 | [Binja Lysa](https://github.com/lysabinja14-saly) <sub>&#64;lysabinja14-saly</sub> | **0** | 2 | <sub>Burundi</sub> |
-| 503 | [Manoti Care Agency](https://github.com/Malachie03) <sub>&#64;Malachie03</sub> | **0** | 2 | <sub>Burundi, Bujumbura</sub> |
-| 504 | [Mariella](https://github.com/mariella-dev-bi) <sub>&#64;mariella-dev-bi</sub> | **0** | 2 | <sub>Bujumbura, Burundi</sub> |
-| 505 | [Thierry Irambona](https://github.com/Masabo19) <sub>&#64;Masabo19</sub> | **0** | 2 | <sub>Bujumbura Burundi</sub> |
-| 506 | [Jean Mataro](https://github.com/MATECH2022) <sub>&#64;MATECH2022</sub> | **0** | 2 | <sub>Bujumbura</sub> |
-| 507 | [mraud2000](https://github.com/mraud2000) <sub>&#64;mraud2000</sub> | **0** | 2 | <sub>Bujumbura, Burundi</sub> |
-| 508 | [Egide Ndayizeye](https://github.com/ndafu) <sub>&#64;ndafu</sub> | **0** | 2 | <sub>Bujumbura</sub> |
-| 509 | [Nelson](https://github.com/NelsonBlessing) <sub>&#64;NelsonBlessing</sub> | **0** | 2 | <sub>Bujumbura</sub> |
-| 510 | [NZEYIMANA Janvier](https://github.com/nzeyija) <sub>&#64;nzeyija</sub> | **0** | 2 | <sub>Bujumbura, Burundi</sub> |
-| 511 | [PENDO &amp; FAMILLE SURL](https://github.com/PF-SURL) <sub>&#64;PF-SURL</sub> | **0** | 2 | <sub>Bujumbura, Burundi</sub> |
-| 512 | [Ramy Dev](https://github.com/ramydevv) <sub>&#64;ramydevv</sub> | **0** | 2 | <sub>Burundi</sub> |
-| 513 | [NDABOROHEYE](https://github.com/reverien) <sub>&#64;reverien</sub> | **0** | 2 | <sub>Burundi</sub> |
-| 514 | [samantha](https://github.com/sama-dev-rgb) <sub>&#64;sama-dev-rgb</sub> | **0** | 2 | <sub>Bujumbura</sub> |
-| 515 | [Savin CONAYISAVYE](https://github.com/savin-PDG) <sub>&#64;savin-PDG</sub> | **0** | 2 | <sub>Burundi</sub> |
-| 516 | [Alex Irakoze](https://github.com/scottocaf) <sub>&#64;scottocaf</sub> | **0** | 2 | <sub>Burundi</sub> |
-| 517 | [shabani alex](https://github.com/shabanialexandre) <sub>&#64;shabanialexandre</sub> | **0** | 2 | <sub>Bujumbura</sub> |
-| 518 | [Tao Business](https://github.com/tao-business) <sub>&#64;tao-business</sub> | **0** | 2 | <sub>Burundi, BUJUMBURA</sub> |
-| 519 | [Vincent](https://github.com/vincy-2026) <sub>&#64;vincy-2026</sub> | **0** | 2 | <sub>Bujumbura</sub> |
-| 520 | [ABAD ENTREPRISE](https://github.com/79861422) <sub>&#64;79861422</sub> | **0** | 1 | <sub>Burundi, Bujumbura,Q.Asiatique…</sub> |
-| 521 | [IRADUKUNDA Alain derrick](https://github.com/alainderrick-tech) <sub>&#64;alainderrick-tech</sub> | **0** | 1 | <sub>bujumbura-Burundi</sub> |
-| 522 | [Ir Cossam](https://github.com/Albatros-ux) <sub>&#64;Albatros-ux</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 523 | [albert](https://github.com/Albertnshimi) <sub>&#64;Albertnshimi</sub> | **0** | 1 | <sub>Burundi-Ngozi</sub> |
-| 524 | [NIHEZAGIRE ANDY](https://github.com/andyspaink) <sub>&#64;andyspaink</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
-| 525 | [barbe noir](https://github.com/barbenoir203) <sub>&#64;barbenoir203</sub> | **0** | 1 | <sub>burundi</sub> |
-| 526 | [Bella&#95;kcb](https://github.com/Bellakaneza) <sub>&#64;Bellakaneza</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 527 | [big](https://github.com/bienvenubig) <sub>&#64;bienvenubig</sub> | **0** | 1 | <sub>burundi</sub> |
-| 528 | [Emile Bimenyimana](https://github.com/bimemile) <sub>&#64;bimemile</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 529 | [BI-WEP](https://github.com/biwepdev) <sub>&#64;biwepdev</sub> | **0** | 1 | <sub>BUJUMBURA BURUNDI</sub> |
-| 530 | [Serge](https://github.com/BOKELO-SERGE) <sub>&#64;BOKELO-SERGE</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 531 | [BrhumDev](https://github.com/BrhunDev) <sub>&#64;BrhunDev</sub> | **0** | 1 | <sub>Bujumbura-Burundi</sub> |
-| 532 | [BriyacoYouth](https://github.com/BriyacoYouth) <sub>&#64;BriyacoYouth</sub> | **0** | 1 | <sub>bujumbura burundi</sub> |
-| 533 | [BTC Shule](https://github.com/btcshule) <sub>&#64;btcshule</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 534 | [cadeaunim](https://github.com/cadeaunim) <sub>&#64;cadeaunim</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 535 | [Delicia Bigirimana](https://github.com/carson-design) <sub>&#64;carson-design</sub> | **0** | 1 | <sub>Gasenyi,Bujumbura,Burundi</sub> |
-| 536 | [IRADUKUNDA Cedric Delix](https://github.com/cedrart) <sub>&#64;cedrart</sub> | **0** | 1 | <sub>Bujumbura,Burundi</sub> |
-| 537 | [Christian Rukeza](https://github.com/Christian-Rukeza) <sub>&#64;Christian-Rukeza</sub> | **0** | 1 | <sub>BURUNDI/Bujumbura</sub> |
-| 538 | [Christian](https://github.com/cniyomwungere-dot) <sub>&#64;cniyomwungere-dot</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 539 | [Danty](https://github.com/Darken62) <sub>&#64;Darken62</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 540 | [Desire](https://github.com/Desire-dentiboy) <sub>&#64;Desire-dentiboy</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 541 | [Gloire Diallo](https://github.com/Diallo002) <sub>&#64;Diallo002</sub> | **0** | 1 | <sub>Burundi/Bujumbura</sub> |
-| 542 | [Dieudonné Bazika Arthur](https://github.com/dieudonnearthur278-maker) <sub>&#64;dieudonnearthur278-maker</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
-| 543 | [IRERA Eliédo](https://github.com/Eliedo) <sub>&#64;Eliedo</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 544 | [Eloi Rukundo](https://github.com/Eloi-Rukundo) <sub>&#64;Eloi-Rukundo</sub> | **0** | 1 | <sub>burundi</sub> |
-| 545 | [Elvis programmer](https://github.com/elvisprogrammer1-lgtm) <sub>&#64;elvisprogrammer1-lgtm</sub> | **0** | 1 | <sub>Bujumbura,Burundi</sub> |
-| 546 | [Maburuki Ephraim Petit](https://github.com/emaburukiwr) <sub>&#64;emaburukiwr</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
-| 547 | [Fabrice Habonimana](https://github.com/FABROHAB) <sub>&#64;FABROHAB</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 548 | [felinkeng](https://github.com/felinkeng) <sub>&#64;felinkeng</sub> | **0** | 1 | <sub>Bujumbura Burundi</sub> |
-| 549 | [Ecole-des-Erudits-Web](https://github.com/fidelemaroti811) <sub>&#64;fidelemaroti811</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 550 | [Filip](https://github.com/Flipodos) <sub>&#64;Flipodos</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 551 | [Gildas Cimpaye](https://github.com/gildanet) <sub>&#64;gildanet</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 552 | [Lusanbya Biwa Grace](https://github.com/gracelusambya05-spec) <sub>&#64;gracelusambya05-spec</sub> | **0** | 1 | <sub>bujumbura</sub> |
-| 553 | [NDIKURIYO DEO](https://github.com/gratias) <sub>&#64;gratias</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 554 | [Aubin IMUJIMBERE](https://github.com/imujimbereaubin-ui) <sub>&#64;imujimbereaubin-ui</sub> | **0** | 1 | <sub>Bujumbura - Burundi</sub> |
-| 555 | [Ir Floribert DUHAYIMANA](https://github.com/IrFlorensberht) <sub>&#64;IrFlorensberht</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 556 | [Florensberht](https://github.com/IrFloribert) <sub>&#64;IrFloribert</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
-| 557 | [Raoul Izere](https://github.com/izereraoul) <sub>&#64;izereraoul</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 558 | [IRAMPAYE Jean Marie](https://github.com/Jirampaye) <sub>&#64;Jirampaye</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 559 | [JEAN DE DIEU IZOBISHITSA](https://github.com/Jonado257) <sub>&#64;Jonado257</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 560 | [Jean Claude Ntoranwa](https://github.com/Kairosstudiofrommuyange-stack) <sub>&#64;Kairosstudiofrommuyange-stack</sub> | **0** | 1 | <sub>Muyange-Mutimbuzi, Bujumbura-Bu…</sub> |
-| 561 | [Kelly Design](https://github.com/kellybreezy17) <sub>&#64;kellybreezy17</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 562 | [Kenny Daniel](https://github.com/Kenny257) <sub>&#64;Kenny257</sub> | **0** | 1 | <sub>Burundi-Bujumbura</sub> |
-| 563 | [KingDes1](https://github.com/KingDes1) <sub>&#64;KingDes1</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 564 | [Landry1224](https://github.com/Landry1024) <sub>&#64;Landry1024</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 565 | [NDAYIZEYE Landry](https://github.com/LandryNDAYIZEYE) <sub>&#64;LandryNDAYIZEYE</sub> | **0** | 1 | <sub>Bujumbura , Burundi</sub> |
-| 566 | [Leothel](https://github.com/Leothel2002) <sub>&#64;Leothel2002</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 567 | [Ricky Morel Gaciyubwenge](https://github.com/me1be2) <sub>&#64;me1be2</sub> | **0** | 1 | <sub>BURUNDI-Bujumbura</sub> |
-| 568 | [Ni Mel](https://github.com/melancenibigira45-max) <sub>&#64;melancenibigira45-max</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 569 | [IRANKUNDA MUTONI](https://github.com/MUTONI956) <sub>&#64;MUTONI956</sub> | **0** | 1 | <sub>burundi</sub> |
-| 570 | [Naacs Creative](https://github.com/Naacs32) <sub>&#64;Naacs32</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 571 | [gloire](https://github.com/namukamagerome-sketch) <sub>&#64;namukamagerome-sketch</sub> | **0** | 1 | <sub>bujumbura</sub> |
-| 572 | [Ndayikeze Apollinaire](https://github.com/ndayikezeapo) <sub>&#64;ndayikezeapo</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 573 | [NDIRAHISHA Tanguy](https://github.com/nditanguyla843-ship-it) <sub>&#64;nditanguyla843-ship-it</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 574 | [NDUWIMANA Noé Chrétien](https://github.com/Nduwi20) <sub>&#64;Nduwi20</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
-| 575 | [heartLink](https://github.com/niyonkur1992) <sub>&#64;niyonkur1992</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 576 | [Eddy-Franck Niyubuntu](https://github.com/Niyubuntu) <sub>&#64;Niyubuntu</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 577 | [Othon Nobel ISHIMWE](https://github.com/Nobel-pro) <sub>&#64;Nobel-pro</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 578 | [NZEYIMANA Isaac](https://github.com/nzeyi610) <sub>&#64;nzeyi610</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 579 | [Olivier NTWARI](https://github.com/olinta22) <sub>&#64;olinta22</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 580 | [Hypax](https://github.com/paggy-ai-engineer-allwork) <sub>&#64;paggy-ai-engineer-allwork</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 581 | [franck kavakure](https://github.com/papakiam) <sub>&#64;papakiam</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
-| 582 | [Prosper Havyarimana](https://github.com/Proshavy) <sub>&#64;Proshavy</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
-| 583 | [Niyomwungere Richard](https://github.com/RichardPro68030) <sub>&#64;RichardPro68030</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 584 | [SaCoDe Burundi](https://github.com/SaCoDeBurundi) <sub>&#64;SaCoDeBurundi</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
-| 585 | [samuel](https://github.com/sam12767) <sub>&#64;sam12767</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 586 | [seth meyo](https://github.com/sethmurhola) <sub>&#64;sethmurhola</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 587 | [SIMBA René Vaillant](https://github.com/Simba-R-V) <sub>&#64;Simba-R-V</sub> | **0** | 1 | <sub>Bujumbura</sub> |
-| 588 | [Gscoffee](https://github.com/thaf12) <sub>&#64;thaf12</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 589 | [manirakz](https://github.com/vianney6595man) <sub>&#64;vianney6595man</sub> | **0** | 1 | <sub>burundi</sub> |
-| 590 | [ZEN ZEBEDEE](https://github.com/zebedenderagakura) <sub>&#64;zebedenderagakura</sub> | **0** | 1 | <sub>Burundi</sub> |
-| 591 | [Lendes Léonidas MANIRAKIZA](https://github.com/126leonidas) <sub>&#64;126leonidas</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 592 | [AbbuhXP](https://github.com/AbbuhXP) <sub>&#64;AbbuhXP</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 593 | [Abou Marook](https://github.com/aboumarook) <sub>&#64;aboumarook</sub> | **0** | 0 | <sub>Bujumbura, Burundi</sub> |
-| 594 | [Ahmad Benab](https://github.com/ahmadbenab) <sub>&#64;ahmadbenab</sub> | **0** | 0 | <sub>Bujumbura - Burundi</sub> |
-| 595 | [AKARUSHO-DEGCE](https://github.com/Akarusho) <sub>&#64;Akarusho</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 596 | [CastaMob](https://github.com/Amrani10) <sub>&#64;Amrani10</sub> | **0** | 0 | <sub>Kanyosha, Bujumbura - Burundi</sub> |
-| 597 | [André kyanga](https://github.com/andrekyanga) <sub>&#64;andrekyanga</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 598 | [Sind. Ariel Shalom](https://github.com/ArshalUnique) <sub>&#64;ArshalUnique</sub> | **0** | 0 | <sub>Bujumbura / Burundi</sub> |
-| 599 | [Banyankiye82](https://github.com/Banyankiye82) <sub>&#64;Banyankiye82</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 600 | [Alexis BAREKENSABE](https://github.com/barekensabe1) <sub>&#64;barekensabe1</sub> | **0** | 0 | <sub>Gihosha, Ntahangwa, Bujumbura</sub> |
-| 601 | [Mulanga Baruani Jcques](https://github.com/baruanijacques5-cyber) <sub>&#64;baruanijacques5-cyber</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 602 | [TCHOUBOU Cylvain](https://github.com/Belphegor1er) <sub>&#64;Belphegor1er</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 603 | [Niyongabo Bethel](https://github.com/bethelEngineer) <sub>&#64;bethelEngineer</sub> | **0** | 0 | <sub>Bujumbura Burundi</sub> |
-| 604 | [BurundiJobs Group](https://github.com/burundijobs-group) <sub>&#64;burundijobs-group</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 605 | [Cedric NDAYIKENGURUKIYE](https://github.com/CedNeb) <sub>&#64;CedNeb</sub> | **0** | 0 | <sub>BURUNDI</sub> |
-| 606 | [Christian Ndayisaba](https://github.com/chriskikind) <sub>&#64;chriskikind</sub> | **0** | 0 | <sub>Bujumbura Burundi</sub> |
-| 607 | [Dany Hervé NTWARI](https://github.com/DanyBlue210) <sub>&#64;DanyBlue210</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 608 | [Davis Katihabwa](https://github.com/DavisKati) <sub>&#64;DavisKati</sub> | **0** | 0 | <sub>Burundi, Bujumbura</sub> |
-| 609 | [DEGCE AI](https://github.com/degcedev) <sub>&#64;degcedev</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 610 | [Deus](https://github.com/deusdedieu17-dotcom) <sub>&#64;deusdedieu17-dotcom</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 611 | [King Ezechias](https://github.com/DevBakend-Ezechias) <sub>&#64;DevBakend-Ezechias</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 612 | [Didace Dady](https://github.com/didacedady) <sub>&#64;didacedady</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 613 | [DIGITECH ICT BURUNDI](https://github.com/digitechict) <sub>&#64;digitechict</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 614 | [HABARUGIRA Dismas](https://github.com/dismas13) <sub>&#64;dismas13</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 615 | [Dusabe sun](https://github.com/dusabesun2025) <sub>&#64;dusabesun2025</sub> | **0** | 0 | <sub>Bujumbura , Burundi</sub> |
-| 616 | [Elie Irumva](https://github.com/elieirumva399-hash) <sub>&#64;elieirumva399-hash</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 617 | [Elite-Digital-Lab](https://github.com/Elite-digital-lab) <sub>&#64;Elite-digital-lab</sub> | **0** | 0 | <sub>Bujumbura Burundi</sub> |
-| 618 | [Elvis Programmer](https://github.com/elvisprogrammer01) <sub>&#64;elvisprogrammer01</sub> | **0** | 0 | <sub>Bujumbura,Burundi</sub> |
-| 619 | [Emmanuella](https://github.com/emma7rolland) <sub>&#64;emma7rolland</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 620 | [Eraste](https://github.com/Eraste257) <sub>&#64;Eraste257</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 621 | [Evo maganga](https://github.com/Evomaganga) <sub>&#64;Evomaganga</sub> | **0** | 0 | <sub>Burundi/Bujumbura</sub> |
-| 622 | [Kaferic](https://github.com/fgfgtygf) <sub>&#64;fgfgtygf</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 623 | [Fiston](https://github.com/fiston49) <sub>&#64;fiston49</sub> | **0** | 0 | <sub>Burundi, Bujumbura</sub> |
-| 624 | [NSHIMIRIMANA DIDIER FLORIEN](https://github.com/FLORIEN9) <sub>&#64;FLORIEN9</sub> | **0** | 0 | <sub>Burundi, Bujumbura</sub> |
-| 625 | [Franck Nimubona](https://github.com/Fra25-Nim) <sub>&#64;Fra25-Nim</sub> | **0** | 0 | <sub>Bujumbura, Burundi</sub> |
-| 626 | [HAKIZIMANA Franck](https://github.com/francescoelyse) <sub>&#64;francescoelyse</sub> | **0** | 0 | <sub>Bujumbura-Burundi</sub> |
-| 627 | [F471](https://github.com/Fredmalkos) <sub>&#64;Fredmalkos</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 628 | [GAKIZA Eloi](https://github.com/gakeloi) <sub>&#64;gakeloi</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 629 | [Matenga Grace](https://github.com/graceafrinai) <sub>&#64;graceafrinai</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 630 | [granger4500](https://github.com/granger4500) <sub>&#64;granger4500</sub> | **0** | 0 | <sub>bujumbura</sub> |
-| 631 | [NGABO TULINABO Daniel](https://github.com/greatpato) <sub>&#64;greatpato</sub> | **0** | 0 | <sub>BUJUMBURA/BURUNDI &amp; BUKAVU/RDC</sub> |
-| 632 | [Guillaume150](https://github.com/Guillaume150) <sub>&#64;Guillaume150</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 633 | [Honey &amp; Wellness Store](https://github.com/honeywellnessstore) <sub>&#64;honeywellnessstore</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 634 | [RUSHIGAJE](https://github.com/hoscinirushigaje) <sub>&#64;hoscinirushigaje</sub> | **0** | 0 | <sub>Cankuzo</sub> |
-| 635 | [Inyishu](https://github.com/Inyishu) <sub>&#64;Inyishu</sub> | **0** | 0 | <sub>Bujumbura, Burundi</sub> |
-| 636 | [IRAKOZE Yvan](https://github.com/irakoze20yvan) <sub>&#64;irakoze20yvan</sub> | **0** | 0 | <sub>Bujumbura,Burundi</sub> |
-| 637 | [IRAKOZE JeanPaul](https://github.com/IRAKOZEJEANPAUL) <sub>&#64;IRAKOZEJEANPAUL</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 638 | [Jean Luc NKURUNZIZA](https://github.com/jluc147) <sub>&#64;jluc147</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 639 | [KEYCI KONGOLO ✪](https://github.com/keyci410) <sub>&#64;keyci410</sub> | **0** | 0 | <sub>BURUNDI</sub> |
-| 640 | [King Armando](https://github.com/king-armando) <sub>&#64;king-armando</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 641 | [King Ezechias](https://github.com/KingEzechias) <sub>&#64;KingEzechias</sub> | **0** | 0 | <sub>Bujumbura-Burundi</sub> |
-| 642 | [kwizera heritier](https://github.com/kwize01) <sub>&#64;kwize01</sub> | **0** | 0 | <sub>bujumbura</sub> |
-| 643 | [Leonidas Niyongabo](https://github.com/leobaziro) <sub>&#64;leobaziro</sub> | **0** | 0 | <sub>Bujumbura - Burundi</sub> |
-| 644 | [Hervé NININAHAZWE](https://github.com/letru) <sub>&#64;letru</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 645 | [Logic smith](https://github.com/Logicsmith71) <sub>&#64;Logicsmith71</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 646 | [Malisawa Jacques](https://github.com/malisawajacques) <sub>&#64;malisawajacques</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 647 | [Elissa Njejimana](https://github.com/Mastermind257) <sub>&#64;Mastermind257</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 648 | [Blaise Manirakiza](https://github.com/matuidi28) <sub>&#64;matuidi28</sub> | **0** | 0 | <sub>Burundi/Bujumbura</sub> |
-| 649 | [Mbonankira Patience](https://github.com/mbonankirapatience) <sub>&#64;mbonankirapatience</sub> | **0** | 0 | <sub>Bujumbura-Mairie</sub> |
-| 650 | [Mb Robert](https://github.com/mbrobert-git) <sub>&#64;mbrobert-git</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 651 | [medard basabose](https://github.com/medard04) <sub>&#64;medard04</sub> | **0** | 0 | <sub>burundi</sub> |
-| 652 | [Andy Miguel lrutingabo](https://github.com/miguel-build) <sub>&#64;miguel-build</sub> | **0** | 0 | <sub>Bujumbura/Burundi 🇧🇮</sub> |
-| 653 | [Броуки бой кодер на питоне и ++](https://github.com/minifunchik) <sub>&#64;minifunchik</sub> | **0** | 0 | <sub>бурунди</sub> |
-| 654 | [Deme Mparha](https://github.com/Mparha) <sub>&#64;Mparha</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 655 | [Muhecash](https://github.com/muhecashdev) <sub>&#64;muhecashdev</sub> | **0** | 0 | <sub>Bujumbura-Burundi</sub> |
-| 656 | [munoflixbuz](https://github.com/munoflixbuz) <sub>&#64;munoflixbuz</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 657 | [NdayishimiyeGilbert](https://github.com/NdayishimiyeGilbert) <sub>&#64;NdayishimiyeGilbert</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 658 | [Ndiho](https://github.com/Ndiho) <sub>&#64;Ndiho</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 659 | [Mr clack](https://github.com/nduwimanahambali71-collab) <sub>&#64;nduwimanahambali71-collab</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 660 | [Justin Nitonde](https://github.com/nitondejustin-byte) <sub>&#64;nitondejustin-byte</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 661 | [Niyongere](https://github.com/Niyongere257) <sub>&#64;Niyongere257</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 662 | [NIYONKURU Alexandre](https://github.com/niyonkuru1992) <sub>&#64;niyonkuru1992</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 663 | [DJKARIM 257](https://github.com/ntakirutimanavianney716-wq) <sub>&#64;ntakirutimanavianney716-wq</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 664 | [Jean-Paul Nduwimana](https://github.com/PGstar62) <sub>&#64;PGstar62</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 665 | [Philbert Nzeyimana](https://github.com/Pht21) <sub>&#64;Pht21</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 666 | [RUKUNDO Jean-Claude](https://github.com/Rukundo2020) <sub>&#64;Rukundo2020</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 667 | [SaBanniere](https://github.com/sabanniere) <sub>&#64;sabanniere</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 668 | [saidAsyst](https://github.com/saidAsyst) <sub>&#64;saidAsyst</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 669 | [smmhubidev](https://github.com/smmhubidev) <sub>&#64;smmhubidev</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 670 | [Swahiba mwamini](https://github.com/Swahiba) <sub>&#64;Swahiba</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 671 | [Havyarimana Sylvain](https://github.com/Sylvain257) <sub>&#64;Sylvain257</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 672 | [Théoneste Nizerimana](https://github.com/theonesteAsyst) <sub>&#64;theonesteAsyst</sub> | **0** | 0 | <sub>Bujumbura</sub> |
-| 673 | [&#64;tonda1980](https://github.com/Tonda1980) <sub>&#64;Tonda1980</sub> | **0** | 0 | <sub>BUJUMBURA-BURUNDI</sub> |
-| 674 | [vayanS9090](https://github.com/vayanS9090) <sub>&#64;vayanS9090</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 675 | [Evariste](https://github.com/Wakiboy) <sub>&#64;Wakiboy</sub> | **0** | 0 | <sub>bujumbura/burundi</sub> |
-| 676 | [Daddy](https://github.com/wencekilima4-hue) <sub>&#64;wencekilima4-hue</sub> | **0** | 0 | <sub>burundi</sub> |
-| 677 | [KATEC GROUP](https://github.com/Wesleychm) <sub>&#64;Wesleychm</sub> | **0** | 0 | <sub>Bujumbura-Burundi</sub> |
-| 678 | [willokam](https://github.com/willokam) <sub>&#64;willokam</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 679 | [XP Hive](https://github.com/xphiveteam) <sub>&#64;xphiveteam</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 680 | [Yves Ndayizeye](https://github.com/yves-nd) <sub>&#64;yves-nd</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 681 | [Zebulon KUZORYIMANA](https://github.com/Zebulonkuzo) <sub>&#64;Zebulonkuzo</sub> | **0** | 0 | <sub>Burundi</sub> |
-| 682 | [Mary Sanek](https://github.com/ZEREFsky) <sub>&#64;ZEREFsky</sub> | **0** | 0 | <sub>Bubanza</sub> |
+| 501 | [Binja Lysa](https://github.com/lysabinja14-saly) <sub>&#64;lysabinja14-saly</sub> | **0** | 2 | <sub>Burundi</sub> |
+| 502 | [Manoti Care Agency](https://github.com/Malachie03) <sub>&#64;Malachie03</sub> | **0** | 2 | <sub>Burundi, Bujumbura</sub> |
+| 503 | [Mariella](https://github.com/mariella-dev-bi) <sub>&#64;mariella-dev-bi</sub> | **0** | 2 | <sub>Bujumbura, Burundi</sub> |
+| 504 | [Thierry Irambona](https://github.com/Masabo19) <sub>&#64;Masabo19</sub> | **0** | 2 | <sub>Bujumbura Burundi</sub> |
+| 505 | [Jean Mataro](https://github.com/MATECH2022) <sub>&#64;MATECH2022</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 506 | [mraud2000](https://github.com/mraud2000) <sub>&#64;mraud2000</sub> | **0** | 2 | <sub>Bujumbura, Burundi</sub> |
+| 507 | [Egide Ndayizeye](https://github.com/ndafu) <sub>&#64;ndafu</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 508 | [Nelson](https://github.com/NelsonBlessing) <sub>&#64;NelsonBlessing</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 509 | [NZEYIMANA Janvier](https://github.com/nzeyija) <sub>&#64;nzeyija</sub> | **0** | 2 | <sub>Bujumbura, Burundi</sub> |
+| 510 | [PENDO &amp; FAMILLE SURL](https://github.com/PF-SURL) <sub>&#64;PF-SURL</sub> | **0** | 2 | <sub>Bujumbura, Burundi</sub> |
+| 511 | [Ramy Dev](https://github.com/ramydevv) <sub>&#64;ramydevv</sub> | **0** | 2 | <sub>Burundi</sub> |
+| 512 | [NDABOROHEYE](https://github.com/reverien) <sub>&#64;reverien</sub> | **0** | 2 | <sub>Burundi</sub> |
+| 513 | [samantha](https://github.com/sama-dev-rgb) <sub>&#64;sama-dev-rgb</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 514 | [Savin CONAYISAVYE](https://github.com/savin-PDG) <sub>&#64;savin-PDG</sub> | **0** | 2 | <sub>Burundi</sub> |
+| 515 | [Alex Irakoze](https://github.com/scottocaf) <sub>&#64;scottocaf</sub> | **0** | 2 | <sub>Burundi</sub> |
+| 516 | [shabani alex](https://github.com/shabanialexandre) <sub>&#64;shabanialexandre</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 517 | [Tao Business](https://github.com/tao-business) <sub>&#64;tao-business</sub> | **0** | 2 | <sub>Burundi, BUJUMBURA</sub> |
+| 518 | [Vincent](https://github.com/vincy-2026) <sub>&#64;vincy-2026</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 519 | [ABAD ENTREPRISE](https://github.com/79861422) <sub>&#64;79861422</sub> | **0** | 1 | <sub>Burundi, Bujumbura,Q.Asiatique…</sub> |
+| 520 | [IRADUKUNDA Alain derrick](https://github.com/alainderrick-tech) <sub>&#64;alainderrick-tech</sub> | **0** | 1 | <sub>bujumbura-Burundi</sub> |
+| 521 | [Ir Cossam](https://github.com/Albatros-ux) <sub>&#64;Albatros-ux</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 522 | [albert](https://github.com/Albertnshimi) <sub>&#64;Albertnshimi</sub> | **0** | 1 | <sub>Burundi-Ngozi</sub> |
+| 523 | [NIHEZAGIRE ANDY](https://github.com/andyspaink) <sub>&#64;andyspaink</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 524 | [barbe noir](https://github.com/barbenoir203) <sub>&#64;barbenoir203</sub> | **0** | 1 | <sub>burundi</sub> |
+| 525 | [Bella&#95;kcb](https://github.com/Bellakaneza) <sub>&#64;Bellakaneza</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 526 | [big](https://github.com/bienvenubig) <sub>&#64;bienvenubig</sub> | **0** | 1 | <sub>burundi</sub> |
+| 527 | [Emile Bimenyimana](https://github.com/bimemile) <sub>&#64;bimemile</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 528 | [BI-WEP](https://github.com/biwepdev) <sub>&#64;biwepdev</sub> | **0** | 1 | <sub>BUJUMBURA BURUNDI</sub> |
+| 529 | [Serge](https://github.com/BOKELO-SERGE) <sub>&#64;BOKELO-SERGE</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 530 | [BrhumDev](https://github.com/BrhunDev) <sub>&#64;BrhunDev</sub> | **0** | 1 | <sub>Bujumbura-Burundi</sub> |
+| 531 | [BriyacoYouth](https://github.com/BriyacoYouth) <sub>&#64;BriyacoYouth</sub> | **0** | 1 | <sub>bujumbura burundi</sub> |
+| 532 | [BTC Shule](https://github.com/btcshule) <sub>&#64;btcshule</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 533 | [cadeaunim](https://github.com/cadeaunim) <sub>&#64;cadeaunim</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 534 | [Delicia Bigirimana](https://github.com/carson-design) <sub>&#64;carson-design</sub> | **0** | 1 | <sub>Gasenyi,Bujumbura,Burundi</sub> |
+| 535 | [IRADUKUNDA Cedric Delix](https://github.com/cedrart) <sub>&#64;cedrart</sub> | **0** | 1 | <sub>Bujumbura,Burundi</sub> |
+| 536 | [Christian Rukeza](https://github.com/Christian-Rukeza) <sub>&#64;Christian-Rukeza</sub> | **0** | 1 | <sub>BURUNDI/Bujumbura</sub> |
+| 537 | [Christian](https://github.com/cniyomwungere-dot) <sub>&#64;cniyomwungere-dot</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 538 | [Danty](https://github.com/Darken62) <sub>&#64;Darken62</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 539 | [Desire](https://github.com/Desire-dentiboy) <sub>&#64;Desire-dentiboy</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 540 | [Gloire Diallo](https://github.com/Diallo002) <sub>&#64;Diallo002</sub> | **0** | 1 | <sub>Burundi/Bujumbura</sub> |
+| 541 | [Dieudonné Bazika Arthur](https://github.com/dieudonnearthur278-maker) <sub>&#64;dieudonnearthur278-maker</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 542 | [IRERA Eliédo](https://github.com/Eliedo) <sub>&#64;Eliedo</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 543 | [Eloi Rukundo](https://github.com/Eloi-Rukundo) <sub>&#64;Eloi-Rukundo</sub> | **0** | 1 | <sub>burundi</sub> |
+| 544 | [Elvis programmer](https://github.com/elvisprogrammer1-lgtm) <sub>&#64;elvisprogrammer1-lgtm</sub> | **0** | 1 | <sub>Bujumbura,Burundi</sub> |
+| 545 | [Maburuki Ephraim Petit](https://github.com/emaburukiwr) <sub>&#64;emaburukiwr</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 546 | [Fabrice Habonimana](https://github.com/FABROHAB) <sub>&#64;FABROHAB</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 547 | [felinkeng](https://github.com/felinkeng) <sub>&#64;felinkeng</sub> | **0** | 1 | <sub>Bujumbura Burundi</sub> |
+| 548 | [Ecole-des-Erudits-Web](https://github.com/fidelemaroti811) <sub>&#64;fidelemaroti811</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 549 | [Filip](https://github.com/Flipodos) <sub>&#64;Flipodos</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 550 | [Gildas Cimpaye](https://github.com/gildanet) <sub>&#64;gildanet</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 551 | [Lusanbya Biwa Grace](https://github.com/gracelusambya05-spec) <sub>&#64;gracelusambya05-spec</sub> | **0** | 1 | <sub>bujumbura</sub> |
+| 552 | [NDIKURIYO DEO](https://github.com/gratias) <sub>&#64;gratias</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 553 | [Aubin IMUJIMBERE](https://github.com/imujimbereaubin-ui) <sub>&#64;imujimbereaubin-ui</sub> | **0** | 1 | <sub>Bujumbura - Burundi</sub> |
+| 554 | [Ir Floribert DUHAYIMANA](https://github.com/IrFlorensberht) <sub>&#64;IrFlorensberht</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 555 | [Florensberht](https://github.com/IrFloribert) <sub>&#64;IrFloribert</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 556 | [Raoul Izere](https://github.com/izereraoul) <sub>&#64;izereraoul</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 557 | [IRAMPAYE Jean Marie](https://github.com/Jirampaye) <sub>&#64;Jirampaye</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 558 | [JEAN DE DIEU IZOBISHITSA](https://github.com/Jonado257) <sub>&#64;Jonado257</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 559 | [Jean Claude Ntoranwa](https://github.com/Kairosstudiofrommuyange-stack) <sub>&#64;Kairosstudiofrommuyange-stack</sub> | **0** | 1 | <sub>Muyange-Mutimbuzi, Bujumbura-Bu…</sub> |
+| 560 | [Kelly Design](https://github.com/kellybreezy17) <sub>&#64;kellybreezy17</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 561 | [Kenny Daniel](https://github.com/Kenny257) <sub>&#64;Kenny257</sub> | **0** | 1 | <sub>Burundi-Bujumbura</sub> |
+| 562 | [KingDes1](https://github.com/KingDes1) <sub>&#64;KingDes1</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 563 | [Landry1224](https://github.com/Landry1024) <sub>&#64;Landry1024</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 564 | [NDAYIZEYE Landry](https://github.com/LandryNDAYIZEYE) <sub>&#64;LandryNDAYIZEYE</sub> | **0** | 1 | <sub>Bujumbura , Burundi</sub> |
+| 565 | [Leothel](https://github.com/Leothel2002) <sub>&#64;Leothel2002</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 566 | [Ricky Morel Gaciyubwenge](https://github.com/me1be2) <sub>&#64;me1be2</sub> | **0** | 1 | <sub>BURUNDI-Bujumbura</sub> |
+| 567 | [Ni Mel](https://github.com/melancenibigira45-max) <sub>&#64;melancenibigira45-max</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 568 | [IRANKUNDA MUTONI](https://github.com/MUTONI956) <sub>&#64;MUTONI956</sub> | **0** | 1 | <sub>burundi</sub> |
+| 569 | [Naacs Creative](https://github.com/Naacs32) <sub>&#64;Naacs32</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 570 | [gloire](https://github.com/namukamagerome-sketch) <sub>&#64;namukamagerome-sketch</sub> | **0** | 1 | <sub>bujumbura</sub> |
+| 571 | [Ndayikeze Apollinaire](https://github.com/ndayikezeapo) <sub>&#64;ndayikezeapo</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 572 | [NDIRAHISHA Tanguy](https://github.com/nditanguyla843-ship-it) <sub>&#64;nditanguyla843-ship-it</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 573 | [NDUWIMANA Noé Chrétien](https://github.com/Nduwi20) <sub>&#64;Nduwi20</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 574 | [heartLink](https://github.com/niyonkur1992) <sub>&#64;niyonkur1992</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 575 | [Eddy-Franck Niyubuntu](https://github.com/Niyubuntu) <sub>&#64;Niyubuntu</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 576 | [Othon Nobel ISHIMWE](https://github.com/Nobel-pro) <sub>&#64;Nobel-pro</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 577 | [NZEYIMANA Isaac](https://github.com/nzeyi610) <sub>&#64;nzeyi610</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 578 | [Olivier NTWARI](https://github.com/olinta22) <sub>&#64;olinta22</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 579 | [Hypax](https://github.com/paggy-ai-engineer-allwork) <sub>&#64;paggy-ai-engineer-allwork</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 580 | [franck kavakure](https://github.com/papakiam) <sub>&#64;papakiam</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 581 | [Prosper Havyarimana](https://github.com/Proshavy) <sub>&#64;Proshavy</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 582 | [Niyomwungere Richard](https://github.com/RichardPro68030) <sub>&#64;RichardPro68030</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 583 | [SaCoDe Burundi](https://github.com/SaCoDeBurundi) <sub>&#64;SaCoDeBurundi</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 584 | [samuel](https://github.com/sam12767) <sub>&#64;sam12767</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 585 | [seth meyo](https://github.com/sethmurhola) <sub>&#64;sethmurhola</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 586 | [SIMBA René Vaillant](https://github.com/Simba-R-V) <sub>&#64;Simba-R-V</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 587 | [Gscoffee](https://github.com/thaf12) <sub>&#64;thaf12</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 588 | [manirakz](https://github.com/vianney6595man) <sub>&#64;vianney6595man</sub> | **0** | 1 | <sub>burundi</sub> |
+| 589 | [ZEN ZEBEDEE](https://github.com/zebedenderagakura) <sub>&#64;zebedenderagakura</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 590 | [Lendes Léonidas MANIRAKIZA](https://github.com/126leonidas) <sub>&#64;126leonidas</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 591 | [AbbuhXP](https://github.com/AbbuhXP) <sub>&#64;AbbuhXP</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 592 | [Abou Marook](https://github.com/aboumarook) <sub>&#64;aboumarook</sub> | **0** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 593 | [Ahmad Benab](https://github.com/ahmadbenab) <sub>&#64;ahmadbenab</sub> | **0** | 0 | <sub>Bujumbura - Burundi</sub> |
+| 594 | [AKARUSHO-DEGCE](https://github.com/Akarusho) <sub>&#64;Akarusho</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 595 | [CastaMob](https://github.com/Amrani10) <sub>&#64;Amrani10</sub> | **0** | 0 | <sub>Kanyosha, Bujumbura - Burundi</sub> |
+| 596 | [André kyanga](https://github.com/andrekyanga) <sub>&#64;andrekyanga</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 597 | [Sind. Ariel Shalom](https://github.com/ArshalUnique) <sub>&#64;ArshalUnique</sub> | **0** | 0 | <sub>Bujumbura / Burundi</sub> |
+| 598 | [Banyankiye82](https://github.com/Banyankiye82) <sub>&#64;Banyankiye82</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 599 | [Alexis BAREKENSABE](https://github.com/barekensabe1) <sub>&#64;barekensabe1</sub> | **0** | 0 | <sub>Gihosha, Ntahangwa, Bujumbura</sub> |
+| 600 | [Mulanga Baruani Jcques](https://github.com/baruanijacques5-cyber) <sub>&#64;baruanijacques5-cyber</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 601 | [TCHOUBOU Cylvain](https://github.com/Belphegor1er) <sub>&#64;Belphegor1er</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 602 | [Niyongabo Bethel](https://github.com/bethelEngineer) <sub>&#64;bethelEngineer</sub> | **0** | 0 | <sub>Bujumbura Burundi</sub> |
+| 603 | [BurundiJobs Group](https://github.com/burundijobs-group) <sub>&#64;burundijobs-group</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 604 | [Cedric NDAYIKENGURUKIYE](https://github.com/CedNeb) <sub>&#64;CedNeb</sub> | **0** | 0 | <sub>BURUNDI</sub> |
+| 605 | [Christian Ndayisaba](https://github.com/chriskikind) <sub>&#64;chriskikind</sub> | **0** | 0 | <sub>Bujumbura Burundi</sub> |
+| 606 | [Dany Hervé NTWARI](https://github.com/DanyBlue210) <sub>&#64;DanyBlue210</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 607 | [Davis Katihabwa](https://github.com/DavisKati) <sub>&#64;DavisKati</sub> | **0** | 0 | <sub>Burundi, Bujumbura</sub> |
+| 608 | [DEGCE AI](https://github.com/degcedev) <sub>&#64;degcedev</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 609 | [Deus](https://github.com/deusdedieu17-dotcom) <sub>&#64;deusdedieu17-dotcom</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 610 | [King Ezechias](https://github.com/DevBakend-Ezechias) <sub>&#64;DevBakend-Ezechias</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 611 | [Didace Dady](https://github.com/didacedady) <sub>&#64;didacedady</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 612 | [DIGITECH ICT BURUNDI](https://github.com/digitechict) <sub>&#64;digitechict</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 613 | [HABARUGIRA Dismas](https://github.com/dismas13) <sub>&#64;dismas13</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 614 | [Dusabe sun](https://github.com/dusabesun2025) <sub>&#64;dusabesun2025</sub> | **0** | 0 | <sub>Bujumbura , Burundi</sub> |
+| 615 | [Elie Irumva](https://github.com/elieirumva399-hash) <sub>&#64;elieirumva399-hash</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 616 | [Elite-Digital-Lab](https://github.com/Elite-digital-lab) <sub>&#64;Elite-digital-lab</sub> | **0** | 0 | <sub>Bujumbura Burundi</sub> |
+| 617 | [Elvis Programmer](https://github.com/elvisprogrammer01) <sub>&#64;elvisprogrammer01</sub> | **0** | 0 | <sub>Bujumbura,Burundi</sub> |
+| 618 | [Emmanuella](https://github.com/emma7rolland) <sub>&#64;emma7rolland</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 619 | [Eraste](https://github.com/Eraste257) <sub>&#64;Eraste257</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 620 | [Evo maganga](https://github.com/Evomaganga) <sub>&#64;Evomaganga</sub> | **0** | 0 | <sub>Burundi/Bujumbura</sub> |
+| 621 | [Kaferic](https://github.com/fgfgtygf) <sub>&#64;fgfgtygf</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 622 | [Fiston](https://github.com/fiston49) <sub>&#64;fiston49</sub> | **0** | 0 | <sub>Burundi, Bujumbura</sub> |
+| 623 | [NSHIMIRIMANA DIDIER FLORIEN](https://github.com/FLORIEN9) <sub>&#64;FLORIEN9</sub> | **0** | 0 | <sub>Burundi, Bujumbura</sub> |
+| 624 | [Franck Nimubona](https://github.com/Fra25-Nim) <sub>&#64;Fra25-Nim</sub> | **0** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 625 | [HAKIZIMANA Franck](https://github.com/francescoelyse) <sub>&#64;francescoelyse</sub> | **0** | 0 | <sub>Bujumbura-Burundi</sub> |
+| 626 | [F471](https://github.com/Fredmalkos) <sub>&#64;Fredmalkos</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 627 | [GAKIZA Eloi](https://github.com/gakeloi) <sub>&#64;gakeloi</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 628 | [Matenga Grace](https://github.com/graceafrinai) <sub>&#64;graceafrinai</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 629 | [granger4500](https://github.com/granger4500) <sub>&#64;granger4500</sub> | **0** | 0 | <sub>bujumbura</sub> |
+| 630 | [NGABO TULINABO Daniel](https://github.com/greatpato) <sub>&#64;greatpato</sub> | **0** | 0 | <sub>BUJUMBURA/BURUNDI &amp; BUKAVU/RDC</sub> |
+| 631 | [Guillaume150](https://github.com/Guillaume150) <sub>&#64;Guillaume150</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 632 | [Honey &amp; Wellness Store](https://github.com/honeywellnessstore) <sub>&#64;honeywellnessstore</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 633 | [RUSHIGAJE](https://github.com/hoscinirushigaje) <sub>&#64;hoscinirushigaje</sub> | **0** | 0 | <sub>Cankuzo</sub> |
+| 634 | [Inyishu](https://github.com/Inyishu) <sub>&#64;Inyishu</sub> | **0** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 635 | [IRAKOZE Yvan](https://github.com/irakoze20yvan) <sub>&#64;irakoze20yvan</sub> | **0** | 0 | <sub>Bujumbura,Burundi</sub> |
+| 636 | [IRAKOZE JeanPaul](https://github.com/IRAKOZEJEANPAUL) <sub>&#64;IRAKOZEJEANPAUL</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 637 | [Jean Luc NKURUNZIZA](https://github.com/jluc147) <sub>&#64;jluc147</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 638 | [KEYCI KONGOLO ✪](https://github.com/keyci410) <sub>&#64;keyci410</sub> | **0** | 0 | <sub>BURUNDI</sub> |
+| 639 | [King Armando](https://github.com/king-armando) <sub>&#64;king-armando</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 640 | [King Ezechias](https://github.com/KingEzechias) <sub>&#64;KingEzechias</sub> | **0** | 0 | <sub>Bujumbura-Burundi</sub> |
+| 641 | [kwizera heritier](https://github.com/kwize01) <sub>&#64;kwize01</sub> | **0** | 0 | <sub>bujumbura</sub> |
+| 642 | [Leonidas Niyongabo](https://github.com/leobaziro) <sub>&#64;leobaziro</sub> | **0** | 0 | <sub>Bujumbura - Burundi</sub> |
+| 643 | [Hervé NININAHAZWE](https://github.com/letru) <sub>&#64;letru</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 644 | [Logic smith](https://github.com/Logicsmith71) <sub>&#64;Logicsmith71</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 645 | [Malisawa Jacques](https://github.com/malisawajacques) <sub>&#64;malisawajacques</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 646 | [Elissa Njejimana](https://github.com/Mastermind257) <sub>&#64;Mastermind257</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 647 | [Blaise Manirakiza](https://github.com/matuidi28) <sub>&#64;matuidi28</sub> | **0** | 0 | <sub>Burundi/Bujumbura</sub> |
+| 648 | [Mbonankira Patience](https://github.com/mbonankirapatience) <sub>&#64;mbonankirapatience</sub> | **0** | 0 | <sub>Bujumbura-Mairie</sub> |
+| 649 | [Mb Robert](https://github.com/mbrobert-git) <sub>&#64;mbrobert-git</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 650 | [medard basabose](https://github.com/medard04) <sub>&#64;medard04</sub> | **0** | 0 | <sub>burundi</sub> |
+| 651 | [Andy Miguel lrutingabo](https://github.com/miguel-build) <sub>&#64;miguel-build</sub> | **0** | 0 | <sub>Bujumbura/Burundi 🇧🇮</sub> |
+| 652 | [Броуки бой кодер на питоне и ++](https://github.com/minifunchik) <sub>&#64;minifunchik</sub> | **0** | 0 | <sub>бурунди</sub> |
+| 653 | [Deme Mparha](https://github.com/Mparha) <sub>&#64;Mparha</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 654 | [Muhecash](https://github.com/muhecashdev) <sub>&#64;muhecashdev</sub> | **0** | 0 | <sub>Bujumbura-Burundi</sub> |
+| 655 | [munoflixbuz](https://github.com/munoflixbuz) <sub>&#64;munoflixbuz</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 656 | [NdayishimiyeGilbert](https://github.com/NdayishimiyeGilbert) <sub>&#64;NdayishimiyeGilbert</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 657 | [Ndiho](https://github.com/Ndiho) <sub>&#64;Ndiho</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 658 | [Mr clack](https://github.com/nduwimanahambali71-collab) <sub>&#64;nduwimanahambali71-collab</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 659 | [Justin Nitonde](https://github.com/nitondejustin-byte) <sub>&#64;nitondejustin-byte</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 660 | [Niyongere](https://github.com/Niyongere257) <sub>&#64;Niyongere257</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 661 | [NIYONKURU Alexandre](https://github.com/niyonkuru1992) <sub>&#64;niyonkuru1992</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 662 | [DJKARIM 257](https://github.com/ntakirutimanavianney716-wq) <sub>&#64;ntakirutimanavianney716-wq</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 663 | [Jean-Paul Nduwimana](https://github.com/PGstar62) <sub>&#64;PGstar62</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 664 | [Philbert Nzeyimana](https://github.com/Pht21) <sub>&#64;Pht21</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 665 | [RUKUNDO Jean-Claude](https://github.com/Rukundo2020) <sub>&#64;Rukundo2020</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 666 | [SaBanniere](https://github.com/sabanniere) <sub>&#64;sabanniere</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 667 | [saidAsyst](https://github.com/saidAsyst) <sub>&#64;saidAsyst</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 668 | [smmhubidev](https://github.com/smmhubidev) <sub>&#64;smmhubidev</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 669 | [Swahiba mwamini](https://github.com/Swahiba) <sub>&#64;Swahiba</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 670 | [Havyarimana Sylvain](https://github.com/Sylvain257) <sub>&#64;Sylvain257</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 671 | [Théoneste Nizerimana](https://github.com/theonesteAsyst) <sub>&#64;theonesteAsyst</sub> | **0** | 0 | <sub>Bujumbura</sub> |
+| 672 | [&#64;tonda1980](https://github.com/Tonda1980) <sub>&#64;Tonda1980</sub> | **0** | 0 | <sub>BUJUMBURA-BURUNDI</sub> |
+| 673 | [vayanS9090](https://github.com/vayanS9090) <sub>&#64;vayanS9090</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 674 | [Evariste](https://github.com/Wakiboy) <sub>&#64;Wakiboy</sub> | **0** | 0 | <sub>bujumbura/burundi</sub> |
+| 675 | [Daddy](https://github.com/wencekilima4-hue) <sub>&#64;wencekilima4-hue</sub> | **0** | 0 | <sub>burundi</sub> |
+| 676 | [KATEC GROUP](https://github.com/Wesleychm) <sub>&#64;Wesleychm</sub> | **0** | 0 | <sub>Bujumbura-Burundi</sub> |
+| 677 | [willokam](https://github.com/willokam) <sub>&#64;willokam</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 678 | [XP Hive](https://github.com/xphiveteam) <sub>&#64;xphiveteam</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 679 | [Yves Ndayizeye](https://github.com/yves-nd) <sub>&#64;yves-nd</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 680 | [Zebulon KUZORYIMANA](https://github.com/Zebulonkuzo) <sub>&#64;Zebulonkuzo</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 681 | [Mary Sanek](https://github.com/ZEREFsky) <sub>&#64;ZEREFsky</sub> | **0** | 0 | <sub>Bubanza</sub> |
 
 </details>
 
@@ -1358,7 +1357,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 682 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 681 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 23 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

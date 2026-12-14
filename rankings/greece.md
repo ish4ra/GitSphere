@@ -640,17 +640,17 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/d3vilh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d3vilh/openvpn-ui"><b>d3vilh/openvpn-ui</b></a><br><sub>Web User Interface for OpenVPN</sub></td>
-<td align="right"><b>758</b></td>
-<td align="right">167</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/Lovely-Sim-Racing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lovely-Sim-Racing/lovely-dashboard"><b>Lovely-Sim-Racing/lovely-dashboard</b></a><br><sub>A multifunctional feature packed SimHub Dashboard (DDU) and a matching Stream Overlay.</sub></td>
+<td align="right"><b>759</b></td>
+<td align="right">52</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/Lovely-Sim-Racing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lovely-Sim-Racing/lovely-dashboard"><b>Lovely-Sim-Racing/lovely-dashboard</b></a><br><sub>A multifunctional feature packed SimHub Dashboard (DDU) and a matching Stream Overlay.</sub></td>
+<td><img src="https://github.com/d3vilh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d3vilh/openvpn-ui"><b>d3vilh/openvpn-ui</b></a><br><sub>Web User Interface for OpenVPN</sub></td>
 <td align="right"><b>757</b></td>
-<td align="right">52</td>
-<td>—</td>
+<td align="right">166</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">91</td>

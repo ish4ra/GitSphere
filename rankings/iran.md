@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/v2ray-worker-sub"><b>vfarid/v2ray-worker-sub</b></a> <sub>archived</sub><br><sub>A Cloudflare&#39;s Worker script to gather free v2ray configs and mix them with worker in order to make them work over filt…</sub></td>
-<td align="right"><b>706</b></td>
+<td align="right"><b>705</b></td>
 <td align="right">293</td>
 <td>TypeScript</td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/majidh1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majidh1/JalaliDatePicker"><b>majidh1/JalaliDatePicker</b></a><br><sub>A lightweight and simple jalali datepicker. powerful javascript datepicker with no dependencies</sub></td>
-<td align="right"><b>668</b></td>
+<td align="right"><b>669</b></td>
 <td align="right">90</td>
 <td>TypeScript</td>
 </tr>
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/icubaby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icubaby/SideRail"><b>icubaby/SideRail</b></a><br><sub>Bold control panel for your server, one-click deploy on Railway</sub></td>
-<td align="right"><b>604</b></td>
-<td align="right">1,595</td>
+<td align="right"><b>606</b></td>
+<td align="right">1,602</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/binafy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binafy/laravel-user-monitoring"><b>binafy/laravel-user-monitoring</b></a><br><sub>Laravel User Monitoring is a package that tracks user activities like logins, page visits, and model interactions in La…</sub></td>
-<td align="right"><b>592</b></td>
+<td align="right"><b>591</b></td>
 <td align="right">43</td>
 <td>PHP</td>
 </tr>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/irbigdata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/irbigdata/data-dockerfiles"><b>irbigdata/data-dockerfiles</b></a><br><sub>a curated list of docker-compose files prepared for testing data engineering tools, databases and open source libraries.</sub></td>
 <td align="right"><b>581</b></td>
-<td align="right">59</td>
+<td align="right">57</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

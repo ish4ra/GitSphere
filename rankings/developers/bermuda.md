@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>275</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>275</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BM.json">JSON</a>
 
 </div>
 
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/CentipedeCollective"><img src="https://avatars.githubusercontent.com/u/136421898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CentipedeCollective"><b>Centipede Collective</b></a><br><sub>&#64;CentipedeCollective</sub></td>
-<td align="right"><b>27</b></td>
+<td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td><sub>bermuda triangle</sub></td>
 </tr>

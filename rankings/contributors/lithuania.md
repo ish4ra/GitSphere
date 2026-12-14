@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/Nedomas"><img src="https://avatars.githubusercontent.com/u/1877286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nedomas"><b>Domas Bitvinskas</b></a><br><sub>&#64;Nedomas · 205 followers</sub></td>
+<td><a href="https://github.com/Nedomas"><img src="https://avatars.githubusercontent.com/u/1877286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nedomas"><b>Domas Bitvinskas</b></a><br><sub>&#64;Nedomas · 207 followers</sub></td>
 <td align="right"><b>8,123</b></td>
 <td align="right">7,063</td>
 <td align="right">988</td>
@@ -143,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/belomaxorka"><img src="https://avatars.githubusercontent.com/u/54049465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/belomaxorka"><b>Roman Kelesidis</b></a><br><sub>&#64;belomaxorka · 228 followers</sub></td>
+<td align="right"><b>1,459</b></td>
+<td align="right">1,177</td>
+<td align="right">249</td>
+<td align="right">2</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/Elijas"><img src="https://avatars.githubusercontent.com/u/4084885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elijas"><b>Elijas Dapšauskas</b></a><br><sub>&#64;Elijas · 230 followers</sub></td>
 <td align="right"><b>1,447</b></td>
 <td align="right">1,403</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">21</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/belomaxorka"><img src="https://avatars.githubusercontent.com/u/54049465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/belomaxorka"><b>Roman Kelesidis</b></a><br><sub>&#64;belomaxorka · 228 followers</sub></td>
-<td align="right"><b>1,445</b></td>
-<td align="right">1,160</td>
-<td align="right">252</td>
-<td align="right">4</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -252,8 +252,8 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/kronihias"><img src="https://avatars.githubusercontent.com/u/1053120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kronihias"><b>Matthias Kronlachner</b></a><br><sub>&#64;kronihias · 156 followers</sub></td>
-<td align="right"><b>523</b></td>
-<td align="right">496</td>
+<td align="right"><b>553</b></td>
+<td align="right">526</td>
 <td align="right">25</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -351,11 +351,11 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/grawity"><img src="https://avatars.githubusercontent.com/u/31021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grawity"><b>Mantas Mikulėnas</b></a><br><sub>&#64;grawity · 177 followers</sub></td>
-<td align="right"><b>266</b></td>
-<td align="right">258</td>
+<td align="right"><b>245</b></td>
+<td align="right">238</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">6</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -957,7 +957,7 @@
 | 5 | [Mikael Korpela](https://github.com/simison) <sub>&#64;simison</sub> | **455** | #6 |
 | 6 | [Arnas Donauskas](https://github.com/ArnasDon) <sub>&#64;ArnasDon</sub> | **396** | #16 |
 | 7 | [Donatas Abraitis](https://github.com/ton31337) <sub>&#64;ton31337</sub> | **275** | #12 |
-| 8 | [Roman Kelesidis](https://github.com/belomaxorka) <sub>&#64;belomaxorka</sub> | **252** | #15 |
+| 8 | [Roman Kelesidis](https://github.com/belomaxorka) <sub>&#64;belomaxorka</sub> | **249** | #14 |
 | 9 | [Ilia Averianov](https://github.com/savonarola) <sub>&#64;savonarola</sub> | **199** | #7 |
 | 10 | [M](https://github.com/blinkinglight) <sub>&#64;blinkinglight</sub> | **157** | #4 |
 

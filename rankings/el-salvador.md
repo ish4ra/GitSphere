@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-player"><b>Androz2091/discord-player</b></a><br><sub>A powerful, high-performance music framework for Discord bots, featuring seamless playback, advanced audio filters, cro…</sub></td>
-<td align="right"><b>637</b></td>
-<td align="right">195</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/Xithrius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xithrius/twitch-tui"><b>Xithrius/twitch-tui</b></a><br><sub>Twitch chat in the terminal.</sub></td>
+<td align="right"><b>638</b></td>
+<td align="right">47</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/Xithrius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xithrius/twitch-tui"><b>Xithrius/twitch-tui</b></a><br><sub>Twitch chat in the terminal.</sub></td>
+<td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-player"><b>Androz2091/discord-player</b></a><br><sub>A powerful, high-performance music framework for Discord bots, featuring seamless playback, advanced audio filters, cro…</sub></td>
 <td align="right"><b>637</b></td>
-<td align="right">47</td>
-<td>Rust</td>
+<td align="right">193</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/rnag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rnag/dataclass-wizard"><b>rnag/dataclass-wizard</b></a><br><sub>Simple, elegant, wizarding tools for interacting with Python&#39;s dataclasses.</sub></td>
 <td align="right"><b>250</b></td>
-<td align="right">41</td>
+<td align="right">42</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/vitosans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitosans/rail"><b>vitosans/rail</b></a><br><sub>A modern terminal mail client for Gmail and Microsoft 365, with an MCP server for AI agents</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">9</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/xeraa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeraa/vagrant-elastic-stack"><b>xeraa/vagrant-elastic-stack</b></a><br><sub>Giving the Elastic Stack a try in Vagrant</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">43</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/vitosans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitosans/rail"><b>vitosans/rail</b></a><br><sub>A modern terminal mail client for Gmail and Microsoft 365, with an MCP server for AI agents</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">9</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -736,7 +736,7 @@
 | Java | 12 | ████████ | 7.2k | #7 <a href="https://github.com/WindySha/Xpatch">WindySha/Xpatch</a> |
 | Python | 10 | ██████▋ | 33k | #1 <a href="https://github.com/binux/pyspider">binux/pyspider</a> |
 | No language detected | 8 | █████▍ | 3.1k | #12 <a href="https://github.com/gokceneraslan/awesome-deepbio">gokceneraslan/awesome-deepbio</a> |
-| TypeScript | 8 | █████▍ | 2.9k | #24 <a href="https://github.com/Androz2091/discord-player">Androz2091/discord-player</a> |
+| TypeScript | 8 | █████▍ | 2.9k | #25 <a href="https://github.com/Androz2091/discord-player">Androz2091/discord-player</a> |
 | Ruby | 8 | █████▍ | 1.9k | #35 <a href="https://github.com/grempe/amazon-ec2">grempe/amazon-ec2</a> |
 | Rust | 6 | ████ | 3.3k | #13 <a href="https://github.com/huytd/kanban-app">huytd/kanban-app</a> |
 | Go | 5 | ███▍ | 11k | #2 <a href="https://github.com/sosedoff/pgweb">sosedoff/pgweb</a> |

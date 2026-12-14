@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/dxnst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dxnst/nord-backgrounds"><b>dxnst/nord-backgrounds</b></a><br><sub>An icy-cool ❄️ collection of wallpapers for your nord rice. WIP.</sub></td>
-<td align="right"><b>261</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">23</td>
 <td>—</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 13 | ████████ | 3.9k | #3 <a href="https://github.com/JPaulMora/Pyrit">JPaulMora/Pyrit</a> |
 | JavaScript | 12 | ███████▍ | 1.0k | #12 <a href="https://github.com/andrescv/jupiter">andrescv/jupiter</a> |
-| No language detected | 9 | █████▌ | 758 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
+| No language detected | 9 | █████▌ | 759 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
 | Shell | 6 | ███▊ | 178 | #47 <a href="https://github.com/JoseLorenzana272/fortress-in-a-box">JoseLorenzana272/fortress-in-a-box</a> |
 | PHP | 5 | ███▏ | 416 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |
 | C# | 5 | ███▏ | 276 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |

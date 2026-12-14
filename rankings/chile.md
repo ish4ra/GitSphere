@@ -235,14 +235,14 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/talpor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/talpor/django-dashing"><b>talpor/django-dashing</b></a><br><sub>django-dashing is a customisable, modular dashboard application framework for Django to visualize interesting data abou…</sub></td>
-<td align="right"><b>722</b></td>
+<td align="right"><b>721</b></td>
 <td align="right">104</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/orionjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orionjs/orioncms"><b>orionjs/orioncms</b></a><br><sub>&#91;Old&#93; Orion is an open source framework built on Meteor that makes complex as well as simple apps possible with minimal…</sub></td>
-<td align="right"><b>704</b></td>
+<td align="right"><b>703</b></td>
 <td align="right">123</td>
 <td>JavaScript</td>
 </tr>

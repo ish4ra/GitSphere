@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟡 826</sub></a> | <a href="./contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 100</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟡 825</sub></a> | <a href="./contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 98</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -82,14 +82,14 @@
 <td align="right">9</td>
 <td><img src="https://github.com/inket.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inket/Autoclick"><b>inket/Autoclick</b></a> <sub>archived</sub><br><sub>A simple Mac app that simulates mouse clicks</sub></td>
 <td align="right"><b>619</b></td>
-<td align="right">362</td>
+<td align="right">361</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/gommon"><b>labstack/gommon</b></a><br><sub>Common packages for Go</sub></td>
-<td align="right"><b>597</b></td>
-<td align="right">106</td>
+<td align="right"><b>598</b></td>
+<td align="right">107</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -193,8 +193,8 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/pitot"><b>labstack/pitot</b></a><br><sub>Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB.</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">3</td>
+<td align="right"><b>192</b></td>
+<td align="right">4</td>
 <td>Go</td>
 </tr>
 <tr>

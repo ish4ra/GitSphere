@@ -450,9 +450,9 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/devlomingo"><img src="https://avatars.githubusercontent.com/u/26044984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devlomingo"><b>Moe Alabsi</b></a><br><sub>&#64;devlomingo · 103 followers</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">113</td>
-<td align="right">5</td>
+<td align="right"><b>127</b></td>
+<td align="right">115</td>
+<td align="right">6</td>
 <td align="right">2</td>
 <td align="right">0</td>
 </tr>
@@ -486,8 +486,8 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/SEAbdulbasit"><img src="https://avatars.githubusercontent.com/u/33172684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SEAbdulbasit"><b>Abdul Basit</b></a><br><sub>&#64;SEAbdulbasit · 752 followers</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">83</td>
+<td align="right"><b>94</b></td>
+<td align="right">86</td>
 <td align="right">1</td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -593,10 +593,10 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/mzaien"><img src="https://avatars.githubusercontent.com/u/43112535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mzaien"><b>Abdullah Mzaien</b></a><br><sub>&#64;mzaien · 167 followers</sub></td>
-<td align="right"><b>50</b></td>
+<td><a href="https://github.com/mzaien"><img src="https://avatars.githubusercontent.com/u/43112535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mzaien"><b>Abdullah Mzaien</b></a><br><sub>&#64;mzaien · 166 followers</sub></td>
+<td align="right"><b>51</b></td>
 <td align="right">26</td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td align="right">1</td>
 <td align="right">3</td>
 </tr>
@@ -1023,7 +1023,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 1,276 discovered developers (1,120 awaiting measurement).
+- **Measured:** 156 of 1,277 discovered developers (1,121 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 141 in round 1.

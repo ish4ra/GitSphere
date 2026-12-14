@@ -153,11 +153,11 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/yshalsager"><img src="https://avatars.githubusercontent.com/u/17043808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yshalsager"><b>Youssif Shaaban Alsager</b></a><br><sub>&#64;yshalsager · 536 followers</sub></td>
-<td align="right"><b>1,549</b></td>
-<td align="right">1,448</td>
+<td align="right"><b>1,706</b></td>
+<td align="right">1,598</td>
 <td align="right">28</td>
 <td align="right">3</td>
-<td align="right">30</td>
+<td align="right">32</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/taham8875"><img src="https://avatars.githubusercontent.com/u/92264237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taham8875"><b>Taha Ahmed</b></a><br><sub>&#64;taham8875 · 157 followers</sub></td>
+<td><a href="https://github.com/taham8875"><img src="https://avatars.githubusercontent.com/u/92264237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taham8875"><b>Taha Ahmed</b></a><br><sub>&#64;taham8875 · 156 followers</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">135</td>
 <td align="right">22</td>
@@ -720,8 +720,8 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/Noorhesham"><img src="https://avatars.githubusercontent.com/u/72474378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noorhesham"><b>Noorhesham99</b></a><br><sub>&#64;Noorhesham · 160 followers</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">112</td>
+<td align="right"><b>119</b></td>
+<td align="right">113</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1053,7 +1053,7 @@
 | 4 | [Fahd Ashour](https://github.com/fahdfady) <sub>&#64;fahdfady</sub> | **43** | #34 |
 | 5 | [Ahmed Faraj](https://github.com/Ahmad-Faraj) <sub>&#64;Ahmad-Faraj</sub> | **39** | #23 |
 | 6 | [John Aziz](https://github.com/john0isaac) <sub>&#64;john0isaac</sub> | **36** | #25 |
-| 7 | [Youssif Shaaban Alsager](https://github.com/yshalsager) <sub>&#64;yshalsager</sub> | **30** | #15 |
+| 7 | [Youssif Shaaban Alsager](https://github.com/yshalsager) <sub>&#64;yshalsager</sub> | **32** | #15 |
 | 8 | [Mohamed Gaber](https://github.com/donn) <sub>&#64;donn</sub> | **29** | #40 |
 | 9 | [Muah](https://github.com/ctf0) <sub>&#64;ctf0</sub> | **28** | #55 |
 | 10 | [Hatem Hosny](https://github.com/hatemhosny) <sub>&#64;hatemhosny</sub> | **22** | #14 |

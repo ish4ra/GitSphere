@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SM.json">JSON</a>
 
 </div>
 
@@ -276,451 +276,451 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/TouchKB"><b>gcardi/TouchKB</b></a><br><sub>A Winform touch keyboard that automatically supports multiple international layouts</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/WebSockets"><b>gcardi/WebSockets</b></a><br><sub>A C++ RFC 6455-compliant WebSockets library for Embarcadero RAD Studio&#39;s modern compilers.</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/ffuzzer"><b>agustingianni/ffuzzer</b></a><br><sub>Unix File Fuzzer</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">40</td>
+<td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/Spectrum"><b>gcardi/Spectrum</b></a><br><sub>An audio spectrum analyzer for Windows written in C++ using the VCL framework</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/giacomobartoli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giacomobartoli/core50_segmentation"><b>giacomobartoli/core50&#95;segmentation</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">42</td>
 <td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/ThreadProfiler"><b>agustingianni/ThreadProfiler</b></a><br><sub>Collection of utilities used while developing multi-threaded code.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Llandy3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Llandy3d/kroco6"><b>Llandy3d/kroco6</b></a><br><sub>k6 magical desktop application</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">44</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/go-tic-tac-toe"><b>mikyll/go-tic-tac-toe</b></a><br><sub>Simple Tic Tac Toe CLI game with SinglePlayer and MultiPlayer mode, written in Go</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">45</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/Mobile-Systems-M"><b>mikyll/Mobile-Systems-M</b></a><br><sub>Bunch of stuff for the course Mobile Systems M held by professor Paolo Bellavista, at Alma Mater Studiorum - University…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">46</td>
 <td><img src="https://github.com/damiandominella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damiandominella/ecgjs"><b>damiandominella/ecgjs</b></a><br><sub>A simple js library to create ECG Graphs</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">47</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/Cluedo"><b>mikyll/Cluedo</b></a><br><sub>Progetto di Ingegneria del Software del gruppo 22</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">48</td>
 <td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/gooselang"><b>agustingianni/gooselang</b></a><br><sub>Goose complete programming language</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>F#</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">49</td>
 <td><img src="https://github.com/EE615.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EE615/MonoSample"><b>EE615/MonoSample</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">50</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/TablutTactics"><b>mikyll/TablutTactics</b></a><br><sub>Applicazione grafica per facilitare la comprensione delle meccaniche di gioco e l&#39;ideazione di strategie di Ashton Tabl…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">51</td>
 <td><img src="https://github.com/dsii-2020-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsii-2020-unirsm/archive"><b>dsii-2020-unirsm/archive</b></a> <sub>archived</sub><br><sub>DSII 2020 &#124; Laboratorio design di sistemi interattivi per informazione (ICAR/13)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">52</td>
 <td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/StreamingProject"><b>agustingianni/StreamingProject</b></a><br><sub>MP3 Streaming Server</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">53</td>
+<td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/Tabellone"><b>gcardi/Tabellone</b></a><br><sub>Bingo (FMX)</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/N1K0232.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/N1K0232/BarManagerApplication"><b>N1K0232/BarManagerApplication</b></a><br><sub>my project for a beach bar application</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">55</td>
 <td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/hookgrip"><b>agustingianni/hookgrip</b></a><br><sub>Hookgrip hooking utility</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">56</td>
 <td><img src="https://github.com/botikasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/botikasm/lyj-framework"><b>botikasm/lyj-framework</b></a><br><sub>This is Botika&#39;s main framework used in production for many applications.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">57</td>
+<td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/DelphiSerialPort"><b>gcardi/DelphiSerialPort</b></a><br><sub>Blocking serial port unit for Delphi</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>Pascal</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/Scl-VCL-Led-"><b>gcardi/Scl-VCL-Led-</b></a><br><sub>A scalable VCL Led Control</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/rust-resources"><b>agustingianni/rust-resources</b></a><br><sub>Nice things I&#39;ve found on the internet about rust.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">60</td>
 <td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/verilog"><b>agustingianni/verilog</b></a><br><sub>Various verilog tests.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Verilog</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">61</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/apisix-examples"><b>mikyll/apisix-examples</b></a><br><sub>APISIX examples for different setups, configurations and plugin usages</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">62</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/Fondamenti-di-Computer-Graphics-M"><b>mikyll/Fondamenti-di-Computer-Graphics-M</b></a><br><sub>Le mie soluzioni per il laboratorio di Fondamenti di Computer Graphics M</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">63</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/righimichele"><b>mikyll/righimichele</b></a><br><sub>Repository GitHub per Ingegneria dei Sistemi Software di Michele Righi</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">64</td>
 <td><img src="https://github.com/NoWayToFix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoWayToFix/Reihitsu"><b>NoWayToFix/Reihitsu</b></a><br><sub>灵笔</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">65</td>
 <td><img src="https://github.com/nukedbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nukedbit/BlazorYeelight"><b>nukedbit/BlazorYeelight</b></a><br><sub>Simple Blazor Experiment UI to remote control Yeelight lights</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">66</td>
 <td><img src="https://github.com/robertgasperoni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertgasperoni/PLC_INOUT"><b>robertgasperoni/PLC&#95;INOUT</b></a><br><sub>Demo for Using Arduino PLC IDE with Arduino OPTA 8, for ModBus TCP protocol</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">67</td>
 <td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/CoverageReport"><b>agustingianni/CoverageReport</b></a><br><sub>Wrappers around DynamoRio&#39;s drcov scripts that make them easier to use.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">68</td>
 <td><img src="https://github.com/GBerardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GBerardi/ZS-SBSR"><b>GBerardi/ZS-SBSR</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">69</td>
+<td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/HTTP.SYS"><b>gcardi/HTTP.SYS</b></a><br><sub>HTTP.SYS with C++Builder</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/Llandy3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Llandy3d/pytheus-backend-rs"><b>Llandy3d/pytheus-backend-rs</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Restoncomic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Restoncomic/Creating-apps-Public"><b>Restoncomic/Creating-apps-Public</b></a><br><sub>Creating apps for users</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">72</td>
 <td><img src="https://github.com/v1rx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/v1rx/custom-scrollbar"><b>v1rx/custom-scrollbar</b></a><br><sub>Chrome extension to easily customize your scrollbar.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">73</td>
 <td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/CovInt3"><b>agustingianni/CovInt3</b></a><br><sub>Small utility to quickly assess code coverage by instrumenting a binary with int3 opcodes.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">74</td>
 <td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/fuzzing"><b>agustingianni/fuzzing</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">75</td>
 <td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/ioctlbf"><b>agustingianni/ioctlbf</b></a><br><sub>Automatically exported from code.google.com/p/ioctlbf</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">76</td>
 <td><img src="https://github.com/AleRiccardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AleRiccardi/Supervised-ICP"><b>AleRiccardi/Supervised-ICP</b></a><br><sub>A human supervised ICP software that gives you the tools to best align Point Clouds.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">77</td>
 <td><img src="https://github.com/CastFX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CastFX/catch-next-bus-ATM"><b>CastFX/catch-next-bus-ATM</b></a><br><sub>When should I leave the house to catch the next bus? How fast do I run?</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">78</td>
 <td><img src="https://github.com/CometaSensitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CometaSensitiva/industrial-manual-ingestion"><b>CometaSensitiva/industrial-manual-ingestion</b></a><br><sub>Bachelor&#39;s thesis project: a Python pipeline that turns industrial PDF manuals into structured, traceable content for R…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">79</td>
+<td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/FmtCppBuilder"><b>gcardi/FmtCppBuilder</b></a><br><sub>A wrapper around Sysutils::Format, providing reliable handling of float and double types, specifically for C++ Builder…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/HDL"><b>gcardi/HDL</b></a><br><sub>Informational materials for a course on logic networks, HDLs and programmable logic arrays (FPGAs).</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/maximtchmil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maximtchmil/STIMA-CryptoValueStandard"><b>maximtchmil/STIMA-CryptoValueStandard</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">82</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/apisix-plugin-error-page"><b>mikyll/apisix-plugin-error-page</b></a><br><sub>My custom implementation of error-page Enterprise APISIX plugin.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">83</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/ChatUDP"><b>mikyll/ChatUDP</b></a> <sub>archived</sub><br><sub>Simple chat from terminal</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">84</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/ImageFormatChecker"><b>mikyll/ImageFormatChecker</b></a> <sub>archived</sub><br><sub>A bash script to check the dimensions of images recursively, using getopts</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">85</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/SecretSanta"><b>mikyll/SecretSanta</b></a> <sub>archived</sub><br><sub>A little application which implements different algorithms to randomly choose who has to give the gift to whom.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">86</td>
 <td><img src="https://github.com/MrAPPs-RSM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrAPPs-RSM/ngx-backend"><b>MrAPPs-RSM/ngx-backend</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">87</td>
 <td><img src="https://github.com/nicorsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicorsm/openconsiglio"><b>nicorsm/openconsiglio</b></a><br><sub>Open access to sammarinese laws in a way that machines can understand.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">88</td>
 <td><img src="https://github.com/nukedbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nukedbit/BlazorLiteDbQuickHack"><b>nukedbit/BlazorLiteDbQuickHack</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">89</td>
 <td><img src="https://github.com/pro-free-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pro-free-dev/main-project"><b>pro-free-dev/main-project</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">90</td>
 <td><img src="https://github.com/salugea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salugea/salugea-open-knowledge"><b>salugea/salugea-open-knowledge</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">91</td>
 <td><img src="https://github.com/xStaqed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xStaqed/HelloC"><b>xStaqed/HelloC</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ds-2021-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ds-2021-unirsm/archive"><b>ds-2021-unirsm/archive</b></a> <sub>archived</sub><br><sub>work in progress</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">20</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ds-2022-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ds-2022-unirsm/ds-archive-22"><b>ds-2022-unirsm/ds-archive-22</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">94</td>
 <td><img src="https://github.com/dsii-2017-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsii-2017-unirsm/dsii-2017-archive"><b>dsii-2017-unirsm/dsii-2017-archive</b></a> <sub>archived</sub><br><sub>lab archive</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">95</td>
 <td><img src="https://github.com/simoneapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simoneapp/S3-16-simone"><b>simoneapp/S3-16-simone</b></a><br><sub>Android app for Simone</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">96</td>
 <td><img src="https://github.com/G-G-Technologies-Srl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/G-G-Technologies-Srl/g-g-technologies-srl.github.io"><b>G-G-Technologies-Srl/g-g-technologies-srl.github.io</b></a><br><sub>Company WebSite</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">97</td>
 <td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/ocaml_test"><b>agustingianni/ocaml&#95;test</b></a><br><sub>Parser for ARM&#39;s specification pseudocode</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">98</td>
+<td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/PugiXmlTest"><b>gcardi/PugiXmlTest</b></a><br><sub>PugiXml test project</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>Pascal</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/nuland-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuland-project/rnhw"><b>nuland-project/rnhw</b></a><br><sub>hello world react-native app launch able on our computers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">100</td>
 <td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/bindings-fuzzer"><b>agustingianni/bindings-fuzzer</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/palestra"><b>agustingianni/palestra</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/pesi.sm"><b>agustingianni/pesi.sm</b></a><br><sub>San Marino Pesi</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/ReversedTypesDatabase"><b>agustingianni/ReversedTypesDatabase</b></a><br><sub>Mostly .h files generated with IDA. They contain recovered types from binaries.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/smart-contract-security"><b>agustingianni/smart-contract-security</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/virtual-display"><b>agustingianni/virtual-display</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/AleRiccardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AleRiccardi/dotfiles"><b>AleRiccardi/dotfiles</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Vim Script</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/AleRiccardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AleRiccardi/kalman_filter_applied"><b>AleRiccardi/kalman&#95;filter&#95;applied</b></a><br><sub>The Kalman Filter applied to simulated environments.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/alessandrorebosio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alessandrorebosio/ESIOT25"><b>alessandrorebosio/ESIOT25</b></a><br><sub>Embedded Systems and Internet of Things assignments &#64; unibo</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/brandnewteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brandnewteam/bnduplicatecartrule"><b>brandnewteam/bnduplicatecartrule</b></a><br><sub>PrestaShop module: select a cart rule (coupon/voucher/discounts) and massively duplicate it.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Fantafiga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fantafiga/website"><b>Fantafiga/website</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -733,31 +733,31 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 13 | ████████ | 271 | #1 <a href="https://github.com/Llandy3d/pytheus">Llandy3d/pytheus</a> |
-| No language detected | 12 | ███████▍ | 61 | #15 <a href="https://github.com/Llandy3d/sway-on-ubuntu">Llandy3d/sway-on-ubuntu</a> |
-| C | 11 | ██████▊ | 75 | #6 <a href="https://github.com/mikyll/SDL2-Controller-Tester">mikyll/SDL2-Controller-Tester</a> |
-| C++ | 10 | ██████▏ | 163 | #3 <a href="https://github.com/agustingianni/retools">agustingianni/retools</a> |
-| TypeScript | 7 | ████▎ | 46 | #13 <a href="https://github.com/solarbeamio/solarbeam-interface">solarbeamio/solarbeam-interface</a> |
-| JavaScript | 7 | ████▎ | 10 | #48 <a href="https://github.com/dsii-2020-unirsm/archive">dsii-2020-unirsm/archive</a> |
-| C# | 6 | ███▊ | 72 | #7 <a href="https://github.com/mikyll/UnityDOTS-Thesis">mikyll/UnityDOTS-Thesis</a> |
-| PHP | 5 | ███▏ | 51 | #11 <a href="https://github.com/v1rx/userbar-generator">v1rx/userbar-generator</a> |
+| C++ | 13 | ████████ | 180 | #3 <a href="https://github.com/agustingianni/retools">agustingianni/retools</a> |
+| No language detected | 11 | ██████▊ | 61 | #15 <a href="https://github.com/Llandy3d/sway-on-ubuntu">Llandy3d/sway-on-ubuntu</a> |
+| C | 10 | ██████▏ | 74 | #6 <a href="https://github.com/mikyll/SDL2-Controller-Tester">mikyll/SDL2-Controller-Tester</a> |
+| C# | 7 | ████▎ | 78 | #7 <a href="https://github.com/mikyll/UnityDOTS-Thesis">mikyll/UnityDOTS-Thesis</a> |
+| JavaScript | 7 | ████▎ | 11 | #51 <a href="https://github.com/dsii-2020-unirsm/archive">dsii-2020-unirsm/archive</a> |
+| TypeScript | 6 | ███▊ | 45 | #13 <a href="https://github.com/solarbeamio/solarbeam-interface">solarbeamio/solarbeam-interface</a> |
 | Java | 5 | ███▏ | 31 | #14 <a href="https://github.com/mikyll/JavaFX-MultiplayerLobbySystem">mikyll/JavaFX-MultiplayerLobbySystem</a> |
+| PHP | 4 | ██▌ | 50 | #11 <a href="https://github.com/v1rx/userbar-generator">v1rx/userbar-generator</a> |
 | Go | 3 | █▉ | 42 | #12 <a href="https://github.com/mikyll/Sistemi-Operativi-M">mikyll/Sistemi-Operativi-M</a> |
 | Dart | 2 | █▎ | 96 | #2 <a href="https://github.com/mikyll/ROQuiz">mikyll/ROQuiz</a> |
 | Solidity | 2 | █▎ | 16 | #16 <a href="https://github.com/solarbeamio/contracts">solarbeamio/contracts</a> |
-| Vim Script | 2 | █▎ | 7 | #35 <a href="https://github.com/Llandy3d/dotfiles">Llandy3d/dotfiles</a> |
-| Shell | 2 | █▎ | 5 | #55 <a href="https://github.com/mikyll/apisix-examples">mikyll/apisix-examples</a> |
-| HTML | 2 | █▎ | 4 | #65 <a href="https://github.com/v1rx/custom-scrollbar">v1rx/custom-scrollbar</a> |
+| Shell | 2 | █▎ | 5 | #61 <a href="https://github.com/mikyll/apisix-examples">mikyll/apisix-examples</a> |
+| HTML | 2 | █▎ | 4 | #72 <a href="https://github.com/v1rx/custom-scrollbar">v1rx/custom-scrollbar</a> |
+| Pascal | 2 | █▎ | 4 | #57 <a href="https://github.com/gcardi/DelphiSerialPort">gcardi/DelphiSerialPort</a> |
 | Swift | 1 | ▋ | 36 | #8 <a href="https://github.com/nicorsm/Gradiente">nicorsm/Gradiente</a> |
-| Svelte | 1 | ▋ | 5 | #40 <a href="https://github.com/Llandy3d/kroco6">Llandy3d/kroco6</a> |
-| F# | 1 | ▋ | 4 | #45 <a href="https://github.com/agustingianni/gooselang">agustingianni/gooselang</a> |
-| Jupyter Notebook | 1 | ▋ | 4 | #46 <a href="https://github.com/EE615/MonoSample">EE615/MonoSample</a> |
-| Makefile | 1 | ▋ | 3 | #60 <a href="https://github.com/robertgasperoni/PLC_INOUT">robertgasperoni/PLC&#95;INOUT</a> |
-| Verilog | 1 | ▋ | 3 | #54 <a href="https://github.com/agustingianni/verilog">agustingianni/verilog</a> |
-| Lua | 1 | ▋ | 2 | #73 <a href="https://github.com/mikyll/apisix-plugin-error-page">mikyll/apisix-plugin-error-page</a> |
-| Objective-C | 1 | ▋ | 2 | #82 <a href="https://github.com/xStaqed/HelloC">xStaqed/HelloC</a> |
-| Rust | 1 | ▋ | 2 | #63 <a href="https://github.com/Llandy3d/pytheus-backend-rs">Llandy3d/pytheus-backend-rs</a> |
-| CSS | 1 | ▋ | 1 | #100 <a href="https://github.com/Fantafiga/website">Fantafiga/website</a> |
-| OCaml | 1 | ▋ | 1 | #88 <a href="https://github.com/agustingianni/ocaml_test">agustingianni/ocaml&#95;test</a> |
+| Vim Script | 1 | ▋ | 6 | #35 <a href="https://github.com/Llandy3d/dotfiles">Llandy3d/dotfiles</a> |
+| Svelte | 1 | ▋ | 5 | #43 <a href="https://github.com/Llandy3d/kroco6">Llandy3d/kroco6</a> |
+| F# | 1 | ▋ | 4 | #48 <a href="https://github.com/agustingianni/gooselang">agustingianni/gooselang</a> |
+| Jupyter Notebook | 1 | ▋ | 4 | #49 <a href="https://github.com/EE615/MonoSample">EE615/MonoSample</a> |
+| Makefile | 1 | ▋ | 3 | #66 <a href="https://github.com/robertgasperoni/PLC_INOUT">robertgasperoni/PLC&#95;INOUT</a> |
+| Verilog | 1 | ▋ | 3 | #60 <a href="https://github.com/agustingianni/verilog">agustingianni/verilog</a> |
+| Lua | 1 | ▋ | 2 | #82 <a href="https://github.com/mikyll/apisix-plugin-error-page">mikyll/apisix-plugin-error-page</a> |
+| Objective-C | 1 | ▋ | 2 | #91 <a href="https://github.com/xStaqed/HelloC">xStaqed/HelloC</a> |
+| Rust | 1 | ▋ | 2 | #70 <a href="https://github.com/Llandy3d/pytheus-backend-rs">Llandy3d/pytheus-backend-rs</a> |
+| OCaml | 1 | ▋ | 1 | #97 <a href="https://github.com/agustingianni/ocaml_test">agustingianni/ocaml&#95;test</a> |
 
 </details>
 
@@ -767,7 +767,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

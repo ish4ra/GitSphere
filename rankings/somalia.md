@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SO.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Cabdulahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cabdulahi/pish"><b>Cabdulahi/pish</b></a></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>263</b></td>
 <td align="right">76</td>
 <td>Python</td>
 </tr>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/omartood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omartood/Claude-code-tuturial-yp"><b>omartood/Claude-code-tuturial-yp</b></a></td>
+<td><img src="https://github.com/moelkenzi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moelkenzi/mini-calc"><b>moelkenzi/mini-calc</b></a><br><sub>A simple calculator with a modern multi-theme design</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/omartood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omartood/Claude-code-tuturial-yp"><b>omartood/Claude-code-tuturial-yp</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/omartood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omartood/somali-date"><b>omartood/somali-date</b></a><br><sub>A comprehensive JavaScript library for formatting dates and times in Somali language, supporting multiple calendar syst…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/omartood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omartood/somalia-ex-rate"><b>omartood/somalia-ex-rate</b></a><br><sub>A comprehensive TypeScript library and CLI tool for Somali Shilling (SOS) exchange rates with advanced financial featur…</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -734,16 +734,16 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 20 | ████████ | 285 | #17 <a href="https://github.com/ahmedibra28/MERN-Stack-Boilerplate">ahmedibra28/MERN-Stack-Boilerplate</a> |
 | No language detected | 17 | ██████▊ | 574 | #4 <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link">Abdinajibahmed/MadCam---Termux-Hack-Fro…</a> |
-| TypeScript | 13 | █████▎ | 277 | #15 <a href="https://github.com/ahmedibra28/NEXTjs-boilerplate">ahmedibra28/NEXTjs-boilerplate</a> |
 | Dart | 13 | █████▎ | 174 | #19 <a href="https://github.com/BigO-Moha/Telegram-DropperRat">BigO-Moha/Telegram-DropperRat</a> |
-| Python | 12 | ████▊ | 709 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
+| Python | 12 | ████▊ | 710 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
+| TypeScript | 12 | ████▊ | 270 | #15 <a href="https://github.com/ahmedibra28/NEXTjs-boilerplate">ahmedibra28/NEXTjs-boilerplate</a> |
 | Rust | 7 | ██▊ | 522 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |
 | Jupyter Notebook | 4 | █▋ | 407 | #5 <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026">somastllc/Jun-ds-ml-bootcamp-2026</a> |
 | HTML | 3 | █▎ | 26 | #59 <a href="https://github.com/khalidhussein957/Header">khalidhussein957/Header</a> |
+| CSS | 3 | █▎ | 21 | #97 <a href="https://github.com/Maryama-Mohamed/Travel-Agency-Website">Maryama-Mohamed/Travel-Agency-Website</a> |
 | PHP | 2 | ▊ | 258 | #2 <a href="https://github.com/rgranadino/mage2_vagrant">rgranadino/mage2&#95;vagrant</a> |
 | Swift | 2 | ▊ | 186 | #8 <a href="https://github.com/abdorizak/Expense-Tracker-App">abdorizak/Expense-Tracker-App</a> |
 | Java | 2 | ▊ | 17 | #61 <a href="https://github.com/khalidhussein957/java-assignment">khalidhussein957/java-assignment</a> |
-| CSS | 2 | ▊ | 14 | #97 <a href="https://github.com/Maryama-Mohamed/Travel-Agency-Website">Maryama-Mohamed/Travel-Agency-Website</a> |
 | C++ | 1 | ▍ | 133 | #9 <a href="https://github.com/NullHooks/NullHooks">NullHooks/NullHooks</a> |
 | C# | 1 | ▍ | 17 | #30 <a href="https://github.com/baaslaawe/Quasar-RAT">baaslaawe/Quasar-RAT</a> |
 | R | 1 | ▍ | 7 | #91 <a href="https://github.com/axmedmaxamuud/cleanR">axmedmaxamuud/cleanR</a> |
@@ -756,7 +756,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
-- 131 multi-repository owners are queued for expansion.
+- 126 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 99 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

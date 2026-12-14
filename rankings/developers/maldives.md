@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>885</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>885</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MV.json">JSON</a>
 
 </div>
 
@@ -108,16 +108,16 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/nafeef123"><img src="https://avatars.githubusercontent.com/u/73785016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nafeef123"><b>Mafeef123</b></a><br><sub>&#64;nafeef123</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">45</td>
+<td><a href="https://github.com/xahy"><img src="https://avatars.githubusercontent.com/u/2995938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xahy"><b>Ismail Zahee</b></a><br><sub>&#64;xahy</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">80</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/xahy"><img src="https://avatars.githubusercontent.com/u/2995938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xahy"><b>Ismail Zahee</b></a><br><sub>&#64;xahy</sub></td>
+<td><a href="https://github.com/nafeef123"><img src="https://avatars.githubusercontent.com/u/73785016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nafeef123"><b>Mafeef123</b></a><br><sub>&#64;nafeef123</sub></td>
 <td align="right"><b>62</b></td>
-<td align="right">80</td>
+<td align="right">45</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/majudhu"><img src="https://avatars.githubusercontent.com/u/19705475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majudhu"><b>Majudhu</b></a><br><sub>&#64;majudhu</sub></td>
-<td align="right"><b>34</b></td>
+<td align="right"><b>35</b></td>
 <td align="right">48</td>
 <td><sub>Maldives</sub></td>
 </tr>
@@ -749,16 +749,16 @@
 | 115 | [Ahmed Shan](https://github.com/thaanu) <sub>&#64;thaanu</sub> | **9** | 37 | <sub>Male&#39;, Maldives</sub> |
 | 116 | [esmyl](https://github.com/rocketscientist911) <sub>&#64;rocketscientist911</sub> | **9** | 31 | <sub>Maldives</sub> |
 | 117 | [Asham Sabir](https://github.com/ashamnx) <sub>&#64;ashamnx</sub> | **9** | 18 | <sub>Maldives</sub> |
-| 118 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **9** | 16 | <sub>Maldives</sub> |
-| 119 | [Iyadh Ali](https://github.com/iyadhali) <sub>&#64;iyadhali</sub> | **9** | 10 | <sub>Maldives</sub> |
-| 120 | [Mohamed Sameen Firaq](https://github.com/samynmhd) <sub>&#64;samynmhd</sub> | **9** | 6 | <sub>Maldives</sub> |
-| 121 | [Shafiu](https://github.com/Husainshafiu) <sub>&#64;Husainshafiu</sub> | **9** | 1 | <sub>Maldives</sub> |
-| 122 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **9** | 1 | <sub>Maldives</sub> |
-| 123 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **8** | 30 | <sub>Maldives</sub> |
-| 124 | [Nahil](https://github.com/nahil1) <sub>&#64;nahil1</sub> | **8** | 27 | <sub>Male&#39;, Maldives</sub> |
-| 125 | [adhham](https://github.com/adhhamofficial) <sub>&#64;adhhamofficial</sub> | **8** | 24 | <sub>Maldives</sub> |
-| 126 | [Sammu Mufeed](https://github.com/shamoonis) <sub>&#64;shamoonis</sub> | **8** | 21 | <sub>Maldives</sub> |
-| 127 | [mushfau saeed](https://github.com/mushfau) <sub>&#64;mushfau</sub> | **8** | 18 | <sub>Addu, Maldives</sub> |
+| 118 | [Iyadh Ali](https://github.com/iyadhali) <sub>&#64;iyadhali</sub> | **9** | 10 | <sub>Maldives</sub> |
+| 119 | [Mohamed Sameen Firaq](https://github.com/samynmhd) <sub>&#64;samynmhd</sub> | **9** | 6 | <sub>Maldives</sub> |
+| 120 | [Shafiu](https://github.com/Husainshafiu) <sub>&#64;Husainshafiu</sub> | **9** | 1 | <sub>Maldives</sub> |
+| 121 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **9** | 1 | <sub>Maldives</sub> |
+| 122 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **8** | 30 | <sub>Maldives</sub> |
+| 123 | [Nahil](https://github.com/nahil1) <sub>&#64;nahil1</sub> | **8** | 27 | <sub>Male&#39;, Maldives</sub> |
+| 124 | [adhham](https://github.com/adhhamofficial) <sub>&#64;adhhamofficial</sub> | **8** | 24 | <sub>Maldives</sub> |
+| 125 | [Sammu Mufeed](https://github.com/shamoonis) <sub>&#64;shamoonis</sub> | **8** | 21 | <sub>Maldives</sub> |
+| 126 | [mushfau saeed](https://github.com/mushfau) <sub>&#64;mushfau</sub> | **8** | 18 | <sub>Addu, Maldives</sub> |
+| 127 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **8** | 16 | <sub>Maldives</sub> |
 | 128 | [Mohamed Isaan](https://github.com/icernn03) <sub>&#64;icernn03</sub> | **8** | 14 | <sub>Male,Maldives</sub> |
 | 129 | [Ibrahim Shareef](https://github.com/ihshareef) <sub>&#64;ihshareef</sub> | **8** | 14 | <sub>Maldives</sub> |
 | 130 | [Laira Gabriela](https://github.com/lairafreiberger) <sub>&#64;lairafreiberger</sub> | **8** | 10 | <sub>Maldivas</sub> |
@@ -1561,7 +1561,7 @@
 | Male&#39; City | 5 | ▊ | #225 <a href="https://github.com/Yaniu09">&#64;Yaniu09</a> |
 | мальдивы | 5 | ▊ | #401 <a href="https://github.com/KONISkuni1703">&#64;KONISkuni1703</a> |
 | Maldives (MV) | 4 | ▋ | #454 <a href="https://github.com/drongoodfrag">&#64;drongoodfrag</a> |
-| Addu | 3 | ▌ | #127 <a href="https://github.com/mushfau">&#64;mushfau</a> |
+| Addu | 3 | ▌ | #126 <a href="https://github.com/mushfau">&#64;mushfau</a> |
 | Hulhumale&#39; | 3 | ▌ | #280 <a href="https://github.com/mazin6341">&#64;mazin6341</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1574,7 +1574,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 885 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 19 of 68 in round 1.
+- **Location discovery:** term 22 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

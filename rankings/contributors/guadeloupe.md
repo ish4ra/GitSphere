@@ -179,6 +179,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/Tomc1x"><img src="https://avatars.githubusercontent.com/u/129119913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tomc1x"><b>Tomy DACALOR</b></a><br><sub>&#64;Tomc1x · 2 followers</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">51</td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/nadjeguehi"><img src="https://avatars.githubusercontent.com/u/248391842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadjeguehi"><b>Nadjé</b></a><br><sub>&#64;nadjeguehi · 0 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">62</td>
@@ -187,20 +196,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/KaribbeanCreative"><img src="https://avatars.githubusercontent.com/u/132846743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KaribbeanCreative"><b>Karibbean Creative</b></a><br><sub>&#64;KaribbeanCreative · 3 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">66</td>
 <td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/Tomc1x"><img src="https://avatars.githubusercontent.com/u/129119913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tomc1x"><b>Tomy DACALOR</b></a><br><sub>&#64;Tomc1x · 2 followers</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">49</td>
-<td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -664,7 +664,7 @@
 | 7 | [Sebastien Pincemail](https://github.com/sype) <sub>&#64;sype</sub> | **24** | #21 |
 | 8 | [Gaëlle CHARLES-BELAMOUR](https://github.com/Gaelle-charles) <sub>&#64;Gaelle-charles</sub> | **21** | #3 |
 | 9 | [FWICSS](https://github.com/FWICSS) <sub>&#64;FWICSS</sub> | **19** | #4 |
-| 10 | [Tomy DACALOR](https://github.com/Tomc1x) <sub>&#64;Tomc1x</sub> | **18** | #20 |
+| 10 | [Tomy DACALOR](https://github.com/Tomc1x) <sub>&#64;Tomc1x</sub> | **19** | #18 |
 
 </details>
 

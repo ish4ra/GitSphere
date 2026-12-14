@@ -8,7 +8,7 @@
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":40,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":30,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBnmBTw","login":"Lambdius","name":"Daniil","url":"https://github.com/Lambdius","avatarUrl":"https://avatars.githubusercontent.com/u/108626255?s=80&v=4","followers":31,"publicRepos":7,"location":"Kiribati","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
-  {"rank":2,"id":"U_kgDOBkESOg","login":"hellopir2","name":null,"url":"https://github.com/hellopir2","avatarUrl":"https://avatars.githubusercontent.com/u/104927802?s=80&v=4","followers":8,"publicRepos":7,"location":"Line Islands","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-07"},
+  {"rank":2,"id":"U_kgDOBkESOg","login":"hellopir2","name":null,"url":"https://github.com/hellopir2","avatarUrl":"https://avatars.githubusercontent.com/u/104927802?s=80&v=4","followers":8,"publicRepos":7,"location":"Line Islands","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
   {"rank":3,"id":"U_kgDODrEtmQ","login":"bekarakaranabutae-oss","name":"KEVIN TAAKE","url":"https://github.com/bekarakaranabutae-oss","avatarUrl":"https://avatars.githubusercontent.com/u/246492569?s=80&v=4","followers":4,"publicRepos":20,"location":"Kiribati","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":4,"id":"U_kgDOBeNjaQ","login":"xcctsu","name":"Artem","url":"https://github.com/xcctsu","avatarUrl":"https://avatars.githubusercontent.com/u/98788201?s=80&v=4","followers":2,"publicRepos":3,"location":"London, Kiribati","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-11"},
   {"rank":5,"id":"U_kgDOC5MuJg","login":"hola2005kaikai","name":"Kaieata Ioane","url":"https://github.com/hola2005kaikai","avatarUrl":"https://avatars.githubusercontent.com/u/194194982?s=80&v=4","followers":1,"publicRepos":10,"location":"Kiribati, Tarawa","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
@@ -34,7 +34,7 @@
   {"rank":25,"id":"U_kgDOB0VAOg","login":"James1348","name":"WhyTho?","url":"https://github.com/James1348","avatarUrl":"https://avatars.githubusercontent.com/u/121978938?s=80&v=4","followers":0,"publicRepos":1,"location":"Banana, Kiribati","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":26,"id":"U_kgDOBlN0Yw","login":"LinsClub1228","name":"Jared Spencer","url":"https://github.com/LinsClub1228","avatarUrl":"https://avatars.githubusercontent.com/u/106132579?s=80&v=4","followers":0,"publicRepos":1,"location":"5133 ,Edmundo Canyon ,Pokbury ,Oregon ,Kiribati","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":27,"id":"MDQ6VXNlcjY3MzAxOTUy","login":"mhms-developer","name":"TarauB","url":"https://github.com/mhms-developer","avatarUrl":"https://avatars.githubusercontent.com/u/67301952?s=80&v=4","followers":0,"publicRepos":1,"location":"Tarawa, Kiribati","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
-  {"rank":28,"id":"U_kgDODpzw_Q","login":"rakobubauro-beep","name":"KT-LAM SERVICES KIRITIMATI","url":"https://github.com/rakobubauro-beep","avatarUrl":"https://avatars.githubusercontent.com/u/245166333?s=80&v=4","followers":0,"publicRepos":1,"location":"Kiribati, Christmas island Tabwakea2 KI0303 ,00","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-07"},
+  {"rank":28,"id":"U_kgDODpzw_Q","login":"rakobubauro-beep","name":"KT-LAM SERVICES KIRITIMATI","url":"https://github.com/rakobubauro-beep","avatarUrl":"https://avatars.githubusercontent.com/u/245166333?s=80&v=4","followers":0,"publicRepos":1,"location":"Kiribati, Christmas island Tabwakea2 KI0303 ,00","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":29,"id":"U_kgDOB4rl_Q","login":"s11189926","name":null,"url":"https://github.com/s11189926","avatarUrl":"https://avatars.githubusercontent.com/u/126543357?s=80&v=4","followers":0,"publicRepos":1,"location":"Kiribati, Tarawa, Bairiki","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":30,"id":"U_kgDOD3MqaQ","login":"awesomebehnam-collab","name":"behnam asady","url":"https://github.com/awesomebehnam-collab","avatarUrl":"https://avatars.githubusercontent.com/u/259205737?s=80&v=4","followers":0,"publicRepos":0,"location":"Kiribati","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":31,"id":"U_kgDODI4-hg","login":"Bobooh2409","name":"Borikabu Iareto","url":"https://github.com/Bobooh2409","avatarUrl":"https://avatars.githubusercontent.com/u/210648710?s=80&v=4","followers":0,"publicRepos":0,"location":"Kiribati","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -48,8 +48,8 @@
   {"rank":39,"id":"MDQ6VXNlcjc2OTI0NjE4","login":"tbenitera","name":"Tabokai Benitera","url":"https://github.com/tbenitera","avatarUrl":"https://avatars.githubusercontent.com/u/76924618?s=80&v=4","followers":0,"publicRepos":0,"location":"Kiribati","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":40,"id":"U_kgDODoGn2A","login":"xyyv","name":"cq","url":"https://github.com/xyyv","avatarUrl":"https://avatars.githubusercontent.com/u/243378136?s=80&v=4","followers":0,"publicRepos":0,"location":"Kiribati","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "5885f8fd4b497c79",
-"updatedAt": "2026-12-14T04:49:30.392Z",
-"verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-14T04:49:30.392Z"
+"contentHash": "709d99c346f8e32b",
+"updatedAt": "2026-12-14T14:40:15.518Z",
+"verifiedOn": "2026-12-09",
+"generatedAt": "2026-12-14T14:40:15.518Z"
 }

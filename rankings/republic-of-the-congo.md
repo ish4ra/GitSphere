@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CG.json">JSON</a>
 
 </div>
 
@@ -500,227 +500,227 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/fongwama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fongwama/EduPalu"><b>fongwama/EduPalu</b></a><br><sub>Application d&#39;information et d&#39;éducation sur le paludisme au Congo.</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">12</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/Styven-Emmanuel-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Styven-Emmanuel-Dev/Base-WhatsAppBot"><b>Styven-Emmanuel-Dev/Base-WhatsAppBot</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/DanKyungu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanKyungu/OverSheet"><b>DanKyungu/OverSheet</b></a><br><sub>OverSheet is a beautiful and fluent native platforms bottom sheet with a straigthforward implementation</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Chess-AI-pygame-Minimax-"><b>Josephbakulikira/Chess-AI-pygame-Minimax-</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/caddy-ja3ja4"><b>josuebrunel/caddy-ja3ja4</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/clausify"><b>josuebrunel/clausify</b></a><br><sub>Turn your url query string into sql where clause</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/Osiris-Balonga"><b>Osiris-Balonga/Osiris-Balonga</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/Theme-muOS-Goose"><b>chronoss09/Theme-muOS-Goose</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/algodata"><b>josuebrunel/algodata</b></a><br><sub>My repo about Datastructure and Algorithms</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/sportdropin"><b>josuebrunel/sportdropin</b></a> <sub>archived</sub><br><sub>A simple application to list and manage sports drop-ins</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/housing-landing-page"><b>Osiris-Balonga/housing-landing-page</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
+<td><img src="https://github.com/Shadow8021.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shadow8021/darkwaves"><b>Shadow8021/darkwaves</b></a><br><sub>This is a minimal, proof-of-concept (PoC) ransomware and decryption tool designed for educational and research purposes</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/DeepWaterStudios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeepWaterStudios/hack-recovery"><b>DeepWaterStudios/hack-recovery</b></a></td>
+<td align="right"><b>8</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Astar-visualization-python"><b>Josephbakulikira/Astar-visualization-python</b></a><br><sub>Astar Visualization with pygame python</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/GoldHen"><b>chronoss09/GoldHen</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Flocking-Boid---Quadtree-Space-Partitioning"><b>Josephbakulikira/Flocking-Boid---Quadtree-Space-Partitioning</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/Trimui-Smart-Pro-Themes"><b>chronoss09/Trimui-Smart-Pro-Themes</b></a><br><sub>Compilation des thèmes pour les consoles Trimui Smart Pro et Trimui Brick et à utilisé avec le Custom Firmware NextUI</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/persona"><b>Osiris-Balonga/persona</b></a><br><sub>API for coherent fictional people and synthetic portraits</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/destino92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/destino92/freelance"><b>destino92/freelance</b></a><br><sub>Freelance marketplace web application for digital services. Built with ruby on rails and advanced UI/UX</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">13</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
+<td><img src="https://github.com/fongwama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fongwama/EduPalu_V2"><b>fongwama/EduPalu&#95;V2</b></a><br><sub>Application d’éducation sur le paludisme et d’accès aux services de santé au Congo. / Application of education on malar…</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">5</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Lissajous-Curve-Table"><b>Josephbakulikira/Lissajous-Curve-Table</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/picodaisy"><b>josuebrunel/picodaisy</b></a><br><sub>PicoCSS turned into DaisyUI</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/bim-g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bim-g/wepesi-router"><b>bim-g/wepesi-router</b></a><br><sub>Simple and lightweight php module to write clean route of a web application</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Fourier-Series-with-python-pygame-"><b>Josephbakulikira/Fourier-Series-with-python-pygame-</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/Retro-Bulle-Vita"><b>chronoss09/Retro-Bulle-Vita</b></a><br><sub>Play Game Boy game directly on your Livearea</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">94</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/Scrappy-XML-Template"><b>chronoss09/Scrappy-XML-Template</b></a><br><sub>XML file to use on muOS theme with Scrappy</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">95</td>
 <td><img src="https://github.com/JBixx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JBixx/Mon-coin-BZ-PN"><b>JBixx/Mon-coin-BZ-PN</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">96</td>
+<td><img src="https://github.com/Styven-Emmanuel-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Styven-Emmanuel-Dev/WhatsApp-base-bot-"><b>Styven-Emmanuel-Dev/WhatsApp-base-bot-</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">5</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/fongwama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fongwama/Mosungi"><b>fongwama/Mosungi</b></a><br><sub>Application d&#39;aide au personel medecin, de lutte contre les épidemies et de sensibilisation de masse</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">3</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/glody007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glody007/agentic-memory-from-scratch"><b>glody007/agentic-memory-from-scratch</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><img src="https://github.com/Rajivhost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rajivhost/FunctionalDomainCentric"><b>Rajivhost/FunctionalDomainCentric</b></a><br><sub>Trying to implement clean architecture project.</sub></td>
+<td align="right">99</td>
+<td><img src="https://github.com/DanKyungu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanKyungu/NTwainScanProject"><b>DanKyungu/NTwainScanProject</b></a><br><sub>Scanner project using NTwain library in C# - WPF</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/alexandre-dev29.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexandre-dev29/community-blog"><b>alexandre-dev29/community-blog</b></a><br><sub>This is a blog template that can be used to help communities publish article and have controls on all the data</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/BenCodeurr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenCodeurr/flutter-app-store-review"><b>BenCodeurr/flutter-app-store-review</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/holalt3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holalt3/contrib-pool-3-866"><b>holalt3/contrib-pool-3-866</b></a><br><sub>Auto-generated repo for contributions</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/2D-Raymarching-with-python-"><b>Josephbakulikira/2D-Raymarching-with-python-</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Poisson-disc-samplig-C-unity-"><b>Josephbakulikira/Poisson-disc-samplig-C-unity-</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/echowbt"><b>josuebrunel/echowbt</b></a><br><sub>A wrapper around httptest to test echo apps</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/spewe"><b>josuebrunel/spewe</b></a><br><sub>Just another lil Python Web Framework closer to a spew than a framework :smile: (Not on PyPi yet)</sub></td>
+<td><img src="https://github.com/Rajivhost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rajivhost/FunctionalDomainCentric"><b>Rajivhost/FunctionalDomainCentric</b></a><br><sub>Trying to implement clean architecture project.</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>Python</td>
+<td align="right">1</td>
+<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -728,22 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>12 languages</b> — led by Python (38 repositories)</summary>
+<summary><b>13 languages</b> — led by Python (37 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 38 | ████████ | 761 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
-| No language detected | 12 | ██▌ | 368 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
-| JavaScript | 12 | ██▌ | 160 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
-| HTML | 10 | ██▏ | 95 | #47 <a href="https://github.com/IMA-WorldHealth/bhima-1.X">IMA-WorldHealth/bhima-1.X</a> |
-| CSS | 9 | █▉ | 97 | #33 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |
+| Python | 37 | ████████ | 763 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
+| JavaScript | 13 | ██▊ | 165 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
+| No language detected | 11 | ██▍ | 363 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
+| CSS | 10 | ██▏ | 104 | #33 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |
+| HTML | 10 | ██▏ | 99 | #47 <a href="https://github.com/IMA-WorldHealth/bhima-1.X">IMA-WorldHealth/bhima-1.X</a> |
 | TypeScript | 6 | █▎ | 64 | #27 <a href="https://github.com/Osiris-Balonga/docn-ui">Osiris-Balonga/docn-ui</a> |
-| Go | 5 | █ | 98 | #4 <a href="https://github.com/josuebrunel/ezauth">josuebrunel/ezauth</a> |
-| C# | 3 | ▋ | 19 | #70 <a href="https://github.com/DanKyungu/OverSheet">DanKyungu/OverSheet</a> |
+| Go | 4 | ▉ | 93 | #4 <a href="https://github.com/josuebrunel/ezauth">josuebrunel/ezauth</a> |
+| C# | 3 | ▋ | 19 | #71 <a href="https://github.com/DanKyungu/OverSheet">DanKyungu/OverSheet</a> |
 | PHP | 2 | ▍ | 20 | #38 <a href="https://github.com/lepresk/momo-api">lepresk/momo-api</a> |
 | Lua | 1 | ▎ | 29 | #14 <a href="https://github.com/chronoss09/Script-Mod-PS4">chronoss09/Script-Mod-PS4</a> |
 | Dart | 1 | ▎ | 10 | #51 <a href="https://github.com/leloeduk/trouvemoi">leloeduk/trouvemoi</a> |
-| Ruby | 1 | ▎ | 7 | #84 <a href="https://github.com/destino92/freelance">destino92/freelance</a> |
+| Ruby | 1 | ▎ | 7 | #87 <a href="https://github.com/destino92/freelance">destino92/freelance</a> |
+| Java | 1 | ▎ | 5 | #97 <a href="https://github.com/fongwama/Mosungi">fongwama/Mosungi</a> |
 
 </details>
 
@@ -753,7 +754,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- 134 multi-repository owners are queued for expansion.
 - **Location discovery:** term 2 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

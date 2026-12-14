@@ -668,59 +668,59 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/amypeniston.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amypeniston/data-science-toolbox"><b>amypeniston/data-science-toolbox</b></a><br><sub>Data science Python notebooks: Machine Learning (Scikit-Learn), Deep learning (Keras, TensorFlow), big data (Spark), da…</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">4</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/Pear1y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pear1y/JNDIExploit"><b>Pear1y/JNDIExploit</b></a><br><sub>Optimization of feihong-cs/JNDIExploit project.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/2048li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2048li/AboutTrustZone"><b>2048li/AboutTrustZone</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/AddinX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AddinX/AddinX.WPF"><b>AddinX/AddinX.WPF</b></a><br><sub>WPF helper method to ease the usage of WPF with Excel-DNA</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/djrarky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djrarky/netbird-unifi"><b>djrarky/netbird-unifi</b></a><br><sub>Run NetBird on your UniFi OS device</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/filter_chain"><b>raggi/filter&#95;chain</b></a><br><sub>Experimental - filter chains for text</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/raggi_rake_generic"><b>raggi/raggi&#95;rake&#95;generic</b></a><br><sub>A generic set of rake tasks built out of rake built-ins. To be platform safe, and generally agnostic, but succinct.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/sized_header_protocol"><b>raggi/sized&#95;header&#95;protocol</b></a><br><sub>A simple chainable implementation of a basic sized header protocol.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/aryrk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aryrk/Project-Diva-X-vita-60-FPS-Patch"><b>aryrk/Project-Diva-X-vita-60-FPS-Patch</b></a><br><sub>Patching Hatsune Miku: Project Diva X from PSVita to 60fps</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,15 +728,15 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by Ruby (13 repositories)</summary>
+<summary><b>22 languages</b> — led by Ruby (13 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Ruby | 13 | ████████ | 700 | #6 <a href="https://github.com/raggi/async_sinatra">raggi/async&#95;sinatra</a> |
 | C# | 13 | ████████ | 340 | #16 <a href="https://github.com/augustoproiete/EmptyLicensesLicx">augustoproiete/EmptyLicensesLicx</a> |
 | No language detected | 11 | ██████▊ | 840 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
-| Python | 8 | ████▉ | 291 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
 | Shell | 7 | ████▎ | 1.0k | #2 <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">DesktopECHO/Pi-hole-for-Android</a> |
+| Python | 7 | ████▎ | 286 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
 | Batchfile | 5 | ███▏ | 1.1k | #5 <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1">DesktopECHO/Pi-Hole-for-WSL1</a> |
 | C | 5 | ███▏ | 615 | #4 <a href="https://github.com/404name/winter">404name/winter</a> |
 | Java | 5 | ███▏ | 449 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |
@@ -752,6 +752,7 @@
 | Squirrel | 1 | ▋ | 80 | #18 <a href="https://github.com/Tsuey/L4D2-Community-Update">Tsuey/L4D2-Community-Update</a> |
 | Swift | 1 | ▋ | 40 | #32 <a href="https://github.com/gabriel-jones/iOS-Animated-Waveform-in-Swift">gabriel-jones/iOS-Animated-Waveform-in-…</a> |
 | GLSL | 1 | ▋ | 19 | #49 <a href="https://github.com/littleblack111/dotfiles">littleblack111/dotfiles</a> |
+| Jupyter Notebook | 1 | ▋ | 5 | #93 <a href="https://github.com/amypeniston/data-science-toolbox">amypeniston/data-science-toolbox</a> |
 | Vim Script | 1 | ▋ | 5 | #92 <a href="https://github.com/raggi/vim-color-raggi">raggi/vim-color-raggi</a> |
 
 </details>
@@ -762,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
-- 129 multi-repository owners are queued for expansion.
+- 125 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

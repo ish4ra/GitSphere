@@ -188,21 +188,21 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/touero"><img src="https://avatars.githubusercontent.com/u/61647484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/touero"><b>Ensong Wei</b></a><br><sub>&#64;touero · 51 followers</sub></td>
-<td align="right"><b>454</b></td>
-<td align="right">399</td>
-<td align="right">27</td>
-<td align="right">2</td>
-<td align="right">6</td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/bestruirui"><img src="https://avatars.githubusercontent.com/u/89796393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestruirui"><b>BESTRUI</b></a><br><sub>&#64;bestruirui · 128 followers</sub></td>
 <td align="right"><b>453</b></td>
 <td align="right">424</td>
 <td align="right">4</td>
 <td align="right">3</td>
 <td align="right">7</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/touero"><img src="https://avatars.githubusercontent.com/u/61647484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/touero"><b>Ensong Wei</b></a><br><sub>&#64;touero · 51 followers</sub></td>
+<td align="right"><b>432</b></td>
+<td align="right">379</td>
+<td align="right">25</td>
+<td align="right">2</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -692,21 +692,21 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/r4sas"><img src="https://avatars.githubusercontent.com/u/7023612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r4sas"><b>R4SAS</b></a><br><sub>&#64;r4sas · 91 followers</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">77</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/synttx"><img src="https://avatars.githubusercontent.com/u/169525686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/synttx"><b>Friday</b></a><br><sub>&#64;synttx · 3 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">36</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">19</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/r4sas"><img src="https://avatars.githubusercontent.com/u/7023612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r4sas"><b>R4SAS</b></a><br><sub>&#64;r4sas · 92 followers</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">76</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -1046,7 +1046,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 1,019 discovered developers (831 awaiting measurement).
+- **Measured:** 188 of 1,020 discovered developers (832 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 14 in round 1.

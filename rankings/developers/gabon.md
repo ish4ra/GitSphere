@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>361</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>361</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GA.json">JSON</a>
 
 </div>
 
@@ -507,122 +507,122 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/bricehilarion"><img src="https://avatars.githubusercontent.com/u/88079510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bricehilarion"><b>Brice Hilarion KUASSIA</b></a><br><sub>&#64;bricehilarion</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td><sub>LIBREVILLE, GABON</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/DonTG19"><img src="https://avatars.githubusercontent.com/u/51302982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DonTG19"><b>TSIANGA Govane</b></a><br><sub>&#64;DonTG19</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/nnangassejb10"><img src="https://avatars.githubusercontent.com/u/142307384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nnangassejb10"><b>gloire jb nnang</b></a><br><sub>&#64;nnangassejb10</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">51</td>
 <td><sub>Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/EbamcoDjatto"><img src="https://avatars.githubusercontent.com/u/20635097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EbamcoDjatto"><b>Ebamco Djatto</b></a><br><sub>&#64;EbamcoDjatto</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">45</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/ebelemignonne"><img src="https://avatars.githubusercontent.com/u/104303428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebelemignonne"><b>EBELE MEFOUE Gaspard</b></a><br><sub>&#64;ebelemignonne</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">41</td>
 <td><sub>Port-gentil Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/edoumps"><img src="https://avatars.githubusercontent.com/u/45167806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edoumps"><b>MBA PERCY</b></a><br><sub>&#64;edoumps</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">32</td>
 <td><sub>Libreville, GABON</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/ysnipeur"><img src="https://avatars.githubusercontent.com/u/26521726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ysnipeur"><b>TAKOUMBO MBE Yvan</b></a><br><sub>&#64;ysnipeur</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">29</td>
 <td><sub>Gabon-Libreville</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/atumachimela"><img src="https://avatars.githubusercontent.com/u/8383046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atumachimela"><b>Will</b></a><br><sub>&#64;atumachimela</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">28</td>
 <td><sub>Port-Gentil, Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/serdiDev"><img src="https://avatars.githubusercontent.com/u/45342658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serdiDev"><b>Serdi</b></a><br><sub>&#64;serdiDev</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">18</td>
 <td><sub>Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/GuelorAbel"><img src="https://avatars.githubusercontent.com/u/70885062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuelorAbel"><b>Guelor Abel ANGO</b></a><br><sub>&#64;GuelorAbel</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">17</td>
 <td><sub>Port-Gentil / Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/esperanceengineer"><img src="https://avatars.githubusercontent.com/u/40761920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esperanceengineer"><b>Espérance Engineer</b></a><br><sub>&#64;esperanceengineer</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">16</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/StephaneDjatio"><img src="https://avatars.githubusercontent.com/u/20155755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StephaneDjatio"><b>DJATIO TCHOTEZO Stéphane</b></a><br><sub>&#64;StephaneDjatio</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">15</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/alfran-wei"><img src="https://avatars.githubusercontent.com/u/57835030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alfran-wei"><b>alfran-wei</b></a><br><sub>&#64;alfran-wei</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">13</td>
 <td><sub>Libreville,Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/WelldoneMBOYI"><img src="https://avatars.githubusercontent.com/u/105130834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WelldoneMBOYI"><b>Welldone</b></a><br><sub>&#64;WelldoneMBOYI</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">11</td>
 <td><sub>libreville-gabon</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/dataaro"><img src="https://avatars.githubusercontent.com/u/131815065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dataaro"><b>Arouna Alaho</b></a><br><sub>&#64;dataaro</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">9</td>
 <td><sub>Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/haminatoucoulibaly"><img src="https://avatars.githubusercontent.com/u/210665596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haminatoucoulibaly"><b>Haminatou Coulibaly</b></a><br><sub>&#64;haminatoucoulibaly</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">9</td>
 <td><sub>Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/K6klulu0709"><img src="https://avatars.githubusercontent.com/u/131795099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K6klulu0709"><b>Lucien EYENE MBA</b></a><br><sub>&#64;K6klulu0709</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">8</td>
 <td><sub>Gabon</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/bricehilarion"><img src="https://avatars.githubusercontent.com/u/88079510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bricehilarion"><b>Brice Hilarion KUASSIA</b></a><br><sub>&#64;bricehilarion</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">4</td>
+<td><sub>LIBREVILLE, GABON</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -1014,7 +1014,7 @@
 | Libreville | 103 | ████████ | #4 <a href="https://github.com/mendoc">&#64;mendoc</a> |
 | Libreville - Gabon | 18 | █▍ | #40 <a href="https://github.com/glennNTM">&#64;glennNTM</a> |
 | Libreville Gabon | 14 | █▏ | #34 <a href="https://github.com/Lichtensteiner">&#64;Lichtensteiner</a> |
-| Libreville-Gabon | 14 | █▏ | #83 <a href="https://github.com/WelldoneMBOYI">&#64;WelldoneMBOYI</a> |
+| Libreville-Gabon | 14 | █▏ | #82 <a href="https://github.com/WelldoneMBOYI">&#64;WelldoneMBOYI</a> |
 | Port-Gentil | 7 | ▌ | #28 <a href="https://github.com/YohannObiang">&#64;YohannObiang</a> |
 | Libreville (Gabon) | 3 | ▎ | #49 <a href="https://github.com/k4loRen">&#64;k4loRen</a> |
 | Gabon-Libreville | 3 | ▎ | #69 <a href="https://github.com/octave241">&#64;octave241</a> |

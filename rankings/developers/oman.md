@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>405</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>405</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/OM.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Aslemammad"><img src="https://avatars.githubusercontent.com/u/37929992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aslemammad"><b>Mohammad Bagher Abiyat</b></a><br><sub>&#64;Aslemammad</sub></td>
-<td align="right"><b>894</b></td>
+<td align="right"><b>893</b></td>
 <td align="right">158</td>
 <td><sub>🇴🇲</sub></td>
 </tr>
@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/AMEERKOTTA"><img src="https://avatars.githubusercontent.com/u/53536783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AMEERKOTTA"><b>AMEER KOTTA</b></a><br><sub>&#64;AMEERKOTTA</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">49</td>
-<td><sub>Muscat, Oman</sub></td>
+<td><a href="https://github.com/v0xtekz"><img src="https://avatars.githubusercontent.com/u/202356740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v0xtekz"><b>𝑽𝒐𝒙/𝑺𝒉𝒂𝒅𝒐𝒘. 𖤐</b></a><br><sub>&#64;v0xtekz</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">1</td>
+<td><sub>(𝐼 𝑑𝑜 𝑁𝑂𝑇 𝑠𝑢𝑝𝑝𝑜𝑟𝑡 𝑣𝑖𝑣𝑧𝑖𝑒𝑝𝑜…</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/v0xtekz"><img src="https://avatars.githubusercontent.com/u/202356740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v0xtekz"><b>𝑽𝒐𝒙/𝑺𝒉𝒂𝒅𝒐𝒘. 𖤐</b></a><br><sub>&#64;v0xtekz</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">1</td>
-<td><sub>(𝐼 𝑑𝑜 𝑁𝑂𝑇 𝑠𝑢𝑝𝑝𝑜𝑟𝑡 𝑣𝑖𝑣𝑧𝑖𝑒𝑝𝑜…</sub></td>
+<td><a href="https://github.com/AMEERKOTTA"><img src="https://avatars.githubusercontent.com/u/53536783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AMEERKOTTA"><b>AMEER KOTTA</b></a><br><sub>&#64;AMEERKOTTA</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">49</td>
+<td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/nRafinia"><img src="https://avatars.githubusercontent.com/u/3767882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nRafinia"><b>Vali (naser) Rafinia</b></a><br><sub>&#64;nRafinia</sub></td>
 <td align="right"><b>36</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>

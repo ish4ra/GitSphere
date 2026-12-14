@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/arddluma"><img src="https://avatars.githubusercontent.com/u/34317628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arddluma"><b>AArdian</b></a><br><sub>&#64;arddluma</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>151</b></td>
 <td align="right">68</td>
 <td><sub>Kosovo</sub></td>
 </tr>
@@ -749,7 +749,7 @@
 | 115 | [Mentor Kadriu](https://github.com/mentorkadriu) <sub>&#64;mentorkadriu</sub> | **14** | 69 | <sub>Prishtine, Republic of Kosovo</sub> |
 | 116 | [Qazim Rama](https://github.com/politologu) <sub>&#64;politologu</sub> | **14** | 45 | <sub>Kosovo</sub> |
 | 117 | [Dhurata Kamberi](https://github.com/dhurataK) <sub>&#64;dhurataK</sub> | **14** | 42 | <sub>Prishtina, Kosovo</sub> |
-| 118 | [Amir Aliu](https://github.com/amiraliuks) <sub>&#64;amiraliuks</sub> | **14** | 32 | <sub>Kosovo</sub> |
+| 118 | [Amir Aliu](https://github.com/amiraliuks) <sub>&#64;amiraliuks</sub> | **14** | 31 | <sub>Kosovo</sub> |
 | 119 | [KlajdixGashi](https://github.com/klajdi-g) <sub>&#64;klajdi-g</sub> | **14** | 28 | <sub>Prishtinë,Kosovo</sub> |
 | 120 | [Lekë Dobruna](https://github.com/Leka74) <sub>&#64;Leka74</sub> | **14** | 27 | <sub>Pristina, Kosovo</sub> |
 | 121 | [Enes](https://github.com/Enesjashari) <sub>&#64;Enesjashari</sub> | **14** | 23 | <sub>Kosovo</sub> |

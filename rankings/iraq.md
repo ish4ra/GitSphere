@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/alexcorvi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexcorvi/apexo"><b>alexcorvi/apexo</b></a><br><sub>A web/desktop application to manage your dental clinic practice.</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">55</td>
 <td>TypeScript</td>
 </tr>
