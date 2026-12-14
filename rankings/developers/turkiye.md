@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/f"><img src="https://avatars.githubusercontent.com/u/196477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f"><b>Fatih Kadir Akın</b></a><br><sub>&#64;f</sub></td>
-<td align="right"><b>11,954</b></td>
+<td align="right"><b>11,956</b></td>
 <td align="right">317</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/sadikturan"><img src="https://avatars.githubusercontent.com/u/19492591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadikturan"><b>Sadık TURAN</b></a><br><sub>&#64;sadikturan</sub></td>
-<td align="right"><b>7,300</b></td>
+<td align="right"><b>7,301</b></td>
 <td align="right">37</td>
 <td><sub>Türkiye</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/hakanyalcinkaya"><img src="https://avatars.githubusercontent.com/u/3310562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hakanyalcinkaya"><b>Hakan Yalcinkaya</b></a><br><sub>&#64;hakanyalcinkaya</sub></td>
-<td align="right"><b>4,835</b></td>
+<td align="right"><b>4,834</b></td>
 <td align="right">12</td>
 <td><sub>Istanbul</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/ademilter"><img src="https://avatars.githubusercontent.com/u/187922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ademilter"><b>Adem ilter</b></a><br><sub>&#64;ademilter</sub></td>
-<td align="right"><b>3,234</b></td>
+<td align="right"><b>3,233</b></td>
 <td align="right">72</td>
 <td><sub>Istanbul</sub></td>
 </tr>
@@ -738,14 +738,14 @@
 | 104 | [Gökhan Öztürk](https://github.com/GokhanOzturkIO) <sub>&#64;GokhanOzturkIO</sub> | **824** | 10 | <sub>İstanbul / Turkey</sub> |
 | 105 | [Taner Saydam](https://github.com/TanerSaydam) <sub>&#64;TanerSaydam</sub> | **798** | 324 | <sub>Kayseri/Turkey</sub> |
 | 106 | [Arda TANRIKULU](https://github.com/ardatan) <sub>&#64;ardatan</sub> | **791** | 161 | <sub>Karşıyaka, İzmir, Türkiye</sub> |
-| 107 | [Ali Cetinkaya](https://github.com/acetinkaya) <sub>&#64;acetinkaya</sub> | **782** | 119 | <sub>TURKEY</sub> |
-| 108 | [Akin Kaldiroglu](https://github.com/javaturk) <sub>&#64;javaturk</sub> | **776** | 10 | <sub>Istanbul, Turkey</sub> |
-| 109 | [Halil Özel](https://github.com/halilozel1903) <sub>&#64;halilozel1903</sub> | **774** | 248 | <sub>Istanbul, Turkey</sub> |
-| 110 | [Ömer Desezen](https://github.com/Deepandreinforcement) <sub>&#64;Deepandreinforcement</sub> | **773** | 47 | <sub>Ankara Turkey</sub> |
-| 111 | [Jaex](https://github.com/Jaex) <sub>&#64;Jaex</sub> | **773** | 22 | <sub>Turkey</sub> |
-| 112 | [omer citak](https://github.com/om3rcitak) <sub>&#64;om3rcitak</sub> | **771** | 128 | <sub>/home/istanbul</sub> |
-| 113 | [Sefa Kozan](https://github.com/sefakozan) <sub>&#64;sefakozan</sub> | **767** | 35 | <sub>Ankara, Turkiye</sub> |
-| 114 | [erKam](https://github.com/erkamyaman) <sub>&#64;erkamyaman</sub> | **766** | 104 | <sub>Istanbul, Türkiye (Turkey)</sub> |
+| 107 | [erKam](https://github.com/erkamyaman) <sub>&#64;erkamyaman</sub> | **784** | 104 | <sub>Istanbul, Türkiye (Turkey)</sub> |
+| 108 | [Ali Cetinkaya](https://github.com/acetinkaya) <sub>&#64;acetinkaya</sub> | **782** | 119 | <sub>TURKEY</sub> |
+| 109 | [Akin Kaldiroglu](https://github.com/javaturk) <sub>&#64;javaturk</sub> | **776** | 10 | <sub>Istanbul, Turkey</sub> |
+| 110 | [Halil Özel](https://github.com/halilozel1903) <sub>&#64;halilozel1903</sub> | **774** | 248 | <sub>Istanbul, Turkey</sub> |
+| 111 | [Ömer Desezen](https://github.com/Deepandreinforcement) <sub>&#64;Deepandreinforcement</sub> | **773** | 47 | <sub>Ankara Turkey</sub> |
+| 112 | [Jaex](https://github.com/Jaex) <sub>&#64;Jaex</sub> | **773** | 22 | <sub>Turkey</sub> |
+| 113 | [omer citak](https://github.com/om3rcitak) <sub>&#64;om3rcitak</sub> | **771** | 128 | <sub>/home/istanbul</sub> |
+| 114 | [Sefa Kozan](https://github.com/sefakozan) <sub>&#64;sefakozan</sub> | **767** | 35 | <sub>Ankara, Turkiye</sub> |
 | 115 | [Zehra Şeren](https://github.com/zehraseren) <sub>&#64;zehraseren</sub> | **752** | 20 | <sub>İstanbul, Turkey</sub> |
 | 116 | [Canan Güneş Akgül](https://github.com/canan777) <sub>&#64;canan777</sub> | **751** | 62 | <sub>TÜRKİYE</sub> |
 | 117 | [Ali GÖREN](https://github.com/aligoren) <sub>&#64;aligoren</sub> | **751** | 35 | <sub>KOCAELİ / Gebze</sub> |
@@ -1020,9 +1020,9 @@
 | 378 | [Nilüfer Bayraktar](https://github.com/nildembay) <sub>&#64;nildembay</sub> | **316** | 22 | <sub>TURKIYE</sub> |
 | 379 | [Hidayet Doğan](https://github.com/hdogan) <sub>&#64;hdogan</sub> | **316** | 19 | <sub>Ankara, Turkey</sub> |
 | 380 | [Ezgi Koçak](https://github.com/baliezgi) <sub>&#64;baliezgi</sub> | **316** | 10 | <sub>İstanbul</sub> |
-| 381 | [gizemcifguvercin](https://github.com/gizemcifguvercin) <sub>&#64;gizemcifguvercin</sub> | **314** | 9 | <sub>İstanbul</sub> |
-| 382 | [Kevser Sirca](https://github.com/kevsersrca) <sub>&#64;kevsersrca</sub> | **313** | 48 | <sub>Turkey</sub> |
-| 383 | [Hasan Emir Yıldırım](https://github.com/hasaneyldrm) <sub>&#64;hasaneyldrm</sub> | **313** | 46 | <sub>Istanbul</sub> |
+| 381 | [Hasan Emir Yıldırım](https://github.com/hasaneyldrm) <sub>&#64;hasaneyldrm</sub> | **314** | 46 | <sub>Istanbul</sub> |
+| 382 | [gizemcifguvercin](https://github.com/gizemcifguvercin) <sub>&#64;gizemcifguvercin</sub> | **314** | 9 | <sub>İstanbul</sub> |
+| 383 | [Kevser Sirca](https://github.com/kevsersrca) <sub>&#64;kevsersrca</sub> | **313** | 48 | <sub>Turkey</sub> |
 | 384 | [Mert Çırpanlı](https://github.com/mrtlive) <sub>&#64;mrtlive</sub> | **313** | 20 | <sub>Turkey</sub> |
 | 385 | [Eren Önal](https://github.com/erenonal) <sub>&#64;erenonal</sub> | **312** | 31 | <sub>Ankara, Turkey</sub> |
 | 386 | [Mehmet TAS](https://github.com/mehmettas1) <sub>&#64;mehmettas1</sub> | **311** | 88 | <sub>İSTANBUL</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,673 attributed developers are tracked; the cutoff is 166 followers.
+- Organizations are excluded. 1,671 attributed developers are tracked; the cutoff is 166 followers.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

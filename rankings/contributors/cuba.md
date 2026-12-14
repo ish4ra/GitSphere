@@ -405,7 +405,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/josevdr95new"><img src="https://avatars.githubusercontent.com/u/119988266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josevdr95new"><b>Josevdr95</b></a><br><sub>&#64;josevdr95new · 13 followers</sub></td>
-<td align="right"><b>351</b></td>
+<td align="right"><b>350</b></td>
 <td align="right">323</td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -485,15 +485,6 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/RazorPlay01"><img src="https://avatars.githubusercontent.com/u/82621554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RazorPlay01"><b>RazorPlay01</b></a><br><sub>&#64;RazorPlay01 · 12 followers</sub></td>
-<td align="right"><b>299</b></td>
-<td align="right">245</td>
-<td align="right">24</td>
-<td align="right">0</td>
-<td align="right">11</td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/daxhoDev"><img src="https://avatars.githubusercontent.com/u/175066212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daxhoDev"><b>Dayron Alexis Díaz Rodríguez</b></a><br><sub>&#64;daxhoDev · 15 followers</sub></td>
 <td align="right"><b>298</b></td>
 <td align="right">242</td>
@@ -502,13 +493,22 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/MarcosHCK"><img src="https://avatars.githubusercontent.com/u/45175585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcosHCK"><b>MarcosHCK</b></a><br><sub>&#64;MarcosHCK · 10 followers</sub></td>
 <td align="right"><b>296</b></td>
 <td align="right">291</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/RazorPlay01"><img src="https://avatars.githubusercontent.com/u/82621554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RazorPlay01"><b>RazorPlay01</b></a><br><sub>&#64;RazorPlay01 · 12 followers</sub></td>
+<td align="right"><b>295</b></td>
+<td align="right">242</td>
+<td align="right">24</td>
+<td align="right">0</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">55</td>

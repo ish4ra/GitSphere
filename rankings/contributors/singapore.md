@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/cyyever"><img src="https://avatars.githubusercontent.com/u/17618148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyyever"><b>Yuanyuan Chen</b></a><br><sub>&#64;cyyever · 141 followers</sub></td>
+<td><a href="https://github.com/cyyever"><img src="https://avatars.githubusercontent.com/u/17618148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyyever"><b>Yuanyuan Chen</b></a><br><sub>&#64;cyyever · 142 followers</sub></td>
 <td align="right"><b>3,539</b></td>
 <td align="right">1,725</td>
 <td align="right">1,291</td>
@@ -233,10 +233,10 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/cheeaun"><img src="https://avatars.githubusercontent.com/u/2296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheeaun"><b>Chee Aun</b></a><br><sub>&#64;cheeaun · 1,915 followers</sub></td>
-<td align="right"><b>2,165</b></td>
-<td align="right">2,006</td>
-<td align="right">131</td>
+<td><a href="https://github.com/cheeaun"><img src="https://avatars.githubusercontent.com/u/2296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheeaun"><b>Chee Aun</b></a><br><sub>&#64;cheeaun · 1,916 followers</sub></td>
+<td align="right"><b>2,143</b></td>
+<td align="right">1,999</td>
+<td align="right">117</td>
 <td align="right">2</td>
 <td align="right">7</td>
 </tr>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/yyx990803"><img src="https://avatars.githubusercontent.com/u/499550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yyx990803"><b>Evan You</b></a><br><sub>&#64;yyx990803 · 111,771 followers</sub></td>
+<td><a href="https://github.com/yyx990803"><img src="https://avatars.githubusercontent.com/u/499550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yyx990803"><b>Evan You</b></a><br><sub>&#64;yyx990803 · 111,773 followers</sub></td>
 <td align="right"><b>1,352</b></td>
 <td align="right">1,332</td>
 <td align="right">7</td>
@@ -476,21 +476,21 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/hasufell"><img src="https://avatars.githubusercontent.com/u/1241845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasufell"><b>hasufell</b></a><br><sub>&#64;hasufell · 273 followers</sub></td>
+<td align="right"><b>815</b></td>
+<td align="right">568</td>
+<td align="right">105</td>
+<td align="right">43</td>
+<td align="right">83</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/wtdcode"><img src="https://avatars.githubusercontent.com/u/30623163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wtdcode"><b>lazymio</b></a><br><sub>&#64;wtdcode · 479 followers</sub></td>
 <td align="right"><b>814</b></td>
 <td align="right">718</td>
 <td align="right">32</td>
 <td align="right">31</td>
 <td align="right">10</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/hasufell"><img src="https://avatars.githubusercontent.com/u/1241845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasufell"><b>hasufell</b></a><br><sub>&#64;hasufell · 273 followers</sub></td>
-<td align="right"><b>804</b></td>
-<td align="right">549</td>
-<td align="right">107</td>
-<td align="right">45</td>
-<td align="right">86</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -899,7 +899,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/sonnylazuardi"><img src="https://avatars.githubusercontent.com/u/856609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sonnylazuardi"><b>Sonny Lazuardi</b></a><br><sub>&#64;sonnylazuardi · 2,808 followers</sub></td>
+<td><a href="https://github.com/sonnylazuardi"><img src="https://avatars.githubusercontent.com/u/856609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sonnylazuardi"><b>Sonny Lazuardi</b></a><br><sub>&#64;sonnylazuardi · 2,807 followers</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">174</td>
 <td align="right">5</td>
@@ -918,9 +918,9 @@
 <tr>
 <td align="right">100</td>
 <td><a href="https://github.com/jimexist"><img src="https://avatars.githubusercontent.com/u/622789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jimexist"><b>Jiayu Liu</b></a><br><sub>&#64;jimexist · 251 followers</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>168</b></td>
 <td align="right">69</td>
-<td align="right">67</td>
+<td align="right">65</td>
 <td align="right">9</td>
 <td align="right">14</td>
 </tr>
@@ -1045,7 +1045,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 1,303 discovered developers (1,146 awaiting measurement).
+- **Measured:** 157 of 1,389 discovered developers (1,232 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 109 in round 1.

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/HelloZeroNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HelloZeroNet/ZeroNet"><b>HelloZeroNet/ZeroNet</b></a><br><sub>ZeroNet - Decentralized websites using Bitcoin crypto and BitTorrent network</sub></td>
-<td align="right"><b>18,770</b></td>
+<td align="right"><b>18,771</b></td>
 <td align="right">2,280</td>
 <td>JavaScript</td>
 </tr>

@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/Scrapling"><b>D4Vinci/Scrapling</b></a><br><sub>🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don&#39;t be shy,…</sub></td>
-<td align="right"><b>109,201</b></td>
-<td align="right">11,512</td>
+<td align="right"><b>109,398</b></td>
+<td align="right">11,538</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/aboul3la.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aboul3la/Sublist3r"><b>aboul3la/Sublist3r</b></a><br><sub>Fast subdomains enumeration tool for penetration testers</sub></td>
-<td align="right"><b>11,108</b></td>
+<td align="right"><b>11,104</b></td>
 <td align="right">2,206</td>
 <td>Python</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 37 | ████████ | 180k | #1 <a href="https://github.com/D4Vinci/Scrapling">D4Vinci/Scrapling</a> |
+| Python | 37 | ████████ | 181k | #1 <a href="https://github.com/D4Vinci/Scrapling">D4Vinci/Scrapling</a> |
 | No language detected | 11 | ██▍ | 15k | #8 <a href="https://github.com/Moataz-Elmesmary/Data-Science-Roadmap">Moataz-Elmesmary/Data-Science-Roadmap</a> |
 | TypeScript | 8 | █▊ | 9.1k | #17 <a href="https://github.com/moazbuilds/CodeMachine-CLI">moazbuilds/CodeMachine-CLI</a> |
 | C++ | 7 | █▌ | 16k | #5 <a href="https://github.com/moudey/Shell">moudey/Shell</a> |

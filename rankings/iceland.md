@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/asgeirtj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asgeirtj/system_prompts_leaks"><b>asgeirtj/system&#95;prompts&#95;leaks</b></a><br><sub>Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full,…</sub></td>
-<td align="right"><b>74,572</b></td>
-<td align="right">12,208</td>
+<td align="right"><b>74,650</b></td>
+<td align="right">12,218</td>
 <td>Python</td>
 </tr>
 <tr>

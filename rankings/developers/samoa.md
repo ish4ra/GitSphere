@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../samoa.md">⭐<br><sub>Repositories</sub><br><sub>🟡 53</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 45</sub> | <a href="../contributors/samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
+| <a href="../samoa.md">⭐<br><sub>Repositories</sub><br><sub>🟡 63</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 45</sub> | <a href="../contributors/samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

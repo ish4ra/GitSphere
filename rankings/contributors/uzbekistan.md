@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;100k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;101k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UZ.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/smixs"><img src="https://avatars.githubusercontent.com/u/32239508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smixs"><b>serge shima</b></a><br><sub>&#64;smixs · 345 followers</sub></td>
-<td align="right"><b>5,117</b></td>
-<td align="right">4,794</td>
-<td align="right">229</td>
+<td align="right"><b>5,497</b></td>
+<td align="right">5,170</td>
+<td align="right">231</td>
 <td align="right">9</td>
-<td align="right">38</td>
+<td align="right">42</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/anfixit"><img src="https://avatars.githubusercontent.com/u/15155982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anfixit"><b>Anfisa Kovganyuk</b></a><br><sub>&#64;anfixit · 150 followers</sub></td>
+<td><a href="https://github.com/anfixit"><img src="https://avatars.githubusercontent.com/u/15155982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anfixit"><b>Anfisa Kovganyuk</b></a><br><sub>&#64;anfixit · 143 followers</sub></td>
 <td align="right"><b>1,266</b></td>
 <td align="right">1,187</td>
 <td align="right">63</td>
@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/vyacheslavhere"><img src="https://avatars.githubusercontent.com/u/91011801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vyacheslavhere"><b>Vyacheslav</b></a><br><sub>&#64;vyacheslavhere · 144 followers</sub></td>
+<td><a href="https://github.com/vyacheslavhere"><img src="https://avatars.githubusercontent.com/u/91011801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vyacheslavhere"><b>Vyacheslav</b></a><br><sub>&#64;vyacheslavhere · 142 followers</sub></td>
 <td align="right"><b>914</b></td>
 <td align="right">806</td>
 <td align="right">26</td>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/fed1k"><img src="https://avatars.githubusercontent.com/u/93676386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fed1k"><b>Firdavs Allamurotov</b></a><br><sub>&#64;fed1k · 145 followers</sub></td>
+<td><a href="https://github.com/fed1k"><img src="https://avatars.githubusercontent.com/u/93676386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fed1k"><b>Firdavs Allamurotov</b></a><br><sub>&#64;fed1k · 144 followers</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">141</td>
 <td align="right">1</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/abuabdulloh-tech"><img src="https://avatars.githubusercontent.com/u/261748684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abuabdulloh-tech"><b>CodeFather</b></a><br><sub>&#64;abuabdulloh-tech · 135 followers</sub></td>
+<td><a href="https://github.com/abuabdulloh-tech"><img src="https://avatars.githubusercontent.com/u/261748684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abuabdulloh-tech"><b>CodeFather</b></a><br><sub>&#64;abuabdulloh-tech · 142 followers</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">90</td>
 <td align="right">0</td>
@@ -963,7 +963,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Abdulmajid Yunusov](https://github.com/goldendevuz) <sub>&#64;goldendevuz</sub> | **308** | #10 |
-| 🥈 | [serge shima](https://github.com/smixs) <sub>&#64;smixs</sub> | **229** | #2 |
+| 🥈 | [serge shima](https://github.com/smixs) <sub>&#64;smixs</sub> | **231** | #2 |
 | 🥉 | [Otabek Ismoilov](https://github.com/ismoilovdevml) <sub>&#64;ismoilovdevml</sub> | **154** | #5 |
 | 4 | [MiuProject](https://github.com/AHEKOT) <sub>&#64;AHEKOT</sub> | **143** | #12 |
 | 5 | [Azamjon Abdullayev](https://github.com/azamjonbro) <sub>&#64;azamjonbro</sub> | **130** | #6 |
@@ -1000,7 +1000,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Otabek Ismoilov](https://github.com/ismoilovdevml) <sub>&#64;ismoilovdevml</sub> | **266** | #5 |
 | 🥈 | [Vyacheslav](https://github.com/vyacheslavhere) <sub>&#64;vyacheslavhere</sub> | **51** | #9 |
-| 🥉 | [serge shima](https://github.com/smixs) <sub>&#64;smixs</sub> | **38** | #2 |
+| 🥉 | [serge shima](https://github.com/smixs) <sub>&#64;smixs</sub> | **42** | #2 |
 | 4 | [Shakhzod Kudratov](https://github.com/aeshakhzod) <sub>&#64;aeshakhzod</sub> | **29** | #37 |
 | 5 | [Rustam Tolipov](https://github.com/rustam-tolipov) <sub>&#64;rustam-tolipov</sub> | **14** | #47 |
 | 6 | [Elbek](https://github.com/ElbekDeveloper) <sub>&#64;ElbekDeveloper</sub> | **12** | #54 |
@@ -1015,7 +1015,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 1,290 discovered developers (1,145 awaiting measurement).
+- **Measured:** 145 of 1,300 discovered developers (1,155 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 1.

@@ -736,13 +736,13 @@
 | 102 | [Ignacio Palma](https://github.com/IgnacioPalma) <sub>&#64;IgnacioPalma</sub> | **152** | 38 | <sub>Chile</sub> |
 | 103 | [Yerko Palma](https://github.com/YerkoPalma) <sub>&#64;YerkoPalma</sub> | **150** | 117 | <sub>Chile</sub> |
 | 104 | [Álvaro Somoza](https://github.com/asomoza) <sub>&#64;asomoza</sub> | **149** | 21 | <sub>Santiago, Chile.</sub> |
-| 105 | [Israel Vera Barrientos](https://github.com/isravera) <sub>&#64;isravera</sub> | **149** | 4 | <sub>Puerto Montt, Chile</sub> |
-| 106 | [Felipe Bravo-Marquez](https://github.com/felipebravom) <sub>&#64;felipebravom</sub> | **148** | 23 | <sub>Santiago, Chile</sub> |
+| 105 | [Felipe Bravo-Marquez](https://github.com/felipebravom) <sub>&#64;felipebravom</sub> | **148** | 23 | <sub>Santiago, Chile</sub> |
+| 106 | [Israel Vera Barrientos](https://github.com/isravera) <sub>&#64;isravera</sub> | **147** | 4 | <sub>Puerto Montt, Chile</sub> |
 | 107 | [Nelson Jiménez](https://github.com/njimenez-deuna) <sub>&#64;njimenez-deuna</sub> | **146** | 440 | <sub>Santiago, Chile</sub> |
 | 108 | [Natalia Godoy](https://github.com/NataliaGodoy28) <sub>&#64;NataliaGodoy28</sub> | **146** | 9 | <sub>Chile</sub> |
-| 109 | [Esteban Miño](https://github.com/estebanmino) <sub>&#64;estebanmino</sub> | **144** | 54 | <sub>Chile</sub> |
-| 110 | [Felipe Alfonso](https://github.com/bitnenfer) <sub>&#64;bitnenfer</sub> | **143** | 44 | <sub>Chile</sub> |
-| 111 | [MaxwelL J.V.C.](https://github.com/MaxwelL0v0) <sub>&#64;MaxwelL0v0</sub> | **142** | 39 | <sub>Chile</sub> |
+| 109 | [MaxwelL J.V.C.](https://github.com/MaxwelL0v0) <sub>&#64;MaxwelL0v0</sub> | **145** | 39 | <sub>Chile</sub> |
+| 110 | [Esteban Miño](https://github.com/estebanmino) <sub>&#64;estebanmino</sub> | **144** | 54 | <sub>Chile</sub> |
+| 111 | [Felipe Alfonso](https://github.com/bitnenfer) <sub>&#64;bitnenfer</sub> | **143** | 44 | <sub>Chile</sub> |
 | 112 | [Alvaro Carril](https://github.com/acarril) <sub>&#64;acarril</sub> | **141** | 71 | <sub>Chile</sub> |
 | 113 | [Matias Bensan](https://github.com/mbensan) <sub>&#64;mbensan</sub> | **137** | 116 | <sub>Viña del Mar, Chile</sub> |
 | 114 | [Nicolás Gómez](https://github.com/muZk) <sub>&#64;muZk</sub> | **137** | 55 | <sub>Chile</sub> |

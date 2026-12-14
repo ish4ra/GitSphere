@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>114</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>114</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;38k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MT.json">JSON</a>
 
 </div>
 
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripienaar"><b>R.I.Pienaar</b></a><br><sub>&#64;ripienaar · 4,123 followers</sub></td>
+<td><a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripienaar"><b>R.I.Pienaar</b></a><br><sub>&#64;ripienaar · 4,124 followers</sub></td>
 <td align="right"><b>3,977</b></td>
 <td align="right">2,662</td>
 <td align="right">677</td>
@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novatechflow"><b>Alexander Alten</b></a><br><sub>&#64;novatechflow · 72 followers</sub></td>
-<td align="right"><b>3,451</b></td>
-<td align="right">2,274</td>
-<td align="right">824</td>
-<td align="right">91</td>
-<td align="right">251</td>
+<td align="right"><b>3,653</b></td>
+<td align="right">2,338</td>
+<td align="right">884</td>
+<td align="right">90</td>
+<td align="right">329</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -117,10 +117,10 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/tonyputi"><img src="https://avatars.githubusercontent.com/u/8282385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonyputi"><b>Filippo Sallemi</b></a><br><sub>&#64;tonyputi · 4 followers</sub></td>
-<td align="right"><b>656</b></td>
-<td align="right">352</td>
+<td align="right"><b>767</b></td>
+<td align="right">407</td>
 <td align="right">82</td>
-<td align="right">120</td>
+<td align="right">175</td>
 <td align="right">84</td>
 </tr>
 <tr>
@@ -960,7 +960,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Jonathan Vella](https://github.com/jonathan-vella) <sub>&#64;jonathan-vella</sub> | **1,391** | #1 |
 | 🥈 | [Kevin Busuttil](https://github.com/KevinBusuttil) <sub>&#64;KevinBusuttil</sub> | **912** | #4 |
-| 🥉 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **824** | #3 |
+| 🥉 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **884** | #3 |
 | 4 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **677** | #2 |
 | 5 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **388** | #6 |
 | 6 | [Markus Schirp](https://github.com/mbj) <sub>&#64;mbj</sub> | **271** | #9 |
@@ -979,9 +979,9 @@
 | 🥇 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **792** | #6 |
 | 🥈 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **419** | #2 |
 | 🥉 | [Kevin Busuttil](https://github.com/KevinBusuttil) <sub>&#64;KevinBusuttil</sub> | **250** | #4 |
-| 4 | [Timid Robot Zehta](https://github.com/TimidRobot) <sub>&#64;TimidRobot</sub> | **138** | #8 |
-| 5 | [Filippo Sallemi](https://github.com/tonyputi) <sub>&#64;tonyputi</sub> | **120** | #11 |
-| 6 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **91** | #3 |
+| 4 | [Filippo Sallemi](https://github.com/tonyputi) <sub>&#64;tonyputi</sub> | **175** | #11 |
+| 5 | [Timid Robot Zehta](https://github.com/TimidRobot) <sub>&#64;TimidRobot</sub> | **138** | #8 |
+| 6 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **90** | #3 |
 | 7 | [Markus Schirp](https://github.com/mbj) <sub>&#64;mbj</sub> | **81** | #9 |
 | 8 | [Vincent Johansson](https://github.com/johanssonvincent) <sub>&#64;johanssonvincent</sub> | **64** | #20 |
 | 9 | [Jonathan Vella](https://github.com/jonathan-vella) <sub>&#64;jonathan-vella</sub> | **47** | #1 |
@@ -995,7 +995,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Jonathan Vella](https://github.com/jonathan-vella) <sub>&#64;jonathan-vella</sub> | **438** | #1 |
-| 🥈 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **251** | #3 |
+| 🥈 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **329** | #3 |
 | 🥉 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **248** | #6 |
 | 4 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **215** | #2 |
 | 5 | [dalerank](https://github.com/dalerank) <sub>&#64;dalerank</sub> | **90** | #10 |

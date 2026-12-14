@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Manisso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manisso/fsociety"><b>Manisso/fsociety</b></a><br><sub>fsociety Hacking Tools Pack – A Penetration Testing Framework</sub></td>
-<td align="right"><b>12,484</b></td>
-<td align="right">2,102</td>
+<td align="right"><b>12,489</b></td>
+<td align="right">2,101</td>
 <td>Python</td>
 </tr>
 <tr>

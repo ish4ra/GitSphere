@@ -737,7 +737,7 @@
 | 103 | [MUGISHA Pacifique](https://github.com/Pacifique257) <sub>&#64;Pacifique257</sub> | **8** | 5 | <sub>GITEGA, BURUNDI</sub> |
 | 104 | [benny ikona](https://github.com/bennywiz) <sub>&#64;bennywiz</sub> | **8** | 4 | <sub>Bujumbura - Burundi</sub> |
 | 105 | [Gahebeye aboubakar](https://github.com/agahebeye) <sub>&#64;agahebeye</sub> | **8** | 1 | <sub>Burundi, bujumbura</sub> |
-| 106 | [Eddy Poli](https://github.com/Evran0) <sub>&#64;Evran0</sub> | **7** | 109 | <sub>Bujumbura, Burundi</sub> |
+| 106 | [Eddy Poli](https://github.com/Evran0) <sub>&#64;Evran0</sub> | **7** | 123 | <sub>Bujumbura, Burundi</sub> |
 | 107 | [IRISA Jakin](https://github.com/jakin6) <sub>&#64;jakin6</sub> | **7** | 92 | <sub>Burundi-Bujumbura</sub> |
 | 108 | [Daniel ciroy](https://github.com/DanielCiroy) <sub>&#64;DanielCiroy</sub> | **7** | 70 | <sub>bujumbura</sub> |
 | 109 | [Ericsson ISHAKA](https://github.com/ericsson048) <sub>&#64;ericsson048</sub> | **7** | 68 | <sub>Bujumbura</sub> |

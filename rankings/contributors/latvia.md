@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/DEgITx"><img src="https://avatars.githubusercontent.com/u/207785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEgITx"><b>Alexey Kasyanchuk</b></a><br><sub>&#64;DEgITx · 102 followers</sub></td>
-<td align="right"><b>1,519</b></td>
-<td align="right">1,505</td>
+<td align="right"><b>1,533</b></td>
+<td align="right">1,518</td>
 <td align="right">5</td>
 <td align="right">3</td>
 <td align="right">1</td>

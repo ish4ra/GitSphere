@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardHome"><b>AdguardTeam/AdGuardHome</b></a><br><sub>Network-wide ads &amp; trackers blocking DNS server</sub></td>
-<td align="right"><b>39,265</b></td>
+<td align="right"><b>39,295</b></td>
 <td align="right">2,670</td>
 <td>TypeScript</td>
 </tr>
@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/centrifugal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/centrifugal/centrifugo"><b>centrifugal/centrifugo</b></a><br><sub>Scalable real-time messaging server in a language-agnostic way. Self-hosted alternative to Pubnub, Pusher, Ably, socket…</sub></td>
-<td align="right"><b>11,091</b></td>
-<td align="right">772</td>
+<td align="right"><b>11,100</b></td>
+<td align="right">774</td>
 <td>Go</td>
 </tr>
 <tr>

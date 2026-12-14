@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 375</sub></a> | <a href="./contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 93</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 376</sub></a> | <a href="./contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 93</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -577,150 +577,150 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/Emmajoe44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Emmajoe44/Ammars-fresh"><b>Emmajoe44/Ammars-fresh</b></a><br><sub>AMMARS FRESH agricultural marketplace platform</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/Ganomanut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ganomanut/Al-Coding"><b>Ganomanut/Al-Coding</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/jameswol-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jameswol-ai/cityscout"><b>jameswol-ai/cityscout</b></a><br><sub>An app used for exploring a city</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/alx-backend"><b>josephakaro/alx-backend</b></a><br><sub>Backend development Repo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/alx-backend-python"><b>josephakaro/alx-backend-python</b></a><br><sub>ALX Backend with python</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/alx-interview"><b>josephakaro/alx-interview</b></a><br><sub>This repository contents algorithms and tasks and questions.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/CalendIt-API"><b>josephakaro/CalendIt-API</b></a><br><sub>Event Booking System</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/Chatup"><b>josephakaro/Chatup</b></a><br><sub>Description: Chat App is a real-time messaging platform built with Node.js, React, and Socket.io. It enables users to j…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/digitalmorph.net"><b>josephakaro/digitalmorph.net</b></a><br><sub>Digital Morph Website official Landing page</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/EShop-API"><b>josephakaro/EShop-API</b></a><br><sub>An E-commerce platform</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/GooChat-API"><b>josephakaro/GooChat-API</b></a><br><sub>Real-Time Chat Application</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/HiramConnect-API"><b>josephakaro/HiramConnect-API</b></a><br><sub>Social Media Backend</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/promptopia"><b>josephakaro/promptopia</b></a><br><sub>JavaScript Mastery Nextjs Tutorial Projects</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/TaskIt-API"><b>josephakaro/TaskIt-API</b></a><br><sub>Task Management API</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024"><b>josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024</b></a><br><sub>Welcome the Ultimate Node.js Tutorial for Beginners 2024 Repository.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/kilataban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kilataban/GitHub-DPGCM-Notes"><b>kilataban/GitHub-DPGCM-Notes</b></a><br><sub>This is the repo where all my notes from the GitHub Digital Public Goods Community Manager Programme are for ease of cr…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/knancy24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knancy24/Taanach.Dev"><b>knancy24/Taanach.Dev</b></a><br><sub>A passionate software developer who loves turning ideas into functional software. i enjoy learning, building projects,…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Konson22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Konson22/asaas-web"><b>Konson22/asaas-web</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Kubi-Malual.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kubi-Malual/Firebase-Current-user-"><b>Kubi-Malual/Firebase-Current-user-</b></a><br><sub>a function that returns firebase current user</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/kuku-flash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kuku-flash/kingship"><b>kuku-flash/kingship</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/MADUT206.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MADUT206/E-books-for-Pentesting"><b>MADUT206/E-books-for-Pentesting</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/magienol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/magienol/MOH-Learning-System"><b>magienol/MOH-Learning-System</b></a><br><sub>MOH Learn is an online learning platform, offering a seamless experience for accessing and sharing educational content.…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/mtmy1990.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtmy1990/tsm-website"><b>mtmy1990/tsm-website</b></a><br><sub>its our website</sub></td>
+<td><img src="https://github.com/LAYAGODFREYCLEMENT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LAYAGODFREYCLEMENT/odin-recipes"><b>LAYAGODFREYCLEMENT/odin-recipes</b></a><br><sub>Html Project to consoledate knowledge of html</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -728,24 +728,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>16 languages</b> — led by No language detected (24 repositories)</summary>
+<summary><b>16 languages</b> — led by No language detected (23 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 24 | ████████ | 127 | #16 <a href="https://github.com/samccone/issue-and-pr-templates">samccone/issue-and-pr-templates</a> |
-| JavaScript | 17 | █████▋ | 3.7k | #3 <a href="https://github.com/samccone/drool">samccone/drool</a> |
-| Python | 12 | ████ | 297 | #9 <a href="https://github.com/TamilanBotsZ/AwesomeFilterPro">TamilanBotsZ/AwesomeFilterPro</a> |
-| TypeScript | 9 | ███ | 3.3k | #1 <a href="https://github.com/samccone/bundle-buddy">samccone/bundle-buddy</a> |
-| C | 9 | ███ | 144 | #20 <a href="https://github.com/in0finite/EncryptedDllLoader">in0finite/EncryptedDllLoader</a> |
-| Shell | 6 | ██ | 131 | #13 <a href="https://github.com/cmd2001/build-edk2-gvtd">cmd2001/build-edk2-gvtd</a> |
-| HTML | 5 | █▋ | 8 | #34 <a href="https://github.com/stephen-morlex/HCI-project">stephen-morlex/HCI-project</a> |
+| No language detected | 23 | ████████ | 126 | #16 <a href="https://github.com/samccone/issue-and-pr-templates">samccone/issue-and-pr-templates</a> |
+| JavaScript | 16 | █████▋ | 3.7k | #3 <a href="https://github.com/samccone/drool">samccone/drool</a> |
+| Python | 12 | ████▏ | 297 | #9 <a href="https://github.com/TamilanBotsZ/AwesomeFilterPro">TamilanBotsZ/AwesomeFilterPro</a> |
+| TypeScript | 10 | ███▌ | 3.3k | #1 <a href="https://github.com/samccone/bundle-buddy">samccone/bundle-buddy</a> |
+| C | 9 | ███▏ | 144 | #20 <a href="https://github.com/in0finite/EncryptedDllLoader">in0finite/EncryptedDllLoader</a> |
+| Shell | 6 | ██▏ | 131 | #13 <a href="https://github.com/cmd2001/build-edk2-gvtd">cmd2001/build-edk2-gvtd</a> |
+| HTML | 6 | ██▏ | 9 | #34 <a href="https://github.com/stephen-morlex/HCI-project">stephen-morlex/HCI-project</a> |
 | Zig | 3 | █ | 370 | #6 <a href="https://github.com/RshaCuDeVidro/larperCord">RshaCuDeVidro/larperCord</a> |
 | Dart | 3 | █ | 26 | #25 <a href="https://github.com/Maiz27/zim">Maiz27/zim</a> |
-| C# | 2 | ▋ | 2.8k | #2 <a href="https://github.com/in0finite/SanAndreasUnity">in0finite/SanAndreasUnity</a> |
-| Rust | 2 | ▋ | 226 | #12 <a href="https://github.com/naurissteins/Kwybars">naurissteins/Kwybars</a> |
-| CSS | 2 | ▋ | 4 | #54 <a href="https://github.com/JamesMayen/amal-online">JamesMayen/amal-online</a> |
-| PHP | 2 | ▋ | 2 | #69 <a href="https://github.com/cholthi/woocommerce-mgurush-payment">cholthi/woocommerce-mgurush-payment</a> |
-| Ruby | 2 | ▋ | 2 | #63 <a href="https://github.com/Bitnumbry/add-to-cart-">Bitnumbry/add-to-cart-</a> |
+| C# | 2 | ▊ | 2.8k | #2 <a href="https://github.com/in0finite/SanAndreasUnity">in0finite/SanAndreasUnity</a> |
+| Rust | 2 | ▊ | 226 | #12 <a href="https://github.com/naurissteins/Kwybars">naurissteins/Kwybars</a> |
+| CSS | 2 | ▊ | 4 | #54 <a href="https://github.com/JamesMayen/amal-online">JamesMayen/amal-online</a> |
+| PHP | 2 | ▊ | 2 | #69 <a href="https://github.com/cholthi/woocommerce-mgurush-payment">cholthi/woocommerce-mgurush-payment</a> |
+| Ruby | 2 | ▊ | 2 | #63 <a href="https://github.com/Bitnumbry/add-to-cart-">Bitnumbry/add-to-cart-</a> |
 | CoffeeScript | 1 | ▍ | 63 | #18 <a href="https://github.com/samccone/marionette-behaviors">samccone/marionette-behaviors</a> |
 | Java | 1 | ▍ | 1 | #71 <a href="https://github.com/deng-joe/CreatePhoneNumber">deng-joe/CreatePhoneNumber</a> |
 
@@ -758,7 +758,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
 - 146 multi-repository owners are queued for expansion.
-- **Location discovery:** term 22 of 47 in round 1.
+- **Location discovery:** term 24 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

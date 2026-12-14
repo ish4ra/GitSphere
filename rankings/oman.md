@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/DiPlay"><b>shihabal3amri/DiPlay</b></a><br><sub>Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.</sub></td>
-<td align="right"><b>14,658</b></td>
-<td align="right">1,880</td>
+<td align="right"><b>14,690</b></td>
+<td align="right">1,885</td>
 <td>Kotlin</td>
 </tr>
 <tr>

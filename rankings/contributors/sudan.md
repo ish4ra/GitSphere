@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 801</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 108</sub> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 953</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 108</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -80,7 +80,16 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/JohnMarit"><img src="https://avatars.githubusercontent.com/u/108179310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnMarit"><b>John Marit</b></a><br><sub>&#64;JohnMarit · 36 followers</sub></td>
+<td><a href="https://github.com/3bdalla3adil"><img src="https://avatars.githubusercontent.com/u/40760181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3bdalla3adil"><b>abdulla bashir</b></a><br><sub>&#64;3bdalla3adil · 7 followers</sub></td>
+<td align="right"><b>455</b></td>
+<td align="right">364</td>
+<td align="right">77</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/JohnMarit"><img src="https://avatars.githubusercontent.com/u/108179310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnMarit"><b>John Marit</b></a><br><sub>&#64;JohnMarit · 37 followers</sub></td>
 <td align="right"><b>435</b></td>
 <td align="right">412</td>
 <td align="right">14</td>
@@ -88,7 +97,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/Mohammed-Moniem"><img src="https://avatars.githubusercontent.com/u/52127214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-Moniem"><b>Mohammed-Moniem</b></a><br><sub>&#64;Mohammed-Moniem · 7 followers</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">364</td>
@@ -97,22 +106,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/breezyx28"><img src="https://avatars.githubusercontent.com/u/39964741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/breezyx28"><b>Mohamed Ahmed (Kat)</b></a><br><sub>&#64;breezyx28 · 7 followers</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">385</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/3bdalla3adil"><img src="https://avatars.githubusercontent.com/u/40760181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3bdalla3adil"><b>abdulla bashir</b></a><br><sub>&#64;3bdalla3adil · 7 followers</sub></td>
-<td align="right"><b>400</b></td>
-<td align="right">340</td>
-<td align="right">47</td>
-<td align="right">1</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -952,7 +952,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [abdulla bashir](https://github.com/3bdalla3adil) <sub>&#64;3bdalla3adil</sub> | **47** | #10 |
+| 🥇 | [abdulla bashir](https://github.com/3bdalla3adil) <sub>&#64;3bdalla3adil</sub> | **77** | #7 |
 | 🥈 | [ALi Abdellatif](https://github.com/249f) <sub>&#64;249f</sub> | **38** | #6 |
 | 🥉 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **34** | #2 |
 | 4 | [Asim Abdelgadir](https://github.com/asimsharf) <sub>&#64;asimsharf</sub> | **26** | #53 |
@@ -972,7 +972,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **13** | #2 |
 | 🥈 | [Ani1966](https://github.com/yousifani16-source) <sub>&#64;yousifani16-source</sub> | **3** | #55 |
-| 🥉 | [abdulla bashir](https://github.com/3bdalla3adil) <sub>&#64;3bdalla3adil</sub> | **1** | #10 |
+| 🥉 | [abdulla bashir](https://github.com/3bdalla3adil) <sub>&#64;3bdalla3adil</sub> | **1** | #7 |
 | 4 | [Majzoub Al siddig](https://github.com/majzoub-alsiddig) <sub>&#64;majzoub-alsiddig</sub> | **1** | #14 |
 | 5 | [Mohamed Sulieman Alomda](https://github.com/hamadax2) <sub>&#64;hamadax2</sub> | **1** | #20 |
 | 6 | [Osama Adil](https://github.com/phr3nzy) <sub>&#64;phr3nzy</sub> | **1** | #42 |
@@ -1003,7 +1003,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 801 discovered developers (646 awaiting measurement).
+- **Measured:** 155 of 953 discovered developers (798 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 106 in round 1.

@@ -332,6 +332,15 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/BeVeeVee"><img src="https://avatars.githubusercontent.com/u/90844787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeVeeVee"><b>Shae</b></a><br><sub>&#64;BeVeeVee · 2 followers</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">18</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/rico-hub"><img src="https://avatars.githubusercontent.com/u/178321984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rico-hub"><b>rwico</b></a><br><sub>&#64;rico-hub · 0 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">22</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/EllyEllens"><img src="https://avatars.githubusercontent.com/u/150268047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EllyEllens"><b>Ielaiza Ellensburg</b></a><br><sub>&#64;EllyEllens · 1 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">20</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/RomeoDelta91"><img src="https://avatars.githubusercontent.com/u/25010720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomeoDelta91"><b>Ritesh Rajai</b></a><br><sub>&#64;RomeoDelta91 · 0 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">10</td>
@@ -358,7 +367,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/ancordua"><img src="https://avatars.githubusercontent.com/u/75490650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ancordua"><b>Anthony Cordua</b></a><br><sub>&#64;ancordua · 1 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">19</td>
@@ -367,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/addiellucena94"><img src="https://avatars.githubusercontent.com/u/86170694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/addiellucena94"><b>Addiel</b></a><br><sub>&#64;addiellucena94 · 2 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">17</td>
@@ -376,20 +385,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/saifbechan"><img src="https://avatars.githubusercontent.com/u/211370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saifbechan"><b>Saif Bechan</b></a><br><sub>&#64;saifbechan · 9 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">10</td>
 <td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/BeVeeVee"><img src="https://avatars.githubusercontent.com/u/90844787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeVeeVee"><b>Shae</b></a><br><sub>&#64;BeVeeVee · 2 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">10</td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -440,15 +440,6 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/CRE8IVRVLTN"><img src="https://avatars.githubusercontent.com/u/127569486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CRE8IVRVLTN"><b>IIXIV</b></a><br><sub>&#64;CRE8IVRVLTN · 7 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/kawiesh"><img src="https://avatars.githubusercontent.com/u/66632913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kawiesh"><b>Kawiesh</b></a><br><sub>&#64;kawiesh · 1 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">9</td>
@@ -457,10 +448,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/FL7W"><img src="https://avatars.githubusercontent.com/u/143213016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FL7W"><b>Darren Danoe</b></a><br><sub>&#64;FL7W · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/CRE8IVRVLTN"><img src="https://avatars.githubusercontent.com/u/127569486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CRE8IVRVLTN"><b>IIXIV</b></a><br><sub>&#64;CRE8IVRVLTN · 7 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -735,7 +735,7 @@
 - **Measured:** 152 of 267 discovered developers (115 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 26 of 33 in round 1.
+- **Location discovery:** term 29 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-vincent-grenadines.md">⭐<br><sub>Repositories</sub><br><sub>🟡 88</sub></a> | <a href="../developers/st-vincent-grenadines.md">👥<br><sub>Developers</sub><br><sub>🟡 44</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 15</sub> |
+| <a href="../st-vincent-grenadines.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/st-vincent-grenadines.md">👥<br><sub>Developers</sub><br><sub>🟡 44</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 15</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 - **Measured:** 44 of 44 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 29 of 34 in round 1.
+- **Location discovery:** term 32 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

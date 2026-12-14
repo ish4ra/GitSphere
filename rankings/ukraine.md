@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/serhii-londar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serhii-londar/open-source-mac-os-apps"><b>serhii-londar/open-source-mac-os-apps</b></a><br><sub>🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://…</sub></td>
-<td align="right"><b>52,291</b></td>
-<td align="right">3,724</td>
+<td align="right"><b>52,325</b></td>
+<td align="right">3,744</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/vadimdemedes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vadimdemedes/ink"><b>vadimdemedes/ink</b></a><br><sub>🌈 React for interactive command-line apps</sub></td>
-<td align="right"><b>40,388</b></td>
-<td align="right">1,076</td>
+<td align="right"><b>40,389</b></td>
+<td align="right">1,078</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/denysdovhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denysdovhan/wtfjs"><b>denysdovhan/wtfjs</b></a><br><sub>🤪 A list of funny and tricky JavaScript examples</sub></td>
-<td align="right"><b>37,688</b></td>
+<td align="right"><b>37,689</b></td>
 <td align="right">2,663</td>
 <td>JavaScript</td>
 </tr>
@@ -53,35 +53,35 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/spaceship-prompt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spaceship-prompt/spaceship-prompt"><b>spaceship-prompt/spaceship-prompt</b></a><br><sub>🚀✨ Minimalistic, powerful and extremely customizable Zsh prompt</sub></td>
-<td align="right"><b>20,614</b></td>
-<td align="right">971</td>
+<td align="right"><b>20,615</b></td>
+<td align="right">970</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/YoutubeDownloader"><b>Tyrrrz/YoutubeDownloader</b></a><br><sub>Downloads videos and playlists from YouTube</sub></td>
-<td align="right"><b>16,907</b></td>
-<td align="right">2,127</td>
+<td align="right"><b>16,916</b></td>
+<td align="right">2,126</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/openchamber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openchamber/openchamber"><b>openchamber/openchamber</b></a><br><sub>Agentic Development Environment based on OpenCode AI agent</sub></td>
-<td align="right"><b>13,686</b></td>
-<td align="right">1,623</td>
+<td align="right"><b>13,729</b></td>
+<td align="right">1,624</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/DiscordChatExporter"><b>Tyrrrz/DiscordChatExporter</b></a><br><sub>Saves Discord chat logs to a file</sub></td>
-<td align="right"><b>12,558</b></td>
-<td align="right">1,055</td>
+<td align="right"><b>12,561</b></td>
+<td align="right">1,054</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/retejs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/retejs/rete"><b>retejs/rete</b></a><br><sub>JavaScript framework for visual programming</sub></td>
-<td align="right"><b>12,336</b></td>
+<td align="right"><b>12,337</b></td>
 <td align="right">762</td>
 <td>TypeScript</td>
 </tr>
@@ -89,13 +89,13 @@
 <td align="right">10</td>
 <td><img src="https://github.com/xgrommx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xgrommx/awesome-redux"><b>xgrommx/awesome-redux</b></a><br><sub>Awesome list of Redux examples and middlewares</sub></td>
 <td align="right"><b>12,308</b></td>
-<td align="right">988</td>
+<td align="right">986</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/uCrop"><b>Yalantis/uCrop</b></a><br><sub>Image Cropping Library for Android</sub></td>
-<td align="right"><b>12,076</b></td>
+<td align="right"><b>12,075</b></td>
 <td align="right">2,223</td>
 <td>Java</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/mishakorzik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishakorzik/AllHackingTools"><b>mishakorzik/AllHackingTools</b></a><br><sub>All-in-One Hacking Tools For Hackers! And more hacking tools! For termux.</sub></td>
-<td align="right"><b>6,662</b></td>
+<td align="right"><b>6,673</b></td>
 <td align="right">1,075</td>
 <td>Shell</td>
 </tr>

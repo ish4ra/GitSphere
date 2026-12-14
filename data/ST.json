@@ -5,7 +5,7 @@
 "country": {"code":"ST","name":"São Tomé & Príncipe","slug":"sao-tome-principe"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":20,"candidates":18,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":30,"terms":33,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":20,"candidates":18,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":33,"terms":33,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOG_OnWQ","name":"Proj_Apresentacao","nameWithOwner":"benildebonfim/Proj_Apresentacao","url":"https://github.com/benildebonfim/Proj_Apresentacao","description":"Projecto1","stars":2,"forks":0,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2022-03-12T01:56:20Z","pushedAt":"2022-11-12T19:18:03Z","archived":false,"owner":{"login":"benildebonfim","name":"Benilde","type":"User","url":"https://github.com/benildebonfim","location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOHNTpwg","name":"consumidor-situacao-escolar","nameWithOwner":"denisquintasluiz/consumidor-situacao-escolar","url":"https://github.com/denisquintasluiz/consumidor-situacao-escolar","description":"App Web que consome os serviços do meu WebService que tem o endereço eletronico: https://gestor-situacao-escolar-alunos.herokuapp.com/. Para receber a resposta…","stars":2,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2022-04-20T15:42:40Z","pushedAt":"2022-12-21T12:47:16Z","archived":false,"owner":{"login":"denisquintasluiz","name":"Denis Luiz","type":"User","url":"https://github.com/denisquintasluiz","location":"São Gabriel, São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
@@ -26,8 +26,8 @@
   {"rank":17,"id":"R_kgDOReIIZA","name":"RunJS","nameWithOwner":"pretpo/RunJS","url":"https://github.com/pretpo/RunJS","description":"Run JavaScript instantly in your browser.","stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2026-03-04T10:07:55Z","pushedAt":"2026-03-12T12:02:40Z","archived":false,"owner":{"login":"pretpo","name":"Manuel \"pretpo\" Santos","type":"User","url":"https://github.com/pretpo","location":"São Tomé and Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":18,"id":"R_kgDOM5T8KA","name":"thebestfragbetman","nameWithOwner":"thebestfragbetman/thebestfragbetman","url":"https://github.com/thebestfragbetman/thebestfragbetman","description":"Config files for my GitHub profile.","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2024-09-30T13:26:09Z","pushedAt":"2024-09-30T13:26:39Z","archived":false,"owner":{"login":"thebestfragbetman","name":null,"type":"User","url":"https://github.com/thebestfragbetman","location":"São Tomé & Príncipe (ST)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "8c05349d178859f3",
-"updatedAt": "2026-12-14T02:37:53.084Z",
+"contentHash": "a7e9370856ca6f32",
+"updatedAt": "2026-12-14T15:24:19.087Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-14T02:37:53.084Z"
+"generatedAt": "2026-12-14T15:24:19.087Z"
 }

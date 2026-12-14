@@ -5,7 +5,7 @@
 "country": {"code":"JE","name":"Jersey","slug":"jersey"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":118,"measuredAccounts":70,"measurementBacklog":48,"window":{"from":"2025-12-09T00:00:00Z","to":"2026-12-09T00:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":17,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":119,"measuredAccounts":70,"measurementBacklog":49,"window":{"from":"2025-12-09T00:00:00Z","to":"2026-12-09T00:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":17,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDODkRpxA","login":"rhoopr","name":"Rob Hooper","url":"https://github.com/rhoopr","avatarUrl":"https://avatars.githubusercontent.com/u/239364548?s=80&v=4","followers":3,"publicRepos":7,"location":"South Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":1770,"commits":564,"pullRequests":741,"reviews":96,"issues":349,"repositories":7,"windowFrom":"2025-12-09T00:00:00Z","windowTo":"2026-12-09T00:00:00Z","measuredOn":"2026-12-09"}},
   {"rank":2,"id":"MDQ6VXNlcjQwMDA5Mg==","login":"PhilETaylor","name":"Phil E. Taylor","url":"https://github.com/PhilETaylor","avatarUrl":"https://avatars.githubusercontent.com/u/400092?s=80&v=4","followers":68,"publicRepos":96,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":744,"commits":634,"pullRequests":65,"reviews":11,"issues":27,"repositories":7,"windowFrom":"2025-12-12T18:00:00Z","windowTo":"2026-12-12T18:00:00Z","measuredOn":"2026-12-12"}},
@@ -31,8 +31,8 @@
   {"rank":22,"id":"MDQ6VXNlcjIyNDAxMDM3","login":"ablanco24","name":"Andrew Blanco","url":"https://github.com/ablanco24","avatarUrl":"https://avatars.githubusercontent.com/u/22401037?s=80&v=4","followers":0,"publicRepos":4,"location":"North New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-07T12:00:00Z","windowTo":"2026-12-07T12:00:00Z","measuredOn":"2026-12-07"}},
   {"rank":23,"id":"MDQ6VXNlcjQzMzc2Mjcy","login":"joshraslowsky","name":"Joshua Raslowksy","url":"https://github.com/joshraslowsky","avatarUrl":"https://avatars.githubusercontent.com/u/43376272?s=80&v=4","followers":0,"publicRepos":2,"location":"Central Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13","contributions":{"public":1,"commits":0,"pullRequests":1,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-04T19:00:00Z","windowTo":"2026-12-04T19:00:00Z","measuredOn":"2026-12-04"}}
 ],
-"contentHash": "4c0fa0eea8113d22",
-"updatedAt": "2026-12-14T14:40:15.518Z",
+"contentHash": "714533ada423df0f",
+"updatedAt": "2026-12-14T15:24:19.087Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-14T14:40:15.518Z"
+"generatedAt": "2026-12-14T15:24:19.087Z"
 }

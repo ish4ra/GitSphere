@@ -126,11 +126,11 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/pham-tuan-binh"><img src="https://avatars.githubusercontent.com/u/60741317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pham-tuan-binh"><b>Binh Pham</b></a><br><sub>&#64;pham-tuan-binh · 150 followers</sub></td>
-<td align="right"><b>1,689</b></td>
-<td align="right">1,308</td>
-<td align="right">277</td>
-<td align="right">60</td>
-<td align="right">5</td>
+<td align="right"><b>1,780</b></td>
+<td align="right">1,369</td>
+<td align="right">282</td>
+<td align="right">81</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -190,10 +190,10 @@
 <td align="right">19</td>
 <td><a href="https://github.com/vmiklos"><img src="https://avatars.githubusercontent.com/u/13838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmiklos"><b>Miklos Vajna</b></a><br><sub>&#64;vmiklos · 135 followers</sub></td>
 <td align="right"><b>1,343</b></td>
-<td align="right">765</td>
-<td align="right">288</td>
-<td align="right">240</td>
-<td align="right">47</td>
+<td align="right">767</td>
+<td align="right">296</td>
+<td align="right">227</td>
+<td align="right">50</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/mondalaci"><img src="https://avatars.githubusercontent.com/u/300402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mondalaci"><b>László Monda</b></a><br><sub>&#64;mondalaci · 145 followers</sub></td>
+<td align="right"><b>1,043</b></td>
+<td align="right">952</td>
+<td align="right">57</td>
+<td align="right">1</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/arpanghosh8453"><img src="https://avatars.githubusercontent.com/u/26424944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arpanghosh8453"><b>Arpan Ghosh</b></a><br><sub>&#64;arpanghosh8453 · 187 followers</sub></td>
 <td align="right"><b>1,028</b></td>
 <td align="right">953</td>
@@ -259,8 +268,8 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">27</td>
-<td><a href="https://github.com/akarnokd"><img src="https://avatars.githubusercontent.com/u/1269832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akarnokd"><b>David Karnok</b></a><br><sub>&#64;akarnokd · 1,403 followers</sub></td>
+<td align="right">28</td>
+<td><a href="https://github.com/akarnokd"><img src="https://avatars.githubusercontent.com/u/1269832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akarnokd"><b>David Karnok</b></a><br><sub>&#64;akarnokd · 1,402 followers</sub></td>
 <td align="right"><b>1,014</b></td>
 <td align="right">444</td>
 <td align="right">149</td>
@@ -268,22 +277,13 @@
 <td align="right">35</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/kisvegabor"><img src="https://avatars.githubusercontent.com/u/7599318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kisvegabor"><b>Gabor Kiss-Vamosi</b></a><br><sub>&#64;kisvegabor · 733 followers</sub></td>
 <td align="right"><b>875</b></td>
 <td align="right">265</td>
 <td align="right">118</td>
 <td align="right">486</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/mondalaci"><img src="https://avatars.githubusercontent.com/u/300402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mondalaci"><b>László Monda</b></a><br><sub>&#64;mondalaci · 145 followers</sub></td>
-<td align="right"><b>822</b></td>
-<td align="right">737</td>
-<td align="right">50</td>
-<td align="right">1</td>
-<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/tomzorz"><img src="https://avatars.githubusercontent.com/u/6363312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomzorz"><b>Tamás Deme</b></a><br><sub>&#64;tomzorz · 96 followers</sub></td>
+<td><a href="https://github.com/tomzorz"><img src="https://avatars.githubusercontent.com/u/6363312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomzorz"><b>Tamás Deme</b></a><br><sub>&#64;tomzorz · 98 followers</sub></td>
 <td align="right"><b>343</b></td>
 <td align="right">285</td>
 <td align="right">6</td>
@@ -836,7 +836,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/dretax"><img src="https://avatars.githubusercontent.com/u/1114109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dretax"><b>DreTaX</b></a><br><sub>&#64;dretax · 313 followers</sub></td>
+<td><a href="https://github.com/dretax"><img src="https://avatars.githubusercontent.com/u/1114109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dretax"><b>DreTaX</b></a><br><sub>&#64;dretax · 314 followers</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">102</td>
 <td align="right">4</td>
@@ -1022,11 +1022,11 @@
 | 🥈 | [Dániel Buga](https://github.com/bugadani) <sub>&#64;bugadani</sub> | **1,055** | #6 |
 | 🥉 | [Márk Sági-Kazár](https://github.com/sagikazarmark) <sub>&#64;sagikazarmark</sub> | **852** | #2 |
 | 4 | [Daniel Vigovszky](https://github.com/vigoo) <sub>&#64;vigoo</sub> | **581** | #4 |
-| 5 | [Gabor Kiss-Vamosi](https://github.com/kisvegabor) <sub>&#64;kisvegabor</sub> | **486** | #28 |
+| 5 | [Gabor Kiss-Vamosi](https://github.com/kisvegabor) <sub>&#64;kisvegabor</sub> | **486** | #29 |
 | 6 | [Gergely Daróczi](https://github.com/daroczig) <sub>&#64;daroczig</sub> | **380** | #8 |
-| 7 | [David Karnok](https://github.com/akarnokd) <sub>&#64;akarnokd</sub> | **375** | #27 |
+| 7 | [David Karnok](https://github.com/akarnokd) <sub>&#64;akarnokd</sub> | **375** | #28 |
 | 8 | [István Soós](https://github.com/isoos) <sub>&#64;isoos</sub> | **253** | #25 |
-| 9 | [Miklos Vajna](https://github.com/vmiklos) <sub>&#64;vmiklos</sub> | **240** | #19 |
+| 9 | [Miklos Vajna](https://github.com/vmiklos) <sub>&#64;vmiklos</sub> | **227** | #19 |
 | 10 | [Adam Tauber](https://github.com/asciimoo) <sub>&#64;asciimoo</sub> | **215** | #9 |
 
 </details>

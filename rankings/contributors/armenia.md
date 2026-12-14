@@ -153,11 +153,11 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/mfvanek"><img src="https://avatars.githubusercontent.com/u/37612014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfvanek"><b>Ivan Vakhrushev</b></a><br><sub>&#64;mfvanek · 102 followers</sub></td>
-<td align="right"><b>962</b></td>
-<td align="right">400</td>
-<td align="right">132</td>
-<td align="right">406</td>
-<td align="right">24</td>
+<td align="right"><b>976</b></td>
+<td align="right">410</td>
+<td align="right">138</td>
+<td align="right">403</td>
+<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -378,11 +378,11 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/vtereshkov"><img src="https://avatars.githubusercontent.com/u/52492460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtereshkov"><b>Vasiliy Tereshkov</b></a><br><sub>&#64;vtereshkov · 178 followers</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">144</td>
-<td align="right">4</td>
+<td align="right"><b>181</b></td>
+<td align="right">149</td>
+<td align="right">5</td>
 <td align="right">1</td>
-<td align="right">27</td>
+<td align="right">24</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -450,8 +450,8 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/robertlevonyan"><img src="https://avatars.githubusercontent.com/u/4151242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertlevonyan"><b>Robert Levonyan</b></a><br><sub>&#64;robertlevonyan · 199 followers</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">95</td>
+<td align="right"><b>118</b></td>
+<td align="right">101</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">4</td>
@@ -647,15 +647,6 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/EngineerSpock"><img src="https://avatars.githubusercontent.com/u/4013012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EngineerSpock"><b>EngineerSpock</b></a><br><sub>&#64;EngineerSpock · 198 followers</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">53</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/roboticsexpert"><img src="https://avatars.githubusercontent.com/u/9366277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roboticsexpert"><b>Mahdi Youseftabar</b></a><br><sub>&#64;roboticsexpert · 48 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">46</td>
@@ -664,7 +655,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/AmirKakavand"><img src="https://avatars.githubusercontent.com/u/50151636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirKakavand"><b>Amir Kakavand</b></a><br><sub>&#64;AmirKakavand · 114 followers</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">46</td>
@@ -673,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/itrocket-team"><img src="https://avatars.githubusercontent.com/u/48280694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itrocket-team"><b>Sam</b></a><br><sub>&#64;itrocket-team · 75 followers</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">28</td>
@@ -682,10 +673,19 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/arenbudaghyan03"><img src="https://avatars.githubusercontent.com/u/266536912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arenbudaghyan03"><b>Aren Budaghyan</b></a><br><sub>&#64;arenbudaghyan03 · 0 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">44</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/EngineerSpock"><img src="https://avatars.githubusercontent.com/u/4013012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EngineerSpock"><b>EngineerSpock</b></a><br><sub>&#64;EngineerSpock · 198 followers</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">46</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -992,7 +992,7 @@
 | 7 | [Ali Tavallaie](https://github.com/tavallaie) <sub>&#64;tavallaie</sub> | **185** | #16 |
 | 8 | [Kaaveh Mohamedi](https://github.com/Kaaveh) <sub>&#64;Kaaveh</sub> | **169** | #21 |
 | 9 | [Yuuki Wesp](https://github.com/0xF6) <sub>&#64;0xF6</sub> | **144** | #5 |
-| 10 | [Ivan Vakhrushev](https://github.com/mfvanek) <sub>&#64;mfvanek</sub> | **132** | #15 |
+| 10 | [Ivan Vakhrushev](https://github.com/mfvanek) <sub>&#64;mfvanek</sub> | **138** | #15 |
 
 </details>
 
@@ -1002,7 +1002,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Petr Makhnev](https://github.com/i582) <sub>&#64;i582</sub> | **417** | #4 |
-| 🥈 | [Ivan Vakhrushev](https://github.com/mfvanek) <sub>&#64;mfvanek</sub> | **406** | #15 |
+| 🥈 | [Ivan Vakhrushev](https://github.com/mfvanek) <sub>&#64;mfvanek</sub> | **403** | #15 |
 | 🥉 | [Dmitry Kurmanov](https://github.com/dmitry-kurmanov) <sub>&#64;dmitry-kurmanov</sub> | **160** | #9 |
 | 4 | [Danila Poyarkov](https://github.com/dannote) <sub>&#64;dannote</sub> | **109** | #1 |
 | 5 | [Sergey Ponomarev](https://github.com/sponomarev) <sub>&#64;sponomarev</sub> | **47** | #54 |

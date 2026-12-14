@@ -719,15 +719,6 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/Nursmen"><img src="https://avatars.githubusercontent.com/u/72436216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nursmen"><b>Nursultan</b></a><br><sub>&#64;Nursmen · 3 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/Amantura"><img src="https://avatars.githubusercontent.com/u/38719936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amantura"><b>Amantur</b></a><br><sub>&#64;Amantura · 3 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
@@ -736,7 +727,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/timmitof"><img src="https://avatars.githubusercontent.com/u/81027444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timmitof"><b>Temirkhan Nurdinov</b></a><br><sub>&#64;timmitof · 4 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -745,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/alexcustos"><img src="https://avatars.githubusercontent.com/u/6049175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexcustos"><b>Aleksandr Borisenko</b></a><br><sub>&#64;alexcustos · 2 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">9</td>
@@ -754,10 +745,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Salavat07"><img src="https://avatars.githubusercontent.com/u/53375804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Salavat07"><b>Salavat Kaliev</b></a><br><sub>&#64;Salavat07 · 2 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/Nursmen"><img src="https://avatars.githubusercontent.com/u/72436216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nursmen"><b>Nursultan</b></a><br><sub>&#64;Nursmen · 3 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

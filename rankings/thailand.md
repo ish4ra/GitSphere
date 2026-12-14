@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/elysiajs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elysiajs/elysia"><b>elysiajs/elysia</b></a><br><sub>Ergonomic Framework for Humans</sub></td>
-<td align="right"><b>19,548</b></td>
-<td align="right">634</td>
+<td align="right"><b>19,559</b></td>
+<td align="right">636</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/shadcn-admin"><b>satnaing/shadcn-admin</b></a><br><sub>Admin Dashboard UI built with Shadcn and Vite.</sub></td>
-<td align="right"><b>17,316</b></td>
-<td align="right">2,587</td>
+<td align="right"><b>17,326</b></td>
+<td align="right">2,589</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/StockSharp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StockSharp/StockSharp"><b>StockSharp/StockSharp</b></a><br><sub>Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, cryp…</sub></td>
-<td align="right"><b>11,235</b></td>
-<td align="right">2,331</td>
+<td align="right"><b>11,252</b></td>
+<td align="right">2,332</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -102,8 +102,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/signintech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/signintech/gopdf"><b>signintech/gopdf</b></a><br><sub>A simple library for generating PDF written in Go lang</sub></td>
-<td align="right"><b>2,948</b></td>
-<td align="right">311</td>
+<td align="right"><b>2,949</b></td>
+<td align="right">310</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/npwitk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npwitk/Macintosh-Skeletal-Filled"><b>npwitk/Macintosh-Skeletal-Filled</b></a><br><sub>helllllllllloooo font! Turns out it&#39;s called Macintosh Skeletal</sub></td>
-<td align="right"><b>803</b></td>
+<td align="right"><b>804</b></td>
 <td align="right">75</td>
 <td>—</td>
 </tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/TheAuditorTool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAuditorTool/Auditor"><b>TheAuditorTool/Auditor</b></a><br><sub>Release channel for TheAuditor — see blog.theauditortool.com</sub></td>
-<td align="right"><b>548</b></td>
-<td align="right">58</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><img src="https://github.com/norsez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norsez/BDDynamicGridViewController"><b>norsez/BDDynamicGridViewController</b></a><br><sub>Data-aware view-controller that displays a UIView list in an automatically laid out grid</sub></td>
 <td align="right"><b>547</b></td>
 <td align="right">110</td>
 <td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/TheAuditorTool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAuditorTool/Auditor"><b>TheAuditorTool/Auditor</b></a><br><sub>Release channel for TheAuditor — see blog.theauditortool.com</sub></td>
+<td align="right"><b>547</b></td>
+<td align="right">58</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 547 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

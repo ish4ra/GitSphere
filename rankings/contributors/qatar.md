@@ -242,21 +242,21 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/Daazee"><img src="https://avatars.githubusercontent.com/u/12958279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daazee"><b>Daazee</b></a><br><sub>&#64;Daazee · 3 followers</sub></td>
+<td align="right"><b>255</b></td>
+<td align="right">244</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/rakibulrocky14"><img src="https://avatars.githubusercontent.com/u/187338211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakibulrocky14"><b>Md Rakibul Islam Rocky</b></a><br><sub>&#64;rakibulrocky14 · 3 followers</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">211</td>
 <td align="right">18</td>
 <td align="right">0</td>
 <td align="right">9</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/Daazee"><img src="https://avatars.githubusercontent.com/u/12958279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daazee"><b>Daazee</b></a><br><sub>&#64;Daazee · 3 followers</sub></td>
-<td align="right"><b>247</b></td>
-<td align="right">236</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -1012,7 +1012,7 @@
 | 🥉 | [Abdulwaarith](https://github.com/abdulwaarith0) <sub>&#64;abdulwaarith0</sub> | **52** | #5 |
 | 4 | [Andrew Heiss](https://github.com/andrewheiss) <sub>&#64;andrewheiss</sub> | **17** | #7 |
 | 5 | [Atick Faisal](https://github.com/atick-faisal) <sub>&#64;atick-faisal</sub> | **16** | #9 |
-| 6 | [Md Rakibul Islam Rocky](https://github.com/rakibulrocky14) <sub>&#64;rakibulrocky14</sub> | **9** | #25 |
+| 6 | [Md Rakibul Islam Rocky](https://github.com/rakibulrocky14) <sub>&#64;rakibulrocky14</sub> | **9** | #26 |
 | 7 | [Mohammed Al-Jefairi](https://github.com/maljefairi) <sub>&#64;maljefairi</sub> | **7** | #86 |
 | 8 | [Hamam AI](https://github.com/qtrcipher) <sub>&#64;qtrcipher</sub> | **6** | #14 |
 | 9 | [Ilham Syahid S](https://github.com/ilhamsyahids) <sub>&#64;ilhamsyahids</sub> | **6** | #82 |

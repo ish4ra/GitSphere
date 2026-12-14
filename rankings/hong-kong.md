@@ -25,212 +25,212 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Anduin2017.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anduin2017/HowToCook"><b>Anduin2017/HowToCook</b></a><br><sub>Programmer&#39;s guide about how to cook at home.</sub></td>
-<td align="right"><b>104,728</b></td>
-<td align="right">11,243</td>
+<td align="right"><b>104,795</b></td>
+<td align="right">11,245</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/louislam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/louislam/uptime-kuma"><b>louislam/uptime-kuma</b></a><br><sub>A fancy self-hosted monitoring tool</sub></td>
-<td align="right"><b>95,486</b></td>
-<td align="right">8,945</td>
+<td align="right"><b>95,535</b></td>
+<td align="right">8,947</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/CLI-Anything"><b>HKUDS/CLI-Anything</b></a><br><sub>&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/</sub></td>
-<td align="right"><b>73,001</b></td>
-<td align="right">6,743</td>
+<td align="right"><b>73,441</b></td>
+<td align="right">6,770</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/byoungd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byoungd/up"><b>byoungd/up</b></a><br><sub>人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI</sub></td>
-<td align="right"><b>71,401</b></td>
-<td align="right">7,074</td>
+<td><img src="https://github.com/byoungd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byoungd/up"><b>byoungd/up</b></a><br><sub>中英双语终身学习指南：英语学习、AI 协作、真实项目与成长证据。</sub></td>
+<td align="right"><b>71,461</b></td>
+<td align="right">7,082</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/DeepTutor"><b>HKUDS/DeepTutor</b></a><br><sub>DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deep…</sub></td>
-<td align="right"><b>67,089</b></td>
-<td align="right">8,080</td>
+<td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/DeepTutor"><b>HKUDS/DeepTutor</b></a><br><sub>DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info</sub></td>
+<td align="right"><b>67,398</b></td>
+<td align="right">8,127</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/nanobot"><b>HKUDS/nanobot</b></a><br><sub>Your lightweight open-source personal agent.</sub></td>
-<td align="right"><b>50,727</b></td>
-<td align="right">8,821</td>
+<td align="right"><b>50,757</b></td>
+<td align="right">8,826</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/LightRAG"><b>HKUDS/LightRAG</b></a><br><sub>&#91;EMNLP2025&#93; LightRAG: Simple and Fast Retrieval-Augmented Generation</sub></td>
-<td align="right"><b>41,144</b></td>
-<td align="right">5,901</td>
+<td align="right"><b>41,170</b></td>
+<td align="right">5,909</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/Vibe-Trading"><b>HKUDS/Vibe-Trading</b></a><br><sub>&quot;Vibe-Trading: Your Personal Trading Agent&quot;</sub></td>
-<td align="right"><b>40,002</b></td>
-<td align="right">6,496</td>
+<td align="right"><b>40,061</b></td>
+<td align="right">6,503</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/1Panel-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1Panel-dev/1Panel"><b>1Panel-dev/1Panel</b></a><br><sub>🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform. 1Panel 是专门为…</sub></td>
-<td align="right"><b>37,645</b></td>
-<td align="right">3,437</td>
+<td align="right"><b>37,656</b></td>
+<td align="right">3,440</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/deepinsight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deepinsight/insightface"><b>deepinsight/insightface</b></a><br><sub>State-of-the-art 2D and 3D Face Analysis Project</sub></td>
-<td align="right"><b>30,417</b></td>
+<td align="right"><b>30,426</b></td>
 <td align="right">6,142</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/RAG-Anything"><b>HKUDS/RAG-Anything</b></a><br><sub>&quot;RAG-Anything: All-in-One RAG Framework&quot;</sub></td>
-<td align="right"><b>25,641</b></td>
-<td align="right">3,004</td>
+<td align="right"><b>25,669</b></td>
+<td align="right">3,006</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/louislam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/louislam/dockge"><b>louislam/dockge</b></a><br><sub>A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager</sub></td>
-<td align="right"><b>25,010</b></td>
-<td align="right">883</td>
+<td align="right"><b>25,016</b></td>
+<td align="right">882</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/AI-Trader"><b>HKUDS/AI-Trader</b></a><br><sub>&quot;AI-Trader: 100% Fully-Automated Agent-Native Trading&quot;</sub></td>
-<td align="right"><b>23,578</b></td>
-<td align="right">3,530</td>
+<td align="right"><b>23,589</b></td>
+<td align="right">3,528</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/1Panel-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1Panel-dev/MaxKB"><b>1Panel-dev/MaxKB</b></a><br><sub>🔥 MaxKB is an open-source platform for building enterprise-grade agents. 强大易用的开源企业级智能体平台。</sub></td>
-<td align="right"><b>23,303</b></td>
-<td align="right">3,250</td>
+<td align="right"><b>23,307</b></td>
+<td align="right">3,255</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/tiann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiann/KernelSU"><b>tiann/KernelSU</b></a><br><sub>A Kernel based root solution for Android</sub></td>
-<td align="right"><b>21,862</b></td>
-<td align="right">5,523</td>
+<td align="right"><b>21,975</b></td>
+<td align="right">5,547</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Evolink-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts"><b>Evolink-AI/awesome-gpt-image-2-API-Prompts</b></a><br><sub>GPT-Image-2 API and Prompts</sub></td>
-<td align="right"><b>17,470</b></td>
+<td align="right"><b>17,476</b></td>
 <td align="right">1,754</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/TianxingChen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TianxingChen/Embodied-AI-Guide"><b>TianxingChen/Embodied-AI-Guide</b></a><br><sub>&#91;Lumina具身智能社区&#93; 具身智能技术指南 Embodied-AI-Guide</sub></td>
-<td align="right"><b>17,218</b></td>
+<td align="right"><b>17,226</b></td>
 <td align="right">1,108</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/DeepCode"><b>HKUDS/DeepCode</b></a><br><sub>&quot;DeepCode: Open Agentic Coding (Agent Harness &amp; Loop Engineering &amp; Multi-Agent Orchestration)&quot;</sub></td>
-<td align="right"><b>16,923</b></td>
-<td align="right">2,207</td>
+<td align="right"><b>16,925</b></td>
+<td align="right">2,208</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Sjj1024.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sjj1024/PakePlus"><b>Sjj1024/PakePlus</b></a><br><sub>Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/V…</sub></td>
-<td align="right"><b>16,634</b></td>
-<td align="right">8,469</td>
+<td align="right"><b>16,659</b></td>
+<td align="right">8,489</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/OpenHarness"><b>HKUDS/OpenHarness</b></a><br><sub>&quot;OpenHarness: Open Agent Harness with a Built-in Personal Agent--Ohmo!&quot;</sub></td>
-<td align="right"><b>16,313</b></td>
+<td align="right"><b>16,318</b></td>
 <td align="right">2,625</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/zhuima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhuima/awesome-cloudflare"><b>zhuima/awesome-cloudflare</b></a><br><sub>⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides, blogs and…</sub></td>
-<td align="right"><b>15,693</b></td>
-<td align="right">1,593</td>
+<td align="right"><b>15,696</b></td>
+<td align="right">1,599</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/OpenEthan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenEthan/SMSBoom"><b>OpenEthan/SMSBoom</b></a> <sub>archived</sub><br><sub>SMSBoom - Deprecate: Due to judicial reasons, the repository has been suspended!</sub></td>
-<td align="right"><b>15,040</b></td>
-<td align="right">3,515</td>
+<td align="right"><b>15,038</b></td>
+<td align="right">3,512</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/ViMax"><b>HKUDS/ViMax</b></a><br><sub>&quot;ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)&quot;</sub></td>
-<td align="right"><b>13,431</b></td>
-<td align="right">2,033</td>
+<td align="right"><b>13,448</b></td>
+<td align="right">2,037</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/tiann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiann/iDroid"><b>tiann/iDroid</b></a><br><sub>Open an app. You&#39;re in iOS.</sub></td>
+<td align="right"><b>12,612</b></td>
+<td align="right">1,368</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/guoyww.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guoyww/AnimateDiff"><b>guoyww/AnimateDiff</b></a><br><sub>Official implementation of AnimateDiff.</sub></td>
-<td align="right"><b>12,307</b></td>
+<td align="right"><b>12,308</b></td>
 <td align="right">1,117</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/Sjj1024.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sjj1024/PakePlus-Android"><b>Sjj1024/PakePlus-Android</b></a><br><sub>Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/V…</sub></td>
-<td align="right"><b>11,631</b></td>
-<td align="right">7,907</td>
+<td align="right"><b>11,656</b></td>
+<td align="right">7,928</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/yujincheng08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yujincheng08/BiliRoaming"><b>yujincheng08/BiliRoaming</b></a> <sub>archived</sub><br><sub>哔哩漫游，解除B站客户端番剧区域限制的Xposed模块，并且提供其他小功能。An Xposed module that unblocks bangumi area limit of BILIBILI with miscellaneous…</sub></td>
-<td align="right"><b>11,507</b></td>
-<td align="right">776</td>
+<td align="right"><b>11,506</b></td>
+<td align="right">775</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/stylus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stylus/stylus"><b>stylus/stylus</b></a><br><sub>Expressive, robust, feature-rich CSS language built for nodejs</sub></td>
-<td align="right"><b>11,316</b></td>
+<td align="right"><b>11,317</b></td>
 <td align="right">1,140</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/Sjj1024.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sjj1024/PakePlus-iOS"><b>Sjj1024/PakePlus-iOS</b></a><br><sub>Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/V…</sub></td>
-<td align="right"><b>10,915</b></td>
-<td align="right">7,907</td>
+<td align="right"><b>10,942</b></td>
+<td align="right">7,929</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/roboticcam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roboticcam/machine-learning-notes"><b>roboticcam/machine-learning-notes</b></a><br><sub>My continuously updated Machine Learning, Probabilistic Models and Deep Learning notes and demos (2000+ slides) 我不间断更新的…</sub></td>
 <td align="right"><b>10,393</b></td>
 <td align="right">1,817</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/tiann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiann/iDroid"><b>tiann/iDroid</b></a><br><sub>Open an app. You&#39;re in iOS.</sub></td>
-<td align="right"><b>10,317</b></td>
-<td align="right">1,102</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -732,19 +732,19 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 39 | ████████ | 579k | #3 <a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a> |
+| Python | 39 | ████████ | 580k | #3 <a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a> |
 | No language detected | 10 | ██ | 162k | #1 <a href="https://github.com/Anduin2017/HowToCook">Anduin2017/HowToCook</a> |
 | JavaScript | 9 | █▉ | 209k | #2 <a href="https://github.com/louislam/uptime-kuma">louislam/uptime-kuma</a> |
 | Go | 7 | █▍ | 63k | #9 <a href="https://github.com/1Panel-dev/1Panel">1Panel-dev/1Panel</a> |
-| C++ | 7 | █▍ | 38k | #30 <a href="https://github.com/tiann/iDroid">tiann/iDroid</a> |
-| Jupyter Notebook | 6 | █▎ | 31k | #29 <a href="https://github.com/roboticcam/machine-learning-notes">roboticcam/machine-learning-notes</a> |
+| C++ | 7 | █▍ | 41k | #24 <a href="https://github.com/tiann/iDroid">tiann/iDroid</a> |
+| Jupyter Notebook | 6 | █▎ | 31k | #30 <a href="https://github.com/roboticcam/machine-learning-notes">roboticcam/machine-learning-notes</a> |
 | TypeScript | 4 | ▉ | 37k | #12 <a href="https://github.com/louislam/dockge">louislam/dockge</a> |
 | Kotlin | 3 | ▋ | 40k | #15 <a href="https://github.com/tiann/KernelSU">tiann/KernelSU</a> |
 | Rust | 3 | ▋ | 21k | #32 <a href="https://github.com/ccfddl/ccf-deadlines">ccfddl/ccf-deadlines</a> |
 | Java | 3 | ▋ | 10k | #57 <a href="https://github.com/tiann/epic">tiann/epic</a> |
-| Swift | 2 | ▍ | 15k | #28 <a href="https://github.com/Sjj1024/PakePlus-iOS">Sjj1024/PakePlus-iOS</a> |
+| Swift | 2 | ▍ | 15k | #29 <a href="https://github.com/Sjj1024/PakePlus-iOS">Sjj1024/PakePlus-iOS</a> |
 | HTML | 1 | ▎ | 17k | #19 <a href="https://github.com/Sjj1024/PakePlus">Sjj1024/PakePlus</a> |
-| Lua | 1 | ▎ | 12k | #25 <a href="https://github.com/Sjj1024/PakePlus-Android">Sjj1024/PakePlus-Android</a> |
+| Lua | 1 | ▎ | 12k | #26 <a href="https://github.com/Sjj1024/PakePlus-Android">Sjj1024/PakePlus-Android</a> |
 | CSS | 1 | ▎ | 8.6k | #34 <a href="https://github.com/simeydotme/pokemon-cards-css">simeydotme/pokemon-cards-css</a> |
 | PHP | 1 | ▎ | 8.3k | #36 <a href="https://github.com/opencart/opencart">opencart/opencart</a> |
 | Vue | 1 | ▎ | 5.0k | #50 <a href="https://github.com/labex-labs/python-cheatsheet">labex-labs/python-cheatsheet</a> |

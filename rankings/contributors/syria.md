@@ -44,21 +44,21 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/zaher"><img src="https://avatars.githubusercontent.com/u/287490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zaher"><b>Zaher Dirkey</b></a><br><sub>&#64;zaher · 96 followers</sub></td>
+<td align="right"><b>1,250</b></td>
+<td align="right">1,240</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/amurru"><img src="https://avatars.githubusercontent.com/u/680105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amurru"><b>Ammar Zerouk</b></a><br><sub>&#64;amurru · 52 followers</sub></td>
 <td align="right"><b>1,162</b></td>
 <td align="right">911</td>
 <td align="right">135</td>
 <td align="right">0</td>
 <td align="right">90</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/zaher"><img src="https://avatars.githubusercontent.com/u/287490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zaher"><b>Zaher Dirkey</b></a><br><sub>&#64;zaher · 96 followers</sub></td>
-<td align="right"><b>1,151</b></td>
-<td align="right">1,139</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -323,21 +323,21 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/muhammedelsami"><img src="https://avatars.githubusercontent.com/u/69201829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammedelsami"><b>Muhammed Elşami</b></a><br><sub>&#64;muhammedelsami · 102 followers</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">113</td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/jamilhelal37"><img src="https://avatars.githubusercontent.com/u/239214190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamilhelal37"><b>Jamil Helal</b></a><br><sub>&#64;jamilhelal37 · 361 followers</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">92</td>
 <td align="right">24</td>
 <td align="right">1</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/muhammedelsami"><img src="https://avatars.githubusercontent.com/u/69201829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammedelsami"><b>Muhammed Elşami</b></a><br><sub>&#64;muhammedelsami · 102 followers</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">108</td>
-<td align="right">13</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -450,8 +450,8 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/AmroDarwiesh"><img src="https://avatars.githubusercontent.com/u/242942188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmroDarwiesh"><b>Amro darwiesh</b></a><br><sub>&#64;AmroDarwiesh · 0 followers</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">41</td>
+<td align="right"><b>72</b></td>
+<td align="right">40</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/Khalil-M-Khalil"><img src="https://avatars.githubusercontent.com/u/172284383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khalil-M-Khalil"><b>Khalil Mohammad Khalil</b></a><br><sub>&#64;Khalil-M-Khalil · 1 followers</sub></td>
+<td><a href="https://github.com/Khalil-M-Khalil"><img src="https://avatars.githubusercontent.com/u/172284383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khalil-M-Khalil"><b>Khalil Mohammad Khalil</b></a><br><sub>&#64;Khalil-M-Khalil · 2 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">13</td>
 <td align="right">4</td>
@@ -961,7 +961,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Abdo](https://github.com/abdnh) <sub>&#64;abdnh</sub> | **326** | #1 |
-| 🥈 | [Ammar Zerouk](https://github.com/amurru) <sub>&#64;amurru</sub> | **135** | #3 |
+| 🥈 | [Ammar Zerouk](https://github.com/amurru) <sub>&#64;amurru</sub> | **135** | #4 |
 | 🥉 | [kais alafef](https://github.com/Kaisalafef) <sub>&#64;Kaisalafef</sub> | **132** | #7 |
 | 4 | [Owais&#95;Ab](https://github.com/owais8-eng) <sub>&#64;owais8-eng</sub> | **127** | #21 |
 | 5 | [Ahmad Kharfan](https://github.com/AhmadKharfan) <sub>&#64;AhmadKharfan</sub> | **118** | #5 |
@@ -997,14 +997,14 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Abdo](https://github.com/abdnh) <sub>&#64;abdnh</sub> | **327** | #1 |
-| 🥈 | [Ammar Zerouk](https://github.com/amurru) <sub>&#64;amurru</sub> | **90** | #3 |
+| 🥈 | [Ammar Zerouk](https://github.com/amurru) <sub>&#64;amurru</sub> | **90** | #4 |
 | 🥉 | [Mouayad Alhamwi](https://github.com/DMouayad) <sub>&#64;DMouayad</sub> | **19** | #14 |
 | 4 | [Ward Nakchbandi (Cosmic Fusion) (Cosmo)](https://github.com/CosmicFusion) <sub>&#64;CosmicFusion</sub> | **15** | #65 |
 | 5 | [asadeisa](https://github.com/asadeisa) <sub>&#64;asadeisa</sub> | **12** | #27 |
 | 6 | [Ammar Alakkad](https://github.com/AmmarCodes) <sub>&#64;AmmarCodes</sub> | **8** | #10 |
 | 7 | [Mohamad Bashir](https://github.com/moh-bash) <sub>&#64;moh-bash</sub> | **5** | #11 |
-| 8 | [Jamil Helal](https://github.com/jamilhelal37) <sub>&#64;jamilhelal37</sub> | **5** | #34 |
-| 9 | [Zaher Dirkey](https://github.com/zaher) <sub>&#64;zaher</sub> | **4** | #4 |
+| 8 | [Jamil Helal](https://github.com/jamilhelal37) <sub>&#64;jamilhelal37</sub> | **5** | #35 |
+| 9 | [Zaher Dirkey](https://github.com/zaher) <sub>&#64;zaher</sub> | **4** | #3 |
 | 10 | [Ahmed Al-Nassif](https://github.com/ahmed-alnassif) <sub>&#64;ahmed-alnassif</sub> | **4** | #6 |
 
 </details>
@@ -1013,7 +1013,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 1,035 discovered developers (882 awaiting measurement).
+- **Measured:** 153 of 1,278 discovered developers (1,125 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 136 in round 1.

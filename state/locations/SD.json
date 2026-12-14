@@ -6,9 +6,9 @@
 "terms": {"count":106,"fingerprint":"106:55b1c1e1"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Sudan","kind":"users","queue":[{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:09:50.399Z","stats":{"splits":26,"leaves":26,"pages":34}},
+"active": {"term":"Sudan","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:09:50.399Z","stats":{"splits":27,"leaves":26,"pages":39}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":60,"pages":34,"accounts":608},
+"stats": {"requests":66,"pages":39,"accounts":858},
 "updatedAt": "2026-11-24T01:09:50.399Z"
 }

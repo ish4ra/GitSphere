@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/umicom-foundation"><img src="https://avatars.githubusercontent.com/u/97194982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umicom-foundation"><b>Umicom Foundation</b></a><br><sub>&#64;umicom-foundation</sub></td>
-<td align="right"><b>67</b></td>
+<td align="right"><b>69</b></td>
 <td align="right">416</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/lukawarren"><img src="https://avatars.githubusercontent.com/u/24510135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukawarren"><b>Luka Warren</b></a><br><sub>&#64;lukawarren</sub></td>
-<td align="right"><b>15</b></td>
+<td align="right"><b>14</b></td>
 <td align="right">16</td>
 <td><sub>Isle of Man</sub></td>
 </tr>

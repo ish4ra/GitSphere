@@ -433,7 +433,7 @@
 <td align="right">46</td>
 <td><a href="https://github.com/r4yb3l"><img src="https://avatars.githubusercontent.com/u/108087778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r4yb3l"><b>Raybel Hernández</b></a><br><sub>&#64;r4yb3l · 2 followers</sub></td>
 <td align="right"><b>103</b></td>
-<td align="right">44</td>
+<td align="right">43</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -558,11 +558,11 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/JezerM"><img src="https://avatars.githubusercontent.com/u/59768785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JezerM"><b>Jezer Mejía</b></a><br><sub>&#64;JezerM · 76 followers</sub></td>
-<td align="right"><b>50</b></td>
+<td align="right"><b>49</b></td>
 <td align="right">46</td>
 <td align="right">1</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">61</td>

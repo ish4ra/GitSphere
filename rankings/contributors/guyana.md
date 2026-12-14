@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/sandogeorge"><img src="https://avatars.githubusercontent.com/u/4146600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandogeorge"><b>Sando George</b></a><br><sub>&#64;sandogeorge · 16 followers</sub></td>
-<td align="right"><b>1,285</b></td>
-<td align="right">769</td>
+<td align="right"><b>1,275</b></td>
+<td align="right">759</td>
 <td align="right">516</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/pr0bhal14"><img src="https://avatars.githubusercontent.com/u/177406251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pr0bhal14"><b>haley (w2i)</b></a><br><sub>&#64;pr0bhal14 · 142 followers</sub></td>
+<td><a href="https://github.com/pr0bhal14"><img src="https://avatars.githubusercontent.com/u/177406251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pr0bhal14"><b>haley (w2i)</b></a><br><sub>&#64;pr0bhal14 · 141 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td align="right">0</td>

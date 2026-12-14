@@ -278,9 +278,9 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/yjot-dev"><img src="https://avatars.githubusercontent.com/u/65629345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yjot-dev"><b>YASSER ORTIZ T.</b></a><br><sub>&#64;yjot-dev · 124 followers</sub></td>
-<td align="right"><b>299</b></td>
-<td align="right">299</td>
+<td><a href="https://github.com/yjot-dev"><img src="https://avatars.githubusercontent.com/u/65629345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yjot-dev"><b>YASSER ORTIZ T.</b></a><br><sub>&#64;yjot-dev · 127 followers</sub></td>
+<td align="right"><b>288</b></td>
+<td align="right">288</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -692,6 +692,15 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/TaurusOmar"><img src="https://avatars.githubusercontent.com/u/72287837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaurusOmar"><b>Omar Salazar</b></a><br><sub>&#64;TaurusOmar · 108 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/Jonathan7796"><img src="https://avatars.githubusercontent.com/u/100304999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jonathan7796"><b>Jonathan Catota</b></a><br><sub>&#64;Jonathan7796 · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
@@ -700,22 +709,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/LuisVicenteGuzmanFreire"><img src="https://avatars.githubusercontent.com/u/79119563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisVicenteGuzmanFreire"><b>Luis Vicente Guzman Freire</b></a><br><sub>&#64;LuisVicenteGuzmanFreire · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><a href="https://github.com/TaurusOmar"><img src="https://avatars.githubusercontent.com/u/72287837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaurusOmar"><b>Omar Salazar</b></a><br><sub>&#64;TaurusOmar · 108 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">78</td>

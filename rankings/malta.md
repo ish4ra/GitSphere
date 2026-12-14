@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/free-for-dev"><b>ripienaar/free-for-dev</b></a><br><sub>A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev</sub></td>
-<td align="right"><b>145,416</b></td>
-<td align="right">15,791</td>
+<td align="right"><b>145,543</b></td>
+<td align="right">15,807</td>
 <td>HTML</td>
 </tr>
 <tr>

@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/maxwellito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxwellito/vivus"><b>maxwellito/vivus</b></a><br><sub>JavaScript library to make drawing animation on SVG</sub></td>
-<td align="right"><b>15,507</b></td>
-<td align="right">1,127</td>
+<td align="right"><b>15,509</b></td>
+<td align="right">1,128</td>
 <td>JavaScript</td>
 </tr>
 <tr>

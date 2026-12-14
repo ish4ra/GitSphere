@@ -6,9 +6,9 @@
 "terms": {"count":170,"fingerprint":"170:4621dd9a"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Vietnam","kind":"users","queue":[{"metric":[24,47],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:24:45.038Z","stats":{"splits":22,"leaves":21,"pages":38}},
+"active": {"term":"Vietnam","kind":"users","queue":[{"metric":[24,47],"created":null,"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:24:45.038Z","stats":{"splits":22,"leaves":21,"pages":42}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":60,"pages":38,"accounts":962},
+"stats": {"requests":64,"pages":42,"accounts":1162},
 "updatedAt": "2026-11-24T21:24:45.038Z"
 }

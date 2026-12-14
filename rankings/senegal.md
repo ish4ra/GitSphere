@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 663</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 911</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/iib0011.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iib0011/omni-tools"><b>iib0011/omni-tools</b></a><br><sub>Self-hosted collection of powerful web-based tools for everyday tasks. No ads, no tracking, just fast, accessible utili…</sub></td>
-<td align="right"><b>10,895</b></td>
-<td align="right">794</td>
+<td align="right"><b>10,900</b></td>
+<td align="right">796</td>
 <td>TypeScript</td>
 </tr>
 <tr>

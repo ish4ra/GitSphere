@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../cocos-keeling-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 7</sub></a> | <a href="../developers/cocos-keeling-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 3</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 1</sub> |
+| <a href="../cocos-keeling-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 36</sub></a> | <a href="../developers/cocos-keeling-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 3</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 1</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/rohwid"><img src="https://avatars.githubusercontent.com/u/9447439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohwid"><b>Rohman Widiyanto</b></a><br><sub>&#64;rohwid · 147 followers</sub></td>
+<td><a href="https://github.com/rohwid"><img src="https://avatars.githubusercontent.com/u/9447439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohwid"><b>Rohman Widiyanto</b></a><br><sub>&#64;rohwid · 146 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

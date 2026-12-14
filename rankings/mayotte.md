@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 62</sub> | <a href="./developers/mayotte.md">👥<br><sub>Developers</sub><br><sub>🟡 66</sub></a> | <a href="./contributors/mayotte.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 71</sub> | <a href="./developers/mayotte.md">👥<br><sub>Developers</sub><br><sub>🟡 66</sub></a> | <a href="./contributors/mayotte.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>62</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;49 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/YT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>71</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;49 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/YT.json">JSON</a>
 
 </div>
 
@@ -346,111 +346,174 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/shamounni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shamounni/Keyminder"><b>shamounni/Keyminder</b></a><br><sub>Reminder display program, very intuitive, designed to adapt to a new desktop keys commands. TWM (Tiling Windows Manager…</sub></td>
+<td><img src="https://github.com/nuthered.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuthered/behavior-769"><b>nuthered/behavior-769</b></a><br><sub>Age success ground he.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/sirel976ent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirel976ent/maecha-vow-vow"><b>sirel976ent/maecha-vow-vow</b></a><br><sub>BD Webtoon — Maecha VowVow (Le Courage d&#39;Amina + Le Ciel Bleu de Mayotte)</sub></td>
+<td><img src="https://github.com/nuthered.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuthered/contrib-pool-1-849"><b>nuthered/contrib-pool-1-849</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/spartapidoras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spartapidoras/spartapidoras"><b>spartapidoras/spartapidoras</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/nuthered.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuthered/contrib-pool-2-312"><b>nuthered/contrib-pool-2-312</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/ssrb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssrb/alternator-fem-webapp"><b>ssrb/alternator-fem-webapp</b></a><br><sub>Finite element analysis of an alternator in your web browser</sub></td>
+<td><img src="https://github.com/nuthered.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuthered/everything-588"><b>nuthered/everything-588</b></a><br><sub>Thousand player rule because rather instead.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>TypeScript</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/ssrb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssrb/Blender"><b>ssrb/Blender</b></a><br><sub>Blender</sub></td>
+<td><img src="https://github.com/nuthered.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuthered/holslalala"><b>nuthered/holslalala</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>C</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/ssrb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssrb/blender-addons-contrib"><b>ssrb/blender-addons-contrib</b></a></td>
+<td><img src="https://github.com/nuthered.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuthered/however-158"><b>nuthered/however-158</b></a><br><sub>Age national letter parent sign subject about.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/ssrb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssrb/ChilliPowerBoard"><b>ssrb/ChilliPowerBoard</b></a><br><sub>A smart power board firmware for AVR/Arduino based on Bitlash</sub></td>
+<td><img src="https://github.com/nuthered.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuthered/represent-760"><b>nuthered/represent-760</b></a><br><sub>Approach head glass personal.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Arduino</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/ssrb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssrb/ssrb.github.io"><b>ssrb/ssrb.github.io</b></a><br><sub>My blog</sub></td>
+<td><img src="https://github.com/nuthered.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuthered/tambphidean"><b>nuthered/tambphidean</b></a><br><sub>Profile README</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/tadjiddine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tadjiddine/275961"><b>tadjiddine/275961</b></a></td>
+<td><img src="https://github.com/nuthered.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuthered/whether-962"><b>nuthered/whether-962</b></a><br><sub>It smile sister event.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/shamounni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shamounni/Keyminder"><b>shamounni/Keyminder</b></a><br><sub>Reminder display program, very intuitive, designed to adapt to a new desktop keys commands. TWM (Tiling Windows Manager…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/sirel976ent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirel976ent/maecha-vow-vow"><b>sirel976ent/maecha-vow-vow</b></a><br><sub>BD Webtoon — Maecha VowVow (Le Courage d&#39;Amina + Le Ciel Bleu de Mayotte)</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/spartapidoras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spartapidoras/spartapidoras"><b>spartapidoras/spartapidoras</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/ssrb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssrb/alternator-fem-webapp"><b>ssrb/alternator-fem-webapp</b></a><br><sub>Finite element analysis of an alternator in your web browser</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/ssrb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssrb/Blender"><b>ssrb/Blender</b></a><br><sub>Blender</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/ssrb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssrb/blender-addons-contrib"><b>ssrb/blender-addons-contrib</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/ssrb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssrb/ChilliPowerBoard"><b>ssrb/ChilliPowerBoard</b></a><br><sub>A smart power board firmware for AVR/Arduino based on Bitlash</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Arduino</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/ssrb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssrb/ssrb.github.io"><b>ssrb/ssrb.github.io</b></a><br><sub>My blog</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/tadjiddine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tadjiddine/275961"><b>tadjiddine/275961</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/TechNerdSam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TechNerdSam/silver-octo-disco"><b>TechNerdSam/silver-octo-disco</b></a><br><sub>1er plateforme mondiale gratuite de Ruqyah FVC proposé par Samyn-Antoy ABASSE.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Thanane15M.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thanane15M/telegram-agent-router"><b>Thanane15M/telegram-agent-router</b></a><br><sub>Multi-agent Telegram bot architecture with PostgreSQL-native state. Claude Skill.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PLpgSQL</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Tilin-apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tilin-apps/Tilinder"><b>Tilin-apps/Tilinder</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">68</td>
 <td><img src="https://github.com/tuthur9A.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuthur9A/aggregatorvue"><b>tuthur9A/aggregatorvue</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">69</td>
 <td><img src="https://github.com/vyctoriamarillac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vyctoriamarillac/vyctoriamarillac"><b>vyctoriamarillac/vyctoriamarillac</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">70</td>
 <td><img src="https://github.com/w6srgsssbs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w6srgsssbs-ai/portailV3"><b>w6srgsssbs-ai/portailV3</b></a><br><sub>Portail de Mayotte Digital Press</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">71</td>
 <td><img src="https://github.com/ysirus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ysirus/sayna-Commentinternetfonctionne-Entrainementnternet"><b>ysirus/sayna-Commentinternetfonctionne-Entrainementnternet</b></a><br><sub>Entraînement sur les bases d’internet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -462,26 +525,26 @@
 ## 🧩 By language
 
 <details>
-<summary><b>16 languages</b> — led by No language detected (22 repositories)</summary>
+<summary><b>16 languages</b> — led by No language detected (31 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 22 | ████████ | 7 | #3 <a href="https://github.com/nuthered/contrib-pool-3-984">nuthered/contrib-pool-3-984</a> |
-| HTML | 11 | ████ | 5 | #6 <a href="https://github.com/beeraw/beeraw-hex">beeraw/beeraw-hex</a> |
-| JavaScript | 5 | █▉ | 1 | #10 <a href="https://github.com/bacardeveloper/BOTPREF">bacardeveloper/BOTPREF</a> |
-| TypeScript | 4 | █▌ | 19 | #1 <a href="https://github.com/ssrb/mega-structure">ssrb/mega-structure</a> |
-| C++ | 3 | █▏ | 3 | #5 <a href="https://github.com/ssrb/mpitb">ssrb/mpitb</a> |
-| Python | 3 | █▏ | 0 | #22 <a href="https://github.com/ardani37/hetsi">ardani37/hetsi</a> |
-| PHP | 2 | ▊ | 4 | #4 <a href="https://github.com/nykopol/gpsd-client">nykopol/gpsd-client</a> |
-| C | 2 | ▊ | 1 | #14 <a href="https://github.com/ssrb/ArduJoypadsToHID">ssrb/ArduJoypadsToHID</a> |
-| CSS | 2 | ▊ | 1 | #12 <a href="https://github.com/Kavu-Dechet/Kavu-Front">Kavu-Dechet/Kavu-Front</a> |
-| Ruby | 2 | ▊ | 0 | #21 <a href="https://github.com/anniou21/blog">anniou21/blog</a> |
-| Verilog | 1 | ▍ | 7 | #2 <a href="https://github.com/ssrb/minimig">ssrb/minimig</a> |
-| OCaml | 1 | ▍ | 1 | #16 <a href="https://github.com/ssrb/tigerlang">ssrb/tigerlang</a> |
-| Arduino | 1 | ▍ | 0 | #53 <a href="https://github.com/ssrb/ChilliPowerBoard">ssrb/ChilliPowerBoard</a> |
-| PLpgSQL | 1 | ▍ | 0 | #57 <a href="https://github.com/Thanane15M/telegram-agent-router">Thanane15M/telegram-agent-router</a> |
-| R | 1 | ▍ | 0 | #33 <a href="https://github.com/Gepomay/petit_duc">Gepomay/petit&#95;duc</a> |
-| Vue | 1 | ▍ | 0 | #59 <a href="https://github.com/tuthur9A/aggregatorvue">tuthur9A/aggregatorvue</a> |
+| No language detected | 31 | ████████ | 7 | #3 <a href="https://github.com/nuthered/contrib-pool-3-984">nuthered/contrib-pool-3-984</a> |
+| HTML | 11 | ██▉ | 5 | #6 <a href="https://github.com/beeraw/beeraw-hex">beeraw/beeraw-hex</a> |
+| JavaScript | 5 | █▎ | 1 | #10 <a href="https://github.com/bacardeveloper/BOTPREF">bacardeveloper/BOTPREF</a> |
+| TypeScript | 4 | █ | 19 | #1 <a href="https://github.com/ssrb/mega-structure">ssrb/mega-structure</a> |
+| C++ | 3 | ▊ | 3 | #5 <a href="https://github.com/ssrb/mpitb">ssrb/mpitb</a> |
+| Python | 3 | ▊ | 0 | #22 <a href="https://github.com/ardani37/hetsi">ardani37/hetsi</a> |
+| PHP | 2 | ▌ | 4 | #4 <a href="https://github.com/nykopol/gpsd-client">nykopol/gpsd-client</a> |
+| C | 2 | ▌ | 1 | #14 <a href="https://github.com/ssrb/ArduJoypadsToHID">ssrb/ArduJoypadsToHID</a> |
+| CSS | 2 | ▌ | 1 | #12 <a href="https://github.com/Kavu-Dechet/Kavu-Front">Kavu-Dechet/Kavu-Front</a> |
+| Ruby | 2 | ▌ | 0 | #21 <a href="https://github.com/anniou21/blog">anniou21/blog</a> |
+| Verilog | 1 | ▎ | 7 | #2 <a href="https://github.com/ssrb/minimig">ssrb/minimig</a> |
+| OCaml | 1 | ▎ | 1 | #16 <a href="https://github.com/ssrb/tigerlang">ssrb/tigerlang</a> |
+| Arduino | 1 | ▎ | 0 | #62 <a href="https://github.com/ssrb/ChilliPowerBoard">ssrb/ChilliPowerBoard</a> |
+| PLpgSQL | 1 | ▎ | 0 | #66 <a href="https://github.com/Thanane15M/telegram-agent-router">Thanane15M/telegram-agent-router</a> |
+| R | 1 | ▎ | 0 | #33 <a href="https://github.com/Gepomay/petit_duc">Gepomay/petit&#95;duc</a> |
+| Vue | 1 | ▎ | 0 | #68 <a href="https://github.com/tuthur9A/aggregatorvue">tuthur9A/aggregatorvue</a> |
 
 </details>
 
@@ -490,8 +553,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 62 attributed candidates are tracked.
-- 51 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 71 attributed candidates are tracked.
+- 50 multi-repository owners are queued for expansion.
 - **Location discovery:** term 29 of 56 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

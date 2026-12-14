@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/Mohamed-Beirouk"><img src="https://avatars.githubusercontent.com/u/77806015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-Beirouk"><b>Mohamed Mohamed Beirouk</b></a><br><sub>&#64;Mohamed-Beirouk</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/medbbh"><img src="https://avatars.githubusercontent.com/u/97317844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medbbh"><b>Mohamed babah</b></a><br><sub>&#64;medbbh</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Nouakchott-Mauritania</sub></td>
 </tr>
 <tr>

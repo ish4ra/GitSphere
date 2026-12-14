@@ -197,9 +197,9 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/slash3b"><img src="https://avatars.githubusercontent.com/u/3269573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slash3b"><b>ilya</b></a><br><sub>&#64;slash3b · 72 followers</sub></td>
-<td align="right"><b>408</b></td>
-<td align="right">383</td>
+<td><a href="https://github.com/slash3b"><img src="https://avatars.githubusercontent.com/u/3269573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slash3b"><b>ilya</b></a><br><sub>&#64;slash3b · 71 followers</sub></td>
+<td align="right"><b>412</b></td>
+<td align="right">387</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>

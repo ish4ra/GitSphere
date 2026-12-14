@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/deniscerri"><img src="https://avatars.githubusercontent.com/u/64997243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deniscerri"><b>Denis Çerri</b></a><br><sub>&#64;deniscerri</sub></td>
-<td align="right"><b>752</b></td>
+<td align="right"><b>753</b></td>
 <td align="right">29</td>
 <td><sub>Albania</sub></td>
 </tr>

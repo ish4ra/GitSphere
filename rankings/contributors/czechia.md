@@ -675,10 +675,10 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/jnv"><img src="https://avatars.githubusercontent.com/u/616767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jnv"><b>Jan Vlnas</b></a><br><sub>&#64;jnv · 255 followers</sub></td>
-<td align="right"><b>770</b></td>
-<td align="right">649</td>
-<td align="right">74</td>
-<td align="right">34</td>
+<td align="right"><b>774</b></td>
+<td align="right">646</td>
+<td align="right">79</td>
+<td align="right">35</td>
 <td align="right">3</td>
 </tr>
 <tr>
@@ -940,10 +940,10 @@
 | 104 | [Jan Procházka](https://github.com/jprochazk) <sub>&#64;jprochazk</sub> | **411** | 289 | 49 | 26 | 33 |
 | 105 | [Petr Marek](https://github.com/mreq) <sub>&#64;mreq</sub> | **397** | 343 | 23 | 30 | 1 |
 | 106 | [Ondra Kupka](https://github.com/tchap) <sub>&#64;tchap</sub> | **394** | 142 | 172 | 60 | 2 |
-| 107 | [Instafluff](https://github.com/instafluff) <sub>&#64;instafluff</sub> | **364** | 359 | 1 | 0 | 1 |
+| 107 | [Instafluff](https://github.com/instafluff) <sub>&#64;instafluff</sub> | **365** | 360 | 1 | 0 | 1 |
 | 108 | [František Milt](https://github.com/TheLazyTomcat) <sub>&#64;TheLazyTomcat</sub> | **361** | 336 | 0 | 0 | 0 |
 | 109 | [Filip Troníček](https://github.com/filiptronicek) <sub>&#64;filiptronicek</sub> | **355** | 267 | 50 | 20 | 7 |
-| 110 | [Tomas Petricek](https://github.com/tpetricek) <sub>&#64;tpetricek</sub> | **342** | 337 | 0 | 0 | 2 |
+| 110 | [Tomas Petricek](https://github.com/tpetricek) <sub>&#64;tpetricek</sub> | **339** | 334 | 0 | 0 | 2 |
 | 111 | [Filip Hracek](https://github.com/filiph) <sub>&#64;filiph</sub> | **339** | 294 | 2 | 0 | 32 |
 | 112 | [Jan Kuča](https://github.com/jankuca) <sub>&#64;jankuca</sub> | **310** | 259 | 47 | 1 | 0 |
 | 113 | [Josef Pospíšil](https://github.com/pepe) <sub>&#64;pepe</sub> | **307** | 130 | 14 | 146 | 5 |
@@ -989,8 +989,8 @@
 | 153 | [Tomáš Hübelbauer](https://github.com/TomasHubelbauer) <sub>&#64;TomasHubelbauer</sub> | **71** | 35 | 8 | 1 | 16 |
 | 154 | [Honza Bittner](https://github.com/tenhobi) <sub>&#64;tenhobi</sub> | **70** | 30 | 10 | 23 | 5 |
 | 155 | [Alex Devero](https://github.com/alexdevero) <sub>&#64;alexdevero</sub> | **67** | 62 | 0 | 0 | 0 |
-| 156 | [Václav Dohnal](https://github.com/illagrenan) <sub>&#64;illagrenan</sub> | **61** | 55 | 5 | 1 | 0 |
-| 157 | [Josef](https://github.com/vacekj) <sub>&#64;vacekj</sub> | **61** | 40 | 4 | 0 | 4 |
+| 156 | [Josef](https://github.com/vacekj) <sub>&#64;vacekj</sub> | **62** | 40 | 4 | 0 | 4 |
+| 157 | [Václav Dohnal](https://github.com/illagrenan) <sub>&#64;illagrenan</sub> | **61** | 55 | 5 | 1 | 0 |
 | 158 | [Jonathas Ribeiro](https://github.com/jonathas) <sub>&#64;jonathas</sub> | **60** | 57 | 0 | 1 | 0 |
 | 159 | [Jirka Pinkas](https://github.com/jirkapinkas) <sub>&#64;jirkapinkas</sub> | **59** | 52 | 4 | 0 | 0 |
 | 160 | [Aleš Najmann](https://github.com/littleli) <sub>&#64;littleli</sub> | **57** | 39 | 6 | 0 | 2 |

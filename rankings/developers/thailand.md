@@ -807,24 +807,24 @@
 | 173 | [Martin Rue](https://github.com/martinrue) <sub>&#64;martinrue</sub> | **150** | 46 | <sub>Bangkok</sub> |
 | 174 | [Unnawut Leepaisalsuwanna](https://github.com/unnawut) <sub>&#64;unnawut</sub> | **150** | 46 | <sub>Bangkok, Thailand</sub> |
 | 175 | [Ches Martin](https://github.com/ches) <sub>&#64;ches</sub> | **149** | 101 | <sub>Bangkok, Thailand</sub> |
-| 176 | [KhunWebDevelop](https://github.com/KhunKyawTunwin) <sub>&#64;KhunKyawTunwin</sub> | **148** | 57 | <sub>Thailand</sub> |
-| 177 | [Jorin](https://github.com/jorinvo) <sub>&#64;jorinvo</sub> | **148** | 45 | <sub>Bangkok, Thailand</sub> |
-| 178 | [Sudo](https://github.com/sudoingX) <sub>&#64;sudoingX</sub> | **148** | 15 | <sub>Bangkok</sub> |
+| 176 | [Jorin](https://github.com/jorinvo) <sub>&#64;jorinvo</sub> | **148** | 45 | <sub>Bangkok, Thailand</sub> |
+| 177 | [Sudo](https://github.com/sudoingX) <sub>&#64;sudoingX</sub> | **148** | 15 | <sub>Bangkok</sub> |
+| 178 | [KhunWebDevelop](https://github.com/KhunKyawTunwin) <sub>&#64;KhunKyawTunwin</sub> | **147** | 57 | <sub>Thailand</sub> |
 | 179 | [Antoine Fourmy](https://github.com/afourmy) <sub>&#64;afourmy</sub> | **147** | 27 | <sub>Bangkok, Thailand</sub> |
 | 180 | [moggieuk](https://github.com/moggieuk) <sub>&#64;moggieuk</sub> | **147** | 17 | <sub>Thailand</sub> |
 | 181 | [Anuchit Chalothorn](https://github.com/anoochit) <sub>&#64;anoochit</sub> | **146** | 626 | <sub>Nakhon Ratchasima, Thailand</sub> |
-| 182 | [Kotchaphan Muangsan](https://github.com/WeRockStar) <sub>&#64;WeRockStar</sub> | **145** | 399 | <sub>Bangkok, Thailand</sub> |
-| 183 | [Monthira Chayabanjonglerd](https://github.com/mikkipastel) <sub>&#64;mikkipastel</sub> | **145** | 119 | <sub>Bangkok, Thailand</sub> |
-| 184 | [OCR-tech](https://github.com/OCR-tech) <sub>&#64;OCR-tech</sub> | **144** | 9 | <sub>Bangkok, Thailand</sub> |
+| 182 | [OCR-tech](https://github.com/OCR-tech) <sub>&#64;OCR-tech</sub> | **146** | 9 | <sub>Bangkok, Thailand</sub> |
+| 183 | [Kotchaphan Muangsan](https://github.com/WeRockStar) <sub>&#64;WeRockStar</sub> | **145** | 399 | <sub>Bangkok, Thailand</sub> |
+| 184 | [Monthira Chayabanjonglerd](https://github.com/mikkipastel) <sub>&#64;mikkipastel</sub> | **145** | 119 | <sub>Bangkok, Thailand</sub> |
 | 185 | [HRNPH](https://github.com/HRNPH) <sub>&#64;HRNPH</sub> | **143** | 161 | <sub>bangkok, Thailand</sub> |
-| 186 | [Borworntat Dendumrongkul](https://github.com/MasterIceZ) <sub>&#64;MasterIceZ</sub> | **143** | 117 | <sub>Rayong, Thailand</sub> |
+| 186 | [Erez Mazor](https://github.com/ezbz) <sub>&#64;ezbz</sub> | **143** | 51 | <sub>Thailand</sub> |
 | 187 | [1tpp](https://github.com/1tpp) <sub>&#64;1tpp</sub> | **143** | 0 | <sub>Bangkok, Thailand</sub> |
 | 188 | [Warodom Werapun](https://github.com/wwarodom) <sub>&#64;wwarodom</sub> | **142** | 159 | <sub>Phuket, Thailand</sub> |
-| 189 | [Erez Mazor](https://github.com/ezbz) <sub>&#64;ezbz</sub> | **142** | 51 | <sub>Thailand</sub> |
+| 189 | [Borworntat Dendumrongkul](https://github.com/MasterIceZ) <sub>&#64;MasterIceZ</sub> | **142** | 117 | <sub>Rayong, Thailand</sub> |
 | 190 | [Praparn Lungpoonlap](https://github.com/praparn) <sub>&#64;praparn</sub> | **141** | 89 | <sub>Bangkok Thailand</sub> |
 | 191 | [Norapat Buppodom](https://github.com/new5558) <sub>&#64;new5558</sub> | **141** | 71 | <sub>Bangkok, Thailand</sub> |
-| 192 | [Whaletrucker Reef](https://github.com/scutuatua-crypto) <sub>&#64;scutuatua-crypto</sub> | **140** | 39 | <sub>Koh tao Thailand</sub> |
-| 193 | [LongCat](https://github.com/pich4ya) <sub>&#64;pich4ya</sub> | **139** | 51 | <sub>Bangkok, Thailand</sub> |
+| 192 | [LongCat](https://github.com/pich4ya) <sub>&#64;pich4ya</sub> | **139** | 51 | <sub>Bangkok, Thailand</sub> |
+| 193 | [Whaletrucker Reef](https://github.com/scutuatua-crypto) <sub>&#64;scutuatua-crypto</sub> | **139** | 39 | <sub>Koh tao Thailand</sub> |
 | 194 | [Theeraphol Wattanavekin](https://github.com/parnurzeal) <sub>&#64;parnurzeal</sub> | **138** | 126 | <sub>Bangkok</sub> |
 | 195 | [Haiko Schol](https://github.com/haikoschol) <sub>&#64;haikoschol</sub> | **137** | 87 | <sub>Thailand</sub> |
 | 196 | [Kitpipat Jaritwong](https://github.com/Gusb3ll) <sub>&#64;Gusb3ll</sub> | **137** | 82 | <sub>Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 1,342 attributed developers are tracked; the cutoff is 35 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;331 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;332 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LC.json">JSON</a>
 
 </div>
 
@@ -402,325 +402,325 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><img src="https://github.com/YapengLang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YapengLang/tag_posts_parser"><b>YapengLang/tag&#95;posts&#95;parser</b></a><br><sub>Script to parse posts on tag piazza forum</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/UVLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UVLabs/tld-awesome-click-to-tweet"><b>UVLabs/tld-awesome-click-to-tweet</b></a> <sub>archived</sub><br><sub>A plugin to embed tweet intents directly into your posts after any paragraph you wish.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/bolt.fun-queue"><b>peakshift/bolt.fun-queue</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/webln-chatbot"><b>peakshift/webln-chatbot</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/bythos14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bythos14/VFPVector"><b>bythos14/VFPVector</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/nostr-relay"><b>peakshift/nostr-relay</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/SiyuLiu0329.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SiyuLiu0329/SiyuLiu0329.github.io"><b>SiyuLiu0329/SiyuLiu0329.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/uqleiguo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uqleiguo/reit6811"><b>uqleiguo/reit6811</b></a><br><sub>REIT6811 at UQ</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/UVLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UVLabs/dotNetUpdatify"><b>UVLabs/dotNetUpdatify</b></a><br><sub>Simple .Net Application Updater Written in VB.NET</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Visual Basic</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/UVLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UVLabs/themeisle-companion"><b>UVLabs/themeisle-companion</b></a><br><sub>Companion plugin for Zerif</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
+<td><img src="https://github.com/YapengLang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YapengLang/alignment-free-distance"><b>YapengLang/alignment-free-distance</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/Ad-vaith13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ad-vaith13/Music-Streaming-Db"><b>Ad-vaith13/Music-Streaming-Db</b></a><br><sub>Relational database for a music streaming app — full schema design, ER modelling, and SQL queries covering joins, aggre…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
 <td><img src="https://github.com/bBankert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bBankert/golang-playground"><b>bBankert/golang-playground</b></a><br><sub>Learning playground for golang</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><img src="https://github.com/bravetiger1964.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bravetiger1964/exam-app"><b>bravetiger1964/exam-app</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/bythos14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bythos14/GPUCoredumpDisable"><b>bythos14/GPUCoredumpDisable</b></a><br><sub>Enables GPU crash recovery functionality in the GPU driver</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><img src="https://github.com/bythos14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bythos14/vitaGL-pvrtc"><b>bythos14/vitaGL-pvrtc</b></a><br><sub>VitaGL sample 1 adjusted to use PVRTC</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Cameron-J-Baker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cameron-J-Baker/Baker_et_al_2023_Ani_Behav"><b>Cameron-J-Baker/Baker&#95;et&#95;al&#95;2023&#95;Ani&#95;Behav</b></a><br><sub>The supporting code from Baker et. al 2023 Long-term tracking reveals a dynamic crocodylian social system published in…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/CeSeT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CeSeT/et-voila"><b>CeSeT/et-voila</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Perl</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/easykingdom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/easykingdom/gadgets"><b>easykingdom/gadgets</b></a><br><sub>small gadgets of big usefulness</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/edwinkendra43-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edwinkendra43-dev/Kendra"><b>edwinkendra43-dev/Kendra</b></a><br><sub>Upcoming &amp; Project Management</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/elishagernemar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elishagernemar/elishagernemar"><b>elishagernemar/elishagernemar</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Felix-Frederick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Felix-Frederick/AboutFelix.md"><b>Felix-Frederick/AboutFelix.md</b></a><br><sub>This repository is a brief introduction on who I am.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/iamJesusHusbands.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamJesusHusbands/Todoey"><b>iamJesusHusbands/Todoey</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/imogene-code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imogene-code/Arts-website"><b>imogene-code/Arts-website</b></a><br><sub>business website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/jamalinks758.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamalinks758/AaliyahCarter"><b>jamalinks758/AaliyahCarter</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/JNB-Technology.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JNB-Technology/JNB-Ticket-Desktop-Client"><b>JNB-Technology/JNB-Ticket-Desktop-Client</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/KirbyXL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KirbyXL/Feebas"><b>KirbyXL/Feebas</b></a><br><sub>A tool for Pokemmo to keep track of the feebas tile</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/kisnam911.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kisnam911/teemd-releases"><b>kisnam911/teemd-releases</b></a><br><sub>Public download artifacts for the teemd desktop app.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/LoverlyAnthony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LoverlyAnthony/datasciencecoursera"><b>LoverlyAnthony/datasciencecoursera</b></a><br><sub>repo for data science course project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Mac-Nishiura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mac-Nishiura/mac-nishiura.github.io"><b>Mac-Nishiura/mac-nishiura.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/McKayWhight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/McKayWhight/COMP3702"><b>McKayWhight/COMP3702</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/OB-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OB-lab/PaternityPools"><b>OB-lab/PaternityPools</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/OB-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OB-lab/polygenic_architecture_of_adaptation_paper"><b>OB-lab/polygenic&#95;architecture&#95;of&#95;adaptation&#95;paper</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/oneshotproagressor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oneshotproagressor/oneshotproagressor"><b>oneshotproagressor/oneshotproagressor</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/ParthPatel51.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParthPatel51/myProject"><b>ParthPatel51/myProject</b></a><br><sub>First GitHub Repo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/academy"><b>peakshift/academy</b></a><br><sub>📚 Open source curriculum and material for Blockchain Programing Courses and Work Shops</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/boltfun-send-love"><b>peakshift/boltfun-send-love</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/browserless"><b>peakshift/browserless</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/btc-payer-website"><b>peakshift/btc-payer-website</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/cms-demo"><b>peakshift/cms-demo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/distora"><b>peakshift/distora</b></a><br><sub>Methods for audio distortion</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/ethereum-listener"><b>peakshift/ethereum-listener</b></a> <sub>archived</sub><br><sub>🔬 A service that watches for Ethereum transactions going to a specific address</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/peakshift-mobile"><b>peakshift/peakshift-mobile</b></a><br><sub>Framework for Peak Shift&#39;s Privacy Focused Mobile Apps</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/requirements-editor"><b>peakshift/requirements-editor</b></a><br><sub>📝A Requirements Editor to remove ambiguity when communicating work.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/vibecheckrs"><b>peakshift/vibecheckrs</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/whenscale"><b>peakshift/whenscale</b></a><br><sub>🤷♀️ when blockchain scale?</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Pierre-D-G.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pierre-D-G/Angular2-SimpleWebsite"><b>Pierre-D-G/Angular2-SimpleWebsite</b></a><br><sub>Simple Website made with Angular 2</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Pierre-D-G.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pierre-D-G/Blog-Static-Template"><b>Pierre-D-G/Blog-Static-Template</b></a><br><sub>Static Pages for my NodeBlog and RailsBlog Repositories</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -733,14 +733,14 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 22 | ████████ | 22 | #6 <a href="https://github.com/peakshift/awesome-ldk">peakshift/awesome-ldk</a> |
-| JavaScript | 12 | ████▍ | 55 | #2 <a href="https://github.com/destinydriven/cakephp-highcharts">destinydriven/cakephp-highcharts</a> |
 | TypeScript | 11 | ████ | 101 | #1 <a href="https://github.com/peakshift/bitcoin-ux">peakshift/bitcoin-ux</a> |
+| JavaScript | 11 | ████ | 55 | #2 <a href="https://github.com/destinydriven/cakephp-highcharts">destinydriven/cakephp-highcharts</a> |
 | PHP | 10 | ███▋ | 42 | #5 <a href="https://github.com/UVLabs/wordpress-plugin-boilerplate">UVLabs/wordpress-plugin-boilerplate</a> |
-| Python | 9 | ███▎ | 28 | #14 <a href="https://github.com/uqleiguo/NN-DBIM">uqleiguo/NN-DBIM</a> |
+| Python | 10 | ███▋ | 29 | #14 <a href="https://github.com/uqleiguo/NN-DBIM">uqleiguo/NN-DBIM</a> |
 | C | 6 | ██▏ | 18 | #12 <a href="https://github.com/bythos14/SceShaccCgExt">bythos14/SceShaccCgExt</a> |
-| HTML | 6 | ██▏ | 5 | #20 <a href="https://github.com/peakshift/bed.money">peakshift/bed.money</a> |
+| HTML | 5 | █▉ | 5 | #20 <a href="https://github.com/peakshift/bed.money">peakshift/bed.money</a> |
+| Jupyter Notebook | 4 | █▌ | 22 | #4 <a href="https://github.com/SiyuLiu0329/python-3d-image-augmentation">SiyuLiu0329/python-3d-image-augmentation</a> |
 | R | 4 | █▌ | 10 | #11 <a href="https://github.com/OB-lab/James_et_al._2021-MBE">OB-lab/James&#95;et&#95;al.&#95;2021-MBE</a> |
-| Jupyter Notebook | 3 | █▏ | 22 | #4 <a href="https://github.com/SiyuLiu0329/python-3d-image-augmentation">SiyuLiu0329/python-3d-image-augmentation</a> |
 | Swift | 2 | ▊ | 3 | #28 <a href="https://github.com/SiyuLiu0329/CoreData_Training_brian_voong">SiyuLiu0329/CoreData&#95;Training&#95;brian&#95;voo…</a> |
 | CSS | 2 | ▊ | 2 | #36 <a href="https://github.com/Ojasva77/MicoudSec">Ojasva77/MicoudSec</a> |
 | Java | 2 | ▊ | 1 | #46 <a href="https://github.com/Calixte-Williams/set08803_gw">Calixte-Williams/set08803&#95;gw</a> |
@@ -750,11 +750,11 @@
 | Kotlin | 1 | ▍ | 2 | #39 <a href="https://github.com/peakshift/wallet-messaging">peakshift/wallet-messaging</a> |
 | Lua | 1 | ▍ | 1 | #53 <a href="https://github.com/Thousandths/Blx-Tooling">Thousandths/Blx-Tooling</a> |
 | PowerShell | 1 | ▍ | 1 | #50 <a href="https://github.com/jeffgorrell/PADT-Template">jeffgorrell/PADT-Template</a> |
-| Dockerfile | 1 | ▍ | 0 | #90 <a href="https://github.com/peakshift/browserless">peakshift/browserless</a> |
-| Go | 1 | ▍ | 0 | #65 <a href="https://github.com/bBankert/golang-playground">bBankert/golang-playground</a> |
-| Perl | 1 | ▍ | 0 | #70 <a href="https://github.com/CeSeT/et-voila">CeSeT/et-voila</a> |
-| Shell | 1 | ▍ | 0 | #60 <a href="https://github.com/SiyuLiu0329/SiyuLiu0329.github.io">SiyuLiu0329/SiyuLiu0329.github.io</a> |
-| Visual Basic | 1 | ▍ | 0 | #62 <a href="https://github.com/UVLabs/dotNetUpdatify">UVLabs/dotNetUpdatify</a> |
+| Dockerfile | 1 | ▍ | 0 | #92 <a href="https://github.com/peakshift/browserless">peakshift/browserless</a> |
+| Go | 1 | ▍ | 0 | #67 <a href="https://github.com/bBankert/golang-playground">bBankert/golang-playground</a> |
+| Perl | 1 | ▍ | 0 | #72 <a href="https://github.com/CeSeT/et-voila">CeSeT/et-voila</a> |
+| Shell | 1 | ▍ | 0 | #61 <a href="https://github.com/SiyuLiu0329/SiyuLiu0329.github.io">SiyuLiu0329/SiyuLiu0329.github.io</a> |
+| Visual Basic | 1 | ▍ | 0 | #63 <a href="https://github.com/UVLabs/dotNetUpdatify">UVLabs/dotNetUpdatify</a> |
 
 </details>
 
@@ -763,8 +763,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 145 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

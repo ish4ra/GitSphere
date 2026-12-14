@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;689k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;690k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FI.json">JSON</a>
 
 </div>
 
@@ -25,43 +25,43 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/iluwatar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iluwatar/java-design-patterns"><b>iluwatar/java-design-patterns</b></a><br><sub>Design patterns implemented in Java</sub></td>
-<td align="right"><b>94,911</b></td>
-<td align="right">27,294</td>
+<td align="right"><b>94,909</b></td>
+<td align="right">27,288</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/30-Days-Of-Python"><b>Asabeneh/30-Days-Of-Python</b></a><br><sub>The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days…</sub></td>
-<td align="right"><b>80,591</b></td>
-<td align="right">14,392</td>
+<td align="right"><b>80,677</b></td>
+<td align="right">14,404</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/30-Days-Of-JavaScript"><b>Asabeneh/30-Days-Of-JavaScript</b></a><br><sub>30 days of JavaScript programming challenge is a step-by-step guide to learn JavaScript programming language in 30 days…</sub></td>
-<td align="right"><b>47,056</b></td>
-<td align="right">10,453</td>
+<td align="right"><b>47,057</b></td>
+<td align="right">10,448</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/30-Days-Of-React"><b>Asabeneh/30-Days-Of-React</b></a><br><sub>30 Days of React challenge is a step by step guide to learn React in 30 days. These videos may help too: https://www.yo…</sub></td>
-<td align="right"><b>27,531</b></td>
-<td align="right">7,650</td>
+<td align="right"><b>27,528</b></td>
+<td align="right">7,649</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mxgmn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxgmn/WaveFunctionCollapse"><b>mxgmn/WaveFunctionCollapse</b></a><br><sub>Bitmap &amp; tilemap generation from a single example with the help of ideas from quantum mechanics</sub></td>
-<td align="right"><b>25,604</b></td>
-<td align="right">1,375</td>
+<td align="right"><b>25,610</b></td>
+<td align="right">1,378</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/wekan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wekan/wekan"><b>wekan/wekan</b></a><br><sub>FLOSS kanban, built with Meteor. Official Public Support at GitHub issues only. Official Private Pre-Paid Support at ht…</sub></td>
-<td align="right"><b>21,189</b></td>
-<td align="right">3,002</td>
+<td align="right"><b>21,190</b></td>
+<td align="right">3,001</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/amosblomqvist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amosblomqvist/learnharness"><b>amosblomqvist/learnharness</b></a><br><sub>Agent harness for learning difficult things.</sub></td>
-<td align="right"><b>17,675</b></td>
-<td align="right">2,078</td>
+<td align="right"><b>17,920</b></td>
+<td align="right">2,097</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/haltu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haltu/muuri"><b>haltu/muuri</b></a><br><sub>Infinite responsive, sortable, filterable and draggable layouts</sub></td>
-<td align="right"><b>10,937</b></td>
+<td align="right"><b>10,938</b></td>
 <td align="right">644</td>
 <td>JavaScript</td>
 </tr>
@@ -735,7 +735,7 @@
 | JavaScript | 22 | ████████ | 196k | #3 <a href="https://github.com/Asabeneh/30-Days-Of-JavaScript">Asabeneh/30-Days-Of-JavaScript</a> |
 | Python | 16 | █████▉ | 142k | #2 <a href="https://github.com/Asabeneh/30-Days-Of-Python">Asabeneh/30-Days-Of-Python</a> |
 | C# | 7 | ██▌ | 48k | #5 <a href="https://github.com/mxgmn/WaveFunctionCollapse">mxgmn/WaveFunctionCollapse</a> |
-| TypeScript | 7 | ██▌ | 37k | #8 <a href="https://github.com/amosblomqvist/learnharness">amosblomqvist/learnharness</a> |
+| TypeScript | 7 | ██▌ | 38k | #8 <a href="https://github.com/amosblomqvist/learnharness">amosblomqvist/learnharness</a> |
 | C | 7 | ██▌ | 21k | #24 <a href="https://github.com/memononen/nanovg">memononen/nanovg</a> |
 | No language detected | 6 | ██▏ | 22k | #23 <a href="https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers">youssefHosni/Data-Science-Interview-Que…</a> |
 | Rust | 6 | ██▏ | 21k | #30 <a href="https://github.com/szabodanika/microbin">szabodanika/microbin</a> |

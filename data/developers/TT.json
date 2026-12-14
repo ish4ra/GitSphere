@@ -5,7 +5,7 @@
 "country": {"code":"TT","name":"Trinidad & Tobago","slug":"trinidad-tobago"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":825,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":46,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":825,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":24,"terms":46,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjcxMjA0MzQ5","login":"Spartanlasergun","name":"Narendra Singh","url":"https://github.com/Spartanlasergun","avatarUrl":"https://avatars.githubusercontent.com/u/71204349?s=80&v=4","followers":1598,"publicRepos":11,"location":"Trinidad and Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDQ6VXNlcjM5ODU0NjQ=","login":"toniblyx","name":"Toni de la Fuente","url":"https://github.com/toniblyx","avatarUrl":"https://avatars.githubusercontent.com/u/3985464?s=80&v=4","followers":856,"publicRepos":56,"location":"GRX-SFO","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
@@ -49,7 +49,7 @@
   {"rank":40,"id":"MDQ6VXNlcjEzMzg2NTY3","login":"JadeOfMaar","name":"JadeOfMaar","url":"https://github.com/JadeOfMaar","avatarUrl":"https://avatars.githubusercontent.com/u/13386567?s=80&v=4","followers":21,"publicRepos":79,"location":"Trinidad and Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":41,"id":"MDQ6VXNlcjU4MDE2MzY=","login":"srix","name":"Srix","url":"https://github.com/srix","avatarUrl":"https://avatars.githubusercontent.com/u/5801636?s=80&v=4","followers":21,"location":"SFO","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
   {"rank":42,"id":"MDQ6VXNlcjIxNDAwMTY=","login":"karneaud","name":"Kendall Arneaud","url":"https://github.com/karneaud","avatarUrl":"https://avatars.githubusercontent.com/u/2140016?s=80&v=4","followers":20,"publicRepos":79,"location":"Trinidad and Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
-  {"rank":43,"id":"MDQ6VXNlcjMxOTcwMjYx","login":"jeiang","name":"Aidan Pinard","url":"https://github.com/jeiang","avatarUrl":"https://avatars.githubusercontent.com/u/31970261?s=80&v=4","followers":20,"publicRepos":67,"location":"Trinidad and Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":43,"id":"MDQ6VXNlcjMxOTcwMjYx","login":"jeiang","name":"Aidan Pinard","url":"https://github.com/jeiang","avatarUrl":"https://avatars.githubusercontent.com/u/31970261?s=80&v=4","followers":20,"publicRepos":67,"location":"Trinidad and Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":44,"id":"MDQ6VXNlcjE4ODc1MzU=","login":"benforeva","name":"Andre Dickson","url":"https://github.com/benforeva","avatarUrl":"https://avatars.githubusercontent.com/u/1887535?s=80&v=4","followers":20,"publicRepos":27,"location":"Trinidad and Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":45,"id":"MDQ6VXNlcjI5MDU1MDgw","login":"TevinAchong","name":"Tevin Achong","url":"https://github.com/TevinAchong","avatarUrl":"https://avatars.githubusercontent.com/u/29055080?s=80&v=4","followers":19,"publicRepos":43,"location":"Trinidad & Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":46,"id":"MDQ6VXNlcjMxNTExODIy","login":"rezziemaven","name":"Sherezz Grant","url":"https://github.com/rezziemaven","avatarUrl":"https://avatars.githubusercontent.com/u/31511822?s=80&v=4","followers":19,"publicRepos":22,"location":"Trinidad and Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -833,8 +833,8 @@
   {"rank":824,"id":"U_kgDOCYVTOQ","login":"Zhorryuken","name":"Marc Boyce","url":"https://github.com/Zhorryuken","avatarUrl":"https://avatars.githubusercontent.com/u/159732537?s=80&v=4","followers":0,"publicRepos":0,"location":"Trinidad and Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":825,"id":"MDQ6VXNlcjIwNDgwMDky","login":"zuriel06","name":"Philip Knights","url":"https://github.com/zuriel06","avatarUrl":"https://avatars.githubusercontent.com/u/20480092?s=80&v=4","followers":0,"publicRepos":0,"location":"Port-Of-Spain,Trinidad & Tobago","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "3408ef6159a9aad2",
-"updatedAt": "2026-12-14T14:40:15.518Z",
+"contentHash": "ad5e5f3fa6bd000b",
+"updatedAt": "2026-12-14T15:24:19.087Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T14:40:15.518Z"
+"generatedAt": "2026-12-14T15:24:19.087Z"
 }

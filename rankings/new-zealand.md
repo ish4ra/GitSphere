@@ -25,49 +25,49 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/portainer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portainer/portainer"><b>portainer/portainer</b></a><br><sub>Making Docker and Kubernetes management easy.</sub></td>
-<td align="right"><b>38,987</b></td>
+<td align="right"><b>38,995</b></td>
 <td align="right">2,962</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml2"><b>ageron/handson-ml2</b></a><br><sub>⛔️ DEPRECATED – See https://github.com/ageron/handson-ml3 or handson-mlp instead.</sub></td>
-<td align="right"><b>29,947</b></td>
-<td align="right">13,100</td>
+<td align="right"><b>29,943</b></td>
+<td align="right">13,099</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml"><b>ageron/handson-ml</b></a><br><sub>⛔️ DEPRECATED – See https://github.com/ageron/handson-ml3 or handson-mlp instead.</sub></td>
-<td align="right"><b>25,596</b></td>
-<td align="right">12,638</td>
+<td align="right"><b>25,594</b></td>
+<td align="right">12,633</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/deviantony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deviantony/docker-elk"><b>deviantony/docker-elk</b></a><br><sub>The Elastic stack (ELK) powered by Docker and Compose.</sub></td>
 <td align="right"><b>18,384</b></td>
-<td align="right">6,806</td>
+<td align="right">6,807</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml3"><b>ageron/handson-ml3</b></a><br><sub>A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python us…</sub></td>
-<td align="right"><b>14,667</b></td>
-<td align="right">5,439</td>
+<td align="right"><b>14,675</b></td>
+<td align="right">5,443</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/acaudwell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acaudwell/Gource"><b>acaudwell/Gource</b></a><br><sub>software version control visualization</sub></td>
-<td align="right"><b>13,235</b></td>
-<td align="right">799</td>
+<td align="right"><b>13,233</b></td>
+<td align="right">798</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/axllent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axllent/mailpit"><b>axllent/mailpit</b></a><br><sub>An email and SMTP testing tool with API for developers</sub></td>
-<td align="right"><b>11,183</b></td>
+<td align="right"><b>11,196</b></td>
 <td align="right">406</td>
 <td>Go</td>
 </tr>

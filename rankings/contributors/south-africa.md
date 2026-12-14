@@ -243,11 +243,11 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/ashleykleynhans"><img src="https://avatars.githubusercontent.com/u/886709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashleykleynhans"><b>Ashley Kleynhans</b></a><br><sub>&#64;ashleykleynhans · 250 followers</sub></td>
-<td align="right"><b>1,376</b></td>
-<td align="right">1,340</td>
-<td align="right">2</td>
+<td align="right"><b>1,372</b></td>
+<td align="right">1,328</td>
+<td align="right">11</td>
 <td align="right">10</td>
-<td align="right">7</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/mmphego"><img src="https://avatars.githubusercontent.com/u/7910856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmphego"><b>Mpho Mphego</b></a><br><sub>&#64;mmphego · 277 followers</sub></td>
+<td><a href="https://github.com/mmphego"><img src="https://avatars.githubusercontent.com/u/7910856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmphego"><b>Mpho Mphego</b></a><br><sub>&#64;mmphego · 278 followers</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">256</td>
 <td align="right">55</td>
@@ -665,21 +665,21 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/ncthbrt"><img src="https://avatars.githubusercontent.com/u/8688217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ncthbrt"><b>Natalie Cuthbert</b></a><br><sub>&#64;ncthbrt · 223 followers</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">114</td>
+<td align="right">1</td>
+<td align="right">8</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/jesselsookha"><img src="https://avatars.githubusercontent.com/u/128137223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesselsookha"><b>Jessel Sookha</b></a><br><sub>&#64;jesselsookha · 162 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">109</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/ncthbrt"><img src="https://avatars.githubusercontent.com/u/8688217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ncthbrt"><b>Natalie Cuthbert</b></a><br><sub>&#64;ncthbrt · 223 followers</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">109</td>
-<td align="right">1</td>
-<td align="right">8</td>
-<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">74</td>

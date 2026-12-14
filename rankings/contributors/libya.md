@@ -269,21 +269,21 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/arousi"><img src="https://avatars.githubusercontent.com/u/41429866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arousi"><b>Sanad AlArousi</b></a><br><sub>&#64;arousi · 24 followers</sub></td>
+<td align="right"><b>269</b></td>
+<td align="right">200</td>
+<td align="right">35</td>
+<td align="right">1</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/mosabsomaer"><img src="https://avatars.githubusercontent.com/u/50563652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mosabsomaer"><b>mosabsomaer</b></a><br><sub>&#64;mosabsomaer · 29 followers</sub></td>
 <td align="right"><b>266</b></td>
 <td align="right">241</td>
 <td align="right">11</td>
 <td align="right">2</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/arousi"><img src="https://avatars.githubusercontent.com/u/41429866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arousi"><b>Sanad AlArousi</b></a><br><sub>&#64;arousi · 24 followers</sub></td>
-<td align="right"><b>258</b></td>
-<td align="right">190</td>
-<td align="right">35</td>
-<td align="right">1</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -530,15 +530,6 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/erabti"><img src="https://avatars.githubusercontent.com/u/18039922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erabti"><b>Ahmed Erabti</b></a><br><sub>&#64;erabti · 22 followers</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">56</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/WissamAlmsalati"><img src="https://avatars.githubusercontent.com/u/94019804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WissamAlmsalati"><b>Wissamaldeen Almsillati</b></a><br><sub>&#64;WissamAlmsalati · 26 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">66</td>
@@ -547,13 +538,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Flat-Duck"><img src="https://avatars.githubusercontent.com/u/7350041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Flat-Duck"><b>A.Mahidwei</b></a><br><sub>&#64;Flat-Duck · 12 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">64</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/erabti"><img src="https://avatars.githubusercontent.com/u/18039922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erabti"><b>Ahmed Erabti</b></a><br><sub>&#64;erabti · 22 followers</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">48</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -999,7 +999,7 @@
 | 6 | [Mohaned Benmesken](https://github.com/mohn93) <sub>&#64;mohn93</sub> | **4** | #2 |
 | 7 | [Mahmoud Almontasser](https://github.com/almontasser) <sub>&#64;almontasser</sub> | **3** | #8 |
 | 8 | [Abdurahman Ibrahem](https://github.com/AbdurahmanAlmehdi) <sub>&#64;AbdurahmanAlmehdi</sub> | **2** | #4 |
-| 9 | [mosabsomaer](https://github.com/mosabsomaer) <sub>&#64;mosabsomaer</sub> | **2** | #28 |
+| 9 | [mosabsomaer](https://github.com/mosabsomaer) <sub>&#64;mosabsomaer</sub> | **2** | #29 |
 | 10 | [Ahmed Shibani (Shumbashi)](https://github.com/shumbashi) <sub>&#64;shumbashi</sub> | **2** | #68 |
 
 </details>

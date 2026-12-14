@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/valisoa01"><img src="https://avatars.githubusercontent.com/u/167887165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valisoa01"><b>Valisoa Tolotriniaina</b></a><br><sub>&#64;valisoa01 · 142 followers</sub></td>
+<td><a href="https://github.com/valisoa01"><img src="https://avatars.githubusercontent.com/u/167887165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valisoa01"><b>Valisoa Tolotriniaina</b></a><br><sub>&#64;valisoa01 · 147 followers</sub></td>
 <td align="right"><b>1,019</b></td>
 <td align="right">770</td>
 <td align="right">191</td>
@@ -314,15 +314,6 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/KiritoEM"><img src="https://avatars.githubusercontent.com/u/146085343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KiritoEM"><b>Loick Emadisson</b></a><br><sub>&#64;KiritoEM · 86 followers</sub></td>
-<td align="right"><b>255</b></td>
-<td align="right">233</td>
-<td align="right">16</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/N1A1voIt"><img src="https://avatars.githubusercontent.com/u/120253454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N1A1voIt"><b>RANDRIANARISOA Ny Avohasina Mampandry</b></a><br><sub>&#64;N1A1voIt · 51 followers</sub></td>
 <td align="right"><b>247</b></td>
 <td align="right">181</td>
@@ -331,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/andostronaut"><img src="https://avatars.githubusercontent.com/u/65276708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andostronaut"><b>Ando</b></a><br><sub>&#64;andostronaut · 101 followers</sub></td>
 <td align="right"><b>247</b></td>
 <td align="right">160</td>
@@ -340,7 +331,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Kenainy-aizen"><img src="https://avatars.githubusercontent.com/u/212337443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenainy-aizen"><b>RAVELOMANANA Mahasoa Kelly</b></a><br><sub>&#64;Kenainy-aizen · 1,171 followers</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">197</td>
@@ -349,8 +340,17 @@
 <td align="right">2</td>
 </tr>
 <tr>
+<td align="right">36</td>
+<td><a href="https://github.com/KiritoEM"><img src="https://avatars.githubusercontent.com/u/146085343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KiritoEM"><b>Loick Emadisson</b></a><br><sub>&#64;KiritoEM · 86 followers</sub></td>
+<td align="right"><b>242</b></td>
+<td align="right">220</td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">37</td>
-<td><a href="https://github.com/LizkaRyan"><img src="https://avatars.githubusercontent.com/u/168926850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LizkaRyan"><b>Ryan</b></a><br><sub>&#64;LizkaRyan · 148 followers</sub></td>
+<td><a href="https://github.com/LizkaRyan"><img src="https://avatars.githubusercontent.com/u/168926850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LizkaRyan"><b>Ryan</b></a><br><sub>&#64;LizkaRyan · 141 followers</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">185</td>
 <td align="right">41</td>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/Stephan30206"><img src="https://avatars.githubusercontent.com/u/184386435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephan30206"><b>Stéphan ANDRIAMITANTSOA</b></a><br><sub>&#64;Stephan30206 · 145 followers</sub></td>
+<td><a href="https://github.com/Stephan30206"><img src="https://avatars.githubusercontent.com/u/184386435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephan30206"><b>Stéphan ANDRIAMITANTSOA</b></a><br><sub>&#64;Stephan30206 · 148 followers</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">151</td>
 <td align="right">7</td>
@@ -576,7 +576,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/MaryRatiary"><img src="https://avatars.githubusercontent.com/u/126563850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaryRatiary"><b>Mario Ratiarivony</b></a><br><sub>&#64;MaryRatiary · 0 followers</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">118</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -809,7 +809,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/Artiana01"><img src="https://avatars.githubusercontent.com/u/127603221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artiana01"><b>Rojo Tiana Andriamitsara</b></a><br><sub>&#64;Artiana01 · 67 followers</sub></td>
+<td><a href="https://github.com/Artiana01"><img src="https://avatars.githubusercontent.com/u/127603221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artiana01"><b>Rojo Tiana Andriamitsara</b></a><br><sub>&#64;Artiana01 · 65 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">37</td>
 <td align="right">5</td>
@@ -845,7 +845,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/Ryuka25"><img src="https://avatars.githubusercontent.com/u/38151310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ryuka25"><b>Lovanirina</b></a><br><sub>&#64;Ryuka25 · 143 followers</sub></td>
+<td><a href="https://github.com/Ryuka25"><img src="https://avatars.githubusercontent.com/u/38151310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ryuka25"><b>Lovanirina</b></a><br><sub>&#64;Ryuka25 · 141 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">27</td>
 <td align="right">1</td>
@@ -1032,7 +1032,7 @@
 | 6 | [Herimamy Naval](https://github.com/Herimamy12) <sub>&#64;Herimamy12</sub> | **16** | #29 |
 | 7 | [Thierry](https://github.com/thierry1804) <sub>&#64;thierry1804</sub> | **12** | #23 |
 | 8 | [Lovanirina](https://github.com/Ryuka25) <sub>&#64;Ryuka25</sub> | **9** | #92 |
-| 9 | [Ando](https://github.com/andostronaut) <sub>&#64;andostronaut</sub> | **7** | #35 |
+| 9 | [Ando](https://github.com/andostronaut) <sub>&#64;andostronaut</sub> | **7** | #34 |
 | 10 | [Chan Kenny](https://github.com/kenny516) <sub>&#64;kenny516</sub> | **5** | #30 |
 
 </details>

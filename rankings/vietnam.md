@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;491k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;492k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VN.json">JSON</a>
 
 </div>
 
@@ -25,43 +25,43 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/nextlevelbuilder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"><b>nextlevelbuilder/ui-ux-pro-max-skill</b></a><br><sub>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</sub></td>
-<td align="right"><b>163,025</b></td>
-<td align="right">17,118</td>
+<td align="right"><b>163,623</b></td>
+<td align="right">17,183</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/ZuzooVn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZuzooVn/machine-learning-for-software-engineers"><b>ZuzooVn/machine-learning-for-software-engineers</b></a><br><sub>A complete daily plan for studying to become a machine learning engineer.</sub></td>
-<td align="right"><b>28,890</b></td>
-<td align="right">6,130</td>
+<td align="right"><b>28,893</b></td>
+<td align="right">6,131</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/thangchung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thangchung/awesome-dotnet-core"><b>thangchung/awesome-dotnet-core</b></a><br><sub>:honeybee: A collection of awesome .NET core libraries, tools, frameworks and software</sub></td>
-<td align="right"><b>21,488</b></td>
-<td align="right">2,948</td>
+<td align="right"><b>21,486</b></td>
+<td align="right">2,949</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/maxrave-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxrave-dev/SimpMusic"><b>maxrave-dev/SimpMusic</b></a><br><sub>A cross-platform music app using YouTube Music for backend</sub></td>
-<td align="right"><b>14,630</b></td>
-<td align="right">864</td>
+<td align="right"><b>14,702</b></td>
+<td align="right">873</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/itsfatduck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsfatduck/optimizerDuck"><b>itsfatduck/optimizerDuck</b></a><br><sub>Free, open-source Windows optimization tool for performance, privacy, and simplicity.</sub></td>
-<td align="right"><b>14,248</b></td>
-<td align="right">638</td>
+<td align="right"><b>14,297</b></td>
+<td align="right">636</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/tuhdo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuhdo/os01"><b>tuhdo/os01</b></a><br><sub>Bootstrap yourself to write an OS from scratch. A book for self-learner.</sub></td>
-<td align="right"><b>13,809</b></td>
-<td align="right">798</td>
+<td align="right"><b>13,810</b></td>
+<td align="right">797</td>
 <td>TeX</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 18 | ████████ | 210k | #1 <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a> |
+| Python | 18 | ████████ | 211k | #1 <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a> |
 | TypeScript | 13 | █████▊ | 22k | #30 <a href="https://github.com/hudy9x/namviek">hudy9x/namviek</a> |
 | C# | 9 | ████ | 62k | #3 <a href="https://github.com/thangchung/awesome-dotnet-core">thangchung/awesome-dotnet-core</a> |
 | No language detected | 8 | ███▌ | 56k | #2 <a href="https://github.com/ZuzooVn/machine-learning-for-software-engineers">ZuzooVn/machine-learning-for-software-e…</a> |
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 932 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

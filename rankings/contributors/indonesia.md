@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/Namchee"><img src="https://avatars.githubusercontent.com/u/32661241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Namchee"><b>Cristopher</b></a><br><sub>&#64;Namchee · 140 followers</sub></td>
+<td><a href="https://github.com/Namchee"><img src="https://avatars.githubusercontent.com/u/32661241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Namchee"><b>Cristopher</b></a><br><sub>&#64;Namchee · 139 followers</sub></td>
 <td align="right"><b>1,422</b></td>
 <td align="right">1,261</td>
 <td align="right">129</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/sheenazien8"><img src="https://avatars.githubusercontent.com/u/37477023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheenazien8"><b>zien</b></a><br><sub>&#64;sheenazien8 · 143 followers</sub></td>
+<td><a href="https://github.com/sheenazien8"><img src="https://avatars.githubusercontent.com/u/37477023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheenazien8"><b>zien</b></a><br><sub>&#64;sheenazien8 · 142 followers</sub></td>
 <td align="right"><b>992</b></td>
 <td align="right">860</td>
 <td align="right">73</td>
@@ -449,21 +449,21 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/Muhammad-Ikhwan-Fathulloh"><img src="https://avatars.githubusercontent.com/u/77288014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhammad-Ikhwan-Fathulloh"><b>Muhammad Ikhwan Fathulloh</b></a><br><sub>&#64;Muhammad-Ikhwan-Fathulloh · 197 followers</sub></td>
+<td align="right"><b>913</b></td>
+<td align="right">777</td>
+<td align="right">39</td>
+<td align="right">0</td>
+<td align="right">17</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/nunenuh"><img src="https://avatars.githubusercontent.com/u/901090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nunenuh"><b>Erfandi Maula Yusnu, Lalu</b></a><br><sub>&#64;nunenuh · 133 followers</sub></td>
 <td align="right"><b>910</b></td>
 <td align="right">649</td>
 <td align="right">127</td>
 <td align="right">0</td>
 <td align="right">125</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/Muhammad-Ikhwan-Fathulloh"><img src="https://avatars.githubusercontent.com/u/77288014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhammad-Ikhwan-Fathulloh"><b>Muhammad Ikhwan Fathulloh</b></a><br><sub>&#64;Muhammad-Ikhwan-Fathulloh · 197 followers</sub></td>
-<td align="right"><b>876</b></td>
-<td align="right">748</td>
-<td align="right">33</td>
-<td align="right">0</td>
-<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -810,8 +810,8 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/edwin"><img src="https://avatars.githubusercontent.com/u/1367886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwin"><b>Muhammad Edwin</b></a><br><sub>&#64;edwin · 198 followers</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">158</td>
+<td align="right"><b>181</b></td>
+<td align="right">153</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -827,6 +827,15 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/tigefa4u"><img src="https://avatars.githubusercontent.com/u/1493571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tigefa4u"><b>Sugeng Tigefa</b></a><br><sub>&#64;tigefa4u · 534 followers</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">138</td>
+<td align="right">16</td>
+<td align="right">5</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/didinj"><img src="https://avatars.githubusercontent.com/u/1654495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/didinj"><b>Didin Jamaludin</b></a><br><sub>&#64;didinj · 714 followers</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">129</td>
@@ -835,22 +844,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/balitax"><img src="https://avatars.githubusercontent.com/u/1490342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balitax"><b>Agus Cahyono</b></a><br><sub>&#64;balitax · 134 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">129</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/tigefa4u"><img src="https://avatars.githubusercontent.com/u/1493571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tigefa4u"><b>Sugeng Tigefa</b></a><br><sub>&#64;tigefa4u · 534 followers</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">114</td>
-<td align="right">15</td>
-<td align="right">5</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -1045,7 +1045,7 @@
 | 6 | [Adhika Setya Pramudita](https://github.com/adhikasp) <sub>&#64;adhikasp</sub> | **297** | #23 |
 | 7 | [Ilham Ramadhan](https://github.com/ilramdhan) <sub>&#64;ilramdhan</sub> | **190** | #9 |
 | 8 | [Riza Fahmi](https://github.com/rizafahmi) <sub>&#64;rizafahmi</sub> | **163** | #20 |
-| 9 | [Erfandi Maula Yusnu, Lalu](https://github.com/nunenuh) <sub>&#64;nunenuh</sub> | **125** | #48 |
+| 9 | [Erfandi Maula Yusnu, Lalu](https://github.com/nunenuh) <sub>&#64;nunenuh</sub> | **125** | #49 |
 | 10 | [Imamuzzaki Abu Salam](https://github.com/ImBIOS) <sub>&#64;ImBIOS</sub> | **100** | #47 |
 
 </details>

@@ -269,21 +269,21 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/innocnet"><img src="https://avatars.githubusercontent.com/u/35320203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innocnet"><b>innocnet michael</b></a><br><sub>&#64;innocnet · 3 followers</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">42</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/Iapa"><img src="https://avatars.githubusercontent.com/u/15715584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iapa"><b>Ava Niu</b></a><br><sub>&#64;Iapa · 39 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">32</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/innocnet"><img src="https://avatars.githubusercontent.com/u/35320203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innocnet"><b>innocnet michael</b></a><br><sub>&#64;innocnet · 3 followers</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">38</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/DavidAndersonZhao"><img src="https://avatars.githubusercontent.com/u/56396868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidAndersonZhao"><b>David Anderson</b></a><br><sub>&#64;DavidAndersonZhao · 3 followers</sub></td>
+<td><a href="https://github.com/DavidAndersonZhao"><img src="https://avatars.githubusercontent.com/u/56396868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidAndersonZhao"><b>David Anderson</b></a><br><sub>&#64;DavidAndersonZhao · 2 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/JonnyBurger"><img src="https://avatars.githubusercontent.com/u/1629785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonnyBurger"><b>Jonny Burger</b></a><br><sub>&#64;JonnyBurger · 3,376 followers</sub></td>
-<td align="right"><b>17,622</b></td>
-<td align="right">12,319</td>
-<td align="right">3,127</td>
-<td align="right">135</td>
-<td align="right">2,022</td>
+<td align="right"><b>17,855</b></td>
+<td align="right">12,500</td>
+<td align="right">3,172</td>
+<td align="right">131</td>
+<td align="right">2,034</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -179,12 +179,12 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/birkskyum"><img src="https://avatars.githubusercontent.com/u/74932975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/birkskyum"><b>Birk Skyum</b></a><br><sub>&#64;birkskyum · 267 followers</sub></td>
-<td align="right"><b>4,775</b></td>
-<td align="right">3,147</td>
-<td align="right">959</td>
-<td align="right">386</td>
-<td align="right">184</td>
+<td><a href="https://github.com/birkskyum"><img src="https://avatars.githubusercontent.com/u/74932975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/birkskyum"><b>Birk Skyum</b></a><br><sub>&#64;birkskyum · 268 followers</sub></td>
+<td align="right"><b>5,143</b></td>
+<td align="right">3,357</td>
+<td align="right">1,091</td>
+<td align="right">401</td>
+<td align="right">190</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/FujiwaraChoki"><img src="https://avatars.githubusercontent.com/u/78088687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FujiwaraChoki"><b>FujiwaraChoki</b></a><br><sub>&#64;FujiwaraChoki · 2,095 followers</sub></td>
+<td><a href="https://github.com/FujiwaraChoki"><img src="https://avatars.githubusercontent.com/u/78088687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FujiwaraChoki"><b>FujiwaraChoki</b></a><br><sub>&#64;FujiwaraChoki · 2,097 followers</sub></td>
 <td align="right"><b>2,270</b></td>
 <td align="right">1,605</td>
 <td align="right">531</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/Seldaek"><img src="https://avatars.githubusercontent.com/u/183678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seldaek"><b>Jordi Boggiano</b></a><br><sub>&#64;Seldaek · 4,735 followers</sub></td>
+<td><a href="https://github.com/Seldaek"><img src="https://avatars.githubusercontent.com/u/183678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seldaek"><b>Jordi Boggiano</b></a><br><sub>&#64;Seldaek · 4,734 followers</sub></td>
 <td align="right"><b>1,610</b></td>
 <td align="right">1,030</td>
 <td align="right">423</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/Andre601"><img src="https://avatars.githubusercontent.com/u/11576465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andre601"><b>Andre&#95;601</b></a><br><sub>&#64;Andre601 · 140 followers</sub></td>
+<td><a href="https://github.com/Andre601"><img src="https://avatars.githubusercontent.com/u/11576465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andre601"><b>Andre&#95;601</b></a><br><sub>&#64;Andre601 · 139 followers</sub></td>
 <td align="right"><b>933</b></td>
 <td align="right">686</td>
 <td align="right">53</td>
@@ -701,15 +701,6 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/aalmiray"><img src="https://avatars.githubusercontent.com/u/13969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aalmiray"><b>Andres Almiray</b></a><br><sub>&#64;aalmiray · 998 followers</sub></td>
-<td align="right"><b>685</b></td>
-<td align="right">547</td>
-<td align="right">26</td>
-<td align="right">62</td>
-<td align="right">30</td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/vemonet"><img src="https://avatars.githubusercontent.com/u/3778439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vemonet"><b>Vincent Emonet</b></a><br><sub>&#64;vemonet · 173 followers</sub></td>
 <td align="right"><b>680</b></td>
 <td align="right">581</td>
@@ -718,13 +709,22 @@
 <td align="right">40</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/JohnCoene"><img src="https://avatars.githubusercontent.com/u/7833796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnCoene"><b>John Coene</b></a><br><sub>&#64;JohnCoene · 952 followers</sub></td>
 <td align="right"><b>657</b></td>
 <td align="right">576</td>
 <td align="right">7</td>
 <td align="right">5</td>
 <td align="right">67</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/aalmiray"><img src="https://avatars.githubusercontent.com/u/13969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aalmiray"><b>Andres Almiray</b></a><br><sub>&#64;aalmiray · 998 followers</sub></td>
+<td align="right"><b>634</b></td>
+<td align="right">502</td>
+<td align="right">26</td>
+<td align="right">57</td>
+<td align="right">29</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -994,15 +994,15 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Fabian Affolter](https://github.com/fabaff) <sub>&#64;fabaff</sub> | **3,444** | #1 |
-| 🥈 | [Jonny Burger](https://github.com/JonnyBurger) <sub>&#64;JonnyBurger</sub> | **3,127** | #3 |
+| 🥈 | [Jonny Burger](https://github.com/JonnyBurger) <sub>&#64;JonnyBurger</sub> | **3,172** | #3 |
 | 🥉 | [Marc Jakobi](https://github.com/mrcjkb) <sub>&#64;mrcjkb</sub> | **2,884** | #7 |
 | 4 | [Valentin Delaye](https://github.com/jonesbusy) <sub>&#64;jonesbusy</sub> | **1,735** | #10 |
 | 5 | [Marco Roth](https://github.com/marcoroth) <sub>&#64;marcoroth</sub> | **1,644** | #14 |
 | 6 | [Pavel Zwerschke](https://github.com/pavelzw) <sub>&#64;pavelzw</sub> | **1,329** | #16 |
 | 7 | [Vincenzo Palazzo](https://github.com/vincenzopalazzo) <sub>&#64;vincenzopalazzo</sub> | **1,175** | #31 |
 | 8 | [Alan Agius](https://github.com/alan-agius4) <sub>&#64;alan-agius4</sub> | **1,146** | #19 |
-| 9 | [Lucas Bremgartner](https://github.com/breml) <sub>&#64;breml</sub> | **1,058** | #15 |
-| 10 | [Birk Skyum](https://github.com/birkskyum) <sub>&#64;birkskyum</sub> | **959** | #18 |
+| 9 | [Birk Skyum](https://github.com/birkskyum) <sub>&#64;birkskyum</sub> | **1,091** | #18 |
+| 10 | [Lucas Bremgartner](https://github.com/breml) <sub>&#64;breml</sub> | **1,058** | #15 |
 
 </details>
 
@@ -1029,7 +1029,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Jonny Burger](https://github.com/JonnyBurger) <sub>&#64;JonnyBurger</sub> | **2,022** | #3 |
+| 🥇 | [Jonny Burger](https://github.com/JonnyBurger) <sub>&#64;JonnyBurger</sub> | **2,034** | #3 |
 | 🥈 | [PierrunoYT](https://github.com/PierrunoYT) <sub>&#64;PierrunoYT</sub> | **1,546** | #17 |
 | 🥉 | [Yann Hodique](https://github.com/sigma) <sub>&#64;sigma</sub> | **1,247** | #13 |
 | 4 | [Lucas Bremgartner](https://github.com/breml) <sub>&#64;breml</sub> | **534** | #15 |

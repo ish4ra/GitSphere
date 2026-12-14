@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/starkbaknet"><img src="https://avatars.githubusercontent.com/u/183338040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starkbaknet"><b>StarkBak</b></a><br><sub>&#64;starkbaknet</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">24</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/rahila-hussaini"><img src="https://avatars.githubusercontent.com/u/184545628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahila-hussaini"><b>Rahila Hussaini</b></a><br><sub>&#64;rahila-hussaini</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">16</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>

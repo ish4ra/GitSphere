@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/anamendocoder"><img src="https://avatars.githubusercontent.com/u/321398923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anamendocoder"><b>Ahmed AlSalman</b></a><br><sub>&#64;anamendocoder · 139 followers</sub></td>
+<td><a href="https://github.com/anamendocoder"><img src="https://avatars.githubusercontent.com/u/321398923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anamendocoder"><b>Ahmed AlSalman</b></a><br><sub>&#64;anamendocoder · 142 followers</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">244</td>
 <td align="right">30</td>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truthofmatthew"><b>Matthew Truth</b></a><br><sub>&#64;truthofmatthew · 149 followers</sub></td>
+<td><a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truthofmatthew"><b>Matthew Truth</b></a><br><sub>&#64;truthofmatthew · 148 followers</sub></td>
 <td align="right"><b>258</b></td>
 <td align="right">210</td>
 <td align="right">28</td>
@@ -791,6 +791,15 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/0xmahdirostami"><img src="https://avatars.githubusercontent.com/u/62517956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xmahdirostami"><b>mahdiRostami</b></a><br><sub>&#64;0xmahdirostami · 73 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">23</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/MaskedAlkindi"><img src="https://avatars.githubusercontent.com/u/105734161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaskedAlkindi"><b>Hajid Alkindi</b></a><br><sub>&#64;MaskedAlkindi · 45 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">21</td>
@@ -799,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/asail214"><img src="https://avatars.githubusercontent.com/u/149457433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asail214"><b>Asail Al-Shukaili</b></a><br><sub>&#64;asail214 · 3 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">20</td>
@@ -808,19 +817,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/ahah43"><img src="https://avatars.githubusercontent.com/u/5351850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahah43"><b>Ahmed Hassan</b></a><br><sub>&#64;ahah43 · 8 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">23</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><a href="https://github.com/0xmahdirostami"><img src="https://avatars.githubusercontent.com/u/62517956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xmahdirostami"><b>mahdiRostami</b></a><br><sub>&#64;0xmahdirostami · 73 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -934,7 +934,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Khamis Al Habsi](https://github.com/dev-habsi) <sub>&#64;dev-habsi</sub> | **10** | 3 | 1 | 1 | 0 |
+| 101 | [Khamis Al Habsi](https://github.com/dev-habsi) <sub>&#64;dev-habsi</sub> | **9** | 3 | 1 | 1 | 0 |
 | 102 | [Nishiv Singh](https://github.com/NishivSingh) <sub>&#64;NishivSingh</sub> | **8** | 8 | 0 | 0 | 0 |
 | 103 | [salah alhashmi](https://github.com/alguerocode) <sub>&#64;alguerocode</sub> | **8** | 6 | 0 | 0 | 0 |
 | 104 | [Hossein Shabani](https://github.com/HosseinShabani) <sub>&#64;HosseinShabani</sub> | **8** | 4 | 1 | 0 | 0 |

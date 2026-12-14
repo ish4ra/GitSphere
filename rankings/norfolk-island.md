@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 4</sub> | <a href="./developers/norfolk-island.md">👥<br><sub>Developers</sub><br><sub>🟢 6</sub></a> | <a href="./contributors/norfolk-island.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 10</sub> | <a href="./developers/norfolk-island.md">👥<br><sub>Developers</sub><br><sub>🟢 6</sub></a> | <a href="./contributors/norfolk-island.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>4</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>10</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NF.json">JSON</a>
 
 </div>
 
@@ -24,27 +24,69 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><img src="https://github.com/FoxerMoxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FoxerMoxer/Helltaker-PSP"><b>FoxerMoxer/Helltaker-PSP</b></a><br><sub>A port of Helltaker to the PSP written in C++</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">2</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><img src="https://github.com/MoreChickenDelivered.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoreChickenDelivered/liblogger"><b>MoreChickenDelivered/liblogger</b></a><br><sub>C++20 async lock free logger; JSONPatch snapshot differ; Slack messaging</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">🥈</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/mark-ssd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mark-ssd/sight-server-application"><b>mark-ssd/sight-server-application</b></a><br><sub>WRITTEN BY A HUMAN</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
+<td align="right">4</td>
+<td><img src="https://github.com/FoxerMoxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FoxerMoxer/Mikubot"><b>FoxerMoxer/Mikubot</b></a><br><sub>A Miku bot for discord</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/FoxerMoxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FoxerMoxer/OkabotDiscord"><b>FoxerMoxer/OkabotDiscord</b></a><br><sub>Okabot but for discord</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/FoxerMoxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FoxerMoxer/PSP-Calculator"><b>FoxerMoxer/PSP-Calculator</b></a><br><sub>A very simple calculator for the psp</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/FoxerMoxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FoxerMoxer/Tumblr-Blocker"><b>FoxerMoxer/Tumblr-Blocker</b></a><br><sub>A very simple Python program that auto blocks accounts on Tumblr</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/FoxerMoxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FoxerMoxer/WarGames-Seatle-Public-School-District-Datanet"><b>FoxerMoxer/WarGames-Seatle-Public-School-District-Datanet</b></a><br><sub>A recreation of the Seatle Public School District Datanet seen in the movie WarGames from 1983 written in C++.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/lemonthebestolob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lemonthebestolob/lemonthebestolob"><b>lemonthebestolob/lemonthebestolob</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">10</td>
 <td><img src="https://github.com/Specularpota.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Specularpota/sketch-data-populator"><b>Specularpota/sketch-data-populator</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -56,12 +98,13 @@
 ## 🧩 By language
 
 <details>
-<summary><b>2 languages</b> — led by C++ (2 repositories)</summary>
+<summary><b>3 languages</b> — led by C++ (5 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| C++ | 2 | ████████ | 4 | #1 <a href="https://github.com/MoreChickenDelivered/liblogger">MoreChickenDelivered/liblogger</a> |
-| No language detected | 2 | ████████ | 0 | #3 <a href="https://github.com/lemonthebestolob/lemonthebestolob">lemonthebestolob/lemonthebestolob</a> |
+| C++ | 5 | ████████ | 9 | #1 <a href="https://github.com/FoxerMoxer/Helltaker-PSP">FoxerMoxer/Helltaker-PSP</a> |
+| Python | 3 | ████▊ | 0 | #4 <a href="https://github.com/FoxerMoxer/Mikubot">FoxerMoxer/Mikubot</a> |
+| No language detected | 2 | ███▎ | 0 | #9 <a href="https://github.com/lemonthebestolob/lemonthebestolob">lemonthebestolob/lemonthebestolob</a> |
 
 </details>
 
@@ -70,8 +113,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 4 attributed candidates are tracked.
-- 7 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 10 attributed candidates are tracked.
+- 6 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 09 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

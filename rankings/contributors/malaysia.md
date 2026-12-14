@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Kiyoraka"><img src="https://avatars.githubusercontent.com/u/94098971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kiyoraka"><b>Afif Maahi</b></a><br><sub>&#64;Kiyoraka · 228 followers</sub></td>
-<td align="right"><b>2,507</b></td>
-<td align="right">2,427</td>
+<td align="right"><b>2,699</b></td>
+<td align="right">2,619</td>
 <td align="right">0</td>
 <td align="right">30</td>
 <td align="right">0</td>
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/Xavier-IV"><img src="https://avatars.githubusercontent.com/u/14009259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xavier-IV"><b>Zafranudin Zafrin</b></a><br><sub>&#64;Xavier-IV · 110 followers</sub></td>
+<td><a href="https://github.com/Xavier-IV"><img src="https://avatars.githubusercontent.com/u/14009259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xavier-IV"><b>Zafranudin Zafrin</b></a><br><sub>&#64;Xavier-IV · 109 followers</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">195</td>
 <td align="right">41</td>
@@ -800,20 +800,20 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/shiburagi"><img src="https://avatars.githubusercontent.com/u/15533887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiburagi"><b>Muhammad Norzariman Razari</b></a><br><sub>&#64;shiburagi · 131 followers</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">67</td>
+<td align="right">31</td>
+<td align="right">4</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/raziman18"><img src="https://avatars.githubusercontent.com/u/50593529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raziman18"><b>Raziman Mahathir</b></a><br><sub>&#64;raziman18 · 17 followers</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">85</td>
 <td align="right">15</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/shiburagi"><img src="https://avatars.githubusercontent.com/u/15533887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiburagi"><b>Muhammad Norzariman Razari</b></a><br><sub>&#64;shiburagi · 131 followers</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">66</td>
-<td align="right">31</td>
-<td align="right">3</td>
 <td align="right">0</td>
 </tr>
 <tr>

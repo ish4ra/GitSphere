@@ -5,7 +5,7 @@
 "country": {"code":"PG","name":"Papua New Guinea","slug":"papua-new-guinea"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":146,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":26,"terms":68,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":145,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":26,"terms":68,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDORg9B_w","name":"gold-pro-scalper","nameWithOwner":"n30dyn4m1c/gold-pro-scalper","url":"https://github.com/n30dyn4m1c/gold-pro-scalper","description":"MetaTrader 5 gold (XAUUSD) M1 mean-reversion scalpers — Z-Score entries, cost-aware TickRobust variant, and dual MR + breakout EA","stars":39,"forks":13,"primaryLanguage":"MQL5","license":{"spdxId":"MIT"},"createdAt":"2026-03-07T17:06:13Z","pushedAt":"2026-08-06T11:00:51Z","archived":false,"owner":{"login":"n30dyn4m1c","name":"Neo Malesa","type":"User","url":"https://github.com/n30dyn4m1c","location":"Port Moresby, Papua New Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"R_kgDOM0Ym5g","name":"crt-turtlesoup-ea","nameWithOwner":"n30dyn4m1c/crt-turtlesoup-ea","url":"https://github.com/n30dyn4m1c/crt-turtlesoup-ea","description":"MetaTrader 5 Expert Advisors for Candle Range Theory Turtle Soup alerts across M15–Monthly timeframes","stars":29,"forks":5,"primaryLanguage":"MQL5","license":{"spdxId":"MIT"},"createdAt":"2024-09-20T04:22:46Z","pushedAt":"2026-08-06T10:55:08Z","archived":false,"owner":{"login":"n30dyn4m1c","name":"Neo Malesa","type":"User","url":"https://github.com/n30dyn4m1c","location":"Port Moresby, Papua New Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOH1Ct2Q","name":"SimpleReminder","nameWithOwner":"bernardstuff/SimpleReminder","url":"https://github.com/bernardstuff/SimpleReminder","description":"A simple reminder","stars":0,"forks":0,"primaryLanguage":"Batchfile","license":{"spdxId":"MIT"},"createdAt":"2022-08-16T13:00:15Z","pushedAt":"2022-08-16T16:25:56Z","archived":false,"owner":{"login":"bernardstuff","name":"Bernard Solien","type":"User","url":"https://github.com/bernardstuff","location":"Papua New Guinea","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOGxLwig","name":"Kenneth-Bimar-Resume","nameWithOwner":"BimarK123/Kenneth-Bimar-Resume","url":"https://github.com/BimarK123/Kenneth-Bimar-Resume","description":null,"stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2022-02-01T01:23:02Z","pushedAt":"2022-02-01T06:11:59Z","archived":false,"owner":{"login":"BimarK123","name":"Kenneth Bimar","type":"User","url":"https://github.com/BimarK123","location":"Port Moresby, Papua New Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "250446a74a2e1c9b",
-"updatedAt": "2026-12-14T14:40:15.518Z",
+"contentHash": "7327d53dc99f4b45",
+"updatedAt": "2026-12-14T15:24:19.087Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-14T14:40:15.518Z"
+"generatedAt": "2026-12-14T15:24:19.087Z"
 }

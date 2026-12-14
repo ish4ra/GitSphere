@@ -66,14 +66,14 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/bnjox"><img src="https://avatars.githubusercontent.com/u/61359802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bnjox"><b>Ben</b></a><br><sub>&#64;bnjox</sub></td>
-<td align="right"><b>64</b></td>
+<td><a href="https://github.com/dominicOT"><img src="https://avatars.githubusercontent.com/u/110516773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dominicOT"><b>Dominic Oladapo-Tonade</b></a><br><sub>&#64;dominicOT</sub></td>
+<td align="right"><b>65</b></td>
 <td align="right">28</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/dominicOT"><img src="https://avatars.githubusercontent.com/u/110516773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dominicOT"><b>Dominic Oladapo-Tonade</b></a><br><sub>&#64;dominicOT</sub></td>
+<td><a href="https://github.com/bnjox"><img src="https://avatars.githubusercontent.com/u/61359802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bnjox"><b>Ben</b></a><br><sub>&#64;bnjox</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">28</td>
 <td><sub>Sierra Leone</sub></td>
@@ -213,31 +213,31 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/mkk2026"><img src="https://avatars.githubusercontent.com/u/175357468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkk2026"><b>Momodu Kamara-Kolleh</b></a><br><sub>&#64;mkk2026</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">91</td>
-<td><sub>Freetown, Sierra Leone</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/solomonx-star"><img src="https://avatars.githubusercontent.com/u/105060839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solomonx-star"><b>Solomon kanu</b></a><br><sub>&#64;solomonx-star</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">21</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Saidukamara22"><img src="https://avatars.githubusercontent.com/u/104778071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saidukamara22"><b>Saidu Kamara</b></a><br><sub>&#64;Saidukamara22</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">14</td>
 <td><sub>Western Area</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Dev-Ahmad001"><img src="https://avatars.githubusercontent.com/u/118399946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dev-Ahmad001"><b>Mohamed Ahmad Conteh</b></a><br><sub>&#64;Dev-Ahmad001</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/mkk2026"><img src="https://avatars.githubusercontent.com/u/175357468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkk2026"><b>Momodu Kamara-Kolleh</b></a><br><sub>&#64;mkk2026</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">91</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -1497,7 +1497,7 @@
 | Sierra Leone (SL) | 6 | ▎ | #453 <a href="https://github.com/hantoskintus">&#64;hantoskintus</a> |
 | Makeni Sierra Leone | 5 | ▏ | #75 <a href="https://github.com/yusifu-m-barrie">&#64;yusifu-m-barrie</a> |
 | Freetown-Sierra Leone | 4 | ▏ | #25 <a href="https://github.com/Dumbuya1475">&#64;Dumbuya1475</a> |
-| Western Area | 4 | ▏ | #30 <a href="https://github.com/Saidukamara22">&#64;Saidukamara22</a> |
+| Western Area | 4 | ▏ | #29 <a href="https://github.com/Saidukamara22">&#64;Saidukamara22</a> |
 | Kenema Sierra Leone | 4 | ▏ | #91 <a href="https://github.com/Alfredprosper">&#64;Alfredprosper</a> |
 | Freetown - Sierra Leone | 4 | ▏ | #244 <a href="https://github.com/nitssl">&#64;nitssl</a> |
 | Koidu City | 3 | ▏ | #236 <a href="https://github.com/Ibrahim-Mbayoh">&#64;Ibrahim-Mbayoh</a> |
@@ -1513,7 +1513,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 823 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 21 of 69 in round 1.
+- **Location discovery:** term 24 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

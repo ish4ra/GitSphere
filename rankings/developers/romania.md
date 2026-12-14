@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/florinpop17"><img src="https://avatars.githubusercontent.com/u/6692364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florinpop17"><b>Florin Pop</b></a><br><sub>&#64;florinpop17</sub></td>
-<td align="right"><b>15,997</b></td>
+<td align="right"><b>15,994</b></td>
 <td align="right">100</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/eugenp"><img src="https://avatars.githubusercontent.com/u/1022859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eugenp"><b>Eugen</b></a><br><sub>&#64;eugenp</sub></td>
-<td align="right"><b>10,893</b></td>
+<td align="right"><b>10,892</b></td>
 <td align="right">3</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/DavidHDev"><img src="https://avatars.githubusercontent.com/u/48634587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidHDev"><b>David</b></a><br><sub>&#64;DavidHDev</sub></td>
-<td align="right"><b>3,332</b></td>
+<td align="right"><b>3,333</b></td>
 <td align="right">20</td>
 <td><sub>Cluj-Napoca</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/valinet"><img src="https://avatars.githubusercontent.com/u/6503598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valinet"><b>Valentin Radu</b></a><br><sub>&#64;valinet</sub></td>
-<td align="right"><b>1,678</b></td>
+<td align="right"><b>1,681</b></td>
 <td align="right">62</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/eddyb"><img src="https://avatars.githubusercontent.com/u/77424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddyb"><b>Eduard-Mihai Burtescu</b></a><br><sub>&#64;eddyb</sub></td>
-<td align="right"><b>763</b></td>
+<td align="right"><b>762</b></td>
 <td align="right">109</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/gabimoncha"><img src="https://avatars.githubusercontent.com/u/39256258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabimoncha"><b>gabimoncha</b></a><br><sub>&#64;gabimoncha</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>378</b></td>
 <td align="right">118</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -782,10 +782,10 @@
 | 148 | [Ale &#124; Mrs. Hodukavich](https://github.com/freakedoutgirl) <sub>&#64;freakedoutgirl</sub> | **151** | 1 | <sub>Romania</sub> |
 | 149 | [Constantin Câmpean](https://github.com/costinEEST) <sub>&#64;costinEEST</sub> | **149** | 145 | <sub>Bucharest</sub> |
 | 150 | [Decebal Suiu](https://github.com/decebals) <sub>&#64;decebals</sub> | **148** | 37 | <sub>Bucharest</sub> |
-| 151 | [Florin Gogianu](https://github.com/floringogianu) <sub>&#64;floringogianu</sub> | **146** | 28 | <sub>Bucharest</sub> |
-| 152 | [CRISTIAN CIUREA](https://github.com/cristianciurea) <sub>&#64;cristianciurea</sub> | **144** | 3 | <sub>Bucharest, Romania</sub> |
-| 153 | [Daniel Gafni](https://github.com/danielgafni) <sub>&#64;danielgafni</sub> | **143** | 72 | <sub>Bucharest</sub> |
-| 154 | [Ihuoma NKechi Bridget](https://github.com/bridgetthnkechi87-cloud) <sub>&#64;bridgetthnkechi87-cloud</sub> | **143** | 32 | <sub>Cluj-Napoca Romania</sub> |
+| 151 | [Florin Gogianu](https://github.com/floringogianu) <sub>&#64;floringogianu</sub> | **145** | 28 | <sub>Bucharest</sub> |
+| 152 | [Ihuoma NKechi Bridget](https://github.com/bridgetthnkechi87-cloud) <sub>&#64;bridgetthnkechi87-cloud</sub> | **144** | 32 | <sub>Cluj-Napoca Romania</sub> |
+| 153 | [CRISTIAN CIUREA](https://github.com/cristianciurea) <sub>&#64;cristianciurea</sub> | **144** | 3 | <sub>Bucharest, Romania</sub> |
+| 154 | [Daniel Gafni](https://github.com/danielgafni) <sub>&#64;danielgafni</sub> | **143** | 72 | <sub>Bucharest</sub> |
 | 155 | [Liviu Epure](https://github.com/liviuepure) <sub>&#64;liviuepure</sub> | **141** | 335 | <sub>Romania</sub> |
 | 156 | [Viorel Mocanu](https://github.com/ViorelMocanu) <sub>&#64;ViorelMocanu</sub> | **140** | 32 | <sub>Bucharest, Romania</sub> |
 | 157 | [Cosmin Apreutesei](https://github.com/capr) <sub>&#64;capr</sub> | **139** | 46 | <sub>Bucharest</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 1,331 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

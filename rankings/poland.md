@@ -25,42 +25,42 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/trimstray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trimstray/the-book-of-secret-knowledge"><b>trimstray/the-book-of-secret-knowledge</b></a><br><sub>A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.</sub></td>
-<td align="right"><b>265,560</b></td>
-<td align="right">15,091</td>
+<td align="right"><b>265,944</b></td>
+<td align="right">15,106</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/exelban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exelban/stats"><b>exelban/stats</b></a><br><sub>macOS system monitor in your menu bar</sub></td>
-<td align="right"><b>43,980</b></td>
-<td align="right">1,690</td>
+<td align="right"><b>44,013</b></td>
+<td align="right">1,695</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/tabler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tabler/tabler"><b>tabler/tabler</b></a><br><sub>Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL.</sub></td>
-<td align="right"><b>42,249</b></td>
-<td align="right">4,460</td>
+<td align="right"><b>42,256</b></td>
+<td align="right">4,461</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/qarmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qarmin/czkawka"><b>qarmin/czkawka</b></a><br><sub>Multi functional app to find duplicates, empty folders, similar images etc.</sub></td>
-<td align="right"><b>36,104</b></td>
-<td align="right">1,306</td>
-<td>Fluent</td>
+<td align="right"><b>36,160</b></td>
+<td align="right">1,308</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/czlonkowski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/czlonkowski/n8n-mcp"><b>czlonkowski/n8n-mcp</b></a><br><sub>MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build…</sub></td>
-<td align="right"><b>23,371</b></td>
-<td align="right">3,686</td>
+<td align="right"><b>23,386</b></td>
+<td align="right">3,683</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/tabler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tabler/tabler-icons"><b>tabler/tabler-icons</b></a><br><sub>A set of over 6500 free MIT-licensed high-quality SVG icons for you to use in your web projects.</sub></td>
-<td align="right"><b>23,020</b></td>
+<td align="right"><b>23,030</b></td>
 <td align="right">1,302</td>
 <td>JavaScript</td>
 </tr>
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/ochococo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ochococo/Design-Patterns-In-Swift"><b>ochococo/Design-Patterns-In-Swift</b></a><br><sub>📖 Design Patterns implemented in Swift 5.0</sub></td>
 <td align="right"><b>15,227</b></td>
-<td align="right">1,722</td>
+<td align="right">1,721</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/QuestPDF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuestPDF/QuestPDF"><b>QuestPDF/QuestPDF</b></a><br><sub>QuestPDF is a modern library for PDF document generation. Its fluent C# API lets you design complex layouts with clean,…</sub></td>
-<td align="right"><b>14,232</b></td>
-<td align="right">782</td>
+<td align="right"><b>14,233</b></td>
+<td align="right">783</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/JustArchiNET.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JustArchiNET/ArchiSteamFarm"><b>JustArchiNET/ArchiSteamFarm</b></a><br><sub>C# application with primary purpose of farming Steam cards from multiple accounts simultaneously.</sub></td>
-<td align="right"><b>13,888</b></td>
-<td align="right">1,130</td>
+<td align="right"><b>13,911</b></td>
+<td align="right">1,129</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/mrexodia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrexodia/ida-pro-mcp"><b>mrexodia/ida-pro-mcp</b></a><br><sub>AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.</sub></td>
-<td align="right"><b>13,743</b></td>
+<td align="right"><b>13,756</b></td>
 <td align="right">1,700</td>
 <td>Python</td>
 </tr>
@@ -116,35 +116,35 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/jopohl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jopohl/urh"><b>jopohl/urh</b></a> <sub>archived</sub><br><sub>Universal Radio Hacker: Investigate Wireless Protocols Like A Boss</sub></td>
-<td align="right"><b>12,647</b></td>
-<td align="right">1,083</td>
+<td align="right"><b>12,646</b></td>
+<td align="right">1,084</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/piotrplenik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piotrplenik/clean-code-php"><b>piotrplenik/clean-code-php</b></a><br><sub>:bathtub: Clean Code concepts adapted for PHP</sub></td>
 <td align="right"><b>12,451</b></td>
-<td align="right">2,219</td>
+<td align="right">2,218</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/coreui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coreui/coreui-free-bootstrap-admin-template"><b>coreui/coreui-free-bootstrap-admin-template</b></a><br><sub>Free Bootstrap Admin &amp; Dashboard Template Built for AI-Assisted Development</sub></td>
-<td align="right"><b>12,276</b></td>
+<td align="right"><b>12,277</b></td>
 <td align="right">3,107</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/szimek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szimek/signature_pad"><b>szimek/signature&#95;pad</b></a><br><sub>HTML5 canvas based smooth signature drawing</sub></td>
-<td align="right"><b>12,084</b></td>
-<td align="right">2,159</td>
+<td align="right"><b>12,085</b></td>
+<td align="right">2,158</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/trimstray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trimstray/test-your-sysadmin-skills"><b>trimstray/test-your-sysadmin-skills</b></a><br><sub>A collection of Linux Sysadmin Test Questions and Answers. Test your knowledge and skills in different fields with thes…</sub></td>
-<td align="right"><b>11,915</b></td>
+<td align="right"><b>11,916</b></td>
 <td align="right">1,737</td>
 <td>—</td>
 </tr>
@@ -152,21 +152,21 @@
 <td align="right">19</td>
 <td><img src="https://github.com/wojtekmaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wojtekmaj/react-pdf"><b>wojtekmaj/react-pdf</b></a><br><sub>Display PDFs in your React app as easily as if they were images.</sub></td>
 <td align="right"><b>11,207</b></td>
-<td align="right">1,001</td>
+<td align="right">1,002</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/software-mansion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/software-mansion/react-native-reanimated"><b>software-mansion/react-native-reanimated</b></a><br><sub>React Native&#39;s Animated library reimplemented</sub></td>
-<td align="right"><b>11,142</b></td>
+<td align="right"><b>11,143</b></td>
 <td align="right">1,580</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/trimstray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trimstray/the-practical-linux-hardening-guide"><b>trimstray/the-practical-linux-hardening-guide</b></a><br><sub>This guide details creating a secure Linux production system. OpenSCAP (C2S/CIS, STIG).</sub></td>
-<td align="right"><b>10,931</b></td>
-<td align="right">701</td>
+<td align="right"><b>10,933</b></td>
+<td align="right">700</td>
 <td>—</td>
 </tr>
 <tr>
@@ -728,25 +728,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by TypeScript (28 repositories)</summary>
+<summary><b>18 languages</b> — led by TypeScript (28 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 28 | ████████ | 256k | #3 <a href="https://github.com/tabler/tabler">tabler/tabler</a> |
 | JavaScript | 10 | ██▉ | 78k | #6 <a href="https://github.com/tabler/tabler-icons">tabler/tabler-icons</a> |
 | No language detected | 9 | ██▋ | 322k | #1 <a href="https://github.com/trimstray/the-book-of-secret-knowledge">trimstray/the-book-of-secret-knowledge</a> |
-| Swift | 8 | ██▎ | 89k | #2 <a href="https://github.com/exelban/stats">exelban/stats</a> |
+| Swift | 8 | ██▎ | 90k | #2 <a href="https://github.com/exelban/stats">exelban/stats</a> |
 | C# | 7 | ██ | 68k | #9 <a href="https://github.com/QuestPDF/QuestPDF">QuestPDF/QuestPDF</a> |
 | Python | 7 | ██ | 51k | #12 <a href="https://github.com/mrexodia/ida-pro-mcp">mrexodia/ida-pro-mcp</a> |
 | HTML | 5 | █▍ | 43k | #16 <a href="https://github.com/coreui/coreui-free-bootstrap-admin-template">coreui/coreui-free-bootstrap-admin-temp…</a> |
 | Java | 5 | █▍ | 32k | #29 <a href="https://github.com/koral--/android-gif-drawable">koral--/android-gif-drawable</a> |
 | Shell | 4 | █▏ | 32k | #8 <a href="https://github.com/trimstray/nginx-admins-handbook">trimstray/nginx-admins-handbook</a> |
+| Rust | 3 | ▉ | 49k | #4 <a href="https://github.com/qarmin/czkawka">qarmin/czkawka</a> |
 | C | 3 | ▉ | 23k | #24 <a href="https://github.com/tporadowski/redis">tporadowski/redis</a> |
 | C++ | 3 | ▉ | 15k | #44 <a href="https://github.com/FlaxEngine/FlaxEngine">FlaxEngine/FlaxEngine</a> |
 | PHP | 2 | ▋ | 21k | #15 <a href="https://github.com/piotrplenik/clean-code-php">piotrplenik/clean-code-php</a> |
 | Go | 2 | ▋ | 13k | #35 <a href="https://github.com/allegro/bigcache">allegro/bigcache</a> |
-| Rust | 2 | ▋ | 13k | #32 <a href="https://github.com/vi/websocat">vi/websocat</a> |
-| Fluent | 1 | ▎ | 36k | #4 <a href="https://github.com/qarmin/czkawka">qarmin/czkawka</a> |
 | Dart | 1 | ▎ | 6.0k | #61 <a href="https://github.com/TheLastGimbus/GooglePhotosTakeoutHelper">TheLastGimbus/GooglePhotosTakeoutHelper</a> |
 | Kotlin | 1 | ▎ | 6.0k | #62 <a href="https://github.com/dbacinski/Design-Patterns-In-Kotlin">dbacinski/Design-Patterns-In-Kotlin</a> |
 | Ruby | 1 | ▎ | 4.0k | #80 <a href="https://github.com/bblimke/webmock">bblimke/webmock</a> |

@@ -98,21 +98,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/jamesharrison2005"><img src="https://avatars.githubusercontent.com/u/170635632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesharrison2005"><b>James Harrison</b></a><br><sub>&#64;jamesharrison2005 · 2 followers</sub></td>
+<td align="right"><b>339</b></td>
+<td align="right">294</td>
+<td align="right">31</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/coylemichael"><img src="https://avatars.githubusercontent.com/u/10013544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coylemichael"><b>Michael Coyle</b></a><br><sub>&#64;coylemichael · 3 followers</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">314</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/jamesharrison2005"><img src="https://avatars.githubusercontent.com/u/170635632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesharrison2005"><b>James Harrison</b></a><br><sub>&#64;jamesharrison2005 · 2 followers</sub></td>
-<td align="right"><b>320</b></td>
-<td align="right">275</td>
-<td align="right">31</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/umicom-foundation"><img src="https://avatars.githubusercontent.com/u/97194982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umicom-foundation"><b>Umicom Foundation</b></a><br><sub>&#64;umicom-foundation · 67 followers</sub></td>
+<td><a href="https://github.com/umicom-foundation"><img src="https://avatars.githubusercontent.com/u/97194982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umicom-foundation"><b>Umicom Foundation</b></a><br><sub>&#64;umicom-foundation · 69 followers</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">236</td>
 <td align="right">0</td>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/lukawarren"><img src="https://avatars.githubusercontent.com/u/24510135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukawarren"><b>Luka Warren</b></a><br><sub>&#64;lukawarren · 15 followers</sub></td>
+<td><a href="https://github.com/lukawarren"><img src="https://avatars.githubusercontent.com/u/24510135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukawarren"><b>Luka Warren</b></a><br><sub>&#64;lukawarren · 14 followers</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">158</td>
 <td align="right">2</td>
@@ -539,6 +539,15 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/manxjason"><img src="https://avatars.githubusercontent.com/u/9684734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manxjason"><b>Jason Callister</b></a><br><sub>&#64;manxjason · 6 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">18</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/wbquinn"><img src="https://avatars.githubusercontent.com/u/13852451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wbquinn"><b>Brian Quinn</b></a><br><sub>&#64;wbquinn · 4 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">15</td>
@@ -547,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/jonbrowning"><img src="https://avatars.githubusercontent.com/u/78034150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonbrowning"><b>Jon Browning</b></a><br><sub>&#64;jonbrowning · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">12</td>
@@ -556,7 +565,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/thomas-coldwell"><img src="https://avatars.githubusercontent.com/u/31568400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomas-coldwell"><b>Thomas Coldwell</b></a><br><sub>&#64;thomas-coldwell · 148 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
@@ -565,7 +574,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/industrian"><img src="https://avatars.githubusercontent.com/u/77231096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/industrian"><b>Stephen Armstrong</b></a><br><sub>&#64;industrian · 0 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">9</td>
@@ -574,22 +583,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/RobCrichton"><img src="https://avatars.githubusercontent.com/u/1373048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobCrichton"><b>Robert Crichton</b></a><br><sub>&#64;RobCrichton · 0 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/manxjason"><img src="https://avatars.githubusercontent.com/u/9684734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manxjason"><b>Jason Callister</b></a><br><sub>&#64;manxjason · 6 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">15</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -896,7 +896,7 @@
 | 5 | [Matt Wilson](https://github.com/mattwilson02) <sub>&#64;mattwilson02</sub> | **48** | #14 |
 | 6 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **43** | #5 |
 | 7 | [Eamon McKiernan](https://github.com/EamonMcKiernan05) <sub>&#64;EamonMcKiernan05</sub> | **32** | #17 |
-| 8 | [James Harrison](https://github.com/jamesharrison2005) <sub>&#64;jamesharrison2005</sub> | **31** | #10 |
+| 8 | [James Harrison](https://github.com/jamesharrison2005) <sub>&#64;jamesharrison2005</sub> | **31** | #9 |
 | 9 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **30** | #13 |
 | 10 | [Andrew Martin](https://github.com/AndrewIOM) <sub>&#64;AndrewIOM</sub> | **29** | #19 |
 
@@ -907,14 +907,14 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Jason Callister](https://github.com/manxjason) <sub>&#64;manxjason</sub> | **15** | #63 |
+| 🥇 | [Jason Callister](https://github.com/manxjason) <sub>&#64;manxjason</sub> | **18** | #58 |
 | 🥈 | [Balla Botond](https://github.com/bllbtnd) <sub>&#64;bllbtnd</sub> | **9** | #6 |
 | 🥉 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **4** | #8 |
 | 4 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **2** | #5 |
 | 5 | [Maycon Douglas](https://github.com/mayconht) <sub>&#64;mayconht</sub> | **2** | #40 |
 | 6 | [Artem Loenko](https://github.com/dive) <sub>&#64;dive</sub> | **1** | #12 |
 | 7 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **1** | #13 |
-| 8 | [Stephen Armstrong](https://github.com/industrian) <sub>&#64;industrian</sub> | **1** | #61 |
+| 8 | [Stephen Armstrong](https://github.com/industrian) <sub>&#64;industrian</sub> | **1** | #62 |
 | 9 | [Chris Jamieson](https://github.com/chris-jamieson) <sub>&#64;chris-jamieson</sub> | **1** | #85 |
 
 </details>

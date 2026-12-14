@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/rnegron"><img src="https://avatars.githubusercontent.com/u/4153103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rnegron"><b>Raúl Negrón-Otero</b></a><br><sub>&#64;rnegron</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">44</td>
 <td><sub>Bayamón, Puerto Rico</sub></td>
 </tr>

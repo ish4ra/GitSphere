@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/mohammed-b-hassan"><img src="https://avatars.githubusercontent.com/u/49347700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammed-b-hassan"><b>Mohammed Hassan</b></a><br><sub>&#64;mohammed-b-hassan · 146 followers</sub></td>
+<td><a href="https://github.com/mohammed-b-hassan"><img src="https://avatars.githubusercontent.com/u/49347700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammed-b-hassan"><b>Mohammed Hassan</b></a><br><sub>&#64;mohammed-b-hassan · 147 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">28</td>
 <td align="right">0</td>

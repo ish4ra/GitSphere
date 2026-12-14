@@ -368,18 +368,18 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/tsogollo"><img src="https://avatars.githubusercontent.com/u/233872701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsogollo"><b>tsogz</b></a><br><sub>&#64;tsogollo · 3 followers</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">165</td>
+<td><a href="https://github.com/Peterbutao"><img src="https://avatars.githubusercontent.com/u/52761413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Peterbutao"><b>peter butao</b></a><br><sub>&#64;Peterbutao · 5 followers</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">172</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/Peterbutao"><img src="https://avatars.githubusercontent.com/u/52761413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Peterbutao"><b>peter butao</b></a><br><sub>&#64;Peterbutao · 5 followers</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">161</td>
+<td><a href="https://github.com/tsogollo"><img src="https://avatars.githubusercontent.com/u/233872701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsogollo"><b>tsogz</b></a><br><sub>&#64;tsogollo · 3 followers</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">165</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -908,19 +908,19 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/nickson-majawa"><img src="https://avatars.githubusercontent.com/u/34072181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickson-majawa"><b>nickson-majawa</b></a><br><sub>&#64;nickson-majawa · 5 followers</sub></td>
+<td><a href="https://github.com/SandeepJustine"><img src="https://avatars.githubusercontent.com/u/98021262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SandeepJustine"><b>Sandeep Joseph Justine</b></a><br><sub>&#64;SandeepJustine · 2 followers</sub></td>
 <td align="right"><b>37</b></td>
-<td align="right">25</td>
-<td align="right">12</td>
+<td align="right">20</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/SandeepJustine"><img src="https://avatars.githubusercontent.com/u/98021262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SandeepJustine"><b>Sandeep Joseph Justine</b></a><br><sub>&#64;SandeepJustine · 2 followers</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">20</td>
-<td align="right">2</td>
+<td><a href="https://github.com/magnito777"><img src="https://avatars.githubusercontent.com/u/57946466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/magnito777"><b>Michael Kachiwala</b></a><br><sub>&#64;magnito777 · 2 followers</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">30</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -934,10 +934,10 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Michael Kachiwala](https://github.com/magnito777) <sub>&#64;magnito777</sub> | **36** | 30 | 0 | 0 | 0 |
-| 102 | [Kondwani Nantchito](https://github.com/KhoGusher) <sub>&#64;KhoGusher</sub> | **35** | 29 | 0 | 0 | 0 |
-| 103 | [Alex Imani](https://github.com/alexdev2001) <sub>&#64;alexdev2001</sub> | **34** | 33 | 0 | 0 | 0 |
-| 104 | [Joseph Mkonda](https://github.com/JosephGMkonda) <sub>&#64;JosephGMkonda</sub> | **34** | 28 | 0 | 0 | 0 |
+| 101 | [Kondwani Nantchito](https://github.com/KhoGusher) <sub>&#64;KhoGusher</sub> | **35** | 29 | 0 | 0 | 0 |
+| 102 | [Alex Imani](https://github.com/alexdev2001) <sub>&#64;alexdev2001</sub> | **34** | 33 | 0 | 0 | 0 |
+| 103 | [Joseph Mkonda](https://github.com/JosephGMkonda) <sub>&#64;JosephGMkonda</sub> | **34** | 28 | 0 | 0 | 0 |
+| 104 | [nickson-majawa](https://github.com/nickson-majawa) <sub>&#64;nickson-majawa</sub> | **33** | 22 | 11 | 0 | 0 |
 | 105 | [Tadala Kapengule](https://github.com/tnaomi) <sub>&#64;tnaomi</sub> | **32** | 28 | 0 | 0 | 0 |
 | 106 | [Ahmed twabi](https://github.com/twabi) <sub>&#64;twabi</sub> | **31** | 24 | 0 | 0 | 0 |
 | 107 | [lauryn Mwase](https://github.com/lauryn06) <sub>&#64;lauryn06</sub> | **30** | 17 | 0 | 0 | 0 |

@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/albinzayedrawan"><img src="https://avatars.githubusercontent.com/u/127188564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albinzayedrawan"><b>Rawan Albinzayed</b></a><br><sub>&#64;albinzayedrawan</sub></td>
-<td align="right"><b>20</b></td>
+<td align="right"><b>19</b></td>
 <td align="right">25</td>
 <td><sub>Bahrain</sub></td>
 </tr>
@@ -792,7 +792,7 @@
 | 158 | [rehan](https://github.com/rehans-Life) <sub>&#64;rehans-Life</sub> | **7** | 71 | <sub>Jiddali, Bahrain</sub> |
 | 159 | [Ather Akber](https://github.com/sayedather) <sub>&#64;sayedather</sub> | **7** | 60 | <sub>Bahrain</sub> |
 | 160 | [Abdulrahman Bucheeri](https://github.com/jackblue2009) <sub>&#64;jackblue2009</sub> | **7** | 56 | <sub>Kingdom of Bahrain</sub> |
-| 161 | [Zuhair Abdulla](https://github.com/zuhairamahdi) <sub>&#64;zuhairamahdi</sub> | **7** | 45 | <sub>Bahrain</sub> |
+| 161 | [Zuhair Abdulla](https://github.com/zuhairamahdi) <sub>&#64;zuhairamahdi</sub> | **7** | 46 | <sub>Bahrain</sub> |
 | 162 | [Mark](https://github.com/markandeyuluenjam) <sub>&#64;markandeyuluenjam</sub> | **7** | 41 | <sub>Bahrain</sub> |
 | 163 | [fahad](https://github.com/FahadIqbal1122) <sub>&#64;FahadIqbal1122</sub> | **7** | 37 | <sub>Bahrain</sub> |
 | 164 | [Fatima Fouad](https://github.com/fsky99) <sub>&#64;fsky99</sub> | **7** | 37 | <sub>Bahrain</sub> |

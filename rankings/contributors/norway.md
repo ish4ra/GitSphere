@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/xyproto"><img src="https://avatars.githubusercontent.com/u/52813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xyproto"><b>Alexander F. Rødseth</b></a><br><sub>&#64;xyproto · 675 followers</sub></td>
+<td><a href="https://github.com/xyproto"><img src="https://avatars.githubusercontent.com/u/52813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xyproto"><b>Alexander F. Rødseth</b></a><br><sub>&#64;xyproto · 676 followers</sub></td>
 <td align="right"><b>6,623</b></td>
 <td align="right">6,574</td>
 <td align="right">11</td>
@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/mifi"><img src="https://avatars.githubusercontent.com/u/402547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mifi"><b>Mikael Finstad</b></a><br><sub>&#64;mifi · 2,110 followers</sub></td>
+<td><a href="https://github.com/mifi"><img src="https://avatars.githubusercontent.com/u/402547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mifi"><b>Mikael Finstad</b></a><br><sub>&#64;mifi · 2,111 followers</sub></td>
 <td align="right"><b>1,589</b></td>
 <td align="right">1,026</td>
 <td align="right">308</td>
@@ -638,21 +638,21 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/mikaelbr"><img src="https://avatars.githubusercontent.com/u/606374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikaelbr"><b>Mikael Brevik</b></a><br><sub>&#64;mikaelbr · 483 followers</sub></td>
+<td align="right"><b>621</b></td>
+<td align="right">546</td>
+<td align="right">33</td>
+<td align="right">28</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/andersevenrud"><img src="https://avatars.githubusercontent.com/u/161548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andersevenrud"><b>Anders Evenrud</b></a><br><sub>&#64;andersevenrud · 405 followers</sub></td>
 <td align="right"><b>620</b></td>
 <td align="right">605</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/mikaelbr"><img src="https://avatars.githubusercontent.com/u/606374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikaelbr"><b>Mikael Brevik</b></a><br><sub>&#64;mikaelbr · 483 followers</sub></td>
-<td align="right"><b>615</b></td>
-<td align="right">539</td>
-<td align="right">34</td>
-<td align="right">28</td>
-<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -900,8 +900,8 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/borodust"><img src="https://avatars.githubusercontent.com/u/2681281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borodust"><b>Pavel Korolev</b></a><br><sub>&#64;borodust · 200 followers</sub></td>
-<td align="right"><b>255</b></td>
-<td align="right">244</td>
+<td align="right"><b>256</b></td>
+<td align="right">245</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -917,12 +917,12 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/bast"><img src="https://avatars.githubusercontent.com/u/5120679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bast"><b>Radovan Bast</b></a><br><sub>&#64;bast · 340 followers</sub></td>
-<td align="right"><b>217</b></td>
-<td align="right">186</td>
-<td align="right">15</td>
-<td align="right">5</td>
-<td align="right">4</td>
+<td><a href="https://github.com/atombender"><img src="https://avatars.githubusercontent.com/u/50314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atombender"><b>Alexander Staubo</b></a><br><sub>&#64;atombender · 131 followers</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">173</td>
+<td align="right">16</td>
+<td align="right">14</td>
+<td align="right">1</td>
 </tr>
 </tbody>
 </table>
@@ -934,17 +934,17 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Alexander Staubo](https://github.com/atombender) <sub>&#64;atombender</sub> | **211** | 173 | 16 | 14 | 1 |
-| 102 | [Nikolai Røed Kristiansen](https://github.com/nikolaik) <sub>&#64;nikolaik</sub> | **208** | 86 | 20 | 98 | 4 |
+| 101 | [Nikolai Røed Kristiansen](https://github.com/nikolaik) <sub>&#64;nikolaik</sub> | **208** | 86 | 20 | 98 | 4 |
+| 102 | [Radovan Bast](https://github.com/bast) <sub>&#64;bast</sub> | **201** | 174 | 14 | 5 | 3 |
 | 103 | [Balázs Orbán](https://github.com/balazsorban44) <sub>&#64;balazsorban44</sub> | **178** | 148 | 7 | 3 | 4 |
 | 104 | [Markus Buchholz](https://github.com/markusbuchholz) <sub>&#64;markusbuchholz</sub> | **172** | 168 | 1 | 0 | 0 |
 | 105 | [Yornaath](https://github.com/yornaath) <sub>&#64;yornaath</sub> | **154** | 144 | 3 | 0 | 0 |
-| 106 | [Glenn Slotte](https://github.com/glennsl) <sub>&#64;glennsl</sub> | **141** | 37 | 8 | 93 | 1 |
-| 107 | [Fred Carlsen](https://github.com/sjelfull) <sub>&#64;sjelfull</sub> | **133** | 46 | 72 | 9 | 0 |
-| 108 | [Erlend Sogge Heggen](https://github.com/erlend-sh) <sub>&#64;erlend-sh</sub> | **132** | 32 | 13 | 0 | 77 |
-| 109 | [Tomas Jansson](https://github.com/mastoj) <sub>&#64;mastoj</sub> | **124** | 109 | 0 | 0 | 5 |
-| 110 | [yohanesnuwara](https://github.com/yohanesnuwara) <sub>&#64;yohanesnuwara</sub> | **123** | 90 | 11 | 2 | 12 |
-| 111 | [Rolf Erik Lekang](https://github.com/relekang) <sub>&#64;relekang</sub> | **120** | 88 | 22 | 7 | 1 |
+| 106 | [Fred Carlsen](https://github.com/sjelfull) <sub>&#64;sjelfull</sub> | **133** | 46 | 72 | 9 | 0 |
+| 107 | [Erlend Sogge Heggen](https://github.com/erlend-sh) <sub>&#64;erlend-sh</sub> | **132** | 32 | 13 | 0 | 77 |
+| 108 | [Tomas Jansson](https://github.com/mastoj) <sub>&#64;mastoj</sub> | **124** | 109 | 0 | 0 | 5 |
+| 109 | [yohanesnuwara](https://github.com/yohanesnuwara) <sub>&#64;yohanesnuwara</sub> | **123** | 90 | 11 | 2 | 12 |
+| 110 | [Rolf Erik Lekang](https://github.com/relekang) <sub>&#64;relekang</sub> | **120** | 88 | 22 | 7 | 1 |
+| 111 | [Glenn Slotte](https://github.com/glennsl) <sub>&#64;glennsl</sub> | **120** | 15 | 6 | 97 | 0 |
 | 112 | [Cosimo Streppone](https://github.com/cosimo) <sub>&#64;cosimo</sub> | **109** | 103 | 3 | 1 | 0 |
 | 113 | [Morten Büür](https://github.com/MORTEN-BUUR) <sub>&#64;MORTEN-BUUR</sub> | **107** | 3 | 3 | 0 | 0 |
 | 114 | [Faisal Basra](https://github.com/faisalbasra) <sub>&#64;faisalbasra</sub> | **105** | 70 | 5 | 0 | 6 |

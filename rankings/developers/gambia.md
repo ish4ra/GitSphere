@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 431</sub> | <a href="../contributors/gambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 115</sub></a> |
+| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 431</sub> | <a href="../contributors/gambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 114</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Musbi8788"><img src="https://avatars.githubusercontent.com/u/187058040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Musbi8788"><b>Musa Jawo</b></a><br><sub>&#64;Musbi8788</sub></td>
-<td align="right"><b>41</b></td>
+<td align="right"><b>40</b></td>
 <td align="right">99</td>
 <td><sub>The Gambia</sub></td>
 </tr>
@@ -367,7 +367,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/tinkoprofnew"><img src="https://avatars.githubusercontent.com/u/217206167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinkoprofnew"><b>Tinkoprof</b></a><br><sub>&#64;tinkoprofnew</sub></td>
+<td><a href="https://github.com/turkbull"><img src="https://avatars.githubusercontent.com/u/217206167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/turkbull"><b>RingoTheBeatle</b></a><br><sub>&#64;turkbull</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td><sub>Gambia</sub></td>

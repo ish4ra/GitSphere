@@ -774,8 +774,8 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/Hazem-smawy"><img src="https://avatars.githubusercontent.com/u/96139383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hazem-smawy"><b>Hazem-smawy</b></a><br><sub>&#64;Hazem-smawy · 0 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">10</td>
+<td align="right"><b>13</b></td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

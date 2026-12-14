@@ -765,11 +765,11 @@
 | 131 | [Roger Colquehuanca](https://github.com/rogergcc) <sub>&#64;rogergcc</sub> | **107** | 150 | <sub>Peru</sub> |
 | 132 | [Daniel Alejandro Subauste Oliden](https://github.com/Daso) <sub>&#64;Daso</sub> | **107** | 95 | <sub>Lima Peru</sub> |
 | 133 | [Giancarlo Corzo](https://github.com/giancorzo) <sub>&#64;giancorzo</sub> | **107** | 41 | <sub>Lima, Peru</sub> |
-| 134 | [Pierre Guillen](https://github.com/cerberodev) <sub>&#64;cerberodev</sub> | **105** | 125 | <sub>Ica, Perú</sub> |
-| 135 | [Paulo Tijero](https://github.com/paulotijero) <sub>&#64;paulotijero</sub> | **105** | 30 | <sub>Tingo María, Perú</sub> |
-| 136 | [Miss Yera](https://github.com/soymissyera) <sub>&#64;soymissyera</sub> | **105** | 18 | <sub>Lima, Peru</sub> |
-| 137 | [Alfredo Diego Amez Mendes](https://github.com/AlfredoAmez-Data) <sub>&#64;AlfredoAmez-Data</sub> | **105** | 1 | <sub>Lima, Perú</sub> |
-| 138 | [Anthony Bryan Gavilan Vinces](https://github.com/ghondar) <sub>&#64;ghondar</sub> | **104** | 154 | <sub>Lima, Peru</sub> |
+| 134 | [Paulo Tijero](https://github.com/paulotijero) <sub>&#64;paulotijero</sub> | **105** | 30 | <sub>Tingo María, Perú</sub> |
+| 135 | [Miss Yera](https://github.com/soymissyera) <sub>&#64;soymissyera</sub> | **105** | 18 | <sub>Lima, Peru</sub> |
+| 136 | [Alfredo Diego Amez Mendes](https://github.com/AlfredoAmez-Data) <sub>&#64;AlfredoAmez-Data</sub> | **105** | 1 | <sub>Lima, Perú</sub> |
+| 137 | [Anthony Bryan Gavilan Vinces](https://github.com/ghondar) <sub>&#64;ghondar</sub> | **104** | 154 | <sub>Lima, Peru</sub> |
+| 138 | [Pierre Guillen](https://github.com/cerberodev) <sub>&#64;cerberodev</sub> | **104** | 125 | <sub>Ica, Perú</sub> |
 | 139 | [MITHIN DEV](https://github.com/mithindev) <sub>&#64;mithindev</sub> | **104** | 8 | <sub>Lima, Perú</sub> |
 | 140 | [Erick Tijero](https://github.com/ericktijerou) <sub>&#64;ericktijerou</sub> | **103** | 37 | <sub>Perú</sub> |
 | 141 | [Alonso Alvarez](https://github.com/DeluxeAlonso) <sub>&#64;DeluxeAlonso</sub> | **103** | 24 | <sub>Lima, Perú</sub> |
@@ -1675,7 +1675,7 @@
 | Lima Peru | 12 | ▎ | #78 <a href="https://github.com/WelsTheory">&#64;WelsTheory</a> |
 | Trujillo | 9 | ▎ | #48 <a href="https://github.com/Lamk-S">&#64;Lamk-S</a> |
 | Arequipa - Peru | 6 | ▏ | #233 <a href="https://github.com/DanielEdu">&#64;DanielEdu</a> |
-| Ica | 5 | ▏ | #134 <a href="https://github.com/cerberodev">&#64;cerberodev</a> |
+| Ica | 5 | ▏ | #138 <a href="https://github.com/cerberodev">&#64;cerberodev</a> |
 | Tacna | 5 | ▏ | #174 <a href="https://github.com/sheylaPozo">&#64;sheylaPozo</a> |
 | Chiclayo | 4 | ▏ | #18 <a href="https://github.com/UskoKruM">&#64;UskoKruM</a> |
 | Cusco - Peru | 4 | ▏ | #165 <a href="https://github.com/Jose-pe">&#64;Jose-pe</a> |

@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-24T11:12:31.843Z",
 "terms": {"count":97,"fingerprint":"97:e5053568"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Tajikistan","kind":"users","queue":[{"metric":[0,11],"created":null,"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:12:31.844Z","stats":{"splits":23,"leaves":23,"pages":37}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":60,"pages":37,"accounts":801},
-"updatedAt": "2026-11-24T11:12:31.843Z"
+"stats": {"requests":66,"pages":43,"accounts":1064},
+"updatedAt": "2026-12-14T15:00:16.248Z"
 }

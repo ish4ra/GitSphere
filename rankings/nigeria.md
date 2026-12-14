@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/colima"><b>abiosoft/colima</b></a><br><sub>Container runtimes on macOS (and Linux) with minimal setup</sub></td>
-<td align="right"><b>32,026</b></td>
-<td align="right">658</td>
+<td align="right"><b>32,047</b></td>
+<td align="right">660</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/libracoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libracoder/kiri"><b>libracoder/kiri</b></a><br><sub>Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers</sub></td>
-<td align="right"><b>17,514</b></td>
-<td align="right">865</td>
+<td align="right"><b>17,867</b></td>
+<td align="right">894</td>
 <td>Rust</td>
 </tr>
 <tr>

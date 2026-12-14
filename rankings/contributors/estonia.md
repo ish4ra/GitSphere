@@ -170,21 +170,21 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/krambertech"><img src="https://avatars.githubusercontent.com/u/10474869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krambertech"><b>Kateryna</b></a><br><sub>&#64;krambertech · 1,049 followers</sub></td>
+<td align="right"><b>2,449</b></td>
+<td align="right">1,083</td>
+<td align="right">1,132</td>
+<td align="right">28</td>
+<td align="right">186</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/asolntsev"><img src="https://avatars.githubusercontent.com/u/279773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asolntsev"><b>Andrei Solntsev</b></a><br><sub>&#64;asolntsev · 458 followers</sub></td>
 <td align="right"><b>2,407</b></td>
 <td align="right">1,818</td>
 <td align="right">341</td>
 <td align="right">225</td>
 <td align="right">20</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/krambertech"><img src="https://avatars.githubusercontent.com/u/10474869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krambertech"><b>Kateryna</b></a><br><sub>&#64;krambertech · 1,049 followers</sub></td>
-<td align="right"><b>2,348</b></td>
-<td align="right">1,038</td>
-<td align="right">1,084</td>
-<td align="right">28</td>
-<td align="right">182</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -323,9 +323,9 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/cyberalien"><img src="https://avatars.githubusercontent.com/u/822287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberalien"><b>CyberAlien</b></a><br><sub>&#64;cyberalien · 323 followers</sub></td>
-<td align="right"><b>801</b></td>
-<td align="right">781</td>
+<td><a href="https://github.com/cyberalien"><img src="https://avatars.githubusercontent.com/u/822287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberalien"><b>CyberAlien</b></a><br><sub>&#64;cyberalien · 322 followers</sub></td>
+<td align="right"><b>804</b></td>
+<td align="right">784</td>
 <td align="right">2</td>
 <td align="right">1</td>
 <td align="right">10</td>
@@ -995,7 +995,7 @@
 | 🥇 | [Ersin KOÇ](https://github.com/ersinkoc) <sub>&#64;ersinkoc</sub> | **4,285** | #1 |
 | 🥈 | [Rasmus Widing](https://github.com/Wirasm) <sub>&#64;Wirasm</sub> | **3,210** | #2 |
 | 🥉 | [Paramanantham Harrison](https://github.com/Param-Harrison) <sub>&#64;Param-Harrison</sub> | **1,206** | #8 |
-| 4 | [Kateryna](https://github.com/krambertech) <sub>&#64;krambertech</sub> | **1,084** | #18 |
+| 4 | [Kateryna](https://github.com/krambertech) <sub>&#64;krambertech</sub> | **1,132** | #17 |
 | 5 | [Thomas Klemm](https://github.com/thomasklemm) <sub>&#64;thomasklemm</sub> | **793** | #4 |
 | 6 | [Iman Tumorang](https://github.com/bxcodec) <sub>&#64;bxcodec</sub> | **768** | #5 |
 | 7 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **733** | #13 |
@@ -1015,7 +1015,7 @@
 | 🥉 | [Madis Pink](https://github.com/madisp) <sub>&#64;madisp</sub> | **419** | #37 |
 | 4 | [Ersin KOÇ](https://github.com/ersinkoc) <sub>&#64;ersinkoc</sub> | **317** | #1 |
 | 5 | [Mart Sõmermaa](https://github.com/mrts) <sub>&#64;mrts</sub> | **240** | #62 |
-| 6 | [Andrei Solntsev](https://github.com/asolntsev) <sub>&#64;asolntsev</sub> | **225** | #17 |
+| 6 | [Andrei Solntsev](https://github.com/asolntsev) <sub>&#64;asolntsev</sub> | **225** | #18 |
 | 7 | [Rasmus Widing](https://github.com/Wirasm) <sub>&#64;Wirasm</sub> | **172** | #2 |
 | 8 | [Simmo Saan](https://github.com/sim642) <sub>&#64;sim642</sub> | **169** | #23 |
 | 9 | [Denys Smirnov](https://github.com/dennwc) <sub>&#64;dennwc</sub> | **119** | #55 |
@@ -1033,7 +1033,7 @@
 | 🥉 | [Aleksei Lutkov](https://github.com/allut) <sub>&#64;allut</sub> | **654** | #22 |
 | 4 | [Pearu Peterson](https://github.com/pearu) <sub>&#64;pearu</sub> | **316** | #16 |
 | 5 | [Ersin KOÇ](https://github.com/ersinkoc) <sub>&#64;ersinkoc</sub> | **219** | #1 |
-| 6 | [Kateryna](https://github.com/krambertech) <sub>&#64;krambertech</sub> | **182** | #18 |
+| 6 | [Kateryna](https://github.com/krambertech) <sub>&#64;krambertech</sub> | **186** | #17 |
 | 7 | [Trevor I. Lasn](https://github.com/trevorlasn) <sub>&#64;trevorlasn</sub> | **160** | #25 |
 | 8 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **134** | #13 |
 | 9 | [Andrii Bodnar](https://github.com/andrii-bodnar) <sub>&#64;andrii-bodnar</sub> | **117** | #20 |

@@ -5,7 +5,7 @@
 "country": {"code":"TL","name":"Timor-Leste","slug":"timor-leste"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":107,"candidates":107,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":28,"terms":49,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":107,"candidates":107,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":31,"terms":49,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNzE4Nzk4MzE=","name":"Private-Nuclei-Templates","nameWithOwner":"Akokonunes/Private-Nuclei-Templates","url":"https://github.com/Akokonunes/Private-Nuclei-Templates","description":null,"stars":182,"forks":48,"primaryLanguage":null,"license":null,"createdAt":"2021-05-29T04:30:57Z","pushedAt":"2025-11-20T02:19:51Z","archived":false,"owner":{"login":"Akokonunes","name":"Roberto Nunes","type":"User","url":"https://github.com/Akokonunes","location":"Timor-Leste","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDORnkR3g","name":"linux-ricing-dotfiles","nameWithOwner":"Noro18/linux-ricing-dotfiles","url":"https://github.com/Noro18/linux-ricing-dotfiles","description":null,"stars":90,"forks":2,"primaryLanguage":"CSS","license":null,"createdAt":"2026-03-15T11:40:17Z","pushedAt":"2026-10-06T06:01:31Z","archived":false,"owner":{"login":"Noro18","name":"Ezequiel Vieira Gonzaga Macedo","type":"User","url":"https://github.com/Noro18","location":"Timor Leste","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMTYxOTQ4OTg=","name":"Evento","nameWithOwner":"zemalay/Evento","url":"https://github.com/zemalay/Evento","description":null,"stars":0,"forks":0,"primaryLanguage":"C#","license":null,"createdAt":"2018-01-04T00:18:45Z","pushedAt":"2018-01-04T00:37:12Z","archived":false,"owner":{"login":"zemalay","name":"Geovannio Frederico de Jesus Vinhas","type":"User","url":"https://github.com/zemalay","location":"Dili, Timor-Leste","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMTk4NDczNDI=","name":"EventoDesktop","nameWithOwner":"zemalay/EventoDesktop","url":"https://github.com/zemalay/EventoDesktop","description":null,"stars":0,"forks":0,"primaryLanguage":"C#","license":null,"createdAt":"2018-02-01T14:34:12Z","pushedAt":"2018-02-13T14:02:39Z","archived":false,"owner":{"login":"zemalay","name":"Geovannio Frederico de Jesus Vinhas","type":"User","url":"https://github.com/zemalay","location":"Dili, Timor-Leste","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "6396deff6bb709b3",
-"updatedAt": "2026-12-14T14:40:15.518Z",
+"contentHash": "784c0884827e21f2",
+"updatedAt": "2026-12-14T15:24:19.087Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-14T14:40:15.518Z"
+"generatedAt": "2026-12-14T15:24:19.087Z"
 }

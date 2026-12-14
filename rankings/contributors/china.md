@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/PerryLink"><img src="https://avatars.githubusercontent.com/u/255665900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerryLink"><b>PerryLink</b></a><br><sub>&#64;PerryLink · 146 followers</sub></td>
+<td><a href="https://github.com/PerryLink"><img src="https://avatars.githubusercontent.com/u/255665900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerryLink"><b>PerryLink</b></a><br><sub>&#64;PerryLink · 147 followers</sub></td>
 <td align="right"><b>23,059</b></td>
 <td align="right">19,751</td>
 <td align="right">2,052</td>
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone · 11,906 followers</sub></td>
+<td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone · 11,913 followers</sub></td>
 <td align="right"><b>14,200</b></td>
 <td align="right">11,106</td>
 <td align="right">279</td>
@@ -90,11 +90,11 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/luojiyin1987"><img src="https://avatars.githubusercontent.com/u/6524977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luojiyin1987"><b>luo jiyin</b></a><br><sub>&#64;luojiyin1987 · 350 followers</sub></td>
-<td align="right"><b>5,151</b></td>
-<td align="right">2,847</td>
-<td align="right">1,390</td>
+<td align="right"><b>5,208</b></td>
+<td align="right">2,868</td>
+<td align="right">1,404</td>
 <td align="right">11</td>
-<td align="right">798</td>
+<td align="right">820</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjavac"><b>迷渡</b></a><br><sub>&#64;justjavac · 17,302 followers</sub></td>
+<td><a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjavac"><b>迷渡</b></a><br><sub>&#64;justjavac · 17,300 followers</sub></td>
 <td align="right"><b>4,000</b></td>
 <td align="right">3,293</td>
 <td align="right">619</td>
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/lsongdev"><img src="https://avatars.githubusercontent.com/u/1323768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lsongdev"><b>Lsong</b></a><br><sub>&#64;lsongdev · 665 followers</sub></td>
+<td><a href="https://github.com/lsongdev"><img src="https://avatars.githubusercontent.com/u/1323768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lsongdev"><b>Lsong</b></a><br><sub>&#64;lsongdev · 664 followers</sub></td>
 <td align="right"><b>3,788</b></td>
 <td align="right">3,657</td>
 <td align="right">57</td>
@@ -486,8 +486,8 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/jwangkun"><img src="https://avatars.githubusercontent.com/u/3615494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jwangkun"><b>jwangkun</b></a><br><sub>&#64;jwangkun · 148 followers</sub></td>
-<td align="right"><b>558</b></td>
-<td align="right">422</td>
+<td align="right"><b>557</b></td>
+<td align="right">421</td>
 <td align="right">31</td>
 <td align="right">4</td>
 <td align="right">5</td>
@@ -683,7 +683,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/i5ting"><img src="https://avatars.githubusercontent.com/u/3118295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i5ting"><b>狼叔</b></a><br><sub>&#64;i5ting · 9,205 followers</sub></td>
+<td><a href="https://github.com/i5ting"><img src="https://avatars.githubusercontent.com/u/3118295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i5ting"><b>狼叔</b></a><br><sub>&#64;i5ting · 9,204 followers</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">145</td>
 <td align="right">0</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/wwj718"><img src="https://avatars.githubusercontent.com/u/3153878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wwj718"><b>wwj718</b></a><br><sub>&#64;wwj718 · 1,136 followers</sub></td>
+<td><a href="https://github.com/wwj718"><img src="https://avatars.githubusercontent.com/u/3153878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wwj718"><b>wwj718</b></a><br><sub>&#64;wwj718 · 1,135 followers</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">104</td>
 <td align="right">1</td>
@@ -1002,7 +1002,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [PerryLink](https://github.com/PerryLink) <sub>&#64;PerryLink</sub> | **2,052** | #2 |
 | 🥈 | [Felix Yan](https://github.com/felixonmars) <sub>&#64;felixonmars</sub> | **1,634** | #1 |
-| 🥉 | [luo jiyin](https://github.com/luojiyin1987) <sub>&#64;luojiyin1987</sub> | **1,390** | #8 |
+| 🥉 | [luo jiyin](https://github.com/luojiyin1987) <sub>&#64;luojiyin1987</sub> | **1,404** | #8 |
 | 4 | [EGOIST](https://github.com/egoist) <sub>&#64;egoist</sub> | **1,301** | #5 |
 | 5 | [2233admin](https://github.com/2233admin) <sub>&#64;2233admin</sub> | **1,176** | #9 |
 | 6 | [DefTruth](https://github.com/DefTruth) <sub>&#64;DefTruth</sub> | **1,086** | #16 |
@@ -1040,7 +1040,7 @@
 | 🥈 | [sensory](https://github.com/leoembeddeder) <sub>&#64;leoembeddeder</sub> | **1,086** | #40 |
 | 🥉 | [PerryLink](https://github.com/PerryLink) <sub>&#64;PerryLink</sub> | **969** | #2 |
 | 4 | [2233admin](https://github.com/2233admin) <sub>&#64;2233admin</sub> | **900** | #9 |
-| 5 | [luo jiyin](https://github.com/luojiyin1987) <sub>&#64;luojiyin1987</sub> | **798** | #8 |
+| 5 | [luo jiyin](https://github.com/luojiyin1987) <sub>&#64;luojiyin1987</sub> | **820** | #8 |
 | 6 | [Maynor](https://github.com/xianyu110) <sub>&#64;xianyu110</sub> | **302** | #20 |
 | 7 | [DefTruth](https://github.com/DefTruth) <sub>&#64;DefTruth</sub> | **260** | #16 |
 | 8 | [wangxiaolei](https://github.com/fatelei) <sub>&#64;fatelei</sub> | **231** | #27 |
@@ -1053,7 +1053,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 2,168 discovered developers (1,983 awaiting measurement).
+- **Measured:** 185 of 2,167 discovered developers (1,982 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 195 in round 1.

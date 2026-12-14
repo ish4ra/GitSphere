@@ -251,21 +251,21 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/monicakh"><img src="https://avatars.githubusercontent.com/u/99693443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monicakh"><b>Monica Khoury</b></a><br><sub>&#64;monicakh · 69 followers</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">47</td>
+<td align="right">57</td>
+<td align="right">20</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/ahmad-moussawi"><img src="https://avatars.githubusercontent.com/u/2517523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmad-moussawi"><b>Ahmad Moussawi</b></a><br><sub>&#64;ahmad-moussawi · 72 followers</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">94</td>
 <td align="right">16</td>
 <td align="right">3</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/monicakh"><img src="https://avatars.githubusercontent.com/u/99693443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monicakh"><b>Monica Khoury</b></a><br><sub>&#64;monicakh · 69 followers</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">44</td>
-<td align="right">54</td>
-<td align="right">20</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -955,9 +955,9 @@
 | 🥈 | [Khaled Saeed](https://github.com/KhaledSaeed18) <sub>&#64;KhaledSaeed18</sub> | **457** | #1 |
 | 🥉 | [ع](https://github.com/khatibomar) <sub>&#64;khatibomar</sub> | **72** | #6 |
 | 4 | [Ahmad El Lahib](https://github.com/ahmadhlahib) <sub>&#64;ahmadhlahib</sub> | **61** | #24 |
-| 5 | [Jay Khawaja](https://github.com/jihadkhawaja) <sub>&#64;jihadkhawaja</sub> | **56** | #8 |
-| 6 | [Bassel Kanso](https://github.com/Bassel17) <sub>&#64;Bassel17</sub> | **55** | #13 |
-| 7 | [Monica Khoury](https://github.com/monicakh) <sub>&#64;monicakh</sub> | **54** | #27 |
+| 5 | [Monica Khoury](https://github.com/monicakh) <sub>&#64;monicakh</sub> | **57** | #26 |
+| 6 | [Jay Khawaja](https://github.com/jihadkhawaja) <sub>&#64;jihadkhawaja</sub> | **56** | #8 |
+| 7 | [Bassel Kanso](https://github.com/Bassel17) <sub>&#64;Bassel17</sub> | **55** | #13 |
 | 8 | [Hamza Jadid](https://github.com/Ghamza-Jd) <sub>&#64;Ghamza-Jd</sub> | **50** | #12 |
 | 9 | [Marc Farra](https://github.com/kamicut) <sub>&#64;kamicut</sub> | **43** | #10 |
 | 10 | [Jean Paul Abou Gharib](https://github.com/JpAbg) <sub>&#64;JpAbg</sub> | **40** | #28 |
@@ -975,7 +975,7 @@
 | 4 | [Marc Farra](https://github.com/kamicut) <sub>&#64;kamicut</sub> | **62** | #10 |
 | 5 | [ع](https://github.com/khatibomar) <sub>&#64;khatibomar</sub> | **37** | #6 |
 | 6 | [Sami Shames El Deen](https://github.com/samish-dev) <sub>&#64;samish-dev</sub> | **25** | #42 |
-| 7 | [Monica Khoury](https://github.com/monicakh) <sub>&#64;monicakh</sub> | **20** | #27 |
+| 7 | [Monica Khoury](https://github.com/monicakh) <sub>&#64;monicakh</sub> | **20** | #26 |
 | 8 | [Hamza Jadid](https://github.com/Ghamza-Jd) <sub>&#64;Ghamza-Jd</sub> | **9** | #12 |
 | 9 | [Rami Atrouni](https://github.com/ramyatrouny) <sub>&#64;ramyatrouny</sub> | **9** | #21 |
 | 10 | [Karim Akra](https://github.com/KarimAkra) <sub>&#64;KarimAkra</sub> | **7** | #19 |

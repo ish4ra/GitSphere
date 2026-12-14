@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/zphisher"><b>htr-tech/zphisher</b></a><br><sub>An automated phishing tool with 30+ templates. This Tool is made for educational purpose only ! Author will not be resp…</sub></td>
-<td align="right"><b>17,521</b></td>
-<td align="right">6,498</td>
+<td align="right"><b>17,528</b></td>
+<td align="right">6,502</td>
 <td>HTML</td>
 </tr>
 <tr>

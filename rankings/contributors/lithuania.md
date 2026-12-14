@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 106</sub> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 105</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>106</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;90k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;90k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LT.json">JSON</a>
 
 </div>
 
@@ -179,21 +179,21 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/if-not-nil"><img src="https://avatars.githubusercontent.com/u/62560250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/if-not-nil"><b>lung</b></a><br><sub>&#64;if-not-nil · 197 followers</sub></td>
-<td align="right"><b>1,382</b></td>
-<td align="right">1,343</td>
-<td align="right">9</td>
-<td align="right">1</td>
-<td align="right">13</td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/Almantask"><img src="https://avatars.githubusercontent.com/u/40486932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Almantask"><b>Kaisinel</b></a><br><sub>&#64;Almantask · 141 followers</sub></td>
 <td align="right"><b>1,376</b></td>
 <td align="right">1,169</td>
 <td align="right">93</td>
 <td align="right">20</td>
 <td align="right">56</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/if-not-nil"><img src="https://avatars.githubusercontent.com/u/62560250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/if-not-nil"><b>lung</b></a><br><sub>&#64;if-not-nil · 197 followers</sub></td>
+<td align="right"><b>1,354</b></td>
+<td align="right">1,315</td>
+<td align="right">9</td>
+<td align="right">1</td>
+<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/Arnasne"><img src="https://avatars.githubusercontent.com/u/72889626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnasne"><b>Arnas</b></a><br><sub>&#64;Arnasne · 146 followers</sub></td>
+<td><a href="https://github.com/Arnasne"><img src="https://avatars.githubusercontent.com/u/72889626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnasne"><b>Arnas</b></a><br><sub>&#64;Arnasne · 144 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">41</td>
 <td align="right">0</td>
@@ -638,19 +638,19 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/l3pp4rd"><img src="https://avatars.githubusercontent.com/u/132389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l3pp4rd"><b>Gediminas Morkevicius</b></a><br><sub>&#64;l3pp4rd · 370 followers</sub></td>
+<td><a href="https://github.com/4tunea"><img src="https://avatars.githubusercontent.com/u/111729183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4tunea"><b>Robertas</b></a><br><sub>&#64;4tunea · 0 followers</sub></td>
 <td align="right"><b>29</b></td>
-<td align="right">27</td>
-<td align="right">0</td>
+<td align="right">25</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/4tunea"><img src="https://avatars.githubusercontent.com/u/111729183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4tunea"><b>Robertas</b></a><br><sub>&#64;4tunea · 0 followers</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">25</td>
-<td align="right">1</td>
+<td><a href="https://github.com/l3pp4rd"><img src="https://avatars.githubusercontent.com/u/132389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l3pp4rd"><b>Gediminas Morkevicius</b></a><br><sub>&#64;l3pp4rd · 370 followers</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">26</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -927,19 +927,18 @@
 </tbody>
 </table>
 
-### Ranks 101–106
+### Ranks 101–105
 
 <details>
-<summary><b>Ranks 101–106</b></summary>
+<summary><b>Ranks 101–105</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [KatsiarynaMizhuryna](https://github.com/KatsiarynaMizhuryna) <sub>&#64;KatsiarynaMizhuryna</sub> | **2** | 0 | 2 | 0 | 0 |
-| 102 | [Mindaugas Karla](https://github.com/mindaugas-karla) <sub>&#64;mindaugas-karla</sub> | **1** | 1 | 0 | 0 | 0 |
-| 103 | [Alexander Podkhalyuzin](https://github.com/Alefas) <sub>&#64;Alefas</sub> | **1** | 0 | 0 | 0 | 0 |
-| 104 | [Mantas Varnagiris](https://github.com/mvarnagiris) <sub>&#64;mvarnagiris</sub> | **1** | 0 | 0 | 0 | 0 |
-| 105 | [Lukas Salkauskas](https://github.com/cx-lukas-salkauskas-x) <sub>&#64;cx-lukas-salkauskas-x</sub> | **1** | 0 | 0 | 0 | 1 |
-| 106 | [Vincas Stonys](https://github.com/vincaslt) <sub>&#64;vincaslt</sub> | **1** | 0 | 0 | 0 | 1 |
+| 101 | [Mindaugas Karla](https://github.com/mindaugas-karla) <sub>&#64;mindaugas-karla</sub> | **1** | 1 | 0 | 0 | 0 |
+| 102 | [Alexander Podkhalyuzin](https://github.com/Alefas) <sub>&#64;Alefas</sub> | **1** | 0 | 0 | 0 | 0 |
+| 103 | [Mantas Varnagiris](https://github.com/mvarnagiris) <sub>&#64;mvarnagiris</sub> | **1** | 0 | 0 | 0 | 0 |
+| 104 | [Lukas Salkauskas](https://github.com/cx-lukas-salkauskas-x) <sub>&#64;cx-lukas-salkauskas-x</sub> | **1** | 0 | 0 | 0 | 1 |
+| 105 | [Vincas Stonys](https://github.com/vincaslt) <sub>&#64;vincaslt</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -990,7 +989,7 @@
 | 🥈 | [Mangirdas Judeikis](https://github.com/mjudeikis) <sub>&#64;mjudeikis</sub> | **149** | #5 |
 | 🥉 | [M](https://github.com/blinkinglight) <sub>&#64;blinkinglight</sub> | **86** | #4 |
 | 4 | [Antoni Silvestrovič](https://github.com/bring-shrubbery) <sub>&#64;bring-shrubbery</sub> | **73** | #10 |
-| 5 | [Kaisinel](https://github.com/Almantask) <sub>&#64;Almantask</sub> | **56** | #19 |
+| 5 | [Kaisinel](https://github.com/Almantask) <sub>&#64;Almantask</sub> | **56** | #18 |
 | 6 | [Dmitrij Koniajev](https://github.com/dimchansky) <sub>&#64;dimchansky</sub> | **56** | #20 |
 | 7 | [deniz](https://github.com/deniz-blue) <sub>&#64;deniz-blue</sub> | **44** | #11 |
 | 8 | [Tomas Norkūnas](https://github.com/norkunas) <sub>&#64;norkunas</sub> | **43** | #34 |

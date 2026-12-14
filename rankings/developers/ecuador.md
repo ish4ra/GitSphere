@@ -150,31 +150,31 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/yjot-dev"><img src="https://avatars.githubusercontent.com/u/65629345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yjot-dev"><b>YASSER ORTIZ T.</b></a><br><sub>&#64;yjot-dev</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">14</td>
+<td><sub>Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/roberto-aq"><img src="https://avatars.githubusercontent.com/u/85282308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roberto-aq"><b>Roberto Andrade Quijije</b></a><br><sub>&#64;roberto-aq</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">64</td>
 <td><sub>Portoviejo</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/simonsan"><img src="https://avatars.githubusercontent.com/u/14062932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonsan"><b>simonsan</b></a><br><sub>&#64;simonsan</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">455</td>
 <td><sub>CUBE</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/omarjcm"><img src="https://avatars.githubusercontent.com/u/632376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarjcm"><b>Guillermo Pizarro</b></a><br><sub>&#64;omarjcm</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">68</td>
 <td><sub>Guayaquil, Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/yjot-dev"><img src="https://avatars.githubusercontent.com/u/65629345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yjot-dev"><b>YASSER ORTIZ T.</b></a><br><sub>&#64;yjot-dev</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">14</td>
-<td><sub>Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/TaurusOmar"><img src="https://avatars.githubusercontent.com/u/72287837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaurusOmar"><b>Omar Salazar</b></a><br><sub>&#64;TaurusOmar</sub></td>
 <td align="right"><b>108</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>109</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>109</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
 
 </div>
 
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/SouleymaneSy7"><img src="https://avatars.githubusercontent.com/u/110754587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouleymaneSy7"><b>Souleymane Sy</b></a><br><sub>&#64;SouleymaneSy7 · 460 followers</sub></td>
+<td><a href="https://github.com/SouleymaneSy7"><img src="https://avatars.githubusercontent.com/u/110754587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouleymaneSy7"><b>Souleymane Sy</b></a><br><sub>&#64;SouleymaneSy7 · 461 followers</sub></td>
 <td align="right"><b>2,055</b></td>
 <td align="right">2,053</td>
 <td align="right">0</td>
@@ -134,6 +134,15 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/ouberete"><img src="https://avatars.githubusercontent.com/u/64087892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouberete"><b>Oumar BERETE</b></a><br><sub>&#64;ouberete · 7 followers</sub></td>
+<td align="right"><b>258</b></td>
+<td align="right">255</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/Jeanos2004"><img src="https://avatars.githubusercontent.com/u/173686329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeanos2004"><b>Jeanos Ouamouno</b></a><br><sub>&#64;Jeanos2004 · 3 followers</sub></td>
 <td align="right"><b>248</b></td>
 <td align="right">226</td>
@@ -142,7 +151,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/Le-web-developpeur1"><img src="https://avatars.githubusercontent.com/u/188882667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Le-web-developpeur1"><b>Boubacar Bah</b></a><br><sub>&#64;Le-web-developpeur1 · 2 followers</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">213</td>
@@ -151,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/AlhsGdev"><img src="https://avatars.githubusercontent.com/u/168209110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlhsGdev"><b>Alhousseny Bangoura</b></a><br><sub>&#64;AlhsGdev · 1 followers</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">199</td>
@@ -160,7 +169,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
+<td><a href="https://github.com/popytech"><img src="https://avatars.githubusercontent.com/u/76801881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/popytech"><b>POPY TRAORE</b></a><br><sub>&#64;popytech · 3 followers</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">185</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/EORBAH"><img src="https://avatars.githubusercontent.com/u/182552823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EORBAH"><b>EOR&#95;BAH545</b></a><br><sub>&#64;EORBAH · 6 followers</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">192</td>
@@ -169,16 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><a href="https://github.com/popytech"><img src="https://avatars.githubusercontent.com/u/76801881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/popytech"><b>POPY TRAORE</b></a><br><sub>&#64;popytech · 3 followers</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">173</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/kantecellou70-hub"><img src="https://avatars.githubusercontent.com/u/227260530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kantecellou70-hub"><b>CelKa</b></a><br><sub>&#64;kantecellou70-hub · 5 followers</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">160</td>
@@ -187,20 +196,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Aristide-Dev"><img src="https://avatars.githubusercontent.com/u/75383139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aristide-Dev"><b>Aristide Gnimassou</b></a><br><sub>&#64;Aristide-Dev · 3 followers</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">155</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/ouberete"><img src="https://avatars.githubusercontent.com/u/64087892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouberete"><b>Oumar BERETE</b></a><br><sub>&#64;ouberete · 7 followers</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">158</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -956,13 +956,13 @@
 | 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **727** | #1 |
 | 🥈 | [Guy Olivier Millimouno](https://github.com/GYOM15) <sub>&#64;GYOM15</sub> | **251** | #3 |
 | 🥉 | [Ibrahima Sory Soumah](https://github.com/IbrahimaSS) <sub>&#64;IbrahimaSS</sub> | **122** | #5 |
-| 4 | [CelKa](https://github.com/kantecellou70-hub) <sub>&#64;kantecellou70-hub</sub> | **21** | #18 |
+| 4 | [CelKa](https://github.com/kantecellou70-hub) <sub>&#64;kantecellou70-hub</sub> | **21** | #19 |
 | 5 | [Pathé PK Diallo](https://github.com/ftd6435) <sub>&#64;ftd6435</sub> | **18** | #9 |
 | 6 | [Youssouf](https://github.com/DialloYoussef) <sub>&#64;DialloYoussef</sub> | **16** | #11 |
 | 7 | [Harouna Diallo](https://github.com/hadpro24) <sub>&#64;hadpro24</sub> | **16** | #30 |
 | 8 | [Gideon Zozingao](https://github.com/gideonzozingao) <sub>&#64;gideonzozingao</sub> | **15** | #32 |
 | 9 | [Amadou Kourahoye](https://github.com/Kourahoye) <sub>&#64;Kourahoye</sub> | **14** | #27 |
-| 10 | [Jeanos Ouamouno](https://github.com/Jeanos2004) <sub>&#64;Jeanos2004</sub> | **11** | #13 |
+| 10 | [Jeanos Ouamouno](https://github.com/Jeanos2004) <sub>&#64;Jeanos2004</sub> | **11** | #14 |
 
 </details>
 

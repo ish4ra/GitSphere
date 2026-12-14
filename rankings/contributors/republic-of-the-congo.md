@@ -170,6 +170,15 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/KingJr7"><img src="https://avatars.githubusercontent.com/u/96733764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingJr7"><b>Imbou Yvon Junior Emmanuel</b></a><br><sub>&#64;KingJr7 · 1 followers</sub></td>
+<td align="right"><b>262</b></td>
+<td align="right">252</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/Holsonmp"><img src="https://avatars.githubusercontent.com/u/26468636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Holsonmp"><b>Holson Mpangala</b></a><br><sub>&#64;Holsonmp · 9 followers</sub></td>
 <td align="right"><b>258</b></td>
 <td align="right">252</td>
@@ -178,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/Styven-Emmanuel-Dev"><img src="https://avatars.githubusercontent.com/u/277920392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Styven-Emmanuel-Dev"><b>Styven Emmanuel</b></a><br><sub>&#64;Styven-Emmanuel-Dev · 29 followers</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">227</td>
@@ -187,22 +196,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Christ-Moungabio"><img src="https://avatars.githubusercontent.com/u/168725546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Christ-Moungabio"><b>Christ-Henoc MOUNGABIO</b></a><br><sub>&#64;Christ-Moungabio · 1 followers</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">155</td>
 <td align="right">30</td>
 <td align="right">48</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/KingJr7"><img src="https://avatars.githubusercontent.com/u/96733764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingJr7"><b>Imbou Yvon Junior Emmanuel</b></a><br><sub>&#64;KingJr7 · 1 followers</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">234</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/OrionWambert"><img src="https://avatars.githubusercontent.com/u/31405783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OrionWambert"><b>Orion WAMBERT</b></a><br><sub>&#64;OrionWambert · 22 followers</sub></td>
+<td><a href="https://github.com/OrionWambert"><img src="https://avatars.githubusercontent.com/u/31405783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OrionWambert"><b>Orion WAMBERT</b></a><br><sub>&#64;OrionWambert · 21 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">76</td>
 <td align="right">4</td>
@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/glody007"><img src="https://avatars.githubusercontent.com/u/25279896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glody007"><b>glody lubaba mbutwile</b></a><br><sub>&#64;glody007 · 28 followers</sub></td>
+<td><a href="https://github.com/glody007"><img src="https://avatars.githubusercontent.com/u/25279896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glody007"><b>glody lubaba mbutwile</b></a><br><sub>&#64;glody007 · 27 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">69</td>
 <td align="right">1</td>
@@ -449,15 +449,6 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/andrekabemba"><img src="https://avatars.githubusercontent.com/u/212871349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrekabemba"><b>André Kabemba Tambwe</b></a><br><sub>&#64;andrekabemba · 4 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">46</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/elengamessisoleil-hash"><img src="https://avatars.githubusercontent.com/u/261814584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elengamessisoleil-hash"><b>Soleil Ultra</b></a><br><sub>&#64;elengamessisoleil-hash · 1 followers</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">45</td>
@@ -466,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/danielkatoro"><img src="https://avatars.githubusercontent.com/u/76247018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkatoro"><b>Daniel Katoro</b></a><br><sub>&#64;danielkatoro · 14 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">59</td>
@@ -475,11 +466,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/mbayi-foster"><img src="https://avatars.githubusercontent.com/u/180161223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbayi-foster"><b>JFK Foster Mbayi</b></a><br><sub>&#64;mbayi-foster · 4 followers</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">53</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/andrekabemba"><img src="https://avatars.githubusercontent.com/u/212871349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrekabemba"><b>André Kabemba Tambwe</b></a><br><sub>&#64;andrekabemba · 4 followers</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">45</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -972,7 +972,7 @@
 | 7 | [Hervé Kyle MUTOMBO MATANDA](https://github.com/hervinhio) <sub>&#64;hervinhio</sub> | **47** | #8 |
 | 8 | [Aleck Yann](https://github.com/aleck2209) <sub>&#64;aleck2209</sub> | **44** | #5 |
 | 9 | [bienfait shomari](https://github.com/bienfaitshm) <sub>&#64;bienfaitshm</sub> | **42** | #4 |
-| 10 | [Christ-Henoc MOUNGABIO](https://github.com/Christ-Moungabio) <sub>&#64;Christ-Moungabio</sub> | **30** | #19 |
+| 10 | [Christ-Henoc MOUNGABIO](https://github.com/Christ-Moungabio) <sub>&#64;Christ-Moungabio</sub> | **30** | #20 |
 
 </details>
 
@@ -981,7 +981,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Christ-Henoc MOUNGABIO](https://github.com/Christ-Moungabio) <sub>&#64;Christ-Moungabio</sub> | **48** | #19 |
+| 🥇 | [Christ-Henoc MOUNGABIO](https://github.com/Christ-Moungabio) <sub>&#64;Christ-Moungabio</sub> | **48** | #20 |
 | 🥈 | [Aleck Yann](https://github.com/aleck2209) <sub>&#64;aleck2209</sub> | **30** | #5 |
 | 🥉 | [Hervé Kyle MUTOMBO MATANDA](https://github.com/hervinhio) <sub>&#64;hervinhio</sub> | **30** | #8 |
 | 4 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **26** | #2 |

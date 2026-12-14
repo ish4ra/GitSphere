@@ -101,17 +101,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/bibangjoseph"><img src="https://avatars.githubusercontent.com/u/20001804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bibangjoseph"><b>Joseph Donovan BIBANG BEFENE</b></a><br><sub>&#64;bibangjoseph</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">22</td>
-<td><sub>Libreville / Gabon</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ggboykxz"><b>Mr. ROBOT</b></a><br><sub>&#64;Ggboykxz</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">62</td>
 <td><sub>Gabon</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/bibangjoseph"><img src="https://avatars.githubusercontent.com/u/20001804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bibangjoseph"><b>Joseph Donovan BIBANG BEFENE</b></a><br><sub>&#64;bibangjoseph</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">22</td>
+<td><sub>Libreville / Gabon</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>

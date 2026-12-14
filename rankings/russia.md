@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/stascorp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stascorp/rdpwrap"><b>stascorp/rdpwrap</b></a><br><sub>RDP Wrapper Library</sub></td>
-<td align="right"><b>17,065</b></td>
-<td align="right">4,072</td>
+<td align="right"><b>17,069</b></td>
+<td align="right">4,074</td>
 <td>Pascal</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/T8RIN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/T8RIN/ImageToolbox"><b>T8RIN/ImageToolbox</b></a><br><sub>🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools lik…</sub></td>
-<td align="right"><b>16,057</b></td>
+<td align="right"><b>16,067</b></td>
 <td align="right">713</td>
 <td>Kotlin</td>
 </tr>

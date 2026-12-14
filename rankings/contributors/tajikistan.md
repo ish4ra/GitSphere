@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 841</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 118</sub> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 118</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/faridun-dev"><img src="https://avatars.githubusercontent.com/u/121972180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faridun-dev"><b>Faridun Fatkhullozoda</b></a><br><sub>&#64;faridun-dev · 106 followers</sub></td>
+<td><a href="https://github.com/faridun-dev"><img src="https://avatars.githubusercontent.com/u/121972180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faridun-dev"><b>Faridun Fatkhullozoda</b></a><br><sub>&#64;faridun-dev · 104 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">90</td>
 <td align="right">9</td>
@@ -431,15 +431,6 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/IlhomBek-F"><img src="https://avatars.githubusercontent.com/u/72074602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IlhomBek-F"><b>Ilhomjon</b></a><br><sub>&#64;IlhomBek-F · 6 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">42</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">21</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/Valijonzoda"><img src="https://avatars.githubusercontent.com/u/62900179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valijonzoda"><b>Firdavs</b></a><br><sub>&#64;Valijonzoda · 4 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">54</td>
@@ -448,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/Zara-Ashi"><img src="https://avatars.githubusercontent.com/u/125364696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zara-Ashi"><b>Zarina</b></a><br><sub>&#64;Zara-Ashi · 8 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">43</td>
@@ -457,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/HusniddinAyubjonov"><img src="https://avatars.githubusercontent.com/u/154436944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HusniddinAyubjonov"><b>Husniddin</b></a><br><sub>&#64;HusniddinAyubjonov · 4 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">25</td>
@@ -466,13 +457,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/latipovsharif"><img src="https://avatars.githubusercontent.com/u/2291384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/latipovsharif"><b>Sharif</b></a><br><sub>&#64;latipovsharif · 1 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">48</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/IlhomBek-F"><img src="https://avatars.githubusercontent.com/u/72074602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IlhomBek-F"><b>Ilhomjon</b></a><br><sub>&#64;IlhomBek-F · 6 followers</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">31</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">21</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -999,7 +999,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Orasta Mirdadoeva](https://github.com/mirora95) <sub>&#64;mirora95</sub> | **33** | #18 |
-| 🥈 | [Ilhomjon](https://github.com/IlhomBek-F) <sub>&#64;IlhomBek-F</sub> | **21** | #46 |
+| 🥈 | [Ilhomjon](https://github.com/IlhomBek-F) <sub>&#64;IlhomBek-F</sub> | **21** | #50 |
 | 🥉 | [Абдураҳмонов Хайём Орифхуҷаевич](https://github.com/Khayom1) <sub>&#64;Khayom1</sub> | **11** | #1 |
 | 4 | [Faridun Fatkhullozoda](https://github.com/faridun-dev) <sub>&#64;faridun-dev</sub> | **6** | #36 |
 | 5 | [Mansurkhoja Temirkhojaev](https://github.com/mansurkhoja) <sub>&#64;mansurkhoja</sub> | **6** | #44 |
@@ -1015,7 +1015,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 841 discovered developers (688 awaiting measurement).
+- **Measured:** 153 of 1,058 discovered developers (905 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 97 in round 1.

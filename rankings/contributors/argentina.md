@@ -260,21 +260,21 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/eordano"><img src="https://avatars.githubusercontent.com/u/42750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eordano"><b>Esteban Ordano</b></a><br><sub>&#64;eordano · 400 followers</sub></td>
+<td align="right"><b>1,298</b></td>
+<td align="right">629</td>
+<td align="right">499</td>
+<td align="right">61</td>
+<td align="right">58</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/Beor18"><img src="https://avatars.githubusercontent.com/u/15000248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Beor18"><b>Fernando Lopez</b></a><br><sub>&#64;Beor18 · 120 followers</sub></td>
 <td align="right"><b>1,243</b></td>
 <td align="right">1,229</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/eordano"><img src="https://avatars.githubusercontent.com/u/42750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eordano"><b>Esteban Ordano</b></a><br><sub>&#64;eordano · 400 followers</sub></td>
-<td align="right"><b>1,198</b></td>
-<td align="right">588</td>
-<td align="right">446</td>
-<td align="right">55</td>
-<td align="right">58</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/ann0nip"><img src="https://avatars.githubusercontent.com/u/2248100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ann0nip"><b>Juan Martin Gimenez</b></a><br><sub>&#64;ann0nip · 37 followers</sub></td>
+<td><a href="https://github.com/ann0nip"><img src="https://avatars.githubusercontent.com/u/2248100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ann0nip"><b>Juan Martin Gimenez</b></a><br><sub>&#64;ann0nip · 38 followers</sub></td>
 <td align="right"><b>434</b></td>
 <td align="right">384</td>
 <td align="right">25</td>
@@ -656,15 +656,6 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/GabrielAlberini"><img src="https://avatars.githubusercontent.com/u/77715611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GabrielAlberini"><b>gabrielalberini</b></a><br><sub>&#64;GabrielAlberini · 112 followers</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">301</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/pangolp"><img src="https://avatars.githubusercontent.com/u/2810187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pangolp"><b>Walter Pagani</b></a><br><sub>&#64;pangolp · 102 followers</sub></td>
 <td align="right"><b>321</b></td>
 <td align="right">232</td>
@@ -673,7 +664,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/nicopace"><img src="https://avatars.githubusercontent.com/u/1136597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicopace"><b>Nicolás Pace</b></a><br><sub>&#64;nicopace · 127 followers</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">85</td>
@@ -682,13 +673,22 @@
 <td align="right">120</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/jjo"><img src="https://avatars.githubusercontent.com/u/88727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jjo"><b>JuanJo Ciarlante</b></a><br><sub>&#64;jjo · 171 followers</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">190</td>
 <td align="right">40</td>
 <td align="right">58</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/GabrielAlberini"><img src="https://avatars.githubusercontent.com/u/77715611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GabrielAlberini"><b>gabrielalberini</b></a><br><sub>&#64;GabrielAlberini · 112 followers</sub></td>
+<td align="right"><b>298</b></td>
+<td align="right">278</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -1062,7 +1062,7 @@
 | 7 | [Jonathan](https://github.com/jd-apprentice) <sub>&#64;jd-apprentice</sub> | **173** | #25 |
 | 8 | [Juan Torchia](https://github.com/JuanTorchia) <sub>&#64;JuanTorchia</sub> | **145** | #19 |
 | 9 | [Lucas Videla](https://github.com/lucasvidela94) <sub>&#64;lucasvidela94</sub> | **142** | #30 |
-| 10 | [Nicolás Pace](https://github.com/nicopace) <sub>&#64;nicopace</sub> | **120** | #73 |
+| 10 | [Nicolás Pace](https://github.com/nicopace) <sub>&#64;nicopace</sub> | **120** | #72 |
 
 </details>
 
@@ -1070,7 +1070,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 1,388 discovered developers (1,200 awaiting measurement).
+- **Measured:** 188 of 1,392 discovered developers (1,204 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 109 in round 1.

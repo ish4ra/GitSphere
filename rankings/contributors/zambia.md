@@ -422,21 +422,21 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi · 114 followers</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">78</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/cacious7"><img src="https://avatars.githubusercontent.com/u/17464196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cacious7"><b>Cacious Siamunyanga</b></a><br><sub>&#64;cacious7 · 4 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">83</td>
 <td align="right">5</td>
 <td align="right">5</td>
 <td align="right">9</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi · 116 followers</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">77</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -992,7 +992,7 @@
 | 🥈 | [Victor Miti](https://github.com/engineervix) <sub>&#64;engineervix</sub> | **6** | #1 |
 | 🥉 | [Benson Musonda](https://github.com/Bensonmusonda) <sub>&#64;Bensonmusonda</sub> | **5** | #14 |
 | 4 | [Boniface Kabaso](https://github.com/boniface) <sub>&#64;boniface</sub> | **5** | #27 |
-| 5 | [Cacious Siamunyanga](https://github.com/cacious7) <sub>&#64;cacious7</sub> | **5** | #45 |
+| 5 | [Cacious Siamunyanga](https://github.com/cacious7) <sub>&#64;cacious7</sub> | **5** | #46 |
 | 6 | [Cheelo](https://github.com/ceethedev) <sub>&#64;ceethedev</sub> | **5** | #61 |
 | 7 | [Izukanji Silwimba](https://github.com/GLOBAL-FINTECH) <sub>&#64;GLOBAL-FINTECH</sub> | **2** | #16 |
 | 8 | [bornface Kangombe](https://github.com/KernelBornie) <sub>&#64;KernelBornie</sub> | **1** | #2 |
@@ -1011,7 +1011,7 @@
 | 🥉 | [Isaac Miti](https://github.com/ikayz) <sub>&#64;ikayz</sub> | **31** | #29 |
 | 4 | [Victor Miti](https://github.com/engineervix) <sub>&#64;engineervix</sub> | **29** | #1 |
 | 5 | [Elijahhhh](https://github.com/ElijahMwambazi) <sub>&#64;ElijahMwambazi</sub> | **21** | #8 |
-| 6 | [Cacious Siamunyanga](https://github.com/cacious7) <sub>&#64;cacious7</sub> | **9** | #45 |
+| 6 | [Cacious Siamunyanga](https://github.com/cacious7) <sub>&#64;cacious7</sub> | **9** | #46 |
 | 7 | [Mulima](https://github.com/mulima) <sub>&#64;mulima</sub> | **5** | #39 |
 | 8 | [Louis Chilumba](https://github.com/Intchilz) <sub>&#64;Intchilz</sub> | **5** | #41 |
 | 9 | [Frank Nyambe](https://github.com/BoNyambe-sudo) <sub>&#64;BoNyambe-sudo</sub> | **3** | #15 |

@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/kjunior-dev"><img src="https://avatars.githubusercontent.com/u/115954924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kjunior-dev"><b>Kevin Developer</b></a><br><sub>&#64;kjunior-dev · 3 followers</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">150</td>
+<td align="right"><b>158</b></td>
+<td align="right">147</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/Jorgegabrielsantos"><img src="https://avatars.githubusercontent.com/u/214547348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jorgegabrielsantos"><b>Jorge Gabriel</b></a><br><sub>&#64;Jorgegabrielsantos · 358 followers</sub></td>
+<td><a href="https://github.com/Jorgegabrielsantos"><img src="https://avatars.githubusercontent.com/u/214547348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jorgegabrielsantos"><b>Jorge Gabriel</b></a><br><sub>&#64;Jorgegabrielsantos · 359 followers</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">88</td>
 <td align="right">0</td>
@@ -369,8 +369,8 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/victorrony"><img src="https://avatars.githubusercontent.com/u/116307260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victorrony"><b>Victor Rony Pereira Fernandes</b></a><br><sub>&#64;victorrony · 0 followers</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">64</td>
+<td align="right"><b>70</b></td>
+<td align="right">65</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

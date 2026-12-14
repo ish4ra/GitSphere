@@ -207,9 +207,9 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/markusand"><img src="https://avatars.githubusercontent.com/u/12972543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markusand"><b>Marc Vilella</b></a><br><sub>&#64;markusand · 24 followers</sub></td>
-<td align="right"><b>453</b></td>
-<td align="right">426</td>
-<td align="right">20</td>
+<td align="right"><b>474</b></td>
+<td align="right">444</td>
+<td align="right">23</td>
 <td align="right">2</td>
 <td align="right">2</td>
 </tr>
@@ -378,9 +378,9 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/orimarti"><img src="https://avatars.githubusercontent.com/u/5805792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orimarti"><b>Oriol Martí</b></a><br><sub>&#64;orimarti · 8 followers</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">74</td>
-<td align="right">26</td>
+<td align="right"><b>115</b></td>
+<td align="right">81</td>
+<td align="right">27</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

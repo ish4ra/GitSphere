@@ -25,29 +25,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/ml-agents"><b>Unity-Technologies/ml-agents</b></a><br><sub>The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to s…</sub></td>
-<td align="right"><b>19,946</b></td>
+<td align="right"><b>19,945</b></td>
 <td align="right">4,524</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/SubtitleEdit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SubtitleEdit/subtitleedit"><b>SubtitleEdit/subtitleedit</b></a><br><sub>the subtitle editor :)</sub></td>
-<td align="right"><b>15,311</b></td>
-<td align="right">1,433</td>
+<td align="right"><b>15,332</b></td>
+<td align="right">1,435</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/UnityCsReference"><b>Unity-Technologies/UnityCsReference</b></a><br><sub>Unity C# reference source code.</sub></td>
-<td align="right"><b>13,096</b></td>
-<td align="right">2,542</td>
+<td align="right"><b>13,097</b></td>
+<td align="right">2,540</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/hadolint.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadolint/hadolint"><b>hadolint/hadolint</b></a><br><sub>Dockerfile linter, validate inline bash, written in Haskell</sub></td>
-<td align="right"><b>12,575</b></td>
-<td align="right">521</td>
+<td align="right"><b>12,577</b></td>
+<td align="right">524</td>
 <td>Haskell</td>
 </tr>
 <tr>

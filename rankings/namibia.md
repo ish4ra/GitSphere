@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/nanocell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nanocell/ccnoise"><b>nanocell/ccnoise</b></a><br><sub>Noise Library</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/RaoulBock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoulBock/SELF-DRIVING-CAR-OPEN-WORLD-NEURAL-NETWORK"><b>RaoulBock/SELF-DRIVING-CAR-OPEN-WORLD-NEURAL-NETWORK</b></a><br><sub>Step into a groundbreaking virtual realm where a self-driving car navigates its way through an intricate landscape, dri…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/SelmaNdapanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SelmaNdapanda/Enumerable"><b>SelmaNdapanda/Enumerable</b></a><br><sub>In this project I learned how to use a module inside my class.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/SelmaNdapanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SelmaNdapanda/Set-Up-Webpack"><b>SelmaNdapanda/Set-Up-Webpack</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,22 +728,22 @@
 ## 🧩 By language
 
 <details>
-<summary><b>15 languages</b> — led by JavaScript (20 repositories)</summary>
+<summary><b>15 languages</b> — led by JavaScript (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 20 | ████████ | 224 | #18 <a href="https://github.com/Eckhardt-D/nuxt-fire-auth">Eckhardt-D/nuxt-fire-auth</a> |
-| TypeScript | 16 | ██████▍ | 220 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
-| Python | 13 | █████▎ | 578 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
-| Ruby | 12 | ████▊ | 92 | #37 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
-| HTML | 9 | ███▋ | 240 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
-| CSS | 8 | ███▎ | 102 | #13 <a href="https://github.com/TylerByte666/gitea-matrix-template">TylerByte666/gitea-matrix-template</a> |
-| No language detected | 7 | ██▊ | 166 | #14 <a href="https://github.com/rigred/sandsifter-tests">rigred/sandsifter-tests</a> |
+| JavaScript | 19 | ████████ | 219 | #18 <a href="https://github.com/Eckhardt-D/nuxt-fire-auth">Eckhardt-D/nuxt-fire-auth</a> |
+| TypeScript | 16 | ██████▊ | 220 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
+| Python | 13 | █████▌ | 578 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
+| Ruby | 12 | █████ | 92 | #37 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
+| HTML | 9 | ███▊ | 240 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
+| CSS | 8 | ███▍ | 102 | #13 <a href="https://github.com/TylerByte666/gitea-matrix-template">TylerByte666/gitea-matrix-template</a> |
+| No language detected | 7 | ███ | 166 | #14 <a href="https://github.com/rigred/sandsifter-tests">rigred/sandsifter-tests</a> |
 | PHP | 4 | █▋ | 80 | #15 <a href="https://github.com/namibia/eHealth-Portal">namibia/eHealth-Portal</a> |
-| Vue | 2 | ▊ | 90 | #6 <a href="https://github.com/Eckhardt-D/blanq">Eckhardt-D/blanq</a> |
-| C++ | 2 | ▊ | 54 | #12 <a href="https://github.com/rigred/SPD">rigred/SPD</a> |
-| Shell | 2 | ▊ | 39 | #24 <a href="https://github.com/evertvorster/dualfisheye2equirectangular_ffmpeg_remap">evertvorster/dualfisheye2equirectangula…</a> |
-| Java | 2 | ▊ | 37 | #20 <a href="https://github.com/Fox520/pushyy">Fox520/pushyy</a> |
+| C++ | 3 | █▎ | 59 | #12 <a href="https://github.com/rigred/SPD">rigred/SPD</a> |
+| Vue | 2 | ▉ | 90 | #6 <a href="https://github.com/Eckhardt-D/blanq">Eckhardt-D/blanq</a> |
+| Shell | 2 | ▉ | 39 | #24 <a href="https://github.com/evertvorster/dualfisheye2equirectangular_ffmpeg_remap">evertvorster/dualfisheye2equirectangula…</a> |
+| Java | 2 | ▉ | 37 | #20 <a href="https://github.com/Fox520/pushyy">Fox520/pushyy</a> |
 | Vim Script | 1 | ▍ | 2.1k | #1 <a href="https://github.com/dolotech/ebook">dolotech/ebook</a> |
 | Go | 1 | ▍ | 176 | #3 <a href="https://github.com/dolotech/Texas-Hold-em-Poker">dolotech/Texas-Hold-em-Poker</a> |
 | C | 1 | ▍ | 35 | #17 <a href="https://github.com/rigred/BattlefieldRespawn">rigred/BattlefieldRespawn</a> |
@@ -756,7 +756,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
-- 132 multi-repository owners are queued for expansion.
+- 126 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 91 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

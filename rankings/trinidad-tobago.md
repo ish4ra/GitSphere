@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/echo"><b>labstack/echo</b></a><br><sub>High performance, minimalist Go web framework</sub></td>
-<td align="right"><b>32,968</b></td>
-<td align="right">2,810</td>
+<td align="right"><b>32,983</b></td>
+<td align="right">2,750</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -767,7 +767,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
 - 130 multi-repository owners are queued for expansion.
-- **Location discovery:** term 21 of 46 in round 1.
+- **Location discovery:** term 24 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

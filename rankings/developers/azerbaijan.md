@@ -521,16 +521,16 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/rahimasalman"><img src="https://avatars.githubusercontent.com/u/64548507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahimasalman"><b>Rahima Salmanova</b></a><br><sub>&#64;rahimasalman</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">35</td>
+<td><a href="https://github.com/EminYahyayev"><img src="https://avatars.githubusercontent.com/u/6298084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EminYahyayev"><b>Emin Yahyayev</b></a><br><sub>&#64;EminYahyayev</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">13</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/EminYahyayev"><img src="https://avatars.githubusercontent.com/u/6298084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EminYahyayev"><b>Emin Yahyayev</b></a><br><sub>&#64;EminYahyayev</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">13</td>
+<td><a href="https://github.com/rahimasalman"><img src="https://avatars.githubusercontent.com/u/64548507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahimasalman"><b>Rahima Salmanova</b></a><br><sub>&#64;rahimasalman</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">35</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>

@@ -25,36 +25,36 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/agent0ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agent0ai/agent-zero"><b>agent0ai/agent-zero</b></a><br><sub>Agent Zero AI framework</sub></td>
-<td align="right"><b>20,103</b></td>
-<td align="right">3,912</td>
+<td align="right"><b>20,120</b></td>
+<td align="right">3,923</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/JosefNemec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JosefNemec/Playnite"><b>JosefNemec/Playnite</b></a><br><sub>Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing one…</sub></td>
-<td align="right"><b>14,726</b></td>
+<td align="right"><b>14,742</b></td>
 <td align="right">727</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/phpstan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpstan/phpstan"><b>phpstan/phpstan</b></a><br><sub>PHP Static Analysis Tool - discover bugs in your code without running it!</sub></td>
-<td align="right"><b>14,175</b></td>
-<td align="right">972</td>
+<td align="right"><b>14,180</b></td>
+<td align="right">973</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/TheR1D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheR1D/shell_gpt"><b>TheR1D/shell&#95;gpt</b></a><br><sub>A command-line productivity tool powered by AI large language models like GPT-5, will help you accomplish your tasks fa…</sub></td>
-<td align="right"><b>12,343</b></td>
-<td align="right">971</td>
+<td align="right"><b>12,345</b></td>
+<td align="right">972</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/jnv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jnv/lists"><b>jnv/lists</b></a><br><sub>The definitive list of lists (of lists) curated on GitHub and elsewhere</sub></td>
-<td align="right"><b>11,715</b></td>
-<td align="right">810</td>
+<td align="right"><b>11,717</b></td>
+<td align="right">813</td>
 <td>—</td>
 </tr>
 <tr>

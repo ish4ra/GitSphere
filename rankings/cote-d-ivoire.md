@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/Langageneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Langageneo/Langageneo"><b>Langageneo/Langageneo</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/lomiafrica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lomiafrica/events"><b>lomiafrica/events</b></a> <sub>archived</sub><br><sub>Nextjs / Sanity boilerplate</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ske-ci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ske-ci/envig"><b>ske-ci/envig</b></a><br><sub>A lightweight and flexible environment variable manager for &#64;Vlang, inspired by dotenv and dotenv-expand. 🛠️</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>V</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/gabeta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabeta/Ionic-resto-template"><b>gabeta/Ionic-resto-template</b></a><br><sub>Ionic free restaurant template</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/flavien-hugs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flavien-hugs/elearning"><b>flavien-hugs/elearning</b></a><br><sub>Plateforme d&#39;apprentissage en ligne : un CMS flexible sous Django qui permet aux formateurs de créer des cours et gérer…</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">6</td>
-<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by No language detected (20 repositories)</summary>
+<summary><b>20 languages</b> — led by No language detected (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 20 | ████████ | 737 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
-| TypeScript | 12 | ████▊ | 218 | #9 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
-| JavaScript | 11 | ████▍ | 466 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
-| CSS | 8 | ███▎ | 140 | #8 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
-| Python | 8 | ███▎ | 59 | #38 <a href="https://github.com/alzeph/django-forge-log">alzeph/django-forge-log</a> |
-| PHP | 7 | ██▊ | 271 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
-| Java | 5 | ██ | 560 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
-| HTML | 5 | ██ | 38 | #45 <a href="https://github.com/lordkkjmix/parse-server-starter-ts">lordkkjmix/parse-server-starter-ts</a> |
-| Go | 4 | █▋ | 76 | #16 <a href="https://github.com/luuuc/sense">luuuc/sense</a> |
-| Dart | 3 | █▎ | 33 | #27 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |
-| V | 3 | █▎ | 29 | #28 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
+| No language detected | 21 | ████████ | 744 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
+| TypeScript | 12 | ████▋ | 218 | #9 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
+| JavaScript | 11 | ████▎ | 466 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
+| Python | 8 | ███ | 59 | #38 <a href="https://github.com/alzeph/django-forge-log">alzeph/django-forge-log</a> |
+| PHP | 7 | ██▋ | 271 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
+| CSS | 7 | ██▋ | 134 | #8 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
+| Java | 5 | █▉ | 560 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
+| HTML | 5 | █▉ | 38 | #45 <a href="https://github.com/lordkkjmix/parse-server-starter-ts">lordkkjmix/parse-server-starter-ts</a> |
+| Go | 4 | █▌ | 76 | #16 <a href="https://github.com/luuuc/sense">luuuc/sense</a> |
+| Dart | 3 | █▏ | 33 | #27 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |
+| V | 3 | █▏ | 29 | #28 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
 | Vue | 2 | ▊ | 280 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
 | C | 2 | ▊ | 215 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
 | Kotlin | 2 | ▊ | 51 | #18 <a href="https://github.com/agnamc9/ArcsView">agnamc9/ArcsView</a> |
@@ -761,7 +761,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
-- 112 multi-repository owners are queued for expansion.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

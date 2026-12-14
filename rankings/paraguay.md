@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/PavelDoGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PavelDoGreat/WebGL-Fluid-Simulation"><b>PavelDoGreat/WebGL-Fluid-Simulation</b></a><br><sub>Play with fluids in your browser (works even on mobile)</sub></td>
-<td align="right"><b>17,014</b></td>
-<td align="right">1,944</td>
+<td align="right"><b>17,021</b></td>
+<td align="right">1,943</td>
 <td>JavaScript</td>
 </tr>
 <tr>

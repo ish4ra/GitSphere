@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/bsunduibazrr"><img src="https://avatars.githubusercontent.com/u/226437018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsunduibazrr"><b>mf</b></a><br><sub>&#64;bsunduibazrr · 3 followers</sub></td>
-<td align="right"><b>1,726</b></td>
-<td align="right">1,348</td>
-<td align="right">170</td>
+<td align="right"><b>1,768</b></td>
+<td align="right">1,371</td>
+<td align="right">177</td>
 <td align="right">43</td>
-<td align="right">140</td>
+<td align="right">152</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -962,7 +962,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [B ZOLBAYAR](https://github.com/Zolb646) <sub>&#64;Zolb646</sub> | **410** | #6 |
 | 🥈 | [Turtuvshin Byambaa](https://github.com/tortuvshin) <sub>&#64;tortuvshin</sub> | **221** | #1 |
-| 🥉 | [mf](https://github.com/bsunduibazrr) <sub>&#64;bsunduibazrr</sub> | **170** | #2 |
+| 🥉 | [mf](https://github.com/bsunduibazrr) <sub>&#64;bsunduibazrr</sub> | **177** | #2 |
 | 4 | [Temuulen Tuvshinjargal](https://github.com/CodeTemka) <sub>&#64;CodeTemka</sub> | **105** | #9 |
 | 5 | [Monho12](https://github.com/Monho12) <sub>&#64;Monho12</sub> | **68** | #22 |
 | 6 | [kyuna0312](https://github.com/kyuna0312) <sub>&#64;kyuna0312</sub> | **63** | #7 |
@@ -996,7 +996,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [mf](https://github.com/bsunduibazrr) <sub>&#64;bsunduibazrr</sub> | **140** | #2 |
+| 🥇 | [mf](https://github.com/bsunduibazrr) <sub>&#64;bsunduibazrr</sub> | **152** | #2 |
 | 🥈 | [khangaikhuu](https://github.com/khangaikhuu) <sub>&#64;khangaikhuu</sub> | **75** | #23 |
 | 🥉 | [kyuna0312](https://github.com/kyuna0312) <sub>&#64;kyuna0312</sub> | **71** | #7 |
 | 4 | [B ZOLBAYAR](https://github.com/Zolb646) <sub>&#64;Zolb646</sub> | **57** | #6 |

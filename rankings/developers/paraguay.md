@@ -256,8 +256,8 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/PAULINO100"><img src="https://avatars.githubusercontent.com/u/36364455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PAULINO100"><b>Educatech AI</b></a><br><sub>&#64;PAULINO100</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">57</td>
+<td align="right"><b>92</b></td>
+<td align="right">65</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>

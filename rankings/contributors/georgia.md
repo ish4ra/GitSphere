@@ -99,11 +99,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/IrakliJani"><img src="https://avatars.githubusercontent.com/u/962095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IrakliJani"><b>Irakli Janiashvili</b></a><br><sub>&#64;IrakliJani · 153 followers</sub></td>
-<td align="right"><b>1,516</b></td>
-<td align="right">664</td>
-<td align="right">653</td>
-<td align="right">128</td>
-<td align="right">63</td>
+<td align="right"><b>1,490</b></td>
+<td align="right">667</td>
+<td align="right">655</td>
+<td align="right">99</td>
+<td align="right">61</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -117,10 +117,10 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ttodua"><img src="https://avatars.githubusercontent.com/u/7117978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttodua"><b>T. Todua</b></a><br><sub>&#64;ttodua · 163 followers</sub></td>
-<td align="right"><b>1,476</b></td>
-<td align="right">646</td>
-<td align="right">791</td>
-<td align="right">37</td>
+<td align="right"><b>1,471</b></td>
+<td align="right">642</td>
+<td align="right">790</td>
+<td align="right">36</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/catherineisonline"><img src="https://avatars.githubusercontent.com/u/63928803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/catherineisonline"><b>Ekaterine Mitagvaria</b></a><br><sub>&#64;catherineisonline · 2,304 followers</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">101</td>
+<td align="right"><b>193</b></td>
+<td align="right">100</td>
 <td align="right">42</td>
 <td align="right">0</td>
 <td align="right">51</td>
@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/Olegbobokhidze"><img src="https://avatars.githubusercontent.com/u/105369627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Olegbobokhidze"><b>Oleg Bobokhidze</b></a><br><sub>&#64;Olegbobokhidze · 149 followers</sub></td>
+<td><a href="https://github.com/Olegbobokhidze"><img src="https://avatars.githubusercontent.com/u/105369627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Olegbobokhidze"><b>Oleg Bobokhidze</b></a><br><sub>&#64;Olegbobokhidze · 148 followers</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">90</td>
 <td align="right">2</td>
@@ -957,8 +957,8 @@
 | 4 | [Dmitry Zakharov](https://github.com/DZakh) <sub>&#64;DZakh</sub> | **1,139** | #8 |
 | 5 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **1,073** | #4 |
 | 6 | [Mikhail Scherbina](https://github.com/awarebayes) <sub>&#64;awarebayes</sub> | **812** | #6 |
-| 7 | [T. Todua](https://github.com/ttodua) <sub>&#64;ttodua</sub> | **791** | #11 |
-| 8 | [Irakli Janiashvili](https://github.com/IrakliJani) <sub>&#64;IrakliJani</sub> | **653** | #9 |
+| 7 | [T. Todua](https://github.com/ttodua) <sub>&#64;ttodua</sub> | **790** | #11 |
+| 8 | [Irakli Janiashvili](https://github.com/IrakliJani) <sub>&#64;IrakliJani</sub> | **655** | #9 |
 | 9 | [George Mamadashvili](https://github.com/Mamaduka) <sub>&#64;Mamaduka</sub> | **456** | #7 |
 | 10 | [Tornike Gomareli](https://github.com/tornikegomareli) <sub>&#64;tornikegomareli</sub> | **409** | #5 |
 
@@ -974,8 +974,8 @@
 | 🥉 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **392** | #3 |
 | 4 | [Sergey Zhukov](https://github.com/zhukovsd) <sub>&#64;zhukovsd</sub> | **172** | #14 |
 | 5 | [Dmitry Zakharov](https://github.com/DZakh) <sub>&#64;DZakh</sub> | **130** | #8 |
-| 6 | [Irakli Janiashvili](https://github.com/IrakliJani) <sub>&#64;IrakliJani</sub> | **128** | #9 |
-| 7 | [T. Todua](https://github.com/ttodua) <sub>&#64;ttodua</sub> | **37** | #11 |
+| 6 | [Irakli Janiashvili](https://github.com/IrakliJani) <sub>&#64;IrakliJani</sub> | **99** | #9 |
+| 7 | [T. Todua](https://github.com/ttodua) <sub>&#64;ttodua</sub> | **36** | #11 |
 | 8 | [David Meister](https://github.com/thedavidmeister) <sub>&#64;thedavidmeister</sub> | **31** | #1 |
 | 9 | [Stanislav Zmiev](https://github.com/zmievsa) <sub>&#64;zmievsa</sub> | **25** | #18 |
 | 10 | [Dmitri Pisarev](https://github.com/dimaip) <sub>&#64;dimaip</sub> | **25** | #27 |
@@ -992,7 +992,7 @@
 | 🥉 | [Mikhail Scherbina](https://github.com/awarebayes) <sub>&#64;awarebayes</sub> | **140** | #6 |
 | 4 | [Tornike Gomareli](https://github.com/tornikegomareli) <sub>&#64;tornikegomareli</sub> | **96** | #5 |
 | 5 | [Stanislav Zmiev](https://github.com/zmievsa) <sub>&#64;zmievsa</sub> | **73** | #18 |
-| 6 | [Irakli Janiashvili](https://github.com/IrakliJani) <sub>&#64;IrakliJani</sub> | **63** | #9 |
+| 6 | [Irakli Janiashvili](https://github.com/IrakliJani) <sub>&#64;IrakliJani</sub> | **61** | #9 |
 | 7 | [Ekaterine Mitagvaria](https://github.com/catherineisonline) <sub>&#64;catherineisonline</sub> | **51** | #35 |
 | 8 | [Mark Tyrkba](https://github.com/rakivo) <sub>&#64;rakivo</sub> | **40** | #19 |
 | 9 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **34** | #4 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>172</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;785 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>172</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;784 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PF.json">JSON</a>
 
 </div>
 
@@ -45,31 +45,31 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/chinmayrelkar"><img src="https://avatars.githubusercontent.com/u/78363244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chinmayrelkar"><b>Chinmay Relkar</b></a><br><sub>&#64;chinmayrelkar</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">16</td>
-<td><sub>Bora Bora</sub></td>
-</tr>
-<tr>
-<td align="right">5</td>
 <td><a href="https://github.com/aneopsy"><img src="https://avatars.githubusercontent.com/u/1937813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aneopsy"><b>AneoPsy</b></a><br><sub>&#64;aneopsy</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">98</td>
 <td><sub>Bora-bora</sub></td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">5</td>
 <td><a href="https://github.com/jalik"><img src="https://avatars.githubusercontent.com/u/1948429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jalik"><b>Karl Stein</b></a><br><sub>&#64;jalik</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">54</td>
 <td><sub>French Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/adriencanterot"><img src="https://avatars.githubusercontent.com/u/437771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriencanterot"><b>Adrien Cantérot</b></a><br><sub>&#64;adriencanterot</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">52</td>
 <td><sub>Tahiti, French Polynesia</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/chinmayrelkar"><img src="https://avatars.githubusercontent.com/u/78363244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chinmayrelkar"><b>Chinmay Relkar</b></a><br><sub>&#64;chinmayrelkar</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">16</td>
+<td><sub>Bora Bora</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -815,9 +815,9 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Papeete | 29 | ████████ | #2 <a href="https://github.com/ch4mpy">&#64;ch4mpy</a> |
-| Tahiti | 17 | ████▊ | #7 <a href="https://github.com/adriencanterot">&#64;adriencanterot</a> |
+| Tahiti | 17 | ████▊ | #6 <a href="https://github.com/adriencanterot">&#64;adriencanterot</a> |
 | Polynésie Française | 12 | ███▎ | #42 <a href="https://github.com/AJamelot">&#64;AJamelot</a> |
-| Bora Bora | 5 | █▍ | #4 <a href="https://github.com/chinmayrelkar">&#64;chinmayrelkar</a> |
+| Bora Bora | 5 | █▍ | #7 <a href="https://github.com/chinmayrelkar">&#64;chinmayrelkar</a> |
 | Moorea | 3 | ▉ | #43 <a href="https://github.com/JeanWenc">&#64;JeanWenc</a> |
 | French Polynesia (PF) | 3 | ▉ | #92 <a href="https://github.com/KendalCantrelrii4">&#64;KendalCantrelrii4</a> |
 

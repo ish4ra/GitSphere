@@ -251,15 +251,6 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/agu-z"><img src="https://avatars.githubusercontent.com/u/1724813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agu-z"><b>Agus Zubiaga</b></a><br><sub>&#64;agu-z · 128 followers</sub></td>
-<td align="right"><b>267</b></td>
-<td align="right">136</td>
-<td align="right">93</td>
-<td align="right">36</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/Teo1840"><img src="https://avatars.githubusercontent.com/u/89663602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Teo1840"><b>Mateo F Nunez</b></a><br><sub>&#64;Teo1840 · 0 followers</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">252</td>
@@ -268,13 +259,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/ElMassimo"><img src="https://avatars.githubusercontent.com/u/1158253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElMassimo"><b>Máximo Mussini</b></a><br><sub>&#64;ElMassimo · 536 followers</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">186</td>
 <td align="right">45</td>
 <td align="right">2</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/agu-z"><img src="https://avatars.githubusercontent.com/u/1724813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agu-z"><b>Agus Zubiaga</b></a><br><sub>&#64;agu-z · 128 followers</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">131</td>
+<td align="right">70</td>
+<td align="right">35</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -396,11 +396,11 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/tpiaggio"><img src="https://avatars.githubusercontent.com/u/11969755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tpiaggio"><b>Tomas Piaggio</b></a><br><sub>&#64;tpiaggio · 141 followers</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">71</td>
+<td align="right"><b>81</b></td>
+<td align="right">75</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -449,15 +449,6 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/n1colasf"><img src="https://avatars.githubusercontent.com/u/82982815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n1colasf"><b>Nicolas</b></a><br><sub>&#64;n1colasf · 118 followers</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">34</td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/mollerjorge"><img src="https://avatars.githubusercontent.com/u/7807521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mollerjorge"><b>Jorge Moller</b></a><br><sub>&#64;mollerjorge · 105 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">45</td>
@@ -466,13 +457,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/jpmonettas"><img src="https://avatars.githubusercontent.com/u/786299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpmonettas"><b>Juan Monetta</b></a><br><sub>&#64;jpmonettas · 158 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">43</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/n1colasf"><img src="https://avatars.githubusercontent.com/u/82982815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n1colasf"><b>Nicolas</b></a><br><sub>&#64;n1colasf · 122 followers</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">27</td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/Miguel22247"><img src="https://avatars.githubusercontent.com/u/66649043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miguel22247"><b>Miguel Pacheco</b></a><br><sub>&#64;Miguel22247 · 139 followers</sub></td>
+<td><a href="https://github.com/Miguel22247"><img src="https://avatars.githubusercontent.com/u/66649043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miguel22247"><b>Miguel Pacheco</b></a><br><sub>&#64;Miguel22247 · 140 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">12</td>
 <td align="right">1</td>
@@ -833,7 +833,7 @@
 | 5 | [Diego Muracciole](https://github.com/diegomura) <sub>&#64;diegomura</sub> | **55** | #22 |
 | 6 | [Daniel Graña](https://github.com/dangra) <sub>&#64;dangra</sub> | **51** | #17 |
 | 7 | [Ionésio Junior](https://github.com/IonesioJunior) <sub>&#64;IonesioJunior</sub> | **46** | #10 |
-| 8 | [Agus Zubiaga](https://github.com/agu-z) <sub>&#64;agu-z</sub> | **36** | #26 |
+| 8 | [Agus Zubiaga](https://github.com/agu-z) <sub>&#64;agu-z</sub> | **35** | #28 |
 | 9 | [Franco Correa](https://github.com/francocorreasosa) <sub>&#64;francocorreasosa</sub> | **22** | #30 |
 | 10 | [Alejandro Revilla](https://github.com/ar) <sub>&#64;ar</sub> | **20** | #20 |
 
@@ -861,7 +861,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 1,248 discovered developers (1,103 awaiting measurement).
+- **Measured:** 145 of 1,300 discovered developers (1,155 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 80 in round 1.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 97</sub></a> | <a href="../developers/dominica.md">👥<br><sub>Developers</sub><br><sub>🟢 91</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 38</sub> |
+| <a href="../dominica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/dominica.md">👥<br><sub>Developers</sub><br><sub>🟢 91</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 38</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/lazarusvc"><img src="https://avatars.githubusercontent.com/u/4788358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazarusvc"><b>Austin Lazarus</b></a><br><sub>&#64;lazarusvc · 8 followers</sub></td>
+<td><a href="https://github.com/lazarusvc"><img src="https://avatars.githubusercontent.com/u/4788358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazarusvc"><b>Austin Lazarus</b></a><br><sub>&#64;lazarusvc · 7 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">13</td>
 <td align="right">0</td>

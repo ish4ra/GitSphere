@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/huseinzol05"><img src="https://avatars.githubusercontent.com/u/19810909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseinzol05"><b>HUSEIN ZOLKEPLI</b></a><br><sub>&#64;huseinzol05</sub></td>
-<td align="right"><b>1,905</b></td>
+<td align="right"><b>1,907</b></td>
 <td align="right">25</td>
 <td><sub>Kedah, Malaysia</sub></td>
 </tr>
@@ -737,7 +737,7 @@
 | 103 | [Ridhwan Razali](https://github.com/ridhwanrazaliwork) <sub>&#64;ridhwanrazaliwork</sub> | **148** | 44 | <sub>Kuala Lumpur</sub> |
 | 104 | [Saad](https://github.com/Saad-Bashar) <sub>&#64;Saad-Bashar</sub> | **147** | 65 | <sub>Malaysia</sub> |
 | 105 | [yllvar](https://github.com/yllvar) <sub>&#64;yllvar</sub> | **143** | 301 | <sub>Kuala Lumpur</sub> |
-| 106 | [Faiz Mokhtar](https://github.com/faizmokh) <sub>&#64;faizmokh</sub> | **143** | 71 | <sub>Malaysia</sub> |
+| 106 | [Faiz Mokhtar](https://github.com/faizmokh) <sub>&#64;faizmokh</sub> | **142** | 71 | <sub>Malaysia</sub> |
 | 107 | [Jasper Garmt Bongers](https://github.com/JapiKredi) <sub>&#64;JapiKredi</sub> | **141** | 403 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 108 | [Yan Cheng Cheok](https://github.com/yccheok) <sub>&#64;yccheok</sub> | **140** | 180 | <sub>Malaysia</sub> |
 | 109 | [Rex Low](https://github.com/rexlow) <sub>&#64;rexlow</sub> | **140** | 76 | <sub>Kuala Lumpur, Malaysia</sub> |
@@ -811,8 +811,8 @@
 | 177 | [aamiradeeb](https://github.com/aamiradeeb) <sub>&#64;aamiradeeb</sub> | **111** | 11 | <sub>Malaysia</sub> |
 | 178 | [MD ALIM UL KARIM](https://github.com/aukgit) <sub>&#64;aukgit</sub> | **110** | 157 | <sub>Malaysia</sub> |
 | 179 | [Izhar Firdaus](https://github.com/kagesenshi) <sub>&#64;kagesenshi</sub> | **110** | 120 | <sub>Malaysia</sub> |
-| 180 | [Zafranudin Zafrin](https://github.com/Xavier-IV) <sub>&#64;Xavier-IV</sub> | **110** | 102 | <sub>Malaysia</sub> |
-| 181 | [Ameer Shah](https://github.com/ameershah48) <sub>&#64;ameershah48</sub> | **110** | 43 | <sub>Shah Alam</sub> |
+| 180 | [Ameer Shah](https://github.com/ameershah48) <sub>&#64;ameershah48</sub> | **110** | 43 | <sub>Shah Alam</sub> |
+| 181 | [Zafranudin Zafrin](https://github.com/Xavier-IV) <sub>&#64;Xavier-IV</sub> | **109** | 102 | <sub>Malaysia</sub> |
 | 182 | [Asif Muntasir Shuaib](https://github.com/asifmuntasir) <sub>&#64;asifmuntasir</sub> | **109** | 75 | <sub>Pulau Penang, Malaysia</sub> |
 | 183 | [Eric Teubert](https://github.com/eteubert) <sub>&#64;eteubert</sub> | **109** | 60 | <sub>Malaysia</sub> |
 | 184 | [Johnson](https://github.com/superoo7) <sub>&#64;superoo7</sub> | **108** | 211 | <sub>Malaysia</sub> |

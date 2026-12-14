@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;263k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;264k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PL.json">JSON</a>
 
 </div>
 
@@ -152,6 +152,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/matkoniecz"><img src="https://avatars.githubusercontent.com/u/899988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matkoniecz"><b>Mateusz Konieczny</b></a><br><sub>&#64;matkoniecz · 222 followers</sub></td>
+<td align="right"><b>3,538</b></td>
+<td align="right">1,434</td>
+<td align="right">705</td>
+<td align="right">756</td>
+<td align="right">623</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/pellared"><img src="https://avatars.githubusercontent.com/u/5067549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pellared"><b>Robert Pająk</b></a><br><sub>&#64;pellared · 171 followers</sub></td>
 <td align="right"><b>3,511</b></td>
 <td align="right">717</td>
@@ -160,22 +169,13 @@
 <td align="right">290</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/keszybz"><img src="https://avatars.githubusercontent.com/u/349618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keszybz"><b>Zbigniew Jędrzejewski-Szmek</b></a><br><sub>&#64;keszybz · 315 followers</sub></td>
 <td align="right"><b>3,427</b></td>
 <td align="right">2,505</td>
 <td align="right">248</td>
 <td align="right">655</td>
 <td align="right">7</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/matkoniecz"><img src="https://avatars.githubusercontent.com/u/899988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matkoniecz"><b>Mateusz Konieczny</b></a><br><sub>&#64;matkoniecz · 222 followers</sub></td>
-<td align="right"><b>3,415</b></td>
-<td align="right">1,374</td>
-<td align="right">689</td>
-<td align="right">722</td>
-<td align="right">611</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -548,21 +548,21 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/katafrakt"><img src="https://avatars.githubusercontent.com/u/119904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katafrakt"><b>Paweł Świątkowski</b></a><br><sub>&#64;katafrakt · 132 followers</sub></td>
-<td align="right"><b>839</b></td>
-<td align="right">325</td>
-<td align="right">295</td>
-<td align="right">144</td>
-<td align="right">41</td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/mmalecki"><img src="https://avatars.githubusercontent.com/u/692459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmalecki"><b>Maciej Małecki</b></a><br><sub>&#64;mmalecki · 625 followers</sub></td>
 <td align="right"><b>837</b></td>
 <td align="right">724</td>
 <td align="right">72</td>
 <td align="right">0</td>
 <td align="right">18</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/katafrakt"><img src="https://avatars.githubusercontent.com/u/119904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katafrakt"><b>Paweł Świątkowski</b></a><br><sub>&#64;katafrakt · 132 followers</sub></td>
+<td align="right"><b>836</b></td>
+<td align="right">319</td>
+<td align="right">296</td>
+<td align="right">149</td>
+<td align="right">40</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -629,12 +629,12 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/aerosol"><img src="https://avatars.githubusercontent.com/u/173738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aerosol"><b>Adam</b></a><br><sub>&#64;aerosol · 198 followers</sub></td>
-<td align="right"><b>699</b></td>
-<td align="right">344</td>
-<td align="right">180</td>
-<td align="right">170</td>
-<td align="right">3</td>
+<td><a href="https://github.com/aerosol"><img src="https://avatars.githubusercontent.com/u/173738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aerosol"><b>Adam</b></a><br><sub>&#64;aerosol · 197 followers</sub></td>
+<td align="right"><b>692</b></td>
+<td align="right">338</td>
+<td align="right">177</td>
+<td align="right">174</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -1012,14 +1012,14 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Jarek Potiuk](https://github.com/potiuk) <sub>&#64;potiuk</sub> | **3,956** | #4 |
-| 🥈 | [Robert Pająk](https://github.com/pellared) <sub>&#64;pellared</sub> | **1,798** | #15 |
+| 🥈 | [Robert Pająk](https://github.com/pellared) <sub>&#64;pellared</sub> | **1,798** | #16 |
 | 🥉 | [Bartek Iwańczuk](https://github.com/bartlomieju) <sub>&#64;bartlomieju</sub> | **1,767** | #6 |
 | 4 | [Slawomir Jaranowski](https://github.com/slawekjaranowski) <sub>&#64;slawekjaranowski</sub> | **1,068** | #18 |
 | 5 | [Bartosz Kaszubowski](https://github.com/Simek) <sub>&#64;Simek</sub> | **891** | #12 |
 | 6 | [Maciej Szulik](https://github.com/soltysh) <sub>&#64;soltysh</sub> | **757** | #46 |
-| 7 | [Mateusz Konieczny](https://github.com/matkoniecz) <sub>&#64;matkoniecz</sub> | **722** | #17 |
+| 7 | [Mateusz Konieczny](https://github.com/matkoniecz) <sub>&#64;matkoniecz</sub> | **756** | #15 |
 | 8 | [Piotr Findeisen](https://github.com/findepi) <sub>&#64;findepi</sub> | **711** | #29 |
-| 9 | [Zbigniew Jędrzejewski-Szmek](https://github.com/keszybz) <sub>&#64;keszybz</sub> | **655** | #16 |
+| 9 | [Zbigniew Jędrzejewski-Szmek](https://github.com/keszybz) <sub>&#64;keszybz</sub> | **655** | #17 |
 | 10 | [CeDeROM](https://github.com/cederom) <sub>&#64;cederom</sub> | **654** | #64 |
 
 </details>
@@ -1031,11 +1031,11 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Marcin Nowicki](https://github.com/pr0d1r2) <sub>&#64;pr0d1r2</sub> | **1,137** | #3 |
 | 🥈 | [Piotr Roszatycki](https://github.com/dex4er) <sub>&#64;dex4er</sub> | **629** | #11 |
-| 🥉 | [Mateusz Konieczny](https://github.com/matkoniecz) <sub>&#64;matkoniecz</sub> | **611** | #17 |
+| 🥉 | [Mateusz Konieczny](https://github.com/matkoniecz) <sub>&#64;matkoniecz</sub> | **623** | #15 |
 | 4 | [Mateusz Nowak](https://github.com/MateuszNaKodach) <sub>&#64;MateuszNaKodach</sub> | **409** | #23 |
 | 5 | [Jarek Potiuk](https://github.com/potiuk) <sub>&#64;potiuk</sub> | **377** | #4 |
 | 6 | [Michał Górny](https://github.com/mgorny) <sub>&#64;mgorny</sub> | **307** | #1 |
-| 7 | [Robert Pająk](https://github.com/pellared) <sub>&#64;pellared</sub> | **290** | #15 |
+| 7 | [Robert Pająk](https://github.com/pellared) <sub>&#64;pellared</sub> | **290** | #16 |
 | 8 | [Piotr Monwid-Olechnowicz](https://github.com/hasparus) <sub>&#64;hasparus</sub> | **220** | #5 |
 | 9 | [Piotr Findeisen](https://github.com/findepi) <sub>&#64;findepi</sub> | **203** | #29 |
 | 10 | [Łukasz Samson](https://github.com/lukaszsamson) <sub>&#64;lukaszsamson</sub> | **192** | #13 |

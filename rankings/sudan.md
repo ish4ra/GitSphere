@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 801</sub></a> | <a href="./contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 953</sub></a> | <a href="./contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/Ahmedgadein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmedgadein/Chattery"><b>Ahmedgadein/Chattery</b></a><br><sub>A simple android messaging app that uses Firebase</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/amolood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amolood/QRcodeGen"><b>amolood/QRcodeGen</b></a><br><sub>To generate qrcode using android with save as image class</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/amolood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amolood/sudanese-news-timeline"><b>amolood/sudanese-news-timeline</b></a><br><sub>An Arabic web interface that visualizes a timeline of major events in Sudan. Features full-text search, date range filt…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/mabudrais.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mabudrais/laz4py"><b>mabudrais/laz4py</b></a><br><sub>this project aiming to convert lazarus ide to python editor.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/MGF15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MGF15/QrGen"><b>MGF15/QrGen</b></a><br><sub>Firefox extension to show qrcode of tab url , selected text and any link on a any webpage.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/phr3nzy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phr3nzy/dawai-landing"><b>phr3nzy/dawai-landing</b></a> <sub>archived</sub><br><sub>Landing page for Dawai</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Tayeb-Ali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tayeb-Ali/goRestApi"><b>Tayeb-Ali/goRestApi</b></a> <sub>archived</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>Go</td>
 </tr>
 </tbody>
 </table>
@@ -736,15 +736,15 @@
 | PHP | 13 | ████████ | 229 | #5 <a href="https://github.com/the94air/laravel-ajax-crud">the94air/laravel-ajax-crud</a> |
 | JavaScript | 13 | ████████ | 222 | #13 <a href="https://github.com/HussamAdil/Ayat">HussamAdil/Ayat</a> |
 | Python | 12 | ███████▍ | 258 | #4 <a href="https://github.com/daemon-bixia/django-api-admin">daemon-bixia/django-api-admin</a> |
-| Go | 10 | ██████▏ | 490 | #3 <a href="https://github.com/harranali/authority">harranali/authority</a> |
+| Go | 9 | █████▌ | 485 | #3 <a href="https://github.com/harranali/authority">harranali/authority</a> |
 | TypeScript | 6 | ███▊ | 51 | #31 <a href="https://github.com/oovaa/bro">oovaa/bro</a> |
 | Vue | 5 | ███▏ | 515 | #2 <a href="https://github.com/daemon-bixia/Avian-Template">daemon-bixia/Avian-Template</a> |
 | Java | 4 | ██▌ | 109 | #9 <a href="https://github.com/star4droid/Star2D">star4droid/Star2D</a> |
 | Dart | 4 | ██▌ | 36 | #44 <a href="https://github.com/amolood/Universal-Remote">amolood/Universal-Remote</a> |
+| Kotlin | 4 | ██▌ | 26 | #56 <a href="https://github.com/kldMohammed/portfolio-kobweb">kldMohammed/portfolio-kobweb</a> |
 | CSS | 3 | █▉ | 43 | #23 <a href="https://github.com/the94air/larastrator">the94air/larastrator</a> |
 | Shell | 3 | █▉ | 43 | #34 <a href="https://github.com/semicode-ltd/scripts">semicode-ltd/scripts</a> |
 | C# | 3 | █▉ | 32 | #33 <a href="https://github.com/BekoSan/ProductivityFunctions">BekoSan/ProductivityFunctions</a> |
-| Kotlin | 3 | █▉ | 21 | #56 <a href="https://github.com/kldMohammed/portfolio-kobweb">kldMohammed/portfolio-kobweb</a> |
 | Pascal | 2 | █▎ | 72 | #7 <a href="https://github.com/motaz/turbobird">motaz/turbobird</a> |
 | Component Pascal | 1 | ▋ | 27 | #22 <a href="https://github.com/motaz/freespider">motaz/freespider</a> |
 | Blade | 1 | ▋ | 20 | #26 <a href="https://github.com/amolood/aseer-platform">amolood/aseer-platform</a> |
@@ -761,7 +761,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
-- 113 multi-repository owners are queued for expansion.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

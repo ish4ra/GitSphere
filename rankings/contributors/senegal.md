@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 663</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 133</sub> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 911</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 133</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/iib0011"><img src="https://avatars.githubusercontent.com/u/58892076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iib0011"><b>Ibrahima G. Coulibaly</b></a><br><sub>&#64;iib0011 · 121 followers</sub></td>
+<td><a href="https://github.com/iib0011"><img src="https://avatars.githubusercontent.com/u/58892076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iib0011"><b>Ibrahima G. Coulibaly</b></a><br><sub>&#64;iib0011 · 120 followers</sub></td>
 <td align="right"><b>1,900</b></td>
 <td align="right">1,821</td>
 <td align="right">10</td>
@@ -188,9 +188,9 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/sdley"><img src="https://avatars.githubusercontent.com/u/102539941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdley"><b>Souleymane DIALLO</b></a><br><sub>&#64;sdley · 28 followers</sub></td>
-<td align="right"><b>343</b></td>
-<td align="right">336</td>
+<td><a href="https://github.com/sdley"><img src="https://avatars.githubusercontent.com/u/102539941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdley"><b>Souleymane DIALLO</b></a><br><sub>&#64;sdley · 27 followers</sub></td>
+<td align="right"><b>340</b></td>
+<td align="right">333</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -1030,7 +1030,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 663 discovered developers (508 awaiting measurement).
+- **Measured:** 155 of 911 discovered developers (756 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 124 in round 1.

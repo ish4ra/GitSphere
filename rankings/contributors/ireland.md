@@ -243,11 +243,11 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/thesimplekid"><img src="https://avatars.githubusercontent.com/u/8606367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thesimplekid"><b>tsk</b></a><br><sub>&#64;thesimplekid · 155 followers</sub></td>
-<td align="right"><b>2,705</b></td>
-<td align="right">1,378</td>
-<td align="right">732</td>
-<td align="right">398</td>
-<td align="right">170</td>
+<td align="right"><b>2,869</b></td>
+<td align="right">1,481</td>
+<td align="right">771</td>
+<td align="right">418</td>
+<td align="right">172</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -1033,7 +1033,7 @@
 | 7 | [Chirag Aggarwal](https://github.com/ChiragAgg5k) <sub>&#64;ChiragAgg5k</sub> | **510** | #2 |
 | 8 | [Mihai Criveti](https://github.com/crivetimihai) <sub>&#64;crivetimihai</sub> | **508** | #21 |
 | 9 | [Sergey Beryozkin](https://github.com/sberyozkin) <sub>&#64;sberyozkin</sub> | **462** | #38 |
-| 10 | [Yuan](https://github.com/zhouyuan) <sub>&#64;zhouyuan</sub> | **417** | #54 |
+| 10 | [tsk](https://github.com/thesimplekid) <sub>&#64;thesimplekid</sub> | **418** | #25 |
 
 </details>
 

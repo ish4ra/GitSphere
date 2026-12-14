@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/knowledge-sharing-campaign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knowledge-sharing-campaign/QuickBooking"><b>knowledge-sharing-campaign/QuickBooking</b></a><br><sub>A python web app for the knowledge sharing campaign</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">7</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/knowledge-sharing-campaign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knowledge-sharing-campaign/site"><b>knowledge-sharing-campaign/site</b></a><br><sub>knowledgesharingcampaign.org source</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">6</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/Styven-Emmanuel-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Styven-Emmanuel-Dev/WhatsApp-base-bot-"><b>Styven-Emmanuel-Dev/WhatsApp-base-bot-</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/fongwama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fongwama/Mosungi"><b>fongwama/Mosungi</b></a><br><sub>Application d&#39;aide au personel medecin, de lutte contre les épidemies et de sensibilisation de masse</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/glody007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glody007/agentic-memory-from-scratch"><b>glody007/agentic-memory-from-scratch</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/DanKyungu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanKyungu/NTwainScanProject"><b>DanKyungu/NTwainScanProject</b></a><br><sub>Scanner project using NTwain library in C# - WPF</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Rajivhost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rajivhost/FunctionalDomainCentric"><b>Rajivhost/FunctionalDomainCentric</b></a><br><sub>Trying to implement clean architecture project.</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -734,17 +734,17 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 37 | ████████ | 763 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
 | JavaScript | 13 | ██▊ | 165 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
+| HTML | 12 | ██▋ | 109 | #47 <a href="https://github.com/IMA-WorldHealth/bhima-1.X">IMA-WorldHealth/bhima-1.X</a> |
 | No language detected | 11 | ██▍ | 363 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
 | CSS | 10 | ██▏ | 104 | #33 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |
-| HTML | 10 | ██▏ | 99 | #47 <a href="https://github.com/IMA-WorldHealth/bhima-1.X">IMA-WorldHealth/bhima-1.X</a> |
 | TypeScript | 6 | █▎ | 64 | #27 <a href="https://github.com/Osiris-Balonga/docn-ui">Osiris-Balonga/docn-ui</a> |
 | Go | 4 | ▉ | 93 | #4 <a href="https://github.com/josuebrunel/ezauth">josuebrunel/ezauth</a> |
-| C# | 3 | ▋ | 19 | #71 <a href="https://github.com/DanKyungu/OverSheet">DanKyungu/OverSheet</a> |
 | PHP | 2 | ▍ | 20 | #38 <a href="https://github.com/lepresk/momo-api">lepresk/momo-api</a> |
 | Lua | 1 | ▎ | 29 | #14 <a href="https://github.com/chronoss09/Script-Mod-PS4">chronoss09/Script-Mod-PS4</a> |
 | Dart | 1 | ▎ | 10 | #51 <a href="https://github.com/leloeduk/trouvemoi">leloeduk/trouvemoi</a> |
+| C# | 1 | ▎ | 9 | #71 <a href="https://github.com/DanKyungu/OverSheet">DanKyungu/OverSheet</a> |
 | Ruby | 1 | ▎ | 7 | #87 <a href="https://github.com/destino92/freelance">destino92/freelance</a> |
-| Java | 1 | ▎ | 5 | #97 <a href="https://github.com/fongwama/Mosungi">fongwama/Mosungi</a> |
+| Java | 1 | ▎ | 5 | #99 <a href="https://github.com/fongwama/Mosungi">fongwama/Mosungi</a> |
 
 </details>
 
@@ -754,7 +754,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
-- 134 multi-repository owners are queued for expansion.
+- 126 multi-repository owners are queued for expansion.
 - **Location discovery:** term 2 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

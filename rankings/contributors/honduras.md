@@ -359,19 +359,19 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/nelbren"><img src="https://avatars.githubusercontent.com/u/17136255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelbren"><b>nelbren</b></a><br><sub>&#64;nelbren · 45 followers</sub></td>
+<td><a href="https://github.com/AdrianJMendez"><img src="https://avatars.githubusercontent.com/u/129911312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdrianJMendez"><b>Adrián Méndez</b></a><br><sub>&#64;AdrianJMendez · 4 followers</sub></td>
 <td align="right"><b>115</b></td>
-<td align="right">112</td>
-<td align="right">1</td>
+<td align="right">72</td>
+<td align="right">39</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/AdrianJMendez"><img src="https://avatars.githubusercontent.com/u/129911312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdrianJMendez"><b>Adrián Méndez</b></a><br><sub>&#64;AdrianJMendez · 4 followers</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">72</td>
-<td align="right">39</td>
+<td><a href="https://github.com/nelbren"><img src="https://avatars.githubusercontent.com/u/17136255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelbren"><b>nelbren</b></a><br><sub>&#64;nelbren · 45 followers</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">113</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/carlosdarioio"><img src="https://avatars.githubusercontent.com/u/28796493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosdarioio"><b>Carlos Dario Flores</b></a><br><sub>&#64;carlosdarioio · 146 followers</sub></td>
+<td><a href="https://github.com/carlosdarioio"><img src="https://avatars.githubusercontent.com/u/28796493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosdarioio"><b>Carlos Dario Flores</b></a><br><sub>&#64;carlosdarioio · 142 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">10</td>
 <td align="right">0</td>

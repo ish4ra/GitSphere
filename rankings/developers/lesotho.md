@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/KamoheloLeb0na"><img src="https://avatars.githubusercontent.com/u/128253234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamoheloLeb0na"><b>Kamohelo Lebona</b></a><br><sub>&#64;KamoheloLeb0na</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">26</td>
-<td><sub>Maseru,Lesotho</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/mwelazek"><img src="https://avatars.githubusercontent.com/u/3982798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwelazek"><b>Teboho Koma</b></a><br><sub>&#64;mwelazek</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">26</td>
 <td><sub>Maseru, Lesotho</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/KamoheloLeb0na"><img src="https://avatars.githubusercontent.com/u/128253234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamoheloLeb0na"><b>Kamohelo Lebona</b></a><br><sub>&#64;KamoheloLeb0na</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">25</td>
+<td><sub>Maseru,Lesotho</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>

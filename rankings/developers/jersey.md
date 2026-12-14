@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 118</sub> | <a href="../contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 23</sub></a> |
+| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 119</sub> | <a href="../contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 23</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>119</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JE.json">JSON</a>
 
 </div>
 
@@ -59,24 +59,24 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/CJ-Jackson"><img src="https://avatars.githubusercontent.com/u/638378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJ-Jackson"><b>Christopher John Jackson</b></a><br><sub>&#64;CJ-Jackson</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">61</td>
+<td><sub>St. Helier, Jersey</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/chrisbraddock"><img src="https://avatars.githubusercontent.com/u/130854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisbraddock"><b>Chris Braddock</b></a><br><sub>&#64;chrisbraddock</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">51</td>
 <td><sub>South Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/techtribesje"><img src="https://avatars.githubusercontent.com/u/3726761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techtribesje"><b>techtribes.je</b></a><br><sub>&#64;techtribesje</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">1</td>
 <td><sub>Jersey, Channel Islands</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/CJ-Jackson"><img src="https://avatars.githubusercontent.com/u/638378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJ-Jackson"><b>Christopher John Jackson</b></a><br><sub>&#64;CJ-Jackson</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">61</td>
-<td><sub>St. Helier, Jersey</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -725,10 +725,10 @@
 </tbody>
 </table>
 
-### Ranks 101–118
+### Ranks 101–119
 
 <details>
-<summary><b>Ranks 101–118</b></summary>
+<summary><b>Ranks 101–119</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -750,6 +750,7 @@
 | 116 | [shotkin](https://github.com/shotkin) <sub>&#64;shotkin</sub> | **0** | 1 | <sub>Northern New Jersey</sub> |
 | 117 | [Steven Kerstein](https://github.com/smkerstein) <sub>&#64;smkerstein</sub> | **0** | 1 | <sub>Northern New Jersey</sub> |
 | 118 | [Simon Ropert](https://github.com/sropert) <sub>&#64;sropert</sub> | **0** | 1 | <sub>Jersey, Channel Islands</sub> |
+| 119 | [Jack Pallot](https://github.com/jack-pallot) <sub>&#64;jack-pallot</sub> | **0** | 0 | <sub>Jersey, Channel Islands</sub> |
 
 </details>
 
@@ -760,7 +761,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| South Jersey | 15 | ████████ | #6 <a href="https://github.com/chrisbraddock">&#64;chrisbraddock</a> |
+| South Jersey | 15 | ████████ | #7 <a href="https://github.com/chrisbraddock">&#64;chrisbraddock</a> |
 | Northern New Jersey | 10 | █████▍ | #24 <a href="https://github.com/Monkman06">&#64;Monkman06</a> |
 | Central Jersey | 8 | ████▎ | #3 <a href="https://github.com/acjay">&#64;acjay</a> |
 | North Jersey | 6 | ███▎ | #42 <a href="https://github.com/MattAngelakos">&#64;MattAngelakos</a> |
@@ -776,7 +777,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 118 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 119 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 17 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

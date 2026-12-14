@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/adnanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanh/webhook"><b>adnanh/webhook</b></a><br><sub>webhook is a lightweight incoming webhook server to run shell commands</sub></td>
-<td align="right"><b>12,266</b></td>
+<td align="right"><b>12,268</b></td>
 <td align="right">889</td>
 <td>Go</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 20 | ████████ | 8.9k | #6 <a href="https://github.com/enisdenjo/graphql-ws">enisdenjo/graphql-ws</a> |
 | JavaScript | 12 | ████▊ | 2.8k | #16 <a href="https://github.com/nenadg/traquer">nenadg/traquer</a> |
-| Go | 10 | ████ | 16k | #1 <a href="https://github.com/adnanh/webhook">adnanh/webhook</a> |
+| Go | 10 | ████ | 17k | #1 <a href="https://github.com/adnanh/webhook">adnanh/webhook</a> |
 | C# | 9 | ███▋ | 9.2k | #3 <a href="https://github.com/borisdj/EFCore.BulkExtensions">borisdj/EFCore.BulkExtensions</a> |
 | Java | 9 | ███▋ | 2.0k | #23 <a href="https://github.com/xiprox/WaniKani-for-Android">xiprox/WaniKani-for-Android</a> |
 | Shell | 7 | ██▊ | 2.7k | #17 <a href="https://github.com/MS-WEB-BN/h4rpy">MS-WEB-BN/h4rpy</a> |

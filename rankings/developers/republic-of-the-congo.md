@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/glody007"><img src="https://avatars.githubusercontent.com/u/25279896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glody007"><b>glody lubaba mbutwile</b></a><br><sub>&#64;glody007</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>27</b></td>
 <td align="right">76</td>
 <td><sub>Lubumbashi City in the Democratic Republic of t…</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/OrionWambert"><img src="https://avatars.githubusercontent.com/u/31405783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OrionWambert"><b>Orion WAMBERT</b></a><br><sub>&#64;OrionWambert</sub></td>
-<td align="right"><b>22</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">121</td>
 <td><sub>Brazzaville - Congo</sub></td>
 </tr>

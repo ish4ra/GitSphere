@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar</sub></td>
-<td align="right"><b>1,797</b></td>
+<td align="right"><b>1,799</b></td>
 <td align="right">29</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/burakovski"><img src="https://avatars.githubusercontent.com/u/70508132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burakovski"><b>Siarhei Burakouski</b></a><br><sub>&#64;burakovski</sub></td>
-<td align="right"><b>162</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">6</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/BaronGalileo"><img src="https://avatars.githubusercontent.com/u/138400521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaronGalileo"><b>Dima Barantsov</b></a><br><sub>&#64;BaronGalileo</sub></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">4</td>
 <td><sub>Belarus</sub></td>
 </tr>

@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/tigawanna"><img src="https://avatars.githubusercontent.com/u/72096712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tigawanna"><b>Dennis</b></a><br><sub>&#64;tigawanna · 322 followers</sub></td>
-<td align="right"><b>1,868</b></td>
-<td align="right">1,806</td>
+<td align="right"><b>2,229</b></td>
+<td align="right">2,167</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/MuchokiDavid"><img src="https://avatars.githubusercontent.com/u/39527412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuchokiDavid"><b>David Muchoki</b></a><br><sub>&#64;MuchokiDavid · 142 followers</sub></td>
+<td><a href="https://github.com/MuchokiDavid"><img src="https://avatars.githubusercontent.com/u/39527412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuchokiDavid"><b>David Muchoki</b></a><br><sub>&#64;MuchokiDavid · 140 followers</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">174</td>
 <td align="right">1</td>
@@ -575,21 +575,21 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/cowanweks"><img src="https://avatars.githubusercontent.com/u/59976638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cowanweks"><b>Cowan Kanga Wekesa</b></a><br><sub>&#64;cowanweks · 130 followers</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">101</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/Marcos8060"><img src="https://avatars.githubusercontent.com/u/76810083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcos8060"><b>Marcos Ochieng</b></a><br><sub>&#64;Marcos8060 · 114 followers</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">139</td>
 <td align="right">46</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/cowanweks"><img src="https://avatars.githubusercontent.com/u/59976638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cowanweks"><b>Cowan Kanga Wekesa</b></a><br><sub>&#64;cowanweks · 130 followers</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">97</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/ramongitau"><img src="https://avatars.githubusercontent.com/u/156841711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramongitau"><b>Ramon Gitau</b></a><br><sub>&#64;ramongitau · 147 followers</sub></td>
+<td><a href="https://github.com/ramongitau"><img src="https://avatars.githubusercontent.com/u/156841711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramongitau"><b>Ramon Gitau</b></a><br><sub>&#64;ramongitau · 146 followers</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">23</td>
 <td align="right">2</td>
@@ -783,8 +783,8 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/marvinok26"><img src="https://avatars.githubusercontent.com/u/112127138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marvinok26"><b>Marvin O</b></a><br><sub>&#64;marvinok26 · 167 followers</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">83</td>
+<td align="right"><b>91</b></td>
+<td align="right">81</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -934,7 +934,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Casey Ochieng](https://github.com/CaseyOchieng) <sub>&#64;CaseyOchieng</sub> | **44** | 1 | 0 | 0 | 0 |
+| 101 | [Casey Ochieng](https://github.com/CaseyOchieng) <sub>&#64;CaseyOchieng</sub> | **46** | 1 | 0 | 0 | 0 |
 | 102 | [Urandu Bildad Namawa](https://github.com/urandu) <sub>&#64;urandu</sub> | **43** | 23 | 1 | 2 | 0 |
 | 103 | [Otieno](https://github.com/otienosteve) <sub>&#64;otienosteve</sub> | **37** | 28 | 0 | 0 | 0 |
 | 104 | [Khwilo Kabaka](https://github.com/khwilo) <sub>&#64;khwilo</sub> | **36** | 28 | 4 | 0 | 0 |

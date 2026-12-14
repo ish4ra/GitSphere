@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;878 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;886 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MR.json">JSON</a>
 
 </div>
 
@@ -241,486 +241,486 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/ahmed-abdat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-abdat/whatesapp-clone"><b>ahmed-abdat/whatesapp-clone</b></a><br><sub>WhatsApp-style real-time chat web app built with React and Firebase</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/babasahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/babasahi/Nebat"><b>babasahi/Nebat</b></a><br><sub>Plant recognition app built with Flutter and Plant.id&#39;s restful API.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/binorassocies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binorassocies/brostash-pipeline"><b>binorassocies/brostash-pipeline</b></a><br><sub>Brostash Logstash pipeline</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/LeminEly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeminEly/LeminEly.github.io"><b>LeminEly/LeminEly.github.io</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/LeminEly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeminEly/S3C-Challenge-BacIA"><b>LeminEly/S3C-Challenge-BacIA</b></a><br><sub>Développement d’une Application Web d’Aide à la préparation du baccalauréat avec l’IA ,Défi N°4. Proposé par l’entrepri…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/mbareck7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbareck7/server_hardening"><b>mbareck7/server&#95;hardening</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Jinja</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Ziyadsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ziyadsk/DK"><b>Ziyadsk/DK</b></a><br><sub>Another way to write your php</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Ziyadsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ziyadsk/Frontend-web-resources"><b>Ziyadsk/Frontend-web-resources</b></a><br><sub>Personal selection of free websites that helps your web developer experience</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Ziyadsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ziyadsk/GithubDarkStyle"><b>Ziyadsk/GithubDarkStyle</b></a><br><sub>A minimal and clean dark theme for github</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/leloufadel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leloufadel/capstone-1"><b>leloufadel/capstone-1</b></a><br><sub>This website provides information about the sectors of payments, banking, and financial services, as well as conference…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/LeminEly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeminEly/Biblio-Spring"><b>LeminEly/Biblio-Spring</b></a><br><sub>Développement d&#39;une API REST pour la gestion de bibliothèque avec Spring Boot.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/medmahmoudhdaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medmahmoudhdaya/laravel-liveapi"><b>medmahmoudhdaya/laravel-liveapi</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/ISET"><b>OussamaTeyib/ISET</b></a> <sub>archived</sub><br><sub>Calculateur de moyennes des étudiants de l&#39;ISET</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Mohamed-94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohamed-94/Mega-Number"><b>Mohamed-94/Mega-Number</b></a><br><sub>Mega Number v.1.0 -GUI- Do all Super math calculations with different operators combined at the same time..&#39;See the REA…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/SmellyArmure.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SmellyArmure/OC_DS_Project7"><b>SmellyArmure/OC&#95;DS&#95;Project7</b></a><br><sub>Implémentation d&#39;un modèle de scoring (OpenClassrooms &#124; Data Scientist &#124; Projet 7)</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/SidiahmedHABIB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SidiahmedHABIB/e2e-data-engineering"><b>SidiahmedHABIB/e2e-data-engineering</b></a><br><sub>This project is an end-to-end data engineering pipeline that orchestrates data ingestion, processing, and storage using…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Mohamed-94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohamed-94/RedBall-2D-Game"><b>Mohamed-94/RedBall-2D-Game</b></a><br><sub>Code for C# based 2D-Game</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Abdelhay24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdelhay24/Resultat_Supnum"><b>Abdelhay24/Resultat&#95;Supnum</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/aziz0x00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aziz0x00/master-dissertation"><b>aziz0x00/master-dissertation</b></a><br><sub>&quot;Clustering Dynamics in Transformer Self-Attention&quot;</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Typst</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/babasahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/babasahi/babe-saleh-mahfoud"><b>babasahi/babe-saleh-mahfoud</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/babasahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/babasahi/Chinguetti-Quizz"><b>babasahi/Chinguetti-Quizz</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/exotev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exotev/public_presentations"><b>exotev/public&#95;presentations</b></a><br><sub>Public Presentations of exotev activities</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Kader198.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kader198/Hulu-kader-yt"><b>Kader198/Hulu-kader-yt</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/LeminEly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeminEly/BootSpring"><b>LeminEly/BootSpring</b></a><br><sub>My first encounter with the Spring Boot framework</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/BoxesStack"><b>OussamaTeyib/BoxesStack</b></a> <sub>archived</sub><br><sub>A console-based application that simulates a stack of boxes</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/OussamaTeyib"><b>OussamaTeyib/OussamaTeyib</b></a><br><sub>About me!</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/Pong"><b>OussamaTeyib/Pong</b></a> <sub>archived</sub><br><sub>Classic Pong game recreated with raylib, simple and fun to play!</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/Ziyadsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ziyadsk/dev-resources"><b>Ziyadsk/dev-resources</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/Ziyadsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ziyadsk/spinfo"><b>Ziyadsk/spinfo</b></a><br><sub>Command line utility for informations about projects</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/binorassocies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binorassocies/bro-scripts"><b>binorassocies/bro-scripts</b></a><br><sub>Bro IDS useful scripts</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Bro</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Mohamed-94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohamed-94/Image-Editor"><b>Mohamed-94/Image-Editor</b></a><br><sub>Simple Image Editor ..that can be used to add different affects to any image and save it with different formats.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
+<td><img src="https://github.com/ahmed-abdat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-abdat/Mauritania-License-Plate-Scraping"><b>ahmed-abdat/Mauritania-License-Plate-Scraping</b></a><br><sub>Scraper that collects Mauritanian license plate images for the RIMAI 2024 National Data Science Competition</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/aziz0x00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aziz0x00/dotfiles"><b>aziz0x00/dotfiles</b></a><br><sub>my arch setup :)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">65</td>
 <td><img src="https://github.com/babasahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/babasahi/chat"><b>babasahi/chat</b></a><br><sub>Flutter app that takes chat message in json format and turns them into beatiful chat history ui</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">66</td>
 <td><img src="https://github.com/beillahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beillahi/smart-contract-simulation-data"><b>beillahi/smart-contract-simulation-data</b></a><br><sub>Smart Simulation Contracts</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
 <td><img src="https://github.com/binorassocies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binorassocies/brostash-devops"><b>binorassocies/brostash-devops</b></a><br><sub>Collection of Ansible playbooks and Packer templates</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Jinja</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><img src="https://github.com/binorassocies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binorassocies/picopy"><b>binorassocies/picopy</b></a> <sub>archived</sub><br><sub>PiCopy: lets you copy files from an untrusted USB to a trusted one</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Chemsdine223.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chemsdine223/neu_social"><b>Chemsdine223/neu&#95;social</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Hashimi01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hashimi01/ai-translate-summarize-api"><b>Hashimi01/ai-translate-summarize-api</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Hexendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexendi/RPS"><b>Hexendi/RPS</b></a><br><sub>An adapter between Windows and WSL that facilitates the interaction between them, allowing you to convert, navigate, an…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
+<td><img src="https://github.com/leloufadel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leloufadel/leloufadel"><b>leloufadel/leloufadel</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/leloufadel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leloufadel/Portfolio"><b>leloufadel/Portfolio</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/LeminEly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeminEly/writeup-gaslightctf-2026-mineguesser"><b>LeminEly/writeup-gaslightctf-2026-mineguesser</b></a><br><sub>Retrouver les coordonnées absolues d&#39;un coffre dans un monde Minecraft à partir d&#39;une seule capture d&#39;écran, sans conna…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">75</td>
 <td><img src="https://github.com/LhacenMed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LhacenMed/react-native-dropdown-menu"><b>LhacenMed/react-native-dropdown-menu</b></a><br><sub>Native dropdown menus for Expo React Native—fast, smooth, and ready to use.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Mohamed-94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohamed-94/JueDeTaquin-Puzzle-SmartGame"><b>Mohamed-94/JueDeTaquin-Puzzle-SmartGame</b></a><br><sub>A C# Intelligence Game based on famous puzzle called -JueDeTaquin-puzzle.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">77</td>
 <td><img src="https://github.com/mohameden19961.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohameden19961/itqan"><b>mohameden19961/itqan</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">78</td>
 <td><img src="https://github.com/myeljoud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myeljoud/sellety-shared"><b>myeljoud/sellety-shared</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">79</td>
 <td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/PFE_2024"><b>OussamaTeyib/PFE&#95;2024</b></a> <sub>archived</sub><br><sub>Projet de fin d&#39;études 2024</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">80</td>
 <td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/PLSClubDB"><b>OussamaTeyib/PLSClubDB</b></a> <sub>archived</sub><br><sub>A simple database to store the real names of clubs in the game Pro League Soccer.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">81</td>
 <td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/TicTacToe"><b>OussamaTeyib/TicTacToe</b></a> <sub>archived</sub><br><sub>A simple console-based TicTacToe game.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">82</td>
 <td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/Turtle"><b>OussamaTeyib/Turtle</b></a> <sub>archived</sub><br><sub>A C implementation of Python&#39;s Turtle Graphics using Windows API.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Saleck07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saleck07/codeforces_problem_solving"><b>Saleck07/codeforces&#95;problem&#95;solving</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">84</td>
 <td><img src="https://github.com/SheikhElMoctarG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SheikhElMoctarG/shortly-link"><b>SheikhElMoctarG/shortly-link</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Ziyadsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ziyadsk/Portfolio"><b>Ziyadsk/Portfolio</b></a><br><sub>https://ziyadsk.github.io/Portfolio/</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Abd3lk4d3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abd3lk4d3r/Remita"><b>Abd3lk4d3r/Remita</b></a><br><sub>Remita php library for payments</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">87</td>
 <td><img src="https://github.com/SmellyArmure.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SmellyArmure/OC_DS_Project6"><b>SmellyArmure/OC&#95;DS&#95;Project6</b></a><br><sub>Classification automatique de biens de consommation (OpenClassrooms &#124; Data Scientist &#124; Projet 6)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">88</td>
 <td><img src="https://github.com/12ahm-c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/12ahm-c/campusgo"><b>12ahm-c/campusgo</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">89</td>
 <td><img src="https://github.com/binorassocies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binorassocies/rimdata"><b>binorassocies/rimdata</b></a><br><sub>Data about Mauritania</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/drBenanyMM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drBenanyMM/python-calcul-scientifique-ed2-2025"><b>drBenanyMM/python-calcul-scientifique-ed2-2025</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
+<td><img src="https://github.com/leloufadel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leloufadel/Test2"><b>leloufadel/Test2</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/mohamdi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamdi/htt-generators"><b>mohamdi/htt-generators</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Mohamed-94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohamed-94/DLL-for-SQL-Connection"><b>Mohamed-94/DLL-for-SQL-Connection</b></a><br><sub>A Dynamic Linking Library (DLL) for SQL parsing and Connection ..Integrates with MS SQL Server.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Mohamed-94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohamed-94/Super-Calculator_Cpp_CommandLine"><b>Mohamed-94/Super-Calculator&#95;Cpp&#95;CommandLine</b></a><br><sub>this repository is a C++ command line application....that use a long String of operators ..</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">95</td>
 <td><img src="https://github.com/SmellyArmure.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SmellyArmure/OC_DS_Project3"><b>SmellyArmure/OC&#95;DS&#95;Project3</b></a><br><sub>Conception d&#39;une application au service de la santé publique (OpenClassrooms &#124; Data Scientist &#124; Projet 3)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Ziyadsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ziyadsk/Calcula"><b>Ziyadsk/Calcula</b></a><br><sub>Simple javafx calculator</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">97</td>
 <td><img src="https://github.com/bahansidimed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bahansidimed/Next-js-14-"><b>bahansidimed/Next-js-14-</b></a><br><sub>simple next js 14 project this project contain authantication using next auth beta and use mysql database and server ac…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">98</td>
 <td><img src="https://github.com/cheikhTijani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheikhTijani/vanilla-js-ui-library"><b>cheikhTijani/vanilla-js-ui-library</b></a><br><sub>UI library built with vanilla javascript</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/LhacenMed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LhacenMed/khatmah"><b>LhacenMed/khatmah</b></a><br><sub>Khatmah — A free, open-source Android app to help Muslims complete the Quran. Features a personalized reading planner,…</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/Mauritania-Programmers-Community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mauritania-Programmers-Community/.github"><b>Mauritania-Programmers-Community/.github</b></a><br><sub>Organization profile and community health files for Mauritania Programmers Community 🇲🇷💻</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/mohamedmbareck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedmbareck/P.F.E"><b>mohamedmbareck/P.F.E</b></a></td>
+<td align="right">99</td>
+<td><img src="https://github.com/leloufadel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leloufadel/AwesomeBook"><b>leloufadel/AwesomeBook</b></a><br><sub>Protfolio Project</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/.github"><b>OussamaTeyib/.github</b></a><br><sub>Community health files</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/oussamateyib.github.io"><b>OussamaTeyib/oussamateyib.github.io</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/Projet-S5_2024"><b>OussamaTeyib/Projet-S5&#95;2024</b></a> <sub>archived</sub><br><sub>Projet S5 : Application sur l&#39;Arduino</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/rsrcer"><b>OussamaTeyib/rsrcer</b></a><br><sub>Convert a file into a C array</sub></td>
+<td><img src="https://github.com/leloufadel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leloufadel/CapstoneProject-1"><b>leloufadel/CapstoneProject-1</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
-<td>C</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,34 +728,34 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by No language detected (16 repositories)</summary>
+<summary><b>24 languages</b> — led by No language detected (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 16 | ████████ | 75 | #15 <a href="https://github.com/LeminEly/LeminEly">LeminEly/LeminEly</a> |
-| JavaScript | 12 | ██████ | 80 | #16 <a href="https://github.com/bechir/tree-network">bechir/tree-network</a> |
-| C | 8 | ████ | 39 | #9 <a href="https://github.com/OussamaTeyib/HelloWorld">OussamaTeyib/HelloWorld</a> |
-| Python | 7 | ███▌ | 148 | #1 <a href="https://github.com/Ziyadsk/scc">Ziyadsk/scc</a> |
-| PHP | 7 | ███▌ | 144 | #2 <a href="https://github.com/medmahmoudhdaya/laravel-deadlock">medmahmoudhdaya/laravel-deadlock</a> |
-| CSS | 7 | ███▌ | 41 | #13 <a href="https://github.com/Ziyadsk/relaxCSS">Ziyadsk/relaxCSS</a> |
-| Jupyter Notebook | 6 | ███ | 34 | #12 <a href="https://github.com/Mohamed-94/SalesPrediction_For_SupplyChain">Mohamed-94/SalesPrediction&#95;For&#95;SupplyCh…</a> |
-| Shell | 5 | ██▌ | 97 | #4 <a href="https://github.com/aziz0x00/agent.sh">aziz0x00/agent.sh</a> |
-| Dart | 5 | ██▌ | 25 | #26 <a href="https://github.com/LeminEly/mr-news">LeminEly/mr-news</a> |
-| C# | 5 | ██▌ | 16 | #44 <a href="https://github.com/Mohamed-94/Mega-Number">Mohamed-94/Mega-Number</a> |
-| TypeScript | 3 | █▌ | 9 | #64 <a href="https://github.com/beillahi/smart-contract-simulation-data">beillahi/smart-contract-simulation-data</a> |
-| C++ | 3 | █▌ | 7 | #79 <a href="https://github.com/Saleck07/codeforces_problem_solving">Saleck07/codeforces&#95;problem&#95;solving</a> |
-| Rust | 2 | █ | 27 | #8 <a href="https://github.com/LeminEly/supnum-scan">LeminEly/supnum-scan</a> |
-| Kotlin | 2 | █ | 15 | #11 <a href="https://github.com/LhacenMed/Sona">LhacenMed/Sona</a> |
-| Jinja | 2 | █ | 9 | #36 <a href="https://github.com/mbareck7/server_hardening">mbareck7/server&#95;hardening</a> |
-| Java | 2 | █ | 6 | #54 <a href="https://github.com/LeminEly/BootSpring">LeminEly/BootSpring</a> |
+| No language detected | 15 | ████████ | 74 | #15 <a href="https://github.com/LeminEly/LeminEly">LeminEly/LeminEly</a> |
+| JavaScript | 13 | ██████▉ | 87 | #16 <a href="https://github.com/bechir/tree-network">bechir/tree-network</a> |
+| Python | 8 | ████▎ | 151 | #1 <a href="https://github.com/Ziyadsk/scc">Ziyadsk/scc</a> |
+| CSS | 8 | ████▎ | 44 | #13 <a href="https://github.com/Ziyadsk/relaxCSS">Ziyadsk/relaxCSS</a> |
+| PHP | 7 | ███▊ | 144 | #2 <a href="https://github.com/medmahmoudhdaya/laravel-deadlock">medmahmoudhdaya/laravel-deadlock</a> |
+| C | 7 | ███▊ | 37 | #9 <a href="https://github.com/OussamaTeyib/HelloWorld">OussamaTeyib/HelloWorld</a> |
+| Jupyter Notebook | 6 | ███▎ | 34 | #12 <a href="https://github.com/Mohamed-94/SalesPrediction_For_SupplyChain">Mohamed-94/SalesPrediction&#95;For&#95;SupplyCh…</a> |
+| Shell | 5 | ██▋ | 97 | #4 <a href="https://github.com/aziz0x00/agent.sh">aziz0x00/agent.sh</a> |
+| Dart | 5 | ██▋ | 25 | #26 <a href="https://github.com/LeminEly/mr-news">LeminEly/mr-news</a> |
+| C# | 5 | ██▋ | 16 | #45 <a href="https://github.com/Mohamed-94/Mega-Number">Mohamed-94/Mega-Number</a> |
+| TypeScript | 3 | █▋ | 9 | #66 <a href="https://github.com/beillahi/smart-contract-simulation-data">beillahi/smart-contract-simulation-data</a> |
+| Rust | 2 | █▏ | 27 | #8 <a href="https://github.com/LeminEly/supnum-scan">LeminEly/supnum-scan</a> |
+| HTML | 2 | █▏ | 10 | #28 <a href="https://github.com/Mauritania-Programmers-Community/demo-repository">Mauritania-Programmers-Community/demo-r…</a> |
+| Jinja | 2 | █▏ | 9 | #37 <a href="https://github.com/mbareck7/server_hardening">mbareck7/server&#95;hardening</a> |
+| Java | 2 | █▏ | 6 | #55 <a href="https://github.com/LeminEly/BootSpring">LeminEly/BootSpring</a> |
+| C++ | 2 | █▏ | 5 | #83 <a href="https://github.com/Saleck07/codeforces_problem_solving">Saleck07/codeforces&#95;problem&#95;solving</a> |
 | Go | 1 | ▌ | 51 | #3 <a href="https://github.com/1set/starlet">1set/starlet</a> |
 | Vim Script | 1 | ▌ | 18 | #6 <a href="https://github.com/Ziyadsk/dotfiles">Ziyadsk/dotfiles</a> |
 | Assembly | 1 | ▌ | 16 | #7 <a href="https://github.com/Mohamed-94/Group-of-Assembly-Programs-Samples--8086-85-Processors-family-">Mohamed-94/Group-of-Assembly-Programs-S…</a> |
-| HTML | 1 | ▌ | 8 | #28 <a href="https://github.com/Mauritania-Programmers-Community/demo-repository">Mauritania-Programmers-Community/demo-r…</a> |
-| Typst | 1 | ▌ | 4 | #49 <a href="https://github.com/aziz0x00/master-dissertation">aziz0x00/master-dissertation</a> |
-| Bro | 1 | ▌ | 3 | #60 <a href="https://github.com/binorassocies/bro-scripts">binorassocies/bro-scripts</a> |
-| Lua | 1 | ▌ | 3 | #62 <a href="https://github.com/aziz0x00/dotfiles">aziz0x00/dotfiles</a> |
-| Vue | 1 | ▌ | 3 | #80 <a href="https://github.com/SheikhElMoctarG/shortly-link">SheikhElMoctarG/shortly-link</a> |
+| Kotlin | 1 | ▌ | 13 | #11 <a href="https://github.com/LhacenMed/Sona">LhacenMed/Sona</a> |
+| Typst | 1 | ▌ | 4 | #50 <a href="https://github.com/aziz0x00/master-dissertation">aziz0x00/master-dissertation</a> |
+| Bro | 1 | ▌ | 3 | #61 <a href="https://github.com/binorassocies/bro-scripts">binorassocies/bro-scripts</a> |
+| Lua | 1 | ▌ | 3 | #64 <a href="https://github.com/aziz0x00/dotfiles">aziz0x00/dotfiles</a> |
+| Vue | 1 | ▌ | 3 | #84 <a href="https://github.com/SheikhElMoctarG/shortly-link">SheikhElMoctarG/shortly-link</a> |
 
 </details>
 
@@ -765,7 +765,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 137 multi-repository owners are queued for expansion.
+- 134 multi-repository owners are queued for expansion.
 - **Location discovery:** term 29 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

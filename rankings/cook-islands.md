@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 48</sub> | <a href="./developers/cook-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 34</sub></a> | <a href="./contributors/cook-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 56</sub> | <a href="./developers/cook-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 34</sub></a> | <a href="./contributors/cook-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>48</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;53 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>56</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;53 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CK.json">JSON</a>
 
 </div>
 
@@ -283,76 +283,132 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/niejiangnangithub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niejiangnangithub/gitskills"><b>niejiangnangithub/gitskills</b></a></td>
+<td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/ability-261"><b>kortizol2/ability-261</b></a><br><sub>Sister animal room.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/OffshoreCoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OffshoreCoin/OffshoreCoin"><b>OffshoreCoin/OffshoreCoin</b></a><br><sub>Original OffshoreCoin Repo</sub></td>
+<td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/contrib-pool-1-778"><b>kortizol2/contrib-pool-1-778</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>C++</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/okiefunnyfun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okiefunnyfun/okiefunnyfun"><b>okiefunnyfun/okiefunnyfun</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/contrib-pool-2-627"><b>kortizol2/contrib-pool-2-627</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/romashkavegas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romashkavegas/romashkavegas"><b>romashkavegas/romashkavegas</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/full-351"><b>kortizol2/full-351</b></a><br><sub>Conference police practice husband.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/SanctuaryTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SanctuaryTeam/.github"><b>SanctuaryTeam/.github</b></a></td>
+<td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/kortizol2"><b>kortizol2/kortizol2</b></a><br><sub>Profile README</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/SchanielDiffmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SchanielDiffmann/SchanielDiffmann"><b>SchanielDiffmann/SchanielDiffmann</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/office-971"><b>kortizol2/office-971</b></a><br><sub>Else peace score compare treatment discussion artist.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/stavrosflyingjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stavrosflyingjoe/stavrosflyingjoe"><b>stavrosflyingjoe/stavrosflyingjoe</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/skin-227"><b>kortizol2/skin-227</b></a><br><sub>Natural significant owner activity.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/stoneworkerlopd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stoneworkerlopd/stoneworkerlopd"><b>stoneworkerlopd/stoneworkerlopd</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/than-392"><b>kortizol2/than-392</b></a><br><sub>Perform avoid professor hand year low.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/timotick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timotick/geonode_proj"><b>timotick/geonode&#95;proj</b></a><br><sub>GeoNode Development Project</sub></td>
+<td><img src="https://github.com/niejiangnangithub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niejiangnangithub/gitskills"><b>niejiangnangithub/gitskills</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/OffshoreCoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OffshoreCoin/OffshoreCoin"><b>OffshoreCoin/OffshoreCoin</b></a><br><sub>Original OffshoreCoin Repo</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/okiefunnyfun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okiefunnyfun/okiefunnyfun"><b>okiefunnyfun/okiefunnyfun</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/romashkavegas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romashkavegas/romashkavegas"><b>romashkavegas/romashkavegas</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/SanctuaryTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SanctuaryTeam/.github"><b>SanctuaryTeam/.github</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/SchanielDiffmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SchanielDiffmann/SchanielDiffmann"><b>SchanielDiffmann/SchanielDiffmann</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/stavrosflyingjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stavrosflyingjoe/stavrosflyingjoe"><b>stavrosflyingjoe/stavrosflyingjoe</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/stoneworkerlopd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stoneworkerlopd/stoneworkerlopd"><b>stoneworkerlopd/stoneworkerlopd</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/timotick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timotick/geonode_proj"><b>timotick/geonode&#95;proj</b></a><br><sub>GeoNode Development Project</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/weareomniscienti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weareomniscienti/Zoomka"><b>weareomniscienti/Zoomka</b></a><br><sub>Zoomka App is a pwa mobile first to generate business cards and flyers as QR code format to facilitate business across…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">56</td>
 <td><img src="https://github.com/ziziskalexander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ziziskalexander/ziziskalexander"><b>ziziskalexander/ziziskalexander</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -364,24 +420,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>14 languages</b> — led by No language detected (20 repositories)</summary>
+<summary><b>14 languages</b> — led by No language detected (28 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 20 | ████████ | 7 | #2 <a href="https://github.com/kortizol2/contrib-pool-3-694">kortizol2/contrib-pool-3-694</a> |
-| C++ | 8 | ███▎ | 31 | #1 <a href="https://github.com/cacamelio/fatality-source-fixed">cacamelio/fatality-source-fixed</a> |
-| C | 4 | █▋ | 7 | #3 <a href="https://github.com/cacamelio/weave-v3-csgo-and-cs2">cacamelio/weave-v3-csgo-and-cs2</a> |
-| Python | 3 | █▎ | 2 | #11 <a href="https://github.com/cacamelio/ida-auto-mcp">cacamelio/ida-auto-mcp</a> |
-| HTML | 2 | ▊ | 0 | #29 <a href="https://github.com/cacamelio/gemini-model-finder">cacamelio/gemini-model-finder</a> |
-| JavaScript | 2 | ▊ | 0 | #25 <a href="https://github.com/btangatakino/cse121b">btangatakino/cse121b</a> |
-| TypeScript | 2 | ▊ | 0 | #33 <a href="https://github.com/flatlystudio/KeyLeash">flatlystudio/KeyLeash</a> |
-| Java | 1 | ▍ | 3 | #4 <a href="https://github.com/Freakybob-Team-Games/MurderBob">Freakybob-Team-Games/MurderBob</a> |
-| Go | 1 | ▍ | 1 | #19 <a href="https://github.com/System-of-Charety/hello-world">System-of-Charety/hello-world</a> |
-| Ruby | 1 | ▍ | 1 | #16 <a href="https://github.com/hilpert51566/kohana-storage">hilpert51566/kohana-storage</a> |
-| Rust | 1 | ▍ | 1 | #8 <a href="https://github.com/tumunu/tumunu-brains">tumunu/tumunu-brains</a> |
-| Kotlin | 1 | ▍ | 0 | #23 <a href="https://github.com/Bacon-Sausage-Spaghetti/My-Lovely-Girlfriend">Bacon-Sausage-Spaghetti/My-Lovely-Girlf…</a> |
-| TeX | 1 | ▍ | 0 | #24 <a href="https://github.com/batmansmaster/IB-Mathematics-Helper-Textbook">batmansmaster/IB-Mathematics-Helper-Tex…</a> |
-| Vue | 1 | ▍ | 0 | #47 <a href="https://github.com/weareomniscienti/Zoomka">weareomniscienti/Zoomka</a> |
+| No language detected | 28 | ████████ | 7 | #2 <a href="https://github.com/kortizol2/contrib-pool-3-694">kortizol2/contrib-pool-3-694</a> |
+| C++ | 8 | ██▎ | 31 | #1 <a href="https://github.com/cacamelio/fatality-source-fixed">cacamelio/fatality-source-fixed</a> |
+| C | 4 | █▏ | 7 | #3 <a href="https://github.com/cacamelio/weave-v3-csgo-and-cs2">cacamelio/weave-v3-csgo-and-cs2</a> |
+| Python | 3 | ▉ | 2 | #11 <a href="https://github.com/cacamelio/ida-auto-mcp">cacamelio/ida-auto-mcp</a> |
+| HTML | 2 | ▋ | 0 | #29 <a href="https://github.com/cacamelio/gemini-model-finder">cacamelio/gemini-model-finder</a> |
+| JavaScript | 2 | ▋ | 0 | #25 <a href="https://github.com/btangatakino/cse121b">btangatakino/cse121b</a> |
+| TypeScript | 2 | ▋ | 0 | #33 <a href="https://github.com/flatlystudio/KeyLeash">flatlystudio/KeyLeash</a> |
+| Java | 1 | ▎ | 3 | #4 <a href="https://github.com/Freakybob-Team-Games/MurderBob">Freakybob-Team-Games/MurderBob</a> |
+| Go | 1 | ▎ | 1 | #19 <a href="https://github.com/System-of-Charety/hello-world">System-of-Charety/hello-world</a> |
+| Ruby | 1 | ▎ | 1 | #16 <a href="https://github.com/hilpert51566/kohana-storage">hilpert51566/kohana-storage</a> |
+| Rust | 1 | ▎ | 1 | #8 <a href="https://github.com/tumunu/tumunu-brains">tumunu/tumunu-brains</a> |
+| Kotlin | 1 | ▎ | 0 | #23 <a href="https://github.com/Bacon-Sausage-Spaghetti/My-Lovely-Girlfriend">Bacon-Sausage-Spaghetti/My-Lovely-Girlf…</a> |
+| TeX | 1 | ▎ | 0 | #24 <a href="https://github.com/batmansmaster/IB-Mathematics-Helper-Textbook">batmansmaster/IB-Mathematics-Helper-Tex…</a> |
+| Vue | 1 | ▎ | 0 | #55 <a href="https://github.com/weareomniscienti/Zoomka">weareomniscienti/Zoomka</a> |
 
 </details>
 
@@ -390,8 +446,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 48 attributed candidates are tracked.
-- 31 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 56 attributed candidates are tracked.
+- 30 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

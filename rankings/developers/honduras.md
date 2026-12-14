@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/carlosdarioio"><img src="https://avatars.githubusercontent.com/u/28796493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosdarioio"><b>Carlos Dario Flores</b></a><br><sub>&#64;carlosdarioio</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">114</td>
-<td><sub>San Pedro Sula, Honduras</sub></td>
+<td><a href="https://github.com/FranciscoJGuz"><img src="https://avatars.githubusercontent.com/u/15372650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FranciscoJGuz"><b>Francisco Javier Guzmán Lagos</b></a><br><sub>&#64;FranciscoJGuz</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">12</td>
+<td><sub>Tegucigalpa, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/FranciscoJGuz"><img src="https://avatars.githubusercontent.com/u/15372650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FranciscoJGuz"><b>Francisco Javier Guzmán Lagos</b></a><br><sub>&#64;FranciscoJGuz</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">12</td>
-<td><sub>Tegucigalpa, Honduras</sub></td>
+<td><a href="https://github.com/carlosdarioio"><img src="https://avatars.githubusercontent.com/u/28796493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosdarioio"><b>Carlos Dario Flores</b></a><br><sub>&#64;carlosdarioio</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">114</td>
+<td><sub>San Pedro Sula, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -430,24 +430,24 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/ns819114"><img src="https://avatars.githubusercontent.com/u/271377536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ns819114"><b>Natoshi Sakamoto</b></a><br><sub>&#64;ns819114</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">12</td>
-<td><sub>Roatán, Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/jorgeabrahan"><img src="https://avatars.githubusercontent.com/u/70662720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgeabrahan"><b>jorgeabrahan</b></a><br><sub>&#64;jorgeabrahan</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">76</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/anuark"><img src="https://avatars.githubusercontent.com/u/1624006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anuark"><b>Anuar Kilgore</b></a><br><sub>&#64;anuark</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">20</td>
 <td><sub>Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/ns819114"><img src="https://avatars.githubusercontent.com/u/271377536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ns819114"><b>Natoshi Sakamoto</b></a><br><sub>&#64;ns819114</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">12</td>
+<td><sub>Roatán, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

@@ -135,29 +135,29 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/AshDest"><img src="https://avatars.githubusercontent.com/u/51165519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AshDest"><b>Destin ASHUZA</b></a><br><sub>&#64;AshDest · 25 followers</sub></td>
-<td align="right"><b>600</b></td>
-<td align="right">445</td>
+<td align="right"><b>611</b></td>
+<td align="right">456</td>
 <td align="right">99</td>
 <td align="right">5</td>
 <td align="right">46</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/mr-leo44"><img src="https://avatars.githubusercontent.com/u/51806449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mr-leo44"><b>Lionel Kaniki</b></a><br><sub>&#64;mr-leo44 · 8 followers</sub></td>
-<td align="right"><b>584</b></td>
-<td align="right">489</td>
-<td align="right">86</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/IrAlfred"><img src="https://avatars.githubusercontent.com/u/44422833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IrAlfred"><b>Alfred Syatsukwa</b></a><br><sub>&#64;IrAlfred · 18 followers</sub></td>
 <td align="right"><b>471</b></td>
 <td align="right">296</td>
 <td align="right">146</td>
 <td align="right">7</td>
 <td align="right">16</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/mr-leo44"><img src="https://avatars.githubusercontent.com/u/51806449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mr-leo44"><b>Lionel Kaniki</b></a><br><sub>&#64;mr-leo44 · 8 followers</sub></td>
+<td align="right"><b>441</b></td>
+<td align="right">380</td>
+<td align="right">52</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -638,18 +638,18 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/katendeglory"><img src="https://avatars.githubusercontent.com/u/37185349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katendeglory"><b>Glory Katende</b></a><br><sub>&#64;katendeglory · 25 followers</sub></td>
+<td><a href="https://github.com/TeddyCubaka"><img src="https://avatars.githubusercontent.com/u/104497359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TeddyCubaka"><b>Teddy Cubaka</b></a><br><sub>&#64;TeddyCubaka · 13 followers</sub></td>
 <td align="right"><b>77</b></td>
-<td align="right">74</td>
+<td align="right">68</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/TeddyCubaka"><img src="https://avatars.githubusercontent.com/u/104497359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TeddyCubaka"><b>Teddy Cubaka</b></a><br><sub>&#64;TeddyCubaka · 13 followers</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">68</td>
+<td><a href="https://github.com/katendeglory"><img src="https://avatars.githubusercontent.com/u/37185349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katendeglory"><b>Glory Katende</b></a><br><sub>&#64;katendeglory · 25 followers</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">70</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1005,12 +1005,12 @@
 | 🥈 | [Sudi David](https://github.com/SudiDav) <sub>&#64;SudiDav</sub> | **214** | #10 |
 | 🥉 | [Victoire Bake](https://github.com/vickbk) <sub>&#64;vickbk</sub> | **163** | #2 |
 | 4 | [Josue Isamuna Nkembo](https://github.com/josamuna) <sub>&#64;josamuna</sub> | **157** | #11 |
-| 5 | [Alfred Syatsukwa](https://github.com/IrAlfred) <sub>&#64;IrAlfred</sub> | **146** | #15 |
+| 5 | [Alfred Syatsukwa](https://github.com/IrAlfred) <sub>&#64;IrAlfred</sub> | **146** | #14 |
 | 6 | [RobertKule](https://github.com/RobertKule) <sub>&#64;RobertKule</sub> | **108** | #9 |
 | 7 | [Lupete Placide](https://github.com/lupete3) <sub>&#64;lupete3</sub> | **106** | #8 |
 | 8 | [Destin ASHUZA](https://github.com/AshDest) <sub>&#64;AshDest</sub> | **99** | #13 |
-| 9 | [Lionel Kaniki](https://github.com/mr-leo44) <sub>&#64;mr-leo44</sub> | **86** | #14 |
-| 10 | [Daniel RAMAZANI](https://github.com/KUROYUKIHIME333) <sub>&#64;KUROYUKIHIME333</sub> | **79** | #5 |
+| 9 | [Daniel RAMAZANI](https://github.com/KUROYUKIHIME333) <sub>&#64;KUROYUKIHIME333</sub> | **79** | #5 |
+| 10 | [laurence1Mas](https://github.com/laurence1Mas) <sub>&#64;laurence1Mas</sub> | **63** | #20 |
 
 </details>
 
@@ -1026,7 +1026,7 @@
 | 5 | [Lupete Placide](https://github.com/lupete3) <sub>&#64;lupete3</sub> | **12** | #8 |
 | 6 | [laurence1Mas](https://github.com/laurence1Mas) <sub>&#64;laurence1Mas</sub> | **12** | #20 |
 | 7 | [Fordi Malanda](https://github.com/fordimalanda) <sub>&#64;fordimalanda</sub> | **11** | #1 |
-| 8 | [Alfred Syatsukwa](https://github.com/IrAlfred) <sub>&#64;IrAlfred</sub> | **7** | #15 |
+| 8 | [Alfred Syatsukwa](https://github.com/IrAlfred) <sub>&#64;IrAlfred</sub> | **7** | #14 |
 | 9 | [J.Kamanda](https://github.com/JunKamanda) <sub>&#64;JunKamanda</sub> | **7** | #64 |
 | 10 | [Destin ASHUZA](https://github.com/AshDest) <sub>&#64;AshDest</sub> | **5** | #13 |
 
@@ -1042,7 +1042,7 @@
 | 🥉 | [RobertKule](https://github.com/RobertKule) <sub>&#64;RobertKule</sub> | **48** | #9 |
 | 4 | [Destin ASHUZA](https://github.com/AshDest) <sub>&#64;AshDest</sub> | **46** | #13 |
 | 5 | [Guillain bisimwa](https://github.com/guillainbisimwa) <sub>&#64;guillainbisimwa</sub> | **27** | #4 |
-| 6 | [Alfred Syatsukwa](https://github.com/IrAlfred) <sub>&#64;IrAlfred</sub> | **16** | #15 |
+| 6 | [Alfred Syatsukwa](https://github.com/IrAlfred) <sub>&#64;IrAlfred</sub> | **16** | #14 |
 | 7 | [Y5ねこ](https://github.com/Y5neKO) <sub>&#64;Y5neKO</sub> | **16** | #30 |
 | 8 | [Fordi Malanda](https://github.com/fordimalanda) <sub>&#64;fordimalanda</sub> | **13** | #1 |
 | 9 | [Yves Kalume](https://github.com/yveskalume) <sub>&#64;yveskalume</sub> | **10** | #35 |

@@ -25,71 +25,71 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/x1xhlol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools"><b>x1xhlol/system-prompts-and-models-of-ai-tools</b></a><br><sub>FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, Noti…</sub></td>
-<td align="right"><b>145,143</b></td>
-<td align="right">34,570</td>
+<td align="right"><b>145,158</b></td>
+<td align="right">34,568</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/career-ops-hq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/career-ops-hq/career-ops"><b>career-ops-hq/career-ops</b></a><br><sub>Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, t…</sub></td>
-<td align="right"><b>88,011</b></td>
-<td align="right">16,038</td>
+<td align="right"><b>88,411</b></td>
+<td align="right">16,070</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dani-garcia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dani-garcia/vaultwarden"><b>dani-garcia/vaultwarden</b></a><br><sub>Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden&#95;rs</sub></td>
-<td align="right"><b>72,501</b></td>
-<td align="right">3,644</td>
+<td align="right"><b>72,591</b></td>
+<td align="right">3,645</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/leonardomso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardomso/33-js-concepts"><b>leonardomso/33-js-concepts</b></a><br><sub>📜 33 JavaScript concepts every developer should know.</sub></td>
-<td align="right"><b>66,533</b></td>
-<td align="right">9,101</td>
+<td align="right"><b>66,532</b></td>
+<td align="right">9,102</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/penpot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penpot/penpot"><b>penpot/penpot</b></a><br><sub>Penpot: The open-source design platform for Product teams that need scalable collaboration.</sub></td>
-<td align="right"><b>63,409</b></td>
-<td align="right">4,560</td>
+<td align="right"><b>63,469</b></td>
+<td align="right">4,559</td>
 <td>Clojure</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ngosang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngosang/trackerslist"><b>ngosang/trackerslist</b></a><br><sub>Updated list of public BitTorrent trackers</sub></td>
-<td align="right"><b>55,986</b></td>
+<td align="right"><b>55,997</b></td>
 <td align="right">6,548</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/LeCoupa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeCoupa/awesome-cheatsheets"><b>LeCoupa/awesome-cheatsheets</b></a><br><sub>👩💻👨💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everythi…</sub></td>
-<td align="right"><b>46,770</b></td>
-<td align="right">6,677</td>
+<td align="right"><b>46,775</b></td>
+<td align="right">6,674</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mouredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouredev/Hello-Python"><b>mouredev/Hello-Python</b></a><br><sub>Curso para aprender el lenguaje de programación Python desde cero y para principiantes. 100 clases, 44 horas en vídeo,…</sub></td>
-<td align="right"><b>38,246</b></td>
-<td align="right">2,355</td>
+<td align="right"><b>38,254</b></td>
+<td align="right">2,354</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/cfenollosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cfenollosa/os-tutorial"><b>cfenollosa/os-tutorial</b></a><br><sub>How to create an OS from scratch</sub></td>
 <td align="right"><b>30,857</b></td>
-<td align="right">3,544</td>
+<td align="right">3,545</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai/nanoid"><b>ai/nanoid</b></a><br><sub>A tiny (118 bytes), secure, URL-friendly, unique string ID generator for JavaScript</sub></td>
-<td align="right"><b>27,150</b></td>
-<td align="right">1,589</td>
+<td align="right"><b>27,149</b></td>
+<td align="right">1,651</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -102,22 +102,22 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Nyr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nyr/openvpn-install"><b>Nyr/openvpn-install</b></a><br><sub>OpenVPN road warrior installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentOS and Fedora</sub></td>
-<td align="right"><b>20,685</b></td>
+<td align="right"><b>20,686</b></td>
 <td align="right">5,038</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/mouredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouredev/hello-git"><b>mouredev/hello-git</b></a><br><sub>Curso para aprender a trabajar con el sistema de control de versiones Git y la plataforma GitHub desde cero y para prin…</sub></td>
-<td align="right"><b>15,349</b></td>
+<td align="right"><b>15,353</b></td>
 <td align="right">4,887</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/lgvalle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lgvalle/Material-Animations"><b>lgvalle/Material-Animations</b></a><br><sub>Android Transition animations explanation with examples.</sub></td>
-<td align="right"><b>13,525</b></td>
-<td align="right">2,430</td>
+<td align="right"><b>13,523</b></td>
+<td align="right">2,429</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -130,35 +130,35 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/kornia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kornia/kornia"><b>kornia/kornia</b></a><br><sub>🐍 Geometric Computer Vision Library for Spatial AI</sub></td>
-<td align="right"><b>12,544</b></td>
-<td align="right">1,580</td>
+<td align="right"><b>12,550</b></td>
+<td align="right">1,587</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/LonamiWebs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LonamiWebs/Telethon"><b>LonamiWebs/Telethon</b></a> <sub>archived</sub><br><sub>Pure Python 3 MTProto API Telegram client library, for bots too!</sub></td>
-<td align="right"><b>12,064</b></td>
-<td align="right">1,661</td>
+<td align="right"><b>12,063</b></td>
+<td align="right">1,660</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/mezod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mezod/awesome-indie"><b>mezod/awesome-indie</b></a><br><sub>Resources for independent developers to make money</sub></td>
-<td align="right"><b>12,052</b></td>
-<td align="right">784</td>
+<td align="right"><b>12,057</b></td>
+<td align="right">787</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/erikras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erikras/react-redux-universal-hot-example"><b>erikras/react-redux-universal-hot-example</b></a><br><sub>A starter boilerplate for a universal webapp using express, react, redux, webpack, and react-transform</sub></td>
-<td align="right"><b>12,050</b></td>
-<td align="right">2,445</td>
+<td align="right"><b>12,048</b></td>
+<td align="right">2,444</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/1995parham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1995parham/github-do-not-ban-us"><b>1995parham/github-do-not-ban-us</b></a> <sub>archived</sub><br><sub>GitHub do not ban us from open source world :iran:</sub></td>
-<td align="right"><b>11,738</b></td>
+<td align="right"><b>11,740</b></td>
 <td align="right">1,001</td>
 <td>JavaScript</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 17 | ████████ | 146k | #8 <a href="https://github.com/mouredev/Hello-Python">mouredev/Hello-Python</a> |
-| JavaScript | 15 | ███████ | 305k | #2 <a href="https://github.com/career-ops-hq/career-ops">career-ops-hq/career-ops</a> |
+| JavaScript | 15 | ███████ | 306k | #2 <a href="https://github.com/career-ops-hq/career-ops">career-ops-hq/career-ops</a> |
 | No language detected | 10 | ████▊ | 276k | #1 <a href="https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools">x1xhlol/system-prompts-and-models-of-ai…</a> |
 | Java | 9 | ████▎ | 58k | #14 <a href="https://github.com/lgvalle/Material-Animations">lgvalle/Material-Animations</a> |
 | C | 7 | ███▎ | 60k | #9 <a href="https://github.com/cfenollosa/os-tutorial">cfenollosa/os-tutorial</a> |

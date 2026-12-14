@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/saskw2010"><img src="https://avatars.githubusercontent.com/u/3606587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saskw2010"><b>Mostafa Elnagar</b></a><br><sub>&#64;saskw2010 · 58 followers</sub></td>
-<td align="right"><b>1,741</b></td>
-<td align="right">1,670</td>
+<td align="right"><b>1,757</b></td>
+<td align="right">1,681</td>
 <td align="right">40</td>
 <td align="right">0</td>
 <td align="right">4</td>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/AlanBennyOfficial"><img src="https://avatars.githubusercontent.com/u/148381987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlanBennyOfficial"><b>Alan Benny</b></a><br><sub>&#64;AlanBennyOfficial · 87 followers</sub></td>
+<td><a href="https://github.com/AlanBennyOfficial"><img src="https://avatars.githubusercontent.com/u/148381987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlanBennyOfficial"><b>Alan Benny</b></a><br><sub>&#64;AlanBennyOfficial · 85 followers</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">174</td>
 <td align="right">2</td>
@@ -675,7 +675,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/alsaberACS"><img src="https://avatars.githubusercontent.com/u/39394494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alsaberACS"><b>Ahmed Alsaber</b></a><br><sub>&#64;alsaberACS · 1 followers</sub></td>
-<td align="right"><b>20</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>

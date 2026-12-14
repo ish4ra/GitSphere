@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 841</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -647,80 +647,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/SuhrobKholmurodov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SuhrobKholmurodov/portfolio"><b>SuhrobKholmurodov/portfolio</b></a><br><sub>VSCode Portfolio - A developer portfolio built to look and feel like Visual Studio Code</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/Abdughafur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdughafur/GTA"><b>Abdughafur/GTA</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/rust_lessons"><b>abdullokhonz/rust&#95;lessons</b></a><br><sub>Rust lessons are here.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/faridun-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faridun-dev/learn-english-app"><b>faridun-dev/learn-english-app</b></a><br><sub>Learn English by playing this awesome game 😍</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/RahimovAbdurahmon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RahimovAbdurahmon/Sass-project"><b>RahimovAbdurahmon/Sass-project</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/AlisherARI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlisherARI/light-vue3-validation"><b>AlisherARI/light-vue3-validation</b></a><br><sub>Form validation hooks for vue 3</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/aryansoer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aryansoer/laravelstarter"><b>aryansoer/laravelstarter</b></a><br><sub>laravel-vuejs2-adminlte-acl-starter-template</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/behryuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/behryuz/laravel-filter"><b>behryuz/laravel-filter</b></a><br><sub>Simple Laravel filter</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/dev-muhammad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dev-muhammad/django-odata"><b>dev-muhammad/django-odata</b></a><br><sub>OData-compliant APIs in Django with advanced querying and efficient data access</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/elixir-js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elixir-js/vue-formats"><b>elixir-js/vue-formats</b></a><br><sub>:sparkles: :book: Vue formats is a single library with all the convenient input formats</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/MirolimMajidov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MirolimMajidov/CRUDOperationWithElasticSearch"><b>MirolimMajidov/CRUDOperationWithElasticSearch</b></a><br><sub>Created an example project with ASP.NET Core for students to implement an Elastic search with the CRUD, generic reposit…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/burgers"><b>abdullokhonz/burgers</b></a><br><sub>&quot;Burger Shop Website&quot;</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -738,18 +738,18 @@
 | Python | 11 | ████ | 434 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
 | CSS | 7 | ██▌ | 56 | #28 <a href="https://github.com/Abdughafur/AbduBook">Abdughafur/AbduBook</a> |
 | Java | 5 | █▉ | 34 | #63 <a href="https://github.com/kurushqosimi/calculator">kurushqosimi/calculator</a> |
+| TypeScript | 5 | █▉ | 34 | #26 <a href="https://github.com/GulomovCreative/vscode-modx">GulomovCreative/vscode-modx</a> |
 | No language detected | 4 | █▌ | 40 | #18 <a href="https://github.com/abdullokhonz/abdullokhonz">abdullokhonz/abdullokhonz</a> |
-| TypeScript | 4 | █▌ | 28 | #26 <a href="https://github.com/GulomovCreative/vscode-modx">GulomovCreative/vscode-modx</a> |
 | PHP | 3 | █▏ | 87 | #3 <a href="https://github.com/bakhtiyor/leetcode-challenge">bakhtiyor/leetcode-challenge</a> |
 | Kotlin | 3 | █▏ | 27 | #23 <a href="https://github.com/Abdughafur/ChessTime">Abdughafur/ChessTime</a> |
 | C++ | 3 | █▏ | 25 | #37 <a href="https://github.com/awtb/Rita">awtb/Rita</a> |
-| HTML | 3 | █▏ | 20 | #33 <a href="https://github.com/Abdughafur/WebClones">Abdughafur/WebClones</a> |
 | Rust | 2 | ▊ | 61 | #5 <a href="https://github.com/veyxov/qanata">veyxov/qanata</a> |
 | C | 2 | ▊ | 29 | #10 <a href="https://github.com/guloff/folio-firmware">guloff/folio-firmware</a> |
 | Lua | 2 | ▊ | 21 | #25 <a href="https://github.com/veyxov/nvim">veyxov/nvim</a> |
+| HTML | 2 | ▊ | 15 | #33 <a href="https://github.com/Abdughafur/WebClones">Abdughafur/WebClones</a> |
 | Swift | 1 | ▍ | 17 | #9 <a href="https://github.com/behruzinho/MacSense">behruzinho/MacSense</a> |
 | Shell | 1 | ▍ | 13 | #14 <a href="https://github.com/sr-44/dots">sr-44/dots</a> |
-| Dart | 1 | ▍ | 5 | #92 <a href="https://github.com/faridun-dev/learn-english-app">faridun-dev/learn-english-app</a> |
+| Dart | 1 | ▍ | 5 | #93 <a href="https://github.com/faridun-dev/learn-english-app">faridun-dev/learn-english-app</a> |
 
 </details>
 
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
-- 121 multi-repository owners are queued for expansion.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 97 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

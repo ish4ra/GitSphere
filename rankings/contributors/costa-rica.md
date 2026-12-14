@@ -98,21 +98,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/amontenegro"><img src="https://avatars.githubusercontent.com/u/464461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amontenegro"><b>Angel Montenegro</b></a><br><sub>&#64;amontenegro · 133 followers</sub></td>
-<td align="right"><b>1,629</b></td>
-<td align="right">1,175</td>
-<td align="right">151</td>
-<td align="right">303</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/Jeffser"><img src="https://avatars.githubusercontent.com/u/69224322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeffser"><b>Jeffry Samuel</b></a><br><sub>&#64;Jeffser · 184 followers</sub></td>
 <td align="right"><b>1,627</b></td>
 <td align="right">1,524</td>
 <td align="right">67</td>
 <td align="right">3</td>
 <td align="right">21</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/amontenegro"><img src="https://avatars.githubusercontent.com/u/464461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amontenegro"><b>Angel Montenegro</b></a><br><sub>&#64;amontenegro · 132 followers</sub></td>
+<td align="right"><b>1,627</b></td>
+<td align="right">1,169</td>
+<td align="right">153</td>
+<td align="right">305</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/DuncanDPS"><img src="https://avatars.githubusercontent.com/u/96219296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DuncanDPS"><b>Duncan</b></a><br><sub>&#64;DuncanDPS · 89 followers</sub></td>
+<td><a href="https://github.com/DuncanDPS"><img src="https://avatars.githubusercontent.com/u/96219296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DuncanDPS"><b>Duncan</b></a><br><sub>&#64;DuncanDPS · 90 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">87</td>
 <td align="right">4</td>
@@ -978,7 +978,7 @@
 | 🥇 | [Sebastián Salazar Solano](https://github.com/salazarsebas) <sub>&#64;salazarsebas</sub> | **521** | #4 |
 | 🥈 | [Javier Tia](https://github.com/jetm) <sub>&#64;jetm</sub> | **404** | #3 |
 | 🥉 | [skylar taylor](https://github.com/skylartaylor) <sub>&#64;skylartaylor</sub> | **339** | #1 |
-| 4 | [Angel Montenegro](https://github.com/amontenegro) <sub>&#64;amontenegro</sub> | **303** | #9 |
+| 4 | [Angel Montenegro](https://github.com/amontenegro) <sub>&#64;amontenegro</sub> | **305** | #10 |
 | 5 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **135** | #6 |
 | 6 | [TÂCHES](https://github.com/glittercowboy) <sub>&#64;glittercowboy</sub> | **117** | #5 |
 | 7 | [Freddy Montes](https://github.com/fmontes) <sub>&#64;fmontes</sub> | **107** | #8 |

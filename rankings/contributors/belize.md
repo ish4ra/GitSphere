@@ -170,19 +170,19 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/JennineHamilton"><img src="https://avatars.githubusercontent.com/u/114506752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JennineHamilton"><b>Jennine Hamilton</b></a><br><sub>&#64;JennineHamilton · 0 followers</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">103</td>
-<td align="right">0</td>
+<td><a href="https://github.com/raycadle"><img src="https://avatars.githubusercontent.com/u/93884664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raycadle"><b>Ray Cadle</b></a><br><sub>&#64;raycadle · 7 followers</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">101</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/raycadle"><img src="https://avatars.githubusercontent.com/u/93884664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raycadle"><b>Ray Cadle</b></a><br><sub>&#64;raycadle · 7 followers</sub></td>
+<td><a href="https://github.com/JennineHamilton"><img src="https://avatars.githubusercontent.com/u/114506752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JennineHamilton"><b>Jennine Hamilton</b></a><br><sub>&#64;JennineHamilton · 0 followers</sub></td>
 <td align="right"><b>104</b></td>
-<td align="right">100</td>
-<td align="right">1</td>
+<td align="right">103</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

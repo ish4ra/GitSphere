@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/NawfalMotii79.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NawfalMotii79/PLFM_RADAR"><b>NawfalMotii79/PLFM&#95;RADAR</b></a><br><sub>Open-source, low-cost 10.5 GHz PLFM phased array RADAR system</sub></td>
-<td align="right"><b>27,657</b></td>
-<td align="right">6,170</td>
+<td align="right"><b>27,673</b></td>
+<td align="right">6,177</td>
 <td>PLSQL</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/benweet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benweet/stackedit"><b>benweet/stackedit</b></a><br><sub>In-browser Markdown editor</sub></td>
-<td align="right"><b>23,120</b></td>
+<td align="right"><b>23,121</b></td>
 <td align="right">2,816</td>
 <td>JavaScript</td>
 </tr>

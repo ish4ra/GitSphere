@@ -25,7 +25,7 @@
   {"rank":16,"id":"U_kgDOCUA2SQ","login":"EdsonAP1","name":"ed4r","url":"https://github.com/EdsonAP1","avatarUrl":"https://avatars.githubusercontent.com/u/155203145?s=80&v=4","followers":169,"publicRepos":26,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":17,"id":"U_kgDOCryVHw","login":"Lotiel-Dev","name":"Carlos Antonio Gutierrez Copara","url":"https://github.com/Lotiel-Dev","avatarUrl":"https://avatars.githubusercontent.com/u/180131103?s=80&v=4","followers":163,"publicRepos":20,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":18,"id":"MDQ6VXNlcjU5NDU1OTY2","login":"vitiko98","name":"Vitiko","url":"https://github.com/vitiko98","avatarUrl":"https://avatars.githubusercontent.com/u/59455966?s=80&v=4","followers":154,"publicRepos":10,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
-  {"rank":19,"id":"MDQ6VXNlcjE1ODUwNTE0","login":"luucamay","name":"luucamay","url":"https://github.com/luucamay","avatarUrl":"https://avatars.githubusercontent.com/u/15850514?s=80&v=4","followers":143,"publicRepos":191,"location":"La Paz, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
+  {"rank":19,"id":"MDQ6VXNlcjE1ODUwNTE0","login":"luucamay","name":"luucamay","url":"https://github.com/luucamay","avatarUrl":"https://avatars.githubusercontent.com/u/15850514?s=80&v=4","followers":143,"publicRepos":191,"location":"La Paz, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":20,"id":"MDQ6VXNlcjg5MjExMg==","login":"AndyIbanez","name":"Andy Ibanez","url":"https://github.com/AndyIbanez","avatarUrl":"https://avatars.githubusercontent.com/u/892112?s=80&v=4","followers":140,"publicRepos":47,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":21,"id":"MDQ6VXNlcjQzMzU0Mjk=","login":"mauudev","name":"Mauricio Trigo Uriona","url":"https://github.com/mauudev","avatarUrl":"https://avatars.githubusercontent.com/u/4335429?s=80&v=4","followers":137,"publicRepos":34,"location":"Cochabamba - Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":22,"id":"MDQ6VXNlcjI3NTExMzk=","login":"pazteddy","name":"Teddy Paz Muñoz","url":"https://github.com/pazteddy","avatarUrl":"https://avatars.githubusercontent.com/u/2751139?s=80&v=4","followers":133,"publicRepos":33,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOB8WcrQ","login":"RonaldoSandoval60102","name":"Ronaldo_Sandoval","url":"https://github.com/RonaldoSandoval60102","avatarUrl":"https://avatars.githubusercontent.com/u/130391213?s=80&v=4","followers":0,"publicRepos":8,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":1000,"id":"MDQ6VXNlcjY5MzcxNzA=","login":"acamacho82","name":"Albert Camacho","url":"https://github.com/acamacho82","avatarUrl":"https://avatars.githubusercontent.com/u/6937170?s=80&v=4","followers":0,"publicRepos":7,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"}
 ],
-"contentHash": "1bc613755d14e722",
-"updatedAt": "2026-12-14T14:40:15.518Z",
+"contentHash": "a2394858fd092782",
+"updatedAt": "2026-12-14T15:24:19.087Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T14:40:15.518Z"
+"generatedAt": "2026-12-14T15:24:19.087Z"
 }

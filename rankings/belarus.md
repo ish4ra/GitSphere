@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/boykopovar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boykopovar/AnyPS5"><b>boykopovar/AnyPS5</b></a><br><sub>Tool for automatic PS5 executables porting to Linux and Windows</sub></td>
-<td align="right"><b>63,911</b></td>
+<td align="right"><b>63,928</b></td>
 <td align="right">6,223</td>
 <td>C++</td>
 </tr>

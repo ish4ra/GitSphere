@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Marlin"><b>MarlinFirmware/Marlin</b></a><br><sub>Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers. Marlin supports all commo…</sub></td>
 <td align="right"><b>17,708</b></td>
-<td align="right">19,738</td>
+<td align="right">19,739</td>
 <td>C++</td>
 </tr>
 <tr>

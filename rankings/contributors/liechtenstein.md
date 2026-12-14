@@ -215,6 +215,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/Coinetic-AI-Security"><img src="https://avatars.githubusercontent.com/u/353310906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coinetic-AI-Security"><b>Coinetic AI Security - Windows Firewall Manager</b></a><br><sub>&#64;Coinetic-AI-Security · 0 followers</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">77</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/danheron"><img src="https://avatars.githubusercontent.com/u/51314385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danheron"><b>Dan Heron</b></a><br><sub>&#64;danheron · 30 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">63</td>
@@ -223,7 +232,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/shakespear95"><img src="https://avatars.githubusercontent.com/u/59427923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakespear95"><b>Shakespear Samu</b></a><br><sub>&#64;shakespear95 · 31 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">69</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/ironwallet-admin"><img src="https://avatars.githubusercontent.com/u/111350030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ironwallet-admin"><b>IronWallet-admin</b></a><br><sub>&#64;ironwallet-admin · 7 followers</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">51</td>
@@ -241,19 +250,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/tinatsina"><img src="https://avatars.githubusercontent.com/u/44028673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinatsina"><b>Tinaye - 天籁</b></a><br><sub>&#64;tinatsina · 22 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">49</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/Coinetic-AI-Security"><img src="https://avatars.githubusercontent.com/u/353310906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coinetic-AI-Security"><b>Coinetic AI Security - Windows Firewall Manager</b></a><br><sub>&#64;Coinetic-AI-Security · 0 followers</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">42</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -287,21 +287,21 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/H0walD"><img src="https://avatars.githubusercontent.com/u/7295144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/H0walD"><b>H0walD</b></a><br><sub>&#64;H0walD · 3 followers</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">34</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/anonymouslyanonymous1"><img src="https://avatars.githubusercontent.com/u/99310000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonymouslyanonymous1"><b>Anonymously Anonymous</b></a><br><sub>&#64;anonymouslyanonymous1 · 15 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">32</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/H0walD"><img src="https://avatars.githubusercontent.com/u/7295144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/H0walD"><b>H0walD</b></a><br><sub>&#64;H0walD · 3 followers</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">33</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -753,7 +753,7 @@
 | 6 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **52** | #8 |
 | 7 | [Felix Jankowski](https://github.com/FeeJai) <sub>&#64;FeeJai</sub> | **23** | #10 |
 | 8 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **17** | #16 |
-| 9 | [Dan Heron](https://github.com/danheron) <sub>&#64;danheron</sub> | **15** | #22 |
+| 9 | [Dan Heron](https://github.com/danheron) <sub>&#64;danheron</sub> | **15** | #23 |
 | 10 | [Colin Frick](https://github.com/ColinFrick) <sub>&#64;ColinFrick</sub> | **12** | #29 |
 
 </details>
@@ -768,7 +768,7 @@
 | 🥉 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **76** | #5 |
 | 4 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **20** | #2 |
 | 5 | [mgdev](https://github.com/tinur5) <sub>&#64;tinur5</sub> | **8** | #11 |
-| 6 | [IronWallet-admin](https://github.com/ironwallet-admin) <sub>&#64;ironwallet-admin</sub> | **7** | #24 |
+| 6 | [IronWallet-admin](https://github.com/ironwallet-admin) <sub>&#64;ironwallet-admin</sub> | **7** | #25 |
 | 7 | [Niklas Frick](https://github.com/niklasfrick) <sub>&#64;niklasfrick</sub> | **2** | #3 |
 | 8 | [Wilhelm Fritsche](https://github.com/SubmitCode) <sub>&#64;SubmitCode</sub> | **2** | #37 |
 | 9 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **1** | #16 |
@@ -788,7 +788,7 @@
 | 5 | [Philipp H. Gerber](https://github.com/PhilippHGerber) <sub>&#64;PhilippHGerber</sub> | **13** | #6 |
 | 6 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **11** | #8 |
 | 7 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **9** | #2 |
-| 8 | [Dan Heron](https://github.com/danheron) <sub>&#64;danheron</sub> | **8** | #22 |
+| 8 | [Dan Heron](https://github.com/danheron) <sub>&#64;danheron</sub> | **8** | #23 |
 | 9 | [Meret](https://github.com/meretracz) <sub>&#64;meretracz</sub> | **8** | #47 |
 | 10 | [Nicolas Eberle](https://github.com/archham) <sub>&#64;archham</sub> | **7** | #7 |
 

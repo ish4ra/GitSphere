@@ -80,21 +80,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/phoscoder"><img src="https://avatars.githubusercontent.com/u/42911769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phoscoder"><b>Victor Phos</b></a><br><sub>&#64;phoscoder · 58 followers</sub></td>
-<td align="right"><b>965</b></td>
-<td align="right">862</td>
-<td align="right">69</td>
-<td align="right">0</td>
-<td align="right">10</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/YassinAliYassin"><img src="https://avatars.githubusercontent.com/u/117162331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YassinAliYassin"><b>Yassin Ali</b></a><br><sub>&#64;YassinAliYassin · 0 followers</sub></td>
 <td align="right"><b>952</b></td>
 <td align="right">833</td>
 <td align="right">104</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/phoscoder"><img src="https://avatars.githubusercontent.com/u/42911769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phoscoder"><b>Victor Phos</b></a><br><sub>&#64;phoscoder · 58 followers</sub></td>
+<td align="right"><b>935</b></td>
+<td align="right">834</td>
+<td align="right">67</td>
+<td align="right">0</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -934,8 +934,8 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Leon Dhimba](https://github.com/GoldenEye37) <sub>&#64;GoldenEye37</sub> | **1** | 1 | 0 | 0 | 0 |
-| 102 | [Tongoona Mujera](https://github.com/tongoonamujera) <sub>&#64;tongoonamujera</sub> | **1** | 1 | 0 | 0 | 0 |
+| 101 | [Tongoona Mujera](https://github.com/tongoonamujera) <sub>&#64;tongoonamujera</sub> | **1** | 1 | 0 | 0 | 0 |
+| 102 | [Leon Dhimba](https://github.com/GoldenEye37) <sub>&#64;GoldenEye37</sub> | **1** | 1 | 0 | 0 | 0 |
 | 103 | [Tatenda](https://github.com/invincyx) <sub>&#64;invincyx</sub> | **1** | 0 | 0 | 0 | 0 |
 | 104 | [Dave Budah](https://github.com/dave-budah) <sub>&#64;dave-budah</sub> | **1** | 0 | 0 | 0 | 0 |
 | 105 | [Freeman Moyo](https://github.com/sirfmoyo) <sub>&#64;sirfmoyo</sub> | **1** | 0 | 0 | 0 | 1 |
@@ -954,9 +954,9 @@
 | 🥉 | [Donald Chinhuru](https://github.com/DonnC) <sub>&#64;DonnC</sub> | **184** | #6 |
 | 4 | [Michael Ragu](https://github.com/Michael-Craft01) <sub>&#64;Michael-Craft01</sub> | **140** | #12 |
 | 5 | [Kin Leon Zinzombe](https://github.com/codewithkin) <sub>&#64;codewithkin</sub> | **115** | #1 |
-| 6 | [Yassin Ali](https://github.com/YassinAliYassin) <sub>&#64;YassinAliYassin</sub> | **104** | #8 |
+| 6 | [Yassin Ali](https://github.com/YassinAliYassin) <sub>&#64;YassinAliYassin</sub> | **104** | #7 |
 | 7 | [Malvin T. Machingura](https://github.com/sehmaluva) <sub>&#64;sehmaluva</sub> | **71** | #9 |
-| 8 | [Victor Phos](https://github.com/phoscoder) <sub>&#64;phoscoder</sub> | **69** | #7 |
+| 8 | [Victor Phos](https://github.com/phoscoder) <sub>&#64;phoscoder</sub> | **67** | #8 |
 | 9 | [Andile Jaden Mbele](https://github.com/xeroxzen) <sub>&#64;xeroxzen</sub> | **60** | #11 |
 | 10 | [Munyaradzi Chigangawa](https://github.com/mchigangawa) <sub>&#64;mchigangawa</sub> | **56** | #22 |
 
@@ -991,7 +991,7 @@
 | 4 | [Andile Jaden Mbele](https://github.com/xeroxzen) <sub>&#64;xeroxzen</sub> | **23** | #11 |
 | 5 | [meraki 🐦⬛](https://github.com/prjctimg) <sub>&#64;prjctimg</sub> | **20** | #4 |
 | 6 | [Donald Chinhuru](https://github.com/DonnC) <sub>&#64;DonnC</sub> | **14** | #6 |
-| 7 | [Victor Phos](https://github.com/phoscoder) <sub>&#64;phoscoder</sub> | **10** | #7 |
+| 7 | [Victor Phos](https://github.com/phoscoder) <sub>&#64;phoscoder</sub> | **10** | #8 |
 | 8 | [Tanaka Chinengundu](https://github.com/TaqsBlaze) <sub>&#64;TaqsBlaze</sub> | **9** | #15 |
 | 9 | [Ronald Munjoma](https://github.com/ronna) <sub>&#64;ronna</sub> | **8** | #83 |
 | 10 | [Mayibongwe Khumalo](https://github.com/mayibongwekhumalo1) <sub>&#64;mayibongwekhumalo1</sub> | **7** | #50 |

@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/pkasila"><img src="https://avatars.githubusercontent.com/u/17158860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pkasila"><b>Pavel Kasila</b></a><br><sub>&#64;pkasila</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">50</td>
+<td align="right"><b>93</b></td>
+<td align="right">51</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><a href="https://github.com/codes-by-utkarsh"><img src="https://avatars.githubusercontent.com/u/148378279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codes-by-utkarsh"><b>Utkarsh Srivastava</b></a><br><sub>&#64;codes-by-utkarsh</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

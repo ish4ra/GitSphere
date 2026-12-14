@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><a href="https://github.com/shihaamabr"><img src="https://avatars.githubusercontent.com/u/14050675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihaamabr"><b>Shihaam Abdul Rahman</b></a><br><sub>&#64;shihaamabr</sub></td>
 <td align="right"><b>32</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><sub>Male&#39;, Maldives</sub></td>
 </tr>
 <tr>

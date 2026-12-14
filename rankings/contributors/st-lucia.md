@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Euchie23"><img src="https://avatars.githubusercontent.com/u/113702536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Euchie23"><b>Euchie Jn Pierre</b></a><br><sub>&#64;Euchie23 · 0 followers</sub></td>
-<td align="right"><b>1,212</b></td>
-<td align="right">1,210</td>
+<td align="right"><b>1,125</b></td>
+<td align="right">1,123</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/johnsBeharry"><img src="https://avatars.githubusercontent.com/u/183140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsBeharry"><b>Johns Beharry</b></a><br><sub>&#64;johnsBeharry · 142 followers</sub></td>
+<td><a href="https://github.com/johnsBeharry"><img src="https://avatars.githubusercontent.com/u/183140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsBeharry"><b>Johns Beharry</b></a><br><sub>&#64;johnsBeharry · 141 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">53</td>
 <td align="right">9</td>

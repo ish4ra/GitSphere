@@ -25,35 +25,35 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/HunxByts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HunxByts/GhostTrack"><b>HunxByts/GhostTrack</b></a> <sub>archived</sub><br><sub>Useful tool to track location or mobile number</sub></td>
-<td align="right"><b>21,145</b></td>
-<td align="right">2,864</td>
+<td align="right"><b>21,153</b></td>
+<td align="right">2,870</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/OpenWA"><b>rmyndharis/OpenWA</b></a><br><sub>Free, Open Source, Self-Hosted WhatsApp API Gateway</sub></td>
-<td align="right"><b>17,827</b></td>
-<td align="right">4,173</td>
+<td align="right"><b>17,845</b></td>
+<td align="right">4,172</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><img src="https://github.com/miqdadbadjuber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miqdadbadjuber/anti-slop"><b>miqdadbadjuber/anti-slop</b></a><br><sub>Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.</sub></td>
+<td align="right"><b>11,402</b></td>
+<td align="right">754</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><img src="https://github.com/Kristories.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kristories/awesome-guidelines"><b>Kristories/awesome-guidelines</b></a><br><sub>Programming style, best practices, and coding conventions.</sub></td>
-<td align="right"><b>11,331</b></td>
+<td align="right"><b>11,330</b></td>
 <td align="right">615</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">4</td>
-<td><img src="https://github.com/miqdadbadjuber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miqdadbadjuber/anti-slop"><b>miqdadbadjuber/anti-slop</b></a><br><sub>Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.</sub></td>
-<td align="right"><b>11,309</b></td>
-<td align="right">749</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">5</td>
 <td><img src="https://github.com/infosecn1nja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infosecn1nja/Red-Teaming-Toolkit"><b>infosecn1nja/Red-Teaming-Toolkit</b></a><br><sub>This repository contains cutting-edge open-source security tools (OST) for a red teamer and threat hunter.</sub></td>
-<td align="right"><b>10,951</b></td>
+<td align="right"><b>10,950</b></td>
 <td align="right">2,407</td>
 <td>—</td>
 </tr>
@@ -735,7 +735,7 @@
 | Python | 18 | ████████ | 61k | #1 <a href="https://github.com/HunxByts/GhostTrack">HunxByts/GhostTrack</a> |
 | JavaScript | 13 | █████▊ | 36k | #6 <a href="https://github.com/faisalman/ua-parser-js">faisalman/ua-parser-js</a> |
 | TypeScript | 12 | █████▍ | 42k | #2 <a href="https://github.com/rmyndharis/OpenWA">rmyndharis/OpenWA</a> |
-| No language detected | 11 | ████▉ | 46k | #3 <a href="https://github.com/Kristories/awesome-guidelines">Kristories/awesome-guidelines</a> |
+| No language detected | 11 | ████▉ | 46k | #4 <a href="https://github.com/Kristories/awesome-guidelines">Kristories/awesome-guidelines</a> |
 | PHP | 9 | ████ | 12k | #35 <a href="https://github.com/laravolt/avatar">laravolt/avatar</a> |
 | Go | 8 | ███▌ | 19k | #12 <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice">aldinokemal/go-whatsapp-web-multidevice</a> |
 | Shell | 6 | ██▋ | 17k | #7 <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS">alsyundawy/Microsoft-Office-For-MacOS</a> |

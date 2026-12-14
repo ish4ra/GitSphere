@@ -640,87 +640,87 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/unytco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unytco/unyt-sandbox-iroh"><b>unytco/unyt-sandbox-iroh</b></a> <sub>archived</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">6</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/alpaca-vault-subgraph"><b>Galxe/alpaca-vault-subgraph</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/erc20-subgraph"><b>Galxe/erc20-subgraph</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/BAB-SBT-Subgraph"><b>Galxe/BAB-SBT-Subgraph</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/galxe-starknet-contracts"><b>Galxe/galxe-starknet-contracts</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Cairo</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/top-developers-group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/top-developers-group/words"><b>top-developers-group/words</b></a><br><sub>Commit a file but the file name is a word that exists somewhere probably.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/staking-contract"><b>Galxe/staking-contract</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Tokens404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tokens404/Guilded-Joiner"><b>Tokens404/Guilded-Joiner</b></a><br><sub>🤖 &#124; The Best And Fastest Guilded Joiner</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/a3mc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a3mc/abracadabra"><b>a3mc/abracadabra</b></a><br><sub>Eye protection screen for Solana Alpenglow validator logs - terminal UI</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/xpladev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xpladev/academy"><b>xpladev/academy</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/a3mc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a3mc/graph-toolbox"><b>a3mc/graph-toolbox</b></a><br><sub>Tools for TheGraph Indexers and Subgraph developers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/AltEstate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AltEstate/altestate-proxy"><b>AltEstate/altestate-proxy</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/appbrewco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appbrewco/kanjiverse"><b>appbrewco/kanjiverse</b></a> <sub>archived</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -734,8 +734,8 @@
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 27 | ████████ | 418 | #8 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
 | JavaScript | 17 | █████ | 1.0k | #1 <a href="https://github.com/justmoon/node-bignum">justmoon/node-bignum</a> |
-| Rust | 12 | ███▌ | 320 | #4 <a href="https://github.com/ForetagInc/alchemy">ForetagInc/alchemy</a> |
-| No language detected | 10 | ███ | 272 | #6 <a href="https://github.com/Galxe/protocol-whitepaper">Galxe/protocol-whitepaper</a> |
+| Rust | 13 | ███▉ | 324 | #4 <a href="https://github.com/ForetagInc/alchemy">ForetagInc/alchemy</a> |
+| No language detected | 9 | ██▋ | 268 | #6 <a href="https://github.com/Galxe/protocol-whitepaper">Galxe/protocol-whitepaper</a> |
 | Solidity | 7 | ██▏ | 279 | #3 <a href="https://github.com/Galxe/galxe-contracts">Galxe/galxe-contracts</a> |
 | Go | 4 | █▏ | 102 | #12 <a href="https://github.com/OmniFlix/omniflixhub">OmniFlix/omniflixhub</a> |
 | Shell | 4 | █▏ | 97 | #9 <a href="https://github.com/OmniFlix/testnets">OmniFlix/testnets</a> |
@@ -752,7 +752,7 @@
 | Rhai | 1 | ▎ | 7 | #59 <a href="https://github.com/unytco/smart_agreement_library">unytco/smart&#95;agreement&#95;library</a> |
 | Move | 1 | ▎ | 5 | #81 <a href="https://github.com/kgen-protocol/smartcontracts">kgen-protocol/smartcontracts</a> |
 | SCSS | 1 | ▎ | 5 | #75 <a href="https://github.com/0xHashstack/open-ui">0xHashstack/open-ui</a> |
-| Cairo | 1 | ▎ | 4 | #92 <a href="https://github.com/Galxe/galxe-starknet-contracts">Galxe/galxe-starknet-contracts</a> |
+| Cairo | 1 | ▎ | 4 | #93 <a href="https://github.com/Galxe/galxe-starknet-contracts">Galxe/galxe-starknet-contracts</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- 86 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

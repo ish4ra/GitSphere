@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/eduardotejeda"><img src="https://avatars.githubusercontent.com/u/30300333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eduardotejeda"><b>Eduardo Tejeda</b></a><br><sub>&#64;eduardotejeda</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">42</td>
 <td><sub>República Dominicana</sub></td>
 </tr>
@@ -416,24 +416,24 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/chrisvasqm"><img src="https://avatars.githubusercontent.com/u/8799179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisvasqm"><b>Christian Vasquez</b></a><br><sub>&#64;chrisvasqm</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">43</td>
-<td><sub>Santo Domingo, Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/soysantana"><img src="https://avatars.githubusercontent.com/u/81333785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soysantana"><b>Arturo Santana</b></a><br><sub>&#64;soysantana</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">10</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/vivgui"><img src="https://avatars.githubusercontent.com/u/7389358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vivgui"><b>Vivian Guillen</b></a><br><sub>&#64;vivgui</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">57</td>
 <td><sub>Dominican Republic</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/chrisvasqm"><img src="https://avatars.githubusercontent.com/u/8799179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisvasqm"><b>Christian Vasquez</b></a><br><sub>&#64;chrisvasqm</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">43</td>
+<td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>

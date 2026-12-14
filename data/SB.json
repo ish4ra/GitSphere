@@ -5,7 +5,7 @@
 "country": {"code":"SB","name":"Solomon Islands","slug":"solomon-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":48,"candidates":101,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":29,"terms":37,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":48,"candidates":101,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":37,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKCVu7w","name":"clewd","nameWithOwner":"h-a-s-k/clewd","url":"https://github.com/h-a-s-k/clewd","description":null,"stars":127,"forks":1178,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-08-01T21:44:28Z","pushedAt":"2025-06-19T00:00:06Z","archived":false,"owner":{"login":"h-a-s-k","name":"Hask","type":"User","url":"https://github.com/h-a-s-k","location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDOScKotQ","name":"openflow","nameWithOwner":"lininn/openflow","url":"https://github.com/lininn/openflow","description":null,"stars":86,"forks":15,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-05-13T08:29:37Z","pushedAt":"2026-09-01T07:30:25Z","archived":false,"owner":{"login":"lininn","name":"Emerson Towne","type":"User","url":"https://github.com/lininn","location":"029 ,Bosco Views ,Aishaburgh ,South Carolina ,Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOS8b-aA","name":"wastemanagementdev","nameWithOwner":"srllogisticservices/wastemanagementdev","url":"https://github.com/srllogisticservices/wastemanagementdev","description":"wastemanagemenetdevelopment","stars":0,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2026-06-16T14:59:35Z","pushedAt":"2026-06-22T14:50:06Z","archived":false,"owner":{"login":"srllogisticservices","name":"SRL LOGISTICS & HOLDINGS","type":"User","url":"https://github.com/srllogisticservices","location":"Honiara","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOM4RDTQ","name":"sweetypiesnoxj","nameWithOwner":"sweetypiesnoxj/sweetypiesnoxj","url":"https://github.com/sweetypiesnoxj/sweetypiesnoxj","description":"Config files for my GitHub profile.","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2024-09-27T22:40:17Z","pushedAt":"2024-09-27T22:40:29Z","archived":false,"owner":{"login":"sweetypiesnoxj","name":null,"type":"User","url":"https://github.com/sweetypiesnoxj","location":"Solomon Islands (SB)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "86dd794e4a00967a",
-"updatedAt": "2026-12-14T14:40:15.518Z",
+"contentHash": "6b940071b80c7be5",
+"updatedAt": "2026-12-14T15:24:19.087Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-14T14:40:15.518Z"
+"generatedAt": "2026-12-14T15:24:19.087Z"
 }

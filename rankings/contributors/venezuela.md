@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danestves"><b>Daniel Esteves</b></a><br><sub>&#64;danestves · 264 followers</sub></td>
+<td><a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danestves"><b>Daniel Esteves</b></a><br><sub>&#64;danestves · 263 followers</sub></td>
 <td align="right"><b>3,911</b></td>
 <td align="right">2,551</td>
 <td align="right">1,323</td>
@@ -99,9 +99,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/maxsteeel"><img src="https://avatars.githubusercontent.com/u/109047395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxsteeel"><b>Max</b></a><br><sub>&#64;maxsteeel · 119 followers</sub></td>
-<td align="right"><b>1,060</b></td>
-<td align="right">989</td>
-<td align="right">41</td>
+<td align="right"><b>1,029</b></td>
+<td align="right">964</td>
+<td align="right">39</td>
 <td align="right">3</td>
 <td align="right">2</td>
 </tr>
@@ -485,8 +485,8 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/joenpaco"><img src="https://avatars.githubusercontent.com/u/14839666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joenpaco"><b>Jose Parico</b></a><br><sub>&#64;joenpaco · 120 followers</sub></td>
-<td align="right"><b>15</b></td>
+<td><a href="https://github.com/joenpaco"><img src="https://avatars.githubusercontent.com/u/14839666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joenpaco"><b>Jose Parico</b></a><br><sub>&#64;joenpaco · 112 followers</sub></td>
+<td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -754,7 +754,7 @@
 | 7 | [Alejandro Mujica](https://github.com/R3mmurd) <sub>&#64;R3mmurd</sub> | **104** | #13 |
 | 8 | [Alejandro](https://github.com/NTBBloodbath) <sub>&#64;NTBBloodbath</sub> | **79** | #11 |
 | 9 | [Neftalí Yagua](https://github.com/NeftaliYagua) <sub>&#64;NeftaliYagua</sub> | **59** | #18 |
-| 10 | [Max](https://github.com/maxsteeel) <sub>&#64;maxsteeel</sub> | **41** | #9 |
+| 10 | [Max](https://github.com/maxsteeel) <sub>&#64;maxsteeel</sub> | **39** | #9 |
 
 </details>
 
@@ -798,7 +798,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 1,247 discovered developers (1,102 awaiting measurement).
+- **Measured:** 145 of 1,300 discovered developers (1,155 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 127 in round 1.

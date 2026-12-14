@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;255k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;256k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AE.json">JSON</a>
 
 </div>
 
@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/vxcontrol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vxcontrol/pentagi"><b>vxcontrol/pentagi</b></a><br><sub>Fully autonomous AI Agents system capable of performing complex penetration testing tasks</sub></td>
-<td align="right"><b>36,126</b></td>
-<td align="right">5,940</td>
+<td align="right"><b>36,201</b></td>
+<td align="right">5,953</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/anefzaoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anefzaoui/misterdownloadmanager"><b>anefzaoui/misterdownloadmanager</b></a><br><sub>misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Wind…</sub></td>
-<td align="right"><b>23,567</b></td>
-<td align="right">1,993</td>
+<td align="right"><b>24,301</b></td>
+<td align="right">2,042</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/0x4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4m4/hexstrike-ai"><b>0x4m4/hexstrike-ai</b></a><br><sub>HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150…</sub></td>
-<td align="right"><b>14,422</b></td>
-<td align="right">3,032</td>
+<td align="right"><b>14,471</b></td>
+<td align="right">3,045</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -736,12 +736,12 @@
 | No language detected | 12 | ████▋ | 24k | #9 <a href="https://github.com/ombharatiya/FAANG-Coding-Interview-Questions">ombharatiya/FAANG-Coding-Interview-Ques…</a> |
 | PHP | 12 | ████▋ | 14k | #23 <a href="https://github.com/saleem-hadad/larecipe">saleem-hadad/larecipe</a> |
 | JavaScript | 11 | ████▎ | 28k | #4 <a href="https://github.com/arasatasaygin/is.js">arasatasaygin/is.js</a> |
-| Go | 8 | ███ | 55k | #1 <a href="https://github.com/vxcontrol/pentagi">vxcontrol/pentagi</a> |
+| Go | 8 | ███ | 56k | #1 <a href="https://github.com/vxcontrol/pentagi">vxcontrol/pentagi</a> |
 | Swift | 6 | ██▎ | 13k | #13 <a href="https://github.com/Ahmed-Ali/JSONExport">Ahmed-Ali/JSONExport</a> |
 | TypeScript | 5 | █▉ | 16k | #7 <a href="https://github.com/builderz-labs/mission-control">builderz-labs/mission-control</a> |
 | Shell | 4 | █▌ | 10k | #15 <a href="https://github.com/Gictorbit/photoshopCClinux">Gictorbit/photoshopCClinux</a> |
 | C# | 3 | █▏ | 3.0k | #48 <a href="https://github.com/leap71/PicoGK">leap71/PicoGK</a> |
-| Rust | 2 | ▊ | 25k | #2 <a href="https://github.com/anefzaoui/misterdownloadmanager">anefzaoui/misterdownloadmanager</a> |
+| Rust | 2 | ▊ | 26k | #2 <a href="https://github.com/anefzaoui/misterdownloadmanager">anefzaoui/misterdownloadmanager</a> |
 | Objective-C | 2 | ▊ | 7.6k | #6 <a href="https://github.com/swisspol/GCDWebServer">swisspol/GCDWebServer</a> |
 | C++ | 2 | ▊ | 1.9k | #54 <a href="https://github.com/d35ha/CallObfuscator">d35ha/CallObfuscator</a> |
 | Java | 2 | ▊ | 1.7k | #64 <a href="https://github.com/hieuvp/react-native-fingerprint-scanner">hieuvp/react-native-fingerprint-scanner</a> |

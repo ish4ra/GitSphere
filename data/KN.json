@@ -5,7 +5,7 @@
 "country": {"code":"KN","name":"St. Kitts & Nevis","slug":"st-kitts-nevis"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":48,"candidates":141,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":47,"candidates":141,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzE4MTY5MTQ=","name":"cake_wallet","nameWithOwner":"cake-tech/cake_wallet","url":"https://github.com/cake-tech/cake_wallet","description":"The open source repository for Cake Wallet, a noncustodial multi-currency wallet, and Monero.com, a noncustodial Monero-only wallet. Need help? Check out https…","stars":2081,"forks":426,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2020-01-04T19:26:17Z","pushedAt":"2026-12-13T11:36:31Z","archived":false,"owner":{"login":"cake-tech","name":"Cake Labs","type":"Organization","url":"https://github.com/cake-tech","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODMzNDc5MTI=","name":"bittensor","nameWithOwner":"RaoFoundation/bittensor","url":"https://github.com/RaoFoundation/bittensor","description":"Internet-scale Neural Networks","stars":1467,"forks":468,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2020-07-28T23:12:38Z","pushedAt":"2026-07-10T17:43:54Z","archived":true,"owner":{"login":"RaoFoundation","name":"RaoFoundation","type":"Organization","url":"https://github.com/RaoFoundation","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOUEbozA","name":"t","nameWithOwner":"ll1301/t","url":"https://github.com/ll1301/t","description":".","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-08-26T02:33:33Z","pushedAt":"2026-12-12T13:26:19Z","archived":false,"owner":{"login":"ll1301","name":"LL1301","type":"User","url":"https://github.com/ll1301","location":"Basseterre, St Kitts & Nevis","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOM4x6Bg","name":"lubberayescobar","nameWithOwner":"lubberayescobar/lubberayescobar","url":"https://github.com/lubberayescobar/lubberayescobar","description":"Config files for my GitHub profile.","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2024-09-29T10:13:14Z","pushedAt":"2024-09-29T10:13:58Z","archived":false,"owner":{"login":"lubberayescobar","name":null,"type":"User","url":"https://github.com/lubberayescobar","location":"St. Kitts & Nevis (KN)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "d303de5367e3f52a",
-"updatedAt": "2026-12-14T04:49:30.392Z",
+"contentHash": "3c42f2f2198f429c",
+"updatedAt": "2026-12-14T15:24:19.087Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-14T04:49:30.392Z"
+"generatedAt": "2026-12-14T15:24:19.087Z"
 }

@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/ashishpatel26"><img src="https://avatars.githubusercontent.com/u/3095771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashishpatel26"><b>Ashish Patel</b></a><br><sub>&#64;ashishpatel26 · 12,728 followers</sub></td>
+<td><a href="https://github.com/ashishpatel26"><img src="https://avatars.githubusercontent.com/u/3095771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashishpatel26"><b>Ashish Patel</b></a><br><sub>&#64;ashishpatel26 · 12,731 followers</sub></td>
 <td align="right"><b>678</b></td>
 <td align="right">423</td>
 <td align="right">149</td>
@@ -710,7 +710,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/m-triple-m"><img src="https://avatars.githubusercontent.com/u/46520389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-triple-m"><b>Mohammad Mubassir</b></a><br><sub>&#64;m-triple-m · 146 followers</sub></td>
+<td><a href="https://github.com/m-triple-m"><img src="https://avatars.githubusercontent.com/u/46520389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-triple-m"><b>Mohammad Mubassir</b></a><br><sub>&#64;m-triple-m · 145 followers</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">213</td>
 <td align="right">0</td>

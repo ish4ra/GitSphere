@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/ytdlnis"><b>deniscerri/ytdlnis</b></a><br><sub>Full-featured audio/video downloader for Android using yt-dlp</sub></td>
-<td align="right"><b>11,570</b></td>
-<td align="right">568</td>
+<td align="right"><b>11,590</b></td>
+<td align="right">574</td>
 <td>Kotlin</td>
 </tr>
 <tr>

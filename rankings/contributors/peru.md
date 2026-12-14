@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/csaybar"><img src="https://avatars.githubusercontent.com/u/16768318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csaybar"><b>Cesar Aybar</b></a><br><sub>&#64;csaybar · 582 followers</sub></td>
-<td align="right"><b>2,067</b></td>
-<td align="right">2,021</td>
-<td align="right">23</td>
+<td align="right"><b>2,237</b></td>
+<td align="right">2,191</td>
+<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">13</td>
 </tr>

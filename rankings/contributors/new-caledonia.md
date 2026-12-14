@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/jpeloille"><img src="https://avatars.githubusercontent.com/u/12753000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpeloille"><b>Julien PELOILLE</b></a><br><sub>&#64;jpeloille · 0 followers</sub></td>
-<td align="right"><b>758</b></td>
-<td align="right">748</td>
+<td align="right"><b>765</b></td>
+<td align="right">755</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/trara538"><img src="https://avatars.githubusercontent.com/u/60901974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trara538"><b>Rara Soro</b></a><br><sub>&#64;trara538 · 1 followers</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">143</td>
+<td align="right"><b>150</b></td>
+<td align="right">144</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

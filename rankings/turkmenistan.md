@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TM.json">JSON</a>
 
 </div>
 
@@ -500,227 +500,227 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/azamatos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azamatos/visaproof"><b>azamatos/visaproof</b></a><br><sub>Visa-friendly developer jobs in Europe, with the evidence for every answer: the posting&#39;s own words or the official spo…</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/azamattajiyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azamattajiyev/e-commerce-flutter-app"><b>azamattajiyev/e-commerce-flutter-app</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/azamattajiyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azamattajiyev/leetcode"><b>azamattajiyev/leetcode</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Ezkahan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ezkahan/hr_dashboard"><b>Ezkahan/hr&#95;dashboard</b></a><br><sub>Recruitment agency admin dashboard.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Kemalstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kemalstudio/-"><b>Kemalstudio/-</b></a><br><sub>A simple and fun Rock Paper Scissors game where you can play against the computer, track your score, and even try auto-…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Kemalstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kemalstudio/burger-shop"><b>Kemalstudio/burger-shop</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/nazar-41.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazar-41/cv-maker"><b>nazar-41/cv-maker</b></a><br><sub>Native iOS application that generates CV as PDF file from your personal information. Made with Swift and SwiftUI. Requi…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/nyansterowo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nyansterowo/anti-rep4rep"><b>nyansterowo/anti-rep4rep</b></a><br><sub>😈 Prevent comment spam under your Steam guides/groups. (rep4rep)</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/richxcame.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richxcame/go-toleg"><b>richxcame/go-toleg</b></a><br><sub>GRPC server which works with &quot;garynja&quot;</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
+<td><img src="https://github.com/romanamangeldiev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romanamangeldiev/romanamangeldiev"><b>romanamangeldiev/romanamangeldiev</b></a><br><sub>My readme file</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/romanamangeldiev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romanamangeldiev/romanamangeldiev.github.io"><b>romanamangeldiev/romanamangeldiev.github.io</b></a><br><sub>My portfolio site with github pages</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/shovkethudaykuliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shovkethudaykuliev/bu_men_barada"><b>shovkethudaykuliev/bu&#95;men&#95;barada</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/vbauerster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vbauerster/backoff"><b>vbauerster/backoff</b></a><br><sub>Backoff strategy with retry</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/c10udburst-discord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/c10udburst-discord/vendetta-plugins"><b>c10udburst-discord/vendetta-plugins</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/mergenchik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mergenchik/bellik"><b>mergenchik/bellik</b></a><br><sub>note taking app tutorial</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
+<td><img src="https://github.com/GuljahanG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuljahanG/simple-ddd-structure"><b>GuljahanG/simple-ddd-structure</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/nurali0709.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nurali0709/django-dictionary"><b>nurali0709/django-dictionary</b></a><br><sub>Simple two-language dictionary web-application made by Django.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/nyansterowo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nyansterowo/nyansterowo"><b>nyansterowo/nyansterowo</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
+<td><img src="https://github.com/serdar-webdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serdar-webdev/analytics"><b>serdar-webdev/analytics</b></a><br><sub>Landing page with cool animations</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/alibeg-begow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alibeg-begow/football-bot"><b>alibeg-begow/football-bot</b></a><br><sub>AI-powered football analytics pipeline: scrapes fixtures &amp; stats, models Poisson/Dixon-Coles probabilities, and deliver…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">89</td>
 <td><img src="https://github.com/alibeg-begow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alibeg-begow/skycast"><b>alibeg-begow/skycast</b></a><br><sub>Interactive weather dashboard with live rain radar, AQI, and forecasts — vanilla JS frontend + FastAPI proxy backend, T…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/alibeg-begow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alibeg-begow/turkmenOCR-lib"><b>alibeg-begow/turkmenOCR-lib</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/ArthurAtamuradov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArthurAtamuradov/API-with-Graphql-NodeJS"><b>ArthurAtamuradov/API-with-Graphql-NodeJS</b></a><br><sub>Developing API with Graphql using NodeJS</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/azamattajiyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azamattajiyev/AEOTPTextField"><b>azamattajiyev/AEOTPTextField</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
 <td><img src="https://github.com/azamattajiyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azamattajiyev/clean-architecture-swiftui-template"><b>azamattajiyev/clean-architecture-swiftui-template</b></a><br><sub>Clean Architecture using SwiftUI</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">94</td>
 <td><img src="https://github.com/azamattajiyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azamattajiyev/coordinator-app"><b>azamattajiyev/coordinator-app</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">95</td>
 <td><img src="https://github.com/azamattajiyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azamattajiyev/e-commerce-nodejs-server"><b>azamattajiyev/e-commerce-nodejs-server</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">96</td>
 <td><img src="https://github.com/azamattajiyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azamattajiyev/TinkoffCalculator"><b>azamattajiyev/TinkoffCalculator</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
 <td><img src="https://github.com/berdimyradov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berdimyradov/autobio"><b>berdimyradov/autobio</b></a><br><sub>Berdimyradov Kerim</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/bnurgeldiyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bnurgeldiyev/rust-clean-architecture"><b>bnurgeldiyev/rust-clean-architecture</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Codingtkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Codingtkm/Codingtkm.github.io"><b>Codingtkm/Codingtkm.github.io</b></a><br><sub>&#64;Atamyrat2005 &amp; &#64;arsgozel</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Goshko812.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Goshko812/PishkaBalatum"><b>Goshko812/PishkaBalatum</b></a><br><sub>MBT- Mladi Bogati Tarikati</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>GDScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Kemalstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kemalstudio/3D-Animation-Scroll"><b>Kemalstudio/3D-Animation-Scroll</b></a><br><sub>3D Scroll</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Kemalstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kemalstudio/Calculator-for-Pyton-TKinter"><b>Kemalstudio/Calculator-for-Pyton-TKinter</b></a><br><sub>Advanced Calculator for Pyton &amp; TKinter</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Kemalstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kemalstudio/Javascript-Project"><b>Kemalstudio/Javascript-Project</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Kemalstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kemalstudio/Paint-PHP-Laravel-"><b>Kemalstudio/Paint-PHP-Laravel-</b></a><br><sub>This file (paint.blade.php) is a Laravel Blade template for a web application called &quot;Online Paint&quot;. It creates an inte…</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,31 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by JavaScript (14 repositories)</summary>
+<summary><b>21 languages</b> — led by TypeScript (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 14 | ████████ | 159 | #6 <a href="https://github.com/nyansterowo/MongoDB-bot">nyansterowo/MongoDB-bot</a> |
-| TypeScript | 13 | ███████▍ | 294 | #3 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
-| Python | 12 | ██████▉ | 174 | #7 <a href="https://github.com/zeenode/selfbot">zeenode/selfbot</a> |
-| Go | 11 | ██████▎ | 2.8k | #1 <a href="https://github.com/vbauerster/mpb">vbauerster/mpb</a> |
-| No language detected | 10 | █████▊ | 306 | #2 <a href="https://github.com/Shatlyk1011/my-best-resources">Shatlyk1011/my-best-resources</a> |
-| Dart | 8 | ████▋ | 157 | #5 <a href="https://github.com/kakajansh/echo">kakajansh/echo</a> |
-| Swift | 7 | ████ | 41 | #38 <a href="https://github.com/azamattajiyev/weather-swiftui-app">azamattajiyev/weather-swiftui-app</a> |
-| HTML | 5 | ██▉ | 35 | #34 <a href="https://github.com/Atamyrat2005/Atamyrat2005.github.io">Atamyrat2005/Atamyrat2005.github.io</a> |
-| PHP | 4 | ██▎ | 54 | #15 <a href="https://github.com/Atamyrat2005/Estate-agency">Atamyrat2005/Estate-agency</a> |
-| Rust | 3 | █▊ | 27 | #26 <a href="https://github.com/vbauerster/kamp">vbauerster/kamp</a> |
+| TypeScript | 15 | ████████ | 303 | #3 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
+| JavaScript | 13 | ██████▉ | 155 | #6 <a href="https://github.com/nyansterowo/MongoDB-bot">nyansterowo/MongoDB-bot</a> |
+| Go | 11 | █████▉ | 2.8k | #1 <a href="https://github.com/vbauerster/mpb">vbauerster/mpb</a> |
+| Python | 11 | █████▉ | 170 | #7 <a href="https://github.com/zeenode/selfbot">zeenode/selfbot</a> |
+| No language detected | 9 | ████▊ | 303 | #2 <a href="https://github.com/Shatlyk1011/my-best-resources">Shatlyk1011/my-best-resources</a> |
+| Dart | 8 | ████▎ | 157 | #5 <a href="https://github.com/kakajansh/echo">kakajansh/echo</a> |
+| Swift | 7 | ███▊ | 41 | #38 <a href="https://github.com/azamattajiyev/weather-swiftui-app">azamattajiyev/weather-swiftui-app</a> |
+| PHP | 5 | ██▋ | 58 | #15 <a href="https://github.com/Atamyrat2005/Estate-agency">Atamyrat2005/Estate-agency</a> |
+| HTML | 5 | ██▋ | 35 | #34 <a href="https://github.com/Atamyrat2005/Atamyrat2005.github.io">Atamyrat2005/Atamyrat2005.github.io</a> |
+| Rust | 3 | █▋ | 27 | #26 <a href="https://github.com/vbauerster/kamp">vbauerster/kamp</a> |
 | Vue | 2 | █▏ | 27 | #20 <a href="https://github.com/orazchollaev/nuxt-feature-starter">orazchollaev/nuxt-feature-starter</a> |
 | CSS | 2 | █▏ | 12 | #48 <a href="https://github.com/Atamyrat2005/hytayharyt">Atamyrat2005/hytayharyt</a> |
-| Kotlin | 1 | ▋ | 26 | #14 <a href="https://github.com/c10udburst-discord/aliucord-plugins">c10udburst-discord/aliucord-plugins</a> |
-| C# | 1 | ▋ | 19 | #17 <a href="https://github.com/Dragon-0609/Yuki-Theme">Dragon-0609/Yuki-Theme</a> |
-| Vim Script | 1 | ▋ | 19 | #18 <a href="https://github.com/vbauerster/dotfiles">vbauerster/dotfiles</a> |
-| MQL5 | 1 | ▋ | 13 | #25 <a href="https://github.com/mad808/Gold-Scalper-mt5-Bot">mad808/Gold-Scalper-mt5-Bot</a> |
-| Shell | 1 | ▋ | 13 | #24 <a href="https://github.com/c10udburst-discord/discord-rn-patcher">c10udburst-discord/discord-rn-patcher</a> |
-| AppleScript | 1 | ▋ | 12 | #31 <a href="https://github.com/apuokenas/allow-unsigned-extensions">apuokenas/allow-unsigned-extensions</a> |
-| KakouneScript | 1 | ▋ | 6 | #54 <a href="https://github.com/vbauerster/wezterm.kak">vbauerster/wezterm.kak</a> |
-| Blade | 1 | ▋ | 5 | #73 <a href="https://github.com/Kemalstudio/burger-shop">Kemalstudio/burger-shop</a> |
-| GDScript | 1 | ▋ | 4 | #96 <a href="https://github.com/Goshko812/PishkaBalatum">Goshko812/PishkaBalatum</a> |
+| Kotlin | 1 | ▌ | 26 | #14 <a href="https://github.com/c10udburst-discord/aliucord-plugins">c10udburst-discord/aliucord-plugins</a> |
+| C# | 1 | ▌ | 19 | #17 <a href="https://github.com/Dragon-0609/Yuki-Theme">Dragon-0609/Yuki-Theme</a> |
+| Vim Script | 1 | ▌ | 19 | #18 <a href="https://github.com/vbauerster/dotfiles">vbauerster/dotfiles</a> |
+| MQL5 | 1 | ▌ | 13 | #25 <a href="https://github.com/mad808/Gold-Scalper-mt5-Bot">mad808/Gold-Scalper-mt5-Bot</a> |
+| Shell | 1 | ▌ | 13 | #24 <a href="https://github.com/c10udburst-discord/discord-rn-patcher">c10udburst-discord/discord-rn-patcher</a> |
+| AppleScript | 1 | ▌ | 12 | #31 <a href="https://github.com/apuokenas/allow-unsigned-extensions">apuokenas/allow-unsigned-extensions</a> |
+| KakouneScript | 1 | ▌ | 6 | #54 <a href="https://github.com/vbauerster/wezterm.kak">vbauerster/wezterm.kak</a> |
+| Blade | 1 | ▌ | 5 | #74 <a href="https://github.com/Kemalstudio/burger-shop">Kemalstudio/burger-shop</a> |
+| GDScript | 1 | ▌ | 4 | #100 <a href="https://github.com/Goshko812/PishkaBalatum">Goshko812/PishkaBalatum</a> |
 
 </details>
 
@@ -762,8 +762,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
-- 123 multi-repository owners are queued for expansion.
-- **Location discovery:** term 5 of 132 in round 2.
+- 111 multi-repository owners are queued for expansion.
+- **Location discovery:** term 8 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

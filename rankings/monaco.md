@@ -577,150 +577,150 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/NicoBocq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NicoBocq/prisma-searchparams-mapper"><b>NicoBocq/prisma-searchparams-mapper</b></a><br><sub>Convert your URLSearchParams Prisma queries (where, orderBy, pagination) — perfect for Next.js or any app bridging the…</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/Nikodeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nikodeam/Gematria"><b>Nikodeam/Gematria</b></a><br><sub>Gematria is an environment to locally run multiple LLMs capable of chatting with multiple other and users on Discord, w…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/Trout"><b>Orion98MC/Trout</b></a><br><sub>TROUT is a Tiny ROUTer in PHP (php router)</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
+<td><img src="https://github.com/monacocoin-net.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monacocoin-net/masternode-script-monoeci"><b>monacocoin-net/masternode-script-monoeci</b></a><br><sub>Monoeci Masternode Scripts</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">4</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/davidovg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidovg/Programming-Books"><b>davidovg/Programming-Books</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/JohannWojciech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohannWojciech/Console"><b>JohannWojciech/Console</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/JohannWojciech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohannWojciech/pom"><b>JohannWojciech/pom</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>DM</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/MaximeDebarbat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaximeDebarbat/Dolphin"><b>MaximeDebarbat/Dolphin</b></a><br><sub>Dolphin is a python toolkit meant to speed up inference of TensorRT by providing CUDA-Accelerated processing.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/MCCGalleryView"><b>Orion98MC/MCCGalleryView</b></a><br><sub>The simplest Gallery ScrollView Class for iOS 4+</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/miOStuff"><b>Orion98MC/miOStuff</b></a><br><sub>Cocoa stuff I made and find useful for iOS development</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
+<td><img src="https://github.com/linux-ur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linux-ur/discord-net-components-v2"><b>linux-ur/discord-net-components-v2</b></a><br><sub>Discord Skill for LLMs Components v2</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/linux-ur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linux-ur/XMRigProxy-Panel"><b>linux-ur/XMRigProxy-Panel</b></a><br><sub>A complete XMRig Proxy Dashboard</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/LovelessCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LovelessCodes/SurfsUp"><b>LovelessCodes/SurfsUp</b></a><br><sub>3. Semester - Datamatiker Projekt</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
 <td><img src="https://github.com/melROLL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melROLL/Meowsic-Project"><b>melROLL/Meowsic-Project</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/Boxes"><b>Orion98MC/Boxes</b></a><br><sub>A Ruby on Rails plugin to add CMS ability with Apotomo</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">95</td>
 <td><img src="https://github.com/RouquinBlanc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RouquinBlanc/traio"><b>RouquinBlanc/traio</b></a><br><sub>A simple asyncio wrapper attempting to look like Trio</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">96</td>
 <td><img src="https://github.com/vjandrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vjandrea/symfony-svelte"><b>vjandrea/symfony-svelte</b></a><br><sub>Symfony+Svelte+TailwindCSS example</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Vxsilisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vxsilisk/Flexxe"><b>Vxsilisk/Flexxe</b></a><br><sub>Website technology fingerprinter for Python — WAFs/security, e-commerce, payment processors, CMS, frameworks, analytics…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/co-stig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/co-stig/flowkeeper"><b>co-stig/flowkeeper</b></a><br><sub>Multiplatform Pomodoro Technique timer</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/jz222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jz222/logowl-adapter-browser"><b>jz222/logowl-adapter-browser</b></a><br><sub>Adapter to monitor websites and web application front-ends.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Bitpolar-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bitpolar-Tech/module-sort-catalog-widget"><b>Bitpolar-Tech/module-sort-catalog-widget</b></a><br><sub>Magento 2 module that adds the ability to sort a catalog widget by a product attribute.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/HedgeQuantX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HedgeQuantX/aptos"><b>HedgeQuantX/aptos</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/RelevanceDigital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RelevanceDigital/wp-bs4-starter-theme"><b>RelevanceDigital/wp-bs4-starter-theme</b></a><br><sub>A Wordpress starter theme based on Undescores and Bootstrap 4</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/boolaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boolaz/BooLiteDump"><b>boolaz/BooLiteDump</b></a><br><sub>Searches and dumps SQLite databases into plain text CSV files</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/JohannWojciech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohannWojciech/CloudDock"><b>JohannWojciech/CloudDock</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by No language detected (23 repositories)</summary>
+<summary><b>23 languages</b> — led by No language detected (22 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 23 | ████████ | 347 | #8 <a href="https://github.com/openrasta/openrasta">openrasta/openrasta</a> |
-| Python | 12 | ████▏ | 541 | #1 <a href="https://github.com/flowkeeper-org/fk-desktop">flowkeeper-org/fk-desktop</a> |
-| Lua | 8 | ██▊ | 185 | #12 <a href="https://github.com/iho-ohi/S-101_Portrayal-Catalogue">iho-ohi/S-101&#95;Portrayal-Catalogue</a> |
-| JavaScript | 7 | ██▍ | 289 | #5 <a href="https://github.com/Orion98MC/node_rrd">Orion98MC/node&#95;rrd</a> |
-| HTML | 7 | ██▍ | 83 | #19 <a href="https://github.com/iho-ohi/S100Resources">iho-ohi/S100Resources</a> |
+| No language detected | 22 | ████████ | 345 | #8 <a href="https://github.com/openrasta/openrasta">openrasta/openrasta</a> |
+| Python | 11 | ████ | 538 | #1 <a href="https://github.com/flowkeeper-org/fk-desktop">flowkeeper-org/fk-desktop</a> |
+| JavaScript | 8 | ██▉ | 293 | #5 <a href="https://github.com/Orion98MC/node_rrd">Orion98MC/node&#95;rrd</a> |
+| Lua | 8 | ██▉ | 185 | #12 <a href="https://github.com/iho-ohi/S-101_Portrayal-Catalogue">iho-ohi/S-101&#95;Portrayal-Catalogue</a> |
+| HTML | 7 | ██▌ | 83 | #19 <a href="https://github.com/iho-ohi/S100Resources">iho-ohi/S100Resources</a> |
 | C# | 6 | ██▏ | 296 | #2 <a href="https://github.com/openrasta/archived-openrasta-legacy">openrasta/archived-openrasta-legacy</a> |
-| TypeScript | 5 | █▊ | 174 | #6 <a href="https://github.com/LovelessCodes/hono-better-auth">LovelessCodes/hono-better-auth</a> |
-| Java | 5 | █▊ | 72 | #15 <a href="https://github.com/mortii/Minesweeper">mortii/Minesweeper</a> |
-| PHP | 5 | █▊ | 26 | #45 <a href="https://github.com/RelevanceDigital/wp-bs-starter-theme">RelevanceDigital/wp-bs-starter-theme</a> |
-| Go | 3 | █ | 171 | #3 <a href="https://github.com/jz222/logowl">jz222/logowl</a> |
-| C++ | 3 | █ | 20 | #46 <a href="https://github.com/RouquinBlanc/ArduinOregon">RouquinBlanc/ArduinOregon</a> |
-| Objective-C | 3 | █ | 13 | #77 <a href="https://github.com/Orion98MC/FSM">Orion98MC/FSM</a> |
-| Shell | 2 | ▊ | 25 | #36 <a href="https://github.com/JohannWojciech/Prolog">JohannWojciech/Prolog</a> |
+| TypeScript | 6 | ██▏ | 179 | #6 <a href="https://github.com/LovelessCodes/hono-better-auth">LovelessCodes/hono-better-auth</a> |
+| Java | 5 | █▉ | 72 | #15 <a href="https://github.com/mortii/Minesweeper">mortii/Minesweeper</a> |
+| PHP | 4 | █▌ | 23 | #45 <a href="https://github.com/RelevanceDigital/wp-bs-starter-theme">RelevanceDigital/wp-bs-starter-theme</a> |
+| Go | 3 | █▏ | 171 | #3 <a href="https://github.com/jz222/logowl">jz222/logowl</a> |
+| Shell | 3 | █▏ | 29 | #36 <a href="https://github.com/JohannWojciech/Prolog">JohannWojciech/Prolog</a> |
+| C++ | 3 | █▏ | 20 | #46 <a href="https://github.com/RouquinBlanc/ArduinOregon">RouquinBlanc/ArduinOregon</a> |
+| Objective-C | 3 | █▏ | 13 | #77 <a href="https://github.com/Orion98MC/FSM">Orion98MC/FSM</a> |
 | CSS | 2 | ▊ | 22 | #38 <a href="https://github.com/axgmc/formalize.css">axgmc/formalize.css</a> |
 | Standard ML | 1 | ▍ | 38 | #16 <a href="https://github.com/iho-ohi/S-101-Test-Datasets">iho-ohi/S-101-Test-Datasets</a> |
 | MATLAB | 1 | ▍ | 21 | #25 <a href="https://github.com/iho-ohi/98-interoperability">iho-ohi/98-interoperability</a> |
@@ -753,8 +753,8 @@
 | Swift | 1 | ▍ | 8 | #55 <a href="https://github.com/kiminmonaco/ClaudeBar">kiminmonaco/ClaudeBar</a> |
 | Visual Basic | 1 | ▍ | 7 | #62 <a href="https://github.com/co-stig/jira-vba">co-stig/jira-vba</a> |
 | Vue | 1 | ▍ | 6 | #72 <a href="https://github.com/NicoBocq/cvite">NicoBocq/cvite</a> |
-| DM | 1 | ▍ | 4 | #84 <a href="https://github.com/JohannWojciech/pom">JohannWojciech/pom</a> |
-| Ruby | 1 | ▍ | 4 | #90 <a href="https://github.com/Orion98MC/Boxes">Orion98MC/Boxes</a> |
+| DM | 1 | ▍ | 4 | #86 <a href="https://github.com/JohannWojciech/pom">JohannWojciech/pom</a> |
+| Ruby | 1 | ▍ | 4 | #94 <a href="https://github.com/Orion98MC/Boxes">Orion98MC/Boxes</a> |
 
 </details>
 
@@ -764,7 +764,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 130 multi-repository owners are queued for expansion.
+- 123 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -44,11 +44,11 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/rnegron"><img src="https://avatars.githubusercontent.com/u/4153103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rnegron"><b>Raúl Negrón-Otero</b></a><br><sub>&#64;rnegron · 116 followers</sub></td>
-<td align="right"><b>3,742</b></td>
-<td align="right">1,586</td>
-<td align="right">1,167</td>
-<td align="right">979</td>
+<td><a href="https://github.com/rnegron"><img src="https://avatars.githubusercontent.com/u/4153103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rnegron"><b>Raúl Negrón-Otero</b></a><br><sub>&#64;rnegron · 115 followers</sub></td>
+<td align="right"><b>3,951</b></td>
+<td align="right">1,673</td>
+<td align="right">1,248</td>
+<td align="right">1,020</td>
 <td align="right">3</td>
 </tr>
 <tr>
@@ -296,15 +296,6 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/gmena83"><img src="https://avatars.githubusercontent.com/u/206112483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmena83"><b>Gonzalo Mena - Menatech</b></a><br><sub>&#64;gmena83 · 0 followers</sub></td>
-<td align="right"><b>254</b></td>
-<td align="right">199</td>
-<td align="right">14</td>
-<td align="right">6</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/alexgqh"><img src="https://avatars.githubusercontent.com/u/33028977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexgqh"><b>Alex Amin</b></a><br><sub>&#64;alexgqh · 0 followers</sub></td>
 <td align="right"><b>250</b></td>
 <td align="right">239</td>
@@ -313,12 +304,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/sosaramosalexis"><img src="https://avatars.githubusercontent.com/u/234006201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sosaramosalexis"><b>Alexis Sosa Ramos</b></a><br><sub>&#64;sosaramosalexis · 0 followers</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">225</td>
 <td align="right">0</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/gmena83"><img src="https://avatars.githubusercontent.com/u/206112483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmena83"><b>Gonzalo Mena - Menatech</b></a><br><sub>&#64;gmena83 · 0 followers</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">180</td>
+<td align="right">14</td>
+<td align="right">6</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -950,7 +950,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [John Anderson](https://github.com/sontek) <sub>&#64;sontek</sub> | **3,140** | #1 |
-| 🥈 | [Raúl Negrón-Otero](https://github.com/rnegron) <sub>&#64;rnegron</sub> | **1,167** | #3 |
+| 🥈 | [Raúl Negrón-Otero](https://github.com/rnegron) <sub>&#64;rnegron</sub> | **1,248** | #3 |
 | 🥉 | [Théophile Delmas](https://github.com/thdelmas) <sub>&#64;thdelmas</sub> | **442** | #9 |
 | 4 | [Jefferson González](https://github.com/jgmdev) <sub>&#64;jgmdev</sub> | **261** | #11 |
 | 5 | [Dylan Barrell](https://github.com/dylanb) <sub>&#64;dylanb</sub> | **217** | #13 |
@@ -967,7 +967,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Raúl Negrón-Otero](https://github.com/rnegron) <sub>&#64;rnegron</sub> | **979** | #3 |
+| 🥇 | [Raúl Negrón-Otero](https://github.com/rnegron) <sub>&#64;rnegron</sub> | **1,020** | #3 |
 | 🥈 | [Chi Zhang](https://github.com/vermouth1992) <sub>&#64;vermouth1992</sub> | **147** | #35 |
 | 🥉 | [Shawn Tabrizi](https://github.com/shawntabrizi) <sub>&#64;shawntabrizi</sub> | **61** | #4 |
 | 4 | [Jaxel Rojas Lopez](https://github.com/Jaxelr) <sub>&#64;Jaxelr</sub> | **57** | #12 |

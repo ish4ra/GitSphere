@@ -5,7 +5,7 @@
 "country": {"code":"TL","name":"Timor-Leste","slug":"timor-leste"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":216,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":28,"terms":49,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":216,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":31,"terms":49,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ2MzMyMTMx","login":"Akokonunes","name":"Roberto Nunes","url":"https://github.com/Akokonunes","avatarUrl":"https://avatars.githubusercontent.com/u/46332131?s=80&v=4","followers":77,"publicRepos":42,"location":"Timor-Leste","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"U_kgDOCa7Shw","login":"Noro18","name":"Ezequiel Vieira Gonzaga Macedo","url":"https://github.com/Noro18","avatarUrl":"https://avatars.githubusercontent.com/u/162452103?s=80&v=4","followers":34,"publicRepos":53,"location":"Timor Leste","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
@@ -224,8 +224,8 @@
   {"rank":215,"id":"MDQ6VXNlcjQ3MDUxMjM2","login":"zelia2019","name":"Zelia pinto soares","url":"https://github.com/zelia2019","avatarUrl":"https://avatars.githubusercontent.com/u/47051236?s=80&v=4","followers":0,"publicRepos":0,"location":"Dili timor Leste","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-10"},
   {"rank":216,"id":"MDQ6VXNlcjkwOTAzMjE1","login":"zenithap","name":"Hiworld","url":"https://github.com/zenithap","avatarUrl":"https://avatars.githubusercontent.com/u/90903215?s=80&v=4","followers":0,"publicRepos":0,"location":"Timor-Leste","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "4be6ffa67d3f6737",
-"updatedAt": "2026-12-14T14:40:15.518Z",
+"contentHash": "d7c34c627b36321a",
+"updatedAt": "2026-12-14T15:24:19.087Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T14:40:15.518Z"
+"generatedAt": "2026-12-14T15:24:19.087Z"
 }

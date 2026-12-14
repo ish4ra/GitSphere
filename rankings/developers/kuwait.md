@@ -66,22 +66,22 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Mubder"><img src="https://avatars.githubusercontent.com/u/46130504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubder"><b>Mubder Alfaris</b></a><br><sub>&#64;Mubder</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">5</td>
-<td><sub>Kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/smokeme"><img src="https://avatars.githubusercontent.com/u/18034561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smokeme"><b>Fawaz Adi</b></a><br><sub>&#64;smokeme</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">84</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
+<td align="right">8</td>
+<td><a href="https://github.com/Mubder"><img src="https://avatars.githubusercontent.com/u/46130504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubder"><b>Mubder Alfaris</b></a><br><sub>&#64;Mubder</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">4</td>
+<td><sub>Kuwait</sub></td>
+</tr>
+<tr>
 <td align="right">9</td>
 <td><a href="https://github.com/MMGGYY66"><img src="https://avatars.githubusercontent.com/u/25173553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MMGGYY66"><b>MOHAMED GAMIL ELDIMARDASH</b></a><br><sub>&#64;MMGGYY66</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">94</td>
 <td><sub>KUWAIT</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/AlanBennyOfficial"><img src="https://avatars.githubusercontent.com/u/148381987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlanBennyOfficial"><b>Alan Benny</b></a><br><sub>&#64;AlanBennyOfficial</sub></td>
-<td align="right"><b>87</b></td>
+<td align="right"><b>85</b></td>
 <td align="right">36</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/saskw2010"><img src="https://avatars.githubusercontent.com/u/3606587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saskw2010"><b>Mostafa Elnagar</b></a><br><sub>&#64;saskw2010</sub></td>
 <td align="right"><b>58</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>

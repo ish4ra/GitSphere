@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SM.json">JSON</a>
 
 </div>
 
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/andreaventuri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreaventuri/bootstrap-table-accordion"><b>andreaventuri/bootstrap-table-accordion</b></a><br><sub>This plugin adds accordion between rows inside a table loading external data via AJAX.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/PugiXmlTest"><b>gcardi/PugiXmlTest</b></a><br><sub>PugiXml test project</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/nuland-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuland-project/rnhw"><b>nuland-project/rnhw</b></a><br><sub>hello world react-native app launch able on our computers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/bindings-fuzzer"><b>agustingianni/bindings-fuzzer</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -733,11 +733,11 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 13 | ████████ | 271 | #1 <a href="https://github.com/Llandy3d/pytheus">Llandy3d/pytheus</a> |
-| C++ | 13 | ████████ | 180 | #3 <a href="https://github.com/agustingianni/retools">agustingianni/retools</a> |
+| C++ | 12 | ███████▍ | 179 | #3 <a href="https://github.com/agustingianni/retools">agustingianni/retools</a> |
 | No language detected | 11 | ██████▊ | 61 | #15 <a href="https://github.com/Llandy3d/sway-on-ubuntu">Llandy3d/sway-on-ubuntu</a> |
 | C | 10 | ██████▏ | 74 | #6 <a href="https://github.com/mikyll/SDL2-Controller-Tester">mikyll/SDL2-Controller-Tester</a> |
+| JavaScript | 8 | ████▉ | 12 | #51 <a href="https://github.com/dsii-2020-unirsm/archive">dsii-2020-unirsm/archive</a> |
 | C# | 7 | ████▎ | 78 | #7 <a href="https://github.com/mikyll/UnityDOTS-Thesis">mikyll/UnityDOTS-Thesis</a> |
-| JavaScript | 7 | ████▎ | 11 | #51 <a href="https://github.com/dsii-2020-unirsm/archive">dsii-2020-unirsm/archive</a> |
 | TypeScript | 6 | ███▊ | 45 | #13 <a href="https://github.com/solarbeamio/solarbeam-interface">solarbeamio/solarbeam-interface</a> |
 | Java | 5 | ███▏ | 31 | #14 <a href="https://github.com/mikyll/JavaFX-MultiplayerLobbySystem">mikyll/JavaFX-MultiplayerLobbySystem</a> |
 | PHP | 4 | ██▌ | 50 | #11 <a href="https://github.com/v1rx/userbar-generator">v1rx/userbar-generator</a> |
@@ -767,7 +767,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

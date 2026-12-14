@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/kinleyrabgay"><img src="https://avatars.githubusercontent.com/u/128965756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinleyrabgay"><b>Kinley Rabgay</b></a><br><sub>&#64;kinleyrabgay · 141 followers</sub></td>
+<td><a href="https://github.com/kinleyrabgay"><img src="https://avatars.githubusercontent.com/u/128965756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinleyrabgay"><b>Kinley Rabgay</b></a><br><sub>&#64;kinleyrabgay · 140 followers</sub></td>
 <td align="right"><b>417</b></td>
 <td align="right">398</td>
 <td align="right">0</td>
@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/lakikishorsubba"><img src="https://avatars.githubusercontent.com/u/162299802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakikishorsubba"><b>Laki Kishor Subba</b></a><br><sub>&#64;lakikishorsubba · 12 followers</sub></td>
-<td align="right"><b>284</b></td>
-<td align="right">259</td>
-<td align="right">13</td>
-<td align="right">1</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/devdgna"><img src="https://avatars.githubusercontent.com/u/155941683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devdgna"><b>Dev</b></a><br><sub>&#64;devdgna · 5 followers</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">38</td>
 <td align="right">57</td>
 <td align="right">174</td>
 <td align="right">13</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><a href="https://github.com/lakikishorsubba"><img src="https://avatars.githubusercontent.com/u/162299802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakikishorsubba"><b>Laki Kishor Subba</b></a><br><sub>&#64;lakikishorsubba · 12 followers</sub></td>
+<td align="right"><b>273</b></td>
+<td align="right">249</td>
+<td align="right">12</td>
+<td align="right">1</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -432,9 +432,9 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/Ugyen00"><img src="https://avatars.githubusercontent.com/u/61900463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ugyen00"><b>Ugyen00</b></a><br><sub>&#64;Ugyen00 · 7 followers</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">40</td>
-<td align="right">1</td>
+<td align="right"><b>42</b></td>
+<td align="right">37</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -983,7 +983,7 @@
 | 🥉 | [Sangay Thinley](https://github.com/sangayt1997) <sub>&#64;sangayt1997</sub> | **230** | #5 |
 | 4 | [Sundra Builds](https://github.com/Bomjan) <sub>&#64;Bomjan</sub> | **200** | #6 |
 | 5 | [Choedra Gyamtsho](https://github.com/Choedra) <sub>&#64;Choedra</sub> | **126** | #7 |
-| 6 | [Dev](https://github.com/devdgna) <sub>&#64;devdgna</sub> | **57** | #12 |
+| 6 | [Dev](https://github.com/devdgna) <sub>&#64;devdgna</sub> | **57** | #11 |
 | 7 | [Sonam Jigme Yoezer](https://github.com/sonam-yoezer) <sub>&#64;sonam-yoezer</sub> | **45** | #21 |
 | 8 | [Tenzin Tobgay](https://github.com/Tenzin-06) <sub>&#64;Tenzin-06</sub> | **40** | #16 |
 | 9 | [Jigme Namgyal](https://github.com/jigmetnamgyal) <sub>&#64;jigmetnamgyal</sub> | **40** | #20 |
@@ -996,7 +996,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Dev](https://github.com/devdgna) <sub>&#64;devdgna</sub> | **174** | #12 |
+| 🥇 | [Dev](https://github.com/devdgna) <sub>&#64;devdgna</sub> | **174** | #11 |
 | 🥈 | [Karma Zoepa Yoezer](https://github.com/Kzoeps) <sub>&#64;Kzoeps</sub> | **69** | #2 |
 | 🥉 | [Nyendrak Yoezer Zangmo](https://github.com/Ny3ndrak) <sub>&#64;Ny3ndrak</sub> | **23** | #15 |
 | 4 | [Karma Wangchuk Titung](https://github.com/karma96-WT) <sub>&#64;karma96-WT</sub> | **13** | #22 |
@@ -1018,7 +1018,7 @@
 | 🥈 | [Sangay Thinley](https://github.com/sangayt1997) <sub>&#64;sangayt1997</sub> | **69** | #5 |
 | 🥉 | [Yeshey Tenzin](https://github.com/yesheytenzin) <sub>&#64;yesheytenzin</sub> | **46** | #4 |
 | 4 | [Karma Zoepa Yoezer](https://github.com/Kzoeps) <sub>&#64;Kzoeps</sub> | **43** | #2 |
-| 5 | [Dev](https://github.com/devdgna) <sub>&#64;devdgna</sub> | **13** | #12 |
+| 5 | [Dev](https://github.com/devdgna) <sub>&#64;devdgna</sub> | **13** | #11 |
 | 6 | [Karma Wangchuk Titung](https://github.com/karma96-WT) <sub>&#64;karma96-WT</sub> | **3** | #22 |
 | 7 | [Chetan Timsina](https://github.com/ChetanTimsina) <sub>&#64;ChetanTimsina</sub> | **3** | #25 |
 | 8 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **3** | #33 |

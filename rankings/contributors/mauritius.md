@@ -548,6 +548,15 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/legenie1"><img src="https://avatars.githubusercontent.com/u/72471055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/legenie1"><b>Moffo Sergeo</b></a><br><sub>&#64;legenie1 · 22 followers</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">65</td>
+<td align="right">1</td>
+<td align="right">8</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/thatstraw"><img src="https://avatars.githubusercontent.com/u/61482810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thatstraw"><b>Traw</b></a><br><sub>&#64;thatstraw · 589 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">56</td>
@@ -556,7 +565,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/rohan-bhautoo"><img src="https://avatars.githubusercontent.com/u/47154593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohan-bhautoo"><b>Rohan</b></a><br><sub>&#64;rohan-bhautoo · 56 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">69</td>
@@ -565,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/borissedov"><img src="https://avatars.githubusercontent.com/u/6469157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borissedov"><b>Boris Sedov</b></a><br><sub>&#64;borissedov · 12 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">66</td>
@@ -574,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Ezar101"><img src="https://avatars.githubusercontent.com/u/29166550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ezar101"><b>Ezar Affandi</b></a><br><sub>&#64;Ezar101 · 11 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">59</td>
@@ -583,21 +592,12 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Nayar"><img src="https://avatars.githubusercontent.com/u/454815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nayar"><b>Nayar Joolfoo</b></a><br><sub>&#64;Nayar · 28 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">72</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/legenie1"><img src="https://avatars.githubusercontent.com/u/72471055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/legenie1"><b>Moffo Sergeo</b></a><br><sub>&#64;legenie1 · 22 followers</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">58</td>
-<td align="right">1</td>
-<td align="right">8</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -809,15 +809,6 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/SharCodin"><img src="https://avatars.githubusercontent.com/u/66864721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharCodin"><b>Code Crafters Corner</b></a><br><sub>&#64;SharCodin · 85 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">30</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/mrugtangy"><img src="https://avatars.githubusercontent.com/u/74885686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrugtangy"><b>tangy.</b></a><br><sub>&#64;mrugtangy · 10 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">25</td>
@@ -826,7 +817,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/joomun"><img src="https://avatars.githubusercontent.com/u/128174208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joomun"><b>Joomun Noor</b></a><br><sub>&#64;joomun · 7 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">24</td>
@@ -835,9 +826,18 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/mahima98"><img src="https://avatars.githubusercontent.com/u/45752743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahima98"><b>Mahima Ramgolam</b></a><br><sub>&#64;mahima98 · 18 followers</sub></td>
 <td align="right"><b>26</b></td>
+<td align="right">25</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/SharCodin"><img src="https://avatars.githubusercontent.com/u/66864721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharCodin"><b>Code Crafters Corner</b></a><br><sub>&#64;SharCodin · 86 followers</sub></td>
+<td align="right"><b>25</b></td>
 <td align="right">25</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1005,7 +1005,7 @@
 | 7 | [Spimy](https://github.com/Spimy) <sub>&#64;Spimy</sub> | **9** | #14 |
 | 8 | [Vishroy Seenarain](https://github.com/VishSeen) <sub>&#64;VishSeen</sub> | **9** | #22 |
 | 9 | [Abdur-Rahmaan Janhangeer](https://github.com/Abdur-rahmaanJ) <sub>&#64;Abdur-rahmaanJ</sub> | **8** | #4 |
-| 10 | [Moffo Sergeo](https://github.com/legenie1) <sub>&#64;legenie1</sub> | **8** | #64 |
+| 10 | [Moffo Sergeo](https://github.com/legenie1) <sub>&#64;legenie1</sub> | **8** | #59 |
 
 </details>
 

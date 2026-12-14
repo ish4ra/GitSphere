@@ -367,45 +367,45 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/RaoulBock"><img src="https://avatars.githubusercontent.com/u/52930905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaoulBock"><b>RAOUL BOCK</b></a><br><sub>&#64;RaoulBock</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">22</td>
-<td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/TulongaHishiko"><img src="https://avatars.githubusercontent.com/u/17965353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TulongaHishiko"><b>Tulonga Hishiko</b></a><br><sub>&#64;TulongaHishiko</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/DenilsonUariua"><img src="https://avatars.githubusercontent.com/u/89375737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DenilsonUariua"><b>Denilson</b></a><br><sub>&#64;DenilsonUariua</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">49</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/hpmouton"><img src="https://avatars.githubusercontent.com/u/61012928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hpmouton"><b>Hubert Mouton</b></a><br><sub>&#64;hpmouton</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">38</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/JasonMwenyo"><img src="https://avatars.githubusercontent.com/u/18548543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JasonMwenyo"><b>Jason Mwenyo</b></a><br><sub>&#64;JasonMwenyo</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">37</td>
 <td><sub>Namibia, Windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/carleii"><img src="https://avatars.githubusercontent.com/u/95277732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carleii"><b>Carleii dev</b></a><br><sub>&#64;carleii</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">23</td>
 <td><sub>Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/RaoulBock"><img src="https://avatars.githubusercontent.com/u/52930905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaoulBock"><b>RAOUL BOCK</b></a><br><sub>&#64;RaoulBock</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">22</td>
+<td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>

@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/SharCodin"><img src="https://avatars.githubusercontent.com/u/66864721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharCodin"><b>Code Crafters Corner</b></a><br><sub>&#64;SharCodin</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">61</td>
+<td><sub>Mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/SwiftArchitect"><img src="https://avatars.githubusercontent.com/u/4073988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SwiftArchitect"><b>Xavier Schott</b></a><br><sub>&#64;SwiftArchitect</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">0</td>
 <td><sub>Paris - Tahiti - Maurice - Cupertino - Montreal</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/SharCodin"><img src="https://avatars.githubusercontent.com/u/66864721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharCodin"><b>Code Crafters Corner</b></a><br><sub>&#64;SharCodin</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">61</td>
-<td><sub>Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>

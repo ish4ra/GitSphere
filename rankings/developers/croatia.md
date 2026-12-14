@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/dagostini"><img src="https://avatars.githubusercontent.com/u/7551680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dagostini"><b>Dejan Agostini</b></a><br><sub>&#64;dagostini</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">27</td>
 <td><sub>Croatia</sub></td>
 </tr>
