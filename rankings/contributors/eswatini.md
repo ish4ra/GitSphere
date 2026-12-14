@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>99</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;9.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>99</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;9.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SZ.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Maduna2000"><img src="https://avatars.githubusercontent.com/u/189276419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maduna2000"><b>Maduna Siyabonga Siphesihle</b></a><br><sub>&#64;Maduna2000 · 1 followers</sub></td>
-<td align="right"><b>1,047</b></td>
-<td align="right">1,042</td>
+<td align="right"><b>1,035</b></td>
+<td align="right">1,030</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -153,11 +153,11 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/nigeljohnson73"><img src="https://avatars.githubusercontent.com/u/6493525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nigeljohnson73"><b>Nigel Johnson</b></a><br><sub>&#64;nigeljohnson73 · 2 followers</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">70</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">4</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -960,7 +960,7 @@
 | 🥇 | [Lethukuthula Ndwandwe](https://github.com/ELjayMedia) <sub>&#64;ELjayMedia</sub> | **30** | #1 |
 | 🥈 | [Thubelihle Dlamini](https://github.com/Dwaynemaster007) <sub>&#64;Dwaynemaster007</sub> | **19** | #4 |
 | 🥉 | [Sicelo](https://github.com/sicelo) <sub>&#64;sicelo</sub> | **13** | #19 |
-| 4 | [Nigel Johnson](https://github.com/nigeljohnson73) <sub>&#64;nigeljohnson73</sub> | **4** | #15 |
+| 4 | [Nigel Johnson](https://github.com/nigeljohnson73) <sub>&#64;nigeljohnson73</sub> | **3** | #15 |
 | 5 | [wnxumalo](https://github.com/wnxumalo) <sub>&#64;wnxumalo</sub> | **3** | #41 |
 | 6 | [Brian Msane](https://github.com/BrianMsane) <sub>&#64;BrianMsane</sub> | **2** | #43 |
 | 7 | [Charles Bartaria](https://github.com/CBahtaria) <sub>&#64;CBahtaria</sub> | **1** | #3 |

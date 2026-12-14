@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;142 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;144 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GQ.json">JSON</a>
 
 </div>
 
@@ -80,24 +80,24 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/Evrad13"><img src="https://avatars.githubusercontent.com/u/153951114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Evrad13"><b>Evrad BIETI</b></a><br><sub>&#64;Evrad13</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td><sub>Yaounde-Cameroun Bata-Guinee Equatoriale</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/alexis-ngoyi"><img src="https://avatars.githubusercontent.com/u/93914013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexis-ngoyi"><b>Alexis Ngoyi M.</b></a><br><sub>&#64;alexis-ngoyi</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">51</td>
 <td><sub>Guinee Equatoriale, Malabo</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/cdoaweb"><img src="https://avatars.githubusercontent.com/u/78503384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdoaweb"><b>Carlos Daniel Ondo Angue</b></a><br><sub>&#64;cdoaweb</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Guinea Ecuatorial</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/Evrad13"><img src="https://avatars.githubusercontent.com/u/153951114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Evrad13"><b>Evrad BIETI</b></a><br><sub>&#64;Evrad13</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td><sub>Yaounde-Cameroun Bata-Guinee Equatoriale</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -649,7 +649,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Malabo | 28 | ████████ | #1 <a href="https://github.com/gracycode">&#64;gracycode</a> |
-| Guinea Ecuatorial | 20 | █████▊ | #10 <a href="https://github.com/cdoaweb">&#64;cdoaweb</a> |
+| Guinea Ecuatorial | 20 | █████▊ | #11 <a href="https://github.com/cdoaweb">&#64;cdoaweb</a> |
 | Djibloho | 3 | ▉ | #34 <a href="https://github.com/danielengonga">&#64;danielengonga</a> |
 | Equatorial Guinea (GQ) | 3 | ▉ | #36 <a href="https://github.com/nofreshcrisscross">&#64;nofreshcrisscross</a> |
 
@@ -663,7 +663,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 88 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 32 of 47 in round 1.
+- **Location discovery:** term 35 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

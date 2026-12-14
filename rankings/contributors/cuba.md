@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 933</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 165</sub> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 165</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>165</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;80k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>165</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;80k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CU.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Eilen-Fonseca-Garrote"><img src="https://avatars.githubusercontent.com/u/173226719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eilen-Fonseca-Garrote"><b>Eilen Fonseca Garrote</b></a><br><sub>&#64;Eilen-Fonseca-Garrote · 127 followers</sub></td>
+<td><a href="https://github.com/Eilen-Fonseca-Garrote"><img src="https://avatars.githubusercontent.com/u/173226719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eilen-Fonseca-Garrote"><b>Eilen Fonseca Garrote</b></a><br><sub>&#64;Eilen-Fonseca-Garrote · 125 followers</sub></td>
 <td align="right"><b>4,176</b></td>
 <td align="right">4,166</td>
 <td align="right">0</td>
@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/MiguelAntonioRS"><img src="https://avatars.githubusercontent.com/u/159189630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiguelAntonioRS"><b>Miguel</b></a><br><sub>&#64;MiguelAntonioRS · 29 followers</sub></td>
-<td align="right"><b>3,054</b></td>
-<td align="right">3,047</td>
+<td align="right"><b>3,038</b></td>
+<td align="right">3,031</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -431,6 +431,15 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/plinkr"><img src="https://avatars.githubusercontent.com/u/43612387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plinkr"><b>Aliet Expósito García</b></a><br><sub>&#64;plinkr · 9 followers</sub></td>
+<td align="right"><b>348</b></td>
+<td align="right">231</td>
+<td align="right">6</td>
+<td align="right">87</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/KITEG21"><img src="https://avatars.githubusercontent.com/u/150097269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KITEG21"><b>Gabriel Esteban Rodríguez Delgado</b></a><br><sub>&#64;KITEG21 · 20 followers</sub></td>
 <td align="right"><b>342</b></td>
 <td align="right">297</td>
@@ -439,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/cuza"><img src="https://avatars.githubusercontent.com/u/10126324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuza"><b>Dave Cuza</b></a><br><sub>&#64;cuza · 49 followers</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">253</td>
@@ -448,7 +457,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/orebarranco"><img src="https://avatars.githubusercontent.com/u/106551888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orebarranco"><b>Oreste Barranco Hernández</b></a><br><sub>&#64;orebarranco · 7 followers</sub></td>
 <td align="right"><b>321</b></td>
 <td align="right">222</td>
@@ -457,7 +466,7 @@
 <td align="right">29</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/jr20xx"><img src="https://avatars.githubusercontent.com/u/72922477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jr20xx"><b>José Ricardo</b></a><br><sub>&#64;jr20xx · 387 followers</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">312</td>
@@ -466,22 +475,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/al3x5dev"><img src="https://avatars.githubusercontent.com/u/139165436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/al3x5dev"><b>Al3x5</b></a><br><sub>&#64;al3x5dev · 8 followers</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">298</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/plinkr"><img src="https://avatars.githubusercontent.com/u/43612387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plinkr"><b>Aliet Expósito García</b></a><br><sub>&#64;plinkr · 9 followers</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">208</td>
-<td align="right">6</td>
-<td align="right">68</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -917,12 +917,12 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/JoseAConcepcion"><img src="https://avatars.githubusercontent.com/u/99701565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoseAConcepcion"><b>José Antonio Concepción</b></a><br><sub>&#64;JoseAConcepcion · 22 followers</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">53</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td><a href="https://github.com/frarteaga"><img src="https://avatars.githubusercontent.com/u/18072082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frarteaga"><b>Frank Rafael Arteaga Salgado</b></a><br><sub>&#64;frarteaga · 36 followers</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">37</td>
+<td align="right">5</td>
+<td align="right">2</td>
+<td align="right">6</td>
 </tr>
 </tbody>
 </table>
@@ -934,11 +934,11 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Frank Rafael Arteaga Salgado](https://github.com/frarteaga) <sub>&#64;frarteaga</sub> | **56** | 37 | 5 | 2 | 6 |
-| 102 | [Iroennys Rivas Ramírez](https://github.com/iroennys-admin) <sub>&#64;iroennys-admin</sub> | **54** | 17 | 0 | 0 | 2 |
-| 103 | [Ariel González Gómez](https://github.com/arielgg46) <sub>&#64;arielgg46</sub> | **53** | 51 | 0 | 0 | 1 |
-| 104 | [Brian Pérez López](https://github.com/brianpl990227) <sub>&#64;brianpl990227</sub> | **53** | 32 | 6 | 4 | 7 |
-| 105 | [Miguel Nicolás-Díaz](https://github.com/mnicolas94) <sub>&#64;mnicolas94</sub> | **52** | 50 | 0 | 0 | 1 |
+| 101 | [Iroennys Rivas Ramírez](https://github.com/iroennys-admin) <sub>&#64;iroennys-admin</sub> | **54** | 17 | 0 | 0 | 2 |
+| 102 | [Ariel González Gómez](https://github.com/arielgg46) <sub>&#64;arielgg46</sub> | **53** | 51 | 0 | 0 | 1 |
+| 103 | [Brian Pérez López](https://github.com/brianpl990227) <sub>&#64;brianpl990227</sub> | **53** | 32 | 6 | 4 | 7 |
+| 104 | [Miguel Nicolás-Díaz](https://github.com/mnicolas94) <sub>&#64;mnicolas94</sub> | **52** | 50 | 0 | 0 | 1 |
+| 105 | [José Antonio Concepción](https://github.com/JoseAConcepcion) <sub>&#64;JoseAConcepcion</sub> | **50** | 46 | 0 | 0 | 0 |
 | 106 | [Nightmare](https://github.com/nightmare361) <sub>&#64;nightmare361</sub> | **49** | 36 | 6 | 0 | 0 |
 | 107 | [Lazaro Altedill Hernandez](https://github.com/lazaroah02) <sub>&#64;lazaroah02</sub> | **45** | 41 | 0 | 0 | 1 |
 | 108 | [Daniel](https://github.com/Dantescur) <sub>&#64;Dantescur</sub> | **45** | 38 | 2 | 0 | 0 |
@@ -1028,10 +1028,10 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Yasmany Ramos García](https://github.com/yasmramos) <sub>&#64;yasmramos</sub> | **97** | #2 |
-| 🥈 | [Aliet Expósito García](https://github.com/plinkr) <sub>&#64;plinkr</sub> | **68** | #51 |
+| 🥈 | [Aliet Expósito García](https://github.com/plinkr) <sub>&#64;plinkr</sub> | **87** | #46 |
 | 🥉 | [Marcos Avila](https://github.com/markospy) <sub>&#64;markospy</sub> | **29** | #81 |
 | 4 | [Antonio David Ruban Espinal](https://github.com/antoniodavid) <sub>&#64;antoniodavid</sub> | **14** | #18 |
-| 5 | [Dave Cuza](https://github.com/cuza) <sub>&#64;cuza</sub> | **13** | #47 |
+| 5 | [Dave Cuza](https://github.com/cuza) <sub>&#64;cuza</sub> | **13** | #48 |
 | 6 | [Reinaldo Arsenio Lorenzo Trujillo](https://github.com/reiarseni) <sub>&#64;reiarseni</sub> | **10** | #29 |
 | 7 | [Marco Antonio Romero Albanez](https://github.com/MazMorrDev) <sub>&#64;MazMorrDev</sub> | **7** | #16 |
 | 8 | [Jossué Arteche Muñoz](https://github.com/CfM47) <sub>&#64;CfM47</sub> | **7** | #32 |
@@ -1053,7 +1053,7 @@
 | 6 | [Yoel Benítez Fonseca](https://github.com/ybenitezf) <sub>&#64;ybenitezf</sub> | **40** | #43 |
 | 7 | [Carlos Cesar Caballero Díaz](https://github.com/cccaballero) <sub>&#64;cccaballero</sub> | **39** | #75 |
 | 8 | [Rodny Estrada León](https://github.com/rodnye) <sub>&#64;rodnye</sub> | **33** | #9 |
-| 9 | [Oreste Barranco Hernández](https://github.com/orebarranco) <sub>&#64;orebarranco</sub> | **29** | #48 |
+| 9 | [Oreste Barranco Hernández](https://github.com/orebarranco) <sub>&#64;orebarranco</sub> | **29** | #49 |
 | 10 | [Jossué Arteche Muñoz](https://github.com/CfM47) <sub>&#64;CfM47</sub> | **28** | #32 |
 
 </details>
@@ -1062,7 +1062,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 181 of 933 discovered developers (752 awaiting measurement).
+- **Measured:** 181 of 1,139 discovered developers (958 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 90 in round 1.

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>120</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;50k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>120</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;50k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LU.json">JSON</a>
 
 </div>
 
@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/qdm12"><img src="https://avatars.githubusercontent.com/u/15654980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qdm12"><b>Quentin McGaw</b></a><br><sub>&#64;qdm12 · 860 followers</sub></td>
+<td><a href="https://github.com/qdm12"><img src="https://avatars.githubusercontent.com/u/15654980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qdm12"><b>Quentin McGaw</b></a><br><sub>&#64;qdm12 · 861 followers</sub></td>
 <td align="right"><b>1,000</b></td>
 <td align="right">818</td>
 <td align="right">22</td>
@@ -800,6 +800,15 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/ThR3742"><img src="https://avatars.githubusercontent.com/u/25226917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThR3742"><b>ThR3742</b></a><br><sub>&#64;ThR3742 · 0 followers</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">3</td>
+<td align="right">8</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/NaniNoni"><img src="https://avatars.githubusercontent.com/u/104141041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NaniNoni"><b>Michal Waligora</b></a><br><sub>&#64;NaniNoni · 4 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
@@ -808,22 +817,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/jambrr"><img src="https://avatars.githubusercontent.com/u/34895888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jambrr"><b>Louis Weber</b></a><br><sub>&#64;jambrr · 0 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><a href="https://github.com/ThR3742"><img src="https://avatars.githubusercontent.com/u/25226917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThR3742"><b>ThR3742</b></a><br><sub>&#64;ThR3742 · 0 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">3</td>
-<td align="right">7</td>
-<td align="right">1</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -934,8 +934,8 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [lilyaan444](https://github.com/lilyaan444) <sub>&#64;lilyaan444</sub> | **7** | 5 | 0 | 0 | 1 |
-| 102 | [Henri Gourvest](https://github.com/hgourvest) <sub>&#64;hgourvest</sub> | **7** | 1 | 2 | 0 | 3 |
+| 101 | [Henri Gourvest](https://github.com/hgourvest) <sub>&#64;hgourvest</sub> | **9** | 2 | 3 | 0 | 3 |
+| 102 | [lilyaan444](https://github.com/lilyaan444) <sub>&#64;lilyaan444</sub> | **7** | 5 | 0 | 0 | 1 |
 | 103 | [Mustapha Alaouy](https://github.com/alaouy) <sub>&#64;alaouy</sub> | **5** | 5 | 0 | 0 | 0 |
 | 104 | [Cristian Avendaño](https://github.com/c-avendano) <sub>&#64;c-avendano</sub> | **5** | 4 | 0 | 0 | 0 |
 | 105 | [Slava Vedenin](https://github.com/Vedenin) <sub>&#64;Vedenin</sub> | **5** | 3 | 0 | 0 | 0 |

@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/fnc12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fnc12/sqlite_orm"><b>fnc12/sqlite&#95;orm</b></a><br><sub>❤️ SQLite ORM light header only library for modern C++</sub></td>
 <td align="right"><b>2,702</b></td>
-<td align="right">342</td>
+<td align="right">343</td>
 <td>C++</td>
 </tr>
 <tr>

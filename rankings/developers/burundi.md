@@ -914,7 +914,7 @@
 | 272 | [Link Iratanga](https://github.com/linkiratanga) <sub>&#64;linkiratanga</sub> | **2** | 0 | <sub>Burundi</sub> |
 | 273 | [TONY CARLIN HAKIZIMANA](https://github.com/tony-carlin) <sub>&#64;tony-carlin</sub> | **2** | 0 | <sub>Burundi</sub> |
 | 274 | [IRADUKUNDA Milor](https://github.com/Wandegepremier) <sub>&#64;Wandegepremier</sub> | **2** | 0 | <sub>Bujumbura</sub> |
-| 275 | [Aaron Ndihokubwayo](https://github.com/Aarondiho) <sub>&#64;Aarondiho</sub> | **1** | 30 | <sub>Bujumbura</sub> |
+| 275 | [Aaron Ndihokubwayo](https://github.com/Aarondiho) <sub>&#64;Aarondiho</sub> | **1** | 31 | <sub>Bujumbura</sub> |
 | 276 | [NZAMBIMANA Janvier](https://github.com/Expendadeur) <sub>&#64;Expendadeur</sub> | **1** | 26 | <sub>Burundi-Kanyosha</sub> |
 | 277 | [Jean-Luc Kashindi Nestor](https://github.com/jeanluckashindi-pro) <sub>&#64;jeanluckashindi-pro</sub> | **1** | 24 | <sub>Burundi, Bujumbura</sub> |
 | 278 | [Heir NDIREZE](https://github.com/Heir2050) <sub>&#64;Heir2050</sub> | **1** | 23 | <sub>Burundi</sub> |

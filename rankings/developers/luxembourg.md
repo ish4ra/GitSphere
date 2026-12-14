@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/qdm12"><img src="https://avatars.githubusercontent.com/u/15654980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qdm12"><b>Quentin McGaw</b></a><br><sub>&#64;qdm12</sub></td>
-<td align="right"><b>860</b></td>
+<td align="right"><b>861</b></td>
 <td align="right">72</td>
 <td><sub>Luxembourg</sub></td>
 </tr>

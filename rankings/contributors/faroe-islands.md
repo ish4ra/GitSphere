@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Theoistic"><img src="https://avatars.githubusercontent.com/u/3510805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theoistic"><b>Theodor Solbjorg</b></a><br><sub>&#64;Theoistic · 8 followers</sub></td>
+<td><a href="https://github.com/Theoistic"><img src="https://avatars.githubusercontent.com/u/3510805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theoistic"><b>Theodor Solbjorg</b></a><br><sub>&#64;Theoistic · 7 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">130</td>
 <td align="right">0</td>
@@ -585,7 +585,7 @@
 - **Measured:** 120 of 133 discovered developers (13 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 32 of 50 in round 1.
+- **Location discovery:** term 35 of 50 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

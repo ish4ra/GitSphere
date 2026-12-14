@@ -375,65 +375,65 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/guillaumechereau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guillaumechereau/goxel"><b>guillaumechereau/goxel</b></a><br><sub>Goxel: Free and Open Source 3D Voxel Editor</sub></td>
-<td align="right"><b>3,279</b></td>
+<td align="right"><b>3,280</b></td>
 <td align="right">285</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/kane50613.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kane50613/takumi"><b>kane50613/takumi</b></a><br><sub>Render JSX, HTML, and CSS to images, SVG, PDFs, or a paint tree without a headless browser.</sub></td>
-<td align="right"><b>3,266</b></td>
-<td align="right">97</td>
+<td align="right"><b>3,270</b></td>
+<td align="right">98</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/FuYaoDe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FuYaoDe/react-native-app-intro"><b>FuYaoDe/react-native-app-intro</b></a><br><sub>react-native-app-intro is a react native component implementing a parallax effect welcome page using base on react-nati…</sub></td>
-<td align="right"><b>3,234</b></td>
+<td align="right"><b>3,233</b></td>
 <td align="right">489</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/LittleSurvival.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LittleSurvival/copymanga-copy20"><b>LittleSurvival/copymanga-copy20</b></a><br><sub>Mihon/Tachiyomi系列 拷貝漫畫等中文資源的書源 相關社群見readme</sub></td>
-<td align="right"><b>3,174</b></td>
+<td align="right"><b>3,186</b></td>
 <td align="right">21</td>
 <td>Smali</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/allenk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allenk/GeminiWatermarkTool"><b>allenk/GeminiWatermarkTool</b></a><br><sub>Offline Gemini image watermark restoration with reverse alpha blending. Native C++ GUI/CLI, batch processing, and optio…</sub></td>
-<td align="right"><b>3,142</b></td>
+<td align="right"><b>3,141</b></td>
 <td align="right">270</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/audreyt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/audreyt/ethercalc"><b>audreyt/ethercalc</b></a><br><sub>Web spreadsheet — no sign-up, no install.</sub></td>
-<td align="right"><b>3,069</b></td>
+<td align="right"><b>3,071</b></td>
 <td align="right">554</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/w181496.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w181496/Web-CTF-Cheatsheet"><b>w181496/Web-CTF-Cheatsheet</b></a><br><sub>Web CTF CheatSheet 🐈</sub></td>
-<td align="right"><b>3,002</b></td>
+<td align="right"><b>3,003</b></td>
 <td align="right">572</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/appleboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appleboy/gin-jwt"><b>appleboy/gin-jwt</b></a><br><sub>JWT Middleware for Gin framework</sub></td>
-<td align="right"><b>2,967</b></td>
-<td align="right">387</td>
-<td>Go</td>
+<td><img src="https://github.com/pionxzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pionxzh/chatgpt-exporter"><b>pionxzh/chatgpt-exporter</b></a><br><sub>Export and Share your ChatGPT conversation history</sub></td>
+<td align="right"><b>2,970</b></td>
+<td align="right">290</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/pionxzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pionxzh/chatgpt-exporter"><b>pionxzh/chatgpt-exporter</b></a><br><sub>Export and Share your ChatGPT conversation history</sub></td>
-<td align="right"><b>2,964</b></td>
-<td align="right">289</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/appleboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appleboy/gin-jwt"><b>appleboy/gin-jwt</b></a><br><sub>JWT Middleware for Gin framework</sub></td>
+<td align="right"><b>2,968</b></td>
+<td align="right">387</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/hothero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hothero/awesome-rails-gem"><b>hothero/awesome-rails-gem</b></a><br><sub>A collection of awesome Ruby Gems for Rails development.</sub></td>
-<td align="right"><b>2,802</b></td>
+<td align="right"><b>2,801</b></td>
 <td align="right">281</td>
 <td>Ruby</td>
 </tr>
@@ -474,20 +474,20 @@
 <td align="right">65</td>
 <td><img src="https://github.com/chihming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chihming/awesome-network-embedding"><b>chihming/awesome-network-embedding</b></a><br><sub>A curated list of network embedding techniques.</sub></td>
 <td align="right"><b>2,631</b></td>
-<td align="right">489</td>
+<td align="right">490</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/hoochanlon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoochanlon/Free-NTFS-for-Mac"><b>hoochanlon/Free-NTFS-for-Mac</b></a><br><sub>Nigate: An open-source NTFS utility for Mac. It supports Apple Silicon Macs, providing full read-write access, mounting…</sub></td>
-<td align="right"><b>2,555</b></td>
+<td align="right"><b>2,556</b></td>
 <td align="right">177</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/KohakuBlueleaf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KohakuBlueleaf/LyCORIS"><b>KohakuBlueleaf/LyCORIS</b></a><br><sub>Lora beYond Conventional methods, Other Rank adaptation Implementations for Stable diffusion.</sub></td>
-<td align="right"><b>2,543</b></td>
+<td align="right"><b>2,542</b></td>
 <td align="right">190</td>
 <td>Python</td>
 </tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/smallcorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smallcorgi/Faster-RCNN_TF"><b>smallcorgi/Faster-RCNN&#95;TF</b></a><br><sub>Faster-RCNN in Tensorflow</sub></td>
-<td align="right"><b>2,342</b></td>
+<td align="right"><b>2,341</b></td>
 <td align="right">1,084</td>
 <td>Python</td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/ButTaiwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ButTaiwan/iansui"><b>ButTaiwan/iansui</b></a><br><sub>芫荽，基於 Klee One 改造的學習用台灣繁體字型</sub></td>
-<td align="right"><b>2,175</b></td>
+<td align="right"><b>2,179</b></td>
 <td align="right">74</td>
 <td>Python</td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/AWeirdDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AWeirdDev/flights"><b>AWeirdDev/flights</b></a><br><sub>Fast, robust Google Flights scraper (API) for Python. (Probably)</sub></td>
-<td align="right"><b>2,147</b></td>
+<td align="right"><b>2,148</b></td>
 <td align="right">264</td>
 <td>Python</td>
 </tr>
@@ -565,35 +565,35 @@
 <td align="right">78</td>
 <td><img src="https://github.com/jhen0409.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jhen0409/react-chrome-extension-boilerplate"><b>jhen0409/react-chrome-extension-boilerplate</b></a><br><sub>Boilerplate for Chrome Extension React.js project</sub></td>
 <td align="right"><b>2,137</b></td>
-<td align="right">378</td>
+<td align="right">377</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/shanliuling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanliuling/dsh-image-gen"><b>shanliuling/dsh-image-gen</b></a><br><sub>可在对话内生成、编辑、对比图像；内置 500 + 提示词、图库、多模型工作流，支持 ComfyUI。AI image studio for DeepSeek Harness — generate, edit &amp; compare image…</sub></td>
+<td align="right"><b>2,115</b></td>
+<td align="right">191</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/riddleling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riddleling/iOS-OCR-Server"><b>riddleling/iOS-OCR-Server</b></a><br><sub>An iOS OCR Server Using Apple’s Vision Framework</sub></td>
-<td align="right"><b>2,103</b></td>
+<td align="right"><b>2,104</b></td>
 <td align="right">191</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">80</td>
-<td><img src="https://github.com/shanliuling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanliuling/dsh-image-gen"><b>shanliuling/dsh-image-gen</b></a><br><sub>可在对话内生成、编辑、对比图像；内置 500 + 提示词、图库、多模型工作流，支持 ComfyUI。AI image studio for DeepSeek Harness — generate, edit &amp; compare image…</sub></td>
-<td align="right"><b>2,095</b></td>
-<td align="right">187</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">81</td>
 <td><img src="https://github.com/plateaukao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plateaukao/einkbro"><b>plateaukao/einkbro</b></a><br><sub>A small, fast web browser based on Android WebView. It&#39;s tailored for E-Ink devices but also works great on normal andr…</sub></td>
-<td align="right"><b>2,089</b></td>
+<td align="right"><b>2,093</b></td>
 <td align="right">138</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/edenfunf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edenfunf/reelmimic"><b>edenfunf/reelmimic</b></a><br><sub>Open-source AI video style cloning for 2D animation. Give it a reference video or YouTube link; Claude Code or Codex ag…</sub></td>
-<td align="right"><b>2,076</b></td>
-<td align="right">132</td>
+<td align="right"><b>2,084</b></td>
+<td align="right">133</td>
 <td>JavaScript</td>
 </tr>
 <tr>

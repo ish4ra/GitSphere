@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;174k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;174k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
 
 </div>
 
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/Wirasm"><img src="https://avatars.githubusercontent.com/u/152263317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wirasm"><b>Rasmus Widing</b></a><br><sub>&#64;Wirasm · 429 followers</sub></td>
+<td><a href="https://github.com/Wirasm"><img src="https://avatars.githubusercontent.com/u/152263317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wirasm"><b>Rasmus Widing</b></a><br><sub>&#64;Wirasm · 428 followers</sub></td>
 <td align="right"><b>13,316</b></td>
 <td align="right">7,221</td>
 <td align="right">3,210</td>
@@ -261,11 +261,11 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/pavel-kirienko"><img src="https://avatars.githubusercontent.com/u/3298404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavel-kirienko"><b>Pavel Kirienko</b></a><br><sub>&#64;pavel-kirienko · 252 followers</sub></td>
-<td align="right"><b>1,063</b></td>
-<td align="right">765</td>
-<td align="right">146</td>
-<td align="right">64</td>
-<td align="right">74</td>
+<td align="right"><b>1,052</b></td>
+<td align="right">764</td>
+<td align="right">145</td>
+<td align="right">60</td>
+<td align="right">69</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -503,6 +503,15 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/martinpaljak"><img src="https://avatars.githubusercontent.com/u/46006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinpaljak"><b>Martin Paljak</b></a><br><sub>&#64;martinpaljak · 570 followers</sub></td>
+<td align="right"><b>384</b></td>
+<td align="right">364</td>
+<td align="right">2</td>
+<td align="right">1</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/rinigus"><img src="https://avatars.githubusercontent.com/u/15706605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rinigus"><b>rinigus</b></a><br><sub>&#64;rinigus · 80 followers</sub></td>
 <td align="right"><b>382</b></td>
 <td align="right">349</td>
@@ -511,7 +520,7 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/dennwc"><img src="https://avatars.githubusercontent.com/u/676724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dennwc"><b>Denys Smirnov</b></a><br><sub>&#64;dennwc · 206 followers</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">132</td>
@@ -520,22 +529,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/Zverik"><img src="https://avatars.githubusercontent.com/u/766031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zverik"><b>Ilya Zverev</b></a><br><sub>&#64;Zverik · 261 followers</sub></td>
 <td align="right"><b>369</b></td>
 <td align="right">299</td>
 <td align="right">25</td>
 <td align="right">12</td>
 <td align="right">12</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/martinpaljak"><img src="https://avatars.githubusercontent.com/u/46006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinpaljak"><b>Martin Paljak</b></a><br><sub>&#64;martinpaljak · 571 followers</sub></td>
-<td align="right"><b>367</b></td>
-<td align="right">345</td>
-<td align="right">3</td>
-<td align="right">2</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -693,8 +693,8 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/gpeipman"><img src="https://avatars.githubusercontent.com/u/147714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gpeipman"><b>Gunnar Peipman</b></a><br><sub>&#64;gpeipman · 331 followers</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">163</td>
+<td align="right"><b>170</b></td>
+<td align="right">161</td>
 <td align="right">2</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -890,12 +890,12 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/jtagcat"><img src="https://avatars.githubusercontent.com/u/38327267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jtagcat"><b>jtagcat</b></a><br><sub>&#64;jtagcat · 104 followers</sub></td>
-<td align="right"><b>74</b></td>
+<td><a href="https://github.com/jtagcat"><img src="https://avatars.githubusercontent.com/u/38327267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jtagcat"><b>jtagcat</b></a><br><sub>&#64;jtagcat · 103 followers</sub></td>
+<td align="right"><b>73</b></td>
 <td align="right">6</td>
 <td align="right">3</td>
 <td align="right">1</td>
-<td align="right">54</td>
+<td align="right">53</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -1018,7 +1018,7 @@
 | 6 | [Andrei Solntsev](https://github.com/asolntsev) <sub>&#64;asolntsev</sub> | **225** | #18 |
 | 7 | [Rasmus Widing](https://github.com/Wirasm) <sub>&#64;Wirasm</sub> | **172** | #2 |
 | 8 | [Simmo Saan](https://github.com/sim642) <sub>&#64;sim642</sub> | **169** | #23 |
-| 9 | [Denys Smirnov](https://github.com/dennwc) <sub>&#64;dennwc</sub> | **119** | #55 |
+| 9 | [Denys Smirnov](https://github.com/dennwc) <sub>&#64;dennwc</sub> | **119** | #56 |
 | 10 | [Liam Martin](https://github.com/Gizmotronn) <sub>&#64;Gizmotronn</sub> | **118** | #10 |
 
 </details>
@@ -1045,7 +1045,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 179 of 1,300 discovered developers (1,121 awaiting measurement).
+- **Measured:** 179 of 1,378 discovered developers (1,199 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

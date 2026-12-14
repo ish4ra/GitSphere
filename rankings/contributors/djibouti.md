@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DJ.json">JSON</a>
 
 </div>
 
@@ -170,19 +170,19 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/fathia09"><img src="https://avatars.githubusercontent.com/u/183228285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fathia09"><b>fathia abdourahman mohamed</b></a><br><sub>&#64;fathia09 · 3 followers</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">35</td>
-<td align="right">15</td>
+<td><a href="https://github.com/yahyenanti22"><img src="https://avatars.githubusercontent.com/u/236158824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yahyenanti22"><b>Nanti22</b></a><br><sub>&#64;yahyenanti22 · 0 followers</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">48</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/yahyenanti22"><img src="https://avatars.githubusercontent.com/u/236158824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yahyenanti22"><b>Nanti22</b></a><br><sub>&#64;yahyenanti22 · 0 followers</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">46</td>
-<td align="right">0</td>
+<td><a href="https://github.com/fathia09"><img src="https://avatars.githubusercontent.com/u/183228285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fathia09"><b>fathia abdourahman mohamed</b></a><br><sub>&#64;fathia09 · 3 followers</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">35</td>
+<td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -749,7 +749,7 @@
 | 🥈 | [Amadou Bah](https://github.com/Ama-dou) <sub>&#64;Ama-dou</sub> | **37** | #22 |
 | 🥉 | [Naeemali](https://github.com/Naeemalis) <sub>&#64;Naeemalis</sub> | **28** | #2 |
 | 4 | [YACIN YOUSSOUF](https://github.com/YACIN-DEV-100) <sub>&#64;YACIN-DEV-100</sub> | **22** | #24 |
-| 5 | [fathia abdourahman mohamed](https://github.com/fathia09) <sub>&#64;fathia09</sub> | **15** | #17 |
+| 5 | [fathia abdourahman mohamed](https://github.com/fathia09) <sub>&#64;fathia09</sub> | **15** | #18 |
 | 6 | [Mohamed Cheikh](https://github.com/jibo-zz) <sub>&#64;jibo-zz</sub> | **9** | #10 |
 | 7 | [Ahmed Mohamed Ismael](https://github.com/AhmedMedIsmael) <sub>&#64;AhmedMedIsmael</sub> | **4** | #44 |
 | 8 | [Abdihakim Mohamed](https://github.com/Abdoul-Hakim101) <sub>&#64;Abdoul-Hakim101</sub> | **2** | #7 |
@@ -789,7 +789,7 @@
 - **Measured:** 182 of 203 discovered developers (21 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 31 of 37 in round 1.
+- **Location discovery:** term 34 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

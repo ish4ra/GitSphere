@@ -40,14 +40,14 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/omab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omab/python-social-auth"><b>omab/python-social-auth</b></a><br><sub>Social auth made simple</sub></td>
 <td align="right"><b>2,797</b></td>
-<td align="right">1,056</td>
+<td align="right">1,055</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/omab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omab/django-social-auth"><b>omab/django-social-auth</b></a><br><sub>Django social authentication made simple</sub></td>
 <td align="right"><b>2,646</b></td>
-<td align="right">726</td>
+<td align="right">725</td>
 <td>Python</td>
 </tr>
 <tr>

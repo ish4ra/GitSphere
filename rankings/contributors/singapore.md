@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;198k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;198k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SG.json">JSON</a>
 
 </div>
 
@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/karlseguin"><img src="https://avatars.githubusercontent.com/u/206480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karlseguin"><b>Karl Seguin</b></a><br><sub>&#64;karlseguin · 2,610 followers</sub></td>
+<td><a href="https://github.com/karlseguin"><img src="https://avatars.githubusercontent.com/u/206480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karlseguin"><b>Karl Seguin</b></a><br><sub>&#64;karlseguin · 2,609 followers</sub></td>
 <td align="right"><b>7,184</b></td>
 <td align="right">5,161</td>
 <td align="right">1,610</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/Brooooooklyn"><img src="https://avatars.githubusercontent.com/u/3468483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brooooooklyn"><b>LongYinan</b></a><br><sub>&#64;Brooooooklyn · 5,139 followers</sub></td>
+<td><a href="https://github.com/Brooooooklyn"><img src="https://avatars.githubusercontent.com/u/3468483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brooooooklyn"><b>LongYinan</b></a><br><sub>&#64;Brooooooklyn · 5,136 followers</sub></td>
 <td align="right"><b>5,772</b></td>
 <td align="right">3,157</td>
 <td align="right">1,856</td>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/debuggingfuture"><img src="https://avatars.githubusercontent.com/u/1883877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debuggingfuture"><b>debuggingfuture (Vincent)</b></a><br><sub>&#64;debuggingfuture · 131 followers</sub></td>
+<td><a href="https://github.com/debuggingfuture"><img src="https://avatars.githubusercontent.com/u/1883877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debuggingfuture"><b>debuggingfuture (Vincent)</b></a><br><sub>&#64;debuggingfuture · 130 followers</sub></td>
 <td align="right"><b>2,012</b></td>
 <td align="right">922</td>
 <td align="right">952</td>
@@ -342,10 +342,10 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/yelinaung"><img src="https://avatars.githubusercontent.com/u/275120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yelinaung"><b>Ye Lin Aung</b></a><br><sub>&#64;yelinaung · 327 followers</sub></td>
-<td align="right"><b>1,546</b></td>
-<td align="right">1,478</td>
+<td align="right"><b>1,540</b></td>
+<td align="right">1,474</td>
 <td align="right">52</td>
-<td align="right">3</td>
+<td align="right">2</td>
 <td align="right">3</td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/yyx990803"><img src="https://avatars.githubusercontent.com/u/499550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yyx990803"><b>Evan You</b></a><br><sub>&#64;yyx990803 · 111,773 followers</sub></td>
+<td><a href="https://github.com/yyx990803"><img src="https://avatars.githubusercontent.com/u/499550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yyx990803"><b>Evan You</b></a><br><sub>&#64;yyx990803 · 111,776 followers</sub></td>
 <td align="right"><b>1,352</b></td>
 <td align="right">1,332</td>
 <td align="right">7</td>
@@ -557,7 +557,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/laixintao"><img src="https://avatars.githubusercontent.com/u/9675939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laixintao"><b>laixintao</b></a><br><sub>&#64;laixintao · 1,648 followers</sub></td>
+<td><a href="https://github.com/laixintao"><img src="https://avatars.githubusercontent.com/u/9675939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laixintao"><b>laixintao</b></a><br><sub>&#64;laixintao · 1,649 followers</sub></td>
 <td align="right"><b>697</b></td>
 <td align="right">601</td>
 <td align="right">66</td>
@@ -939,8 +939,8 @@
 | 103 | [xieydd](https://github.com/xieydd) <sub>&#64;xieydd</sub> | **154** | 81 | 34 | 23 | 8 |
 | 104 | [iosmanthus](https://github.com/iosmanthus) <sub>&#64;iosmanthus</sub> | **147** | 87 | 13 | 29 | 2 |
 | 105 | [Joel Mun](https://github.com/9oelM) <sub>&#64;9oelM</sub> | **124** | 93 | 19 | 0 | 0 |
-| 106 | [Tamas Piros](https://github.com/tpiros) <sub>&#64;tpiros</sub> | **123** | 80 | 6 | 0 | 6 |
-| 107 | [Yong Wen Chua](https://github.com/lawliet89) <sub>&#64;lawliet89</sub> | **122** | 60 | 33 | 20 | 4 |
+| 106 | [Yong Wen Chua](https://github.com/lawliet89) <sub>&#64;lawliet89</sub> | **121** | 60 | 33 | 20 | 4 |
+| 107 | [Tamas Piros](https://github.com/tpiros) <sub>&#64;tpiros</sub> | **119** | 77 | 6 | 0 | 6 |
 | 108 | [Eng Soon Cheah](https://github.com/cheahengsoon) <sub>&#64;cheahengsoon</sub> | **101** | 30 | 0 | 0 | 10 |
 | 109 | [Chris Chua](https://github.com/chrisirhc) <sub>&#64;chrisirhc</sub> | **100** | 61 | 25 | 4 | 1 |
 | 110 | [Don De Alban](https://github.com/dondealban) <sub>&#64;dondealban</sub> | **98** | 98 | 0 | 0 | 0 |

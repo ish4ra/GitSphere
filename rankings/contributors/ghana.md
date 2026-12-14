@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;304k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;304k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GH.json">JSON</a>
 
 </div>
 
@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/thedumbtechguy"><img src="https://avatars.githubusercontent.com/u/923493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thedumbtechguy"><b>TheDumbTechGuy</b></a><br><sub>&#64;thedumbtechguy · 178 followers</sub></td>
-<td align="right"><b>1,327</b></td>
-<td align="right">1,150</td>
+<td align="right"><b>1,328</b></td>
+<td align="right">1,151</td>
 <td align="right">148</td>
 <td align="right">2</td>
 <td align="right">23</td>
@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/habibaadam"><img src="https://avatars.githubusercontent.com/u/119977316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibaadam"><b>Habiba Adam Salisu</b></a><br><sub>&#64;habibaadam · 130 followers</sub></td>
+<td><a href="https://github.com/habibaadam"><img src="https://avatars.githubusercontent.com/u/119977316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibaadam"><b>Habiba Adam Salisu</b></a><br><sub>&#64;habibaadam · 129 followers</sub></td>
 <td align="right"><b>701</b></td>
 <td align="right">617</td>
 <td align="right">67</td>
@@ -279,8 +279,8 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/Programming-Sai"><img src="https://avatars.githubusercontent.com/u/151084650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Programming-Sai"><b>Programming-Sai</b></a><br><sub>&#64;Programming-Sai · 200 followers</sub></td>
-<td align="right"><b>575</b></td>
-<td align="right">539</td>
+<td align="right"><b>548</b></td>
+<td align="right">517</td>
 <td align="right">6</td>
 <td align="right">3</td>
 <td align="right">1</td>
@@ -530,15 +530,6 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/michaelboateng1"><img src="https://avatars.githubusercontent.com/u/122658090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelboateng1"><b>Michael Boateng</b></a><br><sub>&#64;michaelboateng1 · 114 followers</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">133</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/AnimBadger"><img src="https://avatars.githubusercontent.com/u/109007785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnimBadger"><b>Stephen Ansah Anim</b></a><br><sub>&#64;AnimBadger · 181 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">120</td>
@@ -547,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Tech-Watt"><img src="https://avatars.githubusercontent.com/u/109562442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tech-Watt"><b>Felix Sam Nanor</b></a><br><sub>&#64;Tech-Watt · 115 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">124</td>
@@ -556,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Sami64"><img src="https://avatars.githubusercontent.com/u/18492770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sami64"><b>Samuel Kow Paintsil</b></a><br><sub>&#64;Sami64 · 188 followers</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">121</td>
@@ -565,13 +556,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
-<td><a href="https://github.com/divineniiquaye"><img src="https://avatars.githubusercontent.com/u/53147395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divineniiquaye"><b>Divine Niiquaye Ibok</b></a><br><sub>&#64;divineniiquaye · 110 followers</sub></td>
+<td align="right">60</td>
+<td><a href="https://github.com/michaelboateng1"><img src="https://avatars.githubusercontent.com/u/122658090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelboateng1"><b>Michael Boateng</b></a><br><sub>&#64;michaelboateng1 · 112 followers</sub></td>
 <td align="right"><b>127</b></td>
-<td align="right">64</td>
-<td align="right">30</td>
+<td align="right">118</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/divineniiquaye"><img src="https://avatars.githubusercontent.com/u/53147395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divineniiquaye"><b>Divine Niiquaye Ibok</b></a><br><sub>&#64;divineniiquaye · 109 followers</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">62</td>
+<td align="right">27</td>
 <td align="right">1</td>
-<td align="right">20</td>
+<td align="right">21</td>
 </tr>
 <tr>
 <td align="right">62</td>

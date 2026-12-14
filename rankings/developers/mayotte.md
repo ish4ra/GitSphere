@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mayotte.md">⭐<br><sub>Repositories</sub><br><sub>🟡 77</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 66</sub> | <a href="../contributors/mayotte.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
+| <a href="../mayotte.md">⭐<br><sub>Repositories</sub><br><sub>🟡 87</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 66</sub> | <a href="../contributors/mayotte.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

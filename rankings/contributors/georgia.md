@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;79k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;79k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GE.json">JSON</a>
 
 </div>
 
@@ -90,11 +90,11 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/DZakh"><img src="https://avatars.githubusercontent.com/u/49292466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DZakh"><b>Dmitry Zakharov</b></a><br><sub>&#64;DZakh · 120 followers</sub></td>
-<td align="right"><b>2,203</b></td>
-<td align="right">913</td>
-<td align="right">1,139</td>
-<td align="right">130</td>
-<td align="right">19</td>
+<td align="right"><b>2,290</b></td>
+<td align="right">946</td>
+<td align="right">1,195</td>
+<td align="right">127</td>
+<td align="right">20</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -170,8 +170,8 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/AlakhiarovSalekh"><img src="https://avatars.githubusercontent.com/u/293670084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlakhiarovSalekh"><b>Salekh Alakhiarov</b></a><br><sub>&#64;AlakhiarovSalekh · 467 followers</sub></td>
-<td align="right"><b>803</b></td>
+<td><a href="https://github.com/AlakhiarovSalekh"><img src="https://avatars.githubusercontent.com/u/293670084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlakhiarovSalekh"><b>Salekh Alakhiarov</b></a><br><sub>&#64;AlakhiarovSalekh · 469 followers</sub></td>
+<td align="right"><b>804</b></td>
 <td align="right">695</td>
 <td align="right">54</td>
 <td align="right">0</td>
@@ -233,20 +233,20 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/georgegach"><img src="https://avatars.githubusercontent.com/u/5983539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgegach"><b>Giorgi Gachechiladze</b></a><br><sub>&#64;georgegach · 110 followers</sub></td>
+<td align="right"><b>428</b></td>
+<td align="right">404</td>
+<td align="right">22</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/samgozman"><img src="https://avatars.githubusercontent.com/u/3392560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samgozman"><b>Sam Gozman</b></a><br><sub>&#64;samgozman · 231 followers</sub></td>
 <td align="right"><b>421</b></td>
 <td align="right">357</td>
 <td align="right">52</td>
 <td align="right">5</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/georgegach"><img src="https://avatars.githubusercontent.com/u/5983539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgegach"><b>Giorgi Gachechiladze</b></a><br><sub>&#64;georgegach · 110 followers</sub></td>
-<td align="right"><b>420</b></td>
-<td align="right">398</td>
-<td align="right">21</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -296,15 +296,6 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/4RN1"><img src="https://avatars.githubusercontent.com/u/160133762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4RN1"><b>Anri Begeladze</b></a><br><sub>&#64;4RN1 · 124 followers</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">194</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/Paxa"><img src="https://avatars.githubusercontent.com/u/26019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paxa"><b>Pavel Evstigneev</b></a><br><sub>&#64;Paxa · 145 followers</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">172</td>
@@ -313,11 +304,20 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/RuVerr"><img src="https://avatars.githubusercontent.com/u/161845079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RuVerr"><b>Rubo Vermishayn</b></a><br><sub>&#64;RuVerr · 2 followers</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">190</td>
 <td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/4RN1"><img src="https://avatars.githubusercontent.com/u/160133762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4RN1"><b>Anri Begeladze</b></a><br><sub>&#64;4RN1 · 123 followers</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">191</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -648,8 +648,8 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/khokho"><img src="https://avatars.githubusercontent.com/u/6597974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khokho"><b>Aleksandre Khokhiashvili</b></a><br><sub>&#64;khokho · 115 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">27</td>
+<td align="right"><b>32</b></td>
+<td align="right">28</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -954,7 +954,7 @@
 | 🥇 | [David Meister](https://github.com/thedavidmeister) <sub>&#64;thedavidmeister</sub> | **4,057** | #1 |
 | 🥈 | [Darafei Praliaskouski](https://github.com/Komzpa) <sub>&#64;Komzpa</sub> | **2,044** | #2 |
 | 🥉 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **1,682** | #3 |
-| 4 | [Dmitry Zakharov](https://github.com/DZakh) <sub>&#64;DZakh</sub> | **1,139** | #8 |
+| 4 | [Dmitry Zakharov](https://github.com/DZakh) <sub>&#64;DZakh</sub> | **1,195** | #8 |
 | 5 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **1,073** | #4 |
 | 6 | [Mikhail Scherbina](https://github.com/awarebayes) <sub>&#64;awarebayes</sub> | **812** | #6 |
 | 7 | [T. Todua](https://github.com/ttodua) <sub>&#64;ttodua</sub> | **790** | #11 |
@@ -973,7 +973,7 @@
 | 🥈 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **601** | #4 |
 | 🥉 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **392** | #3 |
 | 4 | [Sergey Zhukov](https://github.com/zhukovsd) <sub>&#64;zhukovsd</sub> | **172** | #14 |
-| 5 | [Dmitry Zakharov](https://github.com/DZakh) <sub>&#64;DZakh</sub> | **130** | #8 |
+| 5 | [Dmitry Zakharov](https://github.com/DZakh) <sub>&#64;DZakh</sub> | **127** | #8 |
 | 6 | [Irakli Janiashvili](https://github.com/IrakliJani) <sub>&#64;IrakliJani</sub> | **99** | #9 |
 | 7 | [T. Todua](https://github.com/ttodua) <sub>&#64;ttodua</sub> | **36** | #11 |
 | 8 | [David Meister](https://github.com/thedavidmeister) <sub>&#64;thedavidmeister</sub> | **31** | #1 |
@@ -1007,7 +1007,7 @@
 - **Measured:** 173 of 517 discovered developers (344 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 12 of 166 in round 2.
+- **Location discovery:** term 15 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

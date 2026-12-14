@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/ABAKAR5"><img src="https://avatars.githubusercontent.com/u/190851678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABAKAR5"><b>ABAKAR MAHAMAT BRAHIM</b></a><br><sub>&#64;ABAKAR5</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">15</td>
+<td><sub>Abéché Tchad</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/sulzokeboulin"><img src="https://avatars.githubusercontent.com/u/10877798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sulzokeboulin"><b>Norma Brown</b></a><br><sub>&#64;sulzokeboulin</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">15</td>
 <td><sub>West Joshuaburgh, Chad</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/ABAKAR5"><img src="https://avatars.githubusercontent.com/u/190851678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABAKAR5"><b>ABAKAR MAHAMAT BRAHIM</b></a><br><sub>&#64;ABAKAR5</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">14</td>
-<td><sub>Abéché Tchad</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>

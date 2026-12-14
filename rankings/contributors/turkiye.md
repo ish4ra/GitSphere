@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;133k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;134k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TR.json">JSON</a>
 
 </div>
 
@@ -198,9 +198,9 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/halilozel1903"><img src="https://avatars.githubusercontent.com/u/22895813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halilozel1903"><b>Halil Özel</b></a><br><sub>&#64;halilozel1903 · 774 followers</sub></td>
-<td align="right"><b>1,684</b></td>
-<td align="right">1,478</td>
-<td align="right">100</td>
+<td align="right"><b>1,742</b></td>
+<td align="right">1,532</td>
+<td align="right">105</td>
 <td align="right">5</td>
 <td align="right">1</td>
 </tr>
@@ -638,6 +638,15 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/ilkerhalil"><img src="https://avatars.githubusercontent.com/u/5356826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilkerhalil"><b>Ilker Halil Turer</b></a><br><sub>&#64;ilkerhalil · 1,001 followers</sub></td>
+<td align="right"><b>259</b></td>
+<td align="right">243</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/Vevivo"><img src="https://avatars.githubusercontent.com/u/97314540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vevivo"><b>vevivo</b></a><br><sub>&#64;Vevivo · 234 followers</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">222</td>
@@ -646,7 +655,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/pkulev"><img src="https://avatars.githubusercontent.com/u/1115916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pkulev"><b>Pavel Kulyov</b></a><br><sub>&#64;pkulev · 119 followers</sub></td>
 <td align="right"><b>256</b></td>
 <td align="right">200</td>
@@ -655,7 +664,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/ikpehlivan"><img src="https://avatars.githubusercontent.com/u/61942555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikpehlivan"><b>İlteriş Kaan PEHLİVAN</b></a><br><sub>&#64;ikpehlivan · 224 followers</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">140</td>
@@ -664,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/zaferayan"><img src="https://avatars.githubusercontent.com/u/1326963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zaferayan"><b>Zafer AYAN</b></a><br><sub>&#64;zaferayan · 1,846 followers</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">232</td>
@@ -673,7 +682,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/umutcanarda"><img src="https://avatars.githubusercontent.com/u/47474804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umutcanarda"><b>Umut Can Arda</b></a><br><sub>&#64;umutcanarda · 167 followers</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">221</td>
@@ -682,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/iuzn"><img src="https://avatars.githubusercontent.com/u/25708048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iuzn"><b>Ibrahim Uzun</b></a><br><sub>&#64;iuzn · 368 followers</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">188</td>
@@ -691,7 +700,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/aksamlan"><img src="https://avatars.githubusercontent.com/u/154274674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aksamlan"><b>HusoNode</b></a><br><sub>&#64;aksamlan · 136 followers</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">124</td>
@@ -700,7 +709,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/developer-guy"><img src="https://avatars.githubusercontent.com/u/16693043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer-guy"><b>Batuhan Apaydın</b></a><br><sub>&#64;developer-guy · 957 followers</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">169</td>
@@ -709,8 +718,8 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><a href="https://github.com/WoodProgrammer"><img src="https://avatars.githubusercontent.com/u/16826090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WoodProgrammer"><b>Emir Özbir</b></a><br><sub>&#64;WoodProgrammer · 131 followers</sub></td>
+<td align="right">78</td>
+<td><a href="https://github.com/WoodProgrammer"><img src="https://avatars.githubusercontent.com/u/16826090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WoodProgrammer"><b>Emir Özbir</b></a><br><sub>&#64;WoodProgrammer · 130 followers</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">89</td>
 <td align="right">79</td>
@@ -718,7 +727,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/emirkaanozdemr"><img src="https://avatars.githubusercontent.com/u/155099794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emirkaanozdemr"><b>Emir Kaan Özdemir</b></a><br><sub>&#64;emirkaanozdemr · 5,592 followers</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">157</td>
@@ -727,7 +736,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/malibayram"><img src="https://avatars.githubusercontent.com/u/18294669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malibayram"><b>M. Ali Bayram</b></a><br><sub>&#64;malibayram · 701 followers</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">113</td>
@@ -736,7 +745,7 @@
 <td align="right">29</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/onuratakan"><img src="https://avatars.githubusercontent.com/u/41792982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onuratakan"><b>Onur ULUSOY</b></a><br><sub>&#64;onuratakan · 466 followers</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">140</td>
@@ -745,7 +754,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/okannako"><img src="https://avatars.githubusercontent.com/u/73176377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okannako"><b>NakoTurk</b></a><br><sub>&#64;okannako · 437 followers</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">134</td>
@@ -754,22 +763,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/erhangndz"><img src="https://avatars.githubusercontent.com/u/113235743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erhangndz"><b>Erhan Gündüz</b></a><br><sub>&#64;erhangndz · 288 followers</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">135</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/ilkerhalil"><img src="https://avatars.githubusercontent.com/u/5356826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilkerhalil"><b>Ilker Halil Turer</b></a><br><sub>&#64;ilkerhalil · 1,001 followers</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">141</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -899,6 +899,15 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><a href="https://github.com/huseyinozkilic"><img src="https://avatars.githubusercontent.com/u/529384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseyinozkilic"><b>Hakan Huseyin ÖZKILIÇ</b></a><br><sub>&#64;huseyinozkilic · 393 followers</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/nazrdogan"><img src="https://avatars.githubusercontent.com/u/1672303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazrdogan"><b>Nazır Doğan</b></a><br><sub>&#64;nazrdogan · 117 followers</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">43</td>
@@ -907,19 +916,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/ramazansakin"><img src="https://avatars.githubusercontent.com/u/9968219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramazansakin"><b>Ramazan Sakin</b></a><br><sub>&#64;ramazansakin · 2,700 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">56</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/huseyinozkilic"><img src="https://avatars.githubusercontent.com/u/529384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseyinozkilic"><b>Hakan Huseyin ÖZKILIÇ</b></a><br><sub>&#64;huseyinozkilic · 393 followers</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -943,7 +943,7 @@
 | 107 | [Emre Hamurcu](https://github.com/hamurcuabi) <sub>&#64;hamurcuabi</sub> | **34** | 31 | 0 | 0 | 0 |
 | 108 | [Uğur KILIÇ](https://github.com/ugrkilc) <sub>&#64;ugrkilc</sub> | **33** | 20 | 0 | 0 | 0 |
 | 109 | [Mustafa Ateş UZUN](https://github.com/0o001) <sub>&#64;0o001</sub> | **32** | 32 | 0 | 0 | 0 |
-| 110 | [Alaettin UÇAN](https://github.com/aucan) <sub>&#64;aucan</sub> | **30** | 28 | 0 | 0 | 0 |
+| 110 | [Alaettin UÇAN](https://github.com/aucan) <sub>&#64;aucan</sub> | **32** | 30 | 0 | 0 | 0 |
 | 111 | [salihayer](https://github.com/salihayer) <sub>&#64;salihayer</sub> | **30** | 25 | 0 | 0 | 0 |
 | 112 | [Andrey Deryabin](https://github.com/aderyabin) <sub>&#64;aderyabin</sub> | **30** | 22 | 7 | 0 | 0 |
 | 113 | [Gençay Yıldız](https://github.com/gncyyldz) <sub>&#64;gncyyldz</sub> | **28** | 10 | 1 | 0 | 0 |

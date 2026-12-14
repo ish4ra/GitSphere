@@ -605,122 +605,122 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/Cam-Wheeler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cam-Wheeler/Java_ACPTutorial"><b>Cam-Wheeler/Java&#95;ACPTutorial</b></a><br><sub>Simple Demonstration of a RESTful Service for Applied Cloud Programming</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/AndrewIOM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrewIOM/thalloo"><b>AndrewIOM/thalloo</b></a><br><sub>A simple, static framework for visualising geo-temporal datasets</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/bengris32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bengris32/android_kernel_realme_mt6785"><b>bengris32/android&#95;kernel&#95;realme&#95;mt6785</b></a> <sub>archived</sub><br><sub>Realme 8 kernel source</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/DanAnkers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanAnkers/fldigi"><b>DanAnkers/fldigi</b></a><br><sub>FLDigi - with in progress digital voice branch</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/NiallMKelly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiallMKelly/URL-Shortener-Laravel4"><b>NiallMKelly/URL-Shortener-Laravel4</b></a><br><sub>Basic URL Shortener built with Laravel 4</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/recone83.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/recone83/BloodMuUI"><b>recone83/BloodMuUI</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/AdamDIOM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdamDIOM/AdamDIOM"><b>AdamDIOM/AdamDIOM</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/andykwoods.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andykwoods/FragmentUtil"><b>andykwoods/FragmentUtil</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/antcooper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antcooper/nl2li"><b>antcooper/nl2li</b></a><br><sub>Craft CMS Twig filter for newline to list item</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/baroflix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baroflix/baroflix.github.io"><b>baroflix/baroflix.github.io</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/bengris32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bengris32/liblk"><b>bengris32/liblk</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Cam-Wheeler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cam-Wheeler/K8s_Tutorial"><b>Cam-Wheeler/K8s&#95;Tutorial</b></a><br><sub>Guide for AI4BI CDT running ML jobs on EIDF</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/casinocoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casinocoin/assets"><b>casinocoin/assets</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/casinocoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casinocoin/casinocoin-token-wallet"><b>casinocoin/casinocoin-token-wallet</b></a><br><sub>CasinoCoin Token Wallet for the Desktop</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/dominichubble.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dominichubble/investor-sentiment-dashboard"><b>dominichubble/investor-sentiment-dashboard</b></a><br><sub>A Final Year Project using NLP and time-series analysis to collect data from Reddit, Twitter/X, and financial news. App…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Gwiilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gwiilo/CrocodilesSuck"><b>Gwiilo/CrocodilesSuck</b></a><br><sub>CROCODILES SUCK</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Manx-forge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manx-forge/loayr"><b>Manx-forge/loayr</b></a> <sub>archived</sub><br><sub>Speech transcription datasets for the evaluation of Manx speech technologies</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/observium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/observium/distroscript"><b>observium/distroscript</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Shell</td>
 </tr>
 </tbody>
 </table>
@@ -741,10 +741,10 @@
 | CSS | 5 | ██▉ | 105 | #12 <a href="https://github.com/braydie/PragProgTips">braydie/PragProgTips</a> |
 | Swift | 5 | ██▉ | 37 | #35 <a href="https://github.com/PerpetualBeta/WindowPin">PerpetualBeta/WindowPin</a> |
 | PHP | 5 | ██▉ | 25 | #48 <a href="https://github.com/PerpetualBeta/MySQL_Diff">PerpetualBeta/MySQL&#95;Diff</a> |
-| Shell | 4 | ██▎ | 107 | #11 <a href="https://github.com/CubLinux/one">CubLinux/one</a> |
+| Java | 4 | ██▎ | 31 | #26 <a href="https://github.com/BambooOrg/CustomDiscs-SVC">BambooOrg/CustomDiscs-SVC</a> |
 | Go | 3 | █▊ | 130 | #8 <a href="https://github.com/iDigitalFlame/XMT">iDigitalFlame/XMT</a> |
+| Shell | 3 | █▊ | 104 | #11 <a href="https://github.com/CubLinux/one">CubLinux/one</a> |
 | Objective-C | 3 | █▊ | 67 | #21 <a href="https://github.com/PerpetualBeta/RainbowApple">PerpetualBeta/RainbowApple</a> |
-| Java | 3 | █▊ | 28 | #26 <a href="https://github.com/BambooOrg/CustomDiscs-SVC">BambooOrg/CustomDiscs-SVC</a> |
 | F# | 2 | █▏ | 21 | #34 <a href="https://github.com/AndrewIOM/bristlecone">AndrewIOM/bristlecone</a> |
 | C++ | 2 | █▏ | 13 | #39 <a href="https://github.com/winter0x11/Deadeye">winter0x11/Deadeye</a> |
 | Batchfile | 1 | ▋ | 219 | #6 <a href="https://github.com/lproven/usb-dos">lproven/usb-dos</a> |
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 108 multi-repository owners are queued for expansion.
+- 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

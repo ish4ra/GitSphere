@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>141</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>141</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AL.json">JSON</a>
 
 </div>
 
@@ -872,15 +872,6 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/EgiKarakashi"><img src="https://avatars.githubusercontent.com/u/61650064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EgiKarakashi"><b>EgiKarakashi</b></a><br><sub>&#64;EgiKarakashi · 3 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">1</td>
-<td align="right">13</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/Rac0n"><img src="https://avatars.githubusercontent.com/u/4312074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rac0n"><b>Andi Allaraj</b></a><br><sub>&#64;Rac0n · 0 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
@@ -889,7 +880,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/0xermis"><img src="https://avatars.githubusercontent.com/u/58916563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xermis"><b>Ermis Braka</b></a><br><sub>&#64;0xermis · 0 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">13</td>
@@ -898,7 +889,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/albamerdani"><img src="https://avatars.githubusercontent.com/u/40799841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albamerdani"><b>Alba Merdani</b></a><br><sub>&#64;albamerdani · 4 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">6</td>
@@ -907,7 +898,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/uaibo"><img src="https://avatars.githubusercontent.com/u/19323835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uaibo"><b>Altin</b></a><br><sub>&#64;uaibo · 6 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
@@ -916,11 +907,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/rinor"><img src="https://avatars.githubusercontent.com/u/1160245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rinor"><b>Rinor Hoxha</b></a><br><sub>&#64;rinor · 85 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/EgiKarakashi"><img src="https://avatars.githubusercontent.com/u/61650064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EgiKarakashi"><b>EgiKarakashi</b></a><br><sub>&#64;EgiKarakashi · 3 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">1</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/TheBrown"><img src="https://avatars.githubusercontent.com/u/16058602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheBrown"><b>Saleumsack Keoboualay</b></a><br><sub>&#64;TheBrown</sub></td>
-<td align="right"><b>46</b></td>
+<td align="right"><b>45</b></td>
 <td align="right">144</td>
 <td><sub>Vientiane,Laos</sub></td>
 </tr>
@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/Sengkue"><img src="https://avatars.githubusercontent.com/u/82859778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sengkue"><b>SengKueVang</b></a><br><sub>&#64;Sengkue</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">143</td>
-<td><sub>Laos, Vientiane capital</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/utechnext"><img src="https://avatars.githubusercontent.com/u/143824161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utechnext"><b>utechnext</b></a><br><sub>&#64;utechnext</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">59</td>
 <td><sub>Laos</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/Sengkue"><img src="https://avatars.githubusercontent.com/u/82859778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sengkue"><b>SengKueVang</b></a><br><sub>&#64;Sengkue</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">143</td>
+<td><sub>Laos, Vientiane capital</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>

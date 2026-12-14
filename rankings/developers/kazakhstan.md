@@ -360,24 +360,24 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/vasyapym"><img src="https://avatars.githubusercontent.com/u/76589061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasyapym"><b>Vasily Argounov</b></a><br><sub>&#64;vasyapym</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">17</td>
-<td><sub>Almaty, Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/margulans"><img src="https://avatars.githubusercontent.com/u/211630471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/margulans"><b>Margulan Seissembayev</b></a><br><sub>&#64;margulans</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">6</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/rzaripov1990"><img src="https://avatars.githubusercontent.com/u/19903273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rzaripov1990"><b>Ravil (ZuBy) Zaripov</b></a><br><sub>&#64;rzaripov1990</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">43</td>
 <td><sub>Kazakhstan, Almaty</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/vasyapym"><img src="https://avatars.githubusercontent.com/u/76589061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasyapym"><b>Vasily Argounov</b></a><br><sub>&#64;vasyapym</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">17</td>
+<td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

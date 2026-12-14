@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/badriyahaddad"><img src="https://avatars.githubusercontent.com/u/92321855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badriyahaddad"><b>Badriya Haddad</b></a><br><sub>&#64;badriyahaddad</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">24</td>
 <td><sub>Benghazi</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/MohamedFarag6"><img src="https://avatars.githubusercontent.com/u/176765276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedFarag6"><b>Mohamed Farag</b></a><br><sub>&#64;MohamedFarag6</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">34</td>
 <td><sub>Benghazi, Libya</sub></td>
 </tr>
@@ -542,66 +542,66 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/WissamAlmsalati"><img src="https://avatars.githubusercontent.com/u/94019804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WissamAlmsalati"><b>Wissamaldeen Almsillati</b></a><br><sub>&#64;WissamAlmsalati</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">44</td>
-<td><sub>Libya</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/omsharp"><img src="https://avatars.githubusercontent.com/u/1245060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omsharp"><b>Omar Rwemi</b></a><br><sub>&#64;omsharp</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">23</td>
 <td><sub>Tripoli, Libya</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Benjaber-98"><img src="https://avatars.githubusercontent.com/u/32901098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benjaber-98"><b>Mahmoud Ben Jabir</b></a><br><sub>&#64;Benjaber-98</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">18</td>
 <td><sub>Tripoli - Libya</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/hazembook"><img src="https://avatars.githubusercontent.com/u/110746420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hazembook"><b>Hazem Shaban</b></a><br><sub>&#64;hazembook</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">15</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/majebry"><img src="https://avatars.githubusercontent.com/u/7958772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majebry"><b>Hani Majebry</b></a><br><sub>&#64;majebry</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">10</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/assmabenmussa"><img src="https://avatars.githubusercontent.com/u/40716424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assmabenmussa"><b>Assma Benmussa</b></a><br><sub>&#64;assmabenmussa</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">7</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/f-mansur"><img src="https://avatars.githubusercontent.com/u/10165654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f-mansur"><b>F. Mansur</b></a><br><sub>&#64;f-mansur</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/CollCaz"><img src="https://avatars.githubusercontent.com/u/62307305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CollCaz"><b>Yassen Tombokti</b></a><br><sub>&#64;CollCaz</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">52</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/mohmedkasim"><img src="https://avatars.githubusercontent.com/u/56302970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohmedkasim"><b>Mohamed Kasim</b></a><br><sub>&#64;mohmedkasim</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">48</td>
 <td><sub>Libya, Benghazi</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/WissamAlmsalati"><img src="https://avatars.githubusercontent.com/u/94019804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WissamAlmsalati"><b>Wissamaldeen Almsillati</b></a><br><sub>&#64;WissamAlmsalati</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">44</td>
+<td><sub>Libya</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>

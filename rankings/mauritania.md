@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;896 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;902 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MR.json">JSON</a>
 
 </div>
 
@@ -479,248 +479,248 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/Chemsdine223.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chemsdine223/ChatApp-2.0"><b>Chemsdine223/ChatApp-2.0</b></a><br><sub>This is the code of a chat app with socket io, node js, mongoDB, Firebase, and flutter</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/Kader198.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kader198/typescript-wizard"><b>Kader198/typescript-wizard</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/MamadouAlySy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MamadouAlySy/MamadouAlySy"><b>MamadouAlySy/MamadouAlySy</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/ahmed-abdat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-abdat/Mauritania-License-Plate-Scraping"><b>ahmed-abdat/Mauritania-License-Plate-Scraping</b></a><br><sub>Scraper that collects Mauritanian license plate images for the RIMAI 2024 National Data Science Competition</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/aziz0x00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aziz0x00/dotfiles"><b>aziz0x00/dotfiles</b></a><br><sub>my arch setup :)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/babasahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/babasahi/chat"><b>babasahi/chat</b></a><br><sub>Flutter app that takes chat message in json format and turns them into beatiful chat history ui</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/beillahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beillahi/smart-contract-simulation-data"><b>beillahi/smart-contract-simulation-data</b></a><br><sub>Smart Simulation Contracts</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/binorassocies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binorassocies/brostash-devops"><b>binorassocies/brostash-devops</b></a><br><sub>Collection of Ansible playbooks and Packer templates</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Jinja</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/binorassocies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binorassocies/picopy"><b>binorassocies/picopy</b></a> <sub>archived</sub><br><sub>PiCopy: lets you copy files from an untrusted USB to a trusted one</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Chemsdine223.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chemsdine223/neu_social"><b>Chemsdine223/neu&#95;social</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
+<td><img src="https://github.com/Hashimi01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hashimi01/AI-Inference-Parallelization"><b>Hashimi01/AI-Inference-Parallelization</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/Hashimi01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hashimi01/ai-translate-summarize-api"><b>Hashimi01/ai-translate-summarize-api</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
+<td><img src="https://github.com/Hashimi01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hashimi01/chatbot"><b>Hashimi01/chatbot</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/Hashimi01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hashimi01/Hashimi01"><b>Hashimi01/Hashimi01</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/Hashimi01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hashimi01/Mini-Projet"><b>Hashimi01/Mini-Projet</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/Hexendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexendi/Raddu"><b>Hexendi/Raddu</b></a><br><sub>Quran CLI / terminal player for Linux. Listen to Quran audio in the terminal. 114 surahs, 10 reciters, Hafs, Warsh, Qal…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/Hexendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexendi/RPS"><b>Hexendi/RPS</b></a><br><sub>An adapter between Windows and WSL that facilitates the interaction between them, allowing you to convert, navigate, an…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Kader198.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kader198/gestion_bibliotheques"><b>Kader198/gestion&#95;bibliotheques</b></a><br><sub>une application web qui permet de gérer les différentes opérations d&#39;une bibliothéques , dévélopper sur JEE (java &amp;&amp; Ma…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">84</td>
 <td><img src="https://github.com/leloufadel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leloufadel/leloufadel"><b>leloufadel/leloufadel</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">85</td>
 <td><img src="https://github.com/leloufadel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leloufadel/Portfolio"><b>leloufadel/Portfolio</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">86</td>
 <td><img src="https://github.com/LeminEly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeminEly/writeup-gaslightctf-2026-mineguesser"><b>LeminEly/writeup-gaslightctf-2026-mineguesser</b></a><br><sub>Retrouver les coordonnées absolues d&#39;un coffre dans un monde Minecraft à partir d&#39;une seule capture d&#39;écran, sans conna…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">87</td>
 <td><img src="https://github.com/LhacenMed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LhacenMed/react-native-dropdown-menu"><b>LhacenMed/react-native-dropdown-menu</b></a><br><sub>Native dropdown menus for Expo React Native—fast, smooth, and ready to use.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Mohamed-94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohamed-94/JueDeTaquin-Puzzle-SmartGame"><b>Mohamed-94/JueDeTaquin-Puzzle-SmartGame</b></a><br><sub>A C# Intelligence Game based on famous puzzle called -JueDeTaquin-puzzle.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">89</td>
 <td><img src="https://github.com/mohameden19961.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohameden19961/flutter-cours-complet-fr"><b>mohameden19961/flutter-cours-complet-fr</b></a><br><sub>📱 Cours Flutter complet en français — ⚠️ Commencer d&#39;abord par le cours Dart → github.com/mohameden19961/dart-zero-to-…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">90</td>
 <td><img src="https://github.com/mohameden19961.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohameden19961/itqan"><b>mohameden19961/itqan</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">91</td>
 <td><img src="https://github.com/mohameden19961.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohameden19961/oauth2-demo"><b>mohameden19961/oauth2-demo</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">92</td>
 <td><img src="https://github.com/mohameden19961.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohameden19961/testcreatespring"><b>mohameden19961/testcreatespring</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">93</td>
 <td><img src="https://github.com/myeljoud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myeljoud/sellety-shared"><b>myeljoud/sellety-shared</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">94</td>
 <td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/PFE_2024"><b>OussamaTeyib/PFE&#95;2024</b></a> <sub>archived</sub><br><sub>Projet de fin d&#39;études 2024</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">95</td>
 <td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/PLSClubDB"><b>OussamaTeyib/PLSClubDB</b></a> <sub>archived</sub><br><sub>A simple database to store the real names of clubs in the game Pro League Soccer.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">96</td>
 <td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/TicTacToe"><b>OussamaTeyib/TicTacToe</b></a> <sub>archived</sub><br><sub>A simple console-based TicTacToe game.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">97</td>
 <td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/Turtle"><b>OussamaTeyib/Turtle</b></a> <sub>archived</sub><br><sub>A C implementation of Python&#39;s Turtle Graphics using Windows API.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Saleck07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saleck07/codeforces_problem_solving"><b>Saleck07/codeforces&#95;problem&#95;solving</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><img src="https://github.com/SheikhElMoctarG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SheikhElMoctarG/shortly-link"><b>SheikhElMoctarG/shortly-link</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Vue</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/Ziyadsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ziyadsk/Portfolio"><b>Ziyadsk/Portfolio</b></a><br><sub>https://ziyadsk.github.io/Portfolio/</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/Abd3lk4d3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abd3lk4d3r/Remita"><b>Abd3lk4d3r/Remita</b></a><br><sub>Remita php library for payments</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">4</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/SmellyArmure.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SmellyArmure/OC_DS_Project6"><b>SmellyArmure/OC&#95;DS&#95;Project6</b></a><br><sub>Classification automatique de biens de consommation (OpenClassrooms &#124; Data Scientist &#124; Projet 6)</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/12ahm-c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/12ahm-c/campusgo"><b>12ahm-c/campusgo</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/binorassocies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binorassocies/rimdata"><b>binorassocies/rimdata</b></a><br><sub>Data about Mauritania</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><img src="https://github.com/drBenanyMM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drBenanyMM/python-calcul-scientifique-ed2-2025"><b>drBenanyMM/python-calcul-scientifique-ed2-2025</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
+<td><img src="https://github.com/Saleck07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saleck07/GestionRDVMedical"><b>Saleck07/GestionRDVMedical</b></a><br><sub>Application web développée avec Spring Boot et React.js pour la gestion complète de rendez-vous médicaux</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/leloufadel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leloufadel/Test2"><b>leloufadel/Test2</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>HTML</td>
+<td><img src="https://github.com/Saleck07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saleck07/Ramadan_Defis"><b>Saleck07/Ramadan&#95;Defis</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -728,22 +728,22 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by No language detected (16 repositories)</summary>
+<summary><b>23 languages</b> — led by No language detected (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 16 | ████████ | 78 | #15 <a href="https://github.com/LeminEly/LeminEly">LeminEly/LeminEly</a> |
-| JavaScript | 11 | █████▌ | 83 | #16 <a href="https://github.com/bechir/tree-network">bechir/tree-network</a> |
-| Python | 8 | ████ | 151 | #1 <a href="https://github.com/Ziyadsk/scc">Ziyadsk/scc</a> |
-| PHP | 8 | ████ | 147 | #2 <a href="https://github.com/medmahmoudhdaya/laravel-deadlock">medmahmoudhdaya/laravel-deadlock</a> |
+| No language detected | 16 | ████████ | 80 | #15 <a href="https://github.com/LeminEly/LeminEly">LeminEly/LeminEly</a> |
+| Python | 10 | █████ | 157 | #1 <a href="https://github.com/Ziyadsk/scc">Ziyadsk/scc</a> |
+| JavaScript | 10 | █████ | 81 | #16 <a href="https://github.com/bechir/tree-network">bechir/tree-network</a> |
+| PHP | 7 | ███▌ | 145 | #2 <a href="https://github.com/medmahmoudhdaya/laravel-deadlock">medmahmoudhdaya/laravel-deadlock</a> |
 | C | 7 | ███▌ | 37 | #9 <a href="https://github.com/OussamaTeyib/HelloWorld">OussamaTeyib/HelloWorld</a> |
+| Dart | 7 | ███▌ | 31 | #26 <a href="https://github.com/LeminEly/mr-news">LeminEly/mr-news</a> |
 | Shell | 6 | ███ | 100 | #4 <a href="https://github.com/aziz0x00/agent.sh">aziz0x00/agent.sh</a> |
 | CSS | 6 | ███ | 40 | #13 <a href="https://github.com/Ziyadsk/relaxCSS">Ziyadsk/relaxCSS</a> |
-| Dart | 6 | ███ | 28 | #26 <a href="https://github.com/LeminEly/mr-news">LeminEly/mr-news</a> |
-| Jupyter Notebook | 5 | ██▌ | 32 | #12 <a href="https://github.com/Mohamed-94/SalesPrediction_For_SupplyChain">Mohamed-94/SalesPrediction&#95;For&#95;SupplyCh…</a> |
-| HTML | 4 | ██ | 17 | #28 <a href="https://github.com/Mauritania-Programmers-Community/demo-repository">Mauritania-Programmers-Community/demo-r…</a> |
+| Jupyter Notebook | 5 | ██▌ | 33 | #12 <a href="https://github.com/Mohamed-94/SalesPrediction_For_SupplyChain">Mohamed-94/SalesPrediction&#95;For&#95;SupplyCh…</a> |
+| TypeScript | 5 | ██▌ | 15 | #67 <a href="https://github.com/Kader198/typescript-wizard">Kader198/typescript-wizard</a> |
 | C# | 4 | ██ | 14 | #45 <a href="https://github.com/Mohamed-94/Mega-Number">Mohamed-94/Mega-Number</a> |
-| TypeScript | 4 | ██ | 12 | #66 <a href="https://github.com/Kader198/typescript-wizard">Kader198/typescript-wizard</a> |
+| HTML | 3 | █▌ | 15 | #28 <a href="https://github.com/Mauritania-Programmers-Community/demo-repository">Mauritania-Programmers-Community/demo-r…</a> |
 | Rust | 2 | █ | 27 | #8 <a href="https://github.com/LeminEly/supnum-scan">LeminEly/supnum-scan</a> |
 | Jinja | 2 | █ | 9 | #37 <a href="https://github.com/mbareck7/server_hardening">mbareck7/server&#95;hardening</a> |
 | Java | 2 | █ | 7 | #55 <a href="https://github.com/LeminEly/BootSpring">LeminEly/BootSpring</a> |
@@ -753,9 +753,8 @@
 | Kotlin | 1 | ▌ | 13 | #11 <a href="https://github.com/LhacenMed/Sona">LhacenMed/Sona</a> |
 | Typst | 1 | ▌ | 4 | #50 <a href="https://github.com/aziz0x00/master-dissertation">aziz0x00/master-dissertation</a> |
 | Bro | 1 | ▌ | 3 | #62 <a href="https://github.com/binorassocies/bro-scripts">binorassocies/bro-scripts</a> |
-| C++ | 1 | ▌ | 3 | #92 <a href="https://github.com/Saleck07/codeforces_problem_solving">Saleck07/codeforces&#95;problem&#95;solving</a> |
-| Lua | 1 | ▌ | 3 | #69 <a href="https://github.com/aziz0x00/dotfiles">aziz0x00/dotfiles</a> |
-| Vue | 1 | ▌ | 3 | #93 <a href="https://github.com/SheikhElMoctarG/shortly-link">SheikhElMoctarG/shortly-link</a> |
+| C++ | 1 | ▌ | 3 | #98 <a href="https://github.com/Saleck07/codeforces_problem_solving">Saleck07/codeforces&#95;problem&#95;solving</a> |
+| Lua | 1 | ▌ | 3 | #70 <a href="https://github.com/aziz0x00/dotfiles">aziz0x00/dotfiles</a> |
 
 </details>
 
@@ -764,8 +763,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 125 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
+- 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 29 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

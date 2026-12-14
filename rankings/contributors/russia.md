@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>137</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;127k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>137</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;128k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RU.json">JSON</a>
 
 </div>
 
@@ -53,12 +53,12 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/splincode"><img src="https://avatars.githubusercontent.com/u/12021443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/splincode"><b>Максим Иванов</b></a><br><sub>&#64;splincode · 794 followers</sub></td>
-<td align="right"><b>7,743</b></td>
-<td align="right">5,229</td>
-<td align="right">1,574</td>
-<td align="right">672</td>
-<td align="right">243</td>
+<td><a href="https://github.com/splincode"><img src="https://avatars.githubusercontent.com/u/12021443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/splincode"><b>Максим Иванов</b></a><br><sub>&#64;splincode · 796 followers</sub></td>
+<td align="right"><b>8,264</b></td>
+<td align="right">5,688</td>
+<td align="right">1,684</td>
+<td align="right">616</td>
+<td align="right">251</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/invweb"><img src="https://avatars.githubusercontent.com/u/2270351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/invweb"><b>Vasilii Karpenko</b></a><br><sub>&#64;invweb · 130 followers</sub></td>
+<td><a href="https://github.com/invweb"><img src="https://avatars.githubusercontent.com/u/2270351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/invweb"><b>Vasilii Karpenko</b></a><br><sub>&#64;invweb · 126 followers</sub></td>
 <td align="right"><b>941</b></td>
 <td align="right">875</td>
 <td align="right">4</td>
@@ -477,8 +477,8 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/Konstantin8105"><img src="https://avatars.githubusercontent.com/u/16690032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Konstantin8105"><b>Konstantin</b></a><br><sub>&#64;Konstantin8105 · 115 followers</sub></td>
-<td align="right"><b>415</b></td>
-<td align="right">408</td>
+<td align="right"><b>410</b></td>
+<td align="right">403</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -934,10 +934,10 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Oleg Ginzburg](https://github.com/olevole) <sub>&#64;olevole</sub> | **60** | 38 | 2 | 0 | 7 |
-| 102 | [Dmitry Kurtaev](https://github.com/dkurt) <sub>&#64;dkurt</sub> | **60** | 16 | 11 | 31 | 1 |
-| 103 | [Nikita Krapivin](https://github.com/nkrapivin) <sub>&#64;nkrapivin</sub> | **59** | 25 | 8 | 0 | 19 |
-| 104 | [tazjin](https://github.com/tazjin) <sub>&#64;tazjin</sub> | **58** | 38 | 2 | 7 | 7 |
+| 101 | [tazjin](https://github.com/tazjin) <sub>&#64;tazjin</sub> | **60** | 40 | 2 | 8 | 7 |
+| 102 | [Oleg Ginzburg](https://github.com/olevole) <sub>&#64;olevole</sub> | **60** | 38 | 2 | 0 | 7 |
+| 103 | [Dmitry Kurtaev](https://github.com/dkurt) <sub>&#64;dkurt</sub> | **60** | 16 | 11 | 31 | 1 |
+| 104 | [Nikita Krapivin](https://github.com/nkrapivin) <sub>&#64;nkrapivin</sub> | **59** | 25 | 8 | 0 | 19 |
 | 105 | [Aleksei Khudiakov](https://github.com/Xerkus) <sub>&#64;Xerkus</sub> | **53** | 46 | 3 | 1 | 3 |
 | 106 | [Vladimir Dronnikov](https://github.com/dvv) <sub>&#64;dvv</sub> | **52** | 15 | 17 | 0 | 11 |
 | 107 | [JS-Neo](https://github.com/js-neo) <sub>&#64;js-neo</sub> | **50** | 48 | 0 | 0 | 0 |
@@ -982,7 +982,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Vlad Shulcz](https://github.com/vshulcz) <sub>&#64;vshulcz</sub> | **3,353** | #1 |
-| 🥈 | [Максим Иванов](https://github.com/splincode) <sub>&#64;splincode</sub> | **1,574** | #4 |
+| 🥈 | [Максим Иванов](https://github.com/splincode) <sub>&#64;splincode</sub> | **1,684** | #4 |
 | 🥉 | [Mikhail](https://github.com/fagci) <sub>&#64;fagci</sub> | **1,458** | #10 |
 | 4 | [Vsevolod Strukchinsky](https://github.com/floatdrop) <sub>&#64;floatdrop</sub> | **976** | #6 |
 | 5 | [Malik Mukhametzyanov](https://github.com/T8RIN) <sub>&#64;T8RIN</sub> | **958** | #5 |
@@ -1001,7 +1001,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Andrey Helldar](https://github.com/andrey-helldar) <sub>&#64;andrey-helldar</sub> | **1,359** | #2 |
 | 🥈 | [Валентин Сичкар](https://github.com/sichkar-valentyn) <sub>&#64;sichkar-valentyn</sub> | **760** | #36 |
-| 🥉 | [Максим Иванов](https://github.com/splincode) <sub>&#64;splincode</sub> | **672** | #4 |
+| 🥉 | [Максим Иванов](https://github.com/splincode) <sub>&#64;splincode</sub> | **616** | #4 |
 | 4 | [WofWca](https://github.com/WofWca) <sub>&#64;WofWca</sub> | **426** | #11 |
 | 5 | [Alexander V. Wolf](https://github.com/alex-w) <sub>&#64;alex-w</sub> | **128** | #33 |
 | 6 | [Vlad Shulcz](https://github.com/vshulcz) <sub>&#64;vshulcz</sub> | **114** | #1 |
@@ -1019,7 +1019,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Vlad Shulcz](https://github.com/vshulcz) <sub>&#64;vshulcz</sub> | **2,702** | #1 |
 | 🥈 | [Malik Mukhametzyanov](https://github.com/T8RIN) <sub>&#64;T8RIN</sub> | **854** | #5 |
-| 🥉 | [Максим Иванов](https://github.com/splincode) <sub>&#64;splincode</sub> | **243** | #4 |
+| 🥉 | [Максим Иванов](https://github.com/splincode) <sub>&#64;splincode</sub> | **251** | #4 |
 | 4 | [Vsevolod Strukchinsky](https://github.com/floatdrop) <sub>&#64;floatdrop</sub> | **221** | #6 |
 | 5 | [Anton Patsev](https://github.com/patsevanton) <sub>&#64;patsevanton</sub> | **198** | #7 |
 | 6 | [org](https://github.com/ogamespec) <sub>&#64;ogamespec</sub> | **175** | #14 |

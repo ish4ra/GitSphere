@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/LeoNatan"><img src="https://avatars.githubusercontent.com/u/2270433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeoNatan"><b>Léo Natan</b></a><br><sub>&#64;LeoNatan</sub></td>
-<td align="right"><b>471</b></td>
+<td align="right"><b>470</b></td>
 <td align="right">48</td>
 <td><sub>Ramat HaSharon, Israel</sub></td>
 </tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/LIJI32"><img src="https://avatars.githubusercontent.com/u/2345928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LIJI32"><b>Lior Halphon</b></a><br><sub>&#64;LIJI32</sub></td>
-<td align="right"><b>309</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">34</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -817,18 +817,18 @@
 | 183 | [Ido Cohen](https://github.com/idoco) <sub>&#64;idoco</sub> | **133** | 54 | <sub>Tel Aviv</sub> |
 | 184 | [Yonatan Levin](https://github.com/parahall) <sub>&#64;parahall</sub> | **133** | 39 | <sub>Israel</sub> |
 | 185 | [Mila](https://github.com/kohenm63) <sub>&#64;kohenm63</sub> | **132** | 48 | <sub>Israel</sub> |
-| 186 | [Beni Ben zikry](https://github.com/bbenzikry) <sub>&#64;bbenzikry</sub> | **131** | 648 | <sub>Tel Aviv</sub> |
+| 186 | [Beni Ben zikry](https://github.com/bbenzikry) <sub>&#64;bbenzikry</sub> | **130** | 648 | <sub>Tel Aviv</sub> |
 | 187 | [Benny Singer](https://github.com/bzsinger) <sub>&#64;bzsinger</sub> | **129** | 26 | <sub>Tel Aviv</sub> |
 | 188 | [Almog Baku](https://github.com/AlmogBaku) <sub>&#64;AlmogBaku</sub> | **128** | 160 | <sub>Israel</sub> |
 | 189 | [Raya Klein](https://github.com/rayahazi) <sub>&#64;rayahazi</sub> | **128** | 15 | <sub>Israel</sub> |
-| 190 | [RacheliWinter](https://github.com/rachelyWinter) <sub>&#64;rachelyWinter</sub> | **128** | 12 | <sub>israel</sub> |
-| 191 | [Yossi Adi](https://github.com/adiyoss) <sub>&#64;adiyoss</sub> | **127** | 29 | <sub>Tel Aviv</sub> |
-| 192 | [Amit Davidson](https://github.com/amit-davidson) <sub>&#64;amit-davidson</sub> | **127** | 15 | <sub>Tel Aviv, Israel</sub> |
-| 193 | [Prof. Adam Kapelner](https://github.com/kapelner) <sub>&#64;kapelner</sub> | **126** | 90 | <sub>Jerusalem, Israel</sub> |
-| 194 | [Daniel Sternlicht](https://github.com/dsternlicht) <sub>&#64;dsternlicht</sub> | **126** | 42 | <sub>Israel</sub> |
-| 195 | [Avraham Raviv](https://github.com/AvrahamRaviv) <sub>&#64;AvrahamRaviv</sub> | **126** | 24 | <sub>Israel</sub> |
-| 196 | [Gilad Peleg](https://github.com/pgilad) <sub>&#64;pgilad</sub> | **125** | 106 | <sub>Tel Aviv, Israel</sub> |
-| 197 | [Omer BenAmram](https://github.com/omerbenamram) <sub>&#64;omerbenamram</sub> | **125** | 85 | <sub>Israel</sub> |
+| 190 | [Yossi Adi](https://github.com/adiyoss) <sub>&#64;adiyoss</sub> | **127** | 29 | <sub>Tel Aviv</sub> |
+| 191 | [Amit Davidson](https://github.com/amit-davidson) <sub>&#64;amit-davidson</sub> | **127** | 15 | <sub>Tel Aviv, Israel</sub> |
+| 192 | [Prof. Adam Kapelner](https://github.com/kapelner) <sub>&#64;kapelner</sub> | **126** | 90 | <sub>Jerusalem, Israel</sub> |
+| 193 | [Daniel Sternlicht](https://github.com/dsternlicht) <sub>&#64;dsternlicht</sub> | **126** | 42 | <sub>Israel</sub> |
+| 194 | [RacheliWinter](https://github.com/rachelyWinter) <sub>&#64;rachelyWinter</sub> | **126** | 12 | <sub>israel</sub> |
+| 195 | [Gilad Peleg](https://github.com/pgilad) <sub>&#64;pgilad</sub> | **125** | 106 | <sub>Tel Aviv, Israel</sub> |
+| 196 | [Omer BenAmram](https://github.com/omerbenamram) <sub>&#64;omerbenamram</sub> | **125** | 85 | <sub>Israel</sub> |
+| 197 | [Avraham Raviv](https://github.com/AvrahamRaviv) <sub>&#64;AvrahamRaviv</sub> | **125** | 24 | <sub>Israel</sub> |
 | 198 | [Udi Oron](https://github.com/nonZero) <sub>&#64;nonZero</sub> | **124** | 285 | <sub>Israel</sub> |
 | 199 | [Tamir Dresher](https://github.com/tamirdresher) <sub>&#64;tamirdresher</sub> | **124** | 181 | <sub>Israel</sub> |
 | 200 | [Bar Hofesh](https://github.com/bararchy) <sub>&#64;bararchy</sub> | **124** | 85 | <sub>Israel</sub> |

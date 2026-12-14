@@ -32,7 +32,7 @@
   {"rank":23,"id":"MDQ6VXNlcjExODgxNjUw","login":"norayr","name":"Norayr Chilingarian","url":"https://github.com/norayr","avatarUrl":"https://avatars.githubusercontent.com/u/11881650?s=80&v=4","followers":235,"publicRepos":351,"location":"Yerevan, Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":24,"id":"MDQ6VXNlcjM0MTgwMQ==","login":"nightwing","name":"Harutyun Amirjanyan","url":"https://github.com/nightwing","avatarUrl":"https://avatars.githubusercontent.com/u/341801?s=80&v=4","followers":235,"publicRepos":69,"location":"Yerevan, Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":25,"id":"MDQ6VXNlcjQ2NzE4Mw==","login":"armdev","name":"Armen","url":"https://github.com/armdev","avatarUrl":"https://avatars.githubusercontent.com/u/467183?s=80&v=4","followers":227,"publicRepos":423,"location":"Armenia, Yerevan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
-  {"rank":26,"id":"MDQ6VXNlcjE3ODE1MDY=","login":"NarHakobyan","name":"Narek Hakobyan","url":"https://github.com/NarHakobyan","avatarUrl":"https://avatars.githubusercontent.com/u/1781506?s=80&v=4","followers":226,"publicRepos":77,"location":"Armenia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
+  {"rank":26,"id":"MDQ6VXNlcjE3ODE1MDY=","login":"NarHakobyan","name":"Narek Hakobyan","url":"https://github.com/NarHakobyan","avatarUrl":"https://avatars.githubusercontent.com/u/1781506?s=80&v=4","followers":227,"publicRepos":77,"location":"Armenia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":27,"id":"MDQ6VXNlcjMyNDIxMjAy","login":"hayrapetyansami","name":"Samvel Hayrapetyan [Sami]","url":"https://github.com/hayrapetyansami","avatarUrl":"https://avatars.githubusercontent.com/u/32421202?s=80&v=4","followers":222,"publicRepos":39,"location":"Armenian, Yerevan","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
   {"rank":28,"id":"MDQ6VXNlcjc5NzY0MjE=","login":"vah13","name":"vah_13","url":"https://github.com/vah13","avatarUrl":"https://avatars.githubusercontent.com/u/7976421?s=80&v=4","followers":206,"publicRepos":111,"location":"Armenia, Yerevan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":29,"id":"MDQ6VXNlcjUxODUzOTk2","login":"i582","name":"Petr Makhnev","url":"https://github.com/i582","avatarUrl":"https://avatars.githubusercontent.com/u/51853996?s=80&v=4","followers":205,"publicRepos":122,"location":"Yerevan, Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCprOaA","login":"merdiofriviaisherebitch","name":"Antevolt","url":"https://github.com/merdiofriviaisherebitch","avatarUrl":"https://avatars.githubusercontent.com/u/177917544?s=80&v=4","followers":7,"publicRepos":12,"location":"Armenia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"U_kgDOB2ZRXw","login":"ArturGalstyan96","name":"Artur","url":"https://github.com/ArturGalstyan96","avatarUrl":"https://avatars.githubusercontent.com/u/124146015?s=80&v=4","followers":7,"publicRepos":11,"location":"Yerevan, Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "5d95785875cf404a",
-"updatedAt": "2026-12-14T16:07:42.812Z",
+"contentHash": "dbd77720f7fadab6",
+"updatedAt": "2026-12-14T16:51:03.498Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T16:07:42.812Z"
+"generatedAt": "2026-12-14T16:51:03.498Z"
 }

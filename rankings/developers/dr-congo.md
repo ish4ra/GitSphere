@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Jomagene"><img src="https://avatars.githubusercontent.com/u/138574423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jomagene"><b>MAGENE Sem Joel</b></a><br><sub>&#64;Jomagene</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">40</td>
 <td><sub>DRC/Goma</sub></td>
 </tr>
@@ -612,31 +612,31 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/ortega-kb"><img src="https://avatars.githubusercontent.com/u/82967384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ortega-kb"><b>Ortega</b></a><br><sub>&#64;ortega-kb</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">53</td>
+<td><sub>DRC/Lubumbashi</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/ktngoykalolo"><img src="https://avatars.githubusercontent.com/u/3276588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ktngoykalolo"><b>Kevin Tshimanga Ngoy Kalolo</b></a><br><sub>&#64;ktngoykalolo</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">33</td>
 <td><sub>Kinshasa , DRC</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/thibaut-tbc-bujiriri"><img src="https://avatars.githubusercontent.com/u/166028783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thibaut-tbc-bujiriri"><b>Thibaut Tbc Bujiriri</b></a><br><sub>&#64;thibaut-tbc-bujiriri</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">19</td>
 <td><sub>goma , rd congo</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/CrihoJamesB"><img src="https://avatars.githubusercontent.com/u/199085601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrihoJamesB"><b>James Badibanga (Criho James)</b></a><br><sub>&#64;CrihoJamesB</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">14</td>
 <td><sub>DRC / Kinshasa</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/ortega-kb"><img src="https://avatars.githubusercontent.com/u/82967384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ortega-kb"><b>Ortega</b></a><br><sub>&#64;ortega-kb</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">53</td>
-<td><sub>DRC/Lubumbashi</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>

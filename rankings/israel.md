@@ -326,14 +326,14 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/jondot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jondot/awesome-devenv"><b>jondot/awesome-devenv</b></a><br><sub>A curated list of awesome tools, resources and workflow tips making an awesome development environment.</sub></td>
-<td align="right"><b>3,430</b></td>
-<td align="right">212</td>
+<td align="right"><b>3,435</b></td>
+<td align="right">213</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/snyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snyk/agent-scan"><b>snyk/agent-scan</b></a><br><sub>Security scanner for AI agents, MCP servers and agent skills.</sub></td>
-<td align="right"><b>3,338</b></td>
+<td align="right"><b>3,344</b></td>
 <td align="right">315</td>
 <td>Python</td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/shaked6540.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shaked6540/YoutubePlaylistDownloader"><b>shaked6540/YoutubePlaylistDownloader</b></a><br><sub>A tool to download whole playlists, channels or single videos from youtube and also optionally convert them to almost a…</sub></td>
-<td align="right"><b>3,220</b></td>
+<td align="right"><b>3,222</b></td>
 <td align="right">503</td>
 <td>C#</td>
 </tr>
@@ -361,15 +361,15 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/LeoNatan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeoNatan/LNPopupController"><b>LeoNatan/LNPopupController</b></a><br><sub>A framework for presenting view controllers as popups of other view controllers, much like the Apple Music and Podcasts…</sub></td>
-<td align="right"><b>3,148</b></td>
+<td align="right"><b>3,149</b></td>
 <td align="right">354</td>
 <td>Objective-C++</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/awesome-nodejs-security"><b>lirantal/awesome-nodejs-security</b></a><br><sub>Awesome Node.js Security resources</sub></td>
-<td align="right"><b>3,068</b></td>
-<td align="right">341</td>
+<td align="right"><b>3,067</b></td>
+<td align="right">342</td>
 <td>—</td>
 </tr>
 <tr>
@@ -410,8 +410,8 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/assafdori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/assafdori/bypass-mdm"><b>assafdori/bypass-mdm</b></a><br><sub>Bypass MDM Setup for MacOS, up to MacOS Golden Gate.</sub></td>
-<td align="right"><b>2,733</b></td>
-<td align="right">623</td>
+<td align="right"><b>2,736</b></td>
+<td align="right">624</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/oxsecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oxsecurity/megalinter"><b>oxsecurity/megalinter</b></a><br><sub>🦙 MegaLinter analyzes 50 languages, 22 formats, 21 tooling formats, excessive copy-pastes, spelling mistakes and secur…</sub></td>
-<td align="right"><b>2,676</b></td>
+<td align="right"><b>2,677</b></td>
 <td align="right">327</td>
 <td>Python</td>
 </tr>
@@ -452,15 +452,15 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/nirsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nirsky/react-native-size-matters"><b>nirsky/react-native-size-matters</b></a><br><sub>A lightweight, zero-dependencies, React-Native utility belt for scaling the size of your apps UI across different sized…</sub></td>
-<td align="right"><b>2,514</b></td>
+<td align="right"><b>2,515</b></td>
 <td align="right">155</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/LTX-Desktop"><b>Lightricks/LTX-Desktop</b></a><br><sub>An open-source desktop app for generating videos with LTX models</sub></td>
-<td align="right"><b>2,474</b></td>
-<td align="right">485</td>
+<td align="right"><b>2,501</b></td>
+<td align="right">489</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -488,41 +488,41 @@
 <td align="right">67</td>
 <td><img src="https://github.com/NoamB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoamB/sorcery"><b>NoamB/sorcery</b></a><br><sub>Magical authentication for Rails 3 &amp; 4</sub></td>
 <td align="right"><b>2,292</b></td>
-<td align="right">371</td>
+<td align="right">370</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/jsverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsverse/transloco"><b>jsverse/transloco</b></a><br><sub>🚀 😍 The internationalization (i18n) library for Angular</sub></td>
 <td align="right"><b>2,288</b></td>
-<td align="right">229</td>
+<td align="right">231</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/wusimpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wusimpl/AntigravityQuotaWatcher"><b>wusimpl/AntigravityQuotaWatcher</b></a><br><sub>Google Antigravity AI模型配额监控插件 (Antigravity AI Model Quota Watching)</sub></td>
-<td align="right"><b>2,273</b></td>
-<td align="right">107</td>
+<td align="right"><b>2,271</b></td>
+<td align="right">108</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/LIJI32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LIJI32/SameBoy"><b>LIJI32/SameBoy</b></a><br><sub>Game Boy and Game Boy Color emulator written in C</sub></td>
-<td align="right"><b>2,263</b></td>
-<td align="right">301</td>
+<td align="right"><b>2,266</b></td>
+<td align="right">300</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/livecycle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/livecycle/preevy"><b>livecycle/preevy</b></a><br><sub>Quickly deploy preview environments to the cloud!</sub></td>
-<td align="right"><b>2,242</b></td>
+<td align="right"><b>2,241</b></td>
 <td align="right">91</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/adirh3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adirh3/Fluent-Search"><b>adirh3/Fluent-Search</b></a><br><sub>Official repository for Fluent Search, use to report issues or ask for a new feature</sub></td>
-<td align="right"><b>2,240</b></td>
+<td align="right"><b>2,241</b></td>
 <td align="right">52</td>
 <td>C#</td>
 </tr>
@@ -536,14 +536,14 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/MordechaiHadad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MordechaiHadad/bob"><b>MordechaiHadad/bob</b></a><br><sub>A version manager for neovim</sub></td>
-<td align="right"><b>2,158</b></td>
-<td align="right">65</td>
+<td align="right"><b>2,159</b></td>
+<td align="right">66</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/itaysk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itaysk/kubectl-neat"><b>itaysk/kubectl-neat</b></a><br><sub>Clean up Kubernetes yaml and json output to make it readable</sub></td>
-<td align="right"><b>2,114</b></td>
+<td align="right"><b>2,115</b></td>
 <td align="right">135</td>
 <td>Go</td>
 </tr>

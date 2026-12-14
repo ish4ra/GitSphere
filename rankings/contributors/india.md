@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>153</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;154k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>153</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;154k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IN.json">JSON</a>
 
 </div>
 
@@ -656,9 +656,9 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/singhsanket143"><img src="https://avatars.githubusercontent.com/u/29747452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singhsanket143"><b>Sanket Singh</b></a><br><sub>&#64;singhsanket143 · 5,144 followers</sub></td>
-<td align="right"><b>320</b></td>
-<td align="right">228</td>
+<td><a href="https://github.com/singhsanket143"><img src="https://avatars.githubusercontent.com/u/29747452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singhsanket143"><b>Sanket Singh</b></a><br><sub>&#64;singhsanket143 · 5,146 followers</sub></td>
+<td align="right"><b>309</b></td>
+<td align="right">219</td>
 <td align="right">11</td>
 <td align="right">7</td>
 <td align="right">39</td>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/arunprabu"><img src="https://avatars.githubusercontent.com/u/1595559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arunprabu"><b>Arun Vijayarengan</b></a><br><sub>&#64;arunprabu · 129 followers</sub></td>
+<td><a href="https://github.com/arunprabu"><img src="https://avatars.githubusercontent.com/u/1595559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arunprabu"><b>Arun Vijayarengan</b></a><br><sub>&#64;arunprabu · 128 followers</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">199</td>
 <td align="right">15</td>
@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/garora"><img src="https://avatars.githubusercontent.com/u/966457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garora"><b>Gaurav Arora</b></a><br><sub>&#64;garora · 128 followers</sub></td>
+<td><a href="https://github.com/garora"><img src="https://avatars.githubusercontent.com/u/966457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garora"><b>Gaurav Arora</b></a><br><sub>&#64;garora · 127 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">51</td>
 <td align="right">6</td>
@@ -948,11 +948,11 @@
 | 112 | [ShashiShailaj-MSFT](https://github.com/shashishailaj) <sub>&#64;shashishailaj</sub> | **50** | 0 | 0 | 0 | 0 |
 | 113 | [M.A.ASHARAF ALI](https://github.com/ashrafali46) <sub>&#64;ashrafali46</sub> | **48** | 1 | 0 | 0 | 0 |
 | 114 | [Sakil Ansari](https://github.com/Sakil786) <sub>&#64;Sakil786</sub> | **47** | 15 | 1 | 0 | 0 |
-| 115 | [Sandip Das](https://github.com/sd031) <sub>&#64;sd031</sub> | **46** | 34 | 0 | 0 | 0 |
-| 116 | [subhahu](https://github.com/subhahu123) <sub>&#64;subhahu123</sub> | **46** | 10 | 18 | 0 | 0 |
+| 115 | [subhahu](https://github.com/subhahu123) <sub>&#64;subhahu123</sub> | **46** | 10 | 18 | 0 | 0 |
+| 116 | [Sandip Das](https://github.com/sd031) <sub>&#64;sd031</sub> | **45** | 34 | 0 | 0 | 0 |
 | 117 | [Brain Mentors Pvt Ltd.](https://github.com/brainmentorspvtltd) <sub>&#64;brainmentorspvtltd</sub> | **44** | 39 | 0 | 0 | 0 |
 | 118 | [Pratik Butani](https://github.com/pratikbutani) <sub>&#64;pratikbutani</sub> | **43** | 36 | 0 | 0 | 0 |
-| 119 | [Rajasegar Chandran](https://github.com/rajasegar) <sub>&#64;rajasegar</sub> | **40** | 12 | 2 | 7 | 4 |
+| 119 | [Rajasegar Chandran](https://github.com/rajasegar) <sub>&#64;rajasegar</sub> | **42** | 13 | 2 | 7 | 4 |
 | 120 | [Shiva Concept Solution](https://github.com/shivaconceptsolution) <sub>&#64;shivaconceptsolution</sub> | **39** | 21 | 1 | 0 | 0 |
 | 121 | [Rahul Raut](https://github.com/rahulmr) <sub>&#64;rahulmr</sub> | **35** | 19 | 1 | 0 | 2 |
 | 122 | [Sooraj](https://github.com/rsoorajs) <sub>&#64;rsoorajs</sub> | **34** | 13 | 0 | 0 | 1 |

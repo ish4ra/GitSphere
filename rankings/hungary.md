@@ -102,21 +102,21 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/drawille"><b>asciimoo/drawille</b></a><br><sub>Pixel graphics in terminal with unicode braille characters</sub></td>
-<td align="right"><b>3,259</b></td>
+<td align="right"><b>3,258</b></td>
 <td align="right">135</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/ags"><b>Aylur/ags</b></a><br><sub>Scaffolding CLI for Astal+Gnim</sub></td>
-<td align="right"><b>3,126</b></td>
+<td align="right"><b>3,125</b></td>
 <td align="right">148</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/dotfiles"><b>Aylur/dotfiles</b></a><br><sub>My personal config files</sub></td>
-<td align="right"><b>3,100</b></td>
+<td align="right"><b>3,102</b></td>
 <td align="right">136</td>
 <td>Lua</td>
 </tr>

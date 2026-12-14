@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>125</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>125</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JM.json">JSON</a>
 
 </div>
 
@@ -206,21 +206,21 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/crypto-cmd"><img src="https://avatars.githubusercontent.com/u/54287503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crypto-cmd"><b>Orville Daley</b></a><br><sub>&#64;crypto-cmd · 18 followers</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">219</td>
-<td align="right">30</td>
-<td align="right">0</td>
-<td align="right">6</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/m-oniqu3"><img src="https://avatars.githubusercontent.com/u/55692227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-oniqu3"><b>monique</b></a><br><sub>&#64;m-oniqu3 · 224 followers</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">234</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/crypto-cmd"><img src="https://avatars.githubusercontent.com/u/54287503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crypto-cmd"><b>Orville Daley</b></a><br><sub>&#64;crypto-cmd · 18 followers</sub></td>
+<td align="right"><b>253</b></td>
+<td align="right">206</td>
+<td align="right">30</td>
+<td align="right">0</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">23</td>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>109</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>109</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
 
 </div>
 
@@ -261,8 +261,8 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/Kourahoye"><img src="https://avatars.githubusercontent.com/u/150939649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kourahoye"><b>Amadou Kourahoye</b></a><br><sub>&#64;Kourahoye · 2 followers</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">77</td>
+<td align="right"><b>94</b></td>
+<td align="right">74</td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/TheRealBerete"><img src="https://avatars.githubusercontent.com/u/68072447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheRealBerete"><b>BERETE 🇬🇳❤️</b></a><br><sub>&#64;TheRealBerete · 6 followers</sub></td>
-<td align="right"><b>92</b></td>
+<td align="right"><b>93</b></td>
 <td align="right">77</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -485,7 +485,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/mamadou6c"><img src="https://avatars.githubusercontent.com/u/154639855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamadou6c"><b>Mamadou</b></a><br><sub>&#64;mamadou6c · 17 followers</sub></td>
+<td><a href="https://github.com/mamadou6c"><img src="https://avatars.githubusercontent.com/u/154639855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamadou6c"><b>Mamadou</b></a><br><sub>&#64;mamadou6c · 16 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">11</td>
 <td align="right">6</td>
@@ -1001,7 +1001,7 @@
 - **Measured:** 170 of 401 discovered developers (231 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 2 of 76 in round 2.
+- **Location discovery:** term 5 of 76 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

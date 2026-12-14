@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;59k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;59k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MG.json">JSON</a>
 
 </div>
 
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/ANDRIANALISOA-sylvere"><img src="https://avatars.githubusercontent.com/u/119260104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ANDRIANALISOA-sylvere"><b>Joséphin Sylvère</b></a><br><sub>&#64;ANDRIANALISOA-sylvere · 120 followers</sub></td>
+<td><a href="https://github.com/ANDRIANALISOA-sylvere"><img src="https://avatars.githubusercontent.com/u/119260104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ANDRIANALISOA-sylvere"><b>Joséphin Sylvère</b></a><br><sub>&#64;ANDRIANALISOA-sylvere · 118 followers</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">179</td>
 <td align="right">1</td>
@@ -450,9 +450,9 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/damadanyna"><img src="https://avatars.githubusercontent.com/u/60171474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damadanyna"><b>Dany DAMA</b></a><br><sub>&#64;damadanyna · 3 followers</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">178</td>
-<td align="right">1</td>
+<td align="right"><b>185</b></td>
+<td align="right">179</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -494,7 +494,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/AmigosKazz"><img src="https://avatars.githubusercontent.com/u/127631298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmigosKazz"><b>Kaznarah Andrinarivo</b></a><br><sub>&#64;AmigosKazz · 126 followers</sub></td>
+<td><a href="https://github.com/AmigosKazz"><img src="https://avatars.githubusercontent.com/u/127631298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmigosKazz"><b>Kaznarah Andrinarivo</b></a><br><sub>&#64;AmigosKazz · 128 followers</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">144</td>
 <td align="right">18</td>

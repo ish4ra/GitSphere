@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>93</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>93</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
 
 </div>
 
@@ -288,8 +288,8 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Moses-com"><img src="https://avatars.githubusercontent.com/u/210231108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moses-com"><b>Moses Malou Majok</b></a><br><sub>&#64;Moses-com · 1 followers</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">45</td>
+<td align="right"><b>57</b></td>
+<td align="right">46</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

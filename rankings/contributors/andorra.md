@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;99k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;99k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
 
 </div>
 
@@ -647,15 +647,6 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/ColColty"><img src="https://avatars.githubusercontent.com/u/45457264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ColColty"><b>Tomàs Forné Cappeau</b></a><br><sub>&#64;ColColty · 22 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">25</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/pauforner"><img src="https://avatars.githubusercontent.com/u/22826061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pauforner"><b>Pau</b></a><br><sub>&#64;pauforner · 1 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">20</td>
@@ -664,7 +655,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Diizer"><img src="https://avatars.githubusercontent.com/u/23100906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diizer"><b>Dmitry Zeleniak</b></a><br><sub>&#64;Diizer · 0 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">20</td>
@@ -673,13 +664,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/jgimeno"><img src="https://avatars.githubusercontent.com/u/4056757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgimeno"><b>Jonathan Gimeno</b></a><br><sub>&#64;jgimeno · 43 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">7</td>
 <td align="right">11</td>
 <td align="right">2</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/ColColty"><img src="https://avatars.githubusercontent.com/u/45457264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ColColty"><b>Tomàs Forné Cappeau</b></a><br><sub>&#64;ColColty · 22 followers</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">23</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">74</td>

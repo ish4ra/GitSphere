@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ospfranco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ospfranco/sol"><b>ospfranco/sol</b></a><br><sub>MacOS launcher &amp; command palette</sub></td>
-<td align="right"><b>3,250</b></td>
+<td align="right"><b>3,252</b></td>
 <td align="right">200</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/vitiko98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitiko98/qobuz-dl"><b>vitiko98/qobuz-dl</b></a><br><sub>A complete Lossless and Hi-Res music downloader for Qobuz</sub></td>
-<td align="right"><b>2,440</b></td>
+<td align="right"><b>2,442</b></td>
 <td align="right">320</td>
 <td>Python</td>
 </tr>

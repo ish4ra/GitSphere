@@ -402,38 +402,38 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/ei-grad"><img src="https://avatars.githubusercontent.com/u/78607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ei-grad"><b>Andrew Grigorev</b></a><br><sub>&#64;ei-grad</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">270</td>
+<td><sub>Limassol, Cyprus</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/coldfumonkeh"><img src="https://avatars.githubusercontent.com/u/362251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coldfumonkeh"><b>Matt Gifford</b></a><br><sub>&#64;coldfumonkeh</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">113</td>
 <td><sub>Nicosia, Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/Suvitruf"><img src="https://avatars.githubusercontent.com/u/1946939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Suvitruf"><b>Andrei Apanasik</b></a><br><sub>&#64;Suvitruf</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">87</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
-<td><a href="https://github.com/ei-grad"><img src="https://avatars.githubusercontent.com/u/78607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ei-grad"><b>Andrew Grigorev</b></a><br><sub>&#64;ei-grad</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">270</td>
-<td><sub>Limassol, Cyprus</sub></td>
-</tr>
-<tr>
 <td align="right">58</td>
-<td><a href="https://github.com/kourouklides"><img src="https://avatars.githubusercontent.com/u/3631407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kourouklides"><b>Ioannis Kourouklides</b></a><br><sub>&#64;kourouklides</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">141</td>
-<td><sub>Limassol, Cyprus</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/VISTALL"><img src="https://avatars.githubusercontent.com/u/542934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VISTALL"><b>Valery Semenchuk</b></a><br><sub>&#64;VISTALL</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">59</td>
 <td><sub>Cyprus</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/kourouklides"><img src="https://avatars.githubusercontent.com/u/3631407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kourouklides"><b>Ioannis Kourouklides</b></a><br><sub>&#64;kourouklides</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">141</td>
+<td><sub>Limassol, Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,366 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,388 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
 
 </div>
 
@@ -530,19 +530,19 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/dorji-dev"><img src="https://avatars.githubusercontent.com/u/139944071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dorji-dev"><b>Dorji Tshering</b></a><br><sub>&#64;dorji-dev · 11 followers</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">26</td>
-<td align="right">0</td>
+<td><a href="https://github.com/CoderKinley"><img src="https://avatars.githubusercontent.com/u/87054251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoderKinley"><b>Kinley Penjor</b></a><br><sub>&#64;CoderKinley · 10 followers</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">15</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/CoderKinley"><img src="https://avatars.githubusercontent.com/u/87054251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoderKinley"><b>Kinley Penjor</b></a><br><sub>&#64;CoderKinley · 10 followers</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">15</td>
-<td align="right">5</td>
+<td><a href="https://github.com/dorji-dev"><img src="https://avatars.githubusercontent.com/u/139944071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dorji-dev"><b>Dorji Tshering</b></a><br><sub>&#64;dorji-dev · 11 followers</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">24</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

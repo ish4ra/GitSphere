@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>139</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>139</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BI.json">JSON</a>
 
 </div>
 
@@ -629,18 +629,18 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/djdan123"><img src="https://avatars.githubusercontent.com/u/187588208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djdan123"><b>Daniel Matondo Lenzo</b></a><br><sub>&#64;djdan123 · 3 followers</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">19</td>
+<td><a href="https://github.com/Aarondiho"><img src="https://avatars.githubusercontent.com/u/83190021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aarondiho"><b>Aaron Ndihokubwayo</b></a><br><sub>&#64;Aarondiho · 1 followers</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/Aarondiho"><img src="https://avatars.githubusercontent.com/u/83190021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aarondiho"><b>Aaron Ndihokubwayo</b></a><br><sub>&#64;Aarondiho · 1 followers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">22</td>
+<td><a href="https://github.com/djdan123"><img src="https://avatars.githubusercontent.com/u/187588208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djdan123"><b>Daniel Matondo Lenzo</b></a><br><sub>&#64;djdan123 · 3 followers</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

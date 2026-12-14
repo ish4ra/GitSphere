@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>51</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>51</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PF.json">JSON</a>
 
 </div>
 
@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/N1coc4colA"><img src="https://avatars.githubusercontent.com/u/50690360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N1coc4colA"><b>N1coc4colA</b></a><br><sub>&#64;N1coc4colA · 21 followers</sub></td>
+<td><a href="https://github.com/N1coc4colA"><img src="https://avatars.githubusercontent.com/u/50690360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N1coc4colA"><b>N1coc4colA</b></a><br><sub>&#64;N1coc4colA · 20 followers</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">332</td>
 <td align="right">19</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/bakayaro84"><img src="https://avatars.githubusercontent.com/u/210760101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakayaro84"><b>Gustave Ruahe</b></a><br><sub>&#64;bakayaro84 · 4 followers</sub></td>
+<td><a href="https://github.com/bakayaro84"><img src="https://avatars.githubusercontent.com/u/210760101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakayaro84"><b>Gustave Ruahe</b></a><br><sub>&#64;bakayaro84 · 3 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td align="right">0</td>

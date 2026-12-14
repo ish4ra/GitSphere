@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>181</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;315k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>181</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;315k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CZ.json">JSON</a>
 
 </div>
 
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Kobzol"><img src="https://avatars.githubusercontent.com/u/4539057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kobzol"><b>Jakub Beránek</b></a><br><sub>&#64;Kobzol · 1,147 followers</sub></td>
+<td><a href="https://github.com/Kobzol"><img src="https://avatars.githubusercontent.com/u/4539057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kobzol"><b>Jakub Beránek</b></a><br><sub>&#64;Kobzol · 1,146 followers</sub></td>
 <td align="right"><b>6,685</b></td>
 <td align="right">3,968</td>
 <td align="right">1,736</td>
@@ -171,20 +171,20 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/char0n"><img src="https://avatars.githubusercontent.com/u/193286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/char0n"><b>Vladimír Gorej</b></a><br><sub>&#64;char0n · 269 followers</sub></td>
-<td align="right"><b>5,270</b></td>
-<td align="right">2,378</td>
-<td align="right">863</td>
-<td align="right">1,502</td>
-<td align="right">521</td>
+<td align="right"><b>5,613</b></td>
+<td align="right">2,539</td>
+<td align="right">921</td>
+<td align="right">1,527</td>
+<td align="right">620</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/ducha-aiki"><img src="https://avatars.githubusercontent.com/u/4803565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ducha-aiki"><b>Dmytro Mishkin</b></a><br><sub>&#64;ducha-aiki · 903 followers</sub></td>
-<td align="right"><b>4,767</b></td>
-<td align="right">1,714</td>
-<td align="right">667</td>
-<td align="right">1,375</td>
-<td align="right">1,007</td>
+<td align="right"><b>4,971</b></td>
+<td align="right">1,777</td>
+<td align="right">721</td>
+<td align="right">1,442</td>
+<td align="right">1,026</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -665,7 +665,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/t184256"><img src="https://avatars.githubusercontent.com/u/5991987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t184256"><b>Alexander Sosedkin</b></a><br><sub>&#64;t184256 · 128 followers</sub></td>
+<td><a href="https://github.com/t184256"><img src="https://avatars.githubusercontent.com/u/5991987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t184256"><b>Alexander Sosedkin</b></a><br><sub>&#64;t184256 · 127 followers</sub></td>
 <td align="right"><b>785</b></td>
 <td align="right">721</td>
 <td align="right">15</td>
@@ -747,11 +747,11 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/jsafrane"><img src="https://avatars.githubusercontent.com/u/1745006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsafrane"><b>Jan Šafránek</b></a><br><sub>&#64;jsafrane · 154 followers</sub></td>
-<td align="right"><b>668</b></td>
-<td align="right">250</td>
-<td align="right">232</td>
-<td align="right">167</td>
-<td align="right">10</td>
+<td align="right"><b>674</b></td>
+<td align="right">245</td>
+<td align="right">239</td>
+<td align="right">171</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/zroubalik"><img src="https://avatars.githubusercontent.com/u/726523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zroubalik"><b>Zbynek Roubalik</b></a><br><sub>&#64;zroubalik · 129 followers</sub></td>
+<td><a href="https://github.com/zroubalik"><img src="https://avatars.githubusercontent.com/u/726523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zroubalik"><b>Zbynek Roubalik</b></a><br><sub>&#64;zroubalik · 128 followers</sub></td>
 <td align="right"><b>599</b></td>
 <td align="right">158</td>
 <td align="right">132</td>
@@ -1045,8 +1045,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Jirka Borovec](https://github.com/Borda) <sub>&#64;Borda</sub> | **2,128** | #7 |
 | 🥈 | [Amaury Levé](https://github.com/Evangelink) <sub>&#64;Evangelink</sub> | **1,933** | #9 |
-| 🥉 | [Vladimír Gorej](https://github.com/char0n) <sub>&#64;char0n</sub> | **1,502** | #17 |
-| 4 | [Dmytro Mishkin](https://github.com/ducha-aiki) <sub>&#64;ducha-aiki</sub> | **1,375** | #18 |
+| 🥉 | [Vladimír Gorej](https://github.com/char0n) <sub>&#64;char0n</sub> | **1,527** | #17 |
+| 4 | [Dmytro Mishkin](https://github.com/ducha-aiki) <sub>&#64;ducha-aiki</sub> | **1,442** | #18 |
 | 5 | [Jakub Beránek](https://github.com/Kobzol) <sub>&#64;Kobzol</sub> | **862** | #15 |
 | 6 | [Martin Zikmund](https://github.com/MartinZikmund) <sub>&#64;MartinZikmund</sub> | **858** | #3 |
 | 7 | [Jakub Scholz](https://github.com/scholzj) <sub>&#64;scholzj</sub> | **857** | #34 |
@@ -1065,11 +1065,11 @@
 | 🥈 | [Peter Lemenkov](https://github.com/lemenkov) <sub>&#64;lemenkov</sub> | **1,512** | #8 |
 | 🥉 | [Ludovit Scholtz](https://github.com/scholtz) <sub>&#64;scholtz</sub> | **1,449** | #13 |
 | 4 | [Jiri Pechanec](https://github.com/jpechane) <sub>&#64;jpechane</sub> | **1,444** | #29 |
-| 5 | [Dmytro Mishkin](https://github.com/ducha-aiki) <sub>&#64;ducha-aiki</sub> | **1,007** | #18 |
+| 5 | [Dmytro Mishkin](https://github.com/ducha-aiki) <sub>&#64;ducha-aiki</sub> | **1,026** | #18 |
 | 6 | [Otavio Rodolfo Piske](https://github.com/orpiske) <sub>&#64;orpiske</sub> | **996** | #14 |
 | 7 | [Tomas Korcak](https://github.com/korczis) <sub>&#64;korczis</sub> | **991** | #1 |
 | 8 | [Amaury Levé](https://github.com/Evangelink) <sub>&#64;Evangelink</sub> | **714** | #9 |
-| 9 | [Vladimír Gorej](https://github.com/char0n) <sub>&#64;char0n</sub> | **521** | #17 |
+| 9 | [Vladimír Gorej](https://github.com/char0n) <sub>&#64;char0n</sub> | **620** | #17 |
 | 10 | [Jakub Jareš](https://github.com/nohwnd) <sub>&#64;nohwnd</sub> | **477** | #26 |
 
 </details>
@@ -1078,7 +1078,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 183 of 1,556 discovered developers (1,373 awaiting measurement).
+- **Measured:** 183 of 1,574 discovered developers (1,391 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 1.

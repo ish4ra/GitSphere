@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/x4nth055.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x4nth055/pythoncode-tutorials"><b>x4nth055/pythoncode-tutorials</b></a><br><sub>The Python Code Tutorials</sub></td>
-<td align="right"><b>3,001</b></td>
+<td align="right"><b>3,002</b></td>
 <td align="right">1,971</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Younesfdj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Younesfdj/gitfut"><b>Younesfdj/gitfut</b></a><br><sub>Your GitHub stats, turned into a World-Cup-style player card</sub></td>
-<td align="right"><b>2,700</b></td>
+<td align="right"><b>2,699</b></td>
 <td align="right">146</td>
 <td>TypeScript</td>
 </tr>
@@ -766,7 +766,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 150 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

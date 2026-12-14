@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;48k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;48k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KW.json">JSON</a>
 
 </div>
 
@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/alsheha88"><img src="https://avatars.githubusercontent.com/u/141620639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alsheha88"><b>Abdulaziz Alsheehah</b></a><br><sub>&#64;alsheha88 · 2 followers</sub></td>
-<td align="right"><b>385</b></td>
-<td align="right">360</td>
+<td align="right"><b>453</b></td>
+<td align="right">430</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -233,15 +233,6 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/mrdasdeveloper"><img src="https://avatars.githubusercontent.com/u/216001794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrdasdeveloper"><b>Ramesh Kumar Das</b></a><br><sub>&#64;mrdasdeveloper · 3 followers</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">169</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/AlanBennyOfficial"><img src="https://avatars.githubusercontent.com/u/148381987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlanBennyOfficial"><b>Alan Benny</b></a><br><sub>&#64;AlanBennyOfficial · 85 followers</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">174</td>
@@ -250,11 +241,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Moslemjaw"><img src="https://avatars.githubusercontent.com/u/159564383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moslemjaw"><b>Moslem Jawich</b></a><br><sub>&#64;Moslemjaw · 4 followers</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">162</td>
 <td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/mrdasdeveloper"><img src="https://avatars.githubusercontent.com/u/216001794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrdasdeveloper"><b>Ramesh Kumar Das</b></a><br><sub>&#64;mrdasdeveloper · 3 followers</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">142</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

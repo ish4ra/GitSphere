@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;231k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;232k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NG.json">JSON</a>
 
 </div>
 
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/JesseJohn7"><img src="https://avatars.githubusercontent.com/u/143970775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JesseJohn7"><b>Billionaire Dev</b></a><br><sub>&#64;JesseJohn7 · 149 followers</sub></td>
-<td align="right"><b>1,613</b></td>
-<td align="right">1,428</td>
+<td align="right"><b>1,645</b></td>
+<td align="right">1,461</td>
 <td align="right">89</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -260,6 +260,15 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/elcharitas"><img src="https://avatars.githubusercontent.com/u/30146982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elcharitas"><b>Jonathan Irhodia</b></a><br><sub>&#64;elcharitas · 102 followers</sub></td>
+<td align="right"><b>931</b></td>
+<td align="right">723</td>
+<td align="right">126</td>
+<td align="right">51</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/iyanuloluwa-Miracle"><img src="https://avatars.githubusercontent.com/u/88966134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iyanuloluwa-Miracle"><b>Dina Iyanuloluwa</b></a><br><sub>&#64;iyanuloluwa-Miracle · 122 followers</sub></td>
 <td align="right"><b>892</b></td>
 <td align="right">703</td>
@@ -268,22 +277,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/habibthadev"><img src="https://avatars.githubusercontent.com/u/109099706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibthadev"><b>Habib Opeyemi Adebayo</b></a><br><sub>&#64;habibthadev · 200 followers</sub></td>
 <td align="right"><b>891</b></td>
 <td align="right">837</td>
 <td align="right">8</td>
 <td align="right">4</td>
 <td align="right">9</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/elcharitas"><img src="https://avatars.githubusercontent.com/u/30146982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elcharitas"><b>Jonathan Irhodia</b></a><br><sub>&#64;elcharitas · 103 followers</sub></td>
-<td align="right"><b>888</b></td>
-<td align="right">680</td>
-<td align="right">119</td>
-<td align="right">57</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/BolajiAyodeji"><img src="https://avatars.githubusercontent.com/u/30334776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BolajiAyodeji"><b>Bolaji Ayodeji</b></a><br><sub>&#64;BolajiAyodeji · 1,578 followers</sub></td>
+<td><a href="https://github.com/BolajiAyodeji"><img src="https://avatars.githubusercontent.com/u/30334776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BolajiAyodeji"><b>Bolaji Ayodeji</b></a><br><sub>&#64;BolajiAyodeji · 1,579 followers</sub></td>
 <td align="right"><b>553</b></td>
 <td align="right">442</td>
 <td align="right">42</td>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/Emzzy241"><img src="https://avatars.githubusercontent.com/u/87890470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emzzy241"><b>Emmanuel Oluwole Mojiboye</b></a><br><sub>&#64;Emzzy241 · 123 followers</sub></td>
+<td><a href="https://github.com/Emzzy241"><img src="https://avatars.githubusercontent.com/u/87890470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emzzy241"><b>Emmanuel Oluwole Mojiboye</b></a><br><sub>&#64;Emzzy241 · 124 followers</sub></td>
 <td align="right"><b>537</b></td>
 <td align="right">505</td>
 <td align="right">11</td>
@@ -503,9 +503,9 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/KoxyG"><img src="https://avatars.githubusercontent.com/u/106968712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KoxyG"><b>Progress Ochuko Eyaadah</b></a><br><sub>&#64;KoxyG · 226 followers</sub></td>
-<td align="right"><b>429</b></td>
-<td align="right">303</td>
+<td><a href="https://github.com/KoxyG"><img src="https://avatars.githubusercontent.com/u/106968712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KoxyG"><b>Progress Ochuko Eyaadah</b></a><br><sub>&#64;KoxyG · 225 followers</sub></td>
+<td align="right"><b>427</b></td>
+<td align="right">301</td>
 <td align="right">109</td>
 <td align="right">3</td>
 <td align="right">3</td>
@@ -899,7 +899,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/tobisamcode"><img src="https://avatars.githubusercontent.com/u/70437868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobisamcode"><b>Tobi Adesokan</b></a><br><sub>&#64;tobisamcode · 125 followers</sub></td>
+<td><a href="https://github.com/tobisamcode"><img src="https://avatars.githubusercontent.com/u/70437868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobisamcode"><b>Tobi Adesokan</b></a><br><sub>&#64;tobisamcode · 124 followers</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">115</td>
 <td align="right">12</td>
@@ -934,11 +934,11 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Andrew Irorere](https://github.com/andreyscott) <sub>&#64;andreyscott</sub> | **116** | 97 | 5 | 0 | 0 |
-| 102 | [David Disu](https://github.com/ioedeveloper) <sub>&#64;ioedeveloper</sub> | **116** | 41 | 42 | 31 | 1 |
-| 103 | [Adaeze Ndupu](https://github.com/vermilion4) <sub>&#64;vermilion4</sub> | **111** | 89 | 11 | 0 | 0 |
-| 104 | [Tomilola Oluwafemi](https://github.com/Tomilola-ng) <sub>&#64;Tomilola-ng</sub> | **109** | 95 | 2 | 0 | 0 |
-| 105 | [Daniel Mabadeje](https://github.com/DanielMabadeje) <sub>&#64;DanielMabadeje</sub> | **107** | 95 | 3 | 0 | 0 |
+| 101 | [Daniel Mabadeje](https://github.com/DanielMabadeje) <sub>&#64;DanielMabadeje</sub> | **117** | 104 | 3 | 0 | 0 |
+| 102 | [Andrew Irorere](https://github.com/andreyscott) <sub>&#64;andreyscott</sub> | **116** | 97 | 5 | 0 | 0 |
+| 103 | [David Disu](https://github.com/ioedeveloper) <sub>&#64;ioedeveloper</sub> | **116** | 41 | 42 | 31 | 1 |
+| 104 | [Adaeze Ndupu](https://github.com/vermilion4) <sub>&#64;vermilion4</sub> | **111** | 89 | 11 | 0 | 0 |
+| 105 | [Tomilola Oluwafemi](https://github.com/Tomilola-ng) <sub>&#64;Tomilola-ng</sub> | **109** | 95 | 2 | 0 | 0 |
 | 106 | [Bright Robert](https://github.com/guruskid) <sub>&#64;guruskid</sub> | **96** | 93 | 0 | 0 | 0 |
 | 107 | [Noble Osinachi](https://github.com/NobleOsinachi) <sub>&#64;NobleOsinachi</sub> | **95** | 88 | 2 | 0 | 0 |
 | 108 | [Esther Uzoma Ogbu](https://github.com/OgbuEsther) <sub>&#64;OgbuEsther</sub> | **92** | 66 | 10 | 0 | 0 |
@@ -1019,7 +1019,7 @@
 | 6 | [ALIPHATIC D. فؤاد](https://github.com/ALIPHATICHYD) <sub>&#64;ALIPHATICHYD</sub> | **114** | #12 |
 | 7 | [Abiola Ibrahim](https://github.com/abiosoft) <sub>&#64;abiosoft</sub> | **66** | #32 |
 | 8 | [Tobiloba Adedeji 🦀](https://github.com/tobySolutions) <sub>&#64;tobySolutions</sub> | **61** | #36 |
-| 9 | [Jonathan Irhodia](https://github.com/elcharitas) <sub>&#64;elcharitas</sub> | **57** | #29 |
+| 9 | [Jonathan Irhodia](https://github.com/elcharitas) <sub>&#64;elcharitas</sub> | **51** | #27 |
 | 10 | [Somtochi Onyekwere](https://github.com/somtochiama) <sub>&#64;somtochiama</sub> | **41** | #67 |
 
 </details>

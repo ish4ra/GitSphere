@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/CleoMenezesJr"><img src="https://avatars.githubusercontent.com/u/54215258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CleoMenezesJr"><b>Cleo Menezes Jr.</b></a><br><sub>&#64;CleoMenezesJr</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>208</b></td>
 <td align="right">86</td>
 <td><sub>Viña del mar - Chile</sub></td>
 </tr>
@@ -759,11 +759,11 @@
 | 125 | [Derek Corcoran Barrios](https://github.com/derek-corcoran-barrios) <sub>&#64;derek-corcoran-barrios</sub> | **131** | 175 | <sub>Punta Arenas, Chile</sub> |
 | 126 | [Leslie Herrera - Dereemii](https://github.com/Dereemii) <sub>&#64;Dereemii</sub> | **131** | 162 | <sub>Santiago de Chile</sub> |
 | 127 | [Sebastián Vidal Aedo](https://github.com/sebavidal10) <sub>&#64;sebavidal10</sub> | **131** | 59 | <sub>Chile</sub> |
-| 128 | [Patricio Rojas](https://github.com/appwebd) <sub>&#64;appwebd</sub> | **130** | 15 | <sub>Chile</sub> |
-| 129 | [Samuel](https://github.com/hollowstrawberry) <sub>&#64;hollowstrawberry</sub> | **129** | 41 | <sub>Chile</sub> |
-| 130 | [Alvaro Maurelia](https://github.com/amaurelia) <sub>&#64;amaurelia</sub> | **129** | 23 | <sub>Chile</sub> |
-| 131 | [Blanca Pérez](https://github.com/iamblancaperez) <sub>&#64;iamblancaperez</sub> | **127** | 39 | <sub>Santiago, Chile</sub> |
-| 132 | [José Cañete](https://github.com/josecannete) <sub>&#64;josecannete</sub> | **127** | 31 | <sub>Santiago, Chile</sub> |
+| 128 | [Samuel](https://github.com/hollowstrawberry) <sub>&#64;hollowstrawberry</sub> | **129** | 41 | <sub>Chile</sub> |
+| 129 | [Alvaro Maurelia](https://github.com/amaurelia) <sub>&#64;amaurelia</sub> | **129** | 23 | <sub>Chile</sub> |
+| 130 | [Blanca Pérez](https://github.com/iamblancaperez) <sub>&#64;iamblancaperez</sub> | **127** | 39 | <sub>Santiago, Chile</sub> |
+| 131 | [José Cañete](https://github.com/josecannete) <sub>&#64;josecannete</sub> | **127** | 31 | <sub>Santiago, Chile</sub> |
+| 132 | [Patricio Rojas](https://github.com/appwebd) <sub>&#64;appwebd</sub> | **126** | 15 | <sub>Chile</sub> |
 | 133 | [Juan Ignacio Donoso](https://github.com/blackjid) <sub>&#64;blackjid</sub> | **123** | 149 | <sub>Santiago, Chile</sub> |
 | 134 | [Jose Antonio Castro](https://github.com/Baelfire18) <sub>&#64;Baelfire18</sub> | **123** | 44 | <sub>Santiago, Chile</sub> |
 | 135 | [Darkonnen](https://github.com/darkonnen-10101) <sub>&#64;darkonnen-10101</sub> | **122** | 179 | <sub>Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,313 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 1,391 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

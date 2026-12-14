@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PR.json">JSON</a>
 
 </div>
 
@@ -656,6 +656,15 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/Xavier308"><img src="https://avatars.githubusercontent.com/u/43318400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xavier308"><b>Xavier J. Cruz</b></a><br><sub>&#64;Xavier308 · 55 followers</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">13</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/AlejandroJFR"><img src="https://avatars.githubusercontent.com/u/69770289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlejandroJFR"><b>Alejandro J Figueroa Ramírez</b></a><br><sub>&#64;AlejandroJFR · 2 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">13</td>
@@ -664,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/SolAZDev"><img src="https://avatars.githubusercontent.com/u/6070602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SolAZDev"><b>Carlos Orama</b></a><br><sub>&#64;SolAZDev · 43 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">6</td>
@@ -673,7 +682,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/FrenzyExists"><img src="https://avatars.githubusercontent.com/u/47986470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrenzyExists"><b>Detective Pikachu</b></a><br><sub>&#64;FrenzyExists · 199 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">11</td>
@@ -682,19 +691,10 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/loChris"><img src="https://avatars.githubusercontent.com/u/44450518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loChris"><b>Chris Lopez</b></a><br><sub>&#64;loChris · 3 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/Xavier308"><img src="https://avatars.githubusercontent.com/u/43318400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xavier308"><b>Xavier J. Cruz</b></a><br><sub>&#64;Xavier308 · 56 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

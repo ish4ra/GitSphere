@@ -220,16 +220,16 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/CelsoDeCarvalho"><img src="https://avatars.githubusercontent.com/u/64174170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CelsoDeCarvalho"><b>Celso Octaviano De Carvalho</b></a><br><sub>&#64;CelsoDeCarvalho</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">61</td>
+<td><a href="https://github.com/SweydManaf"><img src="https://avatars.githubusercontent.com/u/76517786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SweydManaf"><b>Sweyd Abdul Manaf</b></a><br><sub>&#64;SweydManaf</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">46</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/SweydManaf"><img src="https://avatars.githubusercontent.com/u/76517786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SweydManaf"><b>Sweyd Abdul Manaf</b></a><br><sub>&#64;SweydManaf</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">46</td>
+<td><a href="https://github.com/CelsoDeCarvalho"><img src="https://avatars.githubusercontent.com/u/64174170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CelsoDeCarvalho"><b>Celso Octaviano De Carvalho</b></a><br><sub>&#64;CelsoDeCarvalho</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">61</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>

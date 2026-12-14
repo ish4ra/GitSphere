@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VE.json">JSON</a>
 
 </div>
 
@@ -233,21 +233,21 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/KellbisJ"><img src="https://avatars.githubusercontent.com/u/106561967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KellbisJ"><b>Kellbis Salazar</b></a><br><sub>&#64;KellbisJ · 168 followers</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">193</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/AlexR1712"><img src="https://avatars.githubusercontent.com/u/8460736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexR1712"><b>Alexander J. Rodriguez D.</b></a><br><sub>&#64;AlexR1712 · 230 followers</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">150</td>
 <td align="right">22</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/KellbisJ"><img src="https://avatars.githubusercontent.com/u/106561967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KellbisJ"><b>Kellbis Salazar</b></a><br><sub>&#64;KellbisJ · 168 followers</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">176</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -459,8 +459,8 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/lalan21j"><img src="https://avatars.githubusercontent.com/u/14109534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lalan21j"><b>Luis Mata</b></a><br><sub>&#64;lalan21j · 385 followers</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">14</td>
+<td align="right"><b>18</b></td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

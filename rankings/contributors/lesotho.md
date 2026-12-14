@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LS.json">JSON</a>
 
 </div>
 
@@ -188,16 +188,16 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Mokopotsatswhany"><img src="https://avatars.githubusercontent.com/u/143176905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mokopotsatswhany"><b>Mokopotsatswhany</b></a><br><sub>&#64;Mokopotsatswhany · 1 followers</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">106</td>
+<td><a href="https://github.com/Mokopotsatswhany"><img src="https://avatars.githubusercontent.com/u/143176905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mokopotsatswhany"><b>Mokopotsatswhany</b></a><br><sub>&#64;Mokopotsatswhany · 0 followers</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">105</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/ocaes"><img src="https://avatars.githubusercontent.com/u/55317022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ocaes"><b>Tsitso Mafantiri</b></a><br><sub>&#64;ocaes · 113 followers</sub></td>
+<td><a href="https://github.com/ocaes"><img src="https://avatars.githubusercontent.com/u/55317022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ocaes"><b>Tsitso Mafantiri</b></a><br><sub>&#64;ocaes · 112 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">90</td>
 <td align="right">0</td>

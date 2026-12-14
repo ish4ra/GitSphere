@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mikkqu"><img src="https://avatars.githubusercontent.com/u/14262975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikkqu"><b>Mikhail Kalashnikov</b></a><br><sub>&#64;mikkqu</sub></td>
-<td align="right"><b>61</b></td>
+<td align="right"><b>60</b></td>
 <td align="right">5</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>

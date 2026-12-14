@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><a href="https://github.com/AlexandreMaillot"><img src="https://avatars.githubusercontent.com/u/46443562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexandreMaillot"><b>Alexandre Maillot</b></a><br><sub>&#64;AlexandreMaillot</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Saint Pierre, Réunion</sub></td>
 </tr>
 <tr>

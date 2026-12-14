@@ -276,44 +276,44 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/Edwingudfriend"><img src="https://avatars.githubusercontent.com/u/1363934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edwingudfriend"><b>&#64;EdwinPNchia</b></a><br><sub>&#64;Edwingudfriend</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">152</td>
+<td><sub>Mbeya</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/BaharaJr"><img src="https://avatars.githubusercontent.com/u/41388684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaharaJr"><b>Bennett Benedict</b></a><br><sub>&#64;BaharaJr</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">176</td>
 <td><sub>Dar Es Salaam, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><a href="https://github.com/Edwingudfriend"><img src="https://avatars.githubusercontent.com/u/1363934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edwingudfriend"><b>&#64;EdwinPNchia</b></a><br><sub>&#64;Edwingudfriend</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">150</td>
-<td><sub>Mbeya</sub></td>
+<td align="right">39</td>
+<td><a href="https://github.com/EvilmaxSec"><img src="https://avatars.githubusercontent.com/u/190258466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EvilmaxSec"><b>Evil-Maximum-Security</b></a><br><sub>&#64;EvilmaxSec</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">4</td>
+<td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/fredygerman"><img src="https://avatars.githubusercontent.com/u/26197540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredygerman"><b>Fredy Mgimba</b></a><br><sub>&#64;fredygerman</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">105</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Nyandago"><img src="https://avatars.githubusercontent.com/u/28263634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nyandago"><b>Paul Nyandago</b></a><br><sub>&#64;Nyandago</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">80</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/AuxGrep"><img src="https://avatars.githubusercontent.com/u/103135612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AuxGrep"><b>AuxGrep</b></a><br><sub>&#64;AuxGrep</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">44</td>
-<td><sub>Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/EvilmaxSec"><img src="https://avatars.githubusercontent.com/u/190258466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EvilmaxSec"><b>Evil-Maximum-Security</b></a><br><sub>&#64;EvilmaxSec</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">4</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/joshuamshana"><img src="https://avatars.githubusercontent.com/u/21006343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshuamshana"><b>Joshua Mshana</b></a><br><sub>&#64;joshuamshana</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">17</td>
 <td><sub>Mikocheni, Dar es Salaam Tanzania</sub></td>
 </tr>
@@ -1672,7 +1672,7 @@
 | Arusha | 28 | ▋ | #4 <a href="https://github.com/karimshaban01">&#64;karimshaban01</a> |
 | Dar-es-salaam | 25 | ▋ | #109 <a href="https://github.com/badger-99">&#64;badger-99</a> |
 | Dar es salaam - Tanzania | 14 | ▍ | #26 <a href="https://github.com/jackkweyunga">&#64;jackkweyunga</a> |
-| Mbeya | 14 | ▍ | #38 <a href="https://github.com/Edwingudfriend">&#64;Edwingudfriend</a> |
+| Mbeya | 14 | ▍ | #37 <a href="https://github.com/Edwingudfriend">&#64;Edwingudfriend</a> |
 | Zanzibar | 12 | ▎ | #180 <a href="https://github.com/ahmad1284">&#64;ahmad1284</a> |
 | Arusha Tanzania | 10 | ▎ | #51 <a href="https://github.com/zechtz">&#64;zechtz</a> |
 | Dodoma Tanzania | 7 | ▏ | #27 <a href="https://github.com/SamSpeedX">&#64;SamSpeedX</a> |

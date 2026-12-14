@@ -69,7 +69,7 @@
   {"rank":60,"id":"MDQ6VXNlcjEzODEz","login":"bmihelac","name":"Bojan Mihelac","url":"https://github.com/bmihelac","avatarUrl":"https://avatars.githubusercontent.com/u/13813?s=80&v=4","followers":105,"publicRepos":176,"location":"Ljubljana, Slovenija","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":61,"id":"MDQ6VXNlcjk4NjY0NQ==","login":"miharekar","name":"Miha Rekar","url":"https://github.com/miharekar","avatarUrl":"https://avatars.githubusercontent.com/u/986645?s=80&v=4","followers":104,"publicRepos":92,"location":"Ljubljana, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":62,"id":"MDQ6VXNlcjEzODA2","login":"jurecuhalev","name":"Jure Cuhalev","url":"https://github.com/jurecuhalev","avatarUrl":"https://avatars.githubusercontent.com/u/13806?s=80&v=4","followers":99,"publicRepos":146,"location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-11"},
-  {"rank":63,"id":"MDQ6VXNlcjMyMTg5NjA=","login":"matejlatin","name":"Matej Latin","url":"https://github.com/matejlatin","avatarUrl":"https://avatars.githubusercontent.com/u/3218960?s=80&v=4","followers":97,"publicRepos":6,"location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":63,"id":"MDQ6VXNlcjMyMTg5NjA=","login":"matejlatin","name":"Matej Latin","url":"https://github.com/matejlatin","avatarUrl":"https://avatars.githubusercontent.com/u/3218960?s=80&v=4","followers":97,"publicRepos":6,"location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":64,"id":"MDQ6VXNlcjYxMzU3Nzc3","login":"blaz-r","name":"Blaž Rolih","url":"https://github.com/blaz-r","avatarUrl":"https://avatars.githubusercontent.com/u/61357777?s=80&v=4","followers":94,"publicRepos":35,"location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":65,"id":"MDQ6VXNlcjYyNjcxNg==","login":"mathjazz","name":"Matjaž Horvat","url":"https://github.com/mathjazz","avatarUrl":"https://avatars.githubusercontent.com/u/626716?s=80&v=4","followers":91,"publicRepos":90,"location":"Lendava, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-10"},
   {"rank":66,"id":"MDQ6VXNlcjg3NTY0MQ==","login":"lukacu","name":"Luka Čehovin Zajc","url":"https://github.com/lukacu","avatarUrl":"https://avatars.githubusercontent.com/u/875641?s=80&v=4","followers":91,"publicRepos":65,"location":"Ljubljana, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-10"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjkyNzQyOTM=","login":"gasperthegracner","name":"Gašper Gračner","url":"https://github.com/gasperthegracner","avatarUrl":"https://avatars.githubusercontent.com/u/9274293?s=80&v=4","followers":7,"publicRepos":9,"location":"Celje, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjYzNTEy","login":"sect2k","name":"Mitja Pagon","url":"https://github.com/sect2k","avatarUrl":"https://avatars.githubusercontent.com/u/63512?s=80&v=4","followers":7,"publicRepos":9,"location":"Kranj, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "ab5ff253d2a199ee",
-"updatedAt": "2026-12-14T16:07:42.812Z",
+"contentHash": "5baba8069fc3b790",
+"updatedAt": "2026-12-14T16:51:03.498Z",
 "verifiedOn": "2026-12-09",
-"generatedAt": "2026-12-14T16:07:42.812Z"
+"generatedAt": "2026-12-14T16:51:03.498Z"
 }

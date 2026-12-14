@@ -80,22 +80,22 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/Kubomu"><img src="https://avatars.githubusercontent.com/u/145732466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kubomu"><b>IdrisK</b></a><br><sub>&#64;Kubomu</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">39</td>
-<td><sub>Dunya</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/retroskaters"><img src="https://avatars.githubusercontent.com/u/168597690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/retroskaters"><b>kasper ノ infected</b></a><br><sub>&#64;retroskaters</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">0</td>
 <td><sub>dw, spawn, or near docks</sub></td>
 </tr>
 <tr>
+<td align="right">10</td>
+<td><a href="https://github.com/Kubomu"><img src="https://avatars.githubusercontent.com/u/145732466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kubomu"><b>IdrisK</b></a><br><sub>&#64;Kubomu</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">39</td>
+<td><sub>Dunya</sub></td>
+</tr>
+<tr>
 <td align="right">11</td>
 <td><a href="https://github.com/skateshow"><img src="https://avatars.githubusercontent.com/u/188383756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skateshow"><b>skateshow</b></a><br><sub>&#64;skateshow</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">3</td>
 <td><sub>◞ osc, dw, roblox (mostly roblox tho)</sub></td>
 </tr>
@@ -129,16 +129,16 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/phr3nzy"><img src="https://avatars.githubusercontent.com/u/16164793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phr3nzy"><b>Osama Adil</b></a><br><sub>&#64;phr3nzy</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">39</td>
+<td><a href="https://github.com/Muawia24"><img src="https://avatars.githubusercontent.com/u/121751565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muawia24"><b>Ahmed Muawia</b></a><br><sub>&#64;Muawia24</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">40</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Muawia24"><img src="https://avatars.githubusercontent.com/u/121751565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muawia24"><b>Ahmed Muawia</b></a><br><sub>&#64;Muawia24</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">40</td>
+<td><a href="https://github.com/phr3nzy"><img src="https://avatars.githubusercontent.com/u/16164793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phr3nzy"><b>Osama Adil</b></a><br><sub>&#64;phr3nzy</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">39</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>

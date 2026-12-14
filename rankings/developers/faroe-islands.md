@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;695 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;694 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
 
 </div>
 
@@ -129,30 +129,30 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Theoistic"><img src="https://avatars.githubusercontent.com/u/3510805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theoistic"><b>Theodor Solbjorg</b></a><br><sub>&#64;Theoistic</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">38</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/BogiSyderbo"><img src="https://avatars.githubusercontent.com/u/113674971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BogiSyderbo"><b>Bogi</b></a><br><sub>&#64;BogiSyderbo</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td><sub>Tórshavn</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/hoegnason"><img src="https://avatars.githubusercontent.com/u/26513630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoegnason"><b>Rani Högnason Hansen</b></a><br><sub>&#64;hoegnason</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td><sub>Tórshavn</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/olavurellefsen"><img src="https://avatars.githubusercontent.com/u/2902110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olavurellefsen"><b>Olavur Ellefsen</b></a><br><sub>&#64;olavurellefsen</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">50</td>
+<td><sub>Faroe Islands</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/Theoistic"><img src="https://avatars.githubusercontent.com/u/3510805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theoistic"><b>Theodor Solbjorg</b></a><br><sub>&#64;Theoistic</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">38</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
@@ -789,7 +789,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 133 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 32 of 50 in round 1.
+- **Location discovery:** term 35 of 50 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

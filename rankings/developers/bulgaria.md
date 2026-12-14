@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov</sub></td>
-<td align="right"><b>21,442</b></td>
+<td align="right"><b>21,443</b></td>
 <td align="right">72</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/curiousily"><img src="https://avatars.githubusercontent.com/u/150327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/curiousily"><b>Venelin Valkov</b></a><br><sub>&#64;curiousily</sub></td>
-<td align="right"><b>2,010</b></td>
+<td align="right"><b>2,011</b></td>
 <td align="right">74</td>
 <td><sub>Bulgaria</sub></td>
 </tr>
@@ -791,11 +791,11 @@
 | 157 | [Bojidar Marinov](https://github.com/bojidar-bg) <sub>&#64;bojidar-bg</sub> | **124** | 56 | <sub>Bulgaria</sub> |
 | 158 | [Nikola Dimitroff](https://github.com/nikoladimitroff) <sub>&#64;nikoladimitroff</sub> | **124** | 40 | <sub>Sofia, Bulgaria</sub> |
 | 159 | [Rostislav Hristov](https://github.com/asual) <sub>&#64;asual</sub> | **124** | 11 | <sub>Sofia, Bulgaria</sub> |
-| 160 | [VITALII HORNOSTAIEV](https://github.com/gvsx741) <sub>&#64;gvsx741</sub> | **124** | 9 | <sub>Varna, Bulgaria</sub> |
-| 161 | [Ilian Iliev](https://github.com/IlianIliev) <sub>&#64;IlianIliev</sub> | **123** | 54 | <sub>Sofia, Bulgaria</sub> |
-| 162 | [Nikolay Iliev](https://github.com/NickIliev) <sub>&#64;NickIliev</sub> | **123** | 51 | <sub>Sofia, Bulgaria</sub> |
-| 163 | [Josh Harvey](https://github.com/joshmh) <sub>&#64;joshmh</sub> | **123** | 39 | <sub>Sofia, Bulgaria</sub> |
-| 164 | [Yulia Tenincheva](https://github.com/Y-LyN-10) <sub>&#64;Y-LyN-10</sub> | **123** | 33 | <sub>Kyustendil, Bulgaria</sub> |
+| 160 | [Ilian Iliev](https://github.com/IlianIliev) <sub>&#64;IlianIliev</sub> | **123** | 54 | <sub>Sofia, Bulgaria</sub> |
+| 161 | [Nikolay Iliev](https://github.com/NickIliev) <sub>&#64;NickIliev</sub> | **123** | 51 | <sub>Sofia, Bulgaria</sub> |
+| 162 | [Josh Harvey](https://github.com/joshmh) <sub>&#64;joshmh</sub> | **123** | 39 | <sub>Sofia, Bulgaria</sub> |
+| 163 | [Yulia Tenincheva](https://github.com/Y-LyN-10) <sub>&#64;Y-LyN-10</sub> | **123** | 33 | <sub>Kyustendil, Bulgaria</sub> |
+| 164 | [VITALII HORNOSTAIEV](https://github.com/gvsx741) <sub>&#64;gvsx741</sub> | **123** | 9 | <sub>Varna, Bulgaria</sub> |
 | 165 | [Hual](https://github.com/Hual) <sub>&#64;Hual</sub> | **122** | 12 | <sub>Bulgaria</sub> |
 | 166 | [Lilyana Klecharova](https://github.com/lyklecharova) <sub>&#64;lyklecharova</sub> | **121** | 54 | <sub>Plovdiv,Bulgaria</sub> |
 | 167 | [Jordan Stanchev](https://github.com/JordanStanchev) <sub>&#64;JordanStanchev</sub> | **121** | 24 | <sub>Sofia, Bulgaria</sub> |

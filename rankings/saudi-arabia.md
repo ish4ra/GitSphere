@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/orangci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangci/walls-catppuccin-mocha"><b>orangci/walls-catppuccin-mocha</b></a><br><sub>orangc&#39;s catppuccin wallpaper repository.</sub></td>
-<td align="right"><b>3,014</b></td>
+<td align="right"><b>3,018</b></td>
 <td align="right">123</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHTwitter"><b>BandarHL/BHTwitter</b></a><br><sub>Awesome tweak for Twitter</sub></td>
-<td align="right"><b>2,603</b></td>
-<td align="right">848</td>
+<td align="right"><b>2,604</b></td>
+<td align="right">849</td>
 <td>C</td>
 </tr>
 <tr>

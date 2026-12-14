@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>130</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>130</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SV.json">JSON</a>
 
 </div>
 
@@ -305,21 +305,21 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/BP202302"><img src="https://avatars.githubusercontent.com/u/141946842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BP202302"><b>Brandon Steven Barrera Portillo</b></a><br><sub>&#64;BP202302 · 0 followers</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">148</td>
+<td align="right">32</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/oicrruf"><img src="https://avatars.githubusercontent.com/u/15336350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oicrruf"><b>Víctor M. Reyes</b></a><br><sub>&#64;oicrruf · 164 followers</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">134</td>
 <td align="right">66</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/BP202302"><img src="https://avatars.githubusercontent.com/u/141946842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BP202302"><b>Brandon Steven Barrera Portillo</b></a><br><sub>&#64;BP202302 · 0 followers</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">136</td>
-<td align="right">38</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -378,8 +378,8 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/DimitriHX"><img src="https://avatars.githubusercontent.com/u/143970599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DimitriHX"><b>DimitriUnix</b></a><br><sub>&#64;DimitriHX · 0 followers</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">126</td>
+<td align="right"><b>147</b></td>
+<td align="right">125</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -783,8 +783,8 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/AN93L-969"><img src="https://avatars.githubusercontent.com/u/225835801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AN93L-969"><b>Angel Meléndez</b></a><br><sub>&#64;AN93L-969 · 0 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">29</td>
+<td align="right"><b>32</b></td>
+<td align="right">28</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 100</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 99</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite"><b>jxlarrea/kiosk-satellite</b></a><br><sub>Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the gro…</sub></td>
-<td align="right"><b>3,387</b></td>
-<td align="right">113</td>
+<td align="right"><b>3,413</b></td>
+<td align="right">112</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | TypeScript | 9 | ████▊ | 1.3k | #34 <a href="https://github.com/pedropalau/react-bnb-gallery">pedropalau/react-bnb-gallery</a> |
 | No language detected | 7 | ███▊ | 1.1k | #27 <a href="https://github.com/shoniisrael/Platzi-Tests">shoniisrael/Platzi-Tests</a> |
 | C | 6 | ███▎ | 1.5k | #14 <a href="https://github.com/AngelJumbo/lavat">AngelJumbo/lavat</a> |
-| Dart | 4 | ██▏ | 3.7k | #2 <a href="https://github.com/jxlarrea/kiosk-satellite">jxlarrea/kiosk-satellite</a> |
+| Dart | 4 | ██▏ | 3.8k | #2 <a href="https://github.com/jxlarrea/kiosk-satellite">jxlarrea/kiosk-satellite</a> |
 | Java | 4 | ██▏ | 781 | #25 <a href="https://github.com/darwin-morocho/OneCalendarView">darwin-morocho/OneCalendarView</a> |
 | C# | 3 | █▋ | 2.4k | #3 <a href="https://github.com/Carlos487/awesome-wpf">Carlos487/awesome-wpf</a> |
 | Go | 3 | █▋ | 730 | #22 <a href="https://github.com/dmgk/faker">dmgk/faker</a> |
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- 97 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

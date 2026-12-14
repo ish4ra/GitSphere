@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;813 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Kotlin &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;813 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AG.json">JSON</a>
 
 </div>
 
@@ -318,409 +318,409 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/addendum"><b>dadlian/addendum</b></a><br><sub>Composer wrapper for jsuchal/addendum PHP annotations package</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/domino"><b>dadlian/domino</b></a><br><sub>Angular-Based Antigua-Style Domino Game.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/plutus-pioneer-program-cohort-2"><b>lerontonge/plutus-pioneer-program-cohort-2</b></a><br><sub>Personal notes from the Plutus Pioneer Program (2nd cohort)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">46</td>
 <td><img src="https://github.com/1stLauxus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1stLauxus/1stLauxus"><b>1stLauxus/1stLauxus</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><img src="https://github.com/505Poly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/505Poly/PixelAttack"><b>505Poly/PixelAttack</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">48</td>
 <td><img src="https://github.com/ACT-Antigua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ACT-Antigua/agent-pn-segmentation"><b>ACT-Antigua/agent-pn-segmentation</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><img src="https://github.com/AkeemGit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AkeemGit/comp2245-project2"><b>AkeemGit/comp2245-project2</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">50</td>
 <td><img src="https://github.com/ArcherDiaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArcherDiaz/medieval-meth"><b>ArcherDiaz/medieval-meth</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">51</td>
 <td><img src="https://github.com/ArcherDiaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArcherDiaz/WelpTV"><b>ArcherDiaz/WelpTV</b></a><br><sub>WelpTV is an Antiguan project, made with the goal of bringing together the island&#39;s anime community for a a premium exp…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">52</td>
 <td><img src="https://github.com/autumnToT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autumnToT/comp3420-Final"><b>autumnToT/comp3420-Final</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">53</td>
 <td><img src="https://github.com/berkeidoiwant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berkeidoiwant/berkeidoiwant"><b>berkeidoiwant/berkeidoiwant</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">54</td>
 <td><img src="https://github.com/brandonreifer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brandonreifer/fuzzy-ears"><b>brandonreifer/fuzzy-ears</b></a><br><sub>A test Git Repo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">55</td>
 <td><img src="https://github.com/bridgbenladen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bridgbenladen/bridgbenladen"><b>bridgbenladen/bridgbenladen</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">56</td>
 <td><img src="https://github.com/BrokenHeeaart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrokenHeeaart/translate-shell"><b>BrokenHeeaart/translate-shell</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">57</td>
+<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/abbi-sven-wedding"><b>dadlian/abbi-sven-wedding</b></a><br><sub>Abbi &amp; Sven Wedding Website</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/chantico"><b>dadlian/chantico</b></a><br><sub>Wadapi Access Token Management Service</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/gretna"><b>dadlian/gretna</b></a><br><sub>Gretna is a WhatsApp ChatBot with Antiguan flair</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/league-fees"><b>dadlian/league-fees</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/mysql-client"><b>dadlian/mysql-client</b></a><br><sub>Docker image allowing remote TTY MySQL sessions through containers.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Dockerfile</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/react-mpa-shell"><b>dadlian/react-mpa-shell</b></a><br><sub>Project Structure for a ReactJS Multi-Page Application</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/wadapi"><b>dadlian/wadapi</b></a><br><sub>The Wadapi PHP API Framework.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/wadapi-dashboard"><b>dadlian/wadapi-dashboard</b></a><br><sub>An Angular Dashboard for visualising Wadapi Profiling Data</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/wadapi-framework"><b>dadlian/wadapi-framework</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/world-cup-pool"><b>dadlian/world-cup-pool</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/dariusscotland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dariusscotland/dariusscotland"><b>dariusscotland/dariusscotland</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">68</td>
 <td><img src="https://github.com/DM-Studios-268.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DM-Studios-268/top-down"><b>DM-Studios-268/top-down</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">69</td>
 <td><img src="https://github.com/fabriik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabriik/WalletKitSwift"><b>fabriik/WalletKitSwift</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Gesille.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gesille/Restaurant-Nextjs-Design"><b>Gesille/Restaurant-Nextjs-Design</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Glenville-Dixon-Jr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Glenville-Dixon-Jr/Glenville-Dixon-Jr"><b>Glenville-Dixon-Jr/Glenville-Dixon-Jr</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Ihackyala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ihackyala/cobol"><b>Ihackyala/cobol</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>COBOL</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Javonte268.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Javonte268/comp2245-lab3"><b>Javonte268/comp2245-lab3</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">74</td>
 <td><img src="https://github.com/jaySolo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaySolo/Simple-Inventory-API"><b>jaySolo/Simple-Inventory-API</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">75</td>
 <td><img src="https://github.com/jeantkg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeantkg/jeantkg"><b>jeantkg/jeantkg</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">76</td>
 <td><img src="https://github.com/johnwlearns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnwlearns/odin-recipes"><b>johnwlearns/odin-recipes</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">77</td>
 <td><img src="https://github.com/K43M1S.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/K43M1S/LinkedInDOMHunter"><b>K43M1S/LinkedInDOMHunter</b></a><br><sub>A tool to extract and analyze LinkedIn profile information directly from the browser DOM for OSINT and Red Team operati…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">78</td>
 <td><img src="https://github.com/kailasauan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kailasauan/uanohchr"><b>kailasauan/uanohchr</b></a><br><sub>UANOHCHR (United Ancient Nations Office of the High Commissioner for Human Rights)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">79</td>
 <td><img src="https://github.com/KrutkoVitaliy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KrutkoVitaliy/KrutkoVitaliy.github.io"><b>KrutkoVitaliy/KrutkoVitaliy.github.io</b></a><br><sub>Public legal documents for Stellar Abyss: Idle Orbit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">80</td>
 <td><img src="https://github.com/lam61.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lam61/Colmar_Academy"><b>lam61/Colmar&#95;Academy</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Lands-of-clans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lands-of-clans/Stellar-Vanity"><b>Lands-of-clans/Stellar-Vanity</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">82</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/BashScriptProgramming"><b>lerontonge/BashScriptProgramming</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">83</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/blogr-nextjs-prisma"><b>lerontonge/blogr-nextjs-prisma</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">84</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/CDEAntigua"><b>lerontonge/CDEAntigua</b></a><br><sub>An app for Booking, Chat and Notifications</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">85</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/DevOps"><b>lerontonge/DevOps</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">86</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/FCCBashQuestionnaireExercise"><b>lerontonge/FCCBashQuestionnaireExercise</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">87</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/FCCTributePage"><b>lerontonge/FCCTributePage</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">88</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/github-slideshow"><b>lerontonge/github-slideshow</b></a><br><sub>A robot powered training repository :robot:</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">89</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/gpo-employee-attendance"><b>lerontonge/gpo-employee-attendance</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">90</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/gpo-parcel-portal"><b>lerontonge/gpo-parcel-portal</b></a><br><sub>Todo App</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">91</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/gpo-project"><b>lerontonge/gpo-project</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">92</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/hps-super"><b>lerontonge/hps-super</b></a><br><sub>TradingView HPS Super oscillator with DXY vs gold relative strength.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">93</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/lerontonge"><b>lerontonge/lerontonge</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">94</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/Mission-Data-Dash"><b>lerontonge/Mission-Data-Dash</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">95</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/mof-site"><b>lerontonge/mof-site</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">96</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/mt5-journal"><b>lerontonge/mt5-journal</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">97</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/next-personal-website"><b>lerontonge/next-personal-website</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">98</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/nextjs-blog"><b>lerontonge/nextjs-blog</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">99</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/PostGresQL-project"><b>lerontonge/PostGresQL-project</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">100</td>
 <td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/PythonLearning"><b>lerontonge/PythonLearning</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/qr-code-component"><b>lerontonge/qr-code-component</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/randomquotes"><b>lerontonge/randomquotes</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/TypeScript-Learning"><b>lerontonge/TypeScript-Learning</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/TypeScriptTuts"><b>lerontonge/TypeScriptTuts</b></a><br><sub>Created with CodeSandbox</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/lerontonge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lerontonge/VS-Code-Themes"><b>lerontonge/VS-Code-Themes</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/lymplikerugirl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lymplikerugirl/lymplikerugirl"><b>lymplikerugirl/lymplikerugirl</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/MeshaMakes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MeshaMakes/Calculator"><b>MeshaMakes/Calculator</b></a><br><sub>A basic calculator built using Flutter and Dart.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/MeshaMakes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MeshaMakes/CaribayApp"><b>MeshaMakes/CaribayApp</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/MeshaMakes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MeshaMakes/Encrypter"><b>MeshaMakes/Encrypter</b></a><br><sub>A very simple java program to encrypt and decrypt messages</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/MeshaMakes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MeshaMakes/MeshaMakes"><b>MeshaMakes/MeshaMakes</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/MeshaMakes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MeshaMakes/Tasked"><b>MeshaMakes/Tasked</b></a><br><sub>A simple todo list made using flutter.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/MeshaMakes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MeshaMakes/WebHub"><b>MeshaMakes/WebHub</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Dart</td>
 </tr>
 </tbody>
 </table>
@@ -728,30 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by No language detected (28 repositories)</summary>
+<summary><b>21 languages</b> — led by No language detected (24 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 28 | ████████ | 15 | #9 <a href="https://github.com/saveourtool/benedikt">saveourtool/benedikt</a> |
-| Kotlin | 13 | ███▊ | 745 | #1 <a href="https://github.com/saveourtool/diktat">saveourtool/diktat</a> |
-| JavaScript | 12 | ███▍ | 13 | #11 <a href="https://github.com/lerontonge/Mission-Data-Dash-for-AC-ACC-AM2">lerontonge/Mission-Data-Dash-for-AC-ACC…</a> |
-| TypeScript | 10 | ██▉ | 9 | #14 <a href="https://github.com/peyssoa/cra-ts-boilerplate">peyssoa/cra-ts-boilerplate</a> |
-| Dart | 9 | ██▋ | 19 | #7 <a href="https://github.com/MeshaMakes/PenNote">MeshaMakes/PenNote</a> |
-| HTML | 7 | ██ | 0 | #45 <a href="https://github.com/505Poly/PixelAttack">505Poly/PixelAttack</a> |
-| Java | 3 | ▉ | 2 | #30 <a href="https://github.com/MeshaMakes/JotterNote">MeshaMakes/JotterNote</a> |
-| GDScript | 3 | ▉ | 1 | #42 <a href="https://github.com/TZF-365/Choya-Mark-Of-Exile-T">TZF-365/Choya-Mark-Of-Exile-T</a> |
-| Shell | 3 | ▉ | 1 | #41 <a href="https://github.com/taikigz/dotfiles">taikigz/dotfiles</a> |
+| No language detected | 24 | ████████ | 15 | #9 <a href="https://github.com/saveourtool/benedikt">saveourtool/benedikt</a> |
+| JavaScript | 15 | █████ | 13 | #11 <a href="https://github.com/lerontonge/Mission-Data-Dash-for-AC-ACC-AM2">lerontonge/Mission-Data-Dash-for-AC-ACC…</a> |
+| Kotlin | 13 | ████▍ | 745 | #1 <a href="https://github.com/saveourtool/diktat">saveourtool/diktat</a> |
+| TypeScript | 10 | ███▍ | 9 | #14 <a href="https://github.com/peyssoa/cra-ts-boilerplate">peyssoa/cra-ts-boilerplate</a> |
+| HTML | 7 | ██▍ | 0 | #47 <a href="https://github.com/505Poly/PixelAttack">505Poly/PixelAttack</a> |
+| PHP | 6 | ██ | 0 | #43 <a href="https://github.com/dadlian/addendum">dadlian/addendum</a> |
+| Dart | 5 | █▋ | 19 | #7 <a href="https://github.com/MeshaMakes/PenNote">MeshaMakes/PenNote</a> |
+| GDScript | 3 | █ | 1 | #42 <a href="https://github.com/TZF-365/Choya-Mark-Of-Exile-T">TZF-365/Choya-Mark-Of-Exile-T</a> |
+| Shell | 3 | █ | 1 | #41 <a href="https://github.com/taikigz/dotfiles">taikigz/dotfiles</a> |
+| Java | 2 | ▋ | 2 | #30 <a href="https://github.com/MeshaMakes/JotterNote">MeshaMakes/JotterNote</a> |
 | CSS | 2 | ▋ | 1 | #37 <a href="https://github.com/peyssoa/waffle">peyssoa/waffle</a> |
-| Rust | 1 | ▎ | 4 | #17 <a href="https://github.com/danausx/ffmpeg-cluster">danausx/ffmpeg-cluster</a> |
-| C | 1 | ▎ | 1 | #39 <a href="https://github.com/saveourtool/GSAC-SAVE">saveourtool/GSAC-SAVE</a> |
-| C++ | 1 | ▎ | 1 | #38 <a href="https://github.com/saveourtool/codeql-test">saveourtool/codeql-test</a> |
-| Haskell | 1 | ▎ | 1 | #28 <a href="https://github.com/lerontonge/Haskell-Practice">lerontonge/Haskell-Practice</a> |
-| C# | 1 | ▎ | 0 | #62 <a href="https://github.com/jaySolo/Simple-Inventory-API">jaySolo/Simple-Inventory-API</a> |
-| COBOL | 1 | ▎ | 0 | #60 <a href="https://github.com/Ihackyala/cobol">Ihackyala/cobol</a> |
-| PHP | 1 | ▎ | 0 | #47 <a href="https://github.com/AkeemGit/comp2245-project2">AkeemGit/comp2245-project2</a> |
-| Python | 1 | ▎ | 0 | #88 <a href="https://github.com/lerontonge/PythonLearning">lerontonge/PythonLearning</a> |
-| Svelte | 1 | ▎ | 0 | #78 <a href="https://github.com/lerontonge/gpo-parcel-portal">lerontonge/gpo-parcel-portal</a> |
-| Swift | 1 | ▎ | 0 | #57 <a href="https://github.com/fabriik/WalletKitSwift">fabriik/WalletKitSwift</a> |
+| Rust | 1 | ▍ | 4 | #17 <a href="https://github.com/danausx/ffmpeg-cluster">danausx/ffmpeg-cluster</a> |
+| C | 1 | ▍ | 1 | #39 <a href="https://github.com/saveourtool/GSAC-SAVE">saveourtool/GSAC-SAVE</a> |
+| C++ | 1 | ▍ | 1 | #38 <a href="https://github.com/saveourtool/codeql-test">saveourtool/codeql-test</a> |
+| Haskell | 1 | ▍ | 1 | #28 <a href="https://github.com/lerontonge/Haskell-Practice">lerontonge/Haskell-Practice</a> |
+| C# | 1 | ▍ | 0 | #74 <a href="https://github.com/jaySolo/Simple-Inventory-API">jaySolo/Simple-Inventory-API</a> |
+| COBOL | 1 | ▍ | 0 | #72 <a href="https://github.com/Ihackyala/cobol">Ihackyala/cobol</a> |
+| Dockerfile | 1 | ▍ | 0 | #61 <a href="https://github.com/dadlian/mysql-client">dadlian/mysql-client</a> |
+| Python | 1 | ▍ | 0 | #100 <a href="https://github.com/lerontonge/PythonLearning">lerontonge/PythonLearning</a> |
+| Svelte | 1 | ▍ | 0 | #90 <a href="https://github.com/lerontonge/gpo-parcel-portal">lerontonge/gpo-parcel-portal</a> |
+| Swift | 1 | ▍ | 0 | #69 <a href="https://github.com/fabriik/WalletKitSwift">fabriik/WalletKitSwift</a> |
 
 </details>
 
@@ -760,8 +761,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 120 attributed candidates are tracked.
-- 50 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 132 attributed candidates are tracked.
+- 49 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

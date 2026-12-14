@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/KevRojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevRojo/Dulus"><b>KevRojo/Dulus</b></a><br><sub>Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Rou…</sub></td>
-<td align="right"><b>2,389</b></td>
+<td align="right"><b>2,388</b></td>
 <td align="right">20</td>
 <td>Python</td>
 </tr>

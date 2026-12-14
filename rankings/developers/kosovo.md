@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/gashiartim"><img src="https://avatars.githubusercontent.com/u/73635267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gashiartim"><b>Artim</b></a><br><sub>&#64;gashiartim</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">27</td>
-<td><sub>Kosovo, Prishtina</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/kushtrimh"><img src="https://avatars.githubusercontent.com/u/10431227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kushtrimh"><b>Kushtrim Hajrizi</b></a><br><sub>&#64;kushtrimh</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">26</td>
 <td><sub>Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/gashiartim"><img src="https://avatars.githubusercontent.com/u/73635267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gashiartim"><b>Artim Gashi</b></a><br><sub>&#64;gashiartim</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">28</td>
+<td><sub>Kosovo, Prishtina</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>

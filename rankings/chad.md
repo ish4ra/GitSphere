@@ -668,56 +668,56 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/malachieborohoul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malachieborohoul/animated-page-challenge"><b>malachieborohoul/animated-page-challenge</b></a><br><sub>An animated UI done with only HTML and CSS without javascript.</sub></td>
+<td><img src="https://github.com/MadjiyengarAxelJoseph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadjiyengarAxelJoseph/Portfolio"><b>MadjiyengarAxelJoseph/Portfolio</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/malachieborohoul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malachieborohoul/animated-page-challenge"><b>malachieborohoul/animated-page-challenge</b></a><br><sub>An animated UI done with only HTML and CSS without javascript.</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/NecroClient.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NecroClient/Installer"><b>NecroClient/Installer</b></a><br><sub>Necro Client Mods Installer</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/NecroClient.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NecroClient/Updater"><b>NecroClient/Updater</b></a><br><sub>Necro Client Mods Updater</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/cfworker-forms"><b>RustLangES/cfworker-forms</b></a><br><sub>Forms system for RustLangES</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/rust-peru"><b>RustLangES/rust-peru</b></a><br><sub>Website de la comunidad de Rust Peru</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/SwirlLang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SwirlLang/Swirl-vscode-extension"><b>SwirlLang/Swirl-vscode-extension</b></a><br><sub>Swirl language support for vscode</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Abdelkerim516.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdelkerim516/TP-G3"><b>Abdelkerim516/TP-G3</b></a><br><sub>Travail pratique (TP) effectué pendant la formation professionnelle de 7 mois Simplon Sénégal : Mini site E-Commerce po…</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Bobsinging.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bobsinging/bonkio"><b>Bobsinging/bonkio</b></a><br><sub>easy way to play bonkio if the link is blocked</sub></td>
+<td><img src="https://github.com/Abdelkerim516.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdelkerim516/TP-G3"><b>Abdelkerim516/TP-G3</b></a><br><sub>Travail pratique (TP) effectué pendant la formation professionnelle de 7 mois Simplon Sénégal : Mini site E-Commerce po…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>HTML</td>
@@ -739,7 +739,7 @@
 | Python | 6 | ██ | 130 | #3 <a href="https://github.com/black-roland/homeassistant-microsoft-todo">black-roland/homeassistant-microsoft-to…</a> |
 | Java | 5 | █▋ | 18 | #43 <a href="https://github.com/Floppinqq/floppaHack-src-git">Floppinqq/floppaHack-src-git</a> |
 | Solidity | 4 | █▍ | 38 | #17 <a href="https://github.com/0xIntuition/intuition-beta-contracts">0xIntuition/intuition-beta-contracts</a> |
-| HTML | 4 | █▍ | 12 | #49 <a href="https://github.com/ProdigyMathGameHacking/old-prodigypnp-website">ProdigyMathGameHacking/old-prodigypnp-w…</a> |
+| HTML | 4 | █▍ | 13 | #49 <a href="https://github.com/ProdigyMathGameHacking/old-prodigypnp-website">ProdigyMathGameHacking/old-prodigypnp-w…</a> |
 | Dart | 3 | █ | 17 | #28 <a href="https://github.com/malachieborohoul/mbschool">malachieborohoul/mbschool</a> |
 | Shell | 2 | ▋ | 8 | #52 <a href="https://github.com/adoumouangnamouemmanuel/alx-system_engineering-devops">adoumouangnamouemmanuel/alx-system&#95;engi…</a> |
 | C | 2 | ▋ | 7 | #66 <a href="https://github.com/adoumouangnamouemmanuel/alx-low_level_programming">adoumouangnamouemmanuel/alx-low&#95;level&#95;p…</a> |
@@ -762,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 125 multi-repository owners are queued for expansion.
+- 121 multi-repository owners are queued for expansion.
 - **Location discovery:** term 29 of 74 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

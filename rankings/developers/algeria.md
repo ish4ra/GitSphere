@@ -759,11 +759,11 @@
 | 125 | [👩💻](https://github.com/nour060) <sub>&#64;nour060</sub> | **133** | 5 | <sub>Bejaia - Algeria</sub> |
 | 126 | [Sim sim](https://github.com/simsim-ai-2026) <sub>&#64;simsim-ai-2026</sub> | **132** | 26 | <sub>algeria</sub> |
 | 127 | [Mohamed Amine Griche](https://github.com/AM-77) <sub>&#64;AM-77</sub> | **132** | 24 | <sub>Algiers</sub> |
-| 128 | [🎀 sɪʟᴠᴇʀ ᴛᴇᴀʀs 💌](https://github.com/SW3ETRELIGI0N) <sub>&#64;SW3ETRELIGI0N</sub> | **130** | 0 | <sub>♢ Safe serv. Near or below BSD…</sub> |
-| 129 | [Mohamed Abdelhakim Hacine](https://github.com/mohamed00736) <sub>&#64;mohamed00736</sub> | **129** | 84 | <sub>Algiers</sub> |
-| 130 | [Oussama Bouchikhi](https://github.com/oussamabouchikhi) <sub>&#64;oussamabouchikhi</sub> | **129** | 79 | <sub>Oran, Algeria</sub> |
-| 131 | [Lylia Nezli](https://github.com/nezlicodes) <sub>&#64;nezlicodes</sub> | **129** | 49 | <sub>Algiers, Algeria</sub> |
-| 132 | [Mohamed Benabdelghani](https://github.com/MOHAMEDB999) <sub>&#64;MOHAMEDB999</sub> | **126** | 14 | <sub>Bab Ezzouar, Algiers 🇩🇿</sub> |
+| 128 | [Mohamed Abdelhakim Hacine](https://github.com/mohamed00736) <sub>&#64;mohamed00736</sub> | **129** | 84 | <sub>Algiers</sub> |
+| 129 | [Oussama Bouchikhi](https://github.com/oussamabouchikhi) <sub>&#64;oussamabouchikhi</sub> | **129** | 79 | <sub>Oran, Algeria</sub> |
+| 130 | [Lylia Nezli](https://github.com/nezlicodes) <sub>&#64;nezlicodes</sub> | **129** | 49 | <sub>Algiers, Algeria</sub> |
+| 131 | [🎀 sɪʟᴠᴇʀ ᴛᴇᴀʀs 💌](https://github.com/SW3ETRELIGI0N) <sub>&#64;SW3ETRELIGI0N</sub> | **129** | 0 | <sub>♢ Safe serv. Near or below BSD…</sub> |
+| 132 | [Mohamed Benabdelghani](https://github.com/MOHAMEDB999) <sub>&#64;MOHAMEDB999</sub> | **125** | 14 | <sub>Bab Ezzouar, Algiers 🇩🇿</sub> |
 | 133 | [Abdennacer](https://github.com/Abdennacerbld) <sub>&#64;Abdennacerbld</sub> | **125** | 7 | <sub>Algerie</sub> |
 | 134 | [abdallah bouhannache](https://github.com/abdallahbouhannache) <sub>&#64;abdallahbouhannache</sub> | **123** | 173 | <sub>algeria</sub> |
 | 135 | [mouadh bali](https://github.com/balimou) <sub>&#64;balimou</sub> | **122** | 7 | <sub>EL OUED, Algeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 1,402 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

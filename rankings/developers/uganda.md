@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ConradPB"><img src="https://avatars.githubusercontent.com/u/6654866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ConradPB"><b>Conrad P.B</b></a><br><sub>&#64;ConradPB</sub></td>
-<td align="right"><b>540</b></td>
+<td align="right"><b>539</b></td>
 <td align="right">56</td>
 <td><sub>Kampala</sub></td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/Absolomjr"><img src="https://avatars.githubusercontent.com/u/145746728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Absolomjr"><b>Absolom Orianga</b></a><br><sub>&#64;Absolomjr</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>109</b></td>
 <td align="right">55</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>

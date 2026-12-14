@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KH.json">JSON</a>
 
 </div>
 
@@ -783,7 +783,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/kong-nike"><img src="https://avatars.githubusercontent.com/u/186130184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kong-nike"><b>Lean&#95;sokkong</b></a><br><sub>&#64;kong-nike · 0 followers</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">60</td>
 <td align="right">3</td>
 <td align="right">0</td>

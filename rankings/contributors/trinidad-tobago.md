@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>98</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>98</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
 
 </div>
 
@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/renniemaharaj"><img src="https://avatars.githubusercontent.com/u/13787979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renniemaharaj"><b>Rennie Maharaj</b></a><br><sub>&#64;renniemaharaj · 4 followers</sub></td>
-<td align="right"><b>1,258</b></td>
-<td align="right">1,234</td>
-<td align="right">10</td>
+<td align="right"><b>1,267</b></td>
+<td align="right">1,245</td>
+<td align="right">8</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -315,8 +315,8 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/edgeboy47"><img src="https://avatars.githubusercontent.com/u/33768936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edgeboy47"><b>Darrion Mills</b></a><br><sub>&#64;edgeboy47 · 4 followers</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">112</td>
+<td align="right"><b>104</b></td>
+<td align="right">98</td>
 <td align="right">3</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -585,8 +585,8 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/heagandev"><img src="https://avatars.githubusercontent.com/u/76776249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heagandev"><b>Heagan</b></a><br><sub>&#64;heagandev · 10 followers</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">18</td>
+<td align="right"><b>25</b></td>
+<td align="right">19</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -692,6 +692,15 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/dillonr93"><img src="https://avatars.githubusercontent.com/u/133104851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dillonr93"><b>Dillon Ramadhar</b></a><br><sub>&#64;dillonr93 · 1 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/kmn5409"><img src="https://avatars.githubusercontent.com/u/27737729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmn5409"><b>Keanu Nichols</b></a><br><sub>&#64;kmn5409 · 43 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -700,7 +709,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/aaronbesson"><img src="https://avatars.githubusercontent.com/u/13420186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaronbesson"><b>AaronB</b></a><br><sub>&#64;aaronbesson · 23 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/dwayneheadley8"><img src="https://avatars.githubusercontent.com/u/179047713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwayneheadley8"><b>dwayne headley</b></a><br><sub>&#64;dwayneheadley8 · 13 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
@@ -718,20 +727,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/nisegami"><img src="https://avatars.githubusercontent.com/u/2251723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nisegami"><b>Arshad Hosein</b></a><br><sub>&#64;nisegami · 18 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/dillonr93"><img src="https://avatars.githubusercontent.com/u/133104851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dillonr93"><b>Dillon Ramadhar</b></a><br><sub>&#64;dillonr93 · 1 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

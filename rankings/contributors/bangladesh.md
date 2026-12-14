@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;89k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;89k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BD.json">JSON</a>
 
 </div>
 
@@ -207,9 +207,9 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/ismailjosim"><img src="https://avatars.githubusercontent.com/u/75038630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismailjosim"><b>Md. Jasim</b></a><br><sub>&#64;ismailjosim · 236 followers</sub></td>
-<td align="right"><b>1,043</b></td>
-<td align="right">972</td>
-<td align="right">39</td>
+<td align="right"><b>1,044</b></td>
+<td align="right">970</td>
+<td align="right">42</td>
 <td align="right">2</td>
 <td align="right">0</td>
 </tr>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/dhrupo"><img src="https://avatars.githubusercontent.com/u/46154646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhrupo"><b>Dhrupo</b></a><br><sub>&#64;dhrupo · 130 followers</sub></td>
+<td><a href="https://github.com/dhrupo"><img src="https://avatars.githubusercontent.com/u/46154646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhrupo"><b>Dhrupo</b></a><br><sub>&#64;dhrupo · 128 followers</sub></td>
 <td align="right"><b>1,004</b></td>
 <td align="right">690</td>
 <td align="right">182</td>
@@ -476,6 +476,15 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/raihancsegit"><img src="https://avatars.githubusercontent.com/u/32008055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raihancsegit"><b>Raihan Islam</b></a><br><sub>&#64;raihancsegit · 113 followers</sub></td>
+<td align="right"><b>489</b></td>
+<td align="right">474</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/ragibcs"><img src="https://avatars.githubusercontent.com/u/124962194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ragibcs"><b>Ragib Hasan</b></a><br><sub>&#64;ragibcs · 124 followers</sub></td>
 <td align="right"><b>483</b></td>
 <td align="right">425</td>
@@ -484,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/MuttakinHasib"><img src="https://avatars.githubusercontent.com/u/44552983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuttakinHasib"><b>Muttakin Islam Hasib</b></a><br><sub>&#64;MuttakinHasib · 114 followers</sub></td>
 <td align="right"><b>480</b></td>
 <td align="right">427</td>
@@ -493,22 +502,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/touhidcodes"><img src="https://avatars.githubusercontent.com/u/109128900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/touhidcodes"><b>Touhidur Zaman</b></a><br><sub>&#64;touhidcodes · 260 followers</sub></td>
 <td align="right"><b>454</b></td>
 <td align="right">435</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/biplobsd"><img src="https://avatars.githubusercontent.com/u/43641536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biplobsd"><b>Biplob Sutradhar</b></a><br><sub>&#64;biplobsd · 262 followers</sub></td>
-<td align="right"><b>449</b></td>
-<td align="right">420</td>
-<td align="right">17</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -530,15 +530,6 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/raihancsegit"><img src="https://avatars.githubusercontent.com/u/32008055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raihancsegit"><b>Raihan Islam</b></a><br><sub>&#64;raihancsegit · 113 followers</sub></td>
-<td align="right"><b>419</b></td>
-<td align="right">405</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/mizanmahi"><img src="https://avatars.githubusercontent.com/u/49094616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mizanmahi"><b>Mizan Mahi</b></a><br><sub>&#64;mizanmahi · 280 followers</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">352</td>
@@ -547,13 +538,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Mr-Beta-Version"><img src="https://avatars.githubusercontent.com/u/94112333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-Beta-Version"><b>Mr. Beta</b></a><br><sub>&#64;Mr-Beta-Version · 219 followers</sub></td>
 <td align="right"><b>393</b></td>
 <td align="right">349</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/biplobsd"><img src="https://avatars.githubusercontent.com/u/43641536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biplobsd"><b>Biplob Sutradhar</b></a><br><sub>&#64;biplobsd · 262 followers</sub></td>
+<td align="right"><b>369</b></td>
+<td align="right">341</td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -702,9 +702,9 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/sagar290"><img src="https://avatars.githubusercontent.com/u/7631656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagar290"><b>Sagar</b></a><br><sub>&#64;sagar290 · 102 followers</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">234</td>
-<td align="right">30</td>
+<td align="right"><b>276</b></td>
+<td align="right">227</td>
+<td align="right">31</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
@@ -737,21 +737,21 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/noorjsdivs"><img src="https://avatars.githubusercontent.com/u/104062645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noorjsdivs"><b>Noor Mohammad</b></a><br><sub>&#64;noorjsdivs · 875 followers</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">229</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/manjurulhoque"><img src="https://avatars.githubusercontent.com/u/15651792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manjurulhoque"><b>Manjurul Hoque Rumi</b></a><br><sub>&#64;manjurulhoque · 692 followers</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">237</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/noorjsdivs"><img src="https://avatars.githubusercontent.com/u/104062645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noorjsdivs"><b>Noor Mohammad</b></a><br><sub>&#64;noorjsdivs · 876 followers</sub></td>
+<td align="right"><b>248</b></td>
+<td align="right">225</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/mdhasnainali"><img src="https://avatars.githubusercontent.com/u/57712745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdhasnainali"><b>Md. Hasnain Ali</b></a><br><sub>&#64;mdhasnainali · 127 followers</sub></td>
+<td><a href="https://github.com/mdhasnainali"><img src="https://avatars.githubusercontent.com/u/57712745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdhasnainali"><b>Md. Hasnain Ali</b></a><br><sub>&#64;mdhasnainali · 126 followers</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">172</td>
 <td align="right">0</td>
@@ -991,8 +991,8 @@
 | 155 | [Shuvro&#95;baset](https://github.com/shuvro-baset) <sub>&#64;shuvro-baset</sub> | **24** | 18 | 0 | 0 | 0 |
 | 156 | [Abdur Rahman Talha](https://github.com/AbdurrahmanTalha) <sub>&#64;AbdurrahmanTalha</sub> | **14** | 1 | 12 | 0 | 0 |
 | 157 | [Nurul Ferdous](https://github.com/dynamicguy) <sub>&#64;dynamicguy</sub> | **13** | 12 | 0 | 0 | 0 |
-| 158 | [Md Rokibul Hasan](https://github.com/hasan1119) <sub>&#64;hasan1119</sub> | **13** | 11 | 0 | 0 | 0 |
-| 159 | [Md. Mahamud Hasan](https://github.com/MahamudM90) <sub>&#64;MahamudM90</sub> | **13** | 8 | 0 | 0 | 0 |
+| 158 | [Md. Mahamud Hasan](https://github.com/MahamudM90) <sub>&#64;MahamudM90</sub> | **13** | 8 | 0 | 0 | 0 |
+| 159 | [Md Rokibul Hasan](https://github.com/hasan1119) <sub>&#64;hasan1119</sub> | **12** | 10 | 0 | 0 | 0 |
 | 160 | [Md Sabbir Rahman](https://github.com/Sabbir-Rahman) <sub>&#64;Sabbir-Rahman</sub> | **11** | 7 | 0 | 0 | 0 |
 | 161 | [Rabindra Nath Nandi](https://github.com/robi56) <sub>&#64;robi56</sub> | **10** | 6 | 0 | 0 | 1 |
 | 162 | [MH RONY](https://github.com/dev-mhrony) <sub>&#64;dev-mhrony</sub> | **6** | 5 | 0 | 0 | 0 |

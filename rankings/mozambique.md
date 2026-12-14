@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/DandelionSprout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DandelionSprout/adfilt"><b>DandelionSprout/adfilt</b></a><br><sub>The place where I, DandelionSprout, store my web filter lists for countless topics, including my Nordic adblock list. A…</sub></td>
-<td align="right"><b>2,331</b></td>
-<td align="right">188</td>
+<td align="right"><b>2,333</b></td>
+<td align="right">190</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>

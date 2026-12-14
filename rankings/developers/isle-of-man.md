@@ -479,31 +479,31 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/coylemichael"><img src="https://avatars.githubusercontent.com/u/10013544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coylemichael"><b>Michael Coyle</b></a><br><sub>&#64;coylemichael</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">14</td>
-<td><sub>Douglas, Isle of Man</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/dominichubble"><img src="https://avatars.githubusercontent.com/u/116594030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dominichubble"><b>Dominic Hubble</b></a><br><sub>&#64;dominichubble</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">12</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/owencutajar"><img src="https://avatars.githubusercontent.com/u/2064207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/owencutajar"><b>Owen Cutajar</b></a><br><sub>&#64;owencutajar</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">12</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/torquuato"><img src="https://avatars.githubusercontent.com/u/158479344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/torquuato"><b>torquuato</b></a><br><sub>&#64;torquuato</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">12</td>
 <td><sub>Isle of Man</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/coylemichael"><img src="https://avatars.githubusercontent.com/u/10013544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coylemichael"><b>Michael Coyle</b></a><br><sub>&#64;coylemichael</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">11</td>
+<td><sub>Douglas, Isle of Man</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

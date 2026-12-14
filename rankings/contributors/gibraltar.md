@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>64</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>64</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
 
 </div>
 
@@ -269,6 +269,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/martanovi"><img src="https://avatars.githubusercontent.com/u/184364783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martanovi"><b>Marta Novikova</b></a><br><sub>&#64;martanovi · 0 followers</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">20</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/mcarlos137"><img src="https://avatars.githubusercontent.com/u/85806824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcarlos137"><b>Carlos Daniel Molina</b></a><br><sub>&#64;mcarlos137 · 0 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">20</td>
@@ -277,17 +286,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
-<td><a href="https://github.com/Asadeduddin"><img src="https://avatars.githubusercontent.com/u/255888841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asadeduddin"><b>Asadeduddin</b></a><br><sub>&#64;Asadeduddin · 2 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">16</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">30</td>
-<td><a href="https://github.com/martanovi"><img src="https://avatars.githubusercontent.com/u/184364783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martanovi"><b>Marta Novikova</b></a><br><sub>&#64;martanovi · 0 followers</sub></td>
+<td><a href="https://github.com/Asadeduddin"><img src="https://avatars.githubusercontent.com/u/255888841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asadeduddin"><b>Asadeduddin</b></a><br><sub>&#64;Asadeduddin · 2 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">16</td>
 <td align="right">0</td>
@@ -512,6 +512,15 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/checkmobi"><img src="https://avatars.githubusercontent.com/u/11019757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/checkmobi"><b>checkmobi</b></a><br><sub>&#64;checkmobi · 4 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/nthedon"><img src="https://avatars.githubusercontent.com/u/11326727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nthedon"><b>0xmech</b></a><br><sub>&#64;nthedon · 4 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -520,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/mnunes01"><img src="https://avatars.githubusercontent.com/u/6908949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnunes01"><b>Mario Nunes</b></a><br><sub>&#64;mnunes01 · 5 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -529,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/fonziemedia"><img src="https://avatars.githubusercontent.com/u/9273990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fonziemedia"><b>Fonziemedia</b></a><br><sub>&#64;fonziemedia · 2 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -538,22 +547,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/paynekw"><img src="https://avatars.githubusercontent.com/u/49361437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paynekw"><b>Kingsley Payne</b></a><br><sub>&#64;paynekw · 2 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/checkmobi"><img src="https://avatars.githubusercontent.com/u/11019757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/checkmobi"><b>checkmobi</b></a><br><sub>&#64;checkmobi · 4 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">60</td>

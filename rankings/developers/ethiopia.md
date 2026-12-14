@@ -732,15 +732,15 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Anom Abebe](https://github.com/Anom-a) <sub>&#64;Anom-a</sub> | **126** | 21 | <sub>Addis Ababa</sub> |
-| 102 | [jemberu kassie](https://github.com/jenberu) <sub>&#64;jenberu</sub> | **124** | 32 | <sub>Bahir Dar, Ethiopia</sub> |
-| 103 | [Natnael Fikadu](https://github.com/mrnpro) <sub>&#64;mrnpro</sub> | **123** | 88 | <sub>Ethiopia , Addis Ababa</sub> |
+| 101 | [Anom Abebe](https://github.com/Anom-a) <sub>&#64;Anom-a</sub> | **125** | 21 | <sub>Addis Ababa</sub> |
+| 102 | [Natnael Fikadu](https://github.com/mrnpro) <sub>&#64;mrnpro</sub> | **123** | 88 | <sub>Ethiopia , Addis Ababa</sub> |
+| 103 | [jemberu kassie](https://github.com/jenberu) <sub>&#64;jenberu</sub> | **123** | 32 | <sub>Bahir Dar, Ethiopia</sub> |
 | 104 | [Abdulfetah Jemal](https://github.com/Abdulfetahjemal) <sub>&#64;Abdulfetahjemal</sub> | **123** | 5 | <sub>Addis Ababa, Ethiopia</sub> |
 | 105 | [Amanuael Kebede](https://github.com/Manuel-heav) <sub>&#64;Manuel-heav</sub> | **122** | 107 | <sub>Addis Ababa, Ethiopia</sub> |
 | 106 | [KALEB DAWIT](https://github.com/kaleb2343) <sub>&#64;kaleb2343</sub> | **122** | 5 | <sub>ETHIOPIA , ADDIS ABABA</sub> |
 | 107 | [Aysanew Yonas](https://github.com/aysi143) <sub>&#64;aysi143</sub> | **121** | 94 | <sub>Addis Ababa</sub> |
-| 108 | [Abrham Wendmeneh](https://github.com/AbrhamWendmeneh) <sub>&#64;AbrhamWendmeneh</sub> | **121** | 53 | <sub>Addis Ababa, Ethiopia</sub> |
-| 109 | [Mikiyas Tibebu](https://github.com/miki-tebe) <sub>&#64;miki-tebe</sub> | **120** | 72 | <sub>Addis Abeba, Ethiopia</sub> |
+| 108 | [Mikiyas Tibebu](https://github.com/miki-tebe) <sub>&#64;miki-tebe</sub> | **120** | 72 | <sub>Addis Abeba, Ethiopia</sub> |
+| 109 | [Abrham Wendmeneh](https://github.com/AbrhamWendmeneh) <sub>&#64;AbrhamWendmeneh</sub> | **120** | 53 | <sub>Addis Ababa, Ethiopia</sub> |
 | 110 | [Nebeyou Musie](https://github.com/NebeyouMusie) <sub>&#64;NebeyouMusie</sub> | **118** | 150 | <sub>Addis Ababa, Ethiopia</sub> |
 | 111 | [Tarikwa Tesfa](https://github.com/tariktesfa) <sub>&#64;tariktesfa</sub> | **117** | 59 | <sub>Addis Ababa, Ethiopia</sub> |
 | 112 | [Abdella Solomon](https://github.com/Abdesol) <sub>&#64;Abdesol</sub> | **117** | 53 | <sub>Addis Ababa, Ethiopia</sub> |
@@ -1669,7 +1669,7 @@
 | Addis Ababa | 489 | ████████ | #1 <a href="https://github.com/Ambesawi">&#64;Ambesawi</a> |
 | Addis Abeba | 23 | ▍ | #45 <a href="https://github.com/SamAsEnd">&#64;SamAsEnd</a> |
 | Adama | 18 | ▎ | #68 <a href="https://github.com/noble-ch">&#64;noble-ch</a> |
-| Bahir Dar | 12 | ▎ | #102 <a href="https://github.com/jenberu">&#64;jenberu</a> |
+| Bahir Dar | 12 | ▎ | #103 <a href="https://github.com/jenberu">&#64;jenberu</a> |
 | Addis Ababa Ethiopia | 9 | ▏ | #9 <a href="https://github.com/bayisagit">&#64;bayisagit</a> |
 | Jimma | 6 | ▏ | #67 <a href="https://github.com/bonatolasa">&#64;bonatolasa</a> |
 | Debre Berhan | 5 | ▏ | #70 <a href="https://github.com/Bushra-KB">&#64;Bushra-KB</a> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 1,395 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

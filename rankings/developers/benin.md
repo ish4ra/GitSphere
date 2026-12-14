@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/florentak"><img src="https://avatars.githubusercontent.com/u/139459025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florentak"><b>Florent Ayidedji</b></a><br><sub>&#64;florentak</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">0</td>
 <td><sub>Cotonou, Littoral, Benin</sub></td>
 </tr>

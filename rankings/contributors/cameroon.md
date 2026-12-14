@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>157</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>157</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CM.json">JSON</a>
 
 </div>
 
@@ -287,20 +287,20 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/Blesskimbi"><img src="https://avatars.githubusercontent.com/u/170794110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blesskimbi"><b>Blesskimbi</b></a><br><sub>&#64;Blesskimbi · 0 followers</sub></td>
+<td align="right"><b>401</b></td>
+<td align="right">363</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/mengotduran"><img src="https://avatars.githubusercontent.com/u/65475728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mengotduran"><b>mengot duran</b></a><br><sub>&#64;mengotduran · 0 followers</sub></td>
 <td align="right"><b>397</b></td>
 <td align="right">344</td>
 <td align="right">44</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/Blesskimbi"><img src="https://avatars.githubusercontent.com/u/170794110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blesskimbi"><b>Blesskimbi</b></a><br><sub>&#64;Blesskimbi · 0 followers</sub></td>
-<td align="right"><b>381</b></td>
-<td align="right">339</td>
-<td align="right">11</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -701,6 +701,15 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/demanouromeo"><img src="https://avatars.githubusercontent.com/u/58001436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demanouromeo"><b>DEMANOU</b></a><br><sub>&#64;demanouromeo · 0 followers</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">17</td>
+<td align="right">2</td>
+<td align="right">4</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/cesarvanel"><img src="https://avatars.githubusercontent.com/u/93799956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cesarvanel"><b>Cesarzoleko</b></a><br><sub>&#64;cesarvanel · 0 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">64</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/LeonellaEkoumou"><img src="https://avatars.githubusercontent.com/u/251625611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeonellaEkoumou"><b>leonella Ekoumou</b></a><br><sub>&#64;LeonellaEkoumou · 1 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">55</td>
@@ -718,21 +727,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/77PRINCE"><img src="https://avatars.githubusercontent.com/u/185574175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/77PRINCE"><b>mukete princewill</b></a><br><sub>&#64;77PRINCE · 0 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">49</td>
 <td align="right">2</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/demanouromeo"><img src="https://avatars.githubusercontent.com/u/58001436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demanouromeo"><b>DEMANOU</b></a><br><sub>&#64;demanouromeo · 0 followers</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">16</td>
-<td align="right">2</td>
-<td align="right">4</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1054,7 +1054,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 1,199 discovered developers (1,014 awaiting measurement).
+- **Measured:** 185 of 1,303 discovered developers (1,118 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 115 in round 1.

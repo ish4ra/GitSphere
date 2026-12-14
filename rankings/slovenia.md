@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/filips123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filips123/PWAsForFirefox"><b>filips123/PWAsForFirefox</b></a><br><sub>A tool to install, manage and use Progressive Web Apps (PWAs) in Mozilla Firefox</sub></td>
-<td align="right"><b>3,173</b></td>
+<td align="right"><b>3,175</b></td>
 <td align="right">79</td>
 <td>JavaScript</td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/nookies"><b>maticzav/nookies</b></a><br><sub>🍪 A set of cookie helpers for Next.js</sub></td>
-<td align="right"><b>2,354</b></td>
+<td align="right"><b>2,353</b></td>
 <td align="right">75</td>
 <td>TypeScript</td>
 </tr>

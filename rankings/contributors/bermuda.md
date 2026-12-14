@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>78</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>78</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BM.json">JSON</a>
 
 </div>
 
@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/Hamza-ELAKLY"><img src="https://avatars.githubusercontent.com/u/65505094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamza-ELAKLY"><b>Hamza-ELAKLY</b></a><br><sub>&#64;Hamza-ELAKLY · 3 followers</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">46</td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/404name"><img src="https://avatars.githubusercontent.com/u/56631419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/404name"><b>404name</b></a><br><sub>&#64;404name · 192 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">45</td>
@@ -232,7 +241,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/wuwenrufeng"><img src="https://avatars.githubusercontent.com/u/45844514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wuwenrufeng"><b>wuwenrufeng</b></a><br><sub>&#64;wuwenrufeng · 9 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">47</td>
@@ -241,7 +250,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/blancobercial"><img src="https://avatars.githubusercontent.com/u/48219176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blancobercial"><b>Leocadio Blanco-Bercial</b></a><br><sub>&#64;blancobercial · 15 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">55</td>
@@ -250,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/brianerdelyi"><img src="https://avatars.githubusercontent.com/u/10991944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianerdelyi"><b>Brian Erdelyi</b></a><br><sub>&#64;brianerdelyi · 4 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">47</td>
@@ -259,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/louie1066"><img src="https://avatars.githubusercontent.com/u/25401331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louie1066"><b>Mark N</b></a><br><sub>&#64;louie1066 · 0 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">38</td>
@@ -268,20 +277,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/mananispiwpiw"><img src="https://avatars.githubusercontent.com/u/69857679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mananispiwpiw"><b>Muhammad Rafi Raihandika</b></a><br><sub>&#64;mananispiwpiw · 10 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">33</td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/Hamza-ELAKLY"><img src="https://avatars.githubusercontent.com/u/65505094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamza-ELAKLY"><b>Hamza-ELAKLY</b></a><br><sub>&#64;Hamza-ELAKLY · 3 followers</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">20</td>
-<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -758,7 +758,7 @@
 | 🥈 | [Augusto Proiete](https://github.com/augustoproiete) <sub>&#64;augustoproiete</sub> | **14** | #36 |
 | 🥉 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **10** | #11 |
 | 4 | [DesktopECHO](https://github.com/DesktopECHO) <sub>&#64;DesktopECHO</sub> | **1** | #3 |
-| 5 | [404name](https://github.com/404name) <sub>&#64;404name</sub> | **1** | #23 |
+| 5 | [404name](https://github.com/404name) <sub>&#64;404name</sub> | **1** | #24 |
 
 </details>
 

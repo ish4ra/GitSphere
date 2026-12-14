@@ -821,10 +821,10 @@
 | 187 | [Snar Sal — CEO of SENASAL](https://github.com/SENASAL) <sub>&#64;SENASAL</sub> | **15** | 8 | <sub>Senegal</sub> |
 | 188 | [picojazz](https://github.com/picojazz) <sub>&#64;picojazz</sub> | **15** | 4 | <sub>Senegal , Dakar</sub> |
 | 189 | [fassane](https://github.com/fassane) <sub>&#64;fassane</sub> | **15** | 3 | <sub>Dakar, Senegal</sub> |
-| 190 | [abdoulDaff](https://github.com/abdoulDaff) <sub>&#64;abdoulDaff</sub> | **14** | 79 | <sub>Dakar, senegal</sub> |
-| 191 | [Bouna Bin Abdallah Dramé](https://github.com/BounAbdallah) <sub>&#64;BounAbdallah</sub> | **14** | 77 | <sub>Dakar, SENEGAL</sub> |
-| 192 | [BLACKMouha](https://github.com/BLACKMouha) <sub>&#64;BLACKMouha</sub> | **14** | 37 | <sub>Dakar, Senegal</sub> |
-| 193 | [Binta SOW](https://github.com/BintaSOW1) <sub>&#64;BintaSOW1</sub> | **14** | 26 | <sub>Senegal</sub> |
+| 190 | [Bouna Bin Abdallah Dramé](https://github.com/BounAbdallah) <sub>&#64;BounAbdallah</sub> | **14** | 77 | <sub>Dakar, SENEGAL</sub> |
+| 191 | [BLACKMouha](https://github.com/BLACKMouha) <sub>&#64;BLACKMouha</sub> | **14** | 37 | <sub>Dakar, Senegal</sub> |
+| 192 | [Binta SOW](https://github.com/BintaSOW1) <sub>&#64;BintaSOW1</sub> | **14** | 26 | <sub>Senegal</sub> |
+| 193 | [abdoulDaff](https://github.com/abdoulDaff) <sub>&#64;abdoulDaff</sub> | **13** | 79 | <sub>Dakar, senegal</sub> |
 | 194 | [ousseinii](https://github.com/ousseinii) <sub>&#64;ousseinii</sub> | **13** | 57 | <sub>Dakar, Senegal</sub> |
 | 195 | [Dame Gaye](https://github.com/dgthegeek) <sub>&#64;dgthegeek</sub> | **13** | 41 | <sub>Senegal</sub> |
 | 196 | [Mouhamadou Bamba DIOP](https://github.com/BambaSpoid) <sub>&#64;BambaSpoid</sub> | **13** | 32 | <sub>Dakar, Senegal</sub> |

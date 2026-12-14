@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/martinpaljak"><img src="https://avatars.githubusercontent.com/u/46006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinpaljak"><b>Martin Paljak</b></a><br><sub>&#64;martinpaljak</sub></td>
-<td align="right"><b>571</b></td>
+<td align="right"><b>570</b></td>
 <td align="right">52</td>
 <td><sub>Estonia</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Wirasm"><img src="https://avatars.githubusercontent.com/u/152263317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wirasm"><b>Rasmus Widing</b></a><br><sub>&#64;Wirasm</sub></td>
-<td align="right"><b>429</b></td>
+<td align="right"><b>428</b></td>
 <td align="right">50</td>
 <td><sub>tallinn</sub></td>
 </tr>
@@ -479,23 +479,23 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/mrzslr"><img src="https://avatars.githubusercontent.com/u/5070181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrzslr"><b>MohammadReza Salari</b></a><br><sub>&#64;mrzslr</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">32</td>
-<td><sub>Tallinn, Estonia</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/kpavlov"><img src="https://avatars.githubusercontent.com/u/1517853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpavlov"><b>Konstantin Pavlov</b></a><br><sub>&#64;kpavlov</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">82</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/andrii-bodnar"><img src="https://avatars.githubusercontent.com/u/29282228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrii-bodnar"><b>Andrii Bodnar</b></a><br><sub>&#64;andrii-bodnar</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">43</td>
+<td><sub>Tallinn, Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/mrzslr"><img src="https://avatars.githubusercontent.com/u/5070181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrzslr"><b>MohammadReza Salari</b></a><br><sub>&#64;mrzslr</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">32</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -675,24 +675,24 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/jtagcat"><img src="https://avatars.githubusercontent.com/u/38327267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jtagcat"><b>jtagcat</b></a><br><sub>&#64;jtagcat</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">56</td>
-<td><sub>Estonia</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/Param-Harrison"><img src="https://avatars.githubusercontent.com/u/2607519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Param-Harrison"><b>Paramanantham Harrison</b></a><br><sub>&#64;Param-Harrison</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">992</td>
 <td><sub>Tallinn</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/macobo"><img src="https://avatars.githubusercontent.com/u/148820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macobo"><b>Karl-Aksel Puulmann</b></a><br><sub>&#64;macobo</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">167</td>
 <td><sub>Tartu, Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/jtagcat"><img src="https://avatars.githubusercontent.com/u/38327267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jtagcat"><b>jtagcat</b></a><br><sub>&#64;jtagcat</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">56</td>
+<td><sub>Estonia</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 1,378 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

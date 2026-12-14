@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>154</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;49k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>154</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;49k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
 
 </div>
 
@@ -449,21 +449,21 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/sayed3li97"><img src="https://avatars.githubusercontent.com/u/11590794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sayed3li97"><b>Sayed Ali Alkamel</b></a><br><sub>&#64;sayed3li97 · 62 followers</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">90</td>
-<td align="right">94</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/AlqattanDev"><img src="https://avatars.githubusercontent.com/u/192192158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlqattanDev"><b>Ali AlQattan</b></a><br><sub>&#64;AlqattanDev · 2 followers</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">186</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">5</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/sayed3li97"><img src="https://avatars.githubusercontent.com/u/11590794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sayed3li97"><b>Sayed Ali Alkamel</b></a><br><sub>&#64;sayed3li97 · 62 followers</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">88</td>
+<td align="right">93</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -946,8 +946,8 @@
 | 110 | [ali abdelhaleem mohamed](https://github.com/3li7aleem) <sub>&#64;3li7aleem</sub> | **23** | 16 | 0 | 0 | 0 |
 | 111 | [Yousef Elsonbaty](https://github.com/yousefelsonbaty) <sub>&#64;yousefelsonbaty</sub> | **22** | 21 | 0 | 0 | 0 |
 | 112 | [SAYED HASAN ALHULAIBI](https://github.com/hulaibi) <sub>&#64;hulaibi</sub> | **21** | 18 | 0 | 0 | 0 |
-| 113 | [Kathryn Tan](https://github.com/KTanAug21) <sub>&#64;KTanAug21</sub> | **19** | 15 | 1 | 0 | 1 |
-| 114 | [Rashid Al Haqbany](https://github.com/haqbany) <sub>&#64;haqbany</sub> | **18** | 2 | 0 | 0 | 0 |
+| 113 | [Rashid Al Haqbany](https://github.com/haqbany) <sub>&#64;haqbany</sub> | **20** | 2 | 0 | 0 | 0 |
+| 114 | [Kathryn Tan](https://github.com/KTanAug21) <sub>&#64;KTanAug21</sub> | **19** | 15 | 1 | 0 | 1 |
 | 115 | [7abib04](https://github.com/7abib04) <sub>&#64;7abib04</sub> | **17** | 6 | 2 | 0 | 5 |
 | 116 | [Mohammed Nabeel](https://github.com/mnabeelp) <sub>&#64;mnabeelp</sub> | **15** | 9 | 1 | 0 | 0 |
 | 117 | [Azim Baig](https://github.com/abdec2) <sub>&#64;abdec2</sub> | **14** | 0 | 0 | 0 | 0 |
@@ -1005,7 +1005,7 @@
 | 5 | [SalehAbdulla](https://github.com/SalehAbdulla) <sub>&#64;SalehAbdulla</sub> | **156** | #4 |
 | 6 | [Hussain Alsaibai](https://github.com/hussain-alsaibai) <sub>&#64;hussain-alsaibai</sub> | **122** | #8 |
 | 7 | [Mohamed khira](https://github.com/Mkhira) <sub>&#64;Mkhira</sub> | **100** | #28 |
-| 8 | [Sayed Ali Alkamel](https://github.com/sayed3li97) <sub>&#64;sayed3li97</sub> | **94** | #48 |
+| 8 | [Sayed Ali Alkamel](https://github.com/sayed3li97) <sub>&#64;sayed3li97</sub> | **93** | #49 |
 | 9 | [Hasan AlDoy](https://github.com/aldoyh) <sub>&#64;aldoyh</sub> | **83** | #13 |
 | 10 | [Ahmed](https://github.com/FnrDev) <sub>&#64;FnrDev</sub> | **83** | #17 |
 

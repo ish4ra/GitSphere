@@ -67,22 +67,22 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Worklenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Worklenz/worklenz"><b>Worklenz/worklenz</b></a><br><sub>All in one project management tool for efficient teams</sub></td>
-<td align="right"><b>3,331</b></td>
-<td align="right">405</td>
+<td align="right"><b>3,332</b></td>
+<td align="right">406</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/xCuri0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xCuri0/ReBarUEFI"><b>xCuri0/ReBarUEFI</b></a><br><sub>Resizable BAR for (almost) any UEFI system</sub></td>
-<td align="right"><b>2,621</b></td>
+<td align="right"><b>2,623</b></td>
 <td align="right">130</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/CutWire-Studios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CutWire-Studios/Drift"><b>CutWire-Studios/Drift</b></a><br><sub>Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg.</sub></td>
-<td align="right"><b>2,611</b></td>
-<td align="right">236</td>
+<td align="right"><b>2,613</b></td>
+<td align="right">237</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/shakee93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shakee93/vue-toasted"><b>shakee93/vue-toasted</b></a><br><sub>🖖 Responsive Touch Compatible Toast plugin for VueJS 2+</sub></td>
-<td align="right"><b>2,192</b></td>
+<td align="right"><b>2,191</b></td>
 <td align="right">183</td>
 <td>JavaScript</td>
 </tr>

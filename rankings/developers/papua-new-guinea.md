@@ -143,16 +143,16 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/rex-makusia"><img src="https://avatars.githubusercontent.com/u/193579130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rex-makusia"><b>Rex Makusia</b></a><br><sub>&#64;rex-makusia</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">14</td>
+<td><a href="https://github.com/loiwai"><img src="https://avatars.githubusercontent.com/u/65390171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loiwai"><b>Loi Wai</b></a><br><sub>&#64;loiwai</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">9</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/loiwai"><img src="https://avatars.githubusercontent.com/u/65390171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loiwai"><b>Loi Wai</b></a><br><sub>&#64;loiwai</sub></td>
+<td><a href="https://github.com/rex-makusia"><img src="https://avatars.githubusercontent.com/u/193579130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rex-makusia"><b>Rex Makusia</b></a><br><sub>&#64;rex-makusia</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">9</td>
+<td align="right">14</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>

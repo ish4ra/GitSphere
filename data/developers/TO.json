@@ -12,7 +12,7 @@
   {"rank":3,"id":"U_kgDOCodJTA","login":"fabricioribdev","name":"Fabricio Rib","url":"https://github.com/fabricioribdev","avatarUrl":"https://avatars.githubusercontent.com/u/176638284?s=80&v=4","followers":17,"publicRepos":6,"location":"EUA","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-11"},
   {"rank":4,"id":"U_kgDOB-uqiw","login":"JonLiki","name":"Sione Folaumoetu'i Likiliki","url":"https://github.com/JonLiki","avatarUrl":"https://avatars.githubusercontent.com/u/132885131?s=80&v=4","followers":13,"publicRepos":6,"location":"Tonga","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":5,"id":"MDQ6VXNlcjI4OTYzOTg=","login":"fgandini","name":"Fernando de Moura Dias Fialho Gandini","url":"https://github.com/fgandini","avatarUrl":"https://avatars.githubusercontent.com/u/2896398?s=80&v=4","followers":11,"publicRepos":9,"location":"EUA","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
-  {"rank":6,"id":"MDQ6VXNlcjIyNTExNjY2","login":"staumoepeau","name":"Sione Taumoepeau","url":"https://github.com/staumoepeau","avatarUrl":"https://avatars.githubusercontent.com/u/22511666?s=80&v=4","followers":7,"publicRepos":39,"location":"Tonga","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":6,"id":"MDQ6VXNlcjIyNTExNjY2","login":"staumoepeau","name":"Sione Taumoepeau","url":"https://github.com/staumoepeau","avatarUrl":"https://avatars.githubusercontent.com/u/22511666?s=80&v=4","followers":7,"publicRepos":39,"location":"Tonga","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":7,"id":"MDQ6VXNlcjM4OTQyMzk=","login":"taufa","name":"Semisi","url":"https://github.com/taufa","avatarUrl":"https://avatars.githubusercontent.com/u/3894239?s=80&v=4","followers":6,"publicRepos":2,"location":"Tongatapu, Tonga","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":8,"id":"MDQ6VXNlcjc4Mzc0NTM0","login":"DevSilva-BR","name":"J3m(ツ)on","url":"https://github.com/DevSilva-BR","avatarUrl":"https://avatars.githubusercontent.com/u/78374534?s=80&v=4","followers":4,"publicRepos":9,"location":"Eua","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-09"},
   {"rank":9,"id":"U_kgDOBY9bCw","login":"estevaomar","name":"Estevao Martins","url":"https://github.com/estevaomar","avatarUrl":"https://avatars.githubusercontent.com/u/93281035?s=80&v=4","followers":4,"publicRepos":8,"location":"EUA","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-09"},
@@ -123,8 +123,8 @@
   {"rank":114,"id":"U_kgDOEvmyug","login":"vibearticles","name":"VibeArticles","url":"https://github.com/vibearticles","avatarUrl":"https://avatars.githubusercontent.com/u/318354106?s=80&v=4","followers":0,"publicRepos":0,"location":"EUA","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
   {"rank":115,"id":"U_kgDOEbqE0Q","login":"viki617","name":"Viki","url":"https://github.com/viki617","avatarUrl":"https://avatars.githubusercontent.com/u/297436369?s=80&v=4","followers":0,"publicRepos":0,"location":"Tonga","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "9f8e28c50348d66f",
-"updatedAt": "2026-12-14T16:07:42.812Z",
+"contentHash": "6519e7d1d3083296",
+"updatedAt": "2026-12-14T16:51:03.498Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T16:07:42.812Z"
+"generatedAt": "2026-12-14T16:51:03.498Z"
 }

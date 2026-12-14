@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 42</sub> | <a href="./developers/guinea-bissau.md">👥<br><sub>Developers</sub><br><sub>🟡 58</sub></a> | <a href="./contributors/guinea-bissau.md">🔥<br><sub>Contributors</sub><br><sub>🟡 23</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 57</sub> | <a href="./developers/guinea-bissau.md">👥<br><sub>Developers</sub><br><sub>🟡 59</sub></a> | <a href="./contributors/guinea-bissau.md">🔥<br><sub>Contributors</sub><br><sub>🟡 23</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;25 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>57</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GW.json">JSON</a>
 
 </div>
 
@@ -59,258 +59,363 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><img src="https://github.com/Eduildo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eduildo/wascal"><b>Eduildo/wascal</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/ItchonDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ItchonDev/spring-boot-spring-security-jwt-authentication"><b>ItchonDev/spring-boot-spring-security-jwt-authentication</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/BatchScripting"><b>nibblesoft/BatchScripting</b></a><br><sub>Windows batch scripts samples</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Batchfile</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">9</td>
 <td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/SagemD20F-Api"><b>nibblesoft/SagemD20F-Api</b></a><br><sub>Un-Official API for Sagem D20F Routers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">10</td>
 <td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/usb-inspector"><b>nibblesoft/usb-inspector</b></a><br><sub>Remove malwares on USB when plug-in (e.g: msn.exe malware).</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">11</td>
 <td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/YtsSharpApi"><b>nibblesoft/YtsSharpApi</b></a><br><sub>C# API for https://yts.ag/</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">12</td>
 <td><img src="https://github.com/nokunsidigital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nokunsidigital/guinea-bissau-cities"><b>nokunsidigital/guinea-bissau-cities</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">13</td>
 <td><img src="https://github.com/USFCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/USFCodes/USLoja"><b>USFCodes/USLoja</b></a><br><sub>Our Market, Your Market</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">14</td>
 <td><img src="https://github.com/gilgilberto31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gilgilberto31/receitawebDevHoster"><b>gilgilberto31/receitawebDevHoster</b></a><br><sub>receita360 web de produção co Dev local</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><img src="https://github.com/alawysal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alawysal/satisfaction-client"><b>alawysal/satisfaction-client</b></a><br><sub>Pipeline Data Engineering d’analyse de la satisfaction client et de la supply chain à partir des données Olist : Python…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><img src="https://github.com/augoju.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augoju/BitProYoS"><b>augoju/BitProYoS</b></a><br><sub>Bitirme Proje Yönetim Sistemi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
 <td align="right">15</td>
-<td><img src="https://github.com/baiojava.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baiojava/baiojava"><b>baiojava/baiojava</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/Tenshiroab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tenshiroab/rede_vital"><b>Tenshiroab/rede&#95;vital</b></a></td>
 <td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
+<td align="right">1</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/baldeinfamara10-droid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baldeinfamara10-droid/Primeiro-projecto-"><b>baldeinfamara10-droid/Primeiro-projecto-</b></a><br><sub>Meu primeiro projecto</sub></td>
+<td><img src="https://github.com/Adlerito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adlerito/Adlerito"><b>Adlerito/Adlerito</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/baribucirio-cmyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baribucirio-cmyk/site-clone-do-celular"><b>baribucirio-cmyk/site-clone-do-celular</b></a><br><sub>selular no nuvem</sub></td>
+<td><img src="https://github.com/alawysal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alawysal/satisfaction-client"><b>alawysal/satisfaction-client</b></a><br><sub>Pipeline Data Engineering d’analyse de la satisfaction client et de la supply chain à partir des données Olist : Python…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/bigtechnologies-gw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigtechnologies-gw/LED"><b>bigtechnologies-gw/LED</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><img src="https://github.com/bitechgw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitechgw/bitechgw.github.io"><b>bitechgw/bitechgw.github.io</b></a></td>
+<td><img src="https://github.com/alximikaltend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alximikaltend/alximikaltend"><b>alximikaltend/alximikaltend</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">19</td>
+<td><img src="https://github.com/augoju.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augoju/BitProYoS"><b>augoju/BitProYoS</b></a><br><sub>Bitirme Proje Yönetim Sistemi</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
 <td align="right">20</td>
-<td><img src="https://github.com/bruyby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bruyby/whatsapp-api-node"><b>bruyby/whatsapp-api-node</b></a></td>
+<td><img src="https://github.com/baiojava.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baiojava/baiojava"><b>baiojava/baiojava</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/edingaquaman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edingaquaman/edingaquaman"><b>edingaquaman/edingaquaman</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/baldeinfamara10-droid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baldeinfamara10-droid/Primeiro-projecto-"><b>baldeinfamara10-droid/Primeiro-projecto-</b></a><br><sub>Meu primeiro projecto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/emanuelnanquida779-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emanuelnanquida779-oss/Projetogit"><b>emanuelnanquida779-oss/Projetogit</b></a><br><sub>Projeto em que eu aprendo a utilizar o Git.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><img src="https://github.com/ibanora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibanora/IdraisCAM"><b>ibanora/IdraisCAM</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/Jcuino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jcuino/github-slideshow"><b>Jcuino/github-slideshow</b></a><br><sub>A robot powered training repository :robot:</sub></td>
+<td><img src="https://github.com/baribucirio-cmyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baribucirio-cmyk/site-clone-do-celular"><b>baribucirio-cmyk/site-clone-do-celular</b></a><br><sub>selular no nuvem</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
+<td align="right">23</td>
+<td><img src="https://github.com/bigtechnologies-gw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigtechnologies-gw/LED"><b>bigtechnologies-gw/LED</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/bitechgw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitechgw/bitechgw.github.io"><b>bitechgw/bitechgw.github.io</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">25</td>
-<td><img src="https://github.com/johnlava.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnlava/njos"><b>johnlava/njos</b></a></td>
+<td><img src="https://github.com/bradubileieme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bradubileieme/bradubileieme"><b>bradubileieme/bradubileieme</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/leshiy-1993132.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leshiy-1993132/silver-octo-giggle"><b>leshiy-1993132/silver-octo-giggle</b></a></td>
+<td><img src="https://github.com/bruyby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bruyby/whatsapp-api-node"><b>bruyby/whatsapp-api-node</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/melsegdapred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melsegdapred/melsegdapred"><b>melsegdapred/melsegdapred</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/diolindo14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diolindo14/plataforma_digital_ghs"><b>diolindo14/plataforma&#95;digital&#95;ghs</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/Netchip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Netchip/Codes"><b>Netchip/Codes</b></a></td>
+<td><img src="https://github.com/DionisioSeuna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DionisioSeuna/novaBiblioteca"><b>DionisioSeuna/novaBiblioteca</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/edingaquaman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edingaquaman/edingaquaman"><b>edingaquaman/edingaquaman</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">29</td>
-<td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/basic-trig"><b>nibblesoft/basic-trig</b></a><br><sub>This repository contains basic trigonometric function written in python</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">30</td>
-<td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/krakenrar"><b>nibblesoft/krakenrar</b></a><br><sub>Brute force tool for cracking rar archives.</sub></td>
+<td><img src="https://github.com/emanuelnanquida779-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emanuelnanquida779-oss/Projetogit"><b>emanuelnanquida779-oss/Projetogit</b></a><br><sub>Projeto em que eu aprendo a utilizar o Git.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/LegendasTvSharp"><b>nibblesoft/LegendasTvSharp</b></a></td>
+<td><img src="https://github.com/iandimidanamj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iandimidanamj/iandimidanamj"><b>iandimidanamj/iandimidanamj</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/ibanora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibanora/IdraisCAM"><b>ibanora/IdraisCAM</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/Jcuino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jcuino/github-slideshow"><b>Jcuino/github-slideshow</b></a><br><sub>A robot powered training repository :robot:</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/johnlava.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnlava/njos"><b>johnlava/njos</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/leshiy-1993132.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leshiy-1993132/silver-octo-giggle"><b>leshiy-1993132/silver-octo-giggle</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/mamadudarame.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamadudarame/Mercado-Bissau-"><b>mamadudarame/Mercado-Bissau-</b></a><br><sub>Mercado Bissau: Ações sobre promessas. Uma plataforma transparente para comprar, vender e prosperar na Guiné-Bissau. Se…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/mbture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbture/app-multitenant"><b>mbture/app-multitenant</b></a><br><sub>Aplicação de multitenant</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/melsegdapred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melsegdapred/melsegdapred"><b>melsegdapred/melsegdapred</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/mobiss-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mobiss-dev/mobiss"><b>mobiss-dev/mobiss</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/Netchip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Netchip/Codes"><b>Netchip/Codes</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/basic-trig"><b>nibblesoft/basic-trig</b></a><br><sub>This repository contains basic trigonometric function written in python</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/krakenrar"><b>nibblesoft/krakenrar</b></a><br><sub>Brute force tool for cracking rar archives.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/LegendasTvSharp"><b>nibblesoft/LegendasTvSharp</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/stringutils"><b>nibblesoft/stringutils</b></a><br><sub>Useful csharp library for managing string.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">45</td>
 <td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/SubLib"><b>nibblesoft/SubLib</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">46</td>
 <td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/subtitleedit-plugins"><b>nibblesoft/subtitleedit-plugins</b></a><br><sub>Plugins for SubtitleEdit (https://github.com/SubtitleEdit/subtitleedit)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">47</td>
 <td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/synaptic-driver-reviver"><b>nibblesoft/synaptic-driver-reviver</b></a><br><sub>Reactivate Synaptic features on touch-pad (issue on Windows 10)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">48</td>
 <td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/usb-show"><b>nibblesoft/usb-show</b></a><br><sub>Show hidden content on a USB (most of time caused by malwares).</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">49</td>
 <td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/Yts-Api-Sharp"><b>nibblesoft/Yts-Api-Sharp</b></a><br><sub>C# api for https://yts.ag/api website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">50</td>
 <td><img src="https://github.com/pettyklaxs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pettyklaxs/M-sicas-GB"><b>pettyklaxs/M-sicas-GB</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Reinaldoaugustonanque.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Reinaldoaugustonanque/projeto-web"><b>Reinaldoaugustonanque/projeto-web</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">52</td>
+<td><img src="https://github.com/Samsilva64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samsilva64/BarbershopAos"><b>Samsilva64/BarbershopAos</b></a><br><sub>BarbershopAos-7/12/2026 site prara barbearia de praça e batonha em bissau</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/Samsilva64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samsilva64/tvwandam"><b>Samsilva64/tvwandam</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">54</td>
+<td><img src="https://github.com/whiteblackskydog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whiteblackskydog/whiteblackskydog"><b>whiteblackskydog/whiteblackskydog</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/yasiaforeverwest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yasiaforeverwest/yasiaforeverwest"><b>yasiaforeverwest/yasiaforeverwest</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/Yoranchim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yoranchim/my-first-repo"><b>Yoranchim/my-first-repo</b></a><br><sub>Test</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">57</td>
 <td><img src="https://github.com/zaighamnaqvi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaighamnaqvi/Clothes-Shop-Project"><b>zaighamnaqvi/Clothes-Shop-Project</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -322,21 +427,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>11 languages</b> — led by No language detected (18 repositories)</summary>
+<summary><b>11 languages</b> — led by No language detected (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 18 | ████████ | 10 | #1 <a href="https://github.com/nibblesoft/dictionary-thesaurus">nibblesoft/dictionary-thesaurus</a> |
-| C# | 9 | ████ | 11 | #2 <a href="https://github.com/nibblesoft/AzLyricsSharp">nibblesoft/AzLyricsSharp</a> |
-| Python | 3 | █▍ | 1 | #10 <a href="https://github.com/nokunsidigital/guinea-bissau-cities">nokunsidigital/guinea-bissau-cities</a> |
-| HTML | 3 | █▍ | 0 | #17 <a href="https://github.com/baribucirio-cmyk/site-clone-do-celular">baribucirio-cmyk/site-clone-do-celular</a> |
-| JavaScript | 2 | ▉ | 1 | #11 <a href="https://github.com/USFCodes/USLoja">USFCodes/USLoja</a> |
-| TypeScript | 2 | ▉ | 0 | #12 <a href="https://github.com/gilgilberto31/receitawebDevHoster">gilgilberto31/receitawebDevHoster</a> |
-| Batchfile | 1 | ▌ | 1 | #6 <a href="https://github.com/nibblesoft/BatchScripting">nibblesoft/BatchScripting</a> |
-| C | 1 | ▌ | 1 | #5 <a href="https://github.com/abduramanedjalo06/Boutique_Control">abduramanedjalo06/Boutique&#95;Control</a> |
-| Astro | 1 | ▌ | 0 | #38 <a href="https://github.com/pettyklaxs/M-sicas-GB">pettyklaxs/M-sicas-GB</a> |
-| C++ | 1 | ▌ | 0 | #23 <a href="https://github.com/ibanora/IdraisCAM">ibanora/IdraisCAM</a> |
-| PHP | 1 | ▌ | 0 | #14 <a href="https://github.com/augoju/BitProYoS">augoju/BitProYoS</a> |
+| No language detected | 26 | ████████ | 11 | #1 <a href="https://github.com/nibblesoft/dictionary-thesaurus">nibblesoft/dictionary-thesaurus</a> |
+| C# | 9 | ██▊ | 11 | #2 <a href="https://github.com/nibblesoft/AzLyricsSharp">nibblesoft/AzLyricsSharp</a> |
+| HTML | 5 | █▌ | 0 | #15 <a href="https://github.com/Tenshiroab/rede_vital">Tenshiroab/rede&#95;vital</a> |
+| JavaScript | 4 | █▎ | 2 | #6 <a href="https://github.com/Eduildo/wascal">Eduildo/wascal</a> |
+| PHP | 4 | █▎ | 0 | #19 <a href="https://github.com/augoju/BitProYoS">augoju/BitProYoS</a> |
+| Python | 3 | ▉ | 1 | #12 <a href="https://github.com/nokunsidigital/guinea-bissau-cities">nokunsidigital/guinea-bissau-cities</a> |
+| TypeScript | 2 | ▋ | 0 | #14 <a href="https://github.com/gilgilberto31/receitawebDevHoster">gilgilberto31/receitawebDevHoster</a> |
+| Batchfile | 1 | ▎ | 1 | #8 <a href="https://github.com/nibblesoft/BatchScripting">nibblesoft/BatchScripting</a> |
+| C | 1 | ▎ | 1 | #5 <a href="https://github.com/abduramanedjalo06/Boutique_Control">abduramanedjalo06/Boutique&#95;Control</a> |
+| Astro | 1 | ▎ | 0 | #50 <a href="https://github.com/pettyklaxs/M-sicas-GB">pettyklaxs/M-sicas-GB</a> |
+| C++ | 1 | ▎ | 0 | #32 <a href="https://github.com/ibanora/IdraisCAM">ibanora/IdraisCAM</a> |
 
 </details>
 
@@ -345,7 +450,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 42 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 57 attributed candidates are tracked.
 - 33 multi-repository owners are queued for expansion.
 - **Location discovery:** term 31 of 49 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

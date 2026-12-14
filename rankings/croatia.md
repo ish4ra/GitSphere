@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/Tinche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tinche/aiofiles"><b>Tinche/aiofiles</b></a><br><sub>File support for asyncio</sub></td>
 <td align="right"><b>3,272</b></td>
-<td align="right">188</td>
+<td align="right">189</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_syncfusion_dashboard"><b>adrianhajdin/project&#95;syncfusion&#95;dashboard</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a an a…</sub></td>
-<td align="right"><b>3,118</b></td>
+<td align="right"><b>3,117</b></td>
 <td align="right">1,057</td>
 <td>JavaScript</td>
 </tr>
@@ -158,15 +158,15 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_hoobank"><b>adrianhajdin/project&#95;hoobank</b></a><br><sub>Modern UI/UX website using React.js &amp; Tailwind CSS</sub></td>
-<td align="right"><b>2,614</b></td>
-<td align="right">896</td>
+<td align="right"><b>2,613</b></td>
+<td align="right">894</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/ipsum"><b>stamparm/ipsum</b></a><br><sub>Daily feed of bad IPs (with blacklist hit scores)</sub></td>
-<td align="right"><b>2,442</b></td>
-<td align="right">181</td>
+<td align="right"><b>2,452</b></td>
+<td align="right">182</td>
 <td>—</td>
 </tr>
 <tr>
@@ -186,8 +186,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/uber"><b>adrianhajdin/uber</b></a><br><sub>Build a full-stack Uber Clone Application with Expo’s latest features and lightning-fast edge-ready Postgres database i…</sub></td>
-<td align="right"><b>2,220</b></td>
-<td align="right">762</td>
+<td align="right"><b>2,218</b></td>
+<td align="right">764</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_professional_portfolio"><b>adrianhajdin/project&#95;professional&#95;portfolio</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a real…</sub></td>
-<td align="right"><b>2,087</b></td>
+<td align="right"><b>2,086</b></td>
 <td align="right">496</td>
 <td>JavaScript</td>
 </tr>
@@ -741,7 +741,7 @@
 | Go | 3 | ▋ | 4.0k | #37 <a href="https://github.com/PentestPad/subzy">PentestPad/subzy</a> |
 | Swift | 3 | ▋ | 3.7k | #50 <a href="https://github.com/nmdias/DefaultsKit">nmdias/DefaultsKit</a> |
 | Elixir | 3 | ▋ | 3.0k | #78 <a href="https://github.com/sasa1977/elixir-in-action">sasa1977/elixir-in-action</a> |
-| No language detected | 2 | ▍ | 3.9k | #21 <a href="https://github.com/stamparm/ipsum">stamparm/ipsum</a> |
+| No language detected | 2 | ▍ | 4.0k | #21 <a href="https://github.com/stamparm/ipsum">stamparm/ipsum</a> |
 | C++ | 2 | ▍ | 1.9k | #81 <a href="https://github.com/shanteacontrols/OpenDeck">shanteacontrols/OpenDeck</a> |
 | Objective-C | 1 | ▎ | 6.3k | #3 <a href="https://github.com/ivpusic/react-native-image-crop-picker">ivpusic/react-native-image-crop-picker</a> |
 | CSS | 1 | ▎ | 3.8k | #9 <a href="https://github.com/adrianhajdin/project_modern_ui_ux_gpt3">adrianhajdin/project&#95;modern&#95;ui&#95;ux&#95;gpt3</a> |

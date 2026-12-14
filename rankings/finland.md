@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/akheron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akheron/jansson"><b>akheron/jansson</b></a><br><sub>C library for encoding, decoding and manipulating JSON data</sub></td>
 <td align="right"><b>3,385</b></td>
-<td align="right">873</td>
+<td align="right">874</td>
 <td>C</td>
 </tr>
 <tr>
@@ -389,14 +389,14 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/jehna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jehna/humanify"><b>jehna/humanify</b></a><br><sub>Deobfuscate Javascript code using ChatGPT</sub></td>
-<td align="right"><b>3,317</b></td>
+<td align="right"><b>3,318</b></td>
 <td align="right">214</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/Figma-Linux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Figma-Linux/figma-linux"><b>Figma-Linux/figma-linux</b></a><br><sub>Figma is the first interface design tool based in the browser, making it easier for teams to create software. Join us i…</sub></td>
-<td align="right"><b>3,308</b></td>
+<td align="right"><b>3,309</b></td>
 <td align="right">213</td>
 <td>Svelte</td>
 </tr>
@@ -424,23 +424,23 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/raine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raine/workmux"><b>raine/workmux</b></a><br><sub>git worktrees + tmux windows for zero-friction parallel dev</sub></td>
-<td align="right"><b>3,114</b></td>
+<td align="right"><b>3,119</b></td>
 <td align="right">341</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/mstorsjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mstorsjo/llvm-mingw"><b>mstorsjo/llvm-mingw</b></a><br><sub>An LLVM/Clang/LLD based mingw-w64 toolchain</sub></td>
-<td align="right"><b>3,081</b></td>
-<td align="right">280</td>
-<td>C</td>
+<td><img src="https://github.com/dalathegreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalathegreat/Battery-Emulator"><b>dalathegreat/Battery-Emulator</b></a><br><sub>This revolutionary software enables EV battery packs to be easily reused for stationary storage in combination with sol…</sub></td>
+<td align="right"><b>3,083</b></td>
+<td align="right">446</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/dalathegreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalathegreat/Battery-Emulator"><b>dalathegreat/Battery-Emulator</b></a><br><sub>This revolutionary software enables EV battery packs to be easily reused for stationary storage in combination with sol…</sub></td>
-<td align="right"><b>3,078</b></td>
-<td align="right">445</td>
-<td>C++</td>
+<td><img src="https://github.com/mstorsjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mstorsjo/llvm-mingw"><b>mstorsjo/llvm-mingw</b></a><br><sub>An LLVM/Clang/LLD based mingw-w64 toolchain</sub></td>
+<td align="right"><b>3,083</b></td>
+<td align="right">280</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -460,14 +460,14 @@
 <td align="right">63</td>
 <td><img src="https://github.com/nygardk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nygardk/react-share"><b>nygardk/react-share</b></a><br><sub>Social media share buttons and share counts for React</sub></td>
 <td align="right"><b>2,821</b></td>
-<td align="right">439</td>
+<td align="right">441</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/henki-robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henki-robotics/robotics_essentials_ros2"><b>henki-robotics/robotics&#95;essentials&#95;ros2</b></a><br><sub>Learn the basics of robotics through hands-on experience using ROS 2 and Gazebo simulation.</sub></td>
-<td align="right"><b>2,736</b></td>
-<td align="right">305</td>
+<td align="right"><b>2,739</b></td>
+<td align="right">306</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -487,8 +487,8 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/agronholm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agronholm/anyio"><b>agronholm/anyio</b></a><br><sub>High level asynchronous concurrency and networking framework that works on top of either Trio or asyncio</sub></td>
-<td align="right"><b>2,585</b></td>
-<td align="right">381</td>
+<td align="right"><b>2,586</b></td>
+<td align="right">383</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -501,15 +501,15 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/tphakala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tphakala/birdnet-go"><b>tphakala/birdnet-go</b></a><br><sub>Self-hosted realtime soundscape analyser for birds, bats and other wildlife. Multi-model local AI inference, runs 24/7…</sub></td>
-<td align="right"><b>2,528</b></td>
-<td align="right">222</td>
+<td align="right"><b>2,531</b></td>
+<td align="right">225</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/Nelarius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nelarius/imnodes"><b>Nelarius/imnodes</b></a><br><sub>A small, dependency-free node editor for dear imgui</sub></td>
-<td align="right"><b>2,507</b></td>
-<td align="right">314</td>
+<td align="right"><b>2,506</b></td>
+<td align="right">313</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -523,7 +523,7 @@
 <td align="right">72</td>
 <td><img src="https://github.com/sharetribe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sharetribe/sharetribe"><b>sharetribe/sharetribe</b></a><br><sub>Sharetribe Go is Sharetribe&#39;s old source-available marketplace software, which was also available as a hosted SaaS prod…</sub></td>
 <td align="right"><b>2,451</b></td>
-<td align="right">1,323</td>
+<td align="right">1,322</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -536,28 +536,28 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/aleksilassila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleksilassila/reiverr"><b>aleksilassila/reiverr</b></a><br><sub>Selfhosted Netflix</sub></td>
-<td align="right"><b>2,367</b></td>
-<td align="right">71</td>
+<td align="right"><b>2,368</b></td>
+<td align="right">72</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/staltz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staltz/xstream"><b>staltz/xstream</b></a><br><sub>An extremely intuitive, small, and fast functional reactive stream library for JavaScript</sub></td>
-<td align="right"><b>2,364</b></td>
+<td align="right"><b>2,365</b></td>
 <td align="right">138</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/Matoking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matoking/protontricks"><b>Matoking/protontricks</b></a><br><sub>A wrapper that does winetricks things for Proton enabled games, requires Winetricks.</sub></td>
-<td align="right"><b>2,355</b></td>
+<td align="right"><b>2,358</b></td>
 <td align="right">55</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/FakeFishGames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FakeFishGames/Barotrauma"><b>FakeFishGames/Barotrauma</b></a><br><sub>A 2D online multiplayer game taking place in a submarine travelling through the icy depths of Jupiter&#39;s moon Europa.</sub></td>
-<td align="right"><b>2,322</b></td>
+<td align="right"><b>2,324</b></td>
 <td align="right">486</td>
 <td>C#</td>
 </tr>
@@ -578,21 +578,21 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/kijai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kijai/ComfyUI-LivePortraitKJ"><b>kijai/ComfyUI-LivePortraitKJ</b></a><br><sub>ComfyUI nodes for LivePortrait</sub></td>
-<td align="right"><b>2,213</b></td>
-<td align="right">176</td>
+<td align="right"><b>2,214</b></td>
+<td align="right">178</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/jarikomppa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jarikomppa/soloud"><b>jarikomppa/soloud</b></a><br><sub>Free, easy, portable audio engine for games</sub></td>
-<td align="right"><b>2,206</b></td>
-<td align="right">362</td>
+<td align="right"><b>2,209</b></td>
+<td align="right">361</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/marzer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marzer/tomlplusplus"><b>marzer/tomlplusplus</b></a><br><sub>Header-only TOML config file parser and serializer for C++17.</sub></td>
-<td align="right"><b>2,201</b></td>
+<td align="right"><b>2,205</b></td>
 <td align="right">230</td>
 <td>C++</td>
 </tr>
@@ -739,7 +739,7 @@
 | C | 7 | ██▌ | 21k | #24 <a href="https://github.com/memononen/nanovg">memononen/nanovg</a> |
 | No language detected | 6 | ██▏ | 22k | #23 <a href="https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers">youssefHosni/Data-Science-Interview-Que…</a> |
 | Rust | 6 | ██▏ | 21k | #30 <a href="https://github.com/szabodanika/microbin">szabodanika/microbin</a> |
-| C++ | 6 | ██▏ | 14k | #60 <a href="https://github.com/dalathegreat/Battery-Emulator">dalathegreat/Battery-Emulator</a> |
+| C++ | 6 | ██▏ | 14k | #59 <a href="https://github.com/dalathegreat/Battery-Emulator">dalathegreat/Battery-Emulator</a> |
 | HTML | 4 | █▌ | 19k | #17 <a href="https://github.com/alvarcarto/url-to-pdf-api">alvarcarto/url-to-pdf-api</a> |
 | Java | 2 | ▊ | 98k | #1 <a href="https://github.com/iluwatar/java-design-patterns">iluwatar/java-design-patterns</a> |
 | Go | 2 | ▊ | 11k | #13 <a href="https://github.com/tulir/whatsmeow">tulir/whatsmeow</a> |

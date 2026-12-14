@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/vladmihalcea"><img src="https://avatars.githubusercontent.com/u/5571399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladmihalcea"><b>Vlad Mihalcea</b></a><br><sub>&#64;vladmihalcea</sub></td>
-<td align="right"><b>4,247</b></td>
+<td align="right"><b>4,248</b></td>
 <td align="right">48</td>
 <td><sub>Cluj-Napoca, Romania</sub></td>
 </tr>
@@ -794,10 +794,10 @@
 | 160 | [Nicu FLORICA (niq&#95;ro)](https://github.com/tehniq3) <sub>&#64;tehniq3</sub> | **136** | 349 | <sub>Craiova / Romania</sub> |
 | 161 | [Bogdan Iancu](https://github.com/BogdanIancu) <sub>&#64;BogdanIancu</sub> | **136** | 31 | <sub>Bucharest, Romania</sub> |
 | 162 | [Anton Kulaga](https://github.com/antonkulaga) <sub>&#64;antonkulaga</sub> | **133** | 249 | <sub>Bucharest, Romania</sub> |
-| 163 | [Dan Munteanu](https://github.com/danmunteanu) <sub>&#64;danmunteanu</sub> | **132** | 12 | <sub>Baia Mare, Romania</sub> |
-| 164 | [Hatu Denis-Alexandru](https://github.com/deniz2104) <sub>&#64;deniz2104</sub> | **131** | 29 | <sub>Bucharest</sub> |
+| 163 | [Hatu Denis-Alexandru](https://github.com/deniz2104) <sub>&#64;deniz2104</sub> | **131** | 29 | <sub>Bucharest</sub> |
+| 164 | [Dan Munteanu](https://github.com/danmunteanu) <sub>&#64;danmunteanu</sub> | **130** | 12 | <sub>Baia Mare, Romania</sub> |
 | 165 | [Florin C](https://github.com/voltlog) <sub>&#64;voltlog</sub> | **129** | 26 | <sub>Constanta, Romania</sub> |
-| 166 | [Stefan Cosma](https://github.com/stefanbc) <sub>&#64;stefanbc</sub> | **129** | 21 | <sub>Sibiu, Romania</sub> |
+| 166 | [Stefan Cosma](https://github.com/stefanbc) <sub>&#64;stefanbc</sub> | **128** | 21 | <sub>Sibiu, Romania</sub> |
 | 167 | [Alex Suhan](https://github.com/asuhan) <sub>&#64;asuhan</sub> | **128** | 18 | <sub>Bucharest</sub> |
 | 168 | [vycdev](https://github.com/vycdev) <sub>&#64;vycdev</sub> | **127** | 63 | <sub>Romania</sub> |
 | 169 | [Costin Moise](https://github.com/necenzurat) <sub>&#64;necenzurat</sub> | **127** | 51 | <sub>Bucharest, Romania</sub> |
@@ -805,10 +805,10 @@
 | 171 | [Dragoș Rotaru](https://github.com/rdragos) <sub>&#64;rdragos</sub> | **126** | 36 | <sub>Bucharest, Romania</sub> |
 | 172 | [Dan Cojocar](https://github.com/dancojocar) <sub>&#64;dancojocar</sub> | **125** | 134 | <sub>Cluj-Napoca</sub> |
 | 173 | [Dread Knight](https://github.com/DreadKnight) <sub>&#64;DreadKnight</sub> | **124** | 41 | <sub>Romania</sub> |
-| 174 | [Daniel C Nwaeke](https://github.com/danzisky) <sub>&#64;danzisky</sub> | **124** | 39 | <sub>Romania</sub> |
-| 175 | [Marius-Constantin Melemciuc](https://github.com/marius92mc) <sub>&#64;marius92mc</sub> | **123** | 190 | <sub>Bucharest, Romania</sub> |
-| 176 | [Andrei Radulescu](https://github.com/andiradulescu) <sub>&#64;andiradulescu</sub> | **123** | 116 | <sub>Romania</sub> |
-| 177 | [Robert Lucian Chiriac](https://github.com/RobertLucian) <sub>&#64;RobertLucian</sub> | **123** | 49 | <sub>Bucharest, Romania</sub> |
+| 174 | [Marius-Constantin Melemciuc](https://github.com/marius92mc) <sub>&#64;marius92mc</sub> | **123** | 190 | <sub>Bucharest, Romania</sub> |
+| 175 | [Andrei Radulescu](https://github.com/andiradulescu) <sub>&#64;andiradulescu</sub> | **123** | 116 | <sub>Romania</sub> |
+| 176 | [Robert Lucian Chiriac](https://github.com/RobertLucian) <sub>&#64;RobertLucian</sub> | **123** | 49 | <sub>Bucharest, Romania</sub> |
+| 177 | [Daniel C Nwaeke](https://github.com/danzisky) <sub>&#64;danzisky</sub> | **123** | 39 | <sub>Romania</sub> |
 | 178 | [Bogdan Ungureanu](https://github.com/ubogdan) <sub>&#64;ubogdan</sub> | **121** | 166 | <sub>Romania</sub> |
 | 179 | [Vlad Stan](https://github.com/motorina0) <sub>&#64;motorina0</sub> | **121** | 76 | <sub>Cluj-Napoca, Romania</sub> |
 | 180 | [Alexandru Pavaloi](https://github.com/iampava) <sub>&#64;iampava</sub> | **120** | 52 | <sub>Iasi</sub> |

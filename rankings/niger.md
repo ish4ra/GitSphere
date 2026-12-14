@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;757 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;757 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NE.json">JSON</a>
 
 </div>
 
@@ -626,101 +626,101 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/SaniAdamou14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaniAdamou14/Serina"><b>SaniAdamou14/Serina</b></a><br><sub>Evolutionary ecosystem simulator (C++20 engine, Node/MySQL API, React dashboard) built around the Serina: A World Witho…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/Yacoubou-seidou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yacoubou-seidou/Yacoubou-seidou"><b>Yacoubou-seidou/Yacoubou-seidou</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/ab3masta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ab3masta/house_price_model"><b>ab3masta/house&#95;price&#95;model</b></a><br><sub>🏠💰 A machine learning repository with advanced regression techniques to predict house prices.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/ab3masta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ab3masta/nodejs_restapi_get-started"><b>ab3masta/nodejs&#95;restapi&#95;get-started</b></a><br><sub>🌟 Get started with Node.js, Express, and TypeScript! 🚀 Simple example repository for beginners.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/abass-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abass-dev/BenOSP-FormBuilder"><b>abass-dev/BenOSP-FormBuilder</b></a><br><sub>BenOSP(Ben Open-Source Project) FormBuilder</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Abokai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abokai/eBook-Online-Book-Reading-App-Flutter-UI"><b>Abokai/eBook-Online-Book-Reading-App-Flutter-UI</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/feyroozecode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/feyroozecode/alpha-brain-ai"><b>feyroozecode/alpha-brain-ai</b></a><br><sub>AI Brain Kit</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/feyroozecode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/feyroozecode/free-security-check"><b>feyroozecode/free-security-check</b></a><br><sub>Security Framework and free Tools</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/feyroozecode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/feyroozecode/node_module_cleaner"><b>feyroozecode/node&#95;module&#95;cleaner</b></a><br><sub>Node modules cleaner</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ibkhall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibkhall/laravel-nuxt"><b>ibkhall/laravel-nuxt</b></a><br><sub>Boilerplate Laravel Nuxt</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Mahamadou-Nouridine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahamadou-Nouridine/Bookstore"><b>Mahamadou-Nouridine/Bookstore</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Mahamadou-Nouridine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahamadou-Nouridine/metrics-webapp"><b>Mahamadou-Nouridine/metrics-webapp</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Mahamadou-Nouridine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahamadou-Nouridine/Morse_code"><b>Mahamadou-Nouridine/Morse&#95;code</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Mahamadou-Nouridine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahamadou-Nouridine/redux-warmup"><b>Mahamadou-Nouridine/redux-warmup</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Mahamadou-Nouridine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahamadou-Nouridine/test-spck"><b>Mahamadou-Nouridine/test-spck</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -736,8 +736,8 @@
 | PHP | 17 | ███████▏ | 121 | #5 <a href="https://github.com/petrozavodsky/ImageProxy">petrozavodsky/ImageProxy</a> |
 | Dart | 13 | █████▌ | 233 | #1 <a href="https://github.com/kodjodevf/d4rt">kodjodevf/d4rt</a> |
 | HTML | 8 | ███▍ | 44 | #14 <a href="https://github.com/Richouf95/QueryIQ">Richouf95/QueryIQ</a> |
-| No language detected | 8 | ███▍ | 36 | #20 <a href="https://github.com/Mahamadou-Nouridine/Mahamadou-Nouridine">Mahamadou-Nouridine/Mahamadou-Nouridine</a> |
 | Python | 7 | ███ | 67 | #2 <a href="https://github.com/dpnspn/aiomax">dpnspn/aiomax</a> |
+| No language detected | 7 | ███ | 33 | #20 <a href="https://github.com/Mahamadou-Nouridine/Mahamadou-Nouridine">Mahamadou-Nouridine/Mahamadou-Nouridine</a> |
 | TypeScript | 6 | ██▌ | 37 | #17 <a href="https://github.com/mangayomi/mangayomi-sync">mangayomi/mangayomi-sync</a> |
 | C# | 3 | █▎ | 26 | #12 <a href="https://github.com/Giganiggua23/DiplomMultiplayerServers">Giganiggua23/DiplomMultiplayerServers</a> |
 | Kotlin | 3 | █▎ | 25 | #10 <a href="https://github.com/sabiou/depensy-app">sabiou/depensy-app</a> |
@@ -745,10 +745,10 @@
 | CSS | 2 | ▉ | 14 | #22 <a href="https://github.com/Mahamadou-Nouridine/My-Portfolio">Mahamadou-Nouridine/My-Portfolio</a> |
 | Java | 2 | ▉ | 11 | #30 <a href="https://github.com/sn115426/rip-nclient">sn115426/rip-nclient</a> |
 | Jupyter Notebook | 2 | ▉ | 10 | #26 <a href="https://github.com/FadelMamar/wildetect">FadelMamar/wildetect</a> |
+| C++ | 2 | ▉ | 8 | #37 <a href="https://github.com/ab3masta/flutter_ci-cd">ab3masta/flutter&#95;ci-cd</a> |
 | Ruby | 2 | ▉ | 7 | #74 <a href="https://github.com/sabiou/salaires-au-niger">sabiou/salaires-au-niger</a> |
 | Shell | 2 | ▉ | 6 | #79 <a href="https://github.com/HamaBarhamou/alx-system_engineering-devops">HamaBarhamou/alx-system&#95;engineering-dev…</a> |
 | Makefile | 1 | ▍ | 14 | #9 <a href="https://github.com/feyroozecode/dabara_lang_project">feyroozecode/dabara&#95;lang&#95;project</a> |
-| C++ | 1 | ▍ | 5 | #37 <a href="https://github.com/ab3masta/flutter_ci-cd">ab3masta/flutter&#95;ci-cd</a> |
 | Go | 1 | ▍ | 3 | #85 <a href="https://github.com/petrozavodsky/array-fill">petrozavodsky/array-fill</a> |
 
 </details>
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 120 multi-repository owners are queued for expansion.
+- 118 multi-repository owners are queued for expansion.
 - **Location discovery:** term 23 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

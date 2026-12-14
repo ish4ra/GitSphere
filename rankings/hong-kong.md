@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/hbb1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hbb1/2d-gaussian-splatting"><b>hbb1/2d-gaussian-splatting</b></a><br><sub>&#91;SIGGRAPH&#39;24&#93; 2D Gaussian Splatting for Geometrically Accurate Radiance Fields</sub></td>
 <td align="right"><b>3,359</b></td>
-<td align="right">338</td>
+<td align="right">339</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -579,13 +579,13 @@
 <td align="right">80</td>
 <td><img src="https://github.com/KouriChat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KouriChat/KouriChat"><b>KouriChat/KouriChat</b></a><br><sub>【禁止接入微信、QQ等腾讯系软件】接入第三方平台。基于LLM的更逼真的情感陪伴程序。More realistic emotional companionship program based LLM, meet the characters…</sub></td>
 <td align="right"><b>3,303</b></td>
-<td align="right">440</td>
+<td align="right">439</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/Akagi201.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akagi201/learning-cmake"><b>Akagi201/learning-cmake</b></a><br><sub>learning cmake</sub></td>
-<td align="right"><b>3,296</b></td>
+<td align="right"><b>3,295</b></td>
 <td align="right">773</td>
 <td>CMake</td>
 </tr>
@@ -620,8 +620,8 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/KOP-XIAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KOP-XIAO/QuantumultX"><b>KOP-XIAO/QuantumultX</b></a></td>
-<td align="right"><b>3,024</b></td>
-<td align="right">637</td>
+<td align="right"><b>3,027</b></td>
+<td align="right">636</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -634,22 +634,22 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/dictcp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dictcp/awesome-git"><b>dictcp/awesome-git</b></a><br><sub>A curated list of amazingly awesome Git tools, resources and shiny things</sub></td>
-<td align="right"><b>2,990</b></td>
-<td align="right">534</td>
+<td align="right"><b>2,992</b></td>
+<td align="right">537</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/nextify-limited.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextify-limited/saasfly"><b>nextify-limited/saasfly</b></a><br><sub>Your Next SaaS Template or Boilerplate ! A magic trip start with &#96;bun create saasfly&#96; . The more stars, the more surpri…</sub></td>
-<td align="right"><b>2,969</b></td>
-<td align="right">434</td>
+<td align="right"><b>2,971</b></td>
+<td align="right">435</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/EnhancedJax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EnhancedJax/Bagels"><b>EnhancedJax/Bagels</b></a><br><sub>Powerful expense tracker that lives in your terminal.</sub></td>
-<td align="right"><b>2,962</b></td>
-<td align="right">112</td>
+<td align="right"><b>2,963</b></td>
+<td align="right">113</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -669,50 +669,50 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/1Panel-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1Panel-dev/CordysCRM"><b>1Panel-dev/CordysCRM</b></a><br><sub>🔥 Cordys 是由飞致云匠心打造的新一代的开源 AI CRM 系统，深度融合信息化、数字化与智能化能力，支持私有化部署，全面保障企业数据安全与主权。</sub></td>
-<td align="right"><b>2,898</b></td>
-<td align="right">596</td>
+<td align="right"><b>2,900</b></td>
+<td align="right">597</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Charmve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charmve/computer-vision-in-action"><b>Charmve/computer-vision-in-action</b></a><br><sub>A computer vision closed-loop learning platform where code can be run interactively online. 学习闭环《计算机视觉实战演练：算法与应用》中文电子书、…</sub></td>
 <td align="right"><b>2,876</b></td>
-<td align="right">402</td>
+<td align="right">403</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/nolangz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nolangz/pixel2motion"><b>nolangz/pixel2motion</b></a><br><sub>AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and moti…</sub></td>
-<td align="right"><b>2,795</b></td>
-<td align="right">227</td>
+<td align="right"><b>2,799</b></td>
+<td align="right">226</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/AutoSwarm"><b>HKUDS/AutoSwarm</b></a><br><sub>AutoSwarm: Unify All Your Agents. Break Context Barriers. Watch Them Work Together for You.</sub></td>
-<td align="right"><b>2,766</b></td>
+<td align="right"><b>2,768</b></td>
 <td align="right">459</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/YiChenCityU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YiChenCityU/Recent_SLAM_Research"><b>YiChenCityU/Recent&#95;SLAM&#95;Research</b></a><br><sub>Track Advancement of SLAM 跟踪SLAM前沿动态【2021 version】業務調整，暫停更新</sub></td>
-<td align="right"><b>2,743</b></td>
+<td align="right"><b>2,744</b></td>
 <td align="right">716</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/DEEP-PolyU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DEEP-PolyU/Awesome-GraphRAG"><b>DEEP-PolyU/Awesome-GraphRAG</b></a><br><sub>Awesome-GraphRAG: A curated list of resources (surveys, papers, benchmarks, and opensource projects) on graph-based ret…</sub></td>
-<td align="right"><b>2,687</b></td>
-<td align="right">242</td>
+<td align="right"><b>2,688</b></td>
+<td align="right">244</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/DestinyLinker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DestinyLinker/MingLi-Bench"><b>DestinyLinker/MingLi-Bench</b></a><br><sub>A benchmark for evaluating LLMs on Chinese traditional fortune telling — Bazi (八字) and Ziwei Doushu (紫微斗数).</sub></td>
-<td align="right"><b>2,662</b></td>
-<td align="right">373</td>
+<td align="right"><b>2,665</b></td>
+<td align="right">374</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2,651 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 2,651 stars; 149 attributed candidates are tracked.
 - 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

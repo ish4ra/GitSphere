@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;65k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;65k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SK.json">JSON</a>
 
 </div>
 
@@ -225,38 +225,38 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/michalkvasnicak"><img src="https://avatars.githubusercontent.com/u/174716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michalkvasnicak"><b>Michal Kvasničák</b></a><br><sub>&#64;michalkvasnicak · 125 followers</sub></td>
-<td align="right"><b>777</b></td>
-<td align="right">558</td>
-<td align="right">143</td>
-<td align="right">55</td>
+<td align="right"><b>729</b></td>
+<td align="right">537</td>
+<td align="right">124</td>
+<td align="right">47</td>
 <td align="right">10</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/petersirka"><img src="https://avatars.githubusercontent.com/u/2414252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petersirka"><b>Peter Širka</b></a><br><sub>&#64;petersirka · 398 followers</sub></td>
-<td align="right"><b>696</b></td>
-<td align="right">690</td>
+<td align="right"><b>724</b></td>
+<td align="right">718</td>
 <td align="right">5</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/jsuchal"><img src="https://avatars.githubusercontent.com/u/26342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsuchal"><b>Jano Suchal</b></a><br><sub>&#64;jsuchal · 189 followers</sub></td>
+<td align="right"><b>680</b></td>
+<td align="right">412</td>
+<td align="right">65</td>
+<td align="right">146</td>
+<td align="right">53</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/jsarenik"><img src="https://avatars.githubusercontent.com/u/244565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsarenik"><b>Ján Sáreník</b></a><br><sub>&#64;jsarenik · 123 followers</sub></td>
 <td align="right"><b>666</b></td>
 <td align="right">596</td>
 <td align="right">10</td>
 <td align="right">7</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/jsuchal"><img src="https://avatars.githubusercontent.com/u/26342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsuchal"><b>Jano Suchal</b></a><br><sub>&#64;jsuchal · 189 followers</sub></td>
-<td align="right"><b>646</b></td>
-<td align="right">385</td>
-<td align="right">63</td>
-<td align="right">142</td>
-<td align="right">52</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -620,21 +620,21 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/sneakyevil"><img src="https://avatars.githubusercontent.com/u/29150970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sneakyevil"><b>sneakyevil</b></a><br><sub>&#64;sneakyevil · 202 followers</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">164</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/radeno"><img src="https://avatars.githubusercontent.com/u/58521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radeno"><b>Radovan Šmitala</b></a><br><sub>&#64;radeno · 25 followers</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">151</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/sneakyevil"><img src="https://avatars.githubusercontent.com/u/29150970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sneakyevil"><b>sneakyevil</b></a><br><sub>&#64;sneakyevil · 202 followers</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">148</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -937,7 +937,7 @@
 | 101 | [Alailson](https://github.com/alailsonko) <sub>&#64;alailsonko</sub> | **25** | 18 | 5 | 0 | 0 |
 | 102 | [Amos Bastian](https://github.com/amosbastian) <sub>&#64;amosbastian</sub> | **24** | 12 | 3 | 0 | 3 |
 | 103 | [its](https://github.com/itsgoingd) <sub>&#64;itsgoingd</sub> | **23** | 19 | 4 | 0 | 0 |
-| 104 | [Saso Kiselkov](https://github.com/skiselkov) <sub>&#64;skiselkov</sub> | **22** | 18 | 2 | 0 | 1 |
+| 104 | [Saso Kiselkov](https://github.com/skiselkov) <sub>&#64;skiselkov</sub> | **22** | 16 | 3 | 0 | 1 |
 | 105 | [Marek Suscak](https://github.com/mareksuscak) <sub>&#64;mareksuscak</sub> | **20** | 14 | 1 | 1 | 1 |
 | 106 | [Matus Chochlik](https://github.com/matus-chochlik) <sub>&#64;matus-chochlik</sub> | **14** | 14 | 0 | 0 | 0 |
 | 107 | [Andras Csefalvay](https://github.com/Qaanaaq) <sub>&#64;Qaanaaq</sub> | **14** | 13 | 0 | 0 | 1 |
@@ -991,8 +991,8 @@
 | 🥇 | [Ivan Mincik](https://github.com/imincik) <sub>&#64;imincik</sub> | **564** | #4 |
 | 🥈 | [Michal Hucko](https://github.com/misohu) <sub>&#64;misohu</sub> | **272** | #28 |
 | 🥉 | [Ivan Dlugos](https://github.com/vaind) <sub>&#64;vaind</sub> | **181** | #16 |
-| 4 | [Martin Habovštiak](https://github.com/Kixunil) <sub>&#64;Kixunil</sub> | **144** | #42 |
-| 5 | [Jano Suchal](https://github.com/jsuchal) <sub>&#64;jsuchal</sub> | **142** | #26 |
+| 4 | [Jano Suchal](https://github.com/jsuchal) <sub>&#64;jsuchal</sub> | **146** | #25 |
+| 5 | [Martin Habovštiak](https://github.com/Kixunil) <sub>&#64;Kixunil</sub> | **144** | #42 |
 | 6 | [Jozef Izso](https://github.com/jozefizso) <sub>&#64;jozefizso</sub> | **104** | #12 |
 | 7 | [Ivana Huckova](https://github.com/ivanahuckova) <sub>&#64;ivanahuckova</sub> | **97** | #56 |
 | 8 | [Daniel Kucera](https://github.com/danielkucera) <sub>&#64;danielkucera</sub> | **74** | #41 |
@@ -1014,7 +1014,7 @@
 | 6 | [Michal Hucko](https://github.com/misohu) <sub>&#64;misohu</sub> | **127** | #28 |
 | 7 | [Martin Habovštiak](https://github.com/Kixunil) <sub>&#64;Kixunil</sub> | **81** | #42 |
 | 8 | [Vendelín Slezák](https://github.com/VendelinSlezak) <sub>&#64;VendelinSlezak</sub> | **70** | #58 |
-| 9 | [Jano Suchal](https://github.com/jsuchal) <sub>&#64;jsuchal</sub> | **52** | #26 |
+| 9 | [Jano Suchal](https://github.com/jsuchal) <sub>&#64;jsuchal</sub> | **53** | #25 |
 | 10 | [Tibor Holtman](https://github.com/tholtman1-del) <sub>&#64;tholtman1-del</sub> | **41** | #48 |
 
 </details>

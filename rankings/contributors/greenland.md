@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>48</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>48</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
 
 </div>
 
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/beeduq"><img src="https://avatars.githubusercontent.com/u/142745282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beeduq"><b>beeduq</b></a><br><sub>&#64;beeduq · 2 followers</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">177</td>
+<td align="right"><b>225</b></td>
+<td align="right">222</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -516,7 +516,7 @@
 - **Measured:** 163 of 173 discovered developers (10 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 31 of 36 in round 1.
+- **Location discovery:** term 34 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

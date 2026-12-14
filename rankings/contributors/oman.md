@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;283k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;283k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/OM.json">JSON</a>
 
 </div>
 
@@ -305,21 +305,21 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truthofmatthew"><b>Matthew Truth</b></a><br><sub>&#64;truthofmatthew · 148 followers</sub></td>
+<td align="right"><b>281</b></td>
+<td align="right">231</td>
+<td align="right">30</td>
+<td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/falhad"><img src="https://avatars.githubusercontent.com/u/7738359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/falhad"><b>Farhad Navayazdan</b></a><br><sub>&#64;falhad · 36 followers</sub></td>
 <td align="right"><b>270</b></td>
 <td align="right">260</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truthofmatthew"><b>Matthew Truth</b></a><br><sub>&#64;truthofmatthew · 148 followers</sub></td>
-<td align="right"><b>258</b></td>
-<td align="right">210</td>
-<td align="right">28</td>
-<td align="right">0</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -1006,7 +1006,7 @@
 | 6 | [Ahmed Al-Khaldi](https://github.com/AhmedTheNetCoder) <sub>&#64;AhmedTheNetCoder</sub> | **14** | #14 |
 | 7 | [Sanjeed](https://github.com/sanjeed5) <sub>&#64;sanjeed5</sub> | **7** | #20 |
 | 8 | [Ahmed Saleh](https://github.com/alfooriahmed) <sub>&#64;alfooriahmed</sub> | **7** | #54 |
-| 9 | [Matthew Truth](https://github.com/truthofmatthew) <sub>&#64;truthofmatthew</sub> | **6** | #33 |
+| 9 | [Matthew Truth](https://github.com/truthofmatthew) <sub>&#64;truthofmatthew</sub> | **6** | #32 |
 | 10 | [Ahmed Almalki](https://github.com/almalkydev) <sub>&#64;almalkydev</sub> | **6** | #34 |
 
 </details>

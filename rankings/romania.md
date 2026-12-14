@@ -187,20 +187,20 @@
 <td align="right">24</td>
 <td><img src="https://github.com/cristianbote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristianbote/goober"><b>cristianbote/goober</b></a><br><sub>🥜 goober, a less than 1KB 🎉 css-in-js alternative with a familiar API</sub></td>
 <td align="right"><b>3,275</b></td>
-<td align="right">131</td>
+<td align="right">132</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/design-md-chrome"><b>bergside/design-md-chrome</b></a><br><sub>Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on Type…</sub></td>
-<td align="right"><b>3,266</b></td>
+<td align="right"><b>3,269</b></td>
 <td align="right">348</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Bogdanp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bogdanp/awesome-advent-of-code"><b>Bogdanp/awesome-advent-of-code</b></a> <sub>archived</sub><br><sub>A collection of awesome resources related to the yearly Advent of Code challenge.</sub></td>
-<td align="right"><b>3,238</b></td>
+<td align="right"><b>3,236</b></td>
 <td align="right">946</td>
 <td>Markdown</td>
 </tr>
@@ -214,14 +214,14 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/iRaul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iRaul/creative-portfolios"><b>iRaul/creative-portfolios</b></a><br><sub>🌀 A curated list of Creative Portfolios</sub></td>
-<td align="right"><b>2,882</b></td>
-<td align="right">309</td>
+<td align="right"><b>2,883</b></td>
+<td align="right">310</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/ovidiuch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovidiuch/illustrated-algorithms"><b>ovidiuch/illustrated-algorithms</b></a> <sub>archived</sub><br><sub>Interactive algorithm visualizations</sub></td>
-<td align="right"><b>2,751</b></td>
+<td align="right"><b>2,750</b></td>
 <td align="right">160</td>
 <td>JavaScript</td>
 </tr>
@@ -229,13 +229,13 @@
 <td align="right">30</td>
 <td><img src="https://github.com/aistrate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aistrate/AlgorithmsSedgewick"><b>aistrate/AlgorithmsSedgewick</b></a><br><sub>Code from the book &quot;Algorithms&quot; (4th ed.) by Robert Sedgewick and Kevin Wayne (original, and my solutions to exercises).</sub></td>
 <td align="right"><b>2,749</b></td>
-<td align="right">933</td>
+<td align="right">932</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/vladmihalcea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladmihalcea/hypersistence-utils"><b>vladmihalcea/hypersistence-utils</b></a><br><sub>The Hypersistence Utils library (previously known as Hibernate Types) gives you Spring and Hibernate utilities that can…</sub></td>
-<td align="right"><b>2,674</b></td>
+<td align="right"><b>2,675</b></td>
 <td align="right">398</td>
 <td>Java</td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/typeui"><b>bergside/typeui</b></a><br><sub>Build better UI with AI</sub></td>
-<td align="right"><b>2,310</b></td>
+<td align="right"><b>2,311</b></td>
 <td align="right">162</td>
 <td>TypeScript</td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/3rd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3rd/image.nvim"><b>3rd/image.nvim</b></a><br><sub>🖼️ Bringing images to Neovim.</sub></td>
-<td align="right"><b>2,123</b></td>
+<td align="right"><b>2,125</b></td>
 <td align="right">117</td>
 <td>Lua</td>
 </tr>

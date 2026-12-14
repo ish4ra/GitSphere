@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>90</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>90</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
 
 </div>
 
@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/krispyre"><img src="https://avatars.githubusercontent.com/u/102856443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krispyre"><b>kris</b></a><br><sub>&#64;krispyre · 4 followers</sub></td>
-<td align="right"><b>837</b></td>
-<td align="right">737</td>
-<td align="right">52</td>
+<td align="right"><b>851</b></td>
+<td align="right">746</td>
+<td align="right">54</td>
 <td align="right">0</td>
-<td align="right">42</td>
+<td align="right">45</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -848,8 +848,8 @@
 | 🥈 | [Karl Hulse](https://github.com/Kx96xx) <sub>&#64;Kx96xx</sub> | **205** | #6 |
 | 🥉 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **187** | #5 |
 | 4 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **104** | #13 |
-| 5 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **53** | #8 |
-| 6 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **52** | #4 |
+| 5 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **54** | #4 |
+| 6 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **53** | #8 |
 | 7 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **24** | #21 |
 | 8 | [Teryn-Guzman](https://github.com/Teryn-Guzman) <sub>&#64;Teryn-Guzman</sub> | **21** | #9 |
 | 9 | [Ingenious AI](https://github.com/Iceman2050) <sub>&#64;Iceman2050</sub> | **19** | #7 |
@@ -878,7 +878,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Compot Developer](https://github.com/compot-dev) <sub>&#64;compot-dev</sub> | **394** | #1 |
 | 🥈 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **66** | #13 |
-| 🥉 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **42** | #4 |
+| 🥉 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **45** | #4 |
 | 4 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **37** | #5 |
 | 5 | [Ingenious AI](https://github.com/Iceman2050) <sub>&#64;Iceman2050</sub> | **35** | #7 |
 | 6 | [CharliePlett](https://github.com/CharliePlett) <sub>&#64;CharliePlett</sub> | **32** | #29 |

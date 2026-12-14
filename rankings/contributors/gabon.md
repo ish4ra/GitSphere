@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GA.json">JSON</a>
 
 </div>
 
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/IngridGit24"><img src="https://avatars.githubusercontent.com/u/156076596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IngridGit24"><b>ingrid-github</b></a><br><sub>&#64;IngridGit24 · 2 followers</sub></td>
-<td align="right"><b>53</b></td>
+<td align="right"><b>52</b></td>
 <td align="right">40</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/laurelYama"><img src="https://avatars.githubusercontent.com/u/161228377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurelYama"><b>Laurel YAMA</b></a><br><sub>&#64;laurelYama · 8 followers</sub></td>
+<td><a href="https://github.com/laurelYama"><img src="https://avatars.githubusercontent.com/u/161228377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurelYama"><b>Laurel YAMA</b></a><br><sub>&#64;laurelYama · 7 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">15</td>
 <td align="right">0</td>
@@ -629,15 +629,6 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/intaire"><img src="https://avatars.githubusercontent.com/u/153198980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/intaire"><b>Thomas Jr.</b></a><br><sub>&#64;intaire · 0 followers</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/Jbfils1997"><img src="https://avatars.githubusercontent.com/u/138055144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jbfils1997"><b>Jean-Baptiste Fils NZENG NTOUTOUME</b></a><br><sub>&#64;Jbfils1997 · 0 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">10</td>
@@ -646,7 +637,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Kiranorules"><img src="https://avatars.githubusercontent.com/u/42149186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kiranorules"><b>Krakenkira</b></a><br><sub>&#64;Kiranorules · 0 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">10</td>
@@ -655,7 +646,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/audreymengue"><img src="https://avatars.githubusercontent.com/u/51542962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/audreymengue"><b>Audrey Mengue</b></a><br><sub>&#64;audreymengue · 48 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">12</td>
@@ -664,7 +655,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Jeremymuk"><img src="https://avatars.githubusercontent.com/u/198904452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeremymuk"><b>jeremy Mukeba</b></a><br><sub>&#64;Jeremymuk · 1 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">9</td>
@@ -673,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/mmylanaaa"><img src="https://avatars.githubusercontent.com/u/200111422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmylanaaa"><b>Clévie MAKOSSO</b></a><br><sub>&#64;mmylanaaa · 0 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">9</td>
@@ -682,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Mistgan"><img src="https://avatars.githubusercontent.com/u/41150476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mistgan"><b>Rafiki</b></a><br><sub>&#64;Mistgan · 2 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">8</td>
@@ -691,11 +682,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/dev-gieebi"><img src="https://avatars.githubusercontent.com/u/305418982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-gieebi"><b>Dev GIEEBI</b></a><br><sub>&#64;dev-gieebi · 0 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/intaire"><img src="https://avatars.githubusercontent.com/u/153198980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/intaire"><b>Thomas Jr.</b></a><br><sub>&#64;intaire · 0 followers</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">12</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1002,7 +1002,7 @@
 - **Measured:** 174 of 361 discovered developers (187 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 29 of 45 in round 1.
+- **Location discovery:** term 32 of 45 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

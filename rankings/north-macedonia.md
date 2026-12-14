@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/MTrajK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MTrajK/coding-problems"><b>MTrajK/coding-problems</b></a><br><sub>Solutions for various coding/algorithmic problems and many useful resources for learning algorithms and data structures</sub></td>
-<td align="right"><b>3,404</b></td>
-<td align="right">629</td>
+<td align="right"><b>3,403</b></td>
+<td align="right">628</td>
 <td>Python</td>
 </tr>
 <tr>

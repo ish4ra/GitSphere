@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 79</sub> | <a href="./developers/tonga.md">👥<br><sub>Developers</sub><br><sub>🟢 115</sub></a> | <a href="./contributors/tonga.md">🔥<br><sub>Contributors</sub><br><sub>🟢 38</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tonga.md">👥<br><sub>Developers</sub><br><sub>🟢 115</sub></a> | <a href="./contributors/tonga.md">🔥<br><sub>Contributors</sub><br><sub>🟢 38</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TO.json">JSON</a>
 
 </div>
 
@@ -108,472 +108,619 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/LocalizationJson-NetCore10"><b>heberholanda/LocalizationJson-NetCore10</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/RateLimiting-NetCore10"><b>heberholanda/RateLimiting-NetCore10</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/motor_vehicle_management"><b>staumoepeau/motor&#95;vehicle&#95;management</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">3</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/nextpivot"><b>staumoepeau/nextpivot</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/fwc_edu"><b>staumoepeau/fwc&#95;edu</b></a><br><sub>FWC Education</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/HttpClientFactory-NetCore10"><b>heberholanda/HttpClientFactory-NetCore10</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonsbridge-EVM"><b>Tonspay/Tonsbridge-EVM</b></a><br><sub>The EVM contract of Tonsbridge .</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">20</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonscard-website"><b>Tonspay/Tonscard-website</b></a><br><sub>Official website of Tonscard</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">21</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonsgift_bot"><b>Tonspay/Tonsgift&#95;bot</b></a><br><sub>The main bot of tonsgift</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">22</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonspack-font-end-nextjs"><b>Tonspay/Tonspack-font-end-nextjs</b></a><br><sub>Next js version Tonspack wallet font-end</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">23</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonspay-docs"><b>Tonspay/Tonspay-docs</b></a><br><sub>Documents by gitbook</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">24</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonspay-evm-router-contract"><b>Tonspay/Tonspay-evm-router-contract</b></a><br><sub>The router contract of tonspay</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">25</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonspay-manifest"><b>Tonspay/Tonspay-manifest</b></a><br><sub>Tonspay-manifest</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">26</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonspay-status-check-bot"><b>Tonspay/Tonspay-status-check-bot</b></a><br><sub>Telegram bot for check and record the Tonspay-service .</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">27</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonspay-websit"><b>Tonspay/Tonspay-websit</b></a><br><sub>Main website of www.tonspay.top</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">28</td>
 <td><img src="https://github.com/ccrryysstt44ll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccrryysstt44ll/Kitty-App"><b>ccrryysstt44ll/Kitty-App</b></a><br><sub>Repo for the Discord bot “Kitty”</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">29</td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/.NetCore-Project"><b>heberholanda/.NetCore-Project</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/AuthenticationAPI-NetCore10"><b>heberholanda/AuthenticationAPI-NetCore10</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/BackgroundService-NetCore10"><b>heberholanda/BackgroundService-NetCore10</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/DependencyInjection-Lifetime-NetCore10"><b>heberholanda/DependencyInjection-Lifetime-NetCore10</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/Encryptions-NetCore10"><b>heberholanda/Encryptions-NetCore10</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/FluentValidationAPI-NetCore10"><b>heberholanda/FluentValidationAPI-NetCore10</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/Logging-NetCore6"><b>heberholanda/Logging-NetCore6</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/Serilog-NetCore10"><b>heberholanda/Serilog-NetCore10</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/Maui222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maui222/page"><b>Maui222/page</b></a><br><sub>Maui Page</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">38</td>
 <td><img src="https://github.com/taufa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/taufa/COMP9321"><b>taufa/COMP9321</b></a><br><sub>Thalassemia prediction</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">39</td>
 <td><img src="https://github.com/The-Kids-Hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The-Kids-Hub/the-kids-hub-fe"><b>The-Kids-Hub/the-kids-hub-fe</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Telegram-Webapp-Auth-Demo"><b>Tonspay/Telegram-Webapp-Auth-Demo</b></a><br><sub>A simple demo to show how to do auth via telegram webapp initData</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonshive_website"><b>Tonspay/Tonshive&#95;website</b></a><br><sub>Website of Tonshive</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonspack-demo-and-SDK"><b>Tonspay/Tonspack-demo-and-SDK</b></a><br><sub>Demo and SDK of the tonspack wallet . Allows users to use tonspack wallet .</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonspack-Web3auth-Telegram-Webapp-MPC"><b>Tonspay/Tonspack-Web3auth-Telegram-Webapp-MPC</b></a><br><sub>Tonspack-Web3auth-Telegram-Webapp-MPC</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">44</td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/customer_loan"><b>staumoepeau/customer&#95;loan</b></a><br><sub>App for Customer Loan</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/money_transfer"><b>staumoepeau/money&#95;transfer</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/Doge-Driver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Doge-Driver/AutoDrive"><b>Doge-Driver/AutoDrive</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">47</td>
 <td><img src="https://github.com/open-falcun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-falcun/falcun-client"><b>open-falcun/falcun-client</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">48</td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/moi_register"><b>staumoepeau/moi&#95;register</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/tti"><b>staumoepeau/tti</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/12john123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/12john123/john-warden"><b>12john123/john-warden</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">51</td>
 <td><img src="https://github.com/12john123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/12john123/ztztzt"><b>12john123/ztztzt</b></a><br><sub>ztnature</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">52</td>
 <td><img src="https://github.com/brobertson89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brobertson89/blog"><b>brobertson89/blog</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">53</td>
 <td><img src="https://github.com/byte315.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byte315/namecheap-"><b>byte315/namecheap-</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Cartus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cartus/AVeriTeC"><b>Cartus/AVeriTeC</b></a><br><sub>Automated Verification of Textual Claims</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Cartus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cartus/cartus.github.io"><b>Cartus/cartus.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">56</td>
 <td><img src="https://github.com/click-mouse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/click-mouse/python"><b>click-mouse/python</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">57</td>
 <td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/PullZoomView"><b>CookieDogxox/PullZoomView</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Digital-Transformation-Tonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Digital-Transformation-Tonga/public-resources"><b>Digital-Transformation-Tonga/public-resources</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">59</td>
 <td><img src="https://github.com/fgandini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fgandini/propertiesCleaner"><b>fgandini/propertiesCleaner</b></a><br><sub>Easy way to take off all keys from &quot;.properties&quot; that your program don&#39;t use anymore.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">60</td>
 <td><img src="https://github.com/FHTmp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FHTmp/niu"><b>FHTmp/niu</b></a><br><sub>App for SET TVET Project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">61</td>
 <td><img src="https://github.com/firelight946140challenge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firelight946140challenge/dancer.js"><b>firelight946140challenge/dancer.js</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">62</td>
 <td><img src="https://github.com/FishCrusader.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FishCrusader/JXA-Cookbook"><b>FishCrusader/JXA-Cookbook</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">63</td>
 <td><img src="https://github.com/flynewerswhitefox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flynewerswhitefox/flynewerswhitefox"><b>flynewerswhitefox/flynewerswhitefox</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">64</td>
 <td><img src="https://github.com/fonua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fonua/fonua.github.io"><b>fonua/fonua.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">65</td>
 <td><img src="https://github.com/FortuneDev1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FortuneDev1/AI-Course-2026"><b>FortuneDev1/AI-Course-2026</b></a><br><sub>Advanced Diploma AI course 2026</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><img src="https://github.com/hotzarzimximik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hotzarzimximik/hotzarzimximik"><b>hotzarzimximik/hotzarzimximik</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/JonLiki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonLiki/CS412-Project"><b>JonLiki/CS412-Project</b></a><br><sub>CS412 Group Project 2026</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><img src="https://github.com/KrayTwins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KrayTwins/Creating-an-EC2-Instance-in-a-VPC-with-the-AWS-CLI"><b>KrayTwins/Creating-an-EC2-Instance-in-a-VPC-with-the-AWS-CLI</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><img src="https://github.com/losanateutau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/losanateutau/losanateutau"><b>losanateutau/losanateutau</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/maileh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maileh/packetbeat"><b>maileh/packetbeat</b></a><br><sub>packetbeat to monitor network</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/Maletino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maletino/LinkToRStudio"><b>Maletino/LinkToRStudio</b></a><br><sub>To create a link to RStudion</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><img src="https://github.com/massimodidato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massimodidato/atomsync"><b>massimodidato/atomsync</b></a><br><sub>Sync with Atom</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><img src="https://github.com/melermarcussanti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melermarcussanti/melermarcussanti"><b>melermarcussanti/melermarcussanti</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><img src="https://github.com/moss12x88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moss12x88/image-generator-tool"><b>moss12x88/image-generator-tool</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/muamoholeva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muamoholeva/https-github.com-Ensign-College-2-6-flow-of-information-muamoholeva-fetch-"><b>muamoholeva/https-github.com-Ensign-College-2-6-flow-of-information-muamoholeva-fetch-</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/Nefu-Fili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nefu-Fili/Nefu-Fili"><b>Nefu-Fili/Nefu-Fili</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><img src="https://github.com/Pace417.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pace417/oldGIT"><b>Pace417/oldGIT</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><img src="https://github.com/siumafua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siumafua/nextjs-dashboard"><b>siumafua/nextjs-dashboard</b></a><br><sub>Playing around with nextjs</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/StevenEsau2023.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenEsau2023/Cross-platform-Apps-"><b>StevenEsau2023/Cross-platform-Apps-</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/technobirdcal-archives.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technobirdcal-archives/.github"><b>technobirdcal-archives/.github</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/tonganvet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonganvet/tonganvet.github.io"><b>tonganvet/tonganvet.github.io</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/authOracle-evm"><b>Tonspay/authOracle-evm</b></a><br><sub>Evm version authOracle . Support onchain social media account verfication .</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Deepliner-SDK"><b>Tonspay/Deepliner-SDK</b></a><br><sub>A mobile wallet deeplink SDK connector</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">66</td>
-<td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Hiddenproxy-back-end"><b>Tonspay/Hiddenproxy-back-end</b></a><br><sub>A TON domain URL shorter/redirect system . Backend of Tonshort&#95;bot</sub></td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/Claude-FreshStart"><b>heberholanda/Claude-FreshStart</b></a><br><sub>Claude Code plugin: shorter sessions, fewer tokens. Handoff + clear after a PR or on /fresh.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Hyperliquid-TMA"><b>Tonspay/Hyperliquid-TMA</b></a><br><sub>A TMA Demo to help telegram user to trade via TMA simple and easy .</sub></td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/Claude-ProDash"><b>heberholanda/Claude-ProDash</b></a><br><sub>Dashboard mod for Claude Code: a side pane with system load, model and limits, MCP servers, context window breakdown, g…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Hyperliquid-TMA-Backend"><b>Tonspay/Hyperliquid-TMA-Backend</b></a><br><sub>Bridge to Hyperliquid backend .</sub></td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/Claude-ProjectPulse"><b>heberholanda/Claude-ProjectPulse</b></a><br><sub>Local-first dashboard for AI-agent projects: timeline, token usage and cost from Claude Code logs and Auto Handoff note…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Moneropen-TMA"><b>Tonspay/Moneropen-TMA</b></a><br><sub>Moneropen Wallet . TMA Monero Wallet .</sub></td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/Claude-RemoteQR"><b>heberholanda/Claude-RemoteQR</b></a><br><sub>Claude Code mod that shows a QR Code for the /remote-control link</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Telegram-Webapp-CloudStorag-Multichain-Wallet-Demo"><b>Tonspay/Telegram-Webapp-CloudStorag-Multichain-Wallet-Demo</b></a><br><sub>A simple nextjs demo to show how it work</sub></td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/CopyBackup_Tool"><b>heberholanda/CopyBackup&#95;Tool</b></a><br><sub>CopyBackup Tool - Move Files, Folders &amp; Zip Folder</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>TypeScript</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Telegram-Webapp-CloudStorag-Multichain-Wallet-Solution"><b>Tonspay/Telegram-Webapp-CloudStorag-Multichain-Wallet-Solution</b></a><br><sub>A SDK solution for Telegram webapp cloudstorage base wallet . All the telegram game using other chains can use it easil…</sub></td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/CopyBackupTool"><b>heberholanda/CopyBackupTool</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>TypeScript</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/TGWC"><b>Tonspay/TGWC</b></a><br><sub>Telegram Wallet Connector</sub></td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/CopyBackupTool_UI"><b>heberholanda/CopyBackupTool&#95;UI</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/TONsite-Hiddenwiki"><b>Tonspay/TONsite-Hiddenwiki</b></a><br><sub>The hidddenwiki system of TON site &amp; TON proxy</sub></td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/GoogleDrive-NetCore10"><b>heberholanda/GoogleDrive-NetCore10</b></a><br><sub>DI-friendly Google Drive client for .NET 10: upload, download, list, metadata, delete and folders, with the OAuth user…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>CSS</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonspack-dapp-indexer"><b>Tonspay/Tonspack-dapp-indexer</b></a><br><sub>A base indexer of Tonspack Dapp support</sub></td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/heberholanda"><b>heberholanda/heberholanda</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonspack-HD-generator"><b>Tonspay/Tonspack-HD-generator</b></a><br><sub>A multichain stander keypair generator base on HD-wallet &amp; BIP44</sub></td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/Mnemo"><b>heberholanda/Mnemo</b></a><br><sub>Claude Code plugin that curates project memory and mirrors it to NotebookLM</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>TypeScript</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonspack-Web3auth-Telegram-Webapp-MPC-Middleware"><b>Tonspay/Tonspack-Web3auth-Telegram-Webapp-MPC-Middleware</b></a><br><sub>The open source middleware of Tonspack wallet JWT MPC using Web3auth</sub></td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/MongoDatabaseMatch"><b>heberholanda/MongoDatabaseMatch</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/PollyResilience"><b>heberholanda/PollyResilience</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/snappymail-multi-account-2fa"><b>heberholanda/snappymail-multi-account-2fa</b></a><br><sub>SnappyMail plugin: keep several accounts open and require each one&#39;s own 2FA (TOTP) code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><img src="https://github.com/TWICT25.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TWICT25/twict"><b>TWICT25/twict</b></a><br><sub>TWICT is offering a repository for Webmaster Bootcamp competition for high schools in Tonga</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/wantLowkeyAnan00n45.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wantLowkeyAnan00n45/bideo.js"><b>wantLowkeyAnan00n45/bideo.js</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">79</td>
-<td><img src="https://github.com/XornRetux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XornRetux/XornPloit"><b>XornRetux/XornPloit</b></a><br><sub>Windows 10/7/8 Hackingtool</sub></td>
+<td><img src="https://github.com/heberholanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heberholanda/WebTorrentRazor"><b>heberholanda/WebTorrentRazor</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/hotzarzimximik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hotzarzimximik/hotzarzimximik"><b>hotzarzimximik/hotzarzimximik</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/JonLiki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonLiki/CS412-Project"><b>JonLiki/CS412-Project</b></a><br><sub>CS412 Group Project 2026</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/KrayTwins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KrayTwins/Creating-an-EC2-Instance-in-a-VPC-with-the-AWS-CLI"><b>KrayTwins/Creating-an-EC2-Instance-in-a-VPC-with-the-AWS-CLI</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/losanateutau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/losanateutau/losanateutau"><b>losanateutau/losanateutau</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/maileh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maileh/packetbeat"><b>maileh/packetbeat</b></a><br><sub>packetbeat to monitor network</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/Maletino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maletino/LinkToRStudio"><b>Maletino/LinkToRStudio</b></a><br><sub>To create a link to RStudion</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/massimodidato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massimodidato/atomsync"><b>massimodidato/atomsync</b></a><br><sub>Sync with Atom</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/melermarcussanti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melermarcussanti/melermarcussanti"><b>melermarcussanti/melermarcussanti</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/moss12x88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moss12x88/image-generator-tool"><b>moss12x88/image-generator-tool</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/muamoholeva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muamoholeva/https-github.com-Ensign-College-2-6-flow-of-information-muamoholeva-fetch-"><b>muamoholeva/https-github.com-Ensign-College-2-6-flow-of-information-muamoholeva-fetch-</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/Nefu-Fili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nefu-Fili/Nefu-Fili"><b>Nefu-Fili/Nefu-Fili</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/Pace417.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pace417/oldGIT"><b>Pace417/oldGIT</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/siumafua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siumafua/nextjs-dashboard"><b>siumafua/nextjs-dashboard</b></a><br><sub>Playing around with nextjs</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/asa"><b>staumoepeau/asa</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/costlow"><b>staumoepeau/costlow</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/costlow_temp"><b>staumoepeau/costlow&#95;temp</b></a><br><sub>Costlow App</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/hr"><b>staumoepeau/hr</b></a><br><sub>MOI HRMS</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/intranet"><b>staumoepeau/intranet</b></a><br><sub>App for managing Intranet in ERPNext</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/item_label"><b>staumoepeau/item&#95;label</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/kokanut"><b>staumoepeau/kokanut</b></a><br><sub>Kokanut Survey</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/moi"><b>staumoepeau/moi</b></a><br><sub>MOI Apps</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -581,19 +728,20 @@
 ## 🧩 By language
 
 <details>
-<summary><b>9 languages</b> — led by No language detected (32 repositories)</summary>
+<summary><b>10 languages</b> — led by No language detected (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 32 | ████████ | 581 | #1 <a href="https://github.com/Cartus/Automated-Fact-Checking-Resources">Cartus/Automated-Fact-Checking-Resources</a> |
-| JavaScript | 13 | ███▎ | 22 | #7 <a href="https://github.com/Tonspay/Tonspay-monitor">Tonspay/Tonspay-monitor</a> |
-| Python | 10 | ██▌ | 558 | #2 <a href="https://github.com/Cartus/AGGCN">Cartus/AGGCN</a> |
-| TypeScript | 9 | ██▎ | 3 | #16 <a href="https://github.com/Tonspay/Tonspack-font-end-nextjs">Tonspay/Tonspack-font-end-nextjs</a> |
-| HTML | 6 | █▌ | 2 | #14 <a href="https://github.com/Tonspay/Tonscard-website">Tonspay/Tonscard-website</a> |
-| CSS | 4 | █ | 2 | #21 <a href="https://github.com/Tonspay/Tonspay-websit">Tonspay/Tonspay-websit</a> |
-| Solidity | 2 | ▌ | 2 | #13 <a href="https://github.com/Tonspay/Tonsbridge-EVM">Tonspay/Tonsbridge-EVM</a> |
-| Java | 2 | ▌ | 0 | #31 <a href="https://github.com/open-falcun/falcun-client">open-falcun/falcun-client</a> |
-| Jupyter Notebook | 1 | ▎ | 0 | #49 <a href="https://github.com/JonLiki/CS412-Project">JonLiki/CS412-Project</a> |
+| No language detected | 26 | ████████ | 581 | #1 <a href="https://github.com/Cartus/Automated-Fact-Checking-Resources">Cartus/Automated-Fact-Checking-Resources</a> |
+| Python | 19 | █████▉ | 559 | #2 <a href="https://github.com/Cartus/AGGCN">Cartus/AGGCN</a> |
+| JavaScript | 16 | ████▉ | 23 | #7 <a href="https://github.com/Tonspay/Tonspay-monitor">Tonspay/Tonspay-monitor</a> |
+| C# | 15 | ████▋ | 11 | #13 <a href="https://github.com/heberholanda/LocalizationJson-NetCore10">heberholanda/LocalizationJson-NetCore10</a> |
+| HTML | 7 | ██▏ | 4 | #20 <a href="https://github.com/Tonspay/Tonscard-website">Tonspay/Tonscard-website</a> |
+| TypeScript | 7 | ██▏ | 3 | #22 <a href="https://github.com/Tonspay/Tonspack-font-end-nextjs">Tonspay/Tonspack-font-end-nextjs</a> |
+| CSS | 5 | █▌ | 3 | #15 <a href="https://github.com/staumoepeau/motor_vehicle_management">staumoepeau/motor&#95;vehicle&#95;management</a> |
+| Solidity | 2 | ▋ | 2 | #19 <a href="https://github.com/Tonspay/Tonsbridge-EVM">Tonspay/Tonsbridge-EVM</a> |
+| Java | 2 | ▋ | 0 | #47 <a href="https://github.com/open-falcun/falcun-client">open-falcun/falcun-client</a> |
+| Jupyter Notebook | 1 | ▎ | 0 | #81 <a href="https://github.com/JonLiki/CS412-Project">JonLiki/CS412-Project</a> |
 
 </details>
 
@@ -602,8 +750,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 79 attributed candidates are tracked.
-- 65 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 127 attributed candidates are tracked.
+- 63 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

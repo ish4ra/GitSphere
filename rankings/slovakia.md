@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/paths-filter"><b>dorny/paths-filter</b></a><br><sub>Conditionally run actions based on files modified by PR, feature branch or pushed commits</sub></td>
-<td align="right"><b>3,415</b></td>
+<td align="right"><b>3,416</b></td>
 <td align="right">394</td>
 <td>TypeScript</td>
 </tr>
@@ -96,20 +96,20 @@
 <td align="right">11</td>
 <td><img src="https://github.com/darsain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darsain/sly"><b>darsain/sly</b></a><br><sub>JavaScript library for one-directional scrolling with item based navigation support.</sub></td>
 <td align="right"><b>2,828</b></td>
-<td align="right">477</td>
+<td align="right">476</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/HomeAssistant-Tapo-Control"><b>JurajNyiri/HomeAssistant-Tapo-Control</b></a><br><sub>Control for Tapo cameras as a Home Assistant component</sub></td>
-<td align="right"><b>2,098</b></td>
+<td align="right"><b>2,099</b></td>
 <td align="right">178</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/michalmalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michalmalik/linux-re-101"><b>michalmalik/linux-re-101</b></a><br><sub>A collection of resources for linux reverse engineering</sub></td>
-<td align="right"><b>2,085</b></td>
+<td align="right"><b>2,086</b></td>
 <td align="right">366</td>
 <td>—</td>
 </tr>

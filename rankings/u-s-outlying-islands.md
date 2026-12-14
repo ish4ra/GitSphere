@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 29</sub> | <a href="./developers/u-s-outlying-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 16</sub></a> | <a href="./contributors/u-s-outlying-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 3</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 58</sub> | <a href="./developers/u-s-outlying-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 16</sub></a> | <a href="./contributors/u-s-outlying-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 3</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>29</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;100 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;100 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UM.json">JSON</a>
 
 </div>
 
@@ -150,76 +150,279 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/TDI2021-1"><b>mijail73/TDI2021-1</b></a><br><sub>Repositorio para el curso de Tecnologías para Desarrollos en Internet 2021-1</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/delusionzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/delusionzz/g1mkit"><b>delusionzz/g1mkit</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/delusionzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/delusionzz/.github"><b>delusionzz/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/Doge-Linux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Doge-Linux/Doge-Logos"><b>Doge-Linux/Doge-Logos</b></a><br><sub>Doge Linux logos and Background</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/IiDxmon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IiDxmon/Yinn"><b>IiDxmon/Yinn</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
-<td><img src="https://github.com/realjarvis69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realjarvis69/NintenDeck-TDP-Plugin"><b>realjarvis69/NintenDeck-TDP-Plugin</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">24</td>
-<td><img src="https://github.com/realjarvis69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realjarvis69/ReleaseTheDeckFiles"><b>realjarvis69/ReleaseTheDeckFiles</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><img src="https://github.com/X9-CYBERNETICS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X9-CYBERNETICS/ArgusDrone"><b>X9-CYBERNETICS/ArgusDrone</b></a><br><sub>Building an open-source DIY drone can be a rewarding and educational project for enthusiasts interested in drones, robo…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/X9-CYBERNETICS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X9-CYBERNETICS/code-glitchers.github.io"><b>X9-CYBERNETICS/code-glitchers.github.io</b></a></td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/arcadeGame"><b>mijail73/arcadeGame</b></a><br><sub>Course from https://www.udemy.com/course/code-your-first-game</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">27</td>
-<td><img src="https://github.com/X9-CYBERNETICS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X9-CYBERNETICS/FaceLink"><b>X9-CYBERNETICS/FaceLink</b></a></td>
+<td align="right">25</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/bolsa_de_trabajo"><b>mijail73/bolsa&#95;de&#95;trabajo</b></a><br><sub>Bolsa de Trabajo de la Facultad de Química, Front con React Back con Php</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/codeKata"><b>mijail73/codeKata</b></a><br><sub>Programming challenges from http://codekata.com/ in java 17</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/coding-interview"><b>mijail73/coding-interview</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/X9-CYBERNETICS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X9-CYBERNETICS/Glitch-Gadgets"><b>X9-CYBERNETICS/Glitch-Gadgets</b></a></td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/css-course-content"><b>mijail73/css-course-content</b></a><br><sub>https://www.youtube.com/watch?v=1Rs2ND1ryYc&amp;list=WL&amp;index=59&amp;t=0s</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/cssbattles"><b>mijail73/cssbattles</b></a><br><sub>My submissions to https://cssbattle.dev/</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/embedding-images-and-video"><b>mijail73/embedding-images-and-video</b></a><br><sub>Basic HTML Page Structure; Project: Embedding Images and Video</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/front-end-pryecto"><b>mijail73/front-end-pryecto</b></a><br><sub>front end del proyecto final de manejo de datos</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/front-proyecto"><b>mijail73/front-proyecto</b></a><br><sub>front end del proyecto</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/guess-number"><b>mijail73/guess-number</b></a><br><sub>Guessing Number small game</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/Interview"><b>mijail73/Interview</b></a><br><sub>Simple exercise</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/java"><b>mijail73/java</b></a><br><sub>Coding in java (java monkey)</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/javaprogramming"><b>mijail73/javaprogramming</b></a><br><sub>Java program exercises</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/linear_algebra"><b>mijail73/linear&#95;algebra</b></a><br><sub>Linear Algebra in python</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/mexa-abarrotes"><b>mijail73/mexa-abarrotes</b></a><br><sub>Front de Mexa Abarrotes con react</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/my-first-app"><b>mijail73/my-first-app</b></a><br><sub>Course from https://www.udemy.com/course/react-basics-for-beginners-javascript</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/paginaWebModerna"><b>mijail73/paginaWebModerna</b></a><br><sub>Mi pagina del curso; https://www.udemy.com/course/crea-una-pagina-web-moderna-con-html-css-y-javascript/</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/phpcrud"><b>mijail73/phpcrud</b></a><br><sub>https://www.youtube.com/watch?v=3xRMUDC74Cw</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/practica01"><b>mijail73/practica01</b></a><br><sub>Mi practica 01</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/project-html"><b>mijail73/project-html</b></a><br><sub>Proyecto de curso https://www.udemy.com/course/learn-to-code-in-html-and-css/</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/projects"><b>mijail73/projects</b></a><br><sub>Web projects, to gain experience.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/proyecto-diccionario"><b>mijail73/proyecto-diccionario</b></a><br><sub>manejo de datos proyecto final</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/proyecto3"><b>mijail73/proyecto3</b></a><br><sub>proyecto3 icc</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/quizapp"><b>mijail73/quizapp</b></a><br><sub>https://www.udemy.com/course/create-an-online-quizexamination-platform-php-jquery/</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/SpringBoot-Introduction"><b>mijail73/SpringBoot-Introduction</b></a><br><sub>https://www.udemy.com/course/spring-boot-tutorial-for-beginners/ Section of introduction</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/tetris"><b>mijail73/tetris</b></a><br><sub>My tetris from the https://www.udemy.com/course/learn-the-fundamentals-of-javascript-by-building-tetris/ course</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/vuetify-playlist"><b>mijail73/vuetify-playlist</b></a><br><sub>https://www.youtube.com/playlist?list=PL4cUxeGkcC9gQcYgjhBoeQH7wiAyZNrYa</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/mijail73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mijail73/WebAppSpringBoot"><b>mijail73/WebAppSpringBoot</b></a><br><sub>https://www.udemy.com/course/spring-boot-tutorial-for-beginners/</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/realjarvis69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realjarvis69/NintenDeck-TDP-Plugin"><b>realjarvis69/NintenDeck-TDP-Plugin</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/realjarvis69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realjarvis69/ReleaseTheDeckFiles"><b>realjarvis69/ReleaseTheDeckFiles</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/X9-CYBERNETICS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X9-CYBERNETICS/ArgusDrone"><b>X9-CYBERNETICS/ArgusDrone</b></a><br><sub>Building an open-source DIY drone can be a rewarding and educational project for enthusiasts interested in drones, robo…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/X9-CYBERNETICS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X9-CYBERNETICS/code-glitchers.github.io"><b>X9-CYBERNETICS/code-glitchers.github.io</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/X9-CYBERNETICS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X9-CYBERNETICS/FaceLink"><b>X9-CYBERNETICS/FaceLink</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/X9-CYBERNETICS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X9-CYBERNETICS/Glitch-Gadgets"><b>X9-CYBERNETICS/Glitch-Gadgets</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/X9-CYBERNETICS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X9-CYBERNETICS/SpeechStylis"><b>X9-CYBERNETICS/SpeechStylis</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -231,19 +434,20 @@
 ## 🧩 By language
 
 <details>
-<summary><b>9 languages</b> — led by Python (8 repositories)</summary>
+<summary><b>10 languages</b> — led by No language detected (11 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 8 | ████████ | 41 | #1 <a href="https://github.com/realjarvis69/NintenDeck">realjarvis69/NintenDeck</a> |
-| No language detected | 6 | ██████ | 2 | #17 <a href="https://github.com/RanchoSM/CTSDirectlinkLibrary">RanchoSM/CTSDirectlinkLibrary</a> |
-| TypeScript | 4 | ████ | 33 | #2 <a href="https://github.com/delusionzz/Emerald-old">delusionzz/Emerald-old</a> |
-| HTML | 4 | ████ | 3 | #13 <a href="https://github.com/X9-CYBERNETICS/Glitch-Eye">X9-CYBERNETICS/Glitch-Eye</a> |
-| CSS | 2 | ██ | 12 | #3 <a href="https://github.com/X9-CYBERNETICS/IncognitoAI">X9-CYBERNETICS/IncognitoAI</a> |
-| JavaScript | 2 | ██ | 5 | #10 <a href="https://github.com/delusionzz/cdn">delusionzz/cdn</a> |
-| Java | 1 | █ | 2 | #14 <a href="https://github.com/mijail73/Introduccion-al-Desarrollo-de-Programas-con-Java">mijail73/Introduccion-al-Desarrollo-de-…</a> |
-| PHP | 1 | █ | 2 | #12 <a href="https://github.com/X9-CYBERNETICS/cipher-osint">X9-CYBERNETICS/cipher-osint</a> |
-| Jupyter Notebook | 1 | █ | 0 | #29 <a href="https://github.com/X9-CYBERNETICS/SpeechStylis">X9-CYBERNETICS/SpeechStylis</a> |
+| No language detected | 11 | ████████ | 2 | #17 <a href="https://github.com/RanchoSM/CTSDirectlinkLibrary">RanchoSM/CTSDirectlinkLibrary</a> |
+| HTML | 10 | ███████▎ | 3 | #13 <a href="https://github.com/X9-CYBERNETICS/Glitch-Eye">X9-CYBERNETICS/Glitch-Eye</a> |
+| Python | 9 | ██████▌ | 41 | #1 <a href="https://github.com/realjarvis69/NintenDeck">realjarvis69/NintenDeck</a> |
+| Java | 8 | █████▉ | 2 | #14 <a href="https://github.com/mijail73/Introduccion-al-Desarrollo-de-Programas-con-Java">mijail73/Introduccion-al-Desarrollo-de-…</a> |
+| TypeScript | 5 | ███▋ | 33 | #2 <a href="https://github.com/delusionzz/Emerald-old">delusionzz/Emerald-old</a> |
+| CSS | 5 | ███▋ | 12 | #3 <a href="https://github.com/X9-CYBERNETICS/IncognitoAI">X9-CYBERNETICS/IncognitoAI</a> |
+| JavaScript | 5 | ███▋ | 5 | #10 <a href="https://github.com/delusionzz/cdn">delusionzz/cdn</a> |
+| PHP | 3 | ██▏ | 2 | #12 <a href="https://github.com/X9-CYBERNETICS/cipher-osint">X9-CYBERNETICS/cipher-osint</a> |
+| Jupyter Notebook | 1 | ▊ | 0 | #58 <a href="https://github.com/X9-CYBERNETICS/SpeechStylis">X9-CYBERNETICS/SpeechStylis</a> |
+| Vue | 1 | ▊ | 0 | #31 <a href="https://github.com/mijail73/front-end-pryecto">mijail73/front-end-pryecto</a> |
 
 </details>
 
@@ -252,8 +456,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 29 attributed candidates are tracked.
-- 22 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 58 attributed candidates are tracked.
+- 21 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/pazguille.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pazguille/offline-first"><b>pazguille/offline-first</b></a><br><sub>:electric&#95;plug: Everything you need to know to create offline-first web apps.</sub></td>
 <td align="right"><b>3,332</b></td>
-<td align="right">197</td>
+<td align="right">198</td>
 <td>—</td>
 </tr>
 <tr>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/gmoral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmoral/Books"><b>gmoral/Books</b></a></td>
-<td align="right"><b>2,251</b></td>
-<td align="right">631</td>
+<td align="right"><b>2,254</b></td>
+<td align="right">632</td>
 <td>—</td>
 </tr>
 <tr>

@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/agucova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agucova/awesome-esp"><b>agucova/awesome-esp</b></a><br><sub>📶 A curated list of awesome ESP8266/32 projects and code</sub></td>
-<td align="right"><b>2,855</b></td>
-<td align="right">199</td>
+<td align="right"><b>2,859</b></td>
+<td align="right">198</td>
 <td>—</td>
 </tr>
 <tr>
@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/iiroak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iiroak/Kindle-Filler-Disk"><b>iiroak/Kindle-Filler-Disk</b></a></td>
+<td align="right"><b>566</b></td>
+<td align="right">41</td>
+<td>PowerShell</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/maria-rcks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maria-rcks/t1code"><b>maria-rcks/t1code</b></a><br><sub>T3Code, but in your terminal</sub></td>
 <td align="right"><b>565</b></td>
 <td align="right">48</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/iiroak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iiroak/Kindle-Filler-Disk"><b>iiroak/Kindle-Filler-Disk</b></a></td>
-<td align="right"><b>562</b></td>
-<td align="right">41</td>
-<td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -749,7 +749,7 @@
 | HTML | 2 | █▏ | 622 | #66 <a href="https://github.com/opensaludlab/ciencia_datos">opensaludlab/ciencia&#95;datos</a> |
 | GDScript | 1 | ▋ | 991 | #20 <a href="https://github.com/ramaureirac/godot-tactical-rpg">ramaureirac/godot-tactical-rpg</a> |
 | R | 1 | ▋ | 742 | #30 <a href="https://github.com/jbkunst/highcharter">jbkunst/highcharter</a> |
-| PowerShell | 1 | ▋ | 562 | #44 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
+| PowerShell | 1 | ▋ | 566 | #43 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
 | CoffeeScript | 1 | ▋ | 426 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |
 | Lua | 1 | ▋ | 353 | #68 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |
 | Vue | 1 | ▋ | 343 | #72 <a href="https://github.com/felipeleivav/yboard">felipeleivav/yboard</a> |
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 259 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;509 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;509 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BI.json">JSON</a>
 
 </div>
 
@@ -626,101 +626,101 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/ndorerejesusmarie07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndorerejesusmarie07/ndorerejesusmarie07"><b>ndorerejesusmarie07/ndorerejesusmarie07</b></a><br><sub>NDORERE Jésus Marie is a computer engineering student and full-stack, developer based in Bujumbura, Burundi. He built a…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/Advaxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Advaxe/bitdevsgtga2026"><b>Advaxe/bitdevsgtga2026</b></a><br><sub>This repo is for bitdevs gitega 2026 test codes</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/gatarelib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gatarelib/old-site"><b>gatarelib/old-site</b></a><br><sub>My Portfolio</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/hakichris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakichris/Space-Travelers-hub-Group-project"><b>hakichris/Space-Travelers-hub-Group-project</b></a><br><sub>In this project, we are building a space Travellers&#39;hub website build with react-redux. Users can manage rocket&#39;s reser…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/INGANZAMARUMPU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/INGANZAMARUMPU/HOGI-Backend-Avance-2025"><b>INGANZAMARUMPU/HOGI-Backend-Avance-2025</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Janeirohurley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Janeirohurley/WorldExplorer"><b>Janeirohurley/WorldExplorer</b></a><br><sub>Kotlin Android app (Jetpack Compose) to browse countries, keep favorites and leave comments, with a local Room cache.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
+<td><img src="https://github.com/JubuNiyokoDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JubuNiyokoDev/storytus-public"><b>JubuNiyokoDev/storytus-public</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/tertcoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tertcoder/tertcoder"><b>tertcoder/tertcoder</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/UbuhingaVizion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UbuhingaVizion/turabe_fluter"><b>UbuhingaVizion/turabe&#95;fluter</b></a><br><sub>Learning to develop flutter apps</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/unicefburundi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unicefburundi/cholera"><b>unicefburundi/cholera</b></a><br><sub>Repository contains an app to monitor cholera outbreak in Burundi.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/WCanirinka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WCanirinka/facebook-clone"><b>WCanirinka/facebook-clone</b></a><br><sub>Facebook clone - Few functions of a facebook app were implemented using Rails</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/abrahamuller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abrahamuller/abrahamuller"><b>abrahamuller/abrahamuller</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/abrahamuller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abrahamuller/abrahamuller.github.io"><b>abrahamuller/abrahamuller.github.io</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/allyelvis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allyelvis/AenzbiStudio"><b>allyelvis/AenzbiStudio</b></a><br><sub>A powerful Cross platform IDE for Android,windows,and cloud platforms</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/angelokezimana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angelokezimana/spring-boot-angular-starter-kit"><b>angelokezimana/spring-boot-angular-starter-kit</b></a><br><sub>This repository provides a full-stack starter template for building modern web applications using Spring Boot (backend)…</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/GDG-Bujumbura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GDG-Bujumbura/resources"><b>GDG-Bujumbura/resources</b></a><br><sub>Tech Resources</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,12 +728,12 @@
 ## 🧩 By language
 
 <details>
-<summary><b>16 languages</b> — led by JavaScript (32 repositories)</summary>
+<summary><b>15 languages</b> — led by JavaScript (32 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 32 | ████████ | 159 | #6 <a href="https://github.com/joffreynk/loaderboard">joffreynk/loaderboard</a> |
-| HTML | 16 | ████ | 83 | #5 <a href="https://github.com/Ace7260/vente_tickets">Ace7260/vente&#95;tickets</a> |
+| HTML | 17 | ████▎ | 86 | #5 <a href="https://github.com/Ace7260/vente_tickets">Ace7260/vente&#95;tickets</a> |
 | No language detected | 13 | ███▎ | 66 | #3 <a href="https://github.com/Ijwi-ry-Ikirundi-AI/burundi-geo-data">Ijwi-ry-Ikirundi-AI/burundi-geo-data</a> |
 | Python | 12 | ███ | 78 | #1 <a href="https://github.com/alidi-hassani/IMEI-Tracker">alidi-hassani/IMEI-Tracker</a> |
 | Ruby | 9 | ██▎ | 39 | #12 <a href="https://github.com/Guy-Gustave/cap-twitter">Guy-Gustave/cap-twitter</a> |
@@ -746,8 +746,7 @@
 | C++ | 1 | ▎ | 4 | #55 <a href="https://github.com/low-quality-pasta/neutron-nation-has-scammed-gaby">low-quality-pasta/neutron-nation-has-sc…</a> |
 | Rust | 1 | ▎ | 4 | #51 <a href="https://github.com/XPTOOLS/clawcode">XPTOOLS/clawcode</a> |
 | Vue | 1 | ▎ | 4 | #73 <a href="https://github.com/JovinMtl/GeFar">JovinMtl/GeFar</a> |
-| Java | 1 | ▎ | 3 | #99 <a href="https://github.com/angelokezimana/spring-boot-angular-starter-kit">angelokezimana/spring-boot-angular-star…</a> |
-| Kotlin | 1 | ▎ | 3 | #91 <a href="https://github.com/Janeirohurley/WorldExplorer">Janeirohurley/WorldExplorer</a> |
+| Kotlin | 1 | ▎ | 3 | #92 <a href="https://github.com/Janeirohurley/WorldExplorer">Janeirohurley/WorldExplorer</a> |
 
 </details>
 
@@ -757,7 +756,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 114 multi-repository owners are queued for expansion.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

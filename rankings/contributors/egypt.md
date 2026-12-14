@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>167</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;76k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>167</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;76k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EG.json">JSON</a>
 
 </div>
 
@@ -711,8 +711,8 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/Youssefguba"><img src="https://avatars.githubusercontent.com/u/22503210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Youssefguba"><b>Youssef Guba</b></a><br><sub>&#64;Youssefguba · 180 followers</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">87</td>
+<td align="right"><b>124</b></td>
+<td align="right">90</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">7</td>
@@ -773,19 +773,19 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/Maher-Elmair"><img src="https://avatars.githubusercontent.com/u/139779947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maher-Elmair"><b>Maher</b></a><br><sub>&#64;Maher-Elmair · 5,698 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">85</td>
-<td align="right">0</td>
+<td><a href="https://github.com/abdoBadawy74"><img src="https://avatars.githubusercontent.com/u/90804467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoBadawy74"><b>Abdulrahman Badawy</b></a><br><sub>&#64;abdoBadawy74 · 130 followers</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">76</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/abdoBadawy74"><img src="https://avatars.githubusercontent.com/u/90804467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoBadawy74"><b>Abdulrahman Badawy</b></a><br><sub>&#64;abdoBadawy74 · 130 followers</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">70</td>
-<td align="right">4</td>
+<td><a href="https://github.com/Maher-Elmair"><img src="https://avatars.githubusercontent.com/u/139779947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maher-Elmair"><b>Maher</b></a><br><sub>&#64;Maher-Elmair · 5,698 followers</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">85</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1064,7 +1064,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 181 of 1,343 discovered developers (1,162 awaiting measurement).
+- **Measured:** 181 of 1,510 discovered developers (1,329 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

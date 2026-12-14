@@ -39,22 +39,22 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX"><b>Dark-Xploit/CypherX</b></a><br><sub>𝙏𝙃𝙀 𝙊𝙁𝙁𝙄𝘾𝙄𝘼𝙇 𝘾𝙔𝙋𝙃𝙀𝙍 𝙓 𝙍𝙀𝙋𝙊𝙎𝙄𝙏𝙊𝙍𝙔.</sub></td>
-<td align="right"><b>2,981</b></td>
-<td align="right">7,842</td>
+<td align="right"><b>2,982</b></td>
+<td align="right">7,841</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/st3v3nmw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition"><b>st3v3nmw/obsidian-spaced-repetition</b></a><br><sub>Fight the forgetting curve by reviewing flashcards &amp; entire notes on Obsidian</sub></td>
 <td align="right"><b>2,639</b></td>
-<td align="right">331</td>
+<td align="right">333</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/larymak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/larymak/Python-project-Scripts"><b>larymak/Python-project-Scripts</b></a><br><sub>This repositories contains a list of python scripts projects from beginner level advancing slowly. More code snippets t…</sub></td>
-<td align="right"><b>2,550</b></td>
-<td align="right">1,158</td>
+<td align="right"><b>2,551</b></td>
+<td align="right">1,157</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -747,7 +747,7 @@
 | CSS | 2 | █▏ | 417 | #80 <a href="https://github.com/Rogendo/Mental-health-Chatbot">Rogendo/Mental-health-Chatbot</a> |
 | Ruby | 2 | █▏ | 383 | #87 <a href="https://github.com/akabiru/faker-bot">akabiru/faker-bot</a> |
 | Dockerfile | 1 | ▋ | 3.0k | #3 <a href="https://github.com/Dark-Xploit/CypherX">Dark-Xploit/CypherX</a> |
-| Jupyter Notebook | 1 | ▋ | 2.5k | #5 <a href="https://github.com/larymak/Python-project-Scripts">larymak/Python-project-Scripts</a> |
+| Jupyter Notebook | 1 | ▋ | 2.6k | #5 <a href="https://github.com/larymak/Python-project-Scripts">larymak/Python-project-Scripts</a> |
 | Assembly | 1 | ▋ | 1.2k | #11 <a href="https://github.com/alvin-tosh/Malware-Exhibit">alvin-tosh/Malware-Exhibit</a> |
 | PowerShell | 1 | ▋ | 789 | #15 <a href="https://github.com/Bananz0/GalaxyBookEnabler">Bananz0/GalaxyBookEnabler</a> |
 | Swift | 1 | ▋ | 726 | #16 <a href="https://github.com/merlos/iOS-Open-GPX-Tracker">merlos/iOS-Open-GPX-Tracker</a> |

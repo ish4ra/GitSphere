@@ -75,13 +75,13 @@
 <td align="right">8</td>
 <td><img src="https://github.com/justinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justinas/alice"><b>justinas/alice</b></a><br><sub>Painless middleware chaining for Go</sub></td>
 <td align="right"><b>3,379</b></td>
-<td align="right">150</td>
+<td align="right">149</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/supercorp-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/supercorp-ai/supergateway"><b>supercorp-ai/supergateway</b></a><br><sub>Run MCP stdio servers over HTTP streamable, SSE and SSE over stdio. AI gateway.</sub></td>
-<td align="right"><b>3,057</b></td>
+<td align="right"><b>3,064</b></td>
 <td align="right">280</td>
 <td>TypeScript</td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/LiveHelperChat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LiveHelperChat/livehelperchat"><b>LiveHelperChat/livehelperchat</b></a><br><sub>Live Helper Chat - live support for your website. Featuring web and mobile apps, Voice &amp; Video &amp; ScreenShare. Supports…</sub></td>
-<td align="right"><b>2,261</b></td>
+<td align="right"><b>2,262</b></td>
 <td align="right">744</td>
 <td>PHP</td>
 </tr>

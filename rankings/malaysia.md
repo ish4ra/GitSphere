@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/pluk-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pluk-inc/markdown-preview"><b>pluk-inc/markdown-preview</b></a><br><sub>A simple Markdown viewer for reading .md files</sub></td>
-<td align="right"><b>3,094</b></td>
+<td align="right"><b>3,100</b></td>
 <td align="right">156</td>
 <td>Odin</td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/fathulfahmy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fathulfahmy/aio-usb-drive"><b>fathulfahmy/aio-usb-drive</b></a><br><sub>Curated collection of useful to have programs on a multiboot USB drive</sub></td>
-<td align="right"><b>2,817</b></td>
+<td align="right"><b>2,816</b></td>
 <td align="right">172</td>
 <td>—</td>
 </tr>

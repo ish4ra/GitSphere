@@ -563,164 +563,164 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/N1coc4colA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/N1coc4colA/NeoStore"><b>N1coc4colA/NeoStore</b></a> <sub>archived</sub><br><sub>A package manager for APT and more.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/adriencanterot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriencanterot/blog"><b>adriencanterot/blog</b></a><br><sub>Blog example with Vapor</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/adriencanterot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriencanterot/masterinfo"><b>adriencanterot/masterinfo</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/aneopsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aneopsy/GodOfPython"><b>aneopsy/GodOfPython</b></a><br><sub>some script in Python</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/aneopsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aneopsy/SlowLorisDoS"><b>aneopsy/SlowLorisDoS</b></a><br><sub>Slow Loris DoS attack in Python</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/ch4mpy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ch4mpy/angular-ionic-workspace-template"><b>ch4mpy/angular-ionic-workspace-template</b></a><br><sub>Initializer for an Angular workspace with Ionic app and Open API client lib</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Chelsea486MHz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chelsea486MHz/citrouille"><b>Chelsea486MHz/citrouille</b></a><br><sub>Citrouille is a CLI utility that empoyers those unfamiliar with Kubernetes, lowering the barrier of entry to perform se…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/ModalScp"><b>craff/ModalScp</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/normaliser"><b>craff/normaliser</b></a><br><sub>A normaliser for pure and typed (system F) lambda calculus</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/Python-notebook-tools"><b>craff/Python-notebook-tools</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/sancand"><b>craff/sancand</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/SimpleTypes"><b>craff/SimpleTypes</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/TemporalBench"><b>craff/TemporalBench</b></a><br><sub>Benchmark for temporal logics</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/unicodelib"><b>craff/unicodelib</b></a><br><sub>a lightweight unicode library for ocaml</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/geoffguillain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geoffguillain/Inefficient-WordPress-Theme"><b>geoffguillain/Inefficient-WordPress-Theme</b></a><br><sub>An intentionally inefficient theme developed for WordPress developer education.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/govpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/govpf/docker-earthly"><b>govpf/docker-earthly</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/govpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/govpf/docker-springboot-base"><b>govpf/docker-springboot-base</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/govpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/govpf/keycloak-demo"><b>govpf/keycloak-demo</b></a><br><sub>Ce projet constitue une plateforme de développement, de test ou simplement une démo pour une présentation.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Heinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Heinux/Heal"><b>Heinux/Heal</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/jalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jalik/js-benchmark"><b>jalik/js-benchmark</b></a><br><sub>Utilities to benchmark code</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/jebouin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jebouin/CompetitiveProgramming"><b>jebouin/CompetitiveProgramming</b></a><br><sub>My solutions for problems from various online judges</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/jpcweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpcweb/go-medium-search"><b>jpcweb/go-medium-search</b></a><br><sub>This is a MVP (minimum viable product) for searching in the medium.com ecosystem We read and parse their posts page usi…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/lauramikula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lauramikula/HowTo-Qualtrics"><b>lauramikula/HowTo-Qualtrics</b></a><br><sub>How to do things in Qualtrics</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/marsender.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marsender/payload-plugin-umami-analytics"><b>marsender/payload-plugin-umami-analytics</b></a><br><sub>Umami Analytics plugin for Payload CMS with multi-tenant RGPD-compliant support</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/MartinBINARD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinBINARD/backend-social-network"><b>MartinBINARD/backend-social-network</b></a><br><sub>Backend social network using nodeJS, express, MySQL &amp; Sequelize</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,24 +728,25 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by JavaScript (18 repositories)</summary>
+<summary><b>22 languages</b> — led by JavaScript (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 18 | ████████ | 326 | #2 <a href="https://github.com/syllebra/bilbox-comfyui">syllebra/bilbox-comfyui</a> |
-| Python | 12 | █████▍ | 206 | #5 <a href="https://github.com/guybedo/minos">guybedo/minos</a> |
-| OCaml | 11 | ████▉ | 70 | #11 <a href="https://github.com/craff/pacomb">craff/pacomb</a> |
-| No language detected | 10 | ████▌ | 39 | #23 <a href="https://github.com/paraita/docker-compose-traefik-odoo-postgres">paraita/docker-compose-traefik-odoo-pos…</a> |
-| TypeScript | 8 | ███▌ | 27 | #33 <a href="https://github.com/jalik/js-form-parser">jalik/js-form-parser</a> |
-| Java | 7 | ███▏ | 727 | #1 <a href="https://github.com/ch4mpy/spring-addons">ch4mpy/spring-addons</a> |
-| Shell | 7 | ███▏ | 102 | #7 <a href="https://github.com/Chelsea486MHz/compose-homelab">Chelsea486MHz/compose-homelab</a> |
-| C | 4 | █▊ | 154 | #3 <a href="https://github.com/Chelsea486MHz/SENPAI">Chelsea486MHz/SENPAI</a> |
-| C++ | 3 | █▍ | 34 | #8 <a href="https://github.com/paraita/hft-sim">paraita/hft-sim</a> |
+| JavaScript | 17 | ████████ | 324 | #2 <a href="https://github.com/syllebra/bilbox-comfyui">syllebra/bilbox-comfyui</a> |
+| Python | 12 | █████▋ | 206 | #5 <a href="https://github.com/guybedo/minos">guybedo/minos</a> |
+| OCaml | 11 | █████▏ | 70 | #11 <a href="https://github.com/craff/pacomb">craff/pacomb</a> |
+| No language detected | 10 | ████▊ | 39 | #23 <a href="https://github.com/paraita/docker-compose-traefik-odoo-postgres">paraita/docker-compose-traefik-odoo-pos…</a> |
+| Java | 7 | ███▎ | 727 | #1 <a href="https://github.com/ch4mpy/spring-addons">ch4mpy/spring-addons</a> |
+| Shell | 7 | ███▎ | 102 | #7 <a href="https://github.com/Chelsea486MHz/compose-homelab">Chelsea486MHz/compose-homelab</a> |
+| TypeScript | 7 | ███▎ | 25 | #33 <a href="https://github.com/jalik/js-form-parser">jalik/js-form-parser</a> |
+| C | 4 | █▉ | 154 | #3 <a href="https://github.com/Chelsea486MHz/SENPAI">Chelsea486MHz/SENPAI</a> |
+| C++ | 4 | █▉ | 36 | #8 <a href="https://github.com/paraita/hft-sim">paraita/hft-sim</a> |
 | Ruby | 3 | █▍ | 23 | #25 <a href="https://github.com/smortex/puppet-add-cli-auth-to-certificate">smortex/puppet-add-cli-auth-to-certific…</a> |
 | Dockerfile | 3 | █▍ | 8 | #48 <a href="https://github.com/govpf/docker-debian">govpf/docker-debian</a> |
-| HTML | 2 | ▉ | 33 | #9 <a href="https://github.com/craff/simple_httpd">craff/simple&#95;httpd</a> |
-| Go | 2 | ▉ | 7 | #42 <a href="https://github.com/chinmayrelkar/bawarchi">chinmayrelkar/bawarchi</a> |
-| PHP | 2 | ▉ | 5 | #55 <a href="https://github.com/sitle/squirrelmail-src">sitle/squirrelmail-src</a> |
+| HTML | 2 | █ | 33 | #9 <a href="https://github.com/craff/simple_httpd">craff/simple&#95;httpd</a> |
+| Go | 2 | █ | 7 | #42 <a href="https://github.com/chinmayrelkar/bawarchi">chinmayrelkar/bawarchi</a> |
+| PHP | 2 | █ | 5 | #55 <a href="https://github.com/sitle/squirrelmail-src">sitle/squirrelmail-src</a> |
+| Swift | 2 | █ | 4 | #79 <a href="https://github.com/adriencanterot/blog">adriencanterot/blog</a> |
 | CSS | 1 | ▌ | 11 | #24 <a href="https://github.com/jpcweb/xtermjs-socketio">jpcweb/xtermjs-socketio</a> |
 | Arduino | 1 | ▌ | 8 | #34 <a href="https://github.com/jaffadog/arduino-variometer">jaffadog/arduino-variometer</a> |
 | Rust | 1 | ▌ | 8 | #31 <a href="https://github.com/raonagos/bts-rs">raonagos/bts-rs</a> |
@@ -753,7 +754,6 @@
 | SuperCollider | 1 | ▌ | 7 | #38 <a href="https://github.com/smortex/covid-pf">smortex/covid-pf</a> |
 | Racket | 1 | ▌ | 3 | #60 <a href="https://github.com/desvige/caquet">desvige/caquet</a> |
 | R | 1 | ▌ | 2 | #66 <a href="https://github.com/JeanWenc/flares">JeanWenc/flares</a> |
-| Swift | 1 | ▌ | 2 | #78 <a href="https://github.com/adriencanterot/masterinfo">adriencanterot/masterinfo</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- 87 multi-repository owners are queued for expansion.
 - **Location discovery:** term 32 of 55 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

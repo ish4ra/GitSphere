@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/yvan-ngoahitsi"><img src="https://avatars.githubusercontent.com/u/45407023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvan-ngoahitsi"><b>Yvan A. Ngoahitsi</b></a><br><sub>&#64;yvan-ngoahitsi</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">38</td>
 <td><sub>Gabon</sub></td>
 </tr>
@@ -304,24 +304,24 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/laurelYama"><img src="https://avatars.githubusercontent.com/u/161228377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurelYama"><b>Laurel YAMA</b></a><br><sub>&#64;laurelYama</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">21</td>
-<td><sub>Libreville Gabon</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/masalan"><img src="https://avatars.githubusercontent.com/u/5101797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masalan"><b>Alain Serge</b></a><br><sub>&#64;masalan</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">72</td>
 <td><sub>Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Coulon-H"><img src="https://avatars.githubusercontent.com/u/66695585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coulon-H"><b>ThyHost</b></a><br><sub>&#64;Coulon-H</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">25</td>
 <td><sub>Libreville, Gabon</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/laurelYama"><img src="https://avatars.githubusercontent.com/u/161228377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurelYama"><b>Laurel YAMA</b></a><br><sub>&#64;laurelYama</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">21</td>
+<td><sub>Libreville Gabon</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -1030,7 +1030,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 361 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 29 of 45 in round 1.
+- **Location discovery:** term 32 of 45 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/ailabspace"><img src="https://avatars.githubusercontent.com/u/50574877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ailabspace"><b>AI Lab</b></a><br><sub>&#64;ailabspace</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">10</td>
+<td><sub>Robotic and Intelligent Systems Lab (ROBOLAB),…</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/kuroza"><img src="https://avatars.githubusercontent.com/u/24704618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kuroza"><b>Harith Sufri</b></a><br><sub>&#64;kuroza</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">10</td>
 <td><sub>Brunei</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/ailabspace"><img src="https://avatars.githubusercontent.com/u/50574877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ailabspace"><b>AI Lab</b></a><br><sub>&#64;ailabspace</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">9</td>
-<td><sub>Robotic and Intelligent Systems Lab (ROBOLAB),…</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>

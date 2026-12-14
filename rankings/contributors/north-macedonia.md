@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>120</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>120</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MK.json">JSON</a>
 
 </div>
 
@@ -791,15 +791,6 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/GoranStefanovski"><img src="https://avatars.githubusercontent.com/u/61983117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GoranStefanovski"><b>Goran Stefanovski</b></a><br><sub>&#64;GoranStefanovski · 8 followers</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">23</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/Charllie88"><img src="https://avatars.githubusercontent.com/u/149293822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Charllie88"><b>Kliment</b></a><br><sub>&#64;Charllie88 · 0 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">18</td>
@@ -808,7 +799,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/kujta1"><img src="https://avatars.githubusercontent.com/u/2494132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kujta1"><b>Kujtim Rahmani</b></a><br><sub>&#64;kujta1 · 11 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">18</td>
@@ -817,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/ilchebedelovski"><img src="https://avatars.githubusercontent.com/u/21055188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilchebedelovski"><b>Ilche Bedelovski</b></a><br><sub>&#64;ilchebedelovski · 23 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">16</td>
@@ -826,7 +817,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/ilasaz"><img src="https://avatars.githubusercontent.com/u/33245668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilasaz"><b>Iljasa Z.</b></a><br><sub>&#64;ilasaz · 14 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">11</td>
@@ -835,7 +826,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/dsijakovski98"><img src="https://avatars.githubusercontent.com/u/50430598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dsijakovski98"><b>dsijakovski98</b></a><br><sub>&#64;dsijakovski98 · 2 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">7</td>
@@ -844,7 +835,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/BrantSado"><img src="https://avatars.githubusercontent.com/u/107752123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrantSado"><b>Asmodee Digital</b></a><br><sub>&#64;BrantSado · 0 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
@@ -853,7 +844,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Oathkeeper235"><img src="https://avatars.githubusercontent.com/u/53156298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oathkeeper235"><b>Atanas Velchevski</b></a><br><sub>&#64;Oathkeeper235 · 5 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
@@ -862,7 +853,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/KostaLaz"><img src="https://avatars.githubusercontent.com/u/44593214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KostaLaz"><b>Kosta Lazarevski</b></a><br><sub>&#64;KostaLaz · 14 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -871,7 +862,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/MilanTodorovikj"><img src="https://avatars.githubusercontent.com/u/85808655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MilanTodorovikj"><b>Milan Todorovikj</b></a><br><sub>&#64;MilanTodorovikj · 14 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -880,10 +871,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/dlulakov"><img src="https://avatars.githubusercontent.com/u/47402653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dlulakov"><b>Damjan Lulakov</b></a><br><sub>&#64;dlulakov · 4 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/GoranStefanovski"><img src="https://avatars.githubusercontent.com/u/61983117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GoranStefanovski"><b>Goran Stefanovski</b></a><br><sub>&#64;GoranStefanovski · 8 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

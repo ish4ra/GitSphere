@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/venomous0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/venomous0x/WhatsAPI"><b>venomous0x/WhatsAPI</b></a><br><sub>Interface to WhatsApp Messenger</sub></td>
-<td align="right"><b>2,617</b></td>
+<td align="right"><b>2,616</b></td>
 <td align="right">2,077</td>
 <td>—</td>
 </tr>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/walidshaari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist"><b>walidshaari/Certified-Kubernetes-Security-Specialist</b></a><br><sub>Curated resources help you prepare for the CNCF/Linux Foundation CKS 2021 &quot;Kubernetes Certified Security Specialist&quot; Ce…</sub></td>
 <td align="right"><b>2,139</b></td>
-<td align="right">559</td>
+<td align="right">558</td>
 <td>AGS Script</td>
 </tr>
 <tr>

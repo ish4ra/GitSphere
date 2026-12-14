@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/heagandev"><img src="https://avatars.githubusercontent.com/u/76776249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heagandev"><b>Heagan</b></a><br><sub>&#64;heagandev</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>

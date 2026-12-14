@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZW.json">JSON</a>
 
 </div>
 
@@ -413,6 +413,15 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/Don2209"><img src="https://avatars.githubusercontent.com/u/90349035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Don2209"><b>Rufaro Don Sitotombe</b></a><br><sub>&#64;Don2209 · 0 followers</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">60</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/bangochristopher"><img src="https://avatars.githubusercontent.com/u/242173379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bangochristopher"><b>bangochristopher</b></a><br><sub>&#64;bangochristopher · 0 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">64</td>
@@ -421,19 +430,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/thando544"><img src="https://avatars.githubusercontent.com/u/208626936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thando544"><b>thando mpofu</b></a><br><sub>&#64;thando544 · 81 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">60</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/Don2209"><img src="https://avatars.githubusercontent.com/u/90349035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Don2209"><b>Rufaro Don Sitotombe</b></a><br><sub>&#64;Don2209 · 0 followers</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">56</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

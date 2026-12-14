@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/LorenzCK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LorenzCK/OnTopReplica"><b>LorenzCK/OnTopReplica</b></a><br><sub>A real-time always-on-top “replica” of a window of your choice (on Windows).</sub></td>
-<td align="right"><b>3,427</b></td>
+<td align="right"><b>3,426</b></td>
 <td align="right">368</td>
 <td>C#</td>
 </tr>
@@ -662,8 +662,8 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/shmykelsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shmykelsa/AAAD"><b>shmykelsa/AAAD</b></a><br><sub>The original application for downloading and installing apps made specifically for Android Auto outside of Google Play…</sub></td>
-<td align="right"><b>3,373</b></td>
-<td align="right">369</td>
+<td align="right"><b>3,375</b></td>
+<td align="right">370</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -696,22 +696,22 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/pglombardo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pglombardo/PasswordPusher"><b>pglombardo/PasswordPusher</b></a><br><sub>🔐 Securely share sensitive information with automatic expiration &amp; deletion after a set number of views or duration. T…</sub></td>
-<td align="right"><b>3,275</b></td>
-<td align="right">483</td>
-<td>Ruby</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><img src="https://github.com/enzomanuelmangano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzomanuelmangano/demos"><b>enzomanuelmangano/demos</b></a><br><sub>100+ animations running on the GPU, built with Exact, Rust and WebGPU</sub></td>
-<td align="right"><b>3,275</b></td>
+<td align="right"><b>3,277</b></td>
 <td align="right">300</td>
 <td>Rust</td>
 </tr>
 <tr>
+<td align="right">98</td>
+<td><img src="https://github.com/pglombardo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pglombardo/PasswordPusher"><b>pglombardo/PasswordPusher</b></a><br><sub>🔐 Securely share sensitive information with automatic expiration &amp; deletion after a set number of views or duration. T…</sub></td>
+<td align="right"><b>3,276</b></td>
+<td align="right">483</td>
+<td>Ruby</td>
+</tr>
+<tr>
 <td align="right">99</td>
 <td><img src="https://github.com/Djdefrag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Djdefrag/QualityScaler"><b>Djdefrag/QualityScaler</b></a><br><sub>QualityScaler - image/video AI upscaler app</sub></td>
-<td align="right"><b>3,266</b></td>
+<td align="right"><b>3,268</b></td>
 <td align="right">265</td>
 <td>Python</td>
 </tr>

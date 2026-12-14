@@ -444,283 +444,283 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/shopxlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shopxlabs/SHOPX_TCPeNFT_depricated"><b>shopxlabs/SHOPX&#95;TCPeNFT&#95;depricated</b></a><br><sub>Ethereum contracts for Spl.yt Core Protocol</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/conditional-forecasts-with-log-linear-svar"><b>Allisterh/conditional-forecasts-with-log-linear-svar</b></a><br><sub>Forecasting with Log-Linear (S)VAR Models: Incorporating Annual Growth Conditions</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/CWMonero"><b>cake-tech/CWMonero</b></a> <sub>archived</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Thutmose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thutmose/Team_Zero"><b>Thutmose/Team&#95;Zero</b></a><br><sub>Team Zero&#39;s app</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Volkanite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Volkanite/kamakiri-XL4"><b>Volkanite/kamakiri-XL4</b></a><br><sub>kamakiri for BLU Vivo XL4</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/billio-etal-2012-econometric-measures-of-connectedness-systemic-risk"><b>Allisterh/billio-etal-2012-econometric-measures-of-connectedness-systemic-risk</b></a><br><sub>Replication of Monica Billio, et al. 2012 &quot;Econometric measures of connectedness and systemic risk in the finance and i…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/BVAR-estimation-with-Spike-and-Slab-IW-prior"><b>Allisterh/BVAR-estimation-with-Spike-and-Slab-IW-prior</b></a><br><sub>Estimation of BVAR model assuming Spike-and-Slab prior of coefficients of autoregressive matrix and Inverse-Wishart (IW…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/crespo-fernandez-final-replication"><b>Allisterh/crespo-fernandez-final-replication</b></a><br><sub>Replication files for Cuaresma, J. C., &amp; Fernández, O. (2024). Explaining long-term bond yields synchronization dynamic…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/Delta-CoVaR_Estimation"><b>Allisterh/Delta-CoVaR&#95;Estimation</b></a><br><sub>Mainly analyzed and implemented the methods of estimating Delta-CoVaR using Python3.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/ECB-monetary-surprises-extraction-llm-pipeline-local-projections"><b>Allisterh/ECB-monetary-surprises-extraction-llm-pipeline-local-projections</b></a><br><sub>Multi-agent LLM pipeline to extract monetary policy surprises from ECB official communications (1999–2025). Master&#39;s th…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/Inflation-Forecasting-ML-EA-MD-QD-"><b>Allisterh/Inflation-Forecasting-ML-EA-MD-QD-</b></a><br><sub>This repository contains R code to forecast euro area core HICP inflation using a structured hierarchy of seven models,…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/IPVAR-Interacted-Panel-VAR"><b>Allisterh/IPVAR-Interacted-Panel-VAR</b></a><br><sub>Interacted Panel VAR Toolbox</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/macro-var-research-lab"><b>Allisterh/macro-var-research-lab</b></a><br><sub>Macro forecasting horse race: VAR, BVAR-Minnesota, LASSO/Ridge/ElasticNet VARs judged by relative-RMSE with Clark-West,…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/mergerBayes-merger_simulatyion_banks"><b>Allisterh/mergerBayes-merger&#95;simulatyion&#95;banks</b></a><br><sub>simualte the effect of bank mergers under different models and perform bayesian model averaging to account for model un…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/nowcast_NowCasting-M1"><b>Allisterh/nowcast&#95;NowCasting-M1</b></a><br><sub>Nowcasting GDP USA based of Fred-MD data.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/Replication-Fed-global-spillovers"><b>Allisterh/Replication-Fed-global-spillovers</b></a><br><sub>Replication files for COMPREHENSIVE LOOK ON THE GLOBAL SPILLOVERS OF US MONETARY POLICY: THE ROLE OF THE “FED INFORMATI…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/rolling_causality_cointegration_HFD"><b>Allisterh/rolling&#95;causality&#95;cointegration&#95;HFD</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/RstarMatlab"><b>Allisterh/RstarMatlab</b></a><br><sub>MATLAB implementation of the Natural Rate of Interest model rstar</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/uktermpremium-ACM_Model"><b>Allisterh/uktermpremium-ACM&#95;Model</b></a><br><sub>Quantifying the Term Premium of UK Gilts by applying the ACM method</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/US_bvar"><b>Allisterh/US&#95;bvar</b></a><br><sub>A self‑contained workflow for constructing, estimating, and visualizing a Bayesian VAR of the United States economy usi…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/VARs2"><b>Allisterh/VARs2</b></a><br><sub>Files to build Vector Autoregression models (VARs)</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/wgcspark-time-series-tools"><b>Allisterh/wgcspark-time-series-tools</b></a><br><sub>Comprehensive Time Series Analysis Tools</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Assetbasefoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Assetbasefoundation/AssetBase-CrowdSale-Token"><b>Assetbasefoundation/AssetBase-CrowdSale-Token</b></a><br><sub>CrowdSale Token ERC20 Code Review</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/android-test-task"><b>cake-tech/android-test-task</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/ledger-nano"><b>cake-tech/ledger-nano</b></a> <sub>archived</sub><br><sub>A Flutter Ledger App Plugin for the Nano Blockchain.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/GabriellaLaPlace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GabriellaLaPlace/Data-Analyst-Portfolio-ProjectHandWashingDiscoveryFromDataCamp"><b>GabriellaLaPlace/Data-Analyst-Portfolio-ProjectHandWashingDiscoveryFromDataCamp</b></a><br><sub>Data-Analyst-Portfolio-Project-Hand Washing Discovery From DataCamp</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/Arch-WiPi"><b>haydenjames/Arch-WiPi</b></a><br><sub>Official Arch WiPi project page -&gt;</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/koepp92260.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koepp92260/api"><b>koepp92260/api</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/SimpledPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpledPro/Crypto-StartUp"><b>SimpledPro/Crypto-StartUp</b></a><br><sub>Basic frontend</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Thutmose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thutmose/ANPP"><b>Thutmose/ANPP</b></a><br><sub>Advanced Nuclear Pulse Propulsion</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Thutmose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thutmose/PokecubeDatabaseEditor"><b>Thutmose/PokecubeDatabaseEditor</b></a><br><sub>An application for editing the XML database used by Pokecube</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Thutmose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thutmose/PokecubeLocalization"><b>Thutmose/PokecubeLocalization</b></a><br><sub>pokecube localization</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/typebrook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/typebrook/2017_March_Rescue_in_Fenglin"><b>typebrook/2017&#95;March&#95;Rescue&#95;in&#95;Fenglin</b></a><br><sub>2017年3月&#95;二子山&#95;鳳林搜救航跡</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>QML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/typebrook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/typebrook/addr.taipei"><b>typebrook/addr.taipei</b></a><br><sub>full addresses of Taipei City from data gov.tw</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/typebrook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/typebrook/ithelp2023"><b>typebrook/ithelp2023</b></a><br><sub>Docs about ithelp challenge 2023</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/trezor-flutter"><b>cake-tech/trezor-flutter</b></a><br><sub>A Flutter library to interact with trezor devices (mainly Safe 7)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Thutmose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thutmose/Pokeplayer"><b>Thutmose/Pokeplayer</b></a><br><sub>Pokecube Mystery Dungeon mod.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Volkanite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Volkanite/knowledge"><b>Volkanite/knowledge</b></a><br><sub>Because your brain can only hold so much.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/docs-assets"><b>cake-tech/docs-assets</b></a><br><sub>Screenshots used on docs.cakewallet.com. Images only.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/monerocom-charts"><b>cake-tech/monerocom-charts</b></a><br><sub>Public charts used for the Monero.com website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/trezor_connect"><b>cake-tech/trezor&#95;connect</b></a><br><sub>A Flutter Package for the Trezor Connect Plattform</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>Dart</td>
 </tr>
 </tbody>
 </table>
@@ -735,25 +735,25 @@
 | R | 14 | ████████ | 20 | #35 <a href="https://github.com/Allisterh/tvp_var-Inflation-tail-risk_Bayesian">Allisterh/tvp&#95;var-Inflation-tail-risk&#95;B…</a> |
 | Java | 13 | ███████▍ | 70 | #12 <a href="https://github.com/Thutmose/Pokecube">Thutmose/Pokecube</a> |
 | Python | 11 | ██████▎ | 1.8k | #2 <a href="https://github.com/RaoFoundation/bittensor">RaoFoundation/bittensor</a> |
-| Dart | 10 | █████▊ | 2.2k | #1 <a href="https://github.com/cake-tech/cake_wallet">cake-tech/cake&#95;wallet</a> |
+| Dart | 9 | █████▏ | 2.2k | #1 <a href="https://github.com/cake-tech/cake_wallet">cake-tech/cake&#95;wallet</a> |
 | No language detected | 9 | █████▏ | 1.2k | #3 <a href="https://github.com/haydenjames/bench-scripts">haydenjames/bench-scripts</a> |
 | Shell | 8 | ████▋ | 89 | #8 <a href="https://github.com/haydenjames/mysqlmonitor-script">haydenjames/mysqlmonitor-script</a> |
 | HTML | 6 | ███▍ | 21 | #18 <a href="https://github.com/cake-tech/cakewallet-guides">cake-tech/cakewallet-guides</a> |
 | C | 4 | ██▎ | 59 | #9 <a href="https://github.com/Volkanite/TestSpoof">Volkanite/TestSpoof</a> |
-| Jupyter Notebook | 4 | ██▎ | 4 | #65 <a href="https://github.com/Allisterh/billio-etal-2012-econometric-measures-of-connectedness-systemic-risk">Allisterh/billio-etal-2012-econometric-…</a> |
+| Jupyter Notebook | 4 | ██▎ | 4 | #66 <a href="https://github.com/Allisterh/billio-etal-2012-econometric-measures-of-connectedness-systemic-risk">Allisterh/billio-etal-2012-econometric-…</a> |
 | Rust | 3 | █▊ | 440 | #4 <a href="https://github.com/RaoFoundation/subtensor">RaoFoundation/subtensor</a> |
+| JavaScript | 3 | █▊ | 5 | #42 <a href="https://github.com/25x-casino/eldorado">25x-casino/eldorado</a> |
 | MATLAB | 3 | █▊ | 4 | #55 <a href="https://github.com/Allisterh/term-premium-modelling-ACM-model">Allisterh/term-premium-modelling-ACM-mo…</a> |
 | Lua | 2 | █▏ | 10 | #19 <a href="https://github.com/typebrook/mapstew">typebrook/mapstew</a> |
-| JavaScript | 2 | █▏ | 4 | #42 <a href="https://github.com/25x-casino/eldorado">25x-casino/eldorado</a> |
 | Stata | 2 | █▏ | 4 | #51 <a href="https://github.com/Allisterh/Chinese-Monetary-Policy-Shock-Identification">Allisterh/Chinese-Monetary-Policy-Shock…</a> |
 | Swift | 2 | █▏ | 3 | #43 <a href="https://github.com/cake-tech/cw">cake-tech/cw</a> |
 | Markdown | 1 | ▋ | 7 | #24 <a href="https://github.com/cake-tech/upptime-cakewallet">cake-tech/upptime-cakewallet</a> |
 | Kotlin | 1 | ▋ | 4 | #31 <a href="https://github.com/typebrook/mapstew-android">typebrook/mapstew-android</a> |
 | xBase | 1 | ▋ | 3 | #34 <a href="https://github.com/Allisterh/Nowcasting_GDP_HighFrequency">Allisterh/Nowcasting&#95;GDP&#95;HighFrequency</a> |
-| C# | 1 | ▋ | 1 | #89 <a href="https://github.com/Thutmose/ANPP">Thutmose/ANPP</a> |
-| CSS | 1 | ▋ | 1 | #88 <a href="https://github.com/SimpledPro/Crypto-StartUp">SimpledPro/Crypto-StartUp</a> |
-| QML | 1 | ▋ | 1 | #92 <a href="https://github.com/typebrook/2017_March_Rescue_in_Fenglin">typebrook/2017&#95;March&#95;Rescue&#95;in&#95;Fenglin</a> |
-| Ruby | 1 | ▋ | 1 | #87 <a href="https://github.com/koepp92260/api">koepp92260/api</a> |
+| C# | 1 | ▋ | 1 | #90 <a href="https://github.com/Thutmose/ANPP">Thutmose/ANPP</a> |
+| CSS | 1 | ▋ | 1 | #89 <a href="https://github.com/SimpledPro/Crypto-StartUp">SimpledPro/Crypto-StartUp</a> |
+| QML | 1 | ▋ | 1 | #93 <a href="https://github.com/typebrook/2017_March_Rescue_in_Fenglin">typebrook/2017&#95;March&#95;Rescue&#95;in&#95;Fenglin</a> |
+| Ruby | 1 | ▋ | 1 | #88 <a href="https://github.com/koepp92260/api">koepp92260/api</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 46 multi-repository owners are queued for expansion.
+- 44 multi-repository owners are queued for expansion.
 - **Location discovery:** term 32 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

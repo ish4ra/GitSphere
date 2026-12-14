@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/EntySec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EntySec/Ghost"><b>EntySec/Ghost</b></a><br><sub>Ghost Framework is an Android post-exploitation framework that exploits the Android Debug Bridge to remotely access an…</sub></td>
-<td align="right"><b>3,456</b></td>
+<td align="right"><b>3,459</b></td>
 <td align="right">1,054</td>
 <td>Python</td>
 </tr>
@@ -235,14 +235,14 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/stephenfewer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenfewer/ReflectiveDLLInjection"><b>stephenfewer/ReflectiveDLLInjection</b></a><br><sub>Reflective DLL injection is a library injection technique in which the concept of reflective programming is employed to…</sub></td>
-<td align="right"><b>3,407</b></td>
+<td align="right"><b>3,408</b></td>
 <td align="right">812</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/rcarriga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rcarriga/nvim-dap-ui"><b>rcarriga/nvim-dap-ui</b></a><br><sub>A UI for nvim-dap</sub></td>
-<td align="right"><b>3,403</b></td>
+<td align="right"><b>3,401</b></td>
 <td align="right">131</td>
 <td>Lua</td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/joestump.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joestump/python-oauth2"><b>joestump/python-oauth2</b></a><br><sub>A fully tested, abstract interface to creating OAuth clients and servers.</sub></td>
-<td align="right"><b>3,002</b></td>
+<td align="right"><b>3,001</b></td>
 <td align="right">904</td>
 <td>Python</td>
 </tr>
@@ -270,8 +270,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/diegocard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegocard/awesome-html5"><b>diegocard/awesome-html5</b></a><br><sub>:memo: A curated list of awesome HTML5 resources</sub></td>
-<td align="right"><b>2,836</b></td>
-<td align="right">260</td>
+<td align="right"><b>2,837</b></td>
+<td align="right">262</td>
 <td>—</td>
 </tr>
 <tr>
@@ -305,8 +305,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/sentriz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sentriz/gonic"><b>sentriz/gonic</b></a><br><sub>music streaming server / free-software subsonic server API implementation</sub></td>
-<td align="right"><b>2,681</b></td>
-<td align="right">187</td>
+<td align="right"><b>2,682</b></td>
+<td align="right">189</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/markdregan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markdregan/Bayesian-Modelling-in-Python"><b>markdregan/Bayesian-Modelling-in-Python</b></a><br><sub>A python tutorial on bayesian modeling techniques (PyMC3)</sub></td>
-<td align="right"><b>2,501</b></td>
+<td align="right"><b>2,502</b></td>
 <td align="right">401</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/mrdavidlaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrdavidlaing/javascript-koans"><b>mrdavidlaing/javascript-koans</b></a><br><sub>Koans to learn Javascript</sub></td>
 <td align="right"><b>2,414</b></td>
-<td align="right">3,457</td>
+<td align="right">3,458</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/libwdi"><b>pbatard/libwdi</b></a><br><sub>Windows Driver Installer library for USB devices</sub></td>
-<td align="right"><b>2,397</b></td>
+<td align="right"><b>2,396</b></td>
 <td align="right">528</td>
 <td>C</td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/moneymanagerex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneymanagerex/moneymanagerex"><b>moneymanagerex/moneymanagerex</b></a><br><sub>Money Manager Ex is an easy to use, money management application built with wxWidgets</sub></td>
-<td align="right"><b>2,301</b></td>
+<td align="right"><b>2,303</b></td>
 <td align="right">358</td>
 <td>C++</td>
 </tr>
@@ -375,42 +375,42 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/DamnWidget.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DamnWidget/anaconda"><b>DamnWidget/anaconda</b></a><br><sub>Anaconda turns your Sublime Text 3 in a full featured Python development IDE including autocompletion, code linting, ID…</sub></td>
-<td align="right"><b>2,242</b></td>
+<td align="right"><b>2,243</b></td>
 <td align="right">261</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/jithin-sabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jithin-sabu/purge-app"><b>jithin-sabu/purge-app</b></a><br><sub>Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its ow…</sub></td>
+<td align="right"><b>2,183</b></td>
+<td align="right">118</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/syxanash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syxanash/awesome-web-desktops"><b>syxanash/awesome-web-desktops</b></a><br><sub>Websites, web apps, portfolios that look like desktop operating systems</sub></td>
 <td align="right"><b>2,173</b></td>
 <td align="right">125</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/microdot"><b>miguelgrinberg/microdot</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/microdot</sub></td>
-<td align="right"><b>2,161</b></td>
+<td align="right"><b>2,160</b></td>
 <td align="right">155</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
-<td><img src="https://github.com/jithin-sabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jithin-sabu/purge-app"><b>jithin-sabu/purge-app</b></a><br><sub>Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its ow…</sub></td>
-<td align="right"><b>2,160</b></td>
-<td align="right">118</td>
-<td>Swift</td>
-</tr>
-<tr>
 <td align="right">55</td>
 <td><img src="https://github.com/n00bcodr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n00bcodr/Jellyfin-Enhanced"><b>n00bcodr/Jellyfin-Enhanced</b></a><br><sub>A comprehensive enhancement layer for the Jellyfin web UI with keyboard shortcuts, subtitle styling, TMDB and User revi…</sub></td>
-<td align="right"><b>2,137</b></td>
-<td align="right">119</td>
+<td align="right"><b>2,138</b></td>
+<td align="right">120</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/nsomar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nsomar/OAStackView"><b>nsomar/OAStackView</b></a><br><sub>Porting UIStackView to iOS 7+</sub></td>
-<td align="right"><b>2,120</b></td>
+<td align="right"><b>2,119</b></td>
 <td align="right">183</td>
 <td>Objective-C</td>
 </tr>
@@ -752,7 +752,7 @@
 | HTML | 2 | ▉ | 3.7k | #66 <a href="https://github.com/rampatra/wedding-website">rampatra/wedding-website</a> |
 | CMake | 1 | ▍ | 13k | #6 <a href="https://github.com/ttroy50/cmake-examples">ttroy50/cmake-examples</a> |
 | PHP | 1 | ▍ | 4.2k | #23 <a href="https://github.com/HiEventsDev/Hi.Events">HiEventsDev/Hi.Events</a> |
-| Ruby | 1 | ▍ | 2.2k | #52 <a href="https://github.com/syxanash/awesome-web-desktops">syxanash/awesome-web-desktops</a> |
+| Ruby | 1 | ▍ | 2.2k | #53 <a href="https://github.com/syxanash/awesome-web-desktops">syxanash/awesome-web-desktops</a> |
 | CSS | 1 | ▍ | 1.4k | #95 <a href="https://github.com/usablica/kissui.scrollanim">usablica/kissui.scrollanim</a> |
 | GDScript | 1 | ▍ | 1.4k | #99 <a href="https://github.com/Arnklit/Waterways">Arnklit/Waterways</a> |
 

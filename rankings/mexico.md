@@ -75,20 +75,20 @@
 <td align="right">8</td>
 <td><img src="https://github.com/json-schema-faker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/json-schema-faker/json-schema-faker"><b>json-schema-faker/json-schema-faker</b></a><br><sub>JSON-Schema + fake data generators</sub></td>
 <td align="right"><b>3,450</b></td>
-<td align="right">342</td>
+<td align="right">341</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Nordic"><b>EliverLara/Nordic</b></a><br><sub>:snowflake: Dark Gtk3.20+ theme created using the awesome Nord color pallete.</sub></td>
-<td align="right"><b>2,755</b></td>
+<td align="right"><b>2,752</b></td>
 <td align="right">133</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/thepirat000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thepirat000/Audit.NET"><b>thepirat000/Audit.NET</b></a><br><sub>An extensible framework to audit executing operations in .NET</sub></td>
-<td align="right"><b>2,664</b></td>
+<td align="right"><b>2,665</b></td>
 <td align="right">330</td>
 <td>C#</td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/AdrMXR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrMXR/KitHack"><b>AdrMXR/KitHack</b></a><br><sub>Hacking tools pack &amp; backdoors generator.</sub></td>
-<td align="right"><b>2,118</b></td>
+<td align="right"><b>2,117</b></td>
 <td align="right">266</td>
 <td>Python</td>
 </tr>

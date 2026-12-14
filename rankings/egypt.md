@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/bevfusion"><b>mit-han-lab/bevfusion</b></a> <sub>archived</sub><br><sub>&#91;ICRA&#39;23&#93; BEVFusion: Multi-Task Multi-Sensor Fusion with Unified Bird&#39;s-Eye View Representation</sub></td>
-<td align="right"><b>3,235</b></td>
+<td align="right"><b>3,234</b></td>
 <td align="right">625</td>
 <td>Python</td>
 </tr>
@@ -123,15 +123,15 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/amElnagdy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amElnagdy/delegate-skills"><b>amElnagdy/delegate-skills</b></a><br><sub>Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.</sub></td>
-<td align="right"><b>2,750</b></td>
-<td align="right">236</td>
+<td align="right"><b>2,775</b></td>
+<td align="right">240</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/chemprop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chemprop/chemprop"><b>chemprop/chemprop</b></a><br><sub>Message Passing Neural Networks for Molecule Property Prediction</sub></td>
 <td align="right"><b>2,547</b></td>
-<td align="right">769</td>
+<td align="right">768</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -151,29 +151,29 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/mhss1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhss1/MyBrain"><b>mhss1/MyBrain</b></a><br><sub>All-in-one productivity app and AI assistant with Tasks, Notes, Calendar, Diary and Bookmarks.</sub></td>
-<td align="right"><b>2,262</b></td>
-<td align="right">200</td>
+<td align="right"><b>2,263</b></td>
+<td align="right">201</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/abanoub-asaad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abanoub-asaad/Java-Backend"><b>abanoub-asaad/Java-Backend</b></a><br><sub>These are resources, roadmaps, links to learn Java Backend :)</sub></td>
+<td align="right"><b>2,235</b></td>
+<td align="right">319</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/temporal-shift-module"><b>mit-han-lab/temporal-shift-module</b></a><br><sub>&#91;ICCV 2019&#93; TSM: Temporal Shift Module for Efficient Video Understanding</sub></td>
 <td align="right"><b>2,228</b></td>
 <td align="right">422</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><img src="https://github.com/abanoub-asaad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abanoub-asaad/Java-Backend"><b>abanoub-asaad/Java-Backend</b></a><br><sub>These are resources, roadmaps, links to learn Java Backend :)</sub></td>
-<td align="right"><b>2,228</b></td>
-<td align="right">319</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">22</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/Cr3dOv3r"><b>D4Vinci/Cr3dOv3r</b></a><br><sub>Know the dangers of credential reuse attacks.</sub></td>
 <td align="right"><b>2,173</b></td>
-<td align="right">411</td>
+<td align="right">410</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -759,7 +759,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 579 stars; 150 attributed candidates are tracked.
-- 112 multi-repository owners are queued for expansion.
+- 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -186,28 +186,28 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/benhoyt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benhoyt/inih"><b>benhoyt/inih</b></a><br><sub>Simple .INI file parser in C, good for embedded systems</sub></td>
-<td align="right"><b>3,075</b></td>
-<td align="right">591</td>
+<td align="right"><b>3,076</b></td>
+<td align="right">590</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/kyrolabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyrolabs/awesome-agents"><b>kyrolabs/awesome-agents</b></a><br><sub>🤖 Awesome list of AI Agents</sub></td>
-<td align="right"><b>3,047</b></td>
-<td align="right">1,101</td>
+<td align="right"><b>3,048</b></td>
+<td align="right">1,112</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Taiko2k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Taiko2k/Tauon"><b>Taiko2k/Tauon</b></a><br><sub>Music player from another galaxy :milky&#95;way:</sub></td>
-<td align="right"><b>3,035</b></td>
-<td align="right">179</td>
+<td align="right"><b>3,037</b></td>
+<td align="right">178</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/ashmind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ashmind/SharpLab"><b>ashmind/SharpLab</b></a><br><sub>.NET language playground</sub></td>
-<td align="right"><b>2,994</b></td>
+<td align="right"><b>2,993</b></td>
 <td align="right">224</td>
 <td>C#</td>
 </tr>
@@ -221,14 +221,14 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/rusq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rusq/slackdump"><b>rusq/slackdump</b></a><br><sub>Save or export your private and public Slack messages, threads, files, and users locally without admin privileges.</sub></td>
-<td align="right"><b>2,902</b></td>
+<td align="right"><b>2,904</b></td>
 <td align="right">182</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/nathanpeck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nathanpeck/awesome-ecs"><b>nathanpeck/awesome-ecs</b></a><br><sub>A curated list of awesome ECS guides, development tools, and resources</sub></td>
-<td align="right"><b>2,897</b></td>
+<td align="right"><b>2,896</b></td>
 <td align="right">311</td>
 <td>—</td>
 </tr>
@@ -241,23 +241,23 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/artemnovitckii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovitckii/claude-animation-skills"><b>artemnovitckii/claude-animation-skills</b></a><br><sub>Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-po…</sub></td>
+<td align="right"><b>2,715</b></td>
+<td align="right">411</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/ahwootech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahwootech/BRUTAL"><b>ahwootech/BRUTAL</b></a><br><sub>A free, open source C# framework for making games, or your own game engine. Direct access to native APIs and Vulkan, wi…</sub></td>
-<td align="right"><b>2,711</b></td>
+<td align="right"><b>2,714</b></td>
 <td align="right">185</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">33</td>
-<td><img src="https://github.com/artemnovitckii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovitckii/claude-animation-skills"><b>artemnovitckii/claude-animation-skills</b></a><br><sub>Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoo…</sub></td>
-<td align="right"><b>2,645</b></td>
-<td align="right">403</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">34</td>
 <td><img src="https://github.com/loomio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loomio/loomio"><b>loomio/loomio</b></a><br><sub>Loomio is a collaborative decision-making tool</sub></td>
-<td align="right"><b>2,639</b></td>
-<td align="right">710</td>
+<td align="right"><b>2,638</b></td>
+<td align="right">709</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -270,22 +270,22 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/alangrainger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alangrainger/immich-public-proxy"><b>alangrainger/immich-public-proxy</b></a><br><sub>Share your Immich photos and albums in a safe way without exposing your Immich instance to the public.</sub></td>
-<td align="right"><b>2,501</b></td>
+<td align="right"><b>2,508</b></td>
 <td align="right">99</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/elalish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elalish/manifold"><b>elalish/manifold</b></a><br><sub>Geometry library for topological robustness</sub></td>
-<td align="right"><b>2,486</b></td>
-<td align="right">302</td>
+<td align="right"><b>2,487</b></td>
+<td align="right">305</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-mlp"><b>ageron/handson-mlp</b></a><br><sub>A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python us…</sub></td>
-<td align="right"><b>2,341</b></td>
-<td align="right">720</td>
+<td align="right"><b>2,342</b></td>
+<td align="right">721</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -326,14 +326,14 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/hellodigua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellodigua/code996"><b>hellodigua/code996</b></a><br><sub>统计 Git 项目的 commit 时间分布，进而推导出项目的编码工作强度。 Analyzes the commit time distribution of Git projects to infer coding work inten…</sub></td>
-<td align="right"><b>2,168</b></td>
+<td align="right"><b>2,166</b></td>
 <td align="right">85</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/bitshifter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitshifter/glam-rs"><b>bitshifter/glam-rs</b></a><br><sub>A simple and fast linear algebra library for games and graphics</sub></td>
-<td align="right"><b>2,108</b></td>
+<td align="right"><b>2,109</b></td>
 <td align="right">212</td>
 <td>Rust</td>
 </tr>
@@ -728,34 +728,34 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by JavaScript (15 repositories)</summary>
+<summary><b>24 languages</b> — led by JavaScript (14 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 15 | ████████ | 36k | #14 <a href="https://github.com/RichardLitt/standard-readme">RichardLitt/standard-readme</a> |
-| Go | 12 | ██████▍ | 36k | #7 <a href="https://github.com/axllent/mailpit">axllent/mailpit</a> |
-| Python | 11 | █████▉ | 24k | #13 <a href="https://github.com/VeNoMouS/cloudscraper">VeNoMouS/cloudscraper</a> |
-| C++ | 9 | ████▊ | 39k | #6 <a href="https://github.com/acaudwell/Gource">acaudwell/Gource</a> |
-| TypeScript | 8 | ████▎ | 55k | #1 <a href="https://github.com/portainer/portainer">portainer/portainer</a> |
-| No language detected | 7 | ███▊ | 22k | #8 <a href="https://github.com/kyrolabs/awesome-langchain">kyrolabs/awesome-langchain</a> |
-| Jupyter Notebook | 5 | ██▋ | 74k | #2 <a href="https://github.com/ageron/handson-ml2">ageron/handson-ml2</a> |
-| Ruby | 4 | ██▏ | 13k | #12 <a href="https://github.com/urbanadventurer/WhatWeb">urbanadventurer/WhatWeb</a> |
-| Shell | 3 | █▋ | 25k | #4 <a href="https://github.com/deviantony/docker-elk">deviantony/docker-elk</a> |
-| Elixir | 3 | █▋ | 5.7k | #40 <a href="https://github.com/edgurgel/httpoison">edgurgel/httpoison</a> |
-| C | 3 | █▋ | 5.7k | #39 <a href="https://github.com/SwiftLaTeX/SwiftLaTeX">SwiftLaTeX/SwiftLaTeX</a> |
-| PHP | 3 | █▋ | 4.6k | #49 <a href="https://github.com/jsdecena/laracom">jsdecena/laracom</a> |
+| JavaScript | 14 | ████████ | 33k | #14 <a href="https://github.com/RichardLitt/standard-readme">RichardLitt/standard-readme</a> |
+| Go | 12 | ██████▉ | 36k | #7 <a href="https://github.com/axllent/mailpit">axllent/mailpit</a> |
+| Python | 11 | ██████▎ | 24k | #13 <a href="https://github.com/VeNoMouS/cloudscraper">VeNoMouS/cloudscraper</a> |
+| C++ | 9 | █████▏ | 39k | #6 <a href="https://github.com/acaudwell/Gource">acaudwell/Gource</a> |
+| TypeScript | 8 | ████▋ | 55k | #1 <a href="https://github.com/portainer/portainer">portainer/portainer</a> |
+| No language detected | 7 | ████ | 22k | #8 <a href="https://github.com/kyrolabs/awesome-langchain">kyrolabs/awesome-langchain</a> |
+| Jupyter Notebook | 5 | ██▉ | 74k | #2 <a href="https://github.com/ageron/handson-ml2">ageron/handson-ml2</a> |
+| Ruby | 4 | ██▎ | 13k | #12 <a href="https://github.com/urbanadventurer/WhatWeb">urbanadventurer/WhatWeb</a> |
+| Shell | 3 | █▊ | 25k | #4 <a href="https://github.com/deviantony/docker-elk">deviantony/docker-elk</a> |
+| Elixir | 3 | █▊ | 5.7k | #40 <a href="https://github.com/edgurgel/httpoison">edgurgel/httpoison</a> |
+| C | 3 | █▊ | 5.7k | #39 <a href="https://github.com/SwiftLaTeX/SwiftLaTeX">SwiftLaTeX/SwiftLaTeX</a> |
+| HTML | 3 | █▊ | 5.5k | #32 <a href="https://github.com/artemnovitckii/claude-animation-skills">artemnovitckii/claude-animation-skills</a> |
+| PHP | 3 | █▊ | 4.6k | #49 <a href="https://github.com/jsdecena/laracom">jsdecena/laracom</a> |
 | Swift | 2 | █▏ | 17k | #9 <a href="https://github.com/ChenYilong/iOSInterviewQuestions">ChenYilong/iOSInterviewQuestions</a> |
 | Objective-C | 2 | █▏ | 7.3k | #18 <a href="https://github.com/ChenYilong/iOS9AdaptationTips">ChenYilong/iOS9AdaptationTips</a> |
 | Rust | 2 | █▏ | 6.0k | #20 <a href="https://github.com/nrc/r4cppp">nrc/r4cppp</a> |
 | C# | 2 | █▏ | 5.7k | #27 <a href="https://github.com/ashmind/SharpLab">ashmind/SharpLab</a> |
-| HTML | 2 | █▏ | 2.8k | #81 <a href="https://github.com/SamJoan/droopescan">SamJoan/droopescan</a> |
-| Kotlin | 1 | ▌ | 1.9k | #54 <a href="https://github.com/meganz/android">meganz/android</a> |
-| PowerShell | 1 | ▌ | 1.7k | #63 <a href="https://github.com/Windos/BurntToast">Windos/BurntToast</a> |
-| Makefile | 1 | ▌ | 1.6k | #70 <a href="https://github.com/thenickdude/wacom-driver-fix">thenickdude/wacom-driver-fix</a> |
-| ArkTS | 1 | ▌ | 1.5k | #74 <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu">ChenYilong/CollectionViewClassifyMenu</a> |
-| Lua | 1 | ▌ | 1.4k | #82 <a href="https://github.com/scottmckendry/cyberdream.nvim">scottmckendry/cyberdream.nvim</a> |
-| Java | 1 | ▌ | 1.2k | #95 <a href="https://github.com/aizhimou/pigeon-pod">aizhimou/pigeon-pod</a> |
-| Solidity | 1 | ▌ | 1.2k | #99 <a href="https://github.com/Arachnid/solidity-stringutils">Arachnid/solidity-stringutils</a> |
+| Kotlin | 1 | ▋ | 1.9k | #54 <a href="https://github.com/meganz/android">meganz/android</a> |
+| PowerShell | 1 | ▋ | 1.7k | #63 <a href="https://github.com/Windos/BurntToast">Windos/BurntToast</a> |
+| Makefile | 1 | ▋ | 1.6k | #70 <a href="https://github.com/thenickdude/wacom-driver-fix">thenickdude/wacom-driver-fix</a> |
+| ArkTS | 1 | ▋ | 1.5k | #74 <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu">ChenYilong/CollectionViewClassifyMenu</a> |
+| Lua | 1 | ▋ | 1.4k | #82 <a href="https://github.com/scottmckendry/cyberdream.nvim">scottmckendry/cyberdream.nvim</a> |
+| Java | 1 | ▋ | 1.2k | #95 <a href="https://github.com/aizhimou/pigeon-pod">aizhimou/pigeon-pod</a> |
+| Solidity | 1 | ▋ | 1.2k | #99 <a href="https://github.com/Arachnid/solidity-stringutils">Arachnid/solidity-stringutils</a> |
 
 </details>
 

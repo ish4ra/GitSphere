@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/AsyncRAT-C-Sharp"><b>NYAN-x-CAT/AsyncRAT-C-Sharp</b></a><br><sub>Open-Source Remote Administration Tool For Windows C# (RAT)</sub></td>
 <td align="right"><b>3,104</b></td>
-<td align="right">864</td>
+<td align="right">865</td>
 <td>C#</td>
 </tr>
 <tr>

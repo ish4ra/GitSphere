@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb</sub></td>
-<td align="right"><b>28,868</b></td>
+<td align="right"><b>28,872</b></td>
 <td align="right">43</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/olya-us"><img src="https://avatars.githubusercontent.com/u/47693301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olya-us"><b>Olya</b></a><br><sub>&#64;olya-us</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">39</td>
-<td><sub>Belarus, Minsk</sub></td>
+<td><a href="https://github.com/KubanovValentin"><img src="https://avatars.githubusercontent.com/u/79686793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KubanovValentin"><b>Valentin</b></a><br><sub>&#64;KubanovValentin</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">41</td>
+<td><sub>Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/KubanovValentin"><img src="https://avatars.githubusercontent.com/u/79686793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KubanovValentin"><b>Valentin</b></a><br><sub>&#64;KubanovValentin</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">41</td>
-<td><sub>Belarus</sub></td>
+<td><a href="https://github.com/olya-us"><img src="https://avatars.githubusercontent.com/u/47693301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olya-us"><b>Olya</b></a><br><sub>&#64;olya-us</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">39</td>
+<td><sub>Belarus, Minsk</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>

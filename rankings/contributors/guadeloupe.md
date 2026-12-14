@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>69</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>69</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GP.json">JSON</a>
 
 </div>
 
@@ -224,19 +224,19 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/Barnecki"><img src="https://avatars.githubusercontent.com/u/284081771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Barnecki"><b>Barnecki Spirits Development</b></a><br><sub>&#64;Barnecki · 0 followers</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">41</td>
-<td align="right">0</td>
+<td><a href="https://github.com/sio971"><img src="https://avatars.githubusercontent.com/u/11093547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sio971"><b>sio971</b></a><br><sub>&#64;sio971 · 0 followers</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">47</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/sio971"><img src="https://avatars.githubusercontent.com/u/11093547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sio971"><b>sio971</b></a><br><sub>&#64;sio971 · 0 followers</sub></td>
+<td><a href="https://github.com/Barnecki"><img src="https://avatars.githubusercontent.com/u/284081771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Barnecki"><b>Barnecki Spirits Development</b></a><br><sub>&#64;Barnecki · 0 followers</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">39</td>
-<td align="right">1</td>
+<td align="right">41</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -669,14 +669,14 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/pwntester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwntester/octo.nvim"><b>pwntester/octo.nvim</b></a><br><sub>Edit and review GitHub issues and pull requests from the comfort of your favorite editor</sub></td>
-<td align="right"><b>3,423</b></td>
+<td align="right"><b>3,424</b></td>
 <td align="right">254</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/deivid-rodriguez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deivid-rodriguez/byebug"><b>deivid-rodriguez/byebug</b></a><br><sub>Debugging in Ruby</sub></td>
-<td align="right"><b>3,352</b></td>
+<td align="right"><b>3,351</b></td>
 <td align="right">328</td>
 <td>Ruby</td>
 </tr>
@@ -690,14 +690,14 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/six2dez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/six2dez/OneListForAll"><b>six2dez/OneListForAll</b></a><br><sub>Rockyou for web fuzzing</sub></td>
-<td align="right"><b>3,313</b></td>
+<td align="right"><b>3,312</b></td>
 <td align="right">543</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/guillermolg00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guillermolg00/morphicons"><b>guillermolg00/morphicons</b></a><br><sub>Any icon morphs into any other — universal morphing for stroke-based icons with spring physics. Zero dependencies, ~7 K…</sub></td>
-<td align="right"><b>3,296</b></td>
+<td align="right"><b>3,297</b></td>
 <td align="right">103</td>
 <td>TypeScript</td>
 </tr>
@@ -711,14 +711,14 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/TheCruZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheCruZ/kdmapper"><b>TheCruZ/kdmapper</b></a><br><sub>KDMapper is a simple tool that exploits iqvw64e.sys Intel driver to manually map non-signed drivers in memory</sub></td>
-<td align="right"><b>3,266</b></td>
+<td align="right"><b>3,268</b></td>
 <td align="right">693</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/D3Ext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D3Ext/WEF"><b>D3Ext/WEF</b></a><br><sub>Wi-Fi Exploitation Framework</sub></td>
-<td align="right"><b>3,248</b></td>
+<td align="right"><b>3,247</b></td>
 <td align="right">317</td>
 <td>Shell</td>
 </tr>
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,248 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,247 stars; 150 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

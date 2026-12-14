@@ -283,17 +283,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/arivanismail-05"><img src="https://avatars.githubusercontent.com/u/187494087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arivanismail-05"><b>Arivan Ismail</b></a><br><sub>&#64;arivanismail-05</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">11</td>
-<td><sub>Erbil</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/somarkn99"><img src="https://avatars.githubusercontent.com/u/44697004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/somarkn99"><b>Somar Kesen</b></a><br><sub>&#64;somarkn99</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">75</td>
 <td><sub>Iraq, Erbil</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/arivanismail-05"><img src="https://avatars.githubusercontent.com/u/187494087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arivanismail-05"><b>Arivan Ismail</b></a><br><sub>&#64;arivanismail-05</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">11</td>
+<td><sub>Erbil</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>

@@ -157,29 +157,29 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/fians.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fians/Waves"><b>fians/Waves</b></a><br><sub>Click effect inspired by Google&#39;s Material Design</sub></td>
-<td align="right"><b>3,454</b></td>
-<td align="right">483</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/tegal1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tegal1337/CiLocks"><b>tegal1337/CiLocks</b></a><br><sub>Crack Interface lockscreen, Metasploit and More Android/IOS Hacking</sub></td>
+<td align="right"><b>3,453</b></td>
+<td align="right">632</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/tegal1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tegal1337/CiLocks"><b>tegal1337/CiLocks</b></a><br><sub>Crack Interface lockscreen, Metasploit and More Android/IOS Hacking</sub></td>
-<td align="right"><b>3,447</b></td>
-<td align="right">631</td>
-<td>HTML</td>
+<td><img src="https://github.com/fians.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fians/Waves"><b>fians/Waves</b></a><br><sub>Click effect inspired by Google&#39;s Material Design</sub></td>
+<td align="right"><b>3,452</b></td>
+<td align="right">483</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/theodorusclarence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theodorusclarence/ts-nextjs-tailwind-starter"><b>theodorusclarence/ts-nextjs-tailwind-starter</b></a><br><sub>🔋 Next.js + Tailwind CSS + TypeScript starter and boilerplate packed with useful development features</sub></td>
 <td align="right"><b>3,403</b></td>
-<td align="right">612</td>
+<td align="right">611</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/awesome-oneliner-bugbounty"><b>dwisiswant0/awesome-oneliner-bugbounty</b></a><br><sub>A collection of awesome one-liner scripts especially for bug bounty tips.</sub></td>
-<td align="right"><b>3,219</b></td>
+<td align="right"><b>3,220</b></td>
 <td align="right">626</td>
 <td>—</td>
 </tr>
@@ -200,21 +200,21 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/teler-sh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teler-sh/teler"><b>teler-sh/teler</b></a> <sub>archived</sub><br><sub>Real-time HTTP Intrusion Detection</sub></td>
-<td align="right"><b>3,080</b></td>
+<td align="right"><b>3,079</b></td>
 <td align="right">249</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/zakirkun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirkun/deep-eye"><b>zakirkun/deep-eye</b></a><br><sub>Deep Eye orchestrates multiple AI providers (OpenAI, Claude, Grok, Gemini, OLLAMA, Groq, Mistral, OpenRouter, LiteLLM,…</sub></td>
-<td align="right"><b>2,936</b></td>
-<td align="right">566</td>
+<td align="right"><b>2,941</b></td>
+<td align="right">567</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/mubeng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mubeng/mubeng"><b>mubeng/mubeng</b></a><br><sub>An incredibly fast proxy checker &amp; IP rotator with ease.</sub></td>
-<td align="right"><b>2,818</b></td>
+<td align="right"><b>2,817</b></td>
 <td align="right">282</td>
 <td>Go</td>
 </tr>
@@ -229,13 +229,13 @@
 <td align="right">30</td>
 <td><img src="https://github.com/subosito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/subosito/flutter-action"><b>subosito/flutter-action</b></a><br><sub>Flutter environment for use in GitHub Actions. It works on Linux, Windows, and macOS.</sub></td>
 <td align="right"><b>2,627</b></td>
-<td align="right">276</td>
+<td align="right">277</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/antigravity-skills"><b>rmyndharis/antigravity-skills</b></a><br><sub>A curated collection of Agent Skills for Google Antigravity</sub></td>
-<td align="right"><b>2,294</b></td>
+<td align="right"><b>2,309</b></td>
 <td align="right">314</td>
 <td>JavaScript</td>
 </tr>

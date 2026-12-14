@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>170</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;449k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>170</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;449k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FR.json">JSON</a>
 
 </div>
 
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/GuillaumeGomez"><img src="https://avatars.githubusercontent.com/u/3050060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuillaumeGomez"><b>Guillaume Gomez</b></a><br><sub>&#64;GuillaumeGomez · 1,688 followers</sub></td>
+<td><a href="https://github.com/GuillaumeGomez"><img src="https://avatars.githubusercontent.com/u/3050060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuillaumeGomez"><b>Guillaume Gomez</b></a><br><sub>&#64;GuillaumeGomez · 1,687 followers</sub></td>
 <td align="right"><b>3,712</b></td>
 <td align="right">2,110</td>
 <td align="right">706</td>
@@ -468,11 +468,11 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/maelle"><img src="https://avatars.githubusercontent.com/u/8360597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maelle"><b>Maëlle Salmon</b></a><br><sub>&#64;maelle · 1,120 followers</sub></td>
-<td align="right"><b>2,406</b></td>
-<td align="right">1,468</td>
-<td align="right">336</td>
-<td align="right">163</td>
-<td align="right">397</td>
+<td align="right"><b>2,489</b></td>
+<td align="right">1,513</td>
+<td align="right">353</td>
+<td align="right">173</td>
+<td align="right">409</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -719,7 +719,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/revolunet"><img src="https://avatars.githubusercontent.com/u/124937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revolunet"><b>Julien Bouquillon</b></a><br><sub>&#64;revolunet · 1,129 followers</sub></td>
+<td><a href="https://github.com/revolunet"><img src="https://avatars.githubusercontent.com/u/124937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revolunet"><b>Julien Bouquillon</b></a><br><sub>&#64;revolunet · 1,128 followers</sub></td>
 <td align="right"><b>1,329</b></td>
 <td align="right">760</td>
 <td align="right">273</td>
@@ -863,6 +863,15 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><a href="https://github.com/arcanis"><img src="https://avatars.githubusercontent.com/u/1037931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arcanis"><b>Maël Nison</b></a><br><sub>&#64;arcanis · 1,958 followers</sub></td>
+<td align="right"><b>842</b></td>
+<td align="right">504</td>
+<td align="right">296</td>
+<td align="right">23</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><a href="https://github.com/barais"><img src="https://avatars.githubusercontent.com/u/598311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barais"><b>Barais</b></a><br><sub>&#64;barais · 113 followers</sub></td>
 <td align="right"><b>828</b></td>
 <td align="right">664</td>
@@ -871,7 +880,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/progval"><img src="https://avatars.githubusercontent.com/u/406946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/progval"><b>Val Lorentz</b></a><br><sub>&#64;progval · 229 followers</sub></td>
 <td align="right"><b>826</b></td>
 <td align="right">557</td>
@@ -880,7 +889,7 @@
 <td align="right">23</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/bnjbvr"><img src="https://avatars.githubusercontent.com/u/1180019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bnjbvr"><b>Benjamin Bouvier</b></a><br><sub>&#64;bnjbvr · 460 followers</sub></td>
 <td align="right"><b>815</b></td>
 <td align="right">515</td>
@@ -889,7 +898,7 @@
 <td align="right">65</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/DeveloppeurPascal"><img src="https://avatars.githubusercontent.com/u/29439699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeveloppeurPascal"><b>Patrick Prémartin</b></a><br><sub>&#64;DeveloppeurPascal · 400 followers</sub></td>
 <td align="right"><b>783</b></td>
 <td align="right">686</td>
@@ -898,22 +907,13 @@
 <td align="right">90</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><a href="https://github.com/dolmen"><img src="https://avatars.githubusercontent.com/u/129536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dolmen"><b>Olivier Mengué</b></a><br><sub>&#64;dolmen · 180 followers</sub></td>
-<td align="right"><b>773</b></td>
-<td align="right">586</td>
-<td align="right">40</td>
-<td align="right">45</td>
-<td align="right">90</td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><a href="https://github.com/arcanis"><img src="https://avatars.githubusercontent.com/u/1037931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arcanis"><b>Maël Nison</b></a><br><sub>&#64;arcanis · 1,958 followers</sub></td>
-<td align="right"><b>770</b></td>
-<td align="right">469</td>
-<td align="right">258</td>
-<td align="right">24</td>
-<td align="right">4</td>
+<td><a href="https://github.com/dolmen"><img src="https://avatars.githubusercontent.com/u/129536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dolmen"><b>Olivier Mengué</b></a><br><sub>&#64;dolmen · 179 followers</sub></td>
+<td align="right"><b>776</b></td>
+<td align="right">588</td>
+<td align="right">41</td>
+<td align="right">45</td>
+<td align="right">88</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -976,12 +976,12 @@
 | 140 | [Sebastien Blanc](https://github.com/sebastienblanc) <sub>&#64;sebastienblanc</sub> | **123** | 62 | 19 | 2 | 23 |
 | 141 | [Antonio Ribeiro](https://github.com/antonioribeiro) <sub>&#64;antonioribeiro</sub> | **121** | 106 | 5 | 0 | 4 |
 | 142 | [gbourel](https://github.com/gbourel) <sub>&#64;gbourel</sub> | **120** | 116 | 1 | 0 | 0 |
-| 143 | [Romain Bohdanowicz](https://github.com/bioub) <sub>&#64;bioub</sub> | **116** | 106 | 4 | 0 | 0 |
-| 144 | [Bertrand Juglas](https://github.com/bertux) <sub>&#64;bertux</sub> | **114** | 13 | 21 | 20 | 37 |
-| 145 | [Cao Anh Quan](https://github.com/anhquancao) <sub>&#64;anhquancao</sub> | **113** | 102 | 2 | 0 | 0 |
-| 146 | [FemtoTrader](https://github.com/femtotrader) <sub>&#64;femtotrader</sub> | **112** | 78 | 21 | 0 | 5 |
-| 147 | [Gaëtan Bloch](https://github.com/gaetanBloch) <sub>&#64;gaetanBloch</sub> | **108** | 7 | 1 | 0 | 0 |
-| 148 | [Hervé Beraud](https://github.com/4383) <sub>&#64;4383</sub> | **103** | 55 | 17 | 11 | 14 |
+| 143 | [Hervé Beraud](https://github.com/4383) <sub>&#64;4383</sub> | **117** | 64 | 18 | 13 | 16 |
+| 144 | [Romain Bohdanowicz](https://github.com/bioub) <sub>&#64;bioub</sub> | **116** | 106 | 4 | 0 | 0 |
+| 145 | [Bertrand Juglas](https://github.com/bertux) <sub>&#64;bertux</sub> | **114** | 13 | 21 | 20 | 37 |
+| 146 | [Cao Anh Quan](https://github.com/anhquancao) <sub>&#64;anhquancao</sub> | **113** | 102 | 2 | 0 | 0 |
+| 147 | [FemtoTrader](https://github.com/femtotrader) <sub>&#64;femtotrader</sub> | **112** | 78 | 21 | 0 | 5 |
+| 148 | [Gaëtan Bloch](https://github.com/gaetanBloch) <sub>&#64;gaetanBloch</sub> | **108** | 7 | 1 | 0 | 0 |
 | 149 | [Rémy HUBSCHER](https://github.com/Natim) <sub>&#64;Natim</sub> | **99** | 29 | 23 | 26 | 8 |
 | 150 | [Dyma](https://github.com/dymafr) <sub>&#64;dymafr</sub> | **87** | 38 | 31 | 0 | 2 |
 | 151 | [Mickaël Andrieu](https://github.com/mickaelandrieu) <sub>&#64;mickaelandrieu</sub> | **86** | 46 | 25 | 0 | 12 |
@@ -1058,8 +1058,8 @@
 | 6 | [Boulanouar Walid](https://github.com/walidboulanouar) <sub>&#64;walidboulanouar</sub> | **524** | #69 |
 | 7 | [Sylvestre Ledru](https://github.com/sylvestre) <sub>&#64;sylvestre</sub> | **497** | #14 |
 | 8 | [Jérémie Drouet](https://github.com/jdrouet) <sub>&#64;jdrouet</sub> | **442** | #41 |
-| 9 | [Albert Villanova del Moral](https://github.com/albertvillanova) <sub>&#64;albertvillanova</sub> | **400** | #36 |
-| 10 | [Maëlle Salmon](https://github.com/maelle) <sub>&#64;maelle</sub> | **397** | #50 |
+| 9 | [Maëlle Salmon](https://github.com/maelle) <sub>&#64;maelle</sub> | **409** | #50 |
+| 10 | [Albert Villanova del Moral](https://github.com/albertvillanova) <sub>&#64;albertvillanova</sub> | **400** | #36 |
 
 </details>
 

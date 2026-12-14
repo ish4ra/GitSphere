@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;46k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;46k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
 
 </div>
 
@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Redstoneinvente"><img src="https://avatars.githubusercontent.com/u/45894815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Redstoneinvente"><b>Doshagyasing Gowardun</b></a><br><sub>&#64;Redstoneinvente · 8 followers</sub></td>
-<td align="right"><b>2,241</b></td>
-<td align="right">2,179</td>
-<td align="right">23</td>
+<td align="right"><b>2,260</b></td>
+<td align="right">2,196</td>
+<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>
@@ -90,10 +90,10 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/danielgithiomi"><img src="https://avatars.githubusercontent.com/u/29952575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielgithiomi"><b>Daniel Githiomi</b></a><br><sub>&#64;danielgithiomi · 3 followers</sub></td>
-<td align="right"><b>1,283</b></td>
-<td align="right">1,169</td>
-<td align="right">111</td>
-<td align="right">0</td>
+<td align="right"><b>1,271</b></td>
+<td align="right">1,162</td>
+<td align="right">105</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -503,21 +503,21 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/vandriodd"><img src="https://avatars.githubusercontent.com/u/110431271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vandriodd"><b>Luz Saavedra</b></a><br><sub>&#64;vandriodd · 28 followers</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">85</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/divyashie"><img src="https://avatars.githubusercontent.com/u/22070694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divyashie"><b>Bhoj Rani Soopal</b></a><br><sub>&#64;divyashie · 11 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">49</td>
 <td align="right">35</td>
 <td align="right">0</td>
 <td align="right">3</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/vandriodd"><img src="https://avatars.githubusercontent.com/u/110431271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vandriodd"><b>Luz Saavedra</b></a><br><sub>&#64;vandriodd · 28 followers</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">85</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -986,8 +986,8 @@
 | 6 | [Bruno Bernard](https://github.com/eznix86) <sub>&#64;eznix86</sub> | **174** | #7 |
 | 7 | [Andreas Braun](https://github.com/alcaeus) <sub>&#64;alcaeus</sub> | **130** | #26 |
 | 8 | [Zafir Sk Heerah](https://github.com/zfir) <sub>&#64;zfir</sub> | **123** | #15 |
-| 9 | [Daniel Githiomi](https://github.com/danielgithiomi) <sub>&#64;danielgithiomi</sub> | **111** | #8 |
-| 10 | [Nissaar](https://github.com/Nissaar) <sub>&#64;Nissaar</sub> | **108** | #21 |
+| 9 | [Nissaar](https://github.com/Nissaar) <sub>&#64;Nissaar</sub> | **108** | #21 |
+| 10 | [Daniel Githiomi](https://github.com/danielgithiomi) <sub>&#64;danielgithiomi</sub> | **105** | #8 |
 
 </details>
 

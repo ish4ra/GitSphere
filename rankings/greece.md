@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/smartHomeHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smartHomeHub/SmartIR"><b>smartHomeHub/SmartIR</b></a><br><sub>Home Assistant integration to manage climate systems, TVs, fans and lights using IR/RF controllers. Compatible with Bro…</sub></td>
 <td align="right"><b>2,886</b></td>
-<td align="right">1,256</td>
+<td align="right">1,258</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -207,22 +207,22 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/vorillaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vorillaz/devicons"><b>vorillaz/devicons</b></a><br><sub>devicons - Crisp and clear logos &amp; icons for developers.</sub></td>
-<td align="right"><b>2,805</b></td>
+<td align="right"><b>2,808</b></td>
 <td align="right">210</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/kickthemout"><b>k4m4/kickthemout</b></a><br><sub>💤 Kick devices off your network by performing an ARP Spoof attack.</sub></td>
-<td align="right"><b>2,692</b></td>
+<td align="right"><b>2,693</b></td>
 <td align="right">441</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/chrisk44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisk44/Hijacker"><b>chrisk44/Hijacker</b></a> <sub>archived</sub><br><sub>Aircrack, Airodump, Aireplay, MDK3 and Reaver GUI Application for Android</sub></td>
-<td align="right"><b>2,602</b></td>
-<td align="right">465</td>
+<td align="right"><b>2,600</b></td>
+<td align="right">464</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -242,15 +242,15 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-php"><b>Chalarangelo/30-seconds-of-php</b></a> <sub>archived</sub><br><sub>Short PHP code snippets for all your development needs</sub></td>
-<td align="right"><b>2,472</b></td>
+<td align="right"><b>2,473</b></td>
 <td align="right">297</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/ggozad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggozad/oterm"><b>ggozad/oterm</b></a><br><sub>the terminal client for LLMs</sub></td>
-<td align="right"><b>2,449</b></td>
-<td align="right">143</td>
+<td align="right"><b>2,451</b></td>
+<td align="right">142</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -263,21 +263,21 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/AAndyProgram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AAndyProgram/SCrawler"><b>AAndyProgram/SCrawler</b></a><br><sub>🏳️🌈 Media downloader from any sites, including Twitter, Reddit, Instagram, BlueSky, TikTok, Threads, Facebook, OnlyFa…</sub></td>
-<td align="right"><b>2,283</b></td>
+<td align="right"><b>2,285</b></td>
 <td align="right">156</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/jiawanlong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiawanlong/Cesium-Examples"><b>jiawanlong/Cesium-Examples</b></a><br><sub>CesiumJS2026年最新Examples，200多个原生示例：自定义纹理、地形开挖、可视域分析、洪水淹没、缓冲分析、日照分析、方量分析、通透分析、剖面、单体化、视频融合、视频投射、雨雪雾、天空盒、场景出图、体积云、闪电、视锥体、雷达…</sub></td>
-<td align="right"><b>2,245</b></td>
+<td align="right"><b>2,246</b></td>
 <td align="right">498</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/brightio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brightio/penelope"><b>brightio/penelope</b></a><br><sub>Penelope Shell Handler</sub></td>
-<td align="right"><b>2,242</b></td>
+<td align="right"><b>2,244</b></td>
 <td align="right">250</td>
 <td>Python</td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/skorokithakis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skorokithakis/shortuuid"><b>skorokithakis/shortuuid</b></a><br><sub>A generator library for concise, unambiguous and URL-safe UUIDs.</sub></td>
 <td align="right"><b>2,199</b></td>
-<td align="right">126</td>
+<td align="right">125</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 698 stars; 150 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

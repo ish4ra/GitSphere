@@ -61,20 +61,20 @@
 <td align="right">6</td>
 <td><img src="https://github.com/mars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mars/create-react-app-buildpack"><b>mars/create-react-app-buildpack</b></a> <sub>archived</sub><br><sub>⚛️ Heroku Buildpack for create-react-app: static hosting for React.js web apps</sub></td>
 <td align="right"><b>3,230</b></td>
-<td align="right">624</td>
+<td align="right">623</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/Xpatch"><b>WindySha/Xpatch</b></a><br><sub>This is a tool to repackage apk file, then the apk can load any xposed modules installed in the device. It is another w…</sub></td>
-<td align="right"><b>3,070</b></td>
-<td align="right">428</td>
+<td align="right"><b>3,071</b></td>
+<td align="right">429</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvp/uhubctl"><b>mvp/uhubctl</b></a><br><sub>uhubctl - USB hub per-port power control</sub></td>
-<td align="right"><b>2,904</b></td>
+<td align="right"><b>2,906</b></td>
 <td align="right">268</td>
 <td>C</td>
 </tr>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/yaaw"><b>binux/yaaw</b></a><br><sub>Yet Another Aria2 Webui in pure HTML/CSS/Javascirpt</sub></td>
 <td align="right"><b>2,353</b></td>
-<td align="right">398</td>
+<td align="right">397</td>
 <td>JavaScript</td>
 </tr>
 <tr>

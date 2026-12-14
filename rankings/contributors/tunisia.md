@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;232k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;109k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TN.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>30 Nov 2025</b> to <b>30 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/haythemgalelem"><img src="https://avatars.githubusercontent.com/u/26298059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haythemgalelem"><b>HAGTIC</b></a><br><sub>&#64;haythemgalelem · 188 followers</sub></td>
-<td align="right"><b>149,166</b></td>
-<td align="right">149,166</td>
+<td align="right"><b>25,869</b></td>
+<td align="right">25,869</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -54,10 +54,10 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/thevpc"><img src="https://avatars.githubusercontent.com/u/10106809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thevpc"><b>thevpc</b></a><br><sub>&#64;thevpc · 126 followers</sub></td>
-<td align="right"><b>7,485</b></td>
-<td align="right">7,448</td>
-<td align="right">11</td>
-<td align="right">8</td>
+<td align="right"><b>7,037</b></td>
+<td align="right">7,002</td>
+<td align="right">13</td>
+<td align="right">4</td>
 <td align="right">12</td>
 </tr>
 <tr>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/azizbecha"><img src="https://avatars.githubusercontent.com/u/63454940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azizbecha"><b>Aziz Becha</b></a><br><sub>&#64;azizbecha · 150 followers</sub></td>
-<td align="right"><b>609</b></td>
-<td align="right">397</td>
+<td align="right"><b>605</b></td>
+<td align="right">394</td>
 <td align="right">143</td>
 <td align="right">0</td>
 <td align="right">26</td>
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/iheblhbib"><img src="https://avatars.githubusercontent.com/u/44964235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iheblhbib"><b>Iheb Elhabib</b></a><br><sub>&#64;iheblhbib · 126 followers</sub></td>
+<td><a href="https://github.com/iheblhbib"><img src="https://avatars.githubusercontent.com/u/44964235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iheblhbib"><b>Iheb Elhabib</b></a><br><sub>&#64;iheblhbib · 125 followers</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">166</td>
 <td align="right">6</td>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/Mohamedkout15"><img src="https://avatars.githubusercontent.com/u/115358719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamedkout15"><b>Kout Mohamed</b></a><br><sub>&#64;Mohamedkout15 · 129 followers</sub></td>
+<td><a href="https://github.com/Mohamedkout15"><img src="https://avatars.githubusercontent.com/u/115358719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamedkout15"><b>Kout Mohamed</b></a><br><sub>&#64;Mohamedkout15 · 128 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">36</td>
 <td align="right">0</td>
@@ -993,9 +993,9 @@
 | 5 | [Mohamed Rejeb](https://github.com/MohamedRejeb) <sub>&#64;MohamedRejeb</sub> | **19** | #11 |
 | 6 | [chaher dridi](https://github.com/chahe-dridi) <sub>&#64;chahe-dridi</sub> | **18** | #19 |
 | 7 | [Imed Jaberi](https://github.com/3imed-jaberi) <sub>&#64;3imed-jaberi</sub> | **14** | #66 |
-| 8 | [thevpc](https://github.com/thevpc) <sub>&#64;thevpc</sub> | **8** | #4 |
-| 9 | [Ali LABBENE](https://github.com/ALABSTM) <sub>&#64;ALABSTM</sub> | **7** | #39 |
-| 10 | [aicha allagui](https://github.com/aychaall) <sub>&#64;aychaall</sub> | **7** | #64 |
+| 8 | [Ali LABBENE](https://github.com/ALABSTM) <sub>&#64;ALABSTM</sub> | **7** | #39 |
+| 9 | [aicha allagui](https://github.com/aychaall) <sub>&#64;aychaall</sub> | **7** | #64 |
+| 10 | [thevpc](https://github.com/thevpc) <sub>&#64;thevpc</sub> | **4** | #4 |
 
 </details>
 

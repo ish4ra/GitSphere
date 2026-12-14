@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/nirzaf"><img src="https://avatars.githubusercontent.com/u/18024930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nirzaf"><b>M.F.M Fazrin</b></a><br><sub>&#64;nirzaf</sub></td>
 <td align="right"><b>129</b></td>
-<td align="right">1,255</td>
+<td align="right">1,256</td>
 <td><sub>Doha - Qatar</sub></td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ethanmorrot"><img src="https://avatars.githubusercontent.com/u/319941151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethanmorrot"><b>Ahmed</b></a><br><sub>&#64;ethanmorrot</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">2</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>

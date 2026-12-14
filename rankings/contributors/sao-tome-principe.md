@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../sao-tome-principe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 18</sub></a> | <a href="../developers/sao-tome-principe.md">👥<br><sub>Developers</sub><br><sub>🟡 21</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 7</sub> |
+| <a href="../sao-tome-principe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 39</sub></a> | <a href="../developers/sao-tome-principe.md">👥<br><sub>Developers</sub><br><sub>🟡 21</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 7</sub> |
 | :---: | :---: | :---: |
 
 </div>

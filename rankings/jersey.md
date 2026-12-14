@@ -612,115 +612,115 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/jahdasha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahdasha/crystal-game"><b>jahdasha/crystal-game</b></a><br><sub>Week 4 homework assignment: Crystals Collector Game</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">16</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/shiaoligreen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shiaoligreen/practical-data-science"><b>shiaoligreen/practical-data-science</b></a><br><sub>A selection of files from team sprints at Minerva.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/brianokeefe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianokeefe/get-hyped"><b>brianokeefe/get-hyped</b></a><br><sub>A Hype Machine song scraper written in Ruby.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/aievolutionpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aievolutionpl/AI-EVOLUTION-POLSKA-Branding"><b>aievolutionpl/AI-EVOLUTION-POLSKA-Branding</b></a><br><sub>Mózg firmy AI Evolution Polska dla agentow AI. Kim jestesmy, co sprzedajemy, komu uczymy, jak o nas pisac.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/brianokeefe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianokeefe/todo_finder"><b>brianokeefe/todo&#95;finder</b></a><br><sub>A simple command line tool for finding TODOs in a codebase and outputting them in a clean, readable way.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Chrisedmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chrisedmo/ThumbnailGridExpandingPreview"><b>Chrisedmo/ThumbnailGridExpandingPreview</b></a><br><sub>Google Image style image expanding grid</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/dgautsch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgautsch/urbn-gitbot"><b>dgautsch/urbn-gitbot</b></a><br><sub>A slackbot that gets your github information on command.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/jahdasha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahdasha/liri-node-app"><b>jahdasha/liri-node-app</b></a><br><sub>Week of 10.1, 10.2, 10.3 homework for Node.js</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Sun-Wukong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sun-Wukong/code-without-borders"><b>Sun-Wukong/code-without-borders</b></a><br><sub>IBM Bob Hackathon Project for team Code Without Borders</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
+<td><img src="https://github.com/waynethewizard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waynethewizard/community"><b>waynethewizard/community</b></a><br><sub>Data engineering for community news and events around a topic</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/Adrian609.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adrian609/gatsby-docs"><b>Adrian609/gatsby-docs</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/aievolutionpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aievolutionpl/ai-evolution-news"><b>aievolutionpl/ai-evolution-news</b></a><br><sub>AI Evolution News — polski terminalowy portal newsowy (Cloudflare Pages + Functions + KV). Jasny, pro, skoncentrowany n…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/aievolutionpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aievolutionpl/PDFTool"><b>aievolutionpl/PDFTool</b></a><br><sub>Free, open-source PDF app for Windows by AI Evolution Polska - read, annotate, sign, edit pages, convert PDF to Word (e…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/aievolutionpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aievolutionpl/VirtualWorld360"><b>aievolutionpl/VirtualWorld360</b></a><br><sub>AI-powered immersive 360° virtual world platform by AI Evolution Polska</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/alexriley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexriley/Cache2SSD"><b>alexriley/Cache2SSD</b></a><br><sub>Easily copy folders back and forth between drives. With symbolic links, it appears as if the folder never left to any p…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/brianokeefe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianokeefe/lunartic"><b>brianokeefe/lunartic</b></a><br><sub>Calculates the phase of the moon on a given date</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/brianokeefe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianokeefe/starch"><b>brianokeefe/starch</b></a><br><sub>An opinionated skeleton generator for basic static sites.</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Chrisedmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chrisedmo/chrisedmo.github.com"><b>Chrisedmo/chrisedmo.github.com</b></a><br><sub>My Jekyll Site</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -728,19 +728,19 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by JavaScript (25 repositories)</summary>
+<summary><b>21 languages</b> — led by JavaScript (24 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 25 | ████████ | 1.2k | #2 <a href="https://github.com/papapitufo/atlas">papapitufo/atlas</a> |
-| Java | 13 | ████▏ | 3.1k | #1 <a href="https://github.com/structurizr/java">structurizr/java</a> |
-| Python | 12 | ███▉ | 295 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
-| HTML | 7 | ██▎ | 226 | #8 <a href="https://github.com/elhajahmadj/offline-emergency-library">elhajahmadj/offline-emergency-library</a> |
-| TypeScript | 7 | ██▎ | 200 | #11 <a href="https://github.com/TafadzwaD/artistaa-whatsapp-chatbot">TafadzwaD/artistaa-whatsapp-chatbot</a> |
-| No language detected | 7 | ██▎ | 123 | #18 <a href="https://github.com/dmnapolitano/stanford-thrift">dmnapolitano/stanford-thrift</a> |
+| JavaScript | 24 | ████████ | 1.2k | #2 <a href="https://github.com/papapitufo/atlas">papapitufo/atlas</a> |
+| Java | 13 | ████▍ | 3.1k | #1 <a href="https://github.com/structurizr/java">structurizr/java</a> |
+| Python | 13 | ████▍ | 297 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
+| HTML | 7 | ██▍ | 226 | #8 <a href="https://github.com/elhajahmadj/offline-emergency-library">elhajahmadj/offline-emergency-library</a> |
+| TypeScript | 7 | ██▍ | 200 | #11 <a href="https://github.com/TafadzwaD/artistaa-whatsapp-chatbot">TafadzwaD/artistaa-whatsapp-chatbot</a> |
+| No language detected | 7 | ██▍ | 123 | #18 <a href="https://github.com/dmnapolitano/stanford-thrift">dmnapolitano/stanford-thrift</a> |
 | Kotlin | 5 | █▋ | 189 | #19 <a href="https://github.com/digitalbuddha/Dispatcher">digitalbuddha/Dispatcher</a> |
 | PHP | 5 | █▋ | 50 | #36 <a href="https://github.com/PhilETaylor/Joomla3.10.999">PhilETaylor/Joomla3.10.999</a> |
-| Ruby | 4 | █▎ | 10 | #70 <a href="https://github.com/brianokeefe/vhost_writer">brianokeefe/vhost&#95;writer</a> |
+| Ruby | 4 | █▍ | 10 | #70 <a href="https://github.com/brianokeefe/vhost_writer">brianokeefe/vhost&#95;writer</a> |
 | Go | 2 | ▋ | 90 | #13 <a href="https://github.com/brianmoran/mockify">brianmoran/mockify</a> |
 | CSS | 2 | ▋ | 19 | #38 <a href="https://github.com/brianokeefe/sheet">brianokeefe/sheet</a> |
 | Shell | 2 | ▋ | 10 | #65 <a href="https://github.com/brianokeefe/Movuploader">brianokeefe/Movuploader</a> |
@@ -752,7 +752,7 @@
 | PowerShell | 1 | ▍ | 9 | #50 <a href="https://github.com/SCCMOG/SCCM-MDT">SCCMOG/SCCM-MDT</a> |
 | Swift | 1 | ▍ | 6 | #61 <a href="https://github.com/martinblampied/DropShadows">martinblampied/DropShadows</a> |
 | C | 1 | ▍ | 3 | #74 <a href="https://github.com/timkrins/hackmelbournecnc">timkrins/hackmelbournecnc</a> |
-| Jupyter Notebook | 1 | ▍ | 2 | #85 <a href="https://github.com/shiaoligreen/practical-data-science">shiaoligreen/practical-data-science</a> |
+| Jupyter Notebook | 1 | ▍ | 2 | #86 <a href="https://github.com/shiaoligreen/practical-data-science">shiaoligreen/practical-data-science</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 87 multi-repository owners are queued for expansion.
+- 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 17 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

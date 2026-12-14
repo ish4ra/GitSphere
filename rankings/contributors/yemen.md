@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/YE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/YE.json">JSON</a>
 
 </div>
 
@@ -44,21 +44,21 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/radwanalmsora"><img src="https://avatars.githubusercontent.com/u/42099449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radwanalmsora"><b>Radwan Al-Maswari - Software Developer</b></a><br><sub>&#64;radwanalmsora · 3 followers</sub></td>
+<td align="right"><b>956</b></td>
+<td align="right">888</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/hetari"><img src="https://avatars.githubusercontent.com/u/108173819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hetari"><b>Ebraheem Alhetari</b></a><br><sub>&#64;hetari · 158 followers</sub></td>
 <td align="right"><b>741</b></td>
 <td align="right">698</td>
 <td align="right">15</td>
 <td align="right">2</td>
 <td align="right">11</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/radwanalmsora"><img src="https://avatars.githubusercontent.com/u/42099449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radwanalmsora"><b>Radwan Al-Maswari - Software Developer</b></a><br><sub>&#64;radwanalmsora · 3 followers</sub></td>
-<td align="right"><b>614</b></td>
-<td align="right">565</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -440,6 +440,15 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/Almndob"><img src="https://avatars.githubusercontent.com/u/200512833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Almndob"><b>Almndob</b></a><br><sub>&#64;Almndob · 0 followers</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">58</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/BXR7"><img src="https://avatars.githubusercontent.com/u/178503483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BXR7"><b>Bashar Almuntaser</b></a><br><sub>&#64;BXR7 · 3 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">45</td>
@@ -448,22 +457,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/AymanAltairi73"><img src="https://avatars.githubusercontent.com/u/163068438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AymanAltairi73"><b>Ayman Ahmed Altairi</b></a><br><sub>&#64;AymanAltairi73 · 265 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">81</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/Almndob"><img src="https://avatars.githubusercontent.com/u/200512833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Almndob"><b>Almndob</b></a><br><sub>&#64;Almndob · 0 followers</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">53</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -983,7 +983,7 @@
 | 4 | [Omar Alalwi](https://github.com/omaralalwi) <sub>&#64;omaralalwi</sub> | **3** | #28 |
 | 5 | [Emad QEAD Alshamiri](https://github.com/Emadalshamery) <sub>&#64;Emadalshamery</sub> | **3** | #29 |
 | 6 | [Muath Alsowadi](https://github.com/muath-ye) <sub>&#64;muath-ye</sub> | **3** | #57 |
-| 7 | [Ebraheem Alhetari](https://github.com/hetari) <sub>&#64;hetari</sub> | **2** | #3 |
+| 7 | [Ebraheem Alhetari](https://github.com/hetari) <sub>&#64;hetari</sub> | **2** | #4 |
 | 8 | [Belal Alqaisi](https://github.com/belalalqaisi55-afk) <sub>&#64;belalalqaisi55-afk</sub> | **2** | #76 |
 | 9 | [Abdullah Abdullah](https://github.com/Abdullah2100) <sub>&#64;Abdullah2100</sub> | **1** | #12 |
 | 10 | [Watheq Alshowaiter](https://github.com/WatheqAlshowaiter) <sub>&#64;WatheqAlshowaiter</sub> | **1** | #24 |
@@ -998,11 +998,11 @@
 | 🥇 | [SuadAljuaid](https://github.com/suaad997) <sub>&#64;suaad997</sub> | **262** | #11 |
 | 🥈 | [Hisham Bin Ateya](https://github.com/hishamco) <sub>&#64;hishamco</sub> | **79** | #2 |
 | 🥉 | [Luai Alarify](https://github.com/LoayCpp) <sub>&#64;LoayCpp</sub> | **23** | #10 |
-| 4 | [Ebraheem Alhetari](https://github.com/hetari) <sub>&#64;hetari</sub> | **11** | #3 |
+| 4 | [Ebraheem Alhetari](https://github.com/hetari) <sub>&#64;hetari</sub> | **11** | #4 |
 | 5 | [Hussien&#95;Alqupati](https://github.com/halqupati) <sub>&#64;halqupati</sub> | **7** | #62 |
 | 6 | [Ahmed Mufeed Al-Taweel](https://github.com/ahmed-altaweel) <sub>&#64;ahmed-altaweel</sub> | **6** | #32 |
 | 7 | [Haroon AL Afif](https://github.com/hrnafifgit) <sub>&#64;hrnafifgit</sub> | **5** | #36 |
-| 8 | [Radwan Al-Maswari - Software Developer](https://github.com/radwanalmsora) <sub>&#64;radwanalmsora</sub> | **3** | #4 |
+| 8 | [Radwan Al-Maswari - Software Developer](https://github.com/radwanalmsora) <sub>&#64;radwanalmsora</sub> | **3** | #3 |
 | 9 | [Abdullah Abdullah](https://github.com/Abdullah2100) <sub>&#64;Abdullah2100</sub> | **3** | #12 |
 | 10 | [Emad QEAD Alshamiri](https://github.com/Emadalshamery) <sub>&#64;Emadalshamery</sub> | **3** | #29 |
 

@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/pamburus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pamburus/hl"><b>pamburus/hl</b></a><br><sub>A fast and powerful log viewer and processor that converts JSON logs or logfmt logs into a clear human-readable format.</sub></td>
 <td align="right"><b>3,356</b></td>
-<td align="right">83</td>
+<td align="right">84</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/hakchi2"><b>ClusterM/hakchi2</b></a> <sub>archived</sub><br><sub>Tool that allows you to add more games to your NES/SNES Classic Mini. WARNING: hakchi2 is no longer supported. Please u…</sub></td>
-<td align="right"><b>2,925</b></td>
+<td align="right"><b>2,924</b></td>
 <td align="right">484</td>
 <td>C#</td>
 </tr>
@@ -110,13 +110,13 @@
 <td align="right">13</td>
 <td><img src="https://github.com/dreikanter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreikanter/ruby-bookmarks"><b>dreikanter/ruby-bookmarks</b></a><br><sub>Ruby and Ruby on Rails bookmarks collection</sub></td>
 <td align="right"><b>2,303</b></td>
-<td align="right">340</td>
+<td align="right">341</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/nemanjarogic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nemanjarogic/DesignPatternsLibrary"><b>nemanjarogic/DesignPatternsLibrary</b></a><br><sub>A comprehensive design patterns library implemented in C#, which covers various design patterns from the most commonly…</sub></td>
-<td align="right"><b>2,142</b></td>
+<td align="right"><b>2,141</b></td>
 <td align="right">218</td>
 <td>C#</td>
 </tr>

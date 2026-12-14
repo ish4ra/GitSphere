@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/icebob"><img src="https://avatars.githubusercontent.com/u/306521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icebob"><b>Icebob</b></a><br><sub>&#64;icebob</sub></td>
-<td align="right"><b>830</b></td>
+<td align="right"><b>829</b></td>
 <td align="right">143</td>
 <td><sub>Hungary</sub></td>
 </tr>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/Denilson-Semedo"><img src="https://avatars.githubusercontent.com/u/55548914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denilson-Semedo"><b>Denilson Tavares</b></a><br><sub>&#64;Denilson-Semedo</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">31</td>
-<td><sub>Budapest, Hungary</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><a href="https://github.com/Yxonyx"><img src="https://avatars.githubusercontent.com/u/190767200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yxonyx"><b>Jonatan Kaiser</b></a><br><sub>&#64;Yxonyx</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">11</td>
-<td><sub>Budapest</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/bonifaido"><img src="https://avatars.githubusercontent.com/u/23779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonifaido"><b>Nándor István Krácser</b></a><br><sub>&#64;bonifaido</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">163</td>
 <td><sub>Budapest, Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/Denilson-Semedo"><img src="https://avatars.githubusercontent.com/u/55548914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denilson-Semedo"><b>Denilson Tavares</b></a><br><sub>&#64;Denilson-Semedo</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">31</td>
+<td><sub>Budapest, Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/Yxonyx"><img src="https://avatars.githubusercontent.com/u/190767200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yxonyx"><b>Jonatan Kaiser</b></a><br><sub>&#64;Yxonyx</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">12</td>
+<td><sub>Budapest</sub></td>
 </tr>
 </tbody>
 </table>
@@ -734,14 +734,14 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Gábor Fodor](https://github.com/gaborfodor) <sub>&#64;gaborfodor</sub> | **127** | 8 | <sub>Budapest</sub> |
 | 102 | [Daniel Vigovszky](https://github.com/vigoo) <sub>&#64;vigoo</sub> | **126** | 134 | <sub>Hungary</sub> |
-| 103 | [István Ujj-Mészáros](https://github.com/istvan-ujjmeszaros) <sub>&#64;istvan-ujjmeszaros</sub> | **125** | 26 | <sub>Hungary</sub> |
-| 104 | [Mark Vincze](https://github.com/markvincze) <sub>&#64;markvincze</sub> | **124** | 108 | <sub>Budapest</sub> |
-| 105 | [Siddharth Joshi](https://github.com/dr34mhacks) <sub>&#64;dr34mhacks</sub> | **124** | 47 | <sub>Desk</sub> |
-| 106 | [Attila Bagossy](https://github.com/battila7) <sub>&#64;battila7</sub> | **123** | 79 | <sub>Hungary</sub> |
-| 107 | [Sipos Miklos](https://github.com/siposm) <sub>&#64;siposm</sub> | **123** | 59 | <sub>Budapest, Hungary</sub> |
-| 108 | [Lajos Papp](https://github.com/lalyos) <sub>&#64;lalyos</sub> | **122** | 510 | <sub>Budapest</sub> |
-| 109 | [Viktor Benei](https://github.com/viktorbenei) <sub>&#64;viktorbenei</sub> | **122** | 185 | <sub>Hungary</sub> |
-| 110 | [András Polgár](https://github.com/azazdeaz) <sub>&#64;azazdeaz</sub> | **122** | 101 | <sub>Budapest, Hungary</sub> |
+| 103 | [Siddharth Joshi](https://github.com/dr34mhacks) <sub>&#64;dr34mhacks</sub> | **125** | 47 | <sub>Desk</sub> |
+| 104 | [István Ujj-Mészáros](https://github.com/istvan-ujjmeszaros) <sub>&#64;istvan-ujjmeszaros</sub> | **125** | 26 | <sub>Hungary</sub> |
+| 105 | [Mark Vincze](https://github.com/markvincze) <sub>&#64;markvincze</sub> | **124** | 108 | <sub>Budapest</sub> |
+| 106 | [Sipos Miklos](https://github.com/siposm) <sub>&#64;siposm</sub> | **123** | 59 | <sub>Budapest, Hungary</sub> |
+| 107 | [Lajos Papp](https://github.com/lalyos) <sub>&#64;lalyos</sub> | **122** | 510 | <sub>Budapest</sub> |
+| 108 | [Viktor Benei](https://github.com/viktorbenei) <sub>&#64;viktorbenei</sub> | **122** | 185 | <sub>Hungary</sub> |
+| 109 | [András Polgár](https://github.com/azazdeaz) <sub>&#64;azazdeaz</sub> | **122** | 101 | <sub>Budapest, Hungary</sub> |
+| 110 | [Attila Bagossy](https://github.com/battila7) <sub>&#64;battila7</sub> | **121** | 79 | <sub>Hungary</sub> |
 | 111 | [Timur Kristóf](https://github.com/Venemo) <sub>&#64;Venemo</sub> | **119** | 26 | <sub>Budapest, Hungary</sub> |
 | 112 | [Laszlo Fogas](https://github.com/laszlocph) <sub>&#64;laszlocph</sub> | **117** | 108 | <sub>Budapest</sub> |
 | 113 | [Raffy E.](https://github.com/Raffy27) <sub>&#64;Raffy27</sub> | **117** | 20 | <sub>Hungary</sub> |

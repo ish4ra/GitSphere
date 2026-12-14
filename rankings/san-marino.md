@@ -563,164 +563,164 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/CometaSensitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CometaSensitiva/industrial-manual-ingestion"><b>CometaSensitiva/industrial-manual-ingestion</b></a><br><sub>Bachelor&#39;s thesis project: a Python pipeline that turns industrial PDF manuals into structured, traceable content for R…</sub></td>
+<td><img src="https://github.com/CastFX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CastFX/fuck_voice_messages.py"><b>CastFX/fuck&#95;voice&#95;messages.py</b></a><br><sub>A telegram bot that transcribes incoming voice messages into text using ffmpeg and OpenAI&#39;s Whisper</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/CometaSensitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CometaSensitiva/industrial-manual-ingestion"><b>CometaSensitiva/industrial-manual-ingestion</b></a><br><sub>Bachelor&#39;s thesis project: a Python pipeline that turns industrial PDF manuals into structured, traceable content for R…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/FmtCppBuilder"><b>gcardi/FmtCppBuilder</b></a><br><sub>A wrapper around Sysutils::Format, providing reliable handling of float and double types, specifically for C++ Builder…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/HDL"><b>gcardi/HDL</b></a><br><sub>Informational materials for a course on logic networks, HDLs and programmable logic arrays (FPGAs).</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/maximtchmil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maximtchmil/STIMA-CryptoValueStandard"><b>maximtchmil/STIMA-CryptoValueStandard</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/apisix-plugin-error-page"><b>mikyll/apisix-plugin-error-page</b></a><br><sub>My custom implementation of error-page Enterprise APISIX plugin.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/ChatUDP"><b>mikyll/ChatUDP</b></a> <sub>archived</sub><br><sub>Simple chat from terminal</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/ImageFormatChecker"><b>mikyll/ImageFormatChecker</b></a> <sub>archived</sub><br><sub>A bash script to check the dimensions of images recursively, using getopts</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/SecretSanta"><b>mikyll/SecretSanta</b></a> <sub>archived</sub><br><sub>A little application which implements different algorithms to randomly choose who has to give the gift to whom.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
+<td><img src="https://github.com/MrAPPs-RSM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrAPPs-RSM/MrappsAmazonBundle"><b>MrAPPs-RSM/MrappsAmazonBundle</b></a><br><sub>Bundle Symfony2 per usare i servizi Amazon (S3, SNS, ecc.)</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/MrAPPs-RSM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrAPPs-RSM/ngx-backend"><b>MrAPPs-RSM/ngx-backend</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/nicorsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicorsm/openconsiglio"><b>nicorsm/openconsiglio</b></a><br><sub>Open access to sammarinese laws in a way that machines can understand.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
+<td><img src="https://github.com/NoWayToFix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoWayToFix/HolyFools"><b>NoWayToFix/HolyFools</b></a><br><sub>记载神人的神人志。</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/NoWayToFix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoWayToFix/HowToMakeHub"><b>NoWayToFix/HowToMakeHub</b></a><br><sub>这个仓库将教会你如何做一个让群友happy的图片hub,配合机器人食用更佳😋</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/nukedbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nukedbit/BlazorLiteDbQuickHack"><b>nukedbit/BlazorLiteDbQuickHack</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
 <td><img src="https://github.com/pro-free-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pro-free-dev/main-project"><b>pro-free-dev/main-project</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">94</td>
 <td><img src="https://github.com/salugea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salugea/salugea-open-knowledge"><b>salugea/salugea-open-knowledge</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">95</td>
 <td><img src="https://github.com/xStaqed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xStaqed/HelloC"><b>xStaqed/HelloC</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ds-2021-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ds-2021-unirsm/archive"><b>ds-2021-unirsm/archive</b></a> <sub>archived</sub><br><sub>work in progress</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">20</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
 <td><img src="https://github.com/ds-2022-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ds-2022-unirsm/ds-archive-22"><b>ds-2022-unirsm/ds-archive-22</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/dsii-2017-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsii-2017-unirsm/dsii-2017-archive"><b>dsii-2017-unirsm/dsii-2017-archive</b></a> <sub>archived</sub><br><sub>lab archive</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/simoneapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simoneapp/S3-16-simone"><b>simoneapp/S3-16-simone</b></a><br><sub>Android app for Simone</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/G-G-Technologies-Srl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/G-G-Technologies-Srl/g-g-technologies-srl.github.io"><b>G-G-Technologies-Srl/g-g-technologies-srl.github.io</b></a><br><sub>Company WebSite</sub></td>
+<td align="right">100</td>
+<td><img src="https://github.com/CastFX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CastFX/scalachess"><b>CastFX/scalachess</b></a><br><sub>A distributed, heterogeneous system to host chess games</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/ocaml_test"><b>agustingianni/ocaml&#95;test</b></a><br><sub>Parser for ARM&#39;s specification pseudocode</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>OCaml</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/andreaventuri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreaventuri/bootstrap-table-accordion"><b>andreaventuri/bootstrap-table-accordion</b></a><br><sub>This plugin adds accordion between rows inside a table loading external data via AJAX.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/damiandominella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damiandominella/react-videoask-hook"><b>damiandominella/react-videoask-hook</b></a><br><sub>Easily manage Video Ask with a react hook</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/damiandominella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damiandominella/wp-applied-computer-science"><b>damiandominella/wp-applied-computer-science</b></a><br><sub>WP Theme for the university website</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>CSS</td>
+<td>Scala</td>
 </tr>
 </tbody>
 </table>
@@ -728,24 +728,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>27 languages</b> — led by Python (13 repositories)</summary>
+<summary><b>26 languages</b> — led by Python (14 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 13 | ████████ | 271 | #1 <a href="https://github.com/Llandy3d/pytheus">Llandy3d/pytheus</a> |
-| C++ | 12 | ███████▍ | 179 | #3 <a href="https://github.com/agustingianni/retools">agustingianni/retools</a> |
-| C | 10 | ██████▏ | 74 | #6 <a href="https://github.com/mikyll/SDL2-Controller-Tester">mikyll/SDL2-Controller-Tester</a> |
-| No language detected | 10 | ██████▏ | 60 | #15 <a href="https://github.com/Llandy3d/sway-on-ubuntu">Llandy3d/sway-on-ubuntu</a> |
-| JavaScript | 8 | ████▉ | 12 | #51 <a href="https://github.com/dsii-2020-unirsm/archive">dsii-2020-unirsm/archive</a> |
-| C# | 7 | ████▎ | 78 | #7 <a href="https://github.com/mikyll/UnityDOTS-Thesis">mikyll/UnityDOTS-Thesis</a> |
-| TypeScript | 7 | ████▎ | 46 | #13 <a href="https://github.com/solarbeamio/solarbeam-interface">solarbeamio/solarbeam-interface</a> |
-| Java | 5 | ███▏ | 31 | #14 <a href="https://github.com/mikyll/JavaFX-MultiplayerLobbySystem">mikyll/JavaFX-MultiplayerLobbySystem</a> |
-| PHP | 4 | ██▌ | 50 | #11 <a href="https://github.com/v1rx/userbar-generator">v1rx/userbar-generator</a> |
-| Go | 3 | █▉ | 42 | #12 <a href="https://github.com/mikyll/Sistemi-Operativi-M">mikyll/Sistemi-Operativi-M</a> |
-| Dart | 2 | █▎ | 96 | #2 <a href="https://github.com/mikyll/ROQuiz">mikyll/ROQuiz</a> |
-| Solidity | 2 | █▎ | 16 | #16 <a href="https://github.com/solarbeamio/contracts">solarbeamio/contracts</a> |
-| Shell | 2 | █▎ | 5 | #61 <a href="https://github.com/mikyll/apisix-examples">mikyll/apisix-examples</a> |
-| HTML | 2 | █▎ | 4 | #72 <a href="https://github.com/v1rx/custom-scrollbar">v1rx/custom-scrollbar</a> |
+| Python | 14 | ████████ | 273 | #1 <a href="https://github.com/Llandy3d/pytheus">Llandy3d/pytheus</a> |
+| C++ | 12 | ██████▉ | 179 | #3 <a href="https://github.com/agustingianni/retools">agustingianni/retools</a> |
+| No language detected | 11 | ██████▎ | 62 | #15 <a href="https://github.com/Llandy3d/sway-on-ubuntu">Llandy3d/sway-on-ubuntu</a> |
+| C | 10 | █████▊ | 74 | #6 <a href="https://github.com/mikyll/SDL2-Controller-Tester">mikyll/SDL2-Controller-Tester</a> |
+| C# | 7 | ████ | 78 | #7 <a href="https://github.com/mikyll/UnityDOTS-Thesis">mikyll/UnityDOTS-Thesis</a> |
+| TypeScript | 7 | ████ | 47 | #13 <a href="https://github.com/solarbeamio/solarbeam-interface">solarbeamio/solarbeam-interface</a> |
+| JavaScript | 6 | ███▍ | 10 | #51 <a href="https://github.com/dsii-2020-unirsm/archive">dsii-2020-unirsm/archive</a> |
+| PHP | 5 | ██▉ | 52 | #11 <a href="https://github.com/v1rx/userbar-generator">v1rx/userbar-generator</a> |
+| Java | 5 | ██▉ | 31 | #14 <a href="https://github.com/mikyll/JavaFX-MultiplayerLobbySystem">mikyll/JavaFX-MultiplayerLobbySystem</a> |
+| Go | 3 | █▊ | 42 | #12 <a href="https://github.com/mikyll/Sistemi-Operativi-M">mikyll/Sistemi-Operativi-M</a> |
+| Dart | 2 | █▏ | 96 | #2 <a href="https://github.com/mikyll/ROQuiz">mikyll/ROQuiz</a> |
+| Solidity | 2 | █▏ | 16 | #16 <a href="https://github.com/solarbeamio/contracts">solarbeamio/contracts</a> |
+| Shell | 2 | █▏ | 5 | #61 <a href="https://github.com/mikyll/apisix-examples">mikyll/apisix-examples</a> |
+| HTML | 2 | █▏ | 4 | #72 <a href="https://github.com/v1rx/custom-scrollbar">v1rx/custom-scrollbar</a> |
 | Swift | 1 | ▋ | 36 | #8 <a href="https://github.com/nicorsm/Gradiente">nicorsm/Gradiente</a> |
 | Vim Script | 1 | ▋ | 6 | #35 <a href="https://github.com/Llandy3d/dotfiles">Llandy3d/dotfiles</a> |
 | Svelte | 1 | ▋ | 5 | #43 <a href="https://github.com/Llandy3d/kroco6">Llandy3d/kroco6</a> |
@@ -754,11 +754,10 @@
 | Makefile | 1 | ▋ | 3 | #66 <a href="https://github.com/robertgasperoni/PLC_INOUT">robertgasperoni/PLC&#95;INOUT</a> |
 | Pascal | 1 | ▋ | 3 | #57 <a href="https://github.com/gcardi/DelphiSerialPort">gcardi/DelphiSerialPort</a> |
 | Verilog | 1 | ▋ | 3 | #60 <a href="https://github.com/agustingianni/verilog">agustingianni/verilog</a> |
-| Lua | 1 | ▋ | 2 | #82 <a href="https://github.com/mikyll/apisix-plugin-error-page">mikyll/apisix-plugin-error-page</a> |
-| Objective-C | 1 | ▋ | 2 | #91 <a href="https://github.com/xStaqed/HelloC">xStaqed/HelloC</a> |
+| Lua | 1 | ▋ | 2 | #83 <a href="https://github.com/mikyll/apisix-plugin-error-page">mikyll/apisix-plugin-error-page</a> |
+| Objective-C | 1 | ▋ | 2 | #95 <a href="https://github.com/xStaqed/HelloC">xStaqed/HelloC</a> |
 | Rust | 1 | ▋ | 2 | #70 <a href="https://github.com/Llandy3d/pytheus-backend-rs">Llandy3d/pytheus-backend-rs</a> |
-| CSS | 1 | ▋ | 1 | #100 <a href="https://github.com/damiandominella/wp-applied-computer-science">damiandominella/wp-applied-computer-sci…</a> |
-| OCaml | 1 | ▋ | 1 | #97 <a href="https://github.com/agustingianni/ocaml_test">agustingianni/ocaml&#95;test</a> |
+| Scala | 1 | ▋ | 1 | #100 <a href="https://github.com/CastFX/scalachess">CastFX/scalachess</a> |
 
 </details>
 
@@ -768,7 +767,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 86 multi-repository owners are queued for expansion.
+- 80 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

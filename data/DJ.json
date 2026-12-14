@@ -5,7 +5,7 @@
 "country": {"code":"DJ","name":"Djibouti","slug":"djibouti"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":144,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":31,"terms":37,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":144,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":34,"terms":37,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQwlCNg","name":"sakinah","nameWithOwner":"moustapha-aden/sakinah","url":"https://github.com/moustapha-aden/sakinah","description":"Sakīnah est Une application mobile dédiée aux invocations et adkâr islamiques, conçue pour faciliter l'accès aux invocations authentiques et vous aider à les i…","stars":10,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2025-12-29T12:33:25Z","pushedAt":"2026-10-28T08:18:19Z","archived":false,"owner":{"login":"moustapha-aden","name":"MOUSTAPHA ADEN DIRIYEH","type":"User","url":"https://github.com/moustapha-aden","location":"Djibouti Dj","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"R_kgDOQCGLxA","name":"moustapha-aden","nameWithOwner":"moustapha-aden/moustapha-aden","url":"https://github.com/moustapha-aden/moustapha-aden","description":null,"stars":9,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2025-10-14T07:36:16Z","pushedAt":"2026-12-14T03:36:18Z","archived":false,"owner":{"login":"moustapha-aden","name":"MOUSTAPHA ADEN DIRIYEH","type":"User","url":"https://github.com/moustapha-aden","location":"Djibouti Dj","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOHEVyEg","name":"chirehmohamedabdi-hw2","nameWithOwner":"ChirehITMO22/chirehmohamedabdi-hw2","url":"https://github.com/ChirehITMO22/chirehmohamedabdi-hw2","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2022-03-26T10:25:20Z","pushedAt":"2022-03-26T10:25:20Z","archived":false,"owner":{"login":"ChirehITMO22","name":"chireh mohamed abdi","type":"User","url":"https://github.com/ChirehITMO22","location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOSQ2yTA","name":"dpa-collecte","nameWithOwner":"cybersangroup/dpa-collecte","url":"https://github.com/cybersangroup/dpa-collecte","description":"Platform for collecting academic data.","stars":0,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2026-04-30T13:34:10Z","pushedAt":"2026-05-16T22:38:41Z","archived":false,"owner":{"login":"cybersangroup","name":"cybersan-tech","type":"Organization","url":"https://github.com/cybersangroup","location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "1bfcee7952d946c4",
-"updatedAt": "2026-12-14T16:07:42.812Z",
+"contentHash": "a49067e72cda8584",
+"updatedAt": "2026-12-14T16:51:03.498Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-14T16:07:42.812Z"
+"generatedAt": "2026-12-14T16:51:03.498Z"
 }

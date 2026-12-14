@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;216k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;216k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
 
 </div>
 
@@ -431,11 +431,11 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/laiso"><img src="https://avatars.githubusercontent.com/u/39830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laiso"><b>laiso/Kazuya HIRASAWA</b></a><br><sub>&#64;laiso · 273 followers</sub></td>
-<td align="right"><b>740</b></td>
-<td align="right">557</td>
-<td align="right">104</td>
-<td align="right">19</td>
+<td><a href="https://github.com/laiso"><img src="https://avatars.githubusercontent.com/u/39830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laiso"><b>laiso/Kazuya HIRASAWA</b></a><br><sub>&#64;laiso · 272 followers</sub></td>
+<td align="right"><b>741</b></td>
+<td align="right">555</td>
+<td align="right">107</td>
+<td align="right">20</td>
 <td align="right">44</td>
 </tr>
 <tr>
@@ -827,15 +827,24 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/jukbot"><img src="https://avatars.githubusercontent.com/u/7373631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jukbot"><b>Juk - Chukkrit V.</b></a><br><sub>&#64;jukbot · 156 followers</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">183</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/ilmsg"><img src="https://avatars.githubusercontent.com/u/1256020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilmsg"><b>Eak Netpanya</b></a><br><sub>&#64;ilmsg · 158 followers</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">173</td>
+<td align="right"><b>197</b></td>
+<td align="right">171</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/athivvat"><img src="https://avatars.githubusercontent.com/u/1852117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/athivvat"><b>Athiwat</b></a><br><sub>&#64;athivvat · 70 followers</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">141</td>
@@ -844,7 +853,7 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/fukata"><img src="https://avatars.githubusercontent.com/u/414619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fukata"><b>fukata</b></a><br><sub>&#64;fukata · 64 followers</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">159</td>
@@ -853,7 +862,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/ruufimon"><img src="https://avatars.githubusercontent.com/u/29492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruufimon"><b>Twin Panitsombat</b></a><br><sub>&#64;ruufimon · 211 followers</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">68</td>
@@ -862,7 +871,7 @@
 <td align="right">61</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/kittinan"><img src="https://avatars.githubusercontent.com/u/144775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kittinan"><b>Kittinan</b></a><br><sub>&#64;kittinan · 375 followers</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">147</td>
@@ -871,22 +880,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/zinmyoswe"><img src="https://avatars.githubusercontent.com/u/29988949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zinmyoswe"><b>ZIN MYO SWE</b></a><br><sub>&#64;zinmyoswe · 284 followers</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">169</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/jukbot"><img src="https://avatars.githubusercontent.com/u/7373631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jukbot"><b>Juk - Chukkrit V.</b></a><br><sub>&#64;jukbot · 156 followers</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">152</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -956,7 +956,7 @@
 | 120 | [Pulak Kanti Bhowmick](https://github.com/pkbhowmick) <sub>&#64;pkbhowmick</sub> | **27** | 18 | 3 | 0 | 1 |
 | 121 | [shajalAhamed](https://github.com/shajalahamedcse) <sub>&#64;shajalahamedcse</sub> | **23** | 16 | 3 | 0 | 0 |
 | 122 | [Narate Ketram](https://github.com/narate) <sub>&#64;narate</sub> | **22** | 20 | 0 | 0 | 0 |
-| 123 | [jarupong pajakgo](https://github.com/annibuliful) <sub>&#64;annibuliful</sub> | **21** | 16 | 1 | 0 | 1 |
+| 123 | [jarupong pajakgo](https://github.com/annibuliful) <sub>&#64;annibuliful</sub> | **19** | 14 | 1 | 0 | 1 |
 | 124 | [Khris Bharmmano](https://github.com/khris-xp) <sub>&#64;khris-xp</sub> | **18** | 11 | 6 | 0 | 0 |
 | 125 | [Wiput Pootong](https://github.com/wiput1999) <sub>&#64;wiput1999</sub> | **18** | 6 | 0 | 0 | 10 |
 | 126 | [Khaled](https://github.com/c6feeef2c20750e87212949bb8362b73) <sub>&#64;c6feeef2c20750e87212949bb8362b73</sub> | **17** | 0 | 0 | 0 | 1 |

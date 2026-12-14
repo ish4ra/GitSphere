@@ -339,388 +339,388 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/Theoistic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Theoistic/jigsaw-library"><b>Theoistic/jigsaw-library</b></a><br><sub>Automatically exported from code.google.com/p/jigsaw-library</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/barbaroo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barbaroo/Machine-Learning"><b>barbaroo/Machine-Learning</b></a><br><sub>Course material for the Machine Learning course, Master in Data Science, University of the Faroe Islands</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/BQN-Advent-Of-Code"><b>Brian-ED/BQN-Advent-Of-Code</b></a><br><sub>My solutions for advent of code</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>BQN</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/Brian-ED"><b>Brian-ED/Brian-ED</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/flowcore-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowcore-io/my-tasks-planner"><b>flowcore-io/my-tasks-planner</b></a><br><sub>Desktop Task Manager with Electron</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/flowcore-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowcore-io/usable-pr-validator"><b>flowcore-io/usable-pr-validator</b></a><br><sub>Usable PR Validator - Validate Pull Requests against your Usable knowledge base standards using Google Gemini AI</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/globe-tracker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globe-tracker/insomnia-plugin-response-parse-json"><b>globe-tracker/insomnia-plugin-response-parse-json</b></a><br><sub>Plugin for Insomnia API Client for parsing JSON</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/hagstovan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hagstovan/drupal-px-web-graph-highcharts"><b>hagstovan/drupal-px-web-graph-highcharts</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Niflheimrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Niflheimrx/ror2-detailed-item-descriptions"><b>Niflheimrx/ror2-detailed-item-descriptions</b></a><br><sub>Adds more detailed Item Descriptions to Risk of Rain 2</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Smilex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smilex/swift_odin"><b>Smilex/swift&#95;odin</b></a><br><sub>An experiment to get complied Odin code to work on iOS</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/Theoistic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Theoistic/ReynbOS-Website"><b>Theoistic/ReynbOS-Website</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/nix"><b>ahjohannessen/nix</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/BergurDavidsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BergurDavidsen/bingus-language"><b>BergurDavidsen/bingus-language</b></a><br><sub>Bingus is a tiny compiled language with variables, arithmetic, booleans, conditionals, loops, and printing, generating…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/BergurDavidsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BergurDavidsen/HashGrid"><b>BergurDavidsen/HashGrid</b></a><br><sub>A simple CLI tool for generating visual fingerprints of file hashes and deriving hashes from the generated images.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/BergurDavidsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BergurDavidsen/sudoku-solver"><b>BergurDavidsen/sudoku-solver</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Brett2x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brett2x/Sunshine-Client"><b>Brett2x/Sunshine-Client</b></a><br><sub>A hacked client primarily made for grim anticheat.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/BQN-danish-keyboard-AHK"><b>Brian-ED/BQN-danish-keyboard-AHK</b></a><br><sub>A danish keyboard layout for typing BQN characters with AutoHotKey</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>AutoHotkey</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/create-jam-fall-2026-BQN"><b>Brian-ED/create-jam-fall-2026-BQN</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>BQN</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/myGame"><b>Brian-ED/myGame</b></a><br><sub>My try making a small game in APL.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/p2-collab-platform"><b>Brian-ED/p2-collab-platform</b></a><br><sub>Aalborg University P2 2nd semester project, focussing on collaboration between students</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/tagarin"><b>Brian-ED/tagarin</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>BQN</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/transitions-and-trees"><b>Brian-ED/transitions-and-trees</b></a><br><sub>Proving the book Transition and Trees by Hans Hüttel in Agda</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Agda</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/flowcore-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowcore-io/library-flowcore-microservice-ts"><b>flowcore-io/library-flowcore-microservice-ts</b></a><br><sub>The flowcore microservice library is designed to provide strong opinions on how to handle configuration, logging, healt…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/flowcore-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowcore-io/usable-kanban"><b>flowcore-io/usable-kanban</b></a><br><sub>A local-only Kanban board that syncs with Usable.dev Todo fragments</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/hoegnason.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoegnason/tingmal"><b>hoegnason/tingmal</b></a><br><sub>Tingmál is an unofficial structured dataset of documents, acts, and proceedings from the Parliament of the Faroe Island…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/krvi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krvi/bitcoin-whitepaper-fo"><b>krvi/bitcoin-whitepaper-fo</b></a><br><sub>Bitcoin hvítbókin á føroyskum</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/leveldowngames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leveldowngames/app"><b>leveldowngames/app</b></a> <sub>archived</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Niflheimrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Niflheimrx/fibzy-flow-gm"><b>Niflheimrx/fibzy-flow-gm</b></a><br><sub>Fibzy&#39;s Flow Gamemode, a compilation of works from multiple authors into one gamemode</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/samal-rasmussen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samal-rasmussen/smolrpc"><b>samal-rasmussen/smolrpc</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/suuunly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suuunly/qriffic"><b>suuunly/qriffic</b></a><br><sub>A 100% free and Open-Source QR Code generator, to combat the endless stream of QR code apps that lure you into paying f…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Teldarheimur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Teldarheimur/edd"><b>Teldarheimur/edd</b></a><br><sub>edd language for the telda architecture</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Teldarheimur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Teldarheimur/telda-ext"><b>Teldarheimur/telda-ext</b></a><br><sub>syntax highlighting for Telda</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/thor-a.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thor-a/thors_dot_files"><b>thor-a/thors&#95;dot&#95;files</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/wentzlau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wentzlau/ha-mitt-sev"><b>wentzlau/ha-mitt-sev</b></a><br><sub>Home Assistent integration that fetches values from Mitt Sev api and expose them as sensors</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/flowcore-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowcore-io/flowcore-pathways"><b>flowcore-io/flowcore-pathways</b></a><br><sub>A Deno Library for creating Flowcore Pathways, simplifying the integration with the flowcore platform</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/fruimundur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fruimundur/econscious-project"><b>fruimundur/econscious-project</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/hermanwjacobsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hermanwjacobsen/hfortix-fortios"><b>hermanwjacobsen/hfortix-fortios</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/olavurmortensen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olavurmortensen/word_movers_distance"><b>olavurmortensen/word&#95;movers&#95;distance</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
+<td><img src="https://github.com/Theoistic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Theoistic/Solidb"><b>Theoistic/Solidb</b></a><br><sub>Solidb is a Dynamic .NET micro ORM with change tracking observable objects.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/barbaroo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barbaroo/genome_topology"><b>barbaroo/genome&#95;topology</b></a><br><sub>Topological analysis of genome folds based on Circuit Topology and Network Topology</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/barbaroo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barbaroo/Intro_to_AI_2025"><b>barbaroo/Intro&#95;to&#95;AI&#95;2025</b></a><br><sub>Material for the course &#39;Intro to AI&#39;, Master level course at the University of the Faroe Islands</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/flowcore-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowcore-io/data-pump"><b>flowcore-io/data-pump</b></a><br><sub>Data Pump Client</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">88</td>
+<td><img src="https://github.com/hagstovan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hagstovan/sdg-data"><b>hagstovan/sdg-data</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/hagstovan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hagstovan/sdg-site"><b>hagstovan/sdg-site</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/HaraldKal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HaraldKal/hx_stomp_midi_footswitch"><b>HaraldKal/hx&#95;stomp&#95;midi&#95;footswitch</b></a><br><sub>A DIY Midi footswitch pedal for the Line 6 HX Stomp</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">91</td>
 <td><img src="https://github.com/jbiskur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbiskur/fv-react-engine"><b>jbiskur/fv-react-engine</b></a><br><sub>Software Engineering Degree React Game Engine Boilerplate</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Marimuda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marimuda/maritime-trajectory-prediction"><b>Marimuda/maritime-trajectory-prediction</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">93</td>
 <td><img src="https://github.com/MaterBater.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaterBater/Azyre-Lite"><b>MaterBater/Azyre-Lite</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Smilex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smilex/hyd_engine"><b>Smilex/hyd&#95;engine</b></a><br><sub>The hyd engine</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">95</td>
+<td><img src="https://github.com/suuunly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suuunly/react-sheep-engine-2"><b>suuunly/react-sheep-engine-2</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/techcare-fo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techcare-fo/google-drive-copy-files"><b>techcare-fo/google-drive-copy-files</b></a><br><sub>Script to copy large amounts of files in google drive, can be used to backup/copy from one account to another</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Teldarheimur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Teldarheimur/zig-telda"><b>Teldarheimur/zig-telda</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Zig</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">98</td>
 <td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/ActionSourcesBug"><b>ahjohannessen/ActionSourcesBug</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/akka-persistence-playground"><b>ahjohannessen/akka-persistence-playground</b></a><br><sub>Playground for awesome cool stuff in Akka-Persistence</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">100</td>
 <td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/AkkaWorld"><b>ahjohannessen/AkkaWorld</b></a><br><sub>Playground for learning Akka</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Scala</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/Coffee"><b>ahjohannessen/Coffee</b></a><br><sub>Experiments with node + coffeescript and .NET</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/eventsourcing-example"><b>ahjohannessen/eventsourcing-example</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Scala</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/FubuMVC.Caching"><b>ahjohannessen/FubuMVC.Caching</b></a><br><sub>A bottle that gives you a little bit of caching</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/fubutransportation-spike"><b>ahjohannessen/fubutransportation-spike</b></a><br><sub>Proof of concept on using FubuMVC with messaging systems</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/ScalaTags"><b>ahjohannessen/ScalaTags</b></a><br><sub>Learning Scala by porting HtmlTags :)</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Scala</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/ahjohannessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjohannessen/spray-ba-singleton"><b>ahjohannessen/spray-ba-singleton</b></a><br><sub>Spray authentication state as a cluster-singleton with akka persistence and Apache Cassandra</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Scala</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/akkernight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akkernight/Fear-the-unknown-working-title-"><b>akkernight/Fear-the-unknown-working-title-</b></a><br><sub>Dark themed game possibly to be made</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -733,15 +733,16 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 16 | ████████ | 211 | #2 <a href="https://github.com/QODIO/selectator">QODIO/selectator</a> |
-| Python | 13 | ██████▌ | 31 | #23 <a href="https://github.com/TimonPeng/MSRxxx_track_reader-writer">TimonPeng/MSRxxx&#95;track&#95;reader-writer</a> |
-| TypeScript | 9 | ████▌ | 41 | #10 <a href="https://github.com/flowcore-io/luttaka-open">flowcore-io/luttaka-open</a> |
-| No language detected | 9 | ████▌ | 25 | #20 <a href="https://github.com/Brian-ED/awesome-bqn">Brian-ED/awesome-bqn</a> |
-| Scala | 7 | ███▌ | 24 | #13 <a href="https://github.com/ahjohannessen/sec">ahjohannessen/sec</a> |
-| C# | 7 | ███▌ | 16 | #22 <a href="https://github.com/kruseio/CsTsTypeGen">kruseio/CsTsTypeGen</a> |
+| Python | 14 | ███████ | 32 | #23 <a href="https://github.com/TimonPeng/MSRxxx_track_reader-writer">TimonPeng/MSRxxx&#95;track&#95;reader-writer</a> |
+| TypeScript | 10 | █████ | 42 | #10 <a href="https://github.com/flowcore-io/luttaka-open">flowcore-io/luttaka-open</a> |
+| No language detected | 8 | ████ | 24 | #20 <a href="https://github.com/Brian-ED/awesome-bqn">Brian-ED/awesome-bqn</a> |
 | Rust | 6 | ███ | 401 | #1 <a href="https://github.com/kruseio/hygg">kruseio/hygg</a> |
 | BQN | 6 | ███ | 79 | #3 <a href="https://github.com/Brian-ED/rayed-bqn">Brian-ED/rayed-bqn</a> |
+| C# | 6 | ███ | 16 | #22 <a href="https://github.com/kruseio/CsTsTypeGen">kruseio/CsTsTypeGen</a> |
+| HTML | 4 | ██ | 60 | #4 <a href="https://github.com/QODIO/revealator">QODIO/revealator</a> |
 | C | 4 | ██ | 27 | #11 <a href="https://github.com/Brian-ED/c-header-to-bqn-ffi">Brian-ED/c-header-to-bqn-ffi</a> |
-| HTML | 3 | █▌ | 59 | #4 <a href="https://github.com/QODIO/revealator">QODIO/revealator</a> |
+| Scala | 4 | ██ | 21 | #13 <a href="https://github.com/ahjohannessen/sec">ahjohannessen/sec</a> |
+| Jupyter Notebook | 3 | █▌ | 4 | #47 <a href="https://github.com/barbaroo/Machine-Learning">barbaroo/Machine-Learning</a> |
 | Java | 2 | █ | 12 | #18 <a href="https://github.com/Brett2x/Minecraft-Hacked-Client-Tutorials">Brett2x/Minecraft-Hacked-Client-Tutoria…</a> |
 | Odin | 2 | █ | 9 | #30 <a href="https://github.com/Smilex/umka-lang-odin">Smilex/umka-lang-odin</a> |
 | Lua | 2 | █ | 8 | #28 <a href="https://github.com/Niflheimrx/surfkultur-surf">Niflheimrx/surfkultur-surf</a> |
@@ -750,13 +751,12 @@
 | Shell | 1 | ▌ | 30 | #7 <a href="https://github.com/argilzar/vagrant-nzb">argilzar/vagrant-nzb</a> |
 | PowerShell | 1 | ▌ | 6 | #27 <a href="https://github.com/Rogn/copilot-cli-agent-observer">Rogn/copilot-cli-agent-observer</a> |
 | Ruby | 1 | ▌ | 3 | #39 <a href="https://github.com/foroyskt/umset">foroyskt/umset</a> |
-| Agda | 1 | ▌ | 2 | #66 <a href="https://github.com/Brian-ED/transitions-and-trees">Brian-ED/transitions-and-trees</a> |
-| Jupyter Notebook | 1 | ▌ | 2 | #46 <a href="https://github.com/barbaroo/Machine-Learning">barbaroo/Machine-Learning</a> |
-| Kotlin | 1 | ▌ | 2 | #71 <a href="https://github.com/leveldowngames/app">leveldowngames/app</a> |
-| PHP | 1 | ▌ | 2 | #52 <a href="https://github.com/hagstovan/drupal-px-web-graph-highcharts">hagstovan/drupal-px-web-graph-highcharts</a> |
-| Swift | 1 | ▌ | 2 | #54 <a href="https://github.com/Smilex/swift_odin">Smilex/swift&#95;odin</a> |
-| C++ | 1 | ▌ | 1 | #84 <a href="https://github.com/HaraldKal/hx_stomp_midi_footswitch">HaraldKal/hx&#95;stomp&#95;midi&#95;footswitch</a> |
-| Zig | 1 | ▌ | 1 | #90 <a href="https://github.com/Teldarheimur/zig-telda">Teldarheimur/zig-telda</a> |
+| Agda | 1 | ▌ | 2 | #67 <a href="https://github.com/Brian-ED/transitions-and-trees">Brian-ED/transitions-and-trees</a> |
+| Kotlin | 1 | ▌ | 2 | #72 <a href="https://github.com/leveldowngames/app">leveldowngames/app</a> |
+| PHP | 1 | ▌ | 2 | #53 <a href="https://github.com/hagstovan/drupal-px-web-graph-highcharts">hagstovan/drupal-px-web-graph-highcharts</a> |
+| Swift | 1 | ▌ | 2 | #55 <a href="https://github.com/Smilex/swift_odin">Smilex/swift&#95;odin</a> |
+| C++ | 1 | ▌ | 1 | #90 <a href="https://github.com/HaraldKal/hx_stomp_midi_footswitch">HaraldKal/hx&#95;stomp&#95;midi&#95;footswitch</a> |
+| Zig | 1 | ▌ | 1 | #97 <a href="https://github.com/Teldarheimur/zig-telda">Teldarheimur/zig-telda</a> |
 
 </details>
 
@@ -766,8 +766,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
-- **Location discovery:** term 32 of 50 in round 1.
+- 89 multi-repository owners are queued for expansion.
+- **Location discovery:** term 35 of 50 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

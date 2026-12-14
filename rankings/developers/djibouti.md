@@ -591,24 +591,24 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/yahyenanti22"><img src="https://avatars.githubusercontent.com/u/236158824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yahyenanti22"><b>Nanti22</b></a><br><sub>&#64;yahyenanti22</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">6</td>
+<td><sub>Djibouti</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/Adoyta58"><img src="https://avatars.githubusercontent.com/u/215979398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adoyta58"><b>Adoyta djilani</b></a><br><sub>&#64;Adoyta58</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>djibouti city</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/kaltounqali"><img src="https://avatars.githubusercontent.com/u/111846141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaltounqali"><b>Kaltoun ismael</b></a><br><sub>&#64;kaltounqali</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>DJIBOUTI</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/yahyenanti22"><img src="https://avatars.githubusercontent.com/u/236158824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yahyenanti22"><b>Nanti22</b></a><br><sub>&#64;yahyenanti22</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Djibouti</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -844,7 +844,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 203 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 31 of 37 in round 1.
+- **Location discovery:** term 34 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

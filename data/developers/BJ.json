@@ -19,7 +19,7 @@
   {"rank":10,"id":"MDQ6VXNlcjY1NjA5Mzgz","login":"underscoDe","name":"Arsene Awounou","url":"https://github.com/underscoDe","avatarUrl":"https://avatars.githubusercontent.com/u/65609383?s=80&v=4","followers":188,"publicRepos":51,"location":"Benin-Cotonou","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-14"},
   {"rank":11,"id":"U_kgDOBZeNSg","login":"Tednoob17","name":"Tedsig42","url":"https://github.com/Tednoob17","avatarUrl":"https://avatars.githubusercontent.com/u/93818186?s=80&v=4","followers":136,"publicRepos":289,"location":"Cotonou","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
   {"rank":12,"id":"U_kgDOCnnYKA","login":"COCOUVI","name":"Alexandro Cocouvi","url":"https://github.com/COCOUVI","avatarUrl":"https://avatars.githubusercontent.com/u/175757352?s=80&v=4","followers":131,"publicRepos":76,"location":"Benin","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-14"},
-  {"rank":13,"id":"U_kgDOCE_50Q","login":"florentak","name":"Florent Ayidedji","url":"https://github.com/florentak","avatarUrl":"https://avatars.githubusercontent.com/u/139459025?s=80&v=4","followers":124,"publicRepos":0,"location":"Cotonou, Littoral, Benin","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-13"},
+  {"rank":13,"id":"U_kgDOCE_50Q","login":"florentak","name":"Florent Ayidedji","url":"https://github.com/florentak","avatarUrl":"https://avatars.githubusercontent.com/u/139459025?s=80&v=4","followers":126,"publicRepos":0,"location":"Cotonou, Littoral, Benin","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-14"},
   {"rank":14,"id":"MDQ6VXNlcjI0OTUxMjIx","login":"ChafikHadjAbdouRazack","name":"Chafik HADJ ABDOU RAZACK","url":"https://github.com/ChafikHadjAbdouRazack","avatarUrl":"https://avatars.githubusercontent.com/u/24951221?s=80&v=4","followers":115,"publicRepos":62,"location":"Benin","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-13"},
   {"rank":15,"id":"U_kgDOBiyaZQ","login":"VEGLOgabin","name":"Gabin Houetchenou VEGLO","url":"https://github.com/VEGLOgabin","avatarUrl":"https://avatars.githubusercontent.com/u/103586405?s=80&v=4","followers":109,"publicRepos":70,"location":"Benin","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-13"},
   {"rank":16,"id":"MDQ6VXNlcjc0NDM1Mzcy","login":"devalade","name":"Alade YESSOUFOU","url":"https://github.com/devalade","avatarUrl":"https://avatars.githubusercontent.com/u/74435372?s=80&v=4","followers":97,"publicRepos":199,"location":"Cotonou,Littoral, Benin","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-14"},
@@ -676,8 +676,8 @@
   {"rank":667,"id":"MDQ6VXNlcjI4ODE4NTA0","login":"yenoukoume","name":"Yenoukoume Akpovi","url":"https://github.com/yenoukoume","avatarUrl":"https://avatars.githubusercontent.com/u/28818504?s=80&v=4","followers":0,"publicRepos":0,"location":"Cotonou, Benin","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-14"},
   {"rank":668,"id":"U_kgDOBct11A","login":"ygbaguidy","name":null,"url":"https://github.com/ygbaguidy","avatarUrl":"https://avatars.githubusercontent.com/u/97220052?s=80&v=4","followers":0,"publicRepos":0,"location":"COTONOU - REPUBLIQUE DU BENIN","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "ed1865c349b9d3a2",
-"updatedAt": "2026-12-14T16:07:42.812Z",
+"contentHash": "3396a66b2de9251b",
+"updatedAt": "2026-12-14T16:51:03.498Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T16:07:42.812Z"
+"generatedAt": "2026-12-14T16:51:03.498Z"
 }

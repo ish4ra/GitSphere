@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/wang-fu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wang-fu/blog"><b>wang-fu/blog</b></a><br><sub>imwangfu</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/WeDAOLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeDAOLabs/osairo-contracts-protocol"><b>WeDAOLabs/osairo-contracts-protocol</b></a><br><sub>Osairo, a Decentralized Autonomous Worlds !</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/signalforge"><b>devlive-community/signalforge</b></a><br><sub>A 股市场公告 + AI 解析 + 风险评分 + 量化交易建议平台。</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/fiveguysSrc"><b>Canonball90/fiveguysSrc</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/moloch.su"><b>Canonball90/moloch.su</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/SudoClientLeak"><b>Canonball90/SudoClientLeak</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Clean-PHP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clean-PHP/useragent"><b>Clean-PHP/useragent</b></a><br><sub>UA识别模块，返回设备图标、设备名称、系统图标、系统名称</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/claude"><b>devlive-community/claude</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/mannheim-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mannheim-network/wiki"><b>mannheim-network/wiki</b></a><br><sub>spacex wiki</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/rainbow_logging"><b>NLPOptimize/rainbow&#95;logging</b></a><br><sub>🌈 A flexible and minimal Python logging utility that adds colorful, readable log output to your terminal.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/sockrockets.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sockrockets/sockrockets.github.io"><b>sockrockets/sockrockets.github.io</b></a><br><sub>Sockrocket official website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/TETHER-USD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TETHER-USD/.github"><b>TETHER-USD/.github</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/xfiretrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xfiretrace/systemtap"><b>xfiretrace/systemtap</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/MajikPlus"><b>Canonball90/MajikPlus</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -734,9 +734,9 @@
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 35 | ████████ | 36k | #1 <a href="https://github.com/neoclide/coc.nvim">neoclide/coc.nvim</a> |
 | Java | 17 | ███▉ | 1.4k | #4 <a href="https://github.com/devlive-community/metaforge">devlive-community/metaforge</a> |
+| JavaScript | 7 | █▋ | 643 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
 | Python | 7 | █▋ | 150 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
 | No language detected | 7 | █▋ | 46 | #53 <a href="https://github.com/EchoAPI-Team/echoapi-for-vscode-support">EchoAPI-Team/echoapi-for-vscode-support</a> |
-| JavaScript | 6 | █▍ | 641 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
 | Rust | 4 | ▉ | 76 | #47 <a href="https://github.com/devlive-community/bucketforge">devlive-community/bucketforge</a> |
 | PHP | 4 | ▉ | 12 | #66 <a href="https://github.com/Clean-PHP/CleanPHP">Clean-PHP/CleanPHP</a> |
 | Go | 3 | ▋ | 876 | #6 <a href="https://github.com/gowvp/owl">gowvp/owl</a> |
@@ -744,12 +744,12 @@
 | C | 3 | ▋ | 16 | #61 <a href="https://github.com/zhuhai-and/LV9AndroidWatch">zhuhai-and/LV9AndroidWatch</a> |
 | Vim Script | 2 | ▌ | 344 | #17 <a href="https://github.com/neoclide/vim-jsx-improve">neoclide/vim-jsx-improve</a> |
 | Vue | 2 | ▌ | 303 | #30 <a href="https://github.com/devlive-community/view-shadcn-ui">devlive-community/view-shadcn-ui</a> |
-| CSS | 2 | ▌ | 1 | #97 <a href="https://github.com/sockrockets/sockrockets.github.io">sockrockets/sockrockets.github.io</a> |
 | Kotlin | 1 | ▎ | 24 | #48 <a href="https://github.com/Vpay-Collection/vpay-android">Vpay-Collection/vpay-android</a> |
 | Shell | 1 | ▎ | 10 | #57 <a href="https://github.com/mannheim-network/spacex-script">mannheim-network/spacex-script</a> |
 | HTML | 1 | ▎ | 5 | #67 <a href="https://github.com/devlive-community/DockMaster-Pro">devlive-community/DockMaster-Pro</a> |
 | Dockerfile | 1 | ▎ | 3 | #81 <a href="https://github.com/xfiretrace/stap-container">xfiretrace/stap-container</a> |
-| Solidity | 1 | ▎ | 2 | #88 <a href="https://github.com/WeDAOLabs/osairo-contracts-protocol">WeDAOLabs/osairo-contracts-protocol</a> |
+| Solidity | 1 | ▎ | 2 | #89 <a href="https://github.com/WeDAOLabs/osairo-contracts-protocol">WeDAOLabs/osairo-contracts-protocol</a> |
+| CSS | 1 | ▎ | 1 | #98 <a href="https://github.com/sockrockets/sockrockets.github.io">sockrockets/sockrockets.github.io</a> |
 
 </details>
 
@@ -758,8 +758,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 42 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
+- 41 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

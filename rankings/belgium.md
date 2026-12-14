@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/rubenv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubenv/sql-migrate"><b>rubenv/sql-migrate</b></a><br><sub>SQL schema migration tool for Go.</sub></td>
-<td align="right"><b>3,416</b></td>
+<td align="right"><b>3,415</b></td>
 <td align="right">293</td>
 <td>Go</td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/IgnaceMaes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IgnaceMaes/MaterialSkin"><b>IgnaceMaes/MaterialSkin</b></a><br><sub>Theming .NET WinForms, C# or VB.Net, to Google&#39;s Material Design Principles.</sub></td>
-<td align="right"><b>3,043</b></td>
+<td align="right"><b>3,041</b></td>
 <td align="right">857</td>
 <td>C#</td>
 </tr>
@@ -382,14 +382,14 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/sidekick.nvim"><b>folke/sidekick.nvim</b></a><br><sub>Your Neovim AI sidekick</sub></td>
-<td align="right"><b>2,842</b></td>
+<td align="right"><b>2,841</b></td>
 <td align="right">182</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-responsecache"><b>spatie/laravel-responsecache</b></a><br><sub>Speed up a Laravel app by caching the entire response</sub></td>
-<td align="right"><b>2,830</b></td>
+<td align="right"><b>2,831</b></td>
 <td align="right">250</td>
 <td>PHP</td>
 </tr>
@@ -410,21 +410,21 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/driesvints.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driesvints/dotfiles"><b>driesvints/dotfiles</b></a><br><sub>Get started with your own dotfiles.</sub></td>
-<td align="right"><b>2,738</b></td>
+<td align="right"><b>2,739</b></td>
 <td align="right">672</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/kikipoulet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kikipoulet/SukiUI"><b>kikipoulet/SukiUI</b></a><br><sub>UI Theme for AvaloniaUI</sub></td>
-<td align="right"><b>2,725</b></td>
+<td align="right"><b>2,727</b></td>
 <td align="right">285</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-sitemap"><b>spatie/laravel-sitemap</b></a><br><sub>Create and generate sitemaps with ease</sub></td>
-<td align="right"><b>2,622</b></td>
+<td align="right"><b>2,621</b></td>
 <td align="right">292</td>
 <td>PHP</td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/sodadata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sodadata/soda-core"><b>sodadata/soda-core</b></a><br><sub>Data Contracts engine for the modern data stack. https://www.soda.io</sub></td>
-<td align="right"><b>2,470</b></td>
+<td align="right"><b>2,473</b></td>
 <td align="right">306</td>
 <td>Python</td>
 </tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/getmeli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/getmeli/meli"><b>getmeli/meli</b></a><br><sub>Platform for deploying static sites and frontend applications easily. Automatic SSL, deploy previews, reverse proxy, an…</sub></td>
-<td align="right"><b>2,422</b></td>
+<td align="right"><b>2,423</b></td>
 <td align="right">95</td>
 <td>TypeScript</td>
 </tr>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/fniessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fniessen/org-html-themes"><b>fniessen/org-html-themes</b></a><br><sub>Transform your Org mode files into stunning HTML documents in minutes with our Org mode HTML theme. Elevate your produc…</sub></td>
 <td align="right"><b>2,318</b></td>
-<td align="right">442</td>
+<td align="right">441</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><img src="https://github.com/tempestphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tempestphp/tempest-framework"><b>tempestphp/tempest-framework</b></a><br><sub>The PHP framework that gets out of your way</sub></td>
 <td align="right"><b>2,285</b></td>
-<td align="right">187</td>
+<td align="right">188</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -515,23 +515,23 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/dreeveapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreeveapp/dreeve"><b>dreeveapp/dreeve</b></a><br><sub>Dreeve is a self-hosted, open-source dashboard for your sports and fitness data</sub></td>
-<td align="right"><b>2,244</b></td>
-<td align="right">154</td>
+<td align="right"><b>2,245</b></td>
+<td align="right">153</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/scambier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scambier/obsidian-omnisearch"><b>scambier/obsidian-omnisearch</b></a><br><sub>A search engine that &quot;just works&quot; for Obsidian.</sub></td>
+<td align="right"><b>2,217</b></td>
+<td align="right">125</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/data-transfer-object"><b>spatie/data-transfer-object</b></a> <sub>archived</sub><br><sub>Data transfer objects with batteries included</sub></td>
 <td align="right"><b>2,216</b></td>
 <td align="right">188</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/scambier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scambier/obsidian-omnisearch"><b>scambier/obsidian-omnisearch</b></a><br><sub>A search engine that &quot;just works&quot; for Obsidian.</sub></td>
-<td align="right"><b>2,216</b></td>
-<td align="right">125</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -551,13 +551,13 @@
 <td align="right">76</td>
 <td><img src="https://github.com/probberechts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/probberechts/soccerdata"><b>probberechts/soccerdata</b></a><br><sub>⛏⚽ Scrape soccer data from Club Elo, ESPN, FBref, Football-Data.co.uk, Sofascore, SoFIFA, Understat and WhoScored.</sub></td>
 <td align="right"><b>2,160</b></td>
-<td align="right">333</td>
+<td align="right">332</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/nicoverbruggen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicoverbruggen/libron"><b>nicoverbruggen/libron</b></a><br><sub>A manually tuned font revision of Readerly, with reduced and altered serifs, optimized for digital reading and e-reader…</sub></td>
-<td align="right"><b>2,143</b></td>
+<td align="right"><b>2,147</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>

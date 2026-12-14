@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/ddns-updater"><b>qdm12/ddns-updater</b></a><br><sub>Container to update DNS records periodically with WebUI for many DNS providers</sub></td>
 <td align="right"><b>3,309</b></td>
-<td align="right">290</td>
+<td align="right">291</td>
 <td>Go</td>
 </tr>
 <tr>

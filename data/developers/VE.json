@@ -39,7 +39,7 @@
   {"rank":30,"id":"U_kgDOB9NiTw","login":"NitBravoA92","name":"Nitcelis (Carmen) Bravo A.","url":"https://github.com/NitBravoA92","avatarUrl":"https://avatars.githubusercontent.com/u/131293775?s=80&v=4","followers":137,"publicRepos":57,"location":"Caracas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":31,"id":"MDQ6VXNlcjI1ODg4NjA3","login":"mvortizr","name":"María V.","url":"https://github.com/mvortizr","avatarUrl":"https://avatars.githubusercontent.com/u/25888607?s=80&v=4","followers":134,"publicRepos":47,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":32,"id":"U_kgDOC22MmA","login":"ZITZ-bit","name":"Andrew Carrero","url":"https://github.com/ZITZ-bit","avatarUrl":"https://avatars.githubusercontent.com/u/191728792?s=80&v=4","followers":132,"publicRepos":6,"location":"Venezuela / Caracas","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
-  {"rank":33,"id":"MDQ6VXNlcjM0OTQ2MzQ0","login":"FranyerRangel","name":"Franyer Rangel","url":"https://github.com/FranyerRangel","avatarUrl":"https://avatars.githubusercontent.com/u/34946344?s=80&v=4","followers":127,"publicRepos":20,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":33,"id":"MDQ6VXNlcjM0OTQ2MzQ0","login":"FranyerRangel","name":"Franyer Rangel","url":"https://github.com/FranyerRangel","avatarUrl":"https://avatars.githubusercontent.com/u/34946344?s=80&v=4","followers":127,"publicRepos":20,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":34,"id":"MDQ6VXNlcjg4OTAxMjQ=","login":"ch1nux","name":"El Aguacate 🥑","url":"https://github.com/ch1nux","avatarUrl":"https://avatars.githubusercontent.com/u/8890124?s=80&v=4","followers":124,"publicRepos":71,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":35,"id":"U_kgDOCCgLAA","login":"MoralesMortales","name":"Carlos Morales","url":"https://github.com/MoralesMortales","avatarUrl":"https://avatars.githubusercontent.com/u/136841984?s=80&v=4","followers":122,"publicRepos":37,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":36,"id":"U_kgDOBjBr9A","login":"fcoagz","name":"Francisco Griman","url":"https://github.com/fcoagz","avatarUrl":"https://avatars.githubusercontent.com/u/103836660?s=80&v=4","followers":122,"publicRepos":34,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjMwOTUyMzMw","login":"WGand","name":"William Gandino","url":"https://github.com/WGand","avatarUrl":"https://avatars.githubusercontent.com/u/30952330?s=80&v=4","followers":11,"publicRepos":18,"location":"Caracas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjUyOTc5OTEz","login":"AlfredoVillegas","name":"Alfredo Villegas","url":"https://github.com/AlfredoVillegas","avatarUrl":"https://avatars.githubusercontent.com/u/52979913?s=80&v=4","followers":11,"publicRepos":17,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "ce610761f60baddf",
-"updatedAt": "2026-12-14T16:07:42.812Z",
+"contentHash": "b6b0d1b3a65616d6",
+"updatedAt": "2026-12-14T16:51:03.498Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-14T16:07:42.812Z"
+"generatedAt": "2026-12-14T16:51:03.498Z"
 }

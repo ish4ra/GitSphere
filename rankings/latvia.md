@@ -95,21 +95,21 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/arthepsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthepsy/ssh-audit"><b>arthepsy/ssh-audit</b></a><br><sub>SSH server auditing (banner, key exchange, encryption, mac, compression, compatibility, security, etc)</sub></td>
-<td align="right"><b>2,991</b></td>
+<td align="right"><b>2,989</b></td>
 <td align="right">260</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/Bootstrap-Admin-Template"><b>puikinsh/Bootstrap-Admin-Template</b></a><br><sub>Metis - Free Bootstrap 5 Admin Dashboard Template</sub></td>
-<td align="right"><b>2,860</b></td>
-<td align="right">1,316</td>
+<td align="right"><b>2,859</b></td>
+<td align="right">1,315</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/tostercx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tostercx/GTAO_Booster_PoC"><b>tostercx/GTAO&#95;Booster&#95;PoC</b></a> <sub>archived</sub></td>
-<td align="right"><b>2,857</b></td>
+<td align="right"><b>2,856</b></td>
 <td align="right">172</td>
 <td>C</td>
 </tr>
@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/Docker-DocumentServer"><b>ONLYOFFICE/Docker-DocumentServer</b></a><br><sub>ONLYOFFICE Document Server is an online office suite comprising viewers and editors for texts, spreadsheets and present…</sub></td>
-<td align="right"><b>2,576</b></td>
-<td align="right">715</td>
+<td align="right"><b>2,579</b></td>
+<td align="right">716</td>
 <td>Shell</td>
 </tr>
 <tr>

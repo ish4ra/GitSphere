@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 27</sub> | <a href="./developers/niue.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/niue.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 33</sub> | <a href="./developers/niue.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/niue.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>27</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>33</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NU.json">JSON</a>
 
 </div>
 
@@ -178,34 +178,76 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/Kasp42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kasp42/kais-plus"><b>Kasp42/kais-plus</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/Kasp42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kasp42/koins-menu-feature"><b>Kasp42/koins-menu-feature</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/Kasp42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kasp42/koins-test-feature"><b>Kasp42/koins-test-feature</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/Kasp42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kasp42/n8n-nodes-execution-tags"><b>Kasp42/n8n-nodes-execution-tags</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/Kasp42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kasp42/pb-translator"><b>Kasp42/pb-translator</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/Kasp42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kasp42/wl-auto-login"><b>Kasp42/wl-auto-login</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/Nuggetinator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nuggetinator/docco"><b>Nuggetinator/docco</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">30</td>
 <td><img src="https://github.com/numbultrascream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/numbultrascream/numbultrascream"><b>numbultrascream/numbultrascream</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">31</td>
 <td><img src="https://github.com/rothbloodfire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rothbloodfire/rothbloodfire"><b>rothbloodfire/rothbloodfire</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Sherdkull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sherdkull/Sherdkull"><b>Sherdkull/Sherdkull</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">33</td>
 <td><img src="https://github.com/zninjazibookscore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zninjazibookscore/zninjazibookscore"><b>zninjazibookscore/zninjazibookscore</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -217,16 +259,17 @@
 ## 🧩 By language
 
 <details>
-<summary><b>6 languages</b> — led by No language detected (20 repositories)</summary>
+<summary><b>7 languages</b> — led by No language detected (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 20 | ████████ | 8 | #1 <a href="https://github.com/ggai3/contrib-pool-3-346">ggai3/contrib-pool-3-346</a> |
-| JavaScript | 2 | ▊ | 2 | #3 <a href="https://github.com/Kasp42/Steam-Fast-Farm-Card">Kasp42/Steam-Fast-Farm-Card</a> |
+| JavaScript | 7 | ██▊ | 2 | #3 <a href="https://github.com/Kasp42/Steam-Fast-Farm-Card">Kasp42/Steam-Fast-Farm-Card</a> |
 | Objective-C | 2 | ▊ | 0 | #6 <a href="https://github.com/duckls/-">duckls/-</a> |
 | Python | 1 | ▍ | 1 | #4 <a href="https://github.com/Fusion-Perception-Group/AeroPointer">Fusion-Perception-Group/AeroPointer</a> |
 | Dart | 1 | ▍ | 0 | #10 <a href="https://github.com/duckls/flutter-uni-plugs">duckls/flutter-uni-plugs</a> |
 | HTML | 1 | ▍ | 0 | #5 <a href="https://github.com/404joe/csharp">404joe/csharp</a> |
+| TypeScript | 1 | ▍ | 0 | #26 <a href="https://github.com/Kasp42/n8n-nodes-execution-tags">Kasp42/n8n-nodes-execution-tags</a> |
 
 </details>
 
@@ -235,8 +278,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 27 attributed candidates are tracked.
-- 8 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 33 attributed candidates are tracked.
+- 7 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 10 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

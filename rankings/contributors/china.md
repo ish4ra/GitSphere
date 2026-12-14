@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;399k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;399k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CN.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Simon-He95"><img src="https://avatars.githubusercontent.com/u/57086651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simon-He95"><b>Simon He</b></a><br><sub>&#64;Simon-He95 · 1,051 followers</sub></td>
+<td><a href="https://github.com/Simon-He95"><img src="https://avatars.githubusercontent.com/u/57086651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simon-He95"><b>Simon He</b></a><br><sub>&#64;Simon-He95 · 1,050 followers</sub></td>
 <td align="right"><b>7,294</b></td>
 <td align="right">5,913</td>
 <td align="right">727</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/yuanjie-ai"><img src="https://avatars.githubusercontent.com/u/20265321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuanjie-ai"><b>Betterme</b></a><br><sub>&#64;yuanjie-ai · 126 followers</sub></td>
+<td><a href="https://github.com/yuanjie-ai"><img src="https://avatars.githubusercontent.com/u/20265321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuanjie-ai"><b>Betterme</b></a><br><sub>&#64;yuanjie-ai · 125 followers</sub></td>
 <td align="right"><b>1,761</b></td>
 <td align="right">1,722</td>
 <td align="right">8</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/liangdabiao"><img src="https://avatars.githubusercontent.com/u/1232260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liangdabiao"><b>liangdabiao</b></a><br><sub>&#64;liangdabiao · 787 followers</sub></td>
+<td><a href="https://github.com/liangdabiao"><img src="https://avatars.githubusercontent.com/u/1232260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liangdabiao"><b>liangdabiao</b></a><br><sub>&#64;liangdabiao · 788 followers</sub></td>
 <td align="right"><b>1,743</b></td>
 <td align="right">1,641</td>
 <td align="right">0</td>
@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/hondrytravis"><img src="https://avatars.githubusercontent.com/u/24218012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hondrytravis"><b>travis</b></a><br><sub>&#64;hondrytravis · 126 followers</sub></td>
+<td><a href="https://github.com/hondrytravis"><img src="https://avatars.githubusercontent.com/u/24218012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hondrytravis"><b>travis</b></a><br><sub>&#64;hondrytravis · 125 followers</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">335</td>
 <td align="right">0</td>
@@ -975,16 +975,16 @@
 | 139 | [Orange](https://github.com/bollwarm) <sub>&#64;bollwarm</sub> | **8** | 8 | 0 | 0 | 0 |
 | 140 | [斯人](https://github.com/leecade) <sub>&#64;leecade</sub> | **8** | 1 | 1 | 0 | 1 |
 | 141 | [一叶飘舟](https://github.com/jdsjlzx) <sub>&#64;jdsjlzx</sub> | **6** | 5 | 0 | 0 | 0 |
-| 142 | [Jianshuai](https://github.com/achellies) <sub>&#64;achellies</sub> | **4** | 0 | 0 | 0 | 0 |
-| 143 | [wyrover](https://github.com/wyrover) <sub>&#64;wyrover</sub> | **4** | 0 | 0 | 0 | 0 |
-| 144 | [hairy](https://github.com/xianlimei) <sub>&#64;xianlimei</sub> | **4** | 0 | 0 | 0 | 0 |
-| 145 | [MistShi](https://github.com/MistShi) <sub>&#64;MistShi</sub> | **3** | 0 | 0 | 0 | 0 |
-| 146 | [Larry Baker](https://github.com/Natoto) <sub>&#64;Natoto</sub> | **3** | 0 | 0 | 0 | 0 |
-| 147 | [tom zhou](https://github.com/sequoiar) <sub>&#64;sequoiar</sub> | **2** | 1 | 0 | 0 | 1 |
-| 148 | [夏目贵志](https://github.com/xiamuguizhi) <sub>&#64;xiamuguizhi</sub> | **2** | 1 | 0 | 0 | 0 |
-| 149 | [qiye](https://github.com/qiyeboy) <sub>&#64;qiyeboy</sub> | **2** | 0 | 0 | 0 | 0 |
-| 150 | [一笑轮回](https://github.com/yixiaolunhui) <sub>&#64;yixiaolunhui</sub> | **2** | 0 | 0 | 0 | 0 |
-| 151 | [Jack](https://github.com/moto2002) <sub>&#64;moto2002</sub> | **2** | 0 | 0 | 0 | 0 |
+| 142 | [Jack](https://github.com/moto2002) <sub>&#64;moto2002</sub> | **5** | 2 | 0 | 0 | 0 |
+| 143 | [Jianshuai](https://github.com/achellies) <sub>&#64;achellies</sub> | **4** | 0 | 0 | 0 | 0 |
+| 144 | [wyrover](https://github.com/wyrover) <sub>&#64;wyrover</sub> | **4** | 0 | 0 | 0 | 0 |
+| 145 | [hairy](https://github.com/xianlimei) <sub>&#64;xianlimei</sub> | **4** | 0 | 0 | 0 | 0 |
+| 146 | [MistShi](https://github.com/MistShi) <sub>&#64;MistShi</sub> | **3** | 0 | 0 | 0 | 0 |
+| 147 | [Larry Baker](https://github.com/Natoto) <sub>&#64;Natoto</sub> | **3** | 0 | 0 | 0 | 0 |
+| 148 | [tom zhou](https://github.com/sequoiar) <sub>&#64;sequoiar</sub> | **2** | 1 | 0 | 0 | 1 |
+| 149 | [夏目贵志](https://github.com/xiamuguizhi) <sub>&#64;xiamuguizhi</sub> | **2** | 1 | 0 | 0 | 0 |
+| 150 | [qiye](https://github.com/qiyeboy) <sub>&#64;qiyeboy</sub> | **2** | 0 | 0 | 0 | 0 |
+| 151 | [一笑轮回](https://github.com/yixiaolunhui) <sub>&#64;yixiaolunhui</sub> | **2** | 0 | 0 | 0 | 0 |
 | 152 | [Wan Youwen](https://github.com/Ewenwan) <sub>&#64;Ewenwan</sub> | **1** | 0 | 0 | 0 | 1 |
 | 153 | [Anban](https://github.com/anbang) <sub>&#64;anbang</sub> | **1** | 0 | 0 | 0 | 0 |
 | 154 | [xwhy](https://github.com/matrixxun) <sub>&#64;matrixxun</sub> | **1** | 0 | 0 | 0 | 0 |
@@ -1053,7 +1053,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 2,167 discovered developers (1,982 awaiting measurement).
+- **Measured:** 185 of 2,168 discovered developers (1,983 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 195 in round 1.

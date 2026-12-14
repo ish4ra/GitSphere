@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/raamcosta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raamcosta/compose-destinations"><b>raamcosta/compose-destinations</b></a><br><sub>Annotation processing library for type-safe Jetpack Compose navigation with no boilerplate.</sub></td>
-<td align="right"><b>3,383</b></td>
+<td align="right"><b>3,384</b></td>
 <td align="right">143</td>
 <td>Kotlin</td>
 </tr>
@@ -214,15 +214,15 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/globe.gl"><b>vasturiano/globe.gl</b></a><br><sub>UI component for Globe Data Visualization using ThreeJS/WebGL</sub></td>
-<td align="right"><b>3,265</b></td>
+<td align="right"><b>3,266</b></td>
 <td align="right">439</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/learn-to-send-email-via-google-script-html-no-server"><b>dwyl/learn-to-send-email-via-google-script-html-no-server</b></a><br><sub>:email: An Example of using an HTML form (e.g: &quot;Contact Us&quot; on a website) to send Email without a Backend Server (using…</sub></td>
-<td align="right"><b>3,205</b></td>
-<td align="right">895</td>
+<td align="right"><b>3,204</b></td>
+<td align="right">894</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/html-css-course"><b>jonasschmedtmann/html-css-course</b></a><br><sub>Starter files, final projects, and FAQ for my HTML + CSS course</sub></td>
 <td align="right"><b>3,083</b></td>
-<td align="right">2,333</td>
+<td align="right">2,331</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -249,21 +249,21 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/joaotavora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaotavora/yasnippet"><b>joaotavora/yasnippet</b></a><br><sub>A template system for Emacs</sub></td>
-<td align="right"><b>2,972</b></td>
-<td align="right">323</td>
+<td align="right"><b>2,973</b></td>
+<td align="right">324</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/elizabetdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elizabetdev/react-kawaii"><b>elizabetdev/react-kawaii</b></a><br><sub>Cute SVG React Components</sub></td>
-<td align="right"><b>2,964</b></td>
+<td align="right"><b>2,965</b></td>
 <td align="right">110</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/nunocoracao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunocoracao/blowfish"><b>nunocoracao/blowfish</b></a><br><sub>Personal Website &amp; Blog Theme for Hugo</sub></td>
-<td align="right"><b>2,962</b></td>
+<td align="right"><b>2,963</b></td>
 <td align="right">763</td>
 <td>HTML</td>
 </tr>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/gitscrum-core.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitscrum-core/laravel-gitscrum"><b>gitscrum-core/laravel-gitscrum</b></a><br><sub>GitScrum is a Project Management Tool, developed to help entrepreneurs, freelancers, managers, and teams Skyrocket thei…</sub></td>
 <td align="right"><b>2,904</b></td>
-<td align="right">705</td>
+<td align="right">704</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/learn-tdd"><b>dwyl/learn-tdd</b></a><br><sub>:white&#95;check&#95;mark: A brief introduction to Test Driven Development (TDD) in JavaScript (Complete Beginner&#39;s Step-by-Ste…</sub></td>
-<td align="right"><b>2,779</b></td>
+<td align="right"><b>2,778</b></td>
 <td align="right">338</td>
 <td>JavaScript</td>
 </tr>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/nunomaduro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunomaduro/termwind"><b>nunomaduro/termwind</b></a><br><sub>🍃 In short, it&#39;s like Tailwind CSS, but for the PHP command-line applications.</sub></td>
-<td align="right"><b>2,506</b></td>
-<td align="right">93</td>
+<td align="right"><b>2,505</b></td>
+<td align="right">94</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/endurain-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/endurain-project/endurain"><b>endurain-project/endurain</b></a><br><sub>Endurain is a self-hosted fitness tracking service designed to give users full control over their data and hosting envi…</sub></td>
-<td align="right"><b>2,456</b></td>
+<td align="right"><b>2,460</b></td>
 <td align="right">166</td>
 <td>Python</td>
 </tr>
@@ -362,14 +362,14 @@
 <td align="right">49</td>
 <td><img src="https://github.com/justdjango.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justdjango/django-ecommerce"><b>justdjango/django-ecommerce</b></a><br><sub>An e-commerce website built with Django</sub></td>
 <td align="right"><b>2,366</b></td>
-<td align="right">1,722</td>
+<td align="right">1,721</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/PageTransitions"><b>codrops/PageTransitions</b></a><br><sub>A showcase collection of various page transition effects using CSS animations.</sub></td>
 <td align="right"><b>2,321</b></td>
-<td align="right">446</td>
+<td align="right">445</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -389,22 +389,22 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/tentone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tentone/nunuStudio"><b>tentone/nunuStudio</b></a><br><sub>Web powered cross-platform 3D, WebXR game engine.</sub></td>
-<td align="right"><b>2,243</b></td>
-<td align="right">343</td>
+<td align="right"><b>2,244</b></td>
+<td align="right">345</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/force-graph"><b>vasturiano/force-graph</b></a><br><sub>Force-directed graph rendered on HTML5 canvas</sub></td>
-<td align="right"><b>2,182</b></td>
+<td align="right"><b>2,183</b></td>
 <td align="right">286</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/franciscoBSalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franciscoBSalgueiro/en-croissant"><b>franciscoBSalgueiro/en-croissant</b></a><br><sub>The Ultimate Chess Toolkit</sub></td>
-<td align="right"><b>2,117</b></td>
-<td align="right">397</td>
+<td align="right"><b>2,130</b></td>
+<td align="right">401</td>
 <td>TypeScript</td>
 </tr>
 <tr>

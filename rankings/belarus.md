@@ -53,22 +53,22 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/BEPb"><b>BEPb/BEPb</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>3,261</b></td>
-<td align="right">928</td>
+<td align="right"><b>3,260</b></td>
+<td align="right">927</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/zhiburt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiburt/tabled"><b>zhiburt/tabled</b></a><br><sub>An easy to use library for pretty print tables of Rust structs and enums.</sub></td>
-<td align="right"><b>2,372</b></td>
-<td align="right">111</td>
+<td align="right"><b>2,373</b></td>
+<td align="right">113</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nillerusr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nillerusr/source-engine"><b>nillerusr/source-engine</b></a><br><sub>Modified source engine (2017) developed by valve and leaked in 2020. Not for commercial purporses</sub></td>
-<td align="right"><b>2,355</b></td>
-<td align="right">461</td>
+<td align="right"><b>2,356</b></td>
+<td align="right">462</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/staniel359.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staniel359/muffon"><b>staniel359/muffon</b></a><br><sub>Advanced multi-source music streaming + discovery client for desktop. Free, clean, no login, no ads.</sub></td>
-<td align="right"><b>2,280</b></td>
+<td align="right"><b>2,281</b></td>
 <td align="right">88</td>
 <td>Vue</td>
 </tr>

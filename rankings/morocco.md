@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/wassim249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template"><b>wassim249/fastapi-langgraph-agent-production-ready-template</b></a><br><sub>A production-ready FastAPI template for building AI agent applications with LangGraph integration. This template provid…</sub></td>
-<td align="right"><b>2,777</b></td>
-<td align="right">656</td>
+<td align="right"><b>2,779</b></td>
+<td align="right">655</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/yassinebenaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassinebenaid/bunster"><b>yassinebenaid/bunster</b></a><br><sub>Compile shell scripts to static binaries.</sub></td>
-<td align="right"><b>2,679</b></td>
+<td align="right"><b>2,678</b></td>
 <td align="right">71</td>
 <td>Go</td>
 </tr>

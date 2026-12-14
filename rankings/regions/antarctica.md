@@ -29,10 +29,10 @@
 | 4 | <img src="https://github.com/rustformers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustformers/llm"><b>rustformers/llm</b></a> <sub>archived</sub> | <b>6,140</b> | Rust | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 5 | <img src="https://github.com/FxEmbed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxEmbed/FxEmbed"><b>FxEmbed/FxEmbed</b></a> | <b>6,128</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 6 | <img src="https://github.com/lingdojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lingdojo/kana-dojo"><b>lingdojo/kana-dojo</b></a> | <b>3,990</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
-| 7 | <img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/octopus"><b>bestruirui/octopus</b></a> | <b>2,766</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
-| 8 | <img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bluefin"><b>ublue-os/bluefin</b></a> | <b>2,659</b> | Shell | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 7 | <img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/octopus"><b>bestruirui/octopus</b></a> | <b>2,767</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 8 | <img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bluefin"><b>ublue-os/bluefin</b></a> | <b>2,660</b> | Shell | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 9 | <img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Configurations"><b>MarlinFirmware/Configurations</b></a> | <b>2,295</b> | C | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
-| 10 | <img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/BestSub"><b>bestruirui/BestSub</b></a> | <b>2,142</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 10 | <img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/BestSub"><b>bestruirui/BestSub</b></a> | <b>2,145</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 
 ### 👥 Top developers in Antarctica
 
@@ -47,7 +47,7 @@
 | 7 | <img src="https://avatars.githubusercontent.com/u/15388928?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/DenzelPenzel"><b>DenzelPenzel</b></a> <sub>&#64;DenzelPenzel</sub> | <b>176</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/4181752?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ifarbod"><b>iFarbod</b></a> <sub>&#64;ifarbod</sub> | <b>134</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/89796393?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/bestruirui"><b>BESTRUI</b></a> <sub>&#64;bestruirui</sub> | <b>128</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/68179735?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/KrLite"><b>KrLite</b></a> <sub>&#64;KrLite</sub> | <b>124</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/68179735?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/KrLite"><b>KrLite</b></a> <sub>&#64;KrLite</sub> | <b>123</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 
 ### 🔥 Top contributors in Antarctica
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟡 849</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
+| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FJ.json">JSON</a>
 
 </div>
 
@@ -179,19 +179,19 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/lb290"><img src="https://avatars.githubusercontent.com/u/17759805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lb290"><b>libing</b></a><br><sub>&#64;lb290 · 3 followers</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">79</td>
-<td align="right">1</td>
+<td><a href="https://github.com/vikichand"><img src="https://avatars.githubusercontent.com/u/51986613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikichand"><b>Vikash Chand</b></a><br><sub>&#64;vikichand · 518 followers</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">73</td>
+<td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/vikichand"><img src="https://avatars.githubusercontent.com/u/51986613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikichand"><b>Vikash Chand</b></a><br><sub>&#64;vikichand · 518 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">68</td>
-<td align="right">18</td>
+<td><a href="https://github.com/lb290"><img src="https://avatars.githubusercontent.com/u/17759805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lb290"><b>libing</b></a><br><sub>&#64;lb290 · 3 followers</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">79</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -289,7 +289,7 @@
 <td align="right">30</td>
 <td><a href="https://github.com/crazybanboo"><img src="https://avatars.githubusercontent.com/u/33320137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crazybanboo"><b>Ethan</b></a><br><sub>&#64;crazybanboo · 5 followers</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">40</td>
+<td align="right">39</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -557,6 +557,15 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/Thek28"><img src="https://avatars.githubusercontent.com/u/116284027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thek28"><b>Thek28</b></a><br><sub>&#64;Thek28 · 0 followers</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/csc792463339"><img src="https://avatars.githubusercontent.com/u/14361365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csc792463339"><b>csc</b></a><br><sub>&#64;csc792463339 · 1 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
@@ -565,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/liliagrisina"><img src="https://avatars.githubusercontent.com/u/129134174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liliagrisina"><b>Lilias</b></a><br><sub>&#64;liliagrisina · 0 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
@@ -574,19 +583,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/2602lim"><img src="https://avatars.githubusercontent.com/u/29473037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2602lim"><b>lvhongjie</b></a><br><sub>&#64;2602lim · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/Thek28"><img src="https://avatars.githubusercontent.com/u/116284027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thek28"><b>Thek28</b></a><br><sub>&#64;Thek28 · 0 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -968,7 +968,7 @@
 | 5 | [Boxser567](https://github.com/Boxser567) <sub>&#64;Boxser567</sub> | **31** | #34 |
 | 6 | [phpoh](https://github.com/phpoh) <sub>&#64;phpoh</sub> | **25** | #14 |
 | 7 | [anlostyle](https://github.com/anlostyle) <sub>&#64;anlostyle</sub> | **20** | #22 |
-| 8 | [Vikash Chand](https://github.com/vikichand) <sub>&#64;vikichand</sub> | **18** | #19 |
+| 8 | [Vikash Chand](https://github.com/vikichand) <sub>&#64;vikichand</sub> | **19** | #18 |
 | 9 | [Awei](https://github.com/Awei2020) <sub>&#64;Awei2020</sub> | **18** | #49 |
 | 10 | [Aryan Singh](https://github.com/aryann-7) <sub>&#64;aryann-7</sub> | **17** | #5 |
 
@@ -1007,7 +1007,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 177 of 849 discovered developers (672 awaiting measurement).
+- **Measured:** 177 of 1,079 discovered developers (902 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 32 in round 1.

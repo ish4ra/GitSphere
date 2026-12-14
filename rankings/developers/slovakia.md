@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/PetoLau"><img src="https://avatars.githubusercontent.com/u/8727028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PetoLau"><b>Peter Laurinec</b></a><br><sub>&#64;PetoLau</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">14</td>
 <td><sub>Bratislava</sub></td>
 </tr>
@@ -451,24 +451,24 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/MartinBucko"><img src="https://avatars.githubusercontent.com/u/1089302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MartinBucko"><b>Martin Bučko</b></a><br><sub>&#64;MartinBucko</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">46</td>
-<td><sub>Slovakia, Košice</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/michalkvasnicak"><img src="https://avatars.githubusercontent.com/u/174716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michalkvasnicak"><b>Michal Kvasničák</b></a><br><sub>&#64;michalkvasnicak</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">43</td>
 <td><sub>Trnava, Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/ostrolucky"><img src="https://avatars.githubusercontent.com/u/496233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ostrolucky"><b>Gabriel Ostrolucký</b></a><br><sub>&#64;ostrolucky</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">69</td>
 <td><sub>Brezno, Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/MartinBucko"><img src="https://avatars.githubusercontent.com/u/1089302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MartinBucko"><b>Martin Bučko</b></a><br><sub>&#64;MartinBucko</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">46</td>
+<td><sub>Slovakia, Košice</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1670,7 +1670,7 @@
 | Košice | 26 | ▊ | #4 <a href="https://github.com/ResoDev">&#64;ResoDev</a> |
 | Kosice | 20 | ▋ | #22 <a href="https://github.com/mareksuscak">&#64;mareksuscak</a> |
 | Žilina | 9 | ▎ | #150 <a href="https://github.com/satano">&#64;satano</a> |
-| Trnava | 8 | ▎ | #63 <a href="https://github.com/michalkvasnicak">&#64;michalkvasnicak</a> |
+| Trnava | 8 | ▎ | #62 <a href="https://github.com/michalkvasnicak">&#64;michalkvasnicak</a> |
 | Zilina | 7 | ▎ | #264 <a href="https://github.com/martinadamek">&#64;martinadamek</a> |
 | Nitra | 6 | ▏ | #388 <a href="https://github.com/Gmod4phun">&#64;Gmod4phun</a> |
 | Trenčín | 4 | ▏ | #12 <a href="https://github.com/lalinsky">&#64;lalinsky</a> |

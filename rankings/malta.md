@@ -33,14 +33,14 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/mbj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbj/mutant"><b>mbj/mutant</b></a><br><sub>Mutation testing for Ruby. AI writes your code. AI writes your tests. But who tests the tests?</sub></td>
 <td align="right"><b>2,219</b></td>
-<td align="right">163</td>
+<td align="right">162</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/xiaocong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiaocong/uiautomator"><b>xiaocong/uiautomator</b></a><br><sub>Python wrapper of Android uiautomator test tool.</sub></td>
 <td align="right"><b>2,096</b></td>
-<td align="right">626</td>
+<td align="right">625</td>
 <td>Python</td>
 </tr>
 <tr>

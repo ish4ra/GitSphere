@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/DillerOFire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DillerOFire/android_device_lenovo_peridotl"><b>DillerOFire/android&#95;device&#95;lenovo&#95;peridotl</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Makefile</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/gaga-rgb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gaga-rgb/Cheap-ai-api"><b>gaga-rgb/Cheap-ai-api</b></a><br><sub>Apizio — a cheap OpenRouter alternative and OpenAI-compatible AI API gateway. 60 models (GPT, Gemini, Qwen, GLM, DeepSe…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/git-hub-yandexlyceum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-hub-yandexlyceum/Emailer"><b>git-hub-yandexlyceum/Emailer</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Hyyped.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hyyped/toolscript"><b>Hyyped/toolscript</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/k4ali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4ali/CheetoNotify"><b>k4ali/CheetoNotify</b></a><br><sub>FiveM notifications using Vue</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Vue</td>
 </tr>
 </tbody>
 </table>
@@ -755,7 +755,7 @@
 | Perl | 1 | ▎ | 3 | #73 <a href="https://github.com/mche/Mojolicious-Plugin-RoutesAuthDBI">mche/Mojolicious-Plugin-RoutesAuthDBI</a> |
 | Batchfile | 1 | ▎ | 2 | #80 <a href="https://github.com/Duzopy/Phoenix---July-2008-Client-Server-Unpack">Duzopy/Phoenix---July-2008-Client-Serve…</a> |
 | Game Maker Language | 1 | ▎ | 2 | #88 <a href="https://github.com/aMiscreant/Idle-Bliss">aMiscreant/Idle-Bliss</a> |
-| Vue | 1 | ▎ | 2 | #100 <a href="https://github.com/k4ali/CheetoNotify">k4ali/CheetoNotify</a> |
+| Makefile | 1 | ▎ | 2 | #97 <a href="https://github.com/DillerOFire/android_device_lenovo_peridotl">DillerOFire/android&#95;device&#95;lenovo&#95;perid…</a> |
 
 </details>
 
@@ -765,7 +765,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 129 multi-repository owners are queued for expansion.
+- 116 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

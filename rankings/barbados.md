@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/damanimccaskie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damanimccaskie/translator-website"><b>damanimccaskie/translator-website</b></a><br><sub>Welcome to Translator, your premier destination for language translation! Unlock the power of communication with our ex…</sub></td>
+<td><img src="https://github.com/damanimccaskie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damanimccaskie/JSDiscordBot"><b>damanimccaskie/JSDiscordBot</b></a><br><sub>Discord Bot built with JavaScript by the S-Race team!</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/Discovery-Code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Discovery-Code/Big-Farma"><b>Discovery-Code/Big-Farma</b></a><br><sub>Farmers Market Place</sub></td>
+<td><img src="https://github.com/damanimccaskie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damanimccaskie/react-website-1"><b>damanimccaskie/react-website-1</b></a><br><sub>Website built with React.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/damanimccaskie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damanimccaskie/translator-website"><b>damanimccaskie/translator-website</b></a><br><sub>Welcome to Translator, your premier destination for language translation! Unlock the power of communication with our ex…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/Discovery-Code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Discovery-Code/Big-Farma"><b>Discovery-Code/Big-Farma</b></a><br><sub>Farmers Market Place</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/Drew246.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Drew246/Portfolio-setup-and-mobile-first"><b>Drew246/Portfolio-setup-and-mobile-first</b></a><br><sub>Portfolio project</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/fibini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fibini/Hello-rails-react"><b>fibini/Hello-rails-react</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/fibini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fibini/ruby-hangman"><b>fibini/ruby-hangman</b></a><br><sub>Hangman game built using ruby and ruby2d</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/fibini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fibini/space-style-portfolio"><b>fibini/space-style-portfolio</b></a><br><sub>Simple space themed portfolio</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/hammertoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hammertoe/AIPromptingWorkshop"><b>hammertoe/AIPromptingWorkshop</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Mermaid</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/hammertoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hammertoe/arbitrum-stylus-ml"><b>hammertoe/arbitrum-stylus-ml</b></a><br><sub>A repo of examples of doing on-chain machine learning inference (prediction / classification) in Arbitrum Stylus</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/hammertoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hammertoe/hackathon-checker-arbitrum"><b>hammertoe/hackathon-checker-arbitrum</b></a><br><sub>A quick and dirty script to check a repo in an Arbitrum hackathon project</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/hammertoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hammertoe/OpenSourceBatteryMonitor"><b>hammertoe/OpenSourceBatteryMonitor</b></a><br><sub>An Open Source Battery Monitor built on Arduino</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Arduino</td>
 </tr>
 </tbody>
 </table>
@@ -728,32 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by JavaScript (21 repositories)</summary>
+<summary><b>22 languages</b> — led by JavaScript (23 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 21 | ████████ | 401 | #3 <a href="https://github.com/adevbuildingstuff/ethereum-solidity-course-updated-code">adevbuildingstuff/ethereum-solidity-cou…</a> |
-| No language detected | 12 | ████▋ | 211 | #4 <a href="https://github.com/lukehefson/ex-githubber-companies">lukehefson/ex-githubber-companies</a> |
-| TypeScript | 12 | ████▋ | 185 | #5 <a href="https://github.com/iRoachie/react-native-material-tabs">iRoachie/react-native-material-tabs</a> |
-| Java | 10 | ███▊ | 2.0k | #1 <a href="https://github.com/kaku2015/ColorfulNews">kaku2015/ColorfulNews</a> |
-| Python | 8 | ███ | 100 | #11 <a href="https://github.com/hammertoe/crypto_balancer">hammertoe/crypto&#95;balancer</a> |
-| HTML | 7 | ██▋ | 95 | #8 <a href="https://github.com/kaku2015/PrivacySafeDocs">kaku2015/PrivacySafeDocs</a> |
-| PHP | 4 | █▌ | 33 | #19 <a href="https://github.com/daley-mottley/customer-support-bot">daley-mottley/customer-support-bot</a> |
-| CSS | 3 | █▏ | 16 | #37 <a href="https://github.com/diondree/node-express-handlebars-starter">diondree/node-express-handlebars-starter</a> |
-| Ruby | 3 | █▏ | 7 | #66 <a href="https://github.com/shaquillehinds/ffmpeg">shaquillehinds/ffmpeg</a> |
+| JavaScript | 23 | ████████ | 405 | #3 <a href="https://github.com/adevbuildingstuff/ethereum-solidity-course-updated-code">adevbuildingstuff/ethereum-solidity-cou…</a> |
+| No language detected | 12 | ████▏ | 211 | #4 <a href="https://github.com/lukehefson/ex-githubber-companies">lukehefson/ex-githubber-companies</a> |
+| TypeScript | 12 | ████▏ | 185 | #5 <a href="https://github.com/iRoachie/react-native-material-tabs">iRoachie/react-native-material-tabs</a> |
+| Java | 10 | ███▌ | 2.0k | #1 <a href="https://github.com/kaku2015/ColorfulNews">kaku2015/ColorfulNews</a> |
+| Python | 8 | ██▊ | 100 | #11 <a href="https://github.com/hammertoe/crypto_balancer">hammertoe/crypto&#95;balancer</a> |
+| HTML | 7 | ██▍ | 95 | #8 <a href="https://github.com/kaku2015/PrivacySafeDocs">kaku2015/PrivacySafeDocs</a> |
+| PHP | 4 | █▍ | 33 | #19 <a href="https://github.com/daley-mottley/customer-support-bot">daley-mottley/customer-support-bot</a> |
+| CSS | 3 | █ | 16 | #37 <a href="https://github.com/diondree/node-express-handlebars-starter">diondree/node-express-handlebars-starter</a> |
+| Ruby | 3 | █ | 7 | #66 <a href="https://github.com/shaquillehinds/ffmpeg">shaquillehinds/ffmpeg</a> |
 | SCSS | 2 | ▊ | 48 | #13 <a href="https://github.com/daley-mottley/portfolio">daley-mottley/portfolio</a> |
 | C# | 2 | ▊ | 22 | #17 <a href="https://github.com/kaku2015/OnePassWindows">kaku2015/OnePassWindows</a> |
 | Rust | 2 | ▊ | 11 | #30 <a href="https://github.com/hammertoe/ArbitrumOnchainAgent">hammertoe/ArbitrumOnchainAgent</a> |
 | Solidity | 2 | ▊ | 9 | #50 <a href="https://github.com/hammertoe/fevm-replication-certificate">hammertoe/fevm-replication-certificate</a> |
-| Shell | 2 | ▊ | 8 | #42 <a href="https://github.com/paulmiu/dotfiles">paulmiu/dotfiles</a> |
 | Jupyter Notebook | 2 | ▊ | 7 | #56 <a href="https://github.com/daley-mottley/tro-assistant">daley-mottley/tro-assistant</a> |
 | C | 1 | ▍ | 29 | #12 <a href="https://github.com/minexmr2/minexmr2">minexmr2/minexmr2</a> |
 | Haskell | 1 | ▍ | 6 | #45 <a href="https://github.com/intricate/paseto-haskell">intricate/paseto-haskell</a> |
+| Shell | 1 | ▍ | 6 | #42 <a href="https://github.com/paulmiu/dotfiles">paulmiu/dotfiles</a> |
 | TeX | 1 | ▍ | 4 | #64 <a href="https://github.com/sramharack/ScaledRelativeGraphs.jl">sramharack/ScaledRelativeGraphs.jl</a> |
 | Stata | 1 | ▍ | 3 | #74 <a href="https://github.com/kernrocke/Caribbean-Cancer-Mortality">kernrocke/Caribbean-Cancer-Mortality</a> |
 | Visual Basic | 1 | ▍ | 3 | #72 <a href="https://github.com/kaku2015/OnePassPC">kaku2015/OnePassPC</a> |
-| Arduino | 1 | ▍ | 2 | #100 <a href="https://github.com/hammertoe/OpenSourceBatteryMonitor">hammertoe/OpenSourceBatteryMonitor</a> |
-| Mermaid | 1 | ▍ | 2 | #97 <a href="https://github.com/hammertoe/AIPromptingWorkshop">hammertoe/AIPromptingWorkshop</a> |
+| Mermaid | 1 | ▍ | 2 | #99 <a href="https://github.com/hammertoe/AIPromptingWorkshop">hammertoe/AIPromptingWorkshop</a> |
 | Vue | 1 | ▍ | 2 | #88 <a href="https://github.com/daley-mottley/ai-voice-assistant">daley-mottley/ai-voice-assistant</a> |
 
 </details>
@@ -764,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 127 multi-repository owners are queued for expansion.
+- 117 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

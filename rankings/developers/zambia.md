@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><a href="https://github.com/Isaac-Zimba-J"><img src="https://avatars.githubusercontent.com/u/74758329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Isaac-Zimba-J"><b>Isaac J Zimba</b></a><br><sub>&#64;Isaac-Zimba-J</sub></td>
 <td align="right"><b>62</b></td>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><sub>Lusaka Zambia</sub></td>
 </tr>
 <tr>

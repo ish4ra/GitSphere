@@ -655,14 +655,14 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/mukhammadrizooff"><img src="https://avatars.githubusercontent.com/u/63915024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mukhammadrizooff"><b>Muhammad Rizo</b></a><br><sub>&#64;mukhammadrizooff</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>125</b></td>
 <td align="right">71</td>
 <td><sub>Andijon, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/ramziddinolimov"><img src="https://avatars.githubusercontent.com/u/77951829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramziddinolimov"><b>Ramziddin Olimov</b></a><br><sub>&#64;ramziddinolimov</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>125</b></td>
 <td align="right">67</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>

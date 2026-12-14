@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/thebestofAKB"><img src="https://avatars.githubusercontent.com/u/37492673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thebestofAKB"><b>Abdoul Karim Baldé</b></a><br><sub>&#64;thebestofAKB</sub></td>
-<td align="right"><b>24</b></td>
+<td align="right"><b>23</b></td>
 <td align="right">27</td>
 <td><sub>Conakry, Guinea</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/mamadou6c"><img src="https://avatars.githubusercontent.com/u/154639855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamadou6c"><b>Mamadou</b></a><br><sub>&#64;mamadou6c</sub></td>
-<td align="right"><b>17</b></td>
+<td align="right"><b>16</b></td>
 <td align="right">19</td>
 <td><sub>Guinea</sub></td>
 </tr>
@@ -1070,7 +1070,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 401 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 2 of 76 in round 2.
+- **Location discovery:** term 5 of 76 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LC.json">JSON</a>
 
 </div>
 
@@ -323,15 +323,6 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/Uncreeperble"><img src="https://avatars.githubusercontent.com/u/77305451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uncreeperble"><b>Benjamin Evans</b></a><br><sub>&#64;Uncreeperble · 2 followers</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">8</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/granges0storage"><img src="https://avatars.githubusercontent.com/u/151681115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/granges0storage"><b>Lidia St</b></a><br><sub>&#64;granges0storage · 6 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">7</td>
@@ -340,7 +331,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/KirbyXL"><img src="https://avatars.githubusercontent.com/u/130069148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KirbyXL"><b>Kennedy</b></a><br><sub>&#64;KirbyXL · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">9</td>
@@ -349,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/akremm05"><img src="https://avatars.githubusercontent.com/u/75052848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akremm05"><b>Akremm.code</b></a><br><sub>&#64;akremm05 · 0 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">8</td>
@@ -358,11 +349,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/TirtaAkdiTomaMesoyaHulu"><img src="https://avatars.githubusercontent.com/u/223584510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TirtaAkdiTomaMesoyaHulu"><b>Tirta Akdi Toma Mesoya Hulu</b></a><br><sub>&#64;TirtaAkdiTomaMesoyaHulu · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/Uncreeperble"><img src="https://avatars.githubusercontent.com/u/77305451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uncreeperble"><b>Benjamin Evans</b></a><br><sub>&#64;Uncreeperble · 2 followers</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">6</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -636,7 +636,7 @@
 | 6 | [Calixte](https://github.com/Calixte-Williams) <sub>&#64;Calixte-Williams</sub> | **8** | #17 |
 | 7 | [wilsonwolf](https://github.com/wilsonwolf) <sub>&#64;wilsonwolf</sub> | **5** | #6 |
 | 8 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **4** | #16 |
-| 9 | [Lidia St](https://github.com/granges0storage) <sub>&#64;granges0storage</sub> | **2** | #35 |
+| 9 | [Lidia St](https://github.com/granges0storage) <sub>&#64;granges0storage</sub> | **2** | #34 |
 | 10 | [H](https://github.com/n0dal) <sub>&#64;n0dal</sub> | **1** | #8 |
 
 </details>
@@ -663,7 +663,7 @@
 | 🥉 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **26** | #10 |
 | 4 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **8** | #16 |
 | 5 | [H](https://github.com/n0dal) <sub>&#64;n0dal</sub> | **2** | #8 |
-| 6 | [Lidia St](https://github.com/granges0storage) <sub>&#64;granges0storage</sub> | **2** | #35 |
+| 6 | [Lidia St](https://github.com/granges0storage) <sub>&#64;granges0storage</sub> | **2** | #34 |
 | 7 | [jarnickae](https://github.com/jarnickae) <sub>&#64;jarnickae</sub> | **1** | #46 |
 | 8 | [Joshua Hartmann](https://github.com/uqjohart) <sub>&#64;uqjohart</sub> | **1** | #66 |
 
