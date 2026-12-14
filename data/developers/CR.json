@@ -444,7 +444,7 @@
   {"rank":435,"id":"MDQ6VXNlcjI4NDg0NzQ=","login":"puravidaapps","name":"Taifun","url":"https://github.com/puravidaapps","avatarUrl":"https://avatars.githubusercontent.com/u/2848474?s=80&v=4","followers":15,"publicRepos":3,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":436,"id":"MDQ6VXNlcjM5NTk2MTAx","login":"ItsRicmor","name":"Ricardo Morataya","url":"https://github.com/ItsRicmor","avatarUrl":"https://avatars.githubusercontent.com/u/39596101?s=80&v=4","followers":15,"publicRepos":2,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":437,"id":"MDQ6VXNlcjEyMzgzNTY=","login":"thefotolander","name":"Jonathan Acosta","url":"https://github.com/thefotolander","avatarUrl":"https://avatars.githubusercontent.com/u/1238356?s=80&v=4","followers":15,"publicRepos":1,"location":"San José, Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
-  {"rank":438,"id":"U_kgDOC3JZGQ","login":"developerjeremylive","name":"Jeremy Live","url":"https://github.com/developerjeremylive","avatarUrl":"https://avatars.githubusercontent.com/u/192043289?s=80&v=4","followers":14,"publicRepos":929,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":438,"id":"U_kgDOC3JZGQ","login":"developerjeremylive","name":"Jeremy Live","url":"https://github.com/developerjeremylive","avatarUrl":"https://avatars.githubusercontent.com/u/192043289?s=80&v=4","followers":14,"publicRepos":941,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":439,"id":"MDQ6VXNlcjcwMDQ5MjUz","login":"TheRadDani","name":"Luis Daniel Ferreto Chavarría","url":"https://github.com/TheRadDani","avatarUrl":"https://avatars.githubusercontent.com/u/70049253?s=80&v=4","followers":14,"publicRepos":133,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":440,"id":"MDQ6VXNlcjM5OTE5MTc5","login":"jurgen1c","name":"Jurgen Clausen","url":"https://github.com/jurgen1c","avatarUrl":"https://avatars.githubusercontent.com/u/39919179?s=80&v=4","followers":14,"publicRepos":68,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":441,"id":"MDQ6VXNlcjU2MTc2NjY=","login":"geekjimbo","name":"Jimmy Figueroa","url":"https://github.com/geekjimbo","avatarUrl":"https://avatars.githubusercontent.com/u/5617666?s=80&v=4","followers":14,"publicRepos":64,"location":"san jose, costa rica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjc0OTI4MTA=","login":"handmilkingsoftware","name":"Andres Murillo","url":"https://github.com/handmilkingsoftware","avatarUrl":"https://avatars.githubusercontent.com/u/7492810?s=80&v=4","followers":8,"publicRepos":0,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjI1ODczNTI3","login":"jimenezk","name":"Kevin Jimenez","url":"https://github.com/jimenezk","avatarUrl":"https://avatars.githubusercontent.com/u/25873527?s=80&v=4","followers":8,"publicRepos":0,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "d015e222ac329097",
-"updatedAt": "2026-12-14T17:35:01.251Z",
+"contentHash": "ed9a4bd52b0e474f",
+"updatedAt": "2026-12-14T18:18:13.387Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T17:35:01.251Z"
+"generatedAt": "2026-12-14T18:18:13.387Z"
 }

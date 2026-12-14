@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -494,15 +494,15 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/go-dork"><b>dwisiswant0/go-dork</b></a><br><sub>The fastest dork scanner written in Go.</sub></td>
-<td align="right"><b>1,313</b></td>
+<td align="right"><b>1,311</b></td>
 <td align="right">140</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/gigahidjrikaaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gigahidjrikaaa/Engineering-Books"><b>gigahidjrikaaa/Engineering-Books</b></a><br><sub>Softcopy of Engineering Books. If you want a book{s} to be taken down, please contact me.</sub></td>
-<td align="right"><b>1,287</b></td>
-<td align="right">323</td>
+<td align="right"><b>1,289</b></td>
+<td align="right">324</td>
 <td>—</td>
 </tr>
 <tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/warifp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warifp/FacebookToolkit"><b>warifp/FacebookToolkit</b></a><br><sub>a tool to get Facebook data, and some Facebook bots, and extra tools found on Facebook Toolkit ++.</sub></td>
-<td align="right"><b>1,262</b></td>
+<td align="right"><b>1,263</b></td>
 <td align="right">349</td>
 <td>PHP</td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/ardha27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardha27/AI-Song-Cover-RVC"><b>ardha27/AI-Song-Cover-RVC</b></a><br><sub>All-in-one RVC song cover toolkit for Google Colab: pull audio from YouTube, separate vocals, train a model, and run in…</sub></td>
-<td align="right"><b>1,250</b></td>
+<td align="right"><b>1,251</b></td>
 <td align="right">164</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -578,8 +578,8 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/Mafifrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mafifrizi/ARES"><b>Mafifrizi/ARES</b></a><br><sub>ARES - authorized red-team engagement automation with dashboard, campaign scope, module orchestration, OPSEC controls,…</sub></td>
-<td align="right"><b>1,171</b></td>
-<td align="right">266</td>
+<td align="right"><b>1,173</b></td>
+<td align="right">267</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/jipraks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jipraks/yt-short-clipper"><b>jipraks/yt-short-clipper</b></a><br><sub>Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-track…</sub></td>
-<td align="right"><b>1,133</b></td>
+<td align="right"><b>1,135</b></td>
 <td align="right">319</td>
 <td>TypeScript</td>
 </tr>

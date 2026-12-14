@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 168</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -277,23 +277,23 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/pear"><b>mit-han-lab/pear</b></a><br><sub>Training Reasoning Models in Simulation to Natively Use Real Robots</sub></td>
-<td align="right"><b>1,341</b></td>
+<td align="right"><b>1,362</b></td>
 <td align="right">81</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/amElnagdy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amElnagdy/guard-skills"><b>amElnagdy/guard-skills</b></a><br><sub>Guard skills for coding agents, quality gates that catch AI-generated failure modes in code, tests, and docs</sub></td>
+<td align="right"><b>1,343</b></td>
+<td align="right">143</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/MomenSherif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MomenSherif/react-oauth"><b>MomenSherif/react-oauth</b></a><br><sub>Google OAuth2 using the new Google Identity Services SDK for React 🚀</sub></td>
 <td align="right"><b>1,340</b></td>
 <td align="right">158</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/amElnagdy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amElnagdy/guard-skills"><b>amElnagdy/guard-skills</b></a><br><sub>Guard skills for coding agents, quality gates that catch AI-generated failure modes in code, tests, and docs</sub></td>
-<td align="right"><b>1,340</b></td>
-<td align="right">143</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">40</td>

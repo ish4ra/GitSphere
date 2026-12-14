@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/faroe-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 133</sub></a> | <a href="./contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 55</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/faroe-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 133</sub></a> | <a href="./contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 56</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,122 +605,122 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/hermanwjacobsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hermanwjacobsen/hfortix"><b>hermanwjacobsen/hfortix</b></a><br><sub>Python client library for Fortinet FortiOS REST API automation</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td>Makefile</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/hermanwjacobsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hermanwjacobsen/hfortix-fortios"><b>hermanwjacobsen/hfortix-fortios</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/olavurmortensen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olavurmortensen/word_movers_distance"><b>olavurmortensen/word&#95;movers&#95;distance</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Theoistic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Theoistic/Solidb"><b>Theoistic/Solidb</b></a><br><sub>Solidb is a Dynamic .NET micro ORM with change tracking observable objects.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/tokni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tokni/REEEMgame-local"><b>tokni/REEEMgame-local</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/barbaroo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barbaroo/genome_topology"><b>barbaroo/genome&#95;topology</b></a><br><sub>Topological analysis of genome folds based on Circuit Topology and Network Topology</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/barbaroo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barbaroo/Intro_to_AI_2025"><b>barbaroo/Intro&#95;to&#95;AI&#95;2025</b></a><br><sub>Material for the course &#39;Intro to AI&#39;, Master level course at the University of the Faroe Islands</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/flowcore-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowcore-io/data-pump"><b>flowcore-io/data-pump</b></a><br><sub>Data Pump Client</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/hagstovan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hagstovan/sdg-data"><b>hagstovan/sdg-data</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/hagstovan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hagstovan/sdg-site"><b>hagstovan/sdg-site</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/HaraldKal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HaraldKal/hx_stomp_midi_footswitch"><b>HaraldKal/hx&#95;stomp&#95;midi&#95;footswitch</b></a><br><sub>A DIY Midi footswitch pedal for the Line 6 HX Stomp</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/jbiskur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbiskur/fv-react-engine"><b>jbiskur/fv-react-engine</b></a><br><sub>Software Engineering Degree React Game Engine Boilerplate</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Marimuda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marimuda/maritime-trajectory-prediction"><b>Marimuda/maritime-trajectory-prediction</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/MaterBater.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaterBater/Azyre-Lite"><b>MaterBater/Azyre-Lite</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Smilex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smilex/hyd_engine"><b>Smilex/hyd&#95;engine</b></a><br><sub>The hyd engine</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/suuunly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suuunly/react-sheep-engine-2"><b>suuunly/react-sheep-engine-2</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/techcare-fo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techcare-fo/google-drive-copy-files"><b>techcare-fo/google-drive-copy-files</b></a><br><sub>Script to copy large amounts of files in google drive, can be used to backup/copy from one account to another</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Teldarheimur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Teldarheimur/zig-telda"><b>Teldarheimur/zig-telda</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>Zig</td>
 </tr>
 </tbody>
 </table>
@@ -755,8 +755,8 @@
 | Kotlin | 1 | ▌ | 2 | #72 <a href="https://github.com/leveldowngames/app">leveldowngames/app</a> |
 | PHP | 1 | ▌ | 2 | #53 <a href="https://github.com/hagstovan/drupal-px-web-graph-highcharts">hagstovan/drupal-px-web-graph-highcharts</a> |
 | Swift | 1 | ▌ | 2 | #55 <a href="https://github.com/Smilex/swift_odin">Smilex/swift&#95;odin</a> |
-| C++ | 1 | ▌ | 1 | #93 <a href="https://github.com/HaraldKal/hx_stomp_midi_footswitch">HaraldKal/hx&#95;stomp&#95;midi&#95;footswitch</a> |
-| Zig | 1 | ▌ | 1 | #100 <a href="https://github.com/Teldarheimur/zig-telda">Teldarheimur/zig-telda</a> |
+| C++ | 1 | ▌ | 1 | #94 <a href="https://github.com/HaraldKal/hx_stomp_midi_footswitch">HaraldKal/hx&#95;stomp&#95;midi&#95;footswitch</a> |
+| Makefile | 1 | ▌ | 1 | #84 <a href="https://github.com/hermanwjacobsen/hfortix">hermanwjacobsen/hfortix</a> |
 
 </details>
 
@@ -766,7 +766,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 82 multi-repository owners are queued for expansion.
+- 69 multi-repository owners are queued for expansion.
 - **Location discovery:** term 35 of 50 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

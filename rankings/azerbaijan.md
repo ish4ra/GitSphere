@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/mearashadowfax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mearashadowfax/ScrewFast"><b>mearashadowfax/ScrewFast</b></a><br><sub>Open-source Astro website template with sleek, customizable TailwindCSS components</sub></td>
-<td align="right"><b>1,455</b></td>
-<td align="right">394</td>
+<td align="right"><b>1,456</b></td>
+<td align="right">395</td>
 <td>Astro</td>
 </tr>
 <tr>

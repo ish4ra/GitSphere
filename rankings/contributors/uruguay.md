@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;52k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;52k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
 
 </div>
 
@@ -188,21 +188,21 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/ar"><img src="https://avatars.githubusercontent.com/u/100354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ar"><b>Alejandro Revilla</b></a><br><sub>&#64;ar · 112 followers</sub></td>
+<td align="right"><b>634</b></td>
+<td align="right">553</td>
+<td align="right">34</td>
+<td align="right">18</td>
+<td align="right">25</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/fedegonc"><img src="https://avatars.githubusercontent.com/u/97002761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fedegonc"><b>federico goncalvez</b></a><br><sub>&#64;fedegonc · 501 followers</sub></td>
 <td align="right"><b>624</b></td>
 <td align="right">608</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/ar"><img src="https://avatars.githubusercontent.com/u/100354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ar"><b>Alejandro Revilla</b></a><br><sub>&#64;ar · 112 followers</sub></td>
-<td align="right"><b>611</b></td>
-<td align="right">539</td>
-<td align="right">30</td>
-<td align="right">20</td>
-<td align="right">18</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -835,7 +835,7 @@
 | 7 | [Ionésio Junior](https://github.com/IonesioJunior) <sub>&#64;IonesioJunior</sub> | **47** | #10 |
 | 8 | [Agus Zubiaga](https://github.com/agu-z) <sub>&#64;agu-z</sub> | **35** | #28 |
 | 9 | [Franco Correa](https://github.com/francocorreasosa) <sub>&#64;francocorreasosa</sub> | **22** | #30 |
-| 10 | [Alejandro Revilla](https://github.com/ar) <sub>&#64;ar</sub> | **20** | #20 |
+| 10 | [Alejandro Revilla](https://github.com/ar) <sub>&#64;ar</sub> | **18** | #19 |
 
 </details>
 
@@ -853,7 +853,7 @@
 | 7 | [David Montero Crespo](https://github.com/davidmonterocrespo24) <sub>&#64;davidmonterocrespo24</sub> | **53** | #3 |
 | 8 | [Pablo Pazos Gutiérrez](https://github.com/ppazos) <sub>&#64;ppazos</sub> | **41** | #25 |
 | 9 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **30** | #11 |
-| 10 | [Alejandro Revilla](https://github.com/ar) <sub>&#64;ar</sub> | **18** | #20 |
+| 10 | [Alejandro Revilla](https://github.com/ar) <sub>&#64;ar</sub> | **25** | #19 |
 
 </details>
 

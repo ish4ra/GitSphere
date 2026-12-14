@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;240k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;240k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FI.json">JSON</a>
 
 </div>
 
@@ -467,21 +467,21 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/tkurki"><img src="https://avatars.githubusercontent.com/u/1049678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkurki"><b>Teppo Kurki</b></a><br><sub>&#64;tkurki · 100 followers</sub></td>
+<td align="right"><b>950</b></td>
+<td align="right">537</td>
+<td align="right">116</td>
+<td align="right">224</td>
+<td align="right">64</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/osdnk"><img src="https://avatars.githubusercontent.com/u/25709300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osdnk"><b>Michał Osadnik</b></a><br><sub>&#64;osdnk · 816 followers</sub></td>
 <td align="right"><b>949</b></td>
 <td align="right">652</td>
 <td align="right">241</td>
 <td align="right">27</td>
 <td align="right">15</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/tkurki"><img src="https://avatars.githubusercontent.com/u/1049678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkurki"><b>Teppo Kurki</b></a><br><sub>&#64;tkurki · 100 followers</sub></td>
-<td align="right"><b>949</b></td>
-<td align="right">539</td>
-<td align="right">119</td>
-<td align="right">218</td>
-<td align="right">64</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asabeneh"><b>Asabeneh</b></a><br><sub>&#64;Asabeneh · 22,652 followers</sub></td>
+<td><a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asabeneh"><b>Asabeneh</b></a><br><sub>&#64;Asabeneh · 22,653 followers</sub></td>
 <td align="right"><b>369</b></td>
 <td align="right">241</td>
 <td align="right">6</td>
@@ -952,7 +952,7 @@
 | 116 | [André Staltz](https://github.com/staltz) <sub>&#64;staltz</sub> | **192** | 137 | 46 | 2 | 0 |
 | 117 | [Rydmike](https://github.com/rydmike) <sub>&#64;rydmike</sub> | **188** | 170 | 5 | 0 | 5 |
 | 118 | [Javier Hernandez](https://github.com/wickathou) <sub>&#64;wickathou</sub> | **185** | 140 | 27 | 0 | 1 |
-| 119 | [Eralp Karaduman](https://github.com/eralpkaraduman) <sub>&#64;eralpkaraduman</sub> | **182** | 171 | 3 | 0 | 1 |
+| 119 | [Eralp Karaduman](https://github.com/eralpkaraduman) <sub>&#64;eralpkaraduman</sub> | **175** | 165 | 3 | 0 | 1 |
 | 120 | [Mikko Koski](https://github.com/rap1ds) <sub>&#64;rap1ds</sub> | **173** | 100 | 53 | 11 | 6 |
 | 121 | [Jami Kettunen](https://github.com/JamiKettunen) <sub>&#64;JamiKettunen</sub> | **169** | 79 | 53 | 5 | 5 |
 | 122 | [Else, Someone](https://github.com/SomeoneSerge) <sub>&#64;SomeoneSerge</sub> | **163** | 61 | 19 | 75 | 6 |
@@ -981,7 +981,7 @@
 | 145 | [Henri Nurmi](https://github.com/Henkru) <sub>&#64;Henkru</sub> | **64** | 58 | 2 | 0 | 0 |
 | 146 | [Fotis Papadogeorgopoulos](https://github.com/fpapado) <sub>&#64;fpapado</sub> | **59** | 38 | 10 | 2 | 3 |
 | 147 | [Daniel Landau](https://github.com/daniellandau) <sub>&#64;daniellandau</sub> | **59** | 33 | 3 | 21 | 1 |
-| 148 | [Daniel Schildt](https://github.com/d2s) <sub>&#64;d2s</sub> | **55** | 25 | 1 | 28 | 0 |
+| 148 | [Daniel Schildt](https://github.com/d2s) <sub>&#64;d2s</sub> | **56** | 25 | 1 | 29 | 0 |
 | 149 | [Sallar](https://github.com/sallar) <sub>&#64;sallar</sub> | **45** | 39 | 2 | 0 | 2 |
 | 150 | [Timo Salomäki (MSFT)](https://github.com/TimoSalomaki) <sub>&#64;TimoSalomaki</sub> | **41** | 38 | 0 | 0 | 1 |
 | 151 | [Ilmari Vacklin](https://github.com/wolverian) <sub>&#64;wolverian</sub> | **40** | 18 | 12 | 0 | 9 |
@@ -1071,7 +1071,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 177 of 1,521 discovered developers (1,344 awaiting measurement).
+- **Measured:** 178 of 1,521 discovered developers (1,343 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 176 in round 1.

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 66</sub> | <a href="./developers/cook-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 34</sub></a> | <a href="./contributors/cook-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 79</sub> | <a href="./developers/cook-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 34</sub></a> | <a href="./contributors/cook-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;58 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;59 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CK.json">JSON</a>
 
 </div>
 
@@ -157,328 +157,419 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/hilpert51566.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hilpert51566/HTMLAttributedString"><b>hilpert51566/HTMLAttributedString</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/hilpert51566.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hilpert51566/kohana-storage"><b>hilpert51566/kohana-storage</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/Pirate-Treasure-Haunts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pirate-Treasure-Haunts/tarot"><b>Pirate-Treasure-Haunts/tarot</b></a><br><sub>drawn from psychologists and philosophers etc., it&#39;s spookily useful</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/sunrise-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunrise-labs/cdad-consultant-skill"><b>sunrise-labs/cdad-consultant-skill</b></a><br><sub>Claude Code Skill: C-DAD (Contract-Driven AI Development) Consultant for Startup CEO/CTOs. Based on the C-DAD White Pap…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/System-of-Charety.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/System-of-Charety/hello-world"><b>System-of-Charety/hello-world</b></a><br><sub>turbo-umbrella</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
+<td><img src="https://github.com/tumunu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumunu/lotek"><b>tumunu/lotek</b></a><br><sub>LoTek combines fractal neural architectures with practical cybersecurity applications, providing next-generation networ…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/alchemada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alchemada/index.html-style.css-app.js"><b>alchemada/index.html-style.css-app.js</b></a><br><sub>index.html, style.css, app.js</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">27</td>
 <td><img src="https://github.com/anead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anead/KiaOrana"><b>anead/KiaOrana</b></a><br><sub>Kia Orana koe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">28</td>
 <td><img src="https://github.com/ano-tisam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ano-tisam/SmartQRLauncher"><b>ano-tisam/SmartQRLauncher</b></a><br><sub>A simple app to track where your scans are coming from</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">29</td>
 <td><img src="https://github.com/Bacon-Sausage-Spaghetti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bacon-Sausage-Spaghetti/My-Lovely-Girlfriend"><b>Bacon-Sausage-Spaghetti/My-Lovely-Girlfriend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">30</td>
 <td><img src="https://github.com/batmansmaster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/batmansmaster/IB-Mathematics-Helper-Textbook"><b>batmansmaster/IB-Mathematics-Helper-Textbook</b></a><br><sub>IBO Discord Mathematics Helper Textbook</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">31</td>
 <td><img src="https://github.com/btangatakino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/btangatakino/cse121b"><b>btangatakino/cse121b</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">32</td>
 <td><img src="https://github.com/cacamelio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cacamelio/cacamelio"><b>cacamelio/cacamelio</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">33</td>
 <td><img src="https://github.com/cacamelio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cacamelio/darkside-sdk"><b>cacamelio/darkside-sdk</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">34</td>
 <td><img src="https://github.com/cacamelio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cacamelio/fh-lua-api-csgo"><b>cacamelio/fh-lua-api-csgo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">35</td>
 <td><img src="https://github.com/cacamelio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cacamelio/gemini-model-finder"><b>cacamelio/gemini-model-finder</b></a><br><sub>Lists all the gemini models that you can use with your api key</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">36</td>
 <td><img src="https://github.com/cacamelio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cacamelio/legendware-v4-fixed"><b>cacamelio/legendware-v4-fixed</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">37</td>
 <td><img src="https://github.com/cacamelio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cacamelio/weave-resources"><b>cacamelio/weave-resources</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">38</td>
 <td><img src="https://github.com/ciiag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ciiag/ciiag.github.io"><b>ciiag/ciiag.github.io</b></a><br><sub>Website of the Cook Islands Internet Action Group — a Pacific voice in the global internet, since 2010.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">39</td>
 <td><img src="https://github.com/flatlystudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flatlystudio/KeyLeash"><b>flatlystudio/KeyLeash</b></a><br><sub>The consent screen Tempo doesn&#39;t have yet.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Freakybob-Team-Games.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Freakybob-Team-Games/.github"><b>Freakybob-Team-Games/.github</b></a><br><sub>reg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Freakybob-Team-Games.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Freakybob-Team-Games/discussions"><b>Freakybob-Team-Games/discussions</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Freakybob-Team-Games.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Freakybob-Team-Games/Dog-game"><b>Freakybob-Team-Games/Dog-game</b></a><br><sub>A dog where you make a picture of a stupid egg dog bigger or smaller</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Freakybob-Team-Games.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Freakybob-Team-Games/freakybob-obby"><b>Freakybob-Team-Games/freakybob-obby</b></a><br><sub>Freakybob Obby&#39;s .bop file, for use in Bopimo.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">44</td>
 <td><img src="https://github.com/Freakybob-Team-Games.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Freakybob-Team-Games/Shoe-Store"><b>Freakybob-Team-Games/Shoe-Store</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Freakybob-Team-Games.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Freakybob-Team-Games/UpE"><b>Freakybob-Team-Games/UpE</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Galaxy-Maps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galaxy-Maps/gm-new-infra-sim"><b>Galaxy-Maps/gm-new-infra-sim</b></a><br><sub>Galaxy Maps system-architecture simulator — build-ready implementation specs (foundations + 5 phases) and companion des…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><img src="https://github.com/irot03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/irot03/MyFirstPy"><b>irot03/MyFirstPy</b></a><br><sub>My first python REST api project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Jasielprogramador.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jasielprogramador/PRUEBA-WEB-PA-BORRAR"><b>Jasielprogramador/PRUEBA-WEB-PA-BORRAR</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><img src="https://github.com/KGaufAktien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KGaufAktien/WirLernenGit"><b>KGaufAktien/WirLernenGit</b></a><br><sub>Der beraubende Vortrag von den 1,5 Admins (nach Knowledge) möchte uns git näherbringen. Ob sie das schaffen?</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">50</td>
 <td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/ability-261"><b>kortizol2/ability-261</b></a><br><sub>Sister animal room.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">51</td>
 <td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/contrib-pool-1-778"><b>kortizol2/contrib-pool-1-778</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">52</td>
 <td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/contrib-pool-2-627"><b>kortizol2/contrib-pool-2-627</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">53</td>
 <td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/full-351"><b>kortizol2/full-351</b></a><br><sub>Conference police practice husband.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">54</td>
 <td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/kortizol2"><b>kortizol2/kortizol2</b></a><br><sub>Profile README</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">55</td>
 <td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/office-971"><b>kortizol2/office-971</b></a><br><sub>Else peace score compare treatment discussion artist.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">56</td>
 <td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/skin-227"><b>kortizol2/skin-227</b></a><br><sub>Natural significant owner activity.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/than-392"><b>kortizol2/than-392</b></a><br><sub>Perform avoid professor hand year low.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">58</td>
 <td><img src="https://github.com/niejiangnangithub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niejiangnangithub/gitskills"><b>niejiangnangithub/gitskills</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">59</td>
 <td><img src="https://github.com/OffshoreCoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OffshoreCoin/OffshoreCoin"><b>OffshoreCoin/OffshoreCoin</b></a><br><sub>Original OffshoreCoin Repo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><img src="https://github.com/okiefunnyfun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okiefunnyfun/okiefunnyfun"><b>okiefunnyfun/okiefunnyfun</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">61</td>
 <td><img src="https://github.com/romashkavegas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romashkavegas/romashkavegas"><b>romashkavegas/romashkavegas</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">62</td>
 <td><img src="https://github.com/SanctuaryTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SanctuaryTeam/.github"><b>SanctuaryTeam/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><img src="https://github.com/SchanielDiffmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SchanielDiffmann/SchanielDiffmann"><b>SchanielDiffmann/SchanielDiffmann</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">64</td>
 <td><img src="https://github.com/stavrosflyingjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stavrosflyingjoe/stavrosflyingjoe"><b>stavrosflyingjoe/stavrosflyingjoe</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">65</td>
 <td><img src="https://github.com/stoneworkerlopd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stoneworkerlopd/stoneworkerlopd"><b>stoneworkerlopd/stoneworkerlopd</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">66</td>
 <td><img src="https://github.com/timotick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timotick/geonode_proj"><b>timotick/geonode&#95;proj</b></a><br><sub>GeoNode Development Project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
+<td><img src="https://github.com/tumunu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumunu/tumunu"><b>tumunu/tumunu</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/tumunu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumunu/tumunu-acquisition-cli"><b>tumunu/tumunu-acquisition-cli</b></a><br><sub>Command-line interface for forensic disk imaging and digital evidence acquisition with dynamic plugin support, real-tim…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/tumunu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumunu/tumunu-acquisition-core"><b>tumunu/tumunu-acquisition-core</b></a><br><sub>Forensic disk imaging with dynamic plugin architecture</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/tumunu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumunu/tumunu-analysis-plugin"><b>tumunu/tumunu-analysis-plugin</b></a><br><sub>Device analysis plugin for forensic data acquisition with partition table analysis, filesystem detection, SMART data re…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/tumunu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumunu/tumunu-audit-plugin"><b>tumunu/tumunu-audit-plugin</b></a><br><sub>Audit logging plugin for forensic data acquisition with chain of custody tracking and compliance reporting.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/tumunu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumunu/tumunu-live-iso"><b>tumunu/tumunu-live-iso</b></a><br><sub>Forensic live environment for Tumunu digital forensics toolkit.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/tumunu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumunu/tumunu-output-plugin"><b>tumunu/tumunu-output-plugin</b></a><br><sub>Output management plugin for forensic data acquisition with file splitting, compression, and format handling capabiliti…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/tumunu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumunu/tumunu-ssd-forensic-plugin"><b>tumunu/tumunu-ssd-forensic-plugin</b></a><br><sub>SSD-specific forensic analysis plugin for solid-state drive investigations, addressing unique challenges in flash stora…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/tumunu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumunu/tumunu-verification-plugin"><b>tumunu/tumunu-verification-plugin</b></a><br><sub>Image verification plugin for forensic data acquisition with integrity checking, hash validation, and device comparison…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/tumunu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumunu/tumunu.github.io"><b>tumunu/tumunu.github.io</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/tumunu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumunu/vaults"><b>tumunu/vaults</b></a><br><sub>Vaults is a governance platform that addresses Microsoft&#39;s acknowledged gaps in Copilot oversight.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/weareomniscienti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weareomniscienti/Zoomka"><b>weareomniscienti/Zoomka</b></a><br><sub>Zoomka App is a pwa mobile first to generate business cards and flyers as QR code format to facilitate business across…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">79</td>
 <td><img src="https://github.com/ziziskalexander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ziziskalexander/ziziskalexander"><b>ziziskalexander/ziziskalexander</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -490,24 +581,27 @@
 ## 🧩 By language
 
 <details>
-<summary><b>14 languages</b> — led by No language detected (31 repositories)</summary>
+<summary><b>17 languages</b> — led by No language detected (32 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 31 | ████████ | 7 | #2 <a href="https://github.com/kortizol2/contrib-pool-3-694">kortizol2/contrib-pool-3-694</a> |
-| C++ | 10 | ██▋ | 32 | #1 <a href="https://github.com/cacamelio/fatality-source-fixed">cacamelio/fatality-source-fixed</a> |
-| Python | 7 | █▊ | 5 | #8 <a href="https://github.com/Freakybob-Team-Games/Banana-Simulator">Freakybob-Team-Games/Banana-Simulator</a> |
+| No language detected | 32 | ████████ | 7 | #2 <a href="https://github.com/kortizol2/contrib-pool-3-694">kortizol2/contrib-pool-3-694</a> |
+| C++ | 10 | ██▌ | 32 | #1 <a href="https://github.com/cacamelio/fatality-source-fixed">cacamelio/fatality-source-fixed</a> |
+| Python | 8 | ██ | 5 | #8 <a href="https://github.com/Freakybob-Team-Games/Banana-Simulator">Freakybob-Team-Games/Banana-Simulator</a> |
+| Rust | 8 | ██ | 1 | #10 <a href="https://github.com/tumunu/tumunu-brains">tumunu/tumunu-brains</a> |
 | C | 4 | █ | 7 | #3 <a href="https://github.com/cacamelio/weave-v3-csgo-and-cs2">cacamelio/weave-v3-csgo-and-cs2</a> |
 | HTML | 3 | ▊ | 1 | #9 <a href="https://github.com/Freakybob-Team-Games/murderbobadvanced">Freakybob-Team-Games/murderbobadvanced</a> |
-| JavaScript | 2 | ▌ | 0 | #29 <a href="https://github.com/btangatakino/cse121b">btangatakino/cse121b</a> |
-| TypeScript | 2 | ▌ | 0 | #37 <a href="https://github.com/flatlystudio/KeyLeash">flatlystudio/KeyLeash</a> |
+| JavaScript | 3 | ▊ | 0 | #31 <a href="https://github.com/btangatakino/cse121b">btangatakino/cse121b</a> |
+| TypeScript | 2 | ▌ | 0 | #39 <a href="https://github.com/flatlystudio/KeyLeash">flatlystudio/KeyLeash</a> |
 | Java | 1 | ▎ | 3 | #4 <a href="https://github.com/Freakybob-Team-Games/MurderBob">Freakybob-Team-Games/MurderBob</a> |
-| Go | 1 | ▎ | 1 | #23 <a href="https://github.com/System-of-Charety/hello-world">System-of-Charety/hello-world</a> |
-| Ruby | 1 | ▎ | 1 | #20 <a href="https://github.com/hilpert51566/kohana-storage">hilpert51566/kohana-storage</a> |
-| Rust | 1 | ▎ | 1 | #10 <a href="https://github.com/tumunu/tumunu-brains">tumunu/tumunu-brains</a> |
-| Kotlin | 1 | ▎ | 0 | #27 <a href="https://github.com/Bacon-Sausage-Spaghetti/My-Lovely-Girlfriend">Bacon-Sausage-Spaghetti/My-Lovely-Girlf…</a> |
-| TeX | 1 | ▎ | 0 | #28 <a href="https://github.com/batmansmaster/IB-Mathematics-Helper-Textbook">batmansmaster/IB-Mathematics-Helper-Tex…</a> |
-| Vue | 1 | ▎ | 0 | #65 <a href="https://github.com/weareomniscienti/Zoomka">weareomniscienti/Zoomka</a> |
+| Go | 1 | ▎ | 1 | #24 <a href="https://github.com/System-of-Charety/hello-world">System-of-Charety/hello-world</a> |
+| Objective-C | 1 | ▎ | 1 | #20 <a href="https://github.com/hilpert51566/HTMLAttributedString">hilpert51566/HTMLAttributedString</a> |
+| Ruby | 1 | ▎ | 1 | #21 <a href="https://github.com/hilpert51566/kohana-storage">hilpert51566/kohana-storage</a> |
+| C# | 1 | ▎ | 0 | #77 <a href="https://github.com/tumunu/vaults">tumunu/vaults</a> |
+| Kotlin | 1 | ▎ | 0 | #29 <a href="https://github.com/Bacon-Sausage-Spaghetti/My-Lovely-Girlfriend">Bacon-Sausage-Spaghetti/My-Lovely-Girlf…</a> |
+| Shell | 1 | ▎ | 0 | #72 <a href="https://github.com/tumunu/tumunu-live-iso">tumunu/tumunu-live-iso</a> |
+| TeX | 1 | ▎ | 0 | #30 <a href="https://github.com/batmansmaster/IB-Mathematics-Helper-Textbook">batmansmaster/IB-Mathematics-Helper-Tex…</a> |
+| Vue | 1 | ▎ | 0 | #78 <a href="https://github.com/weareomniscienti/Zoomka">weareomniscienti/Zoomka</a> |
 
 </details>
 
@@ -516,8 +610,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 66 attributed candidates are tracked.
-- 29 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 79 attributed candidates are tracked.
+- 27 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

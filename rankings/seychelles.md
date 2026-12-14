@@ -682,42 +682,42 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/0xMasayoshi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xMasayoshi/zksync-hardhat-template"><b>0xMasayoshi/zksync-hardhat-template</b></a></td>
+<td><img src="https://github.com/0xMasayoshi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xMasayoshi/dexcompare"><b>0xMasayoshi/dexcompare</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/0xMasayoshi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xMasayoshi/zksync-hardhat-template"><b>0xMasayoshi/zksync-hardhat-template</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/Azahir21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azahir21/Project-UTS"><b>Azahir21/Project-UTS</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Azahir21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azahir21/rampwise"><b>Azahir21/rampwise</b></a><br><sub>Rampwise: free, open-source AI coach for triathletes, runners, cyclists and swimmers. Evidence-labelled plans for 17 ev…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/beldex-protocol-frontend"><b>Beldex-Coin/beldex-protocol-frontend</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/node-beldex-api"><b>Beldex-Coin/node-beldex-api</b></a> <sub>archived</sub><br><sub>A light weight npm package for Beldex exchange API</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/claude38715.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/claude38715/lore_microsite"><b>claude38715/lore&#95;microsite</b></a></td>
+<td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/node-beldex-api"><b>Beldex-Coin/node-beldex-api</b></a> <sub>archived</sub><br><sub>A light weight npm package for Beldex exchange API</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -734,8 +734,8 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 20 | ████████ | 253 | #2 <a href="https://github.com/smichalowski/google_inception_v3_for_caffe">smichalowski/google&#95;inception&#95;v3&#95;for&#95;ca…</a> |
 | Python | 14 | █████▋ | 223 | #3 <a href="https://github.com/BitMEX/easy-data-scripts">BitMEX/easy-data-scripts</a> |
-| TypeScript | 9 | ███▋ | 45 | #13 <a href="https://github.com/Beldex-Coin/bchat-desktop">Beldex-Coin/bchat-desktop</a> |
-| JavaScript | 8 | ███▎ | 32 | #15 <a href="https://github.com/ocornu/webmonkey">ocornu/webmonkey</a> |
+| TypeScript | 10 | ████ | 46 | #13 <a href="https://github.com/Beldex-Coin/bchat-desktop">Beldex-Coin/bchat-desktop</a> |
+| JavaScript | 7 | ██▊ | 31 | #15 <a href="https://github.com/ocornu/webmonkey">ocornu/webmonkey</a> |
 | PHP | 6 | ██▍ | 20 | #14 <a href="https://github.com/messor-network/messor-opencart">messor-network/messor-opencart</a> |
 | C++ | 5 | ██ | 919 | #1 <a href="https://github.com/BitMEX/api-connectors">BitMEX/api-connectors</a> |
 | Dart | 4 | █▋ | 57 | #7 <a href="https://github.com/Beldex-Coin/belnet-app">Beldex-Coin/belnet-app</a> |
@@ -764,7 +764,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 111 multi-repository owners are queued for expansion.
+- 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 31 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

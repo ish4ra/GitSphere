@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 911</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 911</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/aimerou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aimerou/awesome-ai-papers"><b>aimerou/awesome-ai-papers</b></a><br><sub>A curated list of the most impressive AI papers</sub></td>
-<td align="right"><b>1,316</b></td>
+<td align="right"><b>1,317</b></td>
 <td align="right">118</td>
 <td>—</td>
 </tr>

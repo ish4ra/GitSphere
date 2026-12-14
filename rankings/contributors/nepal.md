@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>146</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;121k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>146</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;121k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NP.json">JSON</a>
 
 </div>
 
@@ -63,11 +63,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/rubiin"><img src="https://avatars.githubusercontent.com/u/8222059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubiin"><b>Rubin Bhandari</b></a><br><sub>&#64;rubiin · 367 followers</sub></td>
-<td align="right"><b>4,968</b></td>
-<td align="right">4,703</td>
-<td align="right">128</td>
-<td align="right">97</td>
-<td align="right">21</td>
+<td align="right"><b>4,919</b></td>
+<td align="right">4,674</td>
+<td align="right">113</td>
+<td align="right">93</td>
+<td align="right">20</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/suban244"><img src="https://avatars.githubusercontent.com/u/58778792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suban244"><b>Suban</b></a><br><sub>&#64;suban244 · 117 followers</sub></td>
+<td><a href="https://github.com/suban244"><img src="https://avatars.githubusercontent.com/u/58778792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suban244"><b>Suban</b></a><br><sub>&#64;suban244 · 116 followers</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">193</td>
 <td align="right">45</td>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/NepMods"><img src="https://avatars.githubusercontent.com/u/88999135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NepMods"><b>NepMods</b></a><br><sub>&#64;NepMods · 172 followers</sub></td>
+<td><a href="https://github.com/NepMods"><img src="https://avatars.githubusercontent.com/u/88999135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NepMods"><b>NepMods</b></a><br><sub>&#64;NepMods · 171 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">47</td>
 <td align="right">7</td>
@@ -1014,8 +1014,8 @@
 | 4 | [Nilambar Sharma](https://github.com/ernilambar) <sub>&#64;ernilambar</sub> | **444** | #7 |
 | 5 | [Bhimraj Yadav](https://github.com/bhimrazy) <sub>&#64;bhimrazy</sub> | **338** | #13 |
 | 6 | [Darshan Paudyal](https://github.com/Darshan808) <sub>&#64;Darshan808</sub> | **220** | #19 |
-| 7 | [Rubin Bhandari](https://github.com/rubiin) <sub>&#64;rubiin</sub> | **97** | #5 |
-| 8 | [Damodar Lohani](https://github.com/lohanidamodar) <sub>&#64;lohanidamodar</sub> | **95** | #3 |
+| 7 | [Damodar Lohani](https://github.com/lohanidamodar) <sub>&#64;lohanidamodar</sub> | **95** | #3 |
+| 8 | [Rubin Bhandari](https://github.com/rubiin) <sub>&#64;rubiin</sub> | **93** | #5 |
 | 9 | [Sagar Tamang](https://github.com/mi5t4n) <sub>&#64;mi5t4n</sub> | **82** | #56 |
 | 10 | [Artur Neumann](https://github.com/individual-it) <sub>&#64;individual-it</sub> | **59** | #43 |
 
@@ -1043,7 +1043,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 161 of 1,304 discovered developers (1,143 awaiting measurement).
+- **Measured:** 162 of 1,391 discovered developers (1,229 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 69 in round 1.

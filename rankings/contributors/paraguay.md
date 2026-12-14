@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 118</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PY.json">JSON</a>
 
 </div>
 
@@ -854,6 +854,15 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/centaurustech"><img src="https://avatars.githubusercontent.com/u/3990551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/centaurustech"><b>Ronald Caetano</b></a><br><sub>&#64;centaurustech · 26 followers</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/unacorbatanegra"><img src="https://avatars.githubusercontent.com/u/44511181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unacorbatanegra"><b>Nicolas Lopez</b></a><br><sub>&#64;unacorbatanegra · 59 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
@@ -862,7 +871,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/authmati"><img src="https://avatars.githubusercontent.com/u/138539340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/authmati"><b>Mati</b></a><br><sub>&#64;authmati · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
@@ -871,7 +880,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/AlfaroT"><img src="https://avatars.githubusercontent.com/u/231385884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlfaroT"><b>Mauricio Nicolas Alfaro Torres</b></a><br><sub>&#64;AlfaroT · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
@@ -880,7 +889,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/arields-py"><img src="https://avatars.githubusercontent.com/u/167014868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arields-py"><b>arields</b></a><br><sub>&#64;arields-py · 0 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
@@ -889,7 +898,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/marcelocuba10"><img src="https://avatars.githubusercontent.com/u/67807919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelocuba10"><b>Marcelo Cuba</b></a><br><sub>&#64;marcelocuba10 · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
@@ -898,7 +907,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/pablo"><img src="https://avatars.githubusercontent.com/u/1131292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pablo"><b>Pablo Santa Cruz</b></a><br><sub>&#64;pablo · 154 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
@@ -907,7 +916,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/martintamay"><img src="https://avatars.githubusercontent.com/u/23505919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martintamay"><b>Martín Tamay</b></a><br><sub>&#64;martintamay · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -915,42 +924,34 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/eemilianomiranda"><img src="https://avatars.githubusercontent.com/u/119908101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eemilianomiranda"><b>Emiliano Miranda</b></a><br><sub>&#64;eemilianomiranda · 0 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">5</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
 
-### Ranks 101–117
+### Ranks 101–118
 
 <details>
-<summary><b>Ranks 101–117</b></summary>
+<summary><b>Ranks 101–118</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Juan Carlos Miranda](https://github.com/juancarlosmiranda) <sub>&#64;juancarlosmiranda</sub> | **7** | 6 | 0 | 0 | 0 |
-| 102 | [Manuel Maciel](https://github.com/ManuelMaciel) <sub>&#64;ManuelMaciel</sub> | **7** | 6 | 0 | 0 | 0 |
-| 103 | [mullwar](https://github.com/mullwar) <sub>&#64;mullwar</sub> | **6** | 5 | 0 | 0 | 0 |
-| 104 | [Angel Vera Cubilla](https://github.com/AngelCub) <sub>&#64;AngelCub</sub> | **6** | 3 | 0 | 0 | 0 |
-| 105 | [Daniel Maximiliano Gómez Cantero](https://github.com/danielgomezcantero) <sub>&#64;danielgomezcantero</sub> | **5** | 1 | 0 | 0 | 0 |
-| 106 | [Valter Júnior](https://github.com/jvcjunior) <sub>&#64;jvcjunior</sub> | **4** | 0 | 4 | 0 | 0 |
-| 107 | [Romina Rotela](https://github.com/romyro22) <sub>&#64;romyro22</sub> | **3** | 1 | 1 | 0 | 0 |
-| 108 | [marfig](https://github.com/marfig) <sub>&#64;marfig</sub> | **3** | 0 | 0 | 0 | 0 |
-| 109 | [Matheus Rocha](https://github.com/mrocha98) <sub>&#64;mrocha98</sub> | **2** | 0 | 0 | 0 | 0 |
-| 110 | [Diego Schulz](https://github.com/dschulz) <sub>&#64;dschulz</sub> | **2** | 0 | 0 | 0 | 2 |
-| 111 | [Luis Albarenga](https://github.com/laychopy) <sub>&#64;laychopy</sub> | **2** | 0 | 0 | 0 | 2 |
-| 112 | [Ever Daniel Barreto](https://github.com/everdaniel) <sub>&#64;everdaniel</sub> | **2** | 0 | 1 | 0 | 0 |
-| 113 | [Ariel Garcia](https://github.com/ArielG100) <sub>&#64;ArielG100</sub> | **2** | 0 | 0 | 0 | 0 |
-| 114 | [Jose Chavez](https://github.com/Ing-chuck) <sub>&#64;Ing-chuck</sub> | **2** | 0 | 0 | 0 | 0 |
-| 115 | [Pavel Dobryakov](https://github.com/PavelDoGreat) <sub>&#64;PavelDoGreat</sub> | **1** | 1 | 0 | 0 | 0 |
-| 116 | [Guilherme Gonzalez](https://github.com/guilherme-gonzalez) <sub>&#64;guilherme-gonzalez</sub> | **1** | 0 | 1 | 0 | 0 |
-| 117 | [Anahi Candia S.](https://github.com/AnahiCandia) <sub>&#64;AnahiCandia</sub> | **1** | 0 | 0 | 0 | 1 |
+| 101 | [Emiliano Miranda](https://github.com/eemilianomiranda) <sub>&#64;eemilianomiranda</sub> | **8** | 5 | 2 | 0 | 0 |
+| 102 | [Juan Carlos Miranda](https://github.com/juancarlosmiranda) <sub>&#64;juancarlosmiranda</sub> | **7** | 6 | 0 | 0 | 0 |
+| 103 | [Manuel Maciel](https://github.com/ManuelMaciel) <sub>&#64;ManuelMaciel</sub> | **7** | 6 | 0 | 0 | 0 |
+| 104 | [mullwar](https://github.com/mullwar) <sub>&#64;mullwar</sub> | **6** | 5 | 0 | 0 | 0 |
+| 105 | [Angel Vera Cubilla](https://github.com/AngelCub) <sub>&#64;AngelCub</sub> | **6** | 3 | 0 | 0 | 0 |
+| 106 | [Daniel Maximiliano Gómez Cantero](https://github.com/danielgomezcantero) <sub>&#64;danielgomezcantero</sub> | **5** | 1 | 0 | 0 | 0 |
+| 107 | [Valter Júnior](https://github.com/jvcjunior) <sub>&#64;jvcjunior</sub> | **4** | 0 | 4 | 0 | 0 |
+| 108 | [Romina Rotela](https://github.com/romyro22) <sub>&#64;romyro22</sub> | **3** | 1 | 1 | 0 | 0 |
+| 109 | [marfig](https://github.com/marfig) <sub>&#64;marfig</sub> | **3** | 0 | 0 | 0 | 0 |
+| 110 | [Matheus Rocha](https://github.com/mrocha98) <sub>&#64;mrocha98</sub> | **2** | 0 | 0 | 0 | 0 |
+| 111 | [Diego Schulz](https://github.com/dschulz) <sub>&#64;dschulz</sub> | **2** | 0 | 0 | 0 | 2 |
+| 112 | [Luis Albarenga](https://github.com/laychopy) <sub>&#64;laychopy</sub> | **2** | 0 | 0 | 0 | 2 |
+| 113 | [Ever Daniel Barreto](https://github.com/everdaniel) <sub>&#64;everdaniel</sub> | **2** | 0 | 1 | 0 | 0 |
+| 114 | [Ariel Garcia](https://github.com/ArielG100) <sub>&#64;ArielG100</sub> | **2** | 0 | 0 | 0 | 0 |
+| 115 | [Jose Chavez](https://github.com/Ing-chuck) <sub>&#64;Ing-chuck</sub> | **2** | 0 | 0 | 0 | 0 |
+| 116 | [Pavel Dobryakov](https://github.com/PavelDoGreat) <sub>&#64;PavelDoGreat</sub> | **1** | 1 | 0 | 0 | 0 |
+| 117 | [Guilherme Gonzalez](https://github.com/guilherme-gonzalez) <sub>&#64;guilherme-gonzalez</sub> | **1** | 0 | 1 | 0 | 0 |
+| 118 | [Anahi Candia S.](https://github.com/AnahiCandia) <sub>&#64;AnahiCandia</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -1014,7 +1015,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 1,300 discovered developers (1,143 awaiting measurement).
+- **Measured:** 158 of 1,391 discovered developers (1,233 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 113 in round 1.

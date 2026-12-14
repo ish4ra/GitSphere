@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Aydhiny"><img src="https://avatars.githubusercontent.com/u/114747386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aydhiny"><b>Ajdin Mehmedović</b></a><br><sub>&#64;Aydhiny</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">30</td>
 <td><sub>Bosnia, SA</sub></td>
 </tr>
@@ -542,45 +542,45 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/berbicanes"><img src="https://avatars.githubusercontent.com/u/259765224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berbicanes"><b>Anes Berbic</b></a><br><sub>&#64;berbicanes</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">14</td>
+<td><sub>Sarajevo</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/stojankukrika"><img src="https://avatars.githubusercontent.com/u/10199584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stojankukrika"><b>Stojan Kukrika</b></a><br><sub>&#64;stojankukrika</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">119</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/MirzaLeka"><img src="https://avatars.githubusercontent.com/u/23176181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MirzaLeka"><b>Mirza Leka</b></a><br><sub>&#64;MirzaLeka</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">53</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/12emin34"><img src="https://avatars.githubusercontent.com/u/43503468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/12emin34"><b>Emin Macanović</b></a><br><sub>&#64;12emin34</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">29</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/vljubovic"><img src="https://avatars.githubusercontent.com/u/1290105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vljubovic"><b>Vedran Ljubovic</b></a><br><sub>&#64;vljubovic</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">25</td>
 <td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/zlayabekrija"><img src="https://avatars.githubusercontent.com/u/37313754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zlayabekrija"><b>Zlatan</b></a><br><sub>&#64;zlayabekrija</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">18</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/berbicanes"><img src="https://avatars.githubusercontent.com/u/259765224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berbicanes"><b>Anes Berbic</b></a><br><sub>&#64;berbicanes</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">14</td>
-<td><sub>Sarajevo</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>

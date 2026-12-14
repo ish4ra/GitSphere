@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;75 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/WS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;77 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/WS.json">JSON</a>
 
 </div>
 
@@ -157,570 +157,570 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/raharinjatovo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raharinjatovo/node-js-messenger-chatbot-async"><b>raharinjatovo/node-js-messenger-chatbot-async</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/raharinjatovo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raharinjatovo/Php-Nodejs-Messenger-chatbot"><b>raharinjatovo/Php-Nodejs-Messenger-chatbot</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/SPREP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SPREP/tms-mobile"><b>SPREP/tms-mobile</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">23</td>
 <td><img src="https://github.com/5thAttemptCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5thAttemptCode/Samoan_Fale--ReactThreeFiber_Blender"><b>5thAttemptCode/Samoan&#95;Fale--ReactThreeFiber&#95;Blender</b></a><br><sub>Integrate standard React buttons with a .gltf model in R3F</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">24</td>
 <td><img src="https://github.com/ainsofs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ainsofs/central-ris"><b>ainsofs/central-ris</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">25</td>
 <td><img src="https://github.com/ainsofs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ainsofs/lau-koviti"><b>ainsofs/lau-koviti</b></a><br><sub>La&#39;u Koviti is a proof of concept app for submitting and storing COVID-19 test results</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">26</td>
 <td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/aoc"><b>duchonic/aoc</b></a><br><sub>adventofcode challenge</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">27</td>
 <td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/java"><b>genebarker/java</b></a><br><sub>Headless Java JRE (OpenJDK) on Debian 8 (Jessie).</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Green-Ranger11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Green-Ranger11/can-merge-tests"><b>Green-Ranger11/can-merge-tests</b></a><br><sub>dummy repo for running can-merge tests</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">29</td>
 <td><img src="https://github.com/Green-Ranger11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Green-Ranger11/smack2022"><b>Green-Ranger11/smack2022</b></a><br><sub>Hackathon submission for SamCERT SMACH 2022</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">30</td>
 <td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/figma-fetch"><b>iwtem/figma-fetch</b></a><br><sub>根据指定 Figma 的页面，下载对应页面的 svg、png、jpg</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">31</td>
 <td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/Notes"><b>iwtem/Notes</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">32</td>
 <td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/nagisa_little_kit"><b>njustup70/nagisa&#95;little&#95;kit</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">33</td>
 <td><img src="https://github.com/raharinjatovo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raharinjatovo/n8n-mcp"><b>raharinjatovo/n8n-mcp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">34</td>
 <td><img src="https://github.com/Tui-Vao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tui-Vao/Vai-PBR"><b>Tui-Vao/Vai-PBR</b></a><br><sub>Minecraft water normals resource pack</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">35</td>
 <td><img src="https://github.com/ainsofs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ainsofs/tupaia"><b>ainsofs/tupaia</b></a><br><sub>Mono-repo for the Tupaia project, mapping health data across the Pacific</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">36</td>
 <td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/KM2026_R2_Action"><b>njustup70/KM2026&#95;R2&#95;Action</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">37</td>
 <td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/vision_opencv"><b>njustup70/vision&#95;opencv</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">38</td>
 <td><img src="https://github.com/SPREP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SPREP/tms-drupal"><b>SPREP/tms-drupal</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">39</td>
 <td><img src="https://github.com/ainsofs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ainsofs/soe"><b>ainsofs/soe</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><img src="https://github.com/ainsofs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ainsofs/where-abouts"><b>ainsofs/where-abouts</b></a><br><sub>Proof of concept app to track peoples whereabouts</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Alchemista.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alchemista/Labyrinthus"><b>Alchemista/Labyrinthus</b></a><br><sub>Labyrinthus network protocol</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">42</td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/stcc-strategy"><b>duchonic/stcc-strategy</b></a><br><sub>Compendium of strategy guides for Star Trek Captain Chair</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/dojo"><b>genebarker/dojo</b></a><br><sub>Digicel CoderDojo in Samoa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">44</td>
 <td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/iis-web-deployer"><b>genebarker/iis-web-deployer</b></a><br><sub>Deploy web apps to IIS using Git.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">45</td>
 <td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/cli"><b>iwtem/cli</b></a><br><sub>通过脚手架快速搭建一个项目</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">46</td>
 <td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/driverLogic"><b>njustup70/driverLogic</b></a><br><sub>驱动逻辑库</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">47</td>
 <td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/GeneralFramework_C"><b>njustup70/GeneralFramework&#95;C</b></a><br><sub>Up70战队通用框架——C板移植库</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">48</td>
 <td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/mujoco"><b>njustup70/mujoco</b></a><br><sub>mujoco底盘仿真</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">49</td>
+<td><img src="https://github.com/raharinjatovo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raharinjatovo/scrapping-azovy"><b>raharinjatovo/scrapping-azovy</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/SPREP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SPREP/mobile-app"><b>SPREP/mobile-app</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">51</td>
 <td><img src="https://github.com/tavitas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavitas/madness"><b>tavitas/madness</b></a><br><sub>madness markdown server for docker workshop training documents</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">52</td>
 <td><img src="https://github.com/tavitas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavitas/Snipe-ITcompose"><b>tavitas/Snipe-ITcompose</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">53</td>
 <td><img src="https://github.com/ahkeewan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahkeewan/ahkeewan.github.io"><b>ahkeewan/ahkeewan.github.io</b></a> <sub>archived</sub><br><sub>Art and science experiments</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">54</td>
 <td><img src="https://github.com/ainsofs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ainsofs/ainsofsoo.github.io"><b>ainsofs/ainsofsoo.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">55</td>
 <td><img src="https://github.com/ainsofs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ainsofs/drupal-base"><b>ainsofs/drupal-base</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">56</td>
 <td><img src="https://github.com/ainsofs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ainsofs/php-laravel-docker-mv9d2518"><b>ainsofs/php-laravel-docker-mv9d2518</b></a><br><sub>Created from render-examples/php-laravel-docker template</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">57</td>
 <td><img src="https://github.com/ainsofs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ainsofs/robo-tasks"><b>ainsofs/robo-tasks</b></a><br><sub>A Robo tasks package for Git tag management</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">58</td>
 <td><img src="https://github.com/ainsofs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ainsofs/Sprep.Soo.Dnn.SessionWarning"><b>ainsofs/Sprep.Soo.Dnn.SessionWarning</b></a><br><sub>This Module prompts the user when their session is about to expire and allows them to continue the session</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">59</td>
 <td><img src="https://github.com/ainsofs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ainsofs/sprepregional.web"><b>ainsofs/sprepregional.web</b></a><br><sub>REST Services for PEIN</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">60</td>
 <td><img src="https://github.com/ainsofs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ainsofs/url-monitor"><b>ainsofs/url-monitor</b></a><br><sub>Simple PHP application for url monitoring. Used together with Status Cake it can be used to monitor applications that a…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">61</td>
 <td><img src="https://github.com/ainsofs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ainsofs/vm.puphpet"><b>ainsofs/vm.puphpet</b></a><br><sub>My dev VM created with puphet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">62</td>
 <td><img src="https://github.com/ainsofs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ainsofs/whereabouts-demo"><b>ainsofs/whereabouts-demo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">63</td>
 <td><img src="https://github.com/camemorningsun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camemorningsun/camemorningsun"><b>camemorningsun/camemorningsun</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Cidni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cidni/BlursApp-Ver"><b>Cidni/BlursApp-Ver</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">65</td>
 <td><img src="https://github.com/drake8c3cr0cc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drake8c3cr0cc/rscatter-plot"><b>drake8c3cr0cc/rscatter-plot</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
-<td><img src="https://github.com/echosroot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/echosroot/echosroot"><b>echosroot/echosroot</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/fallenangelpoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fallenangelpoka/fallenangelpoka"><b>fallenangelpoka/fallenangelpoka</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><img src="https://github.com/flowerslovernevrox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowerslovernevrox/flowerslovernevrox"><b>flowerslovernevrox/flowerslovernevrox</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/debian"><b>genebarker/debian</b></a><br><sub>Bootstrap a new Debian appliance.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">66</td>
-<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/dojosamoa"><b>genebarker/dojosamoa</b></a></td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/duchonic"><b>duchonic/duchonic</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/fischer"><b>duchonic/fischer</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/dotfiles"><b>genebarker/dotfiles</b></a><br><sub>Base config files I use here and there.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">68</td>
-<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/pmjrunner"><b>genebarker/pmjrunner</b></a><br><sub>Perform smart batch job runs.</sub></td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/fit"><b>duchonic/fit</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Perl</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/standards"><b>genebarker/standards</b></a><br><sub>Project Standards</sub></td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/flipper"><b>duchonic/flipper</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/vim-journal"><b>genebarker/vim-journal</b></a><br><sub>Enhanced navigation for markdown journaling and OSIS Bible references.</sub></td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/nRF52832-buttonless-dfu"><b>duchonic/nRF52832-buttonless-dfu</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Vim Script</td>
+<td>Batchfile</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/vim-tidytable"><b>genebarker/vim-tidytable</b></a><br><sub>A Vim plugin for tidying markdown pipe tables.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Vim Script</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/vim-zk"><b>genebarker/vim-zk</b></a><br><sub>Zettelkasten Tag and Search Support</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Vim Script</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/Green-Ranger11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Green-Ranger11/Alesana-Eteuati-Jr"><b>Green-Ranger11/Alesana-Eteuati-Jr</b></a><br><sub>My personal portfolio</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/Green-Ranger11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Green-Ranger11/dotfiles"><b>Green-Ranger11/dotfiles</b></a><br><sub>Catppuccin Mocha dotfiles for Arch + Hyprland and macOS: one Quickshell bar and pickers (via Laumei on macOS), yabai/sk…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>QML</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/Green-Ranger11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Green-Ranger11/embla-carousel"><b>Green-Ranger11/embla-carousel</b></a><br><sub>Created with CodeSandbox</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/Green-Ranger11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Green-Ranger11/laumei"><b>Green-Ranger11/laumei</b></a><br><sub>Run Quickshell configs on macOS</sub></td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/offroad"><b>duchonic/offroad</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><img src="https://github.com/gusdafa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gusdafa/gusdafa"><b>gusdafa/gusdafa</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right">72</td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/retrobanker"><b>duchonic/retrobanker</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/sailing"><b>duchonic/sailing</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/star_trek"><b>duchonic/star&#95;trek</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/stellaplayer"><b>duchonic/stellaplayer</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/stm32f302_rust"><b>duchonic/stm32f302&#95;rust</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>GDB</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/tad_com"><b>duchonic/tad&#95;com</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/Hamobcdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamobcdev/pacific-commerce-node"><b>Hamobcdev/pacific-commerce-node</b></a><br><sub>pdc e-commerce platform and payment gateway..</sub></td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/uk-2026"><b>duchonic/uk-2026</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>TypeScript</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/ai-editor"><b>iwtem/ai-editor</b></a></td>
+<td><img src="https://github.com/echosroot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/echosroot/echosroot"><b>echosroot/echosroot</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>TypeScript</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/ai-sdk-test"><b>iwtem/ai-sdk-test</b></a></td>
+<td><img src="https://github.com/fallenangelpoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fallenangelpoka/fallenangelpoka"><b>fallenangelpoka/fallenangelpoka</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>TypeScript</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/chat-box"><b>iwtem/chat-box</b></a><br><sub>AI Chat Test</sub></td>
+<td><img src="https://github.com/flowerslovernevrox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowerslovernevrox/flowerslovernevrox"><b>flowerslovernevrox/flowerslovernevrox</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>CSS</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/chat-box-server"><b>iwtem/chat-box-server</b></a><br><sub>Chat Box 后台服务</sub></td>
+<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/debian"><b>genebarker/debian</b></a><br><sub>Bootstrap a new Debian appliance.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/css-practice"><b>iwtem/css-practice</b></a></td>
+<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/dojosamoa"><b>genebarker/dojosamoa</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/Daydrop"><b>iwtem/Daydrop</b></a><br><sub>知时 (Daydrop) - Minimalist native macOS menu-bar calendar &amp; desktop widgets with Chinese lunar calendar, 24 solar terms,…</sub></td>
+<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/dotfiles"><b>genebarker/dotfiles</b></a><br><sub>Base config files I use here and there.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Swift</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/ferry"><b>iwtem/ferry</b></a></td>
+<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/pmjrunner"><b>genebarker/pmjrunner</b></a><br><sub>Perform smart batch job runs.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Swift</td>
+<td>Perl</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/git-workbook"><b>iwtem/git-workbook</b></a></td>
+<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/standards"><b>genebarker/standards</b></a><br><sub>Project Standards</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/html-practice"><b>iwtem/html-practice</b></a></td>
+<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/vim-journal"><b>genebarker/vim-journal</b></a><br><sub>Enhanced navigation for markdown journaling and OSIS Bible references.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/langchain-test"><b>iwtem/langchain-test</b></a></td>
+<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/vim-tidytable"><b>genebarker/vim-tidytable</b></a><br><sub>A Vim plugin for tidying markdown pipe tables.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/nestjs-practice"><b>iwtem/nestjs-practice</b></a></td>
+<td><img src="https://github.com/genebarker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/genebarker/vim-zk"><b>genebarker/vim-zk</b></a><br><sub>Zettelkasten Tag and Search Support</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>TypeScript</td>
+<td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/test"><b>iwtem/test</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/type-challenges"><b>iwtem/type-challenges</b></a><br><sub>Type Challenges 解题思路与答案</sub></td>
+<td><img src="https://github.com/Green-Ranger11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Green-Ranger11/Alesana-Eteuati-Jr"><b>Green-Ranger11/Alesana-Eteuati-Jr</b></a><br><sub>My personal portfolio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/HI05R_-Odometer"><b>njustup70/HI05R&#95;-Odometer</b></a><br><sub>Odom里程计</sub></td>
+<td align="right">91</td>
+<td><img src="https://github.com/Green-Ranger11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Green-Ranger11/dotfiles"><b>Green-Ranger11/dotfiles</b></a><br><sub>Catppuccin Mocha dotfiles for Arch + Hyprland and macOS: one Quickshell bar and pickers (via Laumei on macOS), yabai/sk…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>C</td>
+<td>QML</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/Green-Ranger11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Green-Ranger11/embla-carousel"><b>Green-Ranger11/embla-carousel</b></a><br><sub>Created with CodeSandbox</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>CSS</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/KM2026_R1"><b>njustup70/KM2026&#95;R1</b></a></td>
+<td><img src="https://github.com/Green-Ranger11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Green-Ranger11/laumei"><b>Green-Ranger11/laumei</b></a><br><sub>Run Quickshell configs on macOS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/NJUST_UP70_R2_2024"><b>njustup70/NJUST&#95;UP70&#95;R2&#95;2024</b></a><br><sub>南京理工大学 UP70 机器人队 2024年 颗粒归仓 代码 R2机器人</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/RC2024_R1"><b>njustup70/RC2024&#95;R1</b></a><br><sub>2024年颗粒归仓R1代码存档</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/SteeringWheelDriver"><b>njustup70/SteeringWheelDriver</b></a><br><sub>Steering wheel driver code 2027</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/up70_vision"><b>njustup70/up70&#95;vision</b></a><br><sub>up70新视觉仓库</sub></td>
+<td><img src="https://github.com/gusdafa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gusdafa/gusdafa"><b>gusdafa/gusdafa</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/p2plv4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/p2plv4/svr"><b>p2plv4/svr</b></a></td>
+<td align="right">95</td>
+<td><img src="https://github.com/Hamobcdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamobcdev/pacific-commerce-node"><b>Hamobcdev/pacific-commerce-node</b></a><br><sub>pdc e-commerce platform and payment gateway..</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/ai-editor"><b>iwtem/ai-editor</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/ai-sdk-test"><b>iwtem/ai-sdk-test</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/chat-box"><b>iwtem/chat-box</b></a><br><sub>AI Chat Test</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>CSS</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/Planeshiffhter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Planeshiffhter/README.md"><b>Planeshiffhter/README.md</b></a></td>
+<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/chat-box-server"><b>iwtem/chat-box-server</b></a><br><sub>Chat Box 后台服务</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/quinnzqahys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quinnzqahys/blog-manager"><b>quinnzqahys/blog-manager</b></a></td>
+<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/css-practice"><b>iwtem/css-practice</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -728,29 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by No language detected (22 repositories)</summary>
+<summary><b>21 languages</b> — led by No language detected (22 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 22 | ████████ | 9 | #12 <a href="https://github.com/ainsofs/presentations">ainsofs/presentations</a> |
-| JavaScript | 13 | ████▊ | 12 | #5 <a href="https://github.com/Green-Ranger11/toloa-ui">Green-Ranger11/toloa-ui</a> |
-| Python | 10 | ███▋ | 4 | #10 <a href="https://github.com/genebarker/shrikenet">genebarker/shrikenet</a> |
-| C++ | 9 | ███▎ | 14 | #1 <a href="https://github.com/njustup70/Reactor70">njustup70/Reactor70</a> |
-| C | 7 | ██▌ | 7 | #4 <a href="https://github.com/njustup70/SteeringWheelUP70">njustup70/SteeringWheelUP70</a> |
-| TypeScript | 7 | ██▌ | 3 | #8 <a href="https://github.com/Green-Ranger11/toloa-api">Green-Ranger11/toloa-api</a> |
+| JavaScript | 15 | █████▌ | 14 | #5 <a href="https://github.com/Green-Ranger11/toloa-ui">Green-Ranger11/toloa-ui</a> |
+| C++ | 11 | ████ | 14 | #1 <a href="https://github.com/njustup70/Reactor70">njustup70/Reactor70</a> |
+| HTML | 9 | ███▎ | 0 | #42 <a href="https://github.com/duchonic/stcc-strategy">duchonic/stcc-strategy</a> |
+| Python | 8 | ██▉ | 4 | #10 <a href="https://github.com/genebarker/shrikenet">genebarker/shrikenet</a> |
 | PHP | 6 | ██▏ | 8 | #2 <a href="https://github.com/sita-samoa/sita-membership">sita-samoa/sita-membership</a> |
-| HTML | 6 | ██▏ | 0 | #49 <a href="https://github.com/ahkeewan/ahkeewan.github.io">ahkeewan/ahkeewan.github.io</a> |
 | Shell | 5 | █▉ | 8 | #6 <a href="https://github.com/genebarker/frontaccounting">genebarker/frontaccounting</a> |
-| Vim Script | 3 | █▏ | 0 | #70 <a href="https://github.com/genebarker/vim-journal">genebarker/vim-journal</a> |
+| TypeScript | 5 | █▉ | 3 | #8 <a href="https://github.com/Green-Ranger11/toloa-api">Green-Ranger11/toloa-api</a> |
+| C | 3 | █▏ | 7 | #4 <a href="https://github.com/njustup70/SteeringWheelUP70">njustup70/SteeringWheelUP70</a> |
+| Vim Script | 3 | █▏ | 0 | #87 <a href="https://github.com/genebarker/vim-journal">genebarker/vim-journal</a> |
 | C# | 2 | ▊ | 2 | #13 <a href="https://github.com/Green-Ranger11/Online-Cafeteria-Ordering-System">Green-Ranger11/Online-Cafeteria-Orderin…</a> |
-| CSS | 2 | ▊ | 0 | #75 <a href="https://github.com/Green-Ranger11/embla-carousel">Green-Ranger11/embla-carousel</a> |
-| Swift | 2 | ▊ | 0 | #84 <a href="https://github.com/iwtem/Daydrop">iwtem/Daydrop</a> |
+| CSS | 2 | ▊ | 0 | #92 <a href="https://github.com/Green-Ranger11/embla-carousel">Green-Ranger11/embla-carousel</a> |
 | Svelte | 1 | ▍ | 7 | #3 <a href="https://github.com/SamoaCodeHub/website">SamoaCodeHub/website</a> |
-| Dart | 1 | ▍ | 1 | #20 <a href="https://github.com/SPREP/tms-mobile">SPREP/tms-mobile</a> |
-| Makefile | 1 | ▍ | 0 | #47 <a href="https://github.com/tavitas/madness">tavitas/madness</a> |
-| Perl | 1 | ▍ | 0 | #68 <a href="https://github.com/genebarker/pmjrunner">genebarker/pmjrunner</a> |
-| QML | 1 | ▍ | 0 | #74 <a href="https://github.com/Green-Ranger11/dotfiles">Green-Ranger11/dotfiles</a> |
-| Vue | 1 | ▍ | 0 | #46 <a href="https://github.com/SPREP/mobile-app">SPREP/mobile-app</a> |
+| Dart | 1 | ▍ | 1 | #22 <a href="https://github.com/SPREP/tms-mobile">SPREP/tms-mobile</a> |
+| Batchfile | 1 | ▍ | 0 | #70 <a href="https://github.com/duchonic/nRF52832-buttonless-dfu">duchonic/nRF52832-buttonless-dfu</a> |
+| GDB | 1 | ▍ | 0 | #76 <a href="https://github.com/duchonic/stm32f302_rust">duchonic/stm32f302&#95;rust</a> |
+| Jupyter Notebook | 1 | ▍ | 0 | #73 <a href="https://github.com/duchonic/sailing">duchonic/sailing</a> |
+| Makefile | 1 | ▍ | 0 | #51 <a href="https://github.com/tavitas/madness">tavitas/madness</a> |
+| Perl | 1 | ▍ | 0 | #85 <a href="https://github.com/genebarker/pmjrunner">genebarker/pmjrunner</a> |
+| QML | 1 | ▍ | 0 | #91 <a href="https://github.com/Green-Ranger11/dotfiles">Green-Ranger11/dotfiles</a> |
+| Vue | 1 | ▍ | 0 | #50 <a href="https://github.com/SPREP/mobile-app">SPREP/mobile-app</a> |
 
 </details>
 
@@ -759,8 +761,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 136 attributed candidates are tracked.
-- 28 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
+- 26 multi-repository owners are queued for expansion.
 - **Location discovery:** term 29 of 41 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

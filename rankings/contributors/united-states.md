@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>131</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;450k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/US.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>131</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;451k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/US.json">JSON</a>
 
 </div>
 
@@ -251,21 +251,21 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/mambax7"><img src="https://avatars.githubusercontent.com/u/613686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mambax7"><b>Michael Beck</b></a><br><sub>&#64;mambax7 · 148 followers</sub></td>
+<td align="right"><b>3,680</b></td>
+<td align="right">2,881</td>
+<td align="right">701</td>
+<td align="right">14</td>
+<td align="right">28</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/adamchainz"><img src="https://avatars.githubusercontent.com/u/857609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamchainz"><b>Adam Johnson</b></a><br><sub>&#64;adamchainz · 3,987 followers</sub></td>
 <td align="right"><b>3,412</b></td>
 <td align="right">1,921</td>
 <td align="right">1,395</td>
 <td align="right">30</td>
 <td align="right">43</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/mambax7"><img src="https://avatars.githubusercontent.com/u/613686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mambax7"><b>Michael Beck</b></a><br><sub>&#64;mambax7 · 148 followers</sub></td>
-<td align="right"><b>3,343</b></td>
-<td align="right">2,601</td>
-<td align="right">651</td>
-<td align="right">13</td>
-<td align="right">23</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -360,11 +360,11 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/zeke"><img src="https://avatars.githubusercontent.com/u/2289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeke"><b>Zeke Sikelianos</b></a><br><sub>&#64;zeke · 3,089 followers</sub></td>
-<td align="right"><b>2,151</b></td>
-<td align="right">1,407</td>
-<td align="right">502</td>
+<td align="right"><b>2,196</b></td>
+<td align="right">1,435</td>
+<td align="right">517</td>
 <td align="right">17</td>
-<td align="right">193</td>
+<td align="right">194</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -495,9 +495,9 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/twilson63"><img src="https://avatars.githubusercontent.com/u/21292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twilson63"><b>Tom Wilson</b></a><br><sub>&#64;twilson63 · 487 followers</sub></td>
-<td align="right"><b>1,014</b></td>
-<td align="right">728</td>
-<td align="right">189</td>
+<td align="right"><b>1,008</b></td>
+<td align="right">720</td>
+<td align="right">193</td>
 <td align="right">5</td>
 <td align="right">32</td>
 </tr>

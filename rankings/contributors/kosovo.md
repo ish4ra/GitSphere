@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/XK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/XK.json">JSON</a>
 
 </div>
 
@@ -99,18 +99,18 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/armendu"><img src="https://avatars.githubusercontent.com/u/23643036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armendu"><b>Armend Ukëhaxhaj</b></a><br><sub>&#64;armendu · 54 followers</sub></td>
-<td align="right"><b>383</b></td>
-<td align="right">279</td>
-<td align="right">82</td>
+<td align="right"><b>406</b></td>
+<td align="right">298</td>
+<td align="right">86</td>
 <td align="right">0</td>
 <td align="right">17</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/omermaksutii"><img src="https://avatars.githubusercontent.com/u/48365784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omermaksutii"><b>Omer Maksuti</b></a><br><sub>&#64;omermaksutii · 42 followers</sub></td>
-<td align="right"><b>370</b></td>
-<td align="right">348</td>
-<td align="right">14</td>
+<td align="right"><b>371</b></td>
+<td align="right">347</td>
+<td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -287,6 +287,15 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/hylianfin"><img src="https://avatars.githubusercontent.com/u/167717853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hylianfin"><b>R.paco</b></a><br><sub>&#64;hylianfin · 7 followers</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">109</td>
+<td align="right">18</td>
+<td align="right">1</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/AlbinIzmaku"><img src="https://avatars.githubusercontent.com/u/59483738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlbinIzmaku"><b>Albin Izmaku</b></a><br><sub>&#64;AlbinIzmaku · 1 followers</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">143</td>
@@ -295,22 +304,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/naimsulejmani"><img src="https://avatars.githubusercontent.com/u/12331526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naimsulejmani"><b>Naim Sulejmani</b></a><br><sub>&#64;naimsulejmani · 86 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">104</td>
 <td align="right">4</td>
 <td align="right">3</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/hylianfin"><img src="https://avatars.githubusercontent.com/u/167717853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hylianfin"><b>R.paco</b></a><br><sub>&#64;hylianfin · 7 followers</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">102</td>
-<td align="right">18</td>
-<td align="right">1</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -971,7 +971,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Gezim Basha](https://github.com/gezibash) <sub>&#64;gezibash</sub> | **418** | #2 |
-| 🥈 | [Armend Ukëhaxhaj](https://github.com/armendu) <sub>&#64;armendu</sub> | **82** | #9 |
+| 🥈 | [Armend Ukëhaxhaj](https://github.com/armendu) <sub>&#64;armendu</sub> | **86** | #9 |
 | 🥉 | [Kujtim Hoxha](https://github.com/kujtimiihoxha) <sub>&#64;kujtimiihoxha</sub> | **74** | #15 |
 | 4 | [Vigan Abdurrahmani](https://github.com/vigan-abd) <sub>&#64;vigan-abd</sub> | **73** | #1 |
 | 5 | [artshllaku](https://github.com/artshllk) <sub>&#64;artshllk</sub> | **59** | #8 |
@@ -996,7 +996,7 @@
 | 6 | [Egzon Arifi](https://github.com/EgzonArifi) <sub>&#64;EgzonArifi</sub> | **5** | #54 |
 | 7 | [Durim Kryeziu](https://github.com/durimkryeziu) <sub>&#64;durimkryeziu</sub> | **4** | #55 |
 | 8 | [Gentian Voca](https://github.com/VocaDev) <sub>&#64;VocaDev</sub> | **3** | #3 |
-| 9 | [Naim Sulejmani](https://github.com/naimsulejmani) <sub>&#64;naimsulejmani</sub> | **3** | #31 |
+| 9 | [Naim Sulejmani](https://github.com/naimsulejmani) <sub>&#64;naimsulejmani</sub> | **3** | #32 |
 | 10 | [Gezim Basha](https://github.com/gezibash) <sub>&#64;gezibash</sub> | **2** | #2 |
 
 </details>
@@ -1023,7 +1023,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 168 of 932 discovered developers (764 awaiting measurement).
+- **Measured:** 169 of 932 discovered developers (763 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 54 in round 1.

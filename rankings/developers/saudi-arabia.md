@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 126</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/mo9a7i"><img src="https://avatars.githubusercontent.com/u/1753262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mo9a7i"><b>Mohannad Faihan Otaibi</b></a><br><sub>&#64;mo9a7i</sub></td>
-<td align="right"><b>431</b></td>
+<td align="right"><b>430</b></td>
 <td align="right">53</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
@@ -751,10 +751,10 @@
 | 117 | [Barakat](https://github.com/Barakat) <sub>&#64;Barakat</sub> | **116** | 4 | <sub>Saudi Arabia</sub> |
 | 118 | [Ibraheam Alkhalifah](https://github.com/ibraheeamm) <sub>&#64;ibraheeamm</sub> | **114** | 59 | <sub>Saudi Arabia - Riyadh</sub> |
 | 119 | [Muhammad Attia](https://github.com/muhammadattia95) <sub>&#64;muhammadattia95</sub> | **113** | 64 | <sub>Riyadh-Ksa</sub> |
-| 120 | [Hawzen](https://github.com/Hawzen) <sub>&#64;Hawzen</sub> | **113** | 38 | <sub>Riyadh</sub> |
-| 121 | [Rayan Aldafas](https://github.com/iRayan7) <sub>&#64;iRayan7</sub> | **113** | 35 | <sub>Riyadh, Saudi Arabia</sub> |
-| 122 | [Abdullah](https://github.com/vm32) <sub>&#64;vm32</sub> | **113** | 30 | <sub>Saudi Arabia</sub> |
-| 123 | [0xSaad](https://github.com/Saad711T) <sub>&#64;Saad711T</sub> | **112** | 81 | <sub>Taif , Saudi Arabia</sub> |
+| 120 | [Rayan Aldafas](https://github.com/iRayan7) <sub>&#64;iRayan7</sub> | **113** | 35 | <sub>Riyadh, Saudi Arabia</sub> |
+| 121 | [Abdullah](https://github.com/vm32) <sub>&#64;vm32</sub> | **113** | 30 | <sub>Saudi Arabia</sub> |
+| 122 | [0xSaad](https://github.com/Saad711T) <sub>&#64;Saad711T</sub> | **112** | 82 | <sub>Taif , Saudi Arabia</sub> |
+| 123 | [Hawzen](https://github.com/Hawzen) <sub>&#64;Hawzen</sub> | **112** | 38 | <sub>Riyadh</sub> |
 | 124 | [Abdullah AlZahrani](https://github.com/0xAbdullah) <sub>&#64;0xAbdullah</sub> | **111** | 12 | <sub>Saudi Arabia</sub> |
 | 125 | [Abdullah Barrak](https://github.com/abarrak) <sub>&#64;abarrak</sub> | **110** | 87 | <sub>Saudi Arabia</sub> |
 | 126 | [Mutlaq Aldhubaib](https://github.com/MutlaqAldhbuiub) <sub>&#64;MutlaqAldhbuiub</sub> | **108** | 36 | <sub>Riyadh</sub> |

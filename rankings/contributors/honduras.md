@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 116</sub> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>116</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HN.json">JSON</a>
 
 </div>
 
@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Asterki"><img src="https://avatars.githubusercontent.com/u/69395859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asterki"><b>Fernando Rivera</b></a><br><sub>&#64;Asterki · 56 followers</sub></td>
-<td align="right"><b>507</b></td>
-<td align="right">471</td>
+<td align="right"><b>511</b></td>
+<td align="right">475</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">16</td>
@@ -927,29 +927,30 @@
 </tbody>
 </table>
 
-### Ranks 101–116
+### Ranks 101–117
 
 <details>
-<summary><b>Ranks 101–116</b></summary>
+<summary><b>Ranks 101–117</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Rony Vidaur](https://github.com/RonyVidaur) <sub>&#64;RonyVidaur</sub> | **6** | 4 | 0 | 0 | 0 |
 | 102 | [Selvin](https://github.com/selvinmedina) <sub>&#64;selvinmedina</sub> | **6** | 4 | 0 | 0 | 0 |
-| 103 | [Jesus Castellanos](https://github.com/jesusfl93) <sub>&#64;jesusfl93</sub> | **5** | 1 | 0 | 0 | 0 |
-| 104 | [Edgardo Josue Guzman](https://github.com/EdgardoGuzman08) <sub>&#64;EdgardoGuzman08</sub> | **4** | 3 | 0 | 0 | 0 |
-| 105 | [Daniel Stanly](https://github.com/danielInteriano) <sub>&#64;danielInteriano</sub> | **4** | 3 | 0 | 0 | 0 |
-| 106 | [RedStar Technologies](https://github.com/rsthn) <sub>&#64;rsthn</sub> | **4** | 2 | 2 | 0 | 0 |
-| 107 | [Arturo Alvarez](https://github.com/StarSheriff2) <sub>&#64;StarSheriff2</sub> | **3** | 3 | 0 | 0 | 0 |
-| 108 | [Ariel Matute](https://github.com/RamonMatute2003) <sub>&#64;RamonMatute2003</sub> | **2** | 2 | 0 | 0 | 0 |
-| 109 | [Luis Felipe Flores Machado](https://github.com/LF-Flores) <sub>&#64;LF-Flores</sub> | **2** | 0 | 2 | 0 | 0 |
-| 110 | [Allan Aguilar](https://github.com/allanaguilar) <sub>&#64;allanaguilar</sub> | **2** | 0 | 0 | 0 | 0 |
-| 111 | [Victor A. Lacayo](https://github.com/valc93) <sub>&#64;valc93</sub> | **2** | 0 | 0 | 0 | 2 |
-| 112 | [JR014](https://github.com/JairoRaudales) <sub>&#64;JairoRaudales</sub> | **2** | 0 | 0 | 0 | 0 |
-| 113 | [Víctor Romero](https://github.com/VIRN2005) <sub>&#64;VIRN2005</sub> | **1** | 1 | 0 | 0 | 0 |
-| 114 | [Adenier Osorto](https://github.com/AdenierOsorto) <sub>&#64;AdenierOsorto</sub> | **1** | 1 | 0 | 0 | 0 |
-| 115 | [Yhonny Aplicano](https://github.com/Heryweik) <sub>&#64;Heryweik</sub> | **1** | 1 | 0 | 0 | 0 |
-| 116 | [Joan Dariel Sánchez Gallegos](https://github.com/DarielGallegos) <sub>&#64;DarielGallegos</sub> | **1** | 0 | 0 | 0 | 0 |
+| 103 | [Roberto Castillo](https://github.com/robert-virtual) <sub>&#64;robert-virtual</sub> | **5** | 3 | 0 | 0 | 0 |
+| 104 | [Jesus Castellanos](https://github.com/jesusfl93) <sub>&#64;jesusfl93</sub> | **5** | 1 | 0 | 0 | 0 |
+| 105 | [Edgardo Josue Guzman](https://github.com/EdgardoGuzman08) <sub>&#64;EdgardoGuzman08</sub> | **4** | 3 | 0 | 0 | 0 |
+| 106 | [Daniel Stanly](https://github.com/danielInteriano) <sub>&#64;danielInteriano</sub> | **4** | 3 | 0 | 0 | 0 |
+| 107 | [RedStar Technologies](https://github.com/rsthn) <sub>&#64;rsthn</sub> | **4** | 2 | 2 | 0 | 0 |
+| 108 | [Arturo Alvarez](https://github.com/StarSheriff2) <sub>&#64;StarSheriff2</sub> | **3** | 3 | 0 | 0 | 0 |
+| 109 | [Ariel Matute](https://github.com/RamonMatute2003) <sub>&#64;RamonMatute2003</sub> | **2** | 2 | 0 | 0 | 0 |
+| 110 | [Luis Felipe Flores Machado](https://github.com/LF-Flores) <sub>&#64;LF-Flores</sub> | **2** | 0 | 2 | 0 | 0 |
+| 111 | [Allan Aguilar](https://github.com/allanaguilar) <sub>&#64;allanaguilar</sub> | **2** | 0 | 0 | 0 | 0 |
+| 112 | [Victor A. Lacayo](https://github.com/valc93) <sub>&#64;valc93</sub> | **2** | 0 | 0 | 0 | 2 |
+| 113 | [JR014](https://github.com/JairoRaudales) <sub>&#64;JairoRaudales</sub> | **2** | 0 | 0 | 0 | 0 |
+| 114 | [Víctor Romero](https://github.com/VIRN2005) <sub>&#64;VIRN2005</sub> | **1** | 1 | 0 | 0 | 0 |
+| 115 | [Adenier Osorto](https://github.com/AdenierOsorto) <sub>&#64;AdenierOsorto</sub> | **1** | 1 | 0 | 0 | 0 |
+| 116 | [Yhonny Aplicano](https://github.com/Heryweik) <sub>&#64;Heryweik</sub> | **1** | 1 | 0 | 0 | 0 |
+| 117 | [Joan Dariel Sánchez Gallegos](https://github.com/DarielGallegos) <sub>&#64;DarielGallegos</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1013,7 +1014,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 1,300 discovered developers (1,130 awaiting measurement).
+- **Measured:** 171 of 1,300 discovered developers (1,129 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 111 in round 1.

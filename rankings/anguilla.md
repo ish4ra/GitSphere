@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 53</sub> | <a href="./developers/anguilla.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | <a href="./contributors/anguilla.md">🔥<br><sub>Contributors</sub><br><sub>🟢 10</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 61</sub> | <a href="./developers/anguilla.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | <a href="./contributors/anguilla.md">🔥<br><sub>Contributors</sub><br><sub>🟢 10</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>53</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;60 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>61</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;62 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AI.json">JSON</a>
 
 </div>
 
@@ -108,286 +108,342 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><img src="https://github.com/KleinKodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KleinKodes/SKADJ-CSCB07-Project"><b>KleinKodes/SKADJ-CSCB07-Project</b></a><br><sub>See title</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><img src="https://github.com/EdithmarTorres.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdithmarTorres/My-UCC-App"><b>EdithmarTorres/My-UCC-App</b></a><br><sub>Final application created as part of the Mobile Application Development module in my Bsc Information Technology program…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/NetworkTools"><b>Ideora2026/NetworkTools</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/textViewPlaceholderSwift"><b>Ideora2026/textViewPlaceholderSwift</b></a><br><sub>textView带占位符</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
+<td><img src="https://github.com/KleinKodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KleinKodes/KleinKodes"><b>KleinKodes/KleinKodes</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/TheSittingPenguin96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheSittingPenguin96/Waydroid-on-Halium-14"><b>TheSittingPenguin96/Waydroid-on-Halium-14</b></a><br><sub>Waydroid on Ubuntu Touch / Halium 14, root-caused to a single capability probe: waydroid 1.5.1 queries the graphics all…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">19</td>
 <td><img src="https://github.com/ttalkkag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttalkkag/i-got-fired"><b>ttalkkag/i-got-fired</b></a><br><sub>I-got-sued</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">20</td>
 <td><img src="https://github.com/warte-kurz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warte-kurz/relica-engine"><b>warte-kurz/relica-engine</b></a><br><sub>All code related to Laophy&#39;s Engine</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">21</td>
 <td><img src="https://github.com/datahaven-net.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/datahaven-net/polemap"><b>datahaven-net/polemap</b></a><br><sub>Pole Numbers in Anguilla</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">22</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/adapterFont"><b>Ideora2026/adapterFont</b></a><br><sub>适配字体</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">23</td>
+<td><img src="https://github.com/KleinKodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KleinKodes/CSCB20-Website"><b>KleinKodes/CSCB20-Website</b></a><br><sub>Website created for CSCB20</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/autarkai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autarkai/autark-hermes-provider"><b>autarkai/autark-hermes-provider</b></a><br><sub>Autark provider for Hermes Agent: agent, pro and deep contracts with a 1M context window</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">25</td>
 <td><img src="https://github.com/Axaipay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axaipay/trade-bot-smart-account"><b>Axaipay/trade-bot-smart-account</b></a><br><sub>Trading bot smart contract</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">26</td>
 <td><img src="https://github.com/Bitchat-APK-Descargar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bitchat-APK-Descargar/.github"><b>Bitchat-APK-Descargar/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">27</td>
 <td><img src="https://github.com/chrismbrock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrismbrock/hello-world"><b>chrismbrock/hello-world</b></a><br><sub>Following along with the welcome guide</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">28</td>
 <td><img src="https://github.com/delonbs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/delonbs/github-slideshow"><b>delonbs/github-slideshow</b></a><br><sub>A robot powered training repository :robot:</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">29</td>
 <td><img src="https://github.com/Dragon-Ball-Gekishin-Squadra-Android.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dragon-Ball-Gekishin-Squadra-Android/.github"><b>Dragon-Ball-Gekishin-Squadra-Android/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">30</td>
 <td><img src="https://github.com/eastjachento.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eastjachento/eastjachento"><b>eastjachento/eastjachento</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">31</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/-Xcode10"><b>Ideora2026/-Xcode10</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/ActionSheetView"><b>Ideora2026/ActionSheetView</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/ActionSheetViewSwift"><b>Ideora2026/ActionSheetViewSwift</b></a><br><sub>模仿微信弹层</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">34</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/Adaptercode10"><b>Ideora2026/Adaptercode10</b></a><br><sub>解决Xcode10报错的问题</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">35</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/AdapterXcode10"><b>Ideora2026/AdapterXcode10</b></a><br><sub>解决打开Xcode10报错误的问题</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">36</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/BaseFile"><b>Ideora2026/BaseFile</b></a><br><sub>快过年了，正好有时间整理一下、所以就整理了一下，常用工具</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">37</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/CodeInputView"><b>Ideora2026/CodeInputView</b></a><br><sub>项目用验证输入框</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/JSPatchDemo"><b>Ideora2026/JSPatchDemo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/lib_tab_bar"><b>Ideora2026/lib&#95;tab&#95;bar</b></a><br><sub>Flutter TabBar supports lottie 、svg and custom wiget</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/Location"><b>Ideora2026/Location</b></a><br><sub>获取当前位置</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/locationSwift"><b>Ideora2026/locationSwift</b></a><br><sub>获取当前位置</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/switch"><b>Ideora2026/switch</b></a><br><sub>自定义UISwitch控件</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/TagsView"><b>Ideora2026/TagsView</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">44</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/TagViewSwift"><b>Ideora2026/TagViewSwift</b></a><br><sub>练买swift 标签</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/TextViewOc"><b>Ideora2026/TextViewOc</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/webViewProgress"><b>Ideora2026/webViewProgress</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/Xcode10-"><b>Ideora2026/Xcode10-</b></a><br><sub>Xcode10适配</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/zlbfzl2000.github.io"><b>Ideora2026/zlbfzl2000.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">49</td>
 <td><img src="https://github.com/kissandfly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kissandfly/test"><b>kissandfly/test</b></a><br><sub>just testing</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">50</td>
+<td><img src="https://github.com/KleinKodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KleinKodes/GameJam1Group6"><b>KleinKodes/GameJam1Group6</b></a><br><sub>CSC404 Fall 2024 Game Jam 1 Group 6 Project</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>ShaderLab</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/KleinKodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KleinKodes/Img_to_Hex"><b>KleinKodes/Img&#95;to&#95;Hex</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/KleinKodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KleinKodes/KleinKodes.github.io"><b>KleinKodes/KleinKodes.github.io</b></a><br><sub>KleinKodes Developer Wesbite</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/KleinKodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KleinKodes/Portfolio"><b>KleinKodes/Portfolio</b></a><br><sub>Remaking my old personal developer website</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/KleinKodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KleinKodes/Traffic-Assembler"><b>KleinKodes/Traffic-Assembler</b></a><br><sub>Summer 2022 CSCB58 Project</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Assembly</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/LandslideNetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LandslideNetwork/landslide-runner"><b>LandslideNetwork/landslide-runner</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">56</td>
 <td><img src="https://github.com/lizahanoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lizahanoman/lihanbooks"><b>lizahanoman/lihanbooks</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">57</td>
 <td><img src="https://github.com/MindBreaker096.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MindBreaker096/test"><b>MindBreaker096/test</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">58</td>
 <td><img src="https://github.com/otadmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/otadmin/hello-world"><b>otadmin/hello-world</b></a><br><sub>hello world</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>ApacheConf</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">59</td>
 <td><img src="https://github.com/rinderalkach.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rinderalkach/rinderalkach"><b>rinderalkach/rinderalkach</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">60</td>
 <td><img src="https://github.com/shawnpjennings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shawnpjennings/monovision"><b>shawnpjennings/monovision</b></a><br><sub>MONOvision — standalone sample project (docs, Python skeleton, beads) for Thumper demos</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">61</td>
 <td><img src="https://github.com/thumbride.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thumbride/thumbride.github.io"><b>thumbride/thumbride.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -399,23 +455,26 @@
 ## 🧩 By language
 
 <details>
-<summary><b>13 languages</b> — led by No language detected (15 repositories)</summary>
+<summary><b>16 languages</b> — led by No language detected (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 15 | ████████ | 1 | #13 <a href="https://github.com/EdithmarTorres/My-UCC-App">EdithmarTorres/My-UCC-App</a> |
-| Python | 11 | █████▉ | 38 | #1 <a href="https://github.com/datahaven-net/epp-python-client">datahaven-net/epp-python-client</a> |
-| Objective-C | 10 | █████▍ | 4 | #6 <a href="https://github.com/Ideora2026/CrashTools">Ideora2026/CrashTools</a> |
-| Swift | 6 | ███▎ | 1 | #15 <a href="https://github.com/Ideora2026/textViewPlaceholderSwift">Ideora2026/textViewPlaceholderSwift</a> |
-| C++ | 2 | █▏ | 7 | #2 <a href="https://github.com/KarmaApp/eos-karma-tokens">KarmaApp/eos-karma-tokens</a> |
-| Go | 2 | █▏ | 6 | #3 <a href="https://github.com/LandslideNetwork/slide-sdk">LandslideNetwork/slide-sdk</a> |
-| JavaScript | 1 | ▌ | 1 | #18 <a href="https://github.com/warte-kurz/relica-engine">warte-kurz/relica-engine</a> |
-| Makefile | 1 | ▌ | 1 | #17 <a href="https://github.com/ttalkkag/i-got-fired">ttalkkag/i-got-fired</a> |
+| No language detected | 17 | ████████ | 2 | #14 <a href="https://github.com/EdithmarTorres/My-UCC-App">EdithmarTorres/My-UCC-App</a> |
+| Python | 12 | █████▋ | 38 | #1 <a href="https://github.com/datahaven-net/epp-python-client">datahaven-net/epp-python-client</a> |
+| Objective-C | 10 | ████▊ | 4 | #6 <a href="https://github.com/Ideora2026/CrashTools">Ideora2026/CrashTools</a> |
+| Swift | 6 | ██▉ | 1 | #16 <a href="https://github.com/Ideora2026/textViewPlaceholderSwift">Ideora2026/textViewPlaceholderSwift</a> |
+| C++ | 2 | █ | 7 | #2 <a href="https://github.com/KarmaApp/eos-karma-tokens">KarmaApp/eos-karma-tokens</a> |
+| Go | 2 | █ | 6 | #3 <a href="https://github.com/LandslideNetwork/slide-sdk">LandslideNetwork/slide-sdk</a> |
+| HTML | 2 | █ | 0 | #48 <a href="https://github.com/Ideora2026/zlbfzl2000.github.io">Ideora2026/zlbfzl2000.github.io</a> |
+| Shell | 2 | █ | 0 | #51 <a href="https://github.com/KleinKodes/Img_to_Hex">KleinKodes/Img&#95;to&#95;Hex</a> |
+| Java | 1 | ▌ | 1 | #13 <a href="https://github.com/KleinKodes/SKADJ-CSCB07-Project">KleinKodes/SKADJ-CSCB07-Project</a> |
+| JavaScript | 1 | ▌ | 1 | #20 <a href="https://github.com/warte-kurz/relica-engine">warte-kurz/relica-engine</a> |
+| Makefile | 1 | ▌ | 1 | #19 <a href="https://github.com/ttalkkag/i-got-fired">ttalkkag/i-got-fired</a> |
 | TypeScript | 1 | ▌ | 1 | #10 <a href="https://github.com/KleinKodes/IntelliVerse">KleinKodes/IntelliVerse</a> |
-| ApacheConf | 1 | ▌ | 0 | #50 <a href="https://github.com/otadmin/hello-world">otadmin/hello-world</a> |
-| HTML | 1 | ▌ | 0 | #45 <a href="https://github.com/Ideora2026/zlbfzl2000.github.io">Ideora2026/zlbfzl2000.github.io</a> |
-| Ruby | 1 | ▌ | 0 | #25 <a href="https://github.com/delonbs/github-slideshow">delonbs/github-slideshow</a> |
-| Shell | 1 | ▌ | 0 | #52 <a href="https://github.com/shawnpjennings/monovision">shawnpjennings/monovision</a> |
+| ApacheConf | 1 | ▌ | 0 | #58 <a href="https://github.com/otadmin/hello-world">otadmin/hello-world</a> |
+| Assembly | 1 | ▌ | 0 | #54 <a href="https://github.com/KleinKodes/Traffic-Assembler">KleinKodes/Traffic-Assembler</a> |
+| Ruby | 1 | ▌ | 0 | #28 <a href="https://github.com/delonbs/github-slideshow">delonbs/github-slideshow</a> |
+| ShaderLab | 1 | ▌ | 0 | #50 <a href="https://github.com/KleinKodes/GameJam1Group6">KleinKodes/GameJam1Group6</a> |
 
 </details>
 
@@ -424,8 +483,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 53 attributed candidates are tracked.
-- 20 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 61 attributed candidates are tracked.
+- 18 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 11 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

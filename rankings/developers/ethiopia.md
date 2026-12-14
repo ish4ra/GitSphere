@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -742,9 +742,9 @@
 | 108 | [Mikiyas Tibebu](https://github.com/miki-tebe) <sub>&#64;miki-tebe</sub> | **120** | 72 | <sub>Addis Abeba, Ethiopia</sub> |
 | 109 | [Abrham Wendmeneh](https://github.com/AbrhamWendmeneh) <sub>&#64;AbrhamWendmeneh</sub> | **120** | 53 | <sub>Addis Ababa, Ethiopia</sub> |
 | 110 | [Nebeyou Musie](https://github.com/NebeyouMusie) <sub>&#64;NebeyouMusie</sub> | **117** | 150 | <sub>Addis Ababa, Ethiopia</sub> |
-| 111 | [Tarikwa Tesfa](https://github.com/tariktesfa) <sub>&#64;tariktesfa</sub> | **117** | 59 | <sub>Addis Ababa, Ethiopia</sub> |
-| 112 | [Abdella Solomon](https://github.com/Abdesol) <sub>&#64;Abdesol</sub> | **117** | 53 | <sub>Addis Ababa, Ethiopia</sub> |
-| 113 | [Nabil Mohammed](https://github.com/nabiloo19) <sub>&#64;nabiloo19</sub> | **116** | 101 | <sub>Ethiopia, Addis Ababa</sub> |
+| 111 | [Abdella Solomon](https://github.com/Abdesol) <sub>&#64;Abdesol</sub> | **117** | 53 | <sub>Addis Ababa, Ethiopia</sub> |
+| 112 | [Nabil Mohammed](https://github.com/nabiloo19) <sub>&#64;nabiloo19</sub> | **116** | 101 | <sub>Ethiopia, Addis Ababa</sub> |
+| 113 | [Tarikwa Tesfa](https://github.com/tariktesfa) <sub>&#64;tariktesfa</sub> | **116** | 59 | <sub>Addis Ababa, Ethiopia</sub> |
 | 114 | [ＣＩＰＨΞＲ](https://github.com/cipher-attack) <sub>&#64;cipher-attack</sub> | **116** | 36 | <sub>Addis Ababa (ethiopia)</sub> |
 | 115 | [Sifen Fisaha](https://github.com/sifenfisaha) <sub>&#64;sifenfisaha</sub> | **115** | 112 | <sub>Ethiopia</sub> |
 | 116 | [Henok Belachew](https://github.com/Henok-Belachew) <sub>&#64;Henok-Belachew</sub> | **114** | 51 | <sub>Addis Ababa, Ethiopia</sub> |
@@ -759,9 +759,9 @@
 | 125 | [Bereket Gebredingle](https://github.com/Bereket-G) <sub>&#64;Bereket-G</sub> | **105** | 74 | <sub>Ethiopia</sub> |
 | 126 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **105** | 72 | <sub>Ethiopia</sub> |
 | 127 | [Tsegaselassie Tadesse](https://github.com/tsega) <sub>&#64;tsega</sub> | **105** | 66 | <sub>Addis Ababa, Ethiopia</sub> |
-| 128 | [Yohannes Haile](https://github.com/yohannescodes) <sub>&#64;yohannescodes</sub> | **105** | 47 | <sub>Addis Ababa</sub> |
-| 129 | [Asmelash Girmay](https://github.com/agmesele) <sub>&#64;agmesele</sub> | **105** | 9 | <sub>Mekelle</sub> |
-| 130 | [Henok Samson](https://github.com/enochCodes) <sub>&#64;enochCodes</sub> | **103** | 84 | <sub>Addis Ababa, Ethiopia</sub> |
+| 128 | [Asmelash Girmay](https://github.com/agmesele) <sub>&#64;agmesele</sub> | **105** | 9 | <sub>Mekelle</sub> |
+| 129 | [Henok Samson](https://github.com/enochCodes) <sub>&#64;enochCodes</sub> | **103** | 84 | <sub>Addis Ababa, Ethiopia</sub> |
+| 130 | [Yohannes Haile](https://github.com/yohannescodes) <sub>&#64;yohannescodes</sub> | **103** | 47 | <sub>Addis Ababa</sub> |
 | 131 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
 | 132 | [Robel Biruk](https://github.com/Robibiruk) <sub>&#64;Robibiruk</sub> | **100** | 36 | <sub>Addis Ababa, Ethiopia</sub> |
 | 133 | [Eze Din](https://github.com/Eze-Din) <sub>&#64;Eze-Din</sub> | **100** | 33 | <sub>Addis Ababa, Ethiopia</sub> |
@@ -1675,7 +1675,7 @@
 | Debre Berhan | 5 | ▏ | #70 <a href="https://github.com/Bushra-KB">&#64;Bushra-KB</a> |
 | Dire Dawa | 5 | ▏ | #263 <a href="https://github.com/zdnahom">&#64;zdnahom</a> |
 | Addis Abeba Ethiopia | 3 | ▏ | #32 <a href="https://github.com/biruk1122">&#64;biruk1122</a> |
-| Mekelle | 3 | ▏ | #129 <a href="https://github.com/agmesele">&#64;agmesele</a> |
+| Mekelle | 3 | ▏ | #128 <a href="https://github.com/agmesele">&#64;agmesele</a> |
 | Dessie | 3 | ▏ | #142 <a href="https://github.com/TemesgenMeles">&#64;TemesgenMeles</a> |
 | Debre Birhan | 3 | ▏ | #167 <a href="https://github.com/Leta-Kasahun">&#64;Leta-Kasahun</a> |
 | Adama Ethiopia | 3 | ▏ | #421 <a href="https://github.com/MubarakAd">&#64;MubarakAd</a> |

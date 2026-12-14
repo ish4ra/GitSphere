@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -263,14 +263,14 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/icebob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icebob/fastest-validator"><b>icebob/fastest-validator</b></a><br><sub>:zap: The fastest JS validator library for NodeJS</sub></td>
-<td align="right"><b>1,461</b></td>
+<td align="right"><b>1,460</b></td>
 <td align="right">99</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/szenergy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szenergy/awesome-lidar"><b>szenergy/awesome-lidar</b></a><br><sub>😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud…</sub></td>
-<td align="right"><b>1,389</b></td>
+<td align="right"><b>1,390</b></td>
 <td align="right">146</td>
 <td>—</td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/NagyD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NagyD/SDLPoP"><b>NagyD/SDLPoP</b></a><br><sub>An open-source port of Prince of Persia, based on the disassembly of the DOS version.</sub></td>
-<td align="right"><b>1,332</b></td>
+<td align="right"><b>1,333</b></td>
 <td align="right">183</td>
 <td>C</td>
 </tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/Zhuinden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zhuinden/guide-to-kotlin"><b>Zhuinden/guide-to-kotlin</b></a><br><sub>&#91;GUIDE&#93; This tutorial assumes all you know is Java, but you want to learn Kotlin.</sub></td>
 <td align="right"><b>1,320</b></td>
-<td align="right">96</td>
+<td align="right">95</td>
 <td>—</td>
 </tr>
 <tr>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
-<td align="right"><b>1,143</b></td>
-<td align="right">154</td>
+<td align="right"><b>1,147</b></td>
+<td align="right">156</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>32</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>32</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GF.json">JSON</a>
 
 </div>
 
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/carlteck"><img src="https://avatars.githubusercontent.com/u/27898547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlteck"><b>Carlteck</b></a><br><sub>&#64;carlteck · 0 followers</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">83</td>
+<td align="right"><b>93</b></td>
+<td align="right">86</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>

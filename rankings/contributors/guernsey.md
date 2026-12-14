@@ -215,15 +215,6 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/TokenCanvasIO"><img src="https://avatars.githubusercontent.com/u/227257583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TokenCanvasIO"><b>TokenCanvasIO</b></a><br><sub>&#64;TokenCanvasIO · 0 followers</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">8</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/tomupson"><img src="https://avatars.githubusercontent.com/u/30987275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomupson"><b>Tom Upson</b></a><br><sub>&#64;tomupson · 2 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
@@ -232,13 +223,22 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/no-bra-money"><img src="https://avatars.githubusercontent.com/u/262426316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/no-bra-money"><b>bra-coin bitcoin-refork</b></a><br><sub>&#64;no-bra-money · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/TokenCanvasIO"><img src="https://avatars.githubusercontent.com/u/227257583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TokenCanvasIO"><b>TokenCanvasIO</b></a><br><sub>&#64;TokenCanvasIO · 0 followers</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">5</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -518,11 +518,11 @@
 | 🥇 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **274** | #2 |
 | 🥈 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **96** | #3 |
 | 🥉 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **47** | #4 |
-| 4 | [Tom Upson](https://github.com/tomupson) <sub>&#64;tomupson</sub> | **7** | #23 |
+| 4 | [Tom Upson](https://github.com/tomupson) <sub>&#64;tomupson</sub> | **7** | #22 |
 | 5 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **6** | #1 |
 | 6 | [Daniel Lake](https://github.com/laked0601) <sub>&#64;laked0601</sub> | **3** | #14 |
 | 7 | [Gromit](https://github.com/GromitDog) <sub>&#64;GromitDog</sub> | **3** | #21 |
-| 8 | [TokenCanvasIO](https://github.com/TokenCanvasIO) <sub>&#64;TokenCanvasIO</sub> | **3** | #22 |
+| 8 | [TokenCanvasIO](https://github.com/TokenCanvasIO) <sub>&#64;TokenCanvasIO</sub> | **3** | #24 |
 | 9 | [Digerati](https://github.com/DigeratiDesign) <sub>&#64;DigeratiDesign</sub> | **2** | #8 |
 | 10 | [Elania](https://github.com/Elania-Marvers) <sub>&#64;Elania-Marvers</sub> | **1** | #10 |
 

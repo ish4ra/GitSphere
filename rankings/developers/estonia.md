@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><a href="https://github.com/Wolg"><img src="https://avatars.githubusercontent.com/u/538630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wolg"><b>Stanislav Chistenko</b></a><br><sub>&#64;Wolg</sub></td>
 <td align="right"><b>115</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><sub>Tallinn</sub></td>
 </tr>
 <tr>
@@ -626,17 +626,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/battlesnake"><img src="https://avatars.githubusercontent.com/u/4949354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/battlesnake"><b>Mark Cowan</b></a><br><sub>&#64;battlesnake</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">204</td>
-<td><sub>Tallinn</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/kuttim"><img src="https://avatars.githubusercontent.com/u/41844956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kuttim"><b>Mikk</b></a><br><sub>&#64;kuttim</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">14</td>
 <td><sub>Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/battlesnake"><img src="https://avatars.githubusercontent.com/u/4949354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/battlesnake"><b>Mark Cowan</b></a><br><sub>&#64;battlesnake</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">204</td>
+<td><sub>Tallinn</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>

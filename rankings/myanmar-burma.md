@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 558</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 102</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 770</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 102</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/sanpyaelin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanpyaelin/react-native-collapse-view"><b>sanpyaelin/react-native-collapse-view</b></a> <sub>archived</sub><br><sub>Collapse component for react native</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">15</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/Thant998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thant998/oop-project"><b>Thant998/oop-project</b></a><br><sub>Mini Project in Java Object Oriented Programming</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">14</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/TwizzyIndy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TwizzyIndy/icloud_id_info"><b>TwizzyIndy/icloud&#95;id&#95;info</b></a><br><sub>Get Apple Account Informations using some APIs</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/knwin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knwin/Building-Footprint-Extraction-From-Satellite-Images-With-Deep-Learning"><b>knwin/Building-Footprint-Extraction-From-Satellite-Images-With-Deep-Learning</b></a><br><sub>Practical Project for Semantic Segmentation of Building Footprint from Satellite Images</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">9</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/tharhtetsan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tharhtetsan/ML-in-Prod-batch-3"><b>tharhtetsan/ML-in-Prod-batch-3</b></a></td>
 <td align="right"><b>29</b></td>
 <td align="right">8</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/PyaeSoneAungRgn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PyaeSoneAungRgn/laravel-myanmar-tools"><b>PyaeSoneAungRgn/laravel-myanmar-tools</b></a><br><sub>A package for Myanmar tools which extend Laravel’s core.</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">5</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -735,9 +735,9 @@
 | No language detected | 15 | ████████ | 1.3k | #7 <a href="https://github.com/eimg/Books-by-Ei-Maung">eimg/Books-by-Ei-Maung</a> |
 | TypeScript | 13 | ██████▉ | 1.1k | #13 <a href="https://github.com/channyeintun/next-editor">channyeintun/next-editor</a> |
 | Python | 12 | ██████▍ | 796 | #15 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
-| JavaScript | 10 | █████▍ | 1.5k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
+| JavaScript | 11 | █████▉ | 1.6k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
 | C | 7 | ███▊ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
-| PHP | 7 | ███▊ | 724 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
+| PHP | 6 | ███▎ | 695 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
 | Java | 5 | ██▋ | 1.3k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
 | C++ | 5 | ██▋ | 711 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
 | Jupyter Notebook | 4 | ██▏ | 163 | #54 <a href="https://github.com/Wathon/data_engineering_with_python-track-datacamp">Wathon/data&#95;engineering&#95;with&#95;python-tra…</a> |
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 29 stars; 150 attributed candidates are tracked.
-- 115 multi-repository owners are queued for expansion.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

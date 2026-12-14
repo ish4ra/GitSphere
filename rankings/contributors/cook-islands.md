@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../cook-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 66</sub></a> | <a href="../developers/cook-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 34</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 10</sub> |
+| <a href="../cook-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 79</sub></a> | <a href="../developers/cook-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 34</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 10</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -141,7 +141,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 32 of 34 discovered developers (2 awaiting measurement).
+- **Measured:** 33 of 34 discovered developers (1 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 13 Dec 2026.

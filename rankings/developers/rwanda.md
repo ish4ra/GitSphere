@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 116</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 117</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -451,31 +451,31 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/iragena25egide"><img src="https://avatars.githubusercontent.com/u/81806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iragena25egide"><b>egide iragena</b></a><br><sub>&#64;iragena25egide</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">16</td>
-<td><sub>rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/rukundo-kevin"><img src="https://avatars.githubusercontent.com/u/38954786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rukundo-kevin"><b>Rukundo Kevin</b></a><br><sub>&#64;rukundo-kevin</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">21</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/elyse502"><img src="https://avatars.githubusercontent.com/u/125453474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elyse502"><b>Elysée NIYIBIZI</b></a><br><sub>&#64;elyse502</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">145</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Celia-joy"><img src="https://avatars.githubusercontent.com/u/238556803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Celia-joy"><b>Celia Joy</b></a><br><sub>&#64;Celia-joy</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">34</td>
 <td><sub>Huye/Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/iragena25egide"><img src="https://avatars.githubusercontent.com/u/81806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iragena25egide"><b>egide iragena</b></a><br><sub>&#64;iragena25egide</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">16</td>
+<td><sub>rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>

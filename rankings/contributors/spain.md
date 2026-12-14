@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>147</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;337k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ES.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>147</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;337k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ES.json">JSON</a>
 
 </div>
 
@@ -368,6 +368,15 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/juanmaguitar"><img src="https://avatars.githubusercontent.com/u/422576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanmaguitar"><b>JuanMa</b></a><br><sub>&#64;juanmaguitar · 246 followers</sub></td>
+<td align="right"><b>1,794</b></td>
+<td align="right">998</td>
+<td align="right">446</td>
+<td align="right">20</td>
+<td align="right">303</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/alce65"><img src="https://avatars.githubusercontent.com/u/14248054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alce65"><b>Alejandro Cerezo</b></a><br><sub>&#64;alce65 · 277 followers</sub></td>
 <td align="right"><b>1,793</b></td>
 <td align="right">1,742</td>
@@ -376,7 +385,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/tonydspaniard"><img src="https://avatars.githubusercontent.com/u/566016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonydspaniard"><b>Antonio Ramirez</b></a><br><sub>&#64;tonydspaniard · 315 followers</sub></td>
 <td align="right"><b>1,783</b></td>
 <td align="right">1,218</td>
@@ -385,7 +394,7 @@
 <td align="right">208</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/julianxhokaxhiu"><img src="https://avatars.githubusercontent.com/u/1237070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julianxhokaxhiu"><b>Julian Xhokaxhiu</b></a><br><sub>&#64;julianxhokaxhiu · 395 followers</sub></td>
 <td align="right"><b>1,775</b></td>
 <td align="right">1,276</td>
@@ -394,7 +403,7 @@
 <td align="right">20</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/AndreMiras"><img src="https://avatars.githubusercontent.com/u/24973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreMiras"><b>Andre Miras</b></a><br><sub>&#64;AndreMiras · 250 followers</sub></td>
 <td align="right"><b>1,726</b></td>
 <td align="right">1,389</td>
@@ -403,7 +412,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/astrojuanlu"><img src="https://avatars.githubusercontent.com/u/316517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astrojuanlu"><b>Juan Luis Cano Rodríguez</b></a><br><sub>&#64;astrojuanlu · 1,440 followers</sub></td>
 <td align="right"><b>1,701</b></td>
 <td align="right">644</td>
@@ -412,22 +421,13 @@
 <td align="right">105</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/horacioh"><img src="https://avatars.githubusercontent.com/u/725120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/horacioh"><b>Horacio Herrera</b></a><br><sub>&#64;horacioh · 225 followers</sub></td>
 <td align="right"><b>1,636</b></td>
 <td align="right">1,004</td>
 <td align="right">508</td>
 <td align="right">11</td>
 <td align="right">91</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/juanmaguitar"><img src="https://avatars.githubusercontent.com/u/422576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanmaguitar"><b>JuanMa</b></a><br><sub>&#64;juanmaguitar · 246 followers</sub></td>
-<td align="right"><b>1,612</b></td>
-<td align="right">873</td>
-<td align="right">395</td>
-<td align="right">21</td>
-<td align="right">295</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -585,11 +585,11 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/jcesarmobile"><img src="https://avatars.githubusercontent.com/u/1637892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcesarmobile"><b>jcesarmobile</b></a><br><sub>&#64;jcesarmobile · 395 followers</sub></td>
-<td align="right"><b>927</b></td>
-<td align="right">342</td>
-<td align="right">388</td>
-<td align="right">185</td>
-<td align="right">6</td>
+<td align="right"><b>943</b></td>
+<td align="right">380</td>
+<td align="right">363</td>
+<td align="right">189</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -970,7 +970,7 @@
 | 134 | [Ibrahim Thoaif Ahmed](https://github.com/thoaif) <sub>&#64;thoaif</sub> | **14** | 3 | 5 | 0 | 3 |
 | 135 | [Alvaro Muñoz](https://github.com/pwntester) <sub>&#64;pwntester</sub> | **9** | 2 | 2 | 1 | 3 |
 | 136 | [Andrey Semochkin](https://github.com/deepch) <sub>&#64;deepch</sub> | **8** | 7 | 0 | 0 | 0 |
-| 137 | [Alejandro Oviedo](https://github.com/a0viedo) <sub>&#64;a0viedo</sub> | **6** | 3 | 1 | 0 | 0 |
+| 137 | [Alejandro Oviedo](https://github.com/a0viedo) <sub>&#64;a0viedo</sub> | **7** | 3 | 2 | 0 | 0 |
 | 138 | [Anartz Mugika Ledo](https://github.com/mugan86) <sub>&#64;mugan86</sub> | **6** | 3 | 0 | 0 | 0 |
 | 139 | [Zava](https://github.com/EdZava) <sub>&#64;EdZava</sub> | **6** | 0 | 0 | 0 | 0 |
 | 140 | [Luis Geniole](https://github.com/librity) <sub>&#64;librity</sub> | **2** | 1 | 0 | 0 | 0 |
@@ -1017,7 +1017,7 @@
 | 6 | [Noah Gift](https://github.com/noahgift) <sub>&#64;noahgift</sub> | **935** | #1 |
 | 7 | [Bruno P. Kinoshita](https://github.com/kinow) <sub>&#64;kinow</sub> | **889** | #31 |
 | 8 | [Mathieu Leplatre](https://github.com/leplatrem) <sub>&#64;leplatrem</sub> | **812** | #34 |
-| 9 | [Juan Luis Cano Rodríguez](https://github.com/astrojuanlu) <sub>&#64;astrojuanlu</sub> | **571** | #43 |
+| 9 | [Juan Luis Cano Rodríguez](https://github.com/astrojuanlu) <sub>&#64;astrojuanlu</sub> | **571** | #44 |
 | 10 | [Manuel de la Peña](https://github.com/mdelapenya) <sub>&#64;mdelapenya</sub> | **550** | #25 |
 
 </details>

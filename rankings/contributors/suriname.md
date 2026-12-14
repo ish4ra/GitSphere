@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>71</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>71</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SR.json">JSON</a>
 
 </div>
 
@@ -116,15 +116,6 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/ShawnMeo"><img src="https://avatars.githubusercontent.com/u/153553004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShawnMeo"><b>Shawn</b></a><br><sub>&#64;ShawnMeo · 1 followers</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">119</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/dcramere"><img src="https://avatars.githubusercontent.com/u/233816303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcramere"><b>Dino Cramer</b></a><br><sub>&#64;dcramere · 0 followers</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">114</td>
@@ -133,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/nerkarso"><img src="https://avatars.githubusercontent.com/u/25533683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nerkarso"><b>Ner Karso</b></a><br><sub>&#64;nerkarso · 41 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">103</td>
@@ -142,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/Sh1vZ"><img src="https://avatars.githubusercontent.com/u/38445188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sh1vZ"><b>Shivam</b></a><br><sub>&#64;Sh1vZ · 35 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">108</td>
@@ -151,11 +142,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/99syukhi"><img src="https://avatars.githubusercontent.com/u/218496615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/99syukhi"><b>Jo-Melly Amatbahrowi</b></a><br><sub>&#64;99syukhi · 2 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">99</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/ShawnMeo"><img src="https://avatars.githubusercontent.com/u/153553004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShawnMeo"><b>Shawn</b></a><br><sub>&#64;ShawnMeo · 1 followers</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">80</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -682,7 +682,7 @@
 | 7 | [Nikhcodes](https://github.com/Nikhcodes) <sub>&#64;Nikhcodes</sub> | **11** | #10 |
 | 8 | [Giovanni Sidoel](https://github.com/gsidoel) <sub>&#64;gsidoel</sub> | **11** | #24 |
 | 9 | [papaya](https://github.com/shenayasitaldien-creator) <sub>&#64;shenayasitaldien-creator</sub> | **9** | #19 |
-| 10 | [Shawn](https://github.com/ShawnMeo) <sub>&#64;ShawnMeo</sub> | **8** | #11 |
+| 10 | [Shawn](https://github.com/ShawnMeo) <sub>&#64;ShawnMeo</sub> | **8** | #15 |
 
 </details>
 

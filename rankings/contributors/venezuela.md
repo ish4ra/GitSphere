@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VE.json">JSON</a>
 
 </div>
 
@@ -108,11 +108,11 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/mardous"><img src="https://avatars.githubusercontent.com/u/37917778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mardous"><b>Christian</b></a><br><sub>&#64;mardous · 172 followers</sub></td>
-<td align="right"><b>941</b></td>
-<td align="right">889</td>
+<td align="right"><b>942</b></td>
+<td align="right">894</td>
 <td align="right">29</td>
-<td align="right">13</td>
-<td align="right">5</td>
+<td align="right">10</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -768,7 +768,7 @@
 | 🥉 | [Martin Fasani](https://github.com/martinberlin) <sub>&#64;martinberlin</sub> | **22** | #17 |
 | 4 | [Alejandro](https://github.com/NTBBloodbath) <sub>&#64;NTBBloodbath</sub> | **18** | #11 |
 | 5 | [Edinson Requena](https://github.com/EdinsonRequena) <sub>&#64;EdinsonRequena</sub> | **18** | #36 |
-| 6 | [Christian](https://github.com/mardous) <sub>&#64;mardous</sub> | **13** | #10 |
+| 6 | [Christian](https://github.com/mardous) <sub>&#64;mardous</sub> | **10** | #10 |
 | 7 | [Hermes Rodríguez](https://github.com/hrodrig) <sub>&#64;hrodrig</sub> | **3** | #2 |
 | 8 | [DtxdF](https://github.com/DtxdF) <sub>&#64;DtxdF</sub> | **3** | #5 |
 | 9 | [Daniel Esteves](https://github.com/danestves) <sub>&#64;danestves</sub> | **3** | #6 |
@@ -790,7 +790,7 @@
 | 7 | [Luis Alejandro Martínez](https://github.com/LuisAlejandro) <sub>&#64;LuisAlejandro</sub> | **14** | #4 |
 | 8 | [Francisco Palm](https://github.com/map0logo) <sub>&#64;map0logo</sub> | **11** | #31 |
 | 9 | [DtxdF](https://github.com/DtxdF) <sub>&#64;DtxdF</sub> | **7** | #5 |
-| 10 | [Christian](https://github.com/mardous) <sub>&#64;mardous</sub> | **5** | #10 |
+| 10 | [Christian](https://github.com/mardous) <sub>&#64;mardous</sub> | **4** | #10 |
 
 </details>
 

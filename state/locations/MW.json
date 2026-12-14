@@ -6,9 +6,9 @@
 "terms": {"count":46,"fingerprint":"46:eba3b900"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Malawi","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:51:16.291Z","stats":{"splits":27,"leaves":26,"pages":39}},
+"active": {"term":"Malawi","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T03:38:28Z","2026-11-23T12:51:16Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2017-04-27T18:25:39Z","2022-02-09T03:38:27Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:25:38Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:51:16.291Z","stats":{"splits":29,"leaves":27,"pages":43}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":66,"pages":39,"accounts":814},
+"stats": {"requests":72,"pages":43,"accounts":982},
 "updatedAt": "2026-11-23T12:51:16.291Z"
 }

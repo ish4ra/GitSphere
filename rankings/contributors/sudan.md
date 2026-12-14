@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SD.json">JSON</a>
 
 </div>
 
@@ -314,19 +314,19 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/JoeMicro240528"><img src="https://avatars.githubusercontent.com/u/97090606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoeMicro240528"><b>Yousef Alboshra (Joe)</b></a><br><sub>&#64;JoeMicro240528 · 8 followers</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">103</td>
-<td align="right">3</td>
+<td><a href="https://github.com/Amm-ar"><img src="https://avatars.githubusercontent.com/u/87528816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amm-ar"><b>Ammar</b></a><br><sub>&#64;Amm-ar · 3 followers</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">90</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/Amm-ar"><img src="https://avatars.githubusercontent.com/u/87528816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amm-ar"><b>Ammar</b></a><br><sub>&#64;Amm-ar · 3 followers</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">90</td>
-<td align="right">0</td>
+<td><a href="https://github.com/JoeMicro240528"><img src="https://avatars.githubusercontent.com/u/97090606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoeMicro240528"><b>Yousef Alboshra (Joe)</b></a><br><sub>&#64;JoeMicro240528 · 8 followers</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">95</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

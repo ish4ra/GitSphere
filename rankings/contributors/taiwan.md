@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;336k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;337k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TW.json">JSON</a>
 
 </div>
 
@@ -126,11 +126,11 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/hydai"><img src="https://avatars.githubusercontent.com/u/2776756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hydai"><b>hydai</b></a><br><sub>&#64;hydai · 425 followers</sub></td>
-<td align="right"><b>6,810</b></td>
-<td align="right">5,044</td>
-<td align="right">833</td>
-<td align="right">719</td>
-<td align="right">148</td>
+<td align="right"><b>7,403</b></td>
+<td align="right">5,553</td>
+<td align="right">883</td>
+<td align="right">747</td>
+<td align="right">150</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doggy8088"><b>Will 保哥</b></a><br><sub>&#64;doggy8088 · 4,640 followers</sub></td>
+<td><a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doggy8088"><b>Will 保哥</b></a><br><sub>&#64;doggy8088 · 4,639 followers</sub></td>
 <td align="right"><b>4,598</b></td>
 <td align="right">4,038</td>
 <td align="right">273</td>
@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/seadog007"><img src="https://avatars.githubusercontent.com/u/5138409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seadog007"><b>尤理衡 (Li-Heng Yu)</b></a><br><sub>&#64;seadog007 · 1,499 followers</sub></td>
+<td><a href="https://github.com/seadog007"><img src="https://avatars.githubusercontent.com/u/5138409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seadog007"><b>尤理衡 (Li-Heng Yu)</b></a><br><sub>&#64;seadog007 · 1,498 followers</sub></td>
 <td align="right"><b>2,733</b></td>
 <td align="right">2,709</td>
 <td align="right">12</td>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/ycs77"><img src="https://avatars.githubusercontent.com/u/38133356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ycs77"><b>Lucas Yang</b></a><br><sub>&#64;ycs77 · 112 followers</sub></td>
+<td><a href="https://github.com/ycs77"><img src="https://avatars.githubusercontent.com/u/38133356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ycs77"><b>Lucas Yang</b></a><br><sub>&#64;ycs77 · 111 followers</sub></td>
 <td align="right"><b>2,101</b></td>
 <td align="right">1,953</td>
 <td align="right">51</td>
@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/voidful"><img src="https://avatars.githubusercontent.com/u/10904842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voidful"><b>Eric Lam</b></a><br><sub>&#64;voidful · 533 followers</sub></td>
+<td><a href="https://github.com/voidful"><img src="https://avatars.githubusercontent.com/u/10904842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voidful"><b>Eric Lam</b></a><br><sub>&#64;voidful · 534 followers</sub></td>
 <td align="right"><b>2,098</b></td>
 <td align="right">1,944</td>
 <td align="right">99</td>
@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/c9s"><img src="https://avatars.githubusercontent.com/u/50894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c9s"><b>c9s</b></a><br><sub>&#64;c9s · 2,776 followers</sub></td>
+<td><a href="https://github.com/c9s"><img src="https://avatars.githubusercontent.com/u/50894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c9s"><b>c9s</b></a><br><sub>&#64;c9s · 2,775 followers</sub></td>
 <td align="right"><b>1,024</b></td>
 <td align="right">490</td>
 <td align="right">127</td>
@@ -567,9 +567,9 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/Inndy"><img src="https://avatars.githubusercontent.com/u/3402337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Inndy"><b>Inndy</b></a><br><sub>&#64;Inndy · 509 followers</sub></td>
-<td align="right"><b>869</b></td>
+<td align="right"><b>871</b></td>
 <td align="right">837</td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">5</td>
 </tr>
@@ -994,7 +994,7 @@
 | 4 | [Yi-Jyun Pan](https://github.com/pan93412) <sub>&#64;pan93412</sub> | **2,172** | #11 |
 | 5 | [Julian Shen](https://github.com/julianshen) <sub>&#64;julianshen</sub> | **1,713** | #6 |
 | 6 | [Peter Dave Hello](https://github.com/PeterDaveHello) <sub>&#64;PeterDaveHello</sub> | **1,101** | #29 |
-| 7 | [hydai](https://github.com/hydai) <sub>&#64;hydai</sub> | **833** | #12 |
+| 7 | [hydai](https://github.com/hydai) <sub>&#64;hydai</sub> | **883** | #12 |
 | 8 | [Bo-Yi Wu](https://github.com/appleboy) <sub>&#64;appleboy</sub> | **702** | #25 |
 | 9 | [Pei-Chen Lee (Dennis Lee) &#124; 李沛宸](https://github.com/dennislee928) <sub>&#64;dennislee928</sub> | **699** | #1 |
 | 10 | [Hsieh-Ting Lin (林協霆)](https://github.com/htlin222) <sub>&#64;htlin222</sub> | **569** | #22 |
@@ -1008,7 +1008,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [蒼時弦也](https://github.com/elct9620) <sub>&#64;elct9620</sub> | **1,357** | #5 |
 | 🥈 | [Neil](https://github.com/neilkuan) <sub>&#64;neilkuan</sub> | **822** | #13 |
-| 🥉 | [hydai](https://github.com/hydai) <sub>&#64;hydai</sub> | **719** | #12 |
+| 🥉 | [hydai](https://github.com/hydai) <sub>&#64;hydai</sub> | **747** | #12 |
 | 4 | [Tzu-ping Chung](https://github.com/uranusjr) <sub>&#64;uranusjr</sub> | **562** | #60 |
 | 5 | [Sergey Fedorov](https://github.com/barracuda156) <sub>&#64;barracuda156</sub> | **471** | #9 |
 | 6 | [c9s](https://github.com/c9s) <sub>&#64;c9s</sub> | **401** | #57 |

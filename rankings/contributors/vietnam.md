@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 133</sub> |
+| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 132</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;321k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>132</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;321k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VN.json">JSON</a>
 
 </div>
 
@@ -323,21 +323,21 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/hongquan"><img src="https://avatars.githubusercontent.com/u/314607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hongquan"><b>Nguyễn Hồng Quân</b></a><br><sub>&#64;hongquan · 423 followers</sub></td>
-<td align="right"><b>1,181</b></td>
-<td align="right">791</td>
-<td align="right">99</td>
-<td align="right">128</td>
-<td align="right">113</td>
+<td><a href="https://github.com/trieu"><img src="https://avatars.githubusercontent.com/u/1825784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trieu"><b>Trieu Nguyen</b></a><br><sub>&#64;trieu · 162 followers</sub></td>
+<td align="right"><b>1,235</b></td>
+<td align="right">1,164</td>
+<td align="right">25</td>
+<td align="right">20</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/trieu"><img src="https://avatars.githubusercontent.com/u/1825784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trieu"><b>Trieu Nguyen</b></a><br><sub>&#64;trieu · 162 followers</sub></td>
-<td align="right"><b>1,143</b></td>
-<td align="right">1,080</td>
-<td align="right">17</td>
-<td align="right">20</td>
-<td align="right">0</td>
+<td><a href="https://github.com/hongquan"><img src="https://avatars.githubusercontent.com/u/314607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hongquan"><b>Nguyễn Hồng Quân</b></a><br><sub>&#64;hongquan · 423 followers</sub></td>
+<td align="right"><b>1,173</b></td>
+<td align="right">784</td>
+<td align="right">93</td>
+<td align="right">127</td>
+<td align="right">118</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -747,11 +747,11 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/truongsinh"><img src="https://avatars.githubusercontent.com/u/358585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truongsinh"><b>TruongSinh Tran-Nguyen</b></a><br><sub>&#64;truongsinh · 242 followers</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">6</td>
 <td align="right">19</td>
 <td align="right">0</td>
-<td align="right">54</td>
+<td align="right">52</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–133
+### Ranks 101–132
 
 <details>
-<summary><b>Ranks 101–133</b></summary>
+<summary><b>Ranks 101–132</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -962,11 +962,10 @@
 | 126 | [Nhan Cao](https://github.com/nhancv) <sub>&#64;nhancv</sub> | **11** | 2 | 1 | 0 | 0 |
 | 127 | [Lam Pham](https://github.com/completejavascript) <sub>&#64;completejavascript</sub> | **8** | 8 | 0 | 0 | 0 |
 | 128 | [Nguyen Van Vuong (Vic)](https://github.com/euclid1990) <sub>&#64;euclid1990</sub> | **8** | 6 | 0 | 0 | 0 |
-| 129 | [Trinh Minh Cuong](https://github.com/TechMaster) <sub>&#64;TechMaster</sub> | **6** | 6 | 0 | 0 | 0 |
-| 130 | [Enterprise](https://github.com/ngogiaphat) <sub>&#64;ngogiaphat</sub> | **5** | 0 | 0 | 0 | 0 |
-| 131 | [Dao Minh Dam](https://github.com/daominhdam) <sub>&#64;daominhdam</sub> | **3** | 0 | 0 | 0 | 0 |
-| 132 | [EDMTDev](https://github.com/eddydn) <sub>&#64;eddydn</sub> | **2** | 1 | 0 | 0 | 0 |
-| 133 | [Henry](https://github.com/chihung93) <sub>&#64;chihung93</sub> | **2** | 0 | 0 | 0 | 0 |
+| 129 | [Enterprise](https://github.com/ngogiaphat) <sub>&#64;ngogiaphat</sub> | **5** | 0 | 0 | 0 | 0 |
+| 130 | [Dao Minh Dam](https://github.com/daominhdam) <sub>&#64;daominhdam</sub> | **3** | 0 | 0 | 0 | 0 |
+| 131 | [EDMTDev](https://github.com/eddydn) <sub>&#64;eddydn</sub> | **2** | 1 | 0 | 0 | 0 |
+| 132 | [Henry](https://github.com/chihung93) <sub>&#64;chihung93</sub> | **2** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1000,7 +999,7 @@
 | 🥉 | [Tuan Anh (Leo) Huynh](https://github.com/hta218) <sub>&#64;hta218</sub> | **201** | #9 |
 | 4 | [Thinh Le](https://github.com/thinhlpg) <sub>&#64;thinhlpg</sub> | **186** | #27 |
 | 5 | [Giau Tran Minh](https://github.com/giautm) <sub>&#64;giautm</sub> | **130** | #48 |
-| 6 | [Nguyễn Hồng Quân](https://github.com/hongquan) <sub>&#64;hongquan</sub> | **128** | #34 |
+| 6 | [Nguyễn Hồng Quân](https://github.com/hongquan) <sub>&#64;hongquan</sub> | **127** | #35 |
 | 7 | [Petrus Nguyễn Thái Học](https://github.com/hoc081098) <sub>&#64;hoc081098</sub> | **45** | #31 |
 | 8 | [Tuan Duc Tran](https://github.com/tuanductran) <sub>&#64;tuanductran</sub> | **40** | #14 |
 | 9 | [Nguyễn Quang Minh (NQM)](https://github.com/nqmgaming) <sub>&#64;nqmgaming</sub> | **39** | #20 |

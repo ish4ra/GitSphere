@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>2</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;363 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>2</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;378 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PN.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Hi30MC"><img src="https://avatars.githubusercontent.com/u/63116788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hi30MC"><b>Ash Duimstra</b></a><br><sub>&#64;Hi30MC · 4 followers</sub></td>
-<td align="right"><b>229</b></td>
-<td align="right">220</td>
+<td align="right"><b>244</b></td>
+<td align="right">234</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

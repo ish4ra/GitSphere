@@ -77,7 +77,7 @@
   {"rank":68,"id":"U_kgDOBeIIrA","login":"gitclone-url","name":"Abhijeet","url":"https://github.com/gitclone-url","avatarUrl":"https://avatars.githubusercontent.com/u/98699436?s=80&v=4","followers":24,"location":"Bengal","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
   {"rank":69,"id":"MDQ6VXNlcjMyNDAyMjIw","login":"NathanDowner","name":"Nathan Downer","url":"https://github.com/NathanDowner","avatarUrl":"https://avatars.githubusercontent.com/u/32402220?s=80&v=4","followers":23,"publicRepos":72,"location":"Kingston, Jamaica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":70,"id":"MDQ6VXNlcjY2NzYyMDgw","login":"aldaineclarke","name":"Aldaine Clarke","url":"https://github.com/aldaineclarke","avatarUrl":"https://avatars.githubusercontent.com/u/66762080?s=80&v=4","followers":23,"publicRepos":61,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
-  {"rank":71,"id":"MDQ6VXNlcjM3MjU3MzA0","login":"jordan-barrett-jm","name":"Jordan Barrett","url":"https://github.com/jordan-barrett-jm","avatarUrl":"https://avatars.githubusercontent.com/u/37257304?s=80&v=4","followers":23,"publicRepos":51,"location":"Kingston, Jamaica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
+  {"rank":71,"id":"MDQ6VXNlcjM3MjU3MzA0","login":"jordan-barrett-jm","name":"Jordan Barrett","url":"https://github.com/jordan-barrett-jm","avatarUrl":"https://avatars.githubusercontent.com/u/37257304?s=80&v=4","followers":23,"publicRepos":51,"location":"Kingston, Jamaica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":72,"id":"MDQ6VXNlcjEyNTIyNTE3","login":"daryn-brown","name":"Daryn Brown","url":"https://github.com/daryn-brown","avatarUrl":"https://avatars.githubusercontent.com/u/12522517?s=80&v=4","followers":23,"publicRepos":37,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":73,"id":"U_kgDOCNHMkw","login":"antoener","name":"Marcos GPLorenzo","url":"https://github.com/antoener","avatarUrl":"https://avatars.githubusercontent.com/u/147967123?s=80&v=4","followers":23,"publicRepos":18,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":74,"id":"MDQ6VXNlcjIyMDg0Nzc2","login":"duran-thomas","name":"Duran Thomas","url":"https://github.com/duran-thomas","avatarUrl":"https://avatars.githubusercontent.com/u/22084776?s=80&v=4","followers":22,"publicRepos":51,"location":"Kingston, Jamaica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOEC-2BA","login":"TubePackagingPro","name":"Tube Packaging Pro","url":"https://github.com/TubePackagingPro","avatarUrl":"https://avatars.githubusercontent.com/u/271562244?s=80&v=4","followers":0,"publicRepos":0,"location":"10778 Watson Pl, Jamaica, NY 11433","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"U_kgDOB1kRPw","login":"two22global","name":"Two22 Global","url":"https://github.com/two22global","avatarUrl":"https://avatars.githubusercontent.com/u/123277631?s=80&v=4","followers":0,"publicRepos":0,"location":"Kingston, Jamaica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "5059b72abdbdc108",
-"updatedAt": "2026-12-14T17:35:01.251Z",
+"contentHash": "f1d080a85a6c97a4",
+"updatedAt": "2026-12-14T18:18:13.387Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T17:35:01.251Z"
+"generatedAt": "2026-12-14T18:18:13.387Z"
 }

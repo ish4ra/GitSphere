@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/arafajs"><img src="https://avatars.githubusercontent.com/u/24510344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arafajs"><b>AbdulR. Arafa</b></a><br><sub>&#64;arafajs</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">32</td>
 <td><sub>Hama District</sub></td>
 </tr>

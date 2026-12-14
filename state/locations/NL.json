@@ -6,9 +6,9 @@
 "terms": {"count":155,"fingerprint":"155:dcfeedf0"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Netherlands","kind":"users","queue":[{"metric":[0,95],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:41.643Z","stats":{"splits":20,"leaves":20,"pages":43}},
+"active": {"term":"Netherlands","kind":"users","queue":[{"metric":[72,95],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[48,71],"created":null,"cursor":null,"page":1},{"metric":[0,47],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:41.643Z","stats":{"splits":22,"leaves":20,"pages":47}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":63,"pages":43,"accounts":1327},
+"stats": {"requests":69,"pages":47,"accounts":1527},
 "updatedAt": "2026-11-24T01:04:41.643Z"
 }

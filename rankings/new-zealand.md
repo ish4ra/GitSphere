@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/new-zealand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/new-zealand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -578,14 +578,14 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/ElementZoom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElementZoom/Material-Design-3-Dynamic-Mobile-Dashboard"><b>ElementZoom/Material-Design-3-Dynamic-Mobile-Dashboard</b></a> <sub>archived</sub><br><sub>Dynamic, adaptive Material Design 3 dashboard for Home Assistant with a transparent, modern aesthetic</sub></td>
-<td align="right"><b>1,461</b></td>
+<td align="right"><b>1,460</b></td>
 <td align="right">46</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/SamJoan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamJoan/droopescan"><b>SamJoan/droopescan</b></a><br><sub>A plugin-based scanner that aids security researchers in identifying issues with several CMSs, mainly Drupal &amp; Silverst…</sub></td>
-<td align="right"><b>1,457</b></td>
+<td align="right"><b>1,458</b></td>
 <td align="right">268</td>
 <td>HTML</td>
 </tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/liamcottle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liamcottle/reticulum-meshchat"><b>liamcottle/reticulum-meshchat</b></a><br><sub>A simple mesh network communications app powered by the Reticulum Network Stack.</sub></td>
-<td align="right"><b>1,344</b></td>
+<td align="right"><b>1,343</b></td>
 <td align="right">177</td>
 <td>JavaScript</td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/jaedb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaedb/Iris"><b>jaedb/Iris</b></a><br><sub>Discover, explore and manage your music library across multiple sources with this beautiful web-based interface. Iris i…</sub></td>
-<td align="right"><b>1,240</b></td>
+<td align="right"><b>1,241</b></td>
 <td align="right">155</td>
 <td>JavaScript</td>
 </tr>
@@ -683,14 +683,14 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/aizhimou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aizhimou/pigeon-pod"><b>aizhimou/pigeon-pod</b></a><br><sub>Listen to YouTube &amp; Bilibili. Anywhere.</sub></td>
-<td align="right"><b>1,222</b></td>
-<td align="right">107</td>
+<td align="right"><b>1,221</b></td>
+<td align="right">108</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/yo-WASSUP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yo-WASSUP/Good-Badminton"><b>yo-WASSUP/Good-Badminton</b></a><br><sub>🏸 AI Badminton Hawk-Eye System</sub></td>
-<td align="right"><b>1,215</b></td>
+<td align="right"><b>1,218</b></td>
 <td align="right">310</td>
 <td>Python</td>
 </tr>

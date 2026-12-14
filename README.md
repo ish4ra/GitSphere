@@ -29,7 +29,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>23,169 repositories ranked · 250 countries with results</sub>
+<sub>23,425 repositories ranked · 250 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/developers/README.md">
@@ -41,7 +41,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/developers/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>159,688 developers ranked · 250 countries with results</sub>
+<sub>160,776 developers ranked · 250 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/contributors/README.md">
@@ -53,7 +53,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>24,694 contributors ranked · 250 countries with results</sub>
+<sub>24,811 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
@@ -146,16 +146,16 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 
 | # | Country | ★ Stars | 👥 Followers | 🔥 Contributions |
 | --: | :-- | --: | --: | --: |
-| 🥇 | 🇺🇸 <a href="./rankings/united-states.md">United States</a> | **12M** | 2.4M | 449k |
-| 🥈 | 🇨🇳 <a href="./rankings/china.md">China</a> | **5.3M** | 1.2M | 398k |
+| 🥇 | 🇺🇸 <a href="./rankings/united-states.md">United States</a> | **12M** | 2.4M | 450k |
+| 🥈 | 🇨🇳 <a href="./rankings/china.md">China</a> | **5.3M** | 1.2M | 411k |
 | 🥉 | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> | **3.1M** | 671k | 445k |
-| 4 | 🇩🇪 <a href="./rankings/germany.md">Germany</a> | **2.9M** | 435k | 402k |
-| 5 | 🇮🇳 <a href="./rankings/india.md">India</a> | **2.3M** | 600k | 152k |
-| 6 | 🇨🇦 <a href="./rankings/canada.md">Canada</a> | **2.1M** | 456k | 617k |
-| 7 | 🇫🇷 <a href="./rankings/france.md">France</a> | **1.9M** | 335k | 433k |
-| 8 | 🇸🇬 <a href="./rankings/singapore.md">Singapore</a> | **1.9M** | 345k | 197k |
+| 4 | 🇩🇪 <a href="./rankings/germany.md">Germany</a> | **2.9M** | 435k | 406k |
+| 5 | 🇮🇳 <a href="./rankings/india.md">India</a> | **2.3M** | 600k | 153k |
+| 6 | 🇨🇦 <a href="./rankings/canada.md">Canada</a> | **2.1M** | 456k | 618k |
+| 7 | 🇫🇷 <a href="./rankings/france.md">France</a> | **1.9M** | 335k | 436k |
+| 8 | 🇸🇬 <a href="./rankings/singapore.md">Singapore</a> | **1.9M** | 345k | 196k |
 | 9 | 🇳🇱 <a href="./rankings/netherlands.md">Netherlands</a> | **1.5M** | 216k | 292k |
-| 10 | 🇦🇺 <a href="./rankings/australia.md">Australia</a> | **1.4M** | 254k | 405k |
+| 10 | 🇦🇺 <a href="./rankings/australia.md">Australia</a> | **1.4M** | 254k | 408k |
 
 ## 📊 Coverage
 
@@ -163,7 +163,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | :-- | --: | --: | --: | --: | --: | --: | --: |
 | Top Repositories | 87 | 163 | 0 | 0 | 0 | 0 | 250 |
 | Top Developers | 69 | 181 | 0 | 0 | 0 | 0 | 250 |
-| Top Contributors | 35 | 215 | 0 | 0 | 0 | 0 | 250 |
+| Top Contributors | 37 | 213 | 0 | 0 | 0 | 0 | 250 |
 
 Every country has exactly one status per ranking. **Published** means coverage was established by the scans; **Provisional** rankings are verified results while deeper discovery continues. Nothing is presented as complete unless the scan establishes it.
 

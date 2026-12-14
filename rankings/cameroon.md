@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -33,13 +33,13 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/Blair2004.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blair2004/NexoPOS"><b>Blair2004/NexoPOS</b></a><br><sub>Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, repor…</sub></td>
 <td align="right"><b>1,314</b></td>
-<td align="right">588</td>
+<td align="right">589</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/tcgdex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcgdex/cards-database"><b>tcgdex/cards-database</b></a><br><sub>Pokémon Trading Card Game Card (TCG) Database for the TCGdex API. ⭐ Leave a star if the project interest you !</sub></td>
-<td align="right"><b>1,230</b></td>
+<td align="right"><b>1,234</b></td>
 <td align="right">260</td>
 <td>TypeScript</td>
 </tr>

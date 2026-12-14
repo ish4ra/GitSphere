@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>77</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>77</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MQ.json">JSON</a>
 
 </div>
 
@@ -233,6 +233,15 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/CHRIISHEART"><img src="https://avatars.githubusercontent.com/u/117685979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CHRIISHEART"><b>ℂℍℝ𝕀𝕀𝕀𝕊 👑</b></a><br><sub>&#64;CHRIISHEART · 0 followers</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">47</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/TCox972"><img src="https://avatars.githubusercontent.com/u/83649868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TCox972"><b>Jean-Jérôme</b></a><br><sub>&#64;TCox972 · 3 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">42</td>
@@ -241,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/aldofwi"><img src="https://avatars.githubusercontent.com/u/42814580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aldofwi"><b>Λldo</b></a><br><sub>&#64;aldofwi · 1 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">43</td>
@@ -250,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/LePtitBiscuit"><img src="https://avatars.githubusercontent.com/u/131910408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LePtitBiscuit"><b>LePtitBiscuit</b></a><br><sub>&#64;LePtitBiscuit · 6 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">37</td>
@@ -259,22 +268,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/jnnkp"><img src="https://avatars.githubusercontent.com/u/211108857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jnnkp"><b>jnnkp</b></a><br><sub>&#64;jnnkp · 1 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">9</td>
 <td align="right">27</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/CHRIISHEART"><img src="https://avatars.githubusercontent.com/u/117685979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CHRIISHEART"><b>ℂℍℝ𝕀𝕀𝕀𝕊 👑</b></a><br><sub>&#64;CHRIISHEART · 0 followers</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">34</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -748,7 +748,7 @@
 | 🥇 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **47** | #15 |
 | 🥈 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **19** | #3 |
 | 🥉 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **17** | #6 |
-| 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **9** | #27 |
+| 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **9** | #28 |
 | 5 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **1** | #12 |
 | 6 | [Marie-Angélique PIED](https://github.com/marieangeliquepied) <sub>&#64;marieangeliquepied</sub> | **1** | #14 |
 
@@ -762,7 +762,7 @@
 | 🥇 | [Pierre-Yves Léglise](https://github.com/pyleglise) <sub>&#64;pyleglise</sub> | **4,689** | #2 |
 | 🥈 | [Guillem Lefait](https://github.com/glefait) <sub>&#64;glefait</sub> | **4,597** | #1 |
 | 🥉 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **169** | #3 |
-| 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **27** | #27 |
+| 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **27** | #28 |
 | 5 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **12** | #12 |
 | 6 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **11** | #6 |
 | 7 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **4** | #7 |
@@ -776,7 +776,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 163 of 180 discovered developers (17 awaiting measurement).
+- **Measured:** 164 of 180 discovered developers (16 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 13 Dec 2026.

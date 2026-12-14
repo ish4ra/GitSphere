@@ -5,10 +5,10 @@
 "country": {"code":"PF","name":"French Polynesia","slug":"french-polynesia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":172,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":55,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":172,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":35,"terms":55,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE0ODcyMQ==","login":"smortex","name":"Romain Tartière","url":"https://github.com/smortex","avatarUrl":"https://avatars.githubusercontent.com/u/148721?s=80&v=4","followers":167,"publicRepos":309,"location":"Faa'a, Tahiti, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
-  {"rank":2,"id":"MDQ6VXNlcjU3NTQzMDc=","login":"ch4mpy","name":"Jérôme Wacongne","url":"https://github.com/ch4mpy","avatarUrl":"https://avatars.githubusercontent.com/u/5754307?s=80&v=4","followers":113,"publicRepos":37,"location":"Papeete, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
+  {"rank":2,"id":"MDQ6VXNlcjU3NTQzMDc=","login":"ch4mpy","name":"Jérôme Wacongne","url":"https://github.com/ch4mpy","avatarUrl":"https://avatars.githubusercontent.com/u/5754307?s=80&v=4","followers":113,"publicRepos":37,"location":"Papeete, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":3,"id":"MDQ6VXNlcjEyMTI1NDIy","login":"Chelsea486MHz","name":"Chelsea Murgia","url":"https://github.com/Chelsea486MHz","avatarUrl":"https://avatars.githubusercontent.com/u/12125422?s=80&v=4","followers":74,"publicRepos":24,"location":"Mo'orea, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":4,"id":"MDQ6VXNlcjE5Mzc4MTM=","login":"aneopsy","name":"AneoPsy","url":"https://github.com/aneopsy","avatarUrl":"https://avatars.githubusercontent.com/u/1937813?s=80&v=4","followers":27,"publicRepos":98,"location":"Bora-bora","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
   {"rank":5,"id":"MDQ6VXNlcjE5NDg0Mjk=","login":"jalik","name":"Karl Stein","url":"https://github.com/jalik","avatarUrl":"https://avatars.githubusercontent.com/u/1948429?s=80&v=4","followers":27,"publicRepos":54,"location":"French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
@@ -180,8 +180,8 @@
   {"rank":171,"id":"U_kgDODdbhNw","login":"ValDbs987","name":"hown987","url":"https://github.com/ValDbs987","avatarUrl":"https://avatars.githubusercontent.com/u/232186167?s=80&v=4","followers":0,"publicRepos":0,"location":"Tahiti, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"},
   {"rank":172,"id":"U_kgDOCcfBRg","login":"XxMaui987xX","name":"Maui Brillant","url":"https://github.com/XxMaui987xX","avatarUrl":"https://avatars.githubusercontent.com/u/164086086?s=80&v=4","followers":0,"publicRepos":0,"location":"French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "97ab0b1532a1db05",
-"updatedAt": "2026-12-14T16:51:03.498Z",
+"contentHash": "ec7961fc5041c07f",
+"updatedAt": "2026-12-14T18:18:13.387Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T16:51:03.498Z"
+"generatedAt": "2026-12-14T18:18:13.387Z"
 }

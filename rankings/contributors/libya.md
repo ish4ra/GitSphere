@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 129</sub> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 130</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>129</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;188k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>130</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;188k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LY.json">JSON</a>
 
 </div>
 
@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/Hashem-Buzer"><img src="https://avatars.githubusercontent.com/u/39719490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hashem-Buzer"><b>Hashem Buzer</b></a><br><sub>&#64;Hashem-Buzer · 25 followers</sub></td>
+<td align="right"><b>298</b></td>
+<td align="right">282</td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/ZizouHuweidi"><img src="https://avatars.githubusercontent.com/u/74718685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZizouHuweidi"><b>El Zubeir Huweidi</b></a><br><sub>&#64;ZizouHuweidi · 50 followers</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">286</td>
@@ -259,7 +268,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/MohamedFarag6"><img src="https://avatars.githubusercontent.com/u/176765276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedFarag6"><b>Mohamed Farag</b></a><br><sub>&#64;MohamedFarag6 · 123 followers</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">238</td>
@@ -268,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/arousi"><img src="https://avatars.githubusercontent.com/u/41429866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arousi"><b>Sanad AlArousi</b></a><br><sub>&#64;arousi · 24 followers</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">200</td>
@@ -277,7 +286,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/mosabsomaer"><img src="https://avatars.githubusercontent.com/u/50563652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mosabsomaer"><b>mosabsomaer</b></a><br><sub>&#64;mosabsomaer · 29 followers</sub></td>
 <td align="right"><b>266</b></td>
 <td align="right">241</td>
@@ -286,7 +295,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/IMYdev"><img src="https://avatars.githubusercontent.com/u/121319594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IMYdev"><b>Omran Mohamed</b></a><br><sub>&#64;IMYdev · 31 followers</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">185</td>
@@ -295,7 +304,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/alzubair-alojali"><img src="https://avatars.githubusercontent.com/u/191679535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alzubair-alojali"><b>alzubair alojali</b></a><br><sub>&#64;alzubair-alojali · 16 followers</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">193</td>
@@ -304,7 +313,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Sokanon"><img src="https://avatars.githubusercontent.com/u/53493508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sokanon"><b>So</b></a><br><sub>&#64;Sokanon · 12 followers</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">173</td>
@@ -313,7 +322,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/alti3"><img src="https://avatars.githubusercontent.com/u/2446317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alti3"><b>Altaher Emhemed</b></a><br><sub>&#64;alti3 · 27 followers</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">146</td>
@@ -322,21 +331,12 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/habberrih"><img src="https://avatars.githubusercontent.com/u/77550038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habberrih"><b>Abdullah Habberrih</b></a><br><sub>&#64;habberrih · 17 followers</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">143</td>
 <td align="right">2</td>
 <td align="right">23</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/Hashem-Buzer"><img src="https://avatars.githubusercontent.com/u/39719490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hashem-Buzer"><b>Hashem Buzer</b></a><br><sub>&#64;Hashem-Buzer · 25 followers</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">158</td>
-<td align="right">1</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–129
+### Ranks 101–130
 
 <details>
-<summary><b>Ranks 101–129</b></summary>
+<summary><b>Ranks 101–130</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -959,10 +959,11 @@
 | 123 | [Nedal Abdullah](https://github.com/N3dal) <sub>&#64;N3dal</sub> | **3** | 3 | 0 | 0 | 0 |
 | 124 | [Wesam Alalem](https://github.com/wesamly) <sub>&#64;wesamly</sub> | **3** | 3 | 0 | 0 | 0 |
 | 125 | [faraj Shuaib](https://github.com/farajshuaib) <sub>&#64;farajshuaib</sub> | **3** | 2 | 0 | 0 | 0 |
-| 126 | [Mohammed Almazouzi](https://github.com/MoeAlm) <sub>&#64;MoeAlm</sub> | **2** | 1 | 0 | 0 | 0 |
-| 127 | [sufyan belhaj](https://github.com/sufyanbel) <sub>&#64;sufyanbel</sub> | **1** | 0 | 0 | 0 | 0 |
-| 128 | [Abobker Elaghel](https://github.com/AbobkerElaghel) <sub>&#64;AbobkerElaghel</sub> | **1** | 0 | 0 | 0 | 1 |
-| 129 | [Bahaeddin Sagar](https://github.com/BahaeddinSagar) <sub>&#64;BahaeddinSagar</sub> | **1** | 0 | 0 | 0 | 1 |
+| 126 | [Emad Gamati](https://github.com/Emadbox) <sub>&#64;Emadbox</sub> | **3** | 0 | 0 | 0 | 0 |
+| 127 | [Mohammed Almazouzi](https://github.com/MoeAlm) <sub>&#64;MoeAlm</sub> | **2** | 1 | 0 | 0 | 0 |
+| 128 | [sufyan belhaj](https://github.com/sufyanbel) <sub>&#64;sufyanbel</sub> | **1** | 0 | 0 | 0 | 0 |
+| 129 | [Abobker Elaghel](https://github.com/AbobkerElaghel) <sub>&#64;AbobkerElaghel</sub> | **1** | 0 | 0 | 0 | 1 |
+| 130 | [Bahaeddin Sagar](https://github.com/BahaeddinSagar) <sub>&#64;BahaeddinSagar</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -991,7 +992,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Abdullah Habberrih](https://github.com/habberrih) <sub>&#64;habberrih</sub> | **23** | #34 |
+| 🥇 | [Abdullah Habberrih](https://github.com/habberrih) <sub>&#64;habberrih</sub> | **23** | #35 |
 | 🥈 | [Abdulrahman Khengari](https://github.com/khengari77) <sub>&#64;khengari77</sub> | **17** | #3 |
 | 🥉 | [Eiad Oumer](https://github.com/eiadoumer) <sub>&#64;eiadoumer</sub> | **11** | #48 |
 | 4 | [Monther](https://github.com/Monther-bug) <sub>&#64;Monther-bug</sub> | **7** | #20 |
@@ -999,7 +1000,7 @@
 | 6 | [Mohaned Benmesken](https://github.com/mohn93) <sub>&#64;mohn93</sub> | **4** | #2 |
 | 7 | [Mahmoud Almontasser](https://github.com/almontasser) <sub>&#64;almontasser</sub> | **3** | #8 |
 | 8 | [Abdurahman Ibrahem](https://github.com/AbdurahmanAlmehdi) <sub>&#64;AbdurahmanAlmehdi</sub> | **2** | #4 |
-| 9 | [mosabsomaer](https://github.com/mosabsomaer) <sub>&#64;mosabsomaer</sub> | **2** | #29 |
+| 9 | [mosabsomaer](https://github.com/mosabsomaer) <sub>&#64;mosabsomaer</sub> | **2** | #30 |
 | 10 | [Ahmed Shibani (Shumbashi)](https://github.com/shumbashi) <sub>&#64;shumbashi</sub> | **2** | #68 |
 
 </details>
@@ -1026,7 +1027,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 166 of 1,131 discovered developers (965 awaiting measurement).
+- **Measured:** 167 of 1,131 discovered developers (964 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 108 in round 1.

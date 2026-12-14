@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 850</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -640,87 +640,87 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/Ivamic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ivamic/immich-steward"><b>Ivamic/immich-steward</b></a><br><sub>Self-hosted companion for Immich that finds where photos without GPS were taken. Suggestions from photos taken close in…</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/perisicnikola37.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/perisicnikola37/dev-to-rater"><b>perisicnikola37/dev-to-rater</b></a><br><sub>Dev.to blog post analyzer: readability, SEO and engagement scoring for your articles. Built with React, TypeScript and…</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/RobertSkalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertSkalko/Mine-And-Slash-Rework"><b>RobertSkalko/Mine-And-Slash-Rework</b></a><br><sub>Mine and Slash Minecraft Mod</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">54</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/scrypt"><b>dchest/scrypt</b></a><br><sub>Go package scrypt implements the scrypt key derivation function as defined in Colin Percival&#39;s paper &quot;Stronger Key Deri…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/arikon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikon/npm2debian"><b>arikon/npm2debian</b></a> <sub>archived</sub><br><sub>Utility to convert npm packages to Debian packages</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Skyggedans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Skyggedans/SonicMaster"><b>Skyggedans/SonicMaster</b></a><br><sub>Preset editor, NAM and IR importer for Sonicake Pocket Master/Smart Box</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">5</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Cipher"><b>oykos-development-hub/Cipher</b></a><br><sub>Roblox executor &#124; Level 7 · sUNC 98% · Auto-inject &#124; Windows 10/11</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Krnl-loader"><b>oykos-development-hub/Krnl-loader</b></a><br><sub>Roblox executor &#124; Level 7 · sUNC 98% · UNC 100% &#124; Windows 10/11</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Vertex-executor"><b>oykos-development-hub/Vertex-executor</b></a><br><sub>Roblox executor &#124; Level 7 · HWID lock · Level 8 &#124; Windows 10/11</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/arikon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikon/mocha-istanbul"><b>arikon/mocha-istanbul</b></a> <sub>archived</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">39</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/therustmonk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/therustmonk/elm-ace"><b>therustmonk/elm-ace</b></a><br><sub>Ace Editor component for Elm</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/ak4nv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ak4nv/mkb10"><b>ak4nv/mkb10</b></a><br><sub>Международный классификатор болезней МКБ10</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">5</td>
 <td>Jinja</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/pybayesantispam"><b>dchest/pybayesantispam</b></a><br><sub>Simple Bayesian spam rating in Python that is easy to use, small, contained in a single file, and doesn&#39;t require any e…</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -756,8 +756,8 @@
 | Racket | 1 | ▍ | 43 | #82 <a href="https://github.com/lockie/racket-sdl2">lockie/racket-sdl2</a> |
 | Emacs Lisp | 1 | ▍ | 41 | #84 <a href="https://github.com/kostafey/organic-green-theme">kostafey/organic-green-theme</a> |
 | Common Lisp | 1 | ▍ | 37 | #88 <a href="https://github.com/lockie/cookiecutter-lisp-game">lockie/cookiecutter-lisp-game</a> |
-| Dart | 1 | ▍ | 32 | #93 <a href="https://github.com/Skyggedans/SonicMaster">Skyggedans/SonicMaster</a> |
-| Jinja | 1 | ▍ | 30 | #99 <a href="https://github.com/ak4nv/mkb10">ak4nv/mkb10</a> |
+| Dart | 1 | ▍ | 32 | #94 <a href="https://github.com/Skyggedans/SonicMaster">Skyggedans/SonicMaster</a> |
+| Jinja | 1 | ▍ | 30 | #100 <a href="https://github.com/ak4nv/mkb10">ak4nv/mkb10</a> |
 
 </details>
 
@@ -767,7 +767,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 30 stars; 150 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

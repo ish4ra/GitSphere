@@ -6,9 +6,9 @@
 "terms": {"count":167,"fingerprint":"167:8ea6b62d"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Norway","kind":"users","queue":[{"metric":[24,35],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:53.471Z","stats":{"splits":23,"leaves":22,"pages":43}},
+"active": {"term":"Norway","kind":"users","queue":[{"metric":[24,35],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:53.471Z","stats":{"splits":23,"leaves":22,"pages":49}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":66,"pages":43,"accounts":1202},
+"stats": {"requests":72,"pages":49,"accounts":1502},
 "updatedAt": "2026-11-24T01:04:53.471Z"
 }

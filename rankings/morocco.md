@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/chaqchase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chaqchase/lla"><b>chaqchase/lla</b></a><br><sub>blazing fast &#96;ls&#96; replacement with superpowers</sub></td>
-<td align="right"><b>1,238</b></td>
-<td align="right">26</td>
+<td align="right"><b>1,237</b></td>
+<td align="right">25</td>
 <td>Rust</td>
 </tr>
 <tr>

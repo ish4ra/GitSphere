@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 436</sub> | <a href="../contributors/reunion.md">🔥<br><sub>Contributors</sub><br><sub>🟡 102</sub></a> |
+| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 436</sub> | <a href="../contributors/reunion.md">🔥<br><sub>Contributors</sub><br><sub>🟡 103</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -859,20 +859,20 @@
 | 225 | [Christian Marais](https://github.com/christian-marais) <sub>&#64;christian-marais</sub> | **0** | 7 | <sub>La réunion</sub> |
 | 226 | [David BILLAUD](https://github.com/DavidB-gift) <sub>&#64;DavidB-gift</sub> | **0** | 7 | <sub>Réunion</sub> |
 | 227 | [Evan RALLU](https://github.com/evanrallu) <sub>&#64;evanrallu</sub> | **0** | 7 | <sub>Ile de la Réunion</sub> |
-| 228 | [Thierry CHEVASSUS — DMP Project](https://github.com/MchCvs) <sub>&#64;MchCvs</sub> | **0** | 7 | <sub>Réunion</sub> |
-| 229 | [NEOTECHNO.ING](https://github.com/Neo-974) <sub>&#64;Neo-974</sub> | **0** | 7 | <sub>La Réunion</sub> |
-| 230 | [Issouffa Ambdouloihi](https://github.com/Ambdouloihi) <sub>&#64;Ambdouloihi</sub> | **0** | 6 | <sub>Saint-Denis, La Réunion</sub> |
-| 231 | [Florian](https://github.com/Flo-Programmation) <sub>&#64;Flo-Programmation</sub> | **0** | 6 | <sub>La Réunion</sub> |
-| 232 | [Rabat Loïc](https://github.com/Loic-974) <sub>&#64;Loic-974</sub> | **0** | 6 | <sub>Saint-Paul Réunion</sub> |
-| 233 | [molo](https://github.com/molo77) <sub>&#64;molo77</sub> | **0** | 6 | <sub>réunion</sub> |
-| 234 | [Roxane RIVIERE](https://github.com/Roxane-R) <sub>&#64;Roxane-R</sub> | **0** | 6 | <sub>Saint-Denis, La Réunion</sub> |
-| 235 | [Stanislas Brodin](https://github.com/sbrodin) <sub>&#64;sbrodin</sub> | **0** | 6 | <sub>Saint-Pierre, Réunion, France</sub> |
-| 236 | [Marie.B](https://github.com/Yuukiie) <sub>&#64;Yuukiie</sub> | **0** | 6 | <sub>Île de la Réunion</sub> |
-| 237 | [Steven](https://github.com/440Steven) <sub>&#64;440Steven</sub> | **0** | 5 | <sub>Réunion</sub> |
-| 238 | [Jonathan](https://github.com/AxiomMarketing) <sub>&#64;AxiomMarketing</sub> | **0** | 5 | <sub>La Réunion</sub> |
-| 239 | [dancingninjagoat](https://github.com/dancingninjagoat) <sub>&#64;dancingninjagoat</sub> | **0** | 5 | <sub>Réunion (RE)</sub> |
-| 240 | [Fabien Cartron](https://github.com/fabienctr) <sub>&#64;fabienctr</sub> | **0** | 5 | <sub>Réunion</sub> |
-| 241 | [Florian Marianne](https://github.com/florianm974) <sub>&#64;florianm974</sub> | **0** | 5 | <sub>La Réunion</sub> |
+| 228 | [NEOTECHNO.ING](https://github.com/Neo-974) <sub>&#64;Neo-974</sub> | **0** | 7 | <sub>La Réunion</sub> |
+| 229 | [Issouffa Ambdouloihi](https://github.com/Ambdouloihi) <sub>&#64;Ambdouloihi</sub> | **0** | 6 | <sub>Saint-Denis, La Réunion</sub> |
+| 230 | [Florian](https://github.com/Flo-Programmation) <sub>&#64;Flo-Programmation</sub> | **0** | 6 | <sub>La Réunion</sub> |
+| 231 | [Rabat Loïc](https://github.com/Loic-974) <sub>&#64;Loic-974</sub> | **0** | 6 | <sub>Saint-Paul Réunion</sub> |
+| 232 | [molo](https://github.com/molo77) <sub>&#64;molo77</sub> | **0** | 6 | <sub>réunion</sub> |
+| 233 | [Roxane RIVIERE](https://github.com/Roxane-R) <sub>&#64;Roxane-R</sub> | **0** | 6 | <sub>Saint-Denis, La Réunion</sub> |
+| 234 | [Stanislas Brodin](https://github.com/sbrodin) <sub>&#64;sbrodin</sub> | **0** | 6 | <sub>Saint-Pierre, Réunion, France</sub> |
+| 235 | [Marie.B](https://github.com/Yuukiie) <sub>&#64;Yuukiie</sub> | **0** | 6 | <sub>Île de la Réunion</sub> |
+| 236 | [Steven](https://github.com/440Steven) <sub>&#64;440Steven</sub> | **0** | 5 | <sub>Réunion</sub> |
+| 237 | [Jonathan](https://github.com/AxiomMarketing) <sub>&#64;AxiomMarketing</sub> | **0** | 5 | <sub>La Réunion</sub> |
+| 238 | [dancingninjagoat](https://github.com/dancingninjagoat) <sub>&#64;dancingninjagoat</sub> | **0** | 5 | <sub>Réunion (RE)</sub> |
+| 239 | [Fabien Cartron](https://github.com/fabienctr) <sub>&#64;fabienctr</sub> | **0** | 5 | <sub>Réunion</sub> |
+| 240 | [Florian Marianne](https://github.com/florianm974) <sub>&#64;florianm974</sub> | **0** | 5 | <sub>La Réunion</sub> |
+| 241 | [Thierry CHEVASSUS — DMP Project](https://github.com/MchCvs) <sub>&#64;MchCvs</sub> | **0** | 5 | <sub>Réunion</sub> |
 | 242 | [Mickael Ranaivoson](https://github.com/MikeRanai) <sub>&#64;MikeRanai</sub> | **0** | 5 | <sub>La Réunion</sub> |
 | 243 | [CorentinMang](https://github.com/Corentin-Manguilesy) <sub>&#64;Corentin-Manguilesy</sub> | **0** | 4 | <sub>La Réunion</sub> |
 | 244 | [Coudoupelle97442](https://github.com/Coudoupelle97442) <sub>&#64;Coudoupelle97442</sub> | **0** | 4 | <sub>La Réunion</sub> |
@@ -1093,7 +1093,7 @@
 | Saint-Pierre | 8 | ▍ | #17 <a href="https://github.com/lianafinaritra">&#64;lianafinaritra</a> |
 | Le Tampon | 6 | ▎ | #62 <a href="https://github.com/torea-patissier">&#64;torea-patissier</a> |
 | Saint Denis | 5 | ▎ | #15 <a href="https://github.com/bilbaoba">&#64;bilbaoba</a> |
-| Réunion (RE) | 4 | ▏ | #239 <a href="https://github.com/dancingninjagoat">&#64;dancingninjagoat</a> |
+| Réunion (RE) | 4 | ▏ | #238 <a href="https://github.com/dancingninjagoat">&#64;dancingninjagoat</a> |
 | Saint Pierre | 3 | ▏ | #39 <a href="https://github.com/aurelien-baudet">&#64;aurelien-baudet</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

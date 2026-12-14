@@ -63,11 +63,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ainsofs"><img src="https://avatars.githubusercontent.com/u/11662399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ainsofs"><b>Ainsof So&#39;o</b></a><br><sub>&#64;ainsofs · 13 followers</sub></td>
-<td align="right"><b>98</b></td>
-<td align="right">47</td>
-<td align="right">22</td>
+<td align="right"><b>107</b></td>
+<td align="right">51</td>
+<td align="right">24</td>
 <td align="right">0</td>
-<td align="right">28</td>
+<td align="right">31</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -197,7 +197,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Anthony George Williams](https://github.com/Hamobcdev) <sub>&#64;Hamobcdev</sub> | **247** | #1 |
-| 🥈 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **22** | #5 |
+| 🥈 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **24** | #5 |
 | 🥉 | [Philipp Burckhardt](https://github.com/Planeshiffhter) <sub>&#64;Planeshiffhter</sub> | **12** | #4 |
 | 4 | [Raharinjatovo Mbolatiana](https://github.com/raharinjatovo) <sub>&#64;raharinjatovo</sub> | **8** | #9 |
 | 5 | [Alesana Eteuati Jr](https://github.com/Green-Ranger11) <sub>&#64;Green-Ranger11</sub> | **1** | #2 |
@@ -218,7 +218,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **28** | #5 |
+| 🥇 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **31** | #5 |
 | 🥈 | [Eugene F. Barker](https://github.com/genebarker) <sub>&#64;genebarker</sub> | **4** | #3 |
 | 🥉 | [Anthony George Williams](https://github.com/Hamobcdev) <sub>&#64;Hamobcdev</sub> | **1** | #1 |
 | 4 | [Philipp Burckhardt](https://github.com/Planeshiffhter) <sub>&#64;Planeshiffhter</sub> | **1** | #4 |

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/samccone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samccone/drool"><b>samccone/drool</b></a><br><sub>Automated memory leak detection and analysis</sub></td>
-<td align="right"><b>1,471</b></td>
+<td align="right"><b>1,472</b></td>
 <td align="right">53</td>
 <td>JavaScript</td>
 </tr>
@@ -756,7 +756,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 127 multi-repository owners are queued for expansion.
+- 120 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

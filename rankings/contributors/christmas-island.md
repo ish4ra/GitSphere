@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>07 Dec 2025</b> to <b>07 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,10 +27,10 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BiteTheDDDDt"><img src="https://avatars.githubusercontent.com/u/7939630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BiteTheDDDDt"><b>Pxl</b></a><br><sub>&#64;BiteTheDDDDt · 69 followers</sub></td>
-<td align="right"><b>718</b></td>
-<td align="right">331</td>
-<td align="right">181</td>
-<td align="right">194</td>
+<td align="right"><b>769</b></td>
+<td align="right">392</td>
+<td align="right">176</td>
+<td align="right">188</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -196,7 +196,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **181** | #1 |
+| 🥇 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **176** | #1 |
 | 🥈 | [Priscilla Y](https://github.com/ScriptKitKat) <sub>&#64;ScriptKitKat</sub> | **66** | #2 |
 | 🥉 | [Jakob](https://github.com/Altidias) <sub>&#64;Altidias</sub> | **23** | #4 |
 | 4 | [j0nk0](https://github.com/j0nk0) <sub>&#64;j0nk0</sub> | **2** | #9 |
@@ -208,7 +208,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **194** | #1 |
+| 🥇 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **188** | #1 |
 | 🥈 | [dee-dee-catorce](https://github.com/dee-dee-catorce) <sub>&#64;dee-dee-catorce</sub> | **1** | #3 |
 | 🥉 | [Jakob](https://github.com/Altidias) <sub>&#64;Altidias</sub> | **1** | #4 |
 

@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;181k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;176k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>30 Nov 2025</b> to <b>30 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Uwami-Mgxekwa"><img src="https://avatars.githubusercontent.com/u/112516594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uwami-Mgxekwa"><b>Uwami Mgxekwa</b></a><br><sub>&#64;Uwami-Mgxekwa · 367 followers</sub></td>
-<td align="right"><b>43,260</b></td>
-<td align="right">43,153</td>
+<td align="right"><b>38,229</b></td>
+<td align="right">38,135</td>
 <td align="right">54</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -891,8 +891,8 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/martink-rsa"><img src="https://avatars.githubusercontent.com/u/52622303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martink-rsa"><b>Martin Kruger</b></a><br><sub>&#64;martink-rsa · 117 followers</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">31</td>
+<td align="right"><b>55</b></td>
+<td align="right">32</td>
 <td align="right">3</td>
 <td align="right">5</td>
 <td align="right">9</td>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/new-zealand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 145</sub> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/new-zealand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 146</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>145</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;207k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>146</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;207k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NZ.json">JSON</a>
 
 </div>
 
@@ -693,8 +693,8 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/shiv19"><img src="https://avatars.githubusercontent.com/u/9407019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiv19"><b>Shiva Prasad</b></a><br><sub>&#64;shiv19 · 133 followers</sub></td>
-<td align="right"><b>427</b></td>
-<td align="right">389</td>
+<td align="right"><b>401</b></td>
+<td align="right">364</td>
 <td align="right">16</td>
 <td align="right">1</td>
 <td align="right">12</td>
@@ -881,21 +881,21 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/Porges"><img src="https://avatars.githubusercontent.com/u/12575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Porges"><b>George Pollard</b></a><br><sub>&#64;Porges · 146 followers</sub></td>
-<td align="right"><b>176</b></td>
-<td align="right">161</td>
-<td align="right">3</td>
-<td align="right">1</td>
-<td align="right">6</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/patevs"><img src="https://avatars.githubusercontent.com/u/19348533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patevs"><b>Pat</b></a><br><sub>&#64;patevs · 908 followers</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">169</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">3</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/Porges"><img src="https://avatars.githubusercontent.com/u/12575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Porges"><b>George Pollard</b></a><br><sub>&#64;Porges · 146 followers</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">155</td>
+<td align="right">3</td>
+<td align="right">1</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–145
+### Ranks 101–146
 
 <details>
-<summary><b>Ranks 101–145</b></summary>
+<summary><b>Ranks 101–146</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -976,9 +976,10 @@
 | 140 | [tom white](https://github.com/dribnet) <sub>&#64;dribnet</sub> | **8** | 6 | 1 | 0 | 0 |
 | 141 | [oneoy](https://github.com/oneoy) <sub>&#64;oneoy</sub> | **7** | 1 | 0 | 0 | 0 |
 | 142 | [Choota](https://github.com/ChathuraHettiarachchi) <sub>&#64;ChathuraHettiarachchi</sub> | **4** | 2 | 0 | 0 | 0 |
-| 143 | [Felix Schlitter](https://github.com/felixSchl) <sub>&#64;felixSchl</sub> | **3** | 2 | 0 | 0 | 1 |
-| 144 | [Tom Setkowski](https://github.com/tomzo) <sub>&#64;tomzo</sub> | **3** | 0 | 0 | 0 | 0 |
-| 145 | [kota](https://github.com/kotajacob) <sub>&#64;kotajacob</sub> | **1** | 1 | 0 | 0 | 0 |
+| 143 | [Roger Barraud](https://github.com/rbarraud) <sub>&#64;rbarraud</sub> | **4** | 0 | 0 | 0 | 1 |
+| 144 | [Felix Schlitter](https://github.com/felixSchl) <sub>&#64;felixSchl</sub> | **3** | 2 | 0 | 0 | 1 |
+| 145 | [Tom Setkowski](https://github.com/tomzo) <sub>&#64;tomzo</sub> | **3** | 0 | 0 | 0 | 0 |
+| 146 | [kota](https://github.com/kotajacob) <sub>&#64;kotajacob</sub> | **1** | 1 | 0 | 0 | 0 |
 
 </details>
 
@@ -1042,7 +1043,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 160 of 1,364 discovered developers (1,204 awaiting measurement).
+- **Measured:** 161 of 1,442 discovered developers (1,281 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

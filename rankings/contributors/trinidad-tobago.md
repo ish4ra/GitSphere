@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>98</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>98</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
 
 </div>
 
@@ -107,6 +107,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/A-Hazzard"><img src="https://avatars.githubusercontent.com/u/62683196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-Hazzard"><b>Aaron Hazzard</b></a><br><sub>&#64;A-Hazzard · 12 followers</sub></td>
+<td align="right"><b>447</b></td>
+<td align="right">430</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/dmcken"><img src="https://avatars.githubusercontent.com/u/4503053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmcken"><b>David Mc Ken</b></a><br><sub>&#64;dmcken · 2 followers</sub></td>
 <td align="right"><b>437</b></td>
 <td align="right">420</td>
@@ -115,22 +124,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/shawnklewis"><img src="https://avatars.githubusercontent.com/u/6971127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawnklewis"><b>Shawn K. Lewis</b></a><br><sub>&#64;shawnklewis · 3 followers</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">403</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/A-Hazzard"><img src="https://avatars.githubusercontent.com/u/62683196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-Hazzard"><b>Aaron Hazzard</b></a><br><sub>&#64;A-Hazzard · 12 followers</sub></td>
-<td align="right"><b>426</b></td>
-<td align="right">410</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/SirDaniel1st"><img src="https://avatars.githubusercontent.com/u/32652885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SirDaniel1st"><b>Daniel Rasheed</b></a><br><sub>&#64;SirDaniel1st · 3 followers</sub></td>
+<td><a href="https://github.com/SirDaniel1st"><img src="https://avatars.githubusercontent.com/u/32652885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SirDaniel1st"><b>Daniel Rasheed</b></a><br><sub>&#64;SirDaniel1st · 2 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">9</td>
 <td align="right">0</td>

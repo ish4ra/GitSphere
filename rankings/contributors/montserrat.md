@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../montserrat.md">⭐<br><sub>Repositories</sub><br><sub>🟡 88</sub></a> | <a href="../developers/montserrat.md">👥<br><sub>Developers</sub><br><sub>🟢 20</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 4</sub> |
+| <a href="../montserrat.md">⭐<br><sub>Repositories</sub><br><sub>🟡 88</sub></a> | <a href="../developers/montserrat.md">👥<br><sub>Developers</sub><br><sub>🟢 20</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 5</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>4</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;69 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;87 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MS.json">JSON</a>
 
 </div>
 
@@ -44,6 +44,15 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/xiralinux-lab"><img src="https://avatars.githubusercontent.com/u/366005705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiralinux-lab"><b>xiralinux</b></a><br><sub>&#64;xiralinux-lab · 0 followers</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/wake-up-sluts"><img src="https://avatars.githubusercontent.com/u/295654581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wake-up-sluts"><b>Cosmosnaut</b></a><br><sub>&#64;wake-up-sluts · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
@@ -52,7 +61,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/copcaress"><img src="https://avatars.githubusercontent.com/u/78507270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/copcaress"><b>Nikita Copcar</b></a><br><sub>&#64;copcaress · 0 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
@@ -71,14 +80,15 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Magic](https://github.com/MagicStarTrace) <sub>&#64;MagicStarTrace</sub> | **12** | #2 |
+| 🥈 | [xiralinux](https://github.com/xiralinux-lab) <sub>&#64;xiralinux-lab</sub> | **1** | #3 |
 
 </details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 19 of 20 discovered developers (1 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 20 of 20 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

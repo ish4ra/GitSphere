@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/bryllim"><img src="https://avatars.githubusercontent.com/u/37092544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryllim"><b>Bryl Lim</b></a><br><sub>&#64;bryllim</sub></td>
-<td align="right"><b>1,599</b></td>
+<td align="right"><b>1,609</b></td>
 <td align="right">19</td>
 <td><sub>Manila, Philippines</sub></td>
 </tr>
@@ -738,7 +738,7 @@
 | 104 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **240** | 185 | <sub>Philippines</sub> |
 | 105 | [Bradley J Potts](https://github.com/bradpotts) <sub>&#64;bradpotts</sub> | **239** | 7 | <sub>Lapu-Lapu, Central Visayas, Phi…</sub> |
 | 106 | [Jonel Teano](https://github.com/NelTeano) <sub>&#64;NelTeano</sub> | **236** | 52 | <sub>Philippines, Cavite</sub> |
-| 107 | [Carlo Cabrera](https://github.com/carlocab) <sub>&#64;carlocab</sub> | **235** | 106 | <sub>Manila, Philippines</sub> |
+| 107 | [Carlo Cabrera](https://github.com/carlocab) <sub>&#64;carlocab</sub> | **234** | 106 | <sub>Manila, Philippines</sub> |
 | 108 | [Soc Virnyl S. Estela](https://github.com/uncomfyhalomacro) <sub>&#64;uncomfyhalomacro</sub> | **231** | 260 | <sub>Philippines</sub> |
 | 109 | [Arvic S. Babol](https://github.com/kulotsystems) <sub>&#64;kulotsystems</sub> | **231** | 116 | <sub>Philippines &#124; Nabua, Cam. Sur (…</sub> |
 | 110 | [Jessan P.](https://github.com/San103) <sub>&#64;San103</sub> | **231** | 15 | <sub>Philippines</sub> |
@@ -900,24 +900,24 @@
 | 258 | [JLBardinas](https://github.com/johnLitoBardinas) <sub>&#64;johnLitoBardinas</sub> | **120** | 12 | <sub>Bicol, Philippines</sub> |
 | 259 | [Doji Creates](https://github.com/dojicreates) <sub>&#64;dojicreates</sub> | **120** | 4 | <sub>Philippines</sub> |
 | 260 | [Vicente Bercasio II](https://github.com/meowfu0) <sub>&#64;meowfu0</sub> | **120** | 4 | <sub>Philippines</sub> |
-| 261 | [Jerhone](https://github.com/fjcamillo) <sub>&#64;fjcamillo</sub> | **119** | 72 | <sub>Manila, Philippines</sub> |
-| 262 | [Lyra Phasma](https://github.com/whinee) <sub>&#64;whinee</sub> | **119** | 65 | <sub>Philippines</sub> |
-| 263 | [Yaoispit](https://github.com/KillienYSerman) <sub>&#64;KillienYSerman</sub> | **119** | 2 | <sub>Philippines</sub> |
-| 264 | [Stephen Sagarino Jr.](https://github.com/ReidoBoss) <sub>&#64;ReidoBoss</sub> | **118** | 35 | <sub>Cebu, Philippines</sub> |
-| 265 | [Reuel Albert](https://github.com/ReuelAlbert-Dev) <sub>&#64;ReuelAlbert-Dev</sub> | **118** | 34 | <sub>Philippines</sub> |
-| 266 | [Wency Gellica Casiño](https://github.com/wency01x) <sub>&#64;wency01x</sub> | **118** | 20 | <sub>CDO, Philippines</sub> |
-| 267 | [Carlos Miguel (Cholo) Canonizado](https://github.com/cholocmc) <sub>&#64;cholocmc</sub> | **118** | 11 | <sub>Philippines</sub> |
-| 268 | [Jee Daguman](https://github.com/Aicyraa) <sub>&#64;Aicyraa</sub> | **117** | 56 | <sub>Philippines</sub> |
-| 269 | [Santos](https://github.com/osakuragi) <sub>&#64;osakuragi</sub> | **117** | 0 | <sub>Oracle Redbull Racing / Real Ma…</sub> |
-| 270 | [Wilson Abad](https://github.com/skieabad) <sub>&#64;skieabad</sub> | **116** | 33 | <sub>Davao City, Philippines</sub> |
-| 271 | [Marc Andres](https://github.com/mrcandrs) <sub>&#64;mrcandrs</sub> | **116** | 12 | <sub>Tarlac, Philippines</sub> |
-| 272 | [Al Asaad](https://github.com/alstat) <sub>&#64;alstat</sub> | **115** | 127 | <sub>Parañaque City, Philippines</sub> |
-| 273 | [Donutellcode](https://github.com/justyne08) <sub>&#64;justyne08</sub> | **114** | 6 | <sub>Philippines</sub> |
-| 274 | [John Lemar Gonzales](https://github.com/CyberSphinxxx) <sub>&#64;CyberSphinxxx</sub> | **112** | 203 | <sub>Philippines</sub> |
-| 275 | [David Bryan Ramboy](https://github.com/David-Ramboy) <sub>&#64;David-Ramboy</sub> | **112** | 40 | <sub>Philippines</sub> |
-| 276 | [Radamanthus Batnag](https://github.com/radamanthus) <sub>&#64;radamanthus</sub> | **111** | 102 | <sub>Philippines</sub> |
-| 277 | [Joenel Sevellejo](https://github.com/Tobikun11-Arch) <sub>&#64;Tobikun11-Arch</sub> | **111** | 75 | <sub>Cavite, Philippines</sub> |
-| 278 | [Glenn](https://github.com/castilloglenn) <sub>&#64;castilloglenn</sub> | **111** | 29 | <sub>Philippines</sub> |
+| 261 | [Lyra Phasma](https://github.com/whinee) <sub>&#64;whinee</sub> | **119** | 65 | <sub>Philippines</sub> |
+| 262 | [Yaoispit](https://github.com/KillienYSerman) <sub>&#64;KillienYSerman</sub> | **119** | 2 | <sub>Philippines</sub> |
+| 263 | [Stephen Sagarino Jr.](https://github.com/ReidoBoss) <sub>&#64;ReidoBoss</sub> | **118** | 35 | <sub>Cebu, Philippines</sub> |
+| 264 | [Jerhone](https://github.com/fjcamillo) <sub>&#64;fjcamillo</sub> | **117** | 72 | <sub>Manila, Philippines</sub> |
+| 265 | [Jee Daguman](https://github.com/Aicyraa) <sub>&#64;Aicyraa</sub> | **117** | 56 | <sub>Philippines</sub> |
+| 266 | [Santos](https://github.com/osakuragi) <sub>&#64;osakuragi</sub> | **117** | 0 | <sub>Oracle Redbull Racing / Real Ma…</sub> |
+| 267 | [Marc Andres](https://github.com/mrcandrs) <sub>&#64;mrcandrs</sub> | **116** | 12 | <sub>Tarlac, Philippines</sub> |
+| 268 | [Carlos Miguel (Cholo) Canonizado](https://github.com/cholocmc) <sub>&#64;cholocmc</sub> | **116** | 11 | <sub>Philippines</sub> |
+| 269 | [Al Asaad](https://github.com/alstat) <sub>&#64;alstat</sub> | **115** | 127 | <sub>Parañaque City, Philippines</sub> |
+| 270 | [Wilson Abad](https://github.com/skieabad) <sub>&#64;skieabad</sub> | **115** | 33 | <sub>Davao City, Philippines</sub> |
+| 271 | [Donutellcode](https://github.com/justyne08) <sub>&#64;justyne08</sub> | **114** | 6 | <sub>Philippines</sub> |
+| 272 | [Glenn](https://github.com/castilloglenn) <sub>&#64;castilloglenn</sub> | **113** | 29 | <sub>Philippines</sub> |
+| 273 | [John Lemar Gonzales](https://github.com/CyberSphinxxx) <sub>&#64;CyberSphinxxx</sub> | **112** | 203 | <sub>Philippines</sub> |
+| 274 | [Wency Gellica Casiño](https://github.com/wency01x) <sub>&#64;wency01x</sub> | **112** | 20 | <sub>CDO, Philippines</sub> |
+| 275 | [Radamanthus Batnag](https://github.com/radamanthus) <sub>&#64;radamanthus</sub> | **111** | 102 | <sub>Philippines</sub> |
+| 276 | [Joenel Sevellejo](https://github.com/Tobikun11-Arch) <sub>&#64;Tobikun11-Arch</sub> | **111** | 75 | <sub>Cavite, Philippines</sub> |
+| 277 | [David Bryan Ramboy](https://github.com/David-Ramboy) <sub>&#64;David-Ramboy</sub> | **111** | 40 | <sub>Philippines</sub> |
+| 278 | [Reuel Albert](https://github.com/ReuelAlbert-Dev) <sub>&#64;ReuelAlbert-Dev</sub> | **111** | 34 | <sub>Philippines</sub> |
 | 279 | [Nicki Marty Pecision](https://github.com/HairyBlue) <sub>&#64;HairyBlue</sub> | **109** | 44 | <sub>Hagonoy, Davao del Sur</sub> |
 | 280 | [Sanno](https://github.com/rosanno) <sub>&#64;rosanno</sub> | **109** | 41 | <sub>Philippines</sub> |
 | 281 | [John Lawrence M. Peñafiel](https://github.com/penafieljlm) <sub>&#64;penafieljlm</sub> | **109** | 31 | <sub>Taguig City, Philippines</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,346 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 1,490 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

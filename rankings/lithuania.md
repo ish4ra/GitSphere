@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/palaima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/palaima/DebugDrawer"><b>palaima/DebugDrawer</b></a><br><sub>Android Debug Drawer for faster development</sub></td>
 <td align="right"><b>1,191</b></td>
-<td align="right">121</td>
+<td align="right">120</td>
 <td>Java</td>
 </tr>
 <tr>

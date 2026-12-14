@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>151</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;313k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>151</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;314k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SE.json">JSON</a>
 
 </div>
 
@@ -62,6 +62,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/vadi2"><img src="https://avatars.githubusercontent.com/u/110988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vadi2"><b>Vadim Peretokin</b></a><br><sub>&#64;vadi2 · 123 followers</sub></td>
+<td align="right"><b>10,619</b></td>
+<td align="right">4,505</td>
+<td align="right">3,827</td>
+<td align="right">1,109</td>
+<td align="right">1,149</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/LinusU"><img src="https://avatars.githubusercontent.com/u/189580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LinusU"><b>Linus Unnebäck</b></a><br><sub>&#64;LinusU · 1,062 followers</sub></td>
 <td align="right"><b>10,379</b></td>
 <td align="right">10,313</td>
@@ -70,22 +79,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/devlead"><img src="https://avatars.githubusercontent.com/u/1647294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devlead"><b>Mattias Karlsson</b></a><br><sub>&#64;devlead · 205 followers</sub></td>
 <td align="right"><b>10,367</b></td>
 <td align="right">6,152</td>
 <td align="right">3,769</td>
 <td align="right">55</td>
 <td align="right">362</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/vadi2"><img src="https://avatars.githubusercontent.com/u/110988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vadi2"><b>Vadim Peretokin</b></a><br><sub>&#64;vadi2 · 123 followers</sub></td>
-<td align="right"><b>9,769</b></td>
-<td align="right">3,950</td>
-<td align="right">3,664</td>
-<td align="right">1,050</td>
-<td align="right">1,075</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -225,11 +225,11 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/kushaldas"><img src="https://avatars.githubusercontent.com/u/272303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kushaldas"><b>Kushal Das</b></a><br><sub>&#64;kushaldas · 959 followers</sub></td>
-<td align="right"><b>3,968</b></td>
-<td align="right">3,203</td>
-<td align="right">588</td>
-<td align="right">44</td>
-<td align="right">87</td>
+<td align="right"><b>4,117</b></td>
+<td align="right">3,330</td>
+<td align="right">614</td>
+<td align="right">46</td>
+<td align="right">81</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -756,9 +756,9 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/satansdeer"><img src="https://avatars.githubusercontent.com/u/450319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/satansdeer"><b>Maksim Ivanov</b></a><br><sub>&#64;satansdeer · 1,059 followers</sub></td>
-<td align="right"><b>552</b></td>
-<td align="right">388</td>
-<td align="right">57</td>
+<td align="right"><b>555</b></td>
+<td align="right">390</td>
+<td align="right">58</td>
 <td align="right">4</td>
 <td align="right">94</td>
 </tr>
@@ -976,11 +976,11 @@
 | 140 | [Kim Hallberg](https://github.com/thinkverse) <sub>&#64;thinkverse</sub> | **13** | 7 | 3 | 0 | 0 |
 | 141 | [Markus Gothe](https://github.com/nihilus) <sub>&#64;nihilus</sub> | **12** | 1 | 8 | 0 | 0 |
 | 142 | [gnebbia](https://github.com/gnebbia) <sub>&#64;gnebbia</sub> | **9** | 3 | 0 | 0 | 0 |
-| 143 | [Kevin Mårtensson](https://github.com/kevva) <sub>&#64;kevva</sub> | **8** | 4 | 1 | 0 | 2 |
-| 144 | [Vlad Stark](https://github.com/iamstarkov) <sub>&#64;iamstarkov</sub> | **8** | 1 | 2 | 0 | 1 |
-| 145 | [Mahmud Al Hakim](https://github.com/mahmudalhakim) <sub>&#64;mahmudalhakim</sub> | **7** | 5 | 0 | 0 | 0 |
-| 146 | [Steve Brazier](https://github.com/meadsteve) <sub>&#64;meadsteve</sub> | **7** | 2 | 2 | 0 | 1 |
-| 147 | [Marcus Hammarberg](https://github.com/marcusoftnet) <sub>&#64;marcusoftnet</sub> | **6** | 6 | 0 | 0 | 0 |
+| 143 | [Vlad Stark](https://github.com/iamstarkov) <sub>&#64;iamstarkov</sub> | **8** | 1 | 2 | 0 | 1 |
+| 144 | [Mahmud Al Hakim](https://github.com/mahmudalhakim) <sub>&#64;mahmudalhakim</sub> | **7** | 5 | 0 | 0 | 0 |
+| 145 | [Steve Brazier](https://github.com/meadsteve) <sub>&#64;meadsteve</sub> | **7** | 2 | 2 | 0 | 1 |
+| 146 | [Marcus Hammarberg](https://github.com/marcusoftnet) <sub>&#64;marcusoftnet</sub> | **6** | 6 | 0 | 0 | 0 |
+| 147 | [Kevin Mårtensson](https://github.com/kevva) <sub>&#64;kevva</sub> | **6** | 3 | 0 | 0 | 2 |
 | 148 | [Gabriel Peart](https://github.com/gabrielPeart) <sub>&#64;gabrielPeart</sub> | **5** | 0 | 0 | 0 | 0 |
 | 149 | [Robin Kamo](https://github.com/kakashidota) <sub>&#64;kakashidota</sub> | **3** | 1 | 0 | 0 | 0 |
 | 150 | [Ankur Tyagi](https://github.com/tyaga001) <sub>&#64;tyaga001</sub> | **2** | 2 | 0 | 0 | 0 |
@@ -997,8 +997,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Max](https://github.com/onmax) <sub>&#64;onmax</sub> | **9,403** | #1 |
 | 🥈 | [Julius Marminge](https://github.com/juliusmarminge) <sub>&#64;juliusmarminge</sub> | **8,559** | #2 |
-| 🥉 | [Mattias Karlsson](https://github.com/devlead) <sub>&#64;devlead</sub> | **3,769** | #6 |
-| 4 | [Vadim Peretokin](https://github.com/vadi2) <sub>&#64;vadi2</sub> | **3,664** | #7 |
+| 🥉 | [Vadim Peretokin](https://github.com/vadi2) <sub>&#64;vadi2</sub> | **3,827** | #5 |
+| 4 | [Mattias Karlsson](https://github.com/devlead) <sub>&#64;devlead</sub> | **3,769** | #7 |
 | 5 | [hamed](https://github.com/HamedMP) <sub>&#64;HamedMP</sub> | **1,922** | #10 |
 | 6 | [Lukas Klingsbo](https://github.com/spydon) <sub>&#64;spydon</sub> | **1,622** | #15 |
 | 7 | [Samuel Kelemen](https://github.com/SCKelemen) <sub>&#64;SCKelemen</sub> | **1,496** | #12 |
@@ -1014,7 +1014,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Lukas Klingsbo](https://github.com/spydon) <sub>&#64;spydon</sub> | **1,137** | #15 |
-| 🥈 | [Vadim Peretokin](https://github.com/vadi2) <sub>&#64;vadi2</sub> | **1,050** | #7 |
+| 🥈 | [Vadim Peretokin](https://github.com/vadi2) <sub>&#64;vadi2</sub> | **1,109** | #5 |
 | 🥉 | [J-P Nurmi](https://github.com/jpnurmi) <sub>&#64;jpnurmi</sub> | **716** | #34 |
 | 4 | [Björn Ritzl](https://github.com/britzl) <sub>&#64;britzl</sub> | **437** | #55 |
 | 5 | [Daniel Bevenius](https://github.com/danbev) <sub>&#64;danbev</sub> | **433** | #57 |
@@ -1031,10 +1031,10 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Vadim Peretokin](https://github.com/vadi2) <sub>&#64;vadi2</sub> | **1,075** | #7 |
+| 🥇 | [Vadim Peretokin](https://github.com/vadi2) <sub>&#64;vadi2</sub> | **1,149** | #5 |
 | 🥈 | [Philpax](https://github.com/philpax) <sub>&#64;philpax</sub> | **627** | #4 |
 | 🥉 | [Max](https://github.com/onmax) <sub>&#64;onmax</sub> | **531** | #1 |
-| 4 | [Mattias Karlsson](https://github.com/devlead) <sub>&#64;devlead</sub> | **362** | #6 |
+| 4 | [Mattias Karlsson](https://github.com/devlead) <sub>&#64;devlead</sub> | **362** | #7 |
 | 5 | [Erik Bjäreholt](https://github.com/ErikBjare) <sub>&#64;ErikBjare</sub> | **300** | #44 |
 | 6 | [Björn Harrtell](https://github.com/bjornharrtell) <sub>&#64;bjornharrtell</sub> | **275** | #40 |
 | 7 | [Christian Svensson](https://github.com/bluecmd) <sub>&#64;bluecmd</sub> | **257** | #48 |

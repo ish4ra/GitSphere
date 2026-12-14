@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GY.json">JSON</a>
 
 </div>
 
@@ -563,164 +563,164 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/devonwintz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devonwintz/simple-business-website-template"><b>devonwintz/simple-business-website-template</b></a><br><sub>This is a simple template for your business website which can be used to get you started. All you need to do is change…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">3</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/AnanciOS"><b>JoshuaKissoon/AnanciOS</b></a><br><sub>Simple operating system for learning purposes</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/xbze3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xbze3/PHP-Student-Management-System"><b>xbze3/PHP-Student-Management-System</b></a><br><sub>A PHP School Management System built for a university project</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/ClintonYounge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClintonYounge/JS-Capstone-Group-Project"><b>ClintonYounge/JS-Capstone-Group-Project</b></a><br><sub>Restaraunt Meal (JS Capstone Group Project) is a JavaScript capstone project about building a web application based on…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/aG00Dtime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aG00Dtime/jellyfin-rg35xxh"><b>aG00Dtime/jellyfin-rg35xxh</b></a><br><sub>Controller-first Jellyfin client for the Anbernic RG35XX H running KNULLI.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/barnwell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barnwell/CodeSprint"><b>barnwell/CodeSprint</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/ClintonYounge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClintonYounge/Catalog-Of-Things-Ruby-Capstone"><b>ClintonYounge/Catalog-Of-Things-Ruby-Capstone</b></a><br><sub>In this project, we will create a console app that will help you to keep a record of different types of things you own:…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ClintonYounge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClintonYounge/School-Libraby-Project"><b>ClintonYounge/School-Libraby-Project</b></a><br><sub>School library app built with Ruby</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/ClintonYounge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClintonYounge/TDD-Project"><b>ClintonYounge/TDD-Project</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/codedbychavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedbychavez/React-Firebase-Auth"><b>codedbychavez/React-Firebase-Auth</b></a><br><sub>Auth Login flow in React using Google Firebase Auth</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Devon-Wintz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devon-Wintz/PythonExtensionInstaller"><b>Devon-Wintz/PythonExtensionInstaller</b></a><br><sub>This simple batch script is intended to be a quick and easy way to install Python&#39;s latest version (Python 3.7 as of to…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Batchfile</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
+<td><img src="https://github.com/devonwintz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devonwintz/healthcare_appt_system"><b>devonwintz/healthcare&#95;appt&#95;system</b></a><br><sub>Patient Appointment Scheduling System</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/devonwintz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devonwintz/my-portfolio"><b>devonwintz/my-portfolio</b></a><br><sub>Visit my personal portfolio to learn more about me and what I do - https://devonwintz.github.io/my-portfolio/</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/Ewart592.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ewart592/module3-solution"><b>Ewart592/module3-solution</b></a><br><sub>Assignment #3; contains, dropdown menu, sub menu meals, home link &gt;main page. etc</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/Merge-Sort"><b>JoshuaKissoon/Merge-Sort</b></a><br><sub>A Generic Merge Sort implementation in Java</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/QuickSort"><b>JoshuaKissoon/QuickSort</b></a><br><sub>Implementations of different QuickSort algorithms using Java Generics</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/Socialize_Likir"><b>JoshuaKissoon/Socialize&#95;Likir</b></a><br><sub>Social Network based on Likir DHT</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/SuperDosna"><b>JoshuaKissoon/SuperDosna</b></a><br><sub>A Distributed Online Social Network Architecture based on SocialKad DHT</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ktappdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktappdev/pi-session-librarian"><b>ktappdev/pi-session-librarian</b></a><br><sub>pi extension for session scoring, bookmarking, and ranking</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/kumar100966.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kumar100966/BloodLine"><b>kumar100966/BloodLine</b></a><br><sub>A centralized Blood donation application for Trinidad and Tobago</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/kwanganton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kwanganton/WhatsApp_Integration"><b>kwanganton/WhatsApp&#95;Integration</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/adi-pr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adi-pr/deadlock"><b>adi-pr/deadlock</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/aG00Dtime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aG00Dtime/DISCORD_DISTORTION_BOT"><b>aG00Dtime/DISCORD&#95;DISTORTION&#95;BOT</b></a><br><sub>Discord bot that tracks Destiny 2&#39;s Distortion zone rotation</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/aG00Dtime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aG00Dtime/Jellyfin.Plugin.AIRecommendations"><b>aG00Dtime/Jellyfin.Plugin.AIRecommendations</b></a><br><sub>DO NOT INSTALL WIP, agent needs rework for rag</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><img src="https://github.com/Akanjiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akanjiro/AllMyProjectsInC"><b>Akanjiro/AllMyProjectsInC</b></a></td>
+<td><img src="https://github.com/LunettoRandall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LunettoRandall/dictionary"><b>LunettoRandall/dictionary</b></a></td>
 <td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C</td>
+<td align="right">1</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Akanjiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akanjiro/initiation_algo_licenceSPI"><b>Akanjiro/initiation&#95;algo&#95;licenceSPI</b></a></td>
+<td><img src="https://github.com/LunettoRandall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LunettoRandall/RandallLunetto.com"><b>LunettoRandall/RandallLunetto.com</b></a></td>
 <td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
+<td align="right">1</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,25 +728,25 @@
 ## 🧩 By language
 
 <details>
-<summary><b>26 languages</b> — led by No language detected (15 repositories)</summary>
+<summary><b>26 languages</b> — led by No language detected (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 15 | ████████ | 42 | #18 <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5">zer0bytz/Beelink-SER5-Pro-MacOS15.5</a> |
-| Python | 13 | ██████▉ | 39 | #20 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
-| Java | 10 | █████▍ | 236 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
-| JavaScript | 10 | █████▍ | 37 | #15 <a href="https://github.com/Alien-nick/UtilityTracker">Alien-nick/UtilityTracker</a> |
-| TypeScript | 8 | ████▎ | 351 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
-| PHP | 5 | ██▋ | 40 | #11 <a href="https://github.com/MichaelATang/CSE2102">MichaelATang/CSE2102</a> |
-| HTML | 5 | ██▋ | 12 | #29 <a href="https://github.com/codedbychavez/react-docker-live-reload">codedbychavez/react-docker-live-reload</a> |
-| Dart | 4 | ██▏ | 12 | #37 <a href="https://github.com/racMart00/patch_d2lod_1-14d">racMart00/patch&#95;d2lod&#95;1-14d</a> |
-| C | 3 | █▋ | 69 | #8 <a href="https://github.com/WebPlatformForEmbedded/libwpe">WebPlatformForEmbedded/libwpe</a> |
-| C++ | 3 | █▋ | 6 | #70 <a href="https://github.com/racMart00/flutter-toktik">racMart00/flutter-toktik</a> |
-| CSS | 3 | █▋ | 6 | #42 <a href="https://github.com/ClintonYounge/portfolio">ClintonYounge/portfolio</a> |
-| C# | 3 | █▋ | 5 | #53 <a href="https://github.com/aG00Dtime/Jellyfin.Plugin.NtfyNotifier">aG00Dtime/Jellyfin.Plugin.NtfyNotifier</a> |
-| Ruby | 3 | █▋ | 3 | #83 <a href="https://github.com/ClintonYounge/Catalog-Of-Things-Ruby-Capstone">ClintonYounge/Catalog-Of-Things-Ruby-Ca…</a> |
-| QML | 2 | █▏ | 263 | #1 <a href="https://github.com/LUCKYS1NGHH/ChillPill-Shell">LUCKYS1NGHH/ChillPill-Shell</a> |
-| Shell | 2 | █▏ | 66 | #9 <a href="https://github.com/LUCKYS1NGHH/dotfiles">LUCKYS1NGHH/dotfiles</a> |
+| No language detected | 16 | ████████ | 43 | #18 <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5">zer0bytz/Beelink-SER5-Pro-MacOS15.5</a> |
+| JavaScript | 13 | ██████▌ | 40 | #15 <a href="https://github.com/Alien-nick/UtilityTracker">Alien-nick/UtilityTracker</a> |
+| Python | 11 | █████▌ | 37 | #20 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
+| Java | 10 | █████ | 236 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
+| TypeScript | 8 | ████ | 351 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
+| PHP | 5 | ██▌ | 40 | #11 <a href="https://github.com/MichaelATang/CSE2102">MichaelATang/CSE2102</a> |
+| HTML | 5 | ██▌ | 12 | #29 <a href="https://github.com/codedbychavez/react-docker-live-reload">codedbychavez/react-docker-live-reload</a> |
+| Dart | 4 | ██ | 12 | #37 <a href="https://github.com/racMart00/patch_d2lod_1-14d">racMart00/patch&#95;d2lod&#95;1-14d</a> |
+| C++ | 3 | █▌ | 6 | #70 <a href="https://github.com/racMart00/flutter-toktik">racMart00/flutter-toktik</a> |
+| CSS | 3 | █▌ | 6 | #42 <a href="https://github.com/ClintonYounge/portfolio">ClintonYounge/portfolio</a> |
+| Ruby | 3 | █▌ | 3 | #84 <a href="https://github.com/ClintonYounge/Catalog-Of-Things-Ruby-Capstone">ClintonYounge/Catalog-Of-Things-Ruby-Ca…</a> |
+| QML | 2 | █ | 263 | #1 <a href="https://github.com/LUCKYS1NGHH/ChillPill-Shell">LUCKYS1NGHH/ChillPill-Shell</a> |
+| C | 2 | █ | 68 | #8 <a href="https://github.com/WebPlatformForEmbedded/libwpe">WebPlatformForEmbedded/libwpe</a> |
+| Shell | 2 | █ | 66 | #9 <a href="https://github.com/LUCKYS1NGHH/dotfiles">LUCKYS1NGHH/dotfiles</a> |
+| C# | 2 | █ | 4 | #53 <a href="https://github.com/aG00Dtime/Jellyfin.Plugin.NtfyNotifier">aG00Dtime/Jellyfin.Plugin.NtfyNotifier</a> |
 | Liquid | 1 | ▌ | 149 | #4 <a href="https://github.com/panoply/syncify">panoply/syncify</a> |
 | BitBake | 1 | ▌ | 85 | #6 <a href="https://github.com/WebPlatformForEmbedded/meta-wpe">WebPlatformForEmbedded/meta-wpe</a> |
 | Objective-C | 1 | ▌ | 48 | #10 <a href="https://github.com/rob-miller/rTracker">rob-miller/rTracker</a> |
@@ -757,7 +757,7 @@
 | GDShader | 1 | ▌ | 3 | #36 <a href="https://github.com/MelPeslier/simple-dot-shader">MelPeslier/simple-dot-shader</a> |
 | R | 1 | ▌ | 2 | #49 <a href="https://github.com/VincyaneBadouard/LoggingLab">VincyaneBadouard/LoggingLab</a> |
 | Vue | 1 | ▌ | 2 | #58 <a href="https://github.com/codedbychavez/grepbase">codedbychavez/grepbase</a> |
-| Batchfile | 1 | ▌ | 1 | #87 <a href="https://github.com/Devon-Wintz/PythonExtensionInstaller">Devon-Wintz/PythonExtensionInstaller</a> |
+| Batchfile | 1 | ▌ | 1 | #88 <a href="https://github.com/Devon-Wintz/PythonExtensionInstaller">Devon-Wintz/PythonExtensionInstaller</a> |
 
 </details>
 
@@ -767,7 +767,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 117 multi-repository owners are queued for expansion.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 33 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

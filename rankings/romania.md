@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 151</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -396,21 +396,21 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/NytroRST.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NytroRST/NetRipper"><b>NytroRST/NetRipper</b></a><br><sub>NetRipper - Smart traffic sniffing for penetration testers</sub></td>
-<td align="right"><b>1,384</b></td>
+<td align="right"><b>1,383</b></td>
 <td align="right">305</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/AnghelLeonard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnghelLeonard/Hibernate-SpringBoot"><b>AnghelLeonard/Hibernate-SpringBoot</b></a><br><sub>Collection of 300+ best practices for Java persistence performance in Spring Boot applications</sub></td>
-<td align="right"><b>1,371</b></td>
+<td align="right"><b>1,372</b></td>
 <td align="right">529</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/imgbot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imgbot/Imgbot"><b>imgbot/Imgbot</b></a><br><sub>An Azure Function solution to crawl through all of your image files in GitHub and losslessly compress them. This will m…</sub></td>
-<td align="right"><b>1,363</b></td>
+<td align="right"><b>1,362</b></td>
 <td align="right">289</td>
 <td>C#</td>
 </tr>
@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/tiberiuzuld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiberiuzuld/angular-gridster2"><b>tiberiuzuld/angular-gridster2</b></a><br><sub>Angular gridster 2</sub></td>
 <td align="right"><b>1,352</b></td>
-<td align="right">386</td>
+<td align="right">387</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/danburzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danburzo/culori"><b>danburzo/culori</b></a><br><sub>A comprehensive color library for JavaScript.</sub></td>
-<td align="right"><b>1,270</b></td>
+<td align="right"><b>1,271</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>
@@ -487,8 +487,8 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/robertnisipeanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertnisipeanu/mgu-store"><b>robertnisipeanu/mgu-store</b></a><br><sub>App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks</sub></td>
-<td align="right"><b>1,148</b></td>
-<td align="right">165</td>
+<td align="right"><b>1,157</b></td>
+<td align="right">166</td>
 <td>JavaScript</td>
 </tr>
 <tr>

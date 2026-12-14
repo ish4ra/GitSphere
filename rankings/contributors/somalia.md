@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 902</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 118</sub> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 902</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SO.json">JSON</a>
 
 </div>
 
@@ -243,9 +243,9 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/ahmed-dalab"><img src="https://avatars.githubusercontent.com/u/111147940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-dalab"><b>Ahmed A Hassan</b></a><br><sub>&#64;ahmed-dalab · 8 followers</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">87</td>
-<td align="right">21</td>
+<td align="right"><b>153</b></td>
+<td align="right">97</td>
+<td align="right">23</td>
 <td align="right">2</td>
 <td align="right">20</td>
 </tr>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–118
+### Ranks 101–117
 
 <details>
-<summary><b>Ranks 101–118</b></summary>
+<summary><b>Ranks 101–117</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -951,7 +951,6 @@
 | 115 | [Fahad M. A. Albasrawie](https://github.com/fahad-albasrawie) <sub>&#64;fahad-albasrawie</sub> | **1** | 0 | 0 | 0 | 0 |
 | 116 | [amein abdi](https://github.com/ameinabdi) <sub>&#64;ameinabdi</sub> | **1** | 0 | 0 | 0 | 0 |
 | 117 | [Hinda-Abdullahi](https://github.com/HindaAbdullahi) <sub>&#64;HindaAbdullahi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 118 | [Abdillahi Osman](https://github.com/Hajiabdi213) <sub>&#64;Hajiabdi213</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -970,7 +969,7 @@
 | 6 | [Mohamed Aweys Iman](https://github.com/MaxamedAweis90) <sub>&#64;MaxamedAweis90</sub> | **26** | #7 |
 | 7 | [Yousuf Mohamed](https://github.com/yousumohamed) <sub>&#64;yousumohamed</sub> | **24** | #1 |
 | 8 | [Dini M. Kahie](https://github.com/Diini03) <sub>&#64;Diini03</sub> | **23** | #2 |
-| 9 | [Ahmed A Hassan](https://github.com/ahmed-dalab) <sub>&#64;ahmed-dalab</sub> | **21** | #25 |
+| 9 | [Ahmed A Hassan](https://github.com/ahmed-dalab) <sub>&#64;ahmed-dalab</sub> | **23** | #25 |
 | 10 | [Ali Omar Abdi](https://github.com/Ali-Key) <sub>&#64;Ali-Key</sub> | **15** | #36 |
 
 </details>

@@ -53,7 +53,7 @@
   {"rank":44,"id":"U_kgDOBaau0w","login":"AARAHA","name":"Andrew Araha","url":"https://github.com/AARAHA","avatarUrl":"https://avatars.githubusercontent.com/u/94809811?s=80&v=4","followers":0,"publicRepos":1,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":45,"id":"U_kgDOFJXoJQ","login":"ace-real-property","name":"Ace Real Estate Property","url":"https://github.com/ace-real-property","avatarUrl":"https://avatars.githubusercontent.com/u/345368613?s=80&v=4","followers":0,"publicRepos":1,"location":"Honiara Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":46,"id":"U_kgDOFD65tw","login":"arotevakaofficial-cell","name":"AroTevaka","url":"https://github.com/arotevakaofficial-cell","avatarUrl":"https://avatars.githubusercontent.com/u/339655095?s=80&v=4","followers":0,"publicRepos":1,"location":"Honiara Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
-  {"rank":47,"id":"MDQ6VXNlcjExNDM5MDA4","login":"bushmanae","name":"Samuel Liosulia","url":"https://github.com/bushmanae","avatarUrl":"https://avatars.githubusercontent.com/u/11439008?s=80&v=4","followers":0,"publicRepos":1,"location":"HONIARA","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
+  {"rank":47,"id":"MDQ6VXNlcjExNDM5MDA4","login":"bushmanae","name":"Samuel Liosulia","url":"https://github.com/bushmanae","avatarUrl":"https://avatars.githubusercontent.com/u/11439008?s=80&v=4","followers":0,"publicRepos":1,"location":"HONIARA","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
   {"rank":48,"id":"U_kgDOCwC10w","login":"clearheadednervok","name":null,"url":"https://github.com/clearheadednervok","avatarUrl":"https://avatars.githubusercontent.com/u/184595923?s=80&v=4","followers":0,"publicRepos":1,"location":"Solomon Islands (SB)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":49,"id":"MDQ6VXNlcjUzODQzNTI5","login":"Feigel007","name":"Colin Ernser","url":"https://github.com/Feigel007","avatarUrl":"https://avatars.githubusercontent.com/u/53843529?s=80&v=4","followers":0,"publicRepos":1,"location":"35331 ,Kristin Green ,North Laree ,Vermont ,Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"},
   {"rank":50,"id":"U_kgDOBfUEeA","login":"ianma50","name":"ian marty","url":"https://github.com/ianma50","avatarUrl":"https://avatars.githubusercontent.com/u/99943544?s=80&v=4","followers":0,"publicRepos":1,"location":"honiara","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
@@ -103,8 +103,8 @@
   {"rank":94,"id":"MDQ6VXNlcjc1NjU4NTA1","login":"tokenteamhub","name":"Token","url":"https://github.com/tokenteamhub","avatarUrl":"https://avatars.githubusercontent.com/u/75658505?s=80&v=4","followers":0,"publicRepos":0,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":95,"id":"MDQ6VXNlcjkyOTExNTg=","login":"wanikwai","name":"wanikwai","url":"https://github.com/wanikwai","avatarUrl":"https://avatars.githubusercontent.com/u/9291158?s=80&v=4","followers":0,"publicRepos":0,"location":"Honiara","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "c1ab3ef3e6014ddb",
-"updatedAt": "2026-12-14T17:35:01.251Z",
+"contentHash": "542e4f6a5a7858bc",
+"updatedAt": "2026-12-14T18:18:13.387Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T17:35:01.251Z"
+"generatedAt": "2026-12-14T18:18:13.387Z"
 }

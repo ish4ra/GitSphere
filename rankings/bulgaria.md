@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 168</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/kirilkirkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kirilkirkov/Ecommerce-CodeIgniter-Bootstrap"><b>kirilkirkov/Ecommerce-CodeIgniter-Bootstrap</b></a><br><sub>Responsive, Multi-Vendor, MultiLanguage Online Store Platform (shopping cart solution)</sub></td>
-<td align="right"><b>1,438</b></td>
+<td align="right"><b>1,439</b></td>
 <td align="right">969</td>
 <td>PHP</td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/dnaeon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dnaeon/go-vcr"><b>dnaeon/go-vcr</b></a><br><sub>Record and replay your HTTP interactions for fast, deterministic and accurate tests</sub></td>
-<td align="right"><b>1,401</b></td>
+<td align="right"><b>1,400</b></td>
 <td align="right">85</td>
 <td>Go</td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/kiwitcms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiwitcms/kiwitcms"><b>kiwitcms/kiwitcms</b></a><br><sub>open source test management system with over 2 million downloads!</sub></td>
-<td align="right"><b>1,311</b></td>
+<td align="right"><b>1,312</b></td>
 <td align="right">382</td>
 <td>Python</td>
 </tr>
@@ -431,8 +431,8 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/101-linux-commands"><b>bobbyiliev/101-linux-commands</b></a><br><sub>101 Linux commands Open-source eBook and CLI tool</sub></td>
-<td align="right"><b>1,221</b></td>
-<td align="right">152</td>
+<td align="right"><b>1,222</b></td>
+<td align="right">153</td>
 <td>HTML</td>
 </tr>
 <tr>

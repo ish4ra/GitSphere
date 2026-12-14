@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZW.json">JSON</a>
 
 </div>
 
@@ -386,19 +386,19 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/maksp86"><img src="https://avatars.githubusercontent.com/u/55075653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maksp86"><b>Maksim</b></a><br><sub>&#64;maksp86 · 4 followers</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">65</td>
+<td align="right">14</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/KudzayiKing"><img src="https://avatars.githubusercontent.com/u/66751252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KudzayiKing"><b>Kudzayi Matinyarare</b></a><br><sub>&#64;KudzayiKing · 0 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">76</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/maksp86"><img src="https://avatars.githubusercontent.com/u/55075653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maksp86"><b>Maksim</b></a><br><sub>&#64;maksp86 · 4 followers</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">65</td>
-<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -720,7 +720,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/Kater1st"><img src="https://avatars.githubusercontent.com/u/172308756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kater1st"><b>Tinashe Katenaire</b></a><br><sub>&#64;Kater1st · 0 followers</sub></td>
-<td align="right"><b>17</b></td>
+<td align="right"><b>16</b></td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -934,8 +934,8 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Tongoona Mujera](https://github.com/tongoonamujera) <sub>&#64;tongoonamujera</sub> | **1** | 1 | 0 | 0 | 0 |
-| 102 | [Leon Dhimba](https://github.com/GoldenEye37) <sub>&#64;GoldenEye37</sub> | **1** | 1 | 0 | 0 | 0 |
+| 101 | [Leon Dhimba](https://github.com/GoldenEye37) <sub>&#64;GoldenEye37</sub> | **1** | 1 | 0 | 0 | 0 |
+| 102 | [Tongoona Mujera](https://github.com/tongoonamujera) <sub>&#64;tongoonamujera</sub> | **1** | 1 | 0 | 0 | 0 |
 | 103 | [Tatenda](https://github.com/invincyx) <sub>&#64;invincyx</sub> | **1** | 0 | 0 | 0 | 0 |
 | 104 | [Dave Budah](https://github.com/dave-budah) <sub>&#64;dave-budah</sub> | **1** | 0 | 0 | 0 | 0 |
 | 105 | [Freeman Moyo](https://github.com/sirfmoyo) <sub>&#64;sirfmoyo</sub> | **1** | 0 | 0 | 0 | 1 |

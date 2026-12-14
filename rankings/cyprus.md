@@ -158,14 +158,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardSDNSFilter"><b>AdguardTeam/AdGuardSDNSFilter</b></a><br><sub>AdGuard DNS filter</sub></td>
-<td align="right"><b>1,456</b></td>
-<td align="right">206</td>
+<td align="right"><b>1,461</b></td>
+<td align="right">207</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardExtra"><b>AdguardTeam/AdGuardExtra</b></a><br><sub>AdGuard Extra is designed to solve complicated cases when regular ad blocking rules aren&#39;t enough.</sub></td>
-<td align="right"><b>1,426</b></td>
+<td align="right"><b>1,428</b></td>
 <td align="right">35</td>
 <td>—</td>
 </tr>
@@ -180,13 +180,13 @@
 <td align="right">23</td>
 <td><img src="https://github.com/polterguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polterguy/magic"><b>polterguy/magic</b></a><br><sub>Instant SECURE Full Stack Apps and AI Agents</sub></td>
 <td align="right"><b>1,261</b></td>
-<td align="right">184</td>
+<td align="right">185</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardMiniForMac"><b>AdguardTeam/AdGuardMiniForMac</b></a><br><sub>AdGuard Mini for macOS</sub></td>
-<td align="right"><b>1,196</b></td>
+<td align="right"><b>1,198</b></td>
 <td align="right">84</td>
 <td>TypeScript</td>
 </tr>

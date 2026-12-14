@@ -298,14 +298,14 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/sahilm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sahilm/fuzzy"><b>sahilm/fuzzy</b></a><br><sub>Go library that provides fuzzy string matching optimized for filenames and code symbols in the style of Sublime Text, V…</sub></td>
-<td align="right"><b>1,456</b></td>
+<td align="right"><b>1,455</b></td>
 <td align="right">71</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/gohugo-ananke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gohugo-ananke/ananke"><b>gohugo-ananke/ananke</b></a><br><sub>Ananke: A theme for Hugo Sites</sub></td>
-<td align="right"><b>1,399</b></td>
+<td align="right"><b>1,400</b></td>
 <td align="right">1,225</td>
 <td>CSS</td>
 </tr>
@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/vivchar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vivchar/RendererRecyclerViewAdapter"><b>vivchar/RendererRecyclerViewAdapter</b></a><br><sub>A single adapter with multiple view types for the whole project</sub></td>
 <td align="right"><b>1,195</b></td>
-<td align="right">180</td>
+<td align="right">179</td>
 <td>Java</td>
 </tr>
 <tr>

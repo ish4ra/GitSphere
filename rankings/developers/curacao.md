@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>84</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;892 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>84</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;891 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CW.json">JSON</a>
 
 </div>
 
@@ -59,17 +59,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/rascoop"><img src="https://avatars.githubusercontent.com/u/276458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rascoop"><b>Richard Scoop</b></a><br><sub>&#64;rascoop</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">41</td>
-<td><sub>Curaçao, Dutch Caribbean</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/Whale-io"><img src="https://avatars.githubusercontent.com/u/273111313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Whale-io"><b>Whale.io</b></a><br><sub>&#64;Whale-io</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">1</td>
 <td><sub>Curacao</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/rascoop"><img src="https://avatars.githubusercontent.com/u/276458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rascoop"><b>Richard Scoop</b></a><br><sub>&#64;rascoop</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">41</td>
+<td><sub>Curaçao, Dutch Caribbean</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>

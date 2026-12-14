@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LC.json">JSON</a>
 
 </div>
 
@@ -242,6 +242,15 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/Azendae-Popo"><img src="https://avatars.githubusercontent.com/u/97713029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azendae-Popo"><b>Azendae Popo</b></a><br><sub>&#64;Azendae-Popo · 4 followers</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">21</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/ramie77"><img src="https://avatars.githubusercontent.com/u/56186068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramie77"><b>ramie77</b></a><br><sub>&#64;ramie77 · 1 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">16</td>
@@ -250,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/sirjunai"><img src="https://avatars.githubusercontent.com/u/269225559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirjunai"><b>Junai</b></a><br><sub>&#64;sirjunai · 0 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">13</td>
@@ -259,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Ad-vaith13"><img src="https://avatars.githubusercontent.com/u/64787057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ad-vaith13"><b>Advaith Das Maharana</b></a><br><sub>&#64;Ad-vaith13 · 1 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">12</td>
@@ -268,20 +277,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/rassjuice1"><img src="https://avatars.githubusercontent.com/u/218543552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rassjuice1"><b>&#64;Path&#95;Finder#</b></a><br><sub>&#64;rassjuice1 · 1 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">8</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/Azendae-Popo"><img src="https://avatars.githubusercontent.com/u/97713029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azendae-Popo"><b>Azendae Popo</b></a><br><sub>&#64;Azendae-Popo · 4 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">16</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

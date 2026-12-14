@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>64</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>64</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
 
 </div>
 
@@ -188,15 +188,6 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Blygf"><img src="https://avatars.githubusercontent.com/u/154070269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blygf"><b>Hugo Volny</b></a><br><sub>&#64;Blygf · 0 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">63</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/kierennicolas"><img src="https://avatars.githubusercontent.com/u/80259320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kierennicolas"><b>Kieren</b></a><br><sub>&#64;kierennicolas · 2 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">24</td>
@@ -205,7 +196,7 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/nats12"><img src="https://avatars.githubusercontent.com/u/15801768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nats12"><b>Natalie Mclaren</b></a><br><sub>&#64;nats12 · 17 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">22</td>
@@ -214,7 +205,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/datsimon-design"><img src="https://avatars.githubusercontent.com/u/233260272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datsimon-design"><b>Simon Gendrisch</b></a><br><sub>&#64;datsimon-design · 1 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">48</td>
@@ -223,7 +214,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/jcaruana09"><img src="https://avatars.githubusercontent.com/u/36450287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcaruana09"><b>James Caruana</b></a><br><sub>&#64;jcaruana09 · 2 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">31</td>
@@ -232,7 +223,7 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/jonathanpennell"><img src="https://avatars.githubusercontent.com/u/110996916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanpennell"><b>Jonathan Pennell</b></a><br><sub>&#64;jonathanpennell · 2 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">37</td>
@@ -241,10 +232,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/thebaubau"><img src="https://avatars.githubusercontent.com/u/18289629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thebaubau"><b>Daniel Fintinariu</b></a><br><sub>&#64;thebaubau · 2 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">38</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/Blygf"><img src="https://avatars.githubusercontent.com/u/154070269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blygf"><b>Hugo Volny</b></a><br><sub>&#64;Blygf · 0 followers</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">34</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -629,7 +629,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **27** | #3 |
-| 🥈 | [Natalie Mclaren](https://github.com/nats12) <sub>&#64;nats12</sub> | **21** | #21 |
+| 🥈 | [Natalie Mclaren](https://github.com/nats12) <sub>&#64;nats12</sub> | **21** | #20 |
 | 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **7** | #1 |
 | 4 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **2** | #8 |
 | 5 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **1** | #2 |
@@ -644,8 +644,8 @@
 | 🥇 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **670** | #2 |
 | 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **126** | #3 |
 | 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **33** | #1 |
-| 4 | [Kieren](https://github.com/kierennicolas) <sub>&#64;kierennicolas</sub> | **13** | #20 |
-| 5 | [James Caruana](https://github.com/jcaruana09) <sub>&#64;jcaruana09</sub> | **11** | #23 |
+| 4 | [Kieren](https://github.com/kierennicolas) <sub>&#64;kierennicolas</sub> | **13** | #19 |
+| 5 | [James Caruana](https://github.com/jcaruana09) <sub>&#64;jcaruana09</sub> | **11** | #22 |
 | 6 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **8** | #8 |
 | 7 | [Aaron Baw](https://github.com/vizcosity) <sub>&#64;vizcosity</sub> | **8** | #17 |
 | 8 | [Cesar Rosa Polanco](https://github.com/crpol) <sub>&#64;crpol</sub> | **5** | #9 |
@@ -658,7 +658,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 172 of 272 discovered developers (100 awaiting measurement).
+- **Measured:** 173 of 272 discovered developers (99 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 09 Dec 2026.

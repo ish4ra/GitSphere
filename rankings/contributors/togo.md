@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>128</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>128</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TG.json">JSON</a>
 
 </div>
 
@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Georginio-prod"><img src="https://avatars.githubusercontent.com/u/132018437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Georginio-prod"><b>Georginio</b></a><br><sub>&#64;Georginio-prod · 7 followers</sub></td>
-<td align="right"><b>3,433</b></td>
-<td align="right">2,882</td>
-<td align="right">277</td>
+<td align="right"><b>3,411</b></td>
+<td align="right">2,849</td>
+<td align="right">281</td>
 <td align="right">32</td>
-<td align="right">233</td>
+<td align="right">240</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -530,15 +530,6 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/lepoly-create"><img src="https://avatars.githubusercontent.com/u/190213163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lepoly-create"><b>AMEGADJIN Komlan Josue</b></a><br><sub>&#64;lepoly-create · 14 followers</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">72</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/EtudiantFabre"><img src="https://avatars.githubusercontent.com/u/96290285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EtudiantFabre"><b>Fabrice Toyi (developpeurtaf)</b></a><br><sub>&#64;EtudiantFabre · 38 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">79</td>
@@ -547,11 +538,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/mkakpabla"><img src="https://avatars.githubusercontent.com/u/48671774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkakpabla"><b>Michel Akpabla</b></a><br><sub>&#64;mkakpabla · 11 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">97</td>
 <td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/lepoly-create"><img src="https://avatars.githubusercontent.com/u/190213163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lepoly-create"><b>AMEGADJIN Komlan Josue</b></a><br><sub>&#64;lepoly-create · 14 followers</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">69</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -594,7 +594,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/Ludovic130"><img src="https://avatars.githubusercontent.com/u/217378947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ludovic130"><b>Ludovic Hl</b></a><br><sub>&#64;Ludovic130 · 1 followers</sub></td>
-<td align="right"><b>94</b></td>
+<td align="right"><b>93</b></td>
 <td align="right">24</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -974,7 +974,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Hermann EHO](https://github.com/hermannleboss) <sub>&#64;hermannleboss</sub> | **485** | #2 |
 | 🥈 | [AMADOU AROUNA](https://github.com/kodesonik) <sub>&#64;kodesonik</sub> | **374** | #9 |
-| 🥉 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **277** | #3 |
+| 🥉 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **281** | #3 |
 | 4 | [chaminade Dondah Adjolou](https://github.com/Donchaminade) <sub>&#64;Donchaminade</sub> | **271** | #7 |
 | 5 | [Henoc N&#39;GASAMA](https://github.com/henocn) <sub>&#64;henocn</sub> | **208** | #5 |
 | 6 | [Gauthier Eholoum](https://github.com/gausoft) <sub>&#64;gausoft</sub> | **179** | #12 |
@@ -1009,7 +1009,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Hermann EHO](https://github.com/hermannleboss) <sub>&#64;hermannleboss</sub> | **649** | #2 |
-| 🥈 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **233** | #3 |
+| 🥈 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **240** | #3 |
 | 🥉 | [SINGO Yao Dieu Donné](https://github.com/Singosirutonamikaze) <sub>&#64;Singosirutonamikaze</sub> | **145** | #30 |
 | 4 | [AMADOU AROUNA](https://github.com/kodesonik) <sub>&#64;kodesonik</sub> | **45** | #9 |
 | 5 | [Gauthier Eholoum](https://github.com/gausoft) <sub>&#64;gausoft</sub> | **28** | #12 |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../northern-mariana-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 75</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 18</sub> | <a href="../contributors/northern-mariana-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| <a href="../northern-mariana-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 77</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 18</sub> | <a href="../contributors/northern-mariana-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;60 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;61 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MP.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/stephenalonzo"><img src="https://avatars.githubusercontent.com/u/63971314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephenalonzo"><b>Stephen Alonzo</b></a><br><sub>&#64;stephenalonzo</sub></td>
-<td align="right"><b>13</b></td>
+<td align="right"><b>14</b></td>
 <td align="right">30</td>
 <td><sub>Saipan, MP</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 405</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 405</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 119</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/falhad"><img src="https://avatars.githubusercontent.com/u/7738359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/falhad"><b>Farhad Navayazdan</b></a><br><sub>&#64;falhad</sub></td>
-<td align="right"><b>36</b></td>
+<td align="right"><b>35</b></td>
 <td align="right">27</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Rahma-Almamari"><img src="https://avatars.githubusercontent.com/u/157289711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rahma-Almamari"><b>Rahma Almamari</b></a><br><sub>&#64;Rahma-Almamari</sub></td>
-<td align="right"><b>25</b></td>
+<td align="right"><b>24</b></td>
 <td align="right">67</td>
 <td><sub>Sultanate of Oman\North Al Batinah Governorate\…</sub></td>
 </tr>

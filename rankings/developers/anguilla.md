@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../anguilla.md">⭐<br><sub>Repositories</sub><br><sub>🟡 53</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 25</sub> | <a href="../contributors/anguilla.md">🔥<br><sub>Contributors</sub><br><sub>🟢 10</sub></a> |
+| <a href="../anguilla.md">⭐<br><sub>Repositories</sub><br><sub>🟡 61</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 25</sub> | <a href="../contributors/anguilla.md">🔥<br><sub>Contributors</sub><br><sub>🟢 10</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><a href="https://github.com/shawnpjennings"><img src="https://avatars.githubusercontent.com/u/9442452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawnpjennings"><b>shawnpjennings</b></a><br><sub>&#64;shawnpjennings</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><sub>Anguilla</sub></td>
 </tr>
 <tr>

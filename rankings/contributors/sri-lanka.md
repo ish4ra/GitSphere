@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;300k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;300k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LK.json">JSON</a>
 
 </div>
 
@@ -674,21 +674,21 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/aweeraman"><img src="https://avatars.githubusercontent.com/u/2835469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aweeraman"><b>Anuradha Weeraman</b></a><br><sub>&#64;aweeraman · 101 followers</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">135</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/nsavinda"><img src="https://avatars.githubusercontent.com/u/84757521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nsavinda"><b>Nirmal Savinda</b></a><br><sub>&#64;nsavinda · 124 followers</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">139</td>
 <td align="right">8</td>
 <td align="right">1</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/aweeraman"><img src="https://avatars.githubusercontent.com/u/2835469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aweeraman"><b>Anuradha Weeraman</b></a><br><sub>&#64;aweeraman · 101 followers</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">132</td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -872,7 +872,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/Kushan2k"><img src="https://avatars.githubusercontent.com/u/64627160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kushan2k"><b>Kushan Gayantha</b></a><br><sub>&#64;Kushan2k · 117 followers</sub></td>
+<td><a href="https://github.com/Kushan2k"><img src="https://avatars.githubusercontent.com/u/64627160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kushan2k"><b>Kushan Gayantha</b></a><br><sub>&#64;Kushan2k · 116 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">72</td>
 <td align="right">1</td>
@@ -890,6 +890,15 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/yasindu1997"><img src="https://avatars.githubusercontent.com/u/46299380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasindu1997"><b>Yasindu Sathsara</b></a><br><sub>&#64;yasindu1997 · 184 followers</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">47</td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/tsuresh"><img src="https://avatars.githubusercontent.com/u/3047253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsuresh"><b>Suresh Peiris</b></a><br><sub>&#64;tsuresh · 237 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">64</td>
@@ -898,7 +907,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/GH0STH4CKER"><img src="https://avatars.githubusercontent.com/u/62290930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GH0STH4CKER"><b>Dimuth De Zoysa</b></a><br><sub>&#64;GH0STH4CKER · 144 followers</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">63</td>
@@ -907,20 +916,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/chamathpali"><img src="https://avatars.githubusercontent.com/u/5123109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chamathpali"><b>Chamath Palihawadana</b></a><br><sub>&#64;chamathpali · 101 followers</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">54</td>
 <td align="right">16</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/yasindu1997"><img src="https://avatars.githubusercontent.com/u/46299380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasindu1997"><b>Yasindu Sathsara</b></a><br><sub>&#64;yasindu1997 · 184 followers</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">46</td>
-<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -697,29 +697,29 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/lavary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lavary/crunz"><b>lavary/crunz</b></a><br><sub>A PHP-based job scheduler</sub></td>
-<td align="right"><b>1,411</b></td>
+<td align="right"><b>1,410</b></td>
 <td align="right">133</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/0xacb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xacb/recollapse"><b>0xacb/recollapse</b></a><br><sub>REcollapse is a helper tool for black-box regex fuzzing to bypass validations and discover normalizations in web applic…</sub></td>
+<td align="right"><b>1,391</b></td>
+<td align="right">151</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/imaginary-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imaginary-cloud/CameraManager"><b>imaginary-cloud/CameraManager</b></a><br><sub>Simple Swift class to provide all the configurations you need to create custom camera view in your app</sub></td>
 <td align="right"><b>1,390</b></td>
 <td align="right">319</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/0xacb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xacb/recollapse"><b>0xacb/recollapse</b></a><br><sub>REcollapse is a helper tool for black-box regex fuzzing to bypass validations and discover normalizations in web applic…</sub></td>
-<td align="right"><b>1,390</b></td>
-<td align="right">151</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Suzie1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes"><b>Suzie1/ComfyUI&#95;Comfyroll&#95;CustomNodes</b></a><br><sub>Custom nodes for SDXL and SD1.5 including Multi-ControlNet, LoRA, Aspect Ratio, Process Switches, and many more nodes.</sub></td>
 <td align="right"><b>1,358</b></td>
-<td align="right">181</td>
+<td align="right">180</td>
 <td>Python</td>
 </tr>
 </tbody>

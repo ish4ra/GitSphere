@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 144</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [sotheareth](https://github.com/sotheareth) <sub>&#64;sotheareth</sub> | **4** | 56 | <sub>Cambodia</sub> |
-| 102 | [Chheng Lydiya](https://github.com/c-lydia) <sub>&#64;c-lydia</sub> | **4** | 32 | <sub>Cambodia</sub> |
+| 102 | [Chheng Lydiya](https://github.com/c-lydia) <sub>&#64;c-lydia</sub> | **4** | 34 | <sub>Cambodia</sub> |
 | 103 | [Caivy](https://github.com/Caivy) <sub>&#64;Caivy</sub> | **4** | 26 | <sub>Cambodia</sub> |
 | 104 | [DEVIT](https://github.com/DEVIT-009) <sub>&#64;DEVIT-009</sub> | **4** | 24 | <sub>St-2004, Phnom Penh Cambodia</sub> |
 | 105 | [Adolf D&#39;silva](https://github.com/adolfdsilva) <sub>&#64;adolfdsilva</sub> | **4** | 22 | <sub>Phnom Penh, Cambodia</sub> |
@@ -830,9 +830,9 @@
 | 196 | [Chril Sim](https://github.com/chrilsim) <sub>&#64;chrilsim</sub> | **0** | 43 | <sub>Phnom Penh, Cambodia</sub> |
 | 197 | [យក់ សារិន](https://github.com/Fadonald) <sub>&#64;Fadonald</sub> | **0** | 42 | <sub>Phnom Penh Cambodia</sub> |
 | 198 | [Jaco van Rooyen](https://github.com/JakesShell) <sub>&#64;JakesShell</sub> | **0** | 40 | <sub>Phnom Penh, Cambodia &#124; Remote</sub> |
-| 199 | [Lean&#95;sokkong](https://github.com/kong-nike) <sub>&#64;kong-nike</sub> | **0** | 39 | <sub>Cambodia</sub> |
-| 200 | [Soeurn Rotha](https://github.com/SoeurnRotha) <sub>&#64;SoeurnRotha</sub> | **0** | 39 | <sub>Phnom penh , Cambodia</sub> |
-| 201 | [ChhinhLong ChheangLy](https://github.com/ChheangLyChhinhLong) <sub>&#64;ChheangLyChhinhLong</sub> | **0** | 38 | <sub>phnomPenh,Cambodia</sub> |
+| 199 | [ChhinhLong ChheangLy](https://github.com/ChheangLyChhinhLong) <sub>&#64;ChheangLyChhinhLong</sub> | **0** | 39 | <sub>phnomPenh,Cambodia</sub> |
+| 200 | [Lean&#95;sokkong](https://github.com/kong-nike) <sub>&#64;kong-nike</sub> | **0** | 39 | <sub>Cambodia</sub> |
+| 201 | [Soeurn Rotha](https://github.com/SoeurnRotha) <sub>&#64;SoeurnRotha</sub> | **0** | 39 | <sub>Phnom penh , Cambodia</sub> |
 | 202 | [SILA](https://github.com/kongchansila05) <sub>&#64;kongchansila05</sub> | **0** | 38 | <sub>cambodia</sub> |
 | 203 | [Nas Fong](https://github.com/nasfong) <sub>&#64;nasfong</sub> | **0** | 38 | <sub>Cambodia, Phnom Penh</sub> |
 | 204 | [Thon](https://github.com/THONSEY) <sub>&#64;THONSEY</sub> | **0** | 38 | <sub>Phnom Penh, Cambodia</sub> |
@@ -1096,7 +1096,7 @@
 | Siem Reap | 10 | ▋ | #52 <a href="https://github.com/cbrunnkvist">&#64;cbrunnkvist</a> |
 | Battambang | 5 | ▎ | #125 <a href="https://github.com/YouSour">&#64;YouSour</a> |
 | Phnom Penh Cambodia | 3 | ▏ | #147 <a href="https://github.com/TETAM777">&#64;TETAM777</a> |
-| phnomPenh | 3 | ▏ | #201 <a href="https://github.com/ChheangLyChhinhLong">&#64;ChheangLyChhinhLong</a> |
+| phnomPenh | 3 | ▏ | #199 <a href="https://github.com/ChheangLyChhinhLong">&#64;ChheangLyChhinhLong</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 115</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 116</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/PKRoma"><img src="https://avatars.githubusercontent.com/u/639900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PKRoma"><b>Pēteris Kļaviņš</b></a><br><sub>&#64;PKRoma</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">167</td>
-<td><sub>Rīga, Latvia</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/lafriks"><img src="https://avatars.githubusercontent.com/u/165205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lafriks"><b>Lauris B</b></a><br><sub>&#64;lafriks</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">52</td>
 <td><sub>Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/PKRoma"><img src="https://avatars.githubusercontent.com/u/639900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PKRoma"><b>Pēteris Kļaviņš</b></a><br><sub>&#64;PKRoma</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">167</td>
+<td><sub>Rīga, Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>

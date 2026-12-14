@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../djibouti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/djibouti.md">👥<br><sub>Developers</sub><br><sub>🟡 203</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 79</sub> |
+| <a href="../djibouti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/djibouti.md">👥<br><sub>Developers</sub><br><sub>🟡 203</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 80</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>80</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DJ.json">JSON</a>
 
 </div>
 
@@ -260,21 +260,21 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/LuxusIX"><img src="https://avatars.githubusercontent.com/u/104922325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuxusIX"><b>Abdourahman A.Daher</b></a><br><sub>&#64;LuxusIX · 5 followers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">22</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/yahyahoch95-IT"><img src="https://avatars.githubusercontent.com/u/258274247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yahyahoch95-IT"><b>Yahya IT</b></a><br><sub>&#64;yahyahoch95-IT · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/LuxusIX"><img src="https://avatars.githubusercontent.com/u/104922325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuxusIX"><b>Abdourahman A.Daher</b></a><br><sub>&#64;LuxusIX · 5 followers</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">17</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -719,7 +719,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/leesaiid"><img src="https://avatars.githubusercontent.com/u/39569498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leesaiid"><b>Abdourahman Said</b></a><br><sub>&#64;leesaiid · 0 followers</sub></td>
+<td><a href="https://github.com/KhairehAmarehAboubaker"><img src="https://avatars.githubusercontent.com/u/270810431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhairehAmarehAboubaker"><b>Aboubaker Khaireh Amareh</b></a><br><sub>&#64;KhairehAmarehAboubaker · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -728,6 +728,15 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/leesaiid"><img src="https://avatars.githubusercontent.com/u/39569498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leesaiid"><b>Abdourahman Said</b></a><br><sub>&#64;leesaiid · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/said-abdo"><img src="https://avatars.githubusercontent.com/u/9466348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/said-abdo"><b>Said Abdourahman</b></a><br><sub>&#64;said-abdo · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -773,7 +782,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mohamed Cheikh](https://github.com/jibo-zz) <sub>&#64;jibo-zz</sub> | **5** | #10 |
-| 🥈 | [Abdourahman A.Daher](https://github.com/LuxusIX) <sub>&#64;LuxusIX</sub> | **4** | #27 |
+| 🥈 | [Abdourahman A.Daher](https://github.com/LuxusIX) <sub>&#64;LuxusIX</sub> | **4** | #28 |
 | 🥉 | [Hamoud Abass](https://github.com/hamoudabass) <sub>&#64;hamoudabass</sub> | **2** | #3 |
 | 4 | [Captain iiro (Abdourahman)](https://github.com/Captain-iiro) <sub>&#64;Captain-iiro</sub> | **2** | #11 |
 | 5 | [YAHYA IDRISS IBRAHIM](https://github.com/yahyaidrissibrahim-cell) <sub>&#64;yahyaidrissibrahim-cell</sub> | **2** | #33 |
@@ -786,7 +795,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 182 of 203 discovered developers (21 awaiting measurement).
+- **Measured:** 183 of 203 discovered developers (20 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 34 of 37 in round 1.

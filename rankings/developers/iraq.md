@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 470</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 111</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 470</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 112</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -780,7 +780,7 @@
 | 146 | [Ali Hussein](https://github.com/alihussein94) <sub>&#64;alihussein94</sub> | **0** | 5 | <sub>iraq</sub> |
 | 147 | [ali](https://github.com/ALISaffaar) <sub>&#64;ALISaffaar</sub> | **0** | 5 | <sub>iraq</sub> |
 | 148 | [Laith Alrawe](https://github.com/laith261) <sub>&#64;laith261</sub> | **0** | 5 | <sub>iraq</sub> |
-| 149 | [Mohammed Ammar Hussain](https://github.com/MohammedALShimmary) <sub>&#64;MohammedALShimmary</sub> | **0** | 5 | <sub>Iraq, Baghdad</sub> |
+| 149 | [Mohammed Ammar Al-Shimmary (mc6)](https://github.com/MohammedALShimmary) <sub>&#64;MohammedALShimmary</sub> | **0** | 5 | <sub>Iraq, Baghdad</sub> |
 | 150 | [Noor &#124; Network Engineering](https://github.com/Noorcode22) <sub>&#64;Noorcode22</sub> | **0** | 5 | <sub>iraq</sub> |
 | 151 | [Taha Mohammed](https://github.com/1997taha) <sub>&#64;1997taha</sub> | **0** | 4 | <sub>Iraq</sub> |
 | 152 | [Ormelord](https://github.com/1hackerone) <sub>&#64;1hackerone</sub> | **0** | 4 | <sub>Iraq</sub> |

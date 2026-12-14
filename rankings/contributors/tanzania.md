@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>106</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>106</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TZ.json">JSON</a>
 
 </div>
 
@@ -539,15 +539,6 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/abdulrazaqjafar"><img src="https://avatars.githubusercontent.com/u/248452380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulrazaqjafar"><b>AbdulRazaq Jafar Khamis</b></a><br><sub>&#64;abdulrazaqjafar · 0 followers</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">22</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/Andersonninga"><img src="https://avatars.githubusercontent.com/u/52709785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andersonninga"><b>Andersonic&#95;Programmer</b></a><br><sub>&#64;Andersonninga · 0 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">23</td>
@@ -556,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/EnockMushi"><img src="https://avatars.githubusercontent.com/u/187090356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EnockMushi"><b>Enock Samson Mushi</b></a><br><sub>&#64;EnockMushi · 0 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">19</td>
@@ -565,10 +556,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/monascotty3-ui"><img src="https://avatars.githubusercontent.com/u/225203293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monascotty3-ui"><b>Abu&#95;msaru</b></a><br><sub>&#64;monascotty3-ui · 0 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">23</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/abdulrazaqjafar"><img src="https://avatars.githubusercontent.com/u/248452380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulrazaqjafar"><b>AbdulRazaq Jafar Khamis</b></a><br><sub>&#64;abdulrazaqjafar · 0 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

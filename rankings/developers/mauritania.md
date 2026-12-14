@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mauritania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 365</sub> | <a href="../contributors/mauritania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 121</sub></a> |
+| <a href="../mauritania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 365</sub> | <a href="../contributors/mauritania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 122</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/Shoutshi03"><img src="https://avatars.githubusercontent.com/u/179297057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shoutshi03"><b>Elbou Sidina</b></a><br><sub>&#64;Shoutshi03</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">25</td>
+<td><sub>Nouakchott, Mauritania</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/acymchs"><img src="https://avatars.githubusercontent.com/u/44748387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acymchs"><b>Ahmed Cheikh Sidiya</b></a><br><sub>&#64;acymchs</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">24</td>
 <td><sub>Nouakchott-Mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/Shoutshi03"><img src="https://avatars.githubusercontent.com/u/179297057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shoutshi03"><b>Elbou Sidina</b></a><br><sub>&#64;Shoutshi03</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">24</td>
-<td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -1036,7 +1036,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 365 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 29 of 104 in round 1.
+- **Location discovery:** term 32 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

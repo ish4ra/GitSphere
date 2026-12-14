@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>112</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>112</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
 
 </div>
 
@@ -440,18 +440,18 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/serdar1205"><img src="https://avatars.githubusercontent.com/u/119523506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serdar1205"><b>Serdar</b></a><br><sub>&#64;serdar1205 · 8 followers</sub></td>
+<td><a href="https://github.com/mrxacker"><img src="https://avatars.githubusercontent.com/u/49713930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrxacker"><b>Orazow Oraz</b></a><br><sub>&#64;mrxacker · 7 followers</sub></td>
 <td align="right"><b>51</b></td>
-<td align="right">49</td>
+<td align="right">44</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/mrxacker"><img src="https://avatars.githubusercontent.com/u/49713930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrxacker"><b>Orazow Oraz</b></a><br><sub>&#64;mrxacker · 7 followers</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">44</td>
+<td><a href="https://github.com/serdar1205"><img src="https://avatars.githubusercontent.com/u/119523506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serdar1205"><b>Serdar</b></a><br><sub>&#64;serdar1205 · 8 followers</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">48</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -665,6 +665,15 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/click-artist"><img src="https://avatars.githubusercontent.com/u/126856779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/click-artist"><b>Redemptionist</b></a><br><sub>&#64;click-artist · 3 followers</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/GulshirinAved"><img src="https://avatars.githubusercontent.com/u/96064594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GulshirinAved"><b>Gulshirin Avediyeva</b></a><br><sub>&#64;GulshirinAved · 13 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">11</td>
@@ -673,22 +682,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Nephys222"><img src="https://avatars.githubusercontent.com/u/59939839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nephys222"><b>Nephys</b></a><br><sub>&#64;Nephys222 · 21 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/click-artist"><img src="https://avatars.githubusercontent.com/u/126856779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/click-artist"><b>Redemptionist</b></a><br><sub>&#64;click-artist · 3 followers</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">75</td>

@@ -311,24 +311,24 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/tongoonamujera"><img src="https://avatars.githubusercontent.com/u/69446259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tongoonamujera"><b>Tongoona Mujera</b></a><br><sub>&#64;tongoonamujera</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">32</td>
-<td><sub>HARARE, ZIMBABWE</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/codewithkin"><img src="https://avatars.githubusercontent.com/u/125105023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codewithkin"><b>Kin Leon Zinzombe</b></a><br><sub>&#64;codewithkin</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">140</td>
 <td><sub>Mutare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/GoldenEye37"><img src="https://avatars.githubusercontent.com/u/79993313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GoldenEye37"><b>Leon Dhimba</b></a><br><sub>&#64;GoldenEye37</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">46</td>
 <td><sub>Harare, Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/tongoonamujera"><img src="https://avatars.githubusercontent.com/u/69446259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tongoonamujera"><b>Tongoona Mujera</b></a><br><sub>&#64;tongoonamujera</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">32</td>
+<td><sub>HARARE, ZIMBABWE</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>

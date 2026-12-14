@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
+| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -751,7 +751,7 @@
 | 117 | [Gabriel Luchina](https://github.com/luchina-gabriel) <sub>&#64;luchina-gabriel</sub> | **1,851** | 223 | <sub>Curitiba - Paraná - Brazil</sub> |
 | 118 | [Joseph Oliveira](https://github.com/josepholiveira) <sub>&#64;josepholiveira</sub> | **1,843** | 81 | <sub>Brazil</sub> |
 | 119 | [João Paulo Aramuni](https://github.com/joaopauloaramuni) <sub>&#64;joaopauloaramuni</sub> | **1,835** | 43 | <sub>Belo Horizonte/MG</sub> |
-| 120 | [Rubens Zimbres](https://github.com/RubensZimbres) <sub>&#64;RubensZimbres</sub> | **1,819** | 567 | <sub>Brazil</sub> |
+| 120 | [Rubens Zimbres](https://github.com/RubensZimbres) <sub>&#64;RubensZimbres</sub> | **1,820** | 567 | <sub>Brazil</sub> |
 | 121 | [mulheres em dados](https://github.com/mulheresemdados) <sub>&#64;mulheresemdados</sub> | **1,803** | 9 | <sub>Brazil</sub> |
 | 122 | [Alberto Luiz Souza](https://github.com/asouza) <sub>&#64;asouza</sub> | **1,793** | 121 | <sub>São Paulo/São Paulo/Brasil</sub> |
 | 123 | [Roberto Lima](https://github.com/robertolima-dev) <sub>&#64;robertolima-dev</sub> | **1,778** | 137 | <sub>SP - Brazil</sub> |
@@ -907,8 +907,8 @@
 | 265 | [Ahirton Lopes](https://github.com/ahirtonlopes) <sub>&#64;ahirtonlopes</sub> | **1,000** | 128 | <sub>São Paulo - SP</sub> |
 | 266 | [Alexandre Gomes Gaigalas](https://github.com/alganet) <sub>&#64;alganet</sub> | **995** | 130 | <sub>Mauá, SP, Brazil</sub> |
 | 267 | [Felipe Meireles](https://github.com/F3lip32010) <sub>&#64;F3lip32010</sub> | **992** | 67 | <sub>Bauru, Brazil</sub> |
-| 268 | [isaac gomes](https://github.com/isaac545454) <sub>&#64;isaac545454</sub> | **985** | 128 | <sub>são Paulo</sub> |
-| 269 | [Pamela borges](https://github.com/pamelaborges) <sub>&#64;pamelaborges</sub> | **985** | 16 | <sub>Araraquara/SP</sub> |
+| 268 | [Pamela borges](https://github.com/pamelaborges) <sub>&#64;pamelaborges</sub> | **986** | 16 | <sub>Araraquara/SP</sub> |
+| 269 | [isaac gomes](https://github.com/isaac545454) <sub>&#64;isaac545454</sub> | **985** | 128 | <sub>são Paulo</sub> |
 | 270 | [Yuri Cunha](https://github.com/isyuricunha-zz) <sub>&#64;isyuricunha-zz</sub> | **983** | 21 | <sub>Brazil</sub> |
 | 271 | [Nathalia Adriele](https://github.com/nathadriele) <sub>&#64;nathadriele</sub> | **981** | 55 | <sub>🇧🇷</sub> |
 | 272 | [João Batista Neto](https://github.com/netojoaobatista) <sub>&#64;netojoaobatista</sub> | **976** | 69 | <sub>Franca/SP - Brazil</sub> |
@@ -1139,7 +1139,7 @@
 | 497 | [Andrey Nering](https://github.com/andreynering) <sub>&#64;andreynering</sub> | **631** | 58 | <sub>Joinville, Santa Catarina, Braz…</sub> |
 | 498 | [Eliézer Zarpelão](https://github.com/elizarp) <sub>&#64;elizarp</sub> | **631** | 38 | <sub>Paulínia, SP, Brasil</sub> |
 | 499 | [DavidABx](https://github.com/davidabx-dev) <sub>&#64;davidabx-dev</sub> | **631** | 37 | <sub>Brasil</sub> |
-| 500 | [Ramon Silva](https://github.com/RamonSilva20) <sub>&#64;RamonSilva20</sub> | **629** | 23 | <sub>Uberaba - MG</sub> |
+| 500 | [Johnatas Henrique](https://github.com/johnatas-henrique) <sub>&#64;johnatas-henrique</sub> | **629** | 21 | <sub>São Paulo, Brasil</sub> |
 
 </details>
 
@@ -1148,7 +1148,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Johnatas Henrique](https://github.com/johnatas-henrique) <sub>&#64;johnatas-henrique</sub> | **629** | 21 | <sub>São Paulo, Brasil</sub> |
+| 501 | [Ramon Silva](https://github.com/RamonSilva20) <sub>&#64;RamonSilva20</sub> | **628** | 23 | <sub>Uberaba - MG</sub> |
 | 502 | [Sandro AAA](https://github.com/Sandro-AAA) <sub>&#64;Sandro-AAA</sub> | **627** | 42 | <sub>Brasil</sub> |
 | 503 | [Talita Pagani](https://github.com/talitapagani) <sub>&#64;talitapagani</sub> | **627** | 28 | <sub>São Paulo, SP, Brasil</sub> |
 | 504 | [Paulo Vasconcellos](https://github.com/paulozip) <sub>&#64;paulozip</sub> | **625** | 30 | <sub>Belo Horizonte, Brazil</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"AX","name":"Åland Islands","slug":"aland-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":81,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":33,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":76,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":33,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMTM3MjYwNDQ=","name":"mynlp","nameWithOwner":"mayabot/mynlp","url":"https://github.com/mayabot/mynlp","description":"一个生产级、高性能、模块化、可扩展的中文NLP工具包。（中文分词、平均感知机、fastText、拼音、新词发现、分词纠错、BM25、人名识别、命名实体、自定义词典）","stars":686,"forks":86,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2017-12-10T05:35:01Z","pushedAt":"2025-09-14T03:52:47Z","archived":true,"owner":{"login":"mayabot","name":"m","type":"Organization","url":"https://github.com/mayabot","location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"R_kgDOHV4xlw","name":"choc_keycaps","nameWithOwner":"namnlos-io/choc_keycaps","url":"https://github.com/namnlos-io/choc_keycaps","description":"Collected keycaps for Choc switches.","stars":359,"forks":29,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2022-05-16T06:37:44Z","pushedAt":"2024-01-30T11:05:57Z","archived":false,"owner":{"login":"namnlos-io","name":"Namnlos Custom Electronics","type":"Organization","url":"https://github.com/namnlos-io","location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMjg0NDU1","name":"ParLab1","nameWithOwner":"jesjos/ParLab1","url":"https://github.com/jesjos/ParLab1","description":null,"stars":1,"forks":1,"primaryLanguage":"Java","license":null,"createdAt":"2011-01-23T12:55:29Z","pushedAt":"2011-02-04T11:30:41Z","archived":false,"owner":{"login":"jesjos","name":"Jesper Josefsson","type":"User","url":"https://github.com/jesjos","location":"Mariehamn, Åland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNDEwMTUx","name":"spacemouse","nameWithOwner":"niklasekman/spacemouse","url":"https://github.com/niklasekman/spacemouse","description":"Map axes and buttons of ndof devices (3d mice) from 3dconnexion to xdotool commands","stars":1,"forks":1,"primaryLanguage":"C","license":null,"createdAt":"2011-09-18T16:15:18Z","pushedAt":"2011-09-18T17:57:00Z","archived":false,"owner":{"login":"niklasekman","name":"Niklas Ekman","type":"User","url":"https://github.com/niklasekman","location":"Mariehamn","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "e8d465c6f94216ff",
-"updatedAt": "2026-12-14T17:35:01.251Z",
+"contentHash": "bf54724cecdfdf7c",
+"updatedAt": "2026-12-14T18:18:13.387Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-14T17:35:01.251Z"
+"generatedAt": "2026-12-14T18:18:13.387Z"
 }

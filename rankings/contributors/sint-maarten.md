@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;404 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;380 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SX.json">JSON</a>
 
 </div>
 
@@ -35,21 +35,21 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/ccnicholls99"><img src="https://avatars.githubusercontent.com/u/26383029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccnicholls99"><b>Craig Nicholls</b></a><br><sub>&#64;ccnicholls99 · 0 followers</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">128</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">🥉</td>
 <td><a href="https://github.com/repro-code"><img src="https://avatars.githubusercontent.com/u/114733774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/repro-code"><b>Maarten Plonk</b></a><br><sub>&#64;repro-code · 3 followers</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">46</td>
 <td align="right">60</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
+<td><a href="https://github.com/ccnicholls99"><img src="https://avatars.githubusercontent.com/u/26383029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccnicholls99"><b>Craig Nicholls</b></a><br><sub>&#64;ccnicholls99 · 0 followers</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">105</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -79,7 +79,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Maarten Plonk](https://github.com/repro-code) <sub>&#64;repro-code</sub> | **60** | #3 |
+| 🥇 | [Maarten Plonk](https://github.com/repro-code) <sub>&#64;repro-code</sub> | **60** | #2 |
 
 </details>
 
@@ -88,7 +88,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Maarten Plonk](https://github.com/repro-code) <sub>&#64;repro-code</sub> | **1** | #3 |
+| 🥇 | [Maarten Plonk](https://github.com/repro-code) <sub>&#64;repro-code</sub> | **1** | #2 |
 
 </details>
 

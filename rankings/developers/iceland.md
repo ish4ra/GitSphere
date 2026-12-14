@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 131</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -634,14 +634,14 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/Sugar-coatedtoast"><img src="https://avatars.githubusercontent.com/u/305372280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sugar-coatedtoast"><b>Sugar coated toast</b></a><br><sub>&#64;Sugar-coatedtoast</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>114</b></td>
 <td align="right">1</td>
 <td><sub>im normally at island &#124; docks &#124; Mcyt/bnha (?) c…</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/kookooclock"><img src="https://avatars.githubusercontent.com/u/276783893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kookooclock"><b>avery / kookoo</b></a><br><sub>&#64;kookooclock</sub></td>
-<td align="right"><b>114</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">1</td>
 <td><sub>ꕀ 𝘥𝘰𝘤𝘬𝘴 → 𝘱𝘢𝘳𝘵𝘺 𝘪𝘴𝘭𝘢𝘯𝘥/𝘳𝘰𝘭𝘦…</sub></td>
 </tr>
@@ -655,14 +655,14 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/Spiderlov3rr"><img src="https://avatars.githubusercontent.com/u/176604285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Spiderlov3rr"><b>×◁~ ゞSpidey-Boiゞ ~▷×</b></a><br><sub>&#64;Spiderlov3rr</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">2</td>
 <td><sub>The Cat island!!</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/GR0WLBITE"><img src="https://avatars.githubusercontent.com/u/185728358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GR0WLBITE"><b>＊✩&#42;˚ 𝑮𝑹𝑶𝑾𝑳! &lt;𝟑 .・° •</b></a><br><sub>&#64;GR0WLBITE</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">1</td>
 <td><sub>︴usually roleplaying at upper docks or party is…</sub></td>
 </tr>

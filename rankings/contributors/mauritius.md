@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 852</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 134</sub> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 134</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;46k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;46k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
 
 </div>
 
@@ -216,10 +216,10 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/VishSeen"><img src="https://avatars.githubusercontent.com/u/13452864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VishSeen"><b>Vishroy Seenarain</b></a><br><sub>&#64;VishSeen · 14 followers</sub></td>
-<td align="right"><b>583</b></td>
-<td align="right">566</td>
-<td align="right">5</td>
-<td align="right">9</td>
+<td align="right"><b>592</b></td>
+<td align="right">571</td>
+<td align="right">6</td>
+<td align="right">12</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -485,7 +485,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/rahul-thakoor"><img src="https://avatars.githubusercontent.com/u/13220877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahul-thakoor"><b>Rahul Thakoor</b></a><br><sub>&#64;rahul-thakoor · 86 followers</sub></td>
+<td><a href="https://github.com/rahul-thakoor"><img src="https://avatars.githubusercontent.com/u/13220877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahul-thakoor"><b>Rahul Thakoor</b></a><br><sub>&#64;rahul-thakoor · 85 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">57</td>
 <td align="right">28</td>
@@ -504,9 +504,9 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/divyashie"><img src="https://avatars.githubusercontent.com/u/22070694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divyashie"><b>Bhoj Rani Soopal</b></a><br><sub>&#64;divyashie · 11 followers</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">49</td>
-<td align="right">35</td>
+<td align="right"><b>92</b></td>
+<td align="right">50</td>
+<td align="right">36</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
@@ -674,15 +674,6 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/aminalali8"><img src="https://avatars.githubusercontent.com/u/17765698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aminalali8"><b>Amin Al-Ali Al-Darwish</b></a><br><sub>&#64;aminalali8 · 3 followers</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">42</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/chrisfraser"><img src="https://avatars.githubusercontent.com/u/929529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisfraser"><b>Chris Fraser</b></a><br><sub>&#64;chrisfraser · 11 followers</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">34</td>
@@ -691,7 +682,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Abdurrahman-gurib"><img src="https://avatars.githubusercontent.com/u/63855517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdurrahman-gurib"><b>Abdurrahman Noor-Ul-Haqq Gurib</b></a><br><sub>&#64;Abdurrahman-gurib · 12 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">34</td>
@@ -700,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/raz-manoa"><img src="https://avatars.githubusercontent.com/u/33520096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raz-manoa"><b>Manoa Razanajatovo</b></a><br><sub>&#64;raz-manoa · 0 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">42</td>
@@ -709,11 +700,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/MisterValiant"><img src="https://avatars.githubusercontent.com/u/81043907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MisterValiant"><b>MisterValiant</b></a><br><sub>&#64;MisterValiant · 21 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">43</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/aminalali8"><img src="https://avatars.githubusercontent.com/u/17765698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aminalali8"><b>Amin Al-Ali Al-Darwish</b></a><br><sub>&#64;aminalali8 · 3 followers</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">42</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1001,9 +1001,9 @@
 | 🥉 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **39** | #5 |
 | 4 | [Zafir Sk Heerah](https://github.com/zfir) <sub>&#64;zfir</sub> | **16** | #15 |
 | 5 | [Mugisha Eric](https://github.com/mugisha-eric) <sub>&#64;mugisha-eric</sub> | **13** | #33 |
-| 6 | [Khavish Anshudass Bhundoo](https://github.com/khavishbhundoo) <sub>&#64;khavishbhundoo</sub> | **12** | #69 |
-| 7 | [Spimy](https://github.com/Spimy) <sub>&#64;Spimy</sub> | **9** | #14 |
-| 8 | [Vishroy Seenarain](https://github.com/VishSeen) <sub>&#64;VishSeen</sub> | **9** | #22 |
+| 6 | [Vishroy Seenarain](https://github.com/VishSeen) <sub>&#64;VishSeen</sub> | **12** | #22 |
+| 7 | [Khavish Anshudass Bhundoo](https://github.com/khavishbhundoo) <sub>&#64;khavishbhundoo</sub> | **12** | #69 |
+| 8 | [Spimy](https://github.com/Spimy) <sub>&#64;Spimy</sub> | **9** | #14 |
 | 9 | [Abdur-Rahmaan Janhangeer](https://github.com/Abdur-rahmaanJ) <sub>&#64;Abdur-rahmaanJ</sub> | **8** | #4 |
 | 10 | [Moffo Sergeo](https://github.com/legenie1) <sub>&#64;legenie1</sub> | **8** | #59 |
 
@@ -1031,7 +1031,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 852 discovered developers (688 awaiting measurement).
+- **Measured:** 165 of 1,080 discovered developers (915 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 94 in round 1.

@@ -584,16 +584,16 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/marcosfede"><img src="https://avatars.githubusercontent.com/u/16232610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcosfede"><b>Federico Marcos</b></a><br><sub>&#64;marcosfede</sub></td>
+<td><a href="https://github.com/yossdotpro"><img src="https://avatars.githubusercontent.com/u/98903135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yossdotpro"><b>Yoannis Sánchez Soto</b></a><br><sub>&#64;yossdotpro</sub></td>
 <td align="right"><b>84</b></td>
-<td align="right">58</td>
+<td align="right">37</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/yossdotpro"><img src="https://avatars.githubusercontent.com/u/98903135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yossdotpro"><b>Yoannis Sánchez Soto</b></a><br><sub>&#64;yossdotpro</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">37</td>
+<td><a href="https://github.com/marcosfede"><img src="https://avatars.githubusercontent.com/u/16232610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcosfede"><b>Federico Marcos</b></a><br><sub>&#64;marcosfede</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">58</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>

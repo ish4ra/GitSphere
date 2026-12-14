@@ -33,7 +33,7 @@
   {"rank":24,"id":"MDQ6VXNlcjU1ODkyOTk=","login":"juanAFernandez","name":"Juan Antonio Fernández","url":"https://github.com/juanAFernandez","avatarUrl":"https://avatars.githubusercontent.com/u/5589299?s=80&v=4","followers":50,"publicRepos":60,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-12"},
   {"rank":25,"id":"MDQ6VXNlcjEyNzcxNTQ=","login":"jmrobles","name":"JM Robles","url":"https://github.com/jmrobles","avatarUrl":"https://avatars.githubusercontent.com/u/1277154?s=80&v=4","followers":49,"publicRepos":79,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-14"},
   {"rank":26,"id":"MDQ6VXNlcjE2NzAxOTE3","login":"Guillergood","name":"Guillermo Bueno Vargas","url":"https://github.com/Guillergood","avatarUrl":"https://avatars.githubusercontent.com/u/16701917?s=80&v=4","followers":47,"publicRepos":67,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-13"},
-  {"rank":27,"id":"MDQ6VXNlcjE0MTk0Njc=","login":"rcarrillocruz","name":"Ricardo Carrillo Cruz","url":"https://github.com/rcarrillocruz","avatarUrl":"https://avatars.githubusercontent.com/u/1419467?s=80&v=4","followers":46,"publicRepos":153,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-13"},
+  {"rank":27,"id":"MDQ6VXNlcjE0MTk0Njc=","login":"rcarrillocruz","name":"Ricardo Carrillo Cruz","url":"https://github.com/rcarrillocruz","avatarUrl":"https://avatars.githubusercontent.com/u/1419467?s=80&v=4","followers":46,"publicRepos":153,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-14"},
   {"rank":28,"id":"MDQ6VXNlcjIyNjM5Nzg5","login":"Carlossamu7","name":"Carlos Sánchez Muñoz","url":"https://github.com/Carlossamu7","avatarUrl":"https://avatars.githubusercontent.com/u/22639789?s=80&v=4","followers":44,"publicRepos":21,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-13"},
   {"rank":29,"id":"MDQ6VXNlcjY4NjEyNDY=","login":"JacintoCC","name":"Jacinto Carrasco","url":"https://github.com/JacintoCC","avatarUrl":"https://avatars.githubusercontent.com/u/6861246?s=80&v=4","followers":44,"publicRepos":19,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-14"},
   {"rank":30,"id":"MDQ6VXNlcjE0OTA3MzU5","login":"andreamorgar","name":"Andrea Morales Garzón","url":"https://github.com/andreamorgar","avatarUrl":"https://avatars.githubusercontent.com/u/14907359?s=80&v=4","followers":43,"publicRepos":27,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-14"},
@@ -595,8 +595,8 @@
   {"rank":586,"id":"U_kgDOFMu5_Q","login":"tropiqx9-svg","name":"TropiqX","url":"https://github.com/tropiqx9-svg","avatarUrl":"https://avatars.githubusercontent.com/u/348895741?s=80&v=4","followers":0,"publicRepos":0,"location":"Grand Anse, Grenada","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":587,"id":"U_kgDOCNGtyw","login":"zazps","name":null,"url":"https://github.com/zazps","avatarUrl":"https://avatars.githubusercontent.com/u/147959243?s=80&v=4","followers":0,"publicRepos":0,"location":"Grenada","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "3d49acf6e7d93de1",
-"updatedAt": "2026-12-14T16:51:03.498Z",
+"contentHash": "5fd2132b52f55905",
+"updatedAt": "2026-12-14T18:18:13.387Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T16:51:03.498Z"
+"generatedAt": "2026-12-14T18:18:13.387Z"
 }

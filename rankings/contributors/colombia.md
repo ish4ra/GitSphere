@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>163</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;74k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>163</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;74k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CO.json">JSON</a>
 
 </div>
 
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/arendondiosa"><img src="https://avatars.githubusercontent.com/u/14989202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arendondiosa"><b>Alejandro E. Rendon</b></a><br><sub>&#64;arendondiosa · 116 followers</sub></td>
+<td><a href="https://github.com/arendondiosa"><img src="https://avatars.githubusercontent.com/u/14989202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arendondiosa"><b>Alejandro E. Rendon</b></a><br><sub>&#64;arendondiosa · 115 followers</sub></td>
 <td align="right"><b>479</b></td>
 <td align="right">379</td>
 <td align="right">80</td>
@@ -854,15 +854,6 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/jfcmacro"><img src="https://avatars.githubusercontent.com/u/80134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jfcmacro"><b>Juan Francisco Cardona McCormick</b></a><br><sub>&#64;jfcmacro · 109 followers</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">71</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/edsadr"><img src="https://avatars.githubusercontent.com/u/1189785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edsadr"><b>Adrián Estrada</b></a><br><sub>&#64;edsadr · 309 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">43</td>
@@ -871,7 +862,7 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/macintoshpie"><img src="https://avatars.githubusercontent.com/u/18518728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macintoshpie"><b>Ted Summer</b></a><br><sub>&#64;macintoshpie · 15 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">71</td>
@@ -880,7 +871,25 @@
 <td align="right">0</td>
 </tr>
 <tr>
+<td align="right">95</td>
+<td><a href="https://github.com/jfcmacro"><img src="https://avatars.githubusercontent.com/u/80134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jfcmacro"><b>Juan Francisco Cardona McCormick</b></a><br><sub>&#64;jfcmacro · 109 followers</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">67</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">96</td>
+<td><a href="https://github.com/h3ct0rjs"><img src="https://avatars.githubusercontent.com/u/4080895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h3ct0rjs"><b>Héctor F. Jiménez. S</b></a><br><sub>&#64;h3ct0rjs · 172 followers</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">51</td>
+<td align="right">11</td>
+<td align="right">1</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/RamirezAlex"><img src="https://avatars.githubusercontent.com/u/1482473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RamirezAlex"><b>Alex Ramirez</b></a><br><sub>&#64;RamirezAlex · 100 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">65</td>
@@ -889,22 +898,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Zulu55"><img src="https://avatars.githubusercontent.com/u/12401602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zulu55"><b>Juan Carlos Zuluaga</b></a><br><sub>&#64;Zulu55 · 779 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">51</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/h3ct0rjs"><img src="https://avatars.githubusercontent.com/u/4080895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h3ct0rjs"><b>Héctor F. Jiménez. S</b></a><br><sub>&#64;h3ct0rjs · 171 followers</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">48</td>
-<td align="right">11</td>
-<td align="right">1</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -1060,7 +1060,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 184 of 1,462 discovered developers (1,278 awaiting measurement).
+- **Measured:** 185 of 1,463 discovered developers (1,278 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 119 in round 1.

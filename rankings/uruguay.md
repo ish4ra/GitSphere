@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/marcosfede.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcosfede/algorithms"><b>marcosfede/algorithms</b></a><br><sub>Solved algorithms and data structures problems in many languages</sub></td>
-<td align="right"><b>1,132</b></td>
+<td align="right"><b>1,131</b></td>
 <td align="right">138</td>
 <td>Python</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1602,60 +1602,60 @@
 | 944 | [Nadeem Abu Al Arayes](https://github.com/nadeemabualarayes) <sub>&#64;nadeemabualarayes</sub> | **7** | 62 | <sub>Palestine / Ramallah</sub> |
 | 945 | [Masa Naser](https://github.com/masaNaser) <sub>&#64;masaNaser</sub> | **7** | 55 | <sub>Palestine</sub> |
 | 946 | [Eng.Ismail Nofal](https://github.com/IsmailMusa-clo) <sub>&#64;IsmailMusa-clo</sub> | **7** | 54 | <sub>palestine</sub> |
-| 947 | [Ahmed Abuwaked](https://github.com/AhmedAbuWaked) <sub>&#64;AhmedAbuWaked</sub> | **7** | 43 | <sub>Palestine, Gaza</sub> |
-| 948 | [Mohammad Abddelfattah](https://github.com/mohammadimad) <sub>&#64;mohammadimad</sub> | **7** | 43 | <sub>Tulkarm, Palestine</sub> |
-| 949 | [Anas Badran](https://github.com/AnsBdran) <sub>&#64;AnsBdran</sub> | **7** | 40 | <sub>Palestine, Gaza strip</sub> |
-| 950 | [muhammad qzih](https://github.com/muhammadqzaih) <sub>&#64;muhammadqzaih</sub> | **7** | 39 | <sub>Palestine-Nablus</sub> |
-| 951 | [Mohammed Alefrangy](https://github.com/mohammedAlefrangy) <sub>&#64;mohammedAlefrangy</sub> | **7** | 35 | <sub>Palestine - Gaza</sub> |
-| 952 | [Mohammad Abo Jazar](https://github.com/mohAnan-CS) <sub>&#64;mohAnan-CS</sub> | **7** | 35 | <sub>Palestine , Ramallah</sub> |
-| 953 | [eng.7montaser](https://github.com/Montaser778) <sub>&#64;Montaser778</sub> | **7** | 35 | <sub>Palestine</sub> |
-| 954 | [Aya Abu Mtawea](https://github.com/ayaabumtawea12) <sub>&#64;ayaabumtawea12</sub> | **7** | 34 | <sub>Palestine, Tubas</sub> |
-| 955 | [Tala Safadi](https://github.com/Sfditala) <sub>&#64;Sfditala</sub> | **7** | 34 | <sub>Gaza, Palestine · Working remot…</sub> |
-| 956 | [Nidal Dahabra](https://github.com/nidaldh) <sub>&#64;nidaldh</sub> | **7** | 33 | <sub>Ramallah, Palestine</sub> |
-| 957 | [Fatima Salman](https://github.com/FatimaSalman) <sub>&#64;FatimaSalman</sub> | **7** | 32 | <sub>Palestine - Gaza</sub> |
-| 958 | [Amany MQ](https://github.com/amanymqr) <sub>&#64;amanymqr</sub> | **7** | 31 | <sub>Palestine/Gaza</sub> |
-| 959 | [Marah Zaid](https://github.com/MarahZaid) <sub>&#64;MarahZaid</sub> | **7** | 31 | <sub>Palestine</sub> |
-| 960 | [Amroo Salout](https://github.com/asalout) <sub>&#64;asalout</sub> | **7** | 30 | <sub>Palestine, Gaza</sub> |
-| 961 | [Fadi Hamad](https://github.com/fadihamad40984) <sub>&#64;fadihamad40984</sub> | **7** | 30 | <sub>Palestine - Nablus</sub> |
-| 962 | [Taha Hammouz](https://github.com/TahaHammouz) <sub>&#64;TahaHammouz</sub> | **7** | 30 | <sub>Palestine, Nablus</sub> |
-| 963 | [Abdullah Adel](https://github.com/Abdullah-Adel-Inshasi) <sub>&#64;Abdullah-Adel-Inshasi</sub> | **7** | 29 | <sub>Gaza, State of Palestine</sub> |
-| 964 | [Atef Hejazi](https://github.com/atefhejazi1) <sub>&#64;atefhejazi1</sub> | **7** | 29 | <sub>Gaza - Palestine</sub> |
-| 965 | [Yasser Hegazy](https://github.com/yasserhegazy) <sub>&#64;yasserhegazy</sub> | **7** | 28 | <sub>Palestine</sub> |
-| 966 | [Zakaria](https://github.com/Zakaria-Tafesh) <sub>&#64;Zakaria-Tafesh</sub> | **7** | 28 | <sub>palestine</sub> |
-| 967 | [ismail](https://github.com/ismail2009) <sub>&#64;ismail2009</sub> | **7** | 26 | <sub>Palestine, Gaza Strip</sub> |
-| 968 | [Yahya Aburayyan](https://github.com/YahyaAburayyan) <sub>&#64;YahyaAburayyan</sub> | **7** | 26 | <sub>Palestine , Hebron</sub> |
-| 969 | [Abdelrahman Alarqan](https://github.com/abdrasheed) <sub>&#64;abdrasheed</sub> | **7** | 25 | <sub>Palestine</sub> |
-| 970 | [Omar Sanjaq](https://github.com/OmarSanjaq) <sub>&#64;OmarSanjaq</sub> | **7** | 25 | <sub>Palestine , Ramallah</sub> |
-| 971 | [Raja Abu Salameh](https://github.com/abusalameh) <sub>&#64;abusalameh</sub> | **7** | 24 | <sub>Jenin, Palestine</sub> |
-| 972 | [Anas M Shublaq](https://github.com/anaShublaq) <sub>&#64;anaShublaq</sub> | **7** | 24 | <sub>Palestine</sub> |
-| 973 | [Hamza Al Khatib](https://github.com/HamzaEezeldeen) <sub>&#64;HamzaEezeldeen</sub> | **7** | 24 | <sub>Gaza, Palestine</sub> |
-| 974 | [Mohammed Jaber](https://github.com/MohJaber93) <sub>&#64;MohJaber93</sub> | **7** | 24 | <sub>Palestine-Gaza</sub> |
-| 975 | [ahmed afifi](https://github.com/AhmedAfifi1999) <sub>&#64;AhmedAfifi1999</sub> | **7** | 23 | <sub>Palestine</sub> |
-| 976 | [Reina Handal](https://github.com/reinahandal) <sub>&#64;reinahandal</sub> | **7** | 23 | <sub>Ramallah, Palestine</sub> |
-| 977 | [Waleed Arman](https://github.com/waleedarman) <sub>&#64;waleedarman</sub> | **7** | 23 | <sub>Palestine</sub> |
-| 978 | [Dalia Tariq](https://github.com/DaliaTariq) <sub>&#64;DaliaTariq</sub> | **7** | 22 | <sub>palestine/Gaza</sub> |
-| 979 | [Jannat Natsheh](https://github.com/JannatN) <sub>&#64;JannatN</sub> | **7** | 22 | <sub>Palestine</sub> |
-| 980 | [Mahmoud Hemaid](https://github.com/MahmoudHemaid) <sub>&#64;MahmoudHemaid</sub> | **7** | 21 | <sub>Palestine, Gaza</sub> |
-| 981 | [Omar M Hawash](https://github.com/OmarMHawash) <sub>&#64;OmarMHawash</sub> | **7** | 21 | <sub>Nablus, Palestine</sub> |
-| 982 | [Tasnim Mohammd](https://github.com/tasnim-mohammd) <sub>&#64;tasnim-mohammd</sub> | **7** | 21 | <sub>Palestine</sub> |
-| 983 | [Ahmed Salheia](https://github.com/AhmedSalheia) <sub>&#64;AhmedSalheia</sub> | **7** | 20 | <sub>Palestine - Gaza - Khanyounis</sub> |
-| 984 | [Nasr Shaer](https://github.com/Nasrallah-AL) <sub>&#64;Nasrallah-AL</sub> | **7** | 20 | <sub>Palestine</sub> |
-| 985 | [Siwar Ehwass](https://github.com/swirita) <sub>&#64;swirita</sub> | **7** | 20 | <sub>Palestine</sub> |
-| 986 | [Mohammed Helaiwa](https://github.com/mhelaiwa) <sub>&#64;mhelaiwa</sub> | **7** | 19 | <sub>Gaza - Palestine</sub> |
-| 987 | [Akram Yameen](https://github.com/AkramYamin) <sub>&#64;AkramYamin</sub> | **7** | 18 | <sub>Palestine</sub> |
-| 988 | [shaimaihdoosh](https://github.com/shaima96) <sub>&#64;shaima96</sub> | **7** | 18 | <sub>Palestine</sub> |
-| 989 | [Amin Elayan](https://github.com/aminelayan) <sub>&#64;aminelayan</sub> | **7** | 17 | <sub>Palestine,Bethlehem</sub> |
-| 990 | [Khaled Samy Al-Khuday](https://github.com/khaled-samy) <sub>&#64;khaled-samy</sub> | **7** | 16 | <sub>Palestine/Gaza</sub> |
-| 991 | [Abdelfatah Raed Obaid](https://github.com/abdulfatah1996) <sub>&#64;abdulfatah1996</sub> | **7** | 15 | <sub>Gaza, Palestine</sub> |
-| 992 | [Ro&#39;a Nafi](https://github.com/RoaNafi) <sub>&#64;RoaNafi</sub> | **7** | 15 | <sub>Palestine</sub> |
-| 993 | [Aseel Hamada](https://github.com/aseel-hamada) <sub>&#64;aseel-hamada</sub> | **7** | 14 | <sub>palestine</sub> |
-| 994 | [Samer Abu Zaina](https://github.com/SamerZaina) <sub>&#64;SamerZaina</sub> | **7** | 14 | <sub>Palestine</sub> |
-| 995 | [Shatha Nadir](https://github.com/shathaaboyousef) <sub>&#64;shathaaboyousef</sub> | **7** | 14 | <sub>Palestine</sub> |
-| 996 | [Wesam Ahmad](https://github.com/WesamAhmad-cse) <sub>&#64;WesamAhmad-cse</sub> | **7** | 14 | <sub>Palestine, Jenin</sub> |
-| 997 | [ahmed mohammed alassar](https://github.com/ahmed-72) <sub>&#64;ahmed-72</sub> | **7** | 13 | <sub>Palestine-Gaza</sub> |
-| 998 | [Yahia E. Qumboz](https://github.com/yahia1997ezat) <sub>&#64;yahia1997ezat</sub> | **7** | 13 | <sub>Palestine</sub> |
-| 999 | [ahmedshurafa](https://github.com/AhmedShurafa) <sub>&#64;AhmedShurafa</sub> | **7** | 12 | <sub>Palestine , Gaza Strip</sub> |
-| 1000 | [Nawras Yacoob](https://github.com/Eng-Nawras) <sub>&#64;Eng-Nawras</sub> | **7** | 12 | <sub>Palestine</sub> |
+| 947 | [Mohammed Dhedy](https://github.com/mohammad2004dhedy) <sub>&#64;mohammad2004dhedy</sub> | **7** | 51 | <sub>palestine/jenin/arraba</sub> |
+| 948 | [Mustafa Altaweel](https://github.com/altaweelmustafa) <sub>&#64;altaweelmustafa</sub> | **7** | 48 | <sub>Al-Bireh, Palestine</sub> |
+| 949 | [Ahmed Abuwaked](https://github.com/AhmedAbuWaked) <sub>&#64;AhmedAbuWaked</sub> | **7** | 43 | <sub>Palestine, Gaza</sub> |
+| 950 | [Mohammad Abddelfattah](https://github.com/mohammadimad) <sub>&#64;mohammadimad</sub> | **7** | 43 | <sub>Tulkarm, Palestine</sub> |
+| 951 | [Anas Badran](https://github.com/AnsBdran) <sub>&#64;AnsBdran</sub> | **7** | 40 | <sub>Palestine, Gaza strip</sub> |
+| 952 | [Shoaib Jadallah](https://github.com/Sh0aib-Ja0allah) <sub>&#64;Sh0aib-Ja0allah</sub> | **7** | 40 | <sub>Nablus - Palestine</sub> |
+| 953 | [muhammad qzih](https://github.com/muhammadqzaih) <sub>&#64;muhammadqzaih</sub> | **7** | 39 | <sub>Palestine-Nablus</sub> |
+| 954 | [Abdullah Ayyad](https://github.com/abdullahayyad) <sub>&#64;abdullahayyad</sub> | **7** | 37 | <sub>Palestine</sub> |
+| 955 | [khalid khader](https://github.com/KhalidKhader) <sub>&#64;KhalidKhader</sub> | **7** | 36 | <sub>Palestine - West Bank</sub> |
+| 956 | [Mohammed Alefrangy](https://github.com/mohammedAlefrangy) <sub>&#64;mohammedAlefrangy</sub> | **7** | 35 | <sub>Palestine - Gaza</sub> |
+| 957 | [Mohammad Abo Jazar](https://github.com/mohAnan-CS) <sub>&#64;mohAnan-CS</sub> | **7** | 35 | <sub>Palestine , Ramallah</sub> |
+| 958 | [eng.7montaser](https://github.com/Montaser778) <sub>&#64;Montaser778</sub> | **7** | 35 | <sub>Palestine</sub> |
+| 959 | [Aya Abu Mtawea](https://github.com/ayaabumtawea12) <sub>&#64;ayaabumtawea12</sub> | **7** | 34 | <sub>Palestine, Tubas</sub> |
+| 960 | [Tala Safadi](https://github.com/Sfditala) <sub>&#64;Sfditala</sub> | **7** | 34 | <sub>Gaza, Palestine · Working remot…</sub> |
+| 961 | [Nidal Dahabra](https://github.com/nidaldh) <sub>&#64;nidaldh</sub> | **7** | 33 | <sub>Ramallah, Palestine</sub> |
+| 962 | [Fatima Salman](https://github.com/FatimaSalman) <sub>&#64;FatimaSalman</sub> | **7** | 32 | <sub>Palestine - Gaza</sub> |
+| 963 | [Amany MQ](https://github.com/amanymqr) <sub>&#64;amanymqr</sub> | **7** | 31 | <sub>Palestine/Gaza</sub> |
+| 964 | [Marah Zaid](https://github.com/MarahZaid) <sub>&#64;MarahZaid</sub> | **7** | 31 | <sub>Palestine</sub> |
+| 965 | [Amroo Salout](https://github.com/asalout) <sub>&#64;asalout</sub> | **7** | 30 | <sub>Palestine, Gaza</sub> |
+| 966 | [Fadi Hamad](https://github.com/fadihamad40984) <sub>&#64;fadihamad40984</sub> | **7** | 30 | <sub>Palestine - Nablus</sub> |
+| 967 | [Taha Hammouz](https://github.com/TahaHammouz) <sub>&#64;TahaHammouz</sub> | **7** | 30 | <sub>Palestine, Nablus</sub> |
+| 968 | [Abdullah Adel](https://github.com/Abdullah-Adel-Inshasi) <sub>&#64;Abdullah-Adel-Inshasi</sub> | **7** | 29 | <sub>Gaza, State of Palestine</sub> |
+| 969 | [Atef Hejazi](https://github.com/atefhejazi1) <sub>&#64;atefhejazi1</sub> | **7** | 29 | <sub>Gaza - Palestine</sub> |
+| 970 | [Yasser Hegazy](https://github.com/yasserhegazy) <sub>&#64;yasserhegazy</sub> | **7** | 28 | <sub>Palestine</sub> |
+| 971 | [Zakaria](https://github.com/Zakaria-Tafesh) <sub>&#64;Zakaria-Tafesh</sub> | **7** | 28 | <sub>palestine</sub> |
+| 972 | [Yousef Shamasneh](https://github.com/Yousef301) <sub>&#64;Yousef301</sub> | **7** | 27 | <sub>Ramallah, Palestine</sub> |
+| 973 | [ismail](https://github.com/ismail2009) <sub>&#64;ismail2009</sub> | **7** | 26 | <sub>Palestine, Gaza Strip</sub> |
+| 974 | [Yahya Aburayyan](https://github.com/YahyaAburayyan) <sub>&#64;YahyaAburayyan</sub> | **7** | 26 | <sub>Palestine , Hebron</sub> |
+| 975 | [Abdelrahman Alarqan](https://github.com/abdrasheed) <sub>&#64;abdrasheed</sub> | **7** | 25 | <sub>Palestine</sub> |
+| 976 | [Omar Sanjaq](https://github.com/OmarSanjaq) <sub>&#64;OmarSanjaq</sub> | **7** | 25 | <sub>Palestine , Ramallah</sub> |
+| 977 | [Raja Abu Salameh](https://github.com/abusalameh) <sub>&#64;abusalameh</sub> | **7** | 24 | <sub>Jenin, Palestine</sub> |
+| 978 | [Anas M Shublaq](https://github.com/anaShublaq) <sub>&#64;anaShublaq</sub> | **7** | 24 | <sub>Palestine</sub> |
+| 979 | [Hamza Al Khatib](https://github.com/HamzaEezeldeen) <sub>&#64;HamzaEezeldeen</sub> | **7** | 24 | <sub>Gaza, Palestine</sub> |
+| 980 | [Mohammed Jaber](https://github.com/MohJaber93) <sub>&#64;MohJaber93</sub> | **7** | 24 | <sub>Palestine-Gaza</sub> |
+| 981 | [Yousef Zaqout](https://github.com/yousefbzaqout) <sub>&#64;yousefbzaqout</sub> | **7** | 24 | <sub>Palestine/Gaza</sub> |
+| 982 | [ahmed afifi](https://github.com/AhmedAfifi1999) <sub>&#64;AhmedAfifi1999</sub> | **7** | 23 | <sub>Palestine</sub> |
+| 983 | [Reina Handal](https://github.com/reinahandal) <sub>&#64;reinahandal</sub> | **7** | 23 | <sub>Ramallah, Palestine</sub> |
+| 984 | [Waleed Arman](https://github.com/waleedarman) <sub>&#64;waleedarman</sub> | **7** | 23 | <sub>Palestine</sub> |
+| 985 | [Dalia Tariq](https://github.com/DaliaTariq) <sub>&#64;DaliaTariq</sub> | **7** | 22 | <sub>palestine/Gaza</sub> |
+| 986 | [Jannat Natsheh](https://github.com/JannatN) <sub>&#64;JannatN</sub> | **7** | 22 | <sub>Palestine</sub> |
+| 987 | [Jawdat Samer](https://github.com/jawdat-samer) <sub>&#64;jawdat-samer</sub> | **7** | 22 | <sub>Palestine</sub> |
+| 988 | [Tamara Elyyan](https://github.com/TamaraElyyan) <sub>&#64;TamaraElyyan</sub> | **7** | 22 | <sub>Palestine</sub> |
+| 989 | [Mahmoud Hemaid](https://github.com/MahmoudHemaid) <sub>&#64;MahmoudHemaid</sub> | **7** | 21 | <sub>Palestine, Gaza</sub> |
+| 990 | [Omar M Hawash](https://github.com/OmarMHawash) <sub>&#64;OmarMHawash</sub> | **7** | 21 | <sub>Nablus, Palestine</sub> |
+| 991 | [Tasnim Mohammd](https://github.com/tasnim-mohammd) <sub>&#64;tasnim-mohammd</sub> | **7** | 21 | <sub>Palestine</sub> |
+| 992 | [Ahmed Salheia](https://github.com/AhmedSalheia) <sub>&#64;AhmedSalheia</sub> | **7** | 20 | <sub>Palestine - Gaza - Khanyounis</sub> |
+| 993 | [Nasr Shaer](https://github.com/Nasrallah-AL) <sub>&#64;Nasrallah-AL</sub> | **7** | 20 | <sub>Palestine</sub> |
+| 994 | [Siwar Ehwass](https://github.com/swirita) <sub>&#64;swirita</sub> | **7** | 20 | <sub>Palestine</sub> |
+| 995 | [Mohammed Helaiwa](https://github.com/mhelaiwa) <sub>&#64;mhelaiwa</sub> | **7** | 19 | <sub>Gaza - Palestine</sub> |
+| 996 | [Akram Yameen](https://github.com/AkramYamin) <sub>&#64;AkramYamin</sub> | **7** | 18 | <sub>Palestine</sub> |
+| 997 | [shaimaihdoosh](https://github.com/shaima96) <sub>&#64;shaima96</sub> | **7** | 18 | <sub>Palestine</sub> |
+| 998 | [Amin Elayan](https://github.com/aminelayan) <sub>&#64;aminelayan</sub> | **7** | 17 | <sub>Palestine,Bethlehem</sub> |
+| 999 | [Yousef brighith](https://github.com/brighith) <sub>&#64;brighith</sub> | **7** | 16 | <sub>Palestine</sub> |
+| 1000 | [Khaled Samy Al-Khuday](https://github.com/khaled-samy) <sub>&#64;khaled-samy</sub> | **7** | 16 | <sub>Palestine/Gaza</sub> |
 
 </details>
 
@@ -1666,11 +1666,11 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Gaza | 70 | ████████ | #4 <a href="https://github.com/msafadi">&#64;msafadi</a> |
-| Ramallah | 48 | █████▌ | #17 <a href="https://github.com/MKhasib">&#64;MKhasib</a> |
+| Gaza | 69 | ████████ | #4 <a href="https://github.com/msafadi">&#64;msafadi</a> |
+| Ramallah | 49 | █████▋ | #17 <a href="https://github.com/MKhasib">&#64;MKhasib</a> |
 | Palestine - Gaza | 39 | ████▌ | #28 <a href="https://github.com/Mohammed-Alhams">&#64;Mohammed-Alhams</a> |
-| Palestine-Gaza | 23 | ██▋ | #83 <a href="https://github.com/YaseenOmar">&#64;YaseenOmar</a> |
 | Nablus | 22 | ██▌ | #18 <a href="https://github.com/wafa200099">&#64;wafa200099</a> |
+| Palestine-Gaza | 22 | ██▌ | #83 <a href="https://github.com/YaseenOmar">&#64;YaseenOmar</a> |
 | Gaza - Palestine | 14 | █▋ | #55 <a href="https://github.com/mohammedsalah7">&#64;mohammedsalah7</a> |
 | Jenin | 12 | █▍ | #14 <a href="https://github.com/Nedal-Esrar">&#64;Nedal-Esrar</a> |
 | Ramallah - Palestine | 12 | █▍ | #314 <a href="https://github.com/diaabadaha">&#64;diaabadaha</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,396 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

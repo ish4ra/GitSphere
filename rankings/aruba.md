@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/aruba.md">👥<br><sub>Developers</sub><br><sub>🟢 156</sub></a> | <a href="./contributors/aruba.md">🔥<br><sub>Contributors</sub><br><sub>🟢 50</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/aruba.md">👥<br><sub>Developers</sub><br><sub>🟢 156</sub></a> | <a href="./contributors/aruba.md">🔥<br><sub>Contributors</sub><br><sub>🟢 49</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -430,297 +430,297 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/zarco22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zarco22/Proyecto-Barberia"><b>zarco22/Proyecto-Barberia</b></a><br><sub>Barbershop project development, Mision MinTIC 3rd Term.</sub></td>
+<td><img src="https://github.com/rendell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rendell/ZonMw"><b>rendell/ZonMw</b></a><br><sub>food security project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/zarco22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zarco22/Proyecto-Barberia"><b>zarco22/Proyecto-Barberia</b></a><br><sub>Barbershop project development, Mision MinTIC 3rd Term.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/brenchies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brenchies/reef-mapping-glider"><b>brenchies/reef-mapping-glider</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/Figures-Nd-data"><b>EstherPlomp/Figures-Nd-data</b></a><br><sub>Data and code underlying the figures of the article &#39;Neodymium isotopes in modern human dental enamel: an exploratory d…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/IsoMapNL"><b>EstherPlomp/IsoMapNL</b></a><br><sub>Data and script to generate a map of the Netherlands for isotopic analyses</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/TOPS-OC2-data"><b>EstherPlomp/TOPS-OC2-data</b></a><br><sub>TOPS Open Core Module 2: Open Data</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Liteon-Australia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Liteon-Australia/probable-spork"><b>Liteon-Australia/probable-spork</b></a><br><sub>My clone repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
+<td><img src="https://github.com/trzczy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trzczy/lazyValidator"><b>trzczy/lazyValidator</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/University-of-Aruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/University-of-Aruba/island-research-reference-data"><b>University-of-Aruba/island-research-reference-data</b></a><br><sub>Reference datasets for small island development research, including country classifications with SIDS, SNIJ, World Bank…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><img src="https://github.com/willem4130.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/willem4130/webwright"><b>willem4130/webwright</b></a><br><sub>AI-powered browser automation that crafts seamless web interactions. Built on Playwright with daemon architecture, ref-…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/aarends.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aarends/gtm_test"><b>aarends/gtm&#95;test</b></a><br><sub>Test google tag manager</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><img src="https://github.com/AdvantageAruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdvantageAruba/BrighterFuture"><b>AdvantageAruba/BrighterFuture</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/alejandraco0109.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alejandraco0109/mybakingpage"><b>alejandraco0109/mybakingpage</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/amazingeventsaruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amazingeventsaruba/amazingeventsaruba.github.io"><b>amazingeventsaruba/amazingeventsaruba.github.io</b></a><br><sub>GitHub Pages</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/AMDiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AMDiego/sorcerers-code"><b>AMDiego/sorcerers-code</b></a><br><sub>Screenplay of Harry Programmer and the Sorcerer&#39;s Code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/Arasaka-Academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arasaka-Academy/arasaka-academy.github.io"><b>Arasaka-Academy/arasaka-academy.github.io</b></a><br><sub>Arasaka Academy — a bilingual cyberpunk home for the Cyber project ecosystem.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/Arasaka-Academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arasaka-Academy/CyberController"><b>Arasaka-Academy/CyberController</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">74</td>
-<td><img src="https://github.com/Arasaka-Academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arasaka-Academy/CyberKey"><b>Arasaka-Academy/CyberKey</b></a></td>
+<td><img src="https://github.com/AquaPEaches.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AquaPEaches/HTML5-CSS3-Havo-3-"><b>AquaPEaches/HTML5-CSS3-Havo-3-</b></a><br><sub>Havo3a Yoshi and I are making a project for school. Its a html &amp; css project going about godot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>CSS</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/AUADigitalTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AUADigitalTech/slogan_generator"><b>AUADigitalTech/slogan&#95;generator</b></a></td>
+<td><img src="https://github.com/AquaPEaches.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AquaPEaches/PracticeProjects"><b>AquaPEaches/PracticeProjects</b></a><br><sub>This is were i leave my basic python projects</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/AyrtonAG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyrtonAG/skills-introduction-to-github"><b>AyrtonAG/skills-introduction-to-github</b></a><br><sub>My clone repository</sub></td>
+<td><img src="https://github.com/AquaPEaches.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AquaPEaches/School-notes"><b>AquaPEaches/School-notes</b></a><br><sub>School notes of my H5G year</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/azaandam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azaandam/manekinekko-todo-nodejs-mongo-swa"><b>azaandam/manekinekko-todo-nodejs-mongo-swa</b></a></td>
+<td><img src="https://github.com/Arasaka-Academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arasaka-Academy/arasaka-academy.github.io"><b>Arasaka-Academy/arasaka-academy.github.io</b></a><br><sub>Arasaka Academy — a bilingual cyberpunk home for the Cyber project ecosystem.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/Arasaka-Academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arasaka-Academy/CyberController"><b>Arasaka-Academy/CyberController</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/Arasaka-Academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arasaka-Academy/CyberKey"><b>Arasaka-Academy/CyberKey</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/AUADigitalTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AUADigitalTech/slogan_generator"><b>AUADigitalTech/slogan&#95;generator</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/AyrtonAG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyrtonAG/skills-introduction-to-github"><b>AyrtonAG/skills-introduction-to-github</b></a><br><sub>My clone repository</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/azaandam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azaandam/manekinekko-todo-nodejs-mongo-swa"><b>azaandam/manekinekko-todo-nodejs-mongo-swa</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/blonkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blonkm/blonkm.github.io"><b>blonkm/blonkm.github.io</b></a><br><sub>GitHub pages for Michiel van der Blonk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">84</td>
 <td><img src="https://github.com/blonkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blonkm/FontFinder"><b>blonkm/FontFinder</b></a><br><sub>Find all font types in use in Word, Excel or PowerPoint files</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>OpenEdge ABL</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">85</td>
 <td><img src="https://github.com/blonkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blonkm/scribbler"><b>blonkm/scribbler</b></a><br><sub>A wordpress plugin for handwriting animation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">86</td>
 <td><img src="https://github.com/blonkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blonkm/splat"><b>blonkm/splat</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">87</td>
 <td><img src="https://github.com/blonkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blonkm/wordsearch"><b>blonkm/wordsearch</b></a><br><sub>A wordsearch puzzle generator in C#</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">88</td>
 <td><img src="https://github.com/BrandonFister.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrandonFister/Remote-controlled-robot"><b>BrandonFister/Remote-controlled-robot</b></a><br><sub>GUI based remote control for a robot that team members and I had to code in out 2nd year of college.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">89</td>
 <td><img src="https://github.com/brenchies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brenchies/Air-Quality-Station-Setup"><b>brenchies/Air-Quality-Station-Setup</b></a><br><sub>All you need in Setting up your own Air Quality Monitoring Station</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">90</td>
 <td><img src="https://github.com/brenchies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brenchies/arduino-environmental-science"><b>brenchies/arduino-environmental-science</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Arduino</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">91</td>
 <td><img src="https://github.com/brenchies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brenchies/biggabot"><b>brenchies/biggabot</b></a><br><sub>The official trash printer of Brenchie&#39;s Lab / Plastic Beach Party</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">92</td>
 <td><img src="https://github.com/brenchies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brenchies/coast-mapping"><b>brenchies/coast-mapping</b></a><br><sub>Mapping changes in island coastline using Google Earth Engine</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">93</td>
 <td><img src="https://github.com/brenchies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brenchies/reef-mapping-image-recognition"><b>brenchies/reef-mapping-image-recognition</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">94</td>
 <td><img src="https://github.com/brenchies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brenchies/reef-mapping-images"><b>brenchies/reef-mapping-images</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">95</td>
 <td><img src="https://github.com/brenchies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brenchies/smart-citizen-codes"><b>brenchies/smart-citizen-codes</b></a><br><sub>Code snippets for the sensors on the smart citizen boards</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">96</td>
 <td><img src="https://github.com/brenchies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brenchies/water-quality"><b>brenchies/water-quality</b></a><br><sub>Code and design info for our water quality monitoring station as it develops</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">97</td>
 <td><img src="https://github.com/btcaruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/btcaruba/btcpay-allinvoices-plugin"><b>btcaruba/btcpay-allinvoices-plugin</b></a><br><sub>BTCPay Server plugin that adds a GET /api/v1/all-invoices endpoint to query invoices across all stores on the instance</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">98</td>
 <td><img src="https://github.com/chiragdaryanani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chiragdaryanani/Games-pong"><b>chiragdaryanani/Games-pong</b></a><br><sub>Pong game</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">99</td>
 <td><img src="https://github.com/cristiansotogarciaxatech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristiansotogarciaxatech/cristiansotogarciaxatech"><b>cristiansotogarciaxatech/cristiansotogarciaxatech</b></a><br><sub>Profile README</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">100</td>
 <td><img src="https://github.com/dilrana-G.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilrana-G/d"><b>dilrana-G/d</b></a><br><sub>yes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/dinkmrjustkraft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dinkmrjustkraft/dinkmrjustkraft"><b>dinkmrjustkraft/dinkmrjustkraft</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/drawcv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drawcv/drawcv"><b>drawcv/drawcv</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/DushiRox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DushiRox/Alex-Epstein"><b>DushiRox/Alex-Epstein</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/EERMSystem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EERMSystem/EERMSystem"><b>EERMSystem/EERMSystem</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/elejotaese.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elejotaese/prueba"><b>elejotaese/prueba</b></a><br><sub>prueba</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -728,22 +728,22 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by No language detected (27 repositories)</summary>
+<summary><b>22 languages</b> — led by No language detected (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 27 | ████████ | 26 | #7 <a href="https://github.com/awsaruba/awsaruba">awsaruba/awsaruba</a> |
-| Python | 14 | ████▏ | 89 | #2 <a href="https://github.com/flacle/truegitcodechurn">flacle/truegitcodechurn</a> |
-| TypeScript | 10 | ███ | 8 | #19 <a href="https://github.com/Arasaka-Academy/CyberOS">Arasaka-Academy/CyberOS</a> |
-| HTML | 8 | ██▍ | 135 | #1 <a href="https://github.com/heavenaruba/codified-prompt-rule-engine">heavenaruba/codified-prompt-rule-engine</a> |
-| JavaScript | 8 | ██▍ | 5 | #20 <a href="https://github.com/brenchies/surfsideGEE">brenchies/surfsideGEE</a> |
-| PHP | 6 | █▊ | 11 | #12 <a href="https://github.com/flacle/simplePHPDomainParser">flacle/simplePHPDomainParser</a> |
-| C++ | 5 | █▌ | 0 | #73 <a href="https://github.com/Arasaka-Academy/CyberController">Arasaka-Academy/CyberController</a> |
-| CSS | 4 | █▏ | 12 | #8 <a href="https://github.com/awsaruba/awsaruba.github.io">awsaruba/awsaruba.github.io</a> |
+| No language detected | 26 | ████████ | 26 | #7 <a href="https://github.com/awsaruba/awsaruba">awsaruba/awsaruba</a> |
+| Python | 15 | ████▋ | 89 | #2 <a href="https://github.com/flacle/truegitcodechurn">flacle/truegitcodechurn</a> |
+| TypeScript | 10 | ███▏ | 8 | #19 <a href="https://github.com/Arasaka-Academy/CyberOS">Arasaka-Academy/CyberOS</a> |
+| HTML | 8 | ██▌ | 135 | #1 <a href="https://github.com/heavenaruba/codified-prompt-rule-engine">heavenaruba/codified-prompt-rule-engine</a> |
+| PHP | 7 | ██▏ | 11 | #12 <a href="https://github.com/flacle/simplePHPDomainParser">flacle/simplePHPDomainParser</a> |
+| JavaScript | 7 | ██▏ | 5 | #20 <a href="https://github.com/brenchies/surfsideGEE">brenchies/surfsideGEE</a> |
+| CSS | 5 | █▌ | 12 | #8 <a href="https://github.com/awsaruba/awsaruba.github.io">awsaruba/awsaruba.github.io</a> |
+| C++ | 4 | █▎ | 0 | #78 <a href="https://github.com/Arasaka-Academy/CyberController">Arasaka-Academy/CyberController</a> |
 | Go | 2 | ▋ | 15 | #3 <a href="https://github.com/Vortex93/gatekeeper">Vortex93/gatekeeper</a> |
 | Jupyter Notebook | 2 | ▋ | 3 | #18 <a href="https://github.com/University-of-Aruba/papiamento-keyword-spotting">University-of-Aruba/papiamento-keyword-…</a> |
-| C# | 2 | ▋ | 0 | #82 <a href="https://github.com/blonkm/wordsearch">blonkm/wordsearch</a> |
-| R | 2 | ▋ | 0 | #62 <a href="https://github.com/EstherPlomp/IsoMapNL">EstherPlomp/IsoMapNL</a> |
+| C# | 2 | ▋ | 0 | #87 <a href="https://github.com/blonkm/wordsearch">blonkm/wordsearch</a> |
+| R | 2 | ▋ | 0 | #63 <a href="https://github.com/EstherPlomp/IsoMapNL">EstherPlomp/IsoMapNL</a> |
 | Dockerfile | 1 | ▎ | 8 | #5 <a href="https://github.com/waterkip/connectiq-sdk-docker">waterkip/connectiq-sdk-docker</a> |
 | Makefile | 1 | ▎ | 6 | #9 <a href="https://github.com/ihate-work/beancount-fava-starter">ihate-work/beancount-fava-starter</a> |
 | ASP | 1 | ▎ | 1 | #36 <a href="https://github.com/blonkm/quizbaker">blonkm/quizbaker</a> |
@@ -751,9 +751,9 @@
 | Perl | 1 | ▎ | 1 | #54 <a href="https://github.com/waterkip/docker-yapc">waterkip/docker-yapc</a> |
 | Shell | 1 | ▎ | 1 | #25 <a href="https://github.com/authomate/odoo18_install_script">authomate/odoo18&#95;install&#95;script</a> |
 | Swift | 1 | ▎ | 1 | #31 <a href="https://github.com/Arasaka-Academy/CyberAudio">Arasaka-Academy/CyberAudio</a> |
-| Arduino | 1 | ▎ | 0 | #85 <a href="https://github.com/brenchies/arduino-environmental-science">brenchies/arduino-environmental-science</a> |
-| OpenEdge ABL | 1 | ▎ | 0 | #79 <a href="https://github.com/blonkm/FontFinder">blonkm/FontFinder</a> |
-| Ruby | 1 | ▎ | 0 | #71 <a href="https://github.com/AMDiego/sorcerers-code">AMDiego/sorcerers-code</a> |
+| Arduino | 1 | ▎ | 0 | #90 <a href="https://github.com/brenchies/arduino-environmental-science">brenchies/arduino-environmental-science</a> |
+| OpenEdge ABL | 1 | ▎ | 0 | #84 <a href="https://github.com/blonkm/FontFinder">blonkm/FontFinder</a> |
+| Ruby | 1 | ▎ | 0 | #73 <a href="https://github.com/AMDiego/sorcerers-code">AMDiego/sorcerers-code</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 83 multi-repository owners are queued for expansion.
+- 76 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 11 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

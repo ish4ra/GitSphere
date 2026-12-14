@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../palau.md">⭐<br><sub>Repositories</sub><br><sub>🟡 36</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 17</sub> | <a href="../contributors/palau.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
+| <a href="../palau.md">⭐<br><sub>Repositories</sub><br><sub>🟡 65</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 17</sub> | <a href="../contributors/palau.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>17</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>17</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;39 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PW.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jbalbalosa"><img src="https://avatars.githubusercontent.com/u/31784615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbalbalosa"><b>Jeffrey Balbalosa</b></a><br><sub>&#64;jbalbalosa</sub></td>
-<td align="right"><b>17</b></td>
+<td align="right"><b>16</b></td>
 <td align="right">176</td>
 <td><sub>Koror, Palau</sub></td>
 </tr>
@@ -150,7 +150,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 17 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 33 of 40 in round 1.
+- **Location discovery:** term 36 of 40 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

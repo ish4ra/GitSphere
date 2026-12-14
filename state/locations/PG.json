@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:06:21.935Z",
 "terms": {"count":68,"fingerprint":"68:e024c76d"},
-"termIndex": 26,
+"termIndex": 27,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Port Moresby","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-14T17:56:03.027Z","stats":{"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":66,"pages":66,"accounts":783},
-"updatedAt": "2026-12-14T14:18:42.640Z"
+"stats": {"requests":72,"pages":72,"accounts":999},
+"updatedAt": "2026-12-14T17:56:03.027Z"
 }
