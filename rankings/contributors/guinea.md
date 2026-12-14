@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>109</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>109</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>29 Nov 2025</b> to <b>29 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/sudomarc"><img src="https://avatars.githubusercontent.com/u/177128114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudomarc"><b>marco&#95;</b></a><br><sub>&#64;sudomarc · 13 followers</sub></td>
-<td align="right"><b>3,622</b></td>
-<td align="right">2,731</td>
-<td align="right">727</td>
-<td align="right">16</td>
-<td align="right">126</td>
+<td align="right"><b>2,907</b></td>
+<td align="right">2,161</td>
+<td align="right">628</td>
+<td align="right">10</td>
+<td align="right">91</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -953,7 +953,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **727** | #1 |
+| 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **628** | #1 |
 | 🥈 | [Guy Olivier Millimouno](https://github.com/GYOM15) <sub>&#64;GYOM15</sub> | **251** | #3 |
 | 🥉 | [Ibrahima Sory Soumah](https://github.com/IbrahimaSS) <sub>&#64;IbrahimaSS</sub> | **122** | #5 |
 | 4 | [CelKa](https://github.com/kantecellou70-hub) <sub>&#64;kantecellou70-hub</sub> | **21** | #19 |
@@ -971,7 +971,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **16** | #1 |
+| 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **10** | #1 |
 | 🥈 | [Pathé PK Diallo](https://github.com/ftd6435) <sub>&#64;ftd6435</sub> | **10** | #9 |
 | 🥉 | [Sita Bérété](https://github.com/sitatec) <sub>&#64;sitatec</sub> | **3** | #4 |
 | 4 | [Harouna Diallo](https://github.com/hadpro24) <sub>&#64;hadpro24</sub> | **3** | #30 |
@@ -983,7 +983,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **126** | #1 |
+| 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **91** | #1 |
 | 🥈 | [Gideon Zozingao](https://github.com/gideonzozingao) <sub>&#64;gideonzozingao</sub> | **8** | #32 |
 | 🥉 | [Mamoudou Diallo](https://github.com/moudjames23) <sub>&#64;moudjames23</sub> | **8** | #45 |
 | 4 | [Sita Bérété](https://github.com/sitatec) <sub>&#64;sitatec</sub> | **6** | #4 |

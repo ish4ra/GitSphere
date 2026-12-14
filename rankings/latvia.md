@@ -38,17 +38,17 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><img src="https://github.com/wonderwhy-er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP"><b>wonderwhy-er/DesktopCommanderMCP</b></a><br><sub>This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities</sub></td>
-<td align="right"><b>10,612</b></td>
-<td align="right">1,332</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/healthchecks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/healthchecks/healthchecks"><b>healthchecks/healthchecks</b></a><br><sub>Open-source cron job and background task monitoring service, written in Python &amp; Django</sub></td>
+<td align="right"><b>10,614</b></td>
+<td align="right">1,068</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/healthchecks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/healthchecks/healthchecks"><b>healthchecks/healthchecks</b></a><br><sub>Open-source cron job and background task monitoring service, written in Python &amp; Django</sub></td>
-<td align="right"><b>10,607</b></td>
-<td align="right">1,068</td>
-<td>Python</td>
+<td><img src="https://github.com/wonderwhy-er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP"><b>wonderwhy-er/DesktopCommanderMCP</b></a><br><sub>This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities</sub></td>
+<td align="right"><b>10,609</b></td>
+<td align="right">1,317</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -60,21 +60,21 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/DocumentServer"><b>ONLYOFFICE/DocumentServer</b></a><br><sub>ONLYOFFICE Docs is a free collaborative online office suite comprising viewers and editors for texts, spreadsheets and…</sub></td>
-<td align="right"><b>7,214</b></td>
+<td align="right"><b>7,215</b></td>
 <td align="right">1,349</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/DesktopEditors"><b>ONLYOFFICE/DesktopEditors</b></a><br><sub>Open-source office suite pack that comprises all the tools you need to work with documents, spreadsheets, presentations…</sub></td>
-<td align="right"><b>5,921</b></td>
-<td align="right">597</td>
+<td align="right"><b>5,931</b></td>
+<td align="right">598</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/Adminator-admin-dashboard"><b>puikinsh/Adminator-admin-dashboard</b></a><br><sub>Adminator is easy to use and well design admin dashboard template with dark mode for web apps, websites, services and m…</sub></td>
-<td align="right"><b>4,704</b></td>
+<td align="right"><b>4,707</b></td>
 <td align="right">1,755</td>
 <td>HTML</td>
 </tr>
@@ -733,8 +733,8 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | HTML | 15 | ████████ | 37k | #2 <a href="https://github.com/ColorlibHQ/gentelella">ColorlibHQ/gentelella</a> |
-| JavaScript | 13 | ██████▉ | 17k | #3 <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP">wonderwhy-er/DesktopCommanderMCP</a> |
-| Python | 9 | ████▊ | 27k | #4 <a href="https://github.com/healthchecks/healthchecks">healthchecks/healthchecks</a> |
+| JavaScript | 13 | ██████▉ | 17k | #4 <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP">wonderwhy-er/DesktopCommanderMCP</a> |
+| Python | 9 | ████▊ | 27k | #3 <a href="https://github.com/healthchecks/healthchecks">healthchecks/healthchecks</a> |
 | No language detected | 9 | ████▊ | 9.2k | #7 <a href="https://github.com/ONLYOFFICE/DesktopEditors">ONLYOFFICE/DesktopEditors</a> |
 | Shell | 8 | ████▎ | 13k | #6 <a href="https://github.com/ONLYOFFICE/DocumentServer">ONLYOFFICE/DocumentServer</a> |
 | PHP | 7 | ███▊ | 6.0k | #14 <a href="https://github.com/YahnisElsts/plugin-update-checker">YahnisElsts/plugin-update-checker</a> |

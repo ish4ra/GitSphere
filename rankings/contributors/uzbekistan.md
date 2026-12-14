@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/muzaffarbekmustafayev"><img src="https://avatars.githubusercontent.com/u/122152231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muzaffarbekmustafayev"><b>Muzaffarbek Mustafayev</b></a><br><sub>&#64;muzaffarbekmustafayev · 107 followers</sub></td>
-<td align="right"><b>628</b></td>
-<td align="right">572</td>
+<td align="right"><b>611</b></td>
+<td align="right">557</td>
 <td align="right">6</td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -836,7 +836,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/Vohidbek88"><img src="https://avatars.githubusercontent.com/u/114256466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vohidbek88"><b>Vohidbek</b></a><br><sub>&#64;Vohidbek88 · 138 followers</sub></td>
+<td><a href="https://github.com/Vohidbek88"><img src="https://avatars.githubusercontent.com/u/114256466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vohidbek88"><b>Vohidbek</b></a><br><sub>&#64;Vohidbek88 · 130 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td align="right">0</td>

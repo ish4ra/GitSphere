@@ -32,15 +32,15 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/DATA-DOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DATA-DOG/go-sqlmock"><b>DATA-DOG/go-sqlmock</b></a><br><sub>Sql mock driver for golang to test database interactions</sub></td>
-<td align="right"><b>6,575</b></td>
+<td align="right"><b>6,574</b></td>
 <td align="right">425</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/ArnasDon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArnasDon/wacrm"><b>ArnasDon/wacrm</b></a><br><sub>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations.…</sub></td>
-<td align="right"><b>4,599</b></td>
-<td align="right">7,935</td>
+<td align="right"><b>4,752</b></td>
+<td align="right">7,976</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/vuestic-ui"><b>epicmaxco/vuestic-ui</b></a><br><sub>Vuestic UI is an open-source Vue 3 component library designed for rapid development, easy maintenance, and high accessi…</sub></td>
-<td align="right"><b>3,748</b></td>
+<td align="right"><b>3,747</b></td>
 <td align="right">351</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/viliusle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viliusle/miniPaint"><b>viliusle/miniPaint</b></a><br><sub>online image editor</sub></td>
-<td align="right"><b>3,515</b></td>
+<td align="right"><b>3,518</b></td>
 <td align="right">821</td>
 <td>JavaScript</td>
 </tr>

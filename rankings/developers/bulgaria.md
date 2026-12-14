@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov</sub></td>
-<td align="right"><b>21,437</b></td>
+<td align="right"><b>21,442</b></td>
 <td align="right">72</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/bbatsov"><img src="https://avatars.githubusercontent.com/u/103882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbatsov"><b>Bozhidar Batsov</b></a><br><sub>&#64;bbatsov</sub></td>
-<td align="right"><b>4,832</b></td>
+<td align="right"><b>4,831</b></td>
 <td align="right">178</td>
 <td><sub>Bulgaria</sub></td>
 </tr>
@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/NikolaRHristov"><img src="https://avatars.githubusercontent.com/u/90222871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikolaRHristov"><b>Nikola Hristov</b></a><br><sub>&#64;NikolaRHristov</sub></td>
+<td align="right"><b>361</b></td>
+<td align="right">67</td>
+<td><sub>Sofia, Bulgaria</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/alexmehandzhiyska"><img src="https://avatars.githubusercontent.com/u/73063309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmehandzhiyska"><b>Alexandrina Mehandzhiyska</b></a><br><sub>&#64;alexmehandzhiyska</sub></td>
 <td align="right"><b>361</b></td>
 <td align="right">41</td>
 <td><sub>Blagoevgrad, Bulgaria</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/NikolaRHristov"><img src="https://avatars.githubusercontent.com/u/90222871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikolaRHristov"><b>Nikola Hristov</b></a><br><sub>&#64;NikolaRHristov</sub></td>
-<td align="right"><b>360</b></td>
-<td align="right">67</td>
-<td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -774,8 +774,8 @@
 | 140 | [BuddyBoyVilla](https://github.com/BuddyNotFound) <sub>&#64;BuddyNotFound</sub> | **138** | 64 | <sub>Bulgaria</sub> |
 | 141 | [Evlogi](https://github.com/evlogihr) <sub>&#64;evlogihr</sub> | **137** | 20 | <sub>Sofia, Bulgaria</sub> |
 | 142 | [Yordan](https://github.com/ysanatomic) <sub>&#64;ysanatomic</sub> | **137** | 15 | <sub>Bulgaria</sub> |
-| 143 | [Ivan Rusanov](https://github.com/irusanov) <sub>&#64;irusanov</sub> | **136** | 47 | <sub>Sofia, Bulgaria</sub> |
-| 144 | [Atanas Korchev](https://github.com/akorchev) <sub>&#64;akorchev</sub> | **136** | 7 | <sub>Sofia, Bulgaria</sub> |
+| 143 | [Atanas Korchev](https://github.com/akorchev) <sub>&#64;akorchev</sub> | **136** | 7 | <sub>Sofia, Bulgaria</sub> |
+| 144 | [Ivan Rusanov](https://github.com/irusanov) <sub>&#64;irusanov</sub> | **135** | 47 | <sub>Sofia, Bulgaria</sub> |
 | 145 | [Vasil Arnaudov](https://github.com/npocmaka) <sub>&#64;npocmaka</sub> | **134** | 11 | <sub>Sofia,Bulgaria</sub> |
 | 146 | [Yanko Rashkov](https://github.com/qceka88) <sub>&#64;qceka88</sub> | **133** | 36 | <sub>Varna, Bulgaria</sub> |
 | 147 | [Viktor Aleksandrov](https://github.com/Mandarin0016) <sub>&#64;Mandarin0016</sub> | **133** | 26 | <sub>Sofia, Bulgaria</sub> |
@@ -1673,7 +1673,7 @@
 | Sliven | 6 | ▏ | #25 <a href="https://github.com/bobeff">&#64;bobeff</a> |
 | Veliko Tarnovo | 6 | ▏ | #50 <a href="https://github.com/martin-g">&#64;martin-g</a> |
 | Ruse | 6 | ▏ | #215 <a href="https://github.com/ZoranNikolov">&#64;ZoranNikolov</a> |
-| Blagoevgrad | 4 | ▏ | #42 <a href="https://github.com/alexmehandzhiyska">&#64;alexmehandzhiyska</a> |
+| Blagoevgrad | 4 | ▏ | #43 <a href="https://github.com/alexmehandzhiyska">&#64;alexmehandzhiyska</a> |
 | Sofia Bulgaria | 4 | ▏ | #118 <a href="https://github.com/Ivaylo-Bachvarov">&#64;Ivaylo-Bachvarov</a> |
 | Pleven | 3 | ▏ | #81 <a href="https://github.com/GoNZooo">&#64;GoNZooo</a> |
 
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 1,346 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/NachoOFC"><img src="https://avatars.githubusercontent.com/u/105531940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NachoOFC"><b>Nacho</b></a><br><sub>&#64;NachoOFC</sub></td>
-<td align="right"><b>2,261</b></td>
+<td align="right"><b>2,262</b></td>
 <td align="right">101</td>
 <td><sub>Puerto Montt, Chile</sub></td>
 </tr>
@@ -748,13 +748,13 @@
 | 114 | [Nicolás Gómez](https://github.com/muZk) <sub>&#64;muZk</sub> | **137** | 55 | <sub>Chile</sub> |
 | 115 | [Nicolás Georger](https://github.com/ngeorger) <sub>&#64;ngeorger</sub> | **136** | 157 | <sub>Chile</sub> |
 | 116 | [Fabian Alexis Bravo Abarca](https://github.com/FabianBravoA) <sub>&#64;FabianBravoA</sub> | **136** | 60 | <sub>Santiago, Chile</sub> |
-| 117 | [Felipe Barrios](https://github.com/fbarriosCL) <sub>&#64;fbarriosCL</sub> | **136** | 22 | <sub>Santiago - Chile</sub> |
-| 118 | [Jaime Rehbein](https://github.com/jaimerehbein) <sub>&#64;jaimerehbein</sub> | **135** | 174 | <sub>aysen</sub> |
-| 119 | [Iván Olivares Rojas](https://github.com/ivolivares) <sub>&#64;ivolivares</sub> | **135** | 50 | <sub>Santiago, Chile</sub> |
-| 120 | [Sebas Contreras](https://github.com/sebascode) <sub>&#64;sebascode</sub> | **135** | 10 | <sub>Santiago de Chile</sub> |
-| 121 | [Ender Bonnet](https://github.com/enBonnet) <sub>&#64;enBonnet</sub> | **134** | 45 | <sub>Chile</sub> |
-| 122 | [Sebastian Lara Menares](https://github.com/slara) <sub>&#64;slara</sub> | **134** | 45 | <sub>Santiago, Chile</sub> |
-| 123 | [CronUp](https://github.com/CronUp) <sub>&#64;CronUp</sub> | **134** | 42 | <sub>Chile</sub> |
+| 117 | [Jaime Rehbein](https://github.com/jaimerehbein) <sub>&#64;jaimerehbein</sub> | **135** | 174 | <sub>aysen</sub> |
+| 118 | [Iván Olivares Rojas](https://github.com/ivolivares) <sub>&#64;ivolivares</sub> | **135** | 50 | <sub>Santiago, Chile</sub> |
+| 119 | [Felipe Barrios](https://github.com/fbarriosCL) <sub>&#64;fbarriosCL</sub> | **135** | 22 | <sub>Santiago - Chile</sub> |
+| 120 | [Ender Bonnet](https://github.com/enBonnet) <sub>&#64;enBonnet</sub> | **134** | 45 | <sub>Chile</sub> |
+| 121 | [Sebastian Lara Menares](https://github.com/slara) <sub>&#64;slara</sub> | **134** | 45 | <sub>Santiago, Chile</sub> |
+| 122 | [CronUp](https://github.com/CronUp) <sub>&#64;CronUp</sub> | **134** | 42 | <sub>Chile</sub> |
+| 123 | [Sebas Contreras](https://github.com/sebascode) <sub>&#64;sebascode</sub> | **134** | 10 | <sub>Santiago de Chile</sub> |
 | 124 | [Miguel Ramos](https://github.com/MiguelAngelRamos) <sub>&#64;MiguelAngelRamos</sub> | **132** | 607 | <sub>Chile</sub> |
 | 125 | [Derek Corcoran Barrios](https://github.com/derek-corcoran-barrios) <sub>&#64;derek-corcoran-barrios</sub> | **131** | 175 | <sub>Punta Arenas, Chile</sub> |
 | 126 | [Leslie Herrera - Dereemii](https://github.com/Dereemii) <sub>&#64;Dereemii</sub> | **131** | 162 | <sub>Santiago de Chile</sub> |

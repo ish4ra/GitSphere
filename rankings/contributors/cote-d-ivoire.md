@@ -197,6 +197,15 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/Mr-KAM"><img src="https://avatars.githubusercontent.com/u/67423679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-KAM"><b>Anicet Cyrille KAMBOU</b></a><br><sub>&#64;Mr-KAM · 24 followers</sub></td>
+<td align="right"><b>379</b></td>
+<td align="right">358</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/23cyy"><img src="https://avatars.githubusercontent.com/u/113162556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/23cyy"><b>Cyrille N&#39;DAH</b></a><br><sub>&#64;23cyy · 4 followers</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">364</td>
@@ -205,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/DanielShofela"><img src="https://avatars.githubusercontent.com/u/156681860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielShofela"><b>Student</b></a><br><sub>&#64;DanielShofela · 4 followers</sub></td>
 <td align="right"><b>360</b></td>
 <td align="right">334</td>
@@ -214,21 +223,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/AElisee"><img src="https://avatars.githubusercontent.com/u/104155907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AElisee"><b>Ange-Elisée Kouassi</b></a><br><sub>&#64;AElisee · 0 followers</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">331</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/Mr-KAM"><img src="https://avatars.githubusercontent.com/u/67423679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-KAM"><b>Anicet Cyrille KAMBOU</b></a><br><sub>&#64;Mr-KAM · 24 followers</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">326</td>
-<td align="right">1</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -938,14 +938,14 @@
 | 102 | [Oury Diallo](https://github.com/ourystd) <sub>&#64;ourystd</sub> | **16** | 16 | 0 | 0 | 0 |
 | 103 | [Sédrick Gael KOUAGNI](https://github.com/Sedrickgael) <sub>&#64;Sedrickgael</sub> | **15** | 8 | 0 | 0 | 0 |
 | 104 | [Vakaramoko](https://github.com/VickythoEros) <sub>&#64;VickythoEros</sub> | **11** | 10 | 0 | 0 | 0 |
-| 105 | [ivan cesar](https://github.com/ivan-cesar) <sub>&#64;ivan-cesar</sub> | **11** | 8 | 0 | 0 | 0 |
-| 106 | [Boni Christian](https://github.com/Ahnset) <sub>&#64;Ahnset</sub> | **11** | 7 | 0 | 0 | 0 |
-| 107 | [Ange Kouakou](https://github.com/angyK-dev) <sub>&#64;angyK-dev</sub> | **11** | 0 | 0 | 0 | 0 |
-| 108 | [scopy](https://github.com/scopy-ll) <sub>&#64;scopy-ll</sub> | **10** | 8 | 0 | 0 | 0 |
-| 109 | [Frejuste Dev](https://github.com/Frejuste26) <sub>&#64;Frejuste26</sub> | **10** | 8 | 1 | 0 | 0 |
-| 110 | [Guy-roland ASSALE](https://github.com/rolandassale) <sub>&#64;rolandassale</sub> | **10** | 6 | 0 | 0 | 0 |
-| 111 | [Yapo Annoux Assi](https://github.com/yapanss) <sub>&#64;yapanss</sub> | **10** | 6 | 0 | 0 | 0 |
-| 112 | [Srdjan Marinovic](https://github.com/a-little-srdjan) <sub>&#64;a-little-srdjan</sub> | **9** | 9 | 0 | 0 | 0 |
+| 105 | [Boni Christian](https://github.com/Ahnset) <sub>&#64;Ahnset</sub> | **11** | 7 | 0 | 0 | 0 |
+| 106 | [Ange Kouakou](https://github.com/angyK-dev) <sub>&#64;angyK-dev</sub> | **11** | 0 | 0 | 0 | 0 |
+| 107 | [scopy](https://github.com/scopy-ll) <sub>&#64;scopy-ll</sub> | **10** | 8 | 0 | 0 | 0 |
+| 108 | [Frejuste Dev](https://github.com/Frejuste26) <sub>&#64;Frejuste26</sub> | **10** | 8 | 1 | 0 | 0 |
+| 109 | [Guy-roland ASSALE](https://github.com/rolandassale) <sub>&#64;rolandassale</sub> | **10** | 6 | 0 | 0 | 0 |
+| 110 | [Yapo Annoux Assi](https://github.com/yapanss) <sub>&#64;yapanss</sub> | **10** | 6 | 0 | 0 | 0 |
+| 111 | [Srdjan Marinovic](https://github.com/a-little-srdjan) <sub>&#64;a-little-srdjan</sub> | **9** | 9 | 0 | 0 | 0 |
+| 112 | [ivan cesar](https://github.com/ivan-cesar) <sub>&#64;ivan-cesar</sub> | **9** | 7 | 0 | 0 | 0 |
 | 113 | [Juslin](https://github.com/juslin03) <sub>&#64;juslin03</sub> | **8** | 5 | 0 | 0 | 0 |
 | 114 | [Jean Emmanuel KOFFI {Ilphryn}](https://github.com/ilphryn) <sub>&#64;ilphryn</sub> | **8** | 1 | 0 | 0 | 0 |
 | 115 | [Koffi Josué Kouakou](https://github.com/lordkkjmix) <sub>&#64;lordkkjmix</sub> | **7** | 6 | 1 | 0 | 0 |

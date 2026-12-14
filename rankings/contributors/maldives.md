@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/72sevenzy2"><img src="https://avatars.githubusercontent.com/u/226295089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/72sevenzy2"><b>72</b></a><br><sub>&#64;72sevenzy2 · 23 followers</sub></td>
-<td align="right"><b>1,590</b></td>
-<td align="right">1,510</td>
+<td align="right"><b>1,602</b></td>
+<td align="right">1,521</td>
 <td align="right">53</td>
 <td align="right">0</td>
 <td align="right">3</td>

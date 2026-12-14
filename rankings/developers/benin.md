@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 499</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 45</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 668</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 45</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>499</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>668</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BJ.json">JSON</a>
 
 </div>
 
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/COCOUVI"><img src="https://avatars.githubusercontent.com/u/175757352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/COCOUVI"><b>Alexandro Cocouvi</b></a><br><sub>&#64;COCOUVI</sub></td>
-<td align="right"><b>132</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">76</td>
 <td><sub>Benin</sub></td>
 </tr>
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–499
+### Ranks 101–668
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -886,7 +886,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–499</b></summary>
+<summary><b>Ranks 251–500</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -1139,26 +1139,204 @@
 | 497 | [Unity Solomon](https://github.com/solomonunity) <sub>&#64;solomonunity</sub> | **1** | 0 | <sub>Benin</sub> |
 | 498 | [Arsene Awounou](https://github.com/underscoDee) <sub>&#64;underscoDee</sub> | **1** | 0 | <sub>Benin, Cotonou</sub> |
 | 499 | [Esaïe](https://github.com/Yass-98) <sub>&#64;Yass-98</sub> | **1** | 0 | <sub>Benin</sub> |
+| 500 | [Abd&#39;Hamed](https://github.com/Ahmedable33) <sub>&#64;Ahmedable33</sub> | **0** | 80 | <sub>Benin 🇧🇯</sub> |
+
+</details>
+
+<details>
+<summary><b>Ranks 501–668</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 501 | [Isaac AWIGNAN](https://github.com/Isaaceldon) <sub>&#64;Isaaceldon</sub> | **0** | 48 | <sub>Cotonou,Benin</sub> |
+| 502 | [DarK Killer](https://github.com/Mahou25) <sub>&#64;Mahou25</sub> | **0** | 47 | <sub>Benin</sub> |
+| 503 | [Moufid-12](https://github.com/Moufid-12) <sub>&#64;Moufid-12</sub> | **0** | 32 | <sub>Cotonou Benin</sub> |
+| 504 | [AOGA Oluwafèmi Josuée](https://github.com/Bestbeedev) <sub>&#64;Bestbeedev</sub> | **0** | 27 | <sub>Abomey-Calavi, Atlantique, Benin</sub> |
+| 505 | [LACHILO B. T. Expédit](https://github.com/expeditoklm) <sub>&#64;expeditoklm</sub> | **0** | 21 | <sub>BENIN</sub> |
+| 506 | [TAKPARA Soulémane](https://github.com/soultakpara) <sub>&#64;soultakpara</sub> | **0** | 20 | <sub>Parakou,Benin</sub> |
+| 507 | [Cédrick](https://github.com/cid-2003) <sub>&#64;cid-2003</sub> | **0** | 19 | <sub>Benin</sub> |
+| 508 | [EZIN Bienvenu](https://github.com/EZYNO) <sub>&#64;EZYNO</sub> | **0** | 19 | <sub>Benin</sub> |
+| 509 | [Trinity.com](https://github.com/tri-rr) <sub>&#64;tri-rr</sub> | **0** | 19 | <sub>COTONOU, BENIN</sub> |
+| 510 | [Fidele](https://github.com/FidTCHANDO) <sub>&#64;FidTCHANDO</sub> | **0** | 18 | <sub>Benin</sub> |
+| 511 | [Richenel Delcaves OUSSOUKPEVI](https://github.com/Richenel-OUSSOUKPEVI) <sub>&#64;Richenel-OUSSOUKPEVI</sub> | **0** | 18 | <sub>Abomey, Benin</sub> |
+| 512 | [Tchango Ayodele Barthelemy](https://github.com/Ayode290) <sub>&#64;Ayode290</sub> | **0** | 17 | <sub>Benin</sub> |
+| 513 | [Ekeru Onyeka James](https://github.com/Ekeru-jay) <sub>&#64;Ekeru-jay</sub> | **0** | 17 | <sub>Benin</sub> |
+| 514 | [Eurin HASH](https://github.com/eurinhashworks) <sub>&#64;eurinhashworks</sub> | **0** | 16 | <sub>Benin</sub> |
+| 515 | [Exaucé AGBODJALOU](https://github.com/negi522007) <sub>&#64;negi522007</sub> | **0** | 16 | <sub>Cotonou, Benin</sub> |
+| 516 | [Calebbytes](https://github.com/Calebdami) <sub>&#64;Calebdami</sub> | **0** | 14 | <sub>Benin/Ganhi</sub> |
+| 517 | [Akinbola Samuel](https://github.com/samstudiobj) <sub>&#64;samstudiobj</sub> | **0** | 14 | <sub>Benin</sub> |
+| 518 | [Vladimir Arsène](https://github.com/spleenvie) <sub>&#64;spleenvie</sub> | **0** | 14 | <sub>Cotonou, Benin</sub> |
+| 519 | [Marc-Aurel](https://github.com/Mystol) <sub>&#64;Mystol</sub> | **0** | 13 | <sub>Benin, Abomey-Calavi, Djadjo</sub> |
+| 520 | [Annette Kajinga](https://github.com/annettekajinga2013) <sub>&#64;annettekajinga2013</sub> | **0** | 12 | <sub>Cotonou,Benin</sub> |
+| 521 | [Abed Nego N&#39;TCHADE](https://github.com/abed-nego1) <sub>&#64;abed-nego1</sub> | **0** | 11 | <sub>Benin</sub> |
+| 522 | [Bill AKPACHEME](https://github.com/Bill-Peniel) <sub>&#64;Bill-Peniel</sub> | **0** | 11 | <sub>Cotonou, Benin</sub> |
+| 523 | [Elisée HOUETO](https://github.com/eliseehoueto) <sub>&#64;eliseehoueto</sub> | **0** | 11 | <sub>BENIN</sub> |
+| 524 | [FEKOTAN Moustapha](https://github.com/MoustaphaFEKOTAN) <sub>&#64;MoustaphaFEKOTAN</sub> | **0** | 11 | <sub>Benin</sub> |
+| 525 | [Mr SASTRE](https://github.com/Sastreexauce01) <sub>&#64;Sastreexauce01</sub> | **0** | 11 | <sub>Benin cotonou</sub> |
+| 526 | [ADIVE HYACINTHE](https://github.com/ahstoorx) <sub>&#64;ahstoorx</sub> | **0** | 9 | <sub>benin</sub> |
+| 527 | [Dossi Hounkpenoudji](https://github.com/Dossi1) <sub>&#64;Dossi1</sub> | **0** | 9 | <sub>Benin</sub> |
+| 528 | [Elizabeth Omoragbon](https://github.com/omoragbonelizabeth5) <sub>&#64;omoragbonelizabeth5</sub> | **0** | 9 | <sub>Benin</sub> |
+| 529 | [AMADOU ISSIAKA Abdoulaye](https://github.com/orouabdoul) <sub>&#64;orouabdoul</sub> | **0** | 9 | <sub>Cotonou, Benin</sub> |
+| 530 | [Rigel ADIKAN](https://github.com/rigeladkn) <sub>&#64;rigeladkn</sub> | **0** | 9 | <sub>Benin, Cotonou</sub> |
+| 531 | [Savin](https://github.com/savin10) <sub>&#64;savin10</sub> | **0** | 9 | <sub>Benin</sub> |
+| 532 | [Auxtyn Okorie](https://github.com/ikechiauxtynokorie) <sub>&#64;ikechiauxtynokorie</sub> | **0** | 8 | <sub>Benin</sub> |
+| 533 | [Précieux NAMBONI](https://github.com/mbonpre) <sub>&#64;mbonpre</sub> | **0** | 8 | <sub>BENIN/Borgou/Parakou</sub> |
+| 534 | [Nocyl](https://github.com/Nocyl) <sub>&#64;Nocyl</sub> | **0** | 8 | <sub>Fidjrossè-Centre, Cotonou, Benin</sub> |
+| 535 | [Perle&#95;raaare](https://github.com/Kaith39) <sub>&#64;Kaith39</sub> | **0** | 7 | <sub>Benin</sub> |
+| 536 | [Mechack HOUNKPATIN](https://github.com/mec34) <sub>&#64;mec34</sub> | **0** | 7 | <sub>Cotonou , Benin</sub> |
+| 537 | [p3rf0rm3r](https://github.com/p3rf0rm3r) <sub>&#64;p3rf0rm3r</sub> | **0** | 7 | <sub>BENIN</sub> |
+| 538 | [Peace ADIKPETO](https://github.com/Peace-ADIKEPETO) <sub>&#64;Peace-ADIKEPETO</sub> | **0** | 7 | <sub>Benin</sub> |
+| 539 | [Stevens Akpovi](https://github.com/STEVECROWN01) <sub>&#64;STEVECROWN01</sub> | **0** | 7 | <sub>Benin</sub> |
+| 540 | [MAMANE BARKA IBBA TAMBARI](https://github.com/Barkamamane) <sub>&#64;Barkamamane</sub> | **0** | 6 | <sub>benin cotonou</sub> |
+| 541 | [Denis FAHALA](https://github.com/Clementshosesempire) <sub>&#64;Clementshosesempire</sub> | **0** | 6 | <sub>BENIN</sub> |
+| 542 | [axiom](https://github.com/codingwithyanis) <sub>&#64;codingwithyanis</sub> | **0** | 5 | <sub>Benin</sub> |
+| 543 | [Giscard Miracle Ornel ADJANON](https://github.com/GiscardMiracle) <sub>&#64;GiscardMiracle</sub> | **0** | 5 | <sub>Cotonou, Benin</sub> |
+| 544 | [Joas N&#39;dah](https://github.com/joas-geomatics) <sub>&#64;joas-geomatics</sub> | **0** | 5 | <sub>Benin</sub> |
+| 545 | [Lucien Medjiko](https://github.com/mlusse) <sub>&#64;mlusse</sub> | **0** | 5 | <sub>Benin, Abomey-Calavi</sub> |
+| 546 | [Ghislain Nkamtchoua](https://github.com/Tireless1) <sub>&#64;Tireless1</sub> | **0** | 5 | <sub>Benin</sub> |
+| 547 | [Adechola Oloukpona](https://github.com/Adechola21) <sub>&#64;Adechola21</sub> | **0** | 4 | <sub>Cotonou, Benin</sub> |
+| 548 | [Paolo Houngan](https://github.com/andy100-arch) <sub>&#64;andy100-arch</sub> | **0** | 4 | <sub>Cotonou, Benin</sub> |
+| 549 | [Beranger AGBODAINON](https://github.com/Beranger0902) <sub>&#64;Beranger0902</sub> | **0** | 4 | <sub>Cotonou, Littoral, Benin</sub> |
+| 550 | [Euphrem123](https://github.com/Euphrem123) <sub>&#64;Euphrem123</sub> | **0** | 4 | <sub>Benin</sub> |
+| 551 | [Blandine](https://github.com/ncodjo) <sub>&#64;ncodjo</sub> | **0** | 4 | <sub>Benin</sub> |
+| 552 | [Régid AIZONOU](https://github.com/regisaizonou229) <sub>&#64;regisaizonou229</sub> | **0** | 4 | <sub>Benin</sub> |
+| 553 | [TAMAOU Zimé Pascal](https://github.com/TAMOUZimePascal) <sub>&#64;TAMOUZimePascal</sub> | **0** | 4 | <sub>Cotonou/ BENIN</sub> |
+| 554 | [Emmanuel TAPE](https://github.com/taperodev) <sub>&#64;taperodev</sub> | **0** | 4 | <sub>Cotonou, Benin</sub> |
+| 555 | [meluwin](https://github.com/ABC-023) <sub>&#64;ABC-023</sub> | **0** | 3 | <sub>Benin</sub> |
+| 556 | [DEGUENON Hosnel Nissi Soussouni](https://github.com/deguenonhosnel-soussouni) <sub>&#64;deguenonhosnel-soussouni</sub> | **0** | 3 | <sub>Benin</sub> |
+| 557 | [Eric Doko](https://github.com/Ericdoko) <sub>&#64;Ericdoko</sub> | **0** | 3 | <sub>F985+X5 Abomey-Calavi, Benin</sub> |
+| 558 | [Faustin HOUESSOU](https://github.com/Faustin680) <sub>&#64;Faustin680</sub> | **0** | 3 | <sub>Cotonou, Benin</sub> |
+| 559 | [Grace-ADJAFON](https://github.com/graceadjafon-cyber) <sub>&#64;graceadjafon-cyber</sub> | **0** | 3 | <sub>Cotonou, Benin</sub> |
+| 560 | [Charles Baba-Odogun](https://github.com/IcharAmir) <sub>&#64;IcharAmir</sub> | **0** | 3 | <sub>Benin</sub> |
+| 561 | [Ismael EGBLEMATCHI](https://github.com/IgeRevel) <sub>&#64;IgeRevel</sub> | **0** | 3 | <sub>Abomey-Calavi, Benin</sub> |
+| 562 | [KAKPO GRATIEN](https://github.com/kagrat) <sub>&#64;kagrat</sub> | **0** | 3 | <sub>Cotonou Benin</sub> |
+| 563 | [noe K.](https://github.com/kono900) <sub>&#64;kono900</sub> | **0** | 3 | <sub>Benin</sub> |
+| 564 | [Martial Régis LANMADJEKPOGNI](https://github.com/regislanmadjekpogni) <sub>&#64;regislanmadjekpogni</sub> | **0** | 3 | <sub>Cotonou / Benin</sub> |
+| 565 | [Tondji](https://github.com/t0ndji) <sub>&#64;t0ndji</sub> | **0** | 3 | <sub>Cotonou, Benin</sub> |
+| 566 | [Pierre AHOWEKOUN](https://github.com/Terrasecure-Pierre) <sub>&#64;Terrasecure-Pierre</sub> | **0** | 3 | <sub>Benin BJ</sub> |
+| 567 | [Aaron SACRAMENTO](https://github.com/Vichrist12) <sub>&#64;Vichrist12</sub> | **0** | 3 | <sub>Cotonou Benin</sub> |
+| 568 | [hijus dev](https://github.com/adangnissodehenri7-png) <sub>&#64;adangnissodehenri7-png</sub> | **0** | 2 | <sub>Benin</sub> |
+| 569 | [Al-hadiir](https://github.com/al-hadiir) <sub>&#64;al-hadiir</sub> | **0** | 2 | <sub>Benin</sub> |
+| 570 | [Aude OLODO](https://github.com/audolodo-crypto) <sub>&#64;audolodo-crypto</sub> | **0** | 2 | <sub>BENIN</sub> |
+| 571 | [Ben](https://github.com/bben77852-eng) <sub>&#64;bben77852-eng</sub> | **0** | 2 | <sub>Benin</sub> |
+| 572 | [Franck GBEDJI](https://github.com/binguisto) <sub>&#64;binguisto</sub> | **0** | 2 | <sub>Cotonou, Benin</sub> |
+| 573 | [Prince AMOUSSOUGA BADOUSSI](https://github.com/evrardamoussouga) <sub>&#64;evrardamoussouga</sub> | **0** | 2 | <sub>Abomey-Calavi, Benin</sub> |
+| 574 | [Horace Mendel](https://github.com/HoraceMendel) <sub>&#64;HoraceMendel</sub> | **0** | 2 | <sub>Benin</sub> |
+| 575 | [Abakar Adoum](https://github.com/iammeiros) <sub>&#64;iammeiros</sub> | **0** | 2 | <sub>Benin</sub> |
+| 576 | [Ujene Japhet Ekene](https://github.com/Japhet-Ekene22) <sub>&#64;Japhet-Ekene22</sub> | **0** | 2 | <sub>Benin</sub> |
+| 577 | [MaxDev](https://github.com/lesagekmal) <sub>&#64;lesagekmal</sub> | **0** | 2 | <sub>Benin</sub> |
+| 578 | [Lucien Médard DAHOUE](https://github.com/lmedard) <sub>&#64;lmedard</sub> | **0** | 2 | <sub>Benin</sub> |
+| 579 | [KOUNOUHO Lovia Afia Fèmi](https://github.com/MoniqueHS) <sub>&#64;MoniqueHS</sub> | **0** | 2 | <sub>Cotonou Benin</sub> |
+| 580 | [r-keke](https://github.com/r-keke) <sub>&#64;r-keke</sub> | **0** | 2 | <sub>Benin / Porto-novo</sub> |
+| 581 | [interested in Dev](https://github.com/raldoke) <sub>&#64;raldoke</sub> | **0** | 2 | <sub>Cotonou (BENIN)</sub> |
+| 582 | [Denis Sourou Hounsinou](https://github.com/sedhcopywriter-oss) <sub>&#64;sedhcopywriter-oss</sub> | **0** | 2 | <sub>Cotonou BENIN</sub> |
+| 583 | [AHANDIN Stéphane](https://github.com/StephaneAHA) <sub>&#64;StephaneAHA</sub> | **0** | 2 | <sub>BENIN</sub> |
+| 584 | [Théophile HOUEHA](https://github.com/Theophile196) <sub>&#64;Theophile196</sub> | **0** | 2 | <sub>BENIN</sub> |
+| 585 | [Warome Ashraf](https://github.com/waromea-ops) <sub>&#64;waromea-ops</sub> | **0** | 2 | <sub>Cotonou, Benin</sub> |
+| 586 | [Yann&#95;dev-tech](https://github.com/Yann-dev-tech) <sub>&#64;Yann-dev-tech</sub> | **0** | 2 | <sub>BENIN</sub> |
+| 587 | [Imane ADEOTI](https://github.com/achab1) <sub>&#64;achab1</sub> | **0** | 1 | <sub>Cotonou, Benin</sub> |
+| 588 | [Eriga](https://github.com/afar79) <sub>&#64;afar79</sub> | **0** | 1 | <sub>Benin</sub> |
+| 589 | [John](https://github.com/agbaiok968-cyber) <sub>&#64;agbaiok968-cyber</sub> | **0** | 1 | <sub>Benin</sub> |
+| 590 | [Alihonou François TOGBEDJI](https://github.com/alihonoufrancoistogbedji) <sub>&#64;alihonoufrancoistogbedji</sub> | **0** | 1 | <sub>Benin, Parakou</sub> |
+| 591 | [Armand Djinkpor](https://github.com/ArmandDjinkpor) <sub>&#64;ArmandDjinkpor</sub> | **0** | 1 | <sub>Benin</sub> |
+| 592 | [Chrigene Vodounon](https://github.com/chrig46) <sub>&#64;chrig46</sub> | **0** | 1 | <sub>Cotonou, Benin</sub> |
+| 593 | [HADEBOLA](https://github.com/DASdeDAS) <sub>&#64;DASdeDAS</sub> | **0** | 1 | <sub>BENIN</sub> |
+| 594 | [DELLOUH Deschanel](https://github.com/disnel) <sub>&#64;disnel</sub> | **0** | 1 | <sub>Benin</sub> |
+| 595 | [djfrommel](https://github.com/djfrommel) <sub>&#64;djfrommel</sub> | **0** | 1 | <sub>Cotonou, Benin</sub> |
+| 596 | [Dominion Damisa](https://github.com/dominiondydx-arch) <sub>&#64;dominiondydx-arch</sub> | **0** | 1 | <sub>Benin</sub> |
+| 597 | [ESPERENCE DAVID](https://github.com/Esperence26) <sub>&#64;Esperence26</sub> | **0** | 1 | <sub>Cotonou/BENIN</sub> |
+| 598 | [Ezechiel Merveil Olagnandjou Oluwadunni…](https://github.com/ezechiel-bara) <sub>&#64;ezechiel-bara</sub> | **0** | 1 | <sub>Cotonou, Benin</sub> |
+| 599 | [Usunobun Uyioghosa Godwin](https://github.com/GodwinUyi) <sub>&#64;GodwinUyi</sub> | **0** | 1 | <sub>Benin</sub> |
+| 600 | [Hector Lanmasso](https://github.com/HectorLanmasso2) <sub>&#64;HectorLanmasso2</sub> | **0** | 1 | <sub>Abomey-calavi, Benin</sub> |
+| 601 | [Ibrahim](https://github.com/Ibrahimamado) <sub>&#64;Ibrahimamado</sub> | **0** | 1 | <sub>Benin</sub> |
+| 602 | [Ilyace Amadou](https://github.com/ilyaceamadou) <sub>&#64;ilyaceamadou</sub> | **0** | 1 | <sub>BENIN</sub> |
+| 603 | [Ogbe wisdom](https://github.com/Jeri07) <sub>&#64;Jeri07</sub> | **0** | 1 | <sub>Benin</sub> |
+| 604 | [Kajarnak Lokossou](https://github.com/Kajo2008) <sub>&#64;Kajo2008</sub> | **0** | 1 | <sub>COTONOU ,BENIN</sub> |
+| 605 | [Maxime Kassa](https://github.com/kassamaxime94-spider) <sub>&#64;kassamaxime94-spider</sub> | **0** | 1 | <sub>Benin</sub> |
+| 606 | [Mérèx](https://github.com/Merex-1) <sub>&#64;Merex-1</sub> | **0** | 1 | <sub>Benin</sub> |
+| 607 | [Merveille Elise LOKO-DADE](https://github.com/mervy50) <sub>&#64;mervy50</sub> | **0** | 1 | <sub>Porto-Novo, Benin 🇧🇯</sub> |
+| 608 | [Nassika-agency](https://github.com/Nassika-agency) <sub>&#64;Nassika-agency</sub> | **0** | 1 | <sub>Benin</sub> |
+| 609 | [Olamidej](https://github.com/olamdej) <sub>&#64;olamdej</sub> | **0** | 1 | <sub>Benin</sub> |
+| 610 | [Wisdom benjamin Oyakhilome](https://github.com/oyakhiel) <sub>&#64;oyakhiel</sub> | **0** | 1 | <sub>Benin</sub> |
+| 611 | [Amola Rejoice oritseweyinmi](https://github.com/rejoiceamolamissuniben) <sub>&#64;rejoiceamolamissuniben</sub> | **0** | 1 | <sub>Benin</sub> |
+| 612 | [rosbore](https://github.com/rosbore) <sub>&#64;rosbore</sub> | **0** | 1 | <sub>Cotonou, Benin</sub> |
+| 613 | [Sabbath Victory](https://github.com/sabbathvictory) <sub>&#64;sabbathvictory</sub> | **0** | 1 | <sub>Benin</sub> |
+| 614 | [GBEYETIN](https://github.com/sehoun2026) <sub>&#64;sehoun2026</sub> | **0** | 1 | <sub>BENIN, Bohicon</sub> |
+| 615 | [Soft Vodooz](https://github.com/SoftVodooz) <sub>&#64;SoftVodooz</sub> | **0** | 1 | <sub>Benin</sub> |
+| 616 | [sokofer](https://github.com/sokofer) <sub>&#64;sokofer</sub> | **0** | 1 | <sub>Benin</sub> |
+| 617 | [DOHOU STEPHANE ESAIE](https://github.com/steph77bd) <sub>&#64;steph77bd</sub> | **0** | 1 | <sub>parakou, Benin</sub> |
+| 618 | [zakarie TABELE](https://github.com/tazacharie) <sub>&#64;tazacharie</sub> | **0** | 1 | <sub>BENIN,abomey-calavi</sub> |
+| 619 | [del.agb](https://github.com/wiszazer) <sub>&#64;wiszazer</sub> | **0** | 1 | <sub>Cotonou, Benin</sub> |
+| 620 | [ADEDJOUMA Zaïm](https://github.com/Zaim20) <sub>&#64;Zaim20</sub> | **0** | 1 | <sub>BENIN</sub> |
+| 621 | [Celestin KPANOU](https://github.com/2KCDev) <sub>&#64;2KCDev</sub> | **0** | 0 | <sub>Cotonou, Benin</sub> |
+| 622 | [Agbohoun](https://github.com/Agbohoun) <sub>&#64;Agbohoun</sub> | **0** | 0 | <sub>Benin</sub> |
+| 623 | [Ali Khalife](https://github.com/ali-khalife7) <sub>&#64;ali-khalife7</sub> | **0** | 0 | <sub>Cotonou, Benin</sub> |
+| 624 | [azryn917](https://github.com/azryn917) <sub>&#64;azryn917</sub> | **0** | 0 | <sub>Cotonou - Benin</sub> |
+| 625 | [Blessing](https://github.com/ben900236) <sub>&#64;ben900236</sub> | **0** | 0 | <sub>Benin</sub> |
+| 626 | [BigWig Store](https://github.com/BigWigStore) <sub>&#64;BigWigStore</sub> | **0** | 0 | <sub>Benin</sub> |
+| 627 | [Diankha](https://github.com/BIZZYBRAYNE) <sub>&#64;BIZZYBRAYNE</sub> | **0** | 0 | <sub>benin</sub> |
+| 628 | [Brutus BIAOU](https://github.com/brutusbiaou) <sub>&#64;brutusbiaou</sub> | **0** | 0 | <sub>Benin</sub> |
+| 629 | [Ben Ephraïm](https://github.com/builder399) <sub>&#64;builder399</sub> | **0** | 0 | <sub>Benin, Cotonou</sub> |
+| 630 | [Jules Charbel DEGNON](https://github.com/charbeldegnon) <sub>&#64;charbeldegnon</sub> | **0** | 0 | <sub>Benin</sub> |
+| 631 | [Daniel AMAGBEGNON](https://github.com/Daniwill18) <sub>&#64;Daniwill18</sub> | **0** | 0 | <sub>Benin</sub> |
+| 632 | [Orphéric CHANKA](https://github.com/degnonpaul) <sub>&#64;degnonpaul</sub> | **0** | 0 | <sub>Cotonou, BENIN</sub> |
+| 633 | [IT](https://github.com/Dieu-Donne-IT) <sub>&#64;Dieu-Donne-IT</sub> | **0** | 0 | <sub>BENIN</sub> |
+| 634 | [Don Smith](https://github.com/donsmithdigit) <sub>&#64;donsmithdigit</sub> | **0** | 0 | <sub>Porto-Novo,Benin</sub> |
+| 635 | [EDS](https://github.com/emunadigitalsolution) <sub>&#64;emunadigitalsolution</sub> | **0** | 0 | <sub>Benin</sub> |
+| 636 | [ERIC JUNIOR AMADJI](https://github.com/erijunior) <sub>&#64;erijunior</sub> | **0** | 0 | <sub>BENIN</sub> |
+| 637 | [EXODE MIRACLE](https://github.com/EXODEMIRACLE) <sub>&#64;EXODEMIRACLE</sub> | **0** | 0 | <sub>BENIN</sub> |
+| 638 | [Osaretin Festus Agbonsalo](https://github.com/festylala) <sub>&#64;festylala</sub> | **0** | 0 | <sub>Benin</sub> |
+| 639 | [Fridoce Adoun](https://github.com/fridoceadoun1-collab) <sub>&#64;fridoceadoun1-collab</sub> | **0** | 0 | <sub>Benin</sub> |
+| 640 | [Gbenakpon](https://github.com/gbenakpon1er-beep) <sub>&#64;gbenakpon1er-beep</sub> | **0** | 0 | <sub>Cotonou, Benin</sub> |
+| 641 | [aziable josue](https://github.com/generalaziable) <sub>&#64;generalaziable</sub> | **0** | 0 | <sub>benin</sub> |
+| 642 | [gracehally](https://github.com/gracehally) <sub>&#64;gracehally</sub> | **0** | 0 | <sub>Benin, portharcourt</sub> |
+| 643 | [HG2ON INFORMATICS](https://github.com/H-TICS) <sub>&#64;H-TICS</sub> | **0** | 0 | <sub>Louho, Porto-novo, Benin</sub> |
+| 644 | [Henoc SOSSA](https://github.com/Henoc-SOSSA) <sub>&#64;Henoc-SOSSA</sub> | **0** | 0 | <sub>Cotonou BENIN</sub> |
+| 645 | [henoctheblessedmusic-boop](https://github.com/henoctheblessedmusic-boop) <sub>&#64;henoctheblessedmusic-boop</sub> | **0** | 0 | <sub>Benin</sub> |
+| 646 | [Urluche Thibaut HAGBE](https://github.com/Hurluche133) <sub>&#64;Hurluche133</sub> | **0** | 0 | <sub>Benin</sub> |
+| 647 | [iLone](https://github.com/juniortoumoudagou-web) <sub>&#64;juniortoumoudagou-web</sub> | **0** | 0 | <sub>Benin</sub> |
+| 648 | [Kandjo](https://github.com/Kandjo) <sub>&#64;Kandjo</sub> | **0** | 0 | <sub>Benin</sub> |
+| 649 | [KarimYaoitcha](https://github.com/KarimYaoitcha) <sub>&#64;KarimYaoitcha</sub> | **0** | 0 | <sub>Benin</sub> |
+| 650 | [Sylvestre SABI](https://github.com/Lasab-sanni) <sub>&#64;Lasab-sanni</sub> | **0** | 0 | <sub>Cotonou Benin</sub> |
+| 651 | [BOI WOSSO Eliel](https://github.com/Linxe23) <sub>&#64;Linxe23</sub> | **0** | 0 | <sub>Benin</sub> |
+| 652 | [Alex Gilles LOUMEDJINON](https://github.com/loumalex) <sub>&#64;loumalex</sub> | **0** | 0 | <sub>Abomey-Calavi , BENIN</sub> |
+| 653 | [LYFTYX](https://github.com/lyftyx) <sub>&#64;lyftyx</sub> | **0** | 0 | <sub>Benin</sub> |
+| 654 | [MEHOME](https://github.com/mehome-ben) <sub>&#64;mehome-ben</sub> | **0** | 0 | <sub>BENIN</sub> |
+| 655 | [Mickey app](https://github.com/Mickeysplash) <sub>&#64;Mickeysplash</sub> | **0** | 0 | <sub>Benin</sub> |
+| 656 | [MoniGo App](https://github.com/monigoapp-stack) <sub>&#64;monigoapp-stack</sub> | **0** | 0 | <sub>ilot 208 Marina Pk10 Cotonou, B…</sub> |
+| 657 | [NEXATECH-tech](https://github.com/NEXATECH-tech) <sub>&#64;NEXATECH-tech</sub> | **0** | 0 | <sub>BENIN cotonou</sub> |
+| 658 | [Houéfa](https://github.com/Nicette06) <sub>&#64;Nicette06</sub> | **0** | 0 | <sub>Cotonou, Benin</sub> |
+| 659 | [nuru adebayo](https://github.com/nuru-adebayo) <sub>&#64;nuru-adebayo</sub> | **0** | 0 | <sub>Cotonou,benin</sub> |
+| 660 | [Emmanuel Oladele](https://github.com/olasunkanmie) <sub>&#64;olasunkanmie</sub> | **0** | 0 | <sub>Benin</sub> |
+| 661 | [DIGI BRAIN](https://github.com/powerwebdesign00) <sub>&#64;powerwebdesign00</sub> | **0** | 0 | <sub>BENIN</sub> |
+| 662 | [Deen](https://github.com/sabamimorouabdounaim-droid) <sub>&#64;sabamimorouabdounaim-droid</sub> | **0** | 0 | <sub>Benin</sub> |
+| 663 | [SADOME Samuel](https://github.com/sadomesamuel60-del) <sub>&#64;sadomesamuel60-del</sub> | **0** | 0 | <sub>Cotonou Benin</sub> |
+| 664 | [SPID APP](https://github.com/SPID-BJ) <sub>&#64;SPID-BJ</sub> | **0** | 0 | <sub>Cotonou-BENIN</sub> |
+| 665 | [stevekevin-dev](https://github.com/steevemusso-sketch) <sub>&#64;steevemusso-sketch</sub> | **0** | 0 | <sub>Benin</sub> |
+| 666 | [Waahidou SANNI](https://github.com/Waahidous) <sub>&#64;Waahidous</sub> | **0** | 0 | <sub>BENIN, Borgou, Parakou</sub> |
+| 667 | [Yenoukoume Akpovi](https://github.com/yenoukoume) <sub>&#64;yenoukoume</sub> | **0** | 0 | <sub>Cotonou, Benin</sub> |
+| 668 | [ygbaguidy](https://github.com/ygbaguidy) <sub>&#64;ygbaguidy</sub> | **0** | 0 | <sub>COTONOU - REPUBLIQUE DU BENIN</sub> |
 
 </details>
 
 ## 📍 By city
 
 <details>
-<summary><b>Top 10 cities</b> — from the location developers write on their profiles</summary>
+<summary><b>Top 11 cities</b> — from the location developers write on their profiles</summary>
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Cotonou | 159 | ████████ | #1 <a href="https://github.com/JideGuru">&#64;JideGuru</a> |
-| Abomey-Calavi | 20 | █ | #9 <a href="https://github.com/prince0xdev">&#64;prince0xdev</a> |
-| Cotonou Benin | 14 | ▊ | #38 <a href="https://github.com/SylvestreZodyorida">&#64;SylvestreZodyorida</a> |
-| Cotonou - Benin | 8 | ▍ | #20 <a href="https://github.com/aploon">&#64;aploon</a> |
-| Bénin | 4 | ▎ | #6 <a href="https://github.com/MikeCHOKKI">&#64;MikeCHOKKI</a> |
-| Benin Cotonou | 4 | ▎ | #160 <a href="https://github.com/Ikuol">&#64;Ikuol</a> |
+| Cotonou | 194 | ████████ | #1 <a href="https://github.com/JideGuru">&#64;JideGuru</a> |
+| Abomey-Calavi | 25 | █ | #9 <a href="https://github.com/prince0xdev">&#64;prince0xdev</a> |
+| Cotonou Benin | 22 | ▉ | #38 <a href="https://github.com/SylvestreZodyorida">&#64;SylvestreZodyorida</a> |
+| Cotonou - Benin | 9 | ▍ | #20 <a href="https://github.com/aploon">&#64;aploon</a> |
+| Benin Cotonou | 7 | ▎ | #160 <a href="https://github.com/Ikuol">&#64;Ikuol</a> |
+| Parakou | 5 | ▎ | #137 <a href="https://github.com/saidwede">&#64;saidwede</a> |
+| Porto-Novo | 5 | ▎ | #178 <a href="https://github.com/silassare">&#64;silassare</a> |
+| Bénin | 4 | ▏ | #6 <a href="https://github.com/MikeCHOKKI">&#64;MikeCHOKKI</a> |
+| Cotonou-Benin | 4 | ▏ | #75 <a href="https://github.com/Iso-Doss">&#64;Iso-Doss</a> |
 | Benin-Cotonou | 3 | ▏ | #10 <a href="https://github.com/underscoDe">&#64;underscoDe</a> |
-| Cotonou-Benin | 3 | ▏ | #75 <a href="https://github.com/Iso-Doss">&#64;Iso-Doss</a> |
-| Parakou | 3 | ▏ | #137 <a href="https://github.com/saidwede">&#64;saidwede</a> |
-| Porto-Novo | 3 | ▏ | #178 <a href="https://github.com/silassare">&#64;silassare</a> |
+| Cotonou (Benin) | 3 | ▏ | #121 <a href="https://github.com/monlasan">&#64;monlasan</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1169,7 +1347,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 499 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 668 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

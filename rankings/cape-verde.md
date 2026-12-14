@@ -591,136 +591,136 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/programmingGames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/programmingGames/Minotroll"><b>programmingGames/Minotroll</b></a><br><sub>Making a game whit pygame.</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/NunoLima10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NunoLima10/spec-drop"><b>NunoLima10/spec-drop</b></a><br><sub>Open-source developer tool for turning Markdown technical docs into polished, mobile-friendly pages you can share insta…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/roberto-centeio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roberto-centeio/bigNode"><b>roberto-centeio/bigNode</b></a><br><sub>This is the Framework node.js and aims to be framework for large modular project building.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
+<td><img src="https://github.com/anaximeno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anaximeno/RustyCyclone"><b>anaximeno/RustyCyclone</b></a><br><sub>Basic implementation and simulation of a Game Physics Engine in Rust.</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/anaximeno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anaximeno/Which-Digit"><b>anaximeno/Which-Digit</b></a><br><sub>Hand-drawn digit recognition web app made with TensorflowJS.</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/NunoLima10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NunoLima10/cv-location"><b>NunoLima10/cv-location</b></a><br><sub>API de consulta às localizações de Cabo Verde: os 6 níveis administrativos oficiais (país → ilha → concelho → freguesia…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Siqsuruq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Siqsuruq/Tcl-VSCode"><b>Siqsuruq/Tcl-VSCode</b></a><br><sub>Modern Tcl language support for VS Code</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Dnuns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dnuns/katxupi-react"><b>Dnuns/katxupi-react</b></a><br><sub>#44&#95;Kotxiposix quote generator</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/IMarcelF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMarcelF/payment_acquirer_sisp"><b>IMarcelF/payment&#95;acquirer&#95;sisp</b></a><br><sub>SISP Payment Acquirer module for Odoo. (The Cape-verdean Payment Gateway Integration)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/kaffonso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaffonso/MindelPharma"><b>kaffonso/MindelPharma</b></a><br><sub>Android Application made using Android Studio (Java), it is about pharmacy</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/NunoLima10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NunoLima10/cabo-verde-timeline"><b>NunoLima10/cabo-verde-timeline</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/7-AM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/7-AM/matanza"><b>7-AM/matanza</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
-<td><img src="https://github.com/Jorgegabrielsantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jorgegabrielsantos/Availability_table"><b>Jorgegabrielsantos/Availability&#95;table</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/Jorgegabrielsantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jorgegabrielsantos/Confidential_email_page"><b>Jorgegabrielsantos/Confidential&#95;email&#95;page</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/Jorgegabrielsantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jorgegabrielsantos/Hotel_feedback_form"><b>Jorgegabrielsantos/Hotel&#95;feedback&#95;form</b></a><br><sub>Project number 1</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">94</td>
-<td><img src="https://github.com/Jorgegabrielsantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jorgegabrielsantos/Personal_portfolio-Freecodecamp"><b>Jorgegabrielsantos/Personal&#95;portfolio-Freecodecamp</b></a></td>
+<td><img src="https://github.com/cdfortes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cdfortes/cdfortes"><b>cdfortes/cdfortes</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/kaffonso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaffonso/Calculadora-Simples"><b>kaffonso/Calculadora-Simples</b></a><br><sub>Feito no Android Studio</sub></td>
+<td><img src="https://github.com/Dnuns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dnuns/dsmovie"><b>Dnuns/dsmovie</b></a><br><sub>Projeto criado na Semana Spring React</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/kaffonso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaffonso/kaffonso"><b>kaffonso/kaffonso</b></a><br><sub>Portfólio</sub></td>
+<td><img src="https://github.com/hacles100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hacles100/Esports-ReactJS"><b>hacles100/Esports-ReactJS</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/kaffonso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaffonso/LinearLayout"><b>kaffonso/LinearLayout</b></a></td>
+<td><img src="https://github.com/JoelsonSpinola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelsonSpinola/App-Sao-Nicolau"><b>JoelsonSpinola/App-Sao-Nicolau</b></a><br><sub>Primeira aplicacao criada em android studio, numa disciplina. Com aprendizado simples.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/kaffonso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaffonso/Orrie"><b>kaffonso/Orrie</b></a><br><sub>Restaurant Online Review</sub></td>
+<td><img src="https://github.com/JoelsonSpinola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelsonSpinola/Orden-o-de-duas-array"><b>JoelsonSpinola/Orden-o-de-duas-array</b></a><br><sub>Ordenando duas arrays de forma crescente usando ciclos, e suas posições na celula da array</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/kaffonso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaffonso/OrrieHeroku"><b>kaffonso/OrrieHeroku</b></a></td>
+<td><img src="https://github.com/JoelsonSpinola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelsonSpinola/organizar-vetor-em-C"><b>JoelsonSpinola/organizar-vetor-em-C</b></a><br><sub>este programa organiza um vetor em c por ordem crescente</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/kaffonso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaffonso/P1_ai_pacman_searchagents"><b>kaffonso/P1&#95;ai&#95;pacman&#95;searchagents</b></a></td>
+<td><img src="https://github.com/JoelsonSpinola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelsonSpinola/TP-1"><b>JoelsonSpinola/TP-1</b></a><br><sub>entrega correta do trabalho pratico1 da disciplina de POO</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -734,25 +734,25 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 21 | ████████ | 1.8k | #4 <a href="https://github.com/amazingandyyy/mern">amazingandyyy/mern</a> |
 | Python | 15 | █████▊ | 2.7k | #1 <a href="https://github.com/blockcypher/explorer">blockcypher/explorer</a> |
-| TypeScript | 12 | ████▋ | 534 | #6 <a href="https://github.com/tinabyte/birthday-cake-from-crush">tinabyte/birthday-cake-from-crush</a> |
-| No language detected | 9 | ███▍ | 101 | #37 <a href="https://github.com/gplasky/gemini-cli-blueprint-extension">gplasky/gemini-cli-blueprint-extension</a> |
-| HTML | 9 | ███▍ | 39 | #62 <a href="https://github.com/Brocy/sgit">Brocy/sgit</a> |
+| TypeScript | 14 | █████▍ | 541 | #6 <a href="https://github.com/tinabyte/birthday-cake-from-crush">tinabyte/birthday-cake-from-crush</a> |
+| No language detected | 8 | ███ | 98 | #37 <a href="https://github.com/gplasky/gemini-cli-blueprint-extension">gplasky/gemini-cli-blueprint-extension</a> |
 | Go | 6 | ██▎ | 513 | #10 <a href="https://github.com/sclasen/event-shuttle">sclasen/event-shuttle</a> |
-| Rust | 3 | █▏ | 235 | #22 <a href="https://github.com/Gonzih/crabler">Gonzih/crabler</a> |
-| CSS | 3 | █▏ | 196 | #12 <a href="https://github.com/Shipow/searchbox">Shipow/searchbox</a> |
+| Java | 5 | █▉ | 15 | #91 <a href="https://github.com/kaffonso/MindelPharma">kaffonso/MindelPharma</a> |
+| Rust | 4 | █▌ | 239 | #22 <a href="https://github.com/Gonzih/crabler">Gonzih/crabler</a> |
+| HTML | 4 | █▌ | 24 | #62 <a href="https://github.com/Brocy/sgit">Brocy/sgit</a> |
 | Clojure | 2 | ▊ | 783 | #3 <a href="https://github.com/Gonzih/cljs-electron">Gonzih/cljs-electron</a> |
 | Scala | 2 | ▊ | 304 | #11 <a href="https://github.com/sclasen/akka-kafka">sclasen/akka-kafka</a> |
 | OpenSCAD | 2 | ▊ | 209 | #17 <a href="https://github.com/oskitone/scout">oskitone/scout</a> |
 | Elixir | 2 | ▊ | 208 | #18 <a href="https://github.com/folz/math">folz/math</a> |
+| CSS | 2 | ▊ | 193 | #12 <a href="https://github.com/Shipow/searchbox">Shipow/searchbox</a> |
 | Objective-C | 2 | ▊ | 155 | #21 <a href="https://github.com/bdbergeron/BDBOAuth1Manager">bdbergeron/BDBOAuth1Manager</a> |
 | Ruby | 2 | ▊ | 108 | #45 <a href="https://github.com/bmarini/knife-inspect">bmarini/knife-inspect</a> |
 | PHP | 2 | ▊ | 62 | #50 <a href="https://github.com/blockcypher/php-client">blockcypher/php-client</a> |
-| Java | 2 | ▊ | 6 | #88 <a href="https://github.com/kaffonso/MindelPharma">kaffonso/MindelPharma</a> |
+| C | 2 | ▊ | 11 | #65 <a href="https://github.com/thisisleobro/markview">thisisleobro/markview</a> |
 | Haskell | 1 | ▍ | 136 | #13 <a href="https://github.com/freizl/hoauth2">freizl/hoauth2</a> |
 | Dockerfile | 1 | ▍ | 135 | #14 <a href="https://github.com/Gonzih/docker-cs2-server">Gonzih/docker-cs2-server</a> |
 | Vue | 1 | ▍ | 56 | #44 <a href="https://github.com/Shipow/SearchOfTheWild">Shipow/SearchOfTheWild</a> |
 | C++ | 1 | ▍ | 12 | #56 <a href="https://github.com/kriol-lang/kriol">kriol-lang/kriol</a> |
-| C | 1 | ▍ | 8 | #65 <a href="https://github.com/thisisleobro/markview">thisisleobro/markview</a> |
 | Lua | 1 | ▍ | 8 | #61 <a href="https://github.com/NunoLima10/MiniWorld-Scripts">NunoLima10/MiniWorld-Scripts</a> |
 
 </details>
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 131 multi-repository owners are queued for expansion.
+- 116 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

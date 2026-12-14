@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/kyrolabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyrolabs/awesome-langchain"><b>kyrolabs/awesome-langchain</b></a><br><sub>😎 Awesome list of tools and projects with the awesome LangChain framework</sub></td>
-<td align="right"><b>9,614</b></td>
-<td align="right">1,022</td>
+<td align="right"><b>9,613</b></td>
+<td align="right">1,025</td>
 <td>—</td>
 </tr>
 <tr>
@@ -88,56 +88,56 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Mooophy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mooophy/Cpp-Primer"><b>Mooophy/Cpp-Primer</b></a><br><sub>C++ Primer 5 answers</sub></td>
-<td align="right"><b>8,288</b></td>
-<td align="right">2,941</td>
+<td align="right"><b>8,287</b></td>
+<td align="right">2,940</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/CYLTabBarController"><b>ChenYilong/CYLTabBarController</b></a><br><sub>&#91;EN&#93;It is an iOS UI module library for adding animation to iOS tabbar items and icons with Lottie, Liquid Glass and add…</sub></td>
-<td align="right"><b>7,082</b></td>
+<td align="right"><b>7,083</b></td>
 <td align="right">1,456</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/WhatWeb"><b>urbanadventurer/WhatWeb</b></a><br><sub>Next generation web scanner</sub></td>
-<td align="right"><b>7,074</b></td>
-<td align="right">1,028</td>
+<td align="right"><b>7,078</b></td>
+<td align="right">1,027</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/VeNoMouS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VeNoMouS/cloudscraper"><b>VeNoMouS/cloudscraper</b></a><br><sub>A Python module to bypass Cloudflare&#39;s anti-bot page.</sub></td>
-<td align="right"><b>6,843</b></td>
-<td align="right">635</td>
+<td align="right"><b>6,841</b></td>
+<td align="right">634</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/RichardLitt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RichardLitt/standard-readme"><b>RichardLitt/standard-readme</b></a><br><sub>A standard style for README files</sub></td>
-<td align="right"><b>6,409</b></td>
+<td align="right"><b>6,410</b></td>
 <td align="right">2,493</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/executeautomation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/executeautomation/mcp-playwright"><b>executeautomation/mcp-playwright</b></a><br><sub>Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and…</sub></td>
-<td align="right"><b>5,687</b></td>
-<td align="right">543</td>
+<td align="right"><b>5,685</b></td>
+<td align="right">544</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/brentvollebregt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brentvollebregt/auto-py-to-exe"><b>brentvollebregt/auto-py-to-exe</b></a><br><sub>Converts .py to .exe using a simple graphical interface</sub></td>
-<td align="right"><b>5,011</b></td>
+<td align="right"><b>5,009</b></td>
 <td align="right">819</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/Android-PIN-Bruteforce"><b>urbanadventurer/Android-PIN-Bruteforce</b></a><br><sub>Unlock an Android phone (or device) by bruteforcing the lockscreen PIN. Turn your Kali Nethunter phone into a bruteforc…</sub></td>
-<td align="right"><b>4,926</b></td>
+<td align="right"><b>4,930</b></td>
 <td align="right">859</td>
 <td>Shell</td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/nrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nrc/r4cppp"><b>nrc/r4cppp</b></a><br><sub>Rust for C++ programmers</sub></td>
-<td align="right"><b>3,899</b></td>
+<td align="right"><b>3,900</b></td>
 <td align="right">301</td>
 <td>Rust</td>
 </tr>

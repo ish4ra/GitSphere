@@ -38,9 +38,9 @@
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>118,710</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
-| 🥈 | <img src="https://avatars.githubusercontent.com/u/54322854?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/rafaballerini"><b>Rafaella Ballerini</b></a> <sub>&#64;rafaballerini</sub> | <b>60,159</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
-| 🥉 | <img src="https://avatars.githubusercontent.com/u/4248081?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/filipedeschamps"><b>Filipe Deschamps</b></a> <sub>&#64;filipedeschamps</sub> | <b>40,776</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>118,711</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
+| 🥈 | <img src="https://avatars.githubusercontent.com/u/54322854?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/rafaballerini"><b>Rafaella Ballerini</b></a> <sub>&#64;rafaballerini</sub> | <b>60,157</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
+| 🥉 | <img src="https://avatars.githubusercontent.com/u/4248081?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/filipedeschamps"><b>Filipe Deschamps</b></a> <sub>&#64;filipedeschamps</sub> | <b>40,779</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/2254731?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/diego3g"><b>Diego Fernandes</b></a> <sub>&#64;diego3g</sub> | <b>32,775</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/151476172?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/elyxdev"><b>Elyx</b></a> <sub>&#64;elyxdev</sub> | <b>27,651</b> | 🇨🇴 <a href="../developers/colombia.md">Colombia</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/2840?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a> <sub>&#64;akitaonrails</sub> | <b>23,625</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |

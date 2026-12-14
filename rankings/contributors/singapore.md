@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/calvinchengx"><img src="https://avatars.githubusercontent.com/u/95563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/calvinchengx"><b>Calvin Cheng</b></a><br><sub>&#64;calvinchengx · 158 followers</sub></td>
-<td align="right"><b>9,354</b></td>
-<td align="right">7,243</td>
-<td align="right">2,012</td>
+<td align="right"><b>9,425</b></td>
+<td align="right">7,277</td>
+<td align="right">2,049</td>
 <td align="right">6</td>
 <td align="right">47</td>
 </tr>
@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/bullno1"><img src="https://avatars.githubusercontent.com/u/335142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bullno1"><b>Bach Le</b></a><br><sub>&#64;bullno1 · 139 followers</sub></td>
+<td><a href="https://github.com/bullno1"><img src="https://avatars.githubusercontent.com/u/335142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bullno1"><b>Bach Le</b></a><br><sub>&#64;bullno1 · 138 followers</sub></td>
 <td align="right"><b>1,344</b></td>
 <td align="right">1,200</td>
 <td align="right">117</td>
@@ -539,21 +539,21 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/klren0312"><img src="https://avatars.githubusercontent.com/u/10903843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klren0312"><b>ZCDC&#95;Ren</b></a><br><sub>&#64;klren0312 · 182 followers</sub></td>
+<td align="right"><b>716</b></td>
+<td align="right">643</td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">22</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/lindsey98"><img src="https://avatars.githubusercontent.com/u/51521323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lindsey98"><b>lindsey98</b></a><br><sub>&#64;lindsey98 · 69 followers</sub></td>
 <td align="right"><b>709</b></td>
 <td align="right">579</td>
 <td align="right">106</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/klren0312"><img src="https://avatars.githubusercontent.com/u/10903843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klren0312"><b>ZCDC&#95;Ren</b></a><br><sub>&#64;klren0312 · 183 followers</sub></td>
-<td align="right"><b>706</b></td>
-<td align="right">633</td>
-<td align="right">13</td>
-<td align="right">0</td>
-<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -603,10 +603,10 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/jsstrn"><img src="https://avatars.githubusercontent.com/u/1199611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsstrn"><b>Jesstern Rays</b></a><br><sub>&#64;jsstrn · 104 followers</sub></td>
-<td align="right"><b>552</b></td>
-<td align="right">496</td>
-<td align="right">28</td>
-<td align="right">2</td>
+<td align="right"><b>535</b></td>
+<td align="right">471</td>
+<td align="right">38</td>
+<td align="right">1</td>
 <td align="right">4</td>
 </tr>
 <tr>
@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/l2dy"><img src="https://avatars.githubusercontent.com/u/14329097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l2dy"><b>Zero King</b></a><br><sub>&#64;l2dy · 133 followers</sub></td>
+<td><a href="https://github.com/l2dy"><img src="https://avatars.githubusercontent.com/u/14329097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l2dy"><b>Zero King</b></a><br><sub>&#64;l2dy · 132 followers</sub></td>
 <td align="right"><b>332</b></td>
 <td align="right">175</td>
 <td align="right">41</td>
@@ -995,7 +995,7 @@
 | 🥇 | [MK (fengmk2)](https://github.com/fengmk2) <sub>&#64;fengmk2</sub> | **4,052** | #5 |
 | 🥈 | [Rach](https://github.com/justrach) <sub>&#64;justrach</sub> | **2,889** | #1 |
 | 🥉 | [Hauser Zhi](https://github.com/houseme) <sub>&#64;houseme</sub> | **2,280** | #2 |
-| 4 | [Calvin Cheng](https://github.com/calvinchengx) <sub>&#64;calvinchengx</sub> | **2,012** | #3 |
+| 4 | [Calvin Cheng](https://github.com/calvinchengx) <sub>&#64;calvinchengx</sub> | **2,049** | #3 |
 | 5 | [Xinwei Xiong](https://github.com/cubxxw) <sub>&#64;cubxxw</sub> | **1,971** | #9 |
 | 6 | [LongYinan](https://github.com/Brooooooklyn) <sub>&#64;Brooooooklyn</sub> | **1,856** | #11 |
 | 7 | [Karl Seguin](https://github.com/karlseguin) <sub>&#64;karlseguin</sub> | **1,610** | #6 |

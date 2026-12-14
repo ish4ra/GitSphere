@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;779 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;790 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BZ.json">JSON</a>
 
 </div>
 
@@ -262,465 +262,465 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/Hiddence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hiddence/Hiddence-Shield-Extension"><b>Hiddence/Hiddence-Shield-Extension</b></a><br><sub>Hiddence Shield: Open-source VPN Chrome/Firefox Extension</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/PLGuerraDesigns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PLGuerraDesigns/isa681_blokus"><b>PLGuerraDesigns/isa681&#95;blokus</b></a><br><sub>A real-time Blokus game built with Flutter, Flame and Supabase for the GMU SWE 681 course.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/AlexDev404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexDev404/Free95"><b>AlexDev404/Free95</b></a><br><sub>Free95 is an open-source windows-compatible operating system.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">41</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/nova-network-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nova-network-inc/go-nebula"><b>nova-network-inc/go-nebula</b></a><br><sub>Nebula Testnet is the testnet environment of Nova Network, which is an EVM compatible DAG chain. Consistent, and reliab…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/collation-fixer"><b>Privex/collation-fixer</b></a><br><sub>MariaDB/MySQL Charset/Collation Fixer - A Python tool to painlessly convert MariaDB/MySQL databases, tables, and/or col…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/nova-network-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nova-network-inc/go-nova"><b>nova-network-inc/go-nova</b></a><br><sub>Nova Network is an EVM compatible DAG chain. Consistent, and reliable, it can be used both for private and public appli…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/wagerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wagerr/WagerrWalletIOS"><b>wagerr/WagerrWalletIOS</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/AlexDev404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexDev404/Aurora-backend"><b>AlexDev404/Aurora-backend</b></a><br><sub>A Reupload of the Recently Deleted Aurora v1 backend</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/adminplus"><b>Privex/adminplus</b></a><br><sub>Similar to django-adminplus - a Django app allowing custom views with a list in the admin panel</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/AlexDev404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexDev404/ASARTools"><b>AlexDev404/ASARTools</b></a><br><sub>Just a small repository that includes tools for unpacking, packing and obfuscating an ASAR/JavaScript file</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
+<td><img src="https://github.com/andreshungbz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreshungbz/cmps4232-project"><b>andreshungbz/cmps4232-project</b></a><br><sub>Automated Ubuntu Infrastructure, Containerization &amp; Operations Management</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/andreshungbz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreshungbz/ub-campus-photography"><b>andreshungbz/ub-campus-photography</b></a><br><sub>Harvard CS50x Final Project. A Next.js web wpplication for showcasing photographs of University of Belize activities an…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/BenjaminBenitez-cmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminBenitez-cmd/deliverypro"><b>BenjaminBenitez-cmd/deliverypro</b></a><br><sub>A dashboard built to track local deliveries. It features planning deliveries, tracking, and much more.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">48</td>
 <td><img src="https://github.com/dsolutiontech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsolutiontech/MD5_Decrypt"><b>dsolutiontech/MD5&#95;Decrypt</b></a><br><sub>This script is designed to crack MD5 hashes using a wordlist of potential passwords. It sends notifications about the c…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">49</td>
 <td><img src="https://github.com/NMS-Belize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NMS-Belize/surface-cdms"><b>NMS-Belize/surface-cdms</b></a><br><sub>System for Unified Real-time monitoring and Forecasting of Atmospheric and Climatic Events</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">50</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/python-loghelper"><b>Privex/python-loghelper</b></a><br><sub>A small class written by Someguy123 &#64; Privex Inc. to simplify the use of the built-in Python Logging Module.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/scandomain"><b>Privex/scandomain</b></a><br><sub>A bash tool to make querying multiple record types / multiple domains from the CLI much easier, with the ability to dis…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/slotmgr"><b>Privex/slotmgr</b></a><br><sub>A bash script to control multiple servers over IPMI with ease</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Prufio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Prufio/PRUF_DOCUMENTS"><b>Prufio/PRUF&#95;DOCUMENTS</b></a><br><sub>Documents, promotional; literature, and ad copy for PRUF</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Prufio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Prufio/PRUF_WEB"><b>Prufio/PRUF&#95;WEB</b></a><br><sub>Public PRUF Repo</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">55</td>
 <td><img src="https://github.com/wagerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wagerr/wagerrd-rpc"><b>wagerr/wagerrd-rpc</b></a><br><sub>A client library to connect to Wagerr Core RPC in JavaScript.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">56</td>
 <td><img src="https://github.com/AlexDev404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexDev404/4.5-MP"><b>AlexDev404/4.5-MP</b></a><br><sub>Fixed Nova V2</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">57</td>
 <td><img src="https://github.com/nova-network-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nova-network-inc/nova-network-inc"><b>nova-network-inc/nova-network-inc</b></a><br><sub>Github setup repository.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">58</td>
 <td><img src="https://github.com/nova-network-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nova-network-inc/nova-token"><b>nova-network-inc/nova-token</b></a><br><sub>Repository for ERC-20 Nova Token (NBK)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">59</td>
 <td><img src="https://github.com/nova-network-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nova-network-inc/supernova-token"><b>nova-network-inc/supernova-token</b></a><br><sub>Repository for ERC-20 Supernova Token (SNT)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">60</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/python-jsonrpc"><b>Privex/python-jsonrpc</b></a><br><sub>A simple Python library for easy querying of JsonRPC services</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">61</td>
 <td><img src="https://github.com/DavidAMcIntosh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidAMcIntosh/winston-app"><b>DavidAMcIntosh/winston-app</b></a><br><sub>This is an lb4 app used to display logging to a file using the Winston library.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Energy-Ledger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Energy-Ledger/Energy-Ledger-User-UI"><b>Energy-Ledger/Energy-Ledger-User-UI</b></a><br><sub>The view panels seen by the supply chain users</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">63</td>
 <td><img src="https://github.com/iamnotamecha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamnotamecha/PIN2DMD-v1.37"><b>iamnotamecha/PIN2DMD-v1.37</b></a><br><sub>The original PIN2DMD V1.37 project as it seems to have disappeared..</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">64</td>
 <td><img src="https://github.com/krispyre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krispyre/fortress"><b>krispyre/fortress</b></a><br><sub>the awesome online multiplayer game based on 天下太平 i love squid gaym</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Maou-Shimazu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maou-Shimazu/HTVODP"><b>Maou-Shimazu/HTVODP</b></a><br><sub>A Hackily Vivid One Dark Pro Theme</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/golos-python"><b>Privex/golos-python</b></a><br><sub>Python3 Library for GOLOS / GOLOS Classic</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/neighgen"><b>Privex/neighgen</b></a><br><sub>BGP Neighbour Config Generator + PeeringDB Query Tool</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/osticket-dark"><b>Privex/osticket-dark</b></a><br><sub>A dark CSS theme for OSTicket</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">69</td>
 <td><img src="https://github.com/wagerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wagerr/Wagerr-Blockchain-Snapshots-OLD"><b>wagerr/Wagerr-Blockchain-Snapshots-OLD</b></a><br><sub>Snapshots are a quick and dirty way for wallets to catch up with the blockchain</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">70</td>
 <td><img src="https://github.com/AlexDev404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexDev404/cloudflared-magisk"><b>AlexDev404/cloudflared-magisk</b></a><br><sub>Cloudflared for Android - installable as a Magisk module</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">71</td>
 <td><img src="https://github.com/AlexDev404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexDev404/pyrite"><b>AlexDev404/pyrite</b></a><br><sub>Allows Fortnite to communicate with a UDP game server over plaintext</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">72</td>
 <td><img src="https://github.com/AlexDev404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexDev404/Sapphire"><b>AlexDev404/Sapphire</b></a><br><sub>An x86 Operating System in (Formerly: Rust) C/C++ and Assembly</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">73</td>
 <td><img src="https://github.com/AlexDev404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexDev404/Voltaic-Sources"><b>AlexDev404/Voltaic-Sources</b></a><br><sub>a bunch of Skidded shit</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">74</td>
 <td><img src="https://github.com/AlexDev404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexDev404/Xeno"><b>AlexDev404/Xeno</b></a> <sub>archived</sub><br><sub>An X86-64 Operating System built from scratch in C</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">75</td>
+<td><img src="https://github.com/andreshungbz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreshungbz/cmps4191-lab-01-synchronous-api"><b>andreshungbz/cmps4191-lab-01-synchronous-api</b></a><br><sub>Advanced Web Technologies Laboratory 1 - Measuring a Synchronous API Contract</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/andreshungbz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreshungbz/imagelab"><b>andreshungbz/imagelab</b></a><br><sub>An easy and simple to use online image processing application</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/andreshungbz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreshungbz/ub-formflow-hifi"><b>andreshungbz/ub-formflow-hifi</b></a><br><sub>Hi-Fi Prototype for SPP7 as part of the &#91;CMPS3141&#93; Human Computer Interface course at the University of Belize</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/BitcoinCopy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitcoinCopy/ICO-Sells-over-Telegram-added-Website-updates-done"><b>BitcoinCopy/ICO-Sells-over-Telegram-added-Website-updates-done</b></a><br><sub>We added sells over Telegram and setted down the amount to participate in our ICO. It was a wish by our Community.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Deaf-Web-Admin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Deaf-Web-Admin/Evaluacion1_CSS"><b>Deaf-Web-Admin/Evaluacion1&#95;CSS</b></a><br><sub>WepPage de Banda (Beethoven&#39;s Nightmare)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">80</td>
 <td><img src="https://github.com/DuckRun2FGCOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DuckRun2FGCOG/website"><b>DuckRun2FGCOG/website</b></a><br><sub>The website of the Full Gospel Church of God in Duck Run 2</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">81</td>
 <td><img src="https://github.com/ezlosswm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ezlosswm/bayside-buzz"><b>ezlosswm/bayside-buzz</b></a><br><sub>Bayside Buzz - Events buletin board made with Go, Templ, HTMX &amp; PostgreSQL.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>templ</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">82</td>
 <td><img src="https://github.com/franckporcher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franckporcher/perl5-Franckys-Error"><b>franckporcher/perl5-Franckys-Error</b></a><br><sub>Franckys::Error - Developed for the &quot;MUTINY Tahiti&quot; Project</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Perl</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">83</td>
 <td><img src="https://github.com/GirlWhoCodes14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GirlWhoCodes14/Report-Card-Generator"><b>GirlWhoCodes14/Report-Card-Generator</b></a><br><sub>Report Card Generator by Alexis Ayuso.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">84</td>
 <td><img src="https://github.com/GuilioM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuilioM/GuilioM.github.io"><b>GuilioM/GuilioM.github.io</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">85</td>
 <td><img src="https://github.com/happyherp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/happyherp/self-dev"><b>happyherp/self-dev</b></a><br><sub>A self improving program</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">86</td>
 <td><img src="https://github.com/hellcat443.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellcat443/Hellcat-XUI-Sentinel"><b>hellcat443/Hellcat-XUI-Sentinel</b></a><br><sub>Hellcat XUI Sentinel is a traffic enforcement daemon for 3X-UI, built by hellcat443.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">87</td>
 <td><img src="https://github.com/hellcat443.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellcat443/hellsub-decoder"><b>hellcat443/hellsub-decoder</b></a><br><sub>A lightweight Go tool for fetching and decoding subscription links from Remnawave and similar panels. Automatically han…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">88</td>
 <td><img src="https://github.com/jennxsierra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jennxsierra/ub-formflow"><b>jennxsierra/ub-formflow</b></a><br><sub>Portfolio Website for SPP3 as part of the &#91;CMPS3141&#93; Human Computer Interface course at the University of Belize</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">89</td>
 <td><img src="https://github.com/jimidle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jimidle/tsqlparser"><b>jimidle/tsqlparser</b></a><br><sub>An implementation of an ANTLR4 TSQL grammar at the 2008R2 spec</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TSQL</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Maou-Shimazu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maou-Shimazu/awesome-preconfigured-neovim"><b>Maou-Shimazu/awesome-preconfigured-neovim</b></a><br><sub>Curated list of preconfigured neovim instances.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">91</td>
+<td><img src="https://github.com/PLGuerraDesigns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PLGuerraDesigns/portfolio"><b>PLGuerraDesigns/portfolio</b></a><br><sub>Portfolio website powered by Flutter</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/PolyBTC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PolyBTC/Going-Away-from-MintMe-Exchange"><b>PolyBTC/Going-Away-from-MintMe-Exchange</b></a><br><sub>We are not the red cross or something, Mintmes ground setup is that the Owners pay a fee called DONATION at every trade…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/mastodon-backup-rclone"><b>Privex/mastodon-backup-rclone</b></a><br><sub>Automated Mastodon backup scripts - both DB and site - with remote backup via rclone</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/python-coinhandlers"><b>Privex/python-coinhandlers</b></a><br><sub>Various classes for handling sending/receiving cryptocurrencies</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/python-exchange"><b>Privex/python-exchange</b></a><br><sub>Python All-in-one Exchange Library - A small library for querying Cryptocurrency exchanges and other price sources</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/rpcemulator"><b>Privex/rpcemulator</b></a><br><sub>A collection of JsonRPC API emulators, designed for unit testing in Python</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Prufio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Prufio/prufio"><b>Prufio/prufio</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Prufio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Prufio/WEB_APP_PROD"><b>Prufio/WEB&#95;APP&#95;PROD</b></a><br><sub>production Webapp Repo for app platforms</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">99</td>
 <td><img src="https://github.com/wagerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wagerr/Wagerr-Crosschain-BSC-Contract"><b>wagerr/Wagerr-Crosschain-BSC-Contract</b></a><br><sub>Smartcontract for wagerr cross chain betting.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">100</td>
 <td><img src="https://github.com/nova-network-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nova-network-inc/fusion-boilerplate"><b>nova-network-inc/fusion-boilerplate</b></a><br><sub>A boilerplate for developers to build their very own AMM based on Fusion. It&#39;s free to use and modify, and natively com…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/nova-network-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nova-network-inc/smui"><b>nova-network-inc/smui</b></a><br><sub>Smart Contract UI for developers. Forked from https://github.com/MartinPham/smartcontract-ui and adapted to work with b…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/nova-network-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nova-network-inc/common-assets"><b>nova-network-inc/common-assets</b></a><br><sub>Common assets shared and used across multiple Nova Network platforms and dApps. Open to community collaboration and pul…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/nova-network-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nova-network-inc/nova-dex-sdk"><b>nova-network-inc/nova-dex-sdk</b></a><br><sub>Nova DEX is a decentralised exchange, automated market maker (AMM), compatible with Nova Network, Fantom Opera, Ethereu…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/wagerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wagerr/wagerr-explorer"><b>wagerr/wagerr-explorer</b></a><br><sub>Wagerr Blockchain Explorer</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/extjsdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/extjsdev/rails_admin_add_new_action"><b>extjsdev/rails&#95;admin&#95;add&#95;new&#95;action</b></a><br><sub>Example to add new action for rails&#95;admin</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Maou-Shimazu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maou-Shimazu/Maou-Shimazu"><b>Maou-Shimazu/Maou-Shimazu</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/nova-network-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nova-network-inc/faucet"><b>nova-network-inc/faucet</b></a><br><sub>A simple faucet for Nova Network and Nebula Testnet, forked from the MetaMask Faucet open-source repository.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,27 +733,27 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 20 | ████████ | 185 | #3 <a href="https://github.com/Privex/postfix-parser">Privex/postfix-parser</a> |
-| No language detected | 13 | █████▎ | 161 | #1 <a href="https://github.com/astros3x/Astri">astros3x/Astri</a> |
-| JavaScript | 11 | ████▍ | 38 | #13 <a href="https://github.com/nova-network-inc/nova-swap">nova-network-inc/nova-swap</a> |
-| Go | 7 | ██▊ | 25 | #20 <a href="https://github.com/hellcat443/hellcat">hellcat443/hellcat</a> |
-| TypeScript | 7 | ██▊ | 15 | #26 <a href="https://github.com/nova-network-inc/nova-explorer">nova-network-inc/nova-explorer</a> |
+| JavaScript | 11 | ████▍ | 43 | #13 <a href="https://github.com/nova-network-inc/nova-swap">nova-network-inc/nova-swap</a> |
+| No language detected | 10 | ████ | 158 | #1 <a href="https://github.com/astros3x/Astri">astros3x/Astri</a> |
+| Go | 9 | ███▋ | 29 | #20 <a href="https://github.com/hellcat443/hellcat">hellcat443/hellcat</a> |
+| Shell | 7 | ██▊ | 61 | #5 <a href="https://github.com/Privex/shell-core">Privex/shell-core</a> |
 | C++ | 6 | ██▍ | 79 | #2 <a href="https://github.com/wagerr/wagerr">wagerr/wagerr</a> |
-| Shell | 6 | ██▍ | 58 | #5 <a href="https://github.com/Privex/shell-core">Privex/shell-core</a> |
+| TypeScript | 6 | ██▍ | 15 | #26 <a href="https://github.com/nova-network-inc/nova-explorer">nova-network-inc/nova-explorer</a> |
 | HTML | 5 | ██ | 26 | #16 <a href="https://github.com/Prufio/PRUF">Prufio/PRUF</a> |
 | C | 4 | █▋ | 17 | #14 <a href="https://github.com/AlexDev404/SquirrelOS">AlexDev404/SquirrelOS</a> |
-| CSS | 4 | █▋ | 9 | #44 <a href="https://github.com/BenjaminBenitez-cmd/deliverypro">BenjaminBenitez-cmd/deliverypro</a> |
-| Solidity | 3 | █▎ | 6 | #55 <a href="https://github.com/nova-network-inc/nova-token">nova-network-inc/nova-token</a> |
+| CSS | 4 | █▋ | 9 | #47 <a href="https://github.com/BenjaminBenitez-cmd/deliverypro">BenjaminBenitez-cmd/deliverypro</a> |
+| Dart | 3 | █▎ | 11 | #24 <a href="https://github.com/roock3r/eshop-mobile">roock3r/eshop-mobile</a> |
+| Solidity | 3 | █▎ | 6 | #58 <a href="https://github.com/nova-network-inc/nova-token">nova-network-inc/nova-token</a> |
 | Rust | 2 | ▊ | 57 | #4 <a href="https://github.com/DrianeDiojanPerez/lazyssh">DrianeDiojanPerez/lazyssh</a> |
 | PHP | 2 | ▊ | 39 | #6 <a href="https://github.com/AlexDev404/4chan-main">AlexDev404/4chan-main</a> |
-| Dart | 2 | ▊ | 9 | #24 <a href="https://github.com/roock3r/eshop-mobile">roock3r/eshop-mobile</a> |
 | R | 1 | ▍ | 21 | #9 <a href="https://github.com/donaldtmcknight/microDecon">donaldtmcknight/microDecon</a> |
 | Vue | 1 | ▍ | 17 | #10 <a href="https://github.com/wagerr/wagerr-electron-app">wagerr/wagerr-electron-app</a> |
 | C# | 1 | ▍ | 4 | #28 <a href="https://github.com/AlexDev404/Aurora-v2">AlexDev404/Aurora-v2</a> |
 | Nix | 1 | ▍ | 4 | #34 <a href="https://github.com/andreshungbz/nixconfig">andreshungbz/nixconfig</a> |
-| Swift | 1 | ▍ | 3 | #40 <a href="https://github.com/wagerr/WagerrWalletIOS">wagerr/WagerrWalletIOS</a> |
-| Perl | 1 | ▍ | 2 | #76 <a href="https://github.com/franckporcher/perl5-Franckys-Error">franckporcher/perl5-Franckys-Error</a> |
-| templ | 1 | ▍ | 2 | #75 <a href="https://github.com/ezlosswm/bayside-buzz">ezlosswm/bayside-buzz</a> |
-| TSQL | 1 | ▍ | 2 | #83 <a href="https://github.com/jimidle/tsqlparser">jimidle/tsqlparser</a> |
+| Swift | 1 | ▍ | 3 | #41 <a href="https://github.com/wagerr/WagerrWalletIOS">wagerr/WagerrWalletIOS</a> |
+| Perl | 1 | ▍ | 2 | #82 <a href="https://github.com/franckporcher/perl5-Franckys-Error">franckporcher/perl5-Franckys-Error</a> |
+| templ | 1 | ▍ | 2 | #81 <a href="https://github.com/ezlosswm/bayside-buzz">ezlosswm/bayside-buzz</a> |
+| TSQL | 1 | ▍ | 2 | #89 <a href="https://github.com/jimidle/tsqlparser">jimidle/tsqlparser</a> |
 
 </details>
 
@@ -763,8 +763,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 138 multi-repository owners are queued for expansion.
-- **Location discovery:** term 29 of 48 in round 1.
+- 133 multi-repository owners are queued for expansion.
+- **Location discovery:** term 32 of 48 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

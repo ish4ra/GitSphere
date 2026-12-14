@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/songhee24"><img src="https://avatars.githubusercontent.com/u/44497623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/songhee24"><b>Azamat</b></a><br><sub>&#64;songhee24</sub></td>
-<td align="right"><b>135</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">126</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>

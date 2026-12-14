@@ -25,28 +25,28 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/hpneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hpneo/gmaps"><b>hpneo/gmaps</b></a> <sub>archived</sub><br><sub>the easiest way to use Google Maps</sub></td>
-<td align="right"><b>6,960</b></td>
+<td align="right"><b>6,959</b></td>
 <td align="right">1,232</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/alainm23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alainm23/planify"><b>alainm23/planify</b></a><br><sub>Task manager with Todoist, Nextcloud &amp; CalDAV support designed for GNOME</sub></td>
-<td align="right"><b>5,847</b></td>
+<td align="right"><b>5,854</b></td>
 <td align="right">355</td>
 <td>Vala</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dcajasn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dcajasn/Riskfolio-Lib"><b>dcajasn/Riskfolio-Lib</b></a><br><sub>Portfolio Optimization in Python</sub></td>
-<td align="right"><b>4,662</b></td>
-<td align="right">747</td>
+<td align="right"><b>4,665</b></td>
+<td align="right">749</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/firefox-gnome-theme"><b>rafaelmardojai/firefox-gnome-theme</b></a><br><sub>A GNOME👣 theme for Firefox🔥</sub></td>
-<td align="right"><b>3,928</b></td>
+<td align="right"><b>3,929</b></td>
 <td align="right">179</td>
 <td>CSS</td>
 </tr>
@@ -749,7 +749,7 @@
 | Go | 3 | █▋ | 602 | #58 <a href="https://github.com/bregydoc/gtranslate">bregydoc/gtranslate</a> |
 | Handlebars | 2 | █▏ | 1.3k | #21 <a href="https://github.com/godofredoninja/simply">godofredoninja/simply</a> |
 | C# | 2 | █▏ | 914 | #19 <a href="https://github.com/PieroCastillo/Aura.UI">PieroCastillo/Aura.UI</a> |
-| Vala | 1 | ▌ | 5.8k | #2 <a href="https://github.com/alainm23/planify">alainm23/planify</a> |
+| Vala | 1 | ▌ | 5.9k | #2 <a href="https://github.com/alainm23/planify">alainm23/planify</a> |
 | Blade | 1 | ▌ | 377 | #41 <a href="https://github.com/aleckrh/laravel-sb-admin-2">aleckrh/laravel-sb-admin-2</a> |
 | Lua | 1 | ▌ | 364 | #42 <a href="https://github.com/CoreyKaylor/diffbandit.nvim">CoreyKaylor/diffbandit.nvim</a> |
 | Emacs Lisp | 1 | ▌ | 356 | #43 <a href="https://github.com/emacs-pe/docker-tramp.el">emacs-pe/docker-tramp.el</a> |

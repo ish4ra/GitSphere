@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Uldy-USDBOT"><img src="https://avatars.githubusercontent.com/u/273348295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uldy-USDBOT"><b>ULDY</b></a><br><sub>&#64;Uldy-USDBOT · 2 followers</sub></td>
-<td align="right"><b>1,186</b></td>
-<td align="right">1,134</td>
+<td align="right"><b>1,256</b></td>
+<td align="right">1,195</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -485,6 +485,15 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/DeveloperLaravel"><img src="https://avatars.githubusercontent.com/u/98466348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeveloperLaravel"><b>CodeBarq Academy</b></a><br><sub>&#64;DeveloperLaravel · 1 followers</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">60</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/CollCaz"><img src="https://avatars.githubusercontent.com/u/62307305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CollCaz"><b>Yassen Tombokti</b></a><br><sub>&#64;CollCaz · 25 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">81</td>
@@ -493,7 +502,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/alhraryahmed"><img src="https://avatars.githubusercontent.com/u/225028687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alhraryahmed"><b>ahmed alhrary</b></a><br><sub>&#64;alhraryahmed · 2 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">70</td>
@@ -502,7 +511,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/isitmaede"><img src="https://avatars.githubusercontent.com/u/202567745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isitmaede"><b>Maede</b></a><br><sub>&#64;isitmaede · 4 followers</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">72</td>
@@ -511,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/abdulqdos"><img src="https://avatars.githubusercontent.com/u/144905848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulqdos"><b>Abdulqdos</b></a><br><sub>&#64;abdulqdos · 9 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">74</td>
@@ -520,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/mohamedelsharif369369"><img src="https://avatars.githubusercontent.com/u/192997777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedelsharif369369"><b>OBERA</b></a><br><sub>&#64;mohamedelsharif369369 · 7 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">47</td>
@@ -529,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/WissamAlmsalati"><img src="https://avatars.githubusercontent.com/u/94019804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WissamAlmsalati"><b>Wissamaldeen Almsillati</b></a><br><sub>&#64;WissamAlmsalati · 26 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">66</td>
@@ -538,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Flat-Duck"><img src="https://avatars.githubusercontent.com/u/7350041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Flat-Duck"><b>A.Mahidwei</b></a><br><sub>&#64;Flat-Duck · 12 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">64</td>
@@ -547,22 +556,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/erabti"><img src="https://avatars.githubusercontent.com/u/18039922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erabti"><b>Ahmed Erabti</b></a><br><sub>&#64;erabti · 22 followers</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">48</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/DeveloperLaravel"><img src="https://avatars.githubusercontent.com/u/98466348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeveloperLaravel"><b>CodeBarq Academy</b></a><br><sub>&#64;DeveloperLaravel · 1 followers</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">39</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">61</td>

@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/whiz25"><img src="https://avatars.githubusercontent.com/u/19773024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whiz25"><b>Afani Martin</b></a><br><sub>&#64;whiz25</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">30</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>

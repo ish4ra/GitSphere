@@ -206,6 +206,15 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/JoshKarta"><img src="https://avatars.githubusercontent.com/u/100480986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshKarta"><b>Josh K</b></a><br><sub>&#64;JoshKarta · 10 followers</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">65</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/DeviousSiddy"><img src="https://avatars.githubusercontent.com/u/7382854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeviousSiddy"><b>DeviousSiddy</b></a><br><sub>&#64;DeviousSiddy · 2 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">53</td>
@@ -214,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/FrostiSR"><img src="https://avatars.githubusercontent.com/u/130609716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrostiSR"><b>Daniel dos Ramos</b></a><br><sub>&#64;FrostiSR · 1 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">65</td>
@@ -223,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/gsidoel"><img src="https://avatars.githubusercontent.com/u/1707622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsidoel"><b>Giovanni Sidoel</b></a><br><sub>&#64;gsidoel · 0 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">45</td>
@@ -232,20 +241,11 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/muskaanm4"><img src="https://avatars.githubusercontent.com/u/152725917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muskaanm4"><b>Muskaan Mahabier</b></a><br><sub>&#64;muskaanm4 · 2 followers</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">59</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/JoshKarta"><img src="https://avatars.githubusercontent.com/u/100480986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshKarta"><b>Josh K</b></a><br><sub>&#64;JoshKarta · 10 followers</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">54</td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -539,15 +539,6 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/Zakkur17"><img src="https://avatars.githubusercontent.com/u/74941919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zakkur17"><b>Zakkur Lie-A-Ling</b></a><br><sub>&#64;Zakkur17 · 0 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/JhonatanJavierDev"><img src="https://avatars.githubusercontent.com/u/74806674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JhonatanJavierDev"><b>Jhonatan Javier Corella Pérez</b></a><br><sub>&#64;JhonatanJavierDev · 26 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
@@ -556,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/iqre8"><img src="https://avatars.githubusercontent.com/u/57012516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iqre8"><b>iqre8</b></a><br><sub>&#64;iqre8 · 5 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -565,7 +556,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/stefblokdijk"><img src="https://avatars.githubusercontent.com/u/15145744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefblokdijk"><b>Stef Blokdijk</b></a><br><sub>&#64;stefblokdijk · 11 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -574,7 +565,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/twilightlink64"><img src="https://avatars.githubusercontent.com/u/65262098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twilightlink64"><b>Twilightlink64</b></a><br><sub>&#64;twilightlink64 · 3 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -583,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/broly1987"><img src="https://avatars.githubusercontent.com/u/76792188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/broly1987"><b>Ariel C Tavarez</b></a><br><sub>&#64;broly1987 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -592,8 +583,17 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/plauto-rafael"><img src="https://avatars.githubusercontent.com/u/15787835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plauto-rafael"><b>Plauto Rafael De Moura Da Silva</b></a><br><sub>&#64;plauto-rafael · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/Zakkur17"><img src="https://avatars.githubusercontent.com/u/74941919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zakkur17"><b>Zakkur Lie-A-Ling</b></a><br><sub>&#64;Zakkur17 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -689,7 +689,7 @@
 | 5 | [Gianni Sanrochman](https://github.com/giannisanni) <sub>&#64;giannisanni</sub> | **21** | #4 |
 | 6 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **20** | #7 |
 | 7 | [Nikhcodes](https://github.com/Nikhcodes) <sub>&#64;Nikhcodes</sub> | **11** | #10 |
-| 8 | [Giovanni Sidoel](https://github.com/gsidoel) <sub>&#64;gsidoel</sub> | **11** | #23 |
+| 8 | [Giovanni Sidoel](https://github.com/gsidoel) <sub>&#64;gsidoel</sub> | **11** | #24 |
 | 9 | [papaya](https://github.com/shenayasitaldien-creator) <sub>&#64;shenayasitaldien-creator</sub> | **9** | #19 |
 | 10 | [Shawn](https://github.com/ShawnMeo) <sub>&#64;ShawnMeo</sub> | **8** | #11 |
 
@@ -704,7 +704,7 @@
 | 🥈 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **2** | #2 |
 | 🥉 | [Mitchel](https://github.com/pawiromitchel) <sub>&#64;pawiromitchel</sub> | **2** | #8 |
 | 4 | [Kenny Hoft](https://github.com/Beefy-py) <sub>&#64;Beefy-py</sub> | **1** | #18 |
-| 5 | [DeviousSiddy](https://github.com/DeviousSiddy) <sub>&#64;DeviousSiddy</sub> | **1** | #21 |
+| 5 | [DeviousSiddy](https://github.com/DeviousSiddy) <sub>&#64;DeviousSiddy</sub> | **1** | #22 |
 | 6 | [Nathanielx3rd](https://github.com/nathaniel123x3rd) <sub>&#64;nathaniel123x3rd</sub> | **1** | #27 |
 | 7 | [Travis Betterson](https://github.com/Travis-9) <sub>&#64;Travis-9</sub> | **1** | #57 |
 
@@ -721,7 +721,7 @@
 | 4 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **33** | #7 |
 | 5 | [Rahammetoela Toekiman](https://github.com/Fuseteam) <sub>&#64;Fuseteam</sub> | **10** | #20 |
 | 6 | [Gianni Sanrochman](https://github.com/giannisanni) <sub>&#64;giannisanni</sub> | **8** | #4 |
-| 7 | [Giovanni Sidoel](https://github.com/gsidoel) <sub>&#64;gsidoel</sub> | **8** | #23 |
+| 7 | [Giovanni Sidoel](https://github.com/gsidoel) <sub>&#64;gsidoel</sub> | **8** | #24 |
 | 8 | [Karel Donk](https://github.com/kareldonk) <sub>&#64;kareldonk</sub> | **5** | #53 |
 | 9 | [Justin Douglas](https://github.com/JustinDouglas16) <sub>&#64;JustinDouglas16</sub> | **3** | #5 |
 | 10 | [Jarome Eyken](https://github.com/JarEXE) <sub>&#64;JarEXE</sub> | **3** | #45 |

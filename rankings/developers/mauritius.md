@@ -367,24 +367,24 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/rrikesh"><img src="https://avatars.githubusercontent.com/u/3250906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rrikesh"><b>Rikesh Ramlochund</b></a><br><sub>&#64;rrikesh</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">56</td>
-<td><sub>Mauritius</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/HoneyHauwa"><img src="https://avatars.githubusercontent.com/u/153628929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HoneyHauwa"><b>Hauwa Abubakar</b></a><br><sub>&#64;HoneyHauwa</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">29</td>
 <td><sub>mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/Virgo-Alpha"><img src="https://avatars.githubusercontent.com/u/79147634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Virgo-Alpha"><b>Benson King&#39;ori</b></a><br><sub>&#64;Virgo-Alpha</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">90</td>
 <td><sub>Vacoas, Mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/rrikesh"><img src="https://avatars.githubusercontent.com/u/3250906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rrikesh"><b>Rikesh Ramlochund</b></a><br><sub>&#64;rrikesh</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">56</td>
+<td><sub>Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -1523,7 +1523,7 @@
 | Grand Baie | 7 | ████ | #4 <a href="https://github.com/alcaeus">&#64;alcaeus</a> |
 | Flic en Flac | 5 | ██▉ | #64 <a href="https://github.com/Dilane-Kamga">&#64;Dilane-Kamga</a> |
 | Curepipe | 5 | ██▉ | #285 <a href="https://github.com/Mobee33">&#64;Mobee33</a> |
-| Vacoas | 4 | ██▎ | #52 <a href="https://github.com/Virgo-Alpha">&#64;Virgo-Alpha</a> |
+| Vacoas | 4 | ██▎ | #51 <a href="https://github.com/Virgo-Alpha">&#64;Virgo-Alpha</a> |
 | Pamplemousses | 4 | ██▎ | #117 <a href="https://github.com/Franc15">&#64;Franc15</a> |
 | Moka | 4 | ██▎ | #215 <a href="https://github.com/DONALDBZR">&#64;DONALDBZR</a> |
 | Port Louis Mauritius | 3 | █▊ | #26 <a href="https://github.com/percymamedy">&#64;percymamedy</a> |

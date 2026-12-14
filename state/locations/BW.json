@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:53:16.279Z",
 "terms": {"count":118,"fingerprint":"118:ea80250f"},
-"termIndex": 0,
+"termIndex": 1,
 "specIndex": 0,
-"active": {"term":"Botswana","kind":"users","queue":[{"metric":[0,5],"created":null,"cursor":"Y3Vyc29yOjg1MA==","page":18,"retrieved":850,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:53:16.279Z","stats":{"splits":24,"leaves":24,"pages":42}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":66,"pages":42,"accounts":987},
-"updatedAt": "2026-11-22T10:53:16.279Z"
+"stats": {"requests":72,"pages":48,"accounts":1263},
+"updatedAt": "2026-12-14T15:46:17.416Z"
 }

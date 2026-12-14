@@ -598,52 +598,52 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/Vohidbek88"><img src="https://avatars.githubusercontent.com/u/114256466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vohidbek88"><b>Vohidbek</b></a><br><sub>&#64;Vohidbek88</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">26</td>
-<td><sub>Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/Rashidov21"><img src="https://avatars.githubusercontent.com/u/60424017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rashidov21"><b>Abdurakhmon Rashidov</b></a><br><sub>&#64;Rashidov21</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">91</td>
 <td><sub>Andijan</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/mirjr"><img src="https://avatars.githubusercontent.com/u/89385660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirjr"><b>Mirsoli Mirsultonov</b></a><br><sub>&#64;mirjr</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">19</td>
 <td><sub>Fergana, Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Nasibali144"><img src="https://avatars.githubusercontent.com/u/72644180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nasibali144"><b>Nasibali</b></a><br><sub>&#64;Nasibali144</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">115</td>
 <td><sub>Uzbekistan Tashkent</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/uzbekdev1"><img src="https://avatars.githubusercontent.com/u/4530991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uzbekdev1"><b>Elyor Latipov</b></a><br><sub>&#64;uzbekdev1</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">2,811</td>
 <td><sub>Uzbekistan,Tashkent</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/asliddinovbehzodjon"><img src="https://avatars.githubusercontent.com/u/83352374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asliddinovbehzodjon"><b>Behzod Asliddinov</b></a><br><sub>&#64;asliddinovbehzodjon</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">50</td>
 <td><sub>Tashkent,Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/nafderlin"><img src="https://avatars.githubusercontent.com/u/216635476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nafderlin"><b>Abubakr</b></a><br><sub>&#64;nafderlin</sub></td>
 <td align="right"><b>130</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/Vohidbek88"><img src="https://avatars.githubusercontent.com/u/114256466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vohidbek88"><b>Vohidbek</b></a><br><sub>&#64;Vohidbek88</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">26</td>
+<td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -1667,13 +1667,13 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Tashkent | 323 | ████████ | #1 <a href="https://github.com/anvarnarz">&#64;anvarnarz</a> |
-| Uzbekistan Tashkent | 29 | ▊ | #86 <a href="https://github.com/Nasibali144">&#64;Nasibali144</a> |
-| Fergana | 16 | ▍ | #85 <a href="https://github.com/mirjr">&#64;mirjr</a> |
+| Uzbekistan Tashkent | 29 | ▊ | #85 <a href="https://github.com/Nasibali144">&#64;Nasibali144</a> |
+| Fergana | 16 | ▍ | #84 <a href="https://github.com/mirjr">&#64;mirjr</a> |
 | Tashkent Uzbekistan | 13 | ▍ | #210 <a href="https://github.com/xam1dullo">&#64;xam1dullo</a> |
 | Samarkand | 8 | ▎ | #10 <a href="https://github.com/KhasanMeliev">&#64;KhasanMeliev</a> |
 | Karshi | 6 | ▏ | #53 <a href="https://github.com/aslbekDev07">&#64;aslbekDev07</a> |
 | Bukhara | 6 | ▏ | #72 <a href="https://github.com/azykdeveloper">&#64;azykdeveloper</a> |
-| Andijan | 6 | ▏ | #84 <a href="https://github.com/Rashidov21">&#64;Rashidov21</a> |
+| Andijan | 6 | ▏ | #83 <a href="https://github.com/Rashidov21">&#64;Rashidov21</a> |
 | Navoi | 5 | ▏ | #23 <a href="https://github.com/shahnozahaydarova">&#64;shahnozahaydarova</a> |
 | Namangan | 5 | ▏ | #103 <a href="https://github.com/Jumabek">&#64;Jumabek</a> |
 | Uzbekistan Namangan | 5 | ▏ | #190 <a href="https://github.com/Kasimov-Muhammad7">&#64;Kasimov-Muhammad7</a> |

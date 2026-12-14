@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/Simek"><img src="https://avatars.githubusercontent.com/u/719641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simek"><b>Bartosz Kaszubowski</b></a><br><sub>&#64;Simek · 478 followers</sub></td>
+<td align="right"><b>4,311</b></td>
+<td align="right">2,095</td>
+<td align="right">1,210</td>
+<td align="right">943</td>
+<td align="right">20</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/dex4er"><img src="https://avatars.githubusercontent.com/u/174367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dex4er"><b>Piotr Roszatycki</b></a><br><sub>&#64;dex4er · 119 followers</sub></td>
 <td align="right"><b>4,239</b></td>
 <td align="right">2,323</td>
 <td align="right">1,212</td>
 <td align="right">30</td>
 <td align="right">629</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/Simek"><img src="https://avatars.githubusercontent.com/u/719641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simek"><b>Bartosz Kaszubowski</b></a><br><sub>&#64;Simek · 476 followers</sub></td>
-<td align="right"><b>4,187</b></td>
-<td align="right">2,033</td>
-<td align="right">1,201</td>
-<td align="right">891</td>
-<td align="right">21</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/adampielak"><img src="https://avatars.githubusercontent.com/u/12827483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adampielak"><b>Adam Pielak</b></a><br><sub>&#64;adampielak · 132 followers</sub></td>
+<td><a href="https://github.com/adampielak"><img src="https://avatars.githubusercontent.com/u/12827483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adampielak"><b>Adam Pielak</b></a><br><sub>&#64;adampielak · 131 followers</sub></td>
 <td align="right"><b>824</b></td>
 <td align="right">714</td>
 <td align="right">10</td>
@@ -881,15 +881,6 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/nabijaczleweli"><img src="https://avatars.githubusercontent.com/u/6709544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nabijaczleweli"><b>наб</b></a><br><sub>&#64;nabijaczleweli · 233 followers</sub></td>
-<td align="right"><b>301</b></td>
-<td align="right">186</td>
-<td align="right">67</td>
-<td align="right">1</td>
-<td align="right">34</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/divadsn"><img src="https://avatars.githubusercontent.com/u/28547847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divadsn"><b>David Sn</b></a><br><sub>&#64;divadsn · 235 followers</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">281</td>
@@ -898,7 +889,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Xanewok"><img src="https://avatars.githubusercontent.com/u/3093213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xanewok"><b>Igor Matuszewski</b></a><br><sub>&#64;Xanewok · 138 followers</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">162</td>
@@ -907,13 +898,22 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/jaceklaskowski"><img src="https://avatars.githubusercontent.com/u/62313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaceklaskowski"><b>Jacek Laskowski</b></a><br><sub>&#64;jaceklaskowski · 2,228 followers</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">226</td>
 <td align="right">25</td>
 <td align="right">12</td>
 <td align="right">16</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/nabijaczleweli"><img src="https://avatars.githubusercontent.com/u/6709544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nabijaczleweli"><b>наб</b></a><br><sub>&#64;nabijaczleweli · 232 followers</sub></td>
+<td align="right"><b>274</b></td>
+<td align="right">187</td>
+<td align="right">50</td>
+<td align="right">1</td>
+<td align="right">27</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -953,7 +953,7 @@
 | 117 | [Maciek Palmowski](https://github.com/palmiak) <sub>&#64;palmiak</sub> | **122** | 96 | 13 | 0 | 2 |
 | 118 | [Daniel Lewan](https://github.com/TeddyDD) <sub>&#64;TeddyDD</sub> | **122** | 56 | 55 | 0 | 10 |
 | 119 | [Jakub Wąsik](https://github.com/Eghizio) <sub>&#64;Eghizio</sub> | **119** | 32 | 12 | 54 | 2 |
-| 120 | [Oleg Kovalov](https://github.com/cristaloleg) <sub>&#64;cristaloleg</sub> | **111** | 47 | 27 | 30 | 5 |
+| 120 | [Oleg Kovalov](https://github.com/cristaloleg) <sub>&#64;cristaloleg</sub> | **116** | 48 | 30 | 31 | 5 |
 | 121 | [Michał Burdukiewicz](https://github.com/michbur) <sub>&#64;michbur</sub> | **110** | 104 | 0 | 0 | 0 |
 | 122 | [Michal Papis](https://github.com/mpapis) <sub>&#64;mpapis</sub> | **92** | 72 | 12 | 1 | 2 |
 | 123 | [Dariusz Rybicki](https://github.com/darrarski) <sub>&#64;darrarski</sub> | **91** | 68 | 15 | 0 | 3 |
@@ -999,8 +999,8 @@
 | 4 | [Bartek Iwańczuk](https://github.com/bartlomieju) <sub>&#64;bartlomieju</sub> | **2,201** | #6 |
 | 5 | [Lukasz Gornicki](https://github.com/derberg) <sub>&#64;derberg</sub> | **1,584** | #10 |
 | 6 | [Piotr Monwid-Olechnowicz](https://github.com/hasparus) <sub>&#64;hasparus</sub> | **1,314** | #5 |
-| 7 | [Piotr Roszatycki](https://github.com/dex4er) <sub>&#64;dex4er</sub> | **1,212** | #11 |
-| 8 | [Bartosz Kaszubowski](https://github.com/Simek) <sub>&#64;Simek</sub> | **1,201** | #12 |
+| 7 | [Piotr Roszatycki](https://github.com/dex4er) <sub>&#64;dex4er</sub> | **1,212** | #12 |
+| 8 | [Bartosz Kaszubowski](https://github.com/Simek) <sub>&#64;Simek</sub> | **1,210** | #11 |
 | 9 | [Mateusz Burzyński](https://github.com/Andarist) <sub>&#64;Andarist</sub> | **1,112** | #28 |
 | 10 | [Piotr Kowalski](https://github.com/piecioshka) <sub>&#64;piecioshka</sub> | **1,001** | #9 |
 
@@ -1015,7 +1015,7 @@
 | 🥈 | [Robert Pająk](https://github.com/pellared) <sub>&#64;pellared</sub> | **1,798** | #16 |
 | 🥉 | [Bartek Iwańczuk](https://github.com/bartlomieju) <sub>&#64;bartlomieju</sub> | **1,767** | #6 |
 | 4 | [Slawomir Jaranowski](https://github.com/slawekjaranowski) <sub>&#64;slawekjaranowski</sub> | **1,068** | #18 |
-| 5 | [Bartosz Kaszubowski](https://github.com/Simek) <sub>&#64;Simek</sub> | **891** | #12 |
+| 5 | [Bartosz Kaszubowski](https://github.com/Simek) <sub>&#64;Simek</sub> | **943** | #11 |
 | 6 | [Maciej Szulik](https://github.com/soltysh) <sub>&#64;soltysh</sub> | **757** | #46 |
 | 7 | [Mateusz Konieczny](https://github.com/matkoniecz) <sub>&#64;matkoniecz</sub> | **756** | #15 |
 | 8 | [Piotr Findeisen](https://github.com/findepi) <sub>&#64;findepi</sub> | **711** | #29 |
@@ -1030,7 +1030,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Marcin Nowicki](https://github.com/pr0d1r2) <sub>&#64;pr0d1r2</sub> | **1,137** | #3 |
-| 🥈 | [Piotr Roszatycki](https://github.com/dex4er) <sub>&#64;dex4er</sub> | **629** | #11 |
+| 🥈 | [Piotr Roszatycki](https://github.com/dex4er) <sub>&#64;dex4er</sub> | **629** | #12 |
 | 🥉 | [Mateusz Konieczny](https://github.com/matkoniecz) <sub>&#64;matkoniecz</sub> | **623** | #15 |
 | 4 | [Mateusz Nowak](https://github.com/MateuszNaKodach) <sub>&#64;MateuszNaKodach</sub> | **409** | #23 |
 | 5 | [Jarek Potiuk](https://github.com/potiuk) <sub>&#64;potiuk</sub> | **377** | #4 |

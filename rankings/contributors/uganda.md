@@ -98,15 +98,6 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/judeotine"><img src="https://avatars.githubusercontent.com/u/75664161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judeotine"><b>Judeotine</b></a><br><sub>&#64;judeotine · 922 followers</sub></td>
-<td align="right"><b>1,241</b></td>
-<td align="right">1,225</td>
-<td align="right">2</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/Ronlin1"><img src="https://avatars.githubusercontent.com/u/66623378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ronlin1"><b>Ronnie Atuhaire</b></a><br><sub>&#64;Ronlin1 · 134 followers</sub></td>
 <td align="right"><b>1,205</b></td>
 <td align="right">1,157</td>
@@ -115,7 +106,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><a href="https://github.com/Kaweesi-Matia"><img src="https://avatars.githubusercontent.com/u/71219070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaweesi-Matia"><b>Kaweesi Matia</b></a><br><sub>&#64;Kaweesi-Matia · 102 followers</sub></td>
 <td align="right"><b>1,142</b></td>
 <td align="right">1,098</td>
@@ -124,13 +115,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><a href="https://github.com/Hussseinkizz"><img src="https://avatars.githubusercontent.com/u/59565430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hussseinkizz"><b>Hussein Kizz ★</b></a><br><sub>&#64;Hussseinkizz · 128 followers</sub></td>
 <td align="right"><b>1,063</b></td>
 <td align="right">1,022</td>
 <td align="right">8</td>
 <td align="right">1</td>
 <td align="right">20</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><a href="https://github.com/judeotine"><img src="https://avatars.githubusercontent.com/u/75664161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judeotine"><b>Judeotine</b></a><br><sub>&#64;judeotine · 922 followers</sub></td>
+<td align="right"><b>965</b></td>
+<td align="right">951</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -888,7 +888,7 @@
 | 6 | [Hassan Bahati](https://github.com/HassanBahati) <sub>&#64;HassanBahati</sub> | **32** | #16 |
 | 7 | [Perez Chris](https://github.com/PerezChris99) <sub>&#64;PerezChris99</sub> | **24** | #2 |
 | 8 | [Hassan Kibirige](https://github.com/has2k1) <sub>&#64;has2k1</sub> | **24** | #4 |
-| 9 | [Hussein Kizz ★](https://github.com/Hussseinkizz) <sub>&#64;Hussseinkizz</sub> | **20** | #12 |
+| 9 | [Hussein Kizz ★](https://github.com/Hussseinkizz) <sub>&#64;Hussseinkizz</sub> | **20** | #11 |
 | 10 | [KUBANJA ELIJAH ELDRED](https://github.com/KubanjaElijahEldred) <sub>&#64;KubanjaElijahEldred</sub> | **12** | #13 |
 
 </details>

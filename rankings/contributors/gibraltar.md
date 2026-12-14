@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/jcaruana09"><img src="https://avatars.githubusercontent.com/u/36450287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcaruana09"><b>James Caruana</b></a><br><sub>&#64;jcaruana09 · 2 followers</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">31</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">11</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/jonathanpennell"><img src="https://avatars.githubusercontent.com/u/110996916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanpennell"><b>Jonathan Pennell</b></a><br><sub>&#64;jonathanpennell · 2 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">37</td>
@@ -232,22 +241,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/thebaubau"><img src="https://avatars.githubusercontent.com/u/18289629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thebaubau"><b>Daniel Fintinariu</b></a><br><sub>&#64;thebaubau · 2 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">38</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/jcaruana09"><img src="https://avatars.githubusercontent.com/u/36450287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcaruana09"><b>James Caruana</b></a><br><sub>&#64;jcaruana09 · 2 followers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">25</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -645,7 +645,7 @@
 | 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **126** | #3 |
 | 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **33** | #1 |
 | 4 | [Kieren](https://github.com/kierennicolas) <sub>&#64;kierennicolas</sub> | **13** | #20 |
-| 5 | [James Caruana](https://github.com/jcaruana09) <sub>&#64;jcaruana09</sub> | **11** | #25 |
+| 5 | [James Caruana](https://github.com/jcaruana09) <sub>&#64;jcaruana09</sub> | **11** | #23 |
 | 6 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **8** | #8 |
 | 7 | [Aaron Baw](https://github.com/vizcosity) <sub>&#64;vizcosity</sub> | **8** | #17 |
 | 8 | [Cesar Rosa Polanco](https://github.com/crpol) <sub>&#64;crpol</sub> | **5** | #9 |

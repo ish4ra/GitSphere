@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/simplewall"><b>henrypp/simplewall</b></a><br><sub>Simple tool to configure Windows Filtering Platform (WFP) which can configure network activity on your computer.</sub></td>
-<td align="right"><b>9,472</b></td>
-<td align="right">682</td>
+<td align="right"><b>9,485</b></td>
+<td align="right">683</td>
 <td>C</td>
 </tr>
 <tr>
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/adilkhash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adilkhash/Data-Engineering-HowTo"><b>adilkhash/Data-Engineering-HowTo</b></a><br><sub>A list of useful resources to learn Data Engineering from scratch</sub></td>
-<td align="right"><b>4,054</b></td>
-<td align="right">575</td>
+<td align="right"><b>4,055</b></td>
+<td align="right">574</td>
 <td>—</td>
 </tr>
 <tr>

@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/game-ale"><img src="https://avatars.githubusercontent.com/u/186712687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/game-ale"><b>Gemechu Alemu Bedasa</b></a><br><sub>&#64;game-ale</sub></td>
-<td align="right"><b>1,630</b></td>
+<td align="right"><b>1,633</b></td>
 <td align="right">54</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
@@ -682,43 +682,43 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/abuti"><img src="https://avatars.githubusercontent.com/u/10364012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abuti"><b>Besufekad Negussie Gebregziabher</b></a><br><sub>&#64;abuti</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">23</td>
-<td><sub>Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/baydisng13"><img src="https://avatars.githubusercontent.com/u/44190023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baydisng13"><b>Theodore Negusu</b></a><br><sub>&#64;baydisng13</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">62</td>
 <td><sub>Ethiopia, A.A</sub></td>
 </tr>
 <tr>
+<td align="right">96</td>
+<td><a href="https://github.com/abuti"><img src="https://avatars.githubusercontent.com/u/10364012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abuti"><b>Besufekad Negussie Gebregziabher</b></a><br><sub>&#64;abuti</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">23</td>
+<td><sub>Ethiopia</sub></td>
+</tr>
+<tr>
 <td align="right">97</td>
-<td><a href="https://github.com/Abel5173"><img src="https://avatars.githubusercontent.com/u/86670708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abel5173"><b>Abel</b></a><br><sub>&#64;Abel5173</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">91</td>
-<td><sub>Addis Ababa</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/kumsa-Mergia"><img src="https://avatars.githubusercontent.com/u/65948114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kumsa-Mergia"><b>Kumsa Mergia</b></a><br><sub>&#64;kumsa-Mergia</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">41</td>
-<td><sub>Addis Ababa, Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><a href="https://github.com/Besufikad17"><img src="https://avatars.githubusercontent.com/u/64811433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Besufikad17"><b>Besufikad Micheal</b></a><br><sub>&#64;Besufikad17</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">98</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
+<td align="right">98</td>
+<td><a href="https://github.com/Abel5173"><img src="https://avatars.githubusercontent.com/u/86670708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abel5173"><b>Abel</b></a><br><sub>&#64;Abel5173</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">91</td>
+<td><sub>Addis Ababa</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/kumsa-Mergia"><img src="https://avatars.githubusercontent.com/u/65948114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kumsa-Mergia"><b>Kumsa Mergia</b></a><br><sub>&#64;kumsa-Mergia</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">41</td>
+<td><sub>Addis Ababa, Ethiopia</sub></td>
+</tr>
+<tr>
 <td align="right">100</td>
 <td><a href="https://github.com/iamTadaeltadi"><img src="https://avatars.githubusercontent.com/u/109872251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamTadaeltadi"><b>Tadaeel Shewarega</b></a><br><sub>&#64;iamTadaeltadi</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">47</td>
 <td><sub>Ethiopia</sub></td>
 </tr>

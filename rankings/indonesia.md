@@ -60,50 +60,50 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/faisalman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faisalman/ua-parser-js"><b>faisalman/ua-parser-js</b></a><br><sub>UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI…</sub></td>
-<td align="right"><b>10,221</b></td>
+<td align="right"><b>10,220</b></td>
 <td align="right">1,219</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/alsyundawy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS"><b>alsyundawy/Microsoft-Office-For-MacOS</b></a> <sub>archived</sub><br><sub>Installer Microsoft Office For MacOS</sub></td>
-<td align="right"><b>8,594</b></td>
-<td align="right">1,158</td>
+<td align="right"><b>8,597</b></td>
+<td align="right">1,161</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/zetbaitsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zetbaitsu/Compressor"><b>zetbaitsu/Compressor</b></a><br><sub>An android image compression library.</sub></td>
 <td align="right"><b>7,233</b></td>
-<td align="right">961</td>
+<td align="right">962</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/daffainfo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daffainfo/AllAboutBugBounty"><b>daffainfo/AllAboutBugBounty</b></a><br><sub>All about bug bounty (bypasses, payloads, and etc)</sub></td>
-<td align="right"><b>7,118</b></td>
+<td align="right"><b>7,121</b></td>
 <td align="right">1,295</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/apkleaks"><b>dwisiswant0/apkleaks</b></a><br><sub>Scanning APK file for URIs, endpoints &amp; secrets.</sub></td>
-<td align="right"><b>6,416</b></td>
-<td align="right">608</td>
+<td align="right"><b>6,415</b></td>
+<td align="right">609</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/farizdotid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farizdotid/DAFTAR-API-LOKAL-INDONESIA"><b>farizdotid/DAFTAR-API-LOKAL-INDONESIA</b></a><br><sub>Berisi API tentang Data Indonesia ataupun API yang dibuat oleh developer Indonesia &lt;3</sub></td>
-<td align="right"><b>5,414</b></td>
+<td align="right"><b>5,415</b></td>
 <td align="right">1,533</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/aldinokemal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice"><b>aldinokemal/go-whatsapp-web-multidevice</b></a><br><sub>GOWA - WhatsApp REST API with support for UI, Multi Account, Webhooks, and MCP, and Chatwoot. Built with Golang for eff…</sub></td>
-<td align="right"><b>5,189</b></td>
-<td align="right">1,275</td>
+<td><img src="https://github.com/aldinokemal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice"><b>aldinokemal/go-whatsapp-web-multidevice</b></a><br><sub>GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang…</sub></td>
+<td align="right"><b>5,201</b></td>
+<td align="right">1,278</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -116,30 +116,30 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/infosecn1nja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infosecn1nja/AD-Attack-Defense"><b>infosecn1nja/AD-Attack-Defense</b></a><br><sub>Attack and defend active directory using modern post exploitation adversary tradecraft activity</sub></td>
-<td align="right"><b>4,892</b></td>
+<td align="right"><b>4,894</b></td>
 <td align="right">1,082</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ericc-ch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericc-ch/copilot-api"><b>ericc-ch/copilot-api</b></a><br><sub>Turn GitHub Copilot into OpenAI/Anthropic API compatible server. Usable with Claude Code!</sub></td>
-<td align="right"><b>4,166</b></td>
+<td align="right"><b>4,165</b></td>
 <td align="right">671</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/bangtutorial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bangtutorial/bang-motion"><b>bangtutorial/bang-motion</b></a><br><sub>Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that…</sub></td>
+<td align="right"><b>3,766</b></td>
+<td align="right">453</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/stisla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stisla/stisla"><b>stisla/stisla</b></a><br><sub>Component library built on constraint.</sub></td>
 <td align="right"><b>3,762</b></td>
 <td align="right">888</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/bangtutorial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bangtutorial/bang-motion"><b>bangtutorial/bang-motion</b></a><br><sub>Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that…</sub></td>
-<td align="right"><b>3,745</b></td>
-<td align="right">449</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/raexera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raexera/yoru"><b>raexera/yoru</b></a> <sub>archived</sub><br><sub>A custom Linux environment built on AwesomeWM</sub></td>
-<td align="right"><b>3,566</b></td>
+<td align="right"><b>3,565</b></td>
 <td align="right">200</td>
 <td>Lua</td>
 </tr>
@@ -739,9 +739,9 @@
 | PHP | 9 | ████ | 12k | #35 <a href="https://github.com/laravolt/avatar">laravolt/avatar</a> |
 | Go | 8 | ███▌ | 19k | #12 <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice">aldinokemal/go-whatsapp-web-multidevice</a> |
 | Shell | 6 | ██▋ | 17k | #7 <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS">alsyundawy/Microsoft-Office-For-MacOS</a> |
-| HTML | 3 | █▍ | 10k | #17 <a href="https://github.com/bangtutorial/bang-motion">bangtutorial/bang-motion</a> |
+| HTML | 3 | █▍ | 10k | #16 <a href="https://github.com/bangtutorial/bang-motion">bangtutorial/bang-motion</a> |
 | Kotlin | 3 | █▍ | 10k | #8 <a href="https://github.com/zetbaitsu/Compressor">zetbaitsu/Compressor</a> |
-| CSS | 3 | █▍ | 7.3k | #16 <a href="https://github.com/stisla/stisla">stisla/stisla</a> |
+| CSS | 3 | █▍ | 7.3k | #17 <a href="https://github.com/stisla/stisla">stisla/stisla</a> |
 | Java | 2 | ▉ | 5.0k | #18 <a href="https://github.com/anggrayudi/android-hidden-api">anggrayudi/android-hidden-api</a> |
 | Jupyter Notebook | 2 | ▉ | 2.2k | #75 <a href="https://github.com/ardha27/AI-Song-Cover-RVC">ardha27/AI-Song-Cover-RVC</a> |
 | Lua | 1 | ▌ | 3.6k | #19 <a href="https://github.com/raexera/yoru">raexera/yoru</a> |

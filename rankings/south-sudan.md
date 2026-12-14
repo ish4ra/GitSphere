@@ -269,455 +269,455 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/myFirstCapstoneProject"><b>AlierPM/myFirstCapstoneProject</b></a><br><sub>This is my first capstone project during my Microverse full software Development Course for Model One</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/Portfolio"><b>AlierPM/Portfolio</b></a><br><sub>This is my portfolio website with a number of projects showcased!</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/alx-higher_level_programming"><b>josephakaro/alx-higher&#95;level&#95;programming</b></a><br><sub>This is my ALX Sprint 2, Higher Level Programming repo</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">39</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/alx-low_level_programming"><b>josephakaro/alx-low&#95;level&#95;programming</b></a><br><sub>ALX C-Programming Repository</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/alx-pre_course"><b>josephakaro/alx-pre&#95;course</b></a><br><sub>I&#39;m now a ALX Student, this is my first repository as a full-stack engineer</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/alx-system_engineering-devops"><b>josephakaro/alx-system&#95;engineering-devops</b></a><br><sub>My ALX System Engineering projects; Shell scripting and C programming basics</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">42</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/alx-zero_day"><b>josephakaro/alx-zero&#95;day</b></a><br><sub>I&#39;m now a ALX Student, this is my first repository as a full-stack engineer</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">43</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/binary_trees"><b>josephakaro/binary&#95;trees</b></a><br><sub>Binary tree algorithm and Data Structure, this is a team project done by: Joseph Akaro and Wamalwa Nelson</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">44</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/josephakaro"><b>josephakaro/josephakaro</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">45</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/printf"><b>josephakaro/printf</b></a><br><sub>ALX First Printf Group Project Cohort 16 Sprint 1</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">46</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/RSA-Factoring-Challenge"><b>josephakaro/RSA-Factoring-Challenge</b></a><br><sub>RSA-Factoring-Challenge</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/simple_shell"><b>josephakaro/simple&#95;shell</b></a><br><sub>The UNIX like simple shell, this simple shell project is based on the content designed, create and publish by ALX and H…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">48</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/skills-communicate-using-markdown"><b>josephakaro/skills-communicate-using-markdown</b></a><br><sub>My Communicating using README repo</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/sorting_algorithms"><b>josephakaro/sorting&#95;algorithms</b></a><br><sub>ALX Holberton School Sorting alogrithm repository By Joseph Akaro</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">50</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/zero_day"><b>josephakaro/zero&#95;day</b></a><br><sub>This is my first repository as a full-stack engineer</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Maiz27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maiz27/follow-sync"><b>Maiz27/follow-sync</b></a><br><sub>Your intelligent GitHub network manager. Gain clear insights into your followers and following, identify non-mutual con…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Maiz27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maiz27/medicine-finder"><b>Maiz27/medicine-finder</b></a> <sub>archived</sub><br><sub>Medicine Finder App</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">53</td>
 <td><img src="https://github.com/riakizo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riakizo/alx-system_engineering-devops"><b>riakizo/alx-system&#95;engineering-devops</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Rockavella99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rockavella99/Hello-I-m-Nobel-I-make-Things-Happen.-"><b>Rockavella99/Hello-I-m-Nobel-I-make-Things-Happen.-</b></a><br><sub>Hello, I&#39;m Nobel I make Things Happen.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">55</td>
 <td><img src="https://github.com/B-yine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B-yine/-ASKriot"><b>B-yine/-ASKriot</b></a><br><sub>Access to Skills Knowledge related to internet of things</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">56</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/space-travelers--hub"><b>AlierPM/space-travelers--hub</b></a><br><sub>This application will allow users to book rockets and join selected space missions. It is a web application for a compa…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/JamesMayen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JamesMayen/amal-online"><b>JamesMayen/amal-online</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">58</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/The-Maze"><b>josephakaro/The-Maze</b></a><br><sub>Welcome✌ to the Maze Game, a thrilling adventure coded in C language using the SDL2 Engine! Navigate through intricate…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">59</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/whatsapp_checker"><b>josephakaro/whatsapp&#95;checker</b></a><br><sub>WhatsApp number Checker</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">60</td>
 <td><img src="https://github.com/Maiz27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maiz27/v1"><b>Maiz27/v1</b></a><br><sub>1st iteration of my portfolio website build with React &amp;firebase</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">61</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/alierpm.github.io"><b>AlierPM/alierpm.github.io</b></a><br><sub>Deployment with GitHub Pages</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/awesome-books-app"><b>AlierPM/awesome-books-app</b></a><br><sub>&quot;Awesome books&quot; is a simple website that displays a list of books and allows you to add and remove books from that list…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/blog"><b>AlierPM/blog</b></a><br><sub>This blog is a functional website that show the list of posts and empower readers to interact with them by: adding comm…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/BlogPress"><b>AlierPM/BlogPress</b></a><br><sub>BlogPress is a robust and user-friendly blogging platform developed with Ruby on Rails. Share your thoughts, stories, a…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/bookstore"><b>AlierPM/bookstore</b></a><br><sub>The Bookstore is a website built with React and Redux to enable users to display a list of books, add a book and Remove…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/cryptohub"><b>AlierPM/cryptohub</b></a><br><sub>This project is based on Coinranking API: The simplest API for Cryptocurrency Prices - Real-Time &amp; Historical - Crypto…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/git-flow"><b>AlierPM/git-flow</b></a><br><sub>A project to understand Git flow</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/Joke-generate"><b>AlierPM/Joke-generate</b></a><br><sub>This is exercise to build a simple yet powerful Webpack boilerplate, which can later be used as a starting point in my…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/Leaderboard"><b>AlierPM/Leaderboard</b></a><br><sub>This is a JavaScript project for the Leaderboard list app, using Webpack and ES6 features, notably modules. Applied is…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/math-magicians-website"><b>AlierPM/math-magicians-website</b></a><br><sub>&quot;Math magicians&quot; is a website for all fans of mathematics. It is a Single Page App (SPA) that allows users to make simp…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/portfolio-built-with-Bootstrap"><b>AlierPM/portfolio-built-with-Bootstrap</b></a><br><sub>My Portfolio built with Bootstrap</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/react-todo-project"><b>AlierPM/react-todo-project</b></a><br><sub>This is a Todo project built with React.js</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/reviewing-skills"><b>AlierPM/reviewing-skills</b></a><br><sub>This project is to implement reviewing skills in my previous project</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/thekingdom.github.io"><b>AlierPM/thekingdom.github.io</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/thekingdomcomes.github.io"><b>AlierPM/thekingdomcomes.github.io</b></a><br><sub>The Kingdom Come Global Worship Conference</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/To-Do-List"><b>AlierPM/To-Do-List</b></a><br><sub>In this project, you will build a simple HTML list of To Do tasks. The list will be styled according to the specificati…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/ToDoList-Review"><b>AlierPM/ToDoList-Review</b></a><br><sub>In the &quot;Better communication in code reviews&quot; lesson, you have read and think a lot about the quality of your code and…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/davelee001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davelee001/city-cleanup-challenge"><b>davelee001/city-cleanup-challenge</b></a><br><sub>A location-based mini-game where players take photos of clean spots, environmental improvements, or community service a…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">79</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/Biometric"><b>josephakaro/Biometric</b></a><br><sub>Church biometric</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">80</td>
 <td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/hello-world"><b>josephakaro/hello-world</b></a><br><sub>Github Developer member repository</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">81</td>
 <td><img src="https://github.com/kuzcokou1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kuzcokou1/OpenIMIS"><b>kuzcokou1/OpenIMIS</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">82</td>
 <td><img src="https://github.com/mathyeoyel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathyeoyel/yelosegraphics.com"><b>mathyeoyel/yelosegraphics.com</b></a><br><sub>my website project</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">83</td>
+<td><img src="https://github.com/stephen-morlex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephen-morlex/Asample"><b>stephen-morlex/Asample</b></a><br><sub>whatever man</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/Bitnumbry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bitnumbry/add-to-cart-"><b>Bitnumbry/add-to-cart-</b></a><br><sub>js add to cart function</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">85</td>
 <td><img src="https://github.com/dutkulang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dutkulang/junubcoders"><b>dutkulang/junubcoders</b></a><br><sub>Let&#39;s show the world that Junubin can also code</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">86</td>
 <td><img src="https://github.com/dutkulang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dutkulang/school_management_system"><b>dutkulang/school&#95;management&#95;system</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Maiz27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maiz27/hareeg-table"><b>Maiz27/hareeg-table</b></a><br><sub>Offline, ad-free Classic Hareeg card game built with Flutter — one human player against three CPUs.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">88</td>
 <td><img src="https://github.com/yyenki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yyenki/IoT-Lighting-for-Events"><b>yyenki/IoT-Lighting-for-Events</b></a><br><sub>Everyone wants a unique and amazing décor for their event. As an IoT mentee, how do you take advantage of such opportun…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
-<td><img src="https://github.com/bearded7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bearded7/Cemetry-Mapping-Information-System"><b>bearded7/Cemetry-Mapping-Information-System</b></a><br><sub>Locate graves of loved ones easily within a cemetery. &#42;Originally done as a final year project for requirement of Diplo…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/cholthi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cholthi/woocommerce-mgurush-payment"><b>cholthi/woocommerce-mgurush-payment</b></a><br><sub>Woocomerce plugin for adding Mgurush payment as a payment method</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/Codetym.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Codetym/church-site"><b>Codetym/church-site</b></a><br><sub>A website for a local church</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/deng-joe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deng-joe/CreatePhoneNumber"><b>deng-joe/CreatePhoneNumber</b></a><br><sub>CodeWars solution to Create a Phone Number challange</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/Drago-cod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Drago-cod/BU-ALU-Portal"><b>Drago-cod/BU-ALU-Portal</b></a><br><sub>This is a plartform for connections</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/dutkulang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dutkulang/alx-backend-python"><b>dutkulang/alx-backend-python</b></a><br><sub>python backend problems at ALX</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/dutkulang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dutkulang/dj-LEAD"><b>dutkulang/dj-LEAD</b></a><br><sub>rewriting LEAD website with Django python web framework</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/dutkulang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dutkulang/dutkulang.github.io"><b>dutkulang/dutkulang.github.io</b></a><br><sub>Personal portfolio blog</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/dutkulang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dutkulang/housing_rentals"><b>dutkulang/housing&#95;rentals</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/dutkulang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dutkulang/Qindit"><b>dutkulang/Qindit</b></a><br><sub>A restaurant food ordering and delivery app. Built together with students of university of Juba, Computer Science</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/dutkulang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dutkulang/ruby-language"><b>dutkulang/ruby-language</b></a><br><sub>The ruby programming language</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Ruby</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/dutkulang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dutkulang/translate.masakhane"><b>dutkulang/translate.masakhane</b></a><br><sub>masakhane translation web page</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/Emmajoe44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Emmajoe44/Ammars-fresh"><b>Emmajoe44/Ammars-fresh</b></a><br><sub>AMMARS FRESH agricultural marketplace platform</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/Ganomanut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ganomanut/Al-Coding"><b>Ganomanut/Al-Coding</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/jameswol-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jameswol-ai/cityscout"><b>jameswol-ai/cityscout</b></a><br><sub>An app used for exploring a city</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/alx-backend"><b>josephakaro/alx-backend</b></a><br><sub>Backend development Repo</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/alx-backend-python"><b>josephakaro/alx-backend-python</b></a><br><sub>ALX Backend with python</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/alx-interview"><b>josephakaro/alx-interview</b></a><br><sub>This repository contents algorithms and tasks and questions.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/CalendIt-API"><b>josephakaro/CalendIt-API</b></a><br><sub>Event Booking System</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/Chatup"><b>josephakaro/Chatup</b></a><br><sub>Description: Chat App is a real-time messaging platform built with Node.js, React, and Socket.io. It enables users to j…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/digitalmorph.net"><b>josephakaro/digitalmorph.net</b></a><br><sub>Digital Morph Website official Landing page</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">89</td>
-<td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/EShop-API"><b>josephakaro/EShop-API</b></a><br><sub>An E-commerce platform</sub></td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/Catalog_of_my_things"><b>AlierPM/Catalog&#95;of&#95;my&#95;things</b></a><br><sub>In this Capstone project, we created a console app that helps in recording different types of things one owns: books, m…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/GooChat-API"><b>josephakaro/GooChat-API</b></a><br><sub>Real-Time Chat Application</sub></td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/hellorails"><b>AlierPM/hellorails</b></a><br><sub>A simple Ruby on Rails &#39;Hellorails!&#39; project to help beginners learn the basics of the framework. Follow the README to…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Ruby</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/HiramConnect-API"><b>josephakaro/HiramConnect-API</b></a><br><sub>Social Media Backend</sub></td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/morse-code"><b>AlierPM/morse-code</b></a><br><sub>Decode a Morse code message</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/promptopia"><b>josephakaro/promptopia</b></a><br><sub>JavaScript Mastery Nextjs Tutorial Projects</sub></td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/OOP-School--Library"><b>AlierPM/OOP-School--Library</b></a><br><sub>This is a school library built with ruby. It allows librarian to add new students or teachers, add new books and also s…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>Ruby</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/TaskIt-API"><b>josephakaro/TaskIt-API</b></a><br><sub>Task Management API</sub></td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/testingPractice"><b>AlierPM/testingPractice</b></a><br><sub>In this exercise, you will write a few practical tests for JavaScript functions using the Jest library. You should make…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/josephakaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024"><b>josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024</b></a><br><sub>Welcome the Ultimate Node.js Tutorial for Beginners 2024 Repository.</sub></td>
+<td><img src="https://github.com/AlierPM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlierPM/Vet-clinic-database"><b>AlierPM/Vet-clinic-database</b></a><br><sub>In this project, I used a relational database to create the initial data structure for a vet clinic. I created a table…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>PLpgSQL</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/kilataban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kilataban/GitHub-DPGCM-Notes"><b>kilataban/GitHub-DPGCM-Notes</b></a><br><sub>This is the repo where all my notes from the GitHub Digital Public Goods Community Manager Programme are for ease of cr…</sub></td>
+<td><img src="https://github.com/bearded7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bearded7/Cemetry-Mapping-Information-System"><b>bearded7/Cemetry-Mapping-Information-System</b></a><br><sub>Locate graves of loved ones easily within a cemetery. &#42;Originally done as a final year project for requirement of Diplo…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/knancy24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knancy24/Taanach.Dev"><b>knancy24/Taanach.Dev</b></a><br><sub>A passionate software developer who loves turning ideas into functional software. i enjoy learning, building projects,…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Konson22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Konson22/asaas-web"><b>Konson22/asaas-web</b></a></td>
+<td><img src="https://github.com/cholkany.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cholkany/supabill"><b>cholkany/supabill</b></a><br><sub>Mikrotik hostpot billing system</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
+<td align="right">97</td>
+<td><img src="https://github.com/cholthi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cholthi/woocommerce-mgurush-payment"><b>cholthi/woocommerce-mgurush-payment</b></a><br><sub>Woocomerce plugin for adding Mgurush payment as a payment method</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
 <td align="right">98</td>
-<td><img src="https://github.com/Kubi-Malual.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kubi-Malual/Firebase-Current-user-"><b>Kubi-Malual/Firebase-Current-user-</b></a><br><sub>a function that returns firebase current user</sub></td>
+<td><img src="https://github.com/Codetym.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Codetym/church-site"><b>Codetym/church-site</b></a><br><sub>A website for a local church</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/kuku-flash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kuku-flash/kingship"><b>kuku-flash/kingship</b></a></td>
+<td><img src="https://github.com/deng-joe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deng-joe/CreatePhoneNumber"><b>deng-joe/CreatePhoneNumber</b></a><br><sub>CodeWars solution to Create a Phone Number challange</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/LAYAGODFREYCLEMENT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LAYAGODFREYCLEMENT/odin-recipes"><b>LAYAGODFREYCLEMENT/odin-recipes</b></a><br><sub>Html Project to consoledate knowledge of html</sub></td>
+<td><img src="https://github.com/Drago-cod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Drago-cod/BU-ALU-Portal"><b>Drago-cod/BU-ALU-Portal</b></a><br><sub>This is a plartform for connections</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -728,26 +728,27 @@
 ## 🧩 By language
 
 <details>
-<summary><b>16 languages</b> — led by No language detected (23 repositories)</summary>
+<summary><b>17 languages</b> — led by JavaScript (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 23 | ████████ | 126 | #16 <a href="https://github.com/samccone/issue-and-pr-templates">samccone/issue-and-pr-templates</a> |
-| JavaScript | 16 | █████▋ | 3.7k | #3 <a href="https://github.com/samccone/drool">samccone/drool</a> |
-| Python | 12 | ████▏ | 297 | #9 <a href="https://github.com/TamilanBotsZ/AwesomeFilterPro">TamilanBotsZ/AwesomeFilterPro</a> |
-| TypeScript | 10 | ███▌ | 3.3k | #1 <a href="https://github.com/samccone/bundle-buddy">samccone/bundle-buddy</a> |
-| C | 9 | ███▏ | 144 | #20 <a href="https://github.com/in0finite/EncryptedDllLoader">in0finite/EncryptedDllLoader</a> |
-| Shell | 6 | ██▏ | 131 | #13 <a href="https://github.com/cmd2001/build-edk2-gvtd">cmd2001/build-edk2-gvtd</a> |
-| HTML | 6 | ██▏ | 9 | #34 <a href="https://github.com/stephen-morlex/HCI-project">stephen-morlex/HCI-project</a> |
-| Zig | 3 | █ | 370 | #6 <a href="https://github.com/RshaCuDeVidro/larperCord">RshaCuDeVidro/larperCord</a> |
-| Dart | 3 | █ | 26 | #25 <a href="https://github.com/Maiz27/zim">Maiz27/zim</a> |
+| JavaScript | 21 | ████████ | 3.7k | #3 <a href="https://github.com/samccone/drool">samccone/drool</a> |
+| No language detected | 20 | ███████▋ | 127 | #16 <a href="https://github.com/samccone/issue-and-pr-templates">samccone/issue-and-pr-templates</a> |
+| TypeScript | 9 | ███▍ | 3.3k | #1 <a href="https://github.com/samccone/bundle-buddy">samccone/bundle-buddy</a> |
+| C | 9 | ███▍ | 144 | #20 <a href="https://github.com/in0finite/EncryptedDllLoader">in0finite/EncryptedDllLoader</a> |
+| Shell | 6 | ██▎ | 131 | #13 <a href="https://github.com/cmd2001/build-edk2-gvtd">cmd2001/build-edk2-gvtd</a> |
+| HTML | 6 | ██▎ | 12 | #34 <a href="https://github.com/stephen-morlex/HCI-project">stephen-morlex/HCI-project</a> |
+| Python | 5 | █▉ | 290 | #9 <a href="https://github.com/TamilanBotsZ/AwesomeFilterPro">TamilanBotsZ/AwesomeFilterPro</a> |
+| CSS | 5 | █▉ | 12 | #36 <a href="https://github.com/AlierPM/myFirstCapstoneProject">AlierPM/myFirstCapstoneProject</a> |
+| Ruby | 5 | █▉ | 7 | #63 <a href="https://github.com/AlierPM/blog">AlierPM/blog</a> |
+| Zig | 3 | █▏ | 370 | #6 <a href="https://github.com/RshaCuDeVidro/larperCord">RshaCuDeVidro/larperCord</a> |
+| Dart | 3 | █▏ | 26 | #25 <a href="https://github.com/Maiz27/zim">Maiz27/zim</a> |
 | C# | 2 | ▊ | 2.8k | #2 <a href="https://github.com/in0finite/SanAndreasUnity">in0finite/SanAndreasUnity</a> |
 | Rust | 2 | ▊ | 226 | #12 <a href="https://github.com/naurissteins/Kwybars">naurissteins/Kwybars</a> |
-| CSS | 2 | ▊ | 4 | #54 <a href="https://github.com/JamesMayen/amal-online">JamesMayen/amal-online</a> |
-| PHP | 2 | ▊ | 2 | #69 <a href="https://github.com/cholthi/woocommerce-mgurush-payment">cholthi/woocommerce-mgurush-payment</a> |
-| Ruby | 2 | ▊ | 2 | #63 <a href="https://github.com/Bitnumbry/add-to-cart-">Bitnumbry/add-to-cart-</a> |
 | CoffeeScript | 1 | ▍ | 63 | #18 <a href="https://github.com/samccone/marionette-behaviors">samccone/marionette-behaviors</a> |
-| Java | 1 | ▍ | 1 | #71 <a href="https://github.com/deng-joe/CreatePhoneNumber">deng-joe/CreatePhoneNumber</a> |
+| Java | 1 | ▍ | 1 | #99 <a href="https://github.com/deng-joe/CreatePhoneNumber">deng-joe/CreatePhoneNumber</a> |
+| PHP | 1 | ▍ | 1 | #97 <a href="https://github.com/cholthi/woocommerce-mgurush-payment">cholthi/woocommerce-mgurush-payment</a> |
+| PLpgSQL | 1 | ▍ | 1 | #94 <a href="https://github.com/AlierPM/Vet-clinic-database">AlierPM/Vet-clinic-database</a> |
 
 </details>
 
@@ -757,7 +758,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- 142 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;320k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;321k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VN.json">JSON</a>
 
 </div>
 
@@ -62,12 +62,12 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/vinhnx"><img src="https://avatars.githubusercontent.com/u/1097578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinhnx"><b>Vinh Nguyen</b></a><br><sub>&#64;vinhnx · 627 followers</sub></td>
-<td align="right"><b>7,764</b></td>
-<td align="right">7,614</td>
-<td align="right">54</td>
+<td><a href="https://github.com/vinhnx"><img src="https://avatars.githubusercontent.com/u/1097578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinhnx"><b>Vinh Nguyen</b></a><br><sub>&#64;vinhnx · 626 followers</sub></td>
+<td align="right"><b>8,066</b></td>
+<td align="right">7,919</td>
+<td align="right">55</td>
 <td align="right">3</td>
-<td align="right">66</td>
+<td align="right">61</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/vietanhdev"><img src="https://avatars.githubusercontent.com/u/18329471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vietanhdev"><b>Viet-Anh NGUYEN</b></a><br><sub>&#64;vietanhdev · 750 followers</sub></td>
+<td><a href="https://github.com/vietanhdev"><img src="https://avatars.githubusercontent.com/u/18329471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vietanhdev"><b>Viet-Anh NGUYEN</b></a><br><sub>&#64;vietanhdev · 751 followers</sub></td>
 <td align="right"><b>1,347</b></td>
 <td align="right">1,163</td>
 <td align="right">165</td>
@@ -522,10 +522,10 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/hvnsweeting"><img src="https://avatars.githubusercontent.com/u/1000665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hvnsweeting"><b>Viet Hung Nguyen</b></a><br><sub>&#64;hvnsweeting · 163 followers</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">306</td>
-<td align="right">6</td>
-<td align="right">2</td>
+<td align="right"><b>319</b></td>
+<td align="right">301</td>
+<td align="right">9</td>
+<td align="right">1</td>
 <td align="right">3</td>
 </tr>
 <tr>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/trungdq88"><img src="https://avatars.githubusercontent.com/u/4214509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trungdq88"><b>Dinh Quang Trung</b></a><br><sub>&#64;trungdq88 · 2,167 followers</sub></td>
+<td><a href="https://github.com/trungdq88"><img src="https://avatars.githubusercontent.com/u/4214509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trungdq88"><b>Dinh Quang Trung</b></a><br><sub>&#64;trungdq88 · 2,168 followers</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">112</td>
 <td align="right">19</td>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/Linh777GKOG"><img src="https://avatars.githubusercontent.com/u/97266612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Linh777GKOG"><b>Linh Vu</b></a><br><sub>&#64;Linh777GKOG · 131 followers</sub></td>
+<td><a href="https://github.com/Linh777GKOG"><img src="https://avatars.githubusercontent.com/u/97266612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Linh777GKOG"><b>Linh Vu</b></a><br><sub>&#64;Linh777GKOG · 130 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">50</td>
 <td align="right">0</td>

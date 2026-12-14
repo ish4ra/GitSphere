@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/aksonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aksonov/react-native-router-flux"><b>aksonov/react-native-router-flux</b></a><br><sub>The first declarative React Native router</sub></td>
-<td align="right"><b>8,905</b></td>
+<td align="right"><b>8,904</b></td>
 <td align="right">2,056</td>
 <td>JavaScript</td>
 </tr>
@@ -54,27 +54,27 @@
 <td align="right">5</td>
 <td><img src="https://github.com/buresdv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buresdv/Cork"><b>buresdv/Cork</b></a><br><sub>Fast GUI for Homebrew written in SwiftUI - NO AI</sub></td>
 <td align="right"><b>4,740</b></td>
-<td align="right">282</td>
+<td align="right">283</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AndrewStetsenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrewStetsenko/tech-jobs-with-relocation"><b>AndrewStetsenko/tech-jobs-with-relocation</b></a><br><sub>All-in-one guide to getting a tech job abroad 🌎</sub></td>
-<td align="right"><b>4,616</b></td>
-<td align="right">479</td>
+<td align="right"><b>4,617</b></td>
+<td align="right">478</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/tomaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomaz/appledoc"><b>tomaz/appledoc</b></a><br><sub>Objective-c code Apple style documentation set generator.</sub></td>
-<td align="right"><b>4,178</b></td>
+<td align="right"><b>4,177</b></td>
 <td align="right">643</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/graphql-shield"><b>maticzav/graphql-shield</b></a><br><sub>🛡 A GraphQL tool to ease the creation of permission layer.</sub></td>
-<td align="right"><b>3,572</b></td>
+<td align="right"><b>3,571</b></td>
 <td align="right">188</td>
 <td>TypeScript</td>
 </tr>

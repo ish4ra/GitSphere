@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin</sub></td>
-<td align="right"><b>37,590</b></td>
+<td align="right"><b>37,591</b></td>
 <td align="right">173</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/stamparm"><img src="https://avatars.githubusercontent.com/u/921555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stamparm"><b>Miroslav Stampar</b></a><br><sub>&#64;stamparm</sub></td>
-<td align="right"><b>2,961</b></td>
+<td align="right"><b>2,960</b></td>
 <td align="right">24</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -480,8 +480,8 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/dottyboy"><img src="https://avatars.githubusercontent.com/u/15633926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dottyboy"><b>Dottyboy</b></a><br><sub>&#64;dottyboy</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">28</td>
+<td align="right"><b>131</b></td>
+<td align="right">30</td>
 <td><sub>Croatia</sub></td>
 </tr>
 <tr>
@@ -549,16 +549,16 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/davorrunje"><img src="https://avatars.githubusercontent.com/u/24715380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davorrunje"><b>Davor Runje</b></a><br><sub>&#64;davorrunje</sub></td>
+<td><a href="https://github.com/andreicek"><img src="https://avatars.githubusercontent.com/u/1520965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreicek"><b>Andrei Zvonimir Crnković</b></a><br><sub>&#64;andreicek</sub></td>
 <td align="right"><b>118</b></td>
-<td align="right">41</td>
+<td align="right">34</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/andreicek"><img src="https://avatars.githubusercontent.com/u/1520965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreicek"><b>Andrei Zvonimir Crnković</b></a><br><sub>&#64;andreicek</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">34</td>
+<td><a href="https://github.com/davorrunje"><img src="https://avatars.githubusercontent.com/u/24715380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davorrunje"><b>Davor Runje</b></a><br><sub>&#64;davorrunje</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">41</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>

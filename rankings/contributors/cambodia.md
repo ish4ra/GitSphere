@@ -180,7 +180,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/viirak"><img src="https://avatars.githubusercontent.com/u/14965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viirak"><b>Virak</b></a><br><sub>&#64;viirak · 53 followers</sub></td>
-<td align="right"><b>624</b></td>
+<td align="right"><b>625</b></td>
 <td align="right">599</td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -801,7 +801,7 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/0x1iii1ii"><img src="https://avatars.githubusercontent.com/u/73976219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x1iii1ii"><b>liiseng</b></a><br><sub>&#64;0x1iii1ii · 129 followers</sub></td>
-<td align="right"><b>59</b></td>
+<td align="right"><b>60</b></td>
 <td align="right">43</td>
 <td align="right">3</td>
 <td align="right">0</td>

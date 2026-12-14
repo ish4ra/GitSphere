@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/open-apps"><b>tortuvshin/open-apps</b></a><br><sub>A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn…</sub></td>
 <td align="right"><b>4,522</b></td>
-<td align="right">884</td>
+<td align="right">883</td>
 <td>Astro</td>
 </tr>
 <tr>

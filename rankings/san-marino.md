@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/PugiXmlTest"><b>gcardi/PugiXmlTest</b></a><br><sub>PugiXml test project</sub></td>
+<td><img src="https://github.com/damiandominella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damiandominella/react-videoask-hook"><b>damiandominella/react-videoask-hook</b></a><br><sub>Easily manage Video Ask with a react hook</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
-<td>Pascal</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/nuland-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuland-project/rnhw"><b>nuland-project/rnhw</b></a><br><sub>hello world react-native app launch able on our computers</sub></td>
+<td><img src="https://github.com/damiandominella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damiandominella/wp-applied-computer-science"><b>damiandominella/wp-applied-computer-science</b></a><br><sub>WP Theme for the university website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
-<td>—</td>
+<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -728,17 +728,17 @@
 ## 🧩 By language
 
 <details>
-<summary><b>26 languages</b> — led by Python (13 repositories)</summary>
+<summary><b>27 languages</b> — led by Python (13 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 13 | ████████ | 271 | #1 <a href="https://github.com/Llandy3d/pytheus">Llandy3d/pytheus</a> |
 | C++ | 12 | ███████▍ | 179 | #3 <a href="https://github.com/agustingianni/retools">agustingianni/retools</a> |
-| No language detected | 11 | ██████▊ | 61 | #15 <a href="https://github.com/Llandy3d/sway-on-ubuntu">Llandy3d/sway-on-ubuntu</a> |
 | C | 10 | ██████▏ | 74 | #6 <a href="https://github.com/mikyll/SDL2-Controller-Tester">mikyll/SDL2-Controller-Tester</a> |
+| No language detected | 10 | ██████▏ | 60 | #15 <a href="https://github.com/Llandy3d/sway-on-ubuntu">Llandy3d/sway-on-ubuntu</a> |
 | JavaScript | 8 | ████▉ | 12 | #51 <a href="https://github.com/dsii-2020-unirsm/archive">dsii-2020-unirsm/archive</a> |
 | C# | 7 | ████▎ | 78 | #7 <a href="https://github.com/mikyll/UnityDOTS-Thesis">mikyll/UnityDOTS-Thesis</a> |
-| TypeScript | 6 | ███▊ | 45 | #13 <a href="https://github.com/solarbeamio/solarbeam-interface">solarbeamio/solarbeam-interface</a> |
+| TypeScript | 7 | ████▎ | 46 | #13 <a href="https://github.com/solarbeamio/solarbeam-interface">solarbeamio/solarbeam-interface</a> |
 | Java | 5 | ███▏ | 31 | #14 <a href="https://github.com/mikyll/JavaFX-MultiplayerLobbySystem">mikyll/JavaFX-MultiplayerLobbySystem</a> |
 | PHP | 4 | ██▌ | 50 | #11 <a href="https://github.com/v1rx/userbar-generator">v1rx/userbar-generator</a> |
 | Go | 3 | █▉ | 42 | #12 <a href="https://github.com/mikyll/Sistemi-Operativi-M">mikyll/Sistemi-Operativi-M</a> |
@@ -746,17 +746,18 @@
 | Solidity | 2 | █▎ | 16 | #16 <a href="https://github.com/solarbeamio/contracts">solarbeamio/contracts</a> |
 | Shell | 2 | █▎ | 5 | #61 <a href="https://github.com/mikyll/apisix-examples">mikyll/apisix-examples</a> |
 | HTML | 2 | █▎ | 4 | #72 <a href="https://github.com/v1rx/custom-scrollbar">v1rx/custom-scrollbar</a> |
-| Pascal | 2 | █▎ | 4 | #57 <a href="https://github.com/gcardi/DelphiSerialPort">gcardi/DelphiSerialPort</a> |
 | Swift | 1 | ▋ | 36 | #8 <a href="https://github.com/nicorsm/Gradiente">nicorsm/Gradiente</a> |
 | Vim Script | 1 | ▋ | 6 | #35 <a href="https://github.com/Llandy3d/dotfiles">Llandy3d/dotfiles</a> |
 | Svelte | 1 | ▋ | 5 | #43 <a href="https://github.com/Llandy3d/kroco6">Llandy3d/kroco6</a> |
 | F# | 1 | ▋ | 4 | #48 <a href="https://github.com/agustingianni/gooselang">agustingianni/gooselang</a> |
 | Jupyter Notebook | 1 | ▋ | 4 | #49 <a href="https://github.com/EE615/MonoSample">EE615/MonoSample</a> |
 | Makefile | 1 | ▋ | 3 | #66 <a href="https://github.com/robertgasperoni/PLC_INOUT">robertgasperoni/PLC&#95;INOUT</a> |
+| Pascal | 1 | ▋ | 3 | #57 <a href="https://github.com/gcardi/DelphiSerialPort">gcardi/DelphiSerialPort</a> |
 | Verilog | 1 | ▋ | 3 | #60 <a href="https://github.com/agustingianni/verilog">agustingianni/verilog</a> |
 | Lua | 1 | ▋ | 2 | #82 <a href="https://github.com/mikyll/apisix-plugin-error-page">mikyll/apisix-plugin-error-page</a> |
 | Objective-C | 1 | ▋ | 2 | #91 <a href="https://github.com/xStaqed/HelloC">xStaqed/HelloC</a> |
 | Rust | 1 | ▋ | 2 | #70 <a href="https://github.com/Llandy3d/pytheus-backend-rs">Llandy3d/pytheus-backend-rs</a> |
+| CSS | 1 | ▋ | 1 | #100 <a href="https://github.com/damiandominella/wp-applied-computer-science">damiandominella/wp-applied-computer-sci…</a> |
 | OCaml | 1 | ▋ | 1 | #97 <a href="https://github.com/agustingianni/ocaml_test">agustingianni/ocaml&#95;test</a> |
 
 </details>
@@ -767,7 +768,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- 86 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

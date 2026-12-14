@@ -791,6 +791,15 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/enoquetembe"><img src="https://avatars.githubusercontent.com/u/98264322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enoquetembe"><b>Enoque Tembe</b></a><br><sub>&#64;enoquetembe · 111 followers</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/fausto-machava"><img src="https://avatars.githubusercontent.com/u/54272000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fausto-machava"><b>Fausto Machava</b></a><br><sub>&#64;fausto-machava · 21 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">13</td>
@@ -799,19 +808,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/claudi-tm"><img src="https://avatars.githubusercontent.com/u/55026292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claudi-tm"><b>Cláudio Tomás</b></a><br><sub>&#64;claudi-tm · 18 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/enoquetembe"><img src="https://avatars.githubusercontent.com/u/98264322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enoquetembe"><b>Enoque Tembe</b></a><br><sub>&#64;enoquetembe · 111 followers</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

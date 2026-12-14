@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/ArnasDon"><img src="https://avatars.githubusercontent.com/u/61235555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnasDon"><b>Arnas Donauskas</b></a><br><sub>&#64;ArnasDon · 240 followers</sub></td>
+<td><a href="https://github.com/ArnasDon"><img src="https://avatars.githubusercontent.com/u/61235555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnasDon"><b>Arnas Donauskas</b></a><br><sub>&#64;ArnasDon · 241 followers</sub></td>
 <td align="right"><b>1,423</b></td>
 <td align="right">951</td>
 <td align="right">396</td>
@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/aras-p"><img src="https://avatars.githubusercontent.com/u/348087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aras-p"><b>Aras Pranckevičius</b></a><br><sub>&#64;aras-p · 2,552 followers</sub></td>
+<td><a href="https://github.com/aras-p"><img src="https://avatars.githubusercontent.com/u/348087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aras-p"><b>Aras Pranckevičius</b></a><br><sub>&#64;aras-p · 2,551 followers</sub></td>
 <td align="right"><b>510</b></td>
 <td align="right">478</td>
 <td align="right">18</td>
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/Nercury"><img src="https://avatars.githubusercontent.com/u/106180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nercury"><b>Nerijus Arlauskas</b></a><br><sub>&#64;Nercury · 136 followers</sub></td>
+<td><a href="https://github.com/Nercury"><img src="https://avatars.githubusercontent.com/u/106180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nercury"><b>Nerijus Arlauskas</b></a><br><sub>&#64;Nercury · 135 followers</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">273</td>
 <td align="right">0</td>

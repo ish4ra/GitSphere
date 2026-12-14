@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/N3RDCLASH"><img src="https://avatars.githubusercontent.com/u/35632308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N3RDCLASH"><b>Joel Naarendorp</b></a><br><sub>&#64;N3RDCLASH</sub></td>
-<td align="right"><b>47</b></td>
+<td align="right"><b>46</b></td>
 <td align="right">52</td>
 <td><sub>Suriname</sub></td>
 </tr>

@@ -98,21 +98,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/Abner199"><img src="https://avatars.githubusercontent.com/u/16055614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abner199"><b>NIE WEI</b></a><br><sub>&#64;Abner199 · 18 followers</sub></td>
+<td align="right"><b>1,331</b></td>
+<td align="right">1,306</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/simoniong"><img src="https://avatars.githubusercontent.com/u/131174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simoniong"><b>Simon Iong</b></a><br><sub>&#64;simoniong · 29 followers</sub></td>
 <td align="right"><b>1,322</b></td>
 <td align="right">1,087</td>
 <td align="right">233</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/Abner199"><img src="https://avatars.githubusercontent.com/u/16055614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abner199"><b>NIE WEI</b></a><br><sub>&#64;Abner199 · 18 followers</sub></td>
-<td align="right"><b>1,207</b></td>
-<td align="right">1,180</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -984,7 +984,7 @@
 | 🥈 | [know-macao](https://github.com/k-macao) <sub>&#64;k-macao</sub> | **487** | #8 |
 | 🥉 | [Shu Fai Cheung](https://github.com/sfcheung) <sub>&#64;sfcheung</sub> | **451** | #6 |
 | 4 | [peterchang](https://github.com/wahengchang) <sub>&#64;wahengchang</sub> | **388** | #12 |
-| 5 | [Simon Iong](https://github.com/simoniong) <sub>&#64;simoniong</sub> | **233** | #9 |
+| 5 | [Simon Iong](https://github.com/simoniong) <sub>&#64;simoniong</sub> | **233** | #10 |
 | 6 | [Bo li (李波)](https://github.com/Boom5426) <sub>&#64;Boom5426</sub> | **60** | #17 |
 | 7 | [Wai Teng Chong](https://github.com/WaiTengChong) <sub>&#64;WaiTengChong</sub> | **56** | #38 |
 | 8 | [hheei](https://github.com/hheei) <sub>&#64;hheei</sub> | **50** | #7 |

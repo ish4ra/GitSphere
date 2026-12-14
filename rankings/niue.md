@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 10</sub> | <a href="./developers/niue.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/niue.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 27</sub> | <a href="./developers/niue.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/niue.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>10</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>27</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NU.json">JSON</a>
 
 </div>
 
@@ -59,34 +59,153 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/Nuggetinator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nuggetinator/docco"><b>Nuggetinator/docco</b></a></td>
+<td><img src="https://github.com/duckls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duckls/-"><b>duckls/-</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/numbultrascream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/numbultrascream/numbultrascream"><b>numbultrascream/numbultrascream</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/duckls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duckls/CoreDataTest"><b>duckls/CoreDataTest</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/rothbloodfire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rothbloodfire/rothbloodfire"><b>rothbloodfire/rothbloodfire</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/duckls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duckls/duck"><b>duckls/duck</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/Sherdkull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sherdkull/Sherdkull"><b>Sherdkull/Sherdkull</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/duckls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duckls/flutter_uni_plugs"><b>duckls/flutter&#95;uni&#95;plugs</b></a><br><sub>uni 小程序插件</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
+<td><img src="https://github.com/duckls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duckls/flutter-uni-plugs"><b>duckls/flutter-uni-plugs</b></a><br><sub>flutter uni plugs</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/duckls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duckls/images"><b>duckls/images</b></a><br><sub>图片存储信息</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/duckls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duckls/ionicLearning"><b>duckls/ionicLearning</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/duckls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duckls/ionicTest"><b>duckls/ionicTest</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/duckls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duckls/ls"><b>duckls/ls</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/ggai3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggai3/American-256"><b>ggai3/American-256</b></a><br><sub>Technology material real every itself compare day.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/ggai3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggai3/contrib-pool-1-549"><b>ggai3/contrib-pool-1-549</b></a><br><sub>Auto-generated repo for contributions</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/ggai3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggai3/contrib-pool-2-141"><b>ggai3/contrib-pool-2-141</b></a><br><sub>Auto-generated repo for contributions</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/ggai3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggai3/fish-988"><b>ggai3/fish-988</b></a><br><sub>Bill level military reality of several.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/ggai3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggai3/ggai3"><b>ggai3/ggai3</b></a><br><sub>Profile README</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/ggai3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggai3/participant-853"><b>ggai3/participant-853</b></a><br><sub>Wife moment general material important five.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/ggai3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggai3/protect-991"><b>ggai3/protect-991</b></a><br><sub>Lead left boy try.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/ggai3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggai3/radio-391"><b>ggai3/radio-391</b></a><br><sub>School administration economy situation account.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/Nuggetinator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nuggetinator/docco"><b>Nuggetinator/docco</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/numbultrascream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/numbultrascream/numbultrascream"><b>numbultrascream/numbultrascream</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/rothbloodfire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rothbloodfire/rothbloodfire"><b>rothbloodfire/rothbloodfire</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/Sherdkull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sherdkull/Sherdkull"><b>Sherdkull/Sherdkull</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/zninjazibookscore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zninjazibookscore/zninjazibookscore"><b>zninjazibookscore/zninjazibookscore</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -98,14 +217,16 @@
 ## 🧩 By language
 
 <details>
-<summary><b>4 languages</b> — led by No language detected (7 repositories)</summary>
+<summary><b>6 languages</b> — led by No language detected (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 7 | ████████ | 8 | #1 <a href="https://github.com/ggai3/contrib-pool-3-346">ggai3/contrib-pool-3-346</a> |
-| JavaScript | 1 | █▏ | 2 | #3 <a href="https://github.com/Kasp42/Steam-Fast-Farm-Card">Kasp42/Steam-Fast-Farm-Card</a> |
-| Python | 1 | █▏ | 1 | #4 <a href="https://github.com/Fusion-Perception-Group/AeroPointer">Fusion-Perception-Group/AeroPointer</a> |
-| HTML | 1 | █▏ | 0 | #5 <a href="https://github.com/404joe/csharp">404joe/csharp</a> |
+| No language detected | 20 | ████████ | 8 | #1 <a href="https://github.com/ggai3/contrib-pool-3-346">ggai3/contrib-pool-3-346</a> |
+| JavaScript | 2 | ▊ | 2 | #3 <a href="https://github.com/Kasp42/Steam-Fast-Farm-Card">Kasp42/Steam-Fast-Farm-Card</a> |
+| Objective-C | 2 | ▊ | 0 | #6 <a href="https://github.com/duckls/-">duckls/-</a> |
+| Python | 1 | ▍ | 1 | #4 <a href="https://github.com/Fusion-Perception-Group/AeroPointer">Fusion-Perception-Group/AeroPointer</a> |
+| Dart | 1 | ▍ | 0 | #10 <a href="https://github.com/duckls/flutter-uni-plugs">duckls/flutter-uni-plugs</a> |
+| HTML | 1 | ▍ | 0 | #5 <a href="https://github.com/404joe/csharp">404joe/csharp</a> |
 
 </details>
 
@@ -114,8 +235,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 10 attributed candidates are tracked.
-- 10 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 27 attributed candidates are tracked.
+- 8 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 10 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

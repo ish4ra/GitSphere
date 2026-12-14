@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/vAPI-Network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vAPI-Network/vapi-network"><b>vAPI-Network/vapi-network</b></a><br><sub>Buyer-controlled client for x402 API payments in USDC on Base.</sub></td>
-<td align="right"><b>6,470</b></td>
+<td align="right"><b>6,575</b></td>
 <td align="right">239</td>
 <td>TypeScript</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 21 | ████████ | 1.1k | #6 <a href="https://github.com/ahmedrangel/instagram-media-scraper">ahmedrangel/instagram-media-scraper</a> |
-| TypeScript | 14 | █████▍ | 7.1k | #1 <a href="https://github.com/vAPI-Network/vapi-network">vAPI-Network/vapi-network</a> |
+| TypeScript | 14 | █████▍ | 7.2k | #1 <a href="https://github.com/vAPI-Network/vapi-network">vAPI-Network/vapi-network</a> |
 | No language detected | 9 | ███▍ | 683 | #3 <a href="https://github.com/migueesc123/PowerBIRESTAPI">migueesc123/PowerBIRESTAPI</a> |
 | C++ | 9 | ███▍ | 263 | #32 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
 | PHP | 7 | ██▋ | 603 | #4 <a href="https://github.com/calvinfroedge/codeigniter-payments">calvinfroedge/codeigniter-payments</a> |

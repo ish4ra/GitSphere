@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Doberto555"><img src="https://avatars.githubusercontent.com/u/235633378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doberto555"><b>DOBERTO MRLIT DEV</b></a><br><sub>&#64;Doberto555</sub></td>
-<td align="right"><b>54</b></td>
+<td align="right"><b>53</b></td>
 <td align="right">27</td>
 <td><sub>Haiti</sub></td>
 </tr>
@@ -290,24 +290,24 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/nico-arch"><img src="https://avatars.githubusercontent.com/u/76443393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nico-arch"><b>Nick AAz</b></a><br><sub>&#64;nico-arch</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">31</td>
-<td><sub>Haiti</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/fredo509"><img src="https://avatars.githubusercontent.com/u/115880129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredo509"><b>Fredo St Fleur</b></a><br><sub>&#64;fredo509</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">49</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Famous-Tech"><img src="https://avatars.githubusercontent.com/u/167099698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Famous-Tech"><b>FAMOUS-TECH</b></a><br><sub>&#64;Famous-Tech</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">39</td>
 <td><sub>Port-au-Prince, Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/nico-arch"><img src="https://avatars.githubusercontent.com/u/76443393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nico-arch"><b>Nick AAz</b></a><br><sub>&#64;nico-arch</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">31</td>
+<td><sub>Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -423,58 +423,58 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/jbob9"><img src="https://avatars.githubusercontent.com/u/66387067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbob9"><b>Jean Baptiste Berlensky O.</b></a><br><sub>&#64;jbob9</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">19</td>
+<td><sub>Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/patrickattie1"><img src="https://avatars.githubusercontent.com/u/7967488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patrickattie1"><b>Patrick ATTIE</b></a><br><sub>&#64;patrickattie1</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">19</td>
 <td><sub>Port au Prince (Haïti)</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/creaturefeaturelarry"><img src="https://avatars.githubusercontent.com/u/289495189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/creaturefeaturelarry"><b>Larry</b></a><br><sub>&#64;creaturefeaturelarry</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td><sub>Larry</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/ezetechlabs"><img src="https://avatars.githubusercontent.com/u/17713562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezetechlabs"><b>Ezechiel DESTINE</b></a><br><sub>&#64;ezetechlabs</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">280</td>
 <td><sub>Port-au-prince, Haiti.</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Softmatech"><img src="https://avatars.githubusercontent.com/u/29921959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Softmatech"><b>Joseph Andy Feidje</b></a><br><sub>&#64;Softmatech</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">263</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Jerrycharles44"><img src="https://avatars.githubusercontent.com/u/44773496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerrycharles44"><b>Jerrycharles44</b></a><br><sub>&#64;Jerrycharles44</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">216</td>
 <td><sub>36 Frecyneau Ruelle Thomas Saint-marc, Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/jnermano"><img src="https://avatars.githubusercontent.com/u/6181258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jnermano"><b>Ermano Nicolas Joseph</b></a><br><sub>&#64;jnermano</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">71</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/cterogene"><img src="https://avatars.githubusercontent.com/u/37662844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cterogene"><b>Claudio Terogene</b></a><br><sub>&#64;cterogene</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">28</td>
-<td><sub>Haiti</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/jbob9"><img src="https://avatars.githubusercontent.com/u/66387067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbob9"><b>Jean Baptiste Berlensky O.</b></a><br><sub>&#64;jbob9</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">19</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>

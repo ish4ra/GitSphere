@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/artaveo"><img src="https://avatars.githubusercontent.com/u/280972122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artaveo"><b>Zakir Naseri</b></a><br><sub>&#64;artaveo · 0 followers</sub></td>
-<td align="right"><b>410</b></td>
-<td align="right">392</td>
+<td align="right"><b>413</b></td>
+<td align="right">394</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -323,21 +323,21 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/MOwaisAzizi"><img src="https://avatars.githubusercontent.com/u/153943409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MOwaisAzizi"><b>Mohammad Owais Azizi</b></a><br><sub>&#64;MOwaisAzizi · 98 followers</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">87</td>
+<td align="right">8</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/UstadYasin"><img src="https://avatars.githubusercontent.com/u/195287241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UstadYasin"><b>Muhammad Yasin Jamal</b></a><br><sub>&#64;UstadYasin · 431 followers</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">84</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/MOwaisAzizi"><img src="https://avatars.githubusercontent.com/u/153943409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MOwaisAzizi"><b>Mohammad Owais Azizi</b></a><br><sub>&#64;MOwaisAzizi · 95 followers</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">80</td>
-<td align="right">8</td>
-<td align="right">1</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -557,6 +557,15 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/SharokhAtaie"><img src="https://avatars.githubusercontent.com/u/94289484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharokhAtaie"><b>Sharo&#95;k&#95;h</b></a><br><sub>&#64;SharokhAtaie · 75 followers</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">26</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/asadullah-sayeedi"><img src="https://avatars.githubusercontent.com/u/256515519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asadullah-sayeedi"><b>Asadullah SaYeedi</b></a><br><sub>&#64;asadullah-sayeedi · 0 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">26</td>
@@ -565,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/zahid-aryan"><img src="https://avatars.githubusercontent.com/u/265513471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zahid-aryan"><b>zahid arien</b></a><br><sub>&#64;zahid-aryan · 1 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">25</td>
@@ -574,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/khaldazimi97-hub"><img src="https://avatars.githubusercontent.com/u/238314537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaldazimi97-hub"><b>Khalid Afghan</b></a><br><sub>&#64;khaldazimi97-hub · 0 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">28</td>
@@ -583,22 +592,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/M-Zahir-Akbari"><img src="https://avatars.githubusercontent.com/u/112478015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M-Zahir-Akbari"><b>Mohammad Zahir Akbari</b></a><br><sub>&#64;M-Zahir-Akbari · 64 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">30</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/SharokhAtaie"><img src="https://avatars.githubusercontent.com/u/94289484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharokhAtaie"><b>Sharo&#95;k&#95;h</b></a><br><sub>&#64;SharokhAtaie · 76 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">23</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -956,14 +956,14 @@
 | 120 | [Atamohammad](https://github.com/Atamohammad) <sub>&#64;Atamohammad</sub> | **5** | 1 | 0 | 0 | 0 |
 | 121 | [Baqir Nekfar](https://github.com/NekfarBaqir) <sub>&#64;NekfarBaqir</sub> | **4** | 4 | 0 | 0 | 0 |
 | 122 | [Sadullah Karimi](https://github.com/SaadullahKarimi) <sub>&#64;SaadullahKarimi</sub> | **4** | 3 | 0 | 0 | 0 |
-| 123 | [Abdul Saboor Habibi](https://github.com/Abdulsaboorhabibi) <sub>&#64;Abdulsaboorhabibi</sub> | **4** | 3 | 0 | 0 | 0 |
-| 124 | [Abdullah Safi](https://github.com/AbdullahSafi744) <sub>&#64;AbdullahSafi744</sub> | **4** | 0 | 0 | 0 | 0 |
-| 125 | [Amanullah Shahzad](https://github.com/Amanullah-Shahzad) <sub>&#64;Amanullah-Shahzad</sub> | **4** | 0 | 0 | 0 | 0 |
-| 126 | [Nelofar Zabi](https://github.com/Nelofarzabi) <sub>&#64;Nelofarzabi</sub> | **3** | 2 | 0 | 0 | 0 |
-| 127 | [MR Danishyar](https://github.com/BestProfessionals) <sub>&#64;BestProfessionals</sub> | **3** | 2 | 0 | 0 | 0 |
-| 128 | [Zainullah Ziarmal](https://github.com/ZainullahZiarmal) <sub>&#64;ZainullahZiarmal</sub> | **2** | 1 | 0 | 0 | 0 |
-| 129 | [Ezatullah Haidari](https://github.com/ezatullahhaidari900-star) <sub>&#64;ezatullahhaidari900-star</sub> | **2** | 0 | 0 | 0 | 0 |
-| 130 | [Sahib Singh](https://github.com/ssahibsingh) <sub>&#64;ssahibsingh</sub> | **1** | 1 | 0 | 0 | 0 |
+| 123 | [Abdullah Safi](https://github.com/AbdullahSafi744) <sub>&#64;AbdullahSafi744</sub> | **4** | 0 | 0 | 0 | 0 |
+| 124 | [Amanullah Shahzad](https://github.com/Amanullah-Shahzad) <sub>&#64;Amanullah-Shahzad</sub> | **4** | 0 | 0 | 0 | 0 |
+| 125 | [Nelofar Zabi](https://github.com/Nelofarzabi) <sub>&#64;Nelofarzabi</sub> | **3** | 2 | 0 | 0 | 0 |
+| 126 | [MR Danishyar](https://github.com/BestProfessionals) <sub>&#64;BestProfessionals</sub> | **3** | 2 | 0 | 0 | 0 |
+| 127 | [Zainullah Ziarmal](https://github.com/ZainullahZiarmal) <sub>&#64;ZainullahZiarmal</sub> | **2** | 1 | 0 | 0 | 0 |
+| 128 | [Ezatullah Haidari](https://github.com/ezatullahhaidari900-star) <sub>&#64;ezatullahhaidari900-star</sub> | **2** | 0 | 0 | 0 | 0 |
+| 129 | [Sahib Singh](https://github.com/ssahibsingh) <sub>&#64;ssahibsingh</sub> | **1** | 1 | 0 | 0 | 0 |
+| 130 | [Abdul Saboor Habibi](https://github.com/Abdulsaboorhabibi) <sub>&#64;Abdulsaboorhabibi</sub> | **1** | 1 | 0 | 0 | 0 |
 | 131 | [Mustafa Ehsan Alokozay](https://github.com/mustafaaloko) <sub>&#64;mustafaaloko</sub> | **1** | 0 | 1 | 0 | 0 |
 | 132 | [Akbar Mohammadi](https://github.com/akbar-mh) <sub>&#64;akbar-mh</sub> | **1** | 0 | 0 | 0 | 0 |
 | 133 | [Dawlatzai Ghousi](https://github.com/dghousi) <sub>&#64;dghousi</sub> | **1** | 0 | 0 | 0 | 0 |
@@ -1021,7 +1021,7 @@
 | 5 | [Shahmahmood Hashemi](https://github.com/MahmoodHashem) <sub>&#64;MahmoodHashem</sub> | **4** | #19 |
 | 6 | [Sajjad-Matin](https://github.com/Sajjad-Matin) <sub>&#64;Sajjad-Matin</sub> | **4** | #24 |
 | 7 | [BAZM](https://github.com/Bazm-1404) <sub>&#64;Bazm-1404</sub> | **3** | #45 |
-| 8 | [Sharo&#95;k&#95;h](https://github.com/SharokhAtaie) <sub>&#64;SharokhAtaie</sub> | **3** | #64 |
+| 8 | [Sharo&#95;k&#95;h](https://github.com/SharokhAtaie) <sub>&#64;SharokhAtaie</sub> | **3** | #60 |
 | 9 | [Imran Malakzai](https://github.com/imranmalakzai) <sub>&#64;imranmalakzai</sub> | **2** | #3 |
 | 10 | [Mahdia Hassani](https://github.com/Mahdia-Hassani) <sub>&#64;Mahdia-Hassani</sub> | **2** | #13 |
 
@@ -1031,7 +1031,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 191 of 1,214 discovered developers (1,023 awaiting measurement).
+- **Measured:** 191 of 1,303 discovered developers (1,112 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 171 in round 1.

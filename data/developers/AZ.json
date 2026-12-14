@@ -5,7 +5,7 @@
 "country": {"code":"AZ","name":"Azerbaijan","slug":"azerbaijan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":13,"candidates":1300,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":185,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":13,"candidates":1430,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":185,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCPnO1Q","login":"martian56","name":"Martian","url":"https://github.com/martian56","avatarUrl":"https://avatars.githubusercontent.com/u/150589141?s=80&v=4","followers":2063,"publicRepos":131,"location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"U_kgDOBa49Gg","login":"eldarlrd","name":"Eldar Paşazadə","url":"https://github.com/eldarlrd","avatarUrl":"https://avatars.githubusercontent.com/u/95304986?s=80&v=4","followers":1167,"publicRepos":25,"location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOB4KmHA","login":"ibrhmffa77","name":"Ragsana Ibrahimova","url":"https://github.com/ibrhmffa77","avatarUrl":"https://avatars.githubusercontent.com/u/126002716?s=80&v=4","followers":13,"publicRepos":24,"location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"U_kgDOCI8Edw","login":"asimanismayilova","name":"Asiman Ismayilova","url":"https://github.com/asimanismayilova","avatarUrl":"https://avatars.githubusercontent.com/u/143590519?s=80&v=4","followers":13,"publicRepos":23,"location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "75040622a9207367",
-"updatedAt": "2026-12-14T15:24:19.087Z",
+"contentHash": "965bac0d53937ec7",
+"updatedAt": "2026-12-14T16:07:42.812Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T15:24:19.087Z"
+"generatedAt": "2026-12-14T16:07:42.812Z"
 }

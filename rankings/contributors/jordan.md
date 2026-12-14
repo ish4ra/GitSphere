@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;68k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;67k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JO.json">JSON</a>
 
 </div>
 
@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/AbdulTheActivePiecer"><img src="https://avatars.githubusercontent.com/u/106555838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulTheActivePiecer"><b>Abdul</b></a><br><sub>&#64;AbdulTheActivePiecer · 123 followers</sub></td>
-<td align="right"><b>1,242</b></td>
-<td align="right">699</td>
-<td align="right">417</td>
-<td align="right">104</td>
-<td align="right">19</td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/jaberjaber23"><img src="https://avatars.githubusercontent.com/u/103749727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaberjaber23"><b>Jaber Jaber</b></a><br><sub>&#64;jaberjaber23 · 466 followers</sub></td>
 <td align="right"><b>1,034</b></td>
 <td align="right">898</td>
 <td align="right">69</td>
 <td align="right">52</td>
 <td align="right">5</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><a href="https://github.com/AbdulTheActivePiecer"><img src="https://avatars.githubusercontent.com/u/106555838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulTheActivePiecer"><b>Abdul</b></a><br><sub>&#64;AbdulTheActivePiecer · 123 followers</sub></td>
+<td align="right"><b>1,013</b></td>
+<td align="right">486</td>
+<td align="right">403</td>
+<td align="right">103</td>
+<td align="right">18</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -901,8 +901,8 @@
 | 🥇 | [Rajab Natshah](https://github.com/Natshah) <sub>&#64;Natshah</sub> | **4,535** | #1 |
 | 🥈 | [Mo AbuAboud](https://github.com/abuaboud) <sub>&#64;abuaboud</sub> | **1,690** | #4 |
 | 🥉 | [Ali Mohammad](https://github.com/LinuxDevil) <sub>&#64;LinuxDevil</sub> | **1,162** | #8 |
-| 4 | [Abdul](https://github.com/AbdulTheActivePiecer) <sub>&#64;AbdulTheActivePiecer</sub> | **417** | #11 |
-| 5 | [Ali Hamdi Ali Fadel](https://github.com/AliOsm) <sub>&#64;AliOsm</sub> | **416** | #7 |
+| 4 | [Ali Hamdi Ali Fadel](https://github.com/AliOsm) <sub>&#64;AliOsm</sub> | **416** | #7 |
+| 5 | [Abdul](https://github.com/AbdulTheActivePiecer) <sub>&#64;AbdulTheActivePiecer</sub> | **403** | #12 |
 | 6 | [Mohammad Abu Mattar](https://github.com/MKAbuMattar) <sub>&#64;MKAbuMattar</sub> | **372** | #2 |
 | 7 | [Omar Dulaimi](https://github.com/omar-dulaimi) <sub>&#64;omar-dulaimi</sub> | **225** | #9 |
 | 8 | [Mohammad Shehadeh](https://github.com/MohammadShehadeh) <sub>&#64;MohammadShehadeh</sub> | **205** | #16 |
@@ -918,8 +918,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mo AbuAboud](https://github.com/abuaboud) <sub>&#64;abuaboud</sub> | **372** | #4 |
 | 🥈 | [Shahm Najeeb](https://github.com/DefinetlyNotAI) <sub>&#64;DefinetlyNotAI</sub> | **236** | #5 |
-| 🥉 | [Abdul](https://github.com/AbdulTheActivePiecer) <sub>&#64;AbdulTheActivePiecer</sub> | **104** | #11 |
-| 4 | [Jaber Jaber](https://github.com/jaberjaber23) <sub>&#64;jaberjaber23</sub> | **52** | #12 |
+| 🥉 | [Abdul](https://github.com/AbdulTheActivePiecer) <sub>&#64;AbdulTheActivePiecer</sub> | **103** | #12 |
+| 4 | [Jaber Jaber](https://github.com/jaberjaber23) <sub>&#64;jaberjaber23</sub> | **52** | #11 |
 | 5 | [Sahil H. Mobaidin](https://github.com/sahilmob) <sub>&#64;sahilmob</sub> | **40** | #18 |
 | 6 | [Ali Hamdi Ali Fadel](https://github.com/AliOsm) <sub>&#64;AliOsm</sub> | **14** | #7 |
 | 7 | [Ibraheem Tuffaha](https://github.com/IbraheemTuffaha) <sub>&#64;IbraheemTuffaha</sub> | **11** | #14 |
@@ -942,7 +942,7 @@
 | 6 | [Ali Hamdi Ali Fadel](https://github.com/AliOsm) <sub>&#64;AliOsm</sub> | **44** | #7 |
 | 7 | [Mohammad Shehadeh](https://github.com/MohammadShehadeh) <sub>&#64;MohammadShehadeh</sub> | **39** | #16 |
 | 8 | [Muayyad Alsadi](https://github.com/muayyad-alsadi) <sub>&#64;muayyad-alsadi</sub> | **24** | #25 |
-| 9 | [Abdul](https://github.com/AbdulTheActivePiecer) <sub>&#64;AbdulTheActivePiecer</sub> | **19** | #11 |
+| 9 | [Abdul](https://github.com/AbdulTheActivePiecer) <sub>&#64;AbdulTheActivePiecer</sub> | **18** | #12 |
 | 10 | [Shahm Najeeb](https://github.com/DefinetlyNotAI) <sub>&#64;DefinetlyNotAI</sub> | **16** | #5 |
 
 </details>

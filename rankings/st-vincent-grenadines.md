@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;153 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;185 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VC.json">JSON</a>
 
 </div>
 
@@ -66,661 +66,661 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><img src="https://github.com/geniphi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geniphi/findig"><b>geniphi/findig</b></a><br><sub>A micro-framework for RESTful web applications</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/samp-anti-advertising"><b>karimcambridge/samp-anti-advertising</b></a><br><sub>SA-MP Anti-Advertising made by the community for the community.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>SourcePawn</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
+<td><img src="https://github.com/Colorwall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Colorwall/Colorwall"><b>Colorwall/Colorwall</b></a><br><sub>meow</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/samp-airbreak-detection"><b>karimcambridge/samp-airbreak-detection</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>SourcePawn</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">11</td>
 <td><img src="https://github.com/moinetworkllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moinetworkllc/airdrop-web"><b>moinetworkllc/airdrop-web</b></a><br><sub>MOI Airdrop Claim Web application</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">12</td>
 <td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/PokerChained"><b>GrapheneLab/PokerChained</b></a><br><sub>Official PokerChained Repository</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">13</td>
 <td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/js-snackbar"><b>Kascique/js-snackbar</b></a><br><sub>This is a custom build JavaScript Snackbar. This allow users to create snackbar from JavaScript allowing developers to…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">14</td>
 <td><img src="https://github.com/Colorwall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Colorwall/Colorwall-Interactives"><b>Colorwall/Colorwall-Interactives</b></a><br><sub>This might look empty yes, but this will host, community/Made by me, Interactive wallpapers (one of many features of co…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">15</td>
 <td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/find-web"><b>findonflow/find-web</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">16</td>
 <td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/samp-transfendersync"><b>karimcambridge/samp-transfendersync</b></a> <sub>archived</sub><br><sub>Synchronize TransFenders in SA-MP for multiplayer action.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Pawn</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">17</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/theme"><b>Kascique/theme</b></a><br><sub>Website under construction template</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/Keronmat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Keronmat/react-calculator"><b>Keronmat/react-calculator</b></a><br><sub>React Scientific calculator modeled after Google&#39;s calculator</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">19</td>
 <td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/samp-graphfunc"><b>karimcambridge/samp-graphfunc</b></a><br><sub>SA-MP graphfunc include by pmkrz (plaYmaker).</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>SourcePawn</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">20</td>
 <td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/HealthLink"><b>karimcambridge/HealthLink</b></a> <sub>archived</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">21</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/animations"><b>Kascique/animations</b></a><br><sub>Awesome CSS Animations</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/number-to-word"><b>Kascique/number-to-word</b></a><br><sub>Convert numbers to word from Zero to Centillion</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/ratings_bar"><b>Kascique/ratings&#95;bar</b></a><br><sub>Simple feedback ratings bar</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/karma-core"><b>GrapheneLab/karma-core</b></a><br><sub>Karma blockchain</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">5</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/azeldaniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azeldaniel/automarker"><b>azeldaniel/automarker</b></a><br><sub>Java automarker for OOP</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">26</td>
+<td><img src="https://github.com/Colorwall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Colorwall/Colorwall-Site"><b>Colorwall/Colorwall-Site</b></a><br><sub>Hosting the Official Website of Colorwall</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/floatilla"><b>findonflow/floatilla</b></a><br><sub>Batch distribute floats</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Cadence</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">28</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/isIdle"><b>Kascique/isIdle</b></a><br><sub>This JavaScript code detect when a user is idle</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/Help-desk-2.0"><b>2Remus/Help-desk-2.0</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">30</td>
 <td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/blocto-decode"><b>findonflow/blocto-decode</b></a><br><sub>Small single html page that will take a pdf or json and decode your private key</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">31</td>
 <td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/event-finder"><b>findonflow/event-finder</b></a><br><sub>event-finder</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">32</td>
 <td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/find-lookup"><b>findonflow/find-lookup</b></a><br><sub>Serverless function to lookup a find name</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">33</td>
 <td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/flow-protocol-extracter"><b>findonflow/flow-protocol-extracter</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">34</td>
 <td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/iou"><b>findonflow/iou</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">35</td>
 <td><img src="https://github.com/GoPeanutGames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoPeanutGames/sol-bot"><b>GoPeanutGames/sol-bot</b></a><br><sub>Solana meme token buying bot</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">36</td>
+<td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/DCD_protocol"><b>GrapheneLab/DCD&#95;protocol</b></a><br><sub>DCD protocol (ex-SBS project by Graphene Lab)</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/island-alerts"><b>karimcambridge/island-alerts</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">38</td>
 <td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/island-alerts-server"><b>karimcambridge/island-alerts-server</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">39</td>
 <td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/random-html-2d-game"><b>karimcambridge/random-html-2d-game</b></a> <sub>archived</sub><br><sub>A random game I made for a web programming introduction course in my first year of University.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">40</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/C"><b>Kascique/C</b></a><br><sub>Awesome C code snippets</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/CPP"><b>Kascique/CPP</b></a><br><sub>C++ Code Snippets</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/hello-world"><b>Kascique/hello-world</b></a><br><sub>My first Github repository</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/Java"><b>Kascique/Java</b></a><br><sub>Awesome Java code snippets</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/JavaScript"><b>Kascique/JavaScript</b></a><br><sub>Some useful JavaScript code</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/js-countdown-timer"><b>Kascique/js-countdown-timer</b></a><br><sub>JavaScript countdown timer with local storage. This countdown timer remember the</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/js-modal"><b>Kascique/js-modal</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/js-time-to-word"><b>Kascique/js-time-to-word</b></a><br><sub>JavaScript code that turns time into text</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/Personal"><b>Kascique/Personal</b></a><br><sub>Personal Website</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/Python"><b>Kascique/Python</b></a><br><sub>Awesome Python code snippets</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/radio-button-with-image"><b>Kascique/radio-button-with-image</b></a><br><sub>Creating a radio button with image</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/semantic-ui-modal"><b>Kascique/semantic-ui-modal</b></a><br><sub>The Semantic UI modal does not allot users to create a modal from JavaScript. This can make the modal difficult to use…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/rocketx-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rocketx-labs/rocketx-logs"><b>rocketx-labs/rocketx-logs</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">53</td>
 <td><img src="https://github.com/SEBRP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEBRP/gmod_actions"><b>SEBRP/gmod&#95;actions</b></a><br><sub>Github Actions useful for Garrysmod</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">54</td>
 <td><img src="https://github.com/tomaaslabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomaaslabs/tomaas-next-app"><b>tomaaslabs/tomaas-next-app</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">55</td>
+<td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/Golos-Exchange"><b>GrapheneLab/Golos-Exchange</b></a><br><sub>New UI for exchange based on Golos Blockchain</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/findlabs-api"><b>findonflow/findlabs-api</b></a><br><sub>Api doc site for findlabs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">57</td>
+<td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/DCD_vesting_BEP-20"><b>GrapheneLab/DCD&#95;vesting&#95;BEP-20</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>Solidity</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/gravity-testnet-docker"><b>GrapheneLab/gravity-testnet-docker</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/karmajs_sandbox"><b>GrapheneLab/karmajs&#95;sandbox</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/Poker_contract"><b>GrapheneLab/Poker&#95;contract</b></a><br><sub>Smartcontract of fully onchain Poker</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/xzen-core"><b>GrapheneLab/xzen-core</b></a><br><sub>XZEN blockchain - https://xzen.io/</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/karimcambridge"><b>karimcambridge/karimcambridge</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">63</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/adafa"><b>2Remus/adafa</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">64</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/Adafaify"><b>2Remus/Adafaify</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">65</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/archi_web"><b>2Remus/archi&#95;web</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">66</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/cellgrowth"><b>2Remus/cellgrowth</b></a><br><sub>simulating the survival of genes responsible for agressivness and cooperative-ness in a danger filled world</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">67</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/cse210-hw"><b>2Remus/cse210-hw</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">68</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/cse212"><b>2Remus/cse212</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">69</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/distrubuted-monitoring-and-logging"><b>2Remus/distrubuted-monitoring-and-logging</b></a><br><sub>Mointoring and logging system for microservices</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">70</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/help-desk"><b>2Remus/help-desk</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">71</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/Helpdesk-backend"><b>2Remus/Helpdesk-backend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">72</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/minceraft2"><b>2Remus/minceraft2</b></a><br><sub>minecraft clone writtin in C++ because</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">73</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/Pharmacy-Form"><b>2Remus/Pharmacy-Form</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">74</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/project2"><b>2Remus/project2</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">75</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/rag_pipeline"><b>2Remus/rag&#95;pipeline</b></a><br><sub>A rag pipeline built in rust for (BLAZING FAST!!!) effciency</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">76</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/reverse_eng"><b>2Remus/reverse&#95;eng</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">77</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/rosetta"><b>2Remus/rosetta</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">78</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/rshell"><b>2Remus/rshell</b></a><br><sub>Custom shell written in rust with a few commands</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">79</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/small-interpreter"><b>2Remus/small-interpreter</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">80</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/socially"><b>2Remus/socially</b></a><br><sub>Small social media platform</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">81</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/socially-backend"><b>2Remus/socially-backend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">82</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/training-backend"><b>2Remus/training-backend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">83</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/vswift-support"><b>2Remus/vswift-support</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">84</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/vue-ai-chat"><b>2Remus/vue-ai-chat</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">85</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/vue-exercises"><b>2Remus/vue-exercises</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">86</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/wdd130"><b>2Remus/wdd130</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">87</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/wdd131"><b>2Remus/wdd131</b></a><br><sub>School</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">88</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/wdd231"><b>2Remus/wdd231</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">89</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/weather-dashboard"><b>2Remus/weather-dashboard</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">90</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/worktimer"><b>2Remus/worktimer</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">91</td>
 <td><img src="https://github.com/3rdeye784.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3rdeye784/workSheetOne"><b>3rdeye784/workSheetOne</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">92</td>
 <td><img src="https://github.com/AitikChain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AitikChain/misc"><b>AitikChain/misc</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">93</td>
 <td><img src="https://github.com/aku1234567890.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aku1234567890/Tekstianalyysi"><b>aku1234567890/Tekstianalyysi</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">94</td>
 <td><img src="https://github.com/bigbossheadshooter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigbossheadshooter/bigbossheadshooter"><b>bigbossheadshooter/bigbossheadshooter</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">95</td>
+<td><img src="https://github.com/Colorwall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Colorwall/ABANDONED-SITE"><b>Colorwall/ABANDONED-SITE</b></a><br><sub>Colorwall&#39;s Official Website, idea abandoned</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/Colorwall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Colorwall/Colorwall-Feedback"><b>Colorwall/Colorwall-Feedback</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/Colorwall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Colorwall/demise-releases"><b>Colorwall/demise-releases</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/cryptotanks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptotanks/exchange_token"><b>cryptotanks/exchange&#95;token</b></a><br><sub>TANK exchange token</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">99</td>
 <td><img src="https://github.com/dellon28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dellon28/Weatherstation"><b>dellon28/Weatherstation</b></a><br><sub>ELET2415 ESP32 powered weather monitoring IoT</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">100</td>
 <td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/an-troubleshoot"><b>findonflow/an-troubleshoot</b></a><br><sub>an-troubleshoot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/debug-candidates"><b>findonflow/debug-candidates</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/findlabs-api-doc"><b>findonflow/findlabs-api-doc</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/flowgraph-sse"><b>findonflow/flowgraph-sse</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/fluffy"><b>findonflow/fluffy</b></a><br><sub>a fluffy app for fun</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/gief-me"><b>findonflow/gief-me</b></a><br><sub>Cadence smart contracts for claiming/gifting NFTs</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Cadence</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/hashlips-find"><b>findonflow/hashlips-find</b></a><br><sub>A modified version of hashlips for find.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/log"><b>findonflow/log</b></a><br><sub>logging to axiom and console logger at the same time</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/mainnet22-transactions"><b>findonflow/mainnet22-transactions</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/send-ft-cli"><b>findonflow/send-ft-cli</b></a><br><sub>A small repo to send ft to another account if you know your PK</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Cadence</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/service-event-fetcher"><b>findonflow/service-event-fetcher</b></a><br><sub>Example repo to get service-events from a badger db</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/solarpups"><b>findonflow/solarpups</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Cadence</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/token-prices"><b>findonflow/token-prices</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/tx-lookup"><b>findonflow/tx-lookup</b></a><br><sub>Lookup a tx and return the result printed nicely</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/update-evm"><b>findonflow/update-evm</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Cadence</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/JaesonBowens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JaesonBowens/EscuelaDigital"><b>JaesonBowens/EscuelaDigital</b></a><br><sub>Education software</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/JIGGYTZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JIGGYTZ/JAPI-Master-Project"><b>JIGGYTZ/JAPI-Master-Project</b></a><br><sub>I am building JAPI, an AI-assisted adaptive decision and learning support platform focused on helping people transform…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/advent-of-code"><b>karimcambridge/advent-of-code</b></a><br><sub>Advent of Code is a coding event made by Eric Wastl (https://adventofcode.com/).</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/aia-groundhandling"><b>karimcambridge/aia-groundhandling</b></a> <sub>archived</sub><br><sub>AIA Ground Handling Web Environment</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/bigvikinggames-tech-test"><b>karimcambridge/bigvikinggames-tech-test</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/comp-3606-assignment-1"><b>karimcambridge/comp-3606-assignment-1</b></a> <sub>archived</sub><br><sub>Assigment 1 (Wireless &amp; Mobile Computing)</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/comp-3606-assignment2"><b>karimcambridge/comp-3606-assignment2</b></a> <sub>archived</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/comp-3606-minigroupassignment"><b>karimcambridge/comp-3606-minigroupassignment</b></a> <sub>archived</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/comp-3606-practical3"><b>karimcambridge/comp-3606-practical3</b></a> <sub>archived</sub><br><sub>COMP 3606 - Practical 3.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/comp-3606-practical5"><b>karimcambridge/comp-3606-practical5</b></a> <sub>archived</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/info-3410-assignment3"><b>karimcambridge/info-3410-assignment3</b></a> <sub>archived</sub><br><sub>INFO 3410 Assignment 3</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/info-3410-project"><b>karimcambridge/info-3410-project</b></a> <sub>archived</sub><br><sub>My Green App</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/info-3606-cloud-computing-final-project"><b>karimcambridge/info-3606-cloud-computing-final-project</b></a> <sub>archived</sub><br><sub>An NUXT.js application. Built to be deployed on AWS EC2 using cloudFormation stack and docker-compose.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Vue</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/interview-challenge-cloud.com-tibco"><b>karimcambridge/interview-challenge-cloud.com-tibco</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/jmk-computing-theme"><b>karimcambridge/jmk-computing-theme</b></a> <sub>archived</sub><br><sub>Customised Illdy theme.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/karimcambridge.github.io"><b>karimcambridge/karimcambridge.github.io</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/quickjobs-client"><b>karimcambridge/quickjobs-client</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,29 +728,29 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by JavaScript (16 repositories)</summary>
+<summary><b>19 languages</b> — led by JavaScript (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 16 | ████████ | 18 | #9 <a href="https://github.com/moinetworkllc/airdrop-web">moinetworkllc/airdrop-web</a> |
-| Vue | 14 | ███████ | 8 | #5 <a href="https://github.com/2Remus/Beacon">2Remus/Beacon</a> |
-| Go | 11 | █████▌ | 3 | #22 <a href="https://github.com/findonflow/event-finder">findonflow/event-finder</a> |
-| No language detected | 10 | █████ | 8 | #10 <a href="https://github.com/GrapheneLab/PokerChained">GrapheneLab/PokerChained</a> |
-| Python | 7 | ███▌ | 0 | #36 <a href="https://github.com/2Remus/Adafaify">2Remus/Adafaify</a> |
-| Cadence | 6 | ███ | 34 | #1 <a href="https://github.com/findonflow/find">findonflow/find</a> |
-| HTML | 6 | ███ | 1 | #21 <a href="https://github.com/findonflow/blocto-decode">findonflow/blocto-decode</a> |
-| Java | 6 | ███ | 1 | #18 <a href="https://github.com/azeldaniel/automarker">azeldaniel/automarker</a> |
-| Pawn | 4 | ██ | 50 | #2 <a href="https://github.com/karimcambridge/samp-foreach">karimcambridge/samp-foreach</a> |
-| SourcePawn | 3 | █▌ | 9 | #7 <a href="https://github.com/karimcambridge/samp-anti-advertising">karimcambridge/samp-anti-advertising</a> |
-| TypeScript | 3 | █▌ | 1 | #32 <a href="https://github.com/tomaaslabs/tomaas-next-app">tomaaslabs/tomaas-next-app</a> |
-| C# | 3 | █▌ | 0 | #33 <a href="https://github.com/findonflow/findlabs-api">findonflow/findlabs-api</a> |
-| C++ | 2 | █ | 0 | #44 <a href="https://github.com/2Remus/minceraft2">2Remus/minceraft2</a> |
-| Kotlin | 2 | █ | 0 | #43 <a href="https://github.com/2Remus/Helpdesk-backend">2Remus/Helpdesk-backend</a> |
-| PHP | 2 | █ | 0 | #87 <a href="https://github.com/karimcambridge/aia-groundhandling">karimcambridge/aia-groundhandling</a> |
-| Rust | 2 | █ | 0 | #47 <a href="https://github.com/2Remus/rag_pipeline">2Remus/rag&#95;pipeline</a> |
+| JavaScript | 18 | ████████ | 26 | #11 <a href="https://github.com/moinetworkllc/airdrop-web">moinetworkllc/airdrop-web</a> |
+| No language detected | 16 | ███████▏ | 13 | #12 <a href="https://github.com/GrapheneLab/PokerChained">GrapheneLab/PokerChained</a> |
+| Vue | 13 | █████▊ | 8 | #5 <a href="https://github.com/2Remus/Beacon">2Remus/Beacon</a> |
+| Python | 9 | ████ | 5 | #7 <a href="https://github.com/geniphi/findig">geniphi/findig</a> |
+| C++ | 7 | ███▏ | 3 | #24 <a href="https://github.com/GrapheneLab/karma-core">GrapheneLab/karma-core</a> |
+| HTML | 6 | ██▋ | 4 | #23 <a href="https://github.com/Kascique/ratings_bar">Kascique/ratings&#95;bar</a> |
+| Pawn | 4 | █▊ | 50 | #2 <a href="https://github.com/karimcambridge/samp-foreach">karimcambridge/samp-foreach</a> |
+| Go | 4 | █▊ | 3 | #31 <a href="https://github.com/findonflow/event-finder">findonflow/event-finder</a> |
+| SourcePawn | 3 | █▍ | 9 | #8 <a href="https://github.com/karimcambridge/samp-anti-advertising">karimcambridge/samp-anti-advertising</a> |
+| Rust | 3 | █▍ | 4 | #9 <a href="https://github.com/Colorwall/Colorwall">Colorwall/Colorwall</a> |
+| CSS | 3 | █▍ | 2 | #21 <a href="https://github.com/Kascique/animations">Kascique/animations</a> |
+| C# | 3 | █▍ | 0 | #56 <a href="https://github.com/findonflow/findlabs-api">findonflow/findlabs-api</a> |
+| Cadence | 2 | ▉ | 34 | #1 <a href="https://github.com/findonflow/find">findonflow/find</a> |
+| TypeScript | 2 | ▉ | 2 | #26 <a href="https://github.com/Colorwall/Colorwall-Site">Colorwall/Colorwall-Site</a> |
+| Kotlin | 2 | ▉ | 0 | #71 <a href="https://github.com/2Remus/Helpdesk-backend">2Remus/Helpdesk-backend</a> |
+| Solidity | 2 | ▉ | 0 | #57 <a href="https://github.com/GrapheneLab/DCD_vesting_BEP-20">GrapheneLab/DCD&#95;vesting&#95;BEP-20</a> |
 | Lua | 1 | ▌ | 20 | #3 <a href="https://github.com/SEBRP/gmod_instances">SEBRP/gmod&#95;instances</a> |
-| CSS | 1 | ▌ | 0 | #57 <a href="https://github.com/2Remus/vue-exercises">2Remus/vue-exercises</a> |
-| Solidity | 1 | ▌ | 0 | #67 <a href="https://github.com/cryptotanks/exchange_token">cryptotanks/exchange&#95;token</a> |
+| C | 1 | ▌ | 1 | #40 <a href="https://github.com/Kascique/C">Kascique/C</a> |
+| Java | 1 | ▌ | 1 | #25 <a href="https://github.com/azeldaniel/automarker">azeldaniel/automarker</a> |
 
 </details>
 
@@ -759,8 +759,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 118 attributed candidates are tracked.
-- 37 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
+- 32 multi-repository owners are queued for expansion.
 - **Location discovery:** term 32 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

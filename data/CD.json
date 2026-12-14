@@ -5,7 +5,7 @@
 "country": {"code":"CD","name":"DR Congo","slug":"dr-congo"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":5,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":111,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":112,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":5,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":110,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":112,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNTM1NDYwMTk=","name":"deeplearningtheory","nameWithOwner":"foocker/deeplearningtheory","url":"https://github.com/foocker/deeplearningtheory","description":null,"stars":279,"forks":26,"primaryLanguage":null,"license":{"spdxId":"Apache-2.0"},"createdAt":"2021-04-01T02:14:18Z","pushedAt":"2026-03-14T03:39:20Z","archived":false,"owner":{"login":"foocker","name":"fq","type":"User","url":"https://github.com/foocker","location":"CD","attribution":{"confidence":"medium","evidence":"country-code"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMDMwNDc1MDQ=","name":"vue-dragscroll","nameWithOwner":"donmbelembe/vue-dragscroll","url":"https://github.com/donmbelembe/vue-dragscroll","description":"A vue directive to make a scrollable element scroll by draging to the scroll direction","stars":264,"forks":33,"primaryLanguage":"Vue","license":{"spdxId":"MIT"},"createdAt":"2017-09-10T17:18:28Z","pushedAt":"2026-09-14T08:07:17Z","archived":false,"owner":{"login":"donmbelembe","name":null,"type":"User","url":"https://github.com/donmbelembe","location":"Kinshasa, DRC","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzODE2NTM4NzE=","name":"API-m-auto","nameWithOwner":"alvinBM/API-m-auto","url":"https://github.com/alvinBM/API-m-auto","description":"L'application permet d’afficher un catalogue de véhicules proposés à la vente, d’effectuer des recherches au sein de ce catalogue, de passer commande d’un véhi…","stars":5,"forks":3,"primaryLanguage":"JavaScript","license":null,"createdAt":"2021-06-30T09:53:53Z","pushedAt":"2021-10-06T13:51:03Z","archived":false,"owner":{"login":"alvinBM","name":"Alvin BAUMA","type":"User","url":"https://github.com/alvinBM","location":"Goma DRC","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOPy6AYw","name":"font-notebooklm","nameWithOwner":"Bienfait-ijambo/font-notebooklm","url":"https://github.com/Bienfait-ijambo/font-notebooklm","description":null,"stars":5,"forks":2,"primaryLanguage":"TypeScript","license":null,"createdAt":"2025-09-19T09:02:47Z","pushedAt":"2026-02-06T07:18:01Z","archived":false,"owner":{"login":"Bienfait-ijambo","name":"Bienfait-Ijambo","type":"User","url":"https://github.com/Bienfait-ijambo","location":"Goma/DRC","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "b0eef8e3de99d016",
-"updatedAt": "2026-12-14T15:24:19.087Z",
+"contentHash": "88112ab97eb77efa",
+"updatedAt": "2026-12-14T16:07:42.812Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-14T15:24:19.087Z"
+"generatedAt": "2026-12-14T16:07:42.812Z"
 }

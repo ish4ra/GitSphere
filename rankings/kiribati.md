@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 24</sub> | <a href="./developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟢 40</sub></a> | <a href="./contributors/kiribati.md">🔥<br><sub>Contributors</sub><br><sub>🟡 16</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 26</sub> | <a href="./developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟢 40</sub></a> | <a href="./contributors/kiribati.md">🔥<br><sub>Contributors</sub><br><sub>🟡 16</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>24</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>26</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;14 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KI.json">JSON</a>
 
 </div>
 
@@ -24,167 +24,181 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><img src="https://github.com/PAJO-egg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PAJO-egg/Line22_gamejam-team-01"><b>PAJO-egg/Line22&#95;gamejam-team-01</b></a><br><sub>Line 22 - a game jam project that received 2nd place - completed in 14 hours</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td>ShaderLab</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><img src="https://github.com/PAJO-egg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PAJO-egg/ancient_defense"><b>PAJO-egg/ancient&#95;defense</b></a><br><sub>A strategic tower defense game where players must build, upgrade, and defend against waves of enemies.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">🥈</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/MY-PORTFOLIO"><b>bekarakaranabutae-oss/MY-PORTFOLIO</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
+<td align="right">4</td>
 <td><img src="https://github.com/abonteman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abonteman/wdd230"><b>abonteman/wdd230</b></a><br><sub>Web Frontend Development I</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/ProjectsKiri"><b>hola2005kaikai/ProjectsKiri</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><img src="https://github.com/jinxing150.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jinxing150/urbanSoundsCnn"><b>jinxing150/urbanSoundsCnn</b></a><br><sub>Urban Sounds Cnn Classification with urbansounds8k dataset</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><img src="https://github.com/Minecraft-COMiC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Minecraft-COMiC/COMiC"><b>Minecraft-COMiC/COMiC</b></a><br><sub>C Optimized Minecraft Core</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><img src="https://github.com/truneosprinter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truneosprinter/tetros"><b>truneosprinter/tetros</b></a><br><sub>tetris but as a bootloader!</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Assembly</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd231"><b>Aj-Kazza/wdd231</b></a><br><sub>wdd231 homework stuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><img src="https://github.com/byui-riben.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byui-riben/dw130"><b>byui-riben/dw130</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><img src="https://github.com/cl6x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cl6x/6vhda"><b>cl6x/6vhda</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/entrejambe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/entrejambe/branlitox"><b>entrejambe/branlitox</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/James1348.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/James1348/me"><b>James1348/me</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/jojoramarsexypanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jojoramarsexypanda/jojoramarsexypanda"><b>jojoramarsexypanda/jojoramarsexypanda</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/lagerredzilla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lagerredzilla/lagerredzilla"><b>lagerredzilla/lagerredzilla</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/lepatriinukast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lepatriinukast/kandlekeel"><b>lepatriinukast/kandlekeel</b></a><br><sub>The repository of sublime inspiration</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/LinsClub1228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LinsClub1228/IB-math"><b>LinsClub1228/IB-math</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/mhms-developer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhms-developer/hello-world"><b>mhms-developer/hello-world</b></a><br><sub>just to learn about it</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/MoteNakau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoteNakau/mhms-dental-screening"><b>MoteNakau/mhms-dental-screening</b></a><br><sub>MHMS Oral Screening v1 Implementation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">19</td>
-<td><img src="https://github.com/riteta-rimon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riteta-rimon/poolkj"><b>riteta-rimon/poolkj</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">20</td>
-<td><img src="https://github.com/s11189926.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s11189926/Tekiaa_s11189926"><b>s11189926/Tekiaa&#95;s11189926</b></a></td>
+<td><img src="https://github.com/PAJO-egg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PAJO-egg/.github"><b>PAJO-egg/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/arduino-esp"><b>Sahur-PTU/arduino-esp</b></a><br><sub>тут будут публиковаться небольше DIY проекты на arduino и esp контроллерах</sub></td>
+<td><img src="https://github.com/riteta-rimon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riteta-rimon/poolkj"><b>riteta-rimon/poolkj</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/tornadoluckysun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornadoluckysun/tornadoluckysun"><b>tornadoluckysun/tornadoluckysun</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/s11189926.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s11189926/Tekiaa_s11189926"><b>s11189926/Tekiaa&#95;s11189926</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/arduino-esp"><b>Sahur-PTU/arduino-esp</b></a><br><sub>тут будут публиковаться небольше DIY проекты на arduino и esp контроллерах</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/tornadoluckysun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornadoluckysun/tornadoluckysun"><b>tornadoluckysun/tornadoluckysun</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/wreiher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wreiher/zsh-setup"><b>wreiher/zsh-setup</b></a><br><sub>ZSH Setup</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">26</td>
 <td><img src="https://github.com/XxFulecoxX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XxFulecoxX/UnicaScr"><b>XxFulecoxX/UnicaScr</b></a><br><sub>Screensaver of bunch of Unica logos, at least</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -196,20 +210,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>10 languages</b> — led by No language detected (11 repositories)</summary>
+<summary><b>11 languages</b> — led by No language detected (12 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 11 | ████████ | 0 | #10 <a href="https://github.com/cl6x/6vhda">cl6x/6vhda</a> |
-| HTML | 5 | ███▋ | 3 | #2 <a href="https://github.com/bekarakaranabutae-oss/MY-PORTFOLIO">bekarakaranabutae-oss/MY-PORTFOLIO</a> |
-| C# | 1 | ▊ | 4 | #1 <a href="https://github.com/PAJO-egg/ancient_defense">PAJO-egg/ancient&#95;defense</a> |
-| Assembly | 1 | ▊ | 1 | #7 <a href="https://github.com/truneosprinter/tetros">truneosprinter/tetros</a> |
-| C | 1 | ▊ | 1 | #6 <a href="https://github.com/Minecraft-COMiC/COMiC">Minecraft-COMiC/COMiC</a> |
-| Jupyter Notebook | 1 | ▊ | 1 | #5 <a href="https://github.com/jinxing150/urbanSoundsCnn">jinxing150/urbanSoundsCnn</a> |
-| JavaScript | 1 | ▊ | 0 | #15 <a href="https://github.com/lepatriinukast/kandlekeel">lepatriinukast/kandlekeel</a> |
-| Python | 1 | ▊ | 0 | #24 <a href="https://github.com/XxFulecoxX/UnicaScr">XxFulecoxX/UnicaScr</a> |
-| Shell | 1 | ▊ | 0 | #23 <a href="https://github.com/wreiher/zsh-setup">wreiher/zsh-setup</a> |
-| TypeScript | 1 | ▊ | 0 | #18 <a href="https://github.com/MoteNakau/mhms-dental-screening">MoteNakau/mhms-dental-screening</a> |
+| No language detected | 12 | ████████ | 0 | #11 <a href="https://github.com/cl6x/6vhda">cl6x/6vhda</a> |
+| HTML | 5 | ███▍ | 3 | #3 <a href="https://github.com/bekarakaranabutae-oss/MY-PORTFOLIO">bekarakaranabutae-oss/MY-PORTFOLIO</a> |
+| C# | 1 | ▋ | 4 | #2 <a href="https://github.com/PAJO-egg/ancient_defense">PAJO-egg/ancient&#95;defense</a> |
+| ShaderLab | 1 | ▋ | 4 | #1 <a href="https://github.com/PAJO-egg/Line22_gamejam-team-01">PAJO-egg/Line22&#95;gamejam-team-01</a> |
+| Assembly | 1 | ▋ | 1 | #8 <a href="https://github.com/truneosprinter/tetros">truneosprinter/tetros</a> |
+| C | 1 | ▋ | 1 | #7 <a href="https://github.com/Minecraft-COMiC/COMiC">Minecraft-COMiC/COMiC</a> |
+| Jupyter Notebook | 1 | ▋ | 1 | #6 <a href="https://github.com/jinxing150/urbanSoundsCnn">jinxing150/urbanSoundsCnn</a> |
+| JavaScript | 1 | ▋ | 0 | #16 <a href="https://github.com/lepatriinukast/kandlekeel">lepatriinukast/kandlekeel</a> |
+| Python | 1 | ▋ | 0 | #26 <a href="https://github.com/XxFulecoxX/UnicaScr">XxFulecoxX/UnicaScr</a> |
+| Shell | 1 | ▋ | 0 | #25 <a href="https://github.com/wreiher/zsh-setup">wreiher/zsh-setup</a> |
+| TypeScript | 1 | ▋ | 0 | #19 <a href="https://github.com/MoteNakau/mhms-dental-screening">MoteNakau/mhms-dental-screening</a> |
 
 </details>
 
@@ -218,8 +233,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 24 attributed candidates are tracked.
-- 29 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 26 attributed candidates are tracked.
+- 28 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

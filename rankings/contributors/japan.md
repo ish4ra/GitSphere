@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/k1LoW"><img src="https://avatars.githubusercontent.com/u/57114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k1LoW"><b>Ken’ichiro Oyama</b></a><br><sub>&#64;k1LoW · 757 followers</sub></td>
+<td><a href="https://github.com/k1LoW"><img src="https://avatars.githubusercontent.com/u/57114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k1LoW"><b>Ken’ichiro Oyama</b></a><br><sub>&#64;k1LoW · 758 followers</sub></td>
 <td align="right"><b>9,150</b></td>
 <td align="right">7,709</td>
 <td align="right">935</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/kazupon"><img src="https://avatars.githubusercontent.com/u/72989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kazupon"><b>kazuya kawaguchi</b></a><br><sub>&#64;kazupon · 4,386 followers</sub></td>
+<td><a href="https://github.com/kazupon"><img src="https://avatars.githubusercontent.com/u/72989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kazupon"><b>kazuya kawaguchi</b></a><br><sub>&#64;kazupon · 4,384 followers</sub></td>
 <td align="right"><b>6,241</b></td>
 <td align="right">4,545</td>
 <td align="right">1,401</td>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/PINTO0309"><img src="https://avatars.githubusercontent.com/u/33194443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PINTO0309"><b>Katsuya Hyodo</b></a><br><sub>&#64;PINTO0309 · 2,302 followers</sub></td>
+<td><a href="https://github.com/PINTO0309"><img src="https://avatars.githubusercontent.com/u/33194443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PINTO0309"><b>Katsuya Hyodo</b></a><br><sub>&#64;PINTO0309 · 2,301 followers</sub></td>
 <td align="right"><b>3,969</b></td>
 <td align="right">3,710</td>
 <td align="right">192</td>
@@ -521,21 +521,21 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/nwtgck"><img src="https://avatars.githubusercontent.com/u/10933561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nwtgck"><b>Ryo Ota</b></a><br><sub>&#64;nwtgck · 489 followers</sub></td>
+<td align="right"><b>3,180</b></td>
+<td align="right">3,152</td>
+<td align="right">10</td>
+<td align="right">13</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/atsushieno"><img src="https://avatars.githubusercontent.com/u/53929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atsushieno"><b>Atsushi Eno</b></a><br><sub>&#64;atsushieno · 421 followers</sub></td>
 <td align="right"><b>2,926</b></td>
 <td align="right">2,810</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">84</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/nwtgck"><img src="https://avatars.githubusercontent.com/u/10933561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nwtgck"><b>Ryo Ota</b></a><br><sub>&#64;nwtgck · 489 followers</sub></td>
-<td align="right"><b>2,849</b></td>
-<td align="right">2,821</td>
-<td align="right">10</td>
-<td align="right">13</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -764,15 +764,6 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/taisukef"><img src="https://avatars.githubusercontent.com/u/1715217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taisukef"><b>Taisuke Fukuno</b></a><br><sub>&#64;taisukef · 323 followers</sub></td>
-<td align="right"><b>1,502</b></td>
-<td align="right">1,466</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">17</td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/runceel"><img src="https://avatars.githubusercontent.com/u/79868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/runceel"><b>Kazuki Ota</b></a><br><sub>&#64;runceel · 374 followers</sub></td>
 <td align="right"><b>1,502</b></td>
 <td align="right">679</td>
@@ -781,7 +772,7 @@
 <td align="right">274</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/tricknotes"><img src="https://avatars.githubusercontent.com/u/290782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tricknotes"><b>Ryunosuke Sato</b></a><br><sub>&#64;tricknotes · 296 followers</sub></td>
 <td align="right"><b>1,472</b></td>
 <td align="right">1,103</td>
@@ -790,7 +781,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/e-jigsaw"><img src="https://avatars.githubusercontent.com/u/557961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/e-jigsaw"><b>jigsaw</b></a><br><sub>&#64;e-jigsaw · 207 followers</sub></td>
 <td align="right"><b>1,448</b></td>
 <td align="right">1,200</td>
@@ -799,7 +790,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/shuuji3"><img src="https://avatars.githubusercontent.com/u/1425259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shuuji3"><b>TAKAHASHI Shuuji</b></a><br><sub>&#64;shuuji3 · 127 followers</sub></td>
 <td align="right"><b>1,442</b></td>
 <td align="right">912</td>
@@ -808,13 +799,22 @@
 <td align="right">122</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/k-okada"><img src="https://avatars.githubusercontent.com/u/493276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k-okada"><b>Kei Okada</b></a><br><sub>&#64;k-okada · 295 followers</sub></td>
 <td align="right"><b>1,434</b></td>
 <td align="right">1,142</td>
 <td align="right">265</td>
 <td align="right">11</td>
 <td align="right">10</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/taisukef"><img src="https://avatars.githubusercontent.com/u/1715217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taisukef"><b>Taisuke Fukuno</b></a><br><sub>&#64;taisukef · 323 followers</sub></td>
+<td align="right"><b>1,431</b></td>
+<td align="right">1,400</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">89</td>

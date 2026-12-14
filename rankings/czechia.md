@@ -60,42 +60,42 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/prusa3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prusa3d/PrusaSlicer"><b>prusa3d/PrusaSlicer</b></a><br><sub>G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.)</sub></td>
-<td align="right"><b>9,559</b></td>
-<td align="right">2,422</td>
+<td align="right"><b>9,565</b></td>
+<td align="right">2,423</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/jpochyla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpochyla/psst"><b>jpochyla/psst</b></a><br><sub>Fast and multi-platform Spotify client with native GUI</sub></td>
-<td align="right"><b>9,529</b></td>
-<td align="right">282</td>
+<td align="right"><b>9,528</b></td>
+<td align="right">283</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/avast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avast/retdec"><b>avast/retdec</b></a><br><sub>RetDec is a retargetable machine-code decompiler based on LLVM.</sub></td>
-<td align="right"><b>8,680</b></td>
-<td align="right">1,003</td>
+<td align="right"><b>8,681</b></td>
+<td align="right">1,002</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/photopea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/photopea/photopea"><b>photopea/photopea</b></a><br><sub>Photopea is online image editor</sub></td>
-<td align="right"><b>8,558</b></td>
+<td align="right"><b>8,560</b></td>
 <td align="right">336</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/vrana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vrana/adminer"><b>vrana/adminer</b></a><br><sub>Database management in a single PHP file</sub></td>
-<td align="right"><b>7,985</b></td>
-<td align="right">1,185</td>
+<td align="right"><b>7,987</b></td>
+<td align="right">1,186</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/panva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panva/jose"><b>panva/jose</b></a><br><sub>JWA, JWS, JWE, JWT, JWK, JWKS for Node.js, Browser, Cloudflare Workers, Deno, Bun, and other Web-interoperable runtimes</sub></td>
-<td align="right"><b>7,918</b></td>
+<td align="right"><b>7,921</b></td>
 <td align="right">391</td>
 <td>TypeScript</td>
 </tr>
@@ -103,62 +103,62 @@
 <td align="right">12</td>
 <td><img src="https://github.com/coells.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coells/100days"><b>coells/100days</b></a><br><sub>100 days of algorithms</sub></td>
 <td align="right"><b>7,467</b></td>
-<td align="right">1,151</td>
+<td align="right">1,150</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/dbgate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbgate/dbgate"><b>dbgate/dbgate</b></a><br><sub>Database manager for MySQL, PostgreSQL, SQL Server, MongoDB, SQLite and others. Runs under Windows, Linux, Mac or as we…</sub></td>
 <td align="right"><b>7,419</b></td>
-<td align="right">504</td>
+<td align="right">507</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/sottlmarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sottlmarek/DevSecOps"><b>sottlmarek/DevSecOps</b></a><br><sub>Ultimate DevSecOps library</sub></td>
-<td align="right"><b>6,981</b></td>
-<td align="right">1,246</td>
+<td align="right"><b>6,983</b></td>
+<td align="right">1,248</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/vavkamil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vavkamil/awesome-bugbounty-tools"><b>vavkamil/awesome-bugbounty-tools</b></a><br><sub>A curated list of various bug bounty tools</sub></td>
-<td align="right"><b>6,534</b></td>
-<td align="right">1,049</td>
+<td align="right"><b>6,535</b></td>
+<td align="right">1,050</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/dundee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dundee/gdu"><b>dundee/gdu</b></a><br><sub>Fast disk usage analyzer with console and web interface written in Go</sub></td>
-<td align="right"><b>6,271</b></td>
-<td align="right">281</td>
+<td align="right"><b>6,278</b></td>
+<td align="right">283</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/WeblateOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeblateOrg/weblate"><b>WeblateOrg/weblate</b></a><br><sub>Web based localization tool with tight version control integration.</sub></td>
-<td align="right"><b>6,207</b></td>
-<td align="right">1,403</td>
+<td align="right"><b>6,209</b></td>
+<td align="right">1,406</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/JakubOnderka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JakubOnderka/PHP-Console-Highlighter"><b>JakubOnderka/PHP-Console-Highlighter</b></a><br><sub>Highlight PHP code in terminal</sub></td>
-<td align="right"><b>6,143</b></td>
+<td align="right"><b>6,141</b></td>
 <td align="right">17</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/jindrapetrik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jindrapetrik/jpexs-decompiler"><b>jindrapetrik/jpexs-decompiler</b></a><br><sub>JPEXS Free Flash Decompiler (FFDec) is open-source Flash SWF decompiler and editor. Extract and edit ActionScript, imag…</sub></td>
-<td align="right"><b>6,108</b></td>
-<td align="right">808</td>
+<td align="right"><b>6,116</b></td>
+<td align="right">806</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/JakubOnderka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JakubOnderka/PHP-Console-Color"><b>JakubOnderka/PHP-Console-Color</b></a><br><sub>Simple library for creating colored console ouput</sub></td>
-<td align="right"><b>6,104</b></td>
+<td align="right"><b>6,102</b></td>
 <td align="right">24</td>
 <td>PHP</td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/jankotek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jankotek/mapdb"><b>jankotek/mapdb</b></a><br><sub>MapDB provides concurrent Maps, Sets and Queues backed by disk storage or off-heap-memory. It is a fast and easy to use…</sub></td>
-<td align="right"><b>5,053</b></td>
+<td align="right"><b>5,052</b></td>
 <td align="right">876</td>
 <td>Java</td>
 </tr>
@@ -201,13 +201,13 @@
 <td align="right">26</td>
 <td><img src="https://github.com/Disassembler0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Disassembler0/Win10-Initial-Setup-Script"><b>Disassembler0/Win10-Initial-Setup-Script</b></a> <sub>archived</sub><br><sub>PowerShell script for automation of routine tasks done after fresh installations of Windows 10 / Server 2016 / Server 2…</sub></td>
 <td align="right"><b>4,619</b></td>
-<td align="right">1,007</td>
+<td align="right">1,006</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/dvorka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvorka/hstr"><b>dvorka/hstr</b></a><br><sub>Bash and Zsh shell history TUI suggest box - easily view, navigate, search and manage your command history.</sub></td>
-<td align="right"><b>4,473</b></td>
+<td align="right"><b>4,474</b></td>
 <td align="right">240</td>
 <td>C</td>
 </tr>
@@ -222,35 +222,35 @@
 <td align="right">29</td>
 <td><img src="https://github.com/tolgee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tolgee/tolgee-platform"><b>tolgee/tolgee-platform</b></a><br><sub>Developer &amp; translator friendly web-based localization platform</sub></td>
 <td align="right"><b>4,172</b></td>
-<td align="right">381</td>
+<td align="right">383</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/patriksimek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patriksimek/vm2"><b>patriksimek/vm2</b></a><br><sub>Advanced vm/sandbox for Node.js</sub></td>
 <td align="right"><b>4,120</b></td>
-<td align="right">335</td>
+<td align="right">334</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/hanickadot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hanickadot/compile-time-regular-expressions"><b>hanickadot/compile-time-regular-expressions</b></a><br><sub>Compile Time Regular Expression in C++</sub></td>
-<td align="right"><b>3,891</b></td>
-<td align="right">210</td>
-<td>C++</td>
+<td><img src="https://github.com/schemathesis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schemathesis/schemathesis"><b>schemathesis/schemathesis</b></a><br><sub>Catch API bugs before your users do</sub></td>
+<td align="right"><b>3,895</b></td>
+<td align="right">247</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/schemathesis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schemathesis/schemathesis"><b>schemathesis/schemathesis</b></a><br><sub>Catch API bugs before your users do</sub></td>
-<td align="right"><b>3,890</b></td>
-<td align="right">248</td>
-<td>Python</td>
+<td><img src="https://github.com/hanickadot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hanickadot/compile-time-regular-expressions"><b>hanickadot/compile-time-regular-expressions</b></a><br><sub>Compile Time Regular Expression in C++</sub></td>
+<td align="right"><b>3,892</b></td>
+<td align="right">209</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/panva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panva/node-oidc-provider"><b>panva/node-oidc-provider</b></a><br><sub>OpenID Certified™ OAuth 2.0 Authorization Server implementation for Node.js</sub></td>
 <td align="right"><b>3,873</b></td>
-<td align="right">797</td>
+<td align="right">798</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/ufal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ufal/whisper_streaming"><b>ufal/whisper&#95;streaming</b></a><br><sub>Whisper realtime streaming for long speech-to-text transcription and translation</sub></td>
 <td align="right"><b>3,685</b></td>
-<td align="right">411</td>
+<td align="right">410</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/swarmpit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swarmpit/swarmpit"><b>swarmpit/swarmpit</b></a><br><sub>Lightweight AI-friendly Docker Swarm management</sub></td>
-<td align="right"><b>3,512</b></td>
+<td align="right"><b>3,514</b></td>
 <td align="right">313</td>
 <td>Clojure</td>
 </tr>

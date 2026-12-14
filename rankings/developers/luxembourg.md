@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/tales1982"><img src="https://avatars.githubusercontent.com/u/102876696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tales1982"><b>Tales Lima</b></a><br><sub>&#64;tales1982</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">18</td>
 <td><sub>luxembourg</sub></td>
 </tr>

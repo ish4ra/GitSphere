@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/anthonytenna"><img src="https://avatars.githubusercontent.com/u/182427410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthonytenna"><b>Იᰍ ant</b></a><br><sub>&#64;anthonytenna</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">1</td>
 <td><sub>bakery/utdr/aus</sub></td>
 </tr>

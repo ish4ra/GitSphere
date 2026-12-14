@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/jesse"><b>jesse-ai/jesse</b></a><br><sub>An advanced trading bot written in Python</sub></td>
-<td align="right"><b>8,901</b></td>
+<td align="right"><b>8,909</b></td>
 <td align="right">1,299</td>
 <td>Python</td>
 </tr>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/mockoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mockoon/mockoon"><b>mockoon/mockoon</b></a><br><sub>Mockoon is the easiest and quickest way to run mock APIs locally. No remote deployment, no account required, open sourc…</sub></td>
 <td align="right"><b>8,516</b></td>
-<td align="right">497</td>
+<td align="right">498</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/Vedenin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vedenin/useful-java-links"><b>Vedenin/useful-java-links</b></a><br><sub>A list of useful Java frameworks, libraries, software and hello worlds examples</sub></td>
 <td align="right"><b>6,215</b></td>
-<td align="right">1,194</td>
+<td align="right">1,193</td>
 <td>Java</td>
 </tr>
 <tr>

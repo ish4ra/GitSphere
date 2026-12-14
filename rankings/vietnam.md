@@ -67,22 +67,22 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/evolus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evolus/pencil"><b>evolus/pencil</b></a><br><sub>The Pencil Project&#39;s unique mission is to build a free and opensource tool for making diagrams and GUI prototyping that…</sub></td>
-<td align="right"><b>9,936</b></td>
-<td align="right">798</td>
+<td align="right"><b>9,939</b></td>
+<td align="right">799</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/nhivp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nhivp/Awesome-Embedded"><b>nhivp/Awesome-Embedded</b></a><br><sub>A curated list of awesome embedded programming.</sub></td>
-<td align="right"><b>9,411</b></td>
-<td align="right">1,275</td>
+<td align="right"><b>9,426</b></td>
+<td align="right">1,277</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/lzhoang2801.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lzhoang2801/OpCore-Simplify"><b>lzhoang2801/OpCore-Simplify</b></a><br><sub>A tool designed to simplify the creation of OpenCore EFI</sub></td>
-<td align="right"><b>7,910</b></td>
-<td align="right">762</td>
+<td align="right"><b>7,919</b></td>
+<td align="right">761</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -95,21 +95,21 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/trungdq88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday"><b>trungdq88/Awesome-Black-Friday-Cyber-Monday</b></a><br><sub>Awesome apps, software, and SaaS deals on Black Friday.</sub></td>
-<td align="right"><b>7,716</b></td>
-<td align="right">2,257</td>
+<td align="right"><b>7,717</b></td>
+<td align="right">2,255</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/hathach.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hathach/tinyusb"><b>hathach/tinyusb</b></a><br><sub>An open source cross-platform USB stack for embedded system</sub></td>
-<td align="right"><b>7,331</b></td>
-<td align="right">1,602</td>
+<td align="right"><b>7,336</b></td>
+<td align="right">1,601</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/longld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/longld/peda"><b>longld/peda</b></a><br><sub>PEDA - Python Exploit Development Assistance for GDB</sub></td>
-<td align="right"><b>6,172</b></td>
+<td align="right"><b>6,173</b></td>
 <td align="right">824</td>
 <td>Python</td>
 </tr>
@@ -123,21 +123,21 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/nomi-san.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nomi-san/parsec-vdd"><b>nomi-san/parsec-vdd</b></a><br><sub>✨ Perfect virtual display for game streaming</sub></td>
-<td align="right"><b>5,813</b></td>
-<td align="right">325</td>
+<td align="right"><b>5,819</b></td>
+<td align="right">326</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/PokeAPI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PokeAPI/pokeapi"><b>PokeAPI/pokeapi</b></a><br><sub>The Pokémon API</sub></td>
-<td align="right"><b>5,511</b></td>
+<td align="right"><b>5,516</b></td>
 <td align="right">1,197</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/nguyenphutrong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nguyenphutrong/quotio"><b>nguyenphutrong/quotio</b></a><br><sub>Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that unifies your Claude, Gemini, OpenAI, Qw…</sub></td>
-<td align="right"><b>4,926</b></td>
+<td align="right"><b>4,927</b></td>
 <td align="right">336</td>
 <td>Rust</td>
 </tr>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/simplcommerce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simplcommerce/SimplCommerce"><b>simplcommerce/SimplCommerce</b></a><br><sub>A simple, cross platform, modulith ecommerce system built on .NET</sub></td>
 <td align="right"><b>4,405</b></td>
-<td align="right">1,665</td>
+<td align="right">1,664</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -158,49 +158,49 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/windwp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/windwp/nvim-autopairs"><b>windwp/nvim-autopairs</b></a><br><sub>autopairs for neovim written in lua</sub></td>
-<td align="right"><b>4,115</b></td>
+<td align="right"><b>4,116</b></td>
 <td align="right">148</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/pnnbao97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pnnbao97/VieNeu-TTS"><b>pnnbao97/VieNeu-TTS</b></a><br><sub>Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio quality • Chuyển văn bản…</sub></td>
-<td align="right"><b>3,805</b></td>
-<td align="right">1,141</td>
+<td align="right"><b>3,832</b></td>
+<td align="right">1,147</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/nextlevelbuilder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextlevelbuilder/goclaw"><b>nextlevelbuilder/goclaw</b></a><br><sub>GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurrency. Depl…</sub></td>
-<td align="right"><b>3,730</b></td>
-<td align="right">1,109</td>
+<td align="right"><b>3,737</b></td>
+<td align="right">1,112</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/duongductrong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duongductrong/Snapzy"><b>duongductrong/Snapzy</b></a><br><sub>An open-source native macOS screenshot and screen recording app. A CleanShot X alternative.</sub></td>
-<td align="right"><b>3,728</b></td>
-<td align="right">221</td>
+<td align="right"><b>3,736</b></td>
+<td align="right">222</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Elaina69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elaina69/Yes-Steve-Model-Repo"><b>Elaina69/Yes-Steve-Model-Repo</b></a><br><sub>YSM models I collected from various sources, free to use. Please join YSM discord server if you have any question:</sub></td>
-<td align="right"><b>3,698</b></td>
-<td align="right">396</td>
+<td align="right"><b>3,713</b></td>
+<td align="right">395</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/tamnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tamnd/kage"><b>tamnd/kage</b></a><br><sub>Shadow any website for offline viewing, with the JavaScript stripped out</sub></td>
-<td align="right"><b>3,576</b></td>
+<td align="right"><b>3,579</b></td>
 <td align="right">137</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/vietanhdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vietanhdev/anylabeling"><b>vietanhdev/anylabeling</b></a><br><sub>Effortless AI-assisted data labeling with AI support from YOLO, Segment Anything (SAM+SAM2/2.1+SAM3), MobileSAM!!</sub></td>
-<td align="right"><b>3,542</b></td>
+<td align="right"><b>3,543</b></td>
 <td align="right">357</td>
 <td>Python</td>
 </tr>

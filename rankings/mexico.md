@@ -39,28 +39,28 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/JuanCrg90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuanCrg90/Clean-Code-Notes"><b>JuanCrg90/Clean-Code-Notes</b></a><br><sub>My notes of Clean Code book</sub></td>
-<td align="right"><b>6,132</b></td>
+<td align="right"><b>6,130</b></td>
 <td align="right">834</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Live-Charts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Live-Charts/Live-Charts"><b>Live-Charts/Live-Charts</b></a> <sub>archived</sub><br><sub>Simple, flexible, interactive &amp; powerful charts, maps and gauges for .Net</sub></td>
-<td align="right"><b>5,536</b></td>
-<td align="right">1,323</td>
+<td align="right"><b>5,533</b></td>
+<td align="right">1,321</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Live-Charts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Live-Charts/LiveCharts2"><b>Live-Charts/LiveCharts2</b></a><br><sub>Beautiful, interactive charts, maps, and gauges. One API for every .NET UI framework.</sub></td>
-<td align="right"><b>5,513</b></td>
-<td align="right">715</td>
+<td align="right"><b>5,512</b></td>
+<td align="right">714</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/gh0stzk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gh0stzk/dotfiles"><b>gh0stzk/dotfiles</b></a><br><sub>BSPWM environment with 18 themes. With a theme selector to change on the fly.</sub></td>
-<td align="right"><b>4,808</b></td>
+<td align="right"><b>4,810</b></td>
 <td align="right">318</td>
 <td>Shell</td>
 </tr>

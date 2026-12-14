@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mathiasgrimm"><img src="https://avatars.githubusercontent.com/u/450069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathiasgrimm"><b>Mathias Grimm</b></a><br><sub>&#64;mathiasgrimm · 94 followers</sub></td>
-<td align="right"><b>929</b></td>
-<td align="right">705</td>
-<td align="right">192</td>
+<td align="right"><b>968</b></td>
+<td align="right">735</td>
+<td align="right">201</td>
 <td align="right">4</td>
 <td align="right">2</td>
 </tr>
@@ -964,7 +964,7 @@
 | 🥇 | [zot24](https://github.com/zot24) <sub>&#64;zot24</sub> | **616** | #3 |
 | 🥈 | [Marcelo Elizeche Landó](https://github.com/melizeche) <sub>&#64;melizeche</sub> | **379** | #8 |
 | 🥉 | [Matías Insaurralde](https://github.com/matiasinsaurralde) <sub>&#64;matiasinsaurralde</sub> | **345** | #4 |
-| 4 | [Mathias Grimm](https://github.com/mathiasgrimm) <sub>&#64;mathiasgrimm</sub> | **192** | #6 |
+| 4 | [Mathias Grimm](https://github.com/mathiasgrimm) <sub>&#64;mathiasgrimm</sub> | **201** | #6 |
 | 5 | [skyvanguard](https://github.com/skyvanguard) <sub>&#64;skyvanguard</sub> | **138** | #2 |
 | 6 | [waytooeasy](https://github.com/waytooeasy) <sub>&#64;waytooeasy</sub> | **102** | #18 |
 | 7 | [Martin Abente Lahaye](https://github.com/tchx84) <sub>&#64;tchx84</sub> | **79** | #14 |

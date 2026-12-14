@@ -261,8 +261,8 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/ArmstrongSubero"><img src="https://avatars.githubusercontent.com/u/24461182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArmstrongSubero"><b>Armstrong Subero</b></a><br><sub>&#64;ArmstrongSubero · 80 followers</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">136</td>
+<td align="right"><b>151</b></td>
+<td align="right">139</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/lahiruudayakumara"><img src="https://avatars.githubusercontent.com/u/79270918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahiruudayakumara"><b>LAHIRU UDAYAKUMARA</b></a><br><sub>&#64;lahiruudayakumara · 134 followers</sub></td>
+<td><a href="https://github.com/lahiruudayakumara"><img src="https://avatars.githubusercontent.com/u/79270918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahiruudayakumara"><b>LAHIRU UDAYAKUMARA</b></a><br><sub>&#64;lahiruudayakumara · 133 followers</sub></td>
 <td align="right"><b>1,186</b></td>
 <td align="right">732</td>
 <td align="right">219</td>
@@ -251,10 +251,10 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/nawodyaishan"><img src="https://avatars.githubusercontent.com/u/50957846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nawodyaishan"><b>Nawodya Ishan</b></a><br><sub>&#64;nawodyaishan · 198 followers</sub></td>
-<td align="right"><b>1,050</b></td>
-<td align="right">1,004</td>
-<td align="right">29</td>
+<td><a href="https://github.com/nawodyaishan"><img src="https://avatars.githubusercontent.com/u/50957846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nawodyaishan"><b>Nawodya Ishan</b></a><br><sub>&#64;nawodyaishan · 197 followers</sub></td>
+<td align="right"><b>1,063</b></td>
+<td align="right">1,016</td>
+<td align="right">30</td>
 <td align="right">1</td>
 <td align="right">2</td>
 </tr>
@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/charith-codex"><img src="https://avatars.githubusercontent.com/u/131009269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charith-codex"><b>Charith Wickramasinghe</b></a><br><sub>&#64;charith-codex · 136 followers</sub></td>
+<td><a href="https://github.com/charith-codex"><img src="https://avatars.githubusercontent.com/u/131009269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charith-codex"><b>Charith Wickramasinghe</b></a><br><sub>&#64;charith-codex · 134 followers</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">337</td>
 <td align="right">61</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/uchamod"><img src="https://avatars.githubusercontent.com/u/128582580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uchamod"><b>Chamod Udara</b></a><br><sub>&#64;uchamod · 139 followers</sub></td>
+<td><a href="https://github.com/uchamod"><img src="https://avatars.githubusercontent.com/u/128582580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uchamod"><b>Chamod Udara</b></a><br><sub>&#64;uchamod · 134 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">64</td>
 <td align="right">9</td>
@@ -854,8 +854,8 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/amoeher"><img src="https://avatars.githubusercontent.com/u/58817696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoeher"><b>Amoeher</b></a><br><sub>&#64;amoeher · 106 followers</sub></td>
-<td align="right"><b>78</b></td>
+<td><a href="https://github.com/amoeher"><img src="https://avatars.githubusercontent.com/u/58817696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoeher"><b>Amoeher</b></a><br><sub>&#64;amoeher · 103 followers</sub></td>
+<td align="right"><b>79</b></td>
 <td align="right">56</td>
 <td align="right">17</td>
 <td align="right">0</td>

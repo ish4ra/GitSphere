@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/HotCakeX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HotCakeX/Harden-Windows-Security"><b>HotCakeX/Harden-Windows-Security</b></a><br><sub>Harden Windows Safely, Securely using Official Supported Microsoft methods and proper explanation &#124; Always up-to-date a…</sub></td>
-<td align="right"><b>4,903</b></td>
-<td align="right">347</td>
+<td align="right"><b>4,910</b></td>
+<td align="right">350</td>
 <td>C#</td>
 </tr>
 <tr>

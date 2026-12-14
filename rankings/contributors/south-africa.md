@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;175k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;176k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
 
 </div>
 
@@ -53,21 +53,21 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/schalkneethling"><img src="https://avatars.githubusercontent.com/u/10350960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schalkneethling"><b>Schalk Neethling</b></a><br><sub>&#64;schalkneethling · 408 followers</sub></td>
+<td align="right"><b>9,093</b></td>
+<td align="right">5,768</td>
+<td align="right">1,690</td>
+<td align="right">36</td>
+<td align="right">1,518</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/burnt-exe"><img src="https://avatars.githubusercontent.com/u/126121348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burnt-exe"><b>Raydo M</b></a><br><sub>&#64;burnt-exe · 108 followers</sub></td>
 <td align="right"><b>8,723</b></td>
 <td align="right">7,191</td>
 <td align="right">1,388</td>
 <td align="right">6</td>
 <td align="right">109</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/schalkneethling"><img src="https://avatars.githubusercontent.com/u/10350960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schalkneethling"><b>Schalk Neethling</b></a><br><sub>&#64;schalkneethling · 408 followers</sub></td>
-<td align="right"><b>8,363</b></td>
-<td align="right">5,296</td>
-<td align="right">1,567</td>
-<td align="right">28</td>
-<td align="right">1,396</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/limbopro"><img src="https://avatars.githubusercontent.com/u/53378607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/limbopro"><b>毒奶博主</b></a><br><sub>&#64;limbopro · 2,765 followers</sub></td>
+<td><a href="https://github.com/limbopro"><img src="https://avatars.githubusercontent.com/u/53378607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/limbopro"><b>毒奶博主</b></a><br><sub>&#64;limbopro · 2,766 followers</sub></td>
 <td align="right"><b>2,069</b></td>
 <td align="right">2,067</td>
 <td align="right">0</td>
@@ -170,21 +170,21 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/rebelchris"><img src="https://avatars.githubusercontent.com/u/554874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebelchris"><b>Chris Bongers</b></a><br><sub>&#64;rebelchris · 891 followers</sub></td>
-<td align="right"><b>1,956</b></td>
-<td align="right">885</td>
-<td align="right">736</td>
-<td align="right">308</td>
-<td align="right">12</td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/bshongwe"><img src="https://avatars.githubusercontent.com/u/126109055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bshongwe"><b>Ernest Bhekizwe Shongwe</b></a><br><sub>&#64;bshongwe · 102 followers</sub></td>
 <td align="right"><b>1,931</b></td>
 <td align="right">1,762</td>
 <td align="right">116</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/rebelchris"><img src="https://avatars.githubusercontent.com/u/554874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebelchris"><b>Chris Bongers</b></a><br><sub>&#64;rebelchris · 891 followers</sub></td>
+<td align="right"><b>1,908</b></td>
+<td align="right">867</td>
+<td align="right">719</td>
+<td align="right">295</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -261,11 +261,11 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmojaki"><b>Alex Hall</b></a><br><sub>&#64;alexmojaki · 960 followers</sub></td>
-<td align="right"><b>1,288</b></td>
-<td align="right">459</td>
-<td align="right">489</td>
-<td align="right">285</td>
-<td align="right">53</td>
+<td align="right"><b>1,316</b></td>
+<td align="right">472</td>
+<td align="right">500</td>
+<td align="right">291</td>
+<td align="right">50</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/Mashiane"><img src="https://avatars.githubusercontent.com/u/5799306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mashiane"><b>Mashy</b></a><br><sub>&#64;Mashiane · 137 followers</sub></td>
+<td><a href="https://github.com/Mashiane"><img src="https://avatars.githubusercontent.com/u/5799306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mashiane"><b>Mashy</b></a><br><sub>&#64;Mashiane · 136 followers</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">287</td>
 <td align="right">5</td>
@@ -800,15 +800,6 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/paulmwatson"><img src="https://avatars.githubusercontent.com/u/4352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulmwatson"><b>Paul Watson</b></a><br><sub>&#64;paulmwatson · 125 followers</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">61</td>
-<td align="right">22</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/leppie"><img src="https://avatars.githubusercontent.com/u/127666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leppie"><b>Llewellyn Pritchard</b></a><br><sub>&#64;leppie · 106 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">51</td>
@@ -817,7 +808,7 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/schalkventer"><img src="https://avatars.githubusercontent.com/u/14258328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schalkventer"><b>Schalk Venter</b></a><br><sub>&#64;schalkventer · 1,174 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">58</td>
@@ -826,7 +817,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/Philani56"><img src="https://avatars.githubusercontent.com/u/101722952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Philani56"><b>Nhlakanipho Philani Khumalo</b></a><br><sub>&#64;Philani56 · 199 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">55</td>
@@ -835,7 +826,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/SeanDylan1982"><img src="https://avatars.githubusercontent.com/u/74496368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeanDylan1982"><b>Sean Dylan Patterson</b></a><br><sub>&#64;SeanDylan1982 · 100 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">59</td>
@@ -844,7 +835,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/alekcz"><img src="https://avatars.githubusercontent.com/u/11717556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alekcz"><b>Alexander Oloo</b></a><br><sub>&#64;alekcz · 110 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">54</td>
@@ -853,13 +844,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/sklyt"><img src="https://avatars.githubusercontent.com/u/62028311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sklyt"><b>sk</b></a><br><sub>&#64;sklyt · 10 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">57</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/paulmwatson"><img src="https://avatars.githubusercontent.com/u/4352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulmwatson"><b>Paul Watson</b></a><br><sub>&#64;paulmwatson · 125 followers</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">41</td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -981,14 +981,14 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Matthew Leibowitz](https://github.com/mattleibow) <sub>&#64;mattleibow</sub> | **1,952** | #6 |
-| 🥈 | [Schalk Neethling](https://github.com/schalkneethling) <sub>&#64;schalkneethling</sub> | **1,567** | #5 |
-| 🥉 | [Raydo M](https://github.com/burnt-exe) <sub>&#64;burnt-exe</sub> | **1,388** | #4 |
+| 🥈 | [Schalk Neethling](https://github.com/schalkneethling) <sub>&#64;schalkneethling</sub> | **1,690** | #4 |
+| 🥉 | [Raydo M](https://github.com/burnt-exe) <sub>&#64;burnt-exe</sub> | **1,388** | #5 |
 | 4 | [Jannik Richter](https://github.com/nikrich) <sub>&#64;nikrich</sub> | **1,310** | #11 |
-| 5 | [Chris Bongers](https://github.com/rebelchris) <sub>&#64;rebelchris</sub> | **736** | #17 |
+| 5 | [Chris Bongers](https://github.com/rebelchris) <sub>&#64;rebelchris</sub> | **719** | #18 |
 | 6 | [Anton Vinogradov](https://github.com/awinogradov) <sub>&#64;awinogradov</sub> | **578** | #19 |
 | 7 | [Leon van Zyl](https://github.com/leonvanzyl) <sub>&#64;leonvanzyl</sub> | **512** | #12 |
 | 8 | [Pierre du Plessis](https://github.com/pierredup) <sub>&#64;pierredup</sub> | **502** | #9 |
-| 9 | [Alex Hall](https://github.com/alexmojaki) <sub>&#64;alexmojaki</sub> | **489** | #27 |
+| 9 | [Alex Hall](https://github.com/alexmojaki) <sub>&#64;alexmojaki</sub> | **500** | #27 |
 | 10 | [Rouan van der Ende](https://github.com/rvdende) <sub>&#64;rvdende</sub> | **412** | #8 |
 
 </details>
@@ -999,9 +999,9 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Danny Kopping](https://github.com/dannykopping) <sub>&#64;dannykopping</sub> | **410** | #39 |
-| 🥈 | [Chris Bongers](https://github.com/rebelchris) <sub>&#64;rebelchris</sub> | **308** | #17 |
-| 🥉 | [Keegan Carruthers-Smith](https://github.com/keegancsmith) <sub>&#64;keegancsmith</sub> | **287** | #36 |
-| 4 | [Alex Hall](https://github.com/alexmojaki) <sub>&#64;alexmojaki</sub> | **285** | #27 |
+| 🥈 | [Chris Bongers](https://github.com/rebelchris) <sub>&#64;rebelchris</sub> | **295** | #18 |
+| 🥉 | [Alex Hall](https://github.com/alexmojaki) <sub>&#64;alexmojaki</sub> | **291** | #27 |
+| 4 | [Keegan Carruthers-Smith](https://github.com/keegancsmith) <sub>&#64;keegancsmith</sub> | **287** | #36 |
 | 5 | [Koketso Raphasha](https://github.com/Raphasha27) <sub>&#64;Raphasha27</sub> | **277** | #7 |
 | 6 | [Adrian Moisey](https://github.com/adrianmoisey) <sub>&#64;adrianmoisey</sub> | **214** | #40 |
 | 7 | [Shaun Hamilton](https://github.com/ShaunSHamilton) <sub>&#64;ShaunSHamilton</sub> | **161** | #29 |
@@ -1016,7 +1016,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Schalk Neethling](https://github.com/schalkneethling) <sub>&#64;schalkneethling</sub> | **1,396** | #5 |
+| 🥇 | [Schalk Neethling](https://github.com/schalkneethling) <sub>&#64;schalkneethling</sub> | **1,518** | #4 |
 | 🥈 | [Leon van Zyl](https://github.com/leonvanzyl) <sub>&#64;leonvanzyl</sub> | **429** | #12 |
 | 🥉 | [George Hlongwane](https://github.com/V-FOR-VEND3TTA) <sub>&#64;V-FOR-VEND3TTA</sub> | **318** | #53 |
 | 4 | [Anton Vinogradov](https://github.com/awinogradov) <sub>&#64;awinogradov</sub> | **293** | #19 |
@@ -1033,7 +1033,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 1,300 discovered developers (1,145 awaiting measurement).
+- **Measured:** 155 of 1,306 discovered developers (1,151 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

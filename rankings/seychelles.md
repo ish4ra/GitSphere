@@ -283,444 +283,444 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/bobnautic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobnautic/rustCommander"><b>bobnautic/rustCommander</b></a><br><sub>A performant File commander written in Rust</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/ndexvictoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexvictoria/Qexpeatio"><b>ndexvictoria/Qexpeatio</b></a><br><sub>Peatio customized version for QuantaEx Development</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/PropLynq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PropLynq/PropLynq-Risk-Guardian"><b>PropLynq/PropLynq-Risk-Guardian</b></a><br><sub>PropLynq Risk Guardian — MT5 drawdown monitoring and TradingView risk management tools for prop traders. Track daily lo…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/myriadsocial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myriadsocial/myriad-federated"><b>myriadsocial/myriad-federated</b></a><br><sub>Myriad Web Federated</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/beldex-multi-mn"><b>Beldex-Coin/beldex-multi-mn</b></a><br><sub>Setup multiple masternode</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/DigitexOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DigitexOfficial/digitex-client-python"><b>DigitexOfficial/digitex-client-python</b></a><br><sub>Digitex Exchange native WS trading client library</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/globedx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globedx/globe-api-clients"><b>globedx/globe-api-clients</b></a><br><sub>API clients for the Globe API in various programming languages</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/smichalowski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smichalowski/VGG19_py_faster_rcnn"><b>smichalowski/VGG19&#95;py&#95;faster&#95;rcnn</b></a><br><sub>VGG19 end2end model for Py-Faster-Rcnn</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/GDCC-COIN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GDCC-COIN/gdcc-chain"><b>GDCC-COIN/gdcc-chain</b></a><br><sub>What is GDCC? Global Digital Cluster Coin is a new-age protocol that caters to web3.0 services and community-driven tec…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/imprezahost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imprezahost/stealth-vps"><b>imprezahost/stealth-vps</b></a><br><sub>China-ready privacy VPS toolkit (VLESS-Reality + Hysteria2 + 3X-UI) — MIT-licensed Ansible role, cloud-init, Terraform…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/mirailovers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mirailovers/vulns"><b>mirailovers/vulns</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/ocornu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocornu/OneWheelBMS"><b>ocornu/OneWheelBMS</b></a><br><sub>Open source BMS for OneWheel v1/plus</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/proxysh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proxysh/Safejumper-Plus-for-Desktop"><b>proxysh/Safejumper-Plus-for-Desktop</b></a><br><sub>Custom OpenVPN client for Windows, Mac &amp; Linux, from Proxy.sh</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/SeychellesDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeychellesDev/country-database-redux"><b>SeychellesDev/country-database-redux</b></a><br><sub>a database of countries</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Attica-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Attica-oss/dax-rust"><b>Attica-oss/dax-rust</b></a><br><sub>Parse DAX in rust basic implementation</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/messor-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/messor-network/messor"><b>messor-network/messor</b></a><br><sub>Messor p2p IPS</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/ndexnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexnetwork/ndex"><b>ndexnetwork/ndex</b></a><br><sub>nDEX Blockchain Development &amp; Staging repository</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/ndexnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexnetwork/NDX"><b>ndexnetwork/NDX</b></a><br><sub>NDX is the token for nDEX.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
+<td><img src="https://github.com/ndexvictoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexvictoria/ndexmarketapi"><b>ndexvictoria/ndexmarketapi</b></a><br><sub>Backend server &amp; websocket API for nDEX Market</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/proxysh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proxysh/start"><b>proxysh/start</b></a><br><sub>Getting started with Proxy.sh</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Red-Pill-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Pill-Dev/chim-chain"><b>Red-Pill-Dev/chim-chain</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">59</td>
 <td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/belnet-gui"><b>Beldex-Coin/belnet-gui</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><img src="https://github.com/Azahir21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azahir21/go-backend-boilerplate"><b>Azahir21/go-backend-boilerplate</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Cointopay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cointopay/Wordpress-WooCommerce"><b>Cointopay/Wordpress-WooCommerce</b></a><br><sub>Crypto currency payment plugin for Wordpress Woo Commerce plugin</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">62</td>
 <td><img src="https://github.com/libertylance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libertylance/Solidity-Contracts"><b>libertylance/Solidity-Contracts</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><img src="https://github.com/mirailovers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mirailovers/selfreps"><b>mirailovers/selfreps</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">64</td>
 <td><img src="https://github.com/ndexnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexnetwork/ndxportal"><b>ndexnetwork/ndxportal</b></a><br><sub>Block Explorer of nDEX Blockchain</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">65</td>
+<td><img src="https://github.com/Red-Pill-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Pill-Dev/traincraft"><b>Red-Pill-Dev/traincraft</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>Solidity</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/wajidahmad89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wajidahmad89/raspberry_pi-face_recognition-and-chatbot"><b>wajidahmad89/raspberry&#95;pi-face&#95;recognition-and-chatbot</b></a><br><sub>face recognition + python chatbot</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">67</td>
 <td><img src="https://github.com/eoea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eoea/dotfiles"><b>eoea/dotfiles</b></a><br><sub>&#91;DEPRECATED&#93; My dotfiles.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">68</td>
 <td><img src="https://github.com/messor-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/messor-network/messor-php"><b>messor-network/messor-php</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">69</td>
 <td><img src="https://github.com/ndexnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexnetwork/ndt"><b>ndexnetwork/ndt</b></a><br><sub>nDEX Network Token</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">70</td>
 <td><img src="https://github.com/ndexnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexnetwork/ndx-mobile"><b>ndexnetwork/ndx-mobile</b></a><br><sub>NDX Blockchain Mobile Wallet IOS, Andoid, Blackberry &amp; Windows phone supported</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">71</td>
 <td><img src="https://github.com/ocornu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocornu/osql"><b>ocornu/osql</b></a><br><sub>OSQL is a flexible and lightweight Object-Relational Mapping and persistence layer (~64KB). This implementation is in J…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">72</td>
 <td><img src="https://github.com/opensequencer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opensequencer/sequencer"><b>opensequencer/sequencer</b></a><br><sub>Sequencer library built on braft</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">73</td>
 <td><img src="https://github.com/PandaVPN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PandaVPN/PandaVPN"><b>PandaVPN/PandaVPN</b></a><br><sub>PandaVPN: A fast, private, and secure VPN service available worldwide. Please note, it is not supported for use in Main…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">74</td>
 <td><img src="https://github.com/pukkamex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pukkamex/pukkamex-token-contracts"><b>pukkamex/pukkamex-token-contracts</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/beldex-protocol"><b>Beldex-Coin/beldex-protocol</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/beldex-blockchain-explorer"><b>Beldex-Coin/beldex-blockchain-explorer</b></a> <sub>archived</sub><br><sub>Onion Beldex Blockchain Explorer</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/cs_beldex"><b>Beldex-Coin/cs&#95;beldex</b></a><br><sub>A simplified Flutter/Dart Beldex wallet library</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><img src="https://github.com/DigitexOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DigitexOfficial/bot-framework"><b>DigitexOfficial/bot-framework</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/moneta-digital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneta-digital/mmxn-specs"><b>moneta-digital/mmxn-specs</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/myriadsocial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myriadsocial/myriad-node-parachain"><b>myriadsocial/myriad-node-parachain</b></a><br><sub>Myriad Node Parachain</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><img src="https://github.com/ndexnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexnetwork/ndc-portal"><b>ndexnetwork/ndc-portal</b></a><br><sub>NDC block explorer</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><img src="https://github.com/ndexnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexnetwork/nDEX-Site"><b>ndexnetwork/nDEX-Site</b></a><br><sub>nDEX (NDX) Protocol on Blockchain 3.0 Website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/ndexnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexnetwork/peatio-ndex"><b>ndexnetwork/peatio-ndex</b></a><br><sub>Gem file for NDX blockchain used in peatio based crypto currency exchange</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/codex4732.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codex4732/minimalapicleanarchitecture"><b>codex4732/minimalapicleanarchitecture</b></a><br><sub>A demo application showcasing minimal api with clean architecture</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/copyprofits.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/copyprofits/Forex-Signals"><b>copyprofits/Forex-Signals</b></a><br><sub>Trade like a pro with financial signals in real time</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/seychelles-islands-foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seychelles-islands-foundation/shiny-server"><b>seychelles-islands-foundation/shiny-server</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Simplified-Fi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simplified-Fi/factory"><b>Simplified-Fi/factory</b></a><br><sub>Simplified Factory Contract</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/0xMasayoshi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xMasayoshi/zksync-hardhat-template"><b>0xMasayoshi/zksync-hardhat-template</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/beldex-protocol-frontend"><b>Beldex-Coin/beldex-protocol-frontend</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/node-beldex-api"><b>Beldex-Coin/node-beldex-api</b></a> <sub>archived</sub><br><sub>A light weight npm package for Beldex exchange API</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/claude38715.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/claude38715/lore_microsite"><b>claude38715/lore&#95;microsite</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/cointobanks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cointobanks/lifetioncore-build"><b>cointobanks/lifetioncore-build</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/crazy286.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crazy286/expense"><b>crazy286/expense</b></a><br><sub>simple expense tracker</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/cyberfantomo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyberfantomo/CBFAR-PAP"><b>cyberfantomo/CBFAR-PAP</b></a><br><sub>Privacy &amp; Anonymity Patch for GL-E750 / GL-E750V2 (Mudi)</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/DANTELESPOIR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DANTELESPOIR/Art-and-Animation-Resources"><b>DANTELESPOIR/Art-and-Animation-Resources</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/DigitexOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DigitexOfficial/ws-api-docs"><b>DigitexOfficial/ws-api-docs</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/KreolSoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KreolSoft/formWiz"><b>KreolSoft/formWiz</b></a><br><sub>A simple jQuery form observer and watcher</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/ndexnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexnetwork/nEXBit"><b>ndexnetwork/nEXBit</b></a><br><sub>A Digital Asset Exchange</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/OceanLabsSeychelles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OceanLabsSeychelles/TurtleNestMonitorSite"><b>OceanLabsSeychelles/TurtleNestMonitorSite</b></a><br><sub>Created with CodeSandbox</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/PhuketHolidayCoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhuketHolidayCoin/places"><b>PhuketHolidayCoin/places</b></a><br><sub>Places, the Phuket Holiday Coin businesses directory</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/PropLynq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PropLynq/.github"><b>PropLynq/.github</b></a><br><sub>Official PropLynq GitHub profile &#124; Prop trading challenges, simulated trading accounts, drawdown risk education, and tr…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/robin-lee-hamaty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robin-lee-hamaty/Project-WhiteRabbit-Construct"><b>robin-lee-hamaty/Project-WhiteRabbit-Construct</b></a><br><sub>An Autonomous AI Cyber-Defense Agent for Local Infrastructure (POC)</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/rusteau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rusteau/CSharpProject"><b>rusteau/CSharpProject</b></a><br><sub>C# Journey</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -728,31 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by No language detected (24 repositories)</summary>
+<summary><b>21 languages</b> — led by No language detected (23 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 24 | ████████ | 257 | #2 <a href="https://github.com/smichalowski/google_inception_v3_for_caffe">smichalowski/google&#95;inception&#95;v3&#95;for&#95;ca…</a> |
-| Python | 12 | ████ | 219 | #3 <a href="https://github.com/BitMEX/easy-data-scripts">BitMEX/easy-data-scripts</a> |
-| JavaScript | 10 | ███▍ | 34 | #15 <a href="https://github.com/ocornu/webmonkey">ocornu/webmonkey</a> |
-| TypeScript | 9 | ███ | 42 | #13 <a href="https://github.com/Beldex-Coin/bchat-desktop">Beldex-Coin/bchat-desktop</a> |
-| C++ | 5 | █▋ | 919 | #1 <a href="https://github.com/BitMEX/api-connectors">BitMEX/api-connectors</a> |
+| No language detected | 23 | ████████ | 256 | #2 <a href="https://github.com/smichalowski/google_inception_v3_for_caffe">smichalowski/google&#95;inception&#95;v3&#95;for&#95;ca…</a> |
+| Python | 12 | ████▏ | 221 | #3 <a href="https://github.com/BitMEX/easy-data-scripts">BitMEX/easy-data-scripts</a> |
+| TypeScript | 10 | ███▌ | 46 | #13 <a href="https://github.com/Beldex-Coin/bchat-desktop">Beldex-Coin/bchat-desktop</a> |
+| JavaScript | 10 | ███▌ | 34 | #15 <a href="https://github.com/ocornu/webmonkey">ocornu/webmonkey</a> |
+| C++ | 5 | █▊ | 919 | #1 <a href="https://github.com/BitMEX/api-connectors">BitMEX/api-connectors</a> |
 | Dart | 4 | █▍ | 57 | #7 <a href="https://github.com/Beldex-Coin/belnet-app">Beldex-Coin/belnet-app</a> |
 | C | 4 | █▍ | 38 | #9 <a href="https://github.com/proxysh/Safejumper-for-Android">proxysh/Safejumper-for-Android</a> |
 | Rust | 4 | █▍ | 18 | #19 <a href="https://github.com/myriadsocial/myriad-node">myriadsocial/myriad-node</a> |
+| Solidity | 4 | █▍ | 5 | #65 <a href="https://github.com/Red-Pill-Dev/traincraft">Red-Pill-Dev/traincraft</a> |
 | PHP | 3 | █ | 16 | #14 <a href="https://github.com/messor-network/messor-opencart">messor-network/messor-opencart</a> |
-| C# | 3 | █ | 11 | #21 <a href="https://github.com/iimenu/project">iimenu/project</a> |
 | HTML | 3 | █ | 11 | #23 <a href="https://github.com/Beldex-Coin/beldex-explorer">Beldex-Coin/beldex-explorer</a> |
-| Shell | 3 | █ | 6 | #41 <a href="https://github.com/Beldex-Coin/beldex-multi-mn">Beldex-Coin/beldex-multi-mn</a> |
-| CSS | 3 | █ | 4 | #62 <a href="https://github.com/ndexnetwork/ndxportal">ndexnetwork/ndxportal</a> |
-| Solidity | 3 | █ | 3 | #72 <a href="https://github.com/Beldex-Coin/beldex-protocol">Beldex-Coin/beldex-protocol</a> |
-| Swift | 2 | ▋ | 68 | #4 <a href="https://github.com/proxysh/Safejumper-for-iOS">proxysh/Safejumper-for-iOS</a> |
-| Go | 2 | ▋ | 5 | #45 <a href="https://github.com/GDCC-COIN/gdcc-chain">GDCC-COIN/gdcc-chain</a> |
-| Ruby | 2 | ▋ | 5 | #38 <a href="https://github.com/ndexvictoria/Qexpeatio">ndexvictoria/Qexpeatio</a> |
+| Shell | 3 | █ | 6 | #42 <a href="https://github.com/Beldex-Coin/beldex-multi-mn">Beldex-Coin/beldex-multi-mn</a> |
+| CSS | 3 | █ | 4 | #64 <a href="https://github.com/ndexnetwork/ndxportal">ndexnetwork/ndxportal</a> |
+| Swift | 2 | ▊ | 68 | #4 <a href="https://github.com/proxysh/Safejumper-for-iOS">proxysh/Safejumper-for-iOS</a> |
+| C# | 2 | ▊ | 10 | #21 <a href="https://github.com/iimenu/project">iimenu/project</a> |
+| Go | 2 | ▊ | 5 | #46 <a href="https://github.com/GDCC-COIN/gdcc-chain">GDCC-COIN/gdcc-chain</a> |
+| Ruby | 2 | ▊ | 5 | #39 <a href="https://github.com/ndexvictoria/Qexpeatio">ndexvictoria/Qexpeatio</a> |
 | Kotlin | 1 | ▍ | 30 | #8 <a href="https://github.com/Beldex-Coin/bchat-android">Beldex-Coin/bchat-android</a> |
 | Dockerfile | 1 | ▍ | 5 | #33 <a href="https://github.com/Beldex-Coin/beldex-docs">Beldex-Coin/beldex-docs</a> |
-| Java | 1 | ▍ | 3 | #53 <a href="https://github.com/ndexnetwork/ndex">ndexnetwork/ndex</a> |
-| R | 1 | ▍ | 1 | #83 <a href="https://github.com/seychelles-islands-foundation/shiny-server">seychelles-islands-foundation/shiny-ser…</a> |
+| Java | 1 | ▍ | 3 | #54 <a href="https://github.com/ndexnetwork/ndex">ndexnetwork/ndex</a> |
+| R | 1 | ▍ | 1 | #86 <a href="https://github.com/seychelles-islands-foundation/shiny-server">seychelles-islands-foundation/shiny-ser…</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 136 multi-repository owners are queued for expansion.
+- 131 multi-repository owners are queued for expansion.
 - **Location discovery:** term 31 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

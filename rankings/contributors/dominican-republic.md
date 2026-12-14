@@ -288,9 +288,9 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/josemanuelsuarez110"><img src="https://avatars.githubusercontent.com/u/267123181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josemanuelsuarez110"><b>JOSE MANUEL SUAREZ</b></a><br><sub>&#64;josemanuelsuarez110 · 0 followers</sub></td>
-<td align="right"><b>261</b></td>
-<td align="right">189</td>
-<td align="right">29</td>
+<td align="right"><b>271</b></td>
+<td align="right">193</td>
+<td align="right">35</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>

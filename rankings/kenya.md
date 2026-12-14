@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/dan1471.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dan1471/FREE-openai-api-keys"><b>dan1471/FREE-openai-api-keys</b></a><br><sub>collection for free openai keys to use in your projects</sub></td>
-<td align="right"><b>5,965</b></td>
+<td align="right"><b>5,968</b></td>
 <td align="right">604</td>
 <td>—</td>
 </tr>

@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/pablof7z"><img src="https://avatars.githubusercontent.com/u/779813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pablof7z"><b>Pablo Fernandez</b></a><br><sub>&#64;pablof7z · 566 followers</sub></td>
+<td><a href="https://github.com/pablof7z"><img src="https://avatars.githubusercontent.com/u/779813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pablof7z"><b>Pablo Fernandez</b></a><br><sub>&#64;pablof7z · 565 followers</sub></td>
 <td align="right"><b>22,763</b></td>
 <td align="right">16,682</td>
 <td align="right">3,948</td>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/chrisvel"><img src="https://avatars.githubusercontent.com/u/2040900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisvel"><b>Chris</b></a><br><sub>&#64;chrisvel · 122 followers</sub></td>
+<td><a href="https://github.com/chrisvel"><img src="https://avatars.githubusercontent.com/u/2040900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisvel"><b>Chris</b></a><br><sub>&#64;chrisvel · 121 followers</sub></td>
 <td align="right"><b>1,847</b></td>
 <td align="right">930</td>
 <td align="right">726</td>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/dspinellis"><img src="https://avatars.githubusercontent.com/u/1212716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dspinellis"><b>Diomidis Spinellis</b></a><br><sub>&#64;dspinellis · 1,712 followers</sub></td>
+<td><a href="https://github.com/dspinellis"><img src="https://avatars.githubusercontent.com/u/1212716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dspinellis"><b>Diomidis Spinellis</b></a><br><sub>&#64;dspinellis · 1,711 followers</sub></td>
 <td align="right"><b>646</b></td>
 <td align="right">549</td>
 <td align="right">16</td>
@@ -496,10 +496,10 @@
 <td align="right">53</td>
 <td><a href="https://github.com/VelocityRa"><img src="https://avatars.githubusercontent.com/u/6632271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VelocityRa"><b>Nick Renieris</b></a><br><sub>&#64;VelocityRa · 351 followers</sub></td>
 <td align="right"><b>529</b></td>
-<td align="right">485</td>
+<td align="right">484</td>
 <td align="right">12</td>
 <td align="right">0</td>
-<td align="right">23</td>
+<td align="right">24</td>
 </tr>
 <tr>
 <td align="right">54</td>

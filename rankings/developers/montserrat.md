@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../montserrat.md">⭐<br><sub>Repositories</sub><br><sub>🟡 80</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 20</sub> | <a href="../contributors/montserrat.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
+| <a href="../montserrat.md">⭐<br><sub>Repositories</sub><br><sub>🟡 88</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 20</sub> | <a href="../contributors/montserrat.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

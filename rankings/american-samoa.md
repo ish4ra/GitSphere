@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/american-samoa.md">👥<br><sub>Developers</sub><br><sub>🟡 29</sub></a> | <a href="./contributors/american-samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 13</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/american-samoa.md">👥<br><sub>Developers</sub><br><sub>🟢 29</sub></a> | <a href="./contributors/american-samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟢 13</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;40k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;41k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AS.json">JSON</a>
 
 </div>
 
@@ -507,220 +507,220 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/agentbox-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agentbox-cloud/agentbox"><b>agentbox-cloud/agentbox</b></a><br><sub>AgentBox SDK — Enterprise AI Sandbox Tools</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/velokey-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/velokey-ai/awesome-seedream-5.0-pro-prompts"><b>velokey-ai/awesome-seedream-5.0-pro-prompts</b></a><br><sub>🎨 Curated Seedream 5.0 Pro prompts with previews — auto-generated README, EN/中文</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/velokey-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/velokey-ai/awesome-seedance-2.5-prompts"><b>velokey-ai/awesome-seedance-2.5-prompts</b></a><br><sub>🎬 Curated Seedance 2.5 video prompts with preview frames — auto-generated README, EN/中文</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/TETHER-USD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TETHER-USD/Tether-USD"><b>TETHER-USD/Tether-USD</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/russianware-src"><b>Canonball90/russianware-src</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Clean-PHP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clean-PHP/waf"><b>Clean-PHP/waf</b></a><br><sub>基于宝塔面板规则的WAF模块，具有恶意行为拦截、IP访问频率拦截</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/CueClient"><b>Canonball90/CueClient</b></a><br><sub>Cool Client for Cool People</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Safepoint2"><b>Canonball90/Safepoint2</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/SeleneLeak"><b>Canonball90/SeleneLeak</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">79</td>
 <td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/NLPOptimize"><b>NLPOptimize/NLPOptimize</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Vpay-Collection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vpay-Collection/vpay-sdk"><b>Vpay-Collection/vpay-sdk</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">81</td>
+<td><img src="https://github.com/xfiretrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xfiretrace/stap-container"><b>xfiretrace/stap-container</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Dockerfile</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/mannheim-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mannheim-network/spacex-sdatamanager"><b>mannheim-network/spacex-sdatamanager</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Legendwarev3"><b>Canonball90/Legendwarev3</b></a><br><sub>src of Legendware v3</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">84</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/mockaroo"><b>devlive-community/mockaroo</b></a><br><sub>一个轻量级的 HTTP Mock 服务器，用于快速构建模拟数据接口，适用于前后端开发和接口测试场景。</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/MajikBase"><b>Canonball90/MajikBase</b></a><br><sub>cool base client</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Safepoint.club"><b>Canonball90/Safepoint.club</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Skidd.ed"><b>Canonball90/Skidd.ed</b></a><br><sub>Big Skid Client</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">88</td>
 <td><img src="https://github.com/WeDAOLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeDAOLabs/osairo-contracts-protocol"><b>WeDAOLabs/osairo-contracts-protocol</b></a><br><sub>Osairo, a Decentralized Autonomous Worlds !</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">89</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/signalforge"><b>devlive-community/signalforge</b></a><br><sub>A 股市场公告 + AI 解析 + 风险评分 + 量化交易建议平台。</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/fiveguysSrc"><b>Canonball90/fiveguysSrc</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/moloch.su"><b>Canonball90/moloch.su</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/SudoClientLeak"><b>Canonball90/SudoClientLeak</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Clean-PHP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clean-PHP/useragent"><b>Clean-PHP/useragent</b></a><br><sub>UA识别模块，返回设备图标、设备名称、系统图标、系统名称</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">94</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/claude"><b>devlive-community/claude</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">95</td>
 <td><img src="https://github.com/mannheim-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mannheim-network/wiki"><b>mannheim-network/wiki</b></a><br><sub>spacex wiki</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">96</td>
 <td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/rainbow_logging"><b>NLPOptimize/rainbow&#95;logging</b></a><br><sub>🌈 A flexible and minimal Python logging utility that adds colorful, readable log output to your terminal.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">97</td>
 <td><img src="https://github.com/sockrockets.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sockrockets/sockrockets.github.io"><b>sockrockets/sockrockets.github.io</b></a><br><sub>Sockrocket official website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/MajikPlus"><b>Canonball90/MajikPlus</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/pipeforge"><b>devlive-community/pipeforge</b></a><br><sub>Pluggable distributed data integration platform</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/apex-dao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apex-dao/kalshi-trading-bot"><b>apex-dao/kalshi-trading-bot</b></a><br><sub>kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalsh…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/apex-dao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apex-dao/prediction-market-backtest"><b>apex-dao/prediction-market-backtest</b></a><br><sub>polymarket pnl tracker. Polymarket dashboard with Home (combined P&amp;L), Accounts (per-wallet), and Activity (wallet &amp; gr…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/breepinkpiggys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/breepinkpiggys/breepinkpiggys"><b>breepinkpiggys/breepinkpiggys</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">98</td>
-<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/1.19-client"><b>Canonball90/1.19-client</b></a></td>
-<td align="right"><b>0</b></td>
+<td><img src="https://github.com/TETHER-USD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TETHER-USD/.github"><b>TETHER-USD/.github</b></a></td>
+<td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/AnomalyMrHiggersEdition"><b>Canonball90/AnomalyMrHiggersEdition</b></a><br><sub>for friends</sub></td>
-<td align="right"><b>0</b></td>
+<td><img src="https://github.com/xfiretrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xfiretrace/systemtap"><b>xfiretrace/systemtap</b></a></td>
+<td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/Canonball90"><b>Canonball90/Canonball90</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/MajikPlus"><b>Canonball90/MajikPlus</b></a></td>
 <td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
+<td align="right">1</td>
+<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -728,27 +728,28 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by TypeScript (37 repositories)</summary>
+<summary><b>18 languages</b> — led by TypeScript (35 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 37 | ████████ | 36k | #1 <a href="https://github.com/neoclide/coc.nvim">neoclide/coc.nvim</a> |
-| Java | 18 | ███▉ | 1.4k | #4 <a href="https://github.com/devlive-community/metaforge">devlive-community/metaforge</a> |
-| No language detected | 9 | ██ | 42 | #53 <a href="https://github.com/EchoAPI-Team/echoapi-for-vscode-support">EchoAPI-Team/echoapi-for-vscode-support</a> |
-| JavaScript | 6 | █▎ | 641 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
-| Python | 4 | ▉ | 138 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
+| TypeScript | 35 | ████████ | 36k | #1 <a href="https://github.com/neoclide/coc.nvim">neoclide/coc.nvim</a> |
+| Java | 17 | ███▉ | 1.4k | #4 <a href="https://github.com/devlive-community/metaforge">devlive-community/metaforge</a> |
+| Python | 7 | █▋ | 150 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
+| No language detected | 7 | █▋ | 46 | #53 <a href="https://github.com/EchoAPI-Team/echoapi-for-vscode-support">EchoAPI-Team/echoapi-for-vscode-support</a> |
+| JavaScript | 6 | █▍ | 641 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
 | Rust | 4 | ▉ | 76 | #47 <a href="https://github.com/devlive-community/bucketforge">devlive-community/bucketforge</a> |
 | PHP | 4 | ▉ | 12 | #66 <a href="https://github.com/Clean-PHP/CleanPHP">Clean-PHP/CleanPHP</a> |
 | Go | 3 | ▋ | 876 | #6 <a href="https://github.com/gowvp/owl">gowvp/owl</a> |
+| C++ | 3 | ▋ | 468 | #10 <a href="https://github.com/NLPOptimize/flash-tokenizer">NLPOptimize/flash-tokenizer</a> |
 | C | 3 | ▋ | 16 | #61 <a href="https://github.com/zhuhai-and/LV9AndroidWatch">zhuhai-and/LV9AndroidWatch</a> |
-| C++ | 2 | ▍ | 467 | #10 <a href="https://github.com/NLPOptimize/flash-tokenizer">NLPOptimize/flash-tokenizer</a> |
-| Vim Script | 2 | ▍ | 344 | #17 <a href="https://github.com/neoclide/vim-jsx-improve">neoclide/vim-jsx-improve</a> |
-| Vue | 2 | ▍ | 303 | #30 <a href="https://github.com/devlive-community/view-shadcn-ui">devlive-community/view-shadcn-ui</a> |
-| CSS | 2 | ▍ | 1 | #92 <a href="https://github.com/sockrockets/sockrockets.github.io">sockrockets/sockrockets.github.io</a> |
+| Vim Script | 2 | ▌ | 344 | #17 <a href="https://github.com/neoclide/vim-jsx-improve">neoclide/vim-jsx-improve</a> |
+| Vue | 2 | ▌ | 303 | #30 <a href="https://github.com/devlive-community/view-shadcn-ui">devlive-community/view-shadcn-ui</a> |
+| CSS | 2 | ▌ | 1 | #97 <a href="https://github.com/sockrockets/sockrockets.github.io">sockrockets/sockrockets.github.io</a> |
 | Kotlin | 1 | ▎ | 24 | #48 <a href="https://github.com/Vpay-Collection/vpay-android">Vpay-Collection/vpay-android</a> |
 | Shell | 1 | ▎ | 10 | #57 <a href="https://github.com/mannheim-network/spacex-script">mannheim-network/spacex-script</a> |
 | HTML | 1 | ▎ | 5 | #67 <a href="https://github.com/devlive-community/DockMaster-Pro">devlive-community/DockMaster-Pro</a> |
-| Solidity | 1 | ▎ | 2 | #83 <a href="https://github.com/WeDAOLabs/osairo-contracts-protocol">WeDAOLabs/osairo-contracts-protocol</a> |
+| Dockerfile | 1 | ▎ | 3 | #81 <a href="https://github.com/xfiretrace/stap-container">xfiretrace/stap-container</a> |
+| Solidity | 1 | ▎ | 2 | #88 <a href="https://github.com/WeDAOLabs/osairo-contracts-protocol">WeDAOLabs/osairo-contracts-protocol</a> |
 
 </details>
 
@@ -757,9 +758,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 144 attributed candidates are tracked.
-- 46 multi-repository owners are queued for expansion.
-- **Location discovery:** term 31 of 34 in round 1.
+- **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
+- 42 multi-repository owners are queued for expansion.
+- **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -108,11 +108,11 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/fagci"><img src="https://avatars.githubusercontent.com/u/8795970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fagci"><b>Mikhail</b></a><br><sub>&#64;fagci · 232 followers</sub></td>
-<td align="right"><b>3,405</b></td>
-<td align="right">1,933</td>
+<td align="right"><b>3,414</b></td>
+<td align="right">1,944</td>
 <td align="right">1,458</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -234,11 +234,11 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/kuviman"><img src="https://avatars.githubusercontent.com/u/5872782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kuviman"><b>Vitaliy</b></a><br><sub>&#64;kuviman · 219 followers</sub></td>
-<td align="right"><b>1,528</b></td>
-<td align="right">1,477</td>
-<td align="right">7</td>
-<td align="right">2</td>
-<td align="right">26</td>
+<td align="right"><b>1,448</b></td>
+<td align="right">1,404</td>
+<td align="right">8</td>
+<td align="right">1</td>
+<td align="right">19</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/mitian233"><img src="https://avatars.githubusercontent.com/u/13678847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitian233"><b>Mikan Harada</b></a><br><sub>&#64;mitian233 · 136 followers</sub></td>
+<td><a href="https://github.com/mitian233"><img src="https://avatars.githubusercontent.com/u/13678847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitian233"><b>Mikan Harada</b></a><br><sub>&#64;mitian233 · 134 followers</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">359</td>
 <td align="right">19</td>

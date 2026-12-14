@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/pro12x"><img src="https://avatars.githubusercontent.com/u/94647573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pro12x"><b>Franchis Janel MOKOMBA</b></a><br><sub>&#64;pro12x</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">88</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>

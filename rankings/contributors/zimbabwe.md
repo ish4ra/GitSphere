@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/elonskzwzim"><img src="https://avatars.githubusercontent.com/u/181257087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elonskzwzim"><b>zimsecpastpapers</b></a><br><sub>&#64;elonskzwzim · 1 followers</sub></td>
-<td align="right"><b>290</b></td>
-<td align="right">274</td>
+<td align="right"><b>287</b></td>
+<td align="right">272</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -216,8 +216,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/mchigangawa"><img src="https://avatars.githubusercontent.com/u/56768581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mchigangawa"><b>Munyaradzi Chigangawa</b></a><br><sub>&#64;mchigangawa · 56 followers</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">190</td>
+<td align="right"><b>253</b></td>
+<td align="right">191</td>
 <td align="right">56</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1002,7 +1002,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 1,011 discovered developers (866 awaiting measurement).
+- **Measured:** 145 of 1,217 discovered developers (1,072 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 66 in round 1.

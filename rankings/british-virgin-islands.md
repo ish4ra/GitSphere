@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/Tokens404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tokens404/UserNameScraper"><b>Tokens404/UserNameScraper</b></a><br><sub>🤖 &#124; The Best And Fastest Username Scraper</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/a3mc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a3mc/abracadabra"><b>a3mc/abracadabra</b></a><br><sub>Eye protection screen for Solana Alpenglow validator logs - terminal UI</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/xpladev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xpladev/academy"><b>xpladev/academy</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/a3mc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a3mc/graph-toolbox"><b>a3mc/graph-toolbox</b></a><br><sub>Tools for TheGraph Indexers and Subgraph developers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/AltEstate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AltEstate/altestate-proxy"><b>AltEstate/altestate-proxy</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,13 +733,13 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 27 | ████████ | 418 | #8 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
-| JavaScript | 17 | █████ | 1.0k | #1 <a href="https://github.com/justmoon/node-bignum">justmoon/node-bignum</a> |
+| JavaScript | 16 | ████▊ | 1.0k | #1 <a href="https://github.com/justmoon/node-bignum">justmoon/node-bignum</a> |
 | Rust | 13 | ███▉ | 324 | #4 <a href="https://github.com/ForetagInc/alchemy">ForetagInc/alchemy</a> |
 | No language detected | 9 | ██▋ | 268 | #6 <a href="https://github.com/Galxe/protocol-whitepaper">Galxe/protocol-whitepaper</a> |
 | Solidity | 7 | ██▏ | 279 | #3 <a href="https://github.com/Galxe/galxe-contracts">Galxe/galxe-contracts</a> |
 | Go | 4 | █▏ | 102 | #12 <a href="https://github.com/OmniFlix/omniflixhub">OmniFlix/omniflixhub</a> |
 | Shell | 4 | █▏ | 97 | #9 <a href="https://github.com/OmniFlix/testnets">OmniFlix/testnets</a> |
-| Python | 3 | ▉ | 48 | #17 <a href="https://github.com/OmniFlix/docs">OmniFlix/docs</a> |
+| Python | 4 | █▏ | 52 | #17 <a href="https://github.com/OmniFlix/docs">OmniFlix/docs</a> |
 | Java | 2 | ▋ | 30 | #27 <a href="https://github.com/Shadow-Government/MinestomLauncher">Shadow-Government/MinestomLauncher</a> |
 | C++ | 2 | ▋ | 17 | #40 <a href="https://github.com/justmoon/curvebench">justmoon/curvebench</a> |
 | C | 2 | ▋ | 11 | #70 <a href="https://github.com/justmoon/bzing">justmoon/bzing</a> |
@@ -762,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
-- 86 multi-repository owners are queued for expansion.
+- 80 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

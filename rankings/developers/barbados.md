@@ -192,37 +192,37 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/ShamarKellman"><img src="https://avatars.githubusercontent.com/u/4120411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShamarKellman"><b>Shamar Kellman</b></a><br><sub>&#64;ShamarKellman</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">90</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/diondree"><img src="https://avatars.githubusercontent.com/u/20101862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diondree"><b>Diondre Edwards</b></a><br><sub>&#64;diondree</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">43</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/kernrocke"><img src="https://avatars.githubusercontent.com/u/44078438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kernrocke"><b>Kern Rocke</b></a><br><sub>&#64;kernrocke</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">41</td>
 <td><sub>Bridgetown, Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/Drew246"><img src="https://avatars.githubusercontent.com/u/81271886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Drew246"><b>Andrew McCollin</b></a><br><sub>&#64;Drew246</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">17</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/0xkimberly"><img src="https://avatars.githubusercontent.com/u/112290820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xkimberly"><b>Kimberly Adams</b></a><br><sub>&#64;0xkimberly</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
+<td><sub>Barbados</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/ShamarKellman"><img src="https://avatars.githubusercontent.com/u/4120411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShamarKellman"><b>Shamar Kellman</b></a><br><sub>&#64;ShamarKellman</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">90</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>

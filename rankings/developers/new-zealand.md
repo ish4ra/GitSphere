@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ChenYilong"><img src="https://avatars.githubusercontent.com/u/2911921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChenYilong"><b>ChenYilong</b></a><br><sub>&#64;ChenYilong</sub></td>
-<td align="right"><b>8,566</b></td>
+<td align="right"><b>8,567</b></td>
 <td align="right">37</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -849,12 +849,12 @@
 | 215 | [Ian Gallagher](https://github.com/craSH) <sub>&#64;craSH</sub> | **140** | 66 | <sub>New Zealand</sub> |
 | 216 | [Philip Lamb](https://github.com/philip-lamb) <sub>&#64;philip-lamb</sub> | **140** | 22 | <sub>Christchurch, New Zealand</sub> |
 | 217 | [tbotnz](https://github.com/tbotnz) <sub>&#64;tbotnz</sub> | **139** | 85 | <sub>New Zealand</sub> |
-| 218 | [Simon Swain](https://github.com/simonswain) <sub>&#64;simonswain</sub> | **139** | 43 | <sub>New Zealand</sub> |
-| 219 | [Emanuel Rabina](https://github.com/ultraq) <sub>&#64;ultraq</sub> | **138** | 65 | <sub>New Zealand</sub> |
-| 220 | [Tony Li](https://github.com/crazytonyli) <sub>&#64;crazytonyli</sub> | **137** | 37 | <sub>Wellington, New Zealand</sub> |
-| 221 | [Andrew Crump](https://github.com/acrmp) <sub>&#64;acrmp</sub> | **137** | 23 | <sub>New Zealand</sub> |
-| 222 | [Jake Barnby](https://github.com/abnegate) <sub>&#64;abnegate</sub> | **136** | 99 | <sub>Tauranga, New Zealand</sub> |
-| 223 | [Scott McKendry](https://github.com/scottmckendry) <sub>&#64;scottmckendry</sub> | **136** | 81 | <sub>New Zealand</sub> |
+| 218 | [Emanuel Rabina](https://github.com/ultraq) <sub>&#64;ultraq</sub> | **138** | 65 | <sub>New Zealand</sub> |
+| 219 | [Simon Swain](https://github.com/simonswain) <sub>&#64;simonswain</sub> | **138** | 43 | <sub>New Zealand</sub> |
+| 220 | [Scott McKendry](https://github.com/scottmckendry) <sub>&#64;scottmckendry</sub> | **137** | 81 | <sub>New Zealand</sub> |
+| 221 | [Tony Li](https://github.com/crazytonyli) <sub>&#64;crazytonyli</sub> | **137** | 37 | <sub>Wellington, New Zealand</sub> |
+| 222 | [Andrew Crump](https://github.com/acrmp) <sub>&#64;acrmp</sub> | **137** | 23 | <sub>New Zealand</sub> |
+| 223 | [Jake Barnby](https://github.com/abnegate) <sub>&#64;abnegate</sub> | **136** | 99 | <sub>Tauranga, New Zealand</sub> |
 | 224 | [Sanjay Govind](https://github.com/sanjay900) <sub>&#64;sanjay900</sub> | **135** | 217 | <sub>Wellington, New Zealand</sub> |
 | 225 | [David Winter](https://github.com/dwinter) <sub>&#64;dwinter</sub> | **135** | 72 | <sub>Wellington, New Zealand</sub> |
 | 226 | [Hady Osman](https://github.com/hadynz) <sub>&#64;hadynz</sub> | **135** | 67 | <sub>Auckland, New Zealand</sub> |
@@ -931,12 +931,12 @@
 | 289 | [Tom Clark](https://github.com/tclark) <sub>&#64;tclark</sub> | **109** | 23 | <sub>Dunedin, New Zealand</sub> |
 | 290 | [Eugene Oskin](https://github.com/EvgeneOskin) <sub>&#64;EvgeneOskin</sub> | **108** | 144 | <sub>Auckland, New Zealand</sub> |
 | 291 | [Jan Larres](https://github.com/janlarres) <sub>&#64;janlarres</sub> | **108** | 35 | <sub>New Zealand</sub> |
-| 292 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **107** | 172 | <sub>Wellington, New Zealand</sub> |
-| 293 | [Amir Laher](https://github.com/laher) <sub>&#64;laher</sub> | **107** | 129 | <sub>Auckland</sub> |
-| 294 | [Gareth Jones](https://github.com/G-Rath) <sub>&#64;G-Rath</sub> | **107** | 83 | <sub>New Zealand</sub> |
-| 295 | [Kyle Martin](https://github.com/js-kyle) <sub>&#64;js-kyle</sub> | **107** | 29 | <sub>Wellington, New Zealand</sub> |
-| 296 | [Musa Adamu Wakili](https://github.com/musawakiliML) <sub>&#64;musawakiliML</sub> | **107** | 24 | <sub>Christchurch, New Zealand</sub> |
-| 297 | [Tonny](https://github.com/tonnylitao) <sub>&#64;tonnylitao</sub> | **107** | 17 | <sub>Auckland NZ</sub> |
+| 292 | [Amir Laher](https://github.com/laher) <sub>&#64;laher</sub> | **107** | 129 | <sub>Auckland</sub> |
+| 293 | [Gareth Jones](https://github.com/G-Rath) <sub>&#64;G-Rath</sub> | **107** | 83 | <sub>New Zealand</sub> |
+| 294 | [Kyle Martin](https://github.com/js-kyle) <sub>&#64;js-kyle</sub> | **107** | 29 | <sub>Wellington, New Zealand</sub> |
+| 295 | [Musa Adamu Wakili](https://github.com/musawakiliML) <sub>&#64;musawakiliML</sub> | **107** | 24 | <sub>Christchurch, New Zealand</sub> |
+| 296 | [Tonny](https://github.com/tonnylitao) <sub>&#64;tonnylitao</sub> | **107** | 17 | <sub>Auckland NZ</sub> |
+| 297 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **106** | 175 | <sub>Wellington, New Zealand</sub> |
 | 298 | [Phillip Haydon](https://github.com/phillip-haydon) <sub>&#64;phillip-haydon</sub> | **106** | 73 | <sub>New Zealand</sub> |
 | 299 | [Matthew Holloway](https://github.com/holloway) <sub>&#64;holloway</sub> | **106** | 41 | <sub>Wellington, New Zealand</sub> |
 | 300 | [Andrew McRae](https://github.com/fesh0r) <sub>&#64;fesh0r</sub> | **106** | 30 | <sub>New Zealand</sub> |

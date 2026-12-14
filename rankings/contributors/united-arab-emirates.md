@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;206k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;209k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AE.json">JSON</a>
 
 </div>
 
@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/YASSERRMD"><img src="https://avatars.githubusercontent.com/u/17435971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YASSERRMD"><b>Mohamed Yasser</b></a><br><sub>&#64;YASSERRMD · 121 followers</sub></td>
-<td align="right"><b>23,130</b></td>
-<td align="right">19,896</td>
-<td align="right">3,118</td>
+<td align="right"><b>23,144</b></td>
+<td align="right">19,930</td>
+<td align="right">3,098</td>
 <td align="right">2</td>
 <td align="right">14</td>
 </tr>
@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Gaurav-Gosain"><img src="https://avatars.githubusercontent.com/u/55647468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gaurav-Gosain"><b>Gaurav Gosain</b></a><br><sub>&#64;Gaurav-Gosain · 414 followers</sub></td>
-<td align="right"><b>12,669</b></td>
-<td align="right">10,386</td>
-<td align="right">2,108</td>
+<td align="right"><b>15,544</b></td>
+<td align="right">12,793</td>
+<td align="right">2,569</td>
 <td align="right">49</td>
-<td align="right">66</td>
+<td align="right">74</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -836,15 +836,6 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/khaledgabr77"><img src="https://avatars.githubusercontent.com/u/30967695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledgabr77"><b>Khaled Gabr</b></a><br><sub>&#64;khaledgabr77 · 165 followers</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">25</td>
-<td align="right">8</td>
-<td align="right">6</td>
-<td align="right">8</td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/AhmadWaleed"><img src="https://avatars.githubusercontent.com/u/23218299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadWaleed"><b>Ahmed waleed</b></a><br><sub>&#64;AhmadWaleed · 25 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">52</td>
@@ -853,13 +844,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/yankeexe"><img src="https://avatars.githubusercontent.com/u/13623913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yankeexe"><b>Yankee</b></a><br><sub>&#64;yankeexe · 259 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">42</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/khaledgabr77"><img src="https://avatars.githubusercontent.com/u/30967695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledgabr77"><b>Khaled Gabr</b></a><br><sub>&#64;khaledgabr77 · 165 followers</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">23</td>
+<td align="right">6</td>
+<td align="right">6</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -982,8 +982,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Konstantin S.](https://github.com/HavenDV) <sub>&#64;HavenDV</sub> | **9,489** | #1 |
 | 🥈 | [Thomas Schmelzer](https://github.com/tschm) <sub>&#64;tschm</sub> | **5,113** | #3 |
-| 🥉 | [Mohamed Yasser](https://github.com/YASSERRMD) <sub>&#64;YASSERRMD</sub> | **3,118** | #2 |
-| 4 | [Gaurav Gosain](https://github.com/Gaurav-Gosain) <sub>&#64;Gaurav-Gosain</sub> | **2,108** | #4 |
+| 🥉 | [Mohamed Yasser](https://github.com/YASSERRMD) <sub>&#64;YASSERRMD</sub> | **3,098** | #2 |
+| 4 | [Gaurav Gosain](https://github.com/Gaurav-Gosain) <sub>&#64;Gaurav-Gosain</sub> | **2,569** | #4 |
 | 5 | [Nikolai Vysotskyi](https://github.com/nikolai-vysotskyi) <sub>&#64;nikolai-vysotskyi</sub> | **1,786** | #9 |
 | 6 | [Fahad Murtaza aka iSuperCoder](https://github.com/fahdi) <sub>&#64;fahdi</sub> | **1,290** | #6 |
 | 7 | [Mamdouh Aboammar](https://github.com/imMamdouhaboammar) <sub>&#64;imMamdouhaboammar</sub> | **1,152** | #5 |
@@ -1033,7 +1033,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 148 of 1,466 discovered developers (1,318 awaiting measurement).
+- **Measured:** 148 of 1,524 discovered developers (1,376 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 98 in round 1.

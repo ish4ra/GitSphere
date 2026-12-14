@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../united-states.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/united-states.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 132</sub> |
+| <a href="../united-states.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/united-states.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 131</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>132</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;450k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/US.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>131</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;450k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/US.json">JSON</a>
 
 </div>
 
@@ -252,11 +252,11 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/adamchainz"><img src="https://avatars.githubusercontent.com/u/857609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamchainz"><b>Adam Johnson</b></a><br><sub>&#64;adamchainz · 3,987 followers</sub></td>
-<td align="right"><b>3,454</b></td>
-<td align="right">1,935</td>
-<td align="right">1,418</td>
-<td align="right">31</td>
-<td align="right">45</td>
+<td align="right"><b>3,412</b></td>
+<td align="right">1,921</td>
+<td align="right">1,395</td>
+<td align="right">30</td>
+<td align="right">43</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -279,9 +279,9 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/rezarajan"><img src="https://avatars.githubusercontent.com/u/28660160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rezarajan"><b>Reza Rajan</b></a><br><sub>&#64;rezarajan · 12 followers</sub></td>
-<td align="right"><b>2,909</b></td>
-<td align="right">2,311</td>
-<td align="right">148</td>
+<td align="right"><b>2,916</b></td>
+<td align="right">2,319</td>
+<td align="right">147</td>
 <td align="right">0</td>
 <td align="right">436</td>
 </tr>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/stefanpenner"><img src="https://avatars.githubusercontent.com/u/1377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanpenner"><b>Stefan Penner</b></a><br><sub>&#64;stefanpenner · 1,657 followers</sub></td>
+<td><a href="https://github.com/stefanpenner"><img src="https://avatars.githubusercontent.com/u/1377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanpenner"><b>Stefan Penner</b></a><br><sub>&#64;stefanpenner · 1,656 followers</sub></td>
 <td align="right"><b>2,486</b></td>
 <td align="right">2,096</td>
 <td align="right">295</td>
@@ -386,6 +386,15 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/krzemienski"><img src="https://avatars.githubusercontent.com/u/16410101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krzemienski"><b>Nick Krzemienski</b></a><br><sub>&#64;krzemienski · 254 followers</sub></td>
+<td align="right"><b>1,714</b></td>
+<td align="right">1,047</td>
+<td align="right">542</td>
+<td align="right">2</td>
+<td align="right">31</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/tacaswell"><img src="https://avatars.githubusercontent.com/u/199813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tacaswell"><b>Thomas A Caswell</b></a><br><sub>&#64;tacaswell · 768 followers</sub></td>
 <td align="right"><b>1,638</b></td>
 <td align="right">1,071</td>
@@ -394,22 +403,13 @@
 <td align="right">16</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/evelynmitchell"><img src="https://avatars.githubusercontent.com/u/1007591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evelynmitchell"><b>evelynmitchell</b></a><br><sub>&#64;evelynmitchell · 285 followers</sub></td>
 <td align="right"><b>1,607</b></td>
 <td align="right">769</td>
 <td align="right">469</td>
 <td align="right">3</td>
 <td align="right">286</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/krzemienski"><img src="https://avatars.githubusercontent.com/u/16410101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krzemienski"><b>Nick Krzemienski</b></a><br><sub>&#64;krzemienski · 255 followers</sub></td>
-<td align="right"><b>1,603</b></td>
-<td align="right">976</td>
-<td align="right">501</td>
-<td align="right">2</td>
-<td align="right">31</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -530,6 +530,15 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/sullis"><img src="https://avatars.githubusercontent.com/u/30938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sullis"><b>sullis</b></a><br><sub>&#64;sullis · 149 followers</sub></td>
+<td align="right"><b>857</b></td>
+<td align="right">490</td>
+<td align="right">171</td>
+<td align="right">164</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/kemitchell"><img src="https://avatars.githubusercontent.com/u/205760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kemitchell"><b>Kyle E. Mitchell</b></a><br><sub>&#64;kemitchell · 535 followers</sub></td>
 <td align="right"><b>855</b></td>
 <td align="right">835</td>
@@ -538,22 +547,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/idimetrix"><img src="https://avatars.githubusercontent.com/u/6536323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idimetrix"><b>Dmitry Selikhov</b></a><br><sub>&#64;idimetrix · 16,553 followers</sub></td>
 <td align="right"><b>783</b></td>
 <td align="right">541</td>
 <td align="right">70</td>
 <td align="right">0</td>
 <td align="right">89</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/sullis"><img src="https://avatars.githubusercontent.com/u/30938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sullis"><b>sullis</b></a><br><sub>&#64;sullis · 149 followers</sub></td>
-<td align="right"><b>757</b></td>
-<td align="right">432</td>
-<td align="right">127</td>
-<td align="right">164</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–132
+### Ranks 101–131
 
 <details>
-<summary><b>Ranks 101–132</b></summary>
+<summary><b>Ranks 101–131</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -963,9 +963,8 @@
 | 127 | [गूढं ज्योतिः Gūḍhaṃ Jyotiḥ, PhD, MCSE/M…](https://github.com/AzureCloudMonk) <sub>&#64;AzureCloudMonk</sub> | **3** | 1 | 0 | 0 | 0 |
 | 128 | [leo](https://github.com/nanodavinci) <sub>&#64;nanodavinci</sub> | **3** | 1 | 0 | 0 | 0 |
 | 129 | [So Awesome Man](https://github.com/awesome) <sub>&#64;awesome</sub> | **3** | 0 | 1 | 0 | 0 |
-| 130 | [Nikolay Voronchikhin](https://github.com/nikolayvoronchikhin) <sub>&#64;nikolayvoronchikhin</sub> | **2** | 1 | 0 | 0 | 0 |
-| 131 | [Dakota Lee Martinez](https://github.com/DakotaLMartinez) <sub>&#64;DakotaLMartinez</sub> | **2** | 1 | 0 | 0 | 0 |
-| 132 | [Christian Hochfilzer](https://github.com/netconstructor) <sub>&#64;netconstructor</sub> | **2** | 0 | 0 | 0 | 0 |
+| 130 | [Dakota Lee Martinez](https://github.com/DakotaLMartinez) <sub>&#64;DakotaLMartinez</sub> | **2** | 1 | 0 | 0 | 0 |
+| 131 | [Christian Hochfilzer](https://github.com/netconstructor) <sub>&#64;netconstructor</sub> | **2** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1003,7 +1002,7 @@
 | 7 | [Kyle Kelley](https://github.com/rgbkrk) <sub>&#64;rgbkrk</sub> | **439** | #5 |
 | 8 | [Carol Willing](https://github.com/willingc) <sub>&#64;willingc</sub> | **334** | #45 |
 | 9 | [Davis Vaughan](https://github.com/DavisVaughan) <sub>&#64;DavisVaughan</sub> | **330** | #31 |
-| 10 | [Thomas A Caswell](https://github.com/tacaswell) <sub>&#64;tacaswell</sub> | **280** | #41 |
+| 10 | [Thomas A Caswell](https://github.com/tacaswell) <sub>&#64;tacaswell</sub> | **280** | #42 |
 
 </details>
 

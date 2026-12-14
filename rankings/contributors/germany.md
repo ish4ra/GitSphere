@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>171</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;411k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>171</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;412k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DE.json">JSON</a>
 
 </div>
 
@@ -72,11 +72,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/nightscape"><img src="https://avatars.githubusercontent.com/u/35170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nightscape"><b>Martin Mauch</b></a><br><sub>&#64;nightscape · 203 followers</sub></td>
-<td align="right"><b>14,050</b></td>
-<td align="right">12,831</td>
-<td align="right">722</td>
+<td align="right"><b>14,359</b></td>
+<td align="right">13,072</td>
+<td align="right">794</td>
 <td align="right">6</td>
-<td align="right">453</td>
+<td align="right">452</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/rhuss"><img src="https://avatars.githubusercontent.com/u/99080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhuss"><b>Roland Huss</b></a><br><sub>&#64;rhuss · 439 followers</sub></td>
+<td align="right"><b>9,152</b></td>
+<td align="right">8,349</td>
+<td align="right">337</td>
+<td align="right">95</td>
+<td align="right">292</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/fingolfin"><img src="https://avatars.githubusercontent.com/u/241512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fingolfin"><b>Max Horn</b></a><br><sub>&#64;fingolfin · 295 followers</sub></td>
 <td align="right"><b>8,701</b></td>
 <td align="right">4,472</td>
 <td align="right">2,612</td>
 <td align="right">1,251</td>
 <td align="right">337</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/rhuss"><img src="https://avatars.githubusercontent.com/u/99080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhuss"><b>Roland Huss</b></a><br><sub>&#64;rhuss · 439 followers</sub></td>
-<td align="right"><b>8,694</b></td>
-<td align="right">7,969</td>
-<td align="right">325</td>
-<td align="right">87</td>
-<td align="right">244</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/gunnarmorling"><img src="https://avatars.githubusercontent.com/u/28612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gunnarmorling"><b>Gunnar Morling</b></a><br><sub>&#64;gunnarmorling · 2,758 followers</sub></td>
+<td><a href="https://github.com/gunnarmorling"><img src="https://avatars.githubusercontent.com/u/28612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gunnarmorling"><b>Gunnar Morling</b></a><br><sub>&#64;gunnarmorling · 2,760 followers</sub></td>
 <td align="right"><b>3,939</b></td>
 <td align="right">2,048</td>
 <td align="right">797</td>
@@ -485,7 +485,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/mre"><img src="https://avatars.githubusercontent.com/u/175809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mre"><b>Matthias Endler</b></a><br><sub>&#64;mre · 2,195 followers</sub></td>
+<td><a href="https://github.com/mre"><img src="https://avatars.githubusercontent.com/u/175809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mre"><b>Matthias Endler</b></a><br><sub>&#64;mre · 2,196 followers</sub></td>
 <td align="right"><b>2,288</b></td>
 <td align="right">1,745</td>
 <td align="right">345</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/felixge"><img src="https://avatars.githubusercontent.com/u/15000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixge"><b>Felix Geisendörfer</b></a><br><sub>&#64;felixge · 4,254 followers</sub></td>
+<td><a href="https://github.com/felixge"><img src="https://avatars.githubusercontent.com/u/15000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixge"><b>Felix Geisendörfer</b></a><br><sub>&#64;felixge · 4,253 followers</sub></td>
 <td align="right"><b>1,112</b></td>
 <td align="right">986</td>
 <td align="right">23</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/wansiedler"><img src="https://avatars.githubusercontent.com/u/172682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wansiedler"><b>Alexander Paul Wansiedler</b></a><br><sub>&#64;wansiedler · 136 followers</sub></td>
+<td><a href="https://github.com/wansiedler"><img src="https://avatars.githubusercontent.com/u/172682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wansiedler"><b>Alexander Paul Wansiedler</b></a><br><sub>&#64;wansiedler · 134 followers</sub></td>
 <td align="right"><b>1,083</b></td>
 <td align="right">880</td>
 <td align="right">163</td>
@@ -1020,7 +1020,7 @@
 | 🥉 | [Lars Moelleken](https://github.com/voku) <sub>&#64;voku</sub> | **2,997** | #7 |
 | 4 | [Markus Mayer](https://github.com/sunsided) <sub>&#64;sunsided</sub> | **2,764** | #5 |
 | 5 | [kristof kaehler](https://github.com/baby636) <sub>&#64;baby636</sub> | **2,707** | #42 |
-| 6 | [Max Horn](https://github.com/fingolfin) <sub>&#64;fingolfin</sub> | **2,612** | #11 |
+| 6 | [Max Horn](https://github.com/fingolfin) <sub>&#64;fingolfin</sub> | **2,612** | #12 |
 | 7 | [Ingo Fischer](https://github.com/Apollon77) <sub>&#64;Apollon77</sub> | **1,755** | #19 |
 | 8 | [Andreas Möller](https://github.com/localheinz) <sub>&#64;localheinz</sub> | **1,641** | #18 |
 | 9 | [Kolja](https://github.com/razzeee) <sub>&#64;razzeee</sub> | **1,503** | #25 |
@@ -1035,7 +1035,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Björn Grüning](https://github.com/bgruening) <sub>&#64;bgruening</sub> | **3,065** | #15 |
 | 🥈 | [Soner](https://github.com/shyim) <sub>&#64;shyim</sub> | **1,263** | #14 |
-| 🥉 | [Max Horn](https://github.com/fingolfin) <sub>&#64;fingolfin</sub> | **1,251** | #11 |
+| 🥉 | [Max Horn](https://github.com/fingolfin) <sub>&#64;fingolfin</sub> | **1,251** | #12 |
 | 4 | [Bluefox](https://github.com/GermanBluefox) <sub>&#64;GermanBluefox</sub> | **1,214** | #8 |
 | 5 | [Ingo Fischer](https://github.com/Apollon77) <sub>&#64;Apollon77</sub> | **1,211** | #19 |
 | 6 | [Uwe L. Korn](https://github.com/xhochy) <sub>&#64;xhochy</sub> | **1,162** | #20 |
@@ -1060,7 +1060,7 @@
 | 7 | [Lars Moelleken](https://github.com/voku) <sub>&#64;voku</sub> | **543** | #7 |
 | 8 | [Jayson Reis](https://github.com/jaysonsantos) <sub>&#64;jaysonsantos</sub> | **525** | #35 |
 | 9 | [Tobias Bieniek](https://github.com/Turbo87) <sub>&#64;Turbo87</sub> | **475** | #17 |
-| 10 | [Martin Mauch](https://github.com/nightscape) <sub>&#64;nightscape</sub> | **453** | #6 |
+| 10 | [Martin Mauch](https://github.com/nightscape) <sub>&#64;nightscape</sub> | **452** | #6 |
 
 </details>
 

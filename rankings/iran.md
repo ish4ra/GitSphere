@@ -46,15 +46,15 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/Storm-Breaker"><b>ultrasecurity/Storm-Breaker</b></a><br><sub>Full-featured Social Engineering Framework with Page Cloning, MITM Proxy, Credential Capture, Session Extraction, and R…</sub></td>
-<td align="right"><b>6,575</b></td>
-<td align="right">2,085</td>
+<td align="right"><b>6,589</b></td>
+<td align="right">2,087</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/NovaWorker"><b>IRNova/NovaWorker</b></a><br><sub>Nova — A self-hosted Cloudflare Worker proxy with a web panel, subscription management, and Telegram bot integration.</sub></td>
-<td align="right"><b>3,471</b></td>
-<td align="right">845</td>
+<td align="right"><b>3,473</b></td>
+<td align="right">847</td>
 <td>JavaScript</td>
 </tr>
 <tr>

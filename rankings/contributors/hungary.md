@@ -179,6 +179,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/mirzemehdi"><img src="https://avatars.githubusercontent.com/u/32781662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirzemehdi"><b>Mirzamehdi Karimov</b></a><br><sub>&#64;mirzemehdi · 150 followers</sub></td>
+<td align="right"><b>1,460</b></td>
+<td align="right">1,083</td>
+<td align="right">318</td>
+<td align="right">3</td>
+<td align="right">17</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/Aayush9029"><img src="https://avatars.githubusercontent.com/u/43297314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aayush9029"><b>Aayush</b></a><br><sub>&#64;Aayush9029 · 265 followers</sub></td>
 <td align="right"><b>1,442</b></td>
 <td align="right">1,371</td>
@@ -187,7 +196,7 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/vmiklos"><img src="https://avatars.githubusercontent.com/u/13838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmiklos"><b>Miklos Vajna</b></a><br><sub>&#64;vmiklos · 135 followers</sub></td>
 <td align="right"><b>1,343</b></td>
 <td align="right">767</td>
@@ -196,7 +205,7 @@
 <td align="right">50</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/mogery"><img src="https://avatars.githubusercontent.com/u/66118807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mogery"><b>Gergő Móricz</b></a><br><sub>&#64;mogery · 401 followers</sub></td>
 <td align="right"><b>1,324</b></td>
 <td align="right">642</td>
@@ -205,8 +214,8 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><a href="https://github.com/pqoqubbw"><img src="https://avatars.githubusercontent.com/u/71014515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pqoqubbw"><b>dmytro</b></a><br><sub>&#64;pqoqubbw · 378 followers</sub></td>
+<td align="right">22</td>
+<td><a href="https://github.com/pqoqubbw"><img src="https://avatars.githubusercontent.com/u/71014515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pqoqubbw"><b>dmytro</b></a><br><sub>&#64;pqoqubbw · 380 followers</sub></td>
 <td align="right"><b>1,321</b></td>
 <td align="right">1,111</td>
 <td align="right">79</td>
@@ -214,22 +223,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/xHeaven"><img src="https://avatars.githubusercontent.com/u/14284867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xHeaven"><b>Márk Magyar</b></a><br><sub>&#64;xHeaven · 115 followers</sub></td>
 <td align="right"><b>1,271</b></td>
 <td align="right">777</td>
 <td align="right">420</td>
 <td align="right">29</td>
 <td align="right">30</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/mirzemehdi"><img src="https://avatars.githubusercontent.com/u/32781662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirzemehdi"><b>Mirzamehdi Karimov</b></a><br><sub>&#64;mirzemehdi · 150 followers</sub></td>
-<td align="right"><b>1,260</b></td>
-<td align="right">923</td>
-<td align="right">276</td>
-<td align="right">5</td>
-<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -1008,8 +1008,8 @@
 | 6 | [Miklós Fazekas](https://github.com/mfazekas) <sub>&#64;mfazekas</sub> | **679** | #10 |
 | 7 | [David Szabo-Stuban](https://github.com/ssdavidai) <sub>&#64;ssdavidai</sub> | **616** | #17 |
 | 8 | [Dávid Balatoni](https://github.com/balcsida) <sub>&#64;balcsida</sub> | **583** | #5 |
-| 9 | [Gergő Móricz](https://github.com/mogery) <sub>&#64;mogery</sub> | **526** | #20 |
-| 10 | [Márk Magyar](https://github.com/xHeaven) <sub>&#64;xHeaven</sub> | **420** | #22 |
+| 9 | [Gergő Móricz](https://github.com/mogery) <sub>&#64;mogery</sub> | **526** | #21 |
+| 10 | [Márk Magyar](https://github.com/xHeaven) <sub>&#64;xHeaven</sub> | **420** | #23 |
 
 </details>
 
@@ -1026,7 +1026,7 @@
 | 6 | [Gergely Daróczi](https://github.com/daroczig) <sub>&#64;daroczig</sub> | **380** | #8 |
 | 7 | [David Karnok](https://github.com/akarnokd) <sub>&#64;akarnokd</sub> | **375** | #28 |
 | 8 | [István Soós](https://github.com/isoos) <sub>&#64;isoos</sub> | **253** | #25 |
-| 9 | [Miklos Vajna](https://github.com/vmiklos) <sub>&#64;vmiklos</sub> | **227** | #19 |
+| 9 | [Miklos Vajna](https://github.com/vmiklos) <sub>&#64;vmiklos</sub> | **227** | #20 |
 | 10 | [Adam Tauber](https://github.com/asciimoo) <sub>&#64;asciimoo</sub> | **215** | #9 |
 
 </details>

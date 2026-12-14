@@ -7,8 +7,8 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"partial","cutoffFollowers":0,"candidates":95,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":37,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjE1ODI4MDI2","login":"anikwai","name":"Watson Cyrus Anikwai","url":"https://github.com/anikwai","avatarUrl":"https://avatars.githubusercontent.com/u/15828026?s=80&v=4","followers":33,"publicRepos":220,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
-  {"rank":2,"id":"MDQ6VXNlcjE2MDU4ODA0","login":"masachi","name":"YukinoshitaKyaru","url":"https://github.com/masachi","avatarUrl":"https://avatars.githubusercontent.com/u/16058804?s=80&v=4","followers":25,"publicRepos":82,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":1,"id":"MDQ6VXNlcjE1ODI4MDI2","login":"anikwai","name":"Watson Cyrus Anikwai","url":"https://github.com/anikwai","avatarUrl":"https://avatars.githubusercontent.com/u/15828026?s=80&v=4","followers":32,"publicRepos":220,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
+  {"rank":2,"id":"MDQ6VXNlcjE2MDU4ODA0","login":"masachi","name":"YukinoshitaKyaru","url":"https://github.com/masachi","avatarUrl":"https://avatars.githubusercontent.com/u/16058804?s=80&v=4","followers":25,"publicRepos":82,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":3,"id":"MDQ6VXNlcjQ0NzM1MDU=","login":"bryanrscott","name":"Bryan","url":"https://github.com/bryanrscott","avatarUrl":"https://avatars.githubusercontent.com/u/4473505?s=80&v=4","followers":13,"publicRepos":5,"location":"Honiara","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
   {"rank":4,"id":"MDQ6VXNlcjM2MzUzMDIz","login":"b-tupiti","name":"Brandon Ryan Tupiti","url":"https://github.com/b-tupiti","avatarUrl":"https://avatars.githubusercontent.com/u/36353023?s=80&v=4","followers":12,"publicRepos":12,"location":"Honiara, Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":5,"id":"U_kgDOBmMXhw","login":"fdd-eiu","name":null,"url":"https://github.com/fdd-eiu","avatarUrl":"https://avatars.githubusercontent.com/u/107157383?s=80&v=4","followers":9,"publicRepos":7,"location":"Honiara","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
@@ -103,8 +103,8 @@
   {"rank":94,"id":"MDQ6VXNlcjc1NjU4NTA1","login":"tokenteamhub","name":"Token","url":"https://github.com/tokenteamhub","avatarUrl":"https://avatars.githubusercontent.com/u/75658505?s=80&v=4","followers":0,"publicRepos":0,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":95,"id":"MDQ6VXNlcjkyOTExNTg=","login":"wanikwai","name":"wanikwai","url":"https://github.com/wanikwai","avatarUrl":"https://avatars.githubusercontent.com/u/9291158?s=80&v=4","followers":0,"publicRepos":0,"location":"Honiara","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "cc47218be6f709bb",
-"updatedAt": "2026-12-14T15:24:19.087Z",
+"contentHash": "6fa8804a6f785513",
+"updatedAt": "2026-12-14T16:07:42.812Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T15:24:19.087Z"
+"generatedAt": "2026-12-14T16:07:42.812Z"
 }

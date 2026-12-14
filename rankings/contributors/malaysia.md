@@ -261,9 +261,9 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/amirahnasihah"><img src="https://avatars.githubusercontent.com/u/89834315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirahnasihah"><b>Amirah Nasihah</b></a><br><sub>&#64;amirahnasihah · 216 followers</sub></td>
-<td align="right"><b>658</b></td>
-<td align="right">564</td>
-<td align="right">32</td>
+<td align="right"><b>661</b></td>
+<td align="right">567</td>
+<td align="right">34</td>
 <td align="right">0</td>
 <td align="right">23</td>
 </tr>
@@ -702,8 +702,8 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/afiqiqmal"><img src="https://avatars.githubusercontent.com/u/9051312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afiqiqmal"><b>Hafiq</b></a><br><sub>&#64;afiqiqmal · 116 followers</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">132</td>
+<td align="right"><b>167</b></td>
+<td align="right">146</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -938,8 +938,8 @@
 | 102 | [Zi Nean Teoh](https://github.com/zineanteoh) <sub>&#64;zineanteoh</sub> | **54** | 34 | 5 | 4 | 6 |
 | 103 | [RTG™](https://github.com/InspectorGadget) <sub>&#64;InspectorGadget</sub> | **49** | 42 | 1 | 0 | 0 |
 | 104 | [Darwis Shathibi](https://github.com/darwishathibi) <sub>&#64;darwishathibi</sub> | **48** | 39 | 0 | 0 | 2 |
-| 105 | [Teoh Han Hui](https://github.com/teohhanhui) <sub>&#64;teohhanhui</sub> | **47** | 6 | 7 | 17 | 10 |
-| 106 | [Salman Ibne Eunus](https://github.com/SalmanEunus27) <sub>&#64;SalmanEunus27</sub> | **43** | 42 | 0 | 0 | 0 |
+| 105 | [Salman Ibne Eunus](https://github.com/SalmanEunus27) <sub>&#64;SalmanEunus27</sub> | **47** | 46 | 0 | 0 | 0 |
+| 106 | [Teoh Han Hui](https://github.com/teohhanhui) <sub>&#64;teohhanhui</sub> | **47** | 6 | 7 | 17 | 10 |
 | 107 | [Iszuddin Ismail](https://github.com/kidino) <sub>&#64;kidino</sub> | **42** | 33 | 1 | 0 | 1 |
 | 108 | [Faiz Mokhtar](https://github.com/faizmokh) <sub>&#64;faizmokh</sub> | **42** | 25 | 7 | 0 | 0 |
 | 109 | [Lee Kah Seng](https://github.com/LeeKahSeng) <sub>&#64;LeeKahSeng</sub> | **42** | 23 | 9 | 0 | 1 |

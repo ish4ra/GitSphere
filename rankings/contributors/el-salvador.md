@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>29 Nov 2025</b> to <b>29 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ThomasFarstrike"><img src="https://avatars.githubusercontent.com/u/111072251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThomasFarstrike"><b>Thomas Farstrike</b></a><br><sub>&#64;ThomasFarstrike · 50 followers</sub></td>
-<td align="right"><b>4,522</b></td>
-<td align="right">4,330</td>
-<td align="right">126</td>
+<td align="right"><b>4,557</b></td>
+<td align="right">4,358</td>
+<td align="right">131</td>
 <td align="right">11</td>
-<td align="right">46</td>
+<td align="right">48</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -936,7 +936,7 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Pedro Gómez](https://github.com/petrlr14) <sub>&#64;petrlr14</sub> | **20** | 19 | 0 | 0 | 0 |
 | 102 | [Ricard0 Sosa](https://github.com/ricardo1604) <sub>&#64;ricardo1604</sub> | **20** | 16 | 0 | 0 | 0 |
-| 103 | [Wenhao Ding](https://github.com/GilgameshD) <sub>&#64;GilgameshD</sub> | **18** | 18 | 0 | 0 | 0 |
+| 103 | [Wenhao Ding](https://github.com/GilgameshD) <sub>&#64;GilgameshD</sub> | **19** | 18 | 0 | 1 | 0 |
 | 104 | [Juan Trejo](https://github.com/trejo08) <sub>&#64;trejo08</sub> | **18** | 14 | 1 | 0 | 1 |
 | 105 | [Daniel Rivera](https://github.com/DanielRivera03) <sub>&#64;DanielRivera03</sub> | **17** | 14 | 0 | 0 | 0 |
 | 106 | [JOSUE EMANUEL PASTIL SANDOVAL](https://github.com/josuebushmaster) <sub>&#64;josuebushmaster</sub> | **17** | 11 | 0 | 0 | 0 |
@@ -981,8 +981,8 @@
 | 5 | [Kevin Aleman](https://github.com/KevLehman) <sub>&#64;KevLehman</sub> | **363** | #6 |
 | 6 | [Miguel Angel Escalante](https://github.com/Skalas) <sub>&#64;Skalas</sub> | **166** | #14 |
 | 7 | [Glenn Rempe](https://github.com/grempe) <sub>&#64;grempe</sub> | **163** | #12 |
-| 8 | [Walter Morales](https://github.com/wmoralesdev) <sub>&#64;wmoralesdev</sub> | **129** | #9 |
-| 9 | [Thomas Farstrike](https://github.com/ThomasFarstrike) <sub>&#64;ThomasFarstrike</sub> | **126** | #1 |
+| 8 | [Thomas Farstrike](https://github.com/ThomasFarstrike) <sub>&#64;ThomasFarstrike</sub> | **131** | #1 |
+| 9 | [Walter Morales](https://github.com/wmoralesdev) <sub>&#64;wmoralesdev</sub> | **129** | #9 |
 | 10 | [Fuji Nguyen](https://github.com/workcontrolgit) <sub>&#64;workcontrolgit</sub> | **116** | #4 |
 
 </details>
@@ -1017,7 +1017,7 @@
 | 5 | [Kazuaki Matsuo](https://github.com/KazuCocoa) <sub>&#64;KazuCocoa</sub> | **71** | #2 |
 | 6 | [Anthony Short](https://github.com/anthonyshort) <sub>&#64;anthonyshort</sub> | **58** | #27 |
 | 7 | [Fuji Nguyen](https://github.com/workcontrolgit) <sub>&#64;workcontrolgit</sub> | **50** | #4 |
-| 8 | [Thomas Farstrike](https://github.com/ThomasFarstrike) <sub>&#64;ThomasFarstrike</sub> | **46** | #1 |
+| 8 | [Thomas Farstrike](https://github.com/ThomasFarstrike) <sub>&#64;ThomasFarstrike</sub> | **48** | #1 |
 | 9 | [Pietro Zullo](https://github.com/pietrozullo) <sub>&#64;pietrozullo</sub> | **40** | #17 |
 | 10 | [Chris (Noel)](https://github.com/auguwu) <sub>&#64;auguwu</sub> | **21** | #11 |
 

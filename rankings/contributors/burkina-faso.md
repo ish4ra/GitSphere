@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 713</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 162</sub> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 714</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 162</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -188,6 +188,15 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/avatGit"><img src="https://avatars.githubusercontent.com/u/210160304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avatGit"><b>Dan Kafando</b></a><br><sub>&#64;avatGit · 12 followers</sub></td>
+<td align="right"><b>385</b></td>
+<td align="right">229</td>
+<td align="right">71</td>
+<td align="right">9</td>
+<td align="right">46</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/CheickOuedraogo"><img src="https://avatars.githubusercontent.com/u/223929654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CheickOuedraogo"><b>Ouedraogo Bonaventure Cheick Hamed</b></a><br><sub>&#64;CheickOuedraogo · 2 followers</sub></td>
 <td align="right"><b>378</b></td>
 <td align="right">350</td>
@@ -196,7 +205,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/rxzkie"><img src="https://avatars.githubusercontent.com/u/54205705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rxzkie"><b>rxzkie</b></a><br><sub>&#64;rxzkie · 26 followers</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">364</td>
@@ -205,22 +214,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/07gitgp01"><img src="https://avatars.githubusercontent.com/u/121047534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/07gitgp01"><b>W.Paulin GUIGMA</b></a><br><sub>&#64;07gitgp01 · 18 followers</sub></td>
 <td align="right"><b>362</b></td>
 <td align="right">347</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/avatGit"><img src="https://avatars.githubusercontent.com/u/210160304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avatGit"><b>Dan Kafando</b></a><br><sub>&#64;avatGit · 11 followers</sub></td>
-<td align="right"><b>327</b></td>
-<td align="right">208</td>
-<td align="right">57</td>
-<td align="right">5</td>
-<td align="right">28</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -494,15 +494,6 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/OUEDRAOGOFred"><img src="https://avatars.githubusercontent.com/u/215222023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OUEDRAOGOFred"><b>OUEDRAOGO Abdoul Nassirou Freddy</b></a><br><sub>&#64;OUEDRAOGOFred · 1 followers</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">97</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/ThierryTe"><img src="https://avatars.githubusercontent.com/u/47305091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThierryTe"><b>ThierryTe</b></a><br><sub>&#64;ThierryTe · 5 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">77</td>
@@ -511,7 +502,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/sidiki-codeur"><img src="https://avatars.githubusercontent.com/u/121046724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidiki-codeur"><b>saadoukou ouedraogo</b></a><br><sub>&#64;sidiki-codeur · 3 followers</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">88</td>
@@ -520,7 +511,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Heathclifffs"><img src="https://avatars.githubusercontent.com/u/105719415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Heathclifffs"><b>Yipene Harold BASSOLE</b></a><br><sub>&#64;Heathclifffs · 157 followers</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">75</td>
@@ -529,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/MannoBak"><img src="https://avatars.githubusercontent.com/u/142823204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MannoBak"><b>Hermann Bakouan</b></a><br><sub>&#64;MannoBak · 37 followers</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">81</td>
@@ -538,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/Lazare-tech"><img src="https://avatars.githubusercontent.com/u/70328538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lazare-tech"><b>SOME yel-mani Benedicte Lazare</b></a><br><sub>&#64;Lazare-tech · 0 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">89</td>
@@ -547,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/farida-garane"><img src="https://avatars.githubusercontent.com/u/245707446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farida-garane"><b>GARANE Farida Anne Kevine</b></a><br><sub>&#64;farida-garane · 1 followers</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">82</td>
@@ -556,12 +547,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/SergeAlain96"><img src="https://avatars.githubusercontent.com/u/146440120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergeAlain96"><b>Tadashi&#95;Hamada</b></a><br><sub>&#64;SergeAlain96 · 5 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">84</td>
 <td align="right">0</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/OUEDRAOGOFred"><img src="https://avatars.githubusercontent.com/u/215222023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OUEDRAOGOFred"><b>OUEDRAOGO Abdoul Nassirou Freddy</b></a><br><sub>&#64;OUEDRAOGOFred · 1 followers</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">70</td>
+<td align="right">4</td>
+<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1011,9 +1011,9 @@
 | 🥉 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **191** | #1 |
 | 4 | [Azaël Wend-panga SAWADOGO](https://github.com/NICE-DEV226) <sub>&#64;NICE-DEV226</sub> | **191** | #9 |
 | 5 | [PARE Mibienpan Joseph](https://github.com/mibienpanjoe) <sub>&#64;mibienpanjoe</sub> | **122** | #5 |
-| 6 | [koanda chekib](https://github.com/jomvick) <sub>&#64;jomvick</sub> | **68** | #10 |
-| 7 | [Shadow](https://github.com/ezekielncm) <sub>&#64;ezekielncm</sub> | **66** | #23 |
-| 8 | [Dan Kafando](https://github.com/avatGit) <sub>&#64;avatGit</sub> | **57** | #22 |
+| 6 | [Dan Kafando](https://github.com/avatGit) <sub>&#64;avatGit</sub> | **71** | #19 |
+| 7 | [koanda chekib](https://github.com/jomvick) <sub>&#64;jomvick</sub> | **68** | #10 |
+| 8 | [Shadow](https://github.com/ezekielncm) <sub>&#64;ezekielncm</sub> | **66** | #23 |
 | 9 | [Zangafigué Mathias TRAORE](https://github.com/Zangafigue) <sub>&#64;Zangafigue</sub> | **55** | #13 |
 | 10 | [Nana Elie](https://github.com/nanaelie) <sub>&#64;nanaelie</sub> | **43** | #14 |
 
@@ -1029,11 +1029,11 @@
 | 🥉 | [Azaël Wend-panga SAWADOGO](https://github.com/NICE-DEV226) <sub>&#64;NICE-DEV226</sub> | **21** | #9 |
 | 4 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **15** | #2 |
 | 5 | [Wendtoin Filomène Tania ZABRE](https://github.com/TaniaW777) <sub>&#64;TaniaW777</sub> | **15** | #24 |
-| 6 | [PARE Mibienpan Joseph](https://github.com/mibienpanjoe) <sub>&#64;mibienpanjoe</sub> | **6** | #5 |
-| 7 | [Ouedraogo Fildouindé Ariel Shadrac](https://github.com/ArielShadrac) <sub>&#64;ArielShadrac</sub> | **6** | #7 |
-| 8 | [Zangafigué Mathias TRAORE](https://github.com/Zangafigue) <sub>&#64;Zangafigue</sub> | **6** | #13 |
-| 9 | [YAMBOGO Brice](https://github.com/yambogobrice-design) <sub>&#64;yambogobrice-design</sub> | **6** | #65 |
-| 10 | [Dan Kafando](https://github.com/avatGit) <sub>&#64;avatGit</sub> | **5** | #22 |
+| 6 | [Dan Kafando](https://github.com/avatGit) <sub>&#64;avatGit</sub> | **9** | #19 |
+| 7 | [PARE Mibienpan Joseph](https://github.com/mibienpanjoe) <sub>&#64;mibienpanjoe</sub> | **6** | #5 |
+| 8 | [Ouedraogo Fildouindé Ariel Shadrac](https://github.com/ArielShadrac) <sub>&#64;ArielShadrac</sub> | **6** | #7 |
+| 9 | [Zangafigué Mathias TRAORE](https://github.com/Zangafigue) <sub>&#64;Zangafigue</sub> | **6** | #13 |
+| 10 | [YAMBOGO Brice](https://github.com/yambogobrice-design) <sub>&#64;yambogobrice-design</sub> | **6** | #65 |
 
 </details>
 
@@ -1047,8 +1047,8 @@
 | 🥉 | [Eliezer Traore](https://github.com/traoreera) <sub>&#64;traoreera</sub> | **89** | #4 |
 | 4 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **85** | #2 |
 | 5 | [Zangafigué Mathias TRAORE](https://github.com/Zangafigue) <sub>&#64;Zangafigue</sub> | **79** | #13 |
-| 6 | [koanda chekib](https://github.com/jomvick) <sub>&#64;jomvick</sub> | **45** | #10 |
-| 7 | [Dan Kafando](https://github.com/avatGit) <sub>&#64;avatGit</sub> | **28** | #22 |
+| 6 | [Dan Kafando](https://github.com/avatGit) <sub>&#64;avatGit</sub> | **46** | #19 |
+| 7 | [koanda chekib](https://github.com/jomvick) <sub>&#64;jomvick</sub> | **45** | #10 |
 | 8 | [Azaël Wend-panga SAWADOGO](https://github.com/NICE-DEV226) <sub>&#64;NICE-DEV226</sub> | **19** | #9 |
 | 9 | [romariclegrand](https://github.com/romariclegrand) <sub>&#64;romariclegrand</sub> | **18** | #46 |
 | 10 | [SO Kevin Jonas Gningnabe](https://github.com/sokevinjonas) <sub>&#64;sokevinjonas</sub> | **13** | #6 |
@@ -1059,10 +1059,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 713 discovered developers (528 awaiting measurement).
+- **Measured:** 185 of 714 discovered developers (529 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 25 of 115 in round 1.
+- **Location discovery:** term 28 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -107,21 +107,21 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/micnic"><img src="https://avatars.githubusercontent.com/u/1449826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micnic"><b>Nicu Micleușanu</b></a><br><sub>&#64;micnic · 97 followers</sub></td>
+<td align="right"><b>753</b></td>
+<td align="right">751</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/gurdiga"><img src="https://avatars.githubusercontent.com/u/53922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gurdiga"><b>Vlad GURDIGA</b></a><br><sub>&#64;gurdiga · 53 followers</sub></td>
 <td align="right"><b>725</b></td>
 <td align="right">689</td>
 <td align="right">22</td>
 <td align="right">10</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/micnic"><img src="https://avatars.githubusercontent.com/u/1449826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micnic"><b>Nicu Micleușanu</b></a><br><sub>&#64;micnic · 97 followers</sub></td>
-<td align="right"><b>691</b></td>
-<td align="right">689</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -215,10 +215,10 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/dumkaguv"><img src="https://avatars.githubusercontent.com/u/68027431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dumkaguv"><b>Dmitrii</b></a><br><sub>&#64;dumkaguv · 72 followers</sub></td>
-<td align="right"><b>287</b></td>
-<td align="right">281</td>
-<td align="right">0</td>
+<td><a href="https://github.com/dumkaguv"><img src="https://avatars.githubusercontent.com/u/68027431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dumkaguv"><b>Dmitrii</b></a><br><sub>&#64;dumkaguv · 70 followers</sub></td>
+<td align="right"><b>295</b></td>
+<td align="right">288</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -459,10 +459,10 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Eclips4"><img src="https://avatars.githubusercontent.com/u/80244920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eclips4"><b>Kirill Podoprigora</b></a><br><sub>&#64;Eclips4 · 217 followers</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">20</td>
 <td align="right">28</td>
-<td align="right">48</td>
+<td align="right">44</td>
 <td align="right">7</td>
 </tr>
 <tr>
@@ -981,11 +981,11 @@
 | 🥇 | [Vitalii Mikhailov](https://github.com/Aragas) <sub>&#64;Aragas</sub> | **586** | #5 |
 | 🥈 | [Artiom Diomin](https://github.com/kron4eg) <sub>&#64;kron4eg</sub> | **392** | #8 |
 | 🥉 | [Vitaliy Unguryan](https://github.com/Magistrus) <sub>&#64;Magistrus</sub> | **70** | #4 |
-| 4 | [Kirill Podoprigora](https://github.com/Eclips4) <sub>&#64;Eclips4</sub> | **48** | #49 |
+| 4 | [Kirill Podoprigora](https://github.com/Eclips4) <sub>&#64;Eclips4</sub> | **44** | #49 |
 | 5 | [Maxim Vasiliev](https://github.com/codru) <sub>&#64;codru</sub> | **30** | #72 |
 | 6 | [Vladimir Panteleev](https://github.com/CyberShadow) <sub>&#64;CyberShadow</sub> | **26** | #6 |
 | 7 | [Vladimir Mihailenco](https://github.com/vmihailenco) <sub>&#64;vmihailenco</sub> | **11** | #18 |
-| 8 | [Vlad GURDIGA](https://github.com/gurdiga) <sub>&#64;gurdiga</sub> | **10** | #10 |
+| 8 | [Vlad GURDIGA](https://github.com/gurdiga) <sub>&#64;gurdiga</sub> | **10** | #11 |
 | 9 | [Tudor Plugaru](https://github.com/PlugaruT) <sub>&#64;PlugaruT</sub> | **10** | #70 |
 | 10 | [Veaceslav](https://github.com/vCaisim) <sub>&#64;vCaisim</sub> | **9** | #64 |
 

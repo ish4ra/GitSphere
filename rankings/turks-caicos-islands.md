@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 53</sub> | <a href="./developers/turks-caicos-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 35</sub></a> | <a href="./contributors/turks-caicos-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 61</sub> | <a href="./developers/turks-caicos-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 35</sub></a> | <a href="./contributors/turks-caicos-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>53</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;153 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>61</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;153 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TC.json">JSON</a>
 
 </div>
 
@@ -297,97 +297,153 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/haktanpolatt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haktanpolatt/CikWickGame"><b>haktanpolatt/CikWickGame</b></a><br><sub>Human Computer Interaction Project Assignment</sub></td>
+<td><img src="https://github.com/ga5t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ga5t/always-647"><b>ga5t/always-647</b></a><br><sub>Yeah no about about.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>C#</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/head-dunce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/head-dunce/parcelpirate"><b>head-dunce/parcelpirate</b></a><br><sub>A web site that helps keep track of freight forwarding shipments for those of us who live on a remote island.</sub></td>
+<td><img src="https://github.com/ga5t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ga5t/catch-842"><b>ga5t/catch-842</b></a><br><sub>Admit together anyone.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>PHP</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/johnwuelk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnwuelk/tigrinya.net"><b>johnwuelk/tigrinya.net</b></a><br><sub>The Readers&#39; Playhouse</sub></td>
+<td><img src="https://github.com/ga5t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ga5t/contrib-pool-1-961"><b>ga5t/contrib-pool-1-961</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/KINGJP500.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KINGJP500/property-clone"><b>KINGJP500/property-clone</b></a></td>
+<td><img src="https://github.com/ga5t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ga5t/contrib-pool-2-703"><b>ga5t/contrib-pool-2-703</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Ruby</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/MJennings97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MJennings97/hairenvy"><b>MJennings97/hairenvy</b></a><br><sub>Hair Envy Website for Merlissa Francis</sub></td>
+<td><img src="https://github.com/ga5t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ga5t/fire-387"><b>ga5t/fire-387</b></a><br><sub>Ability audience style represent pressure stop.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>CSS</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/Nabla20.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nabla20/CHAMPINsum"><b>Nabla20/CHAMPINsum</b></a></td>
+<td><img src="https://github.com/ga5t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ga5t/ga5t"><b>ga5t/ga5t</b></a><br><sub>Profile README</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/omerpinar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omerpinar/dartflutter"><b>omerpinar/dartflutter</b></a><br><sub>weekly dart examples</sub></td>
+<td><img src="https://github.com/ga5t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ga5t/PM-866"><b>ga5t/PM-866</b></a><br><sub>Article capital never group father central.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/PPHconsultancy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PPHconsultancy/PPH-consultancy-website"><b>PPHconsultancy/PPH-consultancy-website</b></a></td>
+<td><img src="https://github.com/ga5t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ga5t/show-642"><b>ga5t/show-642</b></a><br><sub>Ball defense impact local debate.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/Quidni-Group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Quidni-Group/wundergun"><b>Quidni-Group/wundergun</b></a><br><sub>Wundergun — Dad vs. the flies</sub></td>
+<td><img src="https://github.com/haktanpolatt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haktanpolatt/CikWickGame"><b>haktanpolatt/CikWickGame</b></a><br><sub>Human Computer Interaction Project Assignment</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/RoyJax579.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoyJax579/Python"><b>RoyJax579/Python</b></a><br><sub>Learning to code in python</sub></td>
+<td><img src="https://github.com/head-dunce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/head-dunce/parcelpirate"><b>head-dunce/parcelpirate</b></a><br><sub>A web site that helps keep track of freight forwarding shipments for those of us who live on a remote island.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/SCATPACKH3M1392.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SCATPACKH3M1392/BLACKCHARG3R"><b>SCATPACKH3M1392/BLACKCHARG3R</b></a><br><sub>Simple Webproxy</sub></td>
+<td><img src="https://github.com/johnwuelk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnwuelk/tigrinya.net"><b>johnwuelk/tigrinya.net</b></a><br><sub>The Readers&#39; Playhouse</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">51</td>
+<td><img src="https://github.com/KINGJP500.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KINGJP500/property-clone"><b>KINGJP500/property-clone</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/MJennings97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MJennings97/hairenvy"><b>MJennings97/hairenvy</b></a><br><sub>Hair Envy Website for Merlissa Francis</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/Nabla20.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nabla20/CHAMPINsum"><b>Nabla20/CHAMPINsum</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/omerpinar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omerpinar/dartflutter"><b>omerpinar/dartflutter</b></a><br><sub>weekly dart examples</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/PPHconsultancy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PPHconsultancy/PPH-consultancy-website"><b>PPHconsultancy/PPH-consultancy-website</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/Quidni-Group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Quidni-Group/wundergun"><b>Quidni-Group/wundergun</b></a><br><sub>Wundergun — Dad vs. the flies</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/RoyJax579.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoyJax579/Python"><b>RoyJax579/Python</b></a><br><sub>Learning to code in python</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/SCATPACKH3M1392.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SCATPACKH3M1392/BLACKCHARG3R"><b>SCATPACKH3M1392/BLACKCHARG3R</b></a><br><sub>Simple Webproxy</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/sudonpm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudonpm/rnpopulate"><b>sudonpm/rnpopulate</b></a><br><sub>Script to automate tasks when creating a new React Native Project.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">60</td>
 <td><img src="https://github.com/TargonYazilim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TargonYazilim/VSSApi"><b>TargonYazilim/VSSApi</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">61</td>
 <td><img src="https://github.com/techpreneur02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techpreneur02/theme"><b>techpreneur02/theme</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -399,21 +455,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>11 languages</b> — led by Python (18 repositories)</summary>
+<summary><b>11 languages</b> — led by No language detected (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 18 | ████████ | 127 | #1 <a href="https://github.com/doobeh/Flask-S3-Uploader">doobeh/Flask-S3-Uploader</a> |
-| No language detected | 11 | ████▉ | 7 | #5 <a href="https://github.com/ga5t/contrib-pool-3-359">ga5t/contrib-pool-3-359</a> |
-| HTML | 9 | ████ | 2 | #9 <a href="https://github.com/Tasheka/Bootstrap-Project">Tasheka/Bootstrap-Project</a> |
-| JavaScript | 5 | ██▎ | 9 | #3 <a href="https://github.com/doobeh/scudbot">doobeh/scudbot</a> |
-| C# | 2 | ▉ | 0 | #40 <a href="https://github.com/haktanpolatt/CikWickGame">haktanpolatt/CikWickGame</a> |
+| No language detected | 19 | ████████ | 7 | #5 <a href="https://github.com/ga5t/contrib-pool-3-359">ga5t/contrib-pool-3-359</a> |
+| Python | 18 | ███████▋ | 127 | #1 <a href="https://github.com/doobeh/Flask-S3-Uploader">doobeh/Flask-S3-Uploader</a> |
+| HTML | 9 | ███▊ | 2 | #9 <a href="https://github.com/Tasheka/Bootstrap-Project">Tasheka/Bootstrap-Project</a> |
+| JavaScript | 5 | ██▏ | 9 | #3 <a href="https://github.com/doobeh/scudbot">doobeh/scudbot</a> |
+| C# | 2 | ▉ | 0 | #48 <a href="https://github.com/haktanpolatt/CikWickGame">haktanpolatt/CikWickGame</a> |
 | CSS | 2 | ▉ | 0 | #22 <a href="https://github.com/doobeh/ergo">doobeh/ergo</a> |
-| PHP | 2 | ▉ | 0 | #41 <a href="https://github.com/head-dunce/parcelpirate">head-dunce/parcelpirate</a> |
-| Svelte | 1 | ▌ | 6 | #4 <a href="https://github.com/haktanpolatt/INF443_21401926_21401933_21401934">haktanpolatt/INF443&#95;21401926&#95;21401933&#95;2…</a> |
-| Java | 1 | ▌ | 1 | #13 <a href="https://github.com/madusankap/turing">madusankap/turing</a> |
-| Jupyter Notebook | 1 | ▌ | 1 | #11 <a href="https://github.com/haktanpolatt/Federated-Learning-on-Weather-Station-Data">haktanpolatt/Federated-Learning-on-Weat…</a> |
-| Ruby | 1 | ▌ | 0 | #43 <a href="https://github.com/KINGJP500/property-clone">KINGJP500/property-clone</a> |
+| PHP | 2 | ▉ | 0 | #49 <a href="https://github.com/head-dunce/parcelpirate">head-dunce/parcelpirate</a> |
+| Svelte | 1 | ▍ | 6 | #4 <a href="https://github.com/haktanpolatt/INF443_21401926_21401933_21401934">haktanpolatt/INF443&#95;21401926&#95;21401933&#95;2…</a> |
+| Java | 1 | ▍ | 1 | #13 <a href="https://github.com/madusankap/turing">madusankap/turing</a> |
+| Jupyter Notebook | 1 | ▍ | 1 | #11 <a href="https://github.com/haktanpolatt/Federated-Learning-on-Weather-Station-Data">haktanpolatt/Federated-Learning-on-Weat…</a> |
+| Ruby | 1 | ▍ | 0 | #51 <a href="https://github.com/KINGJP500/property-clone">KINGJP500/property-clone</a> |
 
 </details>
 
@@ -422,8 +478,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 53 attributed candidates are tracked.
-- 26 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 61 attributed candidates are tracked.
+- 25 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -485,21 +485,21 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/sebasop320"><img src="https://avatars.githubusercontent.com/u/73962362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebasop320"><b>Sebastian Ocampo</b></a><br><sub>&#64;sebasop320 · 4 followers</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">48</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/raul2811"><img src="https://avatars.githubusercontent.com/u/118602670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raul2811"><b>Raul Serrano</b></a><br><sub>&#64;raul2811 · 3 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">56</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/sebasop320"><img src="https://avatars.githubusercontent.com/u/73962362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebasop320"><b>Sebastian Ocampo</b></a><br><sub>&#64;sebasop320 · 4 followers</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">41</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">54</td>

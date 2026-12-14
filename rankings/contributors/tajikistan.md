@@ -116,9 +116,9 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/siddikmeo7"><img src="https://avatars.githubusercontent.com/u/184534470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siddikmeo7"><b>Abubakr</b></a><br><sub>&#64;siddikmeo7 · 10 followers</sub></td>
-<td align="right"><b>415</b></td>
-<td align="right">404</td>
+<td><a href="https://github.com/siddikmeo7"><img src="https://avatars.githubusercontent.com/u/184534470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siddikmeo7"><b>Abubakr</b></a><br><sub>&#64;siddikmeo7 · 11 followers</sub></td>
+<td align="right"><b>429</b></td>
+<td align="right">417</td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">0</td>

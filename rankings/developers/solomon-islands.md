@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>95</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;136 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>95</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;135 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SB.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/anikwai"><img src="https://avatars.githubusercontent.com/u/15828026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anikwai"><b>Watson Cyrus Anikwai</b></a><br><sub>&#64;anikwai</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>32</b></td>
 <td align="right">220</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>

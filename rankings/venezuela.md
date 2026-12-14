@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/vuesax"><b>lusaxweb/vuesax</b></a><br><sub>New Framework Components for Vue.js 2</sub></td>
-<td align="right"><b>5,562</b></td>
+<td align="right"><b>5,561</b></td>
 <td align="right">710</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/lsp-zero.nvim"><b>VonHeikemen/lsp-zero.nvim</b></a><br><sub>A starting point to setup some lsp related features in neovim.</sub></td>
-<td align="right"><b>3,957</b></td>
+<td align="right"><b>3,956</b></td>
 <td align="right">88</td>
 <td>Lua</td>
 </tr>

@@ -1321,83 +1321,83 @@
 | 671 | [NatMoyo](https://github.com/NatMoyo) <sub>&#64;NatMoyo</sub> | **4** | 0 | <sub>Bulawayo, Zimbabwe</sub> |
 | 672 | [Panashe](https://github.com/Panashe24) <sub>&#64;Panashe24</sub> | **4** | 0 | <sub>Zimbabwe, bulawayo</sub> |
 | 673 | [Tinevimbo](https://github.com/Tinevimbo-muny) <sub>&#64;Tinevimbo-muny</sub> | **4** | 0 | <sub>Zimbabwe</sub> |
-| 674 | [Brian Mahove](https://github.com/brianmahove) <sub>&#64;brianmahove</sub> | **3** | 59 | <sub>Harare Zimbabwe</sub> |
-| 675 | [Innocent Tauzeni](https://github.com/innotauzeni) <sub>&#64;innotauzeni</sub> | **3** | 39 | <sub>Harare, Zimbabwe</sub> |
-| 676 | [charles madhuku](https://github.com/dastiles) <sub>&#64;dastiles</sub> | **3** | 34 | <sub>zimbabwe</sub> |
-| 677 | [WilfredDube](https://github.com/WilfredDube) <sub>&#64;WilfredDube</sub> | **3** | 34 | <sub>Bulawayo, Zimbabwe</sub> |
-| 678 | [Calvin Sharara](https://github.com/calvean) <sub>&#64;calvean</sub> | **3** | 29 | <sub>Zimbabwe</sub> |
-| 679 | [Keith Ufumeli](https://github.com/keith-ufumeli) <sub>&#64;keith-ufumeli</sub> | **3** | 25 | <sub>Harare, Zimbabwe</sub> |
-| 680 | [Moses](https://github.com/iammoq) <sub>&#64;iammoq</sub> | **3** | 24 | <sub>Zimbabwe</sub> |
-| 681 | [Michael Ragu](https://github.com/Michael-Craft01) <sub>&#64;Michael-Craft01</sub> | **3** | 22 | <sub>Harare, Zimbabwe</sub> |
-| 682 | [Think Digital](https://github.com/thinkDigitalZw) <sub>&#64;thinkDigitalZw</sub> | **3** | 22 | <sub>Harare, Zimbabwe</sub> |
-| 683 | [Ko](https://github.com/maru-ins) <sub>&#64;maru-ins</sub> | **3** | 17 | <sub>Zimbabwe</sub> |
-| 684 | [Tinovimba](https://github.com/dwaynetino) <sub>&#64;dwaynetino</sub> | **3** | 15 | <sub>Harare,Zimbabwe</sub> |
-| 685 | [Evidence Felix Sithole](https://github.com/Muskzw) <sub>&#64;Muskzw</sub> | **3** | 15 | <sub>Zimbabwe</sub> |
-| 686 | [Stephen](https://github.com/itsstephenm) <sub>&#64;itsstephenm</sub> | **3** | 11 | <sub>Harare/Zimbabwe</sub> |
-| 687 | [Munyaradzi Mafi](https://github.com/gerrymafi) <sub>&#64;gerrymafi</sub> | **3** | 9 | <sub>Zimbabwe</sub> |
-| 688 | [Privilledge Mashegede](https://github.com/privilledge) <sub>&#64;privilledge</sub> | **3** | 9 | <sub>Harare, Zimbabwe</sub> |
-| 689 | [TINASHE](https://github.com/tmugaro) <sub>&#64;tmugaro</sub> | **3** | 9 | <sub>Harare, Zimbabwe</sub> |
-| 690 | [seanndlovu](https://github.com/seanndlovu) <sub>&#64;seanndlovu</sub> | **3** | 8 | <sub>Bulawayo,Zimbabwe</sub> |
-| 691 | [E Mafu](https://github.com/lizz6530) <sub>&#64;lizz6530</sub> | **3** | 7 | <sub>Zimbabwe</sub> |
-| 692 | [Emmanuel Manzini](https://github.com/Manzini-Emmanuel) <sub>&#64;Manzini-Emmanuel</sub> | **3** | 6 | <sub>Mutare , Zimbabwe</sub> |
-| 693 | [Takudzwa Gutu](https://github.com/TakuGutu) <sub>&#64;TakuGutu</sub> | **3** | 6 | <sub>Harare, Zimbabwe</sub> |
-| 694 | [Vinod Sharma](https://github.com/vinods1975) <sub>&#64;vinods1975</sub> | **3** | 6 | <sub>Harare - Zimbabwe</sub> |
-| 695 | [Fortune Quinton](https://github.com/FTsenas) <sub>&#64;FTsenas</sub> | **3** | 5 | <sub>Zimbabwe</sub> |
-| 696 | [Lisa Trish Mafunga](https://github.com/Lisa-Mafunga) <sub>&#64;Lisa-Mafunga</sub> | **3** | 5 | <sub>Harare, Zimbabwe</sub> |
-| 697 | [Aidan Makumbe](https://github.com/AIDANMAKU) <sub>&#64;AIDANMAKU</sub> | **3** | 4 | <sub>Zimbabwe</sub> |
-| 698 | [iamdanayi](https://github.com/danayi) <sub>&#64;danayi</sub> | **3** | 4 | <sub>Zimbabwe</sub> |
-| 699 | [Vital&#95;G26](https://github.com/vital99) <sub>&#64;vital99</sub> | **3** | 4 | <sub>Zimbabwe</sub> |
-| 700 | [ITsNomatataDev](https://github.com/ItsnomatataDev) <sub>&#64;ItsnomatataDev</sub> | **3** | 3 | <sub>victoria falls zimbabwe</sub> |
-| 701 | [RussellG](https://github.com/RussellGN) <sub>&#64;RussellGN</sub> | **3** | 3 | <sub>Harare, Zimbabwe</sub> |
-| 702 | [Shepherd M. Choeni](https://github.com/dauntless23) <sub>&#64;dauntless23</sub> | **3** | 2 | <sub>Bulawayo ; Zimbabwe</sub> |
-| 703 | [Peter](https://github.com/PTsai) <sub>&#64;PTsai</sub> | **3** | 2 | <sub>Zimbabwe</sub> |
-| 704 | [Tavonga Sumani](https://github.com/TavongaSumani) <sub>&#64;TavongaSumani</sub> | **3** | 1 | <sub>Zimbabwe Harare</sub> |
-| 705 | [Mr TinasheChapata98](https://github.com/Tinaishe1998) <sub>&#64;Tinaishe1998</sub> | **3** | 1 | <sub>Zimbabwe</sub> |
-| 706 | [duck-f1q](https://github.com/duck-f1q) <sub>&#64;duck-f1q</sub> | **3** | 0 | <sub>🇿🇼 Zimbabwe</sub> |
-| 707 | [Sandra Chiraga](https://github.com/schiraga) <sub>&#64;schiraga</sub> | **3** | 0 | <sub>Harare, Zimbabwe</sub> |
-| 708 | [zimsecpastpapers](https://github.com/elonskzwzim) <sub>&#64;elonskzwzim</sub> | **1** | 45 | <sub>Zimbabwe</sub> |
-| 709 | [Wisdom Balicholo](https://github.com/Balicholo) <sub>&#64;Balicholo</sub> | **1** | 29 | <sub>Harare, Zimbabwe</sub> |
-| 710 | [Bablun](https://github.com/Bablun) <sub>&#64;Bablun</sub> | **1** | 15 | <sub>Zimbabwe</sub> |
-| 711 | [Lestiwege Mufutumari](https://github.com/mlestiwege-maker) <sub>&#64;mlestiwege-maker</sub> | **1** | 13 | <sub>Bindura, Zimbabwe</sub> |
-| 712 | [Allan Muzimba](https://github.com/AllanMuzimba) <sub>&#64;AllanMuzimba</sub> | **1** | 10 | <sub>Mutare, Zimbabwe</sub> |
-| 713 | [Perkins Watambwa](https://github.com/Watambwa) <sub>&#64;Watambwa</sub> | **1** | 6 | <sub>Harare Zimbabwe</sub> |
-| 714 | [Consolation Mangena](https://github.com/ConsoleMangena) <sub>&#64;ConsoleMangena</sub> | **1** | 5 | <sub>Zimbabwe, Gweru</sub> |
-| 715 | [ttmercer](https://github.com/ttmercer) <sub>&#64;ttmercer</sub> | **1** | 5 | <sub>Zimbabwe</sub> |
-| 716 | [Tadiwanashe Chigayo](https://github.com/MrT-ops) <sub>&#64;MrT-ops</sub> | **1** | 3 | <sub>Zimbabwe</sub> |
-| 717 | [MajorKeyz](https://github.com/godfr3y-ops) <sub>&#64;godfr3y-ops</sub> | **1** | 2 | <sub>Zimbabwe</sub> |
-| 718 | [Alpha](https://github.com/EarthQuaqq) <sub>&#64;EarthQuaqq</sub> | **1** | 1 | <sub>Mutare, Zimbabwe</sub> |
-| 719 | [Leon Mbano](https://github.com/lmbano) <sub>&#64;lmbano</sub> | **0** | 46 | <sub>Zimbabwe</sub> |
-| 720 | [Mitch T Severa](https://github.com/Mitch-mts) <sub>&#64;Mitch-mts</sub> | **0** | 44 | <sub>Harare , Zimbabwe</sub> |
-| 721 | [Innocent Greats](https://github.com/Inoxevious) <sub>&#64;Inoxevious</sub> | **0** | 43 | <sub>Harare, Zimbabwe</sub> |
-| 722 | [Trevor Sibanda](https://github.com/trevorsibanda) <sub>&#64;trevorsibanda</sub> | **0** | 42 | <sub>Bulawayo, Zimbabwe</sub> |
-| 723 | [Rufaro Don Sitotombe](https://github.com/Don2209) <sub>&#64;Don2209</sub> | **0** | 41 | <sub>Zimbabwe</sub> |
-| 724 | [Blessed RT Chitambira](https://github.com/blessedrt) <sub>&#64;blessedrt</sub> | **0** | 35 | <sub>Kwekwe, Zimbabwe</sub> |
-| 725 | [Tinashe Muzenda](https://github.com/giltina) <sub>&#64;giltina</sub> | **0** | 31 | <sub>Zimbabwe</sub> |
-| 726 | [Tinashe Katenaire](https://github.com/Kater1st) <sub>&#64;Kater1st</sub> | **0** | 30 | <sub>Harare Zimbabwe, ZW</sub> |
-| 727 | [Adrian](https://github.com/adriankokai) <sub>&#64;adriankokai</sub> | **0** | 29 | <sub>Zimbabwe</sub> |
-| 728 | [Ashton Farai Bauti](https://github.com/AshtonFabby) <sub>&#64;AshtonFabby</sub> | **0** | 28 | <sub>Zimbabwe</sub> |
-| 729 | [Marvelous Mashamba](https://github.com/marvelous-git) <sub>&#64;marvelous-git</sub> | **0** | 27 | <sub>Harare - Zimbabwe</sub> |
-| 730 | [macdonald gudo](https://github.com/Mcdtronix) <sub>&#64;Mcdtronix</sub> | **0** | 26 | <sub>18158 Bevedere Road, Harare, Zi…</sub> |
-| 731 | [Cullex](https://github.com/Cullex) <sub>&#64;Cullex</sub> | **0** | 25 | <sub>Zimbabwe</sub> |
-| 732 | [Tafara Rugara](https://github.com/98Devops) <sub>&#64;98Devops</sub> | **0** | 24 | <sub>Zimbabwe</sub> |
-| 733 | [Ashley Mutenha](https://github.com/ashleymutenha) <sub>&#64;ashleymutenha</sub> | **0** | 23 | <sub>Harare Zimbabwe</sub> |
-| 734 | [Danai Munjemu](https://github.com/danaimunjemu) <sub>&#64;danaimunjemu</sub> | **0** | 23 | <sub>Harare, Zimbabwe</sub> |
-| 735 | [Hayden Eastwood](https://github.com/kusiyana) <sub>&#64;kusiyana</sub> | **0** | 23 | <sub>Harare, Zimbabwe</sub> |
-| 736 | [Billy Kadyamatimba](https://github.com/billychosee) <sub>&#64;billychosee</sub> | **0** | 22 | <sub>Harare Zimbabwe</sub> |
-| 737 | [Lanton Manyere](https://github.com/Tmanyere) <sub>&#64;Tmanyere</sub> | **0** | 21 | <sub>Zimbabwe</sub> |
-| 738 | [MukundiwaShe](https://github.com/MukundiwaShe) <sub>&#64;MukundiwaShe</sub> | **0** | 20 | <sub>Zimbabwe</sub> |
-| 739 | [Akim Nyoni](https://github.com/akim-nyoni) <sub>&#64;akim-nyoni</sub> | **0** | 18 | <sub>Zimbabwe</sub> |
-| 740 | [Joseph Bandawe](https://github.com/BandaweJ) <sub>&#64;BandaweJ</sub> | **0** | 18 | <sub>Masvingo, Zimbabwe</sub> |
-| 741 | [Lester Leeroy Kandekande](https://github.com/summer1738) <sub>&#64;summer1738</sub> | **0** | 18 | <sub>Zimbabwe</sub> |
-| 742 | [Verna](https://github.com/Veedee980) <sub>&#64;Veedee980</sub> | **0** | 18 | <sub>Harare, Zimbabwe</sub> |
-| 743 | [Arnie Mutasa](https://github.com/arniemutasa) <sub>&#64;arniemutasa</sub> | **0** | 17 | <sub>Zimbabwe</sub> |
-| 744 | [Tinashe Arnold Samhungu](https://github.com/arnoldduo2) <sub>&#64;arnoldduo2</sub> | **0** | 17 | <sub>Zimbabwe</sub> |
-| 745 | [Tarzan Keith Nyathi](https://github.com/keithnyathi) <sub>&#64;keithnyathi</sub> | **0** | 17 | <sub>Bulawayo,Zimbabwe</sub> |
-| 746 | [Preferance Chihumura](https://github.com/Preferance01) <sub>&#64;Preferance01</sub> | **0** | 17 | <sub>Zimbabwe</sub> |
-| 747 | [Wil Manwere](https://github.com/tadiwamanwere-code) <sub>&#64;tadiwamanwere-code</sub> | **0** | 17 | <sub>Zimbabwe</sub> |
-| 748 | [Tapfuma Chigwada](https://github.com/tapf1000) <sub>&#64;tapf1000</sub> | **0** | 17 | <sub>HARARE, ZIMBABWE</sub> |
-| 749 | [Anotidaishe Mutendzwa](https://github.com/AMT3E) <sub>&#64;AMT3E</sub> | **0** | 16 | <sub>ZImbabwe</sub> |
-| 750 | [Ashton Mupereki](https://github.com/ashymuperekicmd) <sub>&#64;ashymuperekicmd</sub> | **0** | 16 | <sub>Gweru, Zimbabwe</sub> |
+| 674 | [Benjamin Nyakambangwe](https://github.com/Benjamin-Nyakambangwe) <sub>&#64;Benjamin-Nyakambangwe</sub> | **3** | 83 | <sub>Zimbabwe</sub> |
+| 675 | [Munashe Njanji](https://github.com/MunasheNjanji) <sub>&#64;MunasheNjanji</sub> | **3** | 75 | <sub>Bulawayo, Zimbabwe</sub> |
+| 676 | [Edwin Chengetai Nyamukapa](https://github.com/ednyamukapa) <sub>&#64;ednyamukapa</sub> | **3** | 72 | <sub>Harare, Zimbabwe.</sub> |
+| 677 | [Ranga McMil](https://github.com/ranga-mcmil) <sub>&#64;ranga-mcmil</sub> | **3** | 69 | <sub>Harare, Zimbabwe</sub> |
+| 678 | [Kudakwashe Rapozo](https://github.com/Kuda-ux) <sub>&#64;Kuda-ux</sub> | **3** | 60 | <sub>Zimbabwe</sub> |
+| 679 | [Brian Mahove](https://github.com/brianmahove) <sub>&#64;brianmahove</sub> | **3** | 59 | <sub>Harare Zimbabwe</sub> |
+| 680 | [topbinsbongelwa](https://github.com/topbinsbongelwa) <sub>&#64;topbinsbongelwa</sub> | **3** | 50 | <sub>Zimbabwe</sub> |
+| 681 | [Courage Garupwa](https://github.com/AcuitySoftwareDev) <sub>&#64;AcuitySoftwareDev</sub> | **3** | 48 | <sub>Zimbabwe</sub> |
+| 682 | [kudamukucha](https://github.com/KudaMukucha) <sub>&#64;KudaMukucha</sub> | **3** | 47 | <sub>Harare,Zimbabwe</sub> |
+| 683 | [Talent Mundwa](https://github.com/Talent5) <sub>&#64;Talent5</sub> | **3** | 47 | <sub>Zimbabwe</sub> |
+| 684 | [goodGuyFrost](https://github.com/nyamajiwa-blessing) <sub>&#64;nyamajiwa-blessing</sub> | **3** | 45 | <sub>Harare, Zimbabwe</sub> |
+| 685 | [King Tichaona Godo](https://github.com/KingGodo) <sub>&#64;KingGodo</sub> | **3** | 43 | <sub>Harare, Zimbabwe</sub> |
+| 686 | [CharlessDev](https://github.com/codexxx16) <sub>&#64;codexxx16</sub> | **3** | 42 | <sub>Zimbabwe, Masvingo</sub> |
+| 687 | [Takudzwanashe Daudi! 👋](https://github.com/takudaudi) <sub>&#64;takudaudi</sub> | **3** | 42 | <sub>Zimbabwe</sub> |
+| 688 | [Ronald Bvirinyangwe](https://github.com/ronaldbvirinyangwe) <sub>&#64;ronaldbvirinyangwe</sub> | **3** | 41 | <sub>9432 Area 16 Dangamvura Mutare…</sub> |
+| 689 | [Innocent Tauzeni](https://github.com/innotauzeni) <sub>&#64;innotauzeni</sub> | **3** | 39 | <sub>Harare, Zimbabwe</sub> |
+| 690 | [Noby](https://github.com/nobytechy) <sub>&#64;nobytechy</sub> | **3** | 39 | <sub>Harare, Zimbabwe</sub> |
+| 691 | [Rufaro Mugabe](https://github.com/rufaromugabe) <sub>&#64;rufaromugabe</sub> | **3** | 36 | <sub>Zimbabwe</sub> |
+| 692 | [Shelton Chiuswa](https://github.com/taofcode) <sub>&#64;taofcode</sub> | **3** | 36 | <sub>Harare Zimbabwe</sub> |
+| 693 | [Ugwak O Crosky](https://github.com/UgwakOCrosky) <sub>&#64;UgwakOCrosky</sub> | **3** | 35 | <sub>Bulawayo,Zimbabwe</sub> |
+| 694 | [charles madhuku](https://github.com/dastiles) <sub>&#64;dastiles</sub> | **3** | 34 | <sub>zimbabwe</sub> |
+| 695 | [WilfredDube](https://github.com/WilfredDube) <sub>&#64;WilfredDube</sub> | **3** | 34 | <sub>Bulawayo, Zimbabwe</sub> |
+| 696 | [Ngoni](https://github.com/poppykode) <sub>&#64;poppykode</sub> | **3** | 32 | <sub>Harare Zimbabwe</sub> |
+| 697 | [Munashe Walter Jojo](https://github.com/Munaxxe) <sub>&#64;Munaxxe</sub> | **3** | 31 | <sub>Harare, Zimbabwe</sub> |
+| 698 | [Bennysway](https://github.com/bennysway) <sub>&#64;bennysway</sub> | **3** | 30 | <sub>Zimbabwe</sub> |
+| 699 | [Calvin Sharara](https://github.com/calvean) <sub>&#64;calvean</sub> | **3** | 29 | <sub>Zimbabwe</sub> |
+| 700 | [Abgirl&#95;Chigume](https://github.com/Chigume) <sub>&#64;Chigume</sub> | **3** | 28 | <sub>Zimbabwe</sub> |
+| 701 | [Mxolisi Masuku](https://github.com/mxomasuku) <sub>&#64;mxomasuku</sub> | **3** | 27 | <sub>Zimbabwe</sub> |
+| 702 | [Victor Marisa](https://github.com/victoryeovil) <sub>&#64;victoryeovil</sub> | **3** | 27 | <sub>Harare, Zimbabwe</sub> |
+| 703 | [Bernard Towindo](https://github.com/SirBento) <sub>&#64;SirBento</sub> | **3** | 26 | <sub>Harare,Zimbabwe</sub> |
+| 704 | [Dingani Masikondo](https://github.com/dmasikondo) <sub>&#64;dmasikondo</sub> | **3** | 25 | <sub>Harare, Zimbabwe</sub> |
+| 705 | [Keith Ufumeli](https://github.com/keith-ufumeli) <sub>&#64;keith-ufumeli</sub> | **3** | 25 | <sub>Harare, Zimbabwe</sub> |
+| 706 | [Valentine Mahembe](https://github.com/ValentineMahembe) <sub>&#64;ValentineMahembe</sub> | **3** | 25 | <sub>Bulawayo, Zimbabwe</sub> |
+| 707 | [Moses](https://github.com/iammoq) <sub>&#64;iammoq</sub> | **3** | 24 | <sub>Zimbabwe</sub> |
+| 708 | [Laurel MrWhite](https://github.com/laurelmrwhite50-art) <sub>&#64;laurelmrwhite50-art</sub> | **3** | 23 | <sub>Mutoko,Zimbabwe</sub> |
+| 709 | [Montanatech](https://github.com/montanatech) <sub>&#64;montanatech</sub> | **3** | 23 | <sub>Zimbabwe, Harare</sub> |
+| 710 | [VaChikumbu](https://github.com/chikumbu-kudakwashe) <sub>&#64;chikumbu-kudakwashe</sub> | **3** | 22 | <sub>Harare, Zimbabwe</sub> |
+| 711 | [Michael Ragu](https://github.com/Michael-Craft01) <sub>&#64;Michael-Craft01</sub> | **3** | 22 | <sub>Harare, Zimbabwe</sub> |
+| 712 | [Think Digital](https://github.com/thinkDigitalZw) <sub>&#64;thinkDigitalZw</sub> | **3** | 22 | <sub>Harare, Zimbabwe</sub> |
+| 713 | [Chipuka Jaison](https://github.com/chipukajaison) <sub>&#64;chipukajaison</sub> | **3** | 21 | <sub>Harare, Zimbabwe</sub> |
+| 714 | [Panashe Benjamin Chemhuru](https://github.com/PBChemhuru) <sub>&#64;PBChemhuru</sub> | **3** | 21 | <sub>Harare Zimbabwe</sub> |
+| 715 | [Tapiwa Mesa](https://github.com/tapiwamesa) <sub>&#64;tapiwamesa</sub> | **3** | 20 | <sub>Harare, Zimbabwe</sub> |
+| 716 | [Douglas Nhunzvi](https://github.com/dinhunzvi) <sub>&#64;dinhunzvi</sub> | **3** | 19 | <sub>Zimbabwe</sub> |
+| 717 | [Anglebert Masunda](https://github.com/Eng-Masunda) <sub>&#64;Eng-Masunda</sub> | **3** | 19 | <sub>Harare, Zimbabwe</sub> |
+| 718 | [Mark Magweregwede](https://github.com/madebymarko) <sub>&#64;madebymarko</sub> | **3** | 18 | <sub>Harare, Zimbabwe</sub> |
+| 719 | [Theo](https://github.com/amigoscode477) <sub>&#64;amigoscode477</sub> | **3** | 17 | <sub>Midlands ,Gweru,Zimbabwe</sub> |
+| 720 | [Ko](https://github.com/maru-ins) <sub>&#64;maru-ins</sub> | **3** | 17 | <sub>Zimbabwe</sub> |
+| 721 | [Trevor Kauyu](https://github.com/Travoltah) <sub>&#64;Travoltah</sub> | **3** | 17 | <sub>Harare, Zimbabwe</sub> |
+| 722 | [Vusumuzi Tshabangu](https://github.com/vusivus) <sub>&#64;vusivus</sub> | **3** | 17 | <sub>Bulawayo, Zimbabwe</sub> |
+| 723 | [Kreatour](https://github.com/Kreatour) <sub>&#64;Kreatour</sub> | **3** | 16 | <sub>Zimbabwe</sub> |
+| 724 | [Tatenda Marshall Manuel](https://github.com/Tatendamarshall) <sub>&#64;Tatendamarshall</sub> | **3** | 16 | <sub>Harare, zimbabwe</sub> |
+| 725 | [David Chipundo](https://github.com/Davechpn) <sub>&#64;Davechpn</sub> | **3** | 15 | <sub>zimbabwe</sub> |
+| 726 | [Tinovimba](https://github.com/dwaynetino) <sub>&#64;dwaynetino</sub> | **3** | 15 | <sub>Harare,Zimbabwe</sub> |
+| 727 | [Evidence Felix Sithole](https://github.com/Muskzw) <sub>&#64;Muskzw</sub> | **3** | 15 | <sub>Zimbabwe</sub> |
+| 728 | [Patience Mupikeni](https://github.com/Pa-shy) <sub>&#64;Pa-shy</sub> | **3** | 15 | <sub>Bulawayo, Zimbabwe</sub> |
+| 729 | [Tasima Hapazari](https://github.com/Tasima) <sub>&#64;Tasima</sub> | **3** | 14 | <sub>Harare, Zimbabwe</sub> |
+| 730 | [Timothy Shava](https://github.com/ttshava) <sub>&#64;ttshava</sub> | **3** | 14 | <sub>Harare, Zimbabwe</sub> |
+| 731 | [Gerrld Deke](https://github.com/iamshingie) <sub>&#64;iamshingie</sub> | **3** | 12 | <sub>Mutare ZImbabwe</sub> |
+| 732 | [mathias chekanyanza](https://github.com/MathiasChekanyanza) <sub>&#64;MathiasChekanyanza</sub> | **3** | 12 | <sub>Zimbabwe</sub> |
+| 733 | [Elliot](https://github.com/McElliot) <sub>&#64;McElliot</sub> | **3** | 12 | <sub>Harare, Zimbabwe</sub> |
+| 734 | [Paul Kofa](https://github.com/trojanpauro) <sub>&#64;trojanpauro</sub> | **3** | 12 | <sub>Zimbabwe</sub> |
+| 735 | [Miss Deena](https://github.com/ednamafukashe) <sub>&#64;ednamafukashe</sub> | **3** | 11 | <sub>Zimbabwe</sub> |
+| 736 | [Nigel Jaure](https://github.com/iamnigelzw) <sub>&#64;iamnigelzw</sub> | **3** | 11 | <sub>Harare, Zimbabwe</sub> |
+| 737 | [Stephen](https://github.com/itsstephenm) <sub>&#64;itsstephenm</sub> | **3** | 11 | <sub>Harare/Zimbabwe</sub> |
+| 738 | [Samantha Jowa](https://github.com/SamanthaJowa) <sub>&#64;SamanthaJowa</sub> | **3** | 11 | <sub>Harare, Zimbabwe</sub> |
+| 739 | [Erlson T Madara](https://github.com/A3R0-01) <sub>&#64;A3R0-01</sub> | **3** | 10 | <sub>Harare, Zimbabwe</sub> |
+| 740 | [Ta Nya](https://github.com/njzw) <sub>&#64;njzw</sub> | **3** | 10 | <sub>Harare, Zimbabwe</sub> |
+| 741 | [Prince Sibanda](https://github.com/Prince-Sibs) <sub>&#64;Prince-Sibs</sub> | **3** | 10 | <sub>Zimbabwe</sub> |
+| 742 | [Takudzwa Svosve](https://github.com/SvosveTakudzwa) <sub>&#64;SvosveTakudzwa</sub> | **3** | 10 | <sub>Harare, Zimbabwe</sub> |
+| 743 | [Trymore Mhlanga](https://github.com/trymoremhlanga2000-jpg) <sub>&#64;trymoremhlanga2000-jpg</sub> | **3** | 10 | <sub>Harare, Zimbabwe</sub> |
+| 744 | [Munyaradzi Mafi](https://github.com/gerrymafi) <sub>&#64;gerrymafi</sub> | **3** | 9 | <sub>Zimbabwe</sub> |
+| 745 | [Kassim Masuku](https://github.com/kassimmasuku) <sub>&#64;kassimmasuku</sub> | **3** | 9 | <sub>Zimbabwe</sub> |
+| 746 | [Ngaavongwe Ndasowampange](https://github.com/ngaandasowa) <sub>&#64;ngaandasowa</sub> | **3** | 9 | <sub>Harare, Zimbabwe</sub> |
+| 747 | [Privilledge Mashegede](https://github.com/privilledge) <sub>&#64;privilledge</sub> | **3** | 9 | <sub>Harare, Zimbabwe</sub> |
+| 748 | [Sithandweyinkosi Nyoni](https://github.com/Sthae-nyoni) <sub>&#64;Sthae-nyoni</sub> | **3** | 9 | <sub>Zimbabwe</sub> |
+| 749 | [Leon T Chachora](https://github.com/TadiwaLeonChachora) <sub>&#64;TadiwaLeonChachora</sub> | **3** | 9 | <sub>Harare, Zimbabwe</sub> |
+| 750 | [TINASHE](https://github.com/tmugaro) <sub>&#64;tmugaro</sub> | **3** | 9 | <sub>Harare, Zimbabwe</sub> |
 
 </details>
 
@@ -1406,280 +1406,277 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Kudzayi Matinyarare](https://github.com/KudzayiKing) <sub>&#64;KudzayiKing</sub> | **0** | 16 | <sub>Zimbabwe</sub> |
-| 752 | [Panganai Mabuto](https://github.com/panganaimabuto) <sub>&#64;panganaimabuto</sub> | **0** | 16 | <sub>Zimbabwe</sub> |
-| 753 | [Project x](https://github.com/SoloLord201) <sub>&#64;SoloLord201</sub> | **0** | 16 | <sub>Zimbabwe</sub> |
-| 754 | [C.Z](https://github.com/zhoucrance) <sub>&#64;zhoucrance</sub> | **0** | 16 | <sub>Zimbabwe</sub> |
-| 755 | [Tinotenda Jongwe](https://github.com/Anon149r) <sub>&#64;Anon149r</sub> | **0** | 15 | <sub>Zimbabwe</sub> |
-| 756 | [Danai Mlambo](https://github.com/Danai-Mlambo) <sub>&#64;Danai-Mlambo</sub> | **0** | 15 | <sub>Zimbabwe</sub> |
-| 757 | [MidKing01](https://github.com/Midking01) <sub>&#64;Midking01</sub> | **0** | 15 | <sub>Africa/Zimbabwe</sub> |
-| 758 | [Madzinga Theophelos Munashe](https://github.com/Muna18madzinga) <sub>&#64;Muna18madzinga</sub> | **0** | 15 | <sub>Zimbabwe</sub> |
-| 759 | [Nqaba Sikeyi](https://github.com/nqabasikeyi) <sub>&#64;nqabasikeyi</sub> | **0** | 15 | <sub>Zimbabwe (ZW)</sub> |
-| 760 | [Charles Nyasha Phiri](https://github.com/Charles-tec) <sub>&#64;Charles-tec</sub> | **0** | 14 | <sub>Harare (Zimbabwe)</sub> |
-| 761 | [Gilbert Takudzwa Mashawi](https://github.com/gilbertmashawi) <sub>&#64;gilbertmashawi</sub> | **0** | 14 | <sub>Harare,Zimbabwe</sub> |
-| 762 | [Ngoni Chibaya](https://github.com/NgoniChibaya) <sub>&#64;NgoniChibaya</sub> | **0** | 14 | <sub>Zimbabwe</sub> |
-| 763 | [Tatenda Gumbochuma](https://github.com/TatendaAngels) <sub>&#64;TatendaAngels</sub> | **0** | 14 | <sub>harare/zimbabwe</sub> |
-| 764 | [Yassin Ali](https://github.com/YassinAliYassin) <sub>&#64;YassinAliYassin</sub> | **0** | 14 | <sub>Harare, Zimbabwe</sub> |
-| 765 | [Panashe Whisper Matarutse](https://github.com/9lacksmith) <sub>&#64;9lacksmith</sub> | **0** | 13 | <sub>Harare, Zimbabwe</sub> |
-| 766 | [bangochristopher](https://github.com/bangochristopher) <sub>&#64;bangochristopher</sub> | **0** | 13 | <sub>Zimbabwe</sub> |
-| 767 | [Malv](https://github.com/MALVMAS) <sub>&#64;MALVMAS</sub> | **0** | 13 | <sub>Harare Zimbabwe</sub> |
-| 768 | [Freeman Moyo](https://github.com/sirfmoyo) <sub>&#64;sirfmoyo</sub> | **0** | 13 | <sub>Zimbabwe</sub> |
-| 769 | [Munyaradzi Togarepi](https://github.com/AsiwajuPseudo) <sub>&#64;AsiwajuPseudo</sub> | **0** | 12 | <sub>Harare, Zimbabwe</sub> |
-| 770 | [tinashe banguwangu](https://github.com/banguwangu) <sub>&#64;banguwangu</sub> | **0** | 12 | <sub>Harare Zimbabwe</sub> |
-| 771 | [Christion Mushariwa](https://github.com/ChristionMush) <sub>&#64;ChristionMush</sub> | **0** | 12 | <sub>Zimbabwe</sub> |
-| 772 | [Frederick Samanga](https://github.com/FrederickSamanga) <sub>&#64;FrederickSamanga</sub> | **0** | 12 | <sub>Harare, Zimbabwe</sub> |
-| 773 | [Promise Chataika](https://github.com/promisetatendachataika-creator) <sub>&#64;promisetatendachataika-creator</sub> | **0** | 12 | <sub>Harare, Zimbabwe</sub> |
-| 774 | [Ryan Musuka](https://github.com/ryanmusuka) <sub>&#64;ryanmusuka</sub> | **0** | 12 | <sub>Harare, Zimbabwe</sub> |
-| 775 | [Sanders Chimboza](https://github.com/sanderschimboza) <sub>&#64;sanderschimboza</sub> | **0** | 12 | <sub>Zimbabwe</sub> |
-| 776 | [Sydney Chako](https://github.com/sydchako) <sub>&#64;sydchako</sub> | **0** | 12 | <sub>Zimbabwe</sub> |
-| 777 | [Timothy Mafa](https://github.com/timothy-mafa) <sub>&#64;timothy-mafa</sub> | **0** | 12 | <sub>Zimbabwe</sub> |
-| 778 | [Mr Ntando ofc](https://github.com/astrofrankk) <sub>&#64;astrofrankk</sub> | **0** | 11 | <sub>Zimbabwe</sub> |
-| 779 | [Keith Mutabvuri](https://github.com/Kaytee25) <sub>&#64;Kaytee25</sub> | **0** | 11 | <sub>ZIMBABWE</sub> |
-| 780 | [Byron Tashinga Matsikembare](https://github.com/Matsikembareb) <sub>&#64;Matsikembareb</sub> | **0** | 11 | <sub>Zimbabwe</sub> |
-| 781 | [Mondliwethu Daryl Moyo](https://github.com/Mondli-02) <sub>&#64;Mondli-02</sub> | **0** | 11 | <sub>Bulawayo, Zimbabwe</sub> |
-| 782 | [Marco Rizhayi](https://github.com/Rizhayi2004) <sub>&#64;Rizhayi2004</sub> | **0** | 11 | <sub>Harare, Zimbabwe</sub> |
-| 783 | [Siyabonga Moyo](https://github.com/SiyaShez) <sub>&#64;SiyaShez</sub> | **0** | 11 | <sub>Bulawayo, Zimbabwe</sub> |
-| 784 | [Liyandah Hela](https://github.com/Tebhogo) <sub>&#64;Tebhogo</sub> | **0** | 11 | <sub>Zimbabwe</sub> |
-| 785 | [Tawanda Musabaika](https://github.com/tmusabaika) <sub>&#64;tmusabaika</sub> | **0** | 11 | <sub>Zimbabwe</sub> |
-| 786 | [Ronald Chiradza](https://github.com/unicorn5-0) <sub>&#64;unicorn5-0</sub> | **0** | 11 | <sub>Mutare, Zimbabwe</sub> |
-| 787 | [Wilson Rwafa](https://github.com/Wirisonn) <sub>&#64;Wirisonn</sub> | **0** | 11 | <sub>Zimbabwe</sub> |
-| 788 | [Alois James](https://github.com/aloisjames19) <sub>&#64;aloisjames19</sub> | **0** | 10 | <sub>Chipadze,Bindura, Zimbabwe</sub> |
-| 789 | [ashly](https://github.com/ashlydev) <sub>&#64;ashlydev</sub> | **0** | 10 | <sub>Zimbabwe</sub> |
-| 790 | [Barnabas Katakwa](https://github.com/BarneyCode) <sub>&#64;BarneyCode</sub> | **0** | 10 | <sub>Harare, Zimbabwe</sub> |
-| 791 | [DebMeister](https://github.com/DebMaster) <sub>&#64;DebMaster</sub> | **0** | 10 | <sub>Zimbabwe</sub> |
-| 792 | [Dominic Mundirewa](https://github.com/dominic96) <sub>&#64;dominic96</sub> | **0** | 10 | <sub>Zimbabwe, Harare</sub> |
-| 793 | [Ronald Tonderai Mupanguri](https://github.com/Mupanguri) <sub>&#64;Mupanguri</sub> | **0** | 10 | <sub>3 Baines Avenue Harare Zimbabwe</sub> |
-| 794 | [Samuel-Sigauke](https://github.com/Samuel-Sigauke) <sub>&#64;Samuel-Sigauke</sub> | **0** | 10 | <sub>Zimbabwe</sub> |
-| 795 | [Tanat&#95;swa S](https://github.com/THE-dark-gentleman) <sub>&#64;THE-dark-gentleman</sub> | **0** | 10 | <sub>Bulawayo, Zimbabwe</sub> |
-| 796 | [makhosi-ncube](https://github.com/XyberMac) <sub>&#64;XyberMac</sub> | **0** | 10 | <sub>Bulawayo Zimbabwe</sub> |
-| 797 | [Tendai Chipunza](https://github.com/10dai) <sub>&#64;10dai</sub> | **0** | 9 | <sub>Zimbabwe</sub> |
-| 798 | [Ang](https://github.com/aangea) <sub>&#64;aangea</sub> | **0** | 9 | <sub>zimbabwe</sub> |
-| 799 | [Ashton Tafirenyika](https://github.com/Ash-Tafirenyika) <sub>&#64;Ash-Tafirenyika</sub> | **0** | 9 | <sub>Zimbabwe</sub> |
-| 800 | [Wilmar](https://github.com/axecrow-12) <sub>&#64;axecrow-12</sub> | **0** | 9 | <sub>Harare, Zimbabwe</sub> |
-| 801 | [Bhekuthando Sibanda](https://github.com/bheki09) <sub>&#64;bheki09</sub> | **0** | 9 | <sub>Zimbabwe</sub> |
-| 802 | [Francis Shiri](https://github.com/Birdsdrink) <sub>&#64;Birdsdrink</sub> | **0** | 9 | <sub>Bulawayo Zimbabwe</sub> |
-| 803 | [Charles Arnold Moyo](https://github.com/CharleyA) <sub>&#64;CharleyA</sub> | **0** | 9 | <sub>Bulawayo Zimbabwe</sub> |
-| 804 | [Kelvin Kutsukutsa](https://github.com/KelvinTK) <sub>&#64;KelvinTK</sub> | **0** | 9 | <sub>Bulawayo, Zimbabwe</sub> |
-| 805 | [Malcom Musonza](https://github.com/malcommusonza) <sub>&#64;malcommusonza</sub> | **0** | 9 | <sub>Zimbabwe</sub> |
-| 806 | [Simbisai Chinhema](https://github.com/simbisaichinhema) <sub>&#64;simbisaichinhema</sub> | **0** | 9 | <sub>Harare, zimbabwe</sub> |
-| 807 | [Bozho Tawanda](https://github.com/tawandazexo3) <sub>&#64;tawandazexo3</sub> | **0** | 9 | <sub>Harare Zimbabwe</sub> |
-| 808 | [admojj](https://github.com/admojj) <sub>&#64;admojj</sub> | **0** | 8 | <sub>Zimbabwe</sub> |
-| 809 | [Blessed Sibanda](https://github.com/blaspnet) <sub>&#64;blaspnet</sub> | **0** | 8 | <sub>Hwange, Zimbabwe</sub> |
-| 810 | [RYAN T KAFESU](https://github.com/Devanteeh) <sub>&#64;Devanteeh</sub> | **0** | 8 | <sub>Harare , Zimbabwe</sub> |
-| 811 | [Dillan Bundo](https://github.com/Diloh-alt-xViZ) <sub>&#64;Diloh-alt-xViZ</sub> | **0** | 8 | <sub>Gweru, Zimbabwe</sub> |
-| 812 | [Mduduzi S Nkomo](https://github.com/ExploreDataWithMe) <sub>&#64;ExploreDataWithMe</sub> | **0** | 8 | <sub>Zimbabwe</sub> |
-| 813 | [Lazzie Foxie](https://github.com/lazzie01) <sub>&#64;lazzie01</sub> | **0** | 8 | <sub>Harare, Zimbabwe</sub> |
-| 814 | [MichaelTakunda](https://github.com/MichaelTakunda) <sub>&#64;MichaelTakunda</sub> | **0** | 8 | <sub>Zimbabwe</sub> |
-| 815 | [Musonza Witness H](https://github.com/musonzahw) <sub>&#64;musonzahw</sub> | **0** | 8 | <sub>Harare, Zimbabwe</sub> |
-| 816 | [ptr](https://github.com/ptrfs) <sub>&#64;ptrfs</sub> | **0** | 8 | <sub>Harare, Zimbabwe</sub> |
-| 817 | [Spencer Jaka](https://github.com/tymcruxxer) <sub>&#64;tymcruxxer</sub> | **0** | 8 | <sub>Harare, Zimbabwe</sub> |
-| 818 | [waynezvinairo](https://github.com/waynezvinairo) <sub>&#64;waynezvinairo</sub> | **0** | 8 | <sub>HARARE ZIMBABWE</sub> |
-| 819 | [Joseph Chakanyuka](https://github.com/x2avi) <sub>&#64;x2avi</sub> | **0** | 8 | <sub>Zimbabwe Bulawayo</sub> |
-| 820 | [Visionary Protagonist](https://github.com/yumevsn) <sub>&#64;yumevsn</sub> | **0** | 8 | <sub>Bulawayo, Zimbabwe</sub> |
-| 821 | [Burton Chulu](https://github.com/ardyvert) <sub>&#64;ardyvert</sub> | **0** | 7 | <sub>Gweru Zimbabwe</sub> |
-| 822 | [Tapiwa Austin Kaemba](https://github.com/austintaps) <sub>&#64;austintaps</sub> | **0** | 7 | <sub>Harare, Zimbabwe</sub> |
-| 823 | [~bestmakwindi](https://github.com/BestMakwindi) <sub>&#64;BestMakwindi</sub> | **0** | 7 | <sub>Harare, Zimbabwe</sub> |
-| 824 | [Brian Chikura](https://github.com/bidzo) <sub>&#64;bidzo</sub> | **0** | 7 | <sub>Harare Zimbabwe</sub> |
-| 825 | [Code Burnout](https://github.com/code-burnout) <sub>&#64;code-burnout</sub> | **0** | 7 | <sub>Zimbabwe</sub> |
-| 826 | [Elisha Rukovo](https://github.com/elisharukovo) <sub>&#64;elisharukovo</sub> | **0** | 7 | <sub>Harare, Zimbabwe</sub> |
-| 827 | [Kutenda Goveka](https://github.com/iam-kux) <sub>&#64;iam-kux</sub> | **0** | 7 | <sub>Harare, Zimbabwe</sub> |
-| 828 | [James](https://github.com/jmadzudzo) <sub>&#64;jmadzudzo</sub> | **0** | 7 | <sub>Harare, Zimbabwe</sub> |
-| 829 | [Ladner](https://github.com/ladnerk) <sub>&#64;ladnerk</sub> | **0** | 7 | <sub>Zimbabwe</sub> |
-| 830 | [Lenon Kaziboni](https://github.com/lenonkay1) <sub>&#64;lenonkay1</sub> | **0** | 7 | <sub>Zimbabwe</sub> |
-| 831 | [BRIGHT MUDUMO](https://github.com/Mudumo) <sub>&#64;Mudumo</sub> | **0** | 7 | <sub>ZIMBABWE</sub> |
-| 832 | [Mukomana-we-IT](https://github.com/Muncawashe) <sub>&#64;Muncawashe</sub> | **0** | 7 | <sub>Zimbabwe</sub> |
-| 833 | [Tanaka Chandamara](https://github.com/tanakachandamara-crypto) <sub>&#64;tanakachandamara-crypto</sub> | **0** | 7 | <sub>Harare / Chinhoyi, Zimbabwe</sub> |
-| 834 | [alexandermumbure](https://github.com/AlexanderMumbure) <sub>&#64;AlexanderMumbure</sub> | **0** | 6 | <sub>7698 Area 16 Dangamvura Mutare…</sub> |
-| 835 | [Anotida Dube](https://github.com/AnotidaDube) <sub>&#64;AnotidaDube</sub> | **0** | 6 | <sub>Gweru, Zimbabwe</sub> |
-| 836 | [Ashley](https://github.com/Ashleyzich) <sub>&#64;Ashleyzich</sub> | **0** | 6 | <sub>Harare, Zimbabwe</sub> |
-| 837 | [Banathi Joy Dube](https://github.com/banathidube) <sub>&#64;banathidube</sub> | **0** | 6 | <sub>Harare , Zimbabwe</sub> |
-| 838 | [Jeremiah Blessed Mudhangu](https://github.com/blessed-jerry) <sub>&#64;blessed-jerry</sub> | **0** | 6 | <sub>Masvingo ,Zimbabwe</sub> |
-| 839 | [Blessing Imani](https://github.com/blessingimani) <sub>&#64;blessingimani</sub> | **0** | 6 | <sub>Zimbabwe</sub> |
-| 840 | [Daniel Anesu Chadambuka](https://github.com/DACDaniels) <sub>&#64;DACDaniels</sub> | **0** | 6 | <sub>Harare, Zimbabwe</sub> |
-| 841 | [Kudakwashe Mandizvidza](https://github.com/Kudakwashe-Mandizvidza) <sub>&#64;Kudakwashe-Mandizvidza</sub> | **0** | 6 | <sub>Mufakose, Harare, Zimbabwe</sub> |
-| 842 | [Kudzanai Chimboza](https://github.com/KUDZANAI01) <sub>&#64;KUDZANAI01</sub> | **0** | 6 | <sub>Zimbabwe</sub> |
-| 843 | [Malwande Moyo](https://github.com/malwnd) <sub>&#64;malwnd</sub> | **0** | 6 | <sub>Bulawayo, Zimbabwe</sub> |
-| 844 | [Munashe Murimi](https://github.com/munashemurimi) <sub>&#64;munashemurimi</sub> | **0** | 6 | <sub>Harare Zimbabwe</sub> |
-| 845 | [Parsley](https://github.com/P-GLO-TEQ) <sub>&#64;P-GLO-TEQ</sub> | **0** | 6 | <sub>Zimbabwe</sub> |
-| 846 | [scotch-ajison](https://github.com/scotch-ajison) <sub>&#64;scotch-ajison</sub> | **0** | 6 | <sub>Harare, Zimbabwe</sub> |
-| 847 | [Peter Chaula](https://github.com/127Localhost) <sub>&#64;127Localhost</sub> | **0** | 5 | <sub>Zimbabwe</sub> |
-| 848 | [Alexandra Wabatagore](https://github.com/alexwabbs) <sub>&#64;alexwabbs</sub> | **0** | 5 | <sub>Harare Zimbabwe</sub> |
-| 849 | [AliMoyo](https://github.com/AliMoyo1) <sub>&#64;AliMoyo1</sub> | **0** | 5 | <sub>Zimbabwe</sub> |
-| 850 | [Kevin Gombe](https://github.com/Amkevin99) <sub>&#64;Amkevin99</sub> | **0** | 5 | <sub>Zimbabwe Harare</sub> |
-| 851 | [angelfacemere](https://github.com/angelfacemere) <sub>&#64;angelfacemere</sub> | **0** | 5 | <sub>Zimbabwe (ZW)</sub> |
-| 852 | [Vendetta](https://github.com/BhekuTheVendetta) <sub>&#64;BhekuTheVendetta</sub> | **0** | 5 | <sub>Zimbabwe</sub> |
-| 853 | [clever mwanandimai](https://github.com/Blanco-cm) <sub>&#64;Blanco-cm</sub> | **0** | 5 | <sub>Zimbabwe</sub> |
-| 854 | [Brilliant Praise Tshuma](https://github.com/brilliant-t) <sub>&#64;brilliant-t</sub> | **0** | 5 | <sub>Zimbabwe</sub> |
-| 855 | [Tawanda](https://github.com/Chitsike) <sub>&#64;Chitsike</sub> | **0** | 5 | <sub>Zimbabwe</sub> |
-| 856 | [Moline Phillip](https://github.com/molina-lau) <sub>&#64;molina-lau</sub> | **0** | 5 | <sub>Zimbabwe</sub> |
-| 857 | [Muchakazi ABIAS](https://github.com/NardoWick) <sub>&#64;NardoWick</sub> | **0** | 5 | <sub>Masvingo, Zimbabwe</sub> |
-| 858 | [Michael Nyasha Mukahanana](https://github.com/nexa-cpu) <sub>&#64;nexa-cpu</sub> | **0** | 5 | <sub>Harare, Zimbabwe</sub> |
-| 859 | [Phillimon](https://github.com/PhillimonKanjanda) <sub>&#64;PhillimonKanjanda</sub> | **0** | 5 | <sub>Zimbabwe</sub> |
-| 860 | [Regis Tanaka Chifamba](https://github.com/regis-chifambaa) <sub>&#64;regis-chifambaa</sub> | **0** | 5 | <sub>Harare, Zimbabwe</sub> |
-| 861 | [Ronald Ngawafare](https://github.com/Ronz900) <sub>&#64;Ronz900</sub> | **0** | 5 | <sub>Zimbabwe</sub> |
-| 862 | [Lloyd Matare](https://github.com/Stately-Rockie) <sub>&#64;Stately-Rockie</sub> | **0** | 5 | <sub>Harare, Zimbabwe</sub> |
-| 863 | [Tatenda Brian Mugore](https://github.com/TatendaMugore) <sub>&#64;TatendaMugore</sub> | **0** | 5 | <sub>Zimbabwe</sub> |
-| 864 | [Treasure Sibusiso Mabhena](https://github.com/tremabhena) <sub>&#64;tremabhena</sub> | **0** | 5 | <sub>Bulawayo, Zimbabwe</sub> |
-| 865 | [Lawrence Mkwebu](https://github.com/Algotrait) <sub>&#64;Algotrait</sub> | **0** | 4 | <sub>Zimbabwe</sub> |
-| 866 | [Ashleigh Mandonga](https://github.com/Ashleigh-Mandonga) <sub>&#64;Ashleigh-Mandonga</sub> | **0** | 4 | <sub>Harare, Zimbabwe</sub> |
-| 867 | [aussieguyyurik](https://github.com/aussieguyyurik) <sub>&#64;aussieguyyurik</sub> | **0** | 4 | <sub>Zimbabwe (ZW)</sub> |
-| 868 | [Baba](https://github.com/babamaketa) <sub>&#64;babamaketa</sub> | **0** | 4 | <sub>Zimbabwe</sub> |
-| 869 | [Perseverance Ndlovu](https://github.com/blaqSanta) <sub>&#64;blaqSanta</sub> | **0** | 4 | <sub>Bulawayo Zimbabwe</sub> |
-| 870 | [Clemtrix Solutions](https://github.com/clemencesithole8) <sub>&#64;clemencesithole8</sub> | **0** | 4 | <sub>Mutare, Zimbabwe</sub> |
-| 871 | [devstev](https://github.com/dev-stev) <sub>&#64;dev-stev</sub> | **0** | 4 | <sub>zimbabwe</sub> |
-| 872 | [Delroy Hwatura](https://github.com/dhwatura) <sub>&#64;dhwatura</sub> | **0** | 4 | <sub>Zimbabwe</sub> |
-| 873 | [Godwin Nyagwaya](https://github.com/Godwin-ny) <sub>&#64;Godwin-ny</sub> | **0** | 4 | <sub>Zimbabwe</sub> |
-| 874 | [OBRY MAGAGANI](https://github.com/H180217G) <sub>&#64;H180217G</sub> | **0** | 4 | <sub>Zimbabwe</sub> |
-| 875 | [I&#39;m Heinrich Lunge](https://github.com/imheinrichlunge) <sub>&#64;imheinrichlunge</sub> | **0** | 4 | <sub>The Streets, Zimbabwe</sub> |
-| 876 | [Ngoni](https://github.com/Ngonie69) <sub>&#64;Ngonie69</sub> | **0** | 4 | <sub>Harare, Zimbabwe</sub> |
-| 877 | [ZIMAURIC ANALYTICAS](https://github.com/njanjeni) <sub>&#64;njanjeni</sub> | **0** | 4 | <sub>Data Science Inspirers, 6688 Ma…</sub> |
-| 878 | [Michael Junior Jere](https://github.com/OOPGen) <sub>&#64;OOPGen</sub> | **0** | 4 | <sub>Bulawayo Zimbabwe</sub> |
-| 879 | [coder](https://github.com/Q0D3R) <sub>&#64;Q0D3R</sub> | **0** | 4 | <sub>Harare, Zimbabwe</sub> |
-| 880 | [Raymond Mashatise](https://github.com/raymore-zim) <sub>&#64;raymore-zim</sub> | **0** | 4 | <sub>Harare, Zimbabwe</sub> |
-| 881 | [realnerdzw](https://github.com/RealNerdZW) <sub>&#64;RealNerdZW</sub> | **0** | 4 | <sub>Zimbabwe</sub> |
-| 882 | [russellmakoni](https://github.com/russellmakoni) <sub>&#64;russellmakoni</sub> | **0** | 4 | <sub>zimbabwe</sub> |
-| 883 | [Tinotenda Nakura](https://github.com/silvalyn) <sub>&#64;silvalyn</sub> | **0** | 4 | <sub>Zimbabwe</sub> |
-| 884 | [4yah](https://github.com/Stanlee4ya) <sub>&#64;Stanlee4ya</sub> | **0** | 4 | <sub>Harare Zimbabwe</sub> |
-| 885 | [Believe](https://github.com/ternalic) <sub>&#64;ternalic</sub> | **0** | 4 | <sub>Harare, Zimbabwe</sub> |
-| 886 | [ZimGeoSol](https://github.com/ZimGeoSol) <sub>&#64;ZimGeoSol</sub> | **0** | 4 | <sub>2 Liffey close, Borrowdale, Har…</sub> |
-| 887 | [David Bare](https://github.com/07davidbare) <sub>&#64;07davidbare</sub> | **0** | 3 | <sub>Zimbabwe</sub> |
-| 888 | [ANSWERED AENSTARS](https://github.com/aenstars) <sub>&#64;aenstars</sub> | **0** | 3 | <sub>ZIMBABWE</sub> |
-| 889 | [Takudzwa Tarupiwa](https://github.com/Ali-Taku) <sub>&#64;Ali-Taku</sub> | **0** | 3 | <sub>Harare, Zimbabwe</sub> |
-| 890 | [Andrew Dube](https://github.com/andrewdubeb) <sub>&#64;andrewdubeb</sub> | **0** | 3 | <sub>Zimbabwe</sub> |
-| 891 | [Andrew Blessing Manyore](https://github.com/andyblem) <sub>&#64;andyblem</sub> | **0** | 3 | <sub>Mutare, Zimbabwe</sub> |
-| 892 | [Anotidaishe Gumunyu](https://github.com/Anog04) <sub>&#64;Anog04</sub> | **0** | 3 | <sub>Zimbabwe</sub> |
-| 893 | [Ashley Craig Gozo](https://github.com/AshleyGozo) <sub>&#64;AshleyGozo</sub> | **0** | 3 | <sub>Zimbabwe, Bulawayo</sub> |
-| 894 | [Agreement Kagura](https://github.com/ATKagura) <sub>&#64;ATKagura</sub> | **0** | 3 | <sub>Zimbabwe</sub> |
-| 895 | [AttainB](https://github.com/AttainB) <sub>&#64;AttainB</sub> | **0** | 3 | <sub>Zimbabwe, Harare</sub> |
-| 896 | [Munashe Kabvunye](https://github.com/Babatino) <sub>&#64;Babatino</sub> | **0** | 3 | <sub>Harare, Zimbabwe</sub> |
-| 897 | [Bambo Papaya Works](https://github.com/bamboPapaya) <sub>&#64;bamboPapaya</sub> | **0** | 3 | <sub>Harare, ZImbabwe</sub> |
-| 898 | [Ben Masora](https://github.com/BenMasora) <sub>&#64;BenMasora</sub> | **0** | 3 | <sub>Harare, Zimbabwe</sub> |
-| 899 | [Bester Tati](https://github.com/BesterTati) <sub>&#64;BesterTati</sub> | **0** | 3 | <sub>Harare, Zimbabwe</sub> |
-| 900 | [leroy mapuzwana](https://github.com/Boyambassador) <sub>&#64;Boyambassador</sub> | **0** | 3 | <sub>Harare, Zimbabwe</sub> |
-| 901 | [23cench®&#95;zw](https://github.com/Cench23-gif) <sub>&#64;Cench23-gif</sub> | **0** | 3 | <sub>Chitungwiza, Harare Zimbabwe</sub> |
-| 902 | [hellosbu](https://github.com/hellosbu) <sub>&#64;hellosbu</sub> | **0** | 3 | <sub>Bulawayo, Zimbabwe</sub> |
-| 903 | [Osmando Mutoworera](https://github.com/icetrex) <sub>&#64;icetrex</sub> | **0** | 3 | <sub>Zimbabwe</sub> |
-| 904 | [Tinashe Zvineyi](https://github.com/javellingjocky) <sub>&#64;javellingjocky</sub> | **0** | 3 | <sub>Harare, Zimbabwe</sub> |
-| 905 | [Kudakwashe Mashayahanya](https://github.com/kuudakwashe) <sub>&#64;kuudakwashe</sub> | **0** | 3 | <sub>Zimbabwe</sub> |
-| 906 | [MARIMBA SOAPS CO Pvt Ltd](https://github.com/MarimbaSoapsCo) <sub>&#64;MarimbaSoapsCo</sub> | **0** | 3 | <sub>Mutare zimbabwe</sub> |
-| 907 | [Trust Mpinyuri](https://github.com/mpinyuritrust) <sub>&#64;mpinyuritrust</sub> | **0** | 3 | <sub>Harare, Zimbabwe</sub> |
-| 908 | [Emmanuel Mushambi](https://github.com/Munashe-zw) <sub>&#64;Munashe-zw</sub> | **0** | 3 | <sub>Harare, Zimbabwe</sub> |
-| 909 | [parten](https://github.com/parten23) <sub>&#64;parten23</sub> | **0** | 3 | <sub>Harare Zimbabwe</sub> |
-| 910 | [Kimar N Matanganyidze](https://github.com/rtmyc) <sub>&#64;rtmyc</sub> | **0** | 3 | <sub>Zimbabwe</sub> |
-| 911 | [Simbarashe Madungwe](https://github.com/SimbahM) <sub>&#64;SimbahM</sub> | **0** | 3 | <sub>Harare, Zimbabwe</sub> |
-| 912 | [Gerald Mandengenda](https://github.com/SOG1) <sub>&#64;SOG1</sub> | **0** | 3 | <sub>Zimbabwe</sub> |
-| 913 | [Tadiwanashe Chinooneka](https://github.com/tadiwanashechinoz) <sub>&#64;tadiwanashechinoz</sub> | **0** | 3 | <sub>Harare , Zimbabwe</sub> |
-| 914 | [Tinavo Chihota](https://github.com/Tinago03) <sub>&#64;Tinago03</sub> | **0** | 3 | <sub>Zimbabwe</sub> |
-| 915 | [Tinashe Majuru](https://github.com/Tinashe563) <sub>&#64;Tinashe563</sub> | **0** | 3 | <sub>Zimbabwe</sub> |
-| 916 | [Wonder Misheck Mangwendeza](https://github.com/Wonder-Misheck-Mangwendeza) <sub>&#64;Wonder-Misheck-Mangwendeza</sub> | **0** | 3 | <sub>Zimbabwe, Harare</sub> |
-| 917 | [PrimWashy](https://github.com/0785581100) <sub>&#64;0785581100</sub> | **0** | 2 | <sub>ZIMBABWE</sub> |
-| 918 | [Nyasha Sami](https://github.com/1535096) <sub>&#64;1535096</sub> | **0** | 2 | <sub>Harare Zimbabwe</sub> |
-| 919 | [3eyes](https://github.com/3eyes-zim) <sub>&#64;3eyes-zim</sub> | **0** | 2 | <sub>zimbabwe</sub> |
-| 920 | [Silas Ethan Tinaye](https://github.com/49ethansk) <sub>&#64;49ethansk</sub> | **0** | 2 | <sub>Harare, Zimbabwe</sub> |
-| 921 | [Nathanmuzvaba](https://github.com/71866miles) <sub>&#64;71866miles</sub> | **0** | 2 | <sub>Harare, Zimbabwe</sub> |
-| 922 | [Abishag Tacheneswa Dzavo](https://github.com/abbydzavo) <sub>&#64;abbydzavo</sub> | **0** | 2 | <sub>Harare, Zimbabwe</sub> |
-| 923 | [Abdur-Rahmaan](https://github.com/Abdur-lab) <sub>&#64;Abdur-lab</sub> | **0** | 2 | <sub>Zimbabwe</sub> |
-| 924 | [Attain Bhakiro](https://github.com/abhakiro) <sub>&#64;abhakiro</sub> | **0** | 2 | <sub>Gweru, Zimbabwe</sub> |
-| 925 | [Nyorondo](https://github.com/AllenZengeni) <sub>&#64;AllenZengeni</sub> | **0** | 2 | <sub>Zimbabwe</sub> |
-| 926 | [Anesu](https://github.com/AnesuTyroo) <sub>&#64;AnesuTyroo</sub> | **0** | 2 | <sub>Zimbabwe</sub> |
-| 927 | [Tonny](https://github.com/AnimaTonny) <sub>&#64;AnimaTonny</sub> | **0** | 2 | <sub>Harare, Zimbabwe</sub> |
-| 928 | [Anotidaishe Chipezeze](https://github.com/anoechipezeze-cmyk) <sub>&#64;anoechipezeze-cmyk</sub> | **0** | 2 | <sub>Bulawayo, Zimbabwe</sub> |
-| 929 | [Answer-chikukwacreator](https://github.com/Answer-chikukwacreator) <sub>&#64;Answer-chikukwacreator</sub> | **0** | 2 | <sub>harare Zimbabwe</sub> |
-| 930 | [archie2222](https://github.com/archie2222) <sub>&#64;archie2222</sub> | **0** | 2 | <sub>Harare, Zimbabwe</sub> |
-| 931 | [Ashley Kuzivakwashe Mandimutsira](https://github.com/ashleykmandimutsira-maker) <sub>&#64;ashleykmandimutsira-maker</sub> | **0** | 2 | <sub>Zimbabwe</sub> |
-| 932 | [Esther Nyasha Mbeveri](https://github.com/Astarnyasha) <sub>&#64;Astarnyasha</sub> | **0** | 2 | <sub>Zimbabwe</sub> |
-| 933 | [AstraMinds](https://github.com/astraminds-vlabs) <sub>&#64;astraminds-vlabs</sub> | **0** | 2 | <sub>Zimbabwe</sub> |
-| 934 | [Austin Sangs](https://github.com/austinsangs) <sub>&#64;austinsangs</sub> | **0** | 2 | <sub>Harare, Zimbabwe</sub> |
-| 935 | [Byron Welsh Bingandadi](https://github.com/bbingandadi) <sub>&#64;bbingandadi</sub> | **0** | 2 | <sub>Zimbabwe</sub> |
-| 936 | [Blessing Bendict Madondo](https://github.com/beemadmadondo-ux) <sub>&#64;beemadmadondo-ux</sub> | **0** | 2 | <sub>Zimbabwe</sub> |
-| 937 | [Cheese man](https://github.com/BenteDw) <sub>&#64;BenteDw</sub> | **0** | 2 | <sub>Zimbabwe</sub> |
-| 938 | [Bhekzim](https://github.com/Bhekzim05) <sub>&#64;Bhekzim05</sub> | **0** | 2 | <sub>room 32 Lobourne building,L Tak…</sub> |
-| 939 | [Baron K](https://github.com/BK0902) <sub>&#64;BK0902</sub> | **0** | 2 | <sub>Zimbabwe</sub> |
-| 940 | [Blessing The Analyst](https://github.com/Blessing1503) <sub>&#64;Blessing1503</sub> | **0** | 2 | <sub>Harare, Zimbabwe</sub> |
-| 941 | [Blessing Zhanje](https://github.com/blessingzhanje) <sub>&#64;blessingzhanje</sub> | **0** | 2 | <sub>Zimbabwe</sub> |
-| 942 | [Brooklyn M Mwanjeya](https://github.com/brooks2510) <sub>&#64;brooks2510</sub> | **0** | 2 | <sub>Harare, Zimbabwe</sub> |
-| 943 | [Walter Muranga](https://github.com/codemains) <sub>&#64;codemains</sub> | **0** | 2 | <sub>Masvingo, Zimbabwe</sub> |
-| 944 | [Drey&#95;Data&#95;Ninja](https://github.com/Drey2019) <sub>&#64;Drey2019</sub> | **0** | 2 | <sub>Gweru, Zimbabwe</sub> |
-| 945 | [Godwin Mugando](https://github.com/GodwinMugando) <sub>&#64;GodwinMugando</sub> | **0** | 2 | <sub>Harare, Zimbabwe</sub> |
-| 946 | [Kimberly Sabao](https://github.com/kimsabao105) <sub>&#64;kimsabao105</sub> | **0** | 2 | <sub>Harare, Zimbabwe</sub> |
-| 947 | [Kunashe Chingama](https://github.com/Kunashe20) <sub>&#64;Kunashe20</sub> | **0** | 2 | <sub>Harare, ZimbabweHarare, Zimbabwe</sub> |
-| 948 | [mugovera](https://github.com/mugovera) <sub>&#64;mugovera</sub> | **0** | 2 | <sub>zimbabwe</sub> |
-| 949 | [Munashe Charles Gumbonzvanda](https://github.com/MunasheGumbonzvanda) <sub>&#64;MunasheGumbonzvanda</sub> | **0** | 2 | <sub>Madziwa, Zimbabwe</sub> |
-| 950 | [Fortune Nowake](https://github.com/nowakedev) <sub>&#64;nowakedev</sub> | **0** | 2 | <sub>Zimbabwe</sub> |
-| 951 | [Lawrence Mdlongwa](https://github.com/PolymathicProdigy) <sub>&#64;PolymathicProdigy</sub> | **0** | 2 | <sub>Zimbabwe</sub> |
-| 952 | [Ropafadzo Gundani](https://github.com/ropanna123) <sub>&#64;ropanna123</sub> | **0** | 2 | <sub>zimbabwe</sub> |
-| 953 | [Simbarashe Taderera](https://github.com/simbarashetaderera) <sub>&#64;simbarashetaderera</sub> | **0** | 2 | <sub>Harare, Zimbabwe</sub> |
-| 954 | [tafy12muchesa-cmd](https://github.com/tafy12muchesa-cmd) <sub>&#64;tafy12muchesa-cmd</sub> | **0** | 2 | <sub>Zimbabwe</sub> |
-| 955 | [Tinetariro Chikati](https://github.com/tareraw) <sub>&#64;tareraw</sub> | **0** | 2 | <sub>Zimbabwe</sub> |
-| 956 | [Takudzwa madara](https://github.com/Tmadara) <sub>&#64;Tmadara</sub> | **0** | 2 | <sub>Harare, Zimbabwe</sub> |
-| 957 | [person &#124; personne](https://github.com/Unknown352562436) <sub>&#64;Unknown352562436</sub> | **0** | 2 | <sub>Zimbabwe &#124; Chitungwiza</sub> |
-| 958 | [Justice Shirichena](https://github.com/0771501771) <sub>&#64;0771501771</sub> | **0** | 1 | <sub>Harare Zimbabwe</sub> |
-| 959 | [LUVEVE](https://github.com/0774622896) <sub>&#64;0774622896</sub> | **0** | 1 | <sub>ZIMBABWE</sub> |
-| 960 | [24Fraction](https://github.com/24Fraction) <sub>&#64;24Fraction</sub> | **0** | 1 | <sub>Harare Zimbabwe</sub> |
-| 961 | [3pg Generation Agency](https://github.com/3pg-generation-agency) <sub>&#64;3pg-generation-agency</sub> | **0** | 1 | <sub>Harare, Zimbabwe</sub> |
-| 962 | [A-Ndondo](https://github.com/A-Ndondo) <sub>&#64;A-Ndondo</sub> | **0** | 1 | <sub>Zimbabwe</sub> |
-| 963 | [Aaron Tatenda Chiwande](https://github.com/AaronChiwande) <sub>&#64;AaronChiwande</sub> | **0** | 1 | <sub>Zimbabwe</sub> |
-| 964 | [Abednego Kangwena](https://github.com/abedkangwena) <sub>&#64;abedkangwena</sub> | **0** | 1 | <sub>Avondale, Harare Zimbabwe</sub> |
-| 965 | [Access Soft Labs](https://github.com/AccessSoftLabs) <sub>&#64;AccessSoftLabs</sub> | **0** | 1 | <sub>kwekwe Zimbabwe</sub> |
-| 966 | [ackov kuseka](https://github.com/ACKOV) <sub>&#64;ACKOV</sub> | **0** | 1 | <sub>harare zimbabwe</sub> |
-| 967 | [Hamara](https://github.com/Admin-hamara) <sub>&#64;Admin-hamara</sub> | **0** | 1 | <sub>Bulawayo Zimbabwe</sub> |
-| 968 | [Admire T Mubaiwa](https://github.com/admiretmubaiwa) <sub>&#64;admiretmubaiwa</sub> | **0** | 1 | <sub>Harare,Zimbabwe</sub> |
-| 969 | [Thabile Mguni](https://github.com/Aedy445) <sub>&#64;Aedy445</sub> | **0** | 1 | <sub>Bulawayo, Zimbabwe</sub> |
-| 970 | [Apostolic Faith Church Southern &amp; Easte…](https://github.com/afczim) <sub>&#64;afczim</sub> | **0** | 1 | <sub>Harare, Zimbabwe</sub> |
-| 971 | [AGCIH](https://github.com/agcih) <sub>&#64;agcih</sub> | **0** | 1 | <sub>Zimbabwe</sub> |
-| 972 | [Agripah Zimudzo](https://github.com/agripahzimudzo) <sub>&#64;agripahzimudzo</sub> | **0** | 1 | <sub>Zimbabwe</sub> |
-| 973 | [Simbarashe Austin Mupa](https://github.com/AigstaclesZim) <sub>&#64;AigstaclesZim</sub> | **0** | 1 | <sub>Harare,Zimbabwe</sub> |
-| 974 | [Antony Mhazo](https://github.com/amhazo) <sub>&#64;amhazo</sub> | **0** | 1 | <sub>Zimbabwe</sub> |
-| 975 | [Andile Dube](https://github.com/andi-exe) <sub>&#64;andi-exe</sub> | **0** | 1 | <sub>Harare, Zimbabwe</sub> |
-| 976 | [AndiDePro](https://github.com/AndiDePro) <sub>&#64;AndiDePro</sub> | **0** | 1 | <sub>Zimbabwe</sub> |
-| 977 | [Anesu Muchono](https://github.com/anesumchono) <sub>&#64;anesumchono</sub> | **0** | 1 | <sub>Zimbabwe</sub> |
-| 978 | [Anita Simoyi](https://github.com/AnitaSimoyi) <sub>&#64;AnitaSimoyi</sub> | **0** | 1 | <sub>Zimbabwe</sub> |
-| 979 | [GODKNOWS SHUMBA](https://github.com/ansifact) <sub>&#64;ansifact</sub> | **0** | 1 | <sub>GWERU ZIMBABWE</sub> |
-| 980 | [anthintitha](https://github.com/anthintitha) <sub>&#64;anthintitha</sub> | **0** | 1 | <sub>Bulawayo Zimbabwe</sub> |
-| 981 | [Archy](https://github.com/archbell) <sub>&#64;archbell</sub> | **0** | 1 | <sub>Harare, Zimbabwe</sub> |
-| 982 | [Archbell Takanunurwa Maunganidze](https://github.com/archbellmaunganidze) <sub>&#64;archbellmaunganidze</sub> | **0** | 1 | <sub>Harare,Zimbabwe</sub> |
-| 983 | [Ashael](https://github.com/ashieonline) <sub>&#64;ashieonline</sub> | **0** | 1 | <sub>Zimbabwe</sub> |
-| 984 | [Ashleigh The Don](https://github.com/AshleighKaz) <sub>&#64;AshleighKaz</sub> | **0** | 1 | <sub>Zimbabwe.</sub> |
-| 985 | [Auspicious Mashava](https://github.com/aussiemashava) <sub>&#64;aussiemashava</sub> | **0** | 1 | <sub>Zimbabwe</sub> |
-| 986 | [Saini Pakanati](https://github.com/B225586A) <sub>&#64;B225586A</sub> | **0** | 1 | <sub>Harare, Zimbabwe</sub> |
-| 987 | [Bigboy Billy Ndlovu](https://github.com/bbn56) <sub>&#64;bbn56</sub> | **0** | 1 | <sub>Bulawayo Zimbabwe</sub> |
-| 988 | [begingermanonline-collab](https://github.com/begingermanonline-collab) <sub>&#64;begingermanonline-collab</sub> | **0** | 1 | <sub>Zimbabwe</sub> |
-| 989 | [Benson Mabhena](https://github.com/bensonJnr) <sub>&#64;bensonJnr</sub> | **0** | 1 | <sub>Bulawayo, Zimbabwe</sub> |
-| 990 | [Elliot Kumbirayi Mutànga](https://github.com/Bigdhara) <sub>&#64;Bigdhara</sub> | **0** | 1 | <sub>Zimbabwe</sub> |
-| 991 | [BizerBee](https://github.com/bizerbee) <sub>&#64;bizerbee</sub> | **0** | 1 | <sub>Zimbabwe, Byo</sub> |
-| 992 | [zectech printers](https://github.com/blessedtmatavire-crypto) <sub>&#64;blessedtmatavire-crypto</sub> | **0** | 1 | <sub>1696 Sisk Business Centre Masvi…</sub> |
-| 993 | [Albert Chigova](https://github.com/blitzckanoe) <sub>&#64;blitzckanoe</sub> | **0** | 1 | <sub>Zimbabwe</sub> |
-| 994 | [bobphiji](https://github.com/bobphiji) <sub>&#64;bobphiji</sub> | **0** | 1 | <sub>Zimbabwe</sub> |
-| 995 | [caddynarla](https://github.com/caddynarla) <sub>&#64;caddynarla</sub> | **0** | 1 | <sub>Zimbabwe</sub> |
-| 996 | [Tatenda Mashiripiti](https://github.com/click2cashclub) <sub>&#64;click2cashclub</sub> | **0** | 1 | <sub>Bulawayo, Zimbabwe</sub> |
-| 997 | [ContiTouch Technologies](https://github.com/contitouchtechnologies) <sub>&#64;contitouchtechnologies</sub> | **0** | 1 | <sub>Harare, Zimbabwe</sub> |
-| 998 | [DrMtt7](https://github.com/DrMtt) <sub>&#64;DrMtt</sub> | **0** | 1 | <sub>ZIMBABWE</sub> |
-| 999 | [GeraldT123](https://github.com/GeraldT123) <sub>&#64;GeraldT123</sub> | **0** | 1 | <sub>Harare, Zimbabwe</sub> |
-| 1000 | [Granny-Fanny-Smeller](https://github.com/Granny-Fanny-Smeller) <sub>&#64;Granny-Fanny-Smeller</sub> | **0** | 1 | <sub>Zimbabwe , Harare</sub> |
+| 751 | [Tanaka GODZI](https://github.com/C0de-Warrior) <sub>&#64;C0de-Warrior</sub> | **3** | 8 | <sub>Zimbabwe</sub> |
+| 752 | [seanndlovu](https://github.com/seanndlovu) <sub>&#64;seanndlovu</sub> | **3** | 8 | <sub>Bulawayo,Zimbabwe</sub> |
+| 753 | [Genius Chinembiri](https://github.com/GeniusChinez) <sub>&#64;GeniusChinez</sub> | **3** | 7 | <sub>Harare Zimbabwe</sub> |
+| 754 | [E Mafu](https://github.com/lizz6530) <sub>&#64;lizz6530</sub> | **3** | 7 | <sub>Zimbabwe</sub> |
+| 755 | [T-kay Mutumbi](https://github.com/tkaymutumbi) <sub>&#64;tkaymutumbi</sub> | **3** | 7 | <sub>Zimbabwe, Kariba</sub> |
+| 756 | [Bhekimpilo Ncube](https://github.com/bhekiabstract) <sub>&#64;bhekiabstract</sub> | **3** | 6 | <sub>Bulawayo, Zimbabwe</sub> |
+| 757 | [Blessed T Majome](https://github.com/blessedmajome) <sub>&#64;blessedmajome</sub> | **3** | 6 | <sub>Zimbabwe Harare</sub> |
+| 758 | [charleen](https://github.com/CharleenBute) <sub>&#64;CharleenBute</sub> | **3** | 6 | <sub>Hre,Zimbabwe</sub> |
+| 759 | [Liberty Murape](https://github.com/LibertyMrape) <sub>&#64;LibertyMrape</sub> | **3** | 6 | <sub>Harare, Zimbabwe</sub> |
+| 760 | [Emmanuel Manzini](https://github.com/Manzini-Emmanuel) <sub>&#64;Manzini-Emmanuel</sub> | **3** | 6 | <sub>Mutare , Zimbabwe</sub> |
+| 761 | [Takudzwa Gutu](https://github.com/TakuGutu) <sub>&#64;TakuGutu</sub> | **3** | 6 | <sub>Harare, Zimbabwe</sub> |
+| 762 | [Vinod Sharma](https://github.com/vinods1975) <sub>&#64;vinods1975</sub> | **3** | 6 | <sub>Harare - Zimbabwe</sub> |
+| 763 | [Takudzwa Mbereko](https://github.com/W1Z4RD-bytes) <sub>&#64;W1Z4RD-bytes</sub> | **3** | 6 | <sub>Harare, Zimbabwe</sub> |
+| 764 | [David Misheck Maziva](https://github.com/davidmaziva01) <sub>&#64;davidmaziva01</sub> | **3** | 5 | <sub>Harare, Zimbabwe</sub> |
+| 765 | [Derreck Mapani](https://github.com/DerreckMaps) <sub>&#64;DerreckMaps</sub> | **3** | 5 | <sub>Zimbabwe</sub> |
+| 766 | [Fortune Quinton](https://github.com/FTsenas) <sub>&#64;FTsenas</sub> | **3** | 5 | <sub>Zimbabwe</sub> |
+| 767 | [Lisa Trish Mafunga](https://github.com/Lisa-Mafunga) <sub>&#64;Lisa-Mafunga</sub> | **3** | 5 | <sub>Harare, Zimbabwe</sub> |
+| 768 | [&#64;SeriousFullStackDev](https://github.com/mhlanga-joseph) <sub>&#64;mhlanga-joseph</sub> | **3** | 5 | <sub>Zimbabwe</sub> |
+| 769 | [Panashe Laurent](https://github.com/panashelaurent) <sub>&#64;panashelaurent</sub> | **3** | 5 | <sub>Harare, Zimbabwe</sub> |
+| 770 | [Tech Hat Tine &lt;3](https://github.com/Tinie-Tine) <sub>&#64;Tinie-Tine</sub> | **3** | 5 | <sub>Harare Zimbabwe</sub> |
+| 771 | [Aidan Makumbe](https://github.com/AIDANMAKU) <sub>&#64;AIDANMAKU</sub> | **3** | 4 | <sub>Zimbabwe</sub> |
+| 772 | [Claris Chivese](https://github.com/clarischivese-cmd) <sub>&#64;clarischivese-cmd</sub> | **3** | 4 | <sub>Zimbabwe</sub> |
+| 773 | [iamdanayi](https://github.com/danayi) <sub>&#64;danayi</sub> | **3** | 4 | <sub>Zimbabwe</sub> |
+| 774 | [Goodhope Kudakwashe Dhliwayo](https://github.com/GoodhopeKD) <sub>&#64;GoodhopeKD</sub> | **3** | 4 | <sub>Zimbabwe</sub> |
+| 775 | [Hovie](https://github.com/heyhovie) <sub>&#64;heyhovie</sub> | **3** | 4 | <sub>Harare, Zimbabwe</sub> |
+| 776 | [julis99](https://github.com/julis99) <sub>&#64;julis99</sub> | **3** | 4 | <sub>Zimbabwe</sub> |
+| 777 | [Marshall](https://github.com/MarshallCharindapanze) <sub>&#64;MarshallCharindapanze</sub> | **3** | 4 | <sub>Zimbabwe ,Harare</sub> |
+| 778 | [Ronald Mutsikwi](https://github.com/Ronfaronald) <sub>&#64;Ronfaronald</sub> | **3** | 4 | <sub>Zimbabwe</sub> |
+| 779 | [Tinashe A. Chivero](https://github.com/tinashechivero) <sub>&#64;tinashechivero</sub> | **3** | 4 | <sub>Harare, Zimbabwe</sub> |
+| 780 | [Vital&#95;G26](https://github.com/vital99) <sub>&#64;vital99</sub> | **3** | 4 | <sub>Zimbabwe</sub> |
+| 781 | [Zedias Chikwambi](https://github.com/zchikwambi) <sub>&#64;zchikwambi</sub> | **3** | 4 | <sub>Zimbabwe</sub> |
+| 782 | [CyPhantomRX](https://github.com/CyPhantomRX) <sub>&#64;CyPhantomRX</sub> | **3** | 3 | <sub>Zimbabwe</sub> |
+| 783 | [ITsNomatataDev](https://github.com/ItsnomatataDev) <sub>&#64;ItsnomatataDev</sub> | **3** | 3 | <sub>victoria falls zimbabwe</sub> |
+| 784 | [RussellG](https://github.com/RussellGN) <sub>&#64;RussellGN</sub> | **3** | 3 | <sub>Harare, Zimbabwe</sub> |
+| 785 | [Clever Mapuranga](https://github.com/the-clever-mapuranga) <sub>&#64;the-clever-mapuranga</sub> | **3** | 3 | <sub>Zimbabwe</sub> |
+| 786 | [9gell](https://github.com/9gell) <sub>&#64;9gell</sub> | **3** | 2 | <sub>harare ,zimbabwe</sub> |
+| 787 | [stnganyani](https://github.com/coolhands-stn) <sub>&#64;coolhands-stn</sub> | **3** | 2 | <sub>Harare, Zimbabwe</sub> |
+| 788 | [Shepherd M. Choeni](https://github.com/dauntless23) <sub>&#64;dauntless23</sub> | **3** | 2 | <sub>Bulawayo ; Zimbabwe</sub> |
+| 789 | [Chance Moses Vera](https://github.com/der-Fritz) <sub>&#64;der-Fritz</sub> | **3** | 2 | <sub>15 Ridge Road, Avondale, Harare…</sub> |
+| 790 | [&#64;petdev](https://github.com/dubepetronella0) <sub>&#64;dubepetronella0</sub> | **3** | 2 | <sub>Bulawayo, Zimbabwe</sub> |
+| 791 | [Munashe Caleb Brendon Dhliwayo](https://github.com/jusscaleb) <sub>&#64;jusscaleb</sub> | **3** | 2 | <sub>Zimbabwe</sub> |
+| 792 | [Kudzwai](https://github.com/kudzwaishencube-netizen) <sub>&#64;kudzwaishencube-netizen</sub> | **3** | 2 | <sub>Zimbabwe</sub> |
+| 793 | [Brooklyn Chigaga](https://github.com/Not-NSA-I-Promise) <sub>&#64;Not-NSA-I-Promise</sub> | **3** | 2 | <sub>Zimbabwe</sub> |
+| 794 | [Peter](https://github.com/PTsai) <sub>&#64;PTsai</sub> | **3** | 2 | <sub>Zimbabwe</sub> |
+| 795 | [Tafadzwa](https://github.com/Tafadzwa409) <sub>&#64;Tafadzwa409</sub> | **3** | 2 | <sub>Harare, Zimbabwe</sub> |
+| 796 | [Tapiwa Chiremba](https://github.com/TapiwaChiremba99) <sub>&#64;TapiwaChiremba99</sub> | **3** | 2 | <sub>Harare, Zimbabwe</sub> |
+| 797 | [Walter Kuziva Sagonda](https://github.com/walt199) <sub>&#64;walt199</sub> | **3** | 2 | <sub>Harare Zimbabwe</sub> |
+| 798 | [Collen Gura](https://github.com/collengura) <sub>&#64;collengura</sub> | **3** | 1 | <sub>Chakari, Mashonaland West Provi…</sub> |
+| 799 | [Mellissa-Ellar](https://github.com/Mellissa-ellar) <sub>&#64;Mellissa-ellar</sub> | **3** | 1 | <sub>harare zimbabwe</sub> |
+| 800 | [Tavonga Sumani](https://github.com/TavongaSumani) <sub>&#64;TavongaSumani</sub> | **3** | 1 | <sub>Zimbabwe Harare</sub> |
+| 801 | [Mr TinasheChapata98](https://github.com/Tinaishe1998) <sub>&#64;Tinaishe1998</sub> | **3** | 1 | <sub>Zimbabwe</sub> |
+| 802 | [web-ster](https://github.com/web-ster) <sub>&#64;web-ster</sub> | **3** | 1 | <sub>Zimbabwe</sub> |
+| 803 | [Allen Sibanda](https://github.com/alenstein-works) <sub>&#64;alenstein-works</sub> | **3** | 0 | <sub>Bulawayo, Zimbabwe</sub> |
+| 804 | [Baymax65](https://github.com/AnthonyD65) <sub>&#64;AnthonyD65</sub> | **3** | 0 | <sub>Zimbabwe (Africa)</sub> |
+| 805 | [Association of Computing Sciences](https://github.com/Association-CS) <sub>&#64;Association-CS</sub> | **3** | 0 | <sub>Harare, Zimbabwe</sub> |
+| 806 | [liberty t chatikobo](https://github.com/chatikobo) <sub>&#64;chatikobo</sub> | **3** | 0 | <sub>zimbabwe</sub> |
+| 807 | [Cherryl Mapota](https://github.com/Cherryl-Mapota) <sub>&#64;Cherryl-Mapota</sub> | **3** | 0 | <sub>Zimbabwe</sub> |
+| 808 | [duck-f1q](https://github.com/duck-f1q) <sub>&#64;duck-f1q</sub> | **3** | 0 | <sub>🇿🇼 Zimbabwe</sub> |
+| 809 | [Kudzanai Paul Mabika](https://github.com/KudzanaiPaul) <sub>&#64;KudzanaiPaul</sub> | **3** | 0 | <sub>Zimbabwe</sub> |
+| 810 | [Lucid2635](https://github.com/Lucid2635) <sub>&#64;Lucid2635</sub> | **3** | 0 | <sub>Harare, Zimbabwe</sub> |
+| 811 | [Michael Martin](https://github.com/martinmikey) <sub>&#64;martinmikey</sub> | **3** | 0 | <sub>Harare, Zimbabwe</sub> |
+| 812 | [Sandra Chiraga](https://github.com/schiraga) <sub>&#64;schiraga</sub> | **3** | 0 | <sub>Harare, Zimbabwe</sub> |
+| 813 | [Tainzana Tazvivinga](https://github.com/Tainzana100) <sub>&#64;Tainzana100</sub> | **3** | 0 | <sub>Beitbridge Zimbabwe</sub> |
+| 814 | [Budwell](https://github.com/bmasaiti) <sub>&#64;bmasaiti</sub> | **2** | 95 | <sub>Harare Zimbabwe</sub> |
+| 815 | [WestonMF](https://github.com/Westly93) <sub>&#64;Westly93</sub> | **2** | 47 | <sub>Zimbabwe</sub> |
+| 816 | [Nimrod Moyo](https://github.com/nimrodzw) <sub>&#64;nimrodzw</sub> | **2** | 43 | <sub>Harare, Zimbabwe</sub> |
+| 817 | [Faison Robert](https://github.com/Faison2) <sub>&#64;Faison2</sub> | **2** | 37 | <sub>harare zimbabwe</sub> |
+| 818 | [Nicholas Cheza](https://github.com/nicholascheza) <sub>&#64;nicholascheza</sub> | **2** | 35 | <sub>Zimbabwe</sub> |
+| 819 | [deadc0d3](https://github.com/Dave360-crypto) <sub>&#64;Dave360-crypto</sub> | **2** | 30 | <sub>Harare , Zimbabwe</sub> |
+| 820 | [Elvin Kakomo](https://github.com/codesleyah) <sub>&#64;codesleyah</sub> | **2** | 29 | <sub>Harare, Zimbabwe</sub> |
+| 821 | [Manuel Ndebele](https://github.com/graphmen) <sub>&#64;graphmen</sub> | **2** | 28 | <sub>Harare, Zimbabwe</sub> |
+| 822 | [Takundanashe Moyo](https://github.com/Takunda863) <sub>&#64;Takunda863</sub> | **2** | 28 | <sub>Zimbabwe</sub> |
+| 823 | [Efesto Gomora](https://github.com/GomoraDataNinja) <sub>&#64;GomoraDataNinja</sub> | **2** | 27 | <sub>Zimbabwe</sub> |
+| 824 | [Livingstone Mazvovere](https://github.com/PresidentLivingstone) <sub>&#64;PresidentLivingstone</sub> | **2** | 26 | <sub>Harare, Zimbabwe</sub> |
+| 825 | [Tinashe &quot;Viz&quot; Matembo](https://github.com/Vizz03) <sub>&#64;Vizz03</sub> | **2** | 26 | <sub>Harare Zimbabwe</sub> |
+| 826 | [Mbonisi Mtunzi](https://github.com/mbonisimtunzi) <sub>&#64;mbonisimtunzi</sub> | **2** | 23 | <sub>Zimbabwe</sub> |
+| 827 | [Maita Kambarami](https://github.com/maitak) <sub>&#64;maitak</sub> | **2** | 22 | <sub>Zimbabwe</sub> |
+| 828 | [Munashe Emmanuel Chipanga](https://github.com/munacips) <sub>&#64;munacips</sub> | **2** | 22 | <sub>Harare, Zimbabwe</sub> |
+| 829 | [alton nyamutamba](https://github.com/altontonie) <sub>&#64;altontonie</sub> | **2** | 20 | <sub>Harare, Zimbabwe</sub> |
+| 830 | [Lmapunzwana](https://github.com/Lmapunzwana) <sub>&#64;Lmapunzwana</sub> | **2** | 19 | <sub>Harare, Zimbabwe</sub> |
+| 831 | [Nyoni](https://github.com/Nyoni) <sub>&#64;Nyoni</sub> | **2** | 19 | <sub>Harare, Zimbabwe</sub> |
+| 832 | [PrideFafy](https://github.com/PrideFafy) <sub>&#64;PrideFafy</sub> | **2** | 19 | <sub>Harare, Zimbabwe</sub> |
+| 833 | [Takudzwa Marshall Munanga](https://github.com/VaMunanga) <sub>&#64;VaMunanga</sub> | **2** | 19 | <sub>Zimbabwe</sub> |
+| 834 | [Brian Mashavakure](https://github.com/Brian-Mashavakure) <sub>&#64;Brian-Mashavakure</sub> | **2** | 17 | <sub>Harare, Zimbabwe</sub> |
+| 835 | [Tapiwa Jemwa](https://github.com/tapiwajemwa) <sub>&#64;tapiwajemwa</sub> | **2** | 17 | <sub>Harare, Zimbabwe</sub> |
+| 836 | [Alphonse](https://github.com/Alphonse16) <sub>&#64;Alphonse16</sub> | **2** | 16 | <sub>Zimbabwe</sub> |
+| 837 | [Alvin Tatenda Vafana](https://github.com/alvintvafana) <sub>&#64;alvintvafana</sub> | **2** | 15 | <sub>Zimbabwe</sub> |
+| 838 | [Bracely Tarisai Makoni](https://github.com/Bracely) <sub>&#64;Bracely</sub> | **2** | 15 | <sub>Zimbabwe</sub> |
+| 839 | [kory0829](https://github.com/advent-tatenda-shumba) <sub>&#64;advent-tatenda-shumba</sub> | **2** | 14 | <sub>Harare, Zimbabwe</sub> |
+| 840 | [Blessing Chandiwana](https://github.com/chandy-profipath) <sub>&#64;chandy-profipath</sub> | **2** | 14 | <sub>Zimbabwe</sub> |
+| 841 | [Rutney](https://github.com/Rudo-Courtney) <sub>&#64;Rudo-Courtney</sub> | **2** | 14 | <sub>Harare, Zimbabwe</sub> |
+| 842 | [Tadiwanashe C Nyatowera](https://github.com/Tado3) <sub>&#64;Tado3</sub> | **2** | 14 | <sub>Mutare, Zimbabwe</sub> |
+| 843 | [tharealfrank](https://github.com/frankmuzhanye) <sub>&#64;frankmuzhanye</sub> | **2** | 13 | <sub>Zimbabwe</sub> |
+| 844 | [Michael Matiashe](https://github.com/micnice) <sub>&#64;micnice</sub> | **2** | 13 | <sub>Zimbabwe</sub> |
+| 845 | [Some User](https://github.com/perseyMudzinga) <sub>&#64;perseyMudzinga</sub> | **2** | 12 | <sub>Zimbabwe</sub> |
+| 846 | [Ryan Chigwengwe](https://github.com/rctrollex) <sub>&#64;rctrollex</sub> | **2** | 12 | <sub>Zimbabwe &#124; Remote</sub> |
+| 847 | [Alpha M](https://github.com/alphamonline) <sub>&#64;alphamonline</sub> | **2** | 10 | <sub>Harare, Zimbabwe</sub> |
+| 848 | [Kudzanai Dhospani](https://github.com/kudzanaidos5) <sub>&#64;kudzanaidos5</sub> | **2** | 10 | <sub>Harare, Zimbabwe</sub> |
+| 849 | [Takunda&#95;S.J&#95;Nyangani](https://github.com/takundanyangani) <sub>&#64;takundanyangani</sub> | **2** | 10 | <sub>Zimbabwe</sub> |
+| 850 | [malconsimbi](https://github.com/malconsimbi) <sub>&#64;malconsimbi</sub> | **2** | 9 | <sub>Bulawayo/Zimbabwe</sub> |
+| 851 | [Hopewell Mutanda](https://github.com/root1) <sub>&#64;root1</sub> | **2** | 9 | <sub>Zimbabwe</sub> |
+| 852 | [TinasheBandera](https://github.com/TinasheBandera) <sub>&#64;TinasheBandera</sub> | **2** | 9 | <sub>Harare, Zimbabwe</sub> |
+| 853 | [Derek Mpofu](https://github.com/derek03-tec) <sub>&#64;derek03-tec</sub> | **2** | 8 | <sub>Zimbabwe</sub> |
+| 854 | [Seth Chishakwe](https://github.com/SethChishakwe) <sub>&#64;SethChishakwe</sub> | **2** | 8 | <sub>Mutare,Zimbabwe</sub> |
+| 855 | [Tatenda Zimba](https://github.com/tatendazimba) <sub>&#64;tatendazimba</sub> | **2** | 8 | <sub>Harare, Zimbabwe</sub> |
+| 856 | [Rutendo Mutsamwira](https://github.com/tendyrue) <sub>&#64;tendyrue</sub> | **2** | 8 | <sub>Harare,Zimbabwe</sub> |
+| 857 | [ZwBoss](https://github.com/tradename) <sub>&#64;tradename</sub> | **2** | 8 | <sub>Harare, Zimbabwe</sub> |
+| 858 | [Farai Tapfumaneyi](https://github.com/farai4444) <sub>&#64;farai4444</sub> | **2** | 7 | <sub>Zimbabwe</sub> |
+| 859 | [Fortune Mxoza](https://github.com/FortuneMx) <sub>&#64;FortuneMx</sub> | **2** | 7 | <sub>Bulawayo, Zimbabwe</sub> |
+| 860 | [Mthandazo J.J. Ncube](https://github.com/MthandazoJoeJunior) <sub>&#64;MthandazoJoeJunior</sub> | **2** | 7 | <sub>Bulawayo Zimbabwe</sub> |
+| 861 | [Sustema Dynamics](https://github.com/sustemadynamics) <sub>&#64;sustemadynamics</sub> | **2** | 7 | <sub>Harare , Zimbabwe</sub> |
+| 862 | [ntuwanaa](https://github.com/CdeAlgorithm) <sub>&#64;CdeAlgorithm</sub> | **2** | 6 | <sub>Gweru, Zimbabwe</sub> |
+| 863 | [Washie T](https://github.com/eagletech17) <sub>&#64;eagletech17</sub> | **2** | 6 | <sub>Zimbabwe</sub> |
+| 864 | [Gift Tsatsa](https://github.com/gifttsatsa50-creator) <sub>&#64;gifttsatsa50-creator</sub> | **2** | 6 | <sub>Harare,Zimbabwe</sub> |
+| 865 | [Mguni M M](https://github.com/MguniMM) <sub>&#64;MguniMM</sub> | **2** | 6 | <sub>Rhodesia (zimbabwe)</sub> |
+| 866 | [Rumbidzai](https://github.com/Rueeueee) <sub>&#64;Rueeueee</sub> | **2** | 6 | <sub>Zimbabwe</sub> |
+| 867 | [Tadiwanashe Maruza](https://github.com/tadiwanashe-EH12) <sub>&#64;tadiwanashe-EH12</sub> | **2** | 6 | <sub>Zimbabwe</sub> |
+| 868 | [Takunda Garah](https://github.com/Takunda1490) <sub>&#64;Takunda1490</sub> | **2** | 6 | <sub>Zimbabwe</sub> |
+| 869 | [takunda kundai mutare](https://github.com/Takunda6995) <sub>&#64;Takunda6995</sub> | **2** | 6 | <sub>zimbabwe</sub> |
+| 870 | [Prosper Chitewe](https://github.com/Aurovexlabs) <sub>&#64;Aurovexlabs</sub> | **2** | 5 | <sub>Harare Zimbabwe</sub> |
+| 871 | [Brandon K Sibanda](https://github.com/Beesibs) <sub>&#64;Beesibs</sub> | **2** | 5 | <sub>Zimbabwe</sub> |
+| 872 | [Hope Mafoti](https://github.com/HopeMafoti) <sub>&#64;HopeMafoti</sub> | **2** | 5 | <sub>Zimbabwe</sub> |
+| 873 | [NaxionAI Freelancers](https://github.com/naxionai) <sub>&#64;naxionai</sub> | **2** | 5 | <sub>Harare, Zimbabwe</sub> |
+| 874 | [Nashe Dan](https://github.com/ohnonashe) <sub>&#64;ohnonashe</sub> | **2** | 5 | <sub>Harare, Zimbabwe</sub> |
+| 875 | [Chamu Mararike](https://github.com/claudericke) <sub>&#64;claudericke</sub> | **2** | 4 | <sub>Zimbabwe</sub> |
+| 876 | [Jonathan Kabudura](https://github.com/Fibonacci263) <sub>&#64;Fibonacci263</sub> | **2** | 4 | <sub>Harare Zimbabwe</sub> |
+| 877 | [Kudzwai Abidon](https://github.com/KUDZIABIDON) <sub>&#64;KUDZIABIDON</sub> | **2** | 4 | <sub>Harare,Zimbabwe</sub> |
+| 878 | [Gift Masekere](https://github.com/masekere) <sub>&#64;masekere</sub> | **2** | 4 | <sub>Zimbabwe</sub> |
+| 879 | [Shepherd L Chidamba](https://github.com/mchnegunSJ) <sub>&#64;mchnegunSJ</sub> | **2** | 4 | <sub>Harare, Zimbabwe</sub> |
+| 880 | [Nigel Kutadzaushe](https://github.com/Nijel20) <sub>&#64;Nijel20</sub> | **2** | 4 | <sub>Bundura, Zimbabwe</sub> |
+| 881 | [Dumisile Ndlovu](https://github.com/d00m13) <sub>&#64;d00m13</sub> | **2** | 3 | <sub>Zimbabwe</sub> |
+| 882 | [Fenris](https://github.com/Fenris7777) <sub>&#64;Fenris7777</sub> | **2** | 3 | <sub>Bulawayo ,Zimbabwe</sub> |
+| 883 | [GILSON T MANYIKA](https://github.com/gilsontmanyika) <sub>&#64;gilsontmanyika</sub> | **2** | 3 | <sub>Harare, Zimbabwe</sub> |
+| 884 | [Ngonidzashe F Chikopa](https://github.com/nchikopa) <sub>&#64;nchikopa</sub> | **2** | 3 | <sub>Mashonaland East, Zimbabwe</sub> |
+| 885 | [Pygentech](https://github.com/Pygentechzw) <sub>&#64;Pygentechzw</sub> | **2** | 3 | <sub>Harare, Zimbabwe</sub> |
+| 886 | [Ru](https://github.com/RuvimboManhombo) <sub>&#64;RuvimboManhombo</sub> | **2** | 3 | <sub>Harare, Zimbabwe</sub> |
+| 887 | [Shania-art](https://github.com/Shania-art) <sub>&#64;Shania-art</sub> | **2** | 3 | <sub>Zimbabwe</sub> |
+| 888 | [Bryan Zhuwao](https://github.com/zhuwaao) <sub>&#64;zhuwaao</sub> | **2** | 3 | <sub>Harare, Zimbabwe</sub> |
+| 889 | [Anesu Paul Ngirande](https://github.com/anesupaul-developer) <sub>&#64;anesupaul-developer</sub> | **2** | 2 | <sub>Zimbabwe</sub> |
+| 890 | [Anyway](https://github.com/anywaymarufu) <sub>&#64;anywaymarufu</sub> | **2** | 2 | <sub>Zimbabwe</sub> |
+| 891 | [Tinashe Chatunga](https://github.com/chatunga) <sub>&#64;chatunga</sub> | **2** | 2 | <sub>Harare, Zimbabwe</sub> |
+| 892 | [Jacob Chikosha](https://github.com/chikoshajacob) <sub>&#64;chikoshajacob</sub> | **2** | 2 | <sub>Zimbabwe</sub> |
+| 893 | [dennis mademutsa](https://github.com/dennismademutsa) <sub>&#64;dennismademutsa</sub> | **2** | 2 | <sub>zimbabwe</sub> |
+| 894 | [Moses Ngwerume](https://github.com/Geek-Squared) <sub>&#64;Geek-Squared</sub> | **2** | 2 | <sub>Zimbabwe</sub> |
+| 895 | [Irenius Mhemba](https://github.com/ireniusmhemba) <sub>&#64;ireniusmhemba</sub> | **2** | 2 | <sub>Harare, Zimbabwe</sub> |
+| 896 | [Martin Chikadaya](https://github.com/Martinez047) <sub>&#64;Martinez047</sub> | **2** | 2 | <sub>Zimbabwe</sub> |
+| 897 | [Matthew Charlesworth](https://github.com/matthewcharlesworth) <sub>&#64;matthewcharlesworth</sub> | **2** | 2 | <sub>Harare, Zimbabwe</sub> |
+| 898 | [McDavid Ranganai](https://github.com/mcdavidxii) <sub>&#64;mcdavidxii</sub> | **2** | 2 | <sub>Zimbabwe</sub> |
+| 899 | [Stephan gui](https://github.com/StephanGui) <sub>&#64;StephanGui</sub> | **2** | 2 | <sub>Kwekwe Zimbabwe</sub> |
+| 900 | [ToleranceN](https://github.com/ToleranceN) <sub>&#64;ToleranceN</sub> | **2** | 2 | <sub>Harare, Zimbabwe</sub> |
+| 901 | [Abiot Sibanda](https://github.com/Abiot95) <sub>&#64;Abiot95</sub> | **2** | 1 | <sub>Zimbabwe</sub> |
+| 902 | [Dennis Mdutywa Dalu](https://github.com/dennismdalu) <sub>&#64;dennismdalu</sub> | **2** | 1 | <sub>Bulawayo, Zimbabwe</sub> |
+| 903 | [IAS](https://github.com/intelliafricasolutions) <sub>&#64;intelliafricasolutions</sub> | **2** | 1 | <sub>Harare, Zimbabwe</sub> |
+| 904 | [jabulani](https://github.com/jabulanichibaya) <sub>&#64;jabulanichibaya</sub> | **2** | 1 | <sub>Harare, Zimbabwe</sub> |
+| 905 | [Kupa Kristin](https://github.com/kupakristinticharwa-hue) <sub>&#64;kupakristinticharwa-hue</sub> | **2** | 1 | <sub>Zimbabwe</sub> |
+| 906 | [John Makone](https://github.com/makone93) <sub>&#64;makone93</sub> | **2** | 1 | <sub>Zimbabwe</sub> |
+| 907 | [Simba Mufaro Mutesva](https://github.com/mufar-dufus) <sub>&#64;mufar-dufus</sub> | **2** | 1 | <sub>Zimbabwe-Harare</sub> |
+| 908 | [Shingirai Sikula](https://github.com/ShingiraiSikula) <sub>&#64;ShingiraiSikula</sub> | **2** | 1 | <sub>Zimbabwe</sub> |
+| 909 | [Takudzwa Alex Jeke](https://github.com/takujeke) <sub>&#64;takujeke</sub> | **2** | 1 | <sub>Harare, Zimbabwe</sub> |
+| 910 | [Tashinga Muza](https://github.com/tashingamuza) <sub>&#64;tashingamuza</sub> | **2** | 1 | <sub>Zimbabwe</sub> |
+| 911 | [Bukhosi Buks Mhlanga](https://github.com/theentreprenew) <sub>&#64;theentreprenew</sub> | **2** | 1 | <sub>Harare, Zimbabwe</sub> |
+| 912 | [Tanaka Mandihlare](https://github.com/espadalabs) <sub>&#64;espadalabs</sub> | **2** | 0 | <sub>Harare Zimbabwe</sub> |
+| 913 | [Andrew Ferreira](https://github.com/Kyrax-Dev) <sub>&#64;Kyrax-Dev</sub> | **2** | 0 | <sub>Zimbabwe</sub> |
+| 914 | [zimsecpastpapers](https://github.com/elonskzwzim) <sub>&#64;elonskzwzim</sub> | **1** | 45 | <sub>Zimbabwe</sub> |
+| 915 | [Wisdom Balicholo](https://github.com/Balicholo) <sub>&#64;Balicholo</sub> | **1** | 29 | <sub>Harare, Zimbabwe</sub> |
+| 916 | [Bablun](https://github.com/Bablun) <sub>&#64;Bablun</sub> | **1** | 15 | <sub>Zimbabwe</sub> |
+| 917 | [Lestiwege Mufutumari](https://github.com/mlestiwege-maker) <sub>&#64;mlestiwege-maker</sub> | **1** | 13 | <sub>Bindura, Zimbabwe</sub> |
+| 918 | [Allan Muzimba](https://github.com/AllanMuzimba) <sub>&#64;AllanMuzimba</sub> | **1** | 10 | <sub>Mutare, Zimbabwe</sub> |
+| 919 | [Perkins Watambwa](https://github.com/Watambwa) <sub>&#64;Watambwa</sub> | **1** | 6 | <sub>Harare Zimbabwe</sub> |
+| 920 | [Consolation Mangena](https://github.com/ConsoleMangena) <sub>&#64;ConsoleMangena</sub> | **1** | 5 | <sub>Zimbabwe, Gweru</sub> |
+| 921 | [ttmercer](https://github.com/ttmercer) <sub>&#64;ttmercer</sub> | **1** | 5 | <sub>Zimbabwe</sub> |
+| 922 | [Tadiwanashe Chigayo](https://github.com/MrT-ops) <sub>&#64;MrT-ops</sub> | **1** | 3 | <sub>Zimbabwe</sub> |
+| 923 | [MajorKeyz](https://github.com/godfr3y-ops) <sub>&#64;godfr3y-ops</sub> | **1** | 2 | <sub>Zimbabwe</sub> |
+| 924 | [Alpha](https://github.com/EarthQuaqq) <sub>&#64;EarthQuaqq</sub> | **1** | 1 | <sub>Mutare, Zimbabwe</sub> |
+| 925 | [Leon Mbano](https://github.com/lmbano) <sub>&#64;lmbano</sub> | **0** | 46 | <sub>Zimbabwe</sub> |
+| 926 | [Mitch T Severa](https://github.com/Mitch-mts) <sub>&#64;Mitch-mts</sub> | **0** | 44 | <sub>Harare , Zimbabwe</sub> |
+| 927 | [Innocent Greats](https://github.com/Inoxevious) <sub>&#64;Inoxevious</sub> | **0** | 43 | <sub>Harare, Zimbabwe</sub> |
+| 928 | [Trevor Sibanda](https://github.com/trevorsibanda) <sub>&#64;trevorsibanda</sub> | **0** | 42 | <sub>Bulawayo, Zimbabwe</sub> |
+| 929 | [Rufaro Don Sitotombe](https://github.com/Don2209) <sub>&#64;Don2209</sub> | **0** | 41 | <sub>Zimbabwe</sub> |
+| 930 | [Blessed RT Chitambira](https://github.com/blessedrt) <sub>&#64;blessedrt</sub> | **0** | 35 | <sub>Kwekwe, Zimbabwe</sub> |
+| 931 | [Tinashe Muzenda](https://github.com/giltina) <sub>&#64;giltina</sub> | **0** | 31 | <sub>Zimbabwe</sub> |
+| 932 | [Tinashe Katenaire](https://github.com/Kater1st) <sub>&#64;Kater1st</sub> | **0** | 30 | <sub>Harare Zimbabwe, ZW</sub> |
+| 933 | [Adrian](https://github.com/adriankokai) <sub>&#64;adriankokai</sub> | **0** | 29 | <sub>Zimbabwe</sub> |
+| 934 | [Ashton Farai Bauti](https://github.com/AshtonFabby) <sub>&#64;AshtonFabby</sub> | **0** | 28 | <sub>Zimbabwe</sub> |
+| 935 | [Marvelous Mashamba](https://github.com/marvelous-git) <sub>&#64;marvelous-git</sub> | **0** | 27 | <sub>Harare - Zimbabwe</sub> |
+| 936 | [macdonald gudo](https://github.com/Mcdtronix) <sub>&#64;Mcdtronix</sub> | **0** | 26 | <sub>18158 Bevedere Road, Harare, Zi…</sub> |
+| 937 | [Cullex](https://github.com/Cullex) <sub>&#64;Cullex</sub> | **0** | 25 | <sub>Zimbabwe</sub> |
+| 938 | [Tafara Rugara](https://github.com/98Devops) <sub>&#64;98Devops</sub> | **0** | 24 | <sub>Zimbabwe</sub> |
+| 939 | [Ashley Mutenha](https://github.com/ashleymutenha) <sub>&#64;ashleymutenha</sub> | **0** | 23 | <sub>Harare Zimbabwe</sub> |
+| 940 | [Danai Munjemu](https://github.com/danaimunjemu) <sub>&#64;danaimunjemu</sub> | **0** | 23 | <sub>Harare, Zimbabwe</sub> |
+| 941 | [Hayden Eastwood](https://github.com/kusiyana) <sub>&#64;kusiyana</sub> | **0** | 23 | <sub>Harare, Zimbabwe</sub> |
+| 942 | [Billy Kadyamatimba](https://github.com/billychosee) <sub>&#64;billychosee</sub> | **0** | 22 | <sub>Harare Zimbabwe</sub> |
+| 943 | [Lanton Manyere](https://github.com/Tmanyere) <sub>&#64;Tmanyere</sub> | **0** | 21 | <sub>Zimbabwe</sub> |
+| 944 | [MukundiwaShe](https://github.com/MukundiwaShe) <sub>&#64;MukundiwaShe</sub> | **0** | 20 | <sub>Zimbabwe</sub> |
+| 945 | [Akim Nyoni](https://github.com/akim-nyoni) <sub>&#64;akim-nyoni</sub> | **0** | 18 | <sub>Zimbabwe</sub> |
+| 946 | [Joseph Bandawe](https://github.com/BandaweJ) <sub>&#64;BandaweJ</sub> | **0** | 18 | <sub>Masvingo, Zimbabwe</sub> |
+| 947 | [Lester Leeroy Kandekande](https://github.com/summer1738) <sub>&#64;summer1738</sub> | **0** | 18 | <sub>Zimbabwe</sub> |
+| 948 | [Verna](https://github.com/Veedee980) <sub>&#64;Veedee980</sub> | **0** | 18 | <sub>Harare, Zimbabwe</sub> |
+| 949 | [Arnie Mutasa](https://github.com/arniemutasa) <sub>&#64;arniemutasa</sub> | **0** | 17 | <sub>Zimbabwe</sub> |
+| 950 | [Tinashe Arnold Samhungu](https://github.com/arnoldduo2) <sub>&#64;arnoldduo2</sub> | **0** | 17 | <sub>Zimbabwe</sub> |
+| 951 | [Tarzan Keith Nyathi](https://github.com/keithnyathi) <sub>&#64;keithnyathi</sub> | **0** | 17 | <sub>Bulawayo,Zimbabwe</sub> |
+| 952 | [Preferance Chihumura](https://github.com/Preferance01) <sub>&#64;Preferance01</sub> | **0** | 17 | <sub>Zimbabwe</sub> |
+| 953 | [Wil Manwere](https://github.com/tadiwamanwere-code) <sub>&#64;tadiwamanwere-code</sub> | **0** | 17 | <sub>Zimbabwe</sub> |
+| 954 | [Tapfuma Chigwada](https://github.com/tapf1000) <sub>&#64;tapf1000</sub> | **0** | 17 | <sub>HARARE, ZIMBABWE</sub> |
+| 955 | [Anotidaishe Mutendzwa](https://github.com/AMT3E) <sub>&#64;AMT3E</sub> | **0** | 16 | <sub>ZImbabwe</sub> |
+| 956 | [Ashton Mupereki](https://github.com/ashymuperekicmd) <sub>&#64;ashymuperekicmd</sub> | **0** | 16 | <sub>Gweru, Zimbabwe</sub> |
+| 957 | [Kudzayi Matinyarare](https://github.com/KudzayiKing) <sub>&#64;KudzayiKing</sub> | **0** | 16 | <sub>Zimbabwe</sub> |
+| 958 | [Panganai Mabuto](https://github.com/panganaimabuto) <sub>&#64;panganaimabuto</sub> | **0** | 16 | <sub>Zimbabwe</sub> |
+| 959 | [Project x](https://github.com/SoloLord201) <sub>&#64;SoloLord201</sub> | **0** | 16 | <sub>Zimbabwe</sub> |
+| 960 | [C.Z](https://github.com/zhoucrance) <sub>&#64;zhoucrance</sub> | **0** | 16 | <sub>Zimbabwe</sub> |
+| 961 | [Tinotenda Jongwe](https://github.com/Anon149r) <sub>&#64;Anon149r</sub> | **0** | 15 | <sub>Zimbabwe</sub> |
+| 962 | [Danai Mlambo](https://github.com/Danai-Mlambo) <sub>&#64;Danai-Mlambo</sub> | **0** | 15 | <sub>Zimbabwe</sub> |
+| 963 | [MidKing01](https://github.com/Midking01) <sub>&#64;Midking01</sub> | **0** | 15 | <sub>Africa/Zimbabwe</sub> |
+| 964 | [Madzinga Theophelos Munashe](https://github.com/Muna18madzinga) <sub>&#64;Muna18madzinga</sub> | **0** | 15 | <sub>Zimbabwe</sub> |
+| 965 | [Nqaba Sikeyi](https://github.com/nqabasikeyi) <sub>&#64;nqabasikeyi</sub> | **0** | 15 | <sub>Zimbabwe (ZW)</sub> |
+| 966 | [Charles Nyasha Phiri](https://github.com/Charles-tec) <sub>&#64;Charles-tec</sub> | **0** | 14 | <sub>Harare (Zimbabwe)</sub> |
+| 967 | [Gilbert Takudzwa Mashawi](https://github.com/gilbertmashawi) <sub>&#64;gilbertmashawi</sub> | **0** | 14 | <sub>Harare,Zimbabwe</sub> |
+| 968 | [Ngoni Chibaya](https://github.com/NgoniChibaya) <sub>&#64;NgoniChibaya</sub> | **0** | 14 | <sub>Zimbabwe</sub> |
+| 969 | [Tatenda Gumbochuma](https://github.com/TatendaAngels) <sub>&#64;TatendaAngels</sub> | **0** | 14 | <sub>harare/zimbabwe</sub> |
+| 970 | [Yassin Ali](https://github.com/YassinAliYassin) <sub>&#64;YassinAliYassin</sub> | **0** | 14 | <sub>Harare, Zimbabwe</sub> |
+| 971 | [Panashe Whisper Matarutse](https://github.com/9lacksmith) <sub>&#64;9lacksmith</sub> | **0** | 13 | <sub>Harare, Zimbabwe</sub> |
+| 972 | [bangochristopher](https://github.com/bangochristopher) <sub>&#64;bangochristopher</sub> | **0** | 13 | <sub>Zimbabwe</sub> |
+| 973 | [Malv](https://github.com/MALVMAS) <sub>&#64;MALVMAS</sub> | **0** | 13 | <sub>Harare Zimbabwe</sub> |
+| 974 | [Freeman Moyo](https://github.com/sirfmoyo) <sub>&#64;sirfmoyo</sub> | **0** | 13 | <sub>Zimbabwe</sub> |
+| 975 | [Munyaradzi Togarepi](https://github.com/AsiwajuPseudo) <sub>&#64;AsiwajuPseudo</sub> | **0** | 12 | <sub>Harare, Zimbabwe</sub> |
+| 976 | [tinashe banguwangu](https://github.com/banguwangu) <sub>&#64;banguwangu</sub> | **0** | 12 | <sub>Harare Zimbabwe</sub> |
+| 977 | [Christion Mushariwa](https://github.com/ChristionMush) <sub>&#64;ChristionMush</sub> | **0** | 12 | <sub>Zimbabwe</sub> |
+| 978 | [Frederick Samanga](https://github.com/FrederickSamanga) <sub>&#64;FrederickSamanga</sub> | **0** | 12 | <sub>Harare, Zimbabwe</sub> |
+| 979 | [Promise Chataika](https://github.com/promisetatendachataika-creator) <sub>&#64;promisetatendachataika-creator</sub> | **0** | 12 | <sub>Harare, Zimbabwe</sub> |
+| 980 | [Ryan Musuka](https://github.com/ryanmusuka) <sub>&#64;ryanmusuka</sub> | **0** | 12 | <sub>Harare, Zimbabwe</sub> |
+| 981 | [Sanders Chimboza](https://github.com/sanderschimboza) <sub>&#64;sanderschimboza</sub> | **0** | 12 | <sub>Zimbabwe</sub> |
+| 982 | [Sydney Chako](https://github.com/sydchako) <sub>&#64;sydchako</sub> | **0** | 12 | <sub>Zimbabwe</sub> |
+| 983 | [Timothy Mafa](https://github.com/timothy-mafa) <sub>&#64;timothy-mafa</sub> | **0** | 12 | <sub>Zimbabwe</sub> |
+| 984 | [Mr Ntando ofc](https://github.com/astrofrankk) <sub>&#64;astrofrankk</sub> | **0** | 11 | <sub>Zimbabwe</sub> |
+| 985 | [Keith Mutabvuri](https://github.com/Kaytee25) <sub>&#64;Kaytee25</sub> | **0** | 11 | <sub>ZIMBABWE</sub> |
+| 986 | [Byron Tashinga Matsikembare](https://github.com/Matsikembareb) <sub>&#64;Matsikembareb</sub> | **0** | 11 | <sub>Zimbabwe</sub> |
+| 987 | [Mondliwethu Daryl Moyo](https://github.com/Mondli-02) <sub>&#64;Mondli-02</sub> | **0** | 11 | <sub>Bulawayo, Zimbabwe</sub> |
+| 988 | [Marco Rizhayi](https://github.com/Rizhayi2004) <sub>&#64;Rizhayi2004</sub> | **0** | 11 | <sub>Harare, Zimbabwe</sub> |
+| 989 | [Siyabonga Moyo](https://github.com/SiyaShez) <sub>&#64;SiyaShez</sub> | **0** | 11 | <sub>Bulawayo, Zimbabwe</sub> |
+| 990 | [Liyandah Hela](https://github.com/Tebhogo) <sub>&#64;Tebhogo</sub> | **0** | 11 | <sub>Zimbabwe</sub> |
+| 991 | [Tawanda Musabaika](https://github.com/tmusabaika) <sub>&#64;tmusabaika</sub> | **0** | 11 | <sub>Zimbabwe</sub> |
+| 992 | [Ronald Chiradza](https://github.com/unicorn5-0) <sub>&#64;unicorn5-0</sub> | **0** | 11 | <sub>Mutare, Zimbabwe</sub> |
+| 993 | [Wilson Rwafa](https://github.com/Wirisonn) <sub>&#64;Wirisonn</sub> | **0** | 11 | <sub>Zimbabwe</sub> |
+| 994 | [Alois James](https://github.com/aloisjames19) <sub>&#64;aloisjames19</sub> | **0** | 10 | <sub>Chipadze,Bindura, Zimbabwe</sub> |
+| 995 | [ashly](https://github.com/ashlydev) <sub>&#64;ashlydev</sub> | **0** | 10 | <sub>Zimbabwe</sub> |
+| 996 | [Barnabas Katakwa](https://github.com/BarneyCode) <sub>&#64;BarneyCode</sub> | **0** | 10 | <sub>Harare, Zimbabwe</sub> |
+| 997 | [DebMeister](https://github.com/DebMaster) <sub>&#64;DebMaster</sub> | **0** | 10 | <sub>Zimbabwe</sub> |
+| 998 | [Dominic Mundirewa](https://github.com/dominic96) <sub>&#64;dominic96</sub> | **0** | 10 | <sub>Zimbabwe, Harare</sub> |
+| 999 | [Ronald Tonderai Mupanguri](https://github.com/Mupanguri) <sub>&#64;Mupanguri</sub> | **0** | 10 | <sub>3 Baines Avenue Harare Zimbabwe</sub> |
+| 1000 | [Samuel-Sigauke](https://github.com/Samuel-Sigauke) <sub>&#64;Samuel-Sigauke</sub> | **0** | 10 | <sub>Zimbabwe</sub> |
 
 </details>
 
 ## 📍 By city
 
 <details>
-<summary><b>Top 14 cities</b> — from the location developers write on their profiles</summary>
+<summary><b>Top 11 cities</b> — from the location developers write on their profiles</summary>
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Harare | 332 | ████████ | #1 <a href="https://github.com/sehmaluva">&#64;sehmaluva</a> |
-| Harare Zimbabwe | 60 | █▌ | #4 <a href="https://github.com/KnowledgeSeeker101-bit">&#64;KnowledgeSeeker101-bit</a> |
-| Bulawayo | 56 | █▍ | #12 <a href="https://github.com/alistairholmes">&#64;alistairholmes</a> |
-| Bulawayo Zimbabwe | 18 | ▍ | #88 <a href="https://github.com/KumaloWilson">&#64;KumaloWilson</a> |
+| Harare | 352 | ████████ | #1 <a href="https://github.com/sehmaluva">&#64;sehmaluva</a> |
+| Harare Zimbabwe | 61 | █▍ | #4 <a href="https://github.com/KnowledgeSeeker101-bit">&#64;KnowledgeSeeker101-bit</a> |
+| Bulawayo | 58 | █▍ | #12 <a href="https://github.com/alistairholmes">&#64;alistairholmes</a> |
 | Mutare | 14 | ▍ | #8 <a href="https://github.com/kculz">&#64;kculz</a> |
-| Masvingo | 11 | ▎ | #64 <a href="https://github.com/tate2301">&#64;tate2301</a> |
-| Gweru | 10 | ▎ | #247 <a href="https://github.com/mashcom">&#64;mashcom</a> |
+| Bulawayo Zimbabwe | 11 | ▎ | #88 <a href="https://github.com/KumaloWilson">&#64;KumaloWilson</a> |
+| Masvingo | 8 | ▏ | #64 <a href="https://github.com/tate2301">&#64;tate2301</a> |
+| Gweru | 7 | ▏ | #247 <a href="https://github.com/mashcom">&#64;mashcom</a> |
 | Zimbabwe Harare | 5 | ▏ | #31 <a href="https://github.com/123nicky">&#64;123nicky</a> |
 | Victoria Falls | 4 | ▏ | #125 <a href="https://github.com/rileyhawk1417">&#64;rileyhawk1417</a> |
-| Zimbabwe Bulawayo | 3 | ▏ | #175 <a href="https://github.com/menelisingwenya">&#64;menelisingwenya</a> |
 | Zimbabwe 🇿🇼 | 3 | ▏ | #223 <a href="https://github.com/sanchotech">&#64;sanchotech</a> |
 | Kwekwe | 3 | ▏ | #473 <a href="https://github.com/Takudzwa00kyle">&#64;Takudzwa00kyle</a> |
-| Gweru Zimbabwe | 3 | ▏ | #620 <a href="https://github.com/brightbunhu">&#64;brightbunhu</a> |
-| Zimbabwe (ZW) | 3 | ▏ | #759 <a href="https://github.com/nqabasikeyi">&#64;nqabasikeyi</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1690,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,011 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,217 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

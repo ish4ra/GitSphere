@@ -15,7 +15,7 @@
   {"rank":6,"id":"MDQ6VXNlcjE3NzUyMTUz","login":"profConradi","name":"Simone Conradi","url":"https://github.com/profConradi","avatarUrl":"https://avatars.githubusercontent.com/u/17752153?s=80&v=4","followers":427,"publicRepos":22,"location":"Alps","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
   {"rank":7,"id":"MDQ6VXNlcjQ3MTA3","login":"stefanocudini","name":"Stefano Cudini","url":"https://github.com/stefanocudini","avatarUrl":"https://avatars.githubusercontent.com/u/47107?s=80&v=4","followers":335,"publicRepos":168,"location":"Alps","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
   {"rank":8,"id":"U_kgDOBjcAzQ","login":"tiannaparris","name":"Tianna Parris","url":"https://github.com/tiannaparris","avatarUrl":"https://avatars.githubusercontent.com/u/104267981?s=80&v=4","followers":304,"publicRepos":4,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
-  {"rank":9,"id":"MDQ6VXNlcjIwMjg4MA==","login":"erskingardner","name":"JeffG","url":"https://github.com/erskingardner","avatarUrl":"https://avatars.githubusercontent.com/u/202880?s=80&v=4","followers":290,"publicRepos":59,"location":"The alps","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
+  {"rank":9,"id":"MDQ6VXNlcjIwMjg4MA==","login":"erskingardner","name":"JeffG","url":"https://github.com/erskingardner","avatarUrl":"https://avatars.githubusercontent.com/u/202880?s=80&v=4","followers":289,"publicRepos":59,"location":"The alps","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
   {"rank":10,"id":"MDQ6VXNlcjU1NjkyMjI3","login":"m-oniqu3","name":"monique","url":"https://github.com/m-oniqu3","avatarUrl":"https://avatars.githubusercontent.com/u/55692227?s=80&v=4","followers":224,"publicRepos":116,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":11,"id":"MDQ6VXNlcjE2MzMwMDI=","login":"fuzzysteve","name":"Steve Anderson / Steve Ronuken","url":"https://github.com/fuzzysteve","avatarUrl":"https://avatars.githubusercontent.com/u/1633002?s=80&v=4","followers":216,"publicRepos":81,"location":"Glasgow / New Eden","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-14"},
   {"rank":12,"id":"MDQ6VXNlcjM0NzM0MTIy","login":"SIsilicon","name":"Roujel Williams","url":"https://github.com/SIsilicon","avatarUrl":"https://avatars.githubusercontent.com/u/34734122?s=80&v=4","followers":212,"publicRepos":51,"location":"St. Ann, Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
@@ -841,8 +841,8 @@
   {"rank":832,"id":"MDQ6VXNlcjY4NjYyNjQx","login":"rgoubault","name":"Rainy Goubault","url":"https://github.com/rgoubault","avatarUrl":"https://avatars.githubusercontent.com/u/68662641?s=80&v=4","followers":0,"publicRepos":1,"location":"Kingston, Jamaica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-09"},
   {"rank":833,"id":"U_kgDODqmbow","login":"weareloboc-agency","name":"Loboc","url":"https://github.com/weareloboc-agency","avatarUrl":"https://avatars.githubusercontent.com/u/245996451?s=80&v=4","followers":0,"publicRepos":0,"location":"3 Midand Drive, Kingston 10, St Andrew, Jamaica.","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "8b63014052ae9e7d",
-"updatedAt": "2026-12-14T15:24:19.087Z",
+"contentHash": "8b4397e0aae3e43c",
+"updatedAt": "2026-12-14T16:07:42.812Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T15:24:19.087Z"
+"generatedAt": "2026-12-14T16:07:42.812Z"
 }

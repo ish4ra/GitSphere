@@ -162,11 +162,11 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/michaelneale"><img src="https://avatars.githubusercontent.com/u/14976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelneale"><b>Michael Neale</b></a><br><sub>&#64;michaelneale · 597 followers</sub></td>
-<td align="right"><b>5,302</b></td>
-<td align="right">3,519</td>
-<td align="right">816</td>
-<td align="right">775</td>
-<td align="right">138</td>
+<td align="right"><b>5,386</b></td>
+<td align="right">3,561</td>
+<td align="right">848</td>
+<td align="right">787</td>
+<td align="right">140</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -179,6 +179,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/thomaseizinger"><img src="https://avatars.githubusercontent.com/u/5486389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomaseizinger"><b>Thomas Eizinger</b></a><br><sub>&#64;thomaseizinger · 609 followers</sub></td>
+<td align="right"><b>4,540</b></td>
+<td align="right">1,566</td>
+<td align="right">1,697</td>
+<td align="right">1,182</td>
+<td align="right">86</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/bokkypoobah"><img src="https://avatars.githubusercontent.com/u/17121975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bokkypoobah"><b>milord.eth earthangel.eth &quot;wakethefuckup.eth&quot;</b></a><br><sub>&#64;bokkypoobah · 824 followers</sub></td>
 <td align="right"><b>4,413</b></td>
 <td align="right">4,407</td>
@@ -187,22 +196,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/realityforge"><img src="https://avatars.githubusercontent.com/u/11840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realityforge"><b>Peter Donald</b></a><br><sub>&#64;realityforge · 153 followers</sub></td>
 <td align="right"><b>4,403</b></td>
 <td align="right">4,119</td>
 <td align="right">244</td>
 <td align="right">2</td>
 <td align="right">27</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/thomaseizinger"><img src="https://avatars.githubusercontent.com/u/5486389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomaseizinger"><b>Thomas Eizinger</b></a><br><sub>&#64;thomaseizinger · 610 followers</sub></td>
-<td align="right"><b>4,292</b></td>
-<td align="right">1,483</td>
-<td align="right">1,614</td>
-<td align="right">1,088</td>
-<td align="right">98</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -953,8 +953,8 @@
 | 117 | [Mark Dalgleish](https://github.com/markdalgleish) <sub>&#64;markdalgleish</sub> | **260** | 112 | 116 | 30 | 1 |
 | 118 | [Dan Kortschak](https://github.com/kortschak) <sub>&#64;kortschak</sub> | **250** | 127 | 65 | 33 | 16 |
 | 119 | [Tim Cuthbertson](https://github.com/timbertson) <sub>&#64;timbertson</sub> | **241** | 205 | 14 | 3 | 11 |
-| 120 | [Glenn &#39;devalias&#39; Grant](https://github.com/0xdevalias) <sub>&#64;0xdevalias</sub> | **235** | 109 | 8 | 1 | 95 |
-| 121 | [Jess Telford](https://github.com/jesstelford) <sub>&#64;jesstelford</sub> | **232** | 143 | 75 | 2 | 2 |
+| 120 | [Jess Telford](https://github.com/jesstelford) <sub>&#64;jesstelford</sub> | **237** | 146 | 77 | 2 | 2 |
+| 121 | [Glenn &#39;devalias&#39; Grant](https://github.com/0xdevalias) <sub>&#64;0xdevalias</sub> | **235** | 109 | 8 | 1 | 95 |
 | 122 | [Xavier Shay](https://github.com/xaviershay) <sub>&#64;xaviershay</sub> | **231** | 209 | 6 | 0 | 10 |
 | 123 | [Anthony Shaw](https://github.com/tonybaloney) <sub>&#64;tonybaloney</sub> | **217** | 102 | 44 | 22 | 24 |
 | 124 | [Gayan Hewa](https://github.com/gayanhewa) <sub>&#64;gayanhewa</sub> | **209** | 181 | 8 | 0 | 2 |
@@ -1017,10 +1017,10 @@
 | 181 | [Steven Shaw](https://github.com/steshaw) <sub>&#64;steshaw</sub> | **6** | 6 | 0 | 0 | 0 |
 | 182 | [Josh Morony](https://github.com/joshuamorony) <sub>&#64;joshuamorony</sub> | **6** | 4 | 1 | 0 | 0 |
 | 183 | [Rhommel Lamas](https://github.com/rhoml) <sub>&#64;rhoml</sub> | **4** | 0 | 1 | 0 | 0 |
-| 184 | [Ross Crawford-d&#39;Heureuse](https://github.com/rosscdh) <sub>&#64;rosscdh</sub> | **2** | 0 | 0 | 0 | 1 |
-| 185 | [Burin Choomnuan](https://github.com/agilecreativity) <sub>&#64;agilecreativity</sub> | **2** | 0 | 0 | 2 | 0 |
-| 186 | [Artem Govorov](https://github.com/ArtemGovorov) <sub>&#64;ArtemGovorov</sub> | **1** | 1 | 0 | 0 | 0 |
-| 187 | [DT](https://github.com/epoch) <sub>&#64;epoch</sub> | **1** | 0 | 0 | 0 | 1 |
+| 184 | [Burin Choomnuan](https://github.com/agilecreativity) <sub>&#64;agilecreativity</sub> | **2** | 0 | 0 | 2 | 0 |
+| 185 | [Artem Govorov](https://github.com/ArtemGovorov) <sub>&#64;ArtemGovorov</sub> | **1** | 1 | 0 | 0 | 0 |
+| 186 | [DT](https://github.com/epoch) <sub>&#64;epoch</sub> | **1** | 0 | 0 | 0 | 1 |
+| 187 | [Ross Crawford-d&#39;Heureuse](https://github.com/rosscdh) <sub>&#64;rosscdh</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1036,8 +1036,8 @@
 | 🥉 | [Dean Lofts](https://github.com/loftwah) <sub>&#64;loftwah</sub> | **3,308** | #9 |
 | 4 | [jxom](https://github.com/jxom) <sub>&#64;jxom</sub> | **3,051** | #7 |
 | 5 | [Tim &#39;mithro&#39; Ansell](https://github.com/mithro) <sub>&#64;mithro</sub> | **2,409** | #3 |
-| 6 | [Michael Sumner](https://github.com/mdsumner) <sub>&#64;mdsumner</sub> | **1,615** | #8 |
-| 7 | [Thomas Eizinger](https://github.com/thomaseizinger) <sub>&#64;thomaseizinger</sub> | **1,614** | #20 |
+| 6 | [Thomas Eizinger](https://github.com/thomaseizinger) <sub>&#64;thomaseizinger</sub> | **1,697** | #18 |
+| 7 | [Michael Sumner](https://github.com/mdsumner) <sub>&#64;mdsumner</sub> | **1,615** | #8 |
 | 8 | [Jason Zaugg](https://github.com/retronym) <sub>&#64;retronym</sub> | **1,240** | #35 |
 | 9 | [Jules Ivanic](https://github.com/guizmaii) <sub>&#64;guizmaii</sub> | **1,203** | #43 |
 | 10 | [James Addison](https://github.com/siliconjungle) <sub>&#64;siliconjungle</sub> | **1,202** | #6 |
@@ -1052,11 +1052,11 @@
 | 🥇 | [Arran Ubels](https://github.com/arran4) <sub>&#64;arran4</sub> | **2,724** | #2 |
 | 🥈 | [Kim Morrison](https://github.com/kim-em) <sub>&#64;kim-em</sub> | **2,364** | #1 |
 | 🥉 | [Aaron Powell](https://github.com/aaronpowell) <sub>&#64;aaronpowell</sub> | **1,554** | #21 |
-| 4 | [Don Jayamanne](https://github.com/DonJayamanne) <sub>&#64;DonJayamanne</sub> | **1,121** | #28 |
-| 5 | [Thomas Eizinger](https://github.com/thomaseizinger) <sub>&#64;thomaseizinger</sub> | **1,088** | #20 |
+| 4 | [Thomas Eizinger](https://github.com/thomaseizinger) <sub>&#64;thomaseizinger</sub> | **1,182** | #18 |
+| 5 | [Don Jayamanne](https://github.com/DonJayamanne) <sub>&#64;DonJayamanne</sub> | **1,121** | #28 |
 | 6 | [Gio Lodi](https://github.com/mokagio) <sub>&#64;mokagio</sub> | **837** | #14 |
-| 7 | [Mitch Denny](https://github.com/mitchdenny) <sub>&#64;mitchdenny</sub> | **785** | #33 |
-| 8 | [Michael Neale](https://github.com/michaelneale) <sub>&#64;michaelneale</sub> | **775** | #16 |
+| 7 | [Michael Neale](https://github.com/michaelneale) <sub>&#64;michaelneale</sub> | **787** | #16 |
+| 8 | [Mitch Denny](https://github.com/mitchdenny) <sub>&#64;mitchdenny</sub> | **785** | #33 |
 | 9 | [Olivier Lamy](https://github.com/olamy) <sub>&#64;olamy</sub> | **614** | #63 |
 | 10 | [Daniel O&#39;Connor](https://github.com/CloCkWeRX) <sub>&#64;CloCkWeRX</sub> | **563** | #27 |
 
@@ -1084,7 +1084,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 190 of 1,523 discovered developers (1,333 awaiting measurement).
+- **Measured:** 190 of 1,636 discovered developers (1,446 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 124 in round 1.

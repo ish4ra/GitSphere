@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/pqoqubbw"><img src="https://avatars.githubusercontent.com/u/71014515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pqoqubbw"><b>dmytro</b></a><br><sub>&#64;pqoqubbw</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">24</td>
 <td><sub>Hungary, Budapest</sub></td>
 </tr>
@@ -661,17 +661,17 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/tibkiss"><img src="https://avatars.githubusercontent.com/u/113485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tibkiss"><b>Tibor Kiss</b></a><br><sub>&#64;tibkiss</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">76</td>
-<td><sub>Budapest</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/vmiklos"><img src="https://avatars.githubusercontent.com/u/13838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmiklos"><b>Miklos Vajna</b></a><br><sub>&#64;vmiklos</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">96</td>
 <td><sub>Budapest, Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/tibkiss"><img src="https://avatars.githubusercontent.com/u/113485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tibkiss"><b>Tibor Kiss</b></a><br><sub>&#64;tibkiss</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">76</td>
+<td><sub>Budapest</sub></td>
 </tr>
 <tr>
 <td align="right">94</td>

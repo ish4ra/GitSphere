@@ -5,7 +5,7 @@
 "country": {"code":"TJ","name":"Tajikistan","slug":"tajikistan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":5,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":97,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":5,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":103,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":97,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOH-IAzQ","name":"VolleyVision","nameWithOwner":"shukkkur/VolleyVision","url":"https://github.com/shukkkur/VolleyVision","description":"Applying Deep Learning Approaches to Volleyball Data","stars":343,"forks":59,"primaryLanguage":"Python","license":{"spdxId":"AGPL-3.0"},"createdAt":"2022-09-10T05:47:56Z","pushedAt":"2025-06-20T04:17:07Z","archived":false,"owner":{"login":"shukkkur","name":"Shakhansho Shukur Sabzaliev","type":"User","url":"https://github.com/shukkkur","location":"Khorog, Gorno-Badakhshan","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDORtFgOg","name":"Bookkeeping","nameWithOwner":"abdullokhonz/Bookkeeping","url":"https://github.com/abdullokhonz/Bookkeeping","description":"📊 Modern full-stack bookkeeping and financial control dashboard built with ASP.NET Core, Blazor, and PostgreSQL.","stars":81,"forks":7,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2026-03-21T16:48:35Z","pushedAt":"2026-07-31T13:33:03Z","archived":false,"owner":{"login":"abdullokhonz","name":"Abdullokhon Ghaibulloev","type":"User","url":"https://github.com/abdullokhonz","location":"Khujand, Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzNDEwNjUxODE=","name":"vue-formats","nameWithOwner":"elixir-js/vue-formats","url":"https://github.com/elixir-js/vue-formats","description":":sparkles: :book: Vue formats is a single library with all the convenient input formats","stars":5,"forks":1,"primaryLanguage":"JavaScript","license":null,"createdAt":"2021-02-22T03:10:51Z","pushedAt":"2021-10-17T11:57:58Z","archived":false,"owner":{"login":"elixir-js","name":"elixir-js","type":"Organization","url":"https://github.com/elixir-js","location":"Tajikistan, Dushanbe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOLKSneQ","name":"CRUDOperationWithElasticSearch","nameWithOwner":"MirolimMajidov/CRUDOperationWithElasticSearch","url":"https://github.com/MirolimMajidov/CRUDOperationWithElasticSearch","description":"Created an example project with ASP.NET Core for students to implement an Elastic search with the CRUD, generic repository, base controller, authorization, and…","stars":5,"forks":1,"primaryLanguage":"C#","license":null,"createdAt":"2024-01-27T08:48:29Z","pushedAt":"2024-01-28T06:39:58Z","archived":false,"owner":{"login":"MirolimMajidov","name":"Mirolim Majidov","type":"User","url":"https://github.com/MirolimMajidov","location":"Dushunbe, Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "9ee293b6d11784ec",
-"updatedAt": "2026-12-14T15:24:19.087Z",
+"contentHash": "a004be47ca410356",
+"updatedAt": "2026-12-14T16:07:42.812Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-14T15:24:19.087Z"
+"generatedAt": "2026-12-14T16:07:42.812Z"
 }

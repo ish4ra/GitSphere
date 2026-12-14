@@ -216,8 +216,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/FavioVazquez"><img src="https://avatars.githubusercontent.com/u/10162068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FavioVazquez"><b>Favio Vázquez</b></a><br><sub>&#64;FavioVazquez · 2,429 followers</sub></td>
-<td align="right"><b>1,271</b></td>
-<td align="right">1,037</td>
+<td align="right"><b>1,277</b></td>
+<td align="right">1,042</td>
 <td align="right">134</td>
 <td align="right">5</td>
 <td align="right">75</td>
@@ -584,21 +584,21 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/Mackaber"><img src="https://avatars.githubusercontent.com/u/496904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mackaber"><b>Mackaber (Miguel Bravo)</b></a><br><sub>&#64;Mackaber · 141 followers</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">193</td>
-<td align="right">7</td>
-<td align="right">1</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/josedlujan"><img src="https://avatars.githubusercontent.com/u/1326172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josedlujan"><b>José Dimas Luján Castillo</b></a><br><sub>&#64;josedlujan · 583 followers</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">157</td>
 <td align="right">38</td>
 <td align="right">0</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/Mackaber"><img src="https://avatars.githubusercontent.com/u/496904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mackaber"><b>Mackaber (Miguel Bravo)</b></a><br><sub>&#64;Mackaber · 141 followers</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">190</td>
+<td align="right">7</td>
+<td align="right">1</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">65</td>

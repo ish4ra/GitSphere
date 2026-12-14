@@ -89,6 +89,15 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/igalmarino"><img src="https://avatars.githubusercontent.com/u/20345830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igalmarino"><b>Ignacio Galmarino</b></a><br><sub>&#64;igalmarino · 0 followers</sub></td>
+<td align="right"><b>1,764</b></td>
+<td align="right">1,720</td>
+<td align="right">28</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/fmontes"><img src="https://avatars.githubusercontent.com/u/751424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmontes"><b>Freddy Montes</b></a><br><sub>&#64;fmontes · 261 followers</sub></td>
 <td align="right"><b>1,649</b></td>
 <td align="right">1,186</td>
@@ -97,7 +106,7 @@
 <td align="right">182</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/Jeffser"><img src="https://avatars.githubusercontent.com/u/69224322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeffser"><b>Jeffry Samuel</b></a><br><sub>&#64;Jeffser · 184 followers</sub></td>
 <td align="right"><b>1,627</b></td>
 <td align="right">1,524</td>
@@ -106,7 +115,7 @@
 <td align="right">21</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/amontenegro"><img src="https://avatars.githubusercontent.com/u/464461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amontenegro"><b>Angel Montenegro</b></a><br><sub>&#64;amontenegro · 132 followers</sub></td>
 <td align="right"><b>1,627</b></td>
 <td align="right">1,169</td>
@@ -115,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/thoughtpunch"><img src="https://avatars.githubusercontent.com/u/140802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thoughtpunch"><b>Dan Barrett</b></a><br><sub>&#64;thoughtpunch · 153 followers</sub></td>
 <td align="right"><b>1,461</b></td>
 <td align="right">1,354</td>
@@ -124,7 +133,7 @@
 <td align="right">17</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/mfvargas"><img src="https://avatars.githubusercontent.com/u/1533726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfvargas"><b>Manuel Vargas</b></a><br><sub>&#64;mfvargas · 70 followers</sub></td>
 <td align="right"><b>1,216</b></td>
 <td align="right">1,000</td>
@@ -133,22 +142,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/StevensBenavides"><img src="https://avatars.githubusercontent.com/u/126353237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevensBenavides"><b>DevCheck</b></a><br><sub>&#64;StevensBenavides · 28 followers</sub></td>
 <td align="right"><b>1,083</b></td>
 <td align="right">984</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/igalmarino"><img src="https://avatars.githubusercontent.com/u/20345830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igalmarino"><b>Ignacio Galmarino</b></a><br><sub>&#64;igalmarino · 0 followers</sub></td>
-<td align="right"><b>1,051</b></td>
-<td align="right">1,022</td>
-<td align="right">14</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -963,8 +963,8 @@
 | 4 | [skylar taylor](https://github.com/skylartaylor) <sub>&#64;skylartaylor</sub> | **571** | #1 |
 | 5 | [Eduardo Silva Pereira](https://github.com/edsiper) <sub>&#64;edsiper</sub> | **568** | #7 |
 | 6 | [Javier Tia](https://github.com/jetm) <sub>&#64;jetm</sub> | **488** | #3 |
-| 7 | [Manuel Vargas](https://github.com/mfvargas) <sub>&#64;mfvargas</sub> | **212** | #12 |
-| 8 | [Freddy Montes](https://github.com/fmontes) <sub>&#64;fmontes</sub> | **167** | #8 |
+| 7 | [Manuel Vargas](https://github.com/mfvargas) <sub>&#64;mfvargas</sub> | **212** | #13 |
+| 8 | [Freddy Montes](https://github.com/fmontes) <sub>&#64;fmontes</sub> | **167** | #9 |
 | 9 | [Daniel Bejarano](https://github.com/dbejarano820) <sub>&#64;dbejarano820</sub> | **161** | #20 |
 | 10 | [Alfredo Navas Fernandini](https://github.com/elpuas) <sub>&#64;elpuas</sub> | **155** | #19 |
 
@@ -978,10 +978,10 @@
 | 🥇 | [Sebastián Salazar Solano](https://github.com/salazarsebas) <sub>&#64;salazarsebas</sub> | **521** | #4 |
 | 🥈 | [Javier Tia](https://github.com/jetm) <sub>&#64;jetm</sub> | **404** | #3 |
 | 🥉 | [skylar taylor](https://github.com/skylartaylor) <sub>&#64;skylartaylor</sub> | **339** | #1 |
-| 4 | [Angel Montenegro](https://github.com/amontenegro) <sub>&#64;amontenegro</sub> | **305** | #10 |
+| 4 | [Angel Montenegro](https://github.com/amontenegro) <sub>&#64;amontenegro</sub> | **305** | #11 |
 | 5 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **135** | #6 |
 | 6 | [TÂCHES](https://github.com/glittercowboy) <sub>&#64;glittercowboy</sub> | **117** | #5 |
-| 7 | [Freddy Montes](https://github.com/fmontes) <sub>&#64;fmontes</sub> | **107** | #8 |
+| 7 | [Freddy Montes](https://github.com/fmontes) <sub>&#64;fmontes</sub> | **107** | #9 |
 | 8 | [Kevin Porras](https://github.com/kporras07) <sub>&#64;kporras07</sub> | **91** | #30 |
 | 9 | [Andrés González Chavarría](https://github.com/AndresGC89) <sub>&#64;AndresGC89</sub> | **65** | #46 |
 | 10 | [Mathieu Virbel](https://github.com/tito) <sub>&#64;tito</sub> | **60** | #22 |
@@ -995,7 +995,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Sebastián Salazar Solano](https://github.com/salazarsebas) <sub>&#64;salazarsebas</sub> | **1,059** | #4 |
 | 🥈 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **994** | #6 |
-| 🥉 | [Freddy Montes](https://github.com/fmontes) <sub>&#64;fmontes</sub> | **182** | #8 |
+| 🥉 | [Freddy Montes](https://github.com/fmontes) <sub>&#64;fmontes</sub> | **182** | #9 |
 | 4 | [TÂCHES](https://github.com/glittercowboy) <sub>&#64;glittercowboy</sub> | **76** | #5 |
 | 5 | [Kevin Wolf](https://github.com/kvnwolf) <sub>&#64;kvnwolf</sub> | **74** | #26 |
 | 6 | [Javier Tia](https://github.com/jetm) <sub>&#64;jetm</sub> | **54** | #3 |

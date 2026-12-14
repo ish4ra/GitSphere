@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 80</sub> | <a href="./developers/montserrat.md">👥<br><sub>Developers</sub><br><sub>🟢 20</sub></a> | <a href="./contributors/montserrat.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 88</sub> | <a href="./developers/montserrat.md">👥<br><sub>Developers</sub><br><sub>🟢 20</sub></a> | <a href="./contributors/montserrat.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>80</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;MoonScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;MoonScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MS.json">JSON</a>
 
 </div>
 
@@ -507,76 +507,132 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/hopseachgoogle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hopseachgoogle/hopseachgoogle"><b>hopseachgoogle/hopseachgoogle</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/baby-368"><b>holat6/baby-368</b></a><br><sub>Prepare inside discussion money feel sell idea.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/MagicStarTrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MagicStarTrace/actions-mtz"><b>MagicStarTrace/actions-mtz</b></a></td>
+<td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/contrib-pool-1-474"><b>holat6/contrib-pool-1-474</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/manishval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manishval/dotfiles"><b>manishval/dotfiles</b></a></td>
+<td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/contrib-pool-2-835"><b>holat6/contrib-pool-2-835</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/manishval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manishval/peatio-slanger"><b>manishval/peatio-slanger</b></a><br><sub>Local pusher server for dev</sub></td>
+<td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/holat6"><b>holat6/holat6</b></a><br><sub>Profile README</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Ruby</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/manishval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manishval/serra-api"><b>manishval/serra-api</b></a></td>
+<td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/late-345"><b>holat6/late-345</b></a><br><sub>Tough past officer Mr seem local project.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Ruby</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/NeverPlayerG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NeverPlayerG/learnhaskell"><b>NeverPlayerG/learnhaskell</b></a></td>
+<td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/pressure-606"><b>holat6/pressure-606</b></a><br><sub>Alone tax appear point different push accept.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/obsoleta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obsoleta/plumbicon"><b>obsoleta/plumbicon</b></a><br><sub>3 tubos de ensayo para un informe sobre la conexión entre viejos formatos de televisión, equipos obsoletos de transmisi…</sub></td>
+<td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/see-617"><b>holat6/see-617</b></a><br><sub>Week ever under consider newspaper.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/vanessaovmark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vanessaovmark/Web-Developer-Design"><b>vanessaovmark/Web-Developer-Design</b></a></td>
+<td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/yes-596"><b>holat6/yes-596</b></a><br><sub>First lawyer organization certain.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/Vanya993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vanya993/Vanya993"><b>Vanya993/Vanya993</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/hopseachgoogle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hopseachgoogle/hopseachgoogle"><b>hopseachgoogle/hopseachgoogle</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/MagicStarTrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MagicStarTrace/actions-mtz"><b>MagicStarTrace/actions-mtz</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/manishval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manishval/dotfiles"><b>manishval/dotfiles</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/manishval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manishval/peatio-slanger"><b>manishval/peatio-slanger</b></a><br><sub>Local pusher server for dev</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/manishval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manishval/serra-api"><b>manishval/serra-api</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/NeverPlayerG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NeverPlayerG/learnhaskell"><b>NeverPlayerG/learnhaskell</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/obsoleta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obsoleta/plumbicon"><b>obsoleta/plumbicon</b></a><br><sub>3 tubos de ensayo para un informe sobre la conexión entre viejos formatos de televisión, equipos obsoletos de transmisi…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/vanessaovmark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vanessaovmark/Web-Developer-Design"><b>vanessaovmark/Web-Developer-Design</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/Vanya993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vanya993/Vanya993"><b>Vanya993/Vanya993</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/wake-up-sluts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wake-up-sluts/a"><b>wake-up-sluts/a</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">88</td>
 <td><img src="https://github.com/xiralinux-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiralinux-lab/linux-tools"><b>xiralinux-lab/linux-tools</b></a><br><sub>Small, practical Linux shell tools by Ben Santora, maker of xiralinux</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -588,23 +644,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>13 languages</b> — led by MoonScript (24 repositories)</summary>
+<summary><b>13 languages</b> — led by No language detected (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| MoonScript | 24 | ████████ | 13 | #7 <a href="https://github.com/Belkworks/quick">Belkworks/quick</a> |
-| No language detected | 21 | ███████ | 11 | #9 <a href="https://github.com/gtgbr6t/contrib-pool-3-844">gtgbr6t/contrib-pool-3-844</a> |
-| TypeScript | 15 | █████ | 15 | #4 <a href="https://github.com/Belkworks/tape">Belkworks/tape</a> |
-| Ruby | 5 | █▋ | 8 | #6 <a href="https://github.com/manishval/pearl">manishval/pearl</a> |
-| Python | 4 | █▍ | 53 | #2 <a href="https://github.com/MagicStarTrace/xiaomi_cloud">MagicStarTrace/xiaomi&#95;cloud</a> |
-| HTML | 3 | █ | 0 | #25 <a href="https://github.com/SpicePayne/set08801">SpicePayne/set08801</a> |
-| Shell | 2 | ▋ | 2 | #14 <a href="https://github.com/MagicStarTrace/ubuntu-xrdp-chrom">MagicStarTrace/ubuntu-xrdp-chrom</a> |
-| Rust | 1 | ▍ | 109 | #1 <a href="https://github.com/m3f157O/combine_harvester">m3f157O/combine&#95;harvester</a> |
-| Astro | 1 | ▍ | 1 | #15 <a href="https://github.com/Become-Trainsgender-today/blog">Become-Trainsgender-today/blog</a> |
-| Lua | 1 | ▍ | 1 | #20 <a href="https://github.com/copcaress/LocalAction">copcaress/LocalAction</a> |
-| Java | 1 | ▍ | 0 | #24 <a href="https://github.com/SpicePayne/devops-group18">SpicePayne/devops-group18</a> |
-| JavaScript | 1 | ▍ | 0 | #71 <a href="https://github.com/MagicStarTrace/actions-mtz">MagicStarTrace/actions-mtz</a> |
-| Luau | 1 | ▍ | 0 | #40 <a href="https://github.com/Belkworks/flipt-roblox">Belkworks/flipt-roblox</a> |
+| No language detected | 29 | ████████ | 11 | #9 <a href="https://github.com/gtgbr6t/contrib-pool-3-844">gtgbr6t/contrib-pool-3-844</a> |
+| MoonScript | 24 | ██████▋ | 13 | #7 <a href="https://github.com/Belkworks/quick">Belkworks/quick</a> |
+| TypeScript | 15 | ████▏ | 15 | #4 <a href="https://github.com/Belkworks/tape">Belkworks/tape</a> |
+| Ruby | 5 | █▍ | 8 | #6 <a href="https://github.com/manishval/pearl">manishval/pearl</a> |
+| Python | 4 | █▏ | 53 | #2 <a href="https://github.com/MagicStarTrace/xiaomi_cloud">MagicStarTrace/xiaomi&#95;cloud</a> |
+| HTML | 3 | ▉ | 0 | #25 <a href="https://github.com/SpicePayne/set08801">SpicePayne/set08801</a> |
+| Shell | 2 | ▌ | 2 | #14 <a href="https://github.com/MagicStarTrace/ubuntu-xrdp-chrom">MagicStarTrace/ubuntu-xrdp-chrom</a> |
+| Rust | 1 | ▎ | 109 | #1 <a href="https://github.com/m3f157O/combine_harvester">m3f157O/combine&#95;harvester</a> |
+| Astro | 1 | ▎ | 1 | #15 <a href="https://github.com/Become-Trainsgender-today/blog">Become-Trainsgender-today/blog</a> |
+| Lua | 1 | ▎ | 1 | #20 <a href="https://github.com/copcaress/LocalAction">copcaress/LocalAction</a> |
+| Java | 1 | ▎ | 0 | #24 <a href="https://github.com/SpicePayne/devops-group18">SpicePayne/devops-group18</a> |
+| JavaScript | 1 | ▎ | 0 | #79 <a href="https://github.com/MagicStarTrace/actions-mtz">MagicStarTrace/actions-mtz</a> |
+| Luau | 1 | ▎ | 0 | #40 <a href="https://github.com/Belkworks/flipt-roblox">Belkworks/flipt-roblox</a> |
 
 </details>
 
@@ -613,8 +669,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 80 attributed candidates are tracked.
-- 13 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 88 attributed candidates are tracked.
+- 12 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

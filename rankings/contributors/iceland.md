@@ -495,11 +495,11 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/DahnJ"><img src="https://avatars.githubusercontent.com/u/18722560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DahnJ"><b>Daniel Jahn (dahn)</b></a><br><sub>&#64;DahnJ · 163 followers</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">139</td>
-<td align="right">10</td>
-<td align="right">1</td>
-<td align="right">2</td>
+<td align="right"><b>164</b></td>
+<td align="right">146</td>
+<td align="right">14</td>
+<td align="right">3</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -593,15 +593,6 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/Kevin20041008"><img src="https://avatars.githubusercontent.com/u/127616143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kevin20041008"><b>Lijiaming</b></a><br><sub>&#64;Kevin20041008 · 3 followers</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">66</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/omaroskars"><img src="https://avatars.githubusercontent.com/u/5705040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omaroskars"><b>Ómar Óskarsson</b></a><br><sub>&#64;omaroskars · 4 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">89</td>
@@ -610,13 +601,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/ArnthorDadi"><img src="https://avatars.githubusercontent.com/u/50755297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnthorDadi"><b>Arnþór Daði Jónasson</b></a><br><sub>&#64;ArnthorDadi · 2 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">75</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">7</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/Kevin20041008"><img src="https://avatars.githubusercontent.com/u/127616143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kevin20041008"><b>Lijiaming</b></a><br><sub>&#64;Kevin20041008 · 3 followers</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">55</td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">67</td>

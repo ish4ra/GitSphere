@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 29</sub> | <a href="./developers/central-african-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 33</sub></a> | <a href="./contributors/central-african-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 12</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 68</sub> | <a href="./developers/central-african-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 33</sub></a> | <a href="./contributors/central-african-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 12</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>29</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>68</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CF.json">JSON</a>
 
 </div>
 
@@ -115,111 +115,384 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/framework"><b>platine-php/framework</b></a><br><sub>Platine is a lightweight, high-performance, simple and elegant PHP Web framework</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/app"><b>platine-php/app</b></a><br><sub>Platine PHP is a lightweight, high-performance, simple and elegant PHP Web framework</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/docs"><b>platine-php/docs</b></a><br><sub>Platine Framework Documentation</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/template"><b>platine-php/template</b></a><br><sub>Platine Template is a template engine that has taken a lot of inspiration from Django.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/upload"><b>platine-php/upload</b></a><br><sub>Platine Upload provides a flexible file uploads with extensible validation and storage strategies.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/cookie"><b>platine-php/cookie</b></a><br><sub>Platine Cookie is the cookie management in accordance with the RFC 6265 specification</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/validator"><b>platine-php/validator</b></a><br><sub>Platine Validator is a simple, extensible validation library with support for filtering</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/collection"><b>platine-php/collection</b></a><br><sub>Platine Collection provides a flexible and simple PHP collection implementation</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/config"><b>platine-php/config</b></a><br><sub>Platine Config is the library used to manage the application configuration based on differents loaders</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/console"><b>platine-php/console</b></a><br><sub>Platine Console is a powerful library with support of custom style to build command line interface applications</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/container"><b>platine-php/container</b></a><br><sub>Platine Container is the implementation of PSR 11</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/database"><b>platine-php/database</b></a><br><sub>Platine Database is the abstraction layer using PDO with support of query and schema builder</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/dev"><b>platine-php/dev</b></a><br><sub>Platine Dev provide a collection of tools designed for development purpose</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/event-dispatcher"><b>platine-php/event-dispatcher</b></a><br><sub>Platine Event Dispatcher is the minimal implementation of PSR 14</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/expression"><b>platine-php/expression</b></a><br><sub>Platine Expression is an expression parser, evaluator with support of custom operators and functions</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/filesystem"><b>platine-php/filesystem</b></a><br><sub>Platine Filesystem is file system abstraction layer extendable by adapters</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/http"><b>platine-php/http</b></a><br><sub>Platine HTTP Message is the implementation of PSR 7</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/lang"><b>platine-php/lang</b></a><br><sub>Platine Lang is a translation library with extensible translator and storage.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/logger"><b>platine-php/logger</b></a><br><sub>Platine Logger is the implementation of PSR 3</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/mail"><b>platine-php/mail</b></a><br><sub>Platine Mail provides a flexible and powerful PHP email sender with support of SMTP, Native Mail, sendmail, etc transpo…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/orm"><b>platine-php/orm</b></a><br><sub>Platine ORM provides a flexible and powerful ORM implementing a data-mapper pattern.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/pagination"><b>platine-php/pagination</b></a><br><sub>Platine Pagination is a lightweight PHP paginator, for generating pagination controls</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/pdf"><b>platine-php/pdf</b></a><br><sub>Platine PDF is the lightweight for generating PDF documents</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/request-handler"><b>platine-php/request-handler</b></a><br><sub>Platine Request Handler is the implementation of PSR 15</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/router"><b>platine-php/router</b></a><br><sub>Platine Router is the a lightweight and simple router using middleware to match and dispatch the request.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/security"><b>platine-php/security</b></a><br><sub>Platine Security provides a complete security system with encryption, hash support</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/session"><b>platine-php/session</b></a><br><sub>Platine Session is the lightweight implementation of php native session handler interface</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/stdlib"><b>platine-php/stdlib</b></a><br><sub>Platine Stdlib is a the collection of frequently used php features</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/platine-php.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platine-php/user-agent"><b>platine-php/user-agent</b></a><br><sub>Platine User Agent is a lightweight library for detecting user browser, device, OS, CPU</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/SUNATOR-ADTEAM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SUNATOR-ADTEAM/vim"><b>SUNATOR-ADTEAM/vim</b></a><br><sub>https://www.vim.org</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">44</td>
+<td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/ikoue-academy-backend"><b>ikoueorg/ikoue-academy-backend</b></a><br><sub>Backend Session - ExpressJS - 01</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/ikoue-cli-releases"><b>ikoueorg/ikoue-cli-releases</b></a><br><sub>IKOUE Academy CLI releases</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/yadiOs-a-darel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yadiOs-a-darel/moviesapp"><b>yadiOs-a-darel/moviesapp</b></a><br><sub>a mobile app</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">47</td>
 <td><img src="https://github.com/b-kranthireddy23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/b-kranthireddy23/flight-log"><b>b-kranthireddy23/flight-log</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">48</td>
 <td><img src="https://github.com/cexswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cexswap/assets"><b>cexswap/assets</b></a><br><sub>CEXSwap Static Files</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">49</td>
 <td><img src="https://github.com/doston15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doston15/Wordpress-fil-rouge"><b>doston15/Wordpress-fil-rouge</b></a><br><sub>Fil rouge wordpress</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">50</td>
 <td><img src="https://github.com/drcheryl-ia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drcheryl-ia/Nexus-Technology"><b>drcheryl-ia/Nexus-Technology</b></a><br><sub>Created with StackBlitz ⚡️</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">51</td>
 <td><img src="https://github.com/elmomrjustkraft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elmomrjustkraft/elmomrjustkraft"><b>elmomrjustkraft/elmomrjustkraft</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">52</td>
 <td><img src="https://github.com/fadswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadswap/assets"><b>fadswap/assets</b></a><br><sub>FADSwap static files</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">53</td>
 <td><img src="https://github.com/goungsDesign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goungsDesign/projet_GRH"><b>goungsDesign/projet&#95;GRH</b></a><br><sub>projet d&#39;application pour la douane</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">54</td>
 <td><img src="https://github.com/hingyuen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hingyuen/OrderingSystemMiniProgram"><b>hingyuen/OrderingSystemMiniProgram</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">55</td>
 <td><img src="https://github.com/ikouecode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikouecode/webdev-001"><b>ikouecode/webdev-001</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">56</td>
+<td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/academy-nextjs-intro"><b>ikoueorg/academy-nextjs-intro</b></a><br><sub>Introduction à NextJS</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/bantu-docs"><b>ikoueorg/bantu-docs</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>MDX</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/formation-github"><b>ikoueorg/formation-github</b></a><br><sub>Dépôt pour la première formation Git/Github</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/ikoue-academy-backend-02"><b>ikoueorg/ikoue-academy-backend-02</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/ikoue-academy-react"><b>ikoueorg/ikoue-academy-react</b></a><br><sub>Codes de la formation React</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/ikoue-academy-session-books"><b>ikoueorg/ikoue-academy-session-books</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/talents"><b>ikoueorg/talents</b></a><br><sub>Talent acquisition tests</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/test-promotion-2024"><b>ikoueorg/test-promotion-2024</b></a><br><sub>Test pour la promotion 2024</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/neliscoet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neliscoet/laravel"><b>neliscoet/laravel</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Nfirmin236.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nfirmin236/Mon-premier-projet-web"><b>Nfirmin236/Mon-premier-projet-web</b></a><br><sub>Formation Sans Frontière</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">66</td>
 <td><img src="https://github.com/PhiSIBS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhiSIBS/LimotiAnyama"><b>PhiSIBS/LimotiAnyama</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">67</td>
 <td><img src="https://github.com/ringcamomile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ringcamomile/ringcamomile"><b>ringcamomile/ringcamomile</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">68</td>
 <td><img src="https://github.com/wandaralab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wandaralab/LiquidCrystal_I2C"><b>wandaralab/LiquidCrystal&#95;I2C</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -231,20 +504,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>10 languages</b> — led by No language detected (11 repositories)</summary>
+<summary><b>11 languages</b> — led by PHP (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 11 | ████████ | 0 | #14 <a href="https://github.com/SUNATOR-ADTEAM/vim">SUNATOR-ADTEAM/vim</a> |
-| TypeScript | 5 | ███▋ | 341 | #2 <a href="https://github.com/xusenlin/marewood">xusenlin/marewood</a> |
-| Jinja | 3 | ██▏ | 369 | #3 <a href="https://github.com/Oefenweb/ansible-postfix">Oefenweb/ansible-postfix</a> |
-| JavaScript | 2 | █▌ | 114 | #5 <a href="https://github.com/xusenlin/vue-multiple-pages">xusenlin/vue-multiple-pages</a> |
-| Go | 2 | █▌ | 109 | #6 <a href="https://github.com/xusenlin/forest-blog">xusenlin/forest-blog</a> |
-| HTML | 2 | █▌ | 3 | #12 <a href="https://github.com/ikoueorg/formation-codes-web">ikoueorg/formation-codes-web</a> |
-| Vue | 1 | ▊ | 475 | #1 <a href="https://github.com/xusenlin/vue-element-ui-admin">xusenlin/vue-element-ui-admin</a> |
-| Shell | 1 | ▊ | 80 | #7 <a href="https://github.com/Oefenweb/ansible-wordpress">Oefenweb/ansible-wordpress</a> |
-| PHP | 1 | ▊ | 4 | #11 <a href="https://github.com/platine-php/docx-template">platine-php/docx-template</a> |
-| C++ | 1 | ▊ | 0 | #29 <a href="https://github.com/wandaralab/LiquidCrystal_I2C">wandaralab/LiquidCrystal&#95;I2C</a> |
+| PHP | 29 | ████████ | 37 | #11 <a href="https://github.com/platine-php/docx-template">platine-php/docx-template</a> |
+| No language detected | 15 | ████▏ | 0 | #43 <a href="https://github.com/SUNATOR-ADTEAM/vim">SUNATOR-ADTEAM/vim</a> |
+| TypeScript | 10 | ██▊ | 341 | #2 <a href="https://github.com/xusenlin/marewood">xusenlin/marewood</a> |
+| Jinja | 3 | ▉ | 369 | #3 <a href="https://github.com/Oefenweb/ansible-postfix">Oefenweb/ansible-postfix</a> |
+| JavaScript | 3 | ▉ | 116 | #5 <a href="https://github.com/xusenlin/vue-multiple-pages">xusenlin/vue-multiple-pages</a> |
+| Go | 2 | ▌ | 109 | #6 <a href="https://github.com/xusenlin/forest-blog">xusenlin/forest-blog</a> |
+| HTML | 2 | ▌ | 3 | #12 <a href="https://github.com/ikoueorg/formation-codes-web">ikoueorg/formation-codes-web</a> |
+| Vue | 1 | ▎ | 475 | #1 <a href="https://github.com/xusenlin/vue-element-ui-admin">xusenlin/vue-element-ui-admin</a> |
+| Shell | 1 | ▎ | 80 | #7 <a href="https://github.com/Oefenweb/ansible-wordpress">Oefenweb/ansible-wordpress</a> |
+| C++ | 1 | ▎ | 0 | #68 <a href="https://github.com/wandaralab/LiquidCrystal_I2C">wandaralab/LiquidCrystal&#95;I2C</a> |
+| MDX | 1 | ▎ | 0 | #57 <a href="https://github.com/ikoueorg/bantu-docs">ikoueorg/bantu-docs</a> |
 
 </details>
 
@@ -253,9 +527,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 29 attributed candidates are tracked.
-- 27 multi-repository owners are queued for expansion.
-- **Location discovery:** term 33 of 59 in round 1.
+- **Cutoff:** the last listed repository has 0 stars; 68 attributed candidates are tracked.
+- 25 multi-repository owners are queued for expansion.
+- **Location discovery:** term 36 of 59 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

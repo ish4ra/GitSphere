@@ -60,22 +60,22 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/PushoDev"><img src="https://avatars.githubusercontent.com/u/130678121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PushoDev"><b>Luis A. Guisado</b></a><br><sub>&#64;PushoDev</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>138</b></td>
 <td align="right">97</td>
 <td><sub>Ciudad de Manzanillo, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/LFrench03"><img src="https://avatars.githubusercontent.com/u/159658635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LFrench03"><b>Luis Ernesto</b></a><br><sub>&#64;LFrench03</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">10</td>
 <td><sub>La Habana</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/herbertDev12"><img src="https://avatars.githubusercontent.com/u/168047070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/herbertDev12"><b>Herbert L. Navarro</b></a><br><sub>&#64;herbertDev12</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">22</td>
+<td align="right"><b>133</b></td>
+<td align="right">23</td>
 <td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | 108 | [RoG&#95;Hannibal](https://github.com/HannibalRoG) <sub>&#64;HannibalRoG</sub> | **23** | 2 | <sub>Cuba</sub> |
 | 109 | [Yuliesky](https://github.com/ykseiljon) <sub>&#64;ykseiljon</sub> | **23** | 0 | <sub>Holguín, Cuba</sub> |
 | 110 | [Miguel Nicolás-Díaz](https://github.com/mnicolas94) <sub>&#64;mnicolas94</sub> | **22** | 69 | <sub>La Habana, Cuba</sub> |
-| 111 | [Alejandro Alberto Fajardo](https://github.com/wolfsouldev) <sub>&#64;wolfsouldev</sub> | **22** | 50 | <sub>Cuba/Matanzas</sub> |
+| 111 | [Alejandro Alberto Fajardo](https://github.com/wolfsouldev) <sub>&#64;wolfsouldev</sub> | **22** | 51 | <sub>Cuba/Matanzas</sub> |
 | 112 | [José Antonio Concepción](https://github.com/JoseAConcepcion) <sub>&#64;JoseAConcepcion</sub> | **22** | 46 | <sub>La Habana, Cuba.</sub> |
 | 113 | [Jossué Arteche Muñoz](https://github.com/CfM47) <sub>&#64;CfM47</sub> | **22** | 30 | <sub>Cuba</sub> |
 | 114 | [Xeraph](https://github.com/xeraph-dev) <sub>&#64;xeraph-dev</sub> | **22** | 25 | <sub>Havana, Cuba</sub> |

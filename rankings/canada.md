@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/gorhill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gorhill/uBlock"><b>gorhill/uBlock</b></a><br><sub>uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.</sub></td>
-<td align="right"><b>70,234</b></td>
+<td align="right"><b>70,235</b></td>
 <td align="right">4,488</td>
 <td>JavaScript</td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/CamDavidsonPilon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers"><b>CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers</b></a><br><sub>aka &quot;Bayesian Methods for Hackers&quot;: An introduction to Bayesian methods + probabilistic programming with a computation/…</sub></td>
-<td align="right"><b>28,224</b></td>
+<td align="right"><b>28,222</b></td>
 <td align="right">7,900</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -585,28 +585,28 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/unoplatform.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unoplatform/uno"><b>unoplatform/uno</b></a><br><sub>Open-source platform for building cross-platform native Mobile, Web, Desktop, and Embedded apps from a single C#/XAML c…</sub></td>
-<td align="right"><b>10,141</b></td>
-<td align="right">948</td>
+<td align="right"><b>10,140</b></td>
+<td align="right">950</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/modem-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/modem-dev/hunk"><b>modem-dev/hunk</b></a><br><sub>Review-first terminal diff viewer for agentic coders</sub></td>
-<td align="right"><b>9,992</b></td>
-<td align="right">357</td>
+<td align="right"><b>10,023</b></td>
+<td align="right">360</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/wealthfolio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wealthfolio/wealthfolio"><b>wealthfolio/wealthfolio</b></a><br><sub>A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.</sub></td>
-<td align="right"><b>9,961</b></td>
-<td align="right">885</td>
+<td align="right"><b>9,982</b></td>
+<td align="right">889</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/xuebinqin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xuebinqin/U-2-Net"><b>xuebinqin/U-2-Net</b></a><br><sub>The code for our newly accepted paper in Pattern Recognition 2020: &quot;U^2-Net: Going Deeper with Nested U-Structure for S…</sub></td>
-<td align="right"><b>9,911</b></td>
+<td align="right"><b>9,913</b></td>
 <td align="right">1,611</td>
 <td>Python</td>
 </tr>
@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/pycaret.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pycaret/pycaret"><b>pycaret/pycaret</b></a><br><sub>Open-source, low-code AutoML platform for Python. PyCaret 4.0: sklearn-native engine + React control plane.</sub></td>
 <td align="right"><b>9,883</b></td>
-<td align="right">1,835</td>
+<td align="right">1,836</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -634,35 +634,35 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/ange-yaghi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ange-yaghi/engine-sim"><b>ange-yaghi/engine-sim</b></a><br><sub>Combustion engine simulator that generates realistic audio.</sub></td>
-<td align="right"><b>9,708</b></td>
-<td align="right">988</td>
+<td align="right"><b>9,713</b></td>
+<td align="right">990</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/garrettj403.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garrettj403/SciencePlots"><b>garrettj403/SciencePlots</b></a><br><sub>Matplotlib styles for scientific plotting</sub></td>
-<td align="right"><b>9,474</b></td>
+<td align="right"><b>9,484</b></td>
 <td align="right">824</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/gabrielbull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabrielbull/react-desktop"><b>gabrielbull/react-desktop</b></a><br><sub>React UI Components for macOS High Sierra and Windows 10</sub></td>
-<td align="right"><b>9,467</b></td>
-<td align="right">441</td>
+<td align="right"><b>9,466</b></td>
+<td align="right">440</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/missive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/missive/emoji-mart"><b>missive/emoji-mart</b></a><br><sub>🏪 One component to pick them all</sub></td>
-<td align="right"><b>9,394</b></td>
+<td align="right"><b>9,396</b></td>
 <td align="right">902</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/bigbluebutton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigbluebutton/bigbluebutton"><b>bigbluebutton/bigbluebutton</b></a><br><sub>A complete web conferencing system for virtual classes and more!</sub></td>
-<td align="right"><b>9,301</b></td>
+<td align="right"><b>9,303</b></td>
 <td align="right">5,975</td>
 <td>TypeScript</td>
 </tr>
@@ -683,15 +683,15 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/Uberi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Uberi/speech_recognition"><b>Uberi/speech&#95;recognition</b></a><br><sub>Speech recognition module for Python, supporting several engines and APIs, online and offline.</sub></td>
-<td align="right"><b>9,007</b></td>
+<td align="right"><b>9,006</b></td>
 <td align="right">2,421</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/ethers-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ethers-io/ethers.js"><b>ethers-io/ethers.js</b></a><br><sub>Complete Ethereum library and wallet implementation in JavaScript.</sub></td>
-<td align="right"><b>8,727</b></td>
-<td align="right">2,157</td>
+<td align="right"><b>8,729</b></td>
+<td align="right">2,161</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -704,22 +704,22 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/lmcinnes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lmcinnes/umap"><b>lmcinnes/umap</b></a><br><sub>Uniform Manifold Approximation and Projection</sub></td>
-<td align="right"><b>8,354</b></td>
+<td align="right"><b>8,356</b></td>
 <td align="right">906</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/developit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developit/microbundle"><b>developit/microbundle</b></a><br><sub>📦 Zero-configuration bundler for tiny modules.</sub></td>
-<td align="right"><b>8,294</b></td>
-<td align="right">360</td>
+<td align="right"><b>8,305</b></td>
+<td align="right">361</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/MarshallOfSound.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-"><b>MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-</b></a><br><sub>A beautiful cross platform Desktop Player for Google Play Music</sub></td>
-<td align="right"><b>8,188</b></td>
-<td align="right">741</td>
+<td><img src="https://github.com/dickwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dickwu/apple-design-skill"><b>dickwu/apple-design-skill</b></a><br><sub>Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible…</sub></td>
+<td align="right"><b>8,236</b></td>
+<td align="right">614</td>
 <td>JavaScript</td>
 </tr>
 </tbody>
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 8,188 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 8,236 stars; 150 attributed candidates are tracked.
 - 116 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

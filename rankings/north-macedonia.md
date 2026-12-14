@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/usekaneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usekaneo/kaneo"><b>usekaneo/kaneo</b></a><br><sub>⚡ Project management that doesn&#39;t become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use…</sub></td>
-<td align="right"><b>10,038</b></td>
-<td align="right">1,026</td>
+<td align="right"><b>10,057</b></td>
+<td align="right">1,033</td>
 <td>TypeScript</td>
 </tr>
 <tr>

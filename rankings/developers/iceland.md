@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/AlvISsReimu"><img src="https://avatars.githubusercontent.com/u/25188552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlvISsReimu"><b>AlvISs&#95;Reimu</b></a><br><sub>&#64;AlvISsReimu</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">21</td>
 <td><sub>Rhodes Island</sub></td>
 </tr>
@@ -507,17 +507,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/AngelsCloverr"><img src="https://avatars.githubusercontent.com/u/254310511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelsCloverr"><b>﹒ 𐙚┆ Zιρρყ . Mιησ┆໒꒱ ⸝⸝</b></a><br><sub>&#64;AngelsCloverr</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">6</td>
+<td><sub>✦ . Pjsk/vocaloid area • by the CRK area • isla…</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/thorsteinsson"><img src="https://avatars.githubusercontent.com/u/39039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thorsteinsson"><b>Aegir Thor</b></a><br><sub>&#64;thorsteinsson</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">95</td>
 <td><sub>Iceland</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/Vanillayuri"><img src="https://avatars.githubusercontent.com/u/195929156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vanillayuri"><b>‘ V ANILLA Y a o I ‚ ට ̫ ට</b></a><br><sub>&#64;Vanillayuri</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">4</td>
-<td><sub>Island, osc, forsaken area</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -528,10 +528,10 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/AngelsCloverr"><img src="https://avatars.githubusercontent.com/u/254310511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelsCloverr"><b>﹒ 𐙚┆ Zιρρყ . Mιησ┆໒꒱ ⸝⸝</b></a><br><sub>&#64;AngelsCloverr</sub></td>
+<td><a href="https://github.com/Vanillayuri"><img src="https://avatars.githubusercontent.com/u/195929156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vanillayuri"><b>‘ V ANILLA Y a o I ‚ ට ̫ ට</b></a><br><sub>&#64;Vanillayuri</sub></td>
 <td align="right"><b>132</b></td>
-<td align="right">6</td>
-<td><sub>✦ . Pjsk/vocaloid area • by the CRK area • isla…</sub></td>
+<td align="right">4</td>
+<td><sub>Island, osc, forsaken area</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>

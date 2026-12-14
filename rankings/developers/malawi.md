@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/RodgerCodes"><img src="https://avatars.githubusercontent.com/u/51970312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodgerCodes"><b>Rodger Kumwanje</b></a><br><sub>&#64;RodgerCodes</sub></td>
-<td align="right"><b>132</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">53</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><a href="https://github.com/JimmyXtesla"><img src="https://avatars.githubusercontent.com/u/152719966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimmyXtesla"><b>Jimmy Banda</b></a><br><sub>&#64;JimmyXtesla</sub></td>
 <td align="right"><b>81</b></td>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>
 <tr>

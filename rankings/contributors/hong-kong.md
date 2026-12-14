@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>158</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;138k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>158</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;139k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HK.json">JSON</a>
 
 </div>
 
@@ -35,12 +35,12 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/SummerSec"><img src="https://avatars.githubusercontent.com/u/47944478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SummerSec"><b>SummerSec</b></a><br><sub>&#64;SummerSec · 1,778 followers</sub></td>
-<td align="right"><b>9,464</b></td>
-<td align="right">8,072</td>
-<td align="right">748</td>
-<td align="right">223</td>
-<td align="right">398</td>
+<td><a href="https://github.com/SummerSec"><img src="https://avatars.githubusercontent.com/u/47944478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SummerSec"><b>SummerSec</b></a><br><sub>&#64;SummerSec · 1,779 followers</sub></td>
+<td align="right"><b>10,468</b></td>
+<td align="right">8,616</td>
+<td align="right">973</td>
+<td align="right">406</td>
+<td align="right">449</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann · 10,048 followers</sub></td>
+<td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann · 10,052 followers</sub></td>
 <td align="right"><b>1,219</b></td>
 <td align="right">1,122</td>
 <td align="right">42</td>
@@ -746,21 +746,21 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/xJonathanLEI"><img src="https://avatars.githubusercontent.com/u/19556359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xJonathanLEI"><b>Jonathan LEI</b></a><br><sub>&#64;xJonathanLEI · 412 followers</sub></td>
+<td align="right"><b>254</b></td>
+<td align="right">225</td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/skylee03"><img src="https://avatars.githubusercontent.com/u/24489025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skylee03"><b>Yang Ming-Tian</b></a><br><sub>&#64;skylee03 · 300 followers</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">99</td>
 <td align="right">67</td>
 <td align="right">49</td>
 <td align="right">23</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/xJonathanLEI"><img src="https://avatars.githubusercontent.com/u/19556359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xJonathanLEI"><b>Jonathan LEI</b></a><br><sub>&#64;xJonathanLEI · 412 followers</sub></td>
-<td align="right"><b>246</b></td>
-<td align="right">217</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -1003,7 +1003,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Argo Zhang](https://github.com/ArgoZhang) <sub>&#64;ArgoZhang</sub> | **1,025** | #9 |
-| 🥈 | [SummerSec](https://github.com/SummerSec) <sub>&#64;SummerSec</sub> | **748** | #2 |
+| 🥈 | [SummerSec](https://github.com/SummerSec) <sub>&#64;SummerSec</sub> | **973** | #2 |
 | 🥉 | [Wenbo Lyu](https://github.com/SpatLyu) <sub>&#64;SpatLyu</sub> | **674** | #3 |
 | 4 | [kf](https://github.com/7kfpun) <sub>&#64;7kfpun</sub> | **555** | #30 |
 | 5 | [wkw](https://github.com/wingkwong) <sub>&#64;wingkwong</sub> | **491** | #29 |
@@ -1023,7 +1023,7 @@
 | 🥇 | [Kris Stern](https://github.com/krisstern) <sub>&#64;krisstern</sub> | **1,084** | #18 |
 | 🥈 | [PikachuEXE](https://github.com/PikachuEXE) <sub>&#64;PikachuEXE</sub> | **893** | #25 |
 | 🥉 | [Luke Lau](https://github.com/lukel97) <sub>&#64;lukel97</sub> | **859** | #22 |
-| 4 | [SummerSec](https://github.com/SummerSec) <sub>&#64;SummerSec</sub> | **223** | #2 |
+| 4 | [SummerSec](https://github.com/SummerSec) <sub>&#64;SummerSec</sub> | **406** | #2 |
 | 5 | [Robert Gabriel Jakabosky](https://github.com/Neopallium) <sub>&#64;Neopallium</sub> | **162** | #37 |
 | 6 | [kf](https://github.com/7kfpun) <sub>&#64;7kfpun</sub> | **142** | #30 |
 | 7 | [Argo Zhang](https://github.com/ArgoZhang) <sub>&#64;ArgoZhang</sub> | **98** | #9 |
@@ -1039,7 +1039,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Argo Zhang](https://github.com/ArgoZhang) <sub>&#64;ArgoZhang</sub> | **968** | #9 |
-| 🥈 | [SummerSec](https://github.com/SummerSec) <sub>&#64;SummerSec</sub> | **398** | #2 |
+| 🥈 | [SummerSec](https://github.com/SummerSec) <sub>&#64;SummerSec</sub> | **449** | #2 |
 | 🥉 | [Andres G. Aragoneses](https://github.com/knocte) <sub>&#64;knocte</sub> | **120** | #28 |
 | 4 | [David Liu](https://github.com/davidkhala) <sub>&#64;davidkhala</sub> | **105** | #31 |
 | 5 | [Max](https://github.com/maxvint) <sub>&#64;maxvint</sub> | **92** | #33 |

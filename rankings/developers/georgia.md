@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/thecodeholic"><img src="https://avatars.githubusercontent.com/u/4627922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thecodeholic"><b>TheCodeholic</b></a><br><sub>&#64;thecodeholic</sub></td>
-<td align="right"><b>3,770</b></td>
+<td align="right"><b>3,771</b></td>
 <td align="right">122</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>

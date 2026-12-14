@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/tales1982"><img src="https://avatars.githubusercontent.com/u/102876696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tales1982"><b>Tales Lima</b></a><br><sub>&#64;tales1982 · 137 followers</sub></td>
+<td><a href="https://github.com/tales1982"><img src="https://avatars.githubusercontent.com/u/102876696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tales1982"><b>Tales Lima</b></a><br><sub>&#64;tales1982 · 135 followers</sub></td>
 <td align="right"><b>349</b></td>
 <td align="right">342</td>
 <td align="right">0</td>
@@ -719,6 +719,15 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/yagebin79386"><img src="https://avatars.githubusercontent.com/u/156700468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yagebin79386"><b>Ruiqi Tan</b></a><br><sub>&#64;yagebin79386 · 1 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">17</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/hxe8"><img src="https://avatars.githubusercontent.com/u/278616817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hxe8"><b>HeX</b></a><br><sub>&#64;hxe8 · 0 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">19</td>
@@ -727,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Borschtsch"><img src="https://avatars.githubusercontent.com/u/24601230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Borschtsch"><b>Dmitry Komelkov</b></a><br><sub>&#64;Borschtsch · 0 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">23</td>
@@ -736,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/amanarora9848"><img src="https://avatars.githubusercontent.com/u/32492649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amanarora9848"><b>Aman Arora</b></a><br><sub>&#64;amanarora9848 · 70 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">20</td>
@@ -745,22 +754,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/keepassium"><img src="https://avatars.githubusercontent.com/u/38399598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keepassium"><b>KeePassium</b></a><br><sub>&#64;keepassium · 123 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">7</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/yagebin79386"><img src="https://avatars.githubusercontent.com/u/156700468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yagebin79386"><b>Ruiqi Tan</b></a><br><sub>&#64;yagebin79386 · 1 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">14</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">83</td>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;242 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;241 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AW.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/JunTechPC"><img src="https://avatars.githubusercontent.com/u/45300163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JunTechPC"><b>Juny Engelhart (JunTech)</b></a><br><sub>&#64;JunTechPC</sub></td>
-<td align="right"><b>12</b></td>
+<td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td><sub>Oranjestad, Aruba</sub></td>
 </tr>

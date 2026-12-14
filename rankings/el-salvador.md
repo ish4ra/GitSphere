@@ -32,15 +32,15 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/pgweb"><b>sosedoff/pgweb</b></a><br><sub>Cross-platform client for PostgreSQL databases</sub></td>
-<td align="right"><b>9,574</b></td>
+<td align="right"><b>9,573</b></td>
 <td align="right">880</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/zhm-real.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhm-real/PathPlanning"><b>zhm-real/PathPlanning</b></a><br><sub>Common used path planning algorithms with animations.</sub></td>
-<td align="right"><b>9,396</b></td>
-<td align="right">1,766</td>
+<td align="right"><b>9,398</b></td>
+<td align="right">1,764</td>
 <td>Python</td>
 </tr>
 <tr>

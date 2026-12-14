@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/geekdjenika"><img src="https://avatars.githubusercontent.com/u/75429330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geekdjenika"><b>Aboubacar DJENIKA</b></a><br><sub>&#64;geekdjenika</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">22</td>
-<td><sub>Bamako</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/dsekou166"><img src="https://avatars.githubusercontent.com/u/99885557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dsekou166"><b>Sékou DIAKITE</b></a><br><sub>&#64;dsekou166</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">23</td>
 <td><sub>Bamako, Mali</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/geekdjenika"><img src="https://avatars.githubusercontent.com/u/75429330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geekdjenika"><b>Aboubacar DJENIKA</b></a><br><sub>&#64;geekdjenika</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">22</td>
+<td><sub>Bamako</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>

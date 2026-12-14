@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/waydroid_script"><b>casualsnek/waydroid&#95;script</b></a><br><sub>Python Script to add OpenGapps, Magisk, libhoudini translation library and libndk translation library to waydroid !</sub></td>
-<td align="right"><b>3,942</b></td>
+<td align="right"><b>3,944</b></td>
 <td align="right">291</td>
 <td>Python</td>
 </tr>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/cassowary"><b>casualsnek/cassowary</b></a><br><sub>Run Windows Applications on Linux as if they are native, Use linux applications to launch files files located in window…</sub></td>
 <td align="right"><b>3,588</b></td>
-<td align="right">104</td>
+<td align="right">103</td>
 <td>Python</td>
 </tr>
 <tr>

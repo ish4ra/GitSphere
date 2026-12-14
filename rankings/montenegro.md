@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/Whisper"><b>Const-me/Whisper</b></a><br><sub>High-performance GPGPU inference of OpenAI&#39;s Whisper automatic speech recognition (ASR) model</sub></td>
-<td align="right"><b>10,724</b></td>
-<td align="right">986</td>
+<td align="right"><b>10,726</b></td>
+<td align="right">985</td>
 <td>C++</td>
 </tr>
 <tr>

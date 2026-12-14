@@ -26,13 +26,13 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/react-native-template-obytes"><b>obytes/react-native-template-obytes</b></a><br><sub>📱 A template for your next React Native project: Expo, PNPM, TypeScript, TailwindCSS, Husky, EAS, GitHub Actions, Env…</sub></td>
 <td align="right"><b>4,393</b></td>
-<td align="right">685</td>
+<td align="right">687</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/telly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telly/TLYShyNavBar"><b>telly/TLYShyNavBar</b></a> <sub>archived</sub><br><sub>Unlike all those arrogant UINavigationBar, this one is shy and humble! Easily create auto-scrolling navigation bars!</sub></td>
-<td align="right"><b>3,684</b></td>
+<td align="right"><b>3,682</b></td>
 <td align="right">416</td>
 <td>Objective-C</td>
 </tr>
@@ -740,7 +740,7 @@
 | JavaScript | 6 | █▉ | 679 | #22 <a href="https://github.com/iZaL/real-estate-app-ui">iZaL/real-estate-app-ui</a> |
 | No language detected | 4 | █▎ | 296 | #29 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |
 | C | 4 | █▎ | 225 | #45 <a href="https://github.com/MaaSTaaR/SSFS">MaaSTaaR/SSFS</a> |
-| Objective-C | 3 | ▉ | 3.9k | #2 <a href="https://github.com/telly/TLYShyNavBar">telly/TLYShyNavBar</a> |
+| Objective-C | 3 | ▉ | 3.8k | #2 <a href="https://github.com/telly/TLYShyNavBar">telly/TLYShyNavBar</a> |
 | Visual Basic | 3 | ▉ | 1.4k | #6 <a href="https://github.com/NYAN-x-CAT/Lime-RAT">NYAN-x-CAT/Lime-RAT</a> |
 | Kotlin | 3 | ▉ | 647 | #10 <a href="https://github.com/geniusforapp/fancyDialog">geniusforapp/fancyDialog</a> |
 | PHP | 2 | ▋ | 1.7k | #4 <a href="https://github.com/arabcoders/watchstate">arabcoders/watchstate</a> |

@@ -381,345 +381,345 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/jbtheou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbtheou/fiche-revision-mpsi-physique"><b>jbtheou/fiche-revision-mpsi-physique</b></a><br><sub>Fiche de révision de physique de MPSI - Lycée Lesage - de Jean-Baptiste</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/aneopsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aneopsy/EvoCoin"><b>aneopsy/EvoCoin</b></a><br><sub>A Blockchain for cryptocurrencies</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/paraita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paraita/gestion-notes"><b>paraita/gestion-notes</b></a><br><sub>Projet scolaire de M1 Informatique. Gestion d&#39;élèves, d&#39;enseignants, des notes et de leur envoi.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/sitle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sitle/squirrelmail-src"><b>sitle/squirrelmail-src</b></a><br><sub>Squirellmail sources</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/jaffadog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaffadog/signalk-ais-target-prioritizer"><b>jaffadog/signalk-ais-target-prioritizer</b></a><br><sub>A SignalK plugin that priorizes AIS targets according to guard and CPA criteria</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/MartinBINARD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinBINARD/MartinBinard_7_02122021"><b>MartinBINARD/MartinBinard&#95;7&#95;02122021</b></a><br><sub>GROUPOMANIA - A private social network using Quasar(VueJS 3), Babel, VueX, nodeJS, express, MySQL &amp; Sequelize</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/paraita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paraita/ngs-light-bulb-controller"><b>paraita/ngs-light-bulb-controller</b></a><br><sub>Python wrapper to switch on/off NGS Gleam 727C light bulbs</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/Chelsea486MHz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chelsea486MHz/desk-with-19in-rack"><b>Chelsea486MHz/desk-with-19in-rack</b></a><br><sub>Design for a work desk, integrating a 19&quot; rack.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
+<td><img src="https://github.com/desvige.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desvige/caquet"><b>desvige/caquet</b></a><br><sub>Transpile Racket into CIL.</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Racket</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/jaffadog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaffadog/oimutils"><b>jaffadog/oimutils</b></a><br><sub>Standardized best practices utilities for Oracle Identity Manager (OIM)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">62</td>
 <td><img src="https://github.com/jalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jalik/js-logger"><b>jalik/js-logger</b></a><br><sub>A logging utility to log messages to anywhere.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><img src="https://github.com/jalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jalik/js-schema"><b>jalik/js-schema</b></a><br><sub>A utility to validate complex objects using schemas</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">64</td>
 <td><img src="https://github.com/jalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jalik/meteor-jalik-mailer"><b>jalik/meteor-jalik-mailer</b></a> <sub>archived</sub><br><sub>A mailing daemon for Meteor</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">65</td>
 <td><img src="https://github.com/TToarii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TToarii/Envoy-control-plane"><b>TToarii/Envoy-control-plane</b></a><br><sub>A Java draft of Envoy Control Plane with gRPC</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">66</td>
 <td><img src="https://github.com/JeanWenc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JeanWenc/flares"><b>JeanWenc/flares</b></a><br><sub>Free-List Analysis under R Environment using Shiny</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
 <td><img src="https://github.com/jalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jalik/meteor-jalik-mangopay"><b>jalik/meteor-jalik-mangopay</b></a> <sub>archived</sub><br><sub>MangoPay REST SDK for Meteor &#91;DEPRECATED&#93;</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><img src="https://github.com/smortex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smortex/harbour-torch"><b>smortex/harbour-torch</b></a><br><sub>A simple torch application for the Jolla phone</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
+<td><img src="https://github.com/jbtheou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbtheou/fiche-revision-mp-mathematique"><b>jbtheou/fiche-revision-mp-mathematique</b></a><br><sub>Fiche de révision de mathématique de MP - Lycée Lesage - de Jean-Baptiste</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/jbtheou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbtheou/fiche-revision-mp-physique"><b>jbtheou/fiche-revision-mp-physique</b></a><br><sub>Fiche de révision de physique de MP - Lycée Lesage - de Jean-Baptiste</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/block_sort"><b>craff/block&#95;sort</b></a><br><sub>A stable sort which is fast on partially sorted lists</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">72</td>
 <td><img src="https://github.com/govpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/govpf/docker-openjdk"><b>govpf/docker-openjdk</b></a><br><sub>Recettes de génération des images OpenJDK</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">73</td>
 <td><img src="https://github.com/govpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/govpf/security-policies"><b>govpf/security-policies</b></a><br><sub>Et si on travaillait ensemble sur quelques règles de sécurité ?</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">74</td>
 <td><img src="https://github.com/jaffadog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaffadog/vesper-watchmate-mobile-app-broker"><b>jaffadog/vesper-watchmate-mobile-app-broker</b></a><br><sub>Use the Vesper WatchMate mobile app with any AIS transponder</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">75</td>
+<td><img src="https://github.com/jbtheou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbtheou/concours-linuxembedded"><b>jbtheou/concours-linuxembedded</b></a><br><sub>Fast boot - Mini2440</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/jbtheou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbtheou/wifi-rc-car"><b>jbtheou/wifi-rc-car</b></a><br><sub>Remote control car by Wifi, with android application</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">77</td>
 <td><img src="https://github.com/jpcweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpcweb/openldap-kubernetes"><b>jpcweb/openldap-kubernetes</b></a><br><sub>OpenLDAP and phpLDAPadmin with Kubernetes using Longhorn</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">78</td>
 <td><img src="https://github.com/adriencanterot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriencanterot/masterinfo"><b>adriencanterot/masterinfo</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">79</td>
 <td><img src="https://github.com/aneopsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aneopsy/GodOfPython"><b>aneopsy/GodOfPython</b></a><br><sub>some script in Python</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">80</td>
 <td><img src="https://github.com/aneopsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aneopsy/SlowLorisDoS"><b>aneopsy/SlowLorisDoS</b></a><br><sub>Slow Loris DoS attack in Python</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">81</td>
 <td><img src="https://github.com/ch4mpy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ch4mpy/angular-ionic-workspace-template"><b>ch4mpy/angular-ionic-workspace-template</b></a><br><sub>Initializer for an Angular workspace with Ionic app and Open API client lib</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Chelsea486MHz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chelsea486MHz/citrouille"><b>Chelsea486MHz/citrouille</b></a><br><sub>Citrouille is a CLI utility that empoyers those unfamiliar with Kubernetes, lowering the barrier of entry to perform se…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">83</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/ModalScp"><b>craff/ModalScp</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">84</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/normaliser"><b>craff/normaliser</b></a><br><sub>A normaliser for pure and typed (system F) lambda calculus</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">85</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/Python-notebook-tools"><b>craff/Python-notebook-tools</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">86</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/sancand"><b>craff/sancand</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">87</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/SimpleTypes"><b>craff/SimpleTypes</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">88</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/TemporalBench"><b>craff/TemporalBench</b></a><br><sub>Benchmark for temporal logics</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">89</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/unicodelib"><b>craff/unicodelib</b></a><br><sub>a lightweight unicode library for ocaml</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">90</td>
 <td><img src="https://github.com/geoffguillain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geoffguillain/Inefficient-WordPress-Theme"><b>geoffguillain/Inefficient-WordPress-Theme</b></a><br><sub>An intentionally inefficient theme developed for WordPress developer education.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">91</td>
 <td><img src="https://github.com/govpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/govpf/docker-earthly"><b>govpf/docker-earthly</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">92</td>
 <td><img src="https://github.com/govpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/govpf/docker-springboot-base"><b>govpf/docker-springboot-base</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">93</td>
 <td><img src="https://github.com/govpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/govpf/keycloak-demo"><b>govpf/keycloak-demo</b></a><br><sub>Ce projet constitue une plateforme de développement, de test ou simplement une démo pour une présentation.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Heinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Heinux/Heal"><b>Heinux/Heal</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">95</td>
 <td><img src="https://github.com/jalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jalik/js-benchmark"><b>jalik/js-benchmark</b></a><br><sub>Utilities to benchmark code</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">96</td>
 <td><img src="https://github.com/jebouin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jebouin/CompetitiveProgramming"><b>jebouin/CompetitiveProgramming</b></a><br><sub>My solutions for problems from various online judges</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">97</td>
 <td><img src="https://github.com/jpcweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpcweb/go-medium-search"><b>jpcweb/go-medium-search</b></a><br><sub>This is a MVP (minimum viable product) for searching in the medium.com ecosystem We read and parse their posts page usi…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">98</td>
 <td><img src="https://github.com/lauramikula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lauramikula/HowTo-Qualtrics"><b>lauramikula/HowTo-Qualtrics</b></a><br><sub>How to do things in Qualtrics</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">99</td>
 <td><img src="https://github.com/marsender.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marsender/payload-plugin-umami-analytics"><b>marsender/payload-plugin-umami-analytics</b></a><br><sub>Umami Analytics plugin for Payload CMS with multi-tenant RGPD-compliant support</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/N1coc4colA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/N1coc4colA/DA"><b>N1coc4colA/DA</b></a> <sub>archived</sub><br><sub>Dtk (Deepin Toolkit) addons library</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/paraita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paraita/jeu-dames"><b>paraita/jeu-dames</b></a><br><sub>A&#42; implementation in C for checkers (French rules !)</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/sitle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sitle/certificates"><b>sitle/certificates</b></a><br><sub>Let the PKI be a easy setup !</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Makefile</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/smortex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smortex/es-to-os"><b>smortex/es-to-os</b></a><br><sub>Tools to migrate from ElasticSearch to OpenSearch.</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/guybedo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guybedo/ftx-api"><b>guybedo/ftx-api</b></a><br><sub>Ftx api java</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">11</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/smortex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smortex/map"><b>smortex/map</b></a><br><sub>An interactive, self-service map showcasing members of your GitHub organization.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">11</td>
+<td><img src="https://github.com/MartinBINARD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinBINARD/backend-social-network"><b>MartinBINARD/backend-social-network</b></a><br><sub>Backend social network using nodeJS, express, MySQL &amp; Sequelize</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 </tbody>
@@ -732,28 +732,28 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 18 | ████████ | 325 | #2 <a href="https://github.com/syllebra/bilbox-comfyui">syllebra/bilbox-comfyui</a> |
+| JavaScript | 18 | ████████ | 326 | #2 <a href="https://github.com/syllebra/bilbox-comfyui">syllebra/bilbox-comfyui</a> |
 | Python | 12 | █████▍ | 206 | #5 <a href="https://github.com/guybedo/minos">guybedo/minos</a> |
 | OCaml | 11 | ████▉ | 70 | #11 <a href="https://github.com/craff/pacomb">craff/pacomb</a> |
-| Java | 8 | ███▌ | 728 | #1 <a href="https://github.com/ch4mpy/spring-addons">ch4mpy/spring-addons</a> |
+| No language detected | 10 | ████▌ | 39 | #23 <a href="https://github.com/paraita/docker-compose-traefik-odoo-postgres">paraita/docker-compose-traefik-odoo-pos…</a> |
 | TypeScript | 8 | ███▌ | 27 | #33 <a href="https://github.com/jalik/js-form-parser">jalik/js-form-parser</a> |
+| Java | 7 | ███▏ | 727 | #1 <a href="https://github.com/ch4mpy/spring-addons">ch4mpy/spring-addons</a> |
 | Shell | 7 | ███▏ | 102 | #7 <a href="https://github.com/Chelsea486MHz/compose-homelab">Chelsea486MHz/compose-homelab</a> |
-| No language detected | 7 | ███▏ | 32 | #23 <a href="https://github.com/paraita/docker-compose-traefik-odoo-postgres">paraita/docker-compose-traefik-odoo-pos…</a> |
-| C | 5 | ██▎ | 156 | #3 <a href="https://github.com/Chelsea486MHz/SENPAI">Chelsea486MHz/SENPAI</a> |
-| C++ | 4 | █▊ | 36 | #8 <a href="https://github.com/paraita/hft-sim">paraita/hft-sim</a> |
+| C | 4 | █▊ | 154 | #3 <a href="https://github.com/Chelsea486MHz/SENPAI">Chelsea486MHz/SENPAI</a> |
+| C++ | 3 | █▍ | 34 | #8 <a href="https://github.com/paraita/hft-sim">paraita/hft-sim</a> |
 | Ruby | 3 | █▍ | 23 | #25 <a href="https://github.com/smortex/puppet-add-cli-auth-to-certificate">smortex/puppet-add-cli-auth-to-certific…</a> |
 | Dockerfile | 3 | █▍ | 8 | #48 <a href="https://github.com/govpf/docker-debian">govpf/docker-debian</a> |
 | HTML | 2 | ▉ | 33 | #9 <a href="https://github.com/craff/simple_httpd">craff/simple&#95;httpd</a> |
 | Go | 2 | ▉ | 7 | #42 <a href="https://github.com/chinmayrelkar/bawarchi">chinmayrelkar/bawarchi</a> |
-| PHP | 2 | ▉ | 5 | #54 <a href="https://github.com/sitle/squirrelmail-src">sitle/squirrelmail-src</a> |
+| PHP | 2 | ▉ | 5 | #55 <a href="https://github.com/sitle/squirrelmail-src">sitle/squirrelmail-src</a> |
 | CSS | 1 | ▌ | 11 | #24 <a href="https://github.com/jpcweb/xtermjs-socketio">jpcweb/xtermjs-socketio</a> |
 | Arduino | 1 | ▌ | 8 | #34 <a href="https://github.com/jaffadog/arduino-variometer">jaffadog/arduino-variometer</a> |
 | Rust | 1 | ▌ | 8 | #31 <a href="https://github.com/raonagos/bts-rs">raonagos/bts-rs</a> |
 | Jupyter Notebook | 1 | ▌ | 7 | #37 <a href="https://github.com/Rem4rkable/Solving-the-LunarLanderContinuous-v2">Rem4rkable/Solving-the-LunarLanderConti…</a> |
 | SuperCollider | 1 | ▌ | 7 | #38 <a href="https://github.com/smortex/covid-pf">smortex/covid-pf</a> |
-| Makefile | 1 | ▌ | 2 | #97 <a href="https://github.com/sitle/certificates">sitle/certificates</a> |
-| R | 1 | ▌ | 2 | #64 <a href="https://github.com/JeanWenc/flares">JeanWenc/flares</a> |
-| Swift | 1 | ▌ | 2 | #73 <a href="https://github.com/adriencanterot/masterinfo">adriencanterot/masterinfo</a> |
+| Racket | 1 | ▌ | 3 | #60 <a href="https://github.com/desvige/caquet">desvige/caquet</a> |
+| R | 1 | ▌ | 2 | #66 <a href="https://github.com/JeanWenc/flares">JeanWenc/flares</a> |
+| Swift | 1 | ▌ | 2 | #78 <a href="https://github.com/adriencanterot/masterinfo">adriencanterot/masterinfo</a> |
 
 </details>
 
@@ -762,8 +762,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 32 of 55 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -88,72 +88,72 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/onceupon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onceupon/Bash-Oneliner"><b>onceupon/Bash-Oneliner</b></a><br><sub>A collection of handy Bash One-Liners and terminal tricks for data processing and Linux system maintenance.</sub></td>
-<td align="right"><b>10,815</b></td>
+<td align="right"><b>10,812</b></td>
 <td align="right">667</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/jhen0409.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jhen0409/react-native-debugger"><b>jhen0409/react-native-debugger</b></a><br><sub>The standalone app based on official debugger of React Native, and includes React Inspector / Redux DevTools</sub></td>
-<td align="right"><b>10,429</b></td>
+<td align="right"><b>10,428</b></td>
 <td align="right">806</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/hoochanlon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoochanlon/hamuleite"><b>hoochanlon/hamuleite</b></a><br><sub>🌊深度整合全球顶尖学术、金融与教育资源：学术板块汇聚 JSTOR、Taylor &amp; Francis、剑桥大学出版社等权威平台的论文，并接入 Z-Library 影子图书馆的海量电子书；教育板块收录香港、新加坡从小学到高中以及大学学科教科…</sub></td>
-<td align="right"><b>10,206</b></td>
-<td align="right">1,922</td>
+<td align="right"><b>10,222</b></td>
+<td align="right">1,925</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/hackmdio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hackmdio/codimd"><b>hackmdio/codimd</b></a><br><sub>CodiMD - Realtime collaborative markdown notes on all platforms.</sub></td>
-<td align="right"><b>10,166</b></td>
-<td align="right">1,121</td>
+<td align="right"><b>10,164</b></td>
+<td align="right">1,120</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/hoochanlon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoochanlon/fq-book"><b>hoochanlon/fq-book</b></a><br><sub>📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明</sub></td>
-<td align="right"><b>9,883</b></td>
-<td align="right">1,922</td>
+<td align="right"><b>9,907</b></td>
+<td align="right">1,923</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/jadore801120.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jadore801120/attention-is-all-you-need-pytorch"><b>jadore801120/attention-is-all-you-need-pytorch</b></a><br><sub>A PyTorch implementation of the Transformer model in &quot;Attention is All You Need&quot;.</sub></td>
 <td align="right"><b>9,839</b></td>
-<td align="right">2,096</td>
+<td align="right">2,095</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/emacs-tw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emacs-tw/awesome-emacs"><b>emacs-tw/awesome-emacs</b></a><br><sub>A community driven list of useful Emacs packages, libraries and other items.</sub></td>
-<td align="right"><b>9,439</b></td>
-<td align="right">602</td>
+<td align="right"><b>9,442</b></td>
+<td align="right">603</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/maxence-charriere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxence-charriere/go-app"><b>maxence-charriere/go-app</b></a><br><sub>A package to build progressive web apps with Go programming language and WebAssembly.</sub></td>
 <td align="right"><b>8,994</b></td>
-<td align="right">406</td>
+<td align="right">405</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/appleboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appleboy/gorush"><b>appleboy/gorush</b></a><br><sub>A push notification server written in Go (Golang).</sub></td>
-<td align="right"><b>8,806</b></td>
-<td align="right">884</td>
-<td>Go</td>
+<td><img src="https://github.com/eternnoir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eternnoir/pyTelegramBotAPI"><b>eternnoir/pyTelegramBotAPI</b></a><br><sub>Python Telegram bot api.</sub></td>
+<td align="right"><b>8,804</b></td>
+<td align="right">2,145</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/eternnoir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eternnoir/pyTelegramBotAPI"><b>eternnoir/pyTelegramBotAPI</b></a><br><sub>Python Telegram bot api.</sub></td>
-<td align="right"><b>8,803</b></td>
-<td align="right">2,146</td>
-<td>Python</td>
+<td><img src="https://github.com/appleboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appleboy/gorush"><b>appleboy/gorush</b></a><br><sub>A push notification server written in Go (Golang).</sub></td>
+<td align="right"><b>8,804</b></td>
+<td align="right">883</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -165,71 +165,71 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/FongMi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FongMi/Release"><b>FongMi/Release</b></a></td>
-<td align="right"><b>7,984</b></td>
-<td align="right">1,043</td>
+<td align="right"><b>7,998</b></td>
+<td align="right">1,047</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/memochou1993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/memochou1993/gpt-ai-assistant"><b>memochou1993/gpt-ai-assistant</b></a><br><sub>OpenAI + LINE + Vercel = GPT AI Assistant</sub></td>
 <td align="right"><b>7,732</b></td>
-<td align="right">9,445</td>
+<td align="right">9,442</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/leolin310148.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leolin310148/ShortcutBadger"><b>leolin310148/ShortcutBadger</b></a><br><sub>An Android library supports badge notification like iOS in Samsung, LG, Sony and HTC launchers.</sub></td>
-<td align="right"><b>7,317</b></td>
-<td align="right">1,338</td>
+<td align="right"><b>7,316</b></td>
+<td align="right">1,337</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/appleboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appleboy/ssh-action"><b>appleboy/ssh-action</b></a><br><sub>GitHub Actions for executing remote ssh commands.</sub></td>
 <td align="right"><b>6,255</b></td>
-<td align="right">674</td>
+<td align="right">673</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/z-huang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/z-huang/InnerTune"><b>z-huang/InnerTune</b></a><br><sub>A Material 3 YouTube Music client for Android</sub></td>
-<td align="right"><b>6,164</b></td>
-<td align="right">461</td>
+<td align="right"><b>6,166</b></td>
+<td align="right">462</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/CreditTone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CreditTone/hooker"><b>CreditTone/hooker</b></a><br><sub>🔥🔥 hooker is a Frida-based reverse engineering toolkit for Android. It offers a user-friendly CLI, universal scripts,…</sub></td>
-<td align="right"><b>5,362</b></td>
+<td align="right"><b>5,363</b></td>
 <td align="right">1,264</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/miaomiaosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miaomiaosoft/PandaOCR"><b>miaomiaosoft/PandaOCR</b></a><br><sub>PandaOCR - 多功能OCR图文识别+翻译+朗读+弹窗+公式+表格+图床+搜图+二维码</sub></td>
-<td align="right"><b>5,254</b></td>
-<td align="right">655</td>
+<td align="right"><b>5,251</b></td>
+<td align="right">654</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/victoresque.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/victoresque/pytorch-template"><b>victoresque/pytorch-template</b></a><br><sub>PyTorch deep learning projects made easy.</sub></td>
-<td align="right"><b>5,128</b></td>
+<td align="right"><b>5,129</b></td>
 <td align="right">1,087</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/cmhungsteve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cmhungsteve/Awesome-Transformer-Attention"><b>cmhungsteve/Awesome-Transformer-Attention</b></a><br><sub>An ultimately comprehensive paper list of Vision Transformer/Attention, including papers, codes, and related websites</sub></td>
-<td align="right"><b>5,053</b></td>
+<td align="right"><b>5,052</b></td>
 <td align="right">495</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/vinta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinta/pangu.js"><b>vinta/pangu.js</b></a><br><sub>Opinionated paranoid text spacing in JavaScript, with on-device AI semantic judgment</sub></td>
-<td align="right"><b>4,877</b></td>
-<td align="right">320</td>
+<td align="right"><b>4,879</b></td>
+<td align="right">323</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -249,8 +249,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/doggy8088.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doggy8088/Learn-Git-in-30-days"><b>doggy8088/Learn-Git-in-30-days</b></a><br><sub>這是 Will 保哥在 2013 第 6 屆 iT 邦幫忙鐵人賽年度大獎的得獎著作【30 天精通 Git 版本控管】，歡迎大家 fork 我，如果有看見任何文字勘誤，也歡迎利用 pull request 來通知我修正，謝謝！</sub></td>
-<td align="right"><b>4,524</b></td>
-<td align="right">2,055</td>
+<td align="right"><b>4,525</b></td>
+<td align="right">2,054</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Nanako0129.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nanako0129/sepia"><b>Nanako0129/sepia</b></a><br><sub>De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code…</sub></td>
-<td align="right"><b>4,089</b></td>
+<td align="right"><b>4,096</b></td>
 <td align="right">251</td>
 <td>Python</td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/gyoridavid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gyoridavid/ai_agents_az"><b>gyoridavid/ai&#95;agents&#95;az</b></a></td>
-<td align="right"><b>3,957</b></td>
+<td align="right"><b>3,958</b></td>
 <td align="right">942</td>
 <td>Python</td>
 </tr>
@@ -333,21 +333,21 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/vn7n24fzkq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><b>vn7n24fzkq/github-profile-summary-cards</b></a><br><sub>A tool to generate your GitHub summary card for profile README</sub></td>
-<td align="right"><b>3,715</b></td>
+<td align="right"><b>3,717</b></td>
 <td align="right">526</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/runkids.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/runkids/skillshare"><b>runkids/skillshare</b></a><br><sub>📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.</sub></td>
-<td align="right"><b>3,700</b></td>
-<td align="right">304</td>
+<td align="right"><b>3,714</b></td>
+<td align="right">306</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/liangjingkanji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liangjingkanji/DrakeTyporaTheme"><b>liangjingkanji/DrakeTyporaTheme</b></a><br><sub>十二种主题风格 - Material Google JetBrains Vue Juejin Purple Ayu Dark</sub></td>
-<td align="right"><b>3,576</b></td>
+<td align="right"><b>3,577</b></td>
 <td align="right">282</td>
 <td>CSS</td>
 </tr>
@@ -355,13 +355,13 @@
 <td align="right">48</td>
 <td><img src="https://github.com/qazbnm456.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qazbnm456/awesome-cve-poc"><b>qazbnm456/awesome-cve-poc</b></a><br><sub>✍️ A curated list of CVE PoCs.</sub></td>
 <td align="right"><b>3,551</b></td>
-<td align="right">716</td>
+<td align="right">717</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/goby-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goby-lang/goby"><b>goby-lang/goby</b></a> <sub>archived</sub><br><sub>Goby - Yet another programming language written in Go</sub></td>
-<td align="right"><b>3,503</b></td>
+<td align="right"><b>3,502</b></td>
 <td align="right">175</td>
 <td>Go</td>
 </tr>

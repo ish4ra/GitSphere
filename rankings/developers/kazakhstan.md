@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/SapphoSys"><img src="https://avatars.githubusercontent.com/u/22654782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SapphoSys"><b>Chloe</b></a><br><sub>&#64;SapphoSys</sub></td>
-<td align="right"><b>392</b></td>
+<td align="right"><b>393</b></td>
 <td align="right">21</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
@@ -333,30 +333,30 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/sanxzhar"><img src="https://avatars.githubusercontent.com/u/58833843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanxzhar"><b>Sanzhar Abduraimov</b></a><br><sub>&#64;sanxzhar</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>138</b></td>
 <td align="right">19</td>
 <td><sub>Astana, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/zborodayev1"><img src="https://avatars.githubusercontent.com/u/177352028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zborodayev1"><b>Zakhar Borodayev</b></a><br><sub>&#64;zborodayev1</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">3</td>
-<td><sub>Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/milanjrodd"><img src="https://avatars.githubusercontent.com/u/121220673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milanjrodd"><b>Milan Rodd</b></a><br><sub>&#64;milanjrodd</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">28</td>
 <td><sub>Kazakhstan, Almaty</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/alimbekovKZ"><img src="https://avatars.githubusercontent.com/u/2087546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alimbekovKZ"><b>Renat Alimbekov</b></a><br><sub>&#64;alimbekovKZ</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">11</td>
 <td><sub>Almaty</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/zborodayev1"><img src="https://avatars.githubusercontent.com/u/177352028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zborodayev1"><b>Zakhar Borodayev</b></a><br><sub>&#64;zborodayev1</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">3</td>
+<td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/Kirill8805"><img src="https://avatars.githubusercontent.com/u/126455983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kirill8805"><b>WebStudioPvl</b></a><br><sub>&#64;Kirill8805</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">21</td>
 <td><sub>Kazakstan</sub></td>
 </tr>

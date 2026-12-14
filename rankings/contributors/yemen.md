@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/yemen.md">👥<br><sub>Developers</sub><br><sub>🟡 999</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 115</sub> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/yemen.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 115</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/yswef"><img src="https://avatars.githubusercontent.com/u/170477919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yswef"><b>yswef alhmzy</b></a><br><sub>&#64;yswef · 3 followers</sub></td>
+<td><a href="https://github.com/yswef"><img src="https://avatars.githubusercontent.com/u/170477919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yswef"><b>yswef alhmzy</b></a><br><sub>&#64;yswef · 4 followers</sub></td>
 <td align="right"><b>1,419</b></td>
 <td align="right">1,320</td>
 <td align="right">73</td>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/YaqoobAlGhaithi"><img src="https://avatars.githubusercontent.com/u/215274794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaqoobAlGhaithi"><b>Yaqoub Al-Ghaithi</b></a><br><sub>&#64;YaqoobAlGhaithi · 2 followers</sub></td>
-<td align="right"><b>292</b></td>
-<td align="right">260</td>
+<td align="right"><b>286</b></td>
+<td align="right">255</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/halqupati"><img src="https://avatars.githubusercontent.com/u/48286288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halqupati"><b>Hussien&#95;Alqupati</b></a><br><sub>&#64;halqupati · 108 followers</sub></td>
+<td><a href="https://github.com/halqupati"><img src="https://avatars.githubusercontent.com/u/48286288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halqupati"><b>Hussien&#95;Alqupati</b></a><br><sub>&#64;halqupati · 109 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">18</td>
 <td align="right">1</td>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/belalalqaisi55-afk"><img src="https://avatars.githubusercontent.com/u/302137845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/belalalqaisi55-afk"><b>Belal Alqaisi</b></a><br><sub>&#64;belalalqaisi55-afk · 2 followers</sub></td>
+<td><a href="https://github.com/belalalqaisi55-afk"><img src="https://avatars.githubusercontent.com/u/302137845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/belalalqaisi55-afk"><b>Belal Alqaisi</b></a><br><sub>&#64;belalalqaisi55-afk · 3 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1012,7 +1012,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 999 discovered developers (854 awaiting measurement).
+- **Measured:** 145 of 1,139 discovered developers (994 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 131 in round 1.

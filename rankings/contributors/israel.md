@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/aviramha"><img src="https://avatars.githubusercontent.com/u/41201924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aviramha"><b>Aviram Hassan</b></a><br><sub>&#64;aviramha · 139 followers</sub></td>
+<td><a href="https://github.com/aviramha"><img src="https://avatars.githubusercontent.com/u/41201924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aviramha"><b>Aviram Hassan</b></a><br><sub>&#64;aviramha · 137 followers</sub></td>
 <td align="right"><b>1,675</b></td>
 <td align="right">822</td>
 <td align="right">472</td>
@@ -819,11 +819,11 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/alonronin"><img src="https://avatars.githubusercontent.com/u/846044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alonronin"><b>Alon Valadji</b></a><br><sub>&#64;alonronin · 162 followers</sub></td>
-<td align="right"><b>269</b></td>
+<td align="right"><b>268</b></td>
 <td align="right">258</td>
 <td align="right">2</td>
 <td align="right">0</td>
-<td align="right">6</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -935,11 +935,11 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Arik Fraimovich](https://github.com/arikfr) <sub>&#64;arikfr</sub> | **174** | 66 | 68 | 29 | 4 |
-| 102 | [Shai Mishali](https://github.com/freak4pc) <sub>&#64;freak4pc</sub> | **163** | 97 | 32 | 10 | 9 |
+| 102 | [Shai Mishali](https://github.com/freak4pc) <sub>&#64;freak4pc</sub> | **165** | 98 | 32 | 11 | 9 |
 | 103 | [Benjamin Gruenbaum](https://github.com/benjamingr) <sub>&#64;benjamingr</sub> | **161** | 57 | 28 | 68 | 1 |
-| 104 | [Twentylives](https://github.com/20lives) <sub>&#64;20lives</sub> | **139** | 122 | 12 | 0 | 0 |
-| 105 | [Guy](https://github.com/guy-4444) <sub>&#64;guy-4444</sub> | **138** | 116 | 0 | 0 | 0 |
-| 106 | [Oren](https://github.com/orenyomtov) <sub>&#64;orenyomtov</sub> | **138** | 80 | 18 | 1 | 5 |
+| 104 | [Oren](https://github.com/orenyomtov) <sub>&#64;orenyomtov</sub> | **156** | 103 | 15 | 1 | 5 |
+| 105 | [Twentylives](https://github.com/20lives) <sub>&#64;20lives</sub> | **139** | 122 | 12 | 0 | 0 |
+| 106 | [Guy](https://github.com/guy-4444) <sub>&#64;guy-4444</sub> | **138** | 116 | 0 | 0 | 0 |
 | 107 | [Beni Cherniavsky-Paskin](https://github.com/cben) <sub>&#64;cben</sub> | **135** | 97 | 9 | 5 | 16 |
 | 108 | [Natan Rolnik](https://github.com/natanrolnik) <sub>&#64;natanrolnik</sub> | **132** | 93 | 20 | 5 | 2 |
 | 109 | [Avrumy](https://github.com/vrumger) <sub>&#64;vrumger</sub> | **131** | 126 | 1 | 0 | 3 |

@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/flasky"><b>miguelgrinberg/flasky</b></a><br><sub>Companion code to my O&#39;Reilly book &quot;Flask Web Development&quot;, second edition.</sub></td>
-<td align="right"><b>8,722</b></td>
-<td align="right">4,242</td>
+<td align="right"><b>8,721</b></td>
+<td align="right">4,241</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -95,37 +95,37 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/purcell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/purcell/emacs.d"><b>purcell/emacs.d</b></a><br><sub>An Emacs configuration bundle with batteries included</sub></td>
-<td align="right"><b>7,077</b></td>
+<td align="right"><b>7,078</b></td>
 <td align="right">2,032</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/techfort.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techfort/LokiJS"><b>techfort/LokiJS</b></a><br><sub>javascript embeddable / in-memory database</sub></td>
-<td align="right"><b>6,815</b></td>
+<td align="right"><b>6,813</b></td>
 <td align="right">476</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/arp242.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arp242/goatcounter"><b>arp242/goatcounter</b></a><br><sub>Easy web analytics. No tracking of personal data.</sub></td>
-<td align="right"><b>6,247</b></td>
+<td align="right"><b>6,253</b></td>
 <td align="right">287</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/Tapadoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tapadoo/Alerter"><b>Tapadoo/Alerter</b></a><br><sub>An Android Alerting Library</sub></td>
-<td align="right"><b>5,504</b></td>
-<td align="right">625</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/Flask-SocketIO"><b>miguelgrinberg/Flask-SocketIO</b></a><br><sub>Socket.IO integration for Flask applications.</sub></td>
+<td align="right"><b>5,501</b></td>
+<td align="right">899</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/Flask-SocketIO"><b>miguelgrinberg/Flask-SocketIO</b></a><br><sub>Socket.IO integration for Flask applications.</sub></td>
-<td align="right"><b>5,503</b></td>
-<td align="right">899</td>
-<td>Python</td>
+<td><img src="https://github.com/Tapadoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tapadoo/Alerter"><b>Tapadoo/Alerter</b></a><br><sub>An Android Alerting Library</sub></td>
+<td align="right"><b>5,501</b></td>
+<td align="right">624</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ministackorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ministackorg/ministack"><b>ministackorg/ministack</b></a><br><sub>Ministack: Free, open-source local AWS emulator - 60+ services, Terraform compatible, real databases. Free forever. MIT…</sub></td>
-<td align="right"><b>5,211</b></td>
-<td align="right">565</td>
+<td align="right"><b>5,219</b></td>
+<td align="right">566</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/cpq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cpq/bare-metal-programming-guide"><b>cpq/bare-metal-programming-guide</b></a><br><sub>A bare metal programming guide (ARM microcontrollers)</sub></td>
-<td align="right"><b>5,105</b></td>
+<td align="right"><b>5,107</b></td>
 <td align="right">468</td>
 <td>C</td>
 </tr>
@@ -152,34 +152,34 @@
 <td align="right">19</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/microblog"><b>miguelgrinberg/microblog</b></a><br><sub>The microblogging application developed in my Flask Mega-Tutorial series. This version maps to the 2024 Edition of the…</sub></td>
 <td align="right"><b>4,770</b></td>
-<td align="right">1,752</td>
+<td align="right">1,754</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/witnessmenow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display"><b>witnessmenow/ESP32-Cheap-Yellow-Display</b></a><br><sub>Building a community around a cheap ESP32 Display with a touch screen</sub></td>
 <td align="right"><b>4,695</b></td>
-<td align="right">486</td>
+<td align="right">488</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/tmoroney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tmoroney/auto-subs"><b>tmoroney/auto-subs</b></a><br><sub>On-device subtitle generation that connects directly to DaVinci Resolve, Premiere, and After Effects.</sub></td>
-<td align="right"><b>4,678</b></td>
-<td align="right">338</td>
+<td align="right"><b>4,692</b></td>
+<td align="right">339</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/python-socketio"><b>miguelgrinberg/python-socketio</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/python-socketio</sub></td>
-<td align="right"><b>4,369</b></td>
+<td align="right"><b>4,368</b></td>
 <td align="right">625</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/HiEventsDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HiEventsDev/Hi.Events"><b>HiEventsDev/Hi.Events</b></a><br><sub>Open-source event management and ticket selling platform — perfect for concerts, conferences, and everything in between…</sub></td>
-<td align="right"><b>4,227</b></td>
+<td align="right"><b>4,228</b></td>
 <td align="right">770</td>
 <td>PHP</td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/rcarriga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rcarriga/nvim-notify"><b>rcarriga/nvim-notify</b></a><br><sub>A fancy, configurable, notification manager for NeoVim</sub></td>
-<td align="right"><b>3,571</b></td>
+<td align="right"><b>3,570</b></td>
 <td align="right">105</td>
 <td>Lua</td>
 </tr>
@@ -741,7 +741,7 @@
 | Java | 6 | ██▌ | 11k | #38 <a href="https://github.com/gcacace/android-signaturepad">gcacace/android-signaturepad</a> |
 | Swift | 4 | █▋ | 7.6k | #47 <a href="https://github.com/mattdonnelly/Swifter">mattdonnelly/Swifter</a> |
 | C++ | 3 | █▎ | 5.7k | #49 <a href="https://github.com/moneymanagerex/moneymanagerex">moneymanagerex/moneymanagerex</a> |
-| Kotlin | 2 | ▉ | 9.0k | #14 <a href="https://github.com/Tapadoo/Alerter">Tapadoo/Alerter</a> |
+| Kotlin | 2 | ▉ | 8.9k | #15 <a href="https://github.com/Tapadoo/Alerter">Tapadoo/Alerter</a> |
 | Emacs Lisp | 2 | ▉ | 8.7k | #11 <a href="https://github.com/purcell/emacs.d">purcell/emacs.d</a> |
 | Lua | 2 | ▉ | 7.0k | #27 <a href="https://github.com/rcarriga/nvim-notify">rcarriga/nvim-notify</a> |
 | Rust | 2 | ▉ | 6.4k | #20 <a href="https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display">witnessmenow/ESP32-Cheap-Yellow-Display</a> |

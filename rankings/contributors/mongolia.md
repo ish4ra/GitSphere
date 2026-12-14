@@ -377,15 +377,6 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/Zorig"><img src="https://avatars.githubusercontent.com/u/1277672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zorig"><b>Zorig</b></a><br><sub>&#64;Zorig · 103 followers</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">99</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/Bayar101"><img src="https://avatars.githubusercontent.com/u/35654087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bayar101"><b>Bayar Ganchimeg</b></a><br><sub>&#64;Bayar101 · 0 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">98</td>
@@ -394,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Ayurzana"><img src="https://avatars.githubusercontent.com/u/16334855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayurzana"><b>Ayurzana Badarch</b></a><br><sub>&#64;Ayurzana · 0 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">112</td>
@@ -403,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/DarkMooN-SYS"><img src="https://avatars.githubusercontent.com/u/119741603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarkMooN-SYS"><b>DarkMooN</b></a><br><sub>&#64;DarkMooN-SYS · 3 followers</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">95</td>
@@ -412,13 +403,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/buyaka"><img src="https://avatars.githubusercontent.com/u/36476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buyaka"><b>buyaka</b></a><br><sub>&#64;buyaka · 50 followers</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">5</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/Zorig"><img src="https://avatars.githubusercontent.com/u/1277672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zorig"><b>Zorig</b></a><br><sub>&#64;Zorig · 103 followers</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">86</td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">45</td>

@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/databasus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/databasus/databasus"><b>databasus/databasus</b></a><br><sub>PostgreSQL backup tool with Point-In-Time-Recovery and restore verification</sub></td>
-<td align="right"><b>9,422</b></td>
-<td align="right">628</td>
+<td align="right"><b>9,432</b></td>
+<td align="right">630</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/rlidwka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rlidwka/sinopia"><b>rlidwka/sinopia</b></a><br><sub>Private npm repository server</sub></td>
-<td align="right"><b>5,465</b></td>
+<td align="right"><b>5,464</b></td>
 <td align="right">627</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/gokadzev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokadzev/Musify"><b>gokadzev/Musify</b></a><br><sub>Unlock the full potential of music: Stream effortlessly with one app!</sub></td>
-<td align="right"><b>4,563</b></td>
-<td align="right">453</td>
+<td align="right"><b>4,570</b></td>
+<td align="right">456</td>
 <td>Dart</td>
 </tr>
 <tr>

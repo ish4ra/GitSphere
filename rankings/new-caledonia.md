@@ -640,84 +640,84 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/120dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/120dev/template-api"><b>120dev/template-api</b></a><br><sub>This project allows to create Posts, Categories via an interface API type</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/adriens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriens/chocolatey-schemacrawler"><b>adriens/chocolatey-schemacrawler</b></a><br><sub>Chocolatey package source to install schemacrawler</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/adriens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriens/MAILBOX_notifier"><b>adriens/MAILBOX&#95;notifier</b></a><br><sub>Arduino Based mailbox notifier</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/adriens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriens/schemacrawler-rpm"><b>adriens/schemacrawler-rpm</b></a><br><sub>rpm install of schemacrawler</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/darwiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwiin/darwiin.github.com"><b>darwiin/darwiin.github.com</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/dirlligafu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dirlligafu/X4Companion"><b>dirlligafu/X4Companion</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/magis-nc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/magis-nc/esri-webappbuilder-widget-url"><b>magis-nc/esri-webappbuilder-widget-url</b></a><br><sub>Widget Url (extent tracking in URL and communication between url and others widgets) for WebApp Builder for Arcgis</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/maitredede.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maitredede/GuacamoleMvc"><b>maitredede/GuacamoleMvc</b></a><br><sub>POC of an Asp.Net MVC application as client for the Guacamole server</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/PacificCommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PacificCommunity/multifan-cl"><b>PacificCommunity/multifan-cl</b></a><br><sub>MULTIFAN-CL public repository</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/PacificCommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PacificCommunity/ofp-sam-vast-utils"><b>PacificCommunity/ofp-sam-vast-utils</b></a><br><sub>Utility functions for applying VAST to analysis of WCPFC tuna fisheries data.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/PLStenger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PLStenger/Pearl_Oyster_Colour_BS_Seq"><b>PLStenger/Pearl&#95;Oyster&#95;Colour&#95;BS&#95;Seq</b></a><br><sub>Pipeline for Bifulfite-Sequencing</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/AkiraLaine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AkiraLaine/calendar-memo"><b>AkiraLaine/calendar-memo</b></a><br><sub>A simple calendar with memo&#39;s</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/AkiraLaine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AkiraLaine/loopback-admin-panel"><b>AkiraLaine/loopback-admin-panel</b></a><br><sub>An admin panel for your loopback models</sub></td>
+<td><img src="https://github.com/AkiraLaine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AkiraLaine/calendar-memo"><b>AkiraLaine/calendar-memo</b></a><br><sub>A simple calendar with memo&#39;s</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | R | 19 | ████████ | 341 | #3 <a href="https://github.com/ellisp/forecastHybrid">ellisp/forecastHybrid</a> |
-| JavaScript | 14 | █████▉ | 119 | #10 <a href="https://github.com/magis-nc/esri-webappbuilder-widget-eDraw">magis-nc/esri-webappbuilder-widget-eDraw</a> |
+| JavaScript | 13 | █████▌ | 116 | #10 <a href="https://github.com/magis-nc/esri-webappbuilder-widget-eDraw">magis-nc/esri-webappbuilder-widget-eDraw</a> |
 | Python | 10 | ████▎ | 178 | #5 <a href="https://github.com/opt-nc/yamlfixer">opt-nc/yamlfixer</a> |
 | HTML | 7 | ███ | 251 | #2 <a href="https://github.com/ellisp/forecastxgb-r-package">ellisp/forecastxgb-r-package</a> |
 | Shell | 7 | ███ | 61 | #12 <a href="https://github.com/pmietlicki/docker-rustdesk-web-client">pmietlicki/docker-rustdesk-web-client</a> |
@@ -743,9 +743,9 @@
 | Java | 4 | █▋ | 25 | #35 <a href="https://github.com/adriens/schemacrawler-plugin-neo4j">adriens/schemacrawler-plugin-neo4j</a> |
 | Ruby | 4 | █▋ | 24 | #29 <a href="https://github.com/alexistoulotte/bundler_bash_completion">alexistoulotte/bundler&#95;bash&#95;completion</a> |
 | Jupyter Notebook | 3 | █▎ | 21 | #30 <a href="https://github.com/digitalearthpacific/depal">digitalearthpacific/depal</a> |
+| PHP | 3 | █▎ | 21 | #31 <a href="https://github.com/Gecka-Apps/Gecka-Terms-Ordering">Gecka-Apps/Gecka-Terms-Ordering</a> |
 | TypeScript | 3 | █▎ | 12 | #61 <a href="https://github.com/Jorire/homebridge-myfoxhc2">Jorire/homebridge-myfoxhc2</a> |
 | TeX | 2 | ▉ | 1.1k | #1 <a href="https://github.com/darwiin/yaac-another-awesome-cv">darwiin/yaac-another-awesome-cv</a> |
-| PHP | 2 | ▉ | 18 | #31 <a href="https://github.com/Gecka-Apps/Gecka-Terms-Ordering">Gecka-Apps/Gecka-Terms-Ordering</a> |
 | Dart | 2 | ▉ | 10 | #44 <a href="https://github.com/lschaeffer313/domaine-nc-mobile">lschaeffer313/domaine-nc-mobile</a> |
 | C# | 2 | ▉ | 9 | #67 <a href="https://github.com/maitredede/Peachpie.Extensions">maitredede/Peachpie.Extensions</a> |
 | Dockerfile | 2 | ▉ | 7 | #81 <a href="https://github.com/digitalearthpacific/dep-analytics-lab-image">digitalearthpacific/dep-analytics-lab-i…</a> |
@@ -762,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 124 multi-repository owners are queued for expansion.
+- 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

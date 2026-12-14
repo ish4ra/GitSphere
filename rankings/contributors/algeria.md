@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/abdorayden"><img src="https://avatars.githubusercontent.com/u/152099070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdorayden"><b>Ray Den</b></a><br><sub>&#64;abdorayden · 137 followers</sub></td>
+<td><a href="https://github.com/abdorayden"><img src="https://avatars.githubusercontent.com/u/152099070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdorayden"><b>Ray Den</b></a><br><sub>&#64;abdorayden · 136 followers</sub></td>
 <td align="right"><b>722</b></td>
 <td align="right">686</td>
 <td align="right">14</td>
@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Noufel-sf"><img src="https://avatars.githubusercontent.com/u/202407807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noufel-sf"><b>Noufel seif el islam</b></a><br><sub>&#64;Noufel-sf · 174 followers</sub></td>
-<td align="right"><b>493</b></td>
-<td align="right">463</td>
+<td align="right"><b>551</b></td>
+<td align="right">521</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/Hamza5"><img src="https://avatars.githubusercontent.com/u/7011111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamza5"><b>Hamza Abbad</b></a><br><sub>&#64;Hamza5 · 735 followers</sub></td>
+<td><a href="https://github.com/Hamza5"><img src="https://avatars.githubusercontent.com/u/7011111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamza5"><b>Hamza Abbad</b></a><br><sub>&#64;Hamza5 · 734 followers</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">208</td>
 <td align="right">5</td>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/emilywrightdev"><img src="https://avatars.githubusercontent.com/u/324891320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emilywrightdev"><b>Amine Khelifi</b></a><br><sub>&#64;emilywrightdev · 130 followers</sub></td>
+<td><a href="https://github.com/emilywrightdev"><img src="https://avatars.githubusercontent.com/u/324891320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emilywrightdev"><b>Amine Khelifi</b></a><br><sub>&#64;emilywrightdev · 133 followers</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">121</td>
 <td align="right">15</td>
@@ -476,19 +476,19 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/djeddiouael"><img src="https://avatars.githubusercontent.com/u/200479919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djeddiouael"><b>Ouael DJEDDI</b></a><br><sub>&#64;djeddiouael · 531 followers</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">82</td>
-<td align="right">3</td>
+<td><a href="https://github.com/rafa-houssam"><img src="https://avatars.githubusercontent.com/u/157894588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafa-houssam"><b>Rafa Houssam</b></a><br><sub>&#64;rafa-houssam · 135 followers</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">91</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/rafa-houssam"><img src="https://avatars.githubusercontent.com/u/157894588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafa-houssam"><b>Rafa Houssam</b></a><br><sub>&#64;rafa-houssam · 138 followers</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">91</td>
-<td align="right">1</td>
+<td><a href="https://github.com/djeddiouael"><img src="https://avatars.githubusercontent.com/u/200479919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djeddiouael"><b>Ouael DJEDDI</b></a><br><sub>&#64;djeddiouael · 532 followers</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">77</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

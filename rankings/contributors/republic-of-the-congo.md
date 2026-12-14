@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 534</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 119</sub> |
+| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 555</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 119</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -98,6 +98,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/BenM4k"><img src="https://avatars.githubusercontent.com/u/103831502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenM4k"><b>Benedict Makomo</b></a><br><sub>&#64;BenM4k · 34 followers</sub></td>
+<td align="right"><b>390</b></td>
+<td align="right">303</td>
+<td align="right">82</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/Chal-B"><img src="https://avatars.githubusercontent.com/u/154754098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chal-B"><b>Chalbhery MALONGA</b></a><br><sub>&#64;Chal-B · 1 followers</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">244</td>
@@ -106,7 +115,7 @@
 <td align="right">42</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/RICKOLLAS12"><img src="https://avatars.githubusercontent.com/u/192689209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RICKOLLAS12"><b>rick ollas</b></a><br><sub>&#64;RICKOLLAS12 · 8 followers</sub></td>
 <td align="right"><b>368</b></td>
 <td align="right">354</td>
@@ -115,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/elongastarks"><img src="https://avatars.githubusercontent.com/u/228398901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elongastarks"><b>Elonga Stark</b></a><br><sub>&#64;elongastarks · 1 followers</sub></td>
 <td align="right"><b>350</b></td>
 <td align="right">347</td>
@@ -124,20 +133,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/Claude-Mutela"><img src="https://avatars.githubusercontent.com/u/173454121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Claude-Mutela"><b>Claude Mutela</b></a><br><sub>&#64;Claude-Mutela · 3 followers</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">344</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/BenM4k"><img src="https://avatars.githubusercontent.com/u/103831502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenM4k"><b>Benedict Makomo</b></a><br><sub>&#64;BenM4k · 34 followers</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">265</td>
-<td align="right">70</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -449,6 +449,15 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/mbayi-foster"><img src="https://avatars.githubusercontent.com/u/180161223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbayi-foster"><b>JFK Foster Mbayi</b></a><br><sub>&#64;mbayi-foster · 4 followers</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">55</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/elengamessisoleil-hash"><img src="https://avatars.githubusercontent.com/u/261814584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elengamessisoleil-hash"><b>Soleil Ultra</b></a><br><sub>&#64;elengamessisoleil-hash · 1 followers</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">45</td>
@@ -457,20 +466,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/danielkatoro"><img src="https://avatars.githubusercontent.com/u/76247018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkatoro"><b>Daniel Katoro</b></a><br><sub>&#64;danielkatoro · 14 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">59</td>
 <td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/mbayi-foster"><img src="https://avatars.githubusercontent.com/u/180161223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbayi-foster"><b>JFK Foster Mbayi</b></a><br><sub>&#64;mbayi-foster · 4 followers</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">53</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -966,9 +966,9 @@
 | 🥇 | [Fariol Blondeau](https://github.com/bruxx-6243) <sub>&#64;bruxx-6243</sub> | **1,888** | #1 |
 | 🥈 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **438** | #2 |
 | 🥉 | [Slaega](https://github.com/SedeoLeos) <sub>&#64;SedeoLeos</sub> | **115** | #6 |
-| 4 | [Benedict Makomo](https://github.com/BenM4k) <sub>&#64;BenM4k</sub> | **70** | #13 |
+| 4 | [Benedict Makomo](https://github.com/BenM4k) <sub>&#64;BenM4k</sub> | **82** | #9 |
 | 5 | [Logan CodeMaker](https://github.com/lepresk) <sub>&#64;lepresk</sub> | **54** | #16 |
-| 6 | [Chalbhery MALONGA](https://github.com/Chal-B) <sub>&#64;Chal-B</sub> | **50** | #9 |
+| 6 | [Chalbhery MALONGA](https://github.com/Chal-B) <sub>&#64;Chal-B</sub> | **50** | #10 |
 | 7 | [Hervé Kyle MUTOMBO MATANDA](https://github.com/hervinhio) <sub>&#64;hervinhio</sub> | **47** | #8 |
 | 8 | [Aleck Yann](https://github.com/aleck2209) <sub>&#64;aleck2209</sub> | **44** | #5 |
 | 9 | [bienfait shomari](https://github.com/bienfaitshm) <sub>&#64;bienfaitshm</sub> | **42** | #4 |
@@ -985,11 +985,11 @@
 | 🥈 | [Aleck Yann](https://github.com/aleck2209) <sub>&#64;aleck2209</sub> | **30** | #5 |
 | 🥉 | [Hervé Kyle MUTOMBO MATANDA](https://github.com/hervinhio) <sub>&#64;hervinhio</sub> | **30** | #8 |
 | 4 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **26** | #2 |
-| 5 | [Chalbhery MALONGA](https://github.com/Chal-B) <sub>&#64;Chal-B</sub> | **12** | #9 |
+| 5 | [Chalbhery MALONGA](https://github.com/Chal-B) <sub>&#64;Chal-B</sub> | **12** | #10 |
 | 6 | [HIRWA Jean Baptiste](https://github.com/JBixx) <sub>&#64;JBixx</sub> | **12** | #22 |
 | 7 | [oba verchy](https://github.com/verchy1) <sub>&#64;verchy1</sub> | **6** | #33 |
 | 8 | [BABA Aristote Cleven](https://github.com/babacleven) <sub>&#64;babacleven</sub> | **5** | #15 |
-| 9 | [rick ollas](https://github.com/RICKOLLAS12) <sub>&#64;RICKOLLAS12</sub> | **4** | #10 |
+| 9 | [rick ollas](https://github.com/RICKOLLAS12) <sub>&#64;RICKOLLAS12</sub> | **4** | #11 |
 | 10 | [Arsène Gloire AKIANA](https://github.com/arsene-akiana) <sub>&#64;arsene-akiana</sub> | **4** | #23 |
 
 </details>
@@ -1002,7 +1002,7 @@
 | 🥇 | [Fariol Blondeau](https://github.com/bruxx-6243) <sub>&#64;bruxx-6243</sub> | **320** | #1 |
 | 🥈 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **283** | #2 |
 | 🥉 | [Hervé Kyle MUTOMBO MATANDA](https://github.com/hervinhio) <sub>&#64;hervinhio</sub> | **44** | #8 |
-| 4 | [Chalbhery MALONGA](https://github.com/Chal-B) <sub>&#64;Chal-B</sub> | **42** | #9 |
+| 4 | [Chalbhery MALONGA](https://github.com/Chal-B) <sub>&#64;Chal-B</sub> | **42** | #10 |
 | 5 | [Chronoss](https://github.com/chronoss09) <sub>&#64;chronoss09</sub> | **25** | #21 |
 | 6 | [Aleck Yann](https://github.com/aleck2209) <sub>&#64;aleck2209</sub> | **19** | #5 |
 | 7 | [Logan CodeMaker](https://github.com/lepresk) <sub>&#64;lepresk</sub> | **9** | #16 |
@@ -1016,7 +1016,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 534 discovered developers (375 awaiting measurement).
+- **Measured:** 159 of 555 discovered developers (396 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 2 of 46 in round 1.

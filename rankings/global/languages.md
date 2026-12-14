@@ -19,43 +19,43 @@ Every ranked repository grouped by its primary language.
 
 | # | Language | Repositories | | Combined ★ | Countries | Most-starred |
 | --: | :-- | --: | :-- | --: | --: | :-- |
-| 1 | **Python** | 3,159 | ████████ | 12M | 243 | <a href="https://github.com/donnemartin/system-design-primer">donnemartin/system-design-primer</a> |
-| 2 | **JavaScript** | 2,916 | ███████▍ | 7.5M | 242 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
-| 3 | **TypeScript** | 2,265 | █████▊ | 8.9M | 236 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
-| 4 | **HTML** | 996 | ██▌ | 1.1M | 233 | <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
-| 5 | **PHP** | 986 | ██▌ | 1.1M | 208 | <a href="https://github.com/danielmiessler/SecLists">danielmiessler/SecLists</a> |
-| 6 | **Java** | 895 | ██▎ | 2.1M | 212 | <a href="https://github.com/NationalSecurityAgency/ghidra">NationalSecurityAgency/ghidra</a> |
-| 7 | **Go** | 818 | ██▏ | 3.6M | 185 | <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
-| 8 | **C#** | 771 | ██ | 1.2M | 187 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
-| 9 | **C++** | 716 | █▉ | 2.1M | 195 | <a href="https://github.com/electron/electron">electron/electron</a> |
-| 10 | **Shell** | 598 | █▌ | 2.0M | 204 | <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
-| 11 | **Dart** | 593 | █▌ | 392k | 134 | <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
-| 12 | **C** | 575 | █▌ | 1.7M | 183 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
-| 13 | **Rust** | 533 | █▍ | 2.9M | 170 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
-| 14 | **CSS** | 432 | █▏ | 487k | 172 | <a href="https://github.com/Nutlope/hallmark">Nutlope/hallmark</a> |
-| 15 | **Kotlin** | 417 | █ | 839k | 142 | <a href="https://github.com/topjohnwu/Magisk">topjohnwu/Magisk</a> |
-| 16 | **Jupyter Notebook** | 392 | █ | 1.5M | 148 | <a href="https://github.com/jackfrued/Python-100-Days">jackfrued/Python-100-Days</a> |
-| 17 | **Swift** | 339 | ▉ | 859k | 125 | <a href="https://github.com/jaywcjlove/awesome-mac">jaywcjlove/awesome-mac</a> |
-| 18 | **Ruby** | 273 | ▊ | 309k | 116 | <a href="https://github.com/mastodon/mastodon">mastodon/mastodon</a> |
-| 19 | **Lua** | 199 | ▌ | 237k | 90 | <a href="https://github.com/nagadomi/waifu2x">nagadomi/waifu2x</a> |
-| 20 | **Vue** | 173 | ▌ | 428k | 92 | <a href="https://github.com/PanJiaChen/vue-element-admin">PanJiaChen/vue-element-admin</a> |
-| 21 | **Objective-C** | 126 | ▍ | 225k | 73 | <a href="https://github.com/MustangYM/WeChatExtension-ForMac">MustangYM/WeChatExtension-ForMac</a> |
-| 22 | **R** | 78 | ▎ | 7.9k | 38 | <a href="https://github.com/thomasp85/patchwork">thomasp85/patchwork</a> |
-| 23 | **Solidity** | 66 | ▏ | 18k | 33 | <a href="https://github.com/AmazingAng/WTF-Solidity">AmazingAng/WTF-Solidity</a> |
-| 24 | **PowerShell** | 62 | ▏ | 184k | 45 | <a href="https://github.com/ChrisTitusTech/winutil">ChrisTitusTech/winutil</a> |
-| 25 | **TeX** | 62 | ▏ | 182k | 41 | <a href="https://github.com/exacity/deeplearningbook-chinese">exacity/deeplearningbook-chinese</a> |
-| 26 | **Elixir** | 51 | ▏ | 36k | 23 | <a href="https://github.com/h4cc/awesome-elixir">h4cc/awesome-elixir</a> |
-| 27 | **Dockerfile** | 49 | ▏ | 182k | 39 | <a href="https://github.com/goldbergyoni/nodebestpractices">goldbergyoni/nodebestpractices</a> |
-| 28 | **GDScript** | 47 | ▏ | 26k | 29 | <a href="https://github.com/Orama-Interactive/Pixelorama">Orama-Interactive/Pixelorama</a> |
+| 1 | **Python** | 3,186 | ████████ | 12M | 243 | <a href="https://github.com/donnemartin/system-design-primer">donnemartin/system-design-primer</a> |
+| 2 | **JavaScript** | 2,937 | ███████▍ | 7.5M | 242 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
+| 3 | **TypeScript** | 2,296 | █████▊ | 8.9M | 237 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
+| 4 | **PHP** | 1,029 | ██▋ | 1.1M | 208 | <a href="https://github.com/danielmiessler/SecLists">danielmiessler/SecLists</a> |
+| 5 | **HTML** | 1,006 | ██▌ | 1.1M | 234 | <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
+| 6 | **Java** | 891 | ██▎ | 2.1M | 212 | <a href="https://github.com/NationalSecurityAgency/ghidra">NationalSecurityAgency/ghidra</a> |
+| 7 | **Go** | 817 | ██ | 3.6M | 186 | <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
+| 8 | **C#** | 780 | ██ | 1.2M | 187 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
+| 9 | **C++** | 732 | █▉ | 2.1M | 197 | <a href="https://github.com/electron/electron">electron/electron</a> |
+| 10 | **Shell** | 614 | █▌ | 2.0M | 206 | <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
+| 11 | **Dart** | 606 | █▌ | 392k | 135 | <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
+| 12 | **C** | 582 | █▌ | 1.7M | 186 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
+| 13 | **Rust** | 533 | █▍ | 2.9M | 168 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
+| 14 | **CSS** | 440 | █▏ | 487k | 175 | <a href="https://github.com/Nutlope/hallmark">Nutlope/hallmark</a> |
+| 15 | **Kotlin** | 413 | █ | 842k | 141 | <a href="https://github.com/topjohnwu/Magisk">topjohnwu/Magisk</a> |
+| 16 | **Jupyter Notebook** | 396 | █ | 1.5M | 148 | <a href="https://github.com/jackfrued/Python-100-Days">jackfrued/Python-100-Days</a> |
+| 17 | **Swift** | 345 | ▉ | 866k | 125 | <a href="https://github.com/jaywcjlove/awesome-mac">jaywcjlove/awesome-mac</a> |
+| 18 | **Ruby** | 272 | ▋ | 310k | 116 | <a href="https://github.com/mastodon/mastodon">mastodon/mastodon</a> |
+| 19 | **Lua** | 199 | ▌ | 237k | 89 | <a href="https://github.com/nagadomi/waifu2x">nagadomi/waifu2x</a> |
+| 20 | **Vue** | 175 | ▌ | 428k | 91 | <a href="https://github.com/PanJiaChen/vue-element-admin">PanJiaChen/vue-element-admin</a> |
+| 21 | **Objective-C** | 136 | ▍ | 223k | 74 | <a href="https://github.com/MustangYM/WeChatExtension-ForMac">MustangYM/WeChatExtension-ForMac</a> |
+| 22 | **R** | 97 | ▎ | 7.9k | 39 | <a href="https://github.com/thomasp85/patchwork">thomasp85/patchwork</a> |
+| 23 | **Solidity** | 66 | ▏ | 18k | 32 | <a href="https://github.com/AmazingAng/WTF-Solidity">AmazingAng/WTF-Solidity</a> |
+| 24 | **TeX** | 64 | ▏ | 182k | 43 | <a href="https://github.com/exacity/deeplearningbook-chinese">exacity/deeplearningbook-chinese</a> |
+| 25 | **PowerShell** | 61 | ▏ | 184k | 46 | <a href="https://github.com/ChrisTitusTech/winutil">ChrisTitusTech/winutil</a> |
+| 26 | **Elixir** | 52 | ▏ | 36k | 24 | <a href="https://github.com/h4cc/awesome-elixir">h4cc/awesome-elixir</a> |
+| 27 | **Dockerfile** | 51 | ▏ | 182k | 39 | <a href="https://github.com/goldbergyoni/nodebestpractices">goldbergyoni/nodebestpractices</a> |
+| 28 | **GDScript** | 48 | ▏ | 26k | 30 | <a href="https://github.com/Orama-Interactive/Pixelorama">Orama-Interactive/Pixelorama</a> |
 | 29 | **SCSS** | 44 | ▏ | 79k | 39 | <a href="https://github.com/IanLunn/Hover">IanLunn/Hover</a> |
-| 30 | **Astro** | 42 | ▏ | 91k | 35 | <a href="https://github.com/ColorlibHQ/AdminLTE">ColorlibHQ/AdminLTE</a> |
+| 30 | **Pascal** | 42 | ▏ | 35k | 26 | <a href="https://github.com/stascorp/rdpwrap">stascorp/rdpwrap</a> |
 
-<sub>195 languages in total; the 30 most common are shown.</sub>
+<sub>197 languages in total; the 30 most common are shown.</sub>
 
 ## 🏅 Top 10 per language
 
 <details>
-<summary><b>Python</b> — 3,159 repositories · ★ 12M</summary>
+<summary><b>Python</b> — 3,186 repositories · ★ 12M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -73,7 +73,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>JavaScript</b> — 2,916 repositories · ★ 7.5M</summary>
+<summary><b>JavaScript</b> — 2,937 repositories · ★ 7.5M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -91,7 +91,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>TypeScript</b> — 2,265 repositories · ★ 8.9M</summary>
+<summary><b>TypeScript</b> — 2,296 repositories · ★ 8.9M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -109,25 +109,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>HTML</b> — 996 repositories · ★ 1.1M</summary>
-
-| # | Repository | ★ Stars | 🍴 Forks | Country |
-| --: | :-- | --: | --: | :-- |
-| 🥇 | <img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/free-for-dev"><b>ripienaar/free-for-dev</b></a> | <b>145,543</b> | 15,807 | 🇲🇹 <a href="../malta.md">Malta</a> |
-| 🥈 | <img src="https://github.com/PKUFlyingPig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PKUFlyingPig/cs-self-learning"><b>PKUFlyingPig/cs-self-learning</b></a> | <b>77,061</b> | 8,036 | 🇨🇳 <a href="../china.md">China</a> |
-| 🥉 | <img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/claude-code-best-practice"><b>shanraisshan/claude-code-best-practice</b></a> | <b>69,881</b> | 6,916 | 🇵🇰 <a href="../pakistan.md">Pakistan</a> |
-| 4 | <img src="https://github.com/QSCTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QSCTech/zju-icicles"><b>QSCTech/zju-icicles</b></a> | <b>41,524</b> | 9,574 | 🇨🇳 <a href="../china.md">China</a> |
-| 5 | <img src="https://github.com/fengdu78.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fengdu78/Coursera-ML-AndrewNg-Notes"><b>fengdu78/Coursera-ML-AndrewNg-Notes</b></a> | <b>38,190</b> | 11,152 | 🇨🇳 <a href="../china.md">China</a> |
-| 6 | <img src="https://github.com/alchaincyf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alchaincyf/huashu-design"><b>alchaincyf/huashu-design</b></a> | <b>32,260</b> | 3,364 | 🇨🇳 <a href="../china.md">China</a> |
-| 7 | <img src="https://github.com/op7418.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/op7418/guizang-ppt-skill"><b>op7418/guizang-ppt-skill</b></a> | <b>31,315</b> | 2,137 | 🇨🇳 <a href="../china.md">China</a> |
-| 8 | <img src="https://github.com/wesbos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wesbos/JavaScript30"><b>wesbos/JavaScript30</b></a> | <b>29,312</b> | 42,339 | 🇨🇦 <a href="../canada.md">Canada</a> |
-| 9 | <img src="https://github.com/dwmkerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwmkerr/hacker-laws"><b>dwmkerr/hacker-laws</b></a> | <b>27,966</b> | 1,594 | 🇬🇧 <a href="../united-kingdom.md">United Kingdom</a> |
-| 10 | <img src="https://github.com/hasaneyldrm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasaneyldrm/exercises-dataset"><b>hasaneyldrm/exercises-dataset</b></a> | <b>24,483</b> | 3,143 | 🇹🇷 <a href="../turkiye.md">Türkiye</a> |
-
-</details>
-
-<details>
-<summary><b>PHP</b> — 986 repositories · ★ 1.1M</summary>
+<summary><b>PHP</b> — 1,029 repositories · ★ 1.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -145,7 +127,25 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Java</b> — 895 repositories · ★ 2.1M</summary>
+<summary><b>HTML</b> — 1,006 repositories · ★ 1.1M</summary>
+
+| # | Repository | ★ Stars | 🍴 Forks | Country |
+| --: | :-- | --: | --: | :-- |
+| 🥇 | <img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/free-for-dev"><b>ripienaar/free-for-dev</b></a> | <b>145,543</b> | 15,807 | 🇲🇹 <a href="../malta.md">Malta</a> |
+| 🥈 | <img src="https://github.com/PKUFlyingPig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PKUFlyingPig/cs-self-learning"><b>PKUFlyingPig/cs-self-learning</b></a> | <b>77,061</b> | 8,036 | 🇨🇳 <a href="../china.md">China</a> |
+| 🥉 | <img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/claude-code-best-practice"><b>shanraisshan/claude-code-best-practice</b></a> | <b>69,881</b> | 6,916 | 🇵🇰 <a href="../pakistan.md">Pakistan</a> |
+| 4 | <img src="https://github.com/QSCTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QSCTech/zju-icicles"><b>QSCTech/zju-icicles</b></a> | <b>41,524</b> | 9,574 | 🇨🇳 <a href="../china.md">China</a> |
+| 5 | <img src="https://github.com/fengdu78.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fengdu78/Coursera-ML-AndrewNg-Notes"><b>fengdu78/Coursera-ML-AndrewNg-Notes</b></a> | <b>38,190</b> | 11,152 | 🇨🇳 <a href="../china.md">China</a> |
+| 6 | <img src="https://github.com/alchaincyf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alchaincyf/huashu-design"><b>alchaincyf/huashu-design</b></a> | <b>32,260</b> | 3,364 | 🇨🇳 <a href="../china.md">China</a> |
+| 7 | <img src="https://github.com/op7418.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/op7418/guizang-ppt-skill"><b>op7418/guizang-ppt-skill</b></a> | <b>31,315</b> | 2,137 | 🇨🇳 <a href="../china.md">China</a> |
+| 8 | <img src="https://github.com/wesbos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wesbos/JavaScript30"><b>wesbos/JavaScript30</b></a> | <b>29,312</b> | 42,339 | 🇨🇦 <a href="../canada.md">Canada</a> |
+| 9 | <img src="https://github.com/dwmkerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwmkerr/hacker-laws"><b>dwmkerr/hacker-laws</b></a> | <b>27,966</b> | 1,594 | 🇬🇧 <a href="../united-kingdom.md">United Kingdom</a> |
+| 10 | <img src="https://github.com/hasaneyldrm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasaneyldrm/exercises-dataset"><b>hasaneyldrm/exercises-dataset</b></a> | <b>24,483</b> | 3,143 | 🇹🇷 <a href="../turkiye.md">Türkiye</a> |
+
+</details>
+
+<details>
+<summary><b>Java</b> — 891 repositories · ★ 2.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -163,7 +163,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Go</b> — 818 repositories · ★ 3.6M</summary>
+<summary><b>Go</b> — 817 repositories · ★ 3.6M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -181,7 +181,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>C#</b> — 771 repositories · ★ 1.2M</summary>
+<summary><b>C#</b> — 780 repositories · ★ 1.2M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -199,7 +199,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>C++</b> — 716 repositories · ★ 2.1M</summary>
+<summary><b>C++</b> — 732 repositories · ★ 2.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -217,7 +217,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Shell</b> — 598 repositories · ★ 2.0M</summary>
+<summary><b>Shell</b> — 614 repositories · ★ 2.0M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -235,7 +235,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Dart</b> — 593 repositories · ★ 392k</summary>
+<summary><b>Dart</b> — 606 repositories · ★ 392k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -246,14 +246,14 @@ Every ranked repository grouped by its primary language.
 | 5 | <img src="https://github.com/iampawan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iampawan/FlutterExampleApps"><b>iampawan/FlutterExampleApps</b></a> | <b>21,487</b> | 3,745 | 🇮🇳 <a href="../india.md">India</a> |
 | 6 | <img src="https://github.com/bagisto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bagisto/opensource-ecommerce-mobile-app"><b>bagisto/opensource-ecommerce-mobile-app</b></a> | <b>16,189</b> | 345 | 🇮🇳 <a href="../india.md">India</a> |
 | 7 | <img src="https://github.com/jonataslaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonataslaw/getx"><b>jonataslaw/getx</b></a> | <b>11,198</b> | 1,846 | 🇧🇷 <a href="../brazil.md">Brazil</a> |
-| 8 | <img src="https://github.com/vandadnp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vandadnp/flutter-tips-and-tricks"><b>vandadnp/flutter-tips-and-tricks</b></a> | <b>6,782</b> | 1,098 | 🇸🇪 <a href="../sweden.md">Sweden</a> |
-| 9 | <img src="https://github.com/TheLastGimbus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheLastGimbus/GooglePhotosTakeoutHelper"><b>TheLastGimbus/GooglePhotosTakeoutHelper</b></a> | <b>6,032</b> | 331 | 🇵🇱 <a href="../poland.md">Poland</a> |
-| 10 | <img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/flutter-tutorials"><b>FilledStacks/flutter-tutorials</b></a> | <b>4,762</b> | 1,685 | 🇿🇦 <a href="../south-africa.md">South Africa</a> |
+| 8 | <img src="https://github.com/vandadnp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vandadnp/flutter-tips-and-tricks"><b>vandadnp/flutter-tips-and-tricks</b></a> | <b>6,781</b> | 1,098 | 🇸🇪 <a href="../sweden.md">Sweden</a> |
+| 9 | <img src="https://github.com/TheLastGimbus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheLastGimbus/GooglePhotosTakeoutHelper"><b>TheLastGimbus/GooglePhotosTakeoutHelper</b></a> | <b>6,032</b> | 332 | 🇵🇱 <a href="../poland.md">Poland</a> |
+| 10 | <img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/flutter-tutorials"><b>FilledStacks/flutter-tutorials</b></a> | <b>4,763</b> | 1,683 | 🇿🇦 <a href="../south-africa.md">South Africa</a> |
 
 </details>
 
 <details>
-<summary><b>C</b> — 575 repositories · ★ 1.7M</summary>
+<summary><b>C</b> — 582 repositories · ★ 1.7M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -289,7 +289,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>CSS</b> — 432 repositories · ★ 487k</summary>
+<summary><b>CSS</b> — 440 repositories · ★ 487k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -301,13 +301,13 @@ Every ranked repository grouped by its primary language.
 | 6 | <img src="https://github.com/tobiasahlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tobiasahlin/SpinKit"><b>tobiasahlin/SpinKit</b></a> | <b>19,303</b> | 1,749 | 🇸🇪 <a href="../sweden.md">Sweden</a> |
 | 7 | <img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-css"><b>Chalarangelo/30-seconds-of-css</b></a> <sub>archived</sub> | <b>15,956</b> | 988 | 🇬🇷 <a href="../greece.md">Greece</a> |
 | 8 | <img src="https://github.com/XiaomingX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XiaomingX/ai-money-maker-handbook"><b>XiaomingX/ai-money-maker-handbook</b></a> | <b>12,872</b> | 1,215 | 🇯🇵 <a href="../japan.md">Japan</a> |
-| 9 | <img src="https://github.com/kmaasrud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmaasrud/awesome-obsidian"><b>kmaasrud/awesome-obsidian</b></a> | <b>9,595</b> | 434 | 🇳🇴 <a href="../norway.md">Norway</a> |
+| 9 | <img src="https://github.com/kmaasrud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmaasrud/awesome-obsidian"><b>kmaasrud/awesome-obsidian</b></a> | <b>9,595</b> | 435 | 🇳🇴 <a href="../norway.md">Norway</a> |
 | 10 | <img src="https://github.com/ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai/easings.net"><b>ai/easings.net</b></a> | <b>8,736</b> | 696 | 🇪🇸 <a href="../spain.md">Spain</a> |
 
 </details>
 
 <details>
-<summary><b>Kotlin</b> — 417 repositories · ★ 839k</summary>
+<summary><b>Kotlin</b> — 413 repositories · ★ 842k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -325,7 +325,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Jupyter Notebook</b> — 392 repositories · ★ 1.5M</summary>
+<summary><b>Jupyter Notebook</b> — 396 repositories · ★ 1.5M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -343,7 +343,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Swift</b> — 339 repositories · ★ 859k</summary>
+<summary><b>Swift</b> — 345 repositories · ★ 866k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -361,7 +361,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Ruby</b> — 273 repositories · ★ 309k</summary>
+<summary><b>Ruby</b> — 272 repositories · ★ 310k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -371,9 +371,9 @@ Every ranked repository grouped by its primary language.
 | 4 | <img src="https://github.com/ruby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruby/ruby"><b>ruby/ruby</b></a> | <b>23,900</b> | 5,731 | 🇯🇵 <a href="../japan.md">Japan</a> |
 | 5 | <img src="https://github.com/opf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opf/openproject"><b>opf/openproject</b></a> | <b>18,290</b> | 3,941 | 🇩🇪 <a href="../germany.md">Germany</a> |
 | 6 | <img src="https://github.com/mame.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mame/quine-relay"><b>mame/quine-relay</b></a> | <b>14,636</b> | 566 | 🇯🇵 <a href="../japan.md">Japan</a> |
-| 7 | <img src="https://github.com/varvet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/varvet/pundit"><b>varvet/pundit</b></a> | <b>8,515</b> | 646 | 🇸🇪 <a href="../sweden.md">Sweden</a> |
-| 8 | <img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/WhatWeb"><b>urbanadventurer/WhatWeb</b></a> | <b>7,074</b> | 1,028 | 🇳🇿 <a href="../new-zealand.md">New Zealand</a> |
-| 9 | <img src="https://github.com/sj26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sj26/mailcatcher"><b>sj26/mailcatcher</b></a> | <b>6,784</b> | 603 | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 7 | <img src="https://github.com/varvet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/varvet/pundit"><b>varvet/pundit</b></a> | <b>8,514</b> | 646 | 🇸🇪 <a href="../sweden.md">Sweden</a> |
+| 8 | <img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/WhatWeb"><b>urbanadventurer/WhatWeb</b></a> | <b>7,078</b> | 1,027 | 🇳🇿 <a href="../new-zealand.md">New Zealand</a> |
+| 9 | <img src="https://github.com/sj26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sj26/mailcatcher"><b>sj26/mailcatcher</b></a> | <b>6,782</b> | 603 | 🇦🇺 <a href="../australia.md">Australia</a> |
 | 10 | <img src="https://github.com/norman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norman/friendly_id"><b>norman/friendly&#95;id</b></a> | <b>6,217</b> | 590 | 🇦🇷 <a href="../argentina.md">Argentina</a> |
 
 </details>
@@ -386,18 +386,18 @@ Every ranked repository grouped by its primary language.
 | 🥇 | <img src="https://github.com/nagadomi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nagadomi/waifu2x"><b>nagadomi/waifu2x</b></a> | <b>28,239</b> | 2,646 | 🇯🇵 <a href="../japan.md">Japan</a> |
 | 🥈 | <img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/lazy.nvim"><b>folke/lazy.nvim</b></a> | <b>21,955</b> | 675 | 🇧🇪 <a href="../belgium.md">Belgium</a> |
 | 🥉 | <img src="https://github.com/Sjj1024.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sjj1024/PakePlus-Android"><b>Sjj1024/PakePlus-Android</b></a> | <b>11,656</b> | 7,928 | 🇭🇰 <a href="../hong-kong.md">Hong Kong</a> |
-| 4 | <img src="https://github.com/hrsh7th.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hrsh7th/nvim-cmp"><b>hrsh7th/nvim-cmp</b></a> | <b>9,628</b> | 447 | 🇯🇵 <a href="../japan.md">Japan</a> |
-| 5 | <img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/tokyonight.nvim"><b>folke/tokyonight.nvim</b></a> | <b>8,412</b> | 559 | 🇧🇪 <a href="../belgium.md">Belgium</a> |
-| 6 | <img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/snacks.nvim"><b>folke/snacks.nvim</b></a> | <b>8,274</b> | 538 | 🇧🇪 <a href="../belgium.md">Belgium</a> |
-| 7 | <img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/which-key.nvim"><b>folke/which-key.nvim</b></a> | <b>7,502</b> | 278 | 🇧🇪 <a href="../belgium.md">Belgium</a> |
-| 8 | <img src="https://github.com/craftzdog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craftzdog/dotfiles"><b>craftzdog/dotfiles</b></a> | <b>7,395</b> | 1,155 | 🇯🇵 <a href="../japan.md">Japan</a> |
+| 4 | <img src="https://github.com/hrsh7th.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hrsh7th/nvim-cmp"><b>hrsh7th/nvim-cmp</b></a> | <b>9,637</b> | 447 | 🇯🇵 <a href="../japan.md">Japan</a> |
+| 5 | <img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/tokyonight.nvim"><b>folke/tokyonight.nvim</b></a> | <b>8,422</b> | 560 | 🇧🇪 <a href="../belgium.md">Belgium</a> |
+| 6 | <img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/snacks.nvim"><b>folke/snacks.nvim</b></a> | <b>8,272</b> | 538 | 🇧🇪 <a href="../belgium.md">Belgium</a> |
+| 7 | <img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/which-key.nvim"><b>folke/which-key.nvim</b></a> | <b>7,512</b> | 279 | 🇧🇪 <a href="../belgium.md">Belgium</a> |
+| 8 | <img src="https://github.com/craftzdog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craftzdog/dotfiles"><b>craftzdog/dotfiles</b></a> | <b>7,399</b> | 1,156 | 🇯🇵 <a href="../japan.md">Japan</a> |
 | 9 | <img src="https://github.com/mfussenegger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mfussenegger/nvim-dap"><b>mfussenegger/nvim-dap</b></a> | <b>7,339</b> | 266 | 🇦🇹 <a href="../austria.md">Austria</a> |
-| 10 | <img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/trouble.nvim"><b>folke/trouble.nvim</b></a> | <b>7,064</b> | 221 | 🇧🇪 <a href="../belgium.md">Belgium</a> |
+| 10 | <img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/trouble.nvim"><b>folke/trouble.nvim</b></a> | <b>7,072</b> | 222 | 🇧🇪 <a href="../belgium.md">Belgium</a> |
 
 </details>
 
 <details>
-<summary><b>Vue</b> — 173 repositories · ★ 428k</summary>
+<summary><b>Vue</b> — 175 repositories · ★ 428k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |

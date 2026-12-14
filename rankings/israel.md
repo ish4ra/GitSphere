@@ -186,50 +186,50 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/LTX-2"><b>Lightricks/LTX-2</b></a><br><sub>Official Python inference and LoRA trainer package for the LTX-2 audio–video generative model.</sub></td>
-<td align="right"><b>10,623</b></td>
-<td align="right">1,710</td>
+<td align="right"><b>10,646</b></td>
+<td align="right">1,717</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/FalkorDB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FalkorDB/FalkorDB"><b>FalkorDB/FalkorDB</b></a><br><sub>A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacency matrix graph representation. Our goa…</sub></td>
-<td align="right"><b>10,589</b></td>
-<td align="right">611</td>
+<td align="right"><b>10,591</b></td>
+<td align="right">614</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/harelba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harelba/q"><b>harelba/q</b></a><br><sub>q - Run SQL directly on delimited files and multi-file sqlite databases</sub></td>
 <td align="right"><b>10,361</b></td>
-<td align="right">425</td>
+<td align="right">426</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/meirwah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meirwah/awesome-incident-response"><b>meirwah/awesome-incident-response</b></a><br><sub>A curated list of tools for incident response</sub></td>
-<td align="right"><b>9,653</b></td>
-<td align="right">1,830</td>
+<td align="right"><b>9,660</b></td>
+<td align="right">1,833</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/meirwah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meirwah/awesome-workflow-engines"><b>meirwah/awesome-workflow-engines</b></a><br><sub>A curated list of awesome open source workflow engines</sub></td>
 <td align="right"><b>7,974</b></td>
-<td align="right">797</td>
+<td align="right">800</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/filsv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filsv/iOSDeviceSupport"><b>filsv/iOSDeviceSupport</b></a><br><sub>Xcode iPhoneOS (iOS) DeviceSupport files (6.0 - 17.0)</sub></td>
-<td align="right"><b>7,191</b></td>
-<td align="right">942</td>
+<td align="right"><b>7,190</b></td>
+<td align="right">941</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/jondot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jondot/hygen"><b>jondot/hygen</b></a><br><sub>The simple, fast, and scalable code generator that lives in your project.</sub></td>
-<td align="right"><b>5,919</b></td>
-<td align="right">275</td>
+<td align="right"><b>5,918</b></td>
+<td align="right">274</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -242,28 +242,28 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/snyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snyk/cli"><b>snyk/cli</b></a><br><sub>Snyk CLI scans and monitors your projects for security vulnerabilities.</sub></td>
-<td align="right"><b>5,725</b></td>
+<td align="right"><b>5,726</b></td>
 <td align="right">701</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/omriharel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omriharel/deej"><b>omriharel/deej</b></a><br><sub>Set app volumes with real sliders! deej is an Arduino &amp; Go project to let you build your own hardware mixer for Windows…</sub></td>
-<td align="right"><b>5,544</b></td>
+<td align="right"><b>5,543</b></td>
 <td align="right">589</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/may215.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/may215/awesome-termux-hacking"><b>may215/awesome-termux-hacking</b></a><br><sub>⚡️An awesome list of the best Termux hacking tools</sub></td>
-<td align="right"><b>5,004</b></td>
+<td align="right"><b>5,007</b></td>
 <td align="right">384</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ronreiter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronreiter/interactive-tutorials"><b>ronreiter/interactive-tutorials</b></a><br><sub>Interactive Tutorials</sub></td>
-<td align="right"><b>4,870</b></td>
+<td align="right"><b>4,869</b></td>
 <td align="right">2,885</td>
 <td>Python</td>
 </tr>
@@ -277,15 +277,15 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/goldbergyoni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goldbergyoni/nodejs-testing-best-practices"><b>goldbergyoni/nodejs-testing-best-practices</b></a><br><sub>Beyond the basics of Node.js testing. Including a super-comprehensive best practices list and an example app (April 202…</sub></td>
-<td align="right"><b>4,416</b></td>
-<td align="right">302</td>
+<td align="right"><b>4,417</b></td>
+<td align="right">303</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/ComfyUI-LTXVideo"><b>Lightricks/ComfyUI-LTXVideo</b></a><br><sub>LTX-Video Support for ComfyUI</sub></td>
 <td align="right"><b>4,323</b></td>
-<td align="right">530</td>
+<td align="right">531</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/dockly"><b>lirantal/dockly</b></a><br><sub>Immersive terminal interface for managing docker containers and services</sub></td>
-<td align="right"><b>4,041</b></td>
+<td align="right"><b>4,040</b></td>
 <td align="right">162</td>
 <td>JavaScript</td>
 </tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/Codium-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Codium-ai/AlphaCodium"><b>Codium-ai/AlphaCodium</b></a><br><sub>Official implementation for the paper: &quot;Code Generation with AlphaCodium: From Prompt Engineering to Flow Engineering&quot;&quot;</sub></td>
 <td align="right"><b>3,967</b></td>
-<td align="right">297</td>
+<td align="right">296</td>
 <td>Python</td>
 </tr>
 <tr>

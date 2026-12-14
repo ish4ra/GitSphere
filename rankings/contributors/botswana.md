@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 983</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 129</sub> |
+| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 129</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,10 +81,10 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/oarabilekoore"><img src="https://avatars.githubusercontent.com/u/153186345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oarabilekoore"><b>Oarabile Koore</b></a><br><sub>&#64;oarabilekoore · 24 followers</sub></td>
-<td align="right"><b>971</b></td>
-<td align="right">876</td>
-<td align="right">78</td>
-<td align="right">0</td>
+<td align="right"><b>1,009</b></td>
+<td align="right">899</td>
+<td align="right">89</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -179,9 +179,9 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/Raymacmillan"><img src="https://avatars.githubusercontent.com/u/102867482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raymacmillan"><b>Ryodevv</b></a><br><sub>&#64;Raymacmillan · 68 followers</sub></td>
-<td align="right"><b>257</b></td>
-<td align="right">250</td>
+<td><a href="https://github.com/Raymacmillan"><img src="https://avatars.githubusercontent.com/u/102867482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raymacmillan"><b>Ryodevv</b></a><br><sub>&#64;Raymacmillan · 73 followers</sub></td>
+<td align="right"><b>264</b></td>
+<td align="right">256</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -683,6 +683,15 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/Blackytuvavwene"><img src="https://avatars.githubusercontent.com/u/23411452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blackytuvavwene"><b>Boitumelo Tubabwene</b></a><br><sub>&#64;Blackytuvavwene · 7 followers</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">20</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/Mandla-tech"><img src="https://avatars.githubusercontent.com/u/122727482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mandla-tech"><b>Mandla</b></a><br><sub>&#64;Mandla-tech · 6 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">18</td>
@@ -691,7 +700,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/TheBearerOfTheTorch"><img src="https://avatars.githubusercontent.com/u/43108306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheBearerOfTheTorch"><b>Andreas Iithindi</b></a><br><sub>&#64;TheBearerOfTheTorch · 4 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">15</td>
@@ -700,19 +709,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/LordBOB72"><img src="https://avatars.githubusercontent.com/u/81561397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LordBOB72"><b>Bogolo Balapi</b></a><br><sub>&#64;LordBOB72 · 1 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><a href="https://github.com/Blackytuvavwene"><img src="https://avatars.githubusercontent.com/u/23411452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blackytuvavwene"><b>Boitumelo Tubabwene</b></a><br><sub>&#64;Blackytuvavwene · 7 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -977,7 +977,7 @@
 | 🥈 | [Arnold Tyvern Madamombe](https://github.com/arnold1990-cell) <sub>&#64;arnold1990-cell</sub> | **201** | #8 |
 | 🥉 | [Mooketsi Vincent Magwaza](https://github.com/MooketsiMagwaza) <sub>&#64;MooketsiMagwaza</sub> | **164** | #6 |
 | 4 | [Mehdi Acho](https://github.com/mehdiacho) <sub>&#64;mehdiacho</sub> | **98** | #5 |
-| 5 | [Oarabile Koore](https://github.com/oarabilekoore) <sub>&#64;oarabilekoore</sub> | **78** | #7 |
+| 5 | [Oarabile Koore](https://github.com/oarabilekoore) <sub>&#64;oarabilekoore</sub> | **89** | #7 |
 | 6 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **64** | #12 |
 | 7 | [TheoMKgosi](https://github.com/TheoMKgosi) <sub>&#64;TheoMKgosi</sub> | **40** | #17 |
 | 8 | [DippsDev](https://github.com/DippsDev) <sub>&#64;DippsDev</sub> | **25** | #11 |
@@ -999,8 +999,8 @@
 | 6 | [Alakanani Itireleng](https://github.com/alakanani) <sub>&#64;alakanani</sub> | **2** | #26 |
 | 7 | [Kagiso Lesley Setilo](https://github.com/lesley-cyborg) <sub>&#64;lesley-cyborg</sub> | **2** | #27 |
 | 8 | [Edgar Kealeboga](https://github.com/Ed1ezac) <sub>&#64;Ed1ezac</sub> | **2** | #59 |
-| 9 | [Pako Chalebgwa](https://github.com/Chalebgwa) <sub>&#64;Chalebgwa</sub> | **1** | #33 |
-| 10 | [Elias](https://github.com/eliasbayona) <sub>&#64;eliasbayona</sub> | **1** | #92 |
+| 9 | [Oarabile Koore](https://github.com/oarabilekoore) <sub>&#64;oarabilekoore</sub> | **1** | #7 |
+| 10 | [Pako Chalebgwa](https://github.com/Chalebgwa) <sub>&#64;Chalebgwa</sub> | **1** | #33 |
 
 </details>
 
@@ -1026,10 +1026,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 983 discovered developers (798 awaiting measurement).
+- **Measured:** 185 of 1,113 discovered developers (928 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 0 of 118 in round 1.
+- **Location discovery:** term 1 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

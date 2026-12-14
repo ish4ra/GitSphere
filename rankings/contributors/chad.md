@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Helionux"><b>Deoule-Allah Madjitoloum Heliodore</b></a><br><sub>&#64;Helionux · 222 followers</sub></td>
+<td><a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Helionux"><b>Deoule-Allah Madjitoloum Heliodore</b></a><br><sub>&#64;Helionux · 221 followers</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">152</td>
 <td align="right">5</td>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Wusa01"><img src="https://avatars.githubusercontent.com/u/252774550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wusa01"><b>MAHAMAT HAMID</b></a><br><sub>&#64;Wusa01 · 6 followers</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">111</td>
+<td align="right"><b>148</b></td>
+<td align="right">122</td>
 <td align="right">5</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -306,8 +306,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/DariusUlrich"><img src="https://avatars.githubusercontent.com/u/195497372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DariusUlrich"><b>Ahmat Adoum Assoudi</b></a><br><sub>&#64;DariusUlrich · 0 followers</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">28</td>
+<td align="right"><b>42</b></td>
+<td align="right">27</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/khalilmht"><img src="https://avatars.githubusercontent.com/u/87223800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalilmht"><b>Mahamat Khalil Yacoub</b></a><br><sub>&#64;khalilmht · 2 followers</sub></td>
-<td align="right"><b>22</b></td>
+<td align="right"><b>23</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ArthurAtamuradov"><img src="https://avatars.githubusercontent.com/u/59565277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArthurAtamuradov"><b>Artur Atamuradov</b></a><br><sub>&#64;ArthurAtamuradov</sub></td>
-<td align="right"><b>74</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">25</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
@@ -129,45 +129,45 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/MerdanDev"><img src="https://avatars.githubusercontent.com/u/70772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerdanDev"><b>Merdan Atamyradow</b></a><br><sub>&#64;MerdanDev</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">22</td>
+<td><sub>Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/mergenchik"><img src="https://avatars.githubusercontent.com/u/635746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mergenchik"><b>Mergen AGAYEV</b></a><br><sub>&#64;mergenchik</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">8</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/vbauerster"><img src="https://avatars.githubusercontent.com/u/2206533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vbauerster"><b>Vladimir Bauer</b></a><br><sub>&#64;vbauerster</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">144</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/Kesha005"><img src="https://avatars.githubusercontent.com/u/106481430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kesha005"><b>Kerimberdi Saparow</b></a><br><sub>&#64;Kesha005</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">38</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Shatlyk1011"><img src="https://avatars.githubusercontent.com/u/90685859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shatlyk1011"><b>Shatlyk</b></a><br><sub>&#64;Shatlyk1011</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">0</td>
 <td><sub>Turkmenabat</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/atageldi194229"><img src="https://avatars.githubusercontent.com/u/75357565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atageldi194229"><b>Atageldi</b></a><br><sub>&#64;atageldi194229</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">48</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/MerdanDev"><img src="https://avatars.githubusercontent.com/u/70772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerdanDev"><b>Merdan Atamyradow</b></a><br><sub>&#64;MerdanDev</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">22</td>
-<td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -570,23 +570,23 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/nazarovberdi"><img src="https://avatars.githubusercontent.com/u/87562105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazarovberdi"><b>Berdimyrat</b></a><br><sub>&#64;nazarovberdi</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">26</td>
-<td><sub>Ashgabat, Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/arsgozel"><img src="https://avatars.githubusercontent.com/u/116666726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsgozel"><b>Gözel</b></a><br><sub>&#64;arsgozel</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">13</td>
 <td><sub>Ashgabat/Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/serdar-webdev"><img src="https://avatars.githubusercontent.com/u/115923465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serdar-webdev"><b>Gurbanmyradow Serdar</b></a><br><sub>&#64;serdar-webdev</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">7</td>
+<td><sub>Ashgabat, Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/nazarovberdi"><img src="https://avatars.githubusercontent.com/u/87562105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazarovberdi"><b>Berdimyrat</b></a><br><sub>&#64;nazarovberdi</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">26</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
@@ -1283,7 +1283,7 @@
 | :-- | --: | :-- | :-- |
 | Ashgabat | 165 | ████████ | #2 <a href="https://github.com/evgeniy-dammer">&#64;evgeniy-dammer</a> |
 | Mary | 12 | ▋ | #162 <a href="https://github.com/yazkhanov93">&#64;yazkhanov93</a> |
-| Turkmenabat | 11 | ▌ | #19 <a href="https://github.com/Shatlyk1011">&#64;Shatlyk1011</a> |
+| Turkmenabat | 11 | ▌ | #20 <a href="https://github.com/Shatlyk1011">&#64;Shatlyk1011</a> |
 | Ashgabat Turkmenistan | 7 | ▍ | #47 <a href="https://github.com/wekilos">&#64;wekilos</a> |
 | Turkmenistan Ashgabat | 6 | ▎ | #64 <a href="https://github.com/Ezkahan">&#64;Ezkahan</a> |
 | Туркменистан | 6 | ▎ | #321 <a href="https://github.com/ylhamshadyyew">&#64;ylhamshadyyew</a> |

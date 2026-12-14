@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/manuchassot"><img src="https://avatars.githubusercontent.com/u/37631314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manuchassot"><b>manu CHASSOT</b></a><br><sub>&#64;manuchassot · 3 followers</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">308</td>
+<td align="right"><b>307</b></td>
+<td align="right">307</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

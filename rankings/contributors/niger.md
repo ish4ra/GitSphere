@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/FadelMamar"><img src="https://avatars.githubusercontent.com/u/52602628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FadelMamar"><b>Fadel</b></a><br><sub>&#64;FadelMamar · 11 followers</sub></td>
-<td align="right"><b>1,118</b></td>
-<td align="right">1,071</td>
-<td align="right">41</td>
+<td align="right"><b>969</b></td>
+<td align="right">923</td>
+<td align="right">40</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
@@ -955,7 +955,7 @@
 | 🥉 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **115** | #2 |
 | 4 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **76** | #6 |
 | 5 | [Mahamane Sani Adamou Mahamane](https://github.com/SaniAdamou14) <sub>&#64;SaniAdamou14</sub> | **56** | #5 |
-| 6 | [Fadel](https://github.com/FadelMamar) <sub>&#64;FadelMamar</sub> | **41** | #3 |
+| 6 | [Fadel](https://github.com/FadelMamar) <sub>&#64;FadelMamar</sub> | **40** | #3 |
 | 7 | [Farida](https://github.com/faridabachir769-code) <sub>&#64;faridabachir769-code</sub> | **17** | #23 |
 | 8 | [Ayomide Olajide](https://github.com/debugAyo) <sub>&#64;debugAyo</sub> | **11** | #8 |
 | 9 | [Abdoul-Nasser](https://github.com/abdoulNassr) <sub>&#64;abdoulNassr</sub> | **8** | #36 |

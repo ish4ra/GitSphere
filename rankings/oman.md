@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/sanjeed5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanjeed5/awesome-cursor-rules-mdc"><b>sanjeed5/awesome-cursor-rules-mdc</b></a><br><sub>Curated list of awesome Cursor Rules .mdc files</sub></td>
-<td align="right"><b>3,589</b></td>
+<td align="right"><b>3,590</b></td>
 <td align="right">456</td>
 <td>Python</td>
 </tr>

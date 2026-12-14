@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/mintongli0125"><img src="https://avatars.githubusercontent.com/u/233198277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mintongli0125"><b>Mintong</b></a><br><sub>&#64;mintongli0125 · 1 followers</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">188</td>
+<td align="right"><b>202</b></td>
+<td align="right">191</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/PenguinMiaou"><img src="https://avatars.githubusercontent.com/u/209870260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PenguinMiaou"><b>PenguinMiaou</b></a><br><sub>&#64;PenguinMiaou · 23 followers</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">71</td>
+<td align="right"><b>89</b></td>
+<td align="right">72</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -494,19 +494,19 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/izdiwho"><img src="https://avatars.githubusercontent.com/u/5587598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izdiwho"><b>Iz</b></a><br><sub>&#64;izdiwho · 65 followers</sub></td>
+<td><a href="https://github.com/nz-is"><img src="https://avatars.githubusercontent.com/u/31930922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nz-is"><b>Nazrul Ismail</b></a><br><sub>&#64;nz-is · 20 followers</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">3</td>
-<td align="right">7</td>
+<td align="right">12</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/nz-is"><img src="https://avatars.githubusercontent.com/u/31930922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nz-is"><b>Nazrul Ismail</b></a><br><sub>&#64;nz-is · 20 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">11</td>
-<td align="right">0</td>
+<td><a href="https://github.com/izdiwho"><img src="https://avatars.githubusercontent.com/u/5587598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izdiwho"><b>Iz</b></a><br><sub>&#64;izdiwho · 65 followers</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">3</td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -815,7 +815,7 @@
 - **Measured:** 185 of 350 discovered developers (165 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 29 of 47 in round 1.
+- **Location discovery:** term 32 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

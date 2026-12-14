@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>145</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;205k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>145</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;206k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NZ.json">JSON</a>
 
 </div>
 
@@ -71,12 +71,12 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/anarkiwi"><img src="https://avatars.githubusercontent.com/u/4725207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anarkiwi"><b>Josh Bailey</b></a><br><sub>&#64;anarkiwi · 107 followers</sub></td>
-<td align="right"><b>9,566</b></td>
-<td align="right">6,083</td>
-<td align="right">2,911</td>
-<td align="right">63</td>
-<td align="right">417</td>
+<td><a href="https://github.com/anarkiwi"><img src="https://avatars.githubusercontent.com/u/4725207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anarkiwi"><b>Josh Bailey</b></a><br><sub>&#64;anarkiwi · 106 followers</sub></td>
+<td align="right"><b>10,243</b></td>
+<td align="right">6,540</td>
+<td align="right">3,128</td>
+<td align="right">55</td>
+<td align="right">428</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -694,7 +694,7 @@
 <td align="right">75</td>
 <td><a href="https://github.com/guoqiao"><img src="https://avatars.githubusercontent.com/u/1306111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guoqiao"><b>Guo Qiao</b></a><br><sub>&#64;guoqiao · 110 followers</sub></td>
 <td align="right"><b>393</b></td>
-<td align="right">377</td>
+<td align="right">378</td>
 <td align="right">0</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -990,7 +990,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Josh Wulf](https://github.com/jwulf) <sub>&#64;jwulf</sub> | **4,371** | #1 |
-| 🥈 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **2,911** | #6 |
+| 🥈 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **3,128** | #6 |
 | 🥉 | [Nathan Broadbent](https://github.com/ndbroadbent) <sub>&#64;ndbroadbent</sub> | **2,575** | #3 |
 | 4 | [Tim](https://github.com/tim-smart) <sub>&#64;tim-smart</sub> | **2,524** | #7 |
 | 5 | [Jesse Hills](https://github.com/jesserockz) <sub>&#64;jesserockz</sub> | **1,294** | #11 |
@@ -1029,7 +1029,7 @@
 | 🥈 | [Igor Costa](https://github.com/igorcosta) <sub>&#64;igorcosta</sub> | **630** | #8 |
 | 🥉 | [Matt Powell](https://github.com/fauxparse) <sub>&#64;fauxparse</sub> | **560** | #22 |
 | 4 | [Oli Treadwell (he/him)](https://github.com/olitreadwell) <sub>&#64;olitreadwell</sub> | **482** | #9 |
-| 5 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **417** | #6 |
+| 5 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **428** | #6 |
 | 6 | [Xiliang Chen](https://github.com/xlc) <sub>&#64;xlc</sub> | **387** | #21 |
 | 7 | [Nathan Broadbent](https://github.com/ndbroadbent) <sub>&#64;ndbroadbent</sub> | **380** | #3 |
 | 8 | [Daniel Scott-Raynsford](https://github.com/PlagueHO) <sub>&#64;PlagueHO</sub> | **377** | #12 |

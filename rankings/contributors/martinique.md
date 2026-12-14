@@ -189,8 +189,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/maric-urs"><img src="https://avatars.githubusercontent.com/u/79602853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maric-urs"><b>maric-urs</b></a><br><sub>&#64;maric-urs · 0 followers</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">84</td>
+<td align="right"><b>98</b></td>
+<td align="right">91</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -224,18 +224,18 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/carl-vdcs"><img src="https://avatars.githubusercontent.com/u/111581874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carl-vdcs"><b>Carl VD</b></a><br><sub>&#64;carl-vdcs · 2 followers</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">65</td>
+<td><a href="https://github.com/CeliaLRND"><img src="https://avatars.githubusercontent.com/u/22422897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CeliaLRND"><b>CeliaLRND</b></a><br><sub>&#64;CeliaLRND · 0 followers</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">61</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/CeliaLRND"><img src="https://avatars.githubusercontent.com/u/22422897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CeliaLRND"><b>CeliaLRND</b></a><br><sub>&#64;CeliaLRND · 0 followers</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">53</td>
+<td><a href="https://github.com/carl-vdcs"><img src="https://avatars.githubusercontent.com/u/111581874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carl-vdcs"><b>Carl VD</b></a><br><sub>&#64;carl-vdcs · 2 followers</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">65</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

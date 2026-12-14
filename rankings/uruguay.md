@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/davidmonterocrespo24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidmonterocrespo24/velxio"><b>davidmonterocrespo24/velxio</b></a><br><sub>Emulate Arduino, ESP32 &amp; Raspberry Pi. in your browser. Write code, compile, and run on 19 real boards — Arduino Uno, E…</sub></td>
-<td align="right"><b>4,468</b></td>
-<td align="right">509</td>
+<td align="right"><b>4,497</b></td>
+<td align="right">513</td>
 <td>TypeScript</td>
 </tr>
 <tr>

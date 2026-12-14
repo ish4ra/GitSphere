@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/heinhtetzaw949"><img src="https://avatars.githubusercontent.com/u/83506573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heinhtetzaw949"><b>Hein Htet Zaw</b></a><br><sub>&#64;heinhtetzaw949</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">14</td>
 <td><sub>Yangon</sub></td>
 </tr>

@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/danyuchn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danyuchn/asd-ste100-skill"><b>danyuchn/asd-ste100-skill</b></a><br><sub>ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing E…</sub></td>
-<td align="right"><b>7,411</b></td>
-<td align="right">429</td>
+<td align="right"><b>7,460</b></td>
+<td align="right">433</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Aethersailor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules"><b>Aethersailor/Custom&#95;OpenClash&#95;Rules</b></a><br><sub>Configuration resources for OpenClash on OpenWrt, including subscription conversion templates, YAML files, routing rule…</sub></td>
-<td align="right"><b>6,927</b></td>
+<td align="right"><b>6,933</b></td>
 <td align="right">1,433</td>
 <td>Shell</td>
 </tr>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/astro-paper"><b>satnaing/astro-paper</b></a><br><sub>A minimal, accessible and SEO-friendly Astro blog theme.</sub></td>
-<td align="right"><b>5,248</b></td>
-<td align="right">1,145</td>
+<td align="right"><b>5,249</b></td>
+<td align="right">1,148</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/parnurzeal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/parnurzeal/gorequest"><b>parnurzeal/gorequest</b></a><br><sub>GoRequest -- Simplified HTTP client ( inspired by nodejs SuperAgent )</sub></td>
-<td align="right"><b>3,506</b></td>
+<td align="right"><b>3,505</b></td>
 <td align="right">416</td>
 <td>Go</td>
 </tr>

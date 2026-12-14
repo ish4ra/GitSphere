@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/asaskevich"><img src="https://avatars.githubusercontent.com/u/5049590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asaskevich"><b>Aliaksei (Alex) Saskevich</b></a><br><sub>&#64;asaskevich</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">26</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -1578,84 +1578,84 @@
 | 920 | [Anastasia Stepuk](https://github.com/yuyuu-8) <sub>&#64;yuyuu-8</sub> | **9** | 28 | <sub>Minsk, Belarus</sub> |
 | 921 | [Vladislav Nevinsky](https://github.com/newvlad2001) <sub>&#64;newvlad2001</sub> | **9** | 27 | <sub>Minsk, Belarus</sub> |
 | 922 | [Daniel Freak](https://github.com/freakdaniel) <sub>&#64;freakdaniel</sub> | **9** | 26 | <sub>Minsk, Belarus</sub> |
-| 923 | [Alexander Gramovich](https://github.com/ggramal) <sub>&#64;ggramal</sub> | **9** | 25 | <sub>Minsk, Republic of Belarus</sub> |
-| 924 | [Anton](https://github.com/WizMager) <sub>&#64;WizMager</sub> | **9** | 25 | <sub>Belarus</sub> |
-| 925 | [Zahar Papenko](https://github.com/ZemaPapenko33) <sub>&#64;ZemaPapenko33</sub> | **9** | 25 | <sub>Minsk, Belarus</sub> |
-| 926 | [Marina Korniychuk](https://github.com/MarinaKorniychuk) <sub>&#64;MarinaKorniychuk</sub> | **9** | 24 | <sub>Belarus, Minsk</sub> |
-| 927 | [Maksim Sikolenko](https://github.com/masikol) <sub>&#64;masikol</sub> | **9** | 24 | <sub>Minsk, Belarus</sub> |
-| 928 | [Миша](https://github.com/mixa1334) <sub>&#64;mixa1334</sub> | **9** | 24 | <sub>Belarus</sub> |
-| 929 | [Наташа Каспер](https://github.com/natalikasper) <sub>&#64;natalikasper</sub> | **9** | 24 | <sub>Minsk, Belarus</sub> |
-| 930 | [Anastasia Kuzmenko](https://github.com/AnastKuz) <sub>&#64;AnastKuz</sub> | **9** | 23 | <sub>Minsk, Belarus</sub> |
-| 931 | [Lizaveta Zinovich](https://github.com/pasyagitka) <sub>&#64;pasyagitka</sub> | **9** | 23 | <sub>Minsk, Belarus</sub> |
-| 932 | [Aleksey Chepovoi](https://github.com/alekseychepovoi) <sub>&#64;alekseychepovoi</sub> | **9** | 22 | <sub>Brest, Belarus</sub> |
-| 933 | [Antikruk](https://github.com/antikruk) <sub>&#64;antikruk</sub> | **9** | 22 | <sub>Belarus</sub> |
-| 934 | [Nick](https://github.com/diesadyoung) <sub>&#64;diesadyoung</sub> | **9** | 22 | <sub>Minsk, Belarus</sub> |
-| 935 | [Mikhail Krupenkov](https://github.com/FalseR20) <sub>&#64;FalseR20</sub> | **9** | 22 | <sub>Brest, Belarus</sub> |
-| 936 | [Slava Belokurski](https://github.com/slavchoo) <sub>&#64;slavchoo</sub> | **9** | 22 | <sub>Minsk, Belarus</sub> |
-| 937 | [Craacky](https://github.com/Craacky) <sub>&#64;Craacky</sub> | **9** | 20 | <sub>Belarus</sub> |
-| 938 | [Dzmitry](https://github.com/DimaLat) <sub>&#64;DimaLat</sub> | **9** | 20 | <sub>Minsk, Belarus</sub> |
-| 939 | [PAVEL KUKAYEU](https://github.com/Dizziby) <sub>&#64;Dizziby</sub> | **9** | 20 | <sub>Belarus</sub> |
-| 940 | [Ulad Karatkevich](https://github.com/Genesis0403) <sub>&#64;Genesis0403</sub> | **9** | 20 | <sub>Belarus, Minsk</sub> |
-| 941 | [Daria Kapur](https://github.com/dasha-sync) <sub>&#64;dasha-sync</sub> | **9** | 19 | <sub>Minsk, Belarus</sub> |
-| 942 | [Artsem Kadushko](https://github.com/HerrLeStrate) <sub>&#64;HerrLeStrate</sub> | **9** | 19 | <sub>Belarus</sub> |
-| 943 | [Sergey](https://github.com/lhawick) <sub>&#64;lhawick</sub> | **9** | 19 | <sub>Belarus, Minsk</sub> |
-| 944 | [N-010](https://github.com/N-010) <sub>&#64;N-010</sub> | **9** | 19 | <sub>Belarus</sub> |
-| 945 | [Maxim](https://github.com/yoomaxxx) <sub>&#64;yoomaxxx</sub> | **9** | 19 | <sub>Belarus, Hrodna</sub> |
-| 946 | [Dzmitry Bakunovich](https://github.com/dzmitrybakunovich) <sub>&#64;dzmitrybakunovich</sub> | **9** | 18 | <sub>Belarus, Minsk</sub> |
-| 947 | [Алексей](https://github.com/LeshaTola) <sub>&#64;LeshaTola</sub> | **9** | 18 | <sub>Belarus, Minsk</sub> |
-| 948 | [Nikita](https://github.com/Nikita3549) <sub>&#64;Nikita3549</sub> | **9** | 18 | <sub>Minsk, Belarus</sub> |
-| 949 | [hawksunzce](https://github.com/Toasunzce) <sub>&#64;Toasunzce</sub> | **9** | 18 | <sub>Belarus</sub> |
-| 950 | [Bichun Nadezhda](https://github.com/vvamu) <sub>&#64;vvamu</sub> | **9** | 18 | <sub>Belarus, Minsk</sub> |
-| 951 | [Aleksey Skakun](https://github.com/alex-skakun) <sub>&#64;alex-skakun</sub> | **9** | 17 | <sub>Belarus, Minsk</sub> |
-| 952 | [NewFPV](https://github.com/newfpv) <sub>&#64;newfpv</sub> | **9** | 17 | <sub>Belarus</sub> |
-| 953 | [Tsimafei Poluzeorov](https://github.com/poluzerovT) <sub>&#64;poluzerovT</sub> | **9** | 17 | <sub>Minsk, Belarus</sub> |
-| 954 | [Roman Mosevich](https://github.com/romos21) <sub>&#64;romos21</sub> | **9** | 17 | <sub>Minsk,Belarus</sub> |
-| 955 | [Tihomir911](https://github.com/Tihomir911) <sub>&#64;Tihomir911</sub> | **9** | 17 | <sub>belarus</sub> |
-| 956 | [Naumovich Uladzimir](https://github.com/vnaumq) <sub>&#64;vnaumq</sub> | **9** | 17 | <sub>Belarus</sub> |
-| 957 | [Lin Maksim](https://github.com/MaksimLion) <sub>&#64;MaksimLion</sub> | **9** | 16 | <sub>Belarus</sub> |
-| 958 | [Roman](https://github.com/romeo721) <sub>&#64;romeo721</sub> | **9** | 16 | <sub>Belarus</sub> |
-| 959 | [Stanislav Skinder](https://github.com/Skindrila) <sub>&#64;Skindrila</sub> | **9** | 16 | <sub>Minsk, Belarus</sub> |
-| 960 | [Aliaksei Charkes](https://github.com/AlekseiCherkes) <sub>&#64;AlekseiCherkes</sub> | **9** | 15 | <sub>Minsk, Belarus</sub> |
-| 961 | [Elisha Krauchuk](https://github.com/el1sha256) <sub>&#64;el1sha256</sub> | **9** | 15 | <sub>Grodno, Belarus</sub> |
-| 962 | [Mikhail Belyachevsky](https://github.com/Mikelin2412) <sub>&#64;Mikelin2412</sub> | **9** | 15 | <sub>Belarus, Minsk</sub> |
-| 963 | [Paul](https://github.com/Mopahta) <sub>&#64;Mopahta</sub> | **9** | 15 | <sub>Belarus</sub> |
-| 964 | [aleks besanets](https://github.com/abesanets) <sub>&#64;abesanets</sub> | **9** | 14 | <sub>Minsk, Belarus</sub> |
-| 965 | [Yegor Tovstik](https://github.com/EgorrodE) <sub>&#64;EgorrodE</sub> | **9** | 14 | <sub>Minsk, Belarus</sub> |
-| 966 | [George Novik](https://github.com/fliak) <sub>&#64;fliak</sub> | **9** | 14 | <sub>Belarus</sub> |
-| 967 | [Vladimir Larichev](https://github.com/freeky92) <sub>&#64;freeky92</sub> | **9** | 14 | <sub>Minsk, Belarus</sub> |
-| 968 | [Mikalai Zaitsau](https://github.com/Nikollya) <sub>&#64;Nikollya</sub> | **9** | 14 | <sub>Belarus</sub> |
-| 969 | [shoodymon](https://github.com/shoodymon) <sub>&#64;shoodymon</sub> | **9** | 14 | <sub>Belarus</sub> |
-| 970 | [Andrei Shubich](https://github.com/shubich) <sub>&#64;shubich</sub> | **9** | 14 | <sub>Brest, Belarus</sub> |
-| 971 | [Sergei Murkou](https://github.com/syarhei) <sub>&#64;syarhei</sub> | **9** | 14 | <sub>Belarus, Minsk</sub> |
-| 972 | [Andrew](https://github.com/andrewD46) <sub>&#64;andrewD46</sub> | **9** | 13 | <sub>Minsk, Belarus</sub> |
-| 973 | [Ilya Bondarik](https://github.com/bondyi) <sub>&#64;bondyi</sub> | **9** | 13 | <sub>Hrodna, Belarus</sub> |
-| 974 | [Kirill Lappo](https://github.com/kirill-d-lappo) <sub>&#64;kirill-d-lappo</sub> | **9** | 13 | <sub>Minsk, Belarus</sub> |
-| 975 | [Alexander](https://github.com/AStepaniuk) <sub>&#64;AStepaniuk</sub> | **9** | 12 | <sub>Brest, Belarus</sub> |
-| 976 | [Ivan Sakun](https://github.com/fab4u-4empion) <sub>&#64;fab4u-4empion</sub> | **9** | 12 | <sub>Minsk, Belarus</sub> |
-| 977 | [Matsvei Hanevich](https://github.com/itsnotganeva) <sub>&#64;itsnotganeva</sub> | **9** | 12 | <sub>Grodno, Belarus</sub> |
-| 978 | [Korney Burau](https://github.com/korneyka3000) <sub>&#64;korneyka3000</sub> | **9** | 12 | <sub>Belarus, Minsk</sub> |
-| 979 | [lizzgle](https://github.com/Lizzgle) <sub>&#64;Lizzgle</sub> | **9** | 12 | <sub>Minsk, Belarus</sub> |
-| 980 | [Nikolay Cherevatenko](https://github.com/nchereva) <sub>&#64;nchereva</sub> | **9** | 12 | <sub>Belarus</sub> |
-| 981 | [Outsidepro](https://github.com/outsidepro-arts) <sub>&#64;outsidepro-arts</sub> | **9** | 12 | <sub>Russia, Orenburg &#124; belarus, Min…</sub> |
-| 982 | [Denis Panysh](https://github.com/Punisher2407) <sub>&#64;Punisher2407</sub> | **9** | 12 | <sub>Belarus, Minsk</sub> |
-| 983 | [L](https://github.com/unkn0wnl) <sub>&#64;unkn0wnl</sub> | **9** | 12 | <sub>Belarus, Minsk</sub> |
-| 984 | [Yauheni Kapliarchuk](https://github.com/YauheniKapliarchuk) <sub>&#64;YauheniKapliarchuk</sub> | **9** | 12 | <sub>Belarus, Minsk</sub> |
-| 985 | [Dmitry](https://github.com/code-kot) <sub>&#64;code-kot</sub> | **9** | 11 | <sub>Minsk, Belarus</sub> |
-| 986 | [Kirill Shved](https://github.com/KirillShved) <sub>&#64;KirillShved</sub> | **9** | 11 | <sub>Minsk, Belarus</sub> |
-| 987 | [Vladislav](https://github.com/vladbahmat) <sub>&#64;vladbahmat</sub> | **9** | 11 | <sub>Minsk, Belarus</sub> |
-| 988 | [Angelina](https://github.com/angelina-hryb) <sub>&#64;angelina-hryb</sub> | **9** | 10 | <sub>Belarus, Minsk</sub> |
-| 989 | [Vladislav Mitskevich](https://github.com/VladislavMitskevich) <sub>&#64;VladislavMitskevich</sub> | **9** | 10 | <sub>Belarus, Minsk</sub> |
-| 990 | [Cyril Andreichuk](https://github.com/andreichuk) <sub>&#64;andreichuk</sub> | **9** | 9 | <sub>Lida, Belarus</sub> |
-| 991 | [Natallia](https://github.com/ladybond) <sub>&#64;ladybond</sub> | **9** | 9 | <sub>Belarus</sub> |
-| 992 | [Pavel](https://github.com/NormanSv) <sub>&#64;NormanSv</sub> | **9** | 9 | <sub>Belarus</sub> |
-| 993 | [Goosek](https://github.com/Vadimkkka) <sub>&#64;Vadimkkka</sub> | **9** | 9 | <sub>Belarus</sub> |
-| 994 | [Dzmitry Bylinovich](https://github.com/zmiecer) <sub>&#64;zmiecer</sub> | **9** | 9 | <sub>Minsk, Belarus</sub> |
-| 995 | [Anton Kurhuzenkau](https://github.com/Gooz92) <sub>&#64;Gooz92</sub> | **9** | 8 | <sub>Belarus</sub> |
-| 996 | [Yan Shlyakhau](https://github.com/YanShlyakhov) <sub>&#64;YanShlyakhov</sub> | **9** | 8 | <sub>Minsk, Belarus</sub> |
-| 997 | [Dmitry Pireiko](https://github.com/DmitryPireiko) <sub>&#64;DmitryPireiko</sub> | **9** | 7 | <sub>Belarus, Minsk</sub> |
-| 998 | [Uladzislau Chumachou](https://github.com/VladChum) <sub>&#64;VladChum</sub> | **9** | 7 | <sub>Belarus, Minsk</sub> |
-| 999 | [Aleksandra Sturova](https://github.com/aleksandra-sturova) <sub>&#64;aleksandra-sturova</sub> | **9** | 6 | <sub>Minsk, Belarus</sub> |
-| 1000 | [Herman Volzhsky](https://github.com/gerruh) <sub>&#64;gerruh</sub> | **9** | 6 | <sub>Minsk, Belarus</sub> |
+| 923 | [TungusSs](https://github.com/TungusSs) <sub>&#64;TungusSs</sub> | **9** | 26 | <sub>Belarus</sub> |
+| 924 | [Alexander Gramovich](https://github.com/ggramal) <sub>&#64;ggramal</sub> | **9** | 25 | <sub>Minsk, Republic of Belarus</sub> |
+| 925 | [Anton](https://github.com/WizMager) <sub>&#64;WizMager</sub> | **9** | 25 | <sub>Belarus</sub> |
+| 926 | [Zahar Papenko](https://github.com/ZemaPapenko33) <sub>&#64;ZemaPapenko33</sub> | **9** | 25 | <sub>Minsk, Belarus</sub> |
+| 927 | [Marina Korniychuk](https://github.com/MarinaKorniychuk) <sub>&#64;MarinaKorniychuk</sub> | **9** | 24 | <sub>Belarus, Minsk</sub> |
+| 928 | [Maksim Sikolenko](https://github.com/masikol) <sub>&#64;masikol</sub> | **9** | 24 | <sub>Minsk, Belarus</sub> |
+| 929 | [Миша](https://github.com/mixa1334) <sub>&#64;mixa1334</sub> | **9** | 24 | <sub>Belarus</sub> |
+| 930 | [Наташа Каспер](https://github.com/natalikasper) <sub>&#64;natalikasper</sub> | **9** | 24 | <sub>Minsk, Belarus</sub> |
+| 931 | [Anastasia Kuzmenko](https://github.com/AnastKuz) <sub>&#64;AnastKuz</sub> | **9** | 23 | <sub>Minsk, Belarus</sub> |
+| 932 | [Lizaveta Zinovich](https://github.com/pasyagitka) <sub>&#64;pasyagitka</sub> | **9** | 23 | <sub>Minsk, Belarus</sub> |
+| 933 | [Aleksey Chepovoi](https://github.com/alekseychepovoi) <sub>&#64;alekseychepovoi</sub> | **9** | 22 | <sub>Brest, Belarus</sub> |
+| 934 | [Antikruk](https://github.com/antikruk) <sub>&#64;antikruk</sub> | **9** | 22 | <sub>Belarus</sub> |
+| 935 | [Nick](https://github.com/diesadyoung) <sub>&#64;diesadyoung</sub> | **9** | 22 | <sub>Minsk, Belarus</sub> |
+| 936 | [Mikhail Krupenkov](https://github.com/FalseR20) <sub>&#64;FalseR20</sub> | **9** | 22 | <sub>Brest, Belarus</sub> |
+| 937 | [Slava Belokurski](https://github.com/slavchoo) <sub>&#64;slavchoo</sub> | **9** | 22 | <sub>Minsk, Belarus</sub> |
+| 938 | [Craacky](https://github.com/Craacky) <sub>&#64;Craacky</sub> | **9** | 20 | <sub>Belarus</sub> |
+| 939 | [Dzmitry](https://github.com/DimaLat) <sub>&#64;DimaLat</sub> | **9** | 20 | <sub>Minsk, Belarus</sub> |
+| 940 | [PAVEL KUKAYEU](https://github.com/Dizziby) <sub>&#64;Dizziby</sub> | **9** | 20 | <sub>Belarus</sub> |
+| 941 | [Ulad Karatkevich](https://github.com/Genesis0403) <sub>&#64;Genesis0403</sub> | **9** | 20 | <sub>Belarus, Minsk</sub> |
+| 942 | [Daria Kapur](https://github.com/dasha-sync) <sub>&#64;dasha-sync</sub> | **9** | 19 | <sub>Minsk, Belarus</sub> |
+| 943 | [Artsem Kadushko](https://github.com/HerrLeStrate) <sub>&#64;HerrLeStrate</sub> | **9** | 19 | <sub>Belarus</sub> |
+| 944 | [Sergey](https://github.com/lhawick) <sub>&#64;lhawick</sub> | **9** | 19 | <sub>Belarus, Minsk</sub> |
+| 945 | [N-010](https://github.com/N-010) <sub>&#64;N-010</sub> | **9** | 19 | <sub>Belarus</sub> |
+| 946 | [Maxim](https://github.com/yoomaxxx) <sub>&#64;yoomaxxx</sub> | **9** | 19 | <sub>Belarus, Hrodna</sub> |
+| 947 | [Dzmitry Bakunovich](https://github.com/dzmitrybakunovich) <sub>&#64;dzmitrybakunovich</sub> | **9** | 18 | <sub>Belarus, Minsk</sub> |
+| 948 | [Алексей](https://github.com/LeshaTola) <sub>&#64;LeshaTola</sub> | **9** | 18 | <sub>Belarus, Minsk</sub> |
+| 949 | [Nikita](https://github.com/Nikita3549) <sub>&#64;Nikita3549</sub> | **9** | 18 | <sub>Minsk, Belarus</sub> |
+| 950 | [hawksunzce](https://github.com/Toasunzce) <sub>&#64;Toasunzce</sub> | **9** | 18 | <sub>Belarus</sub> |
+| 951 | [Bichun Nadezhda](https://github.com/vvamu) <sub>&#64;vvamu</sub> | **9** | 18 | <sub>Belarus, Minsk</sub> |
+| 952 | [Aleksey Skakun](https://github.com/alex-skakun) <sub>&#64;alex-skakun</sub> | **9** | 17 | <sub>Belarus, Minsk</sub> |
+| 953 | [NewFPV](https://github.com/newfpv) <sub>&#64;newfpv</sub> | **9** | 17 | <sub>Belarus</sub> |
+| 954 | [Tsimafei Poluzeorov](https://github.com/poluzerovT) <sub>&#64;poluzerovT</sub> | **9** | 17 | <sub>Minsk, Belarus</sub> |
+| 955 | [Roman Mosevich](https://github.com/romos21) <sub>&#64;romos21</sub> | **9** | 17 | <sub>Minsk,Belarus</sub> |
+| 956 | [Tihomir911](https://github.com/Tihomir911) <sub>&#64;Tihomir911</sub> | **9** | 17 | <sub>belarus</sub> |
+| 957 | [Naumovich Uladzimir](https://github.com/vnaumq) <sub>&#64;vnaumq</sub> | **9** | 17 | <sub>Belarus</sub> |
+| 958 | [Lin Maksim](https://github.com/MaksimLion) <sub>&#64;MaksimLion</sub> | **9** | 16 | <sub>Belarus</sub> |
+| 959 | [Roman](https://github.com/romeo721) <sub>&#64;romeo721</sub> | **9** | 16 | <sub>Belarus</sub> |
+| 960 | [Stanislav Skinder](https://github.com/Skindrila) <sub>&#64;Skindrila</sub> | **9** | 16 | <sub>Minsk, Belarus</sub> |
+| 961 | [Aliaksei Charkes](https://github.com/AlekseiCherkes) <sub>&#64;AlekseiCherkes</sub> | **9** | 15 | <sub>Minsk, Belarus</sub> |
+| 962 | [Elisha Krauchuk](https://github.com/el1sha256) <sub>&#64;el1sha256</sub> | **9** | 15 | <sub>Grodno, Belarus</sub> |
+| 963 | [Mikhail Belyachevsky](https://github.com/Mikelin2412) <sub>&#64;Mikelin2412</sub> | **9** | 15 | <sub>Belarus, Minsk</sub> |
+| 964 | [Paul](https://github.com/Mopahta) <sub>&#64;Mopahta</sub> | **9** | 15 | <sub>Belarus</sub> |
+| 965 | [aleks besanets](https://github.com/abesanets) <sub>&#64;abesanets</sub> | **9** | 14 | <sub>Minsk, Belarus</sub> |
+| 966 | [Yegor Tovstik](https://github.com/EgorrodE) <sub>&#64;EgorrodE</sub> | **9** | 14 | <sub>Minsk, Belarus</sub> |
+| 967 | [George Novik](https://github.com/fliak) <sub>&#64;fliak</sub> | **9** | 14 | <sub>Belarus</sub> |
+| 968 | [Vladimir Larichev](https://github.com/freeky92) <sub>&#64;freeky92</sub> | **9** | 14 | <sub>Minsk, Belarus</sub> |
+| 969 | [Mikalai Zaitsau](https://github.com/Nikollya) <sub>&#64;Nikollya</sub> | **9** | 14 | <sub>Belarus</sub> |
+| 970 | [shoodymon](https://github.com/shoodymon) <sub>&#64;shoodymon</sub> | **9** | 14 | <sub>Belarus</sub> |
+| 971 | [Andrei Shubich](https://github.com/shubich) <sub>&#64;shubich</sub> | **9** | 14 | <sub>Brest, Belarus</sub> |
+| 972 | [Sergei Murkou](https://github.com/syarhei) <sub>&#64;syarhei</sub> | **9** | 14 | <sub>Belarus, Minsk</sub> |
+| 973 | [Andrew](https://github.com/andrewD46) <sub>&#64;andrewD46</sub> | **9** | 13 | <sub>Minsk, Belarus</sub> |
+| 974 | [Ilya Bondarik](https://github.com/bondyi) <sub>&#64;bondyi</sub> | **9** | 13 | <sub>Hrodna, Belarus</sub> |
+| 975 | [Dmitry Chubrick](https://github.com/introfog) <sub>&#64;introfog</sub> | **9** | 13 | <sub>Minsk, Belarus</sub> |
+| 976 | [Kirill Lappo](https://github.com/kirill-d-lappo) <sub>&#64;kirill-d-lappo</sub> | **9** | 13 | <sub>Minsk, Belarus</sub> |
+| 977 | [Alexander](https://github.com/AStepaniuk) <sub>&#64;AStepaniuk</sub> | **9** | 12 | <sub>Brest, Belarus</sub> |
+| 978 | [Ivan Sakun](https://github.com/fab4u-4empion) <sub>&#64;fab4u-4empion</sub> | **9** | 12 | <sub>Minsk, Belarus</sub> |
+| 979 | [Matsvei Hanevich](https://github.com/itsnotganeva) <sub>&#64;itsnotganeva</sub> | **9** | 12 | <sub>Grodno, Belarus</sub> |
+| 980 | [Korney Burau](https://github.com/korneyka3000) <sub>&#64;korneyka3000</sub> | **9** | 12 | <sub>Belarus, Minsk</sub> |
+| 981 | [lizzgle](https://github.com/Lizzgle) <sub>&#64;Lizzgle</sub> | **9** | 12 | <sub>Minsk, Belarus</sub> |
+| 982 | [Nikolay Cherevatenko](https://github.com/nchereva) <sub>&#64;nchereva</sub> | **9** | 12 | <sub>Belarus</sub> |
+| 983 | [Outsidepro](https://github.com/outsidepro-arts) <sub>&#64;outsidepro-arts</sub> | **9** | 12 | <sub>Russia, Orenburg &#124; belarus, Min…</sub> |
+| 984 | [Denis Panysh](https://github.com/Punisher2407) <sub>&#64;Punisher2407</sub> | **9** | 12 | <sub>Belarus, Minsk</sub> |
+| 985 | [L](https://github.com/unkn0wnl) <sub>&#64;unkn0wnl</sub> | **9** | 12 | <sub>Belarus, Minsk</sub> |
+| 986 | [Yauheni Kapliarchuk](https://github.com/YauheniKapliarchuk) <sub>&#64;YauheniKapliarchuk</sub> | **9** | 12 | <sub>Belarus, Minsk</sub> |
+| 987 | [Dmitry](https://github.com/code-kot) <sub>&#64;code-kot</sub> | **9** | 11 | <sub>Minsk, Belarus</sub> |
+| 988 | [Kirill Shved](https://github.com/KirillShved) <sub>&#64;KirillShved</sub> | **9** | 11 | <sub>Minsk, Belarus</sub> |
+| 989 | [Vladislav](https://github.com/vladbahmat) <sub>&#64;vladbahmat</sub> | **9** | 11 | <sub>Minsk, Belarus</sub> |
+| 990 | [Angelina](https://github.com/angelina-hryb) <sub>&#64;angelina-hryb</sub> | **9** | 10 | <sub>Belarus, Minsk</sub> |
+| 991 | [Vladislav Mitskevich](https://github.com/VladislavMitskevich) <sub>&#64;VladislavMitskevich</sub> | **9** | 10 | <sub>Belarus, Minsk</sub> |
+| 992 | [Cyril Andreichuk](https://github.com/andreichuk) <sub>&#64;andreichuk</sub> | **9** | 9 | <sub>Lida, Belarus</sub> |
+| 993 | [Natallia](https://github.com/ladybond) <sub>&#64;ladybond</sub> | **9** | 9 | <sub>Belarus</sub> |
+| 994 | [Pavel](https://github.com/NormanSv) <sub>&#64;NormanSv</sub> | **9** | 9 | <sub>Belarus</sub> |
+| 995 | [Goosek](https://github.com/Vadimkkka) <sub>&#64;Vadimkkka</sub> | **9** | 9 | <sub>Belarus</sub> |
+| 996 | [Dzmitry Bylinovich](https://github.com/zmiecer) <sub>&#64;zmiecer</sub> | **9** | 9 | <sub>Minsk, Belarus</sub> |
+| 997 | [Anton Kurhuzenkau](https://github.com/Gooz92) <sub>&#64;Gooz92</sub> | **9** | 8 | <sub>Belarus</sub> |
+| 998 | [Yan Shlyakhau](https://github.com/YanShlyakhov) <sub>&#64;YanShlyakhov</sub> | **9** | 8 | <sub>Minsk, Belarus</sub> |
+| 999 | [Dmitry Pireiko](https://github.com/DmitryPireiko) <sub>&#64;DmitryPireiko</sub> | **9** | 7 | <sub>Belarus, Minsk</sub> |
+| 1000 | [Maksim Charchuk](https://github.com/maksim-charchuk) <sub>&#64;maksim-charchuk</sub> | **9** | 7 | <sub>Minsk, Belarus</sub> |
 
 </details>
 
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 1,398 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

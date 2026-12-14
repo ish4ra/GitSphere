@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Victor-0rtiz"><img src="https://avatars.githubusercontent.com/u/95834947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Victor-0rtiz"><b>Victor Oss</b></a><br><sub>&#64;Victor-0rtiz</sub></td>
-<td align="right"><b>138</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">21</td>
 <td><sub>Nicaragua</sub></td>
 </tr>

@@ -655,72 +655,72 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/WickyNilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WickyNilliams/headroom.js"><b>WickyNilliams/headroom.js</b></a><br><sub>Give your pages some headroom. Hide your header until you need it</sub></td>
-<td align="right"><b>10,838</b></td>
-<td align="right">791</td>
+<td align="right"><b>10,839</b></td>
+<td align="right">790</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/numman-ali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/numman-ali/openskills"><b>numman-ali/openskills</b></a><br><sub>Universal skills loader for AI coding agents - npm i -g openskills</sub></td>
-<td align="right"><b>10,835</b></td>
+<td align="right"><b>10,833</b></td>
 <td align="right">669</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/sashabaranov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sashabaranov/go-openai"><b>sashabaranov/go-openai</b></a><br><sub>OpenAI, GPT 6.1, GPT-Image-2, Whisper API clients for Go. Zero-dependency.</sub></td>
-<td align="right"><b>10,812</b></td>
-<td align="right">1,726</td>
+<td align="right"><b>10,813</b></td>
+<td align="right">1,727</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/playcanvas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/playcanvas/supersplat"><b>playcanvas/supersplat</b></a><br><sub>3D Gaussian Splat Editor</sub></td>
-<td align="right"><b>10,803</b></td>
-<td align="right">1,250</td>
+<td align="right"><b>10,808</b></td>
+<td align="right">1,252</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/Flagsmith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Flagsmith/flagsmith"><b>Flagsmith/flagsmith</b></a><br><sub>Flagsmith is an open-source feature flag platform with remote config and experimentation. Choose from self-hosted or cl…</sub></td>
+<td align="right"><b>10,610</b></td>
+<td align="right">723</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/londonappbrewery.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/londonappbrewery/Flutter-Course-Resources"><b>londonappbrewery/Flutter-Course-Resources</b></a><br><sub>Learn to Code While Building Apps - The Complete Flutter Development Bootcamp</sub></td>
 <td align="right"><b>10,524</b></td>
 <td align="right">3,080</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/alexfoxy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexfoxy/lax.js"><b>alexfoxy/lax.js</b></a> <sub>archived</sub><br><sub>Simple &amp; lightweight (&lt;4kb gzipped) vanilla JavaScript library to create smooth &amp; beautiful animations when you scroll.</sub></td>
-<td align="right"><b>10,448</b></td>
+<td align="right"><b>10,446</b></td>
 <td align="right">478</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/satellite-image-deep-learning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satellite-image-deep-learning/techniques"><b>satellite-image-deep-learning/techniques</b></a><br><sub>Techniques for deep learning with satellite &amp; aerial imagery</sub></td>
 <td align="right"><b>10,330</b></td>
-<td align="right">1,646</td>
+<td align="right">1,647</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/cookpete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cookpete/react-player"><b>cookpete/react-player</b></a><br><sub>A React component for playing a variety of URLs, including file paths, YouTube, Facebook, Twitch, SoundCloud, Streamabl…</sub></td>
-<td align="right"><b>10,301</b></td>
+<td align="right"><b>10,300</b></td>
 <td align="right">1,199</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/lissy93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lissy93/awesome-privacy"><b>lissy93/awesome-privacy</b></a><br><sub>🦄 A curated list of privacy &amp; security-focused software and services</sub></td>
-<td align="right"><b>10,182</b></td>
-<td align="right">733</td>
-<td>Astro</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/SeaQL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeaQL/sea-orm"><b>SeaQL/sea-orm</b></a><br><sub>🐚 A powerful relational ORM for Rust</sub></td>
-<td align="right"><b>10,026</b></td>
-<td align="right">755</td>
-<td>Rust</td>
+<td><img src="https://github.com/lissy93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lissy93/awesome-privacy"><b>lissy93/awesome-privacy</b></a><br><sub>🦄 A curated list of privacy &amp; security-focused software and services</sub></td>
+<td align="right"><b>10,186</b></td>
+<td align="right">735</td>
+<td>Astro</td>
 </tr>
 </tbody>
 </table>
@@ -734,10 +734,10 @@
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 24 | ████████ | 922k | #1 <a href="https://github.com/nilbuild/developer-roadmap">nilbuild/developer-roadmap</a> |
 | JavaScript | 17 | █████▋ | 436k | #6 <a href="https://github.com/jgraph/drawio-desktop">jgraph/drawio-desktop</a> |
-| Python | 14 | ████▋ | 535k | #3 <a href="https://github.com/Significant-Gravitas/AutoGPT">Significant-Gravitas/AutoGPT</a> |
+| Python | 15 | █████ | 546k | #3 <a href="https://github.com/Significant-Gravitas/AutoGPT">Significant-Gravitas/AutoGPT</a> |
 | No language detected | 10 | ███▍ | 223k | #10 <a href="https://github.com/nilbuild/design-patterns-for-humans">nilbuild/design-patterns-for-humans</a> |
-| Rust | 7 | ██▍ | 156k | #12 <a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit</a> |
 | Go | 7 | ██▍ | 117k | #37 <a href="https://github.com/openfaas/faas">openfaas/faas</a> |
+| Rust | 6 | ██ | 146k | #12 <a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit</a> |
 | PHP | 4 | █▍ | 60k | #46 <a href="https://github.com/BookStackApp/BookStack">BookStackApp/BookStack</a> |
 | Shell | 3 | █ | 391k | #2 <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
 | HTML | 2 | ▋ | 46k | #30 <a href="https://github.com/dwmkerr/hacker-laws">dwmkerr/hacker-laws</a> |
@@ -751,7 +751,7 @@
 | Jupyter Notebook | 1 | ▍ | 16k | #58 <a href="https://github.com/Stability-AI/StableLM">Stability-AI/StableLM</a> |
 | Scala | 1 | ▍ | 12k | #81 <a href="https://github.com/rtyley/bfg-repo-cleaner">rtyley/bfg-repo-cleaner</a> |
 | Objective-C | 1 | ▍ | 12k | #84 <a href="https://github.com/nicklockwood/iCarousel">nicklockwood/iCarousel</a> |
-| Astro | 1 | ▍ | 10k | #99 <a href="https://github.com/lissy93/awesome-privacy">lissy93/awesome-privacy</a> |
+| Astro | 1 | ▍ | 10k | #100 <a href="https://github.com/lissy93/awesome-privacy">lissy93/awesome-privacy</a> |
 
 </details>
 
@@ -760,7 +760,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 10,026 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 10,186 stars; 150 attributed candidates are tracked.
 - 140 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 192 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Joseph-Abdullaah"><img src="https://avatars.githubusercontent.com/u/197768955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joseph-Abdullaah"><b>Joseph Abdullaahi</b></a><br><sub>&#64;Joseph-Abdullaah · 20 followers</sub></td>
-<td align="right"><b>883</b></td>
-<td align="right">816</td>
-<td align="right">32</td>
+<td align="right"><b>919</b></td>
+<td align="right">847</td>
+<td align="right">39</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>
@@ -963,7 +963,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Abdikarim](https://github.com/Imabdikarim) <sub>&#64;Imabdikarim</sub> | **45** | #15 |
-| 🥈 | [Joseph Abdullaahi](https://github.com/Joseph-Abdullaah) <sub>&#64;Joseph-Abdullaah</sub> | **32** | #4 |
+| 🥈 | [Joseph Abdullaahi](https://github.com/Joseph-Abdullaah) <sub>&#64;Joseph-Abdullaah</sub> | **39** | #4 |
 | 🥉 | [Abdrihman Hussein](https://github.com/Abdrihman-Hussein) <sub>&#64;Abdrihman-Hussein</sub> | **31** | #12 |
 | 4 | [Rehana Hassan Muhumed](https://github.com/rihhanna) <sub>&#64;rihhanna</sub> | **30** | #16 |
 | 5 | [Abdullahi Abdiweli Adam](https://github.com/abdullahi4444) <sub>&#64;abdullahi4444</sub> | **28** | #17 |

@@ -81,11 +81,11 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/itzzzryze"><img src="https://avatars.githubusercontent.com/u/74117745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itzzzryze"><b>samsam</b></a><br><sub>&#64;itzzzryze · 5 followers</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">213</td>
+<td align="right"><b>273</b></td>
+<td align="right">221</td>
 <td align="right">29</td>
 <td align="right">0</td>
-<td align="right">13</td>
+<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -224,15 +224,6 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/jsphpndr"><img src="https://avatars.githubusercontent.com/u/30876622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsphpndr"><b>Joseph Pinder</b></a><br><sub>&#64;jsphpndr · 38 followers</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">59</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/TheOneAndOnlyHolyBreadKing"><img src="https://avatars.githubusercontent.com/u/128667552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheOneAndOnlyHolyBreadKing"><b>S.Bullard</b></a><br><sub>&#64;TheOneAndOnlyHolyBreadKing · 7 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">53</td>
@@ -241,13 +232,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/amcollie"><img src="https://avatars.githubusercontent.com/u/1966219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amcollie"><b>Alexandros Collie</b></a><br><sub>&#64;amcollie · 5 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">49</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/jsphpndr"><img src="https://avatars.githubusercontent.com/u/30876622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsphpndr"><b>Joseph Pinder</b></a><br><sub>&#64;jsphpndr · 38 followers</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">55</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -729,7 +729,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Lorant](https://github.com/lorant-one) <sub>&#64;lorant-one</sub> | **19** | #1 |
-| 🥈 | [samsam](https://github.com/itzzzryze) <sub>&#64;itzzzryze</sub> | **13** | #7 |
+| 🥈 | [samsam](https://github.com/itzzzryze) <sub>&#64;itzzzryze</sub> | **11** | #7 |
 | 🥉 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **6** | #30 |
 | 4 | [Cheng&#95;FANG](https://github.com/AmoyNo9) <sub>&#64;AmoyNo9</sub> | **5** | #56 |
 | 5 | [KSSOMSMIL3S](https://github.com/KSSOMSMIL3S) <sub>&#64;KSSOMSMIL3S</sub> | **3** | #44 |
@@ -737,7 +737,7 @@
 | 7 | [Scott E. MacKenzie](https://github.com/scott-mackenzie) <sub>&#64;scott-mackenzie</sub> | **2** | #45 |
 | 8 | [btcwoot](https://github.com/btcwoot) <sub>&#64;btcwoot</sub> | **2** | #58 |
 | 9 | [Jacon11](https://github.com/Jace-Mc) <sub>&#64;Jace-Mc</sub> | **1** | #12 |
-| 10 | [Nathan](https://github.com/NtGitG) <sub>&#64;NtGitG</sub> | **1** | #36 |
+| 10 | [Joseph Pinder](https://github.com/jsphpndr) <sub>&#64;jsphpndr</sub> | **1** | #25 |
 
 </details>
 
@@ -748,7 +748,7 @@
 - **Measured:** 189 of 415 discovered developers (226 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 28 of 61 in round 1.
+- **Location discovery:** term 31 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

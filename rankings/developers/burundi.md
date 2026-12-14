@@ -633,73 +633,73 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/Dylan-io"><img src="https://avatars.githubusercontent.com/u/270315390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dylan-io"><b>Ardy Dylan</b></a><br><sub>&#64;Dylan-io</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">33</td>
+<td><sub>Bujumbura, Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/emerick-pro"><img src="https://avatars.githubusercontent.com/u/25914171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emerick-pro"><b>Emeric Mugiraneza</b></a><br><sub>&#64;emerick-pro</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">32</td>
 <td><sub>Bujumbura</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/sgenlecroyant"><img src="https://avatars.githubusercontent.com/u/77142775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgenlecroyant"><b>Franck Nsabimana</b></a><br><sub>&#64;sgenlecroyant</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">27</td>
 <td><sub>Bujumbura Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/dukizwe"><img src="https://avatars.githubusercontent.com/u/31258403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dukizwe"><b>Darcy Dev</b></a><br><sub>&#64;dukizwe</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">23</td>
 <td><sub>Bujumbura</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Elie-mugisa"><img src="https://avatars.githubusercontent.com/u/120222248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elie-mugisa"><b>$Elie-m</b></a><br><sub>&#64;Elie-mugisa</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">10</td>
 <td><sub>Bujumbura/BURUNDI</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/murenguko"><img src="https://avatars.githubusercontent.com/u/97297828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/murenguko"><b>Jesus Derrick Murenguko</b></a><br><sub>&#64;murenguko</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">10</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/EricNyongolo"><img src="https://avatars.githubusercontent.com/u/138389427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EricNyongolo"><b>Eric Nyongolo</b></a><br><sub>&#64;EricNyongolo</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td><sub>Bujumbura</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/KennyChrisUmurundi"><img src="https://avatars.githubusercontent.com/u/47476612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KennyChrisUmurundi"><b>Kenny Chris Ndayikengurukiye</b></a><br><sub>&#64;KennyChrisUmurundi</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/ngchrbn"><img src="https://avatars.githubusercontent.com/u/62961025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngchrbn"><b>Guy Cherubin</b></a><br><sub>&#64;ngchrbn</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">61</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/sopranoelfuego"><img src="https://avatars.githubusercontent.com/u/57959419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sopranoelfuego"><b>aubinishimwe</b></a><br><sub>&#64;sopranoelfuego</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">44</td>
 <td><sub>burundi,bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><a href="https://github.com/Dylan-io"><img src="https://avatars.githubusercontent.com/u/270315390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dylan-io"><b>Ardy Dylan</b></a><br><sub>&#64;Dylan-io</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">33</td>
-<td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -1358,7 +1358,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 681 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 23 of 33 in round 1.
+- **Location discovery:** term 26 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/vsalguero"><img src="https://avatars.githubusercontent.com/u/9466739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vsalguero"><b>Vladimir Salguero</b></a><br><sub>&#64;vsalguero</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">38</td>
 <td><sub>Chalatenango El Salvador</sub></td>
 </tr>

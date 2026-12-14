@@ -81,35 +81,35 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-python"><b>Chalarangelo/30-seconds-of-python</b></a> <sub>archived</sub><br><sub>Short Python code snippets for all your development needs</sub></td>
-<td align="right"><b>8,808</b></td>
+<td align="right"><b>8,807</b></td>
 <td align="right">1,238</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/tinyauthapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinyauthapp/tinyauth"><b>tinyauthapp/tinyauth</b></a><br><sub>The tiniest OpenID Certified™ authorization and authentication server you have ever seen.</sub></td>
-<td align="right"><b>8,590</b></td>
+<td align="right"><b>8,599</b></td>
 <td align="right">307</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/dspinellis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dspinellis/unix-history-repo"><b>dspinellis/unix-history-repo</b></a><br><sub>Continuous Unix commit history from 1970 until today</sub></td>
-<td align="right"><b>7,335</b></td>
+<td align="right"><b>7,334</b></td>
 <td align="right">506</td>
 <td>Assembly</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/S1ckB0y1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet"><b>S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet</b></a><br><sub>A cheat sheet that contains common enumeration and attack methods for Windows Active Directory.</sub></td>
-<td align="right"><b>6,827</b></td>
+<td align="right"><b>6,828</b></td>
 <td align="right">1,332</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/tyiannak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyiannak/pyAudioAnalysis"><b>tyiannak/pyAudioAnalysis</b></a><br><sub>Python Audio Analysis Library: Feature Extraction, Classification, Segmentation and Applications</sub></td>
-<td align="right"><b>6,275</b></td>
+<td align="right"><b>6,274</b></td>
 <td align="right">1,207</td>
 <td>Python</td>
 </tr>
@@ -117,13 +117,13 @@
 <td align="right">14</td>
 <td><img src="https://github.com/JuliaPluto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuliaPluto/Pluto.jl"><b>JuliaPluto/Pluto.jl</b></a><br><sub>🎈 Simple reactive notebooks for Julia</sub></td>
 <td align="right"><b>5,421</b></td>
-<td align="right">352</td>
+<td align="right">354</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-react"><b>Chalarangelo/30-seconds-of-react</b></a> <sub>archived</sub><br><sub>Short React code snippets for all your development needs</sub></td>
-<td align="right"><b>5,056</b></td>
+<td align="right"><b>5,057</b></td>
 <td align="right">472</td>
 <td>JavaScript</td>
 </tr>
@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/sgoudelis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgoudelis/ground-station"><b>sgoudelis/ground-station</b></a><br><sub>Browser-based ground station suite for celestial body, mission and satellite tracking, SDR reception, hardware control,…</sub></td>
-<td align="right"><b>4,922</b></td>
-<td align="right">856</td>
+<td align="right"><b>4,923</b></td>
+<td align="right">857</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -151,21 +151,21 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/kasketis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasketis/netfox"><b>kasketis/netfox</b></a><br><sub>A lightweight, one line setup, iOS / OSX network debugging library! 🦊</sub></td>
-<td align="right"><b>3,754</b></td>
+<td align="right"><b>3,753</b></td>
 <td align="right">405</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/skorokithakis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skorokithakis/catt"><b>skorokithakis/catt</b></a><br><sub>Cast All The Things allows you to send videos from many, many online sources to your Chromecast.</sub></td>
-<td align="right"><b>3,733</b></td>
+<td align="right"><b>3,735</b></td>
 <td align="right">176</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/chrisvel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisvel/tududi"><b>chrisvel/tududi</b></a><br><sub>A calm, open system for organizing life and work. Tasks, projects, notes, areas, and smart workflows - self-hosted or h…</sub></td>
-<td align="right"><b>3,611</b></td>
+<td align="right"><b>3,613</b></td>
 <td align="right">316</td>
 <td>JavaScript</td>
 </tr>

@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/gosom"><img src="https://avatars.githubusercontent.com/u/454718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gosom"><b>Georgios Komninos</b></a><br><sub>&#64;gosom</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">147</td>
 <td><sub>Cyprus</sub></td>
 </tr>

@@ -692,21 +692,21 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/janzenfaidiban"><img src="https://avatars.githubusercontent.com/u/45115034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janzenfaidiban"><b>Janzen Faidiban</b></a><br><sub>&#64;janzenfaidiban · 226 followers</sub></td>
+<td align="right"><b>314</b></td>
+<td align="right">289</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">12</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/gravitano"><img src="https://avatars.githubusercontent.com/u/5087538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gravitano"><b>Warsono</b></a><br><sub>&#64;gravitano · 170 followers</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">300</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/janzenfaidiban"><img src="https://avatars.githubusercontent.com/u/45115034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janzenfaidiban"><b>Janzen Faidiban</b></a><br><sub>&#64;janzenfaidiban · 226 followers</sub></td>
-<td align="right"><b>305</b></td>
-<td align="right">278</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">77</td>

@@ -129,22 +129,22 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/ahmed-alnassif"><img src="https://avatars.githubusercontent.com/u/106261231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-alnassif"><b>Ahmed Al-Nassif</b></a><br><sub>&#64;ahmed-alnassif</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">62</td>
+<td><sub>Syria</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/SaleemAdhamKassab"><img src="https://avatars.githubusercontent.com/u/79147255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaleemAdhamKassab"><b>Saleem Kassab</b></a><br><sub>&#64;SaleemAdhamKassab</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">20</td>
 <td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><a href="https://github.com/ahmed-alnassif"><img src="https://avatars.githubusercontent.com/u/106261231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-alnassif"><b>Ahmed Al-Nassif</b></a><br><sub>&#64;ahmed-alnassif</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">62</td>
-<td><sub>Syria</sub></td>
-</tr>
-<tr>
 <td align="right">18</td>
 <td><a href="https://github.com/ZeinMoh"><img src="https://avatars.githubusercontent.com/u/175896719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeinMoh"><b>Zein</b></a><br><sub>&#64;ZeinMoh</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">7</td>
 <td><sub>Syria, Latakia</sub></td>
 </tr>

@@ -82,62 +82,62 @@
 <td align="right">9</td>
 <td><img src="https://github.com/kmaasrud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmaasrud/awesome-obsidian"><b>kmaasrud/awesome-obsidian</b></a><br><sub>🕶️ Awesome stuff for Obsidian</sub></td>
 <td align="right"><b>9,595</b></td>
-<td align="right">434</td>
+<td align="right">435</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/prasmussen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prasmussen/gdrive"><b>prasmussen/gdrive</b></a> <sub>archived</sub><br><sub>Google Drive CLI Client</sub></td>
-<td align="right"><b>8,932</b></td>
+<td align="right"><b>8,930</b></td>
 <td align="right">1,150</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/bensadeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bensadeh/tailspin"><b>bensadeh/tailspin</b></a><br><sub>🌀 A log file highlighter</sub></td>
-<td align="right"><b>8,188</b></td>
+<td align="right"><b>8,201</b></td>
 <td align="right">151</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/asmvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmvik/skhd"><b>asmvik/skhd</b></a><br><sub>Simple hotkey daemon for macOS</sub></td>
-<td align="right"><b>8,176</b></td>
+<td align="right"><b>8,177</b></td>
 <td align="right">240</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ChrisRM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChrisRM/material-theme-jetbrains"><b>ChrisRM/material-theme-jetbrains</b></a><br><sub>JetBrains theme of Material Theme</sub></td>
-<td align="right"><b>7,715</b></td>
+<td align="right"><b>7,714</b></td>
 <td align="right">435</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/erikgrinaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erikgrinaker/toydb"><b>erikgrinaker/toydb</b></a><br><sub>Distributed SQL database in Rust, written as an educational project</sub></td>
-<td align="right"><b>7,315</b></td>
+<td align="right"><b>7,317</b></td>
 <td align="right">620</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/os-js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/os-js/OS.js"><b>os-js/OS.js</b></a><br><sub>OS.js - JavaScript Web Desktop Platform</sub></td>
-<td align="right"><b>7,084</b></td>
+<td align="right"><b>7,083</b></td>
 <td align="right">870</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/raphw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raphw/byte-buddy"><b>raphw/byte-buddy</b></a><br><sub>Runtime code generation for the Java virtual machine.</sub></td>
-<td align="right"><b>6,904</b></td>
+<td align="right"><b>6,905</b></td>
 <td align="right">853</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/karlstav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karlstav/cava"><b>karlstav/cava</b></a><br><sub>Cross-platform Audio Visualizer</sub></td>
-<td align="right"><b>6,594</b></td>
+<td align="right"><b>6,593</b></td>
 <td align="right">304</td>
 <td>C</td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/lervag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lervag/vimtex"><b>lervag/vimtex</b></a><br><sub>VimTeX: A modern Vim and neovim filetype plugin for LaTeX files.</sub></td>
-<td align="right"><b>6,421</b></td>
+<td align="right"><b>6,424</b></td>
 <td align="right">422</td>
 <td>TeX</td>
 </tr>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/mifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mifi/editly"><b>mifi/editly</b></a><br><sub>Slick, declarative command line video editing &amp; API</sub></td>
 <td align="right"><b>5,677</b></td>
-<td align="right">401</td>
+<td align="right">404</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/rakshasa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakshasa/rtorrent"><b>rakshasa/rtorrent</b></a><br><sub>rTorrent BitTorrent client</sub></td>
-<td align="right"><b>4,900</b></td>
-<td align="right">488</td>
+<td align="right"><b>4,901</b></td>
+<td align="right">489</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -214,22 +214,22 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/atlemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atlemo/SubtlePatterns"><b>atlemo/SubtlePatterns</b></a><br><sub>All the patterns</sub></td>
-<td align="right"><b>4,811</b></td>
+<td align="right"><b>4,813</b></td>
 <td align="right">427</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/mikke89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikke89/RmlUi"><b>mikke89/RmlUi</b></a><br><sub>RmlUi - The HTML/CSS User Interface library evolved</sub></td>
-<td align="right"><b>4,725</b></td>
+<td align="right"><b>4,731</b></td>
 <td align="right">526</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/haugene.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haugene/docker-transmission-openvpn"><b>haugene/docker-transmission-openvpn</b></a><br><sub>Docker container running Transmission torrent client with WebUI over an OpenVPN tunnel</sub></td>
-<td align="right"><b>4,581</b></td>
-<td align="right">1,160</td>
+<td align="right"><b>4,580</b></td>
+<td align="right">1,159</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/mpolden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mpolden/echoip"><b>mpolden/echoip</b></a><br><sub>A simple IP address lookup service.</sub></td>
-<td align="right"><b>4,369</b></td>
+<td align="right"><b>4,367</b></td>
 <td align="right">569</td>
 <td>Go</td>
 </tr>
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/sdushantha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdushantha/tmpmail"><b>sdushantha/tmpmail</b></a><br><sub>A temporary email right from your terminal written in POSIX sh</sub></td>
-<td align="right"><b>4,196</b></td>
-<td align="right">166</td>
-<td>Shell</td>
+<td><img src="https://github.com/arnegiacomo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arnegiacomo/fugleramme"><b>arnegiacomo/fugleramme</b></a><br><sub>Bird frame for Raspberry Pi or your homelab - real-time bird detection by audio, fully local AI, rendered as real, hand…</sub></td>
+<td align="right"><b>4,201</b></td>
+<td align="right">186</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/arnegiacomo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arnegiacomo/fugleramme"><b>arnegiacomo/fugleramme</b></a><br><sub>Bird frame for Raspberry Pi or your homelab - real-time bird detection by audio, fully local AI, rendered as real, hand…</sub></td>
-<td align="right"><b>4,195</b></td>
-<td align="right">185</td>
-<td>Python</td>
+<td><img src="https://github.com/sdushantha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdushantha/tmpmail"><b>sdushantha/tmpmail</b></a><br><sub>A temporary email right from your terminal written in POSIX sh</sub></td>
+<td align="right"><b>4,197</b></td>
+<td align="right">166</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/martinothamar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinothamar/Mediator"><b>martinothamar/Mediator</b></a><br><sub>A high performance implementation of Mediator pattern in .NET using source generators.</sub></td>
-<td align="right"><b>3,768</b></td>
+<td align="right"><b>3,769</b></td>
 <td align="right">186</td>
 <td>C#</td>
 </tr>

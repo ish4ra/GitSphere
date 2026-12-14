@@ -225,9 +225,9 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Nahuel61920"><img src="https://avatars.githubusercontent.com/u/96488937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nahuel61920"><b>Esteban Nahuel Carrizo</b></a><br><sub>&#64;Nahuel61920 · 110 followers</sub></td>
-<td align="right"><b>1,529</b></td>
-<td align="right">1,225</td>
-<td align="right">304</td>
+<td align="right"><b>1,502</b></td>
+<td align="right">1,201</td>
+<td align="right">301</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -854,15 +854,6 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/ulysses-ck"><img src="https://avatars.githubusercontent.com/u/50756389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulysses-ck"><b>Ulises</b></a><br><sub>&#64;ulysses-ck · 171 followers</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">163</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/mmontone"><img src="https://avatars.githubusercontent.com/u/436110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmontone"><b>Mariano Montone</b></a><br><sub>&#64;mmontone · 249 followers</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">168</td>
@@ -871,7 +862,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/GBurgardt"><img src="https://avatars.githubusercontent.com/u/22543478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GBurgardt"><b>Germán Burgardt</b></a><br><sub>&#64;GBurgardt · 34 followers</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">150</td>
@@ -880,7 +871,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/JaviCeRodriguez"><img src="https://avatars.githubusercontent.com/u/68615684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaviCeRodriguez"><b>Javier Rodriguez</b></a><br><sub>&#64;JaviCeRodriguez · 208 followers</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">134</td>
@@ -889,7 +880,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/ItsIgnacioPortal"><img src="https://avatars.githubusercontent.com/u/46269721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ItsIgnacioPortal"><b>Ignacio J. Perez Portal</b></a><br><sub>&#64;ItsIgnacioPortal · 327 followers</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">137</td>
@@ -898,13 +889,22 @@
 <td align="right">26</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/tinchoz49"><img src="https://avatars.githubusercontent.com/u/819446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinchoz49"><b>Martín Acosta</b></a><br><sub>&#64;tinchoz49 · 127 followers</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">152</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">9</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/ulysses-ck"><img src="https://avatars.githubusercontent.com/u/50756389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulysses-ck"><b>Ulises</b></a><br><sub>&#64;ulysses-ck · 171 followers</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">151</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -937,7 +937,7 @@
 | 101 | [Pablo Terradillos](https://github.com/tehsis) <sub>&#64;tehsis</sub> | **154** | 61 | 39 | 45 | 0 |
 | 102 | [Victor Suarez Rovere](https://github.com/suarezvictor) <sub>&#64;suarezvictor</sub> | **151** | 86 | 0 | 0 | 1 |
 | 103 | [Lucas Florio](https://github.com/lucasefe) <sub>&#64;lucasefe</sub> | **142** | 133 | 1 | 1 | 0 |
-| 104 | [FernandoFH](https://github.com/FernandoFH) <sub>&#64;FernandoFH</sub> | **140** | 110 | 0 | 0 | 0 |
+| 104 | [FernandoFH](https://github.com/FernandoFH) <sub>&#64;FernandoFH</sub> | **141** | 114 | 0 | 0 | 0 |
 | 105 | [Santiago Trini](https://github.com/santiagotrini) <sub>&#64;santiagotrini</sub> | **131** | 120 | 0 | 0 | 0 |
 | 106 | [Nataya Flores](https://github.com/natayadev) <sub>&#64;natayadev</sub> | **130** | 120 | 1 | 0 | 0 |
 | 107 | [Jonatan E. Salas](https://github.com/JonatanSalas) <sub>&#64;JonatanSalas</sub> | **125** | 104 | 2 | 0 | 1 |
@@ -1070,7 +1070,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 1,392 discovered developers (1,204 awaiting measurement).
+- **Measured:** 188 of 1,526 discovered developers (1,338 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 109 in round 1.

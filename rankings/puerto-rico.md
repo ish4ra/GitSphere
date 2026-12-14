@@ -33,20 +33,20 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/spine-runtimes"><b>EsotericSoftware/spine-runtimes</b></a><br><sub>2D skeletal animation runtimes for Spine.</sub></td>
 <td align="right"><b>5,400</b></td>
-<td align="right">3,160</td>
+<td align="right">3,161</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/sodiray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sodiray/radash"><b>sodiray/radash</b></a><br><sub>Functional utility library - modern, simple, typed, powerful</sub></td>
-<td align="right"><b>4,829</b></td>
+<td align="right"><b>4,828</b></td>
 <td align="right">201</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/josean-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josean-dev/dev-environment-files"><b>josean-dev/dev-environment-files</b></a></td>
-<td align="right"><b>4,149</b></td>
+<td align="right"><b>4,151</b></td>
 <td align="right">884</td>
 <td>Lua</td>
 </tr>
@@ -747,7 +747,7 @@
 | Jupyter Notebook | 2 | █ | 207 | #47 <a href="https://github.com/vermouth1992/drl-portfolio-management">vermouth1992/drl-portfolio-management</a> |
 | Clojure | 2 | █ | 145 | #68 <a href="https://github.com/pkpkpk/cljs-node-io">pkpkpk/cljs-node-io</a> |
 | C++ | 1 | ▌ | 5.4k | #2 <a href="https://github.com/EsotericSoftware/spine-runtimes">EsotericSoftware/spine-runtimes</a> |
-| Lua | 1 | ▌ | 4.1k | #4 <a href="https://github.com/josean-dev/dev-environment-files">josean-dev/dev-environment-files</a> |
+| Lua | 1 | ▌ | 4.2k | #4 <a href="https://github.com/josean-dev/dev-environment-files">josean-dev/dev-environment-files</a> |
 | QML | 1 | ▌ | 628 | #13 <a href="https://github.com/Cuperino/QPrompt-Teleprompter">Cuperino/QPrompt-Teleprompter</a> |
 | Objective-C | 1 | ▌ | 533 | #19 <a href="https://github.com/gcollazo/mongodbapp">gcollazo/mongodbapp</a> |
 | Vim Script | 1 | ▌ | 330 | #28 <a href="https://github.com/FrenzyExists/aquarium-vim">FrenzyExists/aquarium-vim</a> |

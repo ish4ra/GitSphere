@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-barthelemy.md">⭐<br><sub>Repositories</sub><br><sub>🟡 4</sub></a> | <a href="../developers/st-barthelemy.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 7</sub> |
+| <a href="../st-barthelemy.md">⭐<br><sub>Repositories</sub><br><sub>🟡 16</sub></a> | <a href="../developers/st-barthelemy.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 7</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/cadiou"><img src="https://avatars.githubusercontent.com/u/3447272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cadiou"><b>Baptiste Cadiou</b></a><br><sub>&#64;cadiou · 7 followers</sub></td>
+<td><a href="https://github.com/cadiou"><img src="https://avatars.githubusercontent.com/u/3447272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cadiou"><b>Baptiste Cadiou</b></a><br><sub>&#64;cadiou · 6 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td align="right">0</td>

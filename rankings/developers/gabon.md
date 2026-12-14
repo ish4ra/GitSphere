@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../gabon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 361</sub> | <a href="../contributors/gabon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
+| <a href="../gabon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 361</sub> | <a href="../contributors/gabon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -304,24 +304,24 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Coulon-H"><img src="https://avatars.githubusercontent.com/u/66695585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coulon-H"><b>ThyHost</b></a><br><sub>&#64;Coulon-H</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">25</td>
-<td><sub>Libreville, Gabon</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/laurelYama"><img src="https://avatars.githubusercontent.com/u/161228377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurelYama"><b>Laurel YAMA</b></a><br><sub>&#64;laurelYama</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">21</td>
 <td><sub>Libreville Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/masalan"><img src="https://avatars.githubusercontent.com/u/5101797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masalan"><b>Alain Serge</b></a><br><sub>&#64;masalan</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">72</td>
 <td><sub>Gabon</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/Coulon-H"><img src="https://avatars.githubusercontent.com/u/66695585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coulon-H"><b>ThyHost</b></a><br><sub>&#64;Coulon-H</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">25</td>
+<td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>

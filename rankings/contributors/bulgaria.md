@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>168</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;173k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>168</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;175k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BG.json">JSON</a>
 
 </div>
 
@@ -35,6 +35,15 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><a href="https://github.com/NikolaRHristov"><img src="https://avatars.githubusercontent.com/u/90222871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikolaRHristov"><b>Nikola Hristov</b></a><br><sub>&#64;NikolaRHristov · 361 followers</sub></td>
+<td align="right"><b>17,682</b></td>
+<td align="right">17,157</td>
+<td align="right">84</td>
+<td align="right">3</td>
+<td align="right">420</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><a href="https://github.com/delian"><img src="https://avatars.githubusercontent.com/u/113510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delian"><b>Delian Delchev</b></a><br><sub>&#64;delian · 83 followers</sub></td>
 <td align="right"><b>15,848</b></td>
 <td align="right">15,843</td>
@@ -43,17 +52,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
-<td><a href="https://github.com/NikolaRHristov"><img src="https://avatars.githubusercontent.com/u/90222871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikolaRHristov"><b>Nikola Hristov</b></a><br><sub>&#64;NikolaRHristov · 360 followers</sub></td>
-<td align="right"><b>15,670</b></td>
-<td align="right">15,170</td>
-<td align="right">62</td>
-<td align="right">3</td>
-<td align="right">419</td>
-</tr>
-<tr>
 <td align="right">4</td>
-<td><a href="https://github.com/bbatsov"><img src="https://avatars.githubusercontent.com/u/103882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbatsov"><b>Bozhidar Batsov</b></a><br><sub>&#64;bbatsov · 4,832 followers</sub></td>
+<td><a href="https://github.com/bbatsov"><img src="https://avatars.githubusercontent.com/u/103882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbatsov"><b>Bozhidar Batsov</b></a><br><sub>&#64;bbatsov · 4,831 followers</sub></td>
 <td align="right"><b>9,671</b></td>
 <td align="right">6,872</td>
 <td align="right">2,389</td>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov · 21,437 followers</sub></td>
+<td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov · 21,442 followers</sub></td>
 <td align="right"><b>4,800</b></td>
 <td align="right">2,147</td>
 <td align="right">823</td>
@@ -126,10 +126,10 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/presmihaylov"><img src="https://avatars.githubusercontent.com/u/7642330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/presmihaylov"><b>Pres Mihaylov</b></a><br><sub>&#64;presmihaylov · 479 followers</sub></td>
-<td align="right"><b>3,187</b></td>
-<td align="right">1,870</td>
-<td align="right">1,025</td>
-<td align="right">266</td>
+<td align="right"><b>3,205</b></td>
+<td align="right">1,877</td>
+<td align="right">1,032</td>
+<td align="right">270</td>
 <td align="right">7</td>
 </tr>
 <tr>
@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/irusanov"><img src="https://avatars.githubusercontent.com/u/7671877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irusanov"><b>Ivan Rusanov</b></a><br><sub>&#64;irusanov · 136 followers</sub></td>
+<td><a href="https://github.com/irusanov"><img src="https://avatars.githubusercontent.com/u/7671877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irusanov"><b>Ivan Rusanov</b></a><br><sub>&#64;irusanov · 135 followers</sub></td>
 <td align="right"><b>782</b></td>
 <td align="right">764</td>
 <td align="right">12</td>
@@ -495,11 +495,11 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/simeonradivoev"><img src="https://avatars.githubusercontent.com/u/9950198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simeonradivoev"><b>Simeon Radivoev</b></a><br><sub>&#64;simeonradivoev · 160 followers</sub></td>
-<td align="right"><b>574</b></td>
-<td align="right">544</td>
+<td align="right"><b>583</b></td>
+<td align="right">550</td>
 <td align="right">2</td>
 <td align="right">0</td>
-<td align="right">17</td>
+<td align="right">18</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -855,8 +855,8 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/radi-cho"><img src="https://avatars.githubusercontent.com/u/12954909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radi-cho"><b>Radi Cho</b></a><br><sub>&#64;radi-cho · 333 followers</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">114</td>
+<td align="right"><b>125</b></td>
+<td align="right">113</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -1015,7 +1015,7 @@
 | 🥇 | [zah](https://github.com/zah) <sub>&#64;zah</sub> | **2,789** | #1 |
 | 🥈 | [Bozhidar Batsov](https://github.com/bbatsov) <sub>&#64;bbatsov</sub> | **2,389** | #4 |
 | 🥉 | [Jordan Parker](https://github.com/heyJordanParker) <sub>&#64;heyJordanParker</sub> | **1,383** | #8 |
-| 4 | [Pres Mihaylov](https://github.com/presmihaylov) <sub>&#64;presmihaylov</sub> | **1,025** | #12 |
+| 4 | [Pres Mihaylov](https://github.com/presmihaylov) <sub>&#64;presmihaylov</sub> | **1,032** | #12 |
 | 5 | [Georgi Gerganov](https://github.com/ggerganov) <sub>&#64;ggerganov</sub> | **823** | #7 |
 | 6 | [Petar Kirov](https://github.com/PetarKirov) <sub>&#64;PetarKirov</sub> | **758** | #6 |
 | 7 | [Bobby Iliev](https://github.com/bobbyiliev) <sub>&#64;bobbyiliev</sub> | **715** | #13 |
@@ -1049,7 +1049,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Jordan Parker](https://github.com/heyJordanParker) <sub>&#64;heyJordanParker</sub> | **970** | #8 |
-| 🥈 | [Nikola Hristov](https://github.com/NikolaRHristov) <sub>&#64;NikolaRHristov</sub> | **419** | #3 |
+| 🥈 | [Nikola Hristov](https://github.com/NikolaRHristov) <sub>&#64;NikolaRHristov</sub> | **420** | #2 |
 | 🥉 | [Iliyan Germanov](https://github.com/ILIYANGERMANOV) <sub>&#64;ILIYANGERMANOV</sub> | **308** | #26 |
 | 4 | [Vladimir Alexiev](https://github.com/VladimirAlexiev) <sub>&#64;VladimirAlexiev</sub> | **236** | #66 |
 | 5 | [Alexander Satretdinov](https://github.com/kryptamine) <sub>&#64;kryptamine</sub> | **189** | #15 |
@@ -1065,7 +1065,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 1,300 discovered developers (1,115 awaiting measurement).
+- **Measured:** 185 of 1,346 discovered developers (1,161 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 140 in round 1.

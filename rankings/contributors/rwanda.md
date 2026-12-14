@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>29 Nov 2025</b> to <b>29 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/AlineHub-tech"><img src="https://avatars.githubusercontent.com/u/218368977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlineHub-tech"><b>Umugwaneza Aline</b></a><br><sub>&#64;AlineHub-tech · 524 followers</sub></td>
-<td align="right"><b>25,098</b></td>
-<td align="right">25,020</td>
-<td align="right">61</td>
+<td align="right"><b>24,963</b></td>
+<td align="right">24,911</td>
+<td align="right">40</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/theodevrwanda"><img src="https://avatars.githubusercontent.com/u/225082050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theodevrwanda"><b>Theogene Iradukunda</b></a><br><sub>&#64;theodevrwanda · 136 followers</sub></td>
+<td><a href="https://github.com/theodevrwanda"><img src="https://avatars.githubusercontent.com/u/225082050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theodevrwanda"><b>Theogene Iradukunda</b></a><br><sub>&#64;theodevrwanda · 134 followers</sub></td>
 <td align="right"><b>520</b></td>
 <td align="right">511</td>
 <td align="right">2</td>
@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/heur402"><img src="https://avatars.githubusercontent.com/u/186592269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heur402"><b>BYIRINGIRO BONHEUR</b></a><br><sub>&#64;heur402 · 133 followers</sub></td>
+<td><a href="https://github.com/heur402"><img src="https://avatars.githubusercontent.com/u/186592269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heur402"><b>BYIRINGIRO BONHEUR</b></a><br><sub>&#64;heur402 · 131 followers</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">401</td>
 <td align="right">1</td>
@@ -360,8 +360,8 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/helen751"><img src="https://avatars.githubusercontent.com/u/65390055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helen751"><b>Helen Ugoeze Okereke</b></a><br><sub>&#64;helen751 · 164 followers</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">234</td>
+<td align="right"><b>257</b></td>
+<td align="right">227</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/BreyeFoka"><img src="https://avatars.githubusercontent.com/u/69438102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BreyeFoka"><b>Breye Foka Lagloire</b></a><br><sub>&#64;BreyeFoka · 134 followers</sub></td>
+<td><a href="https://github.com/BreyeFoka"><img src="https://avatars.githubusercontent.com/u/69438102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BreyeFoka"><b>Breye Foka Lagloire</b></a><br><sub>&#64;BreyeFoka · 132 followers</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">134</td>
 <td align="right">20</td>
@@ -737,8 +737,8 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/habibundayishimiye"><img src="https://avatars.githubusercontent.com/u/108430936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibundayishimiye"><b>SPM&#95;Habibu</b></a><br><sub>&#64;habibundayishimiye · 1,426 followers</sub></td>
-<td align="right"><b>25</b></td>
+<td><a href="https://github.com/classicsmith4504"><img src="https://avatars.githubusercontent.com/u/210730758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/classicsmith4504"><b>Eutee Smith</b></a><br><sub>&#64;classicsmith4504 · 0 followers</sub></td>
+<td align="right"><b>24</b></td>
 <td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -746,9 +746,9 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/classicsmith4504"><img src="https://avatars.githubusercontent.com/u/210730758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/classicsmith4504"><b>Eutee Smith</b></a><br><sub>&#64;classicsmith4504 · 0 followers</sub></td>
+<td><a href="https://github.com/habibundayishimiye"><img src="https://avatars.githubusercontent.com/u/108430936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibundayishimiye"><b>SPM&#95;Habibu</b></a><br><sub>&#64;habibundayishimiye · 1,426 followers</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">20</td>
+<td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

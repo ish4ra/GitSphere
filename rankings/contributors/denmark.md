@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>176</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;225k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>176</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;226k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DK.json">JSON</a>
 
 </div>
 
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/mikkelkrogsholm"><img src="https://avatars.githubusercontent.com/u/13257672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikkelkrogsholm"><b>mikkelkrogsholm</b></a><br><sub>&#64;mikkelkrogsholm · 146 followers</sub></td>
-<td align="right"><b>2,530</b></td>
-<td align="right">1,631</td>
+<td align="right"><b>2,589</b></td>
+<td align="right">1,690</td>
 <td align="right">174</td>
 <td align="right">2</td>
 <td align="right">692</td>
@@ -360,11 +360,11 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/kraenhansen"><img src="https://avatars.githubusercontent.com/u/1243959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kraenhansen"><b>Kræn Hansen</b></a><br><sub>&#64;kraenhansen · 180 followers</sub></td>
-<td align="right"><b>1,862</b></td>
-<td align="right">880</td>
-<td align="right">399</td>
-<td align="right">409</td>
-<td align="right">157</td>
+<td align="right"><b>1,908</b></td>
+<td align="right">901</td>
+<td align="right">401</td>
+<td align="right">434</td>
+<td align="right">155</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -665,6 +665,15 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/lorenzo"><img src="https://avatars.githubusercontent.com/u/37621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lorenzo"><b>José Lorenzo Rodríguez</b></a><br><sub>&#64;lorenzo · 642 followers</sub></td>
+<td align="right"><b>741</b></td>
+<td align="right">521</td>
+<td align="right">157</td>
+<td align="right">41</td>
+<td align="right">11</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/PeterMortensen"><img src="https://avatars.githubusercontent.com/u/2476480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeterMortensen"><b>Peter Mortensen</b></a><br><sub>&#64;PeterMortensen · 119 followers</sub></td>
 <td align="right"><b>726</b></td>
 <td align="right">717</td>
@@ -673,7 +682,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/andreasnoack"><img src="https://avatars.githubusercontent.com/u/505001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreasnoack"><b>Andreas Noack</b></a><br><sub>&#64;andreasnoack · 360 followers</sub></td>
 <td align="right"><b>695</b></td>
 <td align="right">312</td>
@@ -682,22 +691,13 @@
 <td align="right">50</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/jodyphelan"><img src="https://avatars.githubusercontent.com/u/8697224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jodyphelan"><b>Jody Phelan</b></a><br><sub>&#64;jodyphelan · 110 followers</sub></td>
 <td align="right"><b>687</b></td>
 <td align="right">562</td>
 <td align="right">71</td>
 <td align="right">30</td>
 <td align="right">7</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/lorenzo"><img src="https://avatars.githubusercontent.com/u/37621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lorenzo"><b>José Lorenzo Rodríguez</b></a><br><sub>&#64;lorenzo · 642 followers</sub></td>
-<td align="right"><b>632</b></td>
-<td align="right">463</td>
-<td align="right">119</td>
-<td align="right">38</td>
-<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -1046,8 +1046,8 @@
 | 6 | [Kenneth Enevoldsen](https://github.com/KennethEnevoldsen) <sub>&#64;KennethEnevoldsen</sub> | **611** | #34 |
 | 7 | [Jonas Finnemann Jensen](https://github.com/jonasfj) <sub>&#64;jonasfj</sub> | **472** | #57 |
 | 8 | [Thomas Vitale](https://github.com/ThomasVitale) <sub>&#64;ThomasVitale</sub> | **470** | #10 |
-| 9 | [Klaus Post](https://github.com/klauspost) <sub>&#64;klauspost</sub> | **411** | #60 |
-| 10 | [Kræn Hansen](https://github.com/kraenhansen) <sub>&#64;kraenhansen</sub> | **409** | #38 |
+| 9 | [Kræn Hansen](https://github.com/kraenhansen) <sub>&#64;kraenhansen</sub> | **434** | #38 |
+| 10 | [Klaus Post](https://github.com/klauspost) <sub>&#64;klauspost</sub> | **411** | #60 |
 
 </details>
 

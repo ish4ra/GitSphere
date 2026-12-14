@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/NitBravoA92"><img src="https://avatars.githubusercontent.com/u/131293775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NitBravoA92"><b>Nitcelis (Carmen) Bravo A.</b></a><br><sub>&#64;NitBravoA92</sub></td>
-<td align="right"><b>138</b></td>
+<td align="right"><b>137</b></td>
 <td align="right">57</td>
 <td><sub>Caracas, Venezuela</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/ZITZ-bit"><img src="https://avatars.githubusercontent.com/u/191728792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZITZ-bit"><b>Andrew Carrero</b></a><br><sub>&#64;ZITZ-bit</sub></td>
-<td align="right"><b>134</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">6</td>
 <td><sub>Venezuela / Caracas</sub></td>
 </tr>

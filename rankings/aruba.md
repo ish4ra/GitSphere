@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;308 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;312 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AW.json">JSON</a>
 
 </div>
 
@@ -164,563 +164,563 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/blonkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blonkm/Quizbaker-PHP"><b>blonkm/Quizbaker-PHP</b></a><br><sub>Port of quizbaker to PHP</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">4</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/rendell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rendell/machine_tourism"><b>rendell/machine&#95;tourism</b></a><br><sub>Machine learning forecasting tourism demand</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/Rhynco297.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rhynco297/PBfB2016_Project"><b>Rhynco297/PBfB2016&#95;Project</b></a><br><sub>Using scripts to automatically insert data from one spreadsheet into another</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/authomate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/authomate/odoo18_install_script"><b>authomate/odoo18&#95;install&#95;script</b></a><br><sub>Automatic install for Odoo18 on ubuntu 24.04LTS &gt;</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
+<td><img src="https://github.com/blonkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blonkm/schedule"><b>blonkm/schedule</b></a><br><sub>timetable app for tests (exams)</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/ihate-work.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ihate-work/slides"><b>ihate-work/slides</b></a><br><sub>A website to present Markdown slides in browser</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">27</td>
 <td><img src="https://github.com/AquaPEaches.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AquaPEaches/ObsidianGit"><b>AquaPEaches/ObsidianGit</b></a><br><sub>This is my personal Obsidian note taking repository</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Ban-Cultiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ban-Cultiva/cu-material-pa-educa"><b>Ban-Cultiva/cu-material-pa-educa</b></a><br><sub>Open-source branding repository to empower educational creators like you.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">29</td>
+<td><img src="https://github.com/blonkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blonkm/quizbaker"><b>blonkm/quizbaker</b></a><br><sub>With QuizMaker from Articulate software you can create interactive multimedia quizzes, that are engaging and fun. Howev…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>ASP</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/DoraemonX-Game-official.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoraemonX-Game-official/.github"><b>DoraemonX-Game-official/.github</b></a><br><sub>Doraemon X APK is a thrilling adventure game where players explore, solve puzzles, craft tools, and enjoy fun activitie…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">31</td>
 <td><img src="https://github.com/DSOrnstein95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DSOrnstein95/Control-Systems-Engineering-"><b>DSOrnstein95/Control-Systems-Engineering-</b></a><br><sub>Repository containing assignments concerning Control Systems. The assignments located in this repository are done in MA…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">32</td>
 <td><img src="https://github.com/erwinras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erwinras/Activo-Card"><b>erwinras/Activo-Card</b></a><br><sub>A Special Card</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">33</td>
 <td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/EstherPlomp"><b>EstherPlomp/EstherPlomp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">34</td>
 <td><img src="https://github.com/febrij.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/febrij/planetary-ir-studio"><b>febrij/planetary-ir-studio</b></a><br><sub>Physics-based acoustic impulse responses from NASA LIDAR cave data. FDTD wave simulation + ray tracing for Earth, Mars,…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">35</td>
 <td><img src="https://github.com/flacle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flacle/google-analytics-fullscreen"><b>flacle/google-analytics-fullscreen</b></a><br><sub>A small javascript bookmarklet that shows Google Analytics in fullscreen in your browser, without the header and side m…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">36</td>
 <td><img src="https://github.com/furryhunter379.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/furryhunter379/basededatos"><b>furryhunter379/basededatos</b></a><br><sub>base de datos</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">37</td>
 <td><img src="https://github.com/ivanfeli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanfeli/statement-conversion"><b>ivanfeli/statement-conversion</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">38</td>
 <td><img src="https://github.com/JunTechWebSolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JunTechWebSolutions/HYDRA-ROCK-FEST-ARUBA"><b>JunTechWebSolutions/HYDRA-ROCK-FEST-ARUBA</b></a><br><sub>HYDRA Rock festival is bringing the rock community together in Aruba.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">39</td>
 <td><img src="https://github.com/mobiadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mobiadi/mobiadi-project"><b>mobiadi/mobiadi-project</b></a><br><sub>MobiAdi Project</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">40</td>
+<td><img src="https://github.com/orson1282.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orson1282/homeassistant-arubacovid19-sensors"><b>orson1282/homeassistant-arubacovid19-sensors</b></a><br><sub>Home Assistant - Aruba COVID19 Sensors</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/rentaboataruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rentaboataruba/Rentaboataruba.github.io"><b>rentaboataruba/Rentaboataruba.github.io</b></a><br><sub>Rent a boat by Exclusive Boat Aruba ⚓︎</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Souvenirs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Souvenirs/Dushi-Tera-Souvenirs"><b>Souvenirs/Dushi-Tera-Souvenirs</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">43</td>
 <td><img src="https://github.com/trzczy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trzczy/codeTeaser"><b>trzczy/codeTeaser</b></a><br><sub>Get good looking teaser even if the code was trimmed.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">44</td>
 <td><img src="https://github.com/waterkip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waterkip/docker-yapc"><b>waterkip/docker-yapc</b></a><br><sub>A talk about Docker and Perl</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Perl</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">45</td>
 <td><img src="https://github.com/willem4130.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/willem4130/postmaster"><b>willem4130/postmaster</b></a><br><sub>AI-powered desktop email client for macOS</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">46</td>
 <td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/20211014-SeaChanges"><b>EstherPlomp/20211014-SeaChanges</b></a><br><sub>GitHub Intro workshop</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">47</td>
 <td><img src="https://github.com/willem4130.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/willem4130/sageo-cli"><b>willem4130/sageo-cli</b></a><br><sub>Go CLI for SEO crawling, auditing, and reporting — structured JSON output, pluggable providers, rule-based audit engine</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">48</td>
 <td><img src="https://github.com/zarco22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zarco22/Proyecto-Barberia"><b>zarco22/Proyecto-Barberia</b></a><br><sub>Barbershop project development, Mision MinTIC 3rd Term.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">49</td>
 <td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/Figures-Nd-data"><b>EstherPlomp/Figures-Nd-data</b></a><br><sub>Data and code underlying the figures of the article &#39;Neodymium isotopes in modern human dental enamel: an exploratory d…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">50</td>
 <td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/IsoMapNL"><b>EstherPlomp/IsoMapNL</b></a><br><sub>Data and script to generate a map of the Netherlands for isotopic analyses</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">51</td>
 <td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/TOPS-OC2-data"><b>EstherPlomp/TOPS-OC2-data</b></a><br><sub>TOPS Open Core Module 2: Open Data</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Liteon-Australia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Liteon-Australia/probable-spork"><b>Liteon-Australia/probable-spork</b></a><br><sub>My clone repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">53</td>
 <td><img src="https://github.com/willem4130.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/willem4130/webwright"><b>willem4130/webwright</b></a><br><sub>AI-powered browser automation that crafts seamless web interactions. Built on Playwright with daemon architecture, ref-…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">54</td>
 <td><img src="https://github.com/aarends.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aarends/gtm_test"><b>aarends/gtm&#95;test</b></a><br><sub>Test google tag manager</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">55</td>
 <td><img src="https://github.com/AdvantageAruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdvantageAruba/BrighterFuture"><b>AdvantageAruba/BrighterFuture</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">56</td>
 <td><img src="https://github.com/alejandraco0109.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alejandraco0109/mybakingpage"><b>alejandraco0109/mybakingpage</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">57</td>
 <td><img src="https://github.com/amazingeventsaruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amazingeventsaruba/amazingeventsaruba.github.io"><b>amazingeventsaruba/amazingeventsaruba.github.io</b></a><br><sub>GitHub Pages</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">58</td>
 <td><img src="https://github.com/AMDiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AMDiego/sorcerers-code"><b>AMDiego/sorcerers-code</b></a><br><sub>Screenplay of Harry Programmer and the Sorcerer&#39;s Code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">59</td>
 <td><img src="https://github.com/AUADigitalTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AUADigitalTech/slogan_generator"><b>AUADigitalTech/slogan&#95;generator</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">60</td>
 <td><img src="https://github.com/AyrtonAG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyrtonAG/skills-introduction-to-github"><b>AyrtonAG/skills-introduction-to-github</b></a><br><sub>My clone repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">61</td>
 <td><img src="https://github.com/azaandam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azaandam/manekinekko-todo-nodejs-mongo-swa"><b>azaandam/manekinekko-todo-nodejs-mongo-swa</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><img src="https://github.com/BrandonFister.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrandonFister/Remote-controlled-robot"><b>BrandonFister/Remote-controlled-robot</b></a><br><sub>GUI based remote control for a robot that team members and I had to code in out 2nd year of college.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><img src="https://github.com/btcaruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/btcaruba/btcpay-allinvoices-plugin"><b>btcaruba/btcpay-allinvoices-plugin</b></a><br><sub>BTCPay Server plugin that adds a GET /api/v1/all-invoices endpoint to query invoices across all stores on the instance</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><img src="https://github.com/chiragdaryanani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chiragdaryanani/Games-pong"><b>chiragdaryanani/Games-pong</b></a><br><sub>Pong game</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/cristiansotogarciaxatech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristiansotogarciaxatech/cristiansotogarciaxatech"><b>cristiansotogarciaxatech/cristiansotogarciaxatech</b></a><br><sub>Profile README</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">62</td>
-<td><img src="https://github.com/dilrana-G.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilrana-G/d"><b>dilrana-G/d</b></a><br><sub>yes</sub></td>
+<td><img src="https://github.com/blonkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blonkm/blonkm.github.io"><b>blonkm/blonkm.github.io</b></a><br><sub>GitHub pages for Michiel van der Blonk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/dinkmrjustkraft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dinkmrjustkraft/dinkmrjustkraft"><b>dinkmrjustkraft/dinkmrjustkraft</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/blonkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blonkm/FontFinder"><b>blonkm/FontFinder</b></a><br><sub>Find all font types in use in Word, Excel or PowerPoint files</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>OpenEdge ABL</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/drawcv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drawcv/drawcv"><b>drawcv/drawcv</b></a></td>
+<td><img src="https://github.com/blonkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blonkm/scribbler"><b>blonkm/scribbler</b></a><br><sub>A wordpress plugin for handwriting animation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/DushiRox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DushiRox/Alex-Epstein"><b>DushiRox/Alex-Epstein</b></a></td>
+<td><img src="https://github.com/blonkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blonkm/splat"><b>blonkm/splat</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/EERMSystem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EERMSystem/EERMSystem"><b>EERMSystem/EERMSystem</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/blonkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blonkm/wordsearch"><b>blonkm/wordsearch</b></a><br><sub>A wordsearch puzzle generator in C#</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/elejotaese.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elejotaese/prueba"><b>elejotaese/prueba</b></a><br><sub>prueba</sub></td>
+<td><img src="https://github.com/BrandonFister.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrandonFister/Remote-controlled-robot"><b>BrandonFister/Remote-controlled-robot</b></a><br><sub>GUI based remote control for a robot that team members and I had to code in out 2nd year of college.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/elejotasalas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elejotasalas/mi-primera-pagina-chat"><b>elejotasalas/mi-primera-pagina-chat</b></a></td>
+<td><img src="https://github.com/btcaruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/btcaruba/btcpay-allinvoices-plugin"><b>btcaruba/btcpay-allinvoices-plugin</b></a><br><sub>BTCPay Server plugin that adds a GET /api/v1/all-invoices endpoint to query invoices across all stores on the instance</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/ericdavelaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericdavelaar/hello-world"><b>ericdavelaar/hello-world</b></a><br><sub>edav repository</sub></td>
+<td><img src="https://github.com/chiragdaryanani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chiragdaryanani/Games-pong"><b>chiragdaryanani/Games-pong</b></a><br><sub>Pong game</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/cristiansotogarciaxatech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristiansotogarciaxatech/cristiansotogarciaxatech"><b>cristiansotogarciaxatech/cristiansotogarciaxatech</b></a><br><sub>Profile README</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
-<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/2019-06-04-Delft"><b>EstherPlomp/2019-06-04-Delft</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">71</td>
-<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/2022-PRES-Data"><b>EstherPlomp/2022-PRES-Data</b></a></td>
+<td><img src="https://github.com/dilrana-G.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilrana-G/d"><b>dilrana-G/d</b></a><br><sub>yes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/2022-PRES-Quality"><b>EstherPlomp/2022-PRES-Quality</b></a><br><sub>Presentation by Esther Plomp for the 3me PhD council Round Table</sub></td>
+<td><img src="https://github.com/dinkmrjustkraft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dinkmrjustkraft/dinkmrjustkraft"><b>dinkmrjustkraft/dinkmrjustkraft</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/20220113-OpenScienceTraining"><b>EstherPlomp/20220113-OpenScienceTraining</b></a></td>
+<td><img src="https://github.com/drawcv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drawcv/drawcv"><b>drawcv/drawcv</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/DushiRox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DushiRox/Alex-Epstein"><b>DushiRox/Alex-Epstein</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
-<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/DRA-RDM-1"><b>EstherPlomp/DRA-RDM-1</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TeX</td>
-</tr>
-<tr>
 <td align="right">75</td>
-<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/Isotope-Visualisation"><b>EstherPlomp/Isotope-Visualisation</b></a><br><sub>Resources relevant to visualisation of isotopic results</sub></td>
+<td><img src="https://github.com/EERMSystem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EERMSystem/EERMSystem"><b>EERMSystem/EERMSystem</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/PRES-data-software"><b>EstherPlomp/PRES-data-software</b></a><br><sub>Presentation by Esther Plomp on Open Data/Software</sub></td>
+<td><img src="https://github.com/elejotaese.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elejotaese/prueba"><b>elejotaese/prueba</b></a><br><sub>prueba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/RDM-survey"><b>EstherPlomp/RDM-survey</b></a><br><sub>repository for the RDM survey results</sub></td>
+<td><img src="https://github.com/elejotasalas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elejotasalas/mi-primera-pagina-chat"><b>elejotasalas/mi-primera-pagina-chat</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>TeX</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/Sketchnotes"><b>EstherPlomp/Sketchnotes</b></a><br><sub>Drawing ideas</sub></td>
+<td><img src="https://github.com/ericdavelaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericdavelaar/hello-world"><b>ericdavelaar/hello-world</b></a><br><sub>edav repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/SWORDS-TNW"><b>EstherPlomp/SWORDS-TNW</b></a><br><sub>Implementing the SWORDS framework at the Faculty of Applied Sciences (TNW), Delft University of Technology</sub></td>
+<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/2019-06-04-Delft"><b>EstherPlomp/2019-06-04-Delft</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/TNW-OS-support"><b>EstherPlomp/TNW-OS-support</b></a><br><sub>Information for any Open Science/Data/Software questions</sub></td>
+<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/2022-PRES-Data"><b>EstherPlomp/2022-PRES-Data</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/TNW-OST-Survey"><b>EstherPlomp/TNW-OST-Survey</b></a><br><sub>Accompanying information with the Open Science Survey</sub></td>
+<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/2022-PRES-Quality"><b>EstherPlomp/2022-PRES-Quality</b></a><br><sub>Presentation by Esther Plomp for the 3me PhD council Round Table</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/flacle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flacle/Collatz"><b>flacle/Collatz</b></a><br><sub>Arc diagram visualization of the parity Collatz function from the famous conjecture.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/gams007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gams007/salsotekiando"><b>gams007/salsotekiando</b></a><br><sub>salsotekiando app</sub></td>
+<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/20220113-OpenScienceTraining"><b>EstherPlomp/20220113-OpenScienceTraining</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/GeraldR12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeraldR12/wpfw-opdracht-nathan"><b>GeraldR12/wpfw-opdracht-nathan</b></a></td>
+<td align="right">83</td>
+<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/DRA-RDM-1"><b>EstherPlomp/DRA-RDM-1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>TeX</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/Isotope-Visualisation"><b>EstherPlomp/Isotope-Visualisation</b></a><br><sub>Resources relevant to visualisation of isotopic results</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/giacomo-petrocthi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giacomo-petrocthi/giacomo-petrocthi.github.io"><b>giacomo-petrocthi/giacomo-petrocthi.github.io</b></a></td>
+<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/PRES-data-software"><b>EstherPlomp/PRES-data-software</b></a><br><sub>Presentation by Esther Plomp on Open Data/Software</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/RDM-survey"><b>EstherPlomp/RDM-survey</b></a><br><sub>repository for the RDM survey results</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TeX</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/Sketchnotes"><b>EstherPlomp/Sketchnotes</b></a><br><sub>Drawing ideas</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/SWORDS-TNW"><b>EstherPlomp/SWORDS-TNW</b></a><br><sub>Implementing the SWORDS framework at the Faculty of Applied Sciences (TNW), Delft University of Technology</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/TNW-OS-support"><b>EstherPlomp/TNW-OS-support</b></a><br><sub>Information for any Open Science/Data/Software questions</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/TNW-OST-Survey"><b>EstherPlomp/TNW-OST-Survey</b></a><br><sub>Accompanying information with the Open Science Survey</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/flacle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flacle/Collatz"><b>flacle/Collatz</b></a><br><sub>Arc diagram visualization of the parity Collatz function from the famous conjecture.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/gams007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gams007/salsotekiando"><b>gams007/salsotekiando</b></a><br><sub>salsotekiando app</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/GeraldR12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeraldR12/wpfw-opdracht-nathan"><b>GeraldR12/wpfw-opdracht-nathan</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/giacomo-petrocthi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giacomo-petrocthi/giacomo-petrocthi.github.io"><b>giacomo-petrocthi/giacomo-petrocthi.github.io</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/heavenaruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heavenaruba/heavenmassagearuba"><b>heavenaruba/heavenmassagearuba</b></a><br><sub>Heaven Aruba T</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">96</td>
 <td><img src="https://github.com/hendrytromp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hendrytromp/bookable"><b>hendrytromp/bookable</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">97</td>
 <td><img src="https://github.com/hfsyung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hfsyung/ferdi"><b>hfsyung/ferdi</b></a><br><sub>🤴🏽 Hard-fork of Franz, adding awesome features and removing unwanted ones.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">98</td>
 <td><img src="https://github.com/iaposner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iaposner/datasciencecoursera"><b>iaposner/datasciencecoursera</b></a><br><sub>This is for the coursera course</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ihate-work.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ihate-work/ihate-library"><b>ihate-work/ihate-library</b></a><br><sub>shared generic code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">100</td>
 <td><img src="https://github.com/ihate-work.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ihate-work/paranoiac"><b>ihate-work/paranoiac</b></a><br><sub>token hub with 2fa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/ihate-work.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ihate-work/xumret"><b>ihate-work/xumret</b></a><br><sub>remote control for termux</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/Ike-AUA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ike-AUA/venezuela-energy-monitor"><b>Ike-AUA/venezuela-energy-monitor</b></a><br><sub>Real-time Venezuela energy intelligence dashboard</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/IsabelleLDV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IsabelleLDV/datasciencecoursera"><b>IsabelleLDV/datasciencecoursera</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/isoftaruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isoftaruba/camera-app"><b>isoftaruba/camera-app</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/ivanq1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanq1/hazytmux"><b>ivanq1/hazytmux</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/IzaroHH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IzaroHH/CGB2102"><b>IzaroHH/CGB2102</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/johnhodgearuba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnhodgearuba/Carly-s-Clippers"><b>johnhodgearuba/Carly-s-Clippers</b></a><br><sub>Hair salon</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/KevTerrence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevTerrence/Java-chat-bot-"><b>KevTerrence/Java-chat-bot-</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Kim-sta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kim-sta/Kim-sta"><b>Kim-sta/Kim-sta</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,30 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by No language detected (36 repositories)</summary>
+<summary><b>21 languages</b> — led by No language detected (32 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 36 | ████████ | 25 | #7 <a href="https://github.com/awsaruba/awsaruba">awsaruba/awsaruba</a> |
-| HTML | 13 | ██▉ | 134 | #1 <a href="https://github.com/heavenaruba/codified-prompt-rule-engine">heavenaruba/codified-prompt-rule-engine</a> |
-| Python | 11 | ██▌ | 84 | #2 <a href="https://github.com/flacle/truegitcodechurn">flacle/truegitcodechurn</a> |
-| TypeScript | 8 | █▊ | 5 | #20 <a href="https://github.com/willem4130/ui-ux-mcp-server">willem4130/ui-ux-mcp-server</a> |
-| JavaScript | 8 | █▊ | 3 | #19 <a href="https://github.com/brenchies/surfsideGEE">brenchies/surfsideGEE</a> |
-| CSS | 4 | ▉ | 12 | #8 <a href="https://github.com/awsaruba/awsaruba.github.io">awsaruba/awsaruba.github.io</a> |
-| PHP | 3 | ▋ | 10 | #12 <a href="https://github.com/flacle/simplePHPDomainParser">flacle/simplePHPDomainParser</a> |
+| No language detected | 32 | ████████ | 25 | #7 <a href="https://github.com/awsaruba/awsaruba">awsaruba/awsaruba</a> |
+| HTML | 13 | ███▎ | 134 | #1 <a href="https://github.com/heavenaruba/codified-prompt-rule-engine">heavenaruba/codified-prompt-rule-engine</a> |
+| Python | 11 | ██▊ | 85 | #2 <a href="https://github.com/flacle/truegitcodechurn">flacle/truegitcodechurn</a> |
+| TypeScript | 8 | ██ | 5 | #20 <a href="https://github.com/willem4130/ui-ux-mcp-server">willem4130/ui-ux-mcp-server</a> |
+| JavaScript | 8 | ██ | 4 | #19 <a href="https://github.com/brenchies/surfsideGEE">brenchies/surfsideGEE</a> |
+| PHP | 5 | █▎ | 11 | #12 <a href="https://github.com/flacle/simplePHPDomainParser">flacle/simplePHPDomainParser</a> |
+| CSS | 4 | █ | 12 | #8 <a href="https://github.com/awsaruba/awsaruba.github.io">awsaruba/awsaruba.github.io</a> |
 | Go | 2 | ▌ | 15 | #3 <a href="https://github.com/Vortex93/gatekeeper">Vortex93/gatekeeper</a> |
 | Jupyter Notebook | 2 | ▌ | 3 | #18 <a href="https://github.com/University-of-Aruba/papiamento-keyword-spotting">University-of-Aruba/papiamento-keyword-…</a> |
-| C++ | 2 | ▌ | 0 | #58 <a href="https://github.com/BrandonFister/Remote-controlled-robot">BrandonFister/Remote-controlled-robot</a> |
-| TeX | 2 | ▌ | 0 | #74 <a href="https://github.com/EstherPlomp/DRA-RDM-1">EstherPlomp/DRA-RDM-1</a> |
+| C# | 2 | ▌ | 0 | #66 <a href="https://github.com/blonkm/wordsearch">blonkm/wordsearch</a> |
+| C++ | 2 | ▌ | 0 | #67 <a href="https://github.com/BrandonFister/Remote-controlled-robot">BrandonFister/Remote-controlled-robot</a> |
+| TeX | 2 | ▌ | 0 | #83 <a href="https://github.com/EstherPlomp/DRA-RDM-1">EstherPlomp/DRA-RDM-1</a> |
 | Dockerfile | 1 | ▎ | 8 | #5 <a href="https://github.com/waterkip/connectiq-sdk-docker">waterkip/connectiq-sdk-docker</a> |
 | Makefile | 1 | ▎ | 6 | #9 <a href="https://github.com/ihate-work/beancount-fava-starter">ihate-work/beancount-fava-starter</a> |
-| C | 1 | ▎ | 1 | #21 <a href="https://github.com/rendell/machine_tourism">rendell/machine&#95;tourism</a> |
-| Perl | 1 | ▎ | 1 | #40 <a href="https://github.com/waterkip/docker-yapc">waterkip/docker-yapc</a> |
-| Shell | 1 | ▎ | 1 | #23 <a href="https://github.com/authomate/odoo18_install_script">authomate/odoo18&#95;install&#95;script</a> |
-| C# | 1 | ▎ | 0 | #59 <a href="https://github.com/btcaruba/btcpay-allinvoices-plugin">btcaruba/btcpay-allinvoices-plugin</a> |
-| Java | 1 | ▎ | 0 | #97 <a href="https://github.com/IzaroHH/CGB2102">IzaroHH/CGB2102</a> |
-| R | 1 | ▎ | 0 | #46 <a href="https://github.com/EstherPlomp/IsoMapNL">EstherPlomp/IsoMapNL</a> |
-| Ruby | 1 | ▎ | 0 | #54 <a href="https://github.com/AMDiego/sorcerers-code">AMDiego/sorcerers-code</a> |
+| ASP | 1 | ▎ | 1 | #29 <a href="https://github.com/blonkm/quizbaker">blonkm/quizbaker</a> |
+| C | 1 | ▎ | 1 | #22 <a href="https://github.com/rendell/machine_tourism">rendell/machine&#95;tourism</a> |
+| Perl | 1 | ▎ | 1 | #44 <a href="https://github.com/waterkip/docker-yapc">waterkip/docker-yapc</a> |
+| Shell | 1 | ▎ | 1 | #24 <a href="https://github.com/authomate/odoo18_install_script">authomate/odoo18&#95;install&#95;script</a> |
+| OpenEdge ABL | 1 | ▎ | 0 | #63 <a href="https://github.com/blonkm/FontFinder">blonkm/FontFinder</a> |
+| R | 1 | ▎ | 0 | #50 <a href="https://github.com/EstherPlomp/IsoMapNL">EstherPlomp/IsoMapNL</a> |
+| Ruby | 1 | ▎ | 0 | #58 <a href="https://github.com/AMDiego/sorcerers-code">AMDiego/sorcerers-code</a> |
 
 </details>
 
@@ -761,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 11 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

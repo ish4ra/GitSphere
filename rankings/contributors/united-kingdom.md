@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>139</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;443k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>139</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;447k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GB.json">JSON</a>
 
 </div>
 
@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/leostera"><img src="https://avatars.githubusercontent.com/u/854222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leostera"><b>Leo Ostera</b></a><br><sub>&#64;leostera · 1,013 followers</sub></td>
+<td align="right"><b>18,742</b></td>
+<td align="right">18,518</td>
+<td align="right">71</td>
+<td align="right">11</td>
+<td align="right">72</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/darmie"><img src="https://avatars.githubusercontent.com/u/848002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darmie"><b>&#39;Damilare Darmie Akinlaja</b></a><br><sub>&#64;darmie · 448 followers</sub></td>
 <td align="right"><b>17,415</b></td>
 <td align="right">17,298</td>
 <td align="right">72</td>
 <td align="right">10</td>
 <td align="right">10</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/leostera"><img src="https://avatars.githubusercontent.com/u/854222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leostera"><b>Leo Ostera</b></a><br><sub>&#64;leostera · 1,013 followers</sub></td>
-<td align="right"><b>15,135</b></td>
-<td align="right">15,010</td>
-<td align="right">51</td>
-<td align="right">7</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -296,21 +296,21 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Wilfred"><img src="https://avatars.githubusercontent.com/u/70800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilfred"><b>Wilfred Hughes</b></a><br><sub>&#64;Wilfred · 1,256 followers</sub></td>
-<td align="right"><b>2,951</b></td>
-<td align="right">1,924</td>
-<td align="right">915</td>
-<td align="right">29</td>
-<td align="right">41</td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/manics"><img src="https://avatars.githubusercontent.com/u/1644105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manics"><b>Simon Li</b></a><br><sub>&#64;manics · 137 followers</sub></td>
 <td align="right"><b>2,919</b></td>
 <td align="right">2,199</td>
 <td align="right">345</td>
 <td align="right">248</td>
 <td align="right">101</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/Wilfred"><img src="https://avatars.githubusercontent.com/u/70800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilfred"><b>Wilfred Hughes</b></a><br><sub>&#64;Wilfred · 1,256 followers</sub></td>
+<td align="right"><b>2,876</b></td>
+<td align="right">1,830</td>
+<td align="right">936</td>
+<td align="right">31</td>
+<td align="right">41</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/threepointone"><img src="https://avatars.githubusercontent.com/u/18808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/threepointone"><b>Sunil Pai</b></a><br><sub>&#64;threepointone · 4,602 followers</sub></td>
+<td><a href="https://github.com/threepointone"><img src="https://avatars.githubusercontent.com/u/18808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/threepointone"><b>Sunil Pai</b></a><br><sub>&#64;threepointone · 4,601 followers</sub></td>
 <td align="right"><b>2,107</b></td>
 <td align="right">1,242</td>
 <td align="right">553</td>
@@ -549,11 +549,11 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/achingbrain"><img src="https://avatars.githubusercontent.com/u/665810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/achingbrain"><b>Alex Potsides</b></a><br><sub>&#64;achingbrain · 445 followers</sub></td>
-<td align="right"><b>1,286</b></td>
-<td align="right">688</td>
-<td align="right">472</td>
-<td align="right">56</td>
-<td align="right">32</td>
+<td align="right"><b>1,247</b></td>
+<td align="right">672</td>
+<td align="right">458</td>
+<td align="right">55</td>
+<td align="right">26</td>
 </tr>
 <tr>
 <td align="right">60</td>

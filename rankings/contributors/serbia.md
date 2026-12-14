@@ -351,10 +351,10 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/eureka-cpu"><img src="https://avatars.githubusercontent.com/u/57543709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eureka-cpu"><b>&#91;eureka&#64;nixos&#93;</b></a><br><sub>&#64;eureka-cpu · 123 followers</sub></td>
-<td align="right"><b>696</b></td>
-<td align="right">363</td>
+<td align="right"><b>695</b></td>
+<td align="right">362</td>
 <td align="right">98</td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td align="right">121</td>
 </tr>
 <tr>
@@ -458,21 +458,21 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/zzap"><img src="https://avatars.githubusercontent.com/u/1508963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zzap"><b>Milana Cap</b></a><br><sub>&#64;zzap · 268 followers</sub></td>
+<td align="right"><b>525</b></td>
+<td align="right">296</td>
+<td align="right">83</td>
+<td align="right">6</td>
+<td align="right">134</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/makemake-kbo"><img src="https://avatars.githubusercontent.com/u/55022497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makemake-kbo"><b>makemake</b></a><br><sub>&#64;makemake-kbo · 157 followers</sub></td>
 <td align="right"><b>511</b></td>
 <td align="right">321</td>
 <td align="right">119</td>
 <td align="right">60</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/zzap"><img src="https://avatars.githubusercontent.com/u/1508963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zzap"><b>Milana Cap</b></a><br><sub>&#64;zzap · 268 followers</sub></td>
-<td align="right"><b>481</b></td>
-<td align="right">271</td>
-<td align="right">74</td>
-<td align="right">6</td>
-<td align="right">124</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/igordejanovic"><img src="https://avatars.githubusercontent.com/u/1673425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igordejanovic"><b>Igor Dejanović</b></a><br><sub>&#64;igordejanovic · 132 followers</sub></td>
+<td><a href="https://github.com/igordejanovic"><img src="https://avatars.githubusercontent.com/u/1673425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igordejanovic"><b>Igor Dejanović</b></a><br><sub>&#64;igordejanovic · 131 followers</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">202</td>
 <td align="right">1</td>
@@ -719,21 +719,21 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/Morozzzko"><img src="https://avatars.githubusercontent.com/u/887264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morozzzko"><b>Igor Morozov</b></a><br><sub>&#64;Morozzzko · 102 followers</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">98</td>
-<td align="right">53</td>
-<td align="right">5</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/darktasevski"><img src="https://avatars.githubusercontent.com/u/25148427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darktasevski"><b>Darkø Tasevski</b></a><br><sub>&#64;darktasevski · 125 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">76</td>
 <td align="right">69</td>
 <td align="right">0</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/Morozzzko"><img src="https://avatars.githubusercontent.com/u/887264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morozzzko"><b>Igor Morozov</b></a><br><sub>&#64;Morozzzko · 101 followers</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">97</td>
+<td align="right">51</td>
+<td align="right">2</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1029,7 +1029,7 @@
 | 5 | [Sergei Fedorov](https://github.com/zmij) <sub>&#64;zmij</sub> | **222** | #32 |
 | 6 | [Nikola Milojević](https://github.com/nklmilojevic) <sub>&#64;nklmilojevic</sub> | **150** | #2 |
 | 7 | [Ivan Nemytchenko](https://github.com/inem) <sub>&#64;inem</sub> | **142** | #31 |
-| 8 | [Milana Cap](https://github.com/zzap) <sub>&#64;zzap</sub> | **124** | #50 |
+| 8 | [Milana Cap](https://github.com/zzap) <sub>&#64;zzap</sub> | **134** | #49 |
 | 9 | [&#91;eureka&#64;nixos&#93;](https://github.com/eureka-cpu) <sub>&#64;eureka-cpu</sub> | **121** | #37 |
 | 10 | [Andrey Sorokin](https://github.com/andgineer) <sub>&#64;andgineer</sub> | **114** | #6 |
 

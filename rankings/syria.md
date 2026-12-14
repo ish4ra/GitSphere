@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/evoiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evoiz/Agentic-Design-Patterns"><b>evoiz/Agentic-Design-Patterns</b></a></td>
-<td align="right"><b>4,252</b></td>
+<td align="right"><b>4,254</b></td>
 <td align="right">655</td>
 <td>Jupyter Notebook</td>
 </tr>

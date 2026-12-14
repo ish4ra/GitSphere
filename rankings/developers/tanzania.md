@@ -416,24 +416,24 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/Mdsoln"><img src="https://avatars.githubusercontent.com/u/129853045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mdsoln"><b>Muddy Fakih</b></a><br><sub>&#64;Mdsoln</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">26</td>
-<td><sub>Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/kadefue"><img src="https://avatars.githubusercontent.com/u/2801614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kadefue"><b>kadeghe G Fue</b></a><br><sub>&#64;kadefue</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">108</td>
 <td><sub>Morogoro, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/yesayasoftware"><img src="https://avatars.githubusercontent.com/u/18540067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesayasoftware"><b>Yesaya Software</b></a><br><sub>&#64;yesayasoftware</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">48</td>
 <td><sub>Dar es Salaam, Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/Mdsoln"><img src="https://avatars.githubusercontent.com/u/129853045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mdsoln"><b>Muddy Fakih</b></a><br><sub>&#64;Mdsoln</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">26</td>
+<td><sub>Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>

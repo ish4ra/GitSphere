@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/portonaute.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portonaute/voltask-integrations-logos"><b>portonaute/voltask-integrations-logos</b></a><br><sub>Voltask Integrations 64x64 Vector Logos</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/Primo-Studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Primo-Studio/blank"><b>Primo-Studio/blank</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Primo-Studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Primo-Studio/primask-releases"><b>Primo-Studio/primask-releases</b></a><br><sub>Primask public release binaries only. Source code remains private.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Primo-Studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Primo-Studio/Vagalume"><b>Primo-Studio/Vagalume</b></a><br><sub>Vagalume — contrôle de luminosité tous écrans pour macOS (menu bar). Boost XDR, DDC, dimming logiciel. Gratuit &amp; open s…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Primo-Studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Primo-Studio/website-test-cms"><b>Primo-Studio/website-test-cms</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/qlspanda17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qlspanda17/Site_E_commerce_L3"><b>qlspanda17/Site&#95;E&#95;commerce&#95;L3</b></a><br><sub>Projet académique L3 : fleuriste en ligne (Pancha) développé avec Laravel 13, MySQL et Bootstrap. Panier, commandes, co…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -728,18 +728,18 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by No language detected (32 repositories)</summary>
+<summary><b>20 languages</b> — led by No language detected (33 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 32 | ████████ | 14 | #11 <a href="https://github.com/baffy-req/contrib-pool-3-347">baffy-req/contrib-pool-3-347</a> |
-| TypeScript | 9 | ██▎ | 13 | #9 <a href="https://github.com/Primo-Studio/openclaw-memoria">Primo-Studio/openclaw-memoria</a> |
-| R | 9 | ██▎ | 10 | #16 <a href="https://github.com/EcoFoG/vernabota">EcoFoG/vernabota</a> |
-| HTML | 9 | ██▎ | 9 | #13 <a href="https://github.com/portonaute/teleprompter">portonaute/teleprompter</a> |
+| No language detected | 33 | ████████ | 14 | #11 <a href="https://github.com/baffy-req/contrib-pool-3-347">baffy-req/contrib-pool-3-347</a> |
+| TypeScript | 9 | ██▏ | 13 | #9 <a href="https://github.com/Primo-Studio/openclaw-memoria">Primo-Studio/openclaw-memoria</a> |
+| R | 9 | ██▏ | 10 | #16 <a href="https://github.com/EcoFoG/vernabota">EcoFoG/vernabota</a> |
+| HTML | 9 | ██▏ | 9 | #13 <a href="https://github.com/portonaute/teleprompter">portonaute/teleprompter</a> |
 | JavaScript | 8 | ██ | 6 | #23 <a href="https://github.com/Dunvii/Projet_7_Groupomania_Nuxt3">Dunvii/Projet&#95;7&#95;Groupomania&#95;Nuxt3</a> |
 | Rust | 5 | █▎ | 3.0k | #1 <a href="https://github.com/Equim-chan/Mortal">Equim-chan/Mortal</a> |
-| PHP | 5 | █▎ | 4 | #26 <a href="https://github.com/PaulZer/edens-garden">PaulZer/edens-garden</a> |
 | TeX | 4 | █ | 10 | #10 <a href="https://github.com/EcoFoG/EcoFoG">EcoFoG/EcoFoG</a> |
+| PHP | 4 | █ | 4 | #26 <a href="https://github.com/PaulZer/edens-garden">PaulZer/edens-garden</a> |
 | Go | 3 | ▊ | 277 | #3 <a href="https://github.com/Equim-chan/h2s">Equim-chan/h2s</a> |
 | Python | 3 | ▊ | 5 | #17 <a href="https://github.com/Primo-Studio/agent-memory-tools">Primo-Studio/agent-memory-tools</a> |
 | CSS | 3 | ▊ | 2 | #44 <a href="https://github.com/S3F1RO/Alerte-Rouge-au-CSG">S3F1RO/Alerte-Rouge-au-CSG</a> |
@@ -751,7 +751,7 @@
 | Jupyter Notebook | 1 | ▎ | 0 | #52 <a href="https://github.com/Anne-Sophie-Andersson/Python-Labs">Anne-Sophie-Andersson/Python-Labs</a> |
 | PowerShell | 1 | ▎ | 0 | #93 <a href="https://github.com/Nathanski973/Nathanski973">Nathanski973/Nathanski973</a> |
 | Shell | 1 | ▎ | 0 | #49 <a href="https://github.com/highotutorn/SWC-day1">highotutorn/SWC-day1</a> |
-| Swift | 1 | ▎ | 0 | #98 <a href="https://github.com/Primo-Studio/Vagalume">Primo-Studio/Vagalume</a> |
+| Swift | 1 | ▎ | 0 | #99 <a href="https://github.com/Primo-Studio/Vagalume">Primo-Studio/Vagalume</a> |
 
 </details>
 
@@ -760,8 +760,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 111 attributed candidates are tracked.
-- 62 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 112 attributed candidates are tracked.
+- 61 multi-repository owners are queued for expansion.
 - **Location discovery:** term 32 of 35 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

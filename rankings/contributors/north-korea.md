@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>80</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>80</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
 
 </div>
 
@@ -135,10 +135,10 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/lavrentious"><img src="https://avatars.githubusercontent.com/u/78731332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lavrentious"><b>lavrent</b></a><br><sub>&#64;lavrentious · 13 followers</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">109</td>
-<td align="right">9</td>
-<td align="right">0</td>
+<td align="right"><b>146</b></td>
+<td align="right">125</td>
+<td align="right">10</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -756,7 +756,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Andrew](https://github.com/andrewlee1807) <sub>&#64;andrewlee1807</sub> | **23** | #12 |
 | 🥈 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **15** | #35 |
-| 🥉 | [lavrent](https://github.com/lavrentious) <sub>&#64;lavrentious</sub> | **9** | #13 |
+| 🥉 | [lavrent](https://github.com/lavrentious) <sub>&#64;lavrentious</sub> | **10** | #13 |
 | 4 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **6** | #29 |
 | 5 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **6** | #45 |
 | 6 | [Namit Kaushik](https://github.com/Foxtrot81) <sub>&#64;Foxtrot81</sub> | **5** | #34 |
@@ -774,7 +774,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #35 |
 | 🥈 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **2** | #25 |
-| 🥉 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **1** | #29 |
+| 🥉 | [lavrent](https://github.com/lavrentious) <sub>&#64;lavrentious</sub> | **1** | #13 |
+| 4 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **1** | #29 |
 
 </details>
 
