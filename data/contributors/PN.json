@@ -8,10 +8,10 @@
 "coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":16,"measuredAccounts":16,"measurementBacklog":0,"window":{"from":"2025-12-14T18:00:00Z","to":"2026-12-14T18:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":18,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjYzMTE2Nzg4","login":"Hi30MC","name":"Ash Duimstra","url":"https://github.com/Hi30MC","avatarUrl":"https://avatars.githubusercontent.com/u/63116788?s=80&v=4","followers":4,"publicRepos":21,"location":"WVGX+WJQ, Adamstown PCRN 1ZZ, Pitcairn Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":244,"commits":234,"pullRequests":1,"reviews":0,"issues":0,"repositories":9,"windowFrom":"2025-12-14T18:00:00Z","windowTo":"2026-12-14T18:00:00Z","measuredOn":"2026-12-14"}},
-  {"rank":2,"id":"U_kgDOBywFBw","login":"ghost0x02","name":"enesxsec","url":"https://github.com/ghost0x02","avatarUrl":"https://avatars.githubusercontent.com/u/120325383?s=80&v=4","followers":7,"publicRepos":7,"location":"pitcairn","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":134,"commits":131,"pullRequests":0,"reviews":0,"issues":0,"repositories":3,"windowFrom":"2025-12-08T02:00:00Z","windowTo":"2026-12-08T02:00:00Z","measuredOn":"2026-12-08"}}
+  {"rank":2,"id":"U_kgDOBywFBw","login":"ghost0x02","name":"enesxsec","url":"https://github.com/ghost0x02","avatarUrl":"https://avatars.githubusercontent.com/u/120325383?s=80&v=4","followers":7,"publicRepos":7,"location":"pitcairn","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15","contributions":{"public":134,"commits":131,"pullRequests":0,"reviews":0,"issues":0,"repositories":3,"windowFrom":"2025-12-15T12:00:00Z","windowTo":"2026-12-15T12:00:00Z","measuredOn":"2026-12-15"}}
 ],
-"contentHash": "3a11d0997fd59b88",
-"updatedAt": "2026-12-14T18:18:13.387Z",
-"verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T18:18:13.387Z"
+"contentHash": "6cb1c4c909b396df",
+"updatedAt": "2026-12-15T12:49:40.214Z",
+"verifiedOn": "2026-12-14",
+"generatedAt": "2026-12-15T12:49:40.214Z"
 }

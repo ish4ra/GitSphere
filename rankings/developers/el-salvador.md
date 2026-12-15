@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -946,7 +946,7 @@
 | 304 | [Pao Mancia](https://github.com/paomancia) <sub>&#64;paomancia</sub> | **16** | 1 | <sub>El Salvador</sub> |
 | 305 | [Rafael Alejo](https://github.com/rfalejo) <sub>&#64;rfalejo</sub> | **16** | 1 | <sub>San Salvador, El Salvador</sub> |
 | 306 | [Arturo](https://github.com/Arturo7x) <sub>&#64;Arturo7x</sub> | **16** | 0 | <sub>El Salvador</sub> |
-| 307 | [Jaime Arriola](https://github.com/ing-arriola) <sub>&#64;ing-arriola</sub> | **15** | 163 | <sub>El Salvador</sub> |
+| 307 | [Jaime Arriola](https://github.com/ing-arriola) <sub>&#64;ing-arriola</sub> | **15** | 166 | <sub>El Salvador</sub> |
 | 308 | [Alex-AR](https://github.com/wyaldalex) <sub>&#64;wyaldalex</sub> | **15** | 97 | <sub>El Salvador</sub> |
 | 309 | [Douglas Guzman](https://github.com/DouglasG96) <sub>&#64;DouglasG96</sub> | **15** | 78 | <sub>San Salvador, El Salvador</sub> |
 | 310 | [Eduardo Ezequiel](https://github.com/eduardoezequieel) <sub>&#64;eduardoezequieel</sub> | **15** | 67 | <sub>San Salvador, El Salvador</sub> |

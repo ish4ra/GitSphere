@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 138</sub> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 140</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>138</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SN.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–138
+### Ranks 101–140
 
 <details>
-<summary><b>Ranks 101–138</b></summary>
+<summary><b>Ranks 101–140</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -954,24 +954,26 @@
 | 118 | [abdoulDaff](https://github.com/abdoulDaff) <sub>&#64;abdoulDaff</sub> | **8** | 1 | 0 | 0 | 0 |
 | 119 | [Ousmane KA](https://github.com/Ousoka) <sub>&#64;Ousoka</sub> | **7** | 6 | 0 | 0 | 0 |
 | 120 | [Cheikhou DIOKOU](https://github.com/diokoutech) <sub>&#64;diokoutech</sub> | **7** | 2 | 0 | 0 | 0 |
-| 121 | [Bambo](https://github.com/bambadij) <sub>&#64;bambadij</sub> | **6** | 5 | 0 | 0 | 0 |
-| 122 | [Louis Issac Jean Samba DIOUF](https://github.com/i2sac) <sub>&#64;i2sac</sub> | **5** | 3 | 0 | 0 | 0 |
-| 123 | [Bamba Ndour](https://github.com/ndourbamba18) <sub>&#64;ndourbamba18</sub> | **5** | 2 | 0 | 0 | 0 |
-| 124 | [Fallou Mbengue](https://github.com/Fallou-Mbengue) <sub>&#64;Fallou-Mbengue</sub> | **5** | 1 | 0 | 0 | 0 |
-| 125 | [Charles Emmanuel S. Ndiaye](https://github.com/ManuSquall) <sub>&#64;ManuSquall</sub> | **4** | 3 | 0 | 0 | 0 |
-| 126 | [Ndeury Sarré](https://github.com/lappranti) <sub>&#64;lappranti</sub> | **4** | 3 | 0 | 0 | 0 |
-| 127 | [Youssouf A. TRAORE](https://github.com/nzomedia) <sub>&#64;nzomedia</sub> | **4** | 0 | 2 | 0 | 0 |
-| 128 | [Seydina Mohamed Diop](https://github.com/Naby-04) <sub>&#64;Naby-04</sub> | **3** | 2 | 0 | 0 | 0 |
-| 129 | [MANIMPIRE GASANA Elysee](https://github.com/GasanaElysee12) <sub>&#64;GasanaElysee12</sub> | **3** | 2 | 0 | 0 | 0 |
-| 130 | [Ibrahima Gaye](https://github.com/ibstelix) <sub>&#64;ibstelix</sub> | **2** | 0 | 2 | 0 | 0 |
-| 131 | [Muhirwa Salomon](https://github.com/Muhirwakyeyune) <sub>&#64;Muhirwakyeyune</sub> | **1** | 1 | 0 | 0 | 0 |
-| 132 | [Orbit Turner](https://github.com/orbitturner) <sub>&#64;orbitturner</sub> | **1** | 0 | 0 | 0 | 0 |
-| 133 | [Ngor SECK](https://github.com/ngorseck) <sub>&#64;ngorseck</sub> | **1** | 0 | 0 | 0 | 0 |
-| 134 | [Cheikh Sidya Camara](https://github.com/scicasoft) <sub>&#64;scicasoft</sub> | **1** | 0 | 0 | 0 | 1 |
-| 135 | [niijaay&#95;diadji](https://github.com/diadjii) <sub>&#64;diadjii</sub> | **1** | 0 | 0 | 0 | 0 |
-| 136 | [Mamadou WONE](https://github.com/mamadou-wone) <sub>&#64;mamadou-wone</sub> | **1** | 0 | 1 | 0 | 0 |
-| 137 | [Thierno Sadou Diallo](https://github.com/thierved) <sub>&#64;thierved</sub> | **1** | 0 | 0 | 0 | 0 |
-| 138 | [Diam Diallo](https://github.com/diamil-dev) <sub>&#64;diamil-dev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 121 | [ReddingCode](https://github.com/asseBadiane) <sub>&#64;asseBadiane</sub> | **6** | 5 | 0 | 0 | 0 |
+| 122 | [Bambo](https://github.com/bambadij) <sub>&#64;bambadij</sub> | **6** | 5 | 0 | 0 | 0 |
+| 123 | [Louis Issac Jean Samba DIOUF](https://github.com/i2sac) <sub>&#64;i2sac</sub> | **5** | 3 | 0 | 0 | 0 |
+| 124 | [Bamba Ndour](https://github.com/ndourbamba18) <sub>&#64;ndourbamba18</sub> | **5** | 2 | 0 | 0 | 0 |
+| 125 | [Fallou Mbengue](https://github.com/Fallou-Mbengue) <sub>&#64;Fallou-Mbengue</sub> | **5** | 1 | 0 | 0 | 0 |
+| 126 | [Ndiaga Mactar Fall](https://github.com/ndiagamactarfall) <sub>&#64;ndiagamactarfall</sub> | **5** | 0 | 1 | 0 | 0 |
+| 127 | [Charles Emmanuel S. Ndiaye](https://github.com/ManuSquall) <sub>&#64;ManuSquall</sub> | **4** | 3 | 0 | 0 | 0 |
+| 128 | [Ndeury Sarré](https://github.com/lappranti) <sub>&#64;lappranti</sub> | **4** | 3 | 0 | 0 | 0 |
+| 129 | [Youssouf A. TRAORE](https://github.com/nzomedia) <sub>&#64;nzomedia</sub> | **4** | 0 | 2 | 0 | 0 |
+| 130 | [Seydina Mohamed Diop](https://github.com/Naby-04) <sub>&#64;Naby-04</sub> | **3** | 2 | 0 | 0 | 0 |
+| 131 | [MANIMPIRE GASANA Elysee](https://github.com/GasanaElysee12) <sub>&#64;GasanaElysee12</sub> | **3** | 2 | 0 | 0 | 0 |
+| 132 | [Ibrahima Gaye](https://github.com/ibstelix) <sub>&#64;ibstelix</sub> | **2** | 0 | 2 | 0 | 0 |
+| 133 | [Muhirwa Salomon](https://github.com/Muhirwakyeyune) <sub>&#64;Muhirwakyeyune</sub> | **1** | 1 | 0 | 0 | 0 |
+| 134 | [Orbit Turner](https://github.com/orbitturner) <sub>&#64;orbitturner</sub> | **1** | 0 | 0 | 0 | 0 |
+| 135 | [Ngor SECK](https://github.com/ngorseck) <sub>&#64;ngorseck</sub> | **1** | 0 | 0 | 0 | 0 |
+| 136 | [Cheikh Sidya Camara](https://github.com/scicasoft) <sub>&#64;scicasoft</sub> | **1** | 0 | 0 | 0 | 1 |
+| 137 | [niijaay&#95;diadji](https://github.com/diadjii) <sub>&#64;diadjii</sub> | **1** | 0 | 0 | 0 | 0 |
+| 138 | [Mamadou WONE](https://github.com/mamadou-wone) <sub>&#64;mamadou-wone</sub> | **1** | 0 | 1 | 0 | 0 |
+| 139 | [Thierno Sadou Diallo](https://github.com/thierved) <sub>&#64;thierved</sub> | **1** | 0 | 0 | 0 | 0 |
+| 140 | [Diam Diallo](https://github.com/diamil-dev) <sub>&#64;diamil-dev</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1035,7 +1037,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 161 of 1,188 discovered developers (1,027 awaiting measurement).
+- **Measured:** 164 of 1,188 discovered developers (1,024 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 124 in round 1.

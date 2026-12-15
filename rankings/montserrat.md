@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 94</sub> | <a href="./developers/montserrat.md">👥<br><sub>Developers</sub><br><sub>🟢 20</sub></a> | <a href="./contributors/montserrat.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 95</sub> | <a href="./developers/montserrat.md">👥<br><sub>Developers</sub><br><sub>🟢 20</sub></a> | <a href="./contributors/montserrat.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>94</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;MoonScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>95</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;MoonScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MS.json">JSON</a>
 
 </div>
 
@@ -472,209 +472,216 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/dvol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvol/todo"><b>dvol/todo</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/gtgbr6t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtgbr6t/contrib-pool-1-534"><b>gtgbr6t/contrib-pool-1-534</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/gtgbr6t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtgbr6t/contrib-pool-2-935"><b>gtgbr6t/contrib-pool-2-935</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/gtgbr6t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtgbr6t/fall-204"><b>gtgbr6t/fall-204</b></a><br><sub>Team reason deep look.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/gtgbr6t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtgbr6t/fear-791"><b>gtgbr6t/fear-791</b></a><br><sub>Doctor more media anyone catch poor wind.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/gtgbr6t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtgbr6t/gtgbr6t"><b>gtgbr6t/gtgbr6t</b></a><br><sub>Profile README</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/gtgbr6t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtgbr6t/night-403"><b>gtgbr6t/night-403</b></a><br><sub>Serve into six knowledge.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/gtgbr6t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtgbr6t/opportunity-597"><b>gtgbr6t/opportunity-597</b></a><br><sub>Hard relate everyone try age price.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/gtgbr6t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtgbr6t/somebody-898"><b>gtgbr6t/somebody-898</b></a><br><sub>Item charge finally official.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/baby-368"><b>holat6/baby-368</b></a><br><sub>Prepare inside discussion money feel sell idea.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/contrib-pool-1-474"><b>holat6/contrib-pool-1-474</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/contrib-pool-2-835"><b>holat6/contrib-pool-2-835</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/holat6"><b>holat6/holat6</b></a><br><sub>Profile README</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/late-345"><b>holat6/late-345</b></a><br><sub>Tough past officer Mr seem local project.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/pressure-606"><b>holat6/pressure-606</b></a><br><sub>Alone tax appear point different push accept.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/see-617"><b>holat6/see-617</b></a><br><sub>Week ever under consider newspaper.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/holat6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holat6/yes-596"><b>holat6/yes-596</b></a><br><sub>First lawyer organization certain.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/hopseachgoogle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hopseachgoogle/hopseachgoogle"><b>hopseachgoogle/hopseachgoogle</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/MagicStarTrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MagicStarTrace/actions-mtz"><b>MagicStarTrace/actions-mtz</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/manishval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manishval/dotfiles"><b>manishval/dotfiles</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/manishval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manishval/peatio-slanger"><b>manishval/peatio-slanger</b></a><br><sub>Local pusher server for dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/manishval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manishval/serra-api"><b>manishval/serra-api</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/NeverPlayerG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NeverPlayerG/learnhaskell"><b>NeverPlayerG/learnhaskell</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/obsoleta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obsoleta/plumbicon"><b>obsoleta/plumbicon</b></a><br><sub>3 tubos de ensayo para un informe sobre la conexión entre viejos formatos de televisión, equipos obsoletos de transmisi…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/SpicePayne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpicePayne/devops"><b>SpicePayne/devops</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/SpicePayne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpicePayne/practice1"><b>SpicePayne/practice1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/SpicePayne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpicePayne/VincyUT.com"><b>SpicePayne/VincyUT.com</b></a><br><sub>Web Technologies School Assignment Website - Shealsha Payne</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/vanessaovmark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vanessaovmark/Web-Developer-Design"><b>vanessaovmark/Web-Developer-Design</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Vanya993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vanya993/Vanya993"><b>Vanya993/Vanya993</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/wake-up-sluts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wake-up-sluts/a"><b>wake-up-sluts/a</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/xiralinux-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiralinux-lab/linux-tools"><b>xiralinux-lab/linux-tools</b></a><br><sub>Small, practical Linux shell tools by Ben Santora, maker of xiralinux</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -693,7 +700,7 @@
 | No language detected | 31 | ████████ | 11 | #9 <a href="https://github.com/gtgbr6t/contrib-pool-3-844">gtgbr6t/contrib-pool-3-844</a> |
 | MoonScript | 24 | ██████▎ | 13 | #7 <a href="https://github.com/Belkworks/quick">Belkworks/quick</a> |
 | TypeScript | 15 | ███▉ | 15 | #4 <a href="https://github.com/Belkworks/tape">Belkworks/tape</a> |
-| Ruby | 5 | █▎ | 8 | #6 <a href="https://github.com/manishval/pearl">manishval/pearl</a> |
+| Ruby | 6 | █▌ | 8 | #6 <a href="https://github.com/manishval/pearl">manishval/pearl</a> |
 | Python | 4 | █ | 53 | #2 <a href="https://github.com/MagicStarTrace/xiaomi_cloud">MagicStarTrace/xiaomi&#95;cloud</a> |
 | HTML | 4 | █ | 0 | #25 <a href="https://github.com/SpicePayne/set08801">SpicePayne/set08801</a> |
 | JavaScript | 3 | ▊ | 0 | #61 <a href="https://github.com/crd-project/tanks-2020-client">crd-project/tanks-2020-client</a> |
@@ -711,8 +718,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 94 attributed candidates are tracked.
-- 7 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 95 attributed candidates are tracked.
+- 6 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

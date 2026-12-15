@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/cs-chan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cs-chan/Exclusively-Dark-Image-Dataset"><b>cs-chan/Exclusively-Dark-Image-Dataset</b></a><br><sub>Exclusively Dark (ExDARK) dataset which to the best of our knowledge, is the largest collection of low-light images tak…</sub></td>
-<td align="right"><b>657</b></td>
+<td align="right"><b>658</b></td>
 <td align="right">116</td>
 <td>MATLAB</td>
 </tr>

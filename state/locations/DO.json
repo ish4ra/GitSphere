@@ -6,9 +6,9 @@
 "terms": {"count":134,"fingerprint":"134:6273efa1"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Dominican Republic","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:17.167Z","stats":{"splits":25,"leaves":24,"pages":47}},
+"active": {"term":"Dominican Republic","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:17.167Z","stats":{"splits":25,"leaves":24,"pages":53}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":72,"pages":47,"accounts":1288},
+"stats": {"requests":78,"pages":53,"accounts":1588},
 "updatedAt": "2026-11-22T22:03:17.167Z"
 }

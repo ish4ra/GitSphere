@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/dominican-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/dominican-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -54,13 +54,13 @@
 <td align="right">5</td>
 <td><img src="https://github.com/xhit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhit/go-simple-mail"><b>xhit/go-simple-mail</b></a><br><sub>Golang package for send email. Support keep alive connection, TLS and SSL. Easy for bulk SMTP.</sub></td>
 <td align="right"><b>699</b></td>
-<td align="right">110</td>
+<td align="right">109</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/juliourena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juliourena/SharpNoPSExec"><b>juliourena/SharpNoPSExec</b></a><br><sub>Get file less command execution for lateral movement.</sub></td>
-<td align="right"><b>648</b></td>
+<td align="right"><b>647</b></td>
 <td align="right">92</td>
 <td>C#</td>
 </tr>

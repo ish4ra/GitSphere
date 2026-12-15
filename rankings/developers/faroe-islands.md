@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../faroe-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 133</sub> | <a href="../contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 60</sub></a> |
+| <a href="../faroe-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 135</sub> | <a href="../contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 64</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;694 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>135</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;694 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
 
 </div>
 
@@ -725,46 +725,48 @@
 </tbody>
 </table>
 
-### Ranks 101–133
+### Ranks 101–135
 
 <details>
-<summary><b>Ranks 101–133</b></summary>
+<summary><b>Ranks 101–135</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Terji Hammer](https://github.com/Terham) <sub>&#64;Terham</sub> | **0** | 2 | <sub>Faroe Islands</sub> |
 | 102 | [Jákup Petur Simonsen](https://github.com/2014054) <sub>&#64;2014054</sub> | **0** | 1 | <sub>Faroe Islands</sub> |
 | 103 | [Aui](https://github.com/aui-arch) <sub>&#64;aui-arch</sub> | **0** | 1 | <sub>faroe islands</sub> |
-| 104 | [Martin Guttesen](https://github.com/Fossdal) <sub>&#64;Fossdal</sub> | **0** | 1 | <sub>Faroe Islands</sub> |
-| 105 | [HaIIucinate](https://github.com/HaIIucinate) <sub>&#64;HaIIucinate</sub> | **0** | 1 | <sub>Faroe Islands</sub> |
-| 106 | [jylland](https://github.com/jylland) <sub>&#64;jylland</sub> | **0** | 1 | <sub>Faroe islands</sub> |
-| 107 | [Kristian O. Andreasen](https://github.com/kristian-koa) <sub>&#64;kristian-koa</sub> | **0** | 1 | <sub>Faroe Islands</sub> |
-| 108 | [Olavur Christiansen](https://github.com/olavurc) <sub>&#64;olavurc</sub> | **0** | 1 | <sub>Faroe Islands</sub> |
-| 109 | [Miriam Petersen](https://github.com/tully9b1hrj6x) <sub>&#64;tully9b1hrj6x</sub> | **0** | 1 | <sub>Tórshavn, Faroe Islands</sub> |
-| 110 | [Barbara Leone](https://github.com/barbaraleone-us) <sub>&#64;barbaraleone-us</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 111 | [Bogi H. Eliasen](https://github.com/bogi-he) <sub>&#64;bogi-he</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 112 | [ETV Design](https://github.com/ETVDesign) <sub>&#64;ETVDesign</sub> | **0** | 0 | <sub>The Faroe Islands</sub> |
-| 113 | [eydunjacobsen](https://github.com/eydunjacobsen) <sub>&#64;eydunjacobsen</sub> | **0** | 0 | <sub>Tórshavn, Faroe Islands</sub> |
-| 114 | [gaman-games](https://github.com/gaman-games) <sub>&#64;gaman-games</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 115 | [Helgi](https://github.com/helgiwo) <sub>&#64;helgiwo</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 116 | [Kári Djurhuus](https://github.com/Hererijeg) <sub>&#64;Hererijeg</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 117 | [Kari&#95;Hvidtfeldt](https://github.com/Hvidtfeldt-Group) <sub>&#64;Hvidtfeldt-Group</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 118 | [jakal](https://github.com/Jakalintel) <sub>&#64;Jakalintel</sub> | **0** | 0 | <sub>faroe islands</sub> |
-| 119 | [Juan Joya Borja](https://github.com/Juan-Joya-Borja) <sub>&#64;Juan-Joya-Borja</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 120 | [Just Drive Car Rental](https://github.com/justdriverental) <sub>&#64;justdriverental</sub> | **0** | 0 | <sub>20 Rundingurin, Tórshavn 100, F…</sub> |
-| 121 | [Khaliqhey](https://github.com/Khaliqhey) <sub>&#64;Khaliqhey</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 122 | [Teitur Arge Seloy](https://github.com/KlintraTeitur) <sub>&#64;KlintraTeitur</sub> | **0** | 0 | <sub>Tórshavn</sub> |
-| 123 | [Krallheim](https://github.com/Krallheim) <sub>&#64;Krallheim</sub> | **0** | 0 | <sub>Klaksvík, Færøerne</sub> |
-| 124 | [lazarus347](https://github.com/lazarus347) <sub>&#64;lazarus347</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 125 | [MariaJacobsen](https://github.com/MariaJacobsen) <sub>&#64;MariaJacobsen</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 126 | [czin.](https://github.com/marsiczin) <sub>&#64;marsiczin</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 127 | [bjorn](https://github.com/ModafiniI) <sub>&#64;ModafiniI</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 128 | [Oli Hans Biskopstø](https://github.com/olihansb) <sub>&#64;olihansb</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 129 | [Poul Jóhannes Østerø](https://github.com/pjo-klintra) <sub>&#64;pjo-klintra</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 130 | [Runi Djurhuus](https://github.com/Reservoir83) <sub>&#64;Reservoir83</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 131 | [Rúni Eliasen](https://github.com/runieliasen) <sub>&#64;runieliasen</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 132 | [Joanny](https://github.com/shadhahn) <sub>&#64;shadhahn</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
-| 133 | [Torbjörn Nyström](https://github.com/TorbjornN) <sub>&#64;TorbjornN</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 104 | [Beinir Langgaard](https://github.com/beinirl) <sub>&#64;beinirl</sub> | **0** | 1 | <sub>Saltangará</sub> |
+| 105 | [Martin Guttesen](https://github.com/Fossdal) <sub>&#64;Fossdal</sub> | **0** | 1 | <sub>Faroe Islands</sub> |
+| 106 | [HaIIucinate](https://github.com/HaIIucinate) <sub>&#64;HaIIucinate</sub> | **0** | 1 | <sub>Faroe Islands</sub> |
+| 107 | [jylland](https://github.com/jylland) <sub>&#64;jylland</sub> | **0** | 1 | <sub>Faroe islands</sub> |
+| 108 | [Kristian O. Andreasen](https://github.com/kristian-koa) <sub>&#64;kristian-koa</sub> | **0** | 1 | <sub>Faroe Islands</sub> |
+| 109 | [Olavur Christiansen](https://github.com/olavurc) <sub>&#64;olavurc</sub> | **0** | 1 | <sub>Faroe Islands</sub> |
+| 110 | [Miriam Petersen](https://github.com/tully9b1hrj6x) <sub>&#64;tully9b1hrj6x</sub> | **0** | 1 | <sub>Tórshavn, Faroe Islands</sub> |
+| 111 | [a2b carrent](https://github.com/a2bcarrent) <sub>&#64;a2bcarrent</sub> | **0** | 0 | <sub>Undir Bólheyggi 8, 380 Sørvágur…</sub> |
+| 112 | [Barbara Leone](https://github.com/barbaraleone-us) <sub>&#64;barbaraleone-us</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 113 | [Bogi H. Eliasen](https://github.com/bogi-he) <sub>&#64;bogi-he</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 114 | [ETV Design](https://github.com/ETVDesign) <sub>&#64;ETVDesign</sub> | **0** | 0 | <sub>The Faroe Islands</sub> |
+| 115 | [eydunjacobsen](https://github.com/eydunjacobsen) <sub>&#64;eydunjacobsen</sub> | **0** | 0 | <sub>Tórshavn, Faroe Islands</sub> |
+| 116 | [gaman-games](https://github.com/gaman-games) <sub>&#64;gaman-games</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 117 | [Helgi](https://github.com/helgiwo) <sub>&#64;helgiwo</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 118 | [Kári Djurhuus](https://github.com/Hererijeg) <sub>&#64;Hererijeg</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 119 | [Kari&#95;Hvidtfeldt](https://github.com/Hvidtfeldt-Group) <sub>&#64;Hvidtfeldt-Group</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 120 | [jakal](https://github.com/Jakalintel) <sub>&#64;Jakalintel</sub> | **0** | 0 | <sub>faroe islands</sub> |
+| 121 | [Juan Joya Borja](https://github.com/Juan-Joya-Borja) <sub>&#64;Juan-Joya-Borja</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 122 | [Just Drive Car Rental](https://github.com/justdriverental) <sub>&#64;justdriverental</sub> | **0** | 0 | <sub>20 Rundingurin, Tórshavn 100, F…</sub> |
+| 123 | [Khaliqhey](https://github.com/Khaliqhey) <sub>&#64;Khaliqhey</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 124 | [Teitur Arge Seloy](https://github.com/KlintraTeitur) <sub>&#64;KlintraTeitur</sub> | **0** | 0 | <sub>Tórshavn</sub> |
+| 125 | [Krallheim](https://github.com/Krallheim) <sub>&#64;Krallheim</sub> | **0** | 0 | <sub>Klaksvík, Færøerne</sub> |
+| 126 | [lazarus347](https://github.com/lazarus347) <sub>&#64;lazarus347</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 127 | [MariaJacobsen](https://github.com/MariaJacobsen) <sub>&#64;MariaJacobsen</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 128 | [czin.](https://github.com/marsiczin) <sub>&#64;marsiczin</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 129 | [bjorn](https://github.com/ModafiniI) <sub>&#64;ModafiniI</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 130 | [Oli Hans Biskopstø](https://github.com/olihansb) <sub>&#64;olihansb</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 131 | [Poul Jóhannes Østerø](https://github.com/pjo-klintra) <sub>&#64;pjo-klintra</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 132 | [Runi Djurhuus](https://github.com/Reservoir83) <sub>&#64;Reservoir83</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 133 | [Rúni Eliasen](https://github.com/runieliasen) <sub>&#64;runieliasen</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 134 | [Joanny](https://github.com/shadhahn) <sub>&#64;shadhahn</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 135 | [Torbjörn Nyström](https://github.com/TorbjornN) <sub>&#64;TorbjornN</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
 
 </details>
 
@@ -788,8 +790,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 133 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 35 of 50 in round 1.
+- Organizations are excluded. 135 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 38 of 50 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 84</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 86</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mardous.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mardous/BoomingMusic"><b>mardous/BoomingMusic</b></a><br><sub>Clean, fast, and Material-driven Android music player with powerful features.</sub></td>
-<td align="right"><b>656</b></td>
+<td align="right"><b>654</b></td>
 <td align="right">68</td>
 <td>Kotlin</td>
 </tr>
@@ -744,7 +744,7 @@
 | Vue | 4 | ██▎ | 7.8k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |
 | CSS | 4 | ██▎ | 874 | #12 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
 | Shell | 4 | ██▎ | 499 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
-| Kotlin | 2 | █▏ | 748 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
+| Kotlin | 2 | █▏ | 746 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
 | Rust | 2 | █▏ | 133 | #64 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
 | Nasal | 2 | █▏ | 111 | #75 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
 | Swift | 1 | ▋ | 305 | #15 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |

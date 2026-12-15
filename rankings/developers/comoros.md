@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/faustfizz"><img src="https://avatars.githubusercontent.com/u/39981884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faustfizz"><b>Youssouf Mbaé AS</b></a><br><sub>&#64;faustfizz</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">245</td>
+<td align="right">246</td>
 <td><sub>Comoros</sub></td>
 </tr>
 <tr>

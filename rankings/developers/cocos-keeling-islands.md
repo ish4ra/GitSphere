@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../cocos-keeling-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 52</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 3</sub> | <a href="../contributors/cocos-keeling-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
+| <a href="../cocos-keeling-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 63</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 3</sub> | <a href="../contributors/cocos-keeling-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

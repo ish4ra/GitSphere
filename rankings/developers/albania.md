@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 151</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/vasilirigels"><img src="https://avatars.githubusercontent.com/u/50117809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasilirigels"><b>Vasili Rigels</b></a><br><sub>&#64;vasilirigels</sub></td>
-<td align="right"><b>3,812</b></td>
+<td align="right"><b>3,810</b></td>
 <td align="right">139</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/NiazMorshed2007"><img src="https://avatars.githubusercontent.com/u/77217706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiazMorshed2007"><b>Niaz Morshed</b></a><br><sub>&#64;NiazMorshed2007</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">61</td>
 <td><sub>Planet</sub></td>
 </tr>

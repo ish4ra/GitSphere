@@ -116,15 +116,6 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/angeu4"><img src="https://avatars.githubusercontent.com/u/15817263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angeu4"><b>Angelus Eutherius</b></a><br><sub>&#64;angeu4 · 4 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/irwin5je863"><img src="https://avatars.githubusercontent.com/u/328583575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irwin5je863"><b>irwin5je863</b></a><br><sub>&#64;irwin5je863 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -133,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/Polinarium"><img src="https://avatars.githubusercontent.com/u/8412004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Polinarium"><b>Polina</b></a><br><sub>&#64;Polinarium · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -142,9 +133,18 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/riverski9l283k"><img src="https://avatars.githubusercontent.com/u/331328905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riverski9l283k"><b>Bryce Manu</b></a><br><sub>&#64;riverski9l283k · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/angeu4"><img src="https://avatars.githubusercontent.com/u/15817263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angeu4"><b>Angelus Eutherius</b></a><br><sub>&#64;angeu4 · 4 followers</sub></td>
+<td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -226,7 +226,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Polina](https://github.com/Polinarium) <sub>&#64;Polinarium</sub> | **2** | #13 |
+| 🥇 | [Polina](https://github.com/Polinarium) <sub>&#64;Polinarium</sub> | **2** | #12 |
 | 🥈 | [Chris Lombardo](https://github.com/chrislombardoau) <sub>&#64;chrislombardoau</sub> | **1** | #15 |
 
 </details>

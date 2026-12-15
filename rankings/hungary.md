@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/pinterf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pinterf/xy-VSFilter"><b>pinterf/xy-VSFilter</b></a><br><sub>xy-VSFilter</sub></td>
+<td align="right"><b>704</b></td>
+<td align="right">29</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/softwaretailoring.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/softwaretailoring/wheelnav"><b>softwaretailoring/wheelnav</b></a><br><sub>Animated wheel navigation JavaScript library based on Raphaël.js (SVG/VML). It can be a pie menu (radial menu, circular…</sub></td>
 <td align="right"><b>703</b></td>
 <td align="right">98</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/pinterf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pinterf/xy-VSFilter"><b>pinterf/xy-VSFilter</b></a><br><sub>xy-VSFilter</sub></td>
-<td align="right"><b>703</b></td>
-<td align="right">29</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/adamtheone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamtheone/canDrive"><b>adamtheone/canDrive</b></a><br><sub>Tools for hacking your car</sub></td>
-<td align="right"><b>699</b></td>
+<td align="right"><b>698</b></td>
 <td align="right">178</td>
 <td>C</td>
 </tr>
@@ -641,14 +641,14 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/mirzemehdi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mirzemehdi/KMPNotifier"><b>mirzemehdi/KMPNotifier</b></a><br><sub>Kotlin Multiplatform Push Notification Library targetting android, iOS, Desktop and Web (JS and Wasm)</sub></td>
-<td align="right"><b>675</b></td>
+<td align="right"><b>676</b></td>
 <td align="right">47</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/omnom"><b>asciimoo/omnom</b></a><br><sub>A web content preservation service</sub></td>
-<td align="right"><b>672</b></td>
+<td align="right"><b>671</b></td>
 <td align="right">41</td>
 <td>Go</td>
 </tr>

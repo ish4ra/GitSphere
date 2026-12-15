@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Miernixmarnix"><img src="https://avatars.githubusercontent.com/u/166621958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miernixmarnix"><b>Marnix</b></a><br><sub>&#64;Miernixmarnix · 0 followers</sub></td>
-<td align="right"><b>681</b></td>
-<td align="right">679</td>
+<td align="right"><b>700</b></td>
+<td align="right">696</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rendell"><img src="https://avatars.githubusercontent.com/u/10668732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rendell"><b>Rendell de Kort</b></a><br><sub>&#64;rendell · 9 followers</sub></td>
-<td align="right"><b>515</b></td>
-<td align="right">510</td>
+<td align="right"><b>521</b></td>
+<td align="right">516</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/willem4130"><img src="https://avatars.githubusercontent.com/u/138158260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willem4130"><b>Willem4130</b></a><br><sub>&#64;willem4130 · 4 followers</sub></td>
-<td align="right"><b>480</b></td>
-<td align="right">433</td>
+<td align="right"><b>400</b></td>
+<td align="right">354</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -54,10 +54,10 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/EstherPlomp"><img src="https://avatars.githubusercontent.com/u/46314469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EstherPlomp"><b>Esther Plomp</b></a><br><sub>&#64;EstherPlomp · 69 followers</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">243</td>
-<td align="right">22</td>
+<td align="right"><b>291</b></td>
+<td align="right">242</td>
 <td align="right">21</td>
+<td align="right">20</td>
 <td align="right">6</td>
 </tr>
 <tr>
@@ -475,7 +475,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **22** | #4 |
+| 🥇 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **21** | #4 |
 | 🥈 | [Wesley Schwengle](https://github.com/waterkip) <sub>&#64;waterkip</sub> | **12** | #9 |
 | 🥉 | [Willem4130](https://github.com/willem4130) <sub>&#64;willem4130</sub> | **9** | #3 |
 | 4 | [Cristian Soto Garcia](https://github.com/cristiansotogarciaxatech) <sub>&#64;cristiansotogarciaxatech</sub> | **8** | #15 |
@@ -493,7 +493,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **21** | #4 |
+| 🥇 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **20** | #4 |
 | 🥈 | [Wesley Schwengle](https://github.com/waterkip) <sub>&#64;waterkip</sub> | **10** | #9 |
 | 🥉 | [Nathan R](https://github.com/GeraldR12) <sub>&#64;GeraldR12</sub> | **1** | #7 |
 

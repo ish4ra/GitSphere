@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 141</sub> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 142</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>141</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;176k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>142</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;176k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–141
+### Ranks 101–142
 
 <details>
-<summary><b>Ranks 101–141</b></summary>
+<summary><b>Ranks 101–142</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -962,19 +962,20 @@
 | 126 | [Ben Nortier](https://github.com/bjnortier) <sub>&#64;bjnortier</sub> | **13** | 10 | 0 | 0 | 1 |
 | 127 | [Max](https://github.com/xtyrrell) <sub>&#64;xtyrrell</sub> | **13** | 8 | 0 | 1 | 0 |
 | 128 | [Marius Rackwitz](https://github.com/mrackwitz) <sub>&#64;mrackwitz</sub> | **10** | 1 | 3 | 0 | 1 |
-| 129 | [xXxTheDarkprogramerxXx](https://github.com/xXxTheDarkprogramerxXx) <sub>&#64;xXxTheDarkprogramerxXx</sub> | **6** | 5 | 0 | 0 | 0 |
-| 130 | [Pi](https://github.com/PiDelport) <sub>&#64;PiDelport</sub> | **6** | 2 | 2 | 0 | 1 |
-| 131 | [Christopher Maile](https://github.com/Swifilaboroka) <sub>&#64;Swifilaboroka</sub> | **6** | 0 | 0 | 0 | 0 |
-| 132 | [Hardy Lutula](https://github.com/dylut2000) <sub>&#64;dylut2000</sub> | **5** | 1 | 0 | 0 | 0 |
-| 133 | [Tebello Namo](https://github.com/TebelloX) <sub>&#64;TebelloX</sub> | **5** | 1 | 0 | 0 | 0 |
-| 134 | [Nkosinathi Ngele](https://github.com/Nkosinathi-dev1) <sub>&#64;Nkosinathi-dev1</sub> | **4** | 3 | 0 | 0 | 0 |
-| 135 | [Duane Scheepers](https://github.com/DuaneScheepersWebDeveloper) <sub>&#64;DuaneScheepersWebDeveloper</sub> | **4** | 2 | 0 | 0 | 0 |
-| 136 | [Sakhile L. Ndlazi](https://github.com/sakhileln) <sub>&#64;sakhileln</sub> | **3** | 2 | 1 | 0 | 0 |
-| 137 | [InitRoot](https://github.com/InitRoot) <sub>&#64;InitRoot</sub> | **2** | 1 | 0 | 0 | 0 |
-| 138 | [Dawie van Lill](https://github.com/DawievLill) <sub>&#64;DawievLill</sub> | **2** | 0 | 0 | 0 | 2 |
-| 139 | [WJeanSmith](https://github.com/WJeanSmith) <sub>&#64;WJeanSmith</sub> | **2** | 0 | 0 | 0 | 0 |
-| 140 | [Aaliyah Jardien](https://github.com/aaliyah-jardien) <sub>&#64;aaliyah-jardien</sub> | **1** | 1 | 0 | 0 | 0 |
-| 141 | [CmdrDats](https://github.com/CmdrDats) <sub>&#64;CmdrDats</sub> | **1** | 0 | 0 | 0 | 1 |
+| 129 | [Robert Focke](https://github.com/shinroo) <sub>&#64;shinroo</sub> | **8** | 8 | 0 | 0 | 0 |
+| 130 | [xXxTheDarkprogramerxXx](https://github.com/xXxTheDarkprogramerxXx) <sub>&#64;xXxTheDarkprogramerxXx</sub> | **6** | 5 | 0 | 0 | 0 |
+| 131 | [Pi](https://github.com/PiDelport) <sub>&#64;PiDelport</sub> | **6** | 2 | 2 | 0 | 1 |
+| 132 | [Christopher Maile](https://github.com/Swifilaboroka) <sub>&#64;Swifilaboroka</sub> | **6** | 0 | 0 | 0 | 0 |
+| 133 | [Hardy Lutula](https://github.com/dylut2000) <sub>&#64;dylut2000</sub> | **5** | 1 | 0 | 0 | 0 |
+| 134 | [Tebello Namo](https://github.com/TebelloX) <sub>&#64;TebelloX</sub> | **5** | 1 | 0 | 0 | 0 |
+| 135 | [Nkosinathi Ngele](https://github.com/Nkosinathi-dev1) <sub>&#64;Nkosinathi-dev1</sub> | **4** | 3 | 0 | 0 | 0 |
+| 136 | [Duane Scheepers](https://github.com/DuaneScheepersWebDeveloper) <sub>&#64;DuaneScheepersWebDeveloper</sub> | **4** | 2 | 0 | 0 | 0 |
+| 137 | [Sakhile L. Ndlazi](https://github.com/sakhileln) <sub>&#64;sakhileln</sub> | **3** | 2 | 1 | 0 | 0 |
+| 138 | [InitRoot](https://github.com/InitRoot) <sub>&#64;InitRoot</sub> | **2** | 1 | 0 | 0 | 0 |
+| 139 | [Dawie van Lill](https://github.com/DawievLill) <sub>&#64;DawievLill</sub> | **2** | 0 | 0 | 0 | 2 |
+| 140 | [WJeanSmith](https://github.com/WJeanSmith) <sub>&#64;WJeanSmith</sub> | **2** | 0 | 0 | 0 | 0 |
+| 141 | [Aaliyah Jardien](https://github.com/aaliyah-jardien) <sub>&#64;aaliyah-jardien</sub> | **1** | 1 | 0 | 0 | 0 |
+| 142 | [CmdrDats](https://github.com/CmdrDats) <sub>&#64;CmdrDats</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -1038,7 +1039,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 160 of 1,442 discovered developers (1,282 awaiting measurement).
+- **Measured:** 163 of 1,442 discovered developers (1,279 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

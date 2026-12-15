@@ -6,41 +6,41 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../anguilla.md">⭐<br><sub>Repositories</sub><br><sub>🟡 77</sub></a> | <a href="../developers/anguilla.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 10</sub> |
+| <a href="../anguilla.md">⭐<br><sub>Repositories</sub><br><sub>🟡 82</sub></a> | <a href="../developers/anguilla.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 10</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>10</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;570 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>10</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;668 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AI.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/vincecate"><img src="https://avatars.githubusercontent.com/u/37512606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vincecate"><b>Vincent Cate</b></a><br><sub>&#64;vincecate · 4 followers</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">135</td>
+<td align="right">74</td>
+<td align="right">0</td>
+<td align="right">25</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/shawnpjennings"><img src="https://avatars.githubusercontent.com/u/9442452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawnpjennings"><b>shawnpjennings</b></a><br><sub>&#64;shawnpjennings · 0 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">134</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">🥈</td>
-<td><a href="https://github.com/vincecate"><img src="https://avatars.githubusercontent.com/u/37512606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vincecate"><b>Vincent Cate</b></a><br><sub>&#64;vincecate · 4 followers</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">71</td>
-<td align="right">45</td>
-<td align="right">0</td>
-<td align="right">20</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -124,9 +124,9 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Vincent Cate](https://github.com/vincecate) <sub>&#64;vincecate</sub> | **45** | #2 |
+| 🥇 | [Vincent Cate](https://github.com/vincecate) <sub>&#64;vincecate</sub> | **74** | #1 |
 | 🥈 | [Antti Pasila](https://github.com/apasilacyans) <sub>&#64;apasilacyans</sub> | **4** | #3 |
-| 🥉 | [shawnpjennings](https://github.com/shawnpjennings) <sub>&#64;shawnpjennings</sub> | **1** | #1 |
+| 🥉 | [shawnpjennings](https://github.com/shawnpjennings) <sub>&#64;shawnpjennings</sub> | **1** | #2 |
 
 </details>
 
@@ -135,9 +135,9 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Vincent Cate](https://github.com/vincecate) <sub>&#64;vincecate</sub> | **20** | #2 |
+| 🥇 | [Vincent Cate](https://github.com/vincecate) <sub>&#64;vincecate</sub> | **25** | #1 |
 | 🥈 | [l1onel](https://github.com/kissandfly) <sub>&#64;kissandfly</sub> | **5** | #6 |
-| 🥉 | [shawnpjennings](https://github.com/shawnpjennings) <sub>&#64;shawnpjennings</sub> | **1** | #1 |
+| 🥉 | [shawnpjennings](https://github.com/shawnpjennings) <sub>&#64;shawnpjennings</sub> | **1** | #2 |
 | 4 | [Antti Pasila](https://github.com/apasilacyans) <sub>&#64;apasilacyans</sub> | **1** | #3 |
 
 </details>

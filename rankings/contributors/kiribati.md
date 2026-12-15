@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../kiribati.md">⭐<br><sub>Repositories</sub><br><sub>🟡 90</sub></a> | <a href="../developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟢 40</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 17</sub> |
+| <a href="../kiribati.md">⭐<br><sub>Repositories</sub><br><sub>🟡 96</sub></a> | <a href="../developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟢 40</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 17</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>17</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>17</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KI.json">JSON</a>
 
 </div>
 

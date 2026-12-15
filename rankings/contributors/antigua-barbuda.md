@@ -44,18 +44,18 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/Javonte268"><img src="https://avatars.githubusercontent.com/u/77419624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Javonte268"><b>Javonte J. ANTHONY</b></a><br><sub>&#64;Javonte268 · 0 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">50</td>
+<td><a href="https://github.com/Gesille"><img src="https://avatars.githubusercontent.com/u/123176172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gesille"><b>Giselle Georges</b></a><br><sub>&#64;Gesille · 0 followers</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">57</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Gesille"><img src="https://avatars.githubusercontent.com/u/123176172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gesille"><b>Giselle Georges</b></a><br><sub>&#64;Gesille · 0 followers</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">32</td>
+<td><a href="https://github.com/Javonte268"><img src="https://avatars.githubusercontent.com/u/77419624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Javonte268"><b>Javonte J. ANTHONY</b></a><br><sub>&#64;Javonte268 · 0 followers</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">50</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -71,6 +71,15 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/CasperJasper"><img src="https://avatars.githubusercontent.com/u/115446979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CasperJasper"><b>Kemier F. FRANCIS</b></a><br><sub>&#64;CasperJasper · 0 followers</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">32</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/dariusscotland"><img src="https://avatars.githubusercontent.com/u/155107405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dariusscotland"><b>Darius Scotland</b></a><br><sub>&#64;dariusscotland · 0 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">30</td>
@@ -79,7 +88,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/lerontonge"><img src="https://avatars.githubusercontent.com/u/73184944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lerontonge"><b>Leron T</b></a><br><sub>&#64;lerontonge · 12 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">22</td>
@@ -88,20 +97,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/TZF-365"><img src="https://avatars.githubusercontent.com/u/83666532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TZF-365"><b>Technologically Zealous Family</b></a><br><sub>&#64;TZF-365 · 2 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">18</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/CasperJasper"><img src="https://avatars.githubusercontent.com/u/115446979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CasperJasper"><b>Kemier F. FRANCIS</b></a><br><sub>&#64;CasperJasper · 0 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">20</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -244,8 +244,8 @@
 | 🥇 | [Citizen&#95;97](https://github.com/FaraPatton) <sub>&#64;FaraPatton</sub> | **14** | #1 |
 | 🥈 | [Akeem Richards](https://github.com/AkeemGit) <sub>&#64;AkeemGit</sub> | **13** | #5 |
 | 🥉 | [Jean](https://github.com/jeantkg) <sub>&#64;jeantkg</sub> | **8** | #2 |
-| 4 | [Mesha](https://github.com/MeshaMakes) <sub>&#64;MeshaMakes</sub> | **3** | #10 |
-| 5 | [Kemier F. FRANCIS](https://github.com/CasperJasper) <sub>&#64;CasperJasper</sub> | **1** | #9 |
+| 4 | [Kemier F. FRANCIS](https://github.com/CasperJasper) <sub>&#64;CasperJasper</sub> | **3** | #6 |
+| 5 | [Mesha](https://github.com/MeshaMakes) <sub>&#64;MeshaMakes</sub> | **3** | #10 |
 | 6 | [K43](https://github.com/K43M1S) <sub>&#64;K43M1S</sub> | **1** | #11 |
 
 </details>

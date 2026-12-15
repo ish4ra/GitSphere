@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 131</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/vjanz"><img src="https://avatars.githubusercontent.com/u/25842655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjanz"><b>Valon Januzaj</b></a><br><sub>&#64;vjanz</sub></td>
-<td align="right"><b>8,977</b></td>
+<td align="right"><b>8,973</b></td>
 <td align="right">20</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/kujtimiihoxha"><img src="https://avatars.githubusercontent.com/u/14311743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kujtimiihoxha"><b>Kujtim Hoxha</b></a><br><sub>&#64;kujtimiihoxha</sub></td>
-<td align="right"><b>597</b></td>
+<td align="right"><b>598</b></td>
 <td align="right">80</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>

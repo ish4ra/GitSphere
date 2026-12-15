@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/atchutchi"><img src="https://avatars.githubusercontent.com/u/127081619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atchutchi"><b>Atchutchi B Ferreira</b></a><br><sub>&#64;atchutchi · 8 followers</sub></td>
-<td align="right"><b>814</b></td>
-<td align="right">682</td>
-<td align="right">110</td>
+<td align="right"><b>827</b></td>
+<td align="right">689</td>
+<td align="right">115</td>
 <td align="right">0</td>
 <td align="right">5</td>
 </tr>
@@ -241,7 +241,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Atchutchi B Ferreira](https://github.com/atchutchi) <sub>&#64;atchutchi</sub> | **110** | #1 |
+| 🥇 | [Atchutchi B Ferreira](https://github.com/atchutchi) <sub>&#64;atchutchi</sub> | **115** | #1 |
 | 🥈 | [Yusuf O. Yisa](https://github.com/USFCodes) <sub>&#64;USFCodes</sub> | **1** | #3 |
 
 </details>
@@ -263,7 +263,7 @@
 - **Measured:** 59 of 59 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 34 of 49 in round 1.
+- **Location discovery:** term 37 of 49 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

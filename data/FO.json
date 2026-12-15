@@ -5,7 +5,7 @@
 "country": {"code":"FO","name":"Faroe Islands","slug":"faroe-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":66,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":35,"terms":50,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":66,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":38,"terms":50,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOMJBQfQ","name":"hygg","nameWithOwner":"kruseio/hygg","url":"https://github.com/kruseio/hygg","description":"📚 Simplifying the way you read. Minimalistic Vim-like TUI document reader.","stars":365,"forks":17,"primaryLanguage":"Rust","license":{"spdxId":"AGPL-3.0"},"createdAt":"2024-06-13T16:51:05Z","pushedAt":"2026-10-30T02:32:55Z","archived":false,"owner":{"login":"kruseio","name":"Ragnar Kruse","type":"User","url":"https://github.com/kruseio","location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNTE2MDIxMw==","name":"selectator","nameWithOwner":"QODIO/selectator","url":"https://github.com/QODIO/selectator","description":"Selectator is a jQuery-based replacement for select boxes","stars":87,"forks":43,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2013-12-13T09:52:37Z","pushedAt":"2020-12-15T05:11:37Z","archived":true,"owner":{"login":"QODIO","name":"KODIO","type":"Organization","url":"https://github.com/QODIO","location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyMDc3OTI3Ng==","name":"hyd_engine","nameWithOwner":"Smilex/hyd_engine","url":"https://github.com/Smilex/hyd_engine","description":"The hyd engine","stars":1,"forks":1,"primaryLanguage":"C","license":{"spdxId":"MIT"},"createdAt":"2014-06-12T18:57:35Z","pushedAt":"2014-10-02T15:16:24Z","archived":false,"owner":{"login":"Smilex","name":"Ian T. Jacobsen","type":"User","url":"https://github.com/Smilex","location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOG4TKOg","name":"react-sheep-engine-2","nameWithOwner":"suuunly/react-sheep-engine-2","url":"https://github.com/suuunly/react-sheep-engine-2","description":null,"stars":1,"forks":1,"primaryLanguage":"TypeScript","license":null,"createdAt":"2022-02-21T03:08:45Z","pushedAt":"2022-02-27T18:14:52Z","archived":false,"owner":{"login":"suuunly","name":"Jóhann Østerø","type":"User","url":"https://github.com/suuunly","location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "b74dd9a6be0a8133",
-"updatedAt": "2026-12-14T18:59:16.996Z",
+"contentHash": "b8e2bcc9ffb35ba1",
+"updatedAt": "2026-12-15T12:49:40.214Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-14T18:59:16.996Z"
+"generatedAt": "2026-12-15T12:49:40.214Z"
 }

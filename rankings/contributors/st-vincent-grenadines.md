@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;839 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;856 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VC.json">JSON</a>
 
 </div>
 
@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/livecoded"><img src="https://avatars.githubusercontent.com/u/152079282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/livecoded"><b>Roshan Andrews</b></a><br><sub>&#64;livecoded · 0 followers</sub></td>
-<td align="right"><b>274</b></td>
-<td align="right">249</td>
-<td align="right">15</td>
+<td align="right"><b>291</b></td>
+<td align="right">264</td>
+<td align="right">17</td>
 <td align="right">1</td>
 <td align="right">5</td>
 </tr>
@@ -169,7 +169,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Roshan Andrews](https://github.com/livecoded) <sub>&#64;livecoded</sub> | **15** | #2 |
+| 🥇 | [Roshan Andrews](https://github.com/livecoded) <sub>&#64;livecoded</sub> | **17** | #2 |
 | 🥈 | [Rasheed King](https://github.com/Quartie99) <sub>&#64;Quartie99</sub> | **4** | #6 |
 | 🥉 | [human#23416](https://github.com/2Remus) <sub>&#64;2Remus</sub> | **3** | #1 |
 | 4 | [Karim Cambridge](https://github.com/karimcambridge) <sub>&#64;karimcambridge</sub> | **2** | #3 |

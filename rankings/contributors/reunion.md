@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 436</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 104</sub> |
+| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 436</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 105</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>104</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
@@ -827,6 +827,15 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/sbrodin"><img src="https://avatars.githubusercontent.com/u/5629180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sbrodin"><b>Stanislas Brodin</b></a><br><sub>&#64;sbrodin · 0 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/ludovicplt"><img src="https://avatars.githubusercontent.com/u/72000341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ludovicplt"><b>Ludovic PELTIER</b></a><br><sub>&#64;ludovicplt · 2 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
@@ -835,7 +844,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/laurentfontaine1967"><img src="https://avatars.githubusercontent.com/u/79595818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurentfontaine1967"><b>Laurent FONTAINE</b></a><br><sub>&#64;laurentfontaine1967 · 1 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
@@ -844,7 +853,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/FAlexisDev"><img src="https://avatars.githubusercontent.com/u/98532421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FAlexisDev"><b>Alexis FONTAINE</b></a><br><sub>&#64;FAlexisDev · 3 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -853,7 +862,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/D3nX"><img src="https://avatars.githubusercontent.com/u/30444899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D3nX"><b>Denis</b></a><br><sub>&#64;D3nX · 19 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -862,7 +871,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/evanrallu"><img src="https://avatars.githubusercontent.com/u/205590042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evanrallu"><b>Evan RALLU</b></a><br><sub>&#64;evanrallu · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -871,7 +880,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/MVAD974"><img src="https://avatars.githubusercontent.com/u/195757732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MVAD974"><b>Marc VADIER</b></a><br><sub>&#64;MVAD974 · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -880,7 +889,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/bilbaoba"><img src="https://avatars.githubusercontent.com/u/10165800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilbaoba"><b>Mathieu Delsaut</b></a><br><sub>&#64;bilbaoba · 25 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -889,7 +898,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/aboire"><img src="https://avatars.githubusercontent.com/u/1200525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aboire"><b>Thomas Craipeau</b></a><br><sub>&#64;aboire · 16 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -898,7 +907,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Stirito"><img src="https://avatars.githubusercontent.com/u/61700320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stirito"><b>Benoit Ferrere</b></a><br><sub>&#64;Stirito · 31 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -907,7 +916,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/FlorentRVE"><img src="https://avatars.githubusercontent.com/u/108260642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FlorentRVE"><b>FLOW</b></a><br><sub>&#64;FlorentRVE · 2 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -915,29 +924,21 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Billybob"><img src="https://avatars.githubusercontent.com/u/15119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Billybob"><b>Mickael</b></a><br><sub>&#64;Billybob · 30 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
 </tbody>
 </table>
 
-### Ranks 101–104
+### Ranks 101–105
 
 <details>
-<summary><b>Ranks 101–104</b></summary>
+<summary><b>Ranks 101–105</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Donovan R](https://github.com/Yato97) <sub>&#64;Yato97</sub> | **1** | 1 | 0 | 0 | 0 |
-| 102 | [Emmanuel](https://github.com/emmanuel-sarpedon) <sub>&#64;emmanuel-sarpedon</sub> | **1** | 0 | 0 | 0 | 1 |
-| 103 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
-| 104 | [Stéphane LE BOURGEOIS](https://github.com/SLB974) <sub>&#64;SLB974</sub> | **1** | 0 | 0 | 0 | 0 |
+| 101 | [Mickael](https://github.com/Billybob) <sub>&#64;Billybob</sub> | **3** | 0 | 0 | 0 | 2 |
+| 102 | [Donovan R](https://github.com/Yato97) <sub>&#64;Yato97</sub> | **1** | 1 | 0 | 0 | 0 |
+| 103 | [Emmanuel](https://github.com/emmanuel-sarpedon) <sub>&#64;emmanuel-sarpedon</sub> | **1** | 0 | 0 | 0 | 1 |
+| 104 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
+| 105 | [Stéphane LE BOURGEOIS](https://github.com/SLB974) <sub>&#64;SLB974</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1001,7 +1002,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 436 discovered developers (272 awaiting measurement).
+- **Measured:** 167 of 436 discovered developers (269 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

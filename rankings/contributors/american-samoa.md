@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;701 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;697 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AS.json">JSON</a>
 
 </div>
 
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Ban-Brian"><img src="https://avatars.githubusercontent.com/u/201294812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ban-Brian"><b>Brian</b></a><br><sub>&#64;Ban-Brian · 1 followers</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">57</td>
+<td align="right"><b>55</b></td>
+<td align="right">54</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

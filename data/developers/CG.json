@@ -19,7 +19,7 @@
   {"rank":10,"id":"U_kgDOBeYoXw","login":"herilion","name":"Heritier Lionge","url":"https://github.com/herilion","avatarUrl":"https://avatars.githubusercontent.com/u/98969695?s=80&v=4","followers":48,"publicRepos":45,"location":"Goma, Congo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":11,"id":"U_kgDOBlrd4A","login":"Johannos135","name":"Johanne ESSIERE","url":"https://github.com/Johannos135","avatarUrl":"https://avatars.githubusercontent.com/u/106618336?s=80&v=4","followers":45,"publicRepos":33,"location":"Brazzaville (CONGO)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":12,"id":"MDQ6VXNlcjMzNjg0NTE3","login":"DanKyungu","name":"Dan Kyungu","url":"https://github.com/DanKyungu","avatarUrl":"https://avatars.githubusercontent.com/u/33684517?s=80&v=4","followers":44,"publicRepos":85,"location":"Democratic Republic Of Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
-  {"rank":13,"id":"MDQ6VXNlcjQ3ODc1NQ==","login":"michelo243","name":"Michel ISAMUNA","url":"https://github.com/michelo243","avatarUrl":"https://avatars.githubusercontent.com/u/478755?s=80&v=4","followers":43,"publicRepos":76,"location":"Democratic Republic of Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":13,"id":"MDQ6VXNlcjQ3ODc1NQ==","login":"michelo243","name":"Michel ISAMUNA","url":"https://github.com/michelo243","avatarUrl":"https://avatars.githubusercontent.com/u/478755?s=80&v=4","followers":43,"publicRepos":76,"location":"Democratic Republic of Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":14,"id":"MDQ6VXNlcjM3NjI1NzA4","login":"lingabo","name":"Lingabo Junior","url":"https://github.com/lingabo","avatarUrl":"https://avatars.githubusercontent.com/u/37625708?s=80&v=4","followers":42,"publicRepos":19,"location":"Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":15,"id":"U_kgDOCVQl_Q","login":"louzolo123","name":"Thanos","url":"https://github.com/louzolo123","avatarUrl":"https://avatars.githubusercontent.com/u/156509693?s=80&v=4","followers":39,"publicRepos":2,"location":"Pointe-Noire, Republic of Congo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":16,"id":"MDQ6VXNlcjE2MDY4MTcw","login":"bim-g","name":"Boss","url":"https://github.com/bim-g","avatarUrl":"https://avatars.githubusercontent.com/u/16068170?s=80&v=4","followers":38,"publicRepos":52,"location":"Congo, Democratic Republic of, Goma","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
@@ -631,8 +631,8 @@
   {"rank":622,"id":"U_kgDODINSPQ","login":"Yann-MACKAY","name":"Yann MACKAY","url":"https://github.com/Yann-MACKAY","avatarUrl":"https://avatars.githubusercontent.com/u/209932861?s=80&v=4","followers":0,"publicRepos":0,"location":"Congo (République démocratique du)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":623,"id":"U_kgDOCpKBdQ","login":"ZeoxCode","name":"Zeoxcode","url":"https://github.com/ZeoxCode","avatarUrl":"https://avatars.githubusercontent.com/u/177373557?s=80&v=4","followers":0,"location":"Okasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "45fe262a0ce870d1",
-"updatedAt": "2026-12-15T12:07:26.277Z",
+"contentHash": "f324e34c10c187a4",
+"updatedAt": "2026-12-15T12:49:40.214Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-15T12:07:26.277Z"
+"generatedAt": "2026-12-15T12:49:40.214Z"
 }

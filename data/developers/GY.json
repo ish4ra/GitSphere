@@ -5,7 +5,7 @@
 "country": {"code":"GY","name":"Guyana","slug":"guyana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":280,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":33,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":280,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":36,"terms":36,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOChuFNw","login":"evboMC","name":"𝔃ach / 𝓿ice","url":"https://github.com/evboMC","avatarUrl":"https://avatars.githubusercontent.com/u/169575735?s=80&v=4","followers":526,"publicRepos":1,"location":"( ୨୧ ) southpark area or w/ friends","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"U_kgDOBkSgyA","login":"Valmpyre","name":"🎴 Val/ Vix","url":"https://github.com/Valmpyre","avatarUrl":"https://avatars.githubusercontent.com/u/105160904?s=80&v=4","followers":524,"publicRepos":0,"location":"Safe: Cafe/ Tree ✛ 18+: W/ friends!","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
@@ -199,9 +199,9 @@
   {"rank":190,"id":"U_kgDOEy_D_Q","login":"EICCIO-Advisors","name":"EICCIO Advisors","url":"https://github.com/EICCIO-Advisors","avatarUrl":"https://avatars.githubusercontent.com/u/321897469?s=80&v=4","followers":0,"publicRepos":1,"location":"Guyana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":191,"id":"MDQ6VXNlcjYzMjc3OTgz","login":"El-P93","name":"Lacresha Patterson","url":"https://github.com/El-P93","avatarUrl":"https://avatars.githubusercontent.com/u/63277983?s=80&v=4","followers":0,"publicRepos":1,"location":"Guyana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":192,"id":"MDQ6VXNlcjU0NjQ2NDE2","login":"Elijahcodes1998","name":"Jacquel Osafo Skeete","url":"https://github.com/Elijahcodes1998","avatarUrl":"https://avatars.githubusercontent.com/u/54646416?s=80&v=4","followers":0,"publicRepos":1,"location":"Georgetown,Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
-  {"rank":193,"id":"U_kgDODQZecQ","login":"jada402","name":"Jada402","url":"https://github.com/jada402","avatarUrl":"https://avatars.githubusercontent.com/u/218521201?s=80&v=4","followers":0,"publicRepos":1,"location":"Georgetown Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
-  {"rank":194,"id":"U_kgDOEYiHxA","login":"jhaasryelakquil","name":"Jha’asryel-Akquil Bishop","url":"https://github.com/jhaasryelakquil","avatarUrl":"https://avatars.githubusercontent.com/u/294160324?s=80&v=4","followers":0,"publicRepos":1,"location":"Georgetown, Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
-  {"rank":195,"id":"MDQ6VXNlcjE4NTY2ODI1","login":"KenScrubb","name":"Kenneth Scrubb","url":"https://github.com/KenScrubb","avatarUrl":"https://avatars.githubusercontent.com/u/18566825?s=80&v=4","followers":0,"publicRepos":1,"location":"Guyana SA","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":193,"id":"U_kgDODQZecQ","login":"jada402","name":"Jada402","url":"https://github.com/jada402","avatarUrl":"https://avatars.githubusercontent.com/u/218521201?s=80&v=4","followers":0,"publicRepos":1,"location":"Georgetown Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
+  {"rank":194,"id":"U_kgDOEYiHxA","login":"jhaasryelakquil","name":"Jha’asryel-Akquil Bishop","url":"https://github.com/jhaasryelakquil","avatarUrl":"https://avatars.githubusercontent.com/u/294160324?s=80&v=4","followers":0,"publicRepos":1,"location":"Georgetown, Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
+  {"rank":195,"id":"MDQ6VXNlcjE4NTY2ODI1","login":"KenScrubb","name":"Kenneth Scrubb","url":"https://github.com/KenScrubb","avatarUrl":"https://avatars.githubusercontent.com/u/18566825?s=80&v=4","followers":0,"publicRepos":1,"location":"Guyana SA","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":196,"id":"U_kgDOBiN6FQ","login":"keyronmcbean","name":"Keyron Mcbean","url":"https://github.com/keyronmcbean","avatarUrl":"https://avatars.githubusercontent.com/u/102988309?s=80&v=4","followers":0,"publicRepos":1,"location":"Guyana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":197,"id":"MDQ6VXNlcjcxNzk5Nzc3","login":"KingofHearts805","name":"Ryan Smith","url":"https://github.com/KingofHearts805","avatarUrl":"https://avatars.githubusercontent.com/u/71799777?s=80&v=4","followers":0,"publicRepos":1,"location":"Georgetown, Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":198,"id":"MDQ6VXNlcjcyMzkwOTk0","login":"kpluskk","name":"Keon Klien","url":"https://github.com/kpluskk","avatarUrl":"https://avatars.githubusercontent.com/u/72390994?s=80&v=4","followers":0,"publicRepos":1,"location":"Guyana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
@@ -288,8 +288,8 @@
   {"rank":279,"id":"MDQ6VXNlcjI0ODM2OTg0","login":"YBcode","name":"Yerrodin Bowen","url":"https://github.com/YBcode","avatarUrl":"https://avatars.githubusercontent.com/u/24836984?s=80&v=4","followers":0,"publicRepos":0,"location":"Georgetown, Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-09"},
   {"rank":280,"id":"U_kgDOEgPF9w","login":"zenjae","name":"Renée","url":"https://github.com/zenjae","avatarUrl":"https://avatars.githubusercontent.com/u/302237175?s=80&v=4","followers":0,"publicRepos":0,"location":"Georgetown, Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-09"}
 ],
-"contentHash": "43332f2c865c3c13",
-"updatedAt": "2026-12-15T12:07:26.277Z",
+"contentHash": "e339e2f1562f5374",
+"updatedAt": "2026-12-15T12:49:40.214Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-15T12:07:26.277Z"
+"generatedAt": "2026-12-15T12:49:40.214Z"
 }

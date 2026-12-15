@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 117</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 120</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mbahomaid"><img src="https://avatars.githubusercontent.com/u/178747862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbahomaid"><b>Mustafa Bahomaid</b></a><br><sub>&#64;mbahomaid</sub></td>
-<td align="right"><b>7,509</b></td>
+<td align="right"><b>7,503</b></td>
 <td align="right">75</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/Jehadalmaliki"><img src="https://avatars.githubusercontent.com/u/49036484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jehadalmaliki"><b>Jehad Almuliki</b></a><br><sub>&#64;Jehadalmaliki</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">178</td>
+<td><sub>Yemen , Taiz</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/myn97"><img src="https://avatars.githubusercontent.com/u/74682282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/myn97"><b>Mohammed Al-Nozaili</b></a><br><sub>&#64;myn97</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">17</td>
 <td><sub>Yemen - Sana&#39;a</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/Jehadalmaliki"><img src="https://avatars.githubusercontent.com/u/49036484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jehadalmaliki"><b>Jehad Almuliki</b></a><br><sub>&#64;Jehadalmaliki</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">178</td>
-<td><sub>Yemen , Taiz</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>

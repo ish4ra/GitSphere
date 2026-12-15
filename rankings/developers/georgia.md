@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 112</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 116</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/riseansmal"><img src="https://avatars.githubusercontent.com/u/6877737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riseansmal"><b>Ri Sean Smal</b></a><br><sub>&#64;riseansmal</sub></td>
-<td align="right"><b>2,616</b></td>
+<td align="right"><b>2,615</b></td>
 <td align="right">370</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -761,7 +761,7 @@
 | 127 | [Giorgi Merabishvili](https://github.com/gmerabishvili) <sub>&#64;gmerabishvili</sub> | **38** | 7 | <sub>Tbilisi, Georgia</sub> |
 | 128 | [Goga Patarkatsishvili](https://github.com/entGriff) <sub>&#64;entGriff</sub> | **38** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 129 | [Mikhail Burshteyn](https://github.com/m-burst) <sub>&#64;m-burst</sub> | **38** | 0 | <sub>Tbilisi, Georgia</sub> |
-| 130 | [Mark Tyrkba](https://github.com/rakivo) <sub>&#64;rakivo</sub> | **37** | 85 | <sub>Abkhazia</sub> |
+| 130 | [Mark Tyrkba](https://github.com/rakivo) <sub>&#64;rakivo</sub> | **37** | 84 | <sub>Abkhazia</sub> |
 | 131 | [Vladimir Stolyarov](https://github.com/xakep666) <sub>&#64;xakep666</sub> | **36** | 75 | <sub>Tbilisi, Georgia</sub> |
 | 132 | [S.Cherepanov](https://github.com/serhiicherepanov) <sub>&#64;serhiicherepanov</sub> | **36** | 0 | <sub>Batumi, Georgia</sub> |
 | 133 | [Viktor Rozenko](https://github.com/sharpvik) <sub>&#64;sharpvik</sub> | **36** | 0 | <sub>Batumi, Georgia</sub> |
@@ -859,8 +859,8 @@
 | 225 | [Alexander Harebava](https://github.com/AlexanderHarebava) <sub>&#64;AlexanderHarebava</sub> | **1** | 9 | <sub>Abkhazia</sub> |
 | 226 | [Stanislav Belkin](https://github.com/BelkinSD) <sub>&#64;BelkinSD</sub> | **1** | 8 | <sub>Imereti</sub> |
 | 227 | [George Kogonia](https://github.com/kogonia) <sub>&#64;kogonia</sub> | **1** | 6 | <sub>Sukhum, Abkhazia</sub> |
-| 228 | [Сорочинский Гарри Владимирович](https://github.com/vsgarry) <sub>&#64;vsgarry</sub> | **1** | 4 | <sub>Грузия</sub> |
-| 229 | [Renat](https://github.com/dasanchik17) <sub>&#64;dasanchik17</sub> | **1** | 3 | <sub>Abkhazia</sub> |
+| 228 | [Renat](https://github.com/dasanchik17) <sub>&#64;dasanchik17</sub> | **1** | 4 | <sub>Abkhazia</sub> |
+| 229 | [Сорочинский Гарри Владимирович](https://github.com/vsgarry) <sub>&#64;vsgarry</sub> | **1** | 4 | <sub>Грузия</sub> |
 | 230 | [David Maisuradze](https://github.com/datomaisuradze) <sub>&#64;datomaisuradze</sub> | **1** | 3 | <sub>Georgia, Kvemo Kartli, Rustavi</sub> |
 | 231 | [ლევან მაჭავარიანი](https://github.com/liovani) <sub>&#64;liovani</sub> | **1** | 1 | <sub>GEORGIA TBILISI</sub> |
 | 232 | [Nurzhan Saken](https://github.com/beevd) <sub>&#64;beevd</sub> | **1** | 0 | <sub>Tbilisi, Georgia</sub> |
@@ -1194,7 +1194,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 516 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 15 of 166 in round 2.
+- **Location discovery:** term 18 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

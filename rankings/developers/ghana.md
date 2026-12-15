@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/wycliffecomputerdoc"><img src="https://avatars.githubusercontent.com/u/171879088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wycliffecomputerdoc"><b>Wycliffe Kwame GYAMBIBI</b></a><br><sub>&#64;wycliffecomputerdoc</sub></td>
-<td align="right"><b>606</b></td>
+<td align="right"><b>607</b></td>
 <td align="right">140</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/elidotco"><img src="https://avatars.githubusercontent.com/u/79024328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elidotco"><b>Ebenezer Ametepeh</b></a><br><sub>&#64;elidotco</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>514</b></td>
 <td align="right">84</td>
 <td><sub>Ghana</sub></td>
 </tr>
@@ -67,21 +67,21 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/codejoetheduke"><img src="https://avatars.githubusercontent.com/u/144701830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codejoetheduke"><b>Duke Kojo Kongo</b></a><br><sub>&#64;codejoetheduke</sub></td>
-<td align="right"><b>442</b></td>
+<td align="right"><b>441</b></td>
 <td align="right">101</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Burkifa23"><img src="https://avatars.githubusercontent.com/u/97257798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Burkifa23"><b>Frank Kwizera</b></a><br><sub>&#64;Burkifa23</sub></td>
-<td align="right"><b>435</b></td>
+<td align="right"><b>436</b></td>
 <td align="right">118</td>
 <td><sub>Ghana, Berekuso</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Williano"><img src="https://avatars.githubusercontent.com/u/19711677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Williano"><b>William Kpabitey Kwabla</b></a><br><sub>&#64;Williano</sub></td>
-<td align="right"><b>427</b></td>
+<td align="right"><b>426</b></td>
 <td align="right">85</td>
 <td><sub>Kumasi, Ghana</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Origina-sudo"><img src="https://avatars.githubusercontent.com/u/153220367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Origina-sudo"><b>Benjamin Arthur</b></a><br><sub>&#64;Origina-sudo</sub></td>
-<td align="right"><b>384</b></td>
+<td align="right"><b>385</b></td>
 <td align="right">36</td>
 <td><sub>Ghana</sub></td>
 </tr>
@@ -786,7 +786,7 @@
 | 152 | [Godfred Kwesi Agyeman](https://github.com/KwesitheDev) <sub>&#64;KwesitheDev</sub> | **101** | 20 | <sub>Ghana</sub> |
 | 153 | [Virtus Dakura](https://github.com/VirtusDakura) <sub>&#64;VirtusDakura</sub> | **101** | 18 | <sub>Ghana</sub> |
 | 154 | [Braswell Kenneth Azu Junior](https://github.com/braswelljr) <sub>&#64;braswelljr</sub> | **100** | 54 | <sub>Ghana</sub> |
-| 155 | [Dennis Appiah](https://github.com/dennisappiah) <sub>&#64;dennisappiah</sub> | **100** | 8 | <sub>Accra, Ghana</sub> |
+| 155 | [Dennis Appiah](https://github.com/dennisappiah) <sub>&#64;dennisappiah</sub> | **100** | 9 | <sub>Accra, Ghana</sub> |
 | 156 | [Kojo Nhyira](https://github.com/KojoNhyira) <sub>&#64;KojoNhyira</sub> | **100** | 3 | <sub>Ghana</sub> |
 | 157 | [Kwabena Twumasi](https://github.com/angelotheman) <sub>&#64;angelotheman</sub> | **99** | 72 | <sub>Accra, Ghana</sub> |
 | 158 | [Robert Loterh](https://github.com/rloterh) <sub>&#64;rloterh</sub> | **98** | 88 | <sub>Accra Ghana</sub> |

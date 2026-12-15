@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../chad.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 332</sub> | <a href="../contributors/chad.md">🔥<br><sub>Contributors</sub><br><sub>🟡 96</sub></a> |
+| <a href="../chad.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 332</sub> | <a href="../contributors/chad.md">🔥<br><sub>Contributors</sub><br><sub>🟡 97</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -769,14 +769,14 @@
 | 135 | [Yaya Youssouf Yaya](https://github.com/yayayou47) <sub>&#64;yayayou47</sub> | **1** | 9 | <sub>N&#39;djaména , Chad</sub> |
 | 136 | [emmanou245](https://github.com/emmanou245) <sub>&#64;emmanou245</sub> | **1** | 7 | <sub>N&#39;djamena</sub> |
 | 137 | [IDontAName](https://github.com/IDontAName) <sub>&#64;IDontAName</sub> | **1** | 7 | <sub>Chad</sub> |
-| 138 | [Steve NANOUDJAL](https://github.com/steve-nanou) <sub>&#64;steve-nanou</sub> | **1** | 7 | <sub>Chad</sub> |
-| 139 | [Haoua Adoum Ibeth](https://github.com/Tachadia) <sub>&#64;Tachadia</sub> | **1** | 7 | <sub>Moundou, Tchad</sub> |
-| 140 | [Moudjahid](https://github.com/moudjahid) <sub>&#64;moudjahid</sub> | **1** | 6 | <sub>Chad</sub> |
-| 141 | [Codecontenu](https://github.com/asraaznarulrich-glitch) <sub>&#64;asraaznarulrich-glitch</sub> | **1** | 5 | <sub>N&#39;djamena</sub> |
-| 142 | [Ahmed Hussein](https://github.com/bokhw) <sub>&#64;bokhw</sub> | **1** | 5 | <sub>N&#39;djamena</sub> |
-| 143 | [CENTRE DE RECHERCHE, FORMATION ET EXPER…](https://github.com/drkebfene) <sub>&#64;drkebfene</sub> | **1** | 5 | <sub>Moundou, Logone Occidental</sub> |
-| 144 | [Hamid Tahir](https://github.com/Gagayo) <sub>&#64;Gagayo</sub> | **1** | 5 | <sub>Ndjamena, Chad</sub> |
-| 145 | [Izahba Blaise](https://github.com/Izahba80) <sub>&#64;Izahba80</sub> | **1** | 5 | <sub>Ndjamena-Tchad</sub> |
+| 138 | [Izahba Blaise](https://github.com/Izahba80) <sub>&#64;Izahba80</sub> | **1** | 7 | <sub>Ndjamena-Tchad</sub> |
+| 139 | [Steve NANOUDJAL](https://github.com/steve-nanou) <sub>&#64;steve-nanou</sub> | **1** | 7 | <sub>Chad</sub> |
+| 140 | [Haoua Adoum Ibeth](https://github.com/Tachadia) <sub>&#64;Tachadia</sub> | **1** | 7 | <sub>Moundou, Tchad</sub> |
+| 141 | [Moudjahid](https://github.com/moudjahid) <sub>&#64;moudjahid</sub> | **1** | 6 | <sub>Chad</sub> |
+| 142 | [Codecontenu](https://github.com/asraaznarulrich-glitch) <sub>&#64;asraaznarulrich-glitch</sub> | **1** | 5 | <sub>N&#39;djamena</sub> |
+| 143 | [Ahmed Hussein](https://github.com/bokhw) <sub>&#64;bokhw</sub> | **1** | 5 | <sub>N&#39;djamena</sub> |
+| 144 | [CENTRE DE RECHERCHE, FORMATION ET EXPER…](https://github.com/drkebfene) <sub>&#64;drkebfene</sub> | **1** | 5 | <sub>Moundou, Logone Occidental</sub> |
+| 145 | [Hamid Tahir](https://github.com/Gagayo) <sub>&#64;Gagayo</sub> | **1** | 5 | <sub>Ndjamena, Chad</sub> |
 | 146 | [Moussa Youssouf issa](https://github.com/moussa-youssouf-issa) <sub>&#64;moussa-youssouf-issa</sub> | **1** | 5 | <sub>N’Djamena, Chad</sub> |
 | 147 | [San&#95;BH7](https://github.com/SanaaBH7) <sub>&#64;SanaaBH7</sub> | **1** | 5 | <sub>Chad</sub> |
 | 148 | [MAHAMAT TCHALLE GOLLE](https://github.com/Tchalle) <sub>&#64;Tchalle</sub> | **1** | 5 | <sub>Chad</sub> |
@@ -990,7 +990,7 @@
 | N’Djamena | 3 | ▍ | #35 <a href="https://github.com/Makoundji">&#64;Makoundji</a> |
 | N&#39;Djaména-Tchad | 3 | ▍ | #39 <a href="https://github.com/djalabimahamat">&#64;djalabimahamat</a> |
 | N&#39;Djamena - Tchad | 3 | ▍ | #46 <a href="https://github.com/DevItnene">&#64;DevItnene</a> |
-| Moundou | 3 | ▍ | #139 <a href="https://github.com/Tachadia">&#64;Tachadia</a> |
+| Moundou | 3 | ▍ | #140 <a href="https://github.com/Tachadia">&#64;Tachadia</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

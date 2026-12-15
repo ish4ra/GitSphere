@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/MatinGhanbari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatinGhanbari/v2ray-configs"><b>MatinGhanbari/v2ray-configs</b></a><br><sub>♾️ Free V2ray Configs, Updating Every 15 minutes.</sub></td>
-<td align="right"><b>729</b></td>
+<td align="right"><b>730</b></td>
 <td align="right">86</td>
 <td>HTML</td>
 </tr>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/majidh1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majidh1/JalaliDatePicker"><b>majidh1/JalaliDatePicker</b></a><br><sub>A lightweight and simple jalali datepicker. powerful javascript datepicker with no dependencies</sub></td>
 <td align="right"><b>669</b></td>
-<td align="right">90</td>
+<td align="right">89</td>
 <td>TypeScript</td>
 </tr>
 <tr>

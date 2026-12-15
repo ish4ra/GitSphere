@@ -5,7 +5,7 @@
 "country": {"code":"DJ","name":"Djibouti","slug":"djibouti"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":34,"terms":37,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":70,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":37,"terms":37,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQwlCNg","name":"sakinah","nameWithOwner":"moustapha-aden/sakinah","url":"https://github.com/moustapha-aden/sakinah","description":"Sakīnah est Une application mobile dédiée aux invocations et adkâr islamiques, conçue pour faciliter l'accès aux invocations authentiques et vous aider à les i…","stars":10,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2025-12-29T12:33:25Z","pushedAt":"2026-10-28T08:18:19Z","archived":false,"owner":{"login":"moustapha-aden","name":"MOUSTAPHA ADEN DIRIYEH","type":"User","url":"https://github.com/moustapha-aden","location":"Djibouti Dj","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"R_kgDOQCGLxA","name":"moustapha-aden","nameWithOwner":"moustapha-aden/moustapha-aden","url":"https://github.com/moustapha-aden/moustapha-aden","description":null,"stars":9,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2025-10-14T07:36:16Z","pushedAt":"2026-12-14T03:36:18Z","archived":false,"owner":{"login":"moustapha-aden","name":"MOUSTAPHA ADEN DIRIYEH","type":"User","url":"https://github.com/moustapha-aden","location":"Djibouti Dj","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxOTg4Mzg1NzM=","name":"Exercise-Tracker","nameWithOwner":"abdibogor/Exercise-Tracker","url":"https://github.com/abdibogor/Exercise-Tracker","description":"Apis and Microservices Projects","stars":0,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2019-07-25T13:39:07Z","pushedAt":"2019-07-25T13:40:38Z","archived":false,"owner":{"login":"abdibogor","name":null,"type":"User","url":"https://github.com/abdibogor","location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxOTg4Mzk3ODU=","name":"File-Metadata-Microservice","nameWithOwner":"abdibogor/File-Metadata-Microservice","url":"https://github.com/abdibogor/File-Metadata-Microservice","description":"Apis and Microservices Projects","stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2019-07-25T13:46:31Z","pushedAt":"2019-07-25T13:48:15Z","archived":false,"owner":{"login":"abdibogor","name":null,"type":"User","url":"https://github.com/abdibogor","location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "f6e832eefcb229bf",
-"updatedAt": "2026-12-15T12:07:26.277Z",
+"contentHash": "6ffecbd529aff6a3",
+"updatedAt": "2026-12-15T12:49:40.214Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-15T12:07:26.277Z"
+"generatedAt": "2026-12-15T12:49:40.214Z"
 }

@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-22T22:05:01.853Z",
 "terms": {"count":32,"fingerprint":"32:8f1379ee"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Fiji","kind":"users","queue":[{"metric":[0,0],"created":null,"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:05:01.853Z","stats":{"splits":27,"leaves":27,"pages":45}},
+"specIndex": 1,
+"active": {"term":"Fiji","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-15T12:27:12.857Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":72,"pages":45,"accounts":1052},
-"updatedAt": "2026-11-22T22:05:01.853Z"
+"stats": {"requests":78,"pages":51,"accounts":1314},
+"updatedAt": "2026-12-15T12:27:12.857Z"
 }

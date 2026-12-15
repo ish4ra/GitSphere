@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../tokelau.md">⭐<br><sub>Repositories</sub><br><sub>🟡 37</sub></a> | <a href="../developers/tokelau.md">👥<br><sub>Developers</sub><br><sub>🟢 13</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 4</sub> |
+| <a href="../tokelau.md">⭐<br><sub>Repositories</sub><br><sub>🟡 39</sub></a> | <a href="../developers/tokelau.md">👥<br><sub>Developers</sub><br><sub>🟢 13</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 4</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>4</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;5 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>4</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;5 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TK.json">JSON</a>
 
 </div>
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/visualGravitySense"><img src="https://avatars.githubusercontent.com/u/26278690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/visualGravitySense"><b>Dmitri Gornakov</b></a><br><sub>&#64;visualGravitySense</sub></td>
-<td align="right"><b>3,912</b></td>
+<td align="right"><b>3,899</b></td>
 <td align="right">364</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -696,23 +696,23 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/mortenpi"><img src="https://avatars.githubusercontent.com/u/147757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortenpi"><b>Morten Piibeleht</b></a><br><sub>&#64;mortenpi</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">172</td>
-<td><sub>Tallinn, Estonia</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/zbalkan"><img src="https://avatars.githubusercontent.com/u/39981909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zbalkan"><b>Zafer Balkan</b></a><br><sub>&#64;zbalkan</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">161</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/nikhilmufc7"><img src="https://avatars.githubusercontent.com/u/20841184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikhilmufc7"><b>Nikhil Singh</b></a><br><sub>&#64;nikhilmufc7</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">96</td>
+<td><sub>Tallinn, Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/mortenpi"><img src="https://avatars.githubusercontent.com/u/147757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortenpi"><b>Morten Piibeleht</b></a><br><sub>&#64;mortenpi</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">172</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -999,7 +999,7 @@
 | 357 | [Abdurrahman Işık](https://github.com/abdurrahman) <sub>&#64;abdurrahman</sub> | **36** | 20 | <sub>Tallinn, Estonia</sub> |
 | 358 | [Manuel Hohmann](https://github.com/xenos1984) <sub>&#64;xenos1984</sub> | **36** | 17 | <sub>Tartu, Estonia</sub> |
 | 359 | [Teemu Suutari](https://github.com/temisu) <sub>&#64;temisu</sub> | **36** | 9 | <sub>Tallinn / Estonia</sub> |
-| 360 | [Allan Laal](https://github.com/allanlaal) <sub>&#64;allanlaal</sub> | **35** | 190 | <sub>Tallinn, Estonia</sub> |
+| 360 | [Allan Laal](https://github.com/allanlaal) <sub>&#64;allanlaal</sub> | **35** | 191 | <sub>Tallinn, Estonia</sub> |
 | 361 | [Jürno Ader](https://github.com/Jyrno42) <sub>&#64;Jyrno42</sub> | **35** | 117 | <sub>Estonia, Tallinn</sub> |
 | 362 | [Adewale OLAMIDE Adesoba](https://github.com/OLAMIDE100) <sub>&#64;OLAMIDE100</sub> | **35** | 63 | <sub>Estonia</sub> |
 | 363 | [Alexey Mikhaylov](https://github.com/take-five) <sub>&#64;take-five</sub> | **35** | 60 | <sub>Tartu, Estonia</sub> |
@@ -1188,7 +1188,7 @@
 | 538 | [Serhii Chukhan](https://github.com/teertz) <sub>&#64;teertz</sub> | **23** | 6 | <sub>Tallinn, Estonia</sub> |
 | 539 | [EON Technology](https://github.com/EonTechnology) <sub>&#64;EonTechnology</sub> | **23** | 4 | <sub>Estonia</sub> |
 | 540 | [Maksim Kitsigin](https://github.com/fixmk) <sub>&#64;fixmk</sub> | **23** | 2 | <sub>Tallinn, Estonia</sub> |
-| 541 | [Pavel Sorokin](https://github.com/NeverwinterMoon) <sub>&#64;NeverwinterMoon</sub> | **22** | 199 | <sub>Tallinn, Estonia</sub> |
+| 541 | [Pavel Sorokin](https://github.com/NeverwinterMoon) <sub>&#64;NeverwinterMoon</sub> | **22** | 182 | <sub>Tallinn, Estonia</sub> |
 | 542 | [Markus Läll](https://github.com/eyeinsky) <sub>&#64;eyeinsky</sub> | **22** | 113 | <sub>Estonia</sub> |
 | 543 | [Eugene Serkin](https://github.com/jeserkin) <sub>&#64;jeserkin</sub> | **22** | 94 | <sub>Estonia, Tallinn</sub> |
 | 544 | [Reio Piller](https://github.com/hypno2000) <sub>&#64;hypno2000</sub> | **22** | 78 | <sub>Estonia</sub> |
@@ -1387,7 +1387,7 @@
 | 737 | [Valery Votintsev](https://github.com/codersclub) <sub>&#64;codersclub</sub> | **16** | 0 | <sub>Tallinn</sub> |
 | 738 | [Furkan Cabbar](https://github.com/ffcabbar) <sub>&#64;ffcabbar</sub> | **16** | 0 | <sub>Tallinn</sub> |
 | 739 | [Taavi Rehemägi](https://github.com/taavirehemagi) <sub>&#64;taavirehemagi</sub> | **16** | 0 | <sub>Talllinn, Estonia</sub> |
-| 740 | [Jensuuu](https://github.com/jensuuu) <sub>&#64;jensuuu</sub> | **15** | 200 | <sub>Estonia</sub> |
+| 740 | [Jensuuu](https://github.com/jensuuu) <sub>&#64;jensuuu</sub> | **15** | 201 | <sub>Estonia</sub> |
 | 741 | [Madis Kõosaar](https://github.com/madkoo) <sub>&#64;madkoo</sub> | **15** | 75 | <sub>Estonia</sub> |
 | 742 | [Nikita](https://github.com/nick318) <sub>&#64;nick318</sub> | **15** | 68 | <sub>Estonia</sub> |
 | 743 | [Mohamed Ragab](https://github.com/MohamedRagabAnas) <sub>&#64;MohamedRagabAnas</sub> | **15** | 65 | <sub>Estonia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,378 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 1,482 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

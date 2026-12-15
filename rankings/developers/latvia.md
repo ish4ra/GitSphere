@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 120</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/GrayMamoru"><img src="https://avatars.githubusercontent.com/u/161590789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GrayMamoru"><b>GrayMamoru</b></a><br><sub>&#64;GrayMamoru</sub></td>
-<td align="right"><b>5,191</b></td>
+<td align="right"><b>5,186</b></td>
 <td align="right">5</td>
 <td><sub>Riga</sub></td>
 </tr>
@@ -878,10 +878,10 @@
 | 244 | [Valentine](https://github.com/BoomEaro) <sub>&#64;BoomEaro</sub> | **26** | 29 | <sub>Latvia</sub> |
 | 245 | [Sandis Andrianovs](https://github.com/boomix) <sub>&#64;boomix</sub> | **26** | 17 | <sub>Latvia</sub> |
 | 246 | [Dmitrijs Zubriks](https://github.com/dizlv) <sub>&#64;dizlv</sub> | **26** | 17 | <sub>Riga, Latvia</sub> |
-| 247 | [mohammadamer](https://github.com/mohammadamer) <sub>&#64;mohammadamer</sub> | **25** | 110 | <sub>Latvia</sub> |
-| 248 | [Renārs Vilnis](https://github.com/renarsvilnis) <sub>&#64;renarsvilnis</sub> | **25** | 68 | <sub>Rīga, Latvia</sub> |
-| 249 | [Valts Liepiņš](https://github.com/cipharius) <sub>&#64;cipharius</sub> | **25** | 65 | <sub>Latvia</sub> |
-| 250 | [Aleksandrs](https://github.com/filipovskis) <sub>&#64;filipovskis</sub> | **25** | 44 | <sub>Latvia</sub> |
+| 247 | [Renārs Vilnis](https://github.com/renarsvilnis) <sub>&#64;renarsvilnis</sub> | **25** | 68 | <sub>Rīga, Latvia</sub> |
+| 248 | [Valts Liepiņš](https://github.com/cipharius) <sub>&#64;cipharius</sub> | **25** | 65 | <sub>Latvia</sub> |
+| 249 | [Aleksandrs](https://github.com/filipovskis) <sub>&#64;filipovskis</sub> | **25** | 44 | <sub>Latvia</sub> |
+| 250 | [Mihails Tumkins](https://github.com/mihailt) <sub>&#64;mihailt</sub> | **25** | 37 | <sub>Riga, Latvia</sub> |
 
 </details>
 
@@ -890,17 +890,17 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Mihails Tumkins](https://github.com/mihailt) <sub>&#64;mihailt</sub> | **25** | 37 | <sub>Riga, Latvia</sub> |
-| 252 | [Deniss Belovs](https://github.com/dewhitee) <sub>&#64;dewhitee</sub> | **25** | 29 | <sub>Riga, Latvia</sub> |
-| 253 | [Gints Murāns](https://github.com/gintsmurans) <sub>&#64;gintsmurans</sub> | **25** | 28 | <sub>Latvia</sub> |
-| 254 | [Mihail Akimenko](https://github.com/makimenko) <sub>&#64;makimenko</sub> | **25** | 22 | <sub>Latvia</sub> |
-| 255 | [Beck](https://github.com/Somebi) <sub>&#64;Somebi</sub> | **25** | 22 | <sub>Latvia</sub> |
-| 256 | [Artis Avotins](https://github.com/artis101) <sub>&#64;artis101</sub> | **25** | 15 | <sub>Riga, Latvia</sub> |
-| 257 | [Krists](https://github.com/LeanWasTaken) <sub>&#64;LeanWasTaken</sub> | **25** | 7 | <sub>Latvia</sub> |
-| 258 | [Vladimir Prusakov](https://github.com/vladimirs-git) <sub>&#64;vladimirs-git</sub> | **25** | 7 | <sub>Latvia, Riga</sub> |
-| 259 | [Sergejs Bondarevs](https://github.com/sergisimi) <sub>&#64;sergisimi</sub> | **25** | 6 | <sub>Latvia</sub> |
-| 260 | [Andrey Vihrov](https://github.com/andreyv) <sub>&#64;andreyv</sub> | **25** | 4 | <sub>Latvia</sub> |
-| 261 | [Arturs Girons](https://github.com/artursgirons) <sub>&#64;artursgirons</sub> | **25** | 0 | <sub>Riga, Latvia</sub> |
+| 251 | [Deniss Belovs](https://github.com/dewhitee) <sub>&#64;dewhitee</sub> | **25** | 29 | <sub>Riga, Latvia</sub> |
+| 252 | [Gints Murāns](https://github.com/gintsmurans) <sub>&#64;gintsmurans</sub> | **25** | 28 | <sub>Latvia</sub> |
+| 253 | [Mihail Akimenko](https://github.com/makimenko) <sub>&#64;makimenko</sub> | **25** | 22 | <sub>Latvia</sub> |
+| 254 | [Beck](https://github.com/Somebi) <sub>&#64;Somebi</sub> | **25** | 22 | <sub>Latvia</sub> |
+| 255 | [Artis Avotins](https://github.com/artis101) <sub>&#64;artis101</sub> | **25** | 15 | <sub>Riga, Latvia</sub> |
+| 256 | [Krists](https://github.com/LeanWasTaken) <sub>&#64;LeanWasTaken</sub> | **25** | 7 | <sub>Latvia</sub> |
+| 257 | [Vladimir Prusakov](https://github.com/vladimirs-git) <sub>&#64;vladimirs-git</sub> | **25** | 7 | <sub>Latvia, Riga</sub> |
+| 258 | [Sergejs Bondarevs](https://github.com/sergisimi) <sub>&#64;sergisimi</sub> | **25** | 6 | <sub>Latvia</sub> |
+| 259 | [Andrey Vihrov](https://github.com/andreyv) <sub>&#64;andreyv</sub> | **25** | 4 | <sub>Latvia</sub> |
+| 260 | [Arturs Girons](https://github.com/artursgirons) <sub>&#64;artursgirons</sub> | **25** | 0 | <sub>Riga, Latvia</sub> |
+| 261 | [mohammadamer](https://github.com/mohammadamer) <sub>&#64;mohammadamer</sub> | **24** | 110 | <sub>Latvia</sub> |
 | 262 | [GreenComfyTea](https://github.com/GreenComfyTea) <sub>&#64;GreenComfyTea</sub> | **24** | 63 | <sub>Latvia, Riga</sub> |
 | 263 | [Uldis Zingis](https://github.com/uldiszz) <sub>&#64;uldiszz</sub> | **24** | 45 | <sub>Latvia</sub> |
 | 264 | [Ali Güngör](https://github.com/aligungor) <sub>&#64;aligungor</sub> | **24** | 33 | <sub>Riga, Latvia</sub> |

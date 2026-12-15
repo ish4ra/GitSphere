@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../u-s-virgin-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 72</sub></a> | <a href="../developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 43</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 14</sub> |
+| <a href="../u-s-virgin-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 76</sub></a> | <a href="../developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 43</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 14</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/david-hensley"><img src="https://avatars.githubusercontent.com/u/159852297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david-hensley"><b>David A. Hensley</b></a><br><sub>&#64;david-hensley · 0 followers</sub></td>
-<td align="right"><b>242</b></td>
-<td align="right">239</td>
+<td align="right"><b>247</b></td>
+<td align="right">244</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/JahNorr"><img src="https://avatars.githubusercontent.com/u/11946341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JahNorr"><b>John Orr</b></a><br><sub>&#64;JahNorr · 4 followers</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">97</td>
+<td align="right"><b>105</b></td>
+<td align="right">101</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>

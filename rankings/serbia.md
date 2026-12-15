@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 458</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 458</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -439,13 +439,13 @@
 <td align="right">60</td>
 <td><img src="https://github.com/svlada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svlada/springboot-security-jwt"><b>svlada/springboot-security-jwt</b></a><br><sub>Token-based authentication using Spring Boot and JWT.</sub></td>
 <td align="right"><b>739</b></td>
-<td align="right">359</td>
+<td align="right">358</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/ognjengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ognjengt/founder-skills"><b>ognjengt/founder-skills</b></a><br><sub>Claude skills for founders</sub></td>
-<td align="right"><b>732</b></td>
+<td align="right"><b>733</b></td>
 <td align="right">105</td>
 <td>JavaScript</td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/sevdokimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sevdokimov/log-viewer"><b>sevdokimov/log-viewer</b></a><br><sub>Web UI for viewing logs</sub></td>
-<td align="right"><b>703</b></td>
+<td align="right"><b>704</b></td>
 <td align="right">139</td>
 <td>Java</td>
 </tr>
@@ -508,15 +508,15 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/open-bamboo-networking"><b>ClusterM/open-bamboo-networking</b></a><br><sub>Open-source drop-in replacement for Bambu Studio&#39;s proprietary &#96;bambu&#95;networking&#96; plugin.</sub></td>
-<td align="right"><b>654</b></td>
+<td align="right"><b>657</b></td>
 <td align="right">159</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/itechmeat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itechmeat/open-second-brain"><b>itechmeat/open-second-brain</b></a><br><sub>Shared memory 🧠 for your AI agents across every machine you use. A nightly 😴 dream pass turns repeated corrections in…</sub></td>
-<td align="right"><b>653</b></td>
-<td align="right">91</td>
+<td align="right"><b>655</b></td>
+<td align="right">92</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SaltyAom"><img src="https://avatars.githubusercontent.com/u/35027979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaltyAom"><b>SaltyAom</b></a><br><sub>&#64;SaltyAom</sub></td>
-<td align="right"><b>4,194</b></td>
+<td align="right"><b>4,195</b></td>
 <td align="right">329</td>
 <td><sub>Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/chatman-media"><img src="https://avatars.githubusercontent.com/u/883279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chatman-media"><b>Alexander Kireyev</b></a><br><sub>&#64;chatman-media</sub></td>
-<td align="right"><b>3,398</b></td>
+<td align="right"><b>3,396</b></td>
 <td align="right">312</td>
 <td><sub>Phuket, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/holilayet"><img src="https://avatars.githubusercontent.com/u/277921892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holilayet"><b>Holi Layet</b></a><br><sub>&#64;holilayet</sub></td>
-<td align="right"><b>3,013</b></td>
+<td align="right"><b>3,015</b></td>
 <td align="right">48</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dtinth"><b>Thai Pangsakulyanont</b></a><br><sub>&#64;dtinth</sub></td>
 <td align="right"><b>2,163</b></td>
-<td align="right">913</td>
+<td align="right">914</td>
 <td><sub>Krungthepmahanakhonamonrattanakosinmahintharayu…</sub></td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/lukechilds"><img src="https://avatars.githubusercontent.com/u/2123375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukechilds"><b>Luke Childs</b></a><br><sub>&#64;lukechilds</sub></td>
-<td align="right"><b>1,820</b></td>
+<td align="right"><b>1,818</b></td>
 <td align="right">226</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -1229,16 +1229,16 @@
 | 579 | [Anon Jindawong](https://github.com/Anon-136) <sub>&#64;Anon-136</sub> | **59** | 12 | <sub>Thailand</sub> |
 | 580 | [asawin.eth](https://github.com/asawin247) <sub>&#64;asawin247</sub> | **59** | 2 | <sub>bkk, thailand</sub> |
 | 581 | [Max](https://github.com/Alkia) <sub>&#64;Alkia</sub> | **59** | 0 | <sub>Bangkok</sub> |
-| 582 | [Julthep Nandakwang](https://github.com/julthep) <sub>&#64;julthep</sub> | **58** | 714 | <sub>Bangkok Thailand</sub> |
-| 583 | [Chanwit Piromplad](https://github.com/TonPC64) <sub>&#64;TonPC64</sub> | **58** | 173 | <sub>Bangkok, Thailand</sub> |
-| 584 | [Aom](https://github.com/siraom15) <sub>&#64;siraom15</sub> | **58** | 87 | <sub>Bangkok, Thailand</sub> |
-| 585 | [David Klassen](https://github.com/davidklassen) <sub>&#64;davidklassen</sub> | **58** | 76 | <sub>Thailand, Phuket</sub> |
-| 586 | [Utsav Barnwal](https://github.com/utsavdotpro) <sub>&#64;utsavdotpro</sub> | **58** | 63 | <sub>Bangkok, Thailand</sub> |
-| 587 | [Supratouch Suwatno](https://github.com/DrowningToast) <sub>&#64;DrowningToast</sub> | **58** | 62 | <sub>Bangkok, Thailand</sub> |
-| 588 | [TheUncleDev](https://github.com/pk115) <sub>&#64;pk115</sub> | **58** | 48 | <sub>Bangkok,Thailand</sub> |
-| 589 | [Kittipong](https://github.com/DeathSy) <sub>&#64;DeathSy</sub> | **58** | 41 | <sub>Bangkok, Thailand</sub> |
-| 590 | [James Clark](https://github.com/jclark) <sub>&#64;jclark</sub> | **58** | 34 | <sub>Thailand</sub> |
-| 591 | [Wongkraiwich Chuenchomphu](https://github.com/Kentakoong) <sub>&#64;Kentakoong</sub> | **58** | 29 | <sub>Bangkok, Thailand</sub> |
+| 582 | [Chanwit Piromplad](https://github.com/TonPC64) <sub>&#64;TonPC64</sub> | **58** | 173 | <sub>Bangkok, Thailand</sub> |
+| 583 | [Aom](https://github.com/siraom15) <sub>&#64;siraom15</sub> | **58** | 87 | <sub>Bangkok, Thailand</sub> |
+| 584 | [David Klassen](https://github.com/davidklassen) <sub>&#64;davidklassen</sub> | **58** | 76 | <sub>Thailand, Phuket</sub> |
+| 585 | [Utsav Barnwal](https://github.com/utsavdotpro) <sub>&#64;utsavdotpro</sub> | **58** | 63 | <sub>Bangkok, Thailand</sub> |
+| 586 | [Supratouch Suwatno](https://github.com/DrowningToast) <sub>&#64;DrowningToast</sub> | **58** | 62 | <sub>Bangkok, Thailand</sub> |
+| 587 | [TheUncleDev](https://github.com/pk115) <sub>&#64;pk115</sub> | **58** | 48 | <sub>Bangkok,Thailand</sub> |
+| 588 | [Kittipong](https://github.com/DeathSy) <sub>&#64;DeathSy</sub> | **58** | 41 | <sub>Bangkok, Thailand</sub> |
+| 589 | [James Clark](https://github.com/jclark) <sub>&#64;jclark</sub> | **58** | 34 | <sub>Thailand</sub> |
+| 590 | [Wongkraiwich Chuenchomphu](https://github.com/Kentakoong) <sub>&#64;Kentakoong</sub> | **58** | 29 | <sub>Bangkok, Thailand</sub> |
+| 591 | [Julthep Nandakwang](https://github.com/julthep) <sub>&#64;julthep</sub> | **57** | 717 | <sub>Bangkok Thailand</sub> |
 | 592 | [Casey Flynn](https://github.com/cflynn07) <sub>&#64;cflynn07</sub> | **57** | 174 | <sub>Bangkok, Thailand</sub> |
 | 593 | [Abhishek Koirala](https://github.com/developeravsk) <sub>&#64;developeravsk</sub> | **57** | 76 | <sub>Khlong Luang, Pathum Thani, Tha…</sub> |
 | 594 | [Isaranu Janthong](https://github.com/Isaranu) <sub>&#64;Isaranu</sub> | **57** | 76 | <sub>Bangkok, Thailand</sub> |

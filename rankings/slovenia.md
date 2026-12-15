@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 126</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -269,17 +269,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/refaktor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/refaktor/rye"><b>refaktor/rye</b></a><br><sub>Programming and interaction language. Flexible about syntax, strict about state.</sub></td>
+<td align="right"><b>724</b></td>
+<td align="right">34</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/aksonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aksonov/react-native-tabs"><b>aksonov/react-native-tabs</b></a><br><sub>React Native platform-independent tabs. Could be used for bottom tab bars as well as sectioned views (with tab buttons)</sub></td>
 <td align="right"><b>723</b></td>
 <td align="right">112</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/refaktor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/refaktor/rye"><b>refaktor/rye</b></a><br><sub>Programming and interaction language. Flexible about syntax, strict about state.</sub></td>
-<td align="right"><b>723</b></td>
-<td align="right">34</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -736,7 +736,7 @@
 | JavaScript | 15 | █████▊ | 42k | #3 <a href="https://github.com/decaporg/decap-cms">decaporg/decap-cms</a> |
 | C | 8 | ███ | 6.7k | #12 <a href="https://github.com/CANopenNode/CANopenNode">CANopenNode/CANopenNode</a> |
 | TypeScript | 7 | ██▋ | 9.3k | #8 <a href="https://github.com/maticzav/graphql-shield">maticzav/graphql-shield</a> |
-| Go | 6 | ██▎ | 2.2k | #37 <a href="https://github.com/refaktor/rye">refaktor/rye</a> |
+| Go | 6 | ██▎ | 2.2k | #36 <a href="https://github.com/refaktor/rye">refaktor/rye</a> |
 | Objective-C | 5 | █▉ | 7.2k | #7 <a href="https://github.com/tomaz/appledoc">tomaz/appledoc</a> |
 | Shell | 5 | █▉ | 2.4k | #30 <a href="https://github.com/bokysan/docker-postfix">bokysan/docker-postfix</a> |
 | C++ | 4 | █▌ | 65k | #1 <a href="https://github.com/Niko1221/Strata">Niko1221/Strata</a> |

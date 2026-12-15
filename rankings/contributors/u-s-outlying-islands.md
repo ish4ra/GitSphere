@@ -6,20 +6,20 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../u-s-outlying-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 77</sub></a> | <a href="../developers/u-s-outlying-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 16</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 3</sub> |
+| <a href="../u-s-outlying-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 90</sub></a> | <a href="../developers/u-s-outlying-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 16</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 3</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>3</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;215 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>3</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;215 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UM.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>

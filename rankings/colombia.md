@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,14 +186,14 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
-<td align="right"><b>713</b></td>
-<td align="right">100</td>
+<td align="right"><b>728</b></td>
+<td align="right">104</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/savq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/savq/paq-nvim"><b>savq/paq-nvim</b></a><br><sub>🌚 Neovim package manager</sub></td>
-<td align="right"><b>703</b></td>
+<td align="right"><b>702</b></td>
 <td align="right">45</td>
 <td>Lua</td>
 </tr>
@@ -207,21 +207,21 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/mario-andreschak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mario-andreschak/FLUJO"><b>mario-andreschak/FLUJO</b></a><br><sub>Multi-Agent + Automation Harness: Graph-based Workflows, MCP, Self-Improving Agents. NextJs+React</sub></td>
-<td align="right"><b>678</b></td>
+<td align="right"><b>679</b></td>
 <td align="right">90</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/fguzman82.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fguzman82/gateGPT"><b>fguzman82/gateGPT</b></a><br><sub>Full Transformer into a custom chip. microGPT in RTL, generating names on a Virtex-5 FPGA at ~56k tokens/second.</sub></td>
-<td align="right"><b>660</b></td>
+<td align="right"><b>661</b></td>
 <td align="right">107</td>
 <td>Verilog</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/jahirfiquitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahirfiquitiva/Frames"><b>jahirfiquitiva/Frames</b></a><br><sub>Free, feature-rich, easily customizable Android dashboard for wallpapers apps</sub></td>
-<td align="right"><b>650</b></td>
+<td align="right"><b>651</b></td>
 <td align="right">134</td>
 <td>Kotlin</td>
 </tr>
@@ -749,7 +749,7 @@
 | C++ | 2 | █▏ | 1.1k | #20 <a href="https://github.com/stivenhacker/GhostStrike">stivenhacker/GhostStrike</a> |
 | Vim Script | 1 | ▋ | 3.6k | #2 <a href="https://github.com/tomasr/molokai">tomasr/molokai</a> |
 | Ruby | 1 | ▋ | 1.1k | #12 <a href="https://github.com/amro/gibbon">amro/gibbon</a> |
-| Verilog | 1 | ▋ | 660 | #28 <a href="https://github.com/fguzman82/gateGPT">fguzman82/gateGPT</a> |
+| Verilog | 1 | ▋ | 661 | #28 <a href="https://github.com/fguzman82/gateGPT">fguzman82/gateGPT</a> |
 | Squirrel | 1 | ▋ | 399 | #61 <a href="https://github.com/CafeFPS/r5_flowstate">CafeFPS/r5&#95;flowstate</a> |
 | Erlang | 1 | ▋ | 299 | #90 <a href="https://github.com/cabol/shards">cabol/shards</a> |
 | Swift | 1 | ▋ | 294 | #91 <a href="https://github.com/andresilvagomez/Localize">andresilvagomez/Localize</a> |
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 268 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

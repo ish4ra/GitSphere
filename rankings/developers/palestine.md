@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 110</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 112</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -900,7 +900,7 @@
 | 258 | [Nicola Abu Shaibeh](https://github.com/NicolaLino) <sub>&#64;NicolaLino</sub> | **27** | 19 | <sub>Palestine</sub> |
 | 259 | [Ibrahim Kilani](https://github.com/kilanibarhoom) <sub>&#64;kilanibarhoom</sub> | **27** | 7 | <sub>Jenin, Palestine</sub> |
 | 260 | [Mohammad-M-AbuBader](https://github.com/Mohammad-M-AbuBader) <sub>&#64;Mohammad-M-AbuBader</sub> | **27** | 6 | <sub>palestine</sub> |
-| 261 | [Mohammad Hamarsheh](https://github.com/hamarshehmhmd) <sub>&#64;hamarshehmhmd</sub> | **26** | 152 | <sub>Palestine</sub> |
+| 261 | [Mohammad Hamarsheh](https://github.com/hamarshehmhmd) <sub>&#64;hamarshehmhmd</sub> | **26** | 153 | <sub>Palestine</sub> |
 | 262 | [Dalia Alawneh](https://github.com/Dalia-Alawneh) <sub>&#64;Dalia-Alawneh</sub> | **26** | 86 | <sub>Palestine</sub> |
 | 263 | [Ahmed Qaddoura](https://github.com/AQaddora) <sub>&#64;AQaddora</sub> | **26** | 82 | <sub>GAZA - PALESTINE</sub> |
 | 264 | [Osama Husam](https://github.com/aws2002) <sub>&#64;aws2002</sub> | **26** | 77 | <sub>Palestine-Gaza</sub> |

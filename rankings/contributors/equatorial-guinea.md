@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GQ.json">JSON</a>
 
 </div>
 
@@ -179,15 +179,6 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/mbueule97"><img src="https://avatars.githubusercontent.com/u/148970610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbueule97"><b>Miguel A. NAT</b></a><br><sub>&#64;mbueule97 · 0 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">5</td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/winny05"><img src="https://avatars.githubusercontent.com/u/206441160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winny05"><b>Ignacia Bibiana Angono ONDO BENGOBESAMAN</b></a><br><sub>&#64;winny05 · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -196,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/anicetondong"><img src="https://avatars.githubusercontent.com/u/213324910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anicetondong"><b>Aniceto Ndong NKOGO NNEGUE</b></a><br><sub>&#64;anicetondong · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
@@ -205,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Safary-Blood"><img src="https://avatars.githubusercontent.com/u/150843923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Safary-Blood"><b>Jose Maximiliano Nzang SIMA NKENE</b></a><br><sub>&#64;Safary-Blood · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -214,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/sersobrenatural"><img src="https://avatars.githubusercontent.com/u/39493303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sersobrenatural"><b>Santiago Gabriel Micha Ndong Obiang</b></a><br><sub>&#64;sersobrenatural · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
@@ -223,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/kayring"><img src="https://avatars.githubusercontent.com/u/259879896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kayring"><b>Gabriel Nfumi (Kayrin)</b></a><br><sub>&#64;kayring · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
@@ -232,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/alterte"><img src="https://avatars.githubusercontent.com/u/217191457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alterte"><b>Jose Alejandro Nuñez Andeme</b></a><br><sub>&#64;alterte · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -241,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/belsa"><img src="https://avatars.githubusercontent.com/u/30261590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/belsa"><b>Dorac</b></a><br><sub>&#64;belsa · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
@@ -250,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/seamuddin"><img src="https://avatars.githubusercontent.com/u/38663656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seamuddin"><b>Seam uddin</b></a><br><sub>&#64;seamuddin · 14 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
@@ -259,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/Asumu74"><img src="https://avatars.githubusercontent.com/u/223470746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asumu74"><b>Asumu</b></a><br><sub>&#64;Asumu74 · 0 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
@@ -268,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/carlota-raquel"><img src="https://avatars.githubusercontent.com/u/216228666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlota-raquel"><b>Carlota Raquel Nchama Abeso</b></a><br><sub>&#64;carlota-raquel · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
@@ -277,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/jesusmesie-png"><img src="https://avatars.githubusercontent.com/u/302474995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesusmesie-png"><b>Jesús Mesias</b></a><br><sub>&#64;jesusmesie-png · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
@@ -286,10 +277,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/ngomo2037"><img src="https://avatars.githubusercontent.com/u/172001700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngomo2037"><b>Nestor Ngomo Ngomo Nchama</b></a><br><sub>&#64;ngomo2037 · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/mbueule97"><img src="https://avatars.githubusercontent.com/u/148970610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbueule97"><b>Miguel A. NAT</b></a><br><sub>&#64;mbueule97 · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -417,7 +417,7 @@
 | 🥉 | [VIcente Hugo Mba](https://github.com/vicentehmba) <sub>&#64;vicentehmba</sub> | **4** | #10 |
 | 4 | [Carlos Daniel Ondo Angue](https://github.com/cdoaweb) <sub>&#64;cdoaweb</sub> | **2** | #4 |
 | 5 | [Tranquilino Mba ncogo Andeme](https://github.com/Tranquilino1) <sub>&#64;Tranquilino1</sub> | **1** | #9 |
-| 6 | [Dorac](https://github.com/belsa) <sub>&#64;belsa</sub> | **1** | #25 |
+| 6 | [Dorac](https://github.com/belsa) <sub>&#64;belsa</sub> | **1** | #24 |
 
 </details>
 
@@ -436,10 +436,9 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Sirineo Barila](https://github.com/barsie) <sub>&#64;barsie</sub> | **24** | #3 |
-| 🥈 | [Miguel A. NAT](https://github.com/mbueule97) <sub>&#64;mbueule97</sub> | **5** | #18 |
-| 🥉 | [Lajay Faith](https://github.com/lajay-faith) <sub>&#64;lajay-faith</sub> | **1** | #1 |
-| 4 | [Pedro Fabian Owono](https://github.com/Owono2001) <sub>&#64;Owono2001</sub> | **1** | #14 |
-| 5 | [Meliton Pablo Mangue Mañana](https://github.com/melitonio) <sub>&#64;melitonio</sub> | **1** | #33 |
+| 🥈 | [Lajay Faith](https://github.com/lajay-faith) <sub>&#64;lajay-faith</sub> | **1** | #1 |
+| 🥉 | [Pedro Fabian Owono](https://github.com/Owono2001) <sub>&#64;Owono2001</sub> | **1** | #14 |
+| 4 | [Meliton Pablo Mangue Mañana](https://github.com/melitonio) <sub>&#64;melitonio</sub> | **1** | #33 |
 
 </details>
 
@@ -450,7 +449,7 @@
 - **Measured:** 88 of 88 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 35 of 47 in round 1.
+- **Location discovery:** term 38 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

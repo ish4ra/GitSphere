@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 168</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -675,17 +675,17 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/AmmarkoV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarkoV/SAM3DBody-cpp"><b>AmmarkoV/SAM3DBody-cpp</b></a><br><sub>Real-time 3D full-body reconstruction from a single camera, Multiperson BVH output, Pure C++ runtime, ONNX + ggml, 70-j…</sub></td>
+<td align="right"><b>728</b></td>
+<td align="right">102</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/onioff"><b>k4m4/onioff</b></a><br><sub>🌰 An onion url inspector for inspecting deep web links.</sub></td>
 <td align="right"><b>727</b></td>
 <td align="right">130</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/AmmarkoV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarkoV/SAM3DBody-cpp"><b>AmmarkoV/SAM3DBody-cpp</b></a><br><sub>Real-time 3D full-body reconstruction from a single camera, Multiperson BVH output, Pure C++ runtime, ONNX + ggml, 70-j…</sub></td>
-<td align="right"><b>727</b></td>
-<td align="right">102</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 698 stars; 150 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

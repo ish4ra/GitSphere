@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 152</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;140k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;139k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NP.json">JSON</a>
 
 </div>
 
@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/OracleBrain"><img src="https://avatars.githubusercontent.com/u/121432807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OracleBrain"><b>Aashis Jha</b></a><br><sub>&#64;OracleBrain</sub></td>
-<td align="right"><b>15,958</b></td>
+<td align="right"><b>15,952</b></td>
 <td align="right">51</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/PremChapagain"><img src="https://avatars.githubusercontent.com/u/47587012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PremChapagain"><b>Prem Chapagain</b></a><br><sub>&#64;PremChapagain</sub></td>
-<td align="right"><b>13,962</b></td>
+<td align="right"><b>13,958</b></td>
 <td align="right">2</td>
 <td><sub>kathmandu</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jrohitofficial"><img src="https://avatars.githubusercontent.com/u/84499372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrohitofficial"><b>Rohit Jha</b></a><br><sub>&#64;jrohitofficial</sub></td>
-<td align="right"><b>12,395</b></td>
-<td align="right">131</td>
+<td align="right"><b>12,389</b></td>
+<td align="right">132</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/sunil9813"><img src="https://avatars.githubusercontent.com/u/67497228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunil9813"><b>Sunil BK</b></a><br><sub>&#64;sunil9813</sub></td>
-<td align="right"><b>2,290</b></td>
+<td align="right"><b>2,289</b></td>
 <td align="right">124</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -67,21 +67,21 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/infopradip"><img src="https://avatars.githubusercontent.com/u/59313918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infopradip"><b>Pradip</b></a><br><sub>&#64;infopradip</sub></td>
-<td align="right"><b>2,041</b></td>
+<td align="right"><b>2,039</b></td>
 <td align="right">39</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/devsargam"><img src="https://avatars.githubusercontent.com/u/76874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devsargam"><b>Sargam</b></a><br><sub>&#64;devsargam</sub></td>
-<td align="right"><b>2,018</b></td>
+<td align="right"><b>2,019</b></td>
 <td align="right">139</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/gitechnologi"><img src="https://avatars.githubusercontent.com/u/132764878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gitechnologi"><b>GI Technology Pvt. Ltd.</b></a><br><sub>&#64;gitechnologi</sub></td>
-<td align="right"><b>1,708</b></td>
+<td align="right"><b>1,706</b></td>
 <td align="right">2</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -819,10 +819,10 @@
 | 185 | [Budh Ram Gurung (BRG)](https://github.com/brgnepal) <sub>&#64;brgnepal</sub> | **102** | 64 | <sub>Gorkha, Nepal</sub> |
 | 186 | [Anita Sharma](https://github.com/anaida07) <sub>&#64;anaida07</sub> | **102** | 27 | <sub>Kathmandu, Nepal</sub> |
 | 187 | [Nalem7](https://github.com/nabim777) <sub>&#64;nabim777</sub> | **101** | 41 | <sub>Nepal</sub> |
-| 188 | [Sahaj Raj Malla](https://github.com/sahajrajmalla) <sub>&#64;sahajrajmalla</sub> | **100** | 88 | <sub>Nepal</sub> |
-| 189 | [(void &#42;)0x0](https://github.com/BijanRegmi) <sub>&#64;BijanRegmi</sub> | **100** | 48 | <sub>Nepal</sub> |
-| 190 | [Mohit Saud](https://github.com/manutdmohit) <sub>&#64;manutdmohit</sub> | **99** | 136 | <sub>Nepal</sub> |
-| 191 | [Basab Jha](https://github.com/comethrusws) <sub>&#64;comethrusws</sub> | **99** | 92 | <sub>Bhaktapur, Nepal</sub> |
+| 188 | [Mohit Saud](https://github.com/manutdmohit) <sub>&#64;manutdmohit</sub> | **100** | 136 | <sub>Nepal</sub> |
+| 189 | [Basab Jha](https://github.com/comethrusws) <sub>&#64;comethrusws</sub> | **100** | 92 | <sub>Bhaktapur, Nepal</sub> |
+| 190 | [Sahaj Raj Malla](https://github.com/sahajrajmalla) <sub>&#64;sahajrajmalla</sub> | **100** | 88 | <sub>Nepal</sub> |
+| 191 | [(void &#42;)0x0](https://github.com/BijanRegmi) <sub>&#64;BijanRegmi</sub> | **100** | 48 | <sub>Nepal</sub> |
 | 192 | [Shooman Khatri](https://github.com/ShoomanKhatri) <sub>&#64;ShoomanKhatri</sub> | **98** | 142 | <sub>Kathmandu, Nepal</sub> |
 | 193 | [Sabin Subedi](https://github.com/Sabin-Subedi) <sub>&#64;Sabin-Subedi</sub> | **98** | 112 | <sub>kathmandu,Nepal</sub> |
 | 194 | [Ganesh Tiwari](https://github.com/gtiwari333) <sub>&#64;gtiwari333</sub> | **98** | 77 | <sub>Nepal</sub> |

@@ -6,9 +6,9 @@
 "terms": {"count":119,"fingerprint":"119:3a81d156"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Colombia","kind":"users","queue":[{"metric":[24,35],"created":null,"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:01:09.044Z","stats":{"splits":23,"leaves":22,"pages":49}},
+"active": {"term":"Colombia","kind":"users","queue":[{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:01:09.044Z","stats":{"splits":23,"leaves":23,"pages":55}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":72,"pages":49,"accounts":1487},
+"stats": {"requests":78,"pages":55,"accounts":1779},
 "updatedAt": "2026-11-22T22:01:09.044Z"
 }

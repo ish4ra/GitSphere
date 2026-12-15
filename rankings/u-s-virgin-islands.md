@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 72</sub> | <a href="./developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 43</sub></a> | <a href="./contributors/u-s-virgin-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 14</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 76</sub> | <a href="./developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 43</sub></a> | <a href="./contributors/u-s-virgin-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 14</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>72</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>76</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VI.json">JSON</a>
 
 </div>
 
@@ -122,405 +122,433 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/0catx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0catx/twokinds-scrap"><b>0catx/twokinds-scrap</b></a> <sub>archived</sub><br><sub>A python script that goes out to Twokinds&#39; website and downloads the comics because I was bored.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/axl-vg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axl-vg/pve-scripts"><b>axl-vg/pve-scripts</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/BadBoyBettingClub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BadBoyBettingClub/Auction"><b>BadBoyBettingClub/Auction</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/blakeg83.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blakeg83/AgentInstructions"><b>blakeg83/AgentInstructions</b></a><br><sub>Storage for commonly reused documentation for agents</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/blakeg83.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blakeg83/taiga-mcp"><b>blakeg83/taiga-mcp</b></a><br><sub>Model Context Protocal for Codex to interact with Taiga tickets.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/IsoBevelTut"><b>CousinRicky/IsoBevelTut</b></a><br><sub>Beveled Text Isosurfaces: a POV-Ray Tutorial</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-BeamTest"><b>CousinRicky/POV-BeamTest</b></a><br><sub>A test bed for examining the behavior of light in POV-Ray.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>POV-Ray SDL</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-bubble"><b>CousinRicky/POV-bubble</b></a><br><sub>Charles Robertson’s carbonated fluid bubble generator for POV-Ray</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>POV-Ray SDL</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-Caption"><b>CousinRicky/POV-Caption</b></a><br><sub>A quick and easy way to add captions to a busy POV-Ray scene.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-DeskLamp"><b>CousinRicky/POV-DeskLamp</b></a><br><sub>Flex-neck desk lamps for POV-Ray</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>POV-Ray SDL</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-Gamma-sRGB"><b>CousinRicky/POV-Gamma-sRGB</b></a><br><sub>A tutorial for gamma and the sRGB keywords in POV-Ray</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>POV-Ray SDL</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-GemCuts"><b>CousinRicky/POV-GemCuts</b></a><br><sub>Gem cuts and settings for POV-Ray.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>POV-Ray SDL</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-IntegrateLight"><b>CousinRicky/POV-IntegrateLight</b></a><br><sub>A tool for integrating spectral curves, intended for use with Lilysoft&#39;s POV-Ray spectral renderer.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>POV-Ray SDL</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-lrchairs"><b>CousinRicky/POV-lrchairs</b></a><br><sub>Leroy’s cheap chairs POV-Ray macro.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-Radiosity-Pretrace"><b>CousinRicky/POV-Radiosity-Pretrace</b></a><br><sub>A tool to set the pretrace parameters for POV-Ray radiosity</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-RC3Metal"><b>CousinRicky/POV-RC3Metal</b></a><br><sub>POV-Ray macros for creating metallic textures</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>POV-Ray SDL</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-RoundEdge"><b>CousinRicky/POV-RoundEdge</b></a><br><sub>Rounded edges in POV-Ray</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>POV-Ray SDL</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-ShapeOfTheDay"><b>CousinRicky/POV-ShapeOfTheDay</b></a><br><sub>A prefab environment for POV-Ray prototypes and experiments.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>POV-Ray SDL</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-SphereSweep"><b>CousinRicky/POV-SphereSweep</b></a><br><sub>Well-behaved alternatives to POV-Ray’s sphere&#95;sweep primitive</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>POV-Ray SDL</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-Spherical_Law_of_Cosines"><b>CousinRicky/POV-Spherical&#95;Law&#95;of&#95;Cosines</b></a><br><sub>A tutorial on applying the spherical law of cosines to POV-Ray ray tracing</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-TiltedTorus"><b>CousinRicky/POV-TiltedTorus</b></a><br><sub>For POV-Ray, a torus that is scaled in the polar (y) direction, then rotated about its circular axis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/POV-Ukraine"><b>CousinRicky/POV-Ukraine</b></a><br><sub>A POV-Ray implementation of the Ukrainian symbols</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>POV-Ray SDL</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/CousinRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CousinRicky/RC3-POV-Tools"><b>CousinRicky/RC3-POV-Tools</b></a><br><sub>Miscellaneous POV-Ray include files</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>POV-Ray SDL</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/david-hensley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-hensley/vi-flo"><b>david-hensley/vi-flo</b></a><br><sub>The Virgin Islands Freshwater and Landscapes Observatory — hydrological and landscape data for the US Virgin Islands. v…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/florenciachiappero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florenciachiappero/florenciachiappero"><b>florenciachiappero/florenciachiappero</b></a><br><sub>My personal repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">39</td>
-<td><img src="https://github.com/JahNorr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JahNorr/Census"><b>JahNorr/Census</b></a><br><sub>2010 Census data for the US Virgin Islands</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>R</td>
-</tr>
-<tr>
 <td align="right">40</td>
-<td><img src="https://github.com/JahNorr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JahNorr/datasciencecoursera"><b>JahNorr/datasciencecoursera</b></a><br><sub>Designated for Coursera classwork</sub></td>
+<td><img src="https://github.com/GrND-CNYON.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrND-CNYON/A-Study-In-Amber"><b>GrND-CNYON/A-Study-In-Amber</b></a><br><sub>A Repository for Electrical Engineering Knowledge</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/GrND-CNYON.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrND-CNYON/ORS2018-19"><b>GrND-CNYON/ORS2018-19</b></a><br><sub>ORS SARE Project Repository</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/IFNTig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IFNTig/IFNTig.github.io"><b>IFNTig/IFNTig.github.io</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/JahNorr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JahNorr/Census"><b>JahNorr/Census</b></a><br><sub>2010 Census data for the US Virgin Islands</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>R</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/JahNorr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JahNorr/datasciencecoursera"><b>JahNorr/datasciencecoursera</b></a><br><sub>Designated for Coursera classwork</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/JahNorr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JahNorr/ft2xlsx"><b>JahNorr/ft2xlsx</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">46</td>
 <td><img src="https://github.com/JahNorr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JahNorr/GeoData"><b>JahNorr/GeoData</b></a><br><sub>Geospatial data processing for Montana forest data</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">47</td>
 <td><img src="https://github.com/JahNorr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JahNorr/icd"><b>JahNorr/icd</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">48</td>
 <td><img src="https://github.com/JahNorr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JahNorr/ICD10"><b>JahNorr/ICD10</b></a><br><sub>ICD10 Codes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">49</td>
 <td><img src="https://github.com/JahNorr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JahNorr/mapping"><b>JahNorr/mapping</b></a><br><sub>Virgin Islands Estate Mapping</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">50</td>
 <td><img src="https://github.com/JahNorr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JahNorr/mortRecode"><b>JahNorr/mortRecode</b></a><br><sub>Mortality Codes - ICD-10</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">51</td>
 <td><img src="https://github.com/JahNorr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JahNorr/orrr"><b>JahNorr/orrr</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">52</td>
 <td><img src="https://github.com/JahNorr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JahNorr/skyfb"><b>JahNorr/skyfb</b></a><br><sub>What the Package Does (Title Case)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">53</td>
 <td><img src="https://github.com/JahNorr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JahNorr/spider"><b>JahNorr/spider</b></a><br><sub>Spider Solitaire game</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Kareema007799.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kareema007799/Learn-to-Engage-audiences-"><b>Kareema007799/Learn-to-Engage-audiences-</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">55</td>
 <td><img src="https://github.com/MrHappyNSad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrHappyNSad/MrHappyNSad"><b>MrHappyNSad/MrHappyNSad</b></a><br><sub>Yeah, dunno what this is.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">56</td>
 <td><img src="https://github.com/nnLabs-ProjectAlpha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nnLabs-ProjectAlpha/.github"><b>nnLabs-ProjectAlpha/.github</b></a><br><sub>Organization defaults: security policy, contributing guide, templates</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Photoflicks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Photoflicks/flicks"><b>Photoflicks/flicks</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Rotgarg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rotgarg/lazyUpdatellama"><b>Rotgarg/lazyUpdatellama</b></a><br><sub>updates all on ollama list in reverse alphabeticalorder so it looks nice.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">59</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/City-Skyline"><b>snurse91/City-Skyline</b></a><br><sub>I created this city skyline using HTML and CSS. This project used a media query that enables the image of the skyline t…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">60</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Custom-Responsive-Email-Template-"><b>snurse91/Custom-Responsive-Email-Template-</b></a><br><sub>I created this email template using HTML and CSS.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">61</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Flappy-the-animated-Penguin"><b>snurse91/Flappy-the-animated-Penguin</b></a><br><sub>I created this penguin using HTML and CSS. The penguin is animated as well!</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">62</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Home-Made-Video-Player"><b>snurse91/Home-Made-Video-Player</b></a><br><sub>Video player created with JavaScript, HTML. and CSS.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">63</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Interactive-Drumkit-Keyboard"><b>snurse91/Interactive-Drumkit-Keyboard</b></a><br><sub>I created this interactive drumkit key board using HTML, CSS, and JavaScript.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">64</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Interactive-Video-Speed-Simulation"><b>snurse91/Interactive-Video-Speed-Simulation</b></a><br><sub>move mouse back and forth over the speed that is written underneath the video to change the speed back and forth. JavaS…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">65</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/JavaScript-and-CSS-Clock"><b>snurse91/JavaScript-and-CSS-Clock</b></a><br><sub>This clock was created using JavaScript, CSS, and HTML.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">66</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/JS-and-CSS-Variables-Scoped"><b>snurse91/JS-and-CSS-Variables-Scoped</b></a><br><sub>I used JavaScript and CSS to created this interactive color scoped picture.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">67</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Magazine"><b>snurse91/Magazine</b></a><br><sub>I created this magazine using HTML and CSS.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">68</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Nutrition-Label-"><b>snurse91/Nutrition-Label-</b></a><br><sub>I created this nutrition label using HTML and CSS.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">69</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Product-Landing-Page"><b>snurse91/Product-Landing-Page</b></a><br><sub>I created this awesome landing page about natural hair products using HTML and CSS.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">70</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Registration-Form-"><b>snurse91/Registration-Form-</b></a><br><sub>I created this registration form using HTML and CSS.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">71</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Sharifa-Nurse-Junior-Developer-Portfolio"><b>snurse91/Sharifa-Nurse-Junior-Developer-Portfolio</b></a><br><sub>Portfolio that contains some of my projects created with HTML and CSS.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">72</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Technical-Page"><b>snurse91/Technical-Page</b></a><br><sub>I created this technical page about java and javascript using HTML and CSS.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">73</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Tribute-Page-Lauryn-Hill-"><b>snurse91/Tribute-Page-Lauryn-Hill-</b></a><br><sub>I created this tribute page using HTML and CSS. Witness the timeline of the great Lauryn Hill!</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">74</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Whack-A-Crab-Game-"><b>snurse91/Whack-A-Crab-Game-</b></a><br><sub>Created using HTML, CSS, and JavaScript. There is a start button at the top that needs to be clicked to start the game…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">75</td>
 <td><img src="https://github.com/suzunaxyzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suzunaxyzz/test12321451325"><b>suzunaxyzz/test12321451325</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">76</td>
 <td><img src="https://github.com/thesteinagen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thesteinagen/thesteinagen"><b>thesteinagen/thesteinagen</b></a><br><sub>About Me</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -538,13 +566,13 @@
 | :-- | --: | :-- | --: | :-- |
 | HTML | 20 | ████████ | 4 | #9 <a href="https://github.com/CousinRicky/POV-Spectrum">CousinRicky/POV-Spectrum</a> |
 | POV-Ray SDL | 19 | ███████▋ | 10 | #1 <a href="https://github.com/CousinRicky/POV-BrightStar5">CousinRicky/POV-BrightStar5</a> |
-| No language detected | 15 | ██████ | 2 | #6 <a href="https://github.com/CousinRicky/POV-Ray-Object-Collection">CousinRicky/POV-Ray-Object-Collection</a> |
-| R | 9 | ███▋ | 0 | #39 <a href="https://github.com/JahNorr/Census">JahNorr/Census</a> |
-| CSS | 4 | █▋ | 0 | #55 <a href="https://github.com/snurse91/City-Skyline">snurse91/City-Skyline</a> |
-| PowerShell | 2 | ▊ | 0 | #17 <a href="https://github.com/blakeg83/AgentInstructions">blakeg83/AgentInstructions</a> |
-| C# | 1 | ▍ | 0 | #18 <a href="https://github.com/blakeg83/taiga-mcp">blakeg83/taiga-mcp</a> |
-| Python | 1 | ▍ | 0 | #14 <a href="https://github.com/0catx/random-ass-game-py">0catx/random-ass-game-py</a> |
-| Shell | 1 | ▍ | 0 | #15 <a href="https://github.com/axl-vg/pve-scripts">axl-vg/pve-scripts</a> |
+| No language detected | 18 | ███████▎ | 2 | #6 <a href="https://github.com/CousinRicky/POV-Ray-Object-Collection">CousinRicky/POV-Ray-Object-Collection</a> |
+| R | 9 | ███▋ | 0 | #43 <a href="https://github.com/JahNorr/Census">JahNorr/Census</a> |
+| CSS | 4 | █▋ | 0 | #59 <a href="https://github.com/snurse91/City-Skyline">snurse91/City-Skyline</a> |
+| PowerShell | 2 | ▊ | 0 | #18 <a href="https://github.com/blakeg83/AgentInstructions">blakeg83/AgentInstructions</a> |
+| Python | 2 | ▊ | 0 | #14 <a href="https://github.com/0catx/random-ass-game-py">0catx/random-ass-game-py</a> |
+| C# | 1 | ▍ | 0 | #19 <a href="https://github.com/blakeg83/taiga-mcp">blakeg83/taiga-mcp</a> |
+| Shell | 1 | ▍ | 0 | #16 <a href="https://github.com/axl-vg/pve-scripts">axl-vg/pve-scripts</a> |
 
 </details>
 
@@ -553,8 +581,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 72 attributed candidates are tracked.
-- 17 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 76 attributed candidates are tracked.
+- 13 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

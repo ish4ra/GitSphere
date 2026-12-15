@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 500</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
+| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 500</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco</sub></td>
-<td align="right"><b>283</b></td>
+<td align="right"><b>285</b></td>
 <td align="right">52</td>
 <td><sub>Andorra</sub></td>
 </tr>
@@ -832,8 +832,8 @@
 | 198 | [Albert Ormazabal](https://github.com/aormazabal) <sub>&#64;aormazabal</sub> | **1** | 5 | <sub>Andorra / Castelló</sub> |
 | 199 | [joseporiolcarne](https://github.com/josepdoriol1) <sub>&#64;josepdoriol1</sub> | **1** | 5 | <sub>Andorra</sub> |
 | 200 | [Antica](https://github.com/maximecernot-crypto) <sub>&#64;maximecernot-crypto</sub> | **1** | 5 | <sub>Andorra</sub> |
-| 201 | [Mauro Lombardi](https://github.com/malombardi) <sub>&#64;malombardi</sub> | **1** | 4 | <sub>Andorra</sub> |
-| 202 | [xavi](https://github.com/xavipro21) <sub>&#64;xavipro21</sub> | **1** | 4 | <sub>andorra</sub> |
+| 201 | [xavi](https://github.com/xavipro21) <sub>&#64;xavipro21</sub> | **1** | 5 | <sub>andorra</sub> |
+| 202 | [Mauro Lombardi](https://github.com/malombardi) <sub>&#64;malombardi</sub> | **1** | 4 | <sub>Andorra</sub> |
 | 203 | [Alexander Gasnikov](https://github.com/agasnikov) <sub>&#64;agasnikov</sub> | **1** | 3 | <sub>Andorra</sub> |
 | 204 | [Adriana Sendino](https://github.com/alipsia) <sub>&#64;alipsia</sub> | **1** | 3 | <sub>Andorra</sub> |
 | 205 | [Aplicart](https://github.com/Aplicart-ad) <sub>&#64;Aplicart-ad</sub> | **1** | 3 | <sub>Andorra</sub> |

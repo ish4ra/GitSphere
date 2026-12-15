@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 472</sub></a> | <a href="./contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 82</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 472</sub></a> | <a href="./contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 85</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/AmbitiousJun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmbitiousJun/go-emby2openlist"><b>AmbitiousJun/go-emby2openlist</b></a><br><sub>Go 语言编写的 Emby + OpenList (Alist) 网盘直链反向代理服务，深度适配阿里云盘转码播放，支持 OpenList 本地目录树生成，配置简单，DockerCompose 一键部署</sub></td>
-<td align="right"><b>671</b></td>
+<td align="right"><b>670</b></td>
 <td align="right">72</td>
 <td>Go</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 27 | ████████ | 7.3k | #1 <a href="https://github.com/EwingYangs/awesome-open-gpt">EwingYangs/awesome-open-gpt</a> |
 | No language detected | 16 | ████▊ | 922 | #3 <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection">witnessai/Awesome-Open-Vocabulary-Objec…</a> |
-| Go | 10 | ███ | 863 | #2 <a href="https://github.com/AmbitiousJun/go-emby2openlist">AmbitiousJun/go-emby2openlist</a> |
+| Go | 10 | ███ | 862 | #2 <a href="https://github.com/AmbitiousJun/go-emby2openlist">AmbitiousJun/go-emby2openlist</a> |
 | JavaScript | 5 | █▌ | 46 | #26 <a href="https://github.com/kimjongum/FuckMinZhengTong">kimjongum/FuckMinZhengTong</a> |
 | Java | 5 | █▌ | 27 | #36 <a href="https://github.com/0x4f53/GetPerms">0x4f53/GetPerms</a> |
 | C | 5 | █▌ | 20 | #48 <a href="https://github.com/georgeglaskin/Better-DDos-Archive">georgeglaskin/Better-DDos-Archive</a> |

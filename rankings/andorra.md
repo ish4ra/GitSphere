@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 500</sub></a> | <a href="./contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 500</sub></a> | <a href="./contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/rsc-harness"><b>ericrisco/rsc-harness</b></a><br><sub>Your agent invents things because it has no memory, and can&#39;t touch your database because it has no arms. rsc is the me…</sub></td>
-<td align="right"><b>728</b></td>
-<td align="right">103</td>
+<td align="right"><b>731</b></td>
+<td align="right">104</td>
 <td>JavaScript</td>
 </tr>
 <tr>

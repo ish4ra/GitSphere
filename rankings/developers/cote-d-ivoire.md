@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -818,7 +818,7 @@
 | 184 | [SOLITAIRE HACK](https://github.com/MALICK-GITH) <sub>&#64;MALICK-GITH</sub> | **5** | 97 | <sub>Ivory coast 🇨🇮</sub> |
 | 185 | [mind2codes](https://github.com/mind2code) <sub>&#64;mind2code</sub> | **5** | 94 | <sub>Côte d&#39;Ivoire</sub> |
 | 186 | [Samuel Adewale](https://github.com/adewalesamuel) <sub>&#64;adewalesamuel</sub> | **5** | 64 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 187 | [Kam kara](https://github.com/Kamkara007) <sub>&#64;Kamkara007</sub> | **5** | 53 | <sub>Côte d&#39;Ivoire - Tiassalé</sub> |
+| 187 | [Kam kara](https://github.com/Kamkara007) <sub>&#64;Kamkara007</sub> | **5** | 54 | <sub>Côte d&#39;Ivoire - Tiassalé</sub> |
 | 188 | [Jean Emmanuel KOFFI {Ilphryn}](https://github.com/ilphryn) <sub>&#64;ilphryn</sub> | **5** | 46 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 189 | [Ghost](https://github.com/kjlinux) <sub>&#64;kjlinux</sub> | **5** | 45 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 190 | [slyaniki](https://github.com/slyaniki) <sub>&#64;slyaniki</sub> | **5** | 43 | <sub>Côte d&#39;ivoire, Abidjan, Angre</sub> |

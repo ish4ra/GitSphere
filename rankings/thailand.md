@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/zinmyoswe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinmyoswe/Django-Ecommerce"><b>zinmyoswe/Django-Ecommerce</b></a><br><sub>Ecommerce website built with Django 2.2.3, Python 3.7.3, Stripe and AWS</sub></td>
-<td align="right"><b>739</b></td>
-<td align="right">456</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/titipata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titipata/pubmed_parser"><b>titipata/pubmed&#95;parser</b></a><br><sub>:clipboard: A Python Parser for PubMed Open-Access XML Subset and MEDLINE XML Dataset</sub></td>
+<td align="right"><b>740</b></td>
+<td align="right">181</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/titipata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titipata/pubmed_parser"><b>titipata/pubmed&#95;parser</b></a><br><sub>:clipboard: A Python Parser for PubMed Open-Access XML Subset and MEDLINE XML Dataset</sub></td>
-<td align="right"><b>739</b></td>
-<td align="right">181</td>
-<td>Python</td>
+<td><img src="https://github.com/zinmyoswe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinmyoswe/Django-Ecommerce"><b>zinmyoswe/Django-Ecommerce</b></a><br><sub>Ecommerce website built with Django 2.2.3, Python 3.7.3, Stripe and AWS</sub></td>
+<td align="right"><b>738</b></td>
+<td align="right">455</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/mightyiam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mightyiam/dendritic"><b>mightyiam/dendritic</b></a><br><sub>A Nixpkgs module system usage pattern</sub></td>
-<td align="right"><b>693</b></td>
+<td align="right"><b>694</b></td>
 <td align="right">17</td>
 <td>—</td>
 </tr>
@@ -598,22 +598,22 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
+<td align="right"><b>682</b></td>
+<td align="right">69</td>
+<td>Zig</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/mirkokiefer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mirkokiefer/aws-lib"><b>mirkokiefer/aws-lib</b></a><br><sub>Extensible Node.js library for the Amazon Web Services API</sub></td>
 <td align="right"><b>681</b></td>
 <td align="right">165</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
-<td align="right"><b>674</b></td>
-<td align="right">69</td>
-<td>Zig</td>
-</tr>
-<tr>
 <td align="right">85</td>
 <td><img src="https://github.com/bongtrop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bongtrop/hbctool"><b>bongtrop/hbctool</b></a><br><sub>Hermes Bytecode Reverse Engineering Tool (Assemble/Disassemble Hermes Bytecode)</sub></td>
-<td align="right"><b>655</b></td>
+<td align="right"><b>656</b></td>
 <td align="right">103</td>
 <td>Python</td>
 </tr>
@@ -753,7 +753,7 @@
 | Game Maker Language | 1 | ▌ | 1.5k | #39 <a href="https://github.com/Ttanasart-pt/Pixel-Composer">Ttanasart-pt/Pixel-Composer</a> |
 | Elixir | 1 | ▌ | 1.3k | #43 <a href="https://github.com/riverrun/comeonin">riverrun/comeonin</a> |
 | Ruby | 1 | ▌ | 1.1k | #49 <a href="https://github.com/james2m/seedbank">james2m/seedbank</a> |
-| Zig | 1 | ▌ | 674 | #84 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
+| Zig | 1 | ▌ | 682 | #83 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
 | C | 1 | ▌ | 646 | #86 <a href="https://github.com/DevL0rd/SkyNX">DevL0rd/SkyNX</a> |
 
 </details>

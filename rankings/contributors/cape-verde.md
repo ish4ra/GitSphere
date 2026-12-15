@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟡 441</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 129</sub> |
+| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟡 442</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 131</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>129</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>131</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–129
+### Ranks 101–131
 
 <details>
-<summary><b>Ranks 101–129</b></summary>
+<summary><b>Ranks 101–131</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -949,20 +949,22 @@
 | 113 | [Rogerio Silva](https://github.com/rogys88) <sub>&#64;rogys88</sub> | **3** | 0 | 0 | 0 | 0 |
 | 114 | [Elias](https://github.com/EliasTuga98) <sub>&#64;EliasTuga98</sub> | **3** | 0 | 0 | 0 | 0 |
 | 115 | [David Kettler](https://github.com/21echoes) <sub>&#64;21echoes</sub> | **2** | 2 | 0 | 0 | 0 |
-| 116 | [helciotj10](https://github.com/helciotj10) <sub>&#64;helciotj10</sub> | **2** | 1 | 0 | 0 | 0 |
-| 117 | [João Carlos Cunha Fidalgo](https://github.com/Brutosippon) <sub>&#64;Brutosippon</sub> | **2** | 0 | 1 | 0 | 0 |
-| 118 | [Saturnino Moreira Mendes](https://github.com/Saturnino4) <sub>&#64;Saturnino4</sub> | **2** | 0 | 0 | 0 | 0 |
-| 119 | [David Nunes](https://github.com/Dnuns) <sub>&#64;Dnuns</sub> | **1** | 1 | 0 | 0 | 0 |
-| 120 | [Vandinelson Rocha](https://github.com/vandinelsonrocha) <sub>&#64;vandinelsonrocha</sub> | **1** | 1 | 0 | 0 | 0 |
-| 121 | [Tânia dos Santos](https://github.com/TaniaDosSantos) <sub>&#64;TaniaDosSantos</sub> | **1** | 1 | 0 | 0 | 0 |
-| 122 | [Héricles](https://github.com/hacles100) <sub>&#64;hacles100</sub> | **1** | 0 | 0 | 0 | 0 |
-| 123 | [Kelton Furtado](https://github.com/kcfurtado) <sub>&#64;kcfurtado</sub> | **1** | 0 | 0 | 0 | 0 |
-| 124 | [crispiniano](https://github.com/crispadjas) <sub>&#64;crispadjas</sub> | **1** | 0 | 0 | 0 | 0 |
-| 125 | [Nuno Miguel](https://github.com/nunonux) <sub>&#64;nunonux</sub> | **1** | 0 | 0 | 0 | 1 |
-| 126 | [Anilton Cabral](https://github.com/aniltoncabral) <sub>&#64;aniltoncabral</sub> | **1** | 0 | 0 | 0 | 0 |
-| 127 | [Augusto Correia](https://github.com/AugustoGugu94) <sub>&#64;AugustoGugu94</sub> | **1** | 0 | 0 | 0 | 0 |
-| 128 | [Jair Mendes](https://github.com/Jair-Mendes) <sub>&#64;Jair-Mendes</sub> | **1** | 0 | 0 | 0 | 0 |
-| 129 | [Nuno Melo](https://github.com/nunomelo98) <sub>&#64;nunomelo98</sub> | **1** | 0 | 0 | 0 | 0 |
+| 116 | [Ricardo Lima](https://github.com/rocharlima) <sub>&#64;rocharlima</sub> | **2** | 1 | 0 | 0 | 0 |
+| 117 | [helciotj10](https://github.com/helciotj10) <sub>&#64;helciotj10</sub> | **2** | 1 | 0 | 0 | 0 |
+| 118 | [João Carlos Cunha Fidalgo](https://github.com/Brutosippon) <sub>&#64;Brutosippon</sub> | **2** | 0 | 1 | 0 | 0 |
+| 119 | [Saturnino Moreira Mendes](https://github.com/Saturnino4) <sub>&#64;Saturnino4</sub> | **2** | 0 | 0 | 0 | 0 |
+| 120 | [David Nunes](https://github.com/Dnuns) <sub>&#64;Dnuns</sub> | **1** | 1 | 0 | 0 | 0 |
+| 121 | [Vandinelson Rocha](https://github.com/vandinelsonrocha) <sub>&#64;vandinelsonrocha</sub> | **1** | 1 | 0 | 0 | 0 |
+| 122 | [Tânia dos Santos](https://github.com/TaniaDosSantos) <sub>&#64;TaniaDosSantos</sub> | **1** | 1 | 0 | 0 | 0 |
+| 123 | [João Cláudio Soares](https://github.com/joao-claudio1) <sub>&#64;joao-claudio1</sub> | **1** | 0 | 0 | 0 | 0 |
+| 124 | [Héricles](https://github.com/hacles100) <sub>&#64;hacles100</sub> | **1** | 0 | 0 | 0 | 0 |
+| 125 | [Kelton Furtado](https://github.com/kcfurtado) <sub>&#64;kcfurtado</sub> | **1** | 0 | 0 | 0 | 0 |
+| 126 | [crispiniano](https://github.com/crispadjas) <sub>&#64;crispadjas</sub> | **1** | 0 | 0 | 0 | 0 |
+| 127 | [Nuno Miguel](https://github.com/nunonux) <sub>&#64;nunonux</sub> | **1** | 0 | 0 | 0 | 1 |
+| 128 | [Anilton Cabral](https://github.com/aniltoncabral) <sub>&#64;aniltoncabral</sub> | **1** | 0 | 0 | 0 | 0 |
+| 129 | [Augusto Correia](https://github.com/AugustoGugu94) <sub>&#64;AugustoGugu94</sub> | **1** | 0 | 0 | 0 | 0 |
+| 130 | [Jair Mendes](https://github.com/Jair-Mendes) <sub>&#64;Jair-Mendes</sub> | **1** | 0 | 0 | 0 | 0 |
+| 131 | [Nuno Melo](https://github.com/nunomelo98) <sub>&#64;nunomelo98</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1026,10 +1028,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 192 of 441 discovered developers (249 awaiting measurement).
+- **Measured:** 196 of 442 discovered developers (246 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 30 of 120 in round 1.
+- **Location discovery:** term 33 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

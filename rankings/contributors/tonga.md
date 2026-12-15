@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TO.json">JSON</a>
 
 </div>
 
@@ -44,21 +44,21 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/joaquimaugusto2008"><img src="https://avatars.githubusercontent.com/u/238707471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joaquimaugusto2008"><b>JP</b></a><br><sub>&#64;joaquimaugusto2008 · 1 followers</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">47</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">122</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/Cartus"><img src="https://avatars.githubusercontent.com/u/8509368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cartus"><b>Zhijiang</b></a><br><sub>&#64;Cartus · 131 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">120</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/joaquimaugusto2008"><img src="https://avatars.githubusercontent.com/u/238707471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joaquimaugusto2008"><b>JP</b></a><br><sub>&#64;joaquimaugusto2008 · 1 followers</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">47</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">33</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -380,7 +380,7 @@
 | 🥈 | [Heber Holanda](https://github.com/heberholanda) <sub>&#64;heberholanda</sub> | **8** | #2 |
 | 🥉 | [Sione Taumoepeau](https://github.com/staumoepeau) <sub>&#64;staumoepeau</sub> | **8** | #7 |
 | 4 | [Rafael](https://github.com/rafacamppos) <sub>&#64;rafacamppos</sub> | **4** | #10 |
-| 5 | [JP](https://github.com/joaquimaugusto2008) <sub>&#64;joaquimaugusto2008</sub> | **3** | #4 |
+| 5 | [JP](https://github.com/joaquimaugusto2008) <sub>&#64;joaquimaugusto2008</sub> | **3** | #3 |
 | 6 | [Ronova](https://github.com/ronova-nexus) <sub>&#64;ronova-nexus</sub> | **2** | #17 |
 | 7 | [Gigadigito](https://github.com/gigadigito) <sub>&#64;gigadigito</sub> | **1** | #1 |
 | 8 | [hermesacjunior](https://github.com/hermesacjunior) <sub>&#64;hermesacjunior</sub> | **1** | #8 |
@@ -401,7 +401,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [JP](https://github.com/joaquimaugusto2008) <sub>&#64;joaquimaugusto2008</sub> | **33** | #4 |
+| 🥇 | [JP](https://github.com/joaquimaugusto2008) <sub>&#64;joaquimaugusto2008</sub> | **122** | #3 |
 | 🥈 | [James](https://github.com/james151br) <sub>&#64;james151br</sub> | **3** | #20 |
 | 🥉 | [Heber Holanda](https://github.com/heberholanda) <sub>&#64;heberholanda</sub> | **1** | #2 |
 | 4 | [hermesacjunior](https://github.com/hermesacjunior) <sub>&#64;hermesacjunior</sub> | **1** | #8 |

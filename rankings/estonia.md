@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -494,14 +494,14 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/rubygarage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubygarage/collection-view-layouts"><b>rubygarage/collection-view-layouts</b></a><br><sub>A library that implements custom flow layouts for iOS apps</sub></td>
-<td align="right"><b>686</b></td>
+<td align="right"><b>687</b></td>
 <td align="right">86</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/janesmae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janesmae/awesome-drones"><b>janesmae/awesome-drones</b></a><br><sub>A curated list of Awesome Drones resources</sub></td>
-<td align="right"><b>684</b></td>
+<td align="right"><b>685</b></td>
 <td align="right">110</td>
 <td>—</td>
 </tr>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia.Templates"><b>AvaloniaUI/Avalonia.Templates</b></a><br><sub>Avalonia Templates for &#96;dotnet new&#96;</sub></td>
 <td align="right"><b>676</b></td>
-<td align="right">99</td>
+<td align="right">100</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/transferwise.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/transferwise/pipelinewise"><b>transferwise/pipelinewise</b></a><br><sub>Data Pipeline Framework using the singer.io spec</sub></td>
-<td align="right"><b>663</b></td>
+<td align="right"><b>664</b></td>
 <td align="right">141</td>
 <td>Python</td>
 </tr>
@@ -752,7 +752,7 @@
 | Lua | 1 | ▍ | 1.3k | #37 <a href="https://github.com/JoosepAlviste/nvim-ts-context-commentstring">JoosepAlviste/nvim-ts-context-commentst…</a> |
 | Markdown | 1 | ▍ | 1.0k | #46 <a href="https://github.com/emotixco/claude-skills-founder">emotixco/claude-skills-founder</a> |
 | C | 1 | ▍ | 910 | #51 <a href="https://github.com/zendtech/ZendOptimizerPlus">zendtech/ZendOptimizerPlus</a> |
-| Swift | 1 | ▍ | 686 | #68 <a href="https://github.com/rubygarage/collection-view-layouts">rubygarage/collection-view-layouts</a> |
+| Swift | 1 | ▍ | 687 | #68 <a href="https://github.com/rubygarage/collection-view-layouts">rubygarage/collection-view-layouts</a> |
 | Vim Script | 1 | ▍ | 675 | #72 <a href="https://github.com/moll/vim-bbye">moll/vim-bbye</a> |
 | PowerShell | 1 | ▍ | 615 | #82 <a href="https://github.com/teeotsa/windows-11-debloat">teeotsa/windows-11-debloat</a> |
 | CSS | 1 | ▍ | 543 | #91 <a href="https://github.com/usetania/tania">usetania/tania</a> |

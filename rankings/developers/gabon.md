@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../gabon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 361</sub> | <a href="../contributors/gabon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 109</sub></a> |
+| <a href="../gabon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 361</sub> | <a href="../contributors/gabon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 112</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -877,7 +877,7 @@
 | 243 | [Yabre Oumar](https://github.com/yabross) <sub>&#64;yabross</sub> | **1** | 0 | <sub>Gabon / Libreville</sub> |
 | 244 | [MaëlysSoftwareDev](https://github.com/IbingadavidZeus) <sub>&#64;IbingadavidZeus</sub> | **0** | 21 | <sub>IAI - Libreville Gabon</sub> |
 | 245 | [Thomas Jr.](https://github.com/intaire) <sub>&#64;intaire</sub> | **0** | 21 | <sub>Libreville/GABON</sub> |
-| 246 | [LIPEME Nesta Shanley](https://github.com/shanleyln) <sub>&#64;shanleyln</sub> | **0** | 16 | <sub>Libreville, Gabon</sub> |
+| 246 | [LIPEME Nesta Shanley](https://github.com/shanleyln) <sub>&#64;shanleyln</sub> | **0** | 17 | <sub>Libreville, Gabon</sub> |
 | 247 | [Onel M](https://github.com/onelngoma-source) <sub>&#64;onelngoma-source</sub> | **0** | 10 | <sub>Gabon/Libreville</sub> |
 | 248 | [Dev GIEEBI](https://github.com/dev-gieebi) <sub>&#64;dev-gieebi</sub> | **0** | 8 | <sub>Libreville, Gabon</sub> |
 | 249 | [MASSIV Saine](https://github.com/LeRoiSayn) <sub>&#64;LeRoiSayn</sub> | **0** | 8 | <sub>Kigali, Gabon</sub> |
@@ -1030,7 +1030,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 361 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 32 of 45 in round 1.
+- **Location discovery:** term 35 of 45 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

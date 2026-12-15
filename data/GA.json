@@ -5,7 +5,7 @@
 "country": {"code":"GA","name":"Gabon","slug":"gabon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":65,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":45,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":65,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":35,"terms":45,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNzA5OTY4NTc=","name":"illusion-wine-guide","nameWithOwner":"Mantas-2155X/illusion-wine-guide","url":"https://github.com/Mantas-2155X/illusion-wine-guide","description":null,"stars":58,"forks":9,"primaryLanguage":null,"license":{"spdxId":"GPL-3.0"},"createdAt":"2020-06-09T12:29:55Z","pushedAt":"2024-01-29T23:44:56Z","archived":false,"owner":{"login":"Mantas-2155X","name":"2155X","type":"User","url":"https://github.com/Mantas-2155X","location":"ayaya?","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"R_kgDOIwjWqw","name":"my_quick_stater_nodejs","nameWithOwner":"Steeven1995/my_quick_stater_nodejs","url":"https://github.com/Steeven1995/my_quick_stater_nodejs","description":"Apres plusieurs projets de développement sur NodeJs ! je vous met en open source mon Quick start Node js","stars":15,"forks":6,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-01-11T15:17:48Z","pushedAt":"2024-01-24T11:15:41Z","archived":false,"owner":{"login":"Steeven1995","name":"Gabin Moundziegou","type":"User","url":"https://github.com/Steeven1995","location":"Libreville, Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOLk_S4Q","name":"my_basecamp","nameWithOwner":"Arthur241g/my_basecamp","url":"https://github.com/Arthur241g/my_basecamp","description":null,"stars":1,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2024-03-25T00:34:06Z","pushedAt":"2024-03-29T13:22:11Z","archived":false,"owner":{"login":"Arthur241g","name":"Arthur Crown","type":"User","url":"https://github.com/Arthur241g","location":"GABON","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOLobl4w","name":"my_users_APP","nameWithOwner":"Arthur241g/my_users_APP","url":"https://github.com/Arthur241g/my_users_APP","description":null,"stars":1,"forks":0,"primaryLanguage":"Ruby","license":null,"createdAt":"2024-04-01T19:47:42Z","pushedAt":"2024-04-01T19:48:38Z","archived":false,"owner":{"login":"Arthur241g","name":"Arthur Crown","type":"User","url":"https://github.com/Arthur241g","location":"GABON","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "d475e1e4e2d62a8d",
-"updatedAt": "2026-12-15T12:07:26.277Z",
+"contentHash": "778e69acaa4e5322",
+"updatedAt": "2026-12-15T12:49:40.214Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-15T12:07:26.277Z"
+"generatedAt": "2026-12-15T12:49:40.214Z"
 }

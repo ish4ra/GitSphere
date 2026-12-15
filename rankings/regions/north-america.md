@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <b>🌎 North America</b> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./north-america.md#-top-repositories-in-north-america">⭐<br><sub>Repositories</sub><br><sub>3,797 ranked · 41 countries</sub></a> | <a href="./north-america.md#-top-developers-in-north-america">👥<br><sub>Developers</sub><br><sub>18,577 ranked · 41 countries</sub></a> | <a href="./north-america.md#-top-contributors-in-north-america">🔥<br><sub>Contributors</sub><br><sub>2,951 ranked · 41 countries</sub></a> |
+| <a href="./north-america.md#-top-repositories-in-north-america">⭐<br><sub>Repositories</sub><br><sub>3,827 ranked · 41 countries</sub></a> | <a href="./north-america.md#-top-developers-in-north-america">👥<br><sub>Developers</sub><br><sub>18,723 ranked · 41 countries</sub></a> | <a href="./north-america.md#-top-contributors-in-north-america">🔥<br><sub>Contributors</sub><br><sub>3,008 ranked · 41 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -38,16 +38,16 @@
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>334,856</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>333,881</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/5550850?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/bradtraversy"><b>Brad Traversy</b></a> <sub>&#64;bradtraversy</sub> | <b>76,792</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
-| 🥉 | <img src="https://avatars.githubusercontent.com/u/66577?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JakeWharton"><b>Jake Wharton</b></a> <sub>&#64;JakeWharton</sub> | <b>68,855</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
-| 4 | <img src="https://avatars.githubusercontent.com/u/110953?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/addyosmani"><b>Addy Osmani</b></a> <sub>&#64;addyosmani</sub> | <b>56,529</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
-| 5 | <img src="https://avatars.githubusercontent.com/u/58493?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/steipete"><b>Peter Steinberger</b></a> <sub>&#64;steipete</sub> | <b>53,854</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
-| 6 | <img src="https://avatars.githubusercontent.com/u/72895?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/geohot"><b>George Hotz</b></a> <sub>&#64;geohot</sub> | <b>48,089</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
+| 🥉 | <img src="https://avatars.githubusercontent.com/u/66577?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JakeWharton"><b>Jake Wharton</b></a> <sub>&#64;JakeWharton</sub> | <b>68,853</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
+| 4 | <img src="https://avatars.githubusercontent.com/u/110953?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/addyosmani"><b>Addy Osmani</b></a> <sub>&#64;addyosmani</sub> | <b>56,532</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
+| 5 | <img src="https://avatars.githubusercontent.com/u/58493?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/steipete"><b>Peter Steinberger</b></a> <sub>&#64;steipete</sub> | <b>53,853</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
+| 6 | <img src="https://avatars.githubusercontent.com/u/72895?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/geohot"><b>George Hotz</b></a> <sub>&#64;geohot</sub> | <b>48,104</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/150330?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/getify"><b>Kyle Simpson</b></a> <sub>&#64;getify</sub> | <b>45,500</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/788678?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/dmalan"><b>David J. Malan</b></a> <sub>&#64;dmalan</sub> | <b>37,651</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
-| 9 | <img src="https://avatars.githubusercontent.com/u/463230?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/taylorotwell"><b>Taylor Otwell</b></a> <sub>&#64;taylorotwell</sub> | <b>36,518</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/176013?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/wesbos"><b>Wes Bos</b></a> <sub>&#64;wesbos</sub> | <b>36,515</b> | 🇨🇦 <a href="../developers/canada.md">Canada</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/788678?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/dmalan"><b>David J. Malan</b></a> <sub>&#64;dmalan</sub> | <b>37,661</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
+| 9 | <img src="https://avatars.githubusercontent.com/u/463230?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/taylorotwell"><b>Taylor Otwell</b></a> <sub>&#64;taylorotwell</sub> | <b>36,531</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/176013?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/wesbos"><b>Wes Bos</b></a> <sub>&#64;wesbos</sub> | <b>36,520</b> | 🇨🇦 <a href="../developers/canada.md">Canada</a> |
 
 ### 🔥 Top contributors in North America
 
@@ -72,39 +72,39 @@ Every country of North America side by side. Select a count to open that ranking
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇺🇸 <a href="../united-states.md">United States</a> | 🟢 <a href="../united-states.md">100</a> | 12M | 🟢 <a href="../developers/united-states.md">1,000</a> | 🟡 <a href="../contributors/united-states.md">135</a> |
-| 🇨🇦 <a href="../canada.md">Canada</a> | 🟢 <a href="../canada.md">100</a> | 2.1M | 🟢 <a href="../developers/canada.md">1,000</a> | 🟡 <a href="../contributors/canada.md">185</a> |
+| 🇺🇸 <a href="../united-states.md">United States</a> | 🟢 <a href="../united-states.md">100</a> | 12M | 🟢 <a href="../developers/united-states.md">1,000</a> | 🟡 <a href="../contributors/united-states.md">138</a> |
+| 🇨🇦 <a href="../canada.md">Canada</a> | 🟢 <a href="../canada.md">100</a> | 2.1M | 🟢 <a href="../developers/canada.md">1,000</a> | 🟡 <a href="../contributors/canada.md">189</a> |
 | 🇧🇲 <a href="../bermuda.md">Bermuda</a> | 🟡 <a href="../bermuda.md">100</a> | 8.4k | 🟢 <a href="../developers/bermuda.md">275</a> | 🟡 <a href="../contributors/bermuda.md">77</a> |
-| 🇬🇱 <a href="../greenland.md">Greenland</a> | 🟡 <a href="../greenland.md">100</a> | 3.9k | 🟡 <a href="../developers/greenland.md">173</a> | 🟡 <a href="../contributors/greenland.md">50</a> |
-| 🇵🇲 <a href="../st-pierre-miquelon.md">St. Pierre &amp; Miquelon</a> | 🟡 <a href="../st-pierre-miquelon.md">21</a> | — | 🟢 <a href="../developers/st-pierre-miquelon.md">24</a> | 🟢 <a href="../contributors/st-pierre-miquelon.md">5</a> |
+| 🇬🇱 <a href="../greenland.md">Greenland</a> | 🟡 <a href="../greenland.md">100</a> | 3.9k | 🟢 <a href="../developers/greenland.md">173</a> | 🟢 <a href="../contributors/greenland.md">51</a> |
+| 🇵🇲 <a href="../st-pierre-miquelon.md">St. Pierre &amp; Miquelon</a> | 🟡 <a href="../st-pierre-miquelon.md">36</a> | — | 🟢 <a href="../developers/st-pierre-miquelon.md">24</a> | 🟢 <a href="../contributors/st-pierre-miquelon.md">5</a> |
 
 ### Central America
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇲🇽 <a href="../mexico.md">Mexico</a> | 🟢 <a href="../mexico.md">100</a> | 131k | 🟡 <a href="../developers/mexico.md">1,000</a> | 🟡 <a href="../contributors/mexico.md">154</a> |
-| 🇸🇻 <a href="../el-salvador.md">El Salvador</a> | 🟢 <a href="../el-salvador.md">100</a> | 92k | 🟡 <a href="../developers/el-salvador.md">1,000</a> | 🟡 <a href="../contributors/el-salvador.md">134</a> |
-| 🇨🇷 <a href="../costa-rica.md">Costa Rica</a> | 🟢 <a href="../costa-rica.md">100</a> | 22k | 🟡 <a href="../developers/costa-rica.md">1,000</a> | 🟡 <a href="../contributors/costa-rica.md">120</a> |
-| 🇬🇹 <a href="../guatemala.md">Guatemala</a> | 🟡 <a href="../guatemala.md">100</a> | 15k | 🟡 <a href="../developers/guatemala.md">1,000</a> | 🟡 <a href="../contributors/guatemala.md">93</a> |
-| 🇵🇦 <a href="../panama.md">Panama</a> | 🟡 <a href="../panama.md">100</a> | 12k | 🟡 <a href="../developers/panama.md">1,000</a> | 🟡 <a href="../contributors/panama.md">113</a> |
-| 🇭🇳 <a href="../honduras.md">Honduras</a> | 🟡 <a href="../honduras.md">100</a> | 4.6k | 🟡 <a href="../developers/honduras.md">1,000</a> | 🟡 <a href="../contributors/honduras.md">121</a> |
-| 🇳🇮 <a href="../nicaragua.md">Nicaragua</a> | 🟡 <a href="../nicaragua.md">100</a> | 4.3k | 🟡 <a href="../developers/nicaragua.md">1,000</a> | 🟡 <a href="../contributors/nicaragua.md">133</a> |
-| 🇧🇿 <a href="../belize.md">Belize</a> | 🟡 <a href="../belize.md">100</a> | 792 | 🟡 <a href="../developers/belize.md">374</a> | 🟡 <a href="../contributors/belize.md">91</a> |
+| 🇲🇽 <a href="../mexico.md">Mexico</a> | 🟢 <a href="../mexico.md">100</a> | 131k | 🟡 <a href="../developers/mexico.md">1,000</a> | 🟡 <a href="../contributors/mexico.md">157</a> |
+| 🇸🇻 <a href="../el-salvador.md">El Salvador</a> | 🟢 <a href="../el-salvador.md">100</a> | 92k | 🟡 <a href="../developers/el-salvador.md">1,000</a> | 🟡 <a href="../contributors/el-salvador.md">138</a> |
+| 🇨🇷 <a href="../costa-rica.md">Costa Rica</a> | 🟢 <a href="../costa-rica.md">100</a> | 22k | 🟡 <a href="../developers/costa-rica.md">1,000</a> | 🟡 <a href="../contributors/costa-rica.md">123</a> |
+| 🇬🇹 <a href="../guatemala.md">Guatemala</a> | 🟡 <a href="../guatemala.md">100</a> | 15k | 🟡 <a href="../developers/guatemala.md">1,000</a> | 🟡 <a href="../contributors/guatemala.md">97</a> |
+| 🇵🇦 <a href="../panama.md">Panama</a> | 🟡 <a href="../panama.md">100</a> | 12k | 🟡 <a href="../developers/panama.md">1,000</a> | 🟡 <a href="../contributors/panama.md">116</a> |
+| 🇭🇳 <a href="../honduras.md">Honduras</a> | 🟡 <a href="../honduras.md">100</a> | 4.7k | 🟡 <a href="../developers/honduras.md">1,000</a> | 🟡 <a href="../contributors/honduras.md">124</a> |
+| 🇳🇮 <a href="../nicaragua.md">Nicaragua</a> | 🟡 <a href="../nicaragua.md">100</a> | 4.3k | 🟡 <a href="../developers/nicaragua.md">1,000</a> | 🟡 <a href="../contributors/nicaragua.md">136</a> |
+| 🇧🇿 <a href="../belize.md">Belize</a> | 🟡 <a href="../belize.md">100</a> | 792 | 🟡 <a href="../developers/belize.md">374</a> | 🟡 <a href="../contributors/belize.md">92</a> |
 
 ### Caribbean
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇹🇹 <a href="../trinidad-tobago.md">Trinidad &amp; Tobago</a> | 🟡 <a href="../trinidad-tobago.md">100</a> | 64k | 🟡 <a href="../developers/trinidad-tobago.md">826</a> | 🟡 <a href="../contributors/trinidad-tobago.md">103</a> |
-| 🇵🇷 <a href="../puerto-rico.md">Puerto Rico</a> | 🟡 <a href="../puerto-rico.md">100</a> | 49k | 🟡 <a href="../developers/puerto-rico.md">1,000</a> | 🟡 <a href="../contributors/puerto-rico.md">107</a> |
-| 🇯🇲 <a href="../jamaica.md">Jamaica</a> | 🟡 <a href="../jamaica.md">100</a> | 21k | 🟡 <a href="../developers/jamaica.md">1,000</a> | 🟡 <a href="../contributors/jamaica.md">129</a> |
-| 🇩🇴 <a href="../dominican-republic.md">Dominican Republic</a> | 🟢 <a href="../dominican-republic.md">100</a> | 20k | 🟡 <a href="../developers/dominican-republic.md">1,000</a> | 🟡 <a href="../contributors/dominican-republic.md">143</a> |
-| 🇬🇩 <a href="../grenada.md">Grenada</a> | 🟡 <a href="../grenada.md">100</a> | 18k | 🟡 <a href="../developers/grenada.md">587</a> | 🟡 <a href="../contributors/grenada.md">46</a> |
+| 🇹🇹 <a href="../trinidad-tobago.md">Trinidad &amp; Tobago</a> | 🟡 <a href="../trinidad-tobago.md">100</a> | 64k | 🟡 <a href="../developers/trinidad-tobago.md">826</a> | 🟡 <a href="../contributors/trinidad-tobago.md">105</a> |
+| 🇵🇷 <a href="../puerto-rico.md">Puerto Rico</a> | 🟡 <a href="../puerto-rico.md">100</a> | 49k | 🟡 <a href="../developers/puerto-rico.md">1,000</a> | 🟡 <a href="../contributors/puerto-rico.md">110</a> |
+| 🇯🇲 <a href="../jamaica.md">Jamaica</a> | 🟡 <a href="../jamaica.md">100</a> | 21k | 🟡 <a href="../developers/jamaica.md">1,000</a> | 🟡 <a href="../contributors/jamaica.md">131</a> |
+| 🇩🇴 <a href="../dominican-republic.md">Dominican Republic</a> | 🟢 <a href="../dominican-republic.md">100</a> | 20k | 🟡 <a href="../developers/dominican-republic.md">1,000</a> | 🟡 <a href="../contributors/dominican-republic.md">146</a> |
+| 🇬🇩 <a href="../grenada.md">Grenada</a> | 🟡 <a href="../grenada.md">100</a> | 18k | 🟡 <a href="../developers/grenada.md">729</a> | 🟡 <a href="../contributors/grenada.md">50</a> |
 | 🇰🇾 <a href="../cayman-islands.md">Cayman Islands</a> | 🟡 <a href="../cayman-islands.md">100</a> | 13k | 🟡 <a href="../developers/cayman-islands.md">306</a> | 🟡 <a href="../contributors/cayman-islands.md">76</a> |
-| 🇭🇹 <a href="../haiti.md">Haiti</a> | 🟡 <a href="../haiti.md">100</a> | 9.4k | 🟡 <a href="../developers/haiti.md">751</a> | 🟡 <a href="../contributors/haiti.md">109</a> |
-| 🇰🇳 <a href="../st-kitts-nevis.md">St. Kitts &amp; Nevis</a> | 🟡 <a href="../st-kitts-nevis.md">100</a> | 5.9k | 🟡 <a href="../developers/st-kitts-nevis.md">59</a> | 🟡 <a href="../contributors/st-kitts-nevis.md">20</a> |
-| 🇨🇺 <a href="../cuba.md">Cuba</a> | 🟡 <a href="../cuba.md">100</a> | 4.7k | 🟡 <a href="../developers/cuba.md">1,000</a> | 🟡 <a href="../contributors/cuba.md">172</a> |
-| 🇧🇧 <a href="../barbados.md">Barbados</a> | 🟡 <a href="../barbados.md">100</a> | 3.2k | 🟢 <a href="../developers/barbados.md">368</a> | 🟡 <a href="../contributors/barbados.md">96</a> |
+| 🇭🇹 <a href="../haiti.md">Haiti</a> | 🟡 <a href="../haiti.md">100</a> | 9.4k | 🟡 <a href="../developers/haiti.md">755</a> | 🟡 <a href="../contributors/haiti.md">112</a> |
+| 🇰🇳 <a href="../st-kitts-nevis.md">St. Kitts &amp; Nevis</a> | 🟡 <a href="../st-kitts-nevis.md">100</a> | 5.9k | 🟡 <a href="../developers/st-kitts-nevis.md">59</a> | 🟡 <a href="../contributors/st-kitts-nevis.md">21</a> |
+| 🇨🇺 <a href="../cuba.md">Cuba</a> | 🟡 <a href="../cuba.md">100</a> | 4.7k | 🟡 <a href="../developers/cuba.md">1,000</a> | 🟡 <a href="../contributors/cuba.md">176</a> |
+| 🇧🇧 <a href="../barbados.md">Barbados</a> | 🟡 <a href="../barbados.md">100</a> | 3.2k | 🟢 <a href="../developers/barbados.md">368</a> | 🟡 <a href="../contributors/barbados.md">98</a> |
 | 🇻🇬 <a href="../british-virgin-islands.md">British Virgin Islands</a> | 🟡 <a href="../british-virgin-islands.md">100</a> | 2.8k | 🟢 <a href="../developers/british-virgin-islands.md">85</a> | 🟢 <a href="../contributors/british-virgin-islands.md">18</a> |
 | 🇬🇵 <a href="../guadeloupe.md">Guadeloupe</a> | 🟡 <a href="../guadeloupe.md">100</a> | 2.3k | 🟢 <a href="../developers/guadeloupe.md">272</a> | 🟡 <a href="../contributors/guadeloupe.md">70</a> |
 | 🇲🇶 <a href="../martinique.md">Martinique</a> | 🟡 <a href="../martinique.md">100</a> | 951 | 🟢 <a href="../developers/martinique.md">180</a> | 🟡 <a href="../contributors/martinique.md">79</a> |
@@ -112,17 +112,17 @@ Every country of North America side by side. Select a count to open that ranking
 | 🇦🇬 <a href="../antigua-barbuda.md">Antigua &amp; Barbuda</a> | 🟡 <a href="../antigua-barbuda.md">100</a> | 817 | 🟢 <a href="../developers/antigua-barbuda.md">61</a> | 🟢 <a href="../contributors/antigua-barbuda.md">23</a> |
 | 🇧🇸 <a href="../bahamas.md">Bahamas</a> | 🟡 <a href="../bahamas.md">100</a> | 810 | 🟡 <a href="../developers/bahamas.md">416</a> | 🟡 <a href="../contributors/bahamas.md">75</a> |
 | 🇧🇶 <a href="../caribbean-netherlands.md">Caribbean Netherlands</a> | 🟡 <a href="../caribbean-netherlands.md">100</a> | 457 | 🟢 <a href="../developers/caribbean-netherlands.md">48</a> | 🟢 <a href="../contributors/caribbean-netherlands.md">11</a> |
-| 🇱🇨 <a href="../st-lucia.md">St. Lucia</a> | 🟡 <a href="../st-lucia.md">100</a> | 391 | 🟢 <a href="../developers/st-lucia.md">206</a> | 🟡 <a href="../contributors/st-lucia.md">68</a> |
+| 🇱🇨 <a href="../st-lucia.md">St. Lucia</a> | 🟡 <a href="../st-lucia.md">100</a> | 391 | 🟢 <a href="../developers/st-lucia.md">206</a> | 🟡 <a href="../contributors/st-lucia.md">69</a> |
 | 🇦🇼 <a href="../aruba.md">Aruba</a> | 🟡 <a href="../aruba.md">100</a> | 324 | 🟢 <a href="../developers/aruba.md">156</a> | 🟢 <a href="../contributors/aruba.md">49</a> |
-| 🇲🇸 <a href="../montserrat.md">Montserrat</a> | 🟡 <a href="../montserrat.md">94</a> | 213 | 🟢 <a href="../developers/montserrat.md">20</a> | 🟢 <a href="../contributors/montserrat.md">5</a> |
+| 🇲🇸 <a href="../montserrat.md">Montserrat</a> | 🟡 <a href="../montserrat.md">95</a> | 213 | 🟢 <a href="../developers/montserrat.md">20</a> | 🟢 <a href="../contributors/montserrat.md">5</a> |
 | 🇻🇨 <a href="../st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> | 🟡 <a href="../st-vincent-grenadines.md">100</a> | 190 | 🟢 <a href="../developers/st-vincent-grenadines.md">44</a> | 🟢 <a href="../contributors/st-vincent-grenadines.md">15</a> |
 | 🇹🇨 <a href="../turks-caicos-islands.md">Turks &amp; Caicos Islands</a> | 🟡 <a href="../turks-caicos-islands.md">100</a> | 159 | 🟢 <a href="../developers/turks-caicos-islands.md">35</a> | 🟢 <a href="../contributors/turks-caicos-islands.md">10</a> |
-| 🇩🇲 <a href="../dominica.md">Dominica</a> | 🟡 <a href="../dominica.md">100</a> | 134 | 🟢 <a href="../developers/dominica.md">91</a> | 🟢 <a href="../contributors/dominica.md">38</a> |
-| 🇦🇮 <a href="../anguilla.md">Anguilla</a> | 🟡 <a href="../anguilla.md">77</a> | 62 | 🟢 <a href="../developers/anguilla.md">25</a> | 🟢 <a href="../contributors/anguilla.md">10</a> |
-| 🇸🇽 <a href="../sint-maarten.md">Sint Maarten</a> | 🟡 <a href="../sint-maarten.md">41</a> | 31 | 🟢 <a href="../developers/sint-maarten.md">27</a> | 🟢 <a href="../contributors/sint-maarten.md">5</a> |
+| 🇩🇲 <a href="../dominica.md">Dominica</a> | 🟡 <a href="../dominica.md">100</a> | 135 | 🟢 <a href="../developers/dominica.md">91</a> | 🟢 <a href="../contributors/dominica.md">38</a> |
+| 🇦🇮 <a href="../anguilla.md">Anguilla</a> | 🟡 <a href="../anguilla.md">82</a> | 62 | 🟢 <a href="../developers/anguilla.md">25</a> | 🟢 <a href="../contributors/anguilla.md">10</a> |
+| 🇸🇽 <a href="../sint-maarten.md">Sint Maarten</a> | 🟡 <a href="../sint-maarten.md">43</a> | 31 | 🟢 <a href="../developers/sint-maarten.md">27</a> | 🟢 <a href="../contributors/sint-maarten.md">5</a> |
 | 🇲🇫 <a href="../st-martin.md">St. Martin</a> | 🟡 <a href="../st-martin.md">76</a> | 23 | 🟢 <a href="../developers/st-martin.md">26</a> | 🟢 <a href="../contributors/st-martin.md">5</a> |
-| 🇧🇱 <a href="../st-barthelemy.md">St. Barthélemy</a> | 🟡 <a href="../st-barthelemy.md">16</a> | 18 | 🟢 <a href="../developers/st-barthelemy.md">15</a> | 🟢 <a href="../contributors/st-barthelemy.md">7</a> |
-| 🇻🇮 <a href="../u-s-virgin-islands.md">U.S. Virgin Islands</a> | 🟡 <a href="../u-s-virgin-islands.md">72</a> | 16 | 🟢 <a href="../developers/u-s-virgin-islands.md">43</a> | 🟢 <a href="../contributors/u-s-virgin-islands.md">14</a> |
+| 🇧🇱 <a href="../st-barthelemy.md">St. Barthélemy</a> | 🟡 <a href="../st-barthelemy.md">19</a> | 18 | 🟢 <a href="../developers/st-barthelemy.md">15</a> | 🟢 <a href="../contributors/st-barthelemy.md">7</a> |
+| 🇻🇮 <a href="../u-s-virgin-islands.md">U.S. Virgin Islands</a> | 🟡 <a href="../u-s-virgin-islands.md">76</a> | 16 | 🟢 <a href="../developers/u-s-virgin-islands.md">43</a> | 🟢 <a href="../contributors/u-s-virgin-islands.md">14</a> |
 
 
 ---

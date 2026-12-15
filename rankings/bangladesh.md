@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 181</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -521,52 +521,52 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/ImaginativeShohag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImaginativeShohag/Why-Not-Compose"><b>ImaginativeShohag/Why-Not-Compose</b></a><br><sub>A collection of animations, compositions, UIs using Jetpack Compose. You can say Jetpack Compose cookbook, showcase or…</sub></td>
+<td><img src="https://github.com/anbuinfosec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anbuinfosec/wipwn"><b>anbuinfosec/wipwn</b></a><br><sub>A powerful, lightweight Wi-Fi penetration testing and security auditing toolkit designed for rooted Android devices run…</sub></td>
 <td align="right"><b>737</b></td>
+<td align="right">139</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/ImaginativeShohag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImaginativeShohag/Why-Not-Compose"><b>ImaginativeShohag/Why-Not-Compose</b></a><br><sub>A collection of animations, compositions, UIs using Jetpack Compose. You can say Jetpack Compose cookbook, showcase or…</sub></td>
+<td align="right"><b>736</b></td>
 <td align="right">46</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/sohelamin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sohelamin/laravel-admin"><b>sohelamin/laravel-admin</b></a><br><sub>Laravel Admin Panel</sub></td>
 <td align="right"><b>731</b></td>
 <td align="right">266</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Hasnayeen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hasnayeen/laravel-developer-roadmap"><b>Hasnayeen/laravel-developer-roadmap</b></a><br><sub>Roadmap to becoming a Laravel developer</sub></td>
-<td align="right"><b>731</b></td>
+<td align="right"><b>730</b></td>
 <td align="right">121</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/farukalamai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farukalamai/advanced-machine-learning-engineer-roadmap-2024"><b>farukalamai/advanced-machine-learning-engineer-roadmap-2024</b></a><br><sub>A Full Stack ML (Machine Learning) Roadmap involves learning the necessary skills and technologies to become proficient…</sub></td>
 <td align="right"><b>702</b></td>
 <td align="right">88</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/shams-imran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shams-imran/books"><b>shams-imran/books</b></a></td>
 <td align="right"><b>699</b></td>
 <td align="right">326</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/ShaifArfan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShaifArfan/one-page-website-html-css-project"><b>ShaifArfan/one-page-website-html-css-project</b></a><br><sub>This project is for html &amp; css practice. We made this for youtube tutorial purpose.</sub></td>
 <td align="right"><b>698</b></td>
 <td align="right">733</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/hasinhayder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasinhayder/tyro"><b>hasinhayder/tyro</b></a><br><sub>Tyro is the complete authentication, roles &amp; privileges package for Laravel 12 &amp; 13: a modern RBAC/ACL solution built o…</sub></td>
-<td align="right"><b>685</b></td>
-<td align="right">48</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -577,150 +577,150 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/hasinhayder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasinhayder/tyro"><b>hasinhayder/tyro</b></a><br><sub>Tyro is the complete authentication, roles &amp; privileges package for Laravel 12 &amp; 13: a modern RBAC/ACL solution built o…</sub></td>
+<td align="right"><b>683</b></td>
+<td align="right">48</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/shovoalways.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shovoalways/JavaScript-Course"><b>shovoalways/JavaScript-Course</b></a><br><sub>Learn JavaScript for the first time or brush up your JavaScript skills and dive in even deeper. EVERY web developer has…</sub></td>
 <td align="right"><b>679</b></td>
 <td align="right">24</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/mdgaziur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdgaziur/findex"><b>mdgaziur/findex</b></a><br><sub>Findex is a highly customizable application finder written in Rust and uses GTK3</sub></td>
 <td align="right"><b>668</b></td>
 <td align="right">28</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/MahdiMashrur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MahdiMashrur/Awesome-Application-Security-Checklist"><b>MahdiMashrur/Awesome-Application-Security-Checklist</b></a><br><sub>Checklist of the most important security countermeasures when designing, creating, testing your web/mobile application</sub></td>
 <td align="right"><b>661</b></td>
 <td align="right">64</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
+<td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/PixelLauncherEnhanced"><b>Mahmud0808/PixelLauncherEnhanced</b></a><br><sub>An Xposed module to unleash the full potential of your launcher!</sub></td>
+<td align="right"><b>661</b></td>
+<td align="right">51</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/host"><b>htr-tech/host</b></a><br><sub>Expose your LocalHost with this tool</sub></td>
 <td align="right"><b>660</b></td>
 <td align="right">77</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/PixelLauncherEnhanced"><b>Mahmud0808/PixelLauncherEnhanced</b></a><br><sub>An Xposed module to unleash the full potential of your launcher!</sub></td>
-<td align="right"><b>656</b></td>
-<td align="right">51</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/mrhm-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrhm-dev/full-stack-army"><b>mrhm-dev/full-stack-army</b></a></td>
 <td align="right"><b>652</b></td>
 <td align="right">354</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
+<td><img src="https://github.com/AHS12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHS12/thoth-blueprint"><b>AHS12/thoth-blueprint</b></a><br><sub>Free, unlimited, offline-first database diagram tool for SQL and NoSQL. Import a schema, edit it visually, and generate…</sub></td>
+<td align="right"><b>652</b></td>
+<td align="right">56</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/MBSTUPC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MBSTUPC/tech-companies-in-bangladesh"><b>MBSTUPC/tech-companies-in-bangladesh</b></a><br><sub>List of tech companies to help developers to find job.</sub></td>
 <td align="right"><b>649</b></td>
 <td align="right">397</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><img src="https://github.com/AHS12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHS12/thoth-blueprint"><b>AHS12/thoth-blueprint</b></a><br><sub>Free, unlimited, offline-first database diagram tool for SQL and NoSQL. Import a schema, edit it visually, and generate…</sub></td>
-<td align="right"><b>648</b></td>
-<td align="right">56</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/uideck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uideck/play-bootstrap"><b>uideck/play-bootstrap</b></a><br><sub>Free HTML Template for - Startup, SaaS, Business, App, and Software Website &amp; Landing Page. Play is 100% Free and Open-…</sub></td>
 <td align="right"><b>642</b></td>
 <td align="right">150</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/rexa-developer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rexa-developer/tiks"><b>rexa-developer/tiks</b></a><br><sub>Procedural UI sounds for the web. Zero audio files. Pure synthesis.</sub></td>
 <td align="right"><b>634</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/PriontoAbdullah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PriontoAbdullah/Frontend-Interview-Preparation-for-Interns-and-Junior-Developers"><b>PriontoAbdullah/Frontend-Interview-Preparation-for-Interns-and-Junior-Developers</b></a><br><sub>🔥🚀 Here you will find all the materials required for a fresher front-end interview. 💡📚 A list of helpful front-end…</sub></td>
 <td align="right"><b>631</b></td>
 <td align="right">170</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/OpenBangla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenBangla/OpenBangla-Keyboard"><b>OpenBangla/OpenBangla-Keyboard</b></a><br><sub>An OpenSource, Unicode compliant Bengali Input Method</sub></td>
 <td align="right"><b>631</b></td>
 <td align="right">94</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/siambhau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siambhau/FreeFireApi"><b>siambhau/FreeFireApi</b></a><br><sub>Free Fire Centralized REST API — 34 endpoints across 19 groups. Player Info, JWT, Ban Check, Guild Tools, Bind/Unbind,…</sub></td>
 <td align="right"><b>631</b></td>
 <td align="right">70</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/manjurulhoque.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manjurulhoque/django-job-portal"><b>manjurulhoque/django-job-portal</b></a><br><sub>Job portal application using Django</sub></td>
 <td align="right"><b>623</b></td>
 <td align="right">278</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/TareqMonwer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TareqMonwer/Django-School-Management"><b>TareqMonwer/Django-School-Management</b></a><br><sub>Transform your school with our intuitive Django School Management System. Seamlessly manage payments, simplify e-admiss…</sub></td>
 <td align="right"><b>598</b></td>
 <td align="right">270</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/rng70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rng70/Hacking-Resources"><b>rng70/Hacking-Resources</b></a><br><sub>This repository contains some resources for ethical hackers penetration tester 😊 This may contain some files, tools, b…</sub></td>
 <td align="right"><b>598</b></td>
 <td align="right">144</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/hasinhayder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasinhayder/tailwind-cards"><b>hasinhayder/tailwind-cards</b></a><br><sub>A growing collection of text/image cards you can use/copy-paste in your tailwind css projects</sub></td>
 <td align="right"><b>591</b></td>
 <td align="right">74</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/seeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seeam/Practical-Digital-Product-Design-2025-Free"><b>seeam/Practical-Digital-Product-Design-2025-Free</b></a><br><sub>A free version of my paid use interface and digital product design course in Bengali.</sub></td>
 <td align="right"><b>589</b></td>
 <td align="right">181</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/kmhmubin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmhmubin/Face-Recognition-Attendance-System"><b>kmhmubin/Face-Recognition-Attendance-System</b></a><br><sub>Face Detection &#124; Recognition &#124; Attendance</sub></td>
 <td align="right"><b>587</b></td>
 <td align="right">207</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/codewithsadee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codewithsadee/grilli"><b>codewithsadee/grilli</b></a><br><sub>Grilli is a fully responsive restaurant website, Responsive for all devices, build using HTML, CSS, and JavaScript.</sub></td>
 <td align="right"><b>585</b></td>
 <td align="right">316</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Rafiquzzaman420.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rafiquzzaman420/Math-Books"><b>Rafiquzzaman420/Math-Books</b></a><br><sub>Important math books for university and beginner students</sub></td>
-<td align="right"><b>579</b></td>
-<td align="right">124</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,28 +728,28 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by No language detected (21 repositories)</summary>
+<summary><b>18 languages</b> — led by No language detected (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 21 | ████████ | 25k | #5 <a href="https://github.com/me-shaon/GLWTPL">me-shaon/GLWTPL</a> |
-| Python | 11 | ████▎ | 17k | #6 <a href="https://github.com/wasi-master/13ft">wasi-master/13ft</a> |
-| TypeScript | 10 | ███▊ | 19k | #3 <a href="https://github.com/KnockOutEZ/wigolo">KnockOutEZ/wigolo</a> |
-| PHP | 9 | ███▍ | 12k | #13 <a href="https://github.com/changeweb/Unifiedtransform">changeweb/Unifiedtransform</a> |
-| JavaScript | 9 | ███▍ | 8.9k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
-| HTML | 8 | ███ | 32k | #1 <a href="https://github.com/htr-tech/zphisher">htr-tech/zphisher</a> |
-| Kotlin | 7 | ██▋ | 13k | #9 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
-| Shell | 4 | █▌ | 6.7k | #8 <a href="https://github.com/htr-tech/nexphisher">htr-tech/nexphisher</a> |
-| CSS | 4 | █▌ | 4.2k | #23 <a href="https://github.com/thesabbir/simple-line-icons">thesabbir/simple-line-icons</a> |
-| Go | 3 | █▏ | 4.6k | #19 <a href="https://github.com/thedevsaddam/gojsonq">thedevsaddam/gojsonq</a> |
-| Blade | 3 | █▏ | 4.3k | #18 <a href="https://github.com/Hasnayeen/invobook">Hasnayeen/invobook</a> |
-| Dart | 3 | █▏ | 3.5k | #22 <a href="https://github.com/ZhFahim/anchor">ZhFahim/anchor</a> |
+| No language detected | 20 | ████████ | 25k | #5 <a href="https://github.com/me-shaon/GLWTPL">me-shaon/GLWTPL</a> |
+| Python | 12 | ████▊ | 18k | #6 <a href="https://github.com/wasi-master/13ft">wasi-master/13ft</a> |
+| TypeScript | 10 | ████ | 19k | #3 <a href="https://github.com/KnockOutEZ/wigolo">KnockOutEZ/wigolo</a> |
+| PHP | 9 | ███▋ | 12k | #13 <a href="https://github.com/changeweb/Unifiedtransform">changeweb/Unifiedtransform</a> |
+| JavaScript | 9 | ███▋ | 8.9k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
+| HTML | 8 | ███▎ | 32k | #1 <a href="https://github.com/htr-tech/zphisher">htr-tech/zphisher</a> |
+| Kotlin | 7 | ██▊ | 13k | #9 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
+| Shell | 4 | █▋ | 6.7k | #8 <a href="https://github.com/htr-tech/nexphisher">htr-tech/nexphisher</a> |
+| CSS | 4 | █▋ | 4.2k | #23 <a href="https://github.com/thesabbir/simple-line-icons">thesabbir/simple-line-icons</a> |
+| Go | 3 | █▎ | 4.6k | #19 <a href="https://github.com/thedevsaddam/gojsonq">thedevsaddam/gojsonq</a> |
+| Blade | 3 | █▎ | 4.3k | #18 <a href="https://github.com/Hasnayeen/invobook">Hasnayeen/invobook</a> |
+| Dart | 3 | █▎ | 3.5k | #22 <a href="https://github.com/ZhFahim/anchor">ZhFahim/anchor</a> |
 | C | 2 | ▊ | 7.5k | #4 <a href="https://github.com/KernelSU-Next/KernelSU-Next">KernelSU-Next/KernelSU-Next</a> |
 | Lua | 2 | ▊ | 3.2k | #20 <a href="https://github.com/MunifTanjim/nui.nvim">MunifTanjim/nui.nvim</a> |
 | Jupyter Notebook | 1 | ▍ | 3.2k | #11 <a href="https://github.com/darkprinx/break-the-ice-with-python">darkprinx/break-the-ice-with-python</a> |
 | Java | 1 | ▍ | 1.7k | #26 <a href="https://github.com/Agontuk/react-native-geolocation-service">Agontuk/react-native-geolocation-service</a> |
-| Rust | 1 | ▍ | 668 | #81 <a href="https://github.com/mdgaziur/findex">mdgaziur/findex</a> |
-| C++ | 1 | ▍ | 631 | #91 <a href="https://github.com/OpenBangla/OpenBangla-Keyboard">OpenBangla/OpenBangla-Keyboard</a> |
+| Rust | 1 | ▍ | 668 | #82 <a href="https://github.com/mdgaziur/findex">mdgaziur/findex</a> |
+| C++ | 1 | ▍ | 631 | #92 <a href="https://github.com/OpenBangla/OpenBangla-Keyboard">OpenBangla/OpenBangla-Keyboard</a> |
 
 </details>
 
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 579 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 585 stars; 150 attributed candidates are tracked.
 - 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 172 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

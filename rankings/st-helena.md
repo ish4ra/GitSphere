@@ -661,66 +661,66 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/hendrik-j-roux-nl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hendrik-j-roux-nl/dockerapi"><b>hendrik-j-roux-nl/dockerapi</b></a><br><sub>Docker API example</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/hendrik-j-roux-nl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hendrik-j-roux-nl/gitbook"><b>hendrik-j-roux-nl/gitbook</b></a><br><sub>Gitbook experiments</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/hendrik-j-roux-nl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hendrik-j-roux-nl/visualstudiocode"><b>hendrik-j-roux-nl/visualstudiocode</b></a><br><sub>Gitbook record of my travels with Visual Studio Code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/iuriapereira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iuriapereira/algoritmo_genetico"><b>iuriapereira/algoritmo&#95;genetico</b></a><br><sub>Trabalho da disciplina de Fundamentos de Inteligência Artificial</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/iuriapereira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iuriapereira/Calculadora-e-Conversor"><b>iuriapereira/Calculadora-e-Conversor</b></a><br><sub>Calculadora que faz o calculo de dois números e faz a conversão de algumas unidades de medidas.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Assembly</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/iuriapereira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iuriapereira/github-curso"><b>iuriapereira/github-curso</b></a><br><sub>Um repositório simples utilizado no curso de GIT.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/iuriapereira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iuriapereira/html-css-projetos"><b>iuriapereira/html-css-projetos</b></a><br><sub>Projetos, exercicios e desafios do curso de HTML e CSS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/iuriapereira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iuriapereira/Interface-do-Instagram"><b>iuriapereira/Interface-do-Instagram</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/iuriapereira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iuriapereira/iuriapereira"><b>iuriapereira/iuriapereira</b></a><br><sub>Estudante de Ciências da Computação</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/iuriapereira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iuriapereira/Mecanico-POO"><b>iuriapereira/Mecanico-POO</b></a><br><sub>Diagrama de Classe do Sistema Mecânico</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/iuriapereira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iuriapereira/nerfstudio"><b>iuriapereira/nerfstudio</b></a><br><sub>Cópia amigável do repositório do nerfstudio original com algumas alterações.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,24 +728,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by No language detected (20 repositories)</summary>
+<summary><b>17 languages</b> — led by No language detected (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 20 | ████████ | 6 | #8 <a href="https://github.com/radshiny1992/contrib-pool-3-220">radshiny1992/contrib-pool-3-220</a> |
-| C# | 17 | ██████▊ | 66 | #1 <a href="https://github.com/Gabegi/entity-framework-core-repository-pattern-rest-api">Gabegi/entity-framework-core-repository…</a> |
-| Python | 16 | ██████▍ | 21 | #3 <a href="https://github.com/lamiautfpr/IC02-2019-Painel-de-Dados-Covid19">lamiautfpr/IC02-2019-Painel-de-Dados-Co…</a> |
-| Jupyter Notebook | 14 | █████▋ | 5 | #16 <a href="https://github.com/fcoliveira-utfpr/agrometeorologia">fcoliveira-utfpr/agrometeorologia</a> |
-| HCL | 9 | ███▋ | 7 | #10 <a href="https://github.com/Gabegi/azure-apim-terraform-module">Gabegi/azure-apim-terraform-module</a> |
-| TypeScript | 6 | ██▍ | 4 | #17 <a href="https://github.com/lamiautfpr/GTI01-2020---Site-LAMIA">lamiautfpr/GTI01-2020---Site-LAMIA</a> |
-| HTML | 5 | ██ | 2 | #19 <a href="https://github.com/openprojectlabs/Feasitly-Open-Project-Recipe-App">openprojectlabs/Feasitly-Open-Project-R…</a> |
+| No language detected | 21 | ████████ | 6 | #8 <a href="https://github.com/radshiny1992/contrib-pool-3-220">radshiny1992/contrib-pool-3-220</a> |
+| C# | 18 | ██████▉ | 66 | #1 <a href="https://github.com/Gabegi/entity-framework-core-repository-pattern-rest-api">Gabegi/entity-framework-core-repository…</a> |
+| Python | 15 | █████▊ | 21 | #3 <a href="https://github.com/lamiautfpr/IC02-2019-Painel-de-Dados-Covid19">lamiautfpr/IC02-2019-Painel-de-Dados-Co…</a> |
+| Jupyter Notebook | 14 | █████▍ | 5 | #16 <a href="https://github.com/fcoliveira-utfpr/agrometeorologia">fcoliveira-utfpr/agrometeorologia</a> |
+| HCL | 9 | ███▍ | 7 | #10 <a href="https://github.com/Gabegi/azure-apim-terraform-module">Gabegi/azure-apim-terraform-module</a> |
+| TypeScript | 6 | ██▎ | 4 | #17 <a href="https://github.com/lamiautfpr/GTI01-2020---Site-LAMIA">lamiautfpr/GTI01-2020---Site-LAMIA</a> |
+| HTML | 4 | █▌ | 2 | #19 <a href="https://github.com/openprojectlabs/Feasitly-Open-Project-Recipe-App">openprojectlabs/Feasitly-Open-Project-R…</a> |
 | C++ | 2 | ▊ | 4 | #12 <a href="https://github.com/declued/upl">declued/upl</a> |
 | C | 2 | ▊ | 3 | #14 <a href="https://github.com/bitomaxsp/pflogd">bitomaxsp/pflogd</a> |
 | CSS | 2 | ▊ | 2 | #18 <a href="https://github.com/openprojectlabs/AI-Editor-Pro-Open-Project">openprojectlabs/AI-Editor-Pro-Open-Proj…</a> |
 | TeX | 1 | ▍ | 9 | #5 <a href="https://github.com/lamiautfpr/TCC-Latex-COCIC-UTFPR-SH">lamiautfpr/TCC-Latex-COCIC-UTFPR-SH</a> |
 | Dockerfile | 1 | ▍ | 1 | #33 <a href="https://github.com/openprojectlabs/openproject-ai-coding">openprojectlabs/openproject-ai-coding</a> |
 | Kotlin | 1 | ▍ | 1 | #20 <a href="https://github.com/lamiautfpr/CLB01-2021---Reconhecimento-e-Classificao-de-Produtos-de-Varejo">lamiautfpr/CLB01-2021---Reconhecimento-…</a> |
-| Assembly | 1 | ▍ | 0 | #94 <a href="https://github.com/iuriapereira/Calculadora-e-Conversor">iuriapereira/Calculadora-e-Conversor</a> |
+| Assembly | 1 | ▍ | 0 | #96 <a href="https://github.com/iuriapereira/Calculadora-e-Conversor">iuriapereira/Calculadora-e-Conversor</a> |
 | CMake | 1 | ▍ | 0 | #45 <a href="https://github.com/bitomaxsp/avr-gcc-cmake-toolchain">bitomaxsp/avr-gcc-cmake-toolchain</a> |
 | PowerShell | 1 | ▍ | 0 | #82 <a href="https://github.com/Gabegi/devops-templates">Gabegi/devops-templates</a> |
 | Swift | 1 | ▍ | 0 | #46 <a href="https://github.com/bitomaxsp/leparquet">bitomaxsp/leparquet</a> |
@@ -757,8 +757,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 143 attributed candidates are tracked.
-- 16 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 145 attributed candidates are tracked.
+- 15 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

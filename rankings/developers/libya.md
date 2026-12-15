@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 135</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1207,7 +1207,7 @@
 | 557 | [Majdi sarkez](https://github.com/Majdi98Sarkez) <sub>&#64;Majdi98Sarkez</sub> | **2** | 0 | <sub>Libya , AZzawia</sub> |
 | 558 | [Marush](https://github.com/MurshMalik) <sub>&#64;MurshMalik</sub> | **2** | 0 | <sub>Libya</sub> |
 | 559 | [Munir Khalifa](https://github.com/munir89) <sub>&#64;munir89</sub> | **1** | 59 | <sub>Libya</sub> |
-| 560 | [Abulifa](https://github.com/abolifa) <sub>&#64;abolifa</sub> | **1** | 57 | <sub>Misurata, Libya</sub> |
+| 560 | [Abulifa](https://github.com/abolifa) <sub>&#64;abolifa</sub> | **1** | 58 | <sub>Misurata, Libya</sub> |
 | 561 | [CodeBarq Academy](https://github.com/DeveloperLaravel) <sub>&#64;DeveloperLaravel</sub> | **1** | 47 | <sub>libya</sub> |
 | 562 | [Nouri Al-drissi](https://github.com/nouri-aldrissi) <sub>&#64;nouri-aldrissi</sub> | **1** | 37 | <sub>Libya</sub> |
 | 563 | [نشأت ناجي ميلاد حمودة](https://github.com/nashat94) <sub>&#64;nashat94</sub> | **1** | 36 | <sub>Tripoli, libya</sub> |

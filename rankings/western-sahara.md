@@ -605,119 +605,119 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/gunmetalgoodjoker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gunmetalgoodjoker/gunmetalgoodjoker"><b>gunmetalgoodjoker/gunmetalgoodjoker</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/F01C.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/F01C/WestCode-Arsip"><b>F01C/WestCode-Arsip</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/F01C.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/F01C/WestCode-PNP"><b>F01C/WestCode-PNP</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/gunmetalgoodjoker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gunmetalgoodjoker/gunmetalgoodjoker"><b>gunmetalgoodjoker/gunmetalgoodjoker</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/Ithavollr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ithavollr/.github"><b>Ithavollr/.github</b></a><br><sub>storyboard</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Ithavollr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ithavollr/Aincrad"><b>Ithavollr/Aincrad</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Ithavollr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ithavollr/Cosmere"><b>Ithavollr/Cosmere</b></a><br><sub>All the world packs for Aincrad 🗺️</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Ithavollr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ithavollr/DefaultPacks"><b>Ithavollr/DefaultPacks</b></a><br><sub>The default data &amp; resource packs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>GLSL</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Ithavollr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ithavollr/Ferma"><b>Ithavollr/Ferma</b></a><br><sub>Ferma</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Ithavollr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ithavollr/Ithavollr.github.io"><b>Ithavollr/Ithavollr.github.io</b></a><br><sub>pages for the org 🌐</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Ithavollr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ithavollr/Jenkins"><b>Ithavollr/Jenkins</b></a><br><sub>The build scripts 📜</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Ithavollr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ithavollr/PrismPak"><b>Ithavollr/PrismPak</b></a><br><sub>Auto-generates the latest Prism Launcher zip file 🌈</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ItsOnlySkilz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ItsOnlySkilz/reconnecting-websocket"><b>ItsOnlySkilz/reconnecting-websocket</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/kiberkingnicksari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiberkingnicksari/kiberkingnicksari"><b>kiberkingnicksari/kiberkingnicksari</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/leshiychester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leshiychester/leshiychester"><b>leshiychester/leshiychester</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/mBghost26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mBghost26/mBghost26"><b>mBghost26/mBghost26</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/NajemeZaidan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NajemeZaidan/NajemeZaidan"><b>NajemeZaidan/NajemeZaidan</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/ob-aion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ob-aion/ob-aion"><b>ob-aion/ob-aion</b></a><br><sub>Profile</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/ob-aion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ob-aion/pruner"><b>ob-aion/pruner</b></a> <sub>archived</sub><br><sub>Coroboros&#39;s attestation chain for agent skill repositories. Variants don&#39;t ship.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Omebran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Omebran/close-990"><b>Omebran/close-990</b></a><br><sub>Where force well some.</sub></td>
+<td><img src="https://github.com/ob-aion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ob-aion/ob-aion"><b>ob-aion/ob-aion</b></a><br><sub>Profile</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -735,20 +735,20 @@
 | No language detected | 26 | ████████ | 6 | #7 <a href="https://github.com/Omebran/contrib-pool-3-756">Omebran/contrib-pool-3-756</a> |
 | C++ | 17 | █████▎ | 16 | #3 <a href="https://github.com/builders-lab/soft-cuda">builders-lab/soft-cuda</a> |
 | TypeScript | 11 | ███▍ | 108 | #1 <a href="https://github.com/tecmie/rettiwt">tecmie/rettiwt</a> |
-| Python | 6 | █▉ | 6 | #6 <a href="https://github.com/coroboros/agent-skills">coroboros/agent-skills</a> |
 | C | 6 | █▉ | 3 | #17 <a href="https://github.com/DariusTheGreate/cockOS">DariusTheGreate/cockOS</a> |
+| Python | 5 | █▌ | 6 | #6 <a href="https://github.com/coroboros/agent-skills">coroboros/agent-skills</a> |
 | Java | 4 | █▎ | 2 | #11 <a href="https://github.com/builders-lab/eCommerce">builders-lab/eCommerce</a> |
+| C# | 4 | █▎ | 0 | #62 <a href="https://github.com/DariusTheGreate/CombinatoricsGame">DariusTheGreate/CombinatoricsGame</a> |
 | CSS | 4 | █▎ | 0 | #33 <a href="https://github.com/tecmie/ng-election-feed">tecmie/ng-election-feed</a> |
 | PHP | 4 | █▎ | 0 | #39 <a href="https://github.com/Brahim-Ezzahraoui/Correction-DS-2017-2018">Brahim-Ezzahraoui/Correction-DS-2017-20…</a> |
 | Ruby | 4 | █▎ | 0 | #34 <a href="https://github.com/abbouh/mandarona">abbouh/mandarona</a> |
 | Shell | 3 | ▉ | 1 | #16 <a href="https://github.com/coroboros/shellscan">coroboros/shellscan</a> |
-| C# | 3 | ▉ | 0 | #62 <a href="https://github.com/DariusTheGreate/CombinatoricsGame">DariusTheGreate/CombinatoricsGame</a> |
 | Rust | 2 | ▋ | 5 | #8 <a href="https://github.com/coroboros/scrybe">coroboros/scrybe</a> |
 | HTML | 2 | ▋ | 1 | #26 <a href="https://github.com/tecmie/ts-reactapp">tecmie/ts-reactapp</a> |
 | JavaScript | 2 | ▋ | 1 | #24 <a href="https://github.com/tecmie/gatsby-product-starter">tecmie/gatsby-product-starter</a> |
 | mcfunction | 1 | ▎ | 1 | #23 <a href="https://github.com/Ithavollr/PacMan">Ithavollr/PacMan</a> |
 | Dockerfile | 1 | ▎ | 0 | #55 <a href="https://github.com/coroboros/skillward-bundle">coroboros/skillward-bundle</a> |
-| GLSL | 1 | ▎ | 0 | #88 <a href="https://github.com/Ithavollr/DefaultPacks">Ithavollr/DefaultPacks</a> |
+| GLSL | 1 | ▎ | 0 | #90 <a href="https://github.com/Ithavollr/DefaultPacks">Ithavollr/DefaultPacks</a> |
 | TSQL | 1 | ▎ | 0 | #40 <a href="https://github.com/Brahim-Ezzahraoui/DEVOIRSBD2">Brahim-Ezzahraoui/DEVOIRSBD2</a> |
 | Vim Script | 1 | ▎ | 0 | #72 <a href="https://github.com/DariusTheGreate/NVIM_CONFIG">DariusTheGreate/NVIM&#95;CONFIG</a> |
 | Vue | 1 | ▎ | 0 | #32 <a href="https://github.com/tecmie/ckjv.roadmap">tecmie/ckjv.roadmap</a> |
@@ -760,9 +760,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 128 attributed candidates are tracked.
-- 11 multi-repository owners are queued for expansion.
-- **Location discovery:** term 15 of 35 in round 2.
+- **Cutoff:** the last listed repository has 0 stars; 132 attributed candidates are tracked.
+- 9 multi-repository owners are queued for expansion.
+- **Location discovery:** term 18 of 35 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

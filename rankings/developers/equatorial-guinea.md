@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;145 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;144 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GQ.json">JSON</a>
 
 </div>
 
@@ -52,24 +52,24 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/coolmechel"><img src="https://avatars.githubusercontent.com/u/26182235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coolmechel"><b>Ugwu Chukwuemeka Emmanuel</b></a><br><sub>&#64;coolmechel</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">13</td>
-<td><sub>Equatorial Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/luisrafaeleyoma"><img src="https://avatars.githubusercontent.com/u/171175868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisrafaeleyoma"><b>Luis Rafael Eyoma</b></a><br><sub>&#64;luisrafaeleyoma</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">11</td>
 <td><sub>Bata, Equatorial Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/DanielNdong"><img src="https://avatars.githubusercontent.com/u/87017154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielNdong"><b>Daniel Aquilino Ndong</b></a><br><sub>&#64;DanielNdong</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">44</td>
 <td><sub>Malabo, Guinea Ecuatorial</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/coolmechel"><img src="https://avatars.githubusercontent.com/u/26182235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coolmechel"><b>Ugwu Chukwuemeka Emmanuel</b></a><br><sub>&#64;coolmechel</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">13</td>
+<td><sub>Equatorial Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -663,7 +663,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 88 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 35 of 47 in round 1.
+- **Location discovery:** term 38 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

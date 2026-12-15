@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>7</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;81 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ST.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>7</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;81 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ST.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/benildebonfim"><img src="https://avatars.githubusercontent.com/u/93544583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benildebonfim"><b>Benilde</b></a><br><sub>&#64;benildebonfim · 46 followers</sub></td>
+<td><a href="https://github.com/benildebonfim"><img src="https://avatars.githubusercontent.com/u/93544583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benildebonfim"><b>Benilde</b></a><br><sub>&#64;benildebonfim · 45 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td align="right">0</td>

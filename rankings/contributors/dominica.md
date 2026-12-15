@@ -116,6 +116,15 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/hunterdr"><img src="https://avatars.githubusercontent.com/u/61955102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hunterdr"><b>Marlon Vasquez</b></a><br><sub>&#64;hunterdr · 2 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/juanjaviermorales67-lgtm"><img src="https://avatars.githubusercontent.com/u/284187602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanjaviermorales67-lgtm"><b>Ing Javier</b></a><br><sub>&#64;juanjaviermorales67-lgtm · 0 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">12</td>
@@ -124,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/kenan-lokey"><img src="https://avatars.githubusercontent.com/u/67212142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenan-lokey"><b>Kenan Lokey</b></a><br><sub>&#64;kenan-lokey · 0 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">11</td>
@@ -133,7 +142,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/kingDebo"><img src="https://avatars.githubusercontent.com/u/58660517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingDebo"><b>Debo</b></a><br><sub>&#64;kingDebo · 6 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
@@ -142,7 +151,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/Nexxus-LMT"><img src="https://avatars.githubusercontent.com/u/64750108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nexxus-LMT"><b>WaitukuNexx</b></a><br><sub>&#64;Nexxus-LMT · 3 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
@@ -151,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/lazarusvc"><img src="https://avatars.githubusercontent.com/u/4788358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazarusvc"><b>Austin Lazarus</b></a><br><sub>&#64;lazarusvc · 7 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">11</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/Zormat"><img src="https://avatars.githubusercontent.com/u/18336922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zormat"><b>Ivan Zorrilla Mateo</b></a><br><sub>&#64;Zormat · 9 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
@@ -169,22 +178,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/robinsonassc"><img src="https://avatars.githubusercontent.com/u/653484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robinsonassc"><b>Edmund Robinson</b></a><br><sub>&#64;robinsonassc · 1 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/hunterdr"><img src="https://avatars.githubusercontent.com/u/61955102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hunterdr"><b>Marlon Vasquez</b></a><br><sub>&#64;hunterdr · 2 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -382,8 +382,8 @@
 | 4 | [Aylon Johnson](https://github.com/xeno3dev) <sub>&#64;xeno3dev</sub> | **17** | #5 |
 | 5 | [Clatasha](https://github.com/Clatasha) <sub>&#64;Clatasha</sub> | **11** | #2 |
 | 6 | [Courtney Warrington](https://github.com/Jumbie-Coder) <sub>&#64;Jumbie-Coder</sub> | **11** | #9 |
-| 7 | [Debo](https://github.com/kingDebo) <sub>&#64;kingDebo</sub> | **4** | #13 |
-| 8 | [Edmund Robinson](https://github.com/robinsonassc) <sub>&#64;robinsonassc</sub> | **1** | #17 |
+| 7 | [Debo](https://github.com/kingDebo) <sub>&#64;kingDebo</sub> | **4** | #14 |
+| 8 | [Edmund Robinson](https://github.com/robinsonassc) <sub>&#64;robinsonassc</sub> | **1** | #18 |
 | 9 | [Elias Zabala](https://github.com/EZabala1664) <sub>&#64;EZabala1664</sub> | **1** | #20 |
 | 10 | [Esaias&#95;B](https://github.com/EsaiasBurnette) <sub>&#64;EsaiasBurnette</sub> | **1** | #24 |
 
@@ -406,9 +406,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Jeriel Francis](https://github.com/Seityl) <sub>&#64;Seityl</sub> | **72** | #3 |
 | 🥈 | [Courtney Warrington](https://github.com/Jumbie-Coder) <sub>&#64;Jumbie-Coder</sub> | **11** | #9 |
-| 🥉 | [Edmund Robinson](https://github.com/robinsonassc) <sub>&#64;robinsonassc</sub> | **2** | #17 |
+| 🥉 | [Edmund Robinson](https://github.com/robinsonassc) <sub>&#64;robinsonassc</sub> | **2** | #18 |
 | 4 | [Claire-Ann Telemaque](https://github.com/Claire-AnnT) <sub>&#64;Claire-AnnT</sub> | **2** | #19 |
-| 5 | [Kenan Lokey](https://github.com/kenan-lokey) <sub>&#64;kenan-lokey</sub> | **1** | #12 |
+| 5 | [Kenan Lokey](https://github.com/kenan-lokey) <sub>&#64;kenan-lokey</sub> | **1** | #13 |
 
 </details>
 

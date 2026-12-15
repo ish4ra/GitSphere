@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>8</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>8</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MH.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Charles-Hello"><img src="https://avatars.githubusercontent.com/u/73318286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Charles-Hello"><b>Charles</b></a><br><sub>&#64;Charles-Hello · 32 followers</sub></td>
-<td align="right"><b>32</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">20</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -80,19 +80,19 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/djan-guru"><img src="https://avatars.githubusercontent.com/u/258793791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djan-guru"><b>djan-guru</b></a><br><sub>&#64;djan-guru · 2 followers</sub></td>
+<td><a href="https://github.com/jfhs"><img src="https://avatars.githubusercontent.com/u/778999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jfhs"><b>Andrey</b></a><br><sub>&#64;jfhs · 21 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/jfhs"><img src="https://avatars.githubusercontent.com/u/778999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jfhs"><b>Andrey</b></a><br><sub>&#64;jfhs · 21 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td align="right">1</td>
+<td><a href="https://github.com/djan-guru"><img src="https://avatars.githubusercontent.com/u/258793791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djan-guru"><b>djan-guru</b></a><br><sub>&#64;djan-guru · 2 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -109,7 +109,7 @@
 | 🥇 | [BAO LE DAO](https://github.com/baolood) <sub>&#64;baolood</sub> | **431** | #1 |
 | 🥈 | [Zhang](https://github.com/Naville) <sub>&#64;Naville</sub> | **2** | #4 |
 | 🥉 | [Charles](https://github.com/Charles-Hello) <sub>&#64;Charles-Hello</sub> | **1** | #3 |
-| 4 | [Andrey](https://github.com/jfhs) <sub>&#64;jfhs</sub> | **1** | #8 |
+| 4 | [Andrey](https://github.com/jfhs) <sub>&#64;jfhs</sub> | **1** | #7 |
 
 </details>
 

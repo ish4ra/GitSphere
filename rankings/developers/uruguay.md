@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 91</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 94</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -839,10 +839,10 @@
 | 205 | [Andrés Montañez](https://github.com/andres-montanez) <sub>&#64;andres-montanez</sub> | **40** | 13 | <sub>Montevideo, Uruguay</sub> |
 | 206 | [Ismael Carnales](https://github.com/void) <sub>&#64;void</sub> | **40** | 10 | <sub>Montevideo, Uruguay</sub> |
 | 207 | [Simón Pintos](https://github.com/SimonPintos8) <sub>&#64;SimonPintos8</sub> | **40** | 8 | <sub>Uruguay</sub> |
-| 208 | [N1ghtStorm](https://github.com/N1ghtStorm) <sub>&#64;N1ghtStorm</sub> | **39** | 128 | <sub>Uruguay</sub> |
-| 209 | [Gonzalo Duarte](https://github.com/duartegonzaloariel) <sub>&#64;duartegonzaloariel</sub> | **39** | 43 | <sub>Uruguay</sub> |
-| 210 | [Juan Manuel Azambuja](https://github.com/juanazam) <sub>&#64;juanazam</sub> | **39** | 38 | <sub>Montevideo, Uruguay</sub> |
-| 211 | [Guillermo Céspedes Tabárez](https://github.com/dertin) <sub>&#64;dertin</sub> | **39** | 35 | <sub>Uruguay</sub> |
+| 208 | [Gonzalo Duarte](https://github.com/duartegonzaloariel) <sub>&#64;duartegonzaloariel</sub> | **39** | 43 | <sub>Uruguay</sub> |
+| 209 | [Juan Manuel Azambuja](https://github.com/juanazam) <sub>&#64;juanazam</sub> | **39** | 38 | <sub>Montevideo, Uruguay</sub> |
+| 210 | [Guillermo Céspedes Tabárez](https://github.com/dertin) <sub>&#64;dertin</sub> | **39** | 35 | <sub>Uruguay</sub> |
+| 211 | [N1ghtStorm](https://github.com/N1ghtStorm) <sub>&#64;N1ghtStorm</sub> | **38** | 128 | <sub>Uruguay</sub> |
 | 212 | [Guzman Monne](https://github.com/guzmonne) <sub>&#64;guzmonne</sub> | **38** | 104 | <sub>Montevideo, Uruguay</sub> |
 | 213 | [German Alvarez](https://github.com/germanalvarez15) <sub>&#64;germanalvarez15</sub> | **38** | 26 | <sub>Montevideo,Uruguay</sub> |
 | 214 | [Gonzalo Rizzo](https://github.com/GonzaloRizzo) <sub>&#64;GonzaloRizzo</sub> | **38** | 11 | <sub>Montevideo, Uruguay</sub> |

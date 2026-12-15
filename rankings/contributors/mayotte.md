@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/TechNerdSam"><img src="https://avatars.githubusercontent.com/u/127604727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TechNerdSam"><b>Samyn-Antoy ABASSE</b></a><br><sub>&#64;TechNerdSam · 1 followers</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">138</td>
-<td align="right">1</td>
+<td align="right"><b>137</b></td>
+<td align="right">132</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/anniou21"><img src="https://avatars.githubusercontent.com/u/24396289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anniou21"><b>Anniou</b></a><br><sub>&#64;anniou21 · 4 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">5</td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -200,9 +200,8 @@
 | 🥈 | [Symbä HALIFA](https://github.com/Izoros) <sub>&#64;Izoros</sub> | **8** | #5 |
 | 🥉 | [Jean-Luc Petit](https://github.com/beeraw) <sub>&#64;beeraw</sub> | **7** | #1 |
 | 4 | [Feyçoil Mouhoussoune](https://github.com/feycoil) <sub>&#64;feycoil</sub> | **2** | #2 |
-| 5 | [Samyn-Antoy ABASSE](https://github.com/TechNerdSam) <sub>&#64;TechNerdSam</sub> | **1** | #3 |
-| 6 | [Mathey Jerome](https://github.com/Dronego) <sub>&#64;Dronego</sub> | **1** | #6 |
-| 7 | [Mogthesh](https://github.com/Mickthesh) <sub>&#64;Mickthesh</sub> | **1** | #9 |
+| 5 | [Mathey Jerome](https://github.com/Dronego) <sub>&#64;Dronego</sub> | **1** | #6 |
+| 6 | [Mogthesh](https://github.com/Mickthesh) <sub>&#64;Mickthesh</sub> | **1** | #9 |
 
 </details>
 

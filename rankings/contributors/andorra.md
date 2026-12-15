@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 500</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 127</sub> |
+| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 500</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 128</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>127</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;99k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>128</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;99k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco · 283 followers</sub></td>
+<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco · 285 followers</sub></td>
 <td align="right"><b>59,717</b></td>
 <td align="right">59,205</td>
 <td align="right">495</td>
@@ -917,9 +917,9 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/temgo"><img src="https://avatars.githubusercontent.com/u/6066793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temgo"><b>Jacques Temgo</b></a><br><sub>&#64;temgo · 2 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">7</td>
+<td><a href="https://github.com/xavipro21"><img src="https://avatars.githubusercontent.com/u/275979989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xavipro21"><b>xavi</b></a><br><sub>&#64;xavipro21 · 1 followers</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -927,40 +927,41 @@
 </tbody>
 </table>
 
-### Ranks 101–127
+### Ranks 101–128
 
 <details>
-<summary><b>Ranks 101–127</b></summary>
+<summary><b>Ranks 101–128</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Jordi Cerdan](https://github.com/jcerdan) <sub>&#64;jcerdan</sub> | **7** | 0 | 0 | 0 | 6 |
-| 102 | [Daniel A. Caballero](https://github.com/cordeliasguy) <sub>&#64;cordeliasguy</sub> | **6** | 6 | 0 | 0 | 0 |
-| 103 | [Sergi Juanati](https://github.com/sjuanati) <sub>&#64;sjuanati</sub> | **5** | 5 | 0 | 0 | 0 |
-| 104 | [Aidan Balasch](https://github.com/AidanBalap) <sub>&#64;AidanBalap</sub> | **5** | 5 | 0 | 0 | 0 |
-| 105 | [Josep M. Pujol](https://github.com/solso) <sub>&#64;solso</sub> | **5** | 4 | 0 | 0 | 0 |
-| 106 | [Virginia Mara de Almeida](https://github.com/Virginiamichavi) <sub>&#64;Virginiamichavi</sub> | **5** | 4 | 0 | 0 | 0 |
-| 107 | [xeitu](https://github.com/xeitu) <sub>&#64;xeitu</sub> | **5** | 3 | 1 | 0 | 0 |
-| 108 | [Neiro](https://github.com/neiromc) <sub>&#64;neiromc</sub> | **4** | 3 | 0 | 0 | 0 |
-| 109 | [Olivier](https://github.com/Kannen) <sub>&#64;Kannen</sub> | **4** | 2 | 1 | 0 | 0 |
-| 110 | [Carlos Cebrecos](https://github.com/ccebrecos) <sub>&#64;ccebrecos</sub> | **4** | 1 | 1 | 2 | 0 |
-| 111 | [Pau Penin](https://github.com/paupenin) <sub>&#64;paupenin</sub> | **4** | 0 | 1 | 0 | 0 |
-| 112 | [Luis Castro](https://github.com/castrolem) <sub>&#64;castrolem</sub> | **3** | 0 | 0 | 0 | 2 |
-| 113 | [Ihor Breza](https://github.com/seniorihor) <sub>&#64;seniorihor</sub> | **3** | 0 | 1 | 1 | 0 |
-| 114 | [Manel Fernández](https://github.com/manelfera) <sub>&#64;manelfera</sub> | **3** | 0 | 0 | 0 | 3 |
-| 115 | [M-Exley](https://github.com/M-Exley) <sub>&#64;M-Exley</sub> | **2** | 2 | 0 | 0 | 0 |
-| 116 | [Qbachi](https://github.com/MXKS3) <sub>&#64;MXKS3</sub> | **2** | 1 | 0 | 0 | 0 |
-| 117 | [Daniel Saborido Torres](https://github.com/danielsaboridotorresia) <sub>&#64;danielsaboridotorresia</sub> | **2** | 0 | 0 | 0 | 1 |
-| 118 | [Lluis Franco](https://github.com/lluisfranco) <sub>&#64;lluisfranco</sub> | **1** | 1 | 0 | 0 | 0 |
-| 119 | [Gerard Sentís](https://github.com/sitnesTIC) <sub>&#64;sitnesTIC</sub> | **1** | 1 | 0 | 0 | 0 |
-| 120 | [Xavi Torelló](https://github.com/XaviTorello) <sub>&#64;XaviTorello</sub> | **1** | 0 | 0 | 1 | 0 |
-| 121 | [Giancarlo Muñoz Reinoso](https://github.com/gneotux) <sub>&#64;gneotux</sub> | **1** | 0 | 0 | 0 | 0 |
-| 122 | [Franc Rodriguez](https://github.com/francrodriguez) <sub>&#64;francrodriguez</sub> | **1** | 0 | 0 | 0 | 0 |
-| 123 | [jose luis de las heras](https://github.com/luminemotus) <sub>&#64;luminemotus</sub> | **1** | 0 | 0 | 0 | 0 |
-| 124 | [Jorge Gomes](https://github.com/Spiderbezno) <sub>&#64;Spiderbezno</sub> | **1** | 0 | 0 | 0 | 0 |
-| 125 | [feelingnothing](https://github.com/feelingnothing) <sub>&#64;feelingnothing</sub> | **1** | 0 | 0 | 0 | 0 |
-| 126 | [Adrià](https://github.com/adria-pl) <sub>&#64;adria-pl</sub> | **1** | 0 | 0 | 0 | 0 |
-| 127 | [isaacwesley](https://github.com/isaacwesleey) <sub>&#64;isaacwesleey</sub> | **1** | 0 | 0 | 0 | 0 |
+| 101 | [Jacques Temgo](https://github.com/temgo) <sub>&#64;temgo</sub> | **7** | 7 | 0 | 0 | 0 |
+| 102 | [Jordi Cerdan](https://github.com/jcerdan) <sub>&#64;jcerdan</sub> | **7** | 0 | 0 | 0 | 6 |
+| 103 | [Daniel A. Caballero](https://github.com/cordeliasguy) <sub>&#64;cordeliasguy</sub> | **6** | 6 | 0 | 0 | 0 |
+| 104 | [Sergi Juanati](https://github.com/sjuanati) <sub>&#64;sjuanati</sub> | **5** | 5 | 0 | 0 | 0 |
+| 105 | [Aidan Balasch](https://github.com/AidanBalap) <sub>&#64;AidanBalap</sub> | **5** | 5 | 0 | 0 | 0 |
+| 106 | [Josep M. Pujol](https://github.com/solso) <sub>&#64;solso</sub> | **5** | 4 | 0 | 0 | 0 |
+| 107 | [Virginia Mara de Almeida](https://github.com/Virginiamichavi) <sub>&#64;Virginiamichavi</sub> | **5** | 4 | 0 | 0 | 0 |
+| 108 | [xeitu](https://github.com/xeitu) <sub>&#64;xeitu</sub> | **5** | 3 | 1 | 0 | 0 |
+| 109 | [Neiro](https://github.com/neiromc) <sub>&#64;neiromc</sub> | **4** | 3 | 0 | 0 | 0 |
+| 110 | [Olivier](https://github.com/Kannen) <sub>&#64;Kannen</sub> | **4** | 2 | 1 | 0 | 0 |
+| 111 | [Carlos Cebrecos](https://github.com/ccebrecos) <sub>&#64;ccebrecos</sub> | **4** | 1 | 1 | 2 | 0 |
+| 112 | [Pau Penin](https://github.com/paupenin) <sub>&#64;paupenin</sub> | **4** | 0 | 1 | 0 | 0 |
+| 113 | [Luis Castro](https://github.com/castrolem) <sub>&#64;castrolem</sub> | **3** | 0 | 0 | 0 | 2 |
+| 114 | [Ihor Breza](https://github.com/seniorihor) <sub>&#64;seniorihor</sub> | **3** | 0 | 1 | 1 | 0 |
+| 115 | [Manel Fernández](https://github.com/manelfera) <sub>&#64;manelfera</sub> | **3** | 0 | 0 | 0 | 3 |
+| 116 | [M-Exley](https://github.com/M-Exley) <sub>&#64;M-Exley</sub> | **2** | 2 | 0 | 0 | 0 |
+| 117 | [Qbachi](https://github.com/MXKS3) <sub>&#64;MXKS3</sub> | **2** | 1 | 0 | 0 | 0 |
+| 118 | [Daniel Saborido Torres](https://github.com/danielsaboridotorresia) <sub>&#64;danielsaboridotorresia</sub> | **2** | 0 | 0 | 0 | 1 |
+| 119 | [Lluis Franco](https://github.com/lluisfranco) <sub>&#64;lluisfranco</sub> | **1** | 1 | 0 | 0 | 0 |
+| 120 | [Gerard Sentís](https://github.com/sitnesTIC) <sub>&#64;sitnesTIC</sub> | **1** | 1 | 0 | 0 | 0 |
+| 121 | [Xavi Torelló](https://github.com/XaviTorello) <sub>&#64;XaviTorello</sub> | **1** | 0 | 0 | 1 | 0 |
+| 122 | [Giancarlo Muñoz Reinoso](https://github.com/gneotux) <sub>&#64;gneotux</sub> | **1** | 0 | 0 | 0 | 0 |
+| 123 | [Franc Rodriguez](https://github.com/francrodriguez) <sub>&#64;francrodriguez</sub> | **1** | 0 | 0 | 0 | 0 |
+| 124 | [jose luis de las heras](https://github.com/luminemotus) <sub>&#64;luminemotus</sub> | **1** | 0 | 0 | 0 | 0 |
+| 125 | [Jorge Gomes](https://github.com/Spiderbezno) <sub>&#64;Spiderbezno</sub> | **1** | 0 | 0 | 0 | 0 |
+| 126 | [feelingnothing](https://github.com/feelingnothing) <sub>&#64;feelingnothing</sub> | **1** | 0 | 0 | 0 | 0 |
+| 127 | [Adrià](https://github.com/adria-pl) <sub>&#64;adria-pl</sub> | **1** | 0 | 0 | 0 | 0 |
+| 128 | [isaacwesley](https://github.com/isaacwesleey) <sub>&#64;isaacwesleey</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1024,7 +1025,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 195 of 500 discovered developers (305 awaiting measurement).
+- **Measured:** 199 of 500 discovered developers (301 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

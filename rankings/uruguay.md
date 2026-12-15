@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 91</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 94</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -166,13 +166,13 @@
 <td align="right">21</td>
 <td><img src="https://github.com/andres-montanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andres-montanez/Magallanes"><b>andres-montanez/Magallanes</b></a><br><sub>The PHP Deployment Tool</sub></td>
 <td align="right"><b>683</b></td>
-<td align="right">166</td>
+<td align="right">165</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/git-artes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-artes/gr-tempest"><b>git-artes/gr-tempest</b></a><br><sub>An implementation of TEMPEST en GNU Radio</sub></td>
-<td align="right"><b>663</b></td>
+<td align="right"><b>662</b></td>
 <td align="right">73</td>
 <td>C++</td>
 </tr>
@@ -745,7 +745,7 @@
 | Kotlin | 3 | █▏ | 562 | #61 <a href="https://github.com/kohesive/injekt">kohesive/injekt</a> |
 | Jupyter Notebook | 2 | ▊ | 1.8k | #15 <a href="https://github.com/gmonce/scikit-learn-book">gmonce/scikit-learn-book</a> |
 | Dart | 2 | ▊ | 1.6k | #10 <a href="https://github.com/SongTube/SongTube-App">SongTube/SongTube-App</a> |
-| C++ | 2 | ▊ | 860 | #22 <a href="https://github.com/git-artes/gr-tempest">git-artes/gr-tempest</a> |
+| C++ | 2 | ▊ | 859 | #22 <a href="https://github.com/git-artes/gr-tempest">git-artes/gr-tempest</a> |
 | Clojure | 2 | ▊ | 366 | #77 <a href="https://github.com/jpmonettas/clograms">jpmonettas/clograms</a> |
 | Batchfile | 1 | ▍ | 815 | #17 <a href="https://github.com/Vextil/Wwise-Unpacker">Vextil/Wwise-Unpacker</a> |
 | PHP | 1 | ▍ | 683 | #21 <a href="https://github.com/andres-montanez/Magallanes">andres-montanez/Magallanes</a> |

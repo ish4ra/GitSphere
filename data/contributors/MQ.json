@@ -5,7 +5,7 @@
 "country": {"code":"MQ","name":"Martinique","slug":"martinique"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":180,"measuredAccounts":169,"measurementBacklog":11,"window":{"from":"2025-12-13T07:00:00Z","to":"2026-12-13T07:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":23,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":180,"measuredAccounts":172,"measurementBacklog":8,"window":{"from":"2025-12-13T07:00:00Z","to":"2026-12-13T07:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":23,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjc0OTAzMTc=","login":"glefait","name":"Guillem Lefait","url":"https://github.com/glefait","avatarUrl":"https://avatars.githubusercontent.com/u/7490317?s=80&v=4","followers":7,"publicRepos":63,"location":"Fort-de-France, Martinique","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14","contributions":{"public":4910,"commits":312,"pullRequests":0,"reviews":0,"issues":4597,"repositories":1,"windowFrom":"2025-12-13T07:00:00Z","windowTo":"2026-12-13T07:00:00Z","measuredOn":"2026-12-13"}},
   {"rank":2,"id":"U_kgDOBg5jdA","login":"pyleglise","name":"Pierre-Yves Léglise","url":"https://github.com/pyleglise","avatarUrl":"https://avatars.githubusercontent.com/u/101606260?s=80&v=4","followers":2,"publicRepos":18,"location":"Schoelcher, Martinique","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14","contributions":{"public":4691,"commits":1,"pullRequests":0,"reviews":0,"issues":4689,"repositories":1,"windowFrom":"2025-12-14T02:00:00Z","windowTo":"2026-12-14T02:00:00Z","measuredOn":"2026-12-14"}},
@@ -87,8 +87,8 @@
   {"rank":78,"id":"U_kgDOEwfTuw","login":"KokoFuze","name":"KoKoFuze","url":"https://github.com/KokoFuze","avatarUrl":"https://avatars.githubusercontent.com/u/319280059?s=80&v=4","followers":0,"publicRepos":0,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-12T03:00:00Z","windowTo":"2026-12-12T03:00:00Z","measuredOn":"2026-12-12"}},
   {"rank":79,"id":"U_kgDOEA0i_g","login":"maelemnd","name":"Maël Emonides","url":"https://github.com/maelemnd","avatarUrl":"https://avatars.githubusercontent.com/u/269296382?s=80&v=4","followers":0,"publicRepos":0,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-14T18:00:00Z","windowTo":"2026-12-14T18:00:00Z","measuredOn":"2026-12-14"}}
 ],
-"contentHash": "2bd2d51d5dc9dd1f",
-"updatedAt": "2026-12-15T12:07:26.277Z",
+"contentHash": "104e643140a1ef16",
+"updatedAt": "2026-12-15T12:49:40.214Z",
 "verifiedOn": "2026-12-01",
-"generatedAt": "2026-12-15T12:07:26.277Z"
+"generatedAt": "2026-12-15T12:49:40.214Z"
 }

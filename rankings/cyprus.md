@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -283,7 +283,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/blitzarx1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blitzarx1/egui_graphs"><b>blitzarx1/egui&#95;graphs</b></a> <sub>archived</sub><br><sub>Interactive graph visualization widget for rust powered by egui and petgraph</sub></td>
+<td><img src="https://github.com/blitzarx1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blitzarx1/egui_graphs"><b>blitzarx1/egui&#95;graphs</b></a><br><sub>Interactive graph visualization widget for rust powered by egui and petgraph</sub></td>
 <td align="right"><b>717</b></td>
 <td align="right">76</td>
 <td>Rust</td>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/arkntools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arkntools/arknights-toolbox"><b>arkntools/arknights-toolbox</b></a><br><sub>请前往 https://gitlab.com/arkntools/arknights-toolbox &#124; 🔨 Arknights Toolbox, all servers are supported. 明日方舟工具箱，全服支持</sub></td>
-<td align="right"><b>696</b></td>
+<td align="right"><b>697</b></td>
 <td align="right">77</td>
 <td>Vue</td>
 </tr>
@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/plp13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plp13/qman"><b>plp13/qman</b></a><br><sub>A more modern man page viewer for our terminals</sub></td>
+<td align="right"><b>616</b></td>
+<td align="right">23</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/hypnoglow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hypnoglow/helm-s3"><b>hypnoglow/helm-s3</b></a><br><sub>⎈ Helm plugin that adds support for AWS S3 as a chart repository.</sub></td>
 <td align="right"><b>614</b></td>
 <td align="right">172</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/plp13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plp13/qman"><b>plp13/qman</b></a><br><sub>A more modern man page viewer for our terminals</sub></td>
-<td align="right"><b>614</b></td>
-<td align="right">23</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -750,7 +750,7 @@
 | Jupyter Notebook | 2 | █▎ | 920 | #61 <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts">alexanderskulikov/discrete-math-python-…</a> |
 | Shell | 2 | █▎ | 767 | #69 <a href="https://github.com/AdguardTeam/adguardcert">AdguardTeam/adguardcert</a> |
 | Swift | 1 | ▋ | 1.7k | #16 <a href="https://github.com/AdguardTeam/AdguardForiOS">AdguardTeam/AdguardForiOS</a> |
-| Vue | 1 | ▋ | 696 | #40 <a href="https://github.com/arkntools/arknights-toolbox">arkntools/arknights-toolbox</a> |
+| Vue | 1 | ▋ | 697 | #40 <a href="https://github.com/arkntools/arknights-toolbox">arkntools/arknights-toolbox</a> |
 | SCSS | 1 | ▋ | 578 | #51 <a href="https://github.com/semver/semver.org">semver/semver.org</a> |
 | Lua | 1 | ▋ | 473 | #59 <a href="https://github.com/vladimir-kotikov/clink-completions">vladimir-kotikov/clink-completions</a> |
 | Groovy | 1 | ▋ | 385 | #80 <a href="https://github.com/jk1/Gradle-License-Report">jk1/Gradle-License-Report</a> |
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 331 stars; 150 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 76</sub> | <a href="./developers/south-georgia-south-sandwich-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/south-georgia-south-sandwich-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 3</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 93</sub> | <a href="./developers/south-georgia-south-sandwich-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/south-georgia-south-sandwich-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 3</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>76</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>93</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GS.json">JSON</a>
 
 </div>
 
@@ -374,181 +374,300 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/Rsacannabis-token.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rsacannabis-token/ICO"><b>Rsacannabis-token/ICO</b></a><br><sub>ico</sub></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/3dg2"><b>PlewaHugo/3dg2</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/Rsacannabis-token.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rsacannabis-token/pre-sale"><b>Rsacannabis-token/pre-sale</b></a><br><sub>all funds will be refunded on request</sub></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/Desktopowe"><b>PlewaHugo/Desktopowe</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/Rsacannabis-token.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rsacannabis-token/RSACannabis"><b>Rsacannabis-token/RSACannabis</b></a></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/egzamin"><b>PlewaHugo/egzamin</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Crappy-simco-transport-tool"><b>Voblit/Crappy-simco-transport-tool</b></a><br><sub>Just some crappy vibe coded html tool to give me high and low neans for transport in Sim Companies</sub></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/gitlL1"><b>PlewaHugo/gitlL1</b></a><br><sub>cvhuefohohifehfi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/GOST_Kuznyechik_Encryptor"><b>Voblit/GOST&#95;Kuznyechik&#95;Encryptor</b></a><br><sub>Just a simple tool I decided to make after learning about GOST, capable of decently secure encryption. DO NOT USE THIS…</sub></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/Lekcja"><b>PlewaHugo/Lekcja</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/MifireD00M"><b>Voblit/MifireD00M</b></a><br><sub>Putting doom on an Mifare Classic 1k (kind of)</sub></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/MC"><b>PlewaHugo/MC</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Modem"><b>Voblit/Modem</b></a></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/Powtorka"><b>PlewaHugo/Powtorka</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/MVK"><b>Voblit/MVK</b></a><br><sub>MVK, english spelling of Моделируемый Войдным Контуром, is a fictional nuclear reactor type I made up in school. it cou…</sub></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/ProjektOP"><b>PlewaHugo/ProjektOP</b></a><br><sub>fghiogjhipogjhpoigjphiog</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Pey"><b>Voblit/Pey</b></a><br><sub>Pey.</sub></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/school"><b>PlewaHugo/school</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/rabbithole"><b>Voblit/rabbithole</b></a><br><sub>~get lost in a rabbit hole of your own making... or stay here traveler~</sub></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/Sromer7"><b>PlewaHugo/Sromer7</b></a><br><sub>najlepszy z 12 sromerów</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/riscv-asm"><b>Voblit/riscv-asm</b></a><br><sub>^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…</sub></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/SyperroFromMechico"><b>PlewaHugo/SyperroFromMechico</b></a><br><sub>Jest repozytorium opowiadająco o naszej wspaniałej przygodzie z C# i 84 kartkówce na każdej lekcji</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/simco-bulletin"><b>Voblit/simco-bulletin</b></a></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/Syperrrrrrruuu"><b>PlewaHugo/Syperrrrrrruuu</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Singularityism"><b>Voblit/Singularityism</b></a><br><sub>A stupid joke :P</sub></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/test"><b>PlewaHugo/test</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/v86-chromeos"><b>Voblit/v86-chromeos</b></a><br><sub>v86 for google chrome</sub></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/test1"><b>PlewaHugo/test1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/VBcat"><b>Voblit/VBcat</b></a><br><sub>An IDE that allows for the creation and conversion of legacy VBS code soon to be EOL by microsoft into powershell.</sub></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/testowanie"><b>PlewaHugo/testowanie</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/vob.irc"><b>Voblit/vob.irc</b></a><br><sub>thingy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Voblit"><b>Voblit/Voblit</b></a></td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/Testowanie-Dokumentacja"><b>PlewaHugo/Testowanie-Dokumentacja</b></a><br><sub>to na lekcje</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/wordpad"><b>Voblit/wordpad</b></a><br><sub>ChromeOS/Android/PWA implementation of wordpad. Beautiful</sub></td>
+<td align="right">67</td>
+<td><img src="https://github.com/PlewaHugo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlewaHugo/webowe"><b>PlewaHugo/webowe</b></a><br><sub>nauka to cudna rzecz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/Rsacannabis-token.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rsacannabis-token/ICO"><b>Rsacannabis-token/ICO</b></a><br><sub>ico</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/xropy"><b>Voblit/xropy</b></a><br><sub>friendly neighborhood proxy</sub></td>
+<td><img src="https://github.com/Rsacannabis-token.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rsacannabis-token/pre-sale"><b>Rsacannabis-token/pre-sale</b></a><br><sub>all funds will be refunded on request</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/light-bootstrap-4-theme"><b>yuptune/light-bootstrap-4-theme</b></a></td>
+<td><img src="https://github.com/Rsacannabis-token.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rsacannabis-token/RSACannabis"><b>Rsacannabis-token/RSACannabis</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/lun.gay"><b>yuptune/lun.gay</b></a><br><sub>the official lun.gay website 🐇</sub></td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Crappy-simco-transport-tool"><b>Voblit/Crappy-simco-transport-tool</b></a><br><sub>Just some crappy vibe coded html tool to give me high and low neans for transport in Sim Companies</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/GOST_Kuznyechik_Encryptor"><b>Voblit/GOST&#95;Kuznyechik&#95;Encryptor</b></a><br><sub>Just a simple tool I decided to make after learning about GOST, capable of decently secure encryption. DO NOT USE THIS…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/MifireD00M"><b>Voblit/MifireD00M</b></a><br><sub>Putting doom on an Mifare Classic 1k (kind of)</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Modem"><b>Voblit/Modem</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/MVK"><b>Voblit/MVK</b></a><br><sub>MVK, english spelling of Моделируемый Войдным Контуром, is a fictional nuclear reactor type I made up in school. it cou…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Pey"><b>Voblit/Pey</b></a><br><sub>Pey.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/rabbithole"><b>Voblit/rabbithole</b></a><br><sub>~get lost in a rabbit hole of your own making... or stay here traveler~</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/riscv-asm"><b>Voblit/riscv-asm</b></a><br><sub>^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/simco-bulletin"><b>Voblit/simco-bulletin</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Singularityism"><b>Voblit/Singularityism</b></a><br><sub>A stupid joke :P</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/v86-chromeos"><b>Voblit/v86-chromeos</b></a><br><sub>v86 for google chrome</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/VBcat"><b>Voblit/VBcat</b></a><br><sub>An IDE that allows for the creation and conversion of legacy VBS code soon to be EOL by microsoft into powershell.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/vob.irc"><b>Voblit/vob.irc</b></a><br><sub>thingy</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Voblit"><b>Voblit/Voblit</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/wordpad"><b>Voblit/wordpad</b></a><br><sub>ChromeOS/Android/PWA implementation of wordpad. Beautiful</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/xropy"><b>Voblit/xropy</b></a><br><sub>friendly neighborhood proxy</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/light-bootstrap-4-theme"><b>yuptune/light-bootstrap-4-theme</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/lun.gay"><b>yuptune/lun.gay</b></a><br><sub>the official lun.gay website 🐇</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/MenuForScientists"><b>yuptune/MenuForScientists</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">90</td>
 <td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/omgitsiwn.github.io"><b>yuptune/omgitsiwn.github.io</b></a><br><sub>RAHHHHHHHHHHHHHH</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">91</td>
 <td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/SlideServer"><b>yuptune/SlideServer</b></a><br><sub>fart</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">92</td>
 <td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/verbose-waddle"><b>yuptune/verbose-waddle</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">93</td>
 <td><img src="https://github.com/zukijourney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zukijourney/.github"><b>zukijourney/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -560,27 +679,28 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by HTML (22 repositories)</summary>
+<summary><b>18 languages</b> — led by No language detected (32 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| HTML | 22 | ████████ | 12 | #13 <a href="https://github.com/jailctf/dependency-map">jailctf/dependency-map</a> |
-| No language detected | 20 | ███████▎ | 15 | #11 <a href="https://github.com/zukijourney/api-docs">zukijourney/api-docs</a> |
-| Python | 10 | ███▋ | 407 | #2 <a href="https://github.com/jailctf/pyjailbreaker">jailctf/pyjailbreaker</a> |
-| PHP | 7 | ██▌ | 4 | #14 <a href="https://github.com/CGHMN/Signup">CGHMN/Signup</a> |
-| TypeScript | 2 | ▊ | 3 | #16 <a href="https://github.com/zukijourney/archives">zukijourney/archives</a> |
-| Shell | 2 | ▊ | 1 | #21 <a href="https://github.com/CGHMN/openwrt-scripts">CGHMN/openwrt-scripts</a> |
-| Go | 2 | ▊ | 0 | #28 <a href="https://github.com/Rsacannabis-token/RSA">Rsacannabis-token/RSA</a> |
-| HCL | 2 | ▊ | 0 | #47 <a href="https://github.com/jms200/learn-sentinel-policies">jms200/learn-sentinel-policies</a> |
-| C | 1 | ▍ | 635 | #1 <a href="https://github.com/Autossh/autossh">Autossh/autossh</a> |
-| Brainfuck | 1 | ▍ | 16 | #8 <a href="https://github.com/jailctf/challenges-2025">jailctf/challenges-2025</a> |
-| D | 1 | ▍ | 12 | #9 <a href="https://github.com/Voblit/py2ez80">Voblit/py2ez80</a> |
-| JavaScript | 1 | ▍ | 2 | #20 <a href="https://github.com/Voblit/Population_weatherscan">Voblit/Population&#95;weatherscan</a> |
-| Assembly | 1 | ▍ | 1 | #23 <a href="https://github.com/Voblit/RISC-V-ecall-Handler">Voblit/RISC-V-ecall-Handler</a> |
-| C++ | 1 | ▍ | 0 | #72 <a href="https://github.com/yuptune/MenuForScientists">yuptune/MenuForScientists</a> |
-| CSS | 1 | ▍ | 0 | #40 <a href="https://github.com/iogamers/iogamers.github.io">iogamers/iogamers.github.io</a> |
-| Roff | 1 | ▍ | 0 | #31 <a href="https://github.com/60928375092815/Mainstay_interest">60928375092815/Mainstay&#95;interest</a> |
-| Ruby | 1 | ▍ | 0 | #46 <a href="https://github.com/jms200/dbct">jms200/dbct</a> |
+| No language detected | 32 | ████████ | 15 | #11 <a href="https://github.com/zukijourney/api-docs">zukijourney/api-docs</a> |
+| HTML | 23 | █████▊ | 12 | #13 <a href="https://github.com/jailctf/dependency-map">jailctf/dependency-map</a> |
+| Python | 10 | ██▌ | 407 | #2 <a href="https://github.com/jailctf/pyjailbreaker">jailctf/pyjailbreaker</a> |
+| PHP | 7 | █▊ | 4 | #14 <a href="https://github.com/CGHMN/Signup">CGHMN/Signup</a> |
+| TypeScript | 2 | ▌ | 3 | #16 <a href="https://github.com/zukijourney/archives">zukijourney/archives</a> |
+| JavaScript | 2 | ▌ | 2 | #20 <a href="https://github.com/Voblit/Population_weatherscan">Voblit/Population&#95;weatherscan</a> |
+| Shell | 2 | ▌ | 1 | #21 <a href="https://github.com/CGHMN/openwrt-scripts">CGHMN/openwrt-scripts</a> |
+| C# | 2 | ▌ | 0 | #52 <a href="https://github.com/PlewaHugo/Desktopowe">PlewaHugo/Desktopowe</a> |
+| C++ | 2 | ▌ | 0 | #59 <a href="https://github.com/PlewaHugo/school">PlewaHugo/school</a> |
+| Go | 2 | ▌ | 0 | #28 <a href="https://github.com/Rsacannabis-token/RSA">Rsacannabis-token/RSA</a> |
+| HCL | 2 | ▌ | 0 | #47 <a href="https://github.com/jms200/learn-sentinel-policies">jms200/learn-sentinel-policies</a> |
+| C | 1 | ▎ | 635 | #1 <a href="https://github.com/Autossh/autossh">Autossh/autossh</a> |
+| Brainfuck | 1 | ▎ | 16 | #8 <a href="https://github.com/jailctf/challenges-2025">jailctf/challenges-2025</a> |
+| D | 1 | ▎ | 12 | #9 <a href="https://github.com/Voblit/py2ez80">Voblit/py2ez80</a> |
+| Assembly | 1 | ▎ | 1 | #23 <a href="https://github.com/Voblit/RISC-V-ecall-Handler">Voblit/RISC-V-ecall-Handler</a> |
+| CSS | 1 | ▎ | 0 | #40 <a href="https://github.com/iogamers/iogamers.github.io">iogamers/iogamers.github.io</a> |
+| Roff | 1 | ▎ | 0 | #31 <a href="https://github.com/60928375092815/Mainstay_interest">60928375092815/Mainstay&#95;interest</a> |
+| Ruby | 1 | ▎ | 0 | #46 <a href="https://github.com/jms200/dbct">jms200/dbct</a> |
 
 </details>
 
@@ -589,8 +709,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 76 attributed candidates are tracked.
-- 5 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 93 attributed candidates are tracked.
+- 4 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 12 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 37</sub> | <a href="./developers/tokelau.md">👥<br><sub>Developers</sub><br><sub>🟢 13</sub></a> | <a href="./contributors/tokelau.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 39</sub> | <a href="./developers/tokelau.md">👥<br><sub>Developers</sub><br><sub>🟢 13</sub></a> | <a href="./contributors/tokelau.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>37</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;250 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>39</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;250 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TK.json">JSON</a>
 
 </div>
 
@@ -234,48 +234,62 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/cheguang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheguang/chegunag.github.io"><b>cheguang/chegunag.github.io</b></a><br><sub>boke</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/cheguang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheguang/zuoye"><b>cheguang/zuoye</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/DaczoDenes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DaczoDenes/DenesHonlap"><b>DaczoDenes/DenesHonlap</b></a><br><sub>This a repository for a webpage</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">34</td>
 <td><img src="https://github.com/dragonkekofmeister.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dragonkekofmeister/dragonkekofmeister"><b>dragonkekofmeister/dragonkekofmeister</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">35</td>
 <td><img src="https://github.com/duboviy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duboviy/repo_docker_runner"><b>duboviy/repo&#95;docker&#95;runner</b></a><br><sub>🐳 Clone repository, build Dockerfile inside it and run container from that image. 🐳</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">36</td>
 <td><img src="https://github.com/edingdeadasted.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edingdeadasted/edingdeadasted"><b>edingdeadasted/edingdeadasted</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">37</td>
 <td><img src="https://github.com/Mou-tk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mou-tk/Test"><b>Mou-tk/Test</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">38</td>
 <td><img src="https://github.com/ruvverfmb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruvverfmb/busy"><b>ruvverfmb/busy</b></a><br><sub>minimal, lightweight init system</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">39</td>
 <td><img src="https://github.com/spot-work.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spot-work/reverse-geocoding-tiles"><b>spot-work/reverse-geocoding-tiles</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -293,13 +307,13 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 15 | ████████ | 182 | #1 <a href="https://github.com/duboviy/minicache">duboviy/minicache</a> |
 | No language detected | 8 | ████▎ | 2 | #23 <a href="https://github.com/duboviy/py_guidelines">duboviy/py&#95;guidelines</a> |
+| HTML | 3 | █▋ | 1 | #26 <a href="https://github.com/DaczoDenes/uStupid">DaczoDenes/uStupid</a> |
 | C | 2 | █▏ | 27 | #5 <a href="https://github.com/duboviy/low_level_programming">duboviy/low&#95;level&#95;programming</a> |
 | Shell | 2 | █▏ | 14 | #9 <a href="https://github.com/duboviy/Dockerfiles">duboviy/Dockerfiles</a> |
 | Jupyter Notebook | 2 | █▏ | 8 | #14 <a href="https://github.com/duboviy/machine_learning">duboviy/machine&#95;learning</a> |
+| CSS | 2 | █▏ | 7 | #8 <a href="https://github.com/duboviy/duboviy.github.io">duboviy/duboviy.github.io</a> |
 | Ruby | 2 | █▏ | 7 | #16 <a href="https://github.com/duboviy/Vagrantfiles">duboviy/Vagrantfiles</a> |
 | JavaScript | 2 | █▏ | 2 | #22 <a href="https://github.com/duboviy/inspector-freimut.js">duboviy/inspector-freimut.js</a> |
-| HTML | 2 | █▏ | 1 | #26 <a href="https://github.com/DaczoDenes/uStupid">DaczoDenes/uStupid</a> |
-| CSS | 1 | ▌ | 7 | #8 <a href="https://github.com/duboviy/duboviy.github.io">duboviy/duboviy.github.io</a> |
 | C# | 1 | ▌ | 0 | #27 <a href="https://github.com/DaczoDenes/unityunturned">DaczoDenes/unityunturned</a> |
 
 </details>
@@ -309,8 +323,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 37 attributed candidates are tracked.
-- 8 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 39 attributed candidates are tracked.
+- 6 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 05 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
