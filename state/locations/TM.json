@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-10T18:17:26.768Z",
 "terms": {"count":132,"fingerprint":"132:725164f9"},
-"termIndex": 11,
-"specIndex": 1,
-"active": null,
+"termIndex": 12,
+"specIndex": 0,
+"active": {"term":"Ashgabat","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-15T14:30:15.910Z","stats":{"pages":5}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":36,"pages":36,"accounts":708},
-"updatedAt": "2026-12-14T18:37:25.959Z"
+"stats": {"requests":42,"pages":42,"accounts":958},
+"updatedAt": "2026-12-15T14:30:15.910Z"
 }

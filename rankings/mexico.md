@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/PhantomInsights.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhantomInsights/mexican-government-report"><b>PhantomInsights/mexican-government-report</b></a><br><sub>Text Mining on the 2019 Mexican Government Report, covering from extracting text from a PDF file to plotting the result…</sub></td>
-<td align="right"><b>475</b></td>
-<td align="right">80</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><img src="https://github.com/ElectronicCats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElectronicCats/mpu6050"><b>ElectronicCats/mpu6050</b></a><br><sub>MPU6050 Arduino Library</sub></td>
 <td align="right"><b>474</b></td>
 <td align="right">156</td>
 <td>C++</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/PhantomInsights.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhantomInsights/mexican-government-report"><b>PhantomInsights/mexican-government-report</b></a><br><sub>Text Mining on the 2019 Mexican Government Report, covering from extracting text from a PDF file to plotting the result…</sub></td>
+<td align="right"><b>474</b></td>
+<td align="right">79</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/arcanite24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcanite24/gb-recompiled"><b>arcanite24/gb-recompiled</b></a><br><sub>Static recompiler for Game Boy and Game Boy Color ROMs that emits portable C projects with an SDL2 runtime.</sub></td>
-<td align="right"><b>469</b></td>
+<td align="right"><b>468</b></td>
 <td align="right">42</td>
 <td>Python</td>
 </tr>

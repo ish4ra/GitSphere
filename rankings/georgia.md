@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 125</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/Babunashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Babunashvili/Books-To-Read-Before-You-Die"><b>Babunashvili/Books-To-Read-Before-You-Die</b></a></td>
 <td align="right"><b>478</b></td>
-<td align="right">183</td>
+<td align="right">184</td>
 <td>—</td>
 </tr>
 <tr>

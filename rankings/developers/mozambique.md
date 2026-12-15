@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/JoneBulande"><img src="https://avatars.githubusercontent.com/u/40224762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoneBulande"><b>Jone</b></a><br><sub>&#64;JoneBulande</sub></td>
-<td align="right"><b>449</b></td>
+<td align="right"><b>450</b></td>
 <td align="right">14</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
@@ -756,12 +756,12 @@
 | 122 | [Célio Cumba](https://github.com/CelioJoaquimCumba) <sub>&#64;CelioJoaquimCumba</sub> | **23** | 25 | <sub>Maputo, Mozambique</sub> |
 | 123 | [Ergito Vilanculos](https://github.com/realrgt) <sub>&#64;realrgt</sub> | **23** | 21 | <sub>Mozambique, Maputo</sub> |
 | 124 | [Anisio Mandlate](https://github.com/AnisioMandlate) <sub>&#64;AnisioMandlate</sub> | **23** | 9 | <sub>Maputo, Mozambique</sub> |
-| 125 | [Ekoko Clesh](https://github.com/Ekoko-Clesh) <sub>&#64;Ekoko-Clesh</sub> | **22** | 30 | <sub>Mozambique</sub> |
-| 126 | [Alone Basilio](https://github.com/AloneBasilio) <sub>&#64;AloneBasilio</sub> | **22** | 13 | <sub>Mozambique, Maputo</sub> |
-| 127 | [Edson Uamusse](https://github.com/Uamusse) <sub>&#64;Uamusse</sub> | **22** | 12 | <sub>Maputo, Mozambique</sub> |
-| 128 | [António Macave](https://github.com/antonio-macave) <sub>&#64;antonio-macave</sub> | **22** | 11 | <sub>Maputo, Mozambique</sub> |
-| 129 | [Fausto Machava](https://github.com/fausto-machava) <sub>&#64;fausto-machava</sub> | **21** | 45 | <sub>Maputo - Mozambique</sub> |
-| 130 | [M1ngos](https://github.com/M1ngos) <sub>&#64;M1ngos</sub> | **21** | 44 | <sub>Maputo, Mozambique</sub> |
+| 125 | [M1ngos](https://github.com/M1ngos) <sub>&#64;M1ngos</sub> | **22** | 44 | <sub>Maputo, Mozambique</sub> |
+| 126 | [Ekoko Clesh](https://github.com/Ekoko-Clesh) <sub>&#64;Ekoko-Clesh</sub> | **22** | 30 | <sub>Mozambique</sub> |
+| 127 | [Alone Basilio](https://github.com/AloneBasilio) <sub>&#64;AloneBasilio</sub> | **22** | 13 | <sub>Mozambique, Maputo</sub> |
+| 128 | [Edson Uamusse](https://github.com/Uamusse) <sub>&#64;Uamusse</sub> | **22** | 12 | <sub>Maputo, Mozambique</sub> |
+| 129 | [António Macave](https://github.com/antonio-macave) <sub>&#64;antonio-macave</sub> | **22** | 11 | <sub>Maputo, Mozambique</sub> |
+| 130 | [Fausto Machava](https://github.com/fausto-machava) <sub>&#64;fausto-machava</sub> | **21** | 45 | <sub>Maputo - Mozambique</sub> |
 | 131 | [Anibal Valter Muchanga](https://github.com/allen-21) <sub>&#64;allen-21</sub> | **21** | 25 | <sub>Mozambique</sub> |
 | 132 | [Milton Maleiane Júnior](https://github.com/miltonmaleiane) <sub>&#64;miltonmaleiane</sub> | **21** | 15 | <sub>Maputo, Mozambique</sub> |
 | 133 | [Mário Mutondo](https://github.com/Mario-mutondo) <sub>&#64;Mario-mutondo</sub> | **21** | 6 | <sub>Mozambique</sub> |

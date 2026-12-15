@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 137</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/lexzer42"><img src="https://avatars.githubusercontent.com/u/134535937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lexzer42"><b>Oscar Rojas</b></a><br><sub>&#64;lexzer42</sub></td>
-<td align="right"><b>567</b></td>
+<td align="right"><b>566</b></td>
 <td align="right">42</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
@@ -794,15 +794,15 @@
 | 160 | [Edgar Vega](https://github.com/da21nny) <sub>&#64;da21nny</sub> | **31** | 19 | <sub>Paraguay</sub> |
 | 161 | [Victor Corvalan](https://github.com/pescode) <sub>&#64;pescode</sub> | **31** | 7 | <sub>Asuncion, Paraguay</sub> |
 | 162 | [Rodrigo Villalba Zayas](https://github.com/rodrigovz) <sub>&#64;rodrigovz</sub> | **31** | 0 | <sub>Paraguay</sub> |
-| 163 | [Alexis Pojomovsky](https://github.com/apojomovsky) <sub>&#64;apojomovsky</sub> | **30** | 92 | <sub>Asunción - Paraguay</sub> |
-| 164 | [Jesús Oviedo Riquelme](https://github.com/jesusoviedo) <sub>&#64;jesusoviedo</sub> | **30** | 59 | <sub>Paraguay</sub> |
-| 165 | [Gustavo Vera Scuderi](https://github.com/gvescu) <sub>&#64;gvescu</sub> | **30** | 17 | <sub>Ñemby, Paraguay</sub> |
-| 166 | [Cerecita](https://github.com/The-DiosBot-MD) <sub>&#64;The-DiosBot-MD</sub> | **30** | 17 | <sub>Paraguay -Carapegua</sub> |
-| 167 | [Mauricio Medina](https://github.com/mauri-medina) <sub>&#64;mauri-medina</sub> | **30** | 14 | <sub>Asuncion - Paraguay</sub> |
-| 168 | [Jorge Enciso](https://github.com/jencisopy) <sub>&#64;jencisopy</sub> | **30** | 12 | <sub>Paraguay</sub> |
-| 169 | [Anibal Centurion](https://github.com/anibalc9) <sub>&#64;anibalc9</sub> | **30** | 2 | <sub>Asuncion, Paraguay</sub> |
-| 170 | [Yanina](https://github.com/yaninasanabria) <sub>&#64;yaninasanabria</sub> | **30** | 1 | <sub>Paraguay</sub> |
-| 171 | [Vito](https://github.com/vito-go) <sub>&#64;vito-go</sub> | **30** | 0 | <sub>Cosmos</sub> |
+| 163 | [Jesús Oviedo Riquelme](https://github.com/jesusoviedo) <sub>&#64;jesusoviedo</sub> | **30** | 59 | <sub>Paraguay</sub> |
+| 164 | [Gustavo Vera Scuderi](https://github.com/gvescu) <sub>&#64;gvescu</sub> | **30** | 17 | <sub>Ñemby, Paraguay</sub> |
+| 165 | [Cerecita](https://github.com/The-DiosBot-MD) <sub>&#64;The-DiosBot-MD</sub> | **30** | 17 | <sub>Paraguay -Carapegua</sub> |
+| 166 | [Mauricio Medina](https://github.com/mauri-medina) <sub>&#64;mauri-medina</sub> | **30** | 14 | <sub>Asuncion - Paraguay</sub> |
+| 167 | [Jorge Enciso](https://github.com/jencisopy) <sub>&#64;jencisopy</sub> | **30** | 12 | <sub>Paraguay</sub> |
+| 168 | [Anibal Centurion](https://github.com/anibalc9) <sub>&#64;anibalc9</sub> | **30** | 2 | <sub>Asuncion, Paraguay</sub> |
+| 169 | [Yanina](https://github.com/yaninasanabria) <sub>&#64;yaninasanabria</sub> | **30** | 1 | <sub>Paraguay</sub> |
+| 170 | [Vito](https://github.com/vito-go) <sub>&#64;vito-go</sub> | **30** | 0 | <sub>Cosmos</sub> |
+| 171 | [Alexis Pojomovsky](https://github.com/apojomovsky) <sub>&#64;apojomovsky</sub> | **29** | 92 | <sub>Asunción - Paraguay</sub> |
 | 172 | [CHUN WEI CHEN](https://github.com/Walker088) <sub>&#64;Walker088</sub> | **29** | 59 | <sub>Asuncion, Paraguay</sub> |
 | 173 | [Alexis Irala](https://github.com/alexisirala) <sub>&#64;alexisirala</sub> | **29** | 14 | <sub>Paraguay</sub> |
 | 174 | [Samuel Urunaga](https://github.com/SamuelUru2001) <sub>&#64;SamuelUru2001</sub> | **29** | 7 | <sub>Paraguay,Cuidad Del Este</sub> |

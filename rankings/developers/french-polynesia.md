@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../french-polynesia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 173</sub> | <a href="../contributors/french-polynesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 55</sub></a> |
+| <a href="../french-polynesia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 173</sub> | <a href="../contributors/french-polynesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 58</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Nxploited"><img src="https://avatars.githubusercontent.com/u/188819918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nxploited"><b>Khaled Alenazi</b></a><br><sub>&#64;Nxploited</sub></td>
-<td align="right"><b>571</b></td>
+<td align="right"><b>572</b></td>
 <td align="right">170</td>
 <td><sub>KSA</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/obahareth"><img src="https://avatars.githubusercontent.com/u/3428118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obahareth"><b>Omar Bahareth</b></a><br><sub>&#64;obahareth</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">154</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Sol0420"><img src="https://avatars.githubusercontent.com/u/276679400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sol0420"><b>Senior Backend &amp; Distributed Systems Engineer &#124; Senior AI/ML Software Engineer</b></a><br><sub>&#64;Sol0420</sub></td>
-<td align="right"><b>477</b></td>
+<td align="right"><b>475</b></td>
 <td align="right">9</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -826,10 +826,10 @@
 | 192 | [Hussain Alsalman](https://github.com/Hussain-Alsalman) <sub>&#64;Hussain-Alsalman</sub> | **74** | 40 | <sub>Dhahran, Saudi Arabia</sub> |
 | 193 | [Abdulmajeed Ali Al-Hazemi](https://github.com/AbdulAlhazemi) <sub>&#64;AbdulAlhazemi</sub> | **73** | 37 | <sub>Saudi Arabia</sub> |
 | 194 | [Sajjad Javed](https://github.com/sajjadjaved01) <sub>&#64;sajjadjaved01</sub> | **73** | 35 | <sub>Jeddah, Saudi Arabia</sub> |
-| 195 | [Mohamed Faroug🐙محمد فاروق](https://github.com/Mohamed-Faroug) <sub>&#64;Mohamed-Faroug</sub> | **72** | 156 | <sub>Saudi Arabia - jeddah</sub> |
-| 196 | [Emad Youssef](https://github.com/Sy3Omda) <sub>&#64;Sy3Omda</sub> | **72** | 65 | <sub>Riyadh, Saudi Arabia</sub> |
-| 197 | [Ayazhan](https://github.com/ayazhankadessova) <sub>&#64;ayazhankadessova</sub> | **72** | 58 | <sub>Saudi Arabia</sub> |
-| 198 | [Shaopeng Fu](https://github.com/fshp971) <sub>&#64;fshp971</sub> | **72** | 37 | <sub>Thuwal, Saudi Arabia</sub> |
+| 195 | [Emad Youssef](https://github.com/Sy3Omda) <sub>&#64;Sy3Omda</sub> | **72** | 65 | <sub>Riyadh, Saudi Arabia</sub> |
+| 196 | [Ayazhan](https://github.com/ayazhankadessova) <sub>&#64;ayazhankadessova</sub> | **72** | 58 | <sub>Saudi Arabia</sub> |
+| 197 | [Shaopeng Fu](https://github.com/fshp971) <sub>&#64;fshp971</sub> | **72** | 37 | <sub>Thuwal, Saudi Arabia</sub> |
+| 198 | [Mohamed Faroug🐙محمد فاروق](https://github.com/Mohamed-Faroug) <sub>&#64;Mohamed-Faroug</sub> | **71** | 156 | <sub>Saudi Arabia - jeddah</sub> |
 | 199 | [Mohammed Alajmi](https://github.com/DevM7mdAli) <sub>&#64;DevM7mdAli</sub> | **71** | 20 | <sub>Saudi Arabia</sub> |
 | 200 | [Abdullah Alaqeel](https://github.com/aqeelat) <sub>&#64;aqeelat</sub> | **70** | 91 | <sub>Dammam, Saudi Arabia</sub> |
 | 201 | [Najeeb Aslan](https://github.com/najeebaslan) <sub>&#64;najeebaslan</sub> | **70** | 79 | <sub>Saudi Arabia, Riyadh</sub> |

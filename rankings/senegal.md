@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 152</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/abdoufermat5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoufermat5/unix-and-linux-sysadmin-notes"><b>abdoufermat5/unix-and-linux-sysadmin-notes</b></a><br><sub>Unix and Linux system administration handbook by Evi Nemeth Garth Snyder Trent R. Hein Ben Whaley Dan Mackin</sub></td>
-<td align="right"><b>494</b></td>
+<td align="right"><b>496</b></td>
 <td align="right">53</td>
 <td>Shell</td>
 </tr>
@@ -739,7 +739,7 @@
 | Go | 7 | ███ | 180 | #17 <a href="https://github.com/cheikhshift/cleo">cheikhshift/cleo</a> |
 | CSS | 4 | █▋ | 91 | #40 <a href="https://github.com/ibrahima92/react-styled-tailwind">ibrahima92/react-styled-tailwind</a> |
 | Jupyter Notebook | 4 | █▋ | 65 | #61 <a href="https://github.com/Galsenaicommunity/Wolof-TTS">Galsenaicommunity/Wolof-TTS</a> |
-| Shell | 3 | █▎ | 556 | #3 <a href="https://github.com/abdoufermat5/unix-and-linux-sysadmin-notes">abdoufermat5/unix-and-linux-sysadmin-no…</a> |
+| Shell | 3 | █▎ | 558 | #3 <a href="https://github.com/abdoufermat5/unix-and-linux-sysadmin-notes">abdoufermat5/unix-and-linux-sysadmin-no…</a> |
 | C++ | 3 | █▎ | 113 | #10 <a href="https://github.com/Moussa-Ball/BorderlessWindowQt-Modern-Gui">Moussa-Ball/BorderlessWindowQt-Modern-G…</a> |
 | Dart | 3 | █▎ | 89 | #15 <a href="https://github.com/babstrap/babstrap_settings_screen">babstrap/babstrap&#95;settings&#95;screen</a> |
 | R | 3 | █▎ | 70 | #43 <a href="https://github.com/dickoa/rhdx">dickoa/rhdx</a> |

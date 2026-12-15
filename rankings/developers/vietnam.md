@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
+| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 155</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/nam-htran"><img src="https://avatars.githubusercontent.com/u/154811704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nam-htran"><b>Hoàng Nam</b></a><br><sub>&#64;nam-htran</sub></td>
-<td align="right"><b>524</b></td>
+<td align="right"><b>523</b></td>
 <td align="right">40</td>
 <td><sub>Hồ Chí Minh City</sub></td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/huuquyet"><img src="https://avatars.githubusercontent.com/u/35992057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huuquyet"><b>Quyet Nguyen</b></a><br><sub>&#64;huuquyet</sub></td>
-<td align="right"><b>501</b></td>
+<td align="right"><b>502</b></td>
 <td align="right">39</td>
 <td><sub>Da Nang, Vietnam</sub></td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/tranthethang"><img src="https://avatars.githubusercontent.com/u/2118017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tranthethang"><b>Thế Thắng Trần</b></a><br><sub>&#64;tranthethang</sub></td>
-<td align="right"><b>477</b></td>
+<td align="right"><b>475</b></td>
 <td align="right">27</td>
 <td><sub>Hà Nội, Việt Nam</sub></td>
 </tr>
@@ -770,9 +770,9 @@
 | 136 | [fatDuck](https://github.com/itsfatduck) <sub>&#64;itsfatduck</sub> | **265** | 5 | <sub>Vietnam</sub> |
 | 137 | [Khoa Nguyen](https://github.com/thangngoc89) <sub>&#64;thangngoc89</sub> | **260** | 236 | <sub>Ho Chi Minh City, Viet Nam</sub> |
 | 138 | [Toan](https://github.com/tabvn) <sub>&#64;tabvn</sub> | **260** | 69 | <sub>Danang, Vietnam</sub> |
-| 139 | [Long Le](https://github.com/longld) <sub>&#64;longld</sub> | **260** | 2 | <sub>Vietnam</sub> |
-| 140 | [Đào Hoàng Sơn](https://github.com/daohoangson) <sub>&#64;daohoangson</sub> | **259** | 227 | <sub>Vietnam</sub> |
-| 141 | [Hoang Hong Quan](https://github.com/lzhoang2801) <sub>&#64;lzhoang2801</sub> | **259** | 17 | <sub>Vietnam</sub> |
+| 139 | [Hoang Hong Quan](https://github.com/lzhoang2801) <sub>&#64;lzhoang2801</sub> | **260** | 17 | <sub>Vietnam</sub> |
+| 140 | [Long Le](https://github.com/longld) <sub>&#64;longld</sub> | **260** | 2 | <sub>Vietnam</sub> |
+| 141 | [Đào Hoàng Sơn](https://github.com/daohoangson) <sub>&#64;daohoangson</sub> | **259** | 227 | <sub>Vietnam</sub> |
 | 142 | [Nam PHAM](https://github.com/NamPNQ) <sub>&#64;NamPNQ</sub> | **258** | 209 | <sub>Ho Chi Minh</sub> |
 | 143 | [Tran Minh Tan](https://github.com/tanbaycu) <sub>&#64;tanbaycu</sub> | **258** | 57 | <sub>Vietnam</sub> |
 | 144 | [Bing](https://github.com/nvbinh) <sub>&#64;nvbinh</sub> | **256** | 67 | <sub>Vietnam</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,584 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 1,629 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

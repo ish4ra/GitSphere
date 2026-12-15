@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 155</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/cobusgreyling"><img src="https://avatars.githubusercontent.com/u/7868717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cobusgreyling"><b>Cobus Greyling</b></a><br><sub>&#64;cobusgreyling</sub></td>
-<td align="right"><b>536</b></td>
+<td align="right"><b>537</b></td>
 <td align="right">199</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/lefajmofokeng"><img src="https://avatars.githubusercontent.com/u/150242791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lefajmofokeng"><b>Lefa J. Mofokeng</b></a><br><sub>&#64;lefajmofokeng</sub></td>
-<td align="right"><b>472</b></td>
+<td align="right"><b>471</b></td>
 <td align="right">99</td>
 <td><sub>Free State, South Africa</sub></td>
 </tr>
@@ -904,10 +904,10 @@
 | 262 | [Vesta Nassone](https://github.com/Vesta-Nassone) <sub>&#64;Vesta-Nassone</sub> | **93** | 40 | <sub>Midrand, South Africa</sub> |
 | 263 | [Zane Dunn](https://github.com/dunndeft) <sub>&#64;dunndeft</sub> | **93** | 32 | <sub>Western Cape, South Africa</sub> |
 | 264 | [Wayne Munro Former Microsoft Premier Fi…](https://github.com/waynemunro) <sub>&#64;waynemunro</sub> | **92** | 590 | <sub>Cape Town, South Africa</sub> |
-| 265 | [Anele Mbabela](https://github.com/AneleMbabela) <sub>&#64;AneleMbabela</sub> | **92** | 255 | <sub>Roodepoort, Gauteng, South Afri…</sub> |
-| 266 | [ᴀʀᴄʜɪᴇ ᴍᴀᴋᴜᴡᴀ™](https://github.com/Archie22is) <sub>&#64;Archie22is</sub> | **92** | 238 | <sub>South Africa</sub> |
-| 267 | [Mo](https://github.com/mrmodise) <sub>&#64;mrmodise</sub> | **92** | 130 | <sub>Johannesburg, South Africa</sub> |
-| 268 | [Tim Haak](https://github.com/timhaak) <sub>&#64;timhaak</sub> | **92** | 0 | <sub>South Africa</sub> |
+| 265 | [Anele Mbabela](https://github.com/AneleMbabela) <sub>&#64;AneleMbabela</sub> | **92** | 256 | <sub>Roodepoort, Gauteng, South Afri…</sub> |
+| 266 | [Mo](https://github.com/mrmodise) <sub>&#64;mrmodise</sub> | **92** | 130 | <sub>Johannesburg, South Africa</sub> |
+| 267 | [Tim Haak](https://github.com/timhaak) <sub>&#64;timhaak</sub> | **92** | 0 | <sub>South Africa</sub> |
+| 268 | [ᴀʀᴄʜɪᴇ ᴍᴀᴋᴜᴡᴀ™](https://github.com/Archie22is) <sub>&#64;Archie22is</sub> | **91** | 238 | <sub>South Africa</sub> |
 | 269 | [Josiah Thobejane](https://github.com/JosiahThobejane) <sub>&#64;JosiahThobejane</sub> | **91** | 22 | <sub>Pretoria, South Africa.</sub> |
 | 270 | [Mark Trevor Birss](https://github.com/markbirss) <sub>&#64;markbirss</sub> | **90** | 2,515 | <sub>South Africa/Johannesburg</sub> |
 | 271 | [JP Meijers](https://github.com/jpmeijers) <sub>&#64;jpmeijers</sub> | **89** | 86 | <sub>Stellenbosch, South Africa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,442 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 1,549 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

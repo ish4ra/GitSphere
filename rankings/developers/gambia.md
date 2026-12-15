@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 434</sub> | <a href="../contributors/gambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 125</sub></a> |
+| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 434</sub> | <a href="../contributors/gambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -868,16 +868,16 @@
 | 234 | [KoziarzGaming476soon](https://github.com/KoziarzGaming476soon) <sub>&#64;KoziarzGaming476soon</sub> | **0** | 5 | <sub>Gambia</sub> |
 | 235 | [Malick Jallow](https://github.com/Malick895) <sub>&#64;Malick895</sub> | **0** | 5 | <sub>Serrekunda, Kairaba Avenue, The…</sub> |
 | 236 | [MCodeManuel](https://github.com/Manuel3039) <sub>&#64;Manuel3039</sub> | **0** | 5 | <sub>The Gambia</sub> |
-| 237 | [stavrosdanyamirny](https://github.com/stavrosdanyamirny) <sub>&#64;stavrosdanyamirny</sub> | **0** | 5 | <sub>Gambia (GM)</sub> |
-| 238 | [David&#95;Dave](https://github.com/3307934) <sub>&#64;3307934</sub> | **0** | 4 | <sub>Banjul</sub> |
-| 239 | [ecomma](https://github.com/ecomma) <sub>&#64;ecomma</sub> | **0** | 4 | <sub>Gambia</sub> |
-| 240 | [Gibril Jammeh](https://github.com/gjammeh) <sub>&#64;gjammeh</sub> | **0** | 4 | <sub>The Gambia</sub> |
-| 241 | [Seedia Nyassi](https://github.com/jack1a2b) <sub>&#64;jack1a2b</sub> | **0** | 4 | <sub>Gambia</sub> |
-| 242 | [JOHN TERRY MBOMEH](https://github.com/johnterry004) <sub>&#64;johnterry004</sub> | **0** | 4 | <sub>The Gambia</sub> |
-| 243 | [Kebba-Njie](https://github.com/kebba-njie) <sub>&#64;kebba-njie</sub> | **0** | 4 | <sub>The Gambia</sub> |
-| 244 | [Musa Keita](https://github.com/keitamusa) <sub>&#64;keitamusa</sub> | **0** | 4 | <sub>Gambia</sub> |
-| 245 | [Lamin L Janneh](https://github.com/ljanneh) <sub>&#64;ljanneh</sub> | **0** | 4 | <sub>Gambia</sub> |
-| 246 | [Mutarr jallow](https://github.com/mutarrj493-byte) <sub>&#64;mutarrj493-byte</sub> | **0** | 4 | <sub>The Gambia</sub> |
+| 237 | [Mutarr jallow](https://github.com/mutarrj493-byte) <sub>&#64;mutarrj493-byte</sub> | **0** | 5 | <sub>The Gambia</sub> |
+| 238 | [stavrosdanyamirny](https://github.com/stavrosdanyamirny) <sub>&#64;stavrosdanyamirny</sub> | **0** | 5 | <sub>Gambia (GM)</sub> |
+| 239 | [David&#95;Dave](https://github.com/3307934) <sub>&#64;3307934</sub> | **0** | 4 | <sub>Banjul</sub> |
+| 240 | [ecomma](https://github.com/ecomma) <sub>&#64;ecomma</sub> | **0** | 4 | <sub>Gambia</sub> |
+| 241 | [Gibril Jammeh](https://github.com/gjammeh) <sub>&#64;gjammeh</sub> | **0** | 4 | <sub>The Gambia</sub> |
+| 242 | [Seedia Nyassi](https://github.com/jack1a2b) <sub>&#64;jack1a2b</sub> | **0** | 4 | <sub>Gambia</sub> |
+| 243 | [JOHN TERRY MBOMEH](https://github.com/johnterry004) <sub>&#64;johnterry004</sub> | **0** | 4 | <sub>The Gambia</sub> |
+| 244 | [Kebba-Njie](https://github.com/kebba-njie) <sub>&#64;kebba-njie</sub> | **0** | 4 | <sub>The Gambia</sub> |
+| 245 | [Musa Keita](https://github.com/keitamusa) <sub>&#64;keitamusa</sub> | **0** | 4 | <sub>Gambia</sub> |
+| 246 | [Lamin L Janneh](https://github.com/ljanneh) <sub>&#64;ljanneh</sub> | **0** | 4 | <sub>Gambia</sub> |
 | 247 | [Ndey Awa Hydara](https://github.com/ndeyawa) <sub>&#64;ndeyawa</sub> | **0** | 4 | <sub>Gambia</sub> |
 | 248 | [Omar Darboe](https://github.com/Ojudee) <sub>&#64;Ojudee</sub> | **0** | 4 | <sub>Banjul</sub> |
 | 249 | [Ousman Mboge](https://github.com/omboge) <sub>&#64;omboge</sub> | **0** | 4 | <sub>Banjul, The Gambia West Africa</sub> |
@@ -1097,7 +1097,7 @@
 | Kairaba Avenue | 3 | ▏ | #88 <a href="https://github.com/Konteh">&#64;Konteh</a> |
 | Gunjur | 3 | ▏ | #89 <a href="https://github.com/mamudou1">&#64;mamudou1</a> |
 | Sukuta | 3 | ▏ | #123 <a href="https://github.com/modoulamin-dev">&#64;modoulamin-dev</a> |
-| Gambia (GM) | 3 | ▏ | #237 <a href="https://github.com/stavrosdanyamirny">&#64;stavrosdanyamirny</a> |
+| Gambia (GM) | 3 | ▏ | #238 <a href="https://github.com/stavrosdanyamirny">&#64;stavrosdanyamirny</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

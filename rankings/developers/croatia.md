@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin</sub></td>
-<td align="right"><b>37,591</b></td>
+<td align="right"><b>37,592</b></td>
 <td align="right">173</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/kost"><img src="https://avatars.githubusercontent.com/u/68575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kost"><b>kost</b></a><br><sub>&#64;kost</sub></td>
 <td align="right"><b>581</b></td>
-<td align="right">251</td>
+<td align="right">252</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>

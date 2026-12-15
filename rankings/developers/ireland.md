@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/clarkdo"><img src="https://avatars.githubusercontent.com/u/4312154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clarkdo"><b>Xin Du (Clark)</b></a><br><sub>&#64;clarkdo</sub></td>
-<td align="right"><b>580</b></td>
+<td align="right"><b>578</b></td>
 <td align="right">98</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/tunetheweb"><img src="https://avatars.githubusercontent.com/u/10931297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tunetheweb"><b>Barry Pollard</b></a><br><sub>&#64;tunetheweb</sub></td>
-<td align="right"><b>521</b></td>
+<td align="right"><b>522</b></td>
 <td align="right">99</td>
 <td><sub>Cork, Ireland</sub></td>
 </tr>
@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/enty8080"><img src="https://avatars.githubusercontent.com/u/54115104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enty8080"><b>Ivan Nikolskiy</b></a><br><sub>&#64;enty8080</sub></td>
-<td align="right"><b>498</b></td>
-<td align="right">39</td>
-<td><sub>Ireland, Carlow</sub></td>
+<td><a href="https://github.com/stack72"><img src="https://avatars.githubusercontent.com/u/227823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stack72"><b>Paul Stack</b></a><br><sub>&#64;stack72</sub></td>
+<td align="right"><b>497</b></td>
+<td align="right">199</td>
+<td><sub>Derry, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/stack72"><img src="https://avatars.githubusercontent.com/u/227823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stack72"><b>Paul Stack</b></a><br><sub>&#64;stack72</sub></td>
-<td align="right"><b>496</b></td>
-<td align="right">199</td>
-<td><sub>Derry, Ireland</sub></td>
+<td><a href="https://github.com/enty8080"><img src="https://avatars.githubusercontent.com/u/54115104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enty8080"><b>Ivan Nikolskiy</b></a><br><sub>&#64;enty8080</sub></td>
+<td align="right"><b>497</b></td>
+<td align="right">39</td>
+<td><sub>Ireland, Carlow</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/azjezz"><img src="https://avatars.githubusercontent.com/u/29315886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azjezz"><b>Seifeddine Gmati</b></a><br><sub>&#64;azjezz</sub></td>
-<td align="right"><b>467</b></td>
+<td align="right"><b>466</b></td>
 <td align="right">172</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -451,17 +451,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/theodesp"><img src="https://avatars.githubusercontent.com/u/328805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theodesp"><b>Theofanis Despoudis</b></a><br><sub>&#64;theodesp</sub></td>
-<td align="right"><b>451</b></td>
-<td align="right">304</td>
-<td><sub>Ireland</sub></td>
+<td><a href="https://github.com/i1idan"><img src="https://avatars.githubusercontent.com/u/61593022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i1idan"><b>Maryam Saeedi</b></a><br><sub>&#64;i1idan</sub></td>
+<td align="right"><b>452</b></td>
+<td align="right">86</td>
+<td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/i1idan"><img src="https://avatars.githubusercontent.com/u/61593022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i1idan"><b>Maryam Saeedi</b></a><br><sub>&#64;i1idan</sub></td>
+<td><a href="https://github.com/theodesp"><img src="https://avatars.githubusercontent.com/u/328805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theodesp"><b>Theofanis Despoudis</b></a><br><sub>&#64;theodesp</sub></td>
 <td align="right"><b>451</b></td>
-<td align="right">86</td>
-<td><sub>Dublin, Ireland</sub></td>
+<td align="right">307</td>
+<td><sub>Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -528,17 +528,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/0xnobody"><img src="https://avatars.githubusercontent.com/u/12972841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xnobody"><b>Adam Niezabitowski</b></a><br><sub>&#64;0xnobody</sub></td>
+<td align="right"><b>402</b></td>
+<td align="right">23</td>
+<td><sub>Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/timmyomahony"><img src="https://avatars.githubusercontent.com/u/615149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timmyomahony"><b>Timmy O&#39;Mahony</b></a><br><sub>&#64;timmyomahony</sub></td>
 <td align="right"><b>401</b></td>
 <td align="right">40</td>
 <td><sub>Dublin, Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/0xnobody"><img src="https://avatars.githubusercontent.com/u/12972841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xnobody"><b>Adam Niezabitowski</b></a><br><sub>&#64;0xnobody</sub></td>
-<td align="right"><b>401</b></td>
-<td align="right">23</td>
-<td><sub>Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -857,10 +857,10 @@
 | 223 | [Dan Kerimdzhanov](https://github.com/kerimdzhanov) <sub>&#64;kerimdzhanov</sub> | **157** | 21 | <sub>Dublin, Ireland</sub> |
 | 224 | [Ivan G.](https://github.com/dreamos82) <sub>&#64;dreamos82</sub> | **156** | 20 | <sub>Dublin</sub> |
 | 225 | [tsk](https://github.com/thesimplekid) <sub>&#64;thesimplekid</sub> | **155** | 148 | <sub>Dublin, Ireland</sub> |
-| 226 | [Zer0xFF](https://github.com/Zer0xFF) <sub>&#64;Zer0xFF</sub> | **155** | 77 | <sub>Ireland</sub> |
-| 227 | [Cathal McCabe](https://github.com/cathalmccabe) <sub>&#64;cathalmccabe</sub> | **155** | 75 | <sub>Dublin, Ireland</sub> |
-| 228 | [Krystian Czekalski](https://github.com/Nogostradamus) <sub>&#64;Nogostradamus</sub> | **155** | 27 | <sub>Ireland</sub> |
-| 229 | [Senan Kelly](https://github.com/sentriz) <sub>&#64;sentriz</sub> | **154** | 100 | <sub>Republic of Ireland</sub> |
+| 226 | [Senan Kelly](https://github.com/sentriz) <sub>&#64;sentriz</sub> | **155** | 100 | <sub>Republic of Ireland</sub> |
+| 227 | [Zer0xFF](https://github.com/Zer0xFF) <sub>&#64;Zer0xFF</sub> | **155** | 77 | <sub>Ireland</sub> |
+| 228 | [Cathal McCabe](https://github.com/cathalmccabe) <sub>&#64;cathalmccabe</sub> | **155** | 75 | <sub>Dublin, Ireland</sub> |
+| 229 | [Krystian Czekalski](https://github.com/Nogostradamus) <sub>&#64;Nogostradamus</sub> | **155** | 27 | <sub>Ireland</sub> |
 | 230 | [Chenghao Mou](https://github.com/ChenghaoMou) <sub>&#64;ChenghaoMou</sub> | **154** | 38 | <sub>Ireland</sub> |
 | 231 | [Niall Maher](https://github.com/NiallJoeMaher) <sub>&#64;NiallJoeMaher</sub> | **153** | 64 | <sub>Dublin, Ireland</sub> |
 | 232 | [Chris Dermody](https://github.com/Chippd) <sub>&#64;Chippd</sub> | **153** | 45 | <sub>Dublin, Ireland</sub> |

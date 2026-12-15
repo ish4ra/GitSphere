@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -881,7 +881,7 @@
 | 247 | [Ayhem jamal](https://github.com/ay-jamal) <sub>&#64;ay-jamal</sub> | **8** | 68 | <sub>Libya</sub> |
 | 248 | [Yasmen-Abusanoga](https://github.com/yasmen-khaled) <sub>&#64;yasmen-khaled</sub> | **8** | 54 | <sub>libya</sub> |
 | 249 | [Bahaeddin Sagar](https://github.com/BahaeddinSagar) <sub>&#64;BahaeddinSagar</sub> | **8** | 44 | <sub>Tripoli, Libya</sub> |
-| 250 | [Yassen Ibrahim](https://github.com/Yassen717) <sub>&#64;Yassen717</sub> | **8** | 32 | <sub>Sabratha Libya</sub> |
+| 250 | [Mohamed Matog](https://github.com/Matoog) <sub>&#64;Matoog</sub> | **8** | 32 | <sub>Tripoli-Libya</sub> |
 
 </details>
 
@@ -890,31 +890,31 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [ilyas ramadhan](https://github.com/3shadow7) <sub>&#64;3shadow7</sub> | **8** | 19 | <sub>libya - AL Zawia</sub> |
-| 252 | [Nidal Alkharbash](https://github.com/nedaldotcom) <sub>&#64;nedaldotcom</sub> | **8** | 19 | <sub>Tripoli, Libya</sub> |
-| 253 | [Al Qaqaa Benghuzi](https://github.com/AlQaqaa) <sub>&#64;AlQaqaa</sub> | **8** | 18 | <sub>Benghazi, Libya</sub> |
-| 254 | [Mohmmed Mazen](https://github.com/Mohmmed66mazen) <sub>&#64;Mohmmed66mazen</sub> | **8** | 16 | <sub>Libya</sub> |
-| 255 | [Moftah Alobidy](https://github.com/m0ftah) <sub>&#64;m0ftah</sub> | **8** | 14 | <sub>Benghazi, Libya</sub> |
-| 256 | [taha mahia](https://github.com/Tahamahia) <sub>&#64;Tahamahia</sub> | **8** | 14 | <sub>libya , tripoli</sub> |
-| 257 | [Ahmed Hamoudah](https://github.com/ahmedhamoudah) <sub>&#64;ahmedhamoudah</sub> | **8** | 10 | <sub>Libya</sub> |
-| 258 | [Fahmi Elfituri](https://github.com/fahmifitu) <sub>&#64;fahmifitu</sub> | **8** | 8 | <sub>Tripoli, Libya</sub> |
-| 259 | [Fares Younis](https://github.com/FaresAlmajbri) <sub>&#64;FaresAlmajbri</sub> | **8** | 7 | <sub>LIBYA</sub> |
-| 260 | [Sulieman](https://github.com/SuliemanMansouri) <sub>&#64;SuliemanMansouri</sub> | **8** | 7 | <sub>Benghazi, Libya</sub> |
-| 261 | [Yahya Zobi](https://github.com/YahyaZobi) <sub>&#64;YahyaZobi</sub> | **8** | 5 | <sub>Libya</sub> |
-| 262 | [Abdulrahman M. Alwerfali](https://github.com/DevNetGuy) <sub>&#64;DevNetGuy</sub> | **8** | 4 | <sub>Benghazi,Libya</sub> |
-| 263 | [T.N](https://github.com/Tareg-Nwesri) <sub>&#64;Tareg-Nwesri</sub> | **8** | 4 | <sub>Libya</sub> |
-| 264 | [Marwa Elfetouri](https://github.com/MarwaElfetouri) <sub>&#64;MarwaElfetouri</sub> | **8** | 3 | <sub>Libya - Tripoli</sub> |
-| 265 | [Abdalaziz Naji](https://github.com/abdalaziz-naji) <sub>&#64;abdalaziz-naji</sub> | **8** | 2 | <sub>Libya</sub> |
-| 266 | [Abdulbaqi Alshareef](https://github.com/Abdulbaqi-Alshareef) <sub>&#64;Abdulbaqi-Alshareef</sub> | **8** | 2 | <sub>Libya</sub> |
-| 267 | [Mohamed Balto](https://github.com/m-Baltu) <sub>&#64;m-Baltu</sub> | **8** | 1 | <sub>Libya</sub> |
-| 268 | [Ben Mussa](https://github.com/abenmussa) <sub>&#64;abenmussa</sub> | **8** | 0 | <sub>Tripoli, Libya</sub> |
-| 269 | [allaghi](https://github.com/allaghi) <sub>&#64;allaghi</sub> | **8** | 0 | <sub>Libya</sub> |
-| 270 | [Ayoub A Elgassier](https://github.com/aybg) <sub>&#64;aybg</sub> | **8** | 0 | <sub>Misurata, Libya</sub> |
-| 271 | [Mohamed Ibrahim](https://github.com/Mohjen) <sub>&#64;Mohjen</sub> | **8** | 0 | <sub>Libya</sub> |
-| 272 | [Alaref Abushaala](https://github.com/alaref-codes) <sub>&#64;alaref-codes</sub> | **7** | 61 | <sub>Tripoli-Libya</sub> |
-| 273 | [OBERA](https://github.com/mohamedelsharif369369) <sub>&#64;mohamedelsharif369369</sub> | **7** | 53 | <sub>Benghazi, Libya</sub> |
-| 274 | [Soma&#95;Ftees](https://github.com/somaftees) <sub>&#64;somaftees</sub> | **7** | 41 | <sub>Libya</sub> |
-| 275 | [Mohamed Matog](https://github.com/Matoog) <sub>&#64;Matoog</sub> | **7** | 32 | <sub>Tripoli-Libya</sub> |
+| 251 | [Yassen Ibrahim](https://github.com/Yassen717) <sub>&#64;Yassen717</sub> | **8** | 32 | <sub>Sabratha Libya</sub> |
+| 252 | [ilyas ramadhan](https://github.com/3shadow7) <sub>&#64;3shadow7</sub> | **8** | 19 | <sub>libya - AL Zawia</sub> |
+| 253 | [Nidal Alkharbash](https://github.com/nedaldotcom) <sub>&#64;nedaldotcom</sub> | **8** | 19 | <sub>Tripoli, Libya</sub> |
+| 254 | [Al Qaqaa Benghuzi](https://github.com/AlQaqaa) <sub>&#64;AlQaqaa</sub> | **8** | 18 | <sub>Benghazi, Libya</sub> |
+| 255 | [Mohmmed Mazen](https://github.com/Mohmmed66mazen) <sub>&#64;Mohmmed66mazen</sub> | **8** | 16 | <sub>Libya</sub> |
+| 256 | [Moftah Alobidy](https://github.com/m0ftah) <sub>&#64;m0ftah</sub> | **8** | 14 | <sub>Benghazi, Libya</sub> |
+| 257 | [taha mahia](https://github.com/Tahamahia) <sub>&#64;Tahamahia</sub> | **8** | 14 | <sub>libya , tripoli</sub> |
+| 258 | [Ahmed Hamoudah](https://github.com/ahmedhamoudah) <sub>&#64;ahmedhamoudah</sub> | **8** | 10 | <sub>Libya</sub> |
+| 259 | [Fahmi Elfituri](https://github.com/fahmifitu) <sub>&#64;fahmifitu</sub> | **8** | 8 | <sub>Tripoli, Libya</sub> |
+| 260 | [Fares Younis](https://github.com/FaresAlmajbri) <sub>&#64;FaresAlmajbri</sub> | **8** | 7 | <sub>LIBYA</sub> |
+| 261 | [Sulieman](https://github.com/SuliemanMansouri) <sub>&#64;SuliemanMansouri</sub> | **8** | 7 | <sub>Benghazi, Libya</sub> |
+| 262 | [Yahya Zobi](https://github.com/YahyaZobi) <sub>&#64;YahyaZobi</sub> | **8** | 5 | <sub>Libya</sub> |
+| 263 | [Abdulrahman M. Alwerfali](https://github.com/DevNetGuy) <sub>&#64;DevNetGuy</sub> | **8** | 4 | <sub>Benghazi,Libya</sub> |
+| 264 | [T.N](https://github.com/Tareg-Nwesri) <sub>&#64;Tareg-Nwesri</sub> | **8** | 4 | <sub>Libya</sub> |
+| 265 | [Marwa Elfetouri](https://github.com/MarwaElfetouri) <sub>&#64;MarwaElfetouri</sub> | **8** | 3 | <sub>Libya - Tripoli</sub> |
+| 266 | [Abdalaziz Naji](https://github.com/abdalaziz-naji) <sub>&#64;abdalaziz-naji</sub> | **8** | 2 | <sub>Libya</sub> |
+| 267 | [Abdulbaqi Alshareef](https://github.com/Abdulbaqi-Alshareef) <sub>&#64;Abdulbaqi-Alshareef</sub> | **8** | 2 | <sub>Libya</sub> |
+| 268 | [Mohamed Balto](https://github.com/m-Baltu) <sub>&#64;m-Baltu</sub> | **8** | 1 | <sub>Libya</sub> |
+| 269 | [Ben Mussa](https://github.com/abenmussa) <sub>&#64;abenmussa</sub> | **8** | 0 | <sub>Tripoli, Libya</sub> |
+| 270 | [allaghi](https://github.com/allaghi) <sub>&#64;allaghi</sub> | **8** | 0 | <sub>Libya</sub> |
+| 271 | [Ayoub A Elgassier](https://github.com/aybg) <sub>&#64;aybg</sub> | **8** | 0 | <sub>Misurata, Libya</sub> |
+| 272 | [Mohamed Ibrahim](https://github.com/Mohjen) <sub>&#64;Mohjen</sub> | **8** | 0 | <sub>Libya</sub> |
+| 273 | [Alaref Abushaala](https://github.com/alaref-codes) <sub>&#64;alaref-codes</sub> | **7** | 61 | <sub>Tripoli-Libya</sub> |
+| 274 | [OBERA](https://github.com/mohamedelsharif369369) <sub>&#64;mohamedelsharif369369</sub> | **7** | 53 | <sub>Benghazi, Libya</sub> |
+| 275 | [Soma&#95;Ftees](https://github.com/somaftees) <sub>&#64;somaftees</sub> | **7** | 41 | <sub>Libya</sub> |
 | 276 | [Alaa Yacoub](https://github.com/alaaelbarasi) <sub>&#64;alaaelbarasi</sub> | **7** | 31 | <sub>benghazi libya</sub> |
 | 277 | [Nabel](https://github.com/Elkharbash) <sub>&#64;Elkharbash</sub> | **7** | 31 | <sub>Tripoli, Libya</sub> |
 | 278 | [Muhammad El Hesnaoui](https://github.com/MuhaHesnaoui) <sub>&#64;MuhaHesnaoui</sub> | **7** | 20 | <sub>Benghazi, Libya</sub> |

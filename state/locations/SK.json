@@ -6,9 +6,9 @@
 "terms": {"count":150,"fingerprint":"150:8282c559"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Slovakia","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:09:02.770Z","stats":{"splits":25,"leaves":24,"pages":47}},
+"active": {"term":"Slovakia","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:09:02.770Z","stats":{"splits":25,"leaves":24,"pages":53}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":72,"pages":47,"accounts":1373},
+"stats": {"requests":78,"pages":53,"accounts":1673},
 "updatedAt": "2026-11-24T11:09:02.770Z"
 }

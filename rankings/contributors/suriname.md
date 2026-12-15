@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../suriname.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/suriname.md">👥<br><sub>Developers</sub><br><sub>🟡 267</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 76</sub> |
+| <a href="../suriname.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/suriname.md">👥<br><sub>Developers</sub><br><sub>🟢 267</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 76</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -768,10 +768,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 172 of 267 discovered developers (95 awaiting measurement).
+- **Measured:** 178 of 267 discovered developers (89 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 32 of 33 in round 1.
+- **Location discovery:** round completed 15 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

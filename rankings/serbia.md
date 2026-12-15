@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 460</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 460</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/M1z23R.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M1z23R/ESP8266-EvilTwin"><b>M1z23R/ESP8266-EvilTwin</b></a><br><sub>ESP8266-Evil Twin with deauth capability</sub></td>
-<td align="right"><b>480</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">83</td>
 <td>C++</td>
 </tr>

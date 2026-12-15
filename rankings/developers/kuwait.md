@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ehabest"><img src="https://avatars.githubusercontent.com/u/11926230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ehabest"><b>Ehab ELKady</b></a><br><sub>&#64;ehabest</sub></td>
-<td align="right"><b>527</b></td>
+<td align="right"><b>542</b></td>
 <td align="right">3</td>
 <td><sub>kuwait</sub></td>
 </tr>
@@ -549,51 +549,51 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/mayankShukla17"><img src="https://avatars.githubusercontent.com/u/29341714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayankShukla17"><b>Mayank Shukla</b></a><br><sub>&#64;mayankShukla17</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">66</td>
-<td><sub>Kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/Rajnish23"><img src="https://avatars.githubusercontent.com/u/32088009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rajnish23"><b>Think Android</b></a><br><sub>&#64;Rajnish23</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">43</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/mbn0"><img src="https://avatars.githubusercontent.com/u/99621096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbn0"><b>mbn0</b></a><br><sub>&#64;mbn0</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">20</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/alhasawi"><img src="https://avatars.githubusercontent.com/u/122522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alhasawi"><b>Sulaiman Alhasawi</b></a><br><sub>&#64;alhasawi</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">19</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/halmohri"><img src="https://avatars.githubusercontent.com/u/21365955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halmohri"><b>H. Almohri</b></a><br><sub>&#64;halmohri</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/LafiAlmutairi"><img src="https://avatars.githubusercontent.com/u/5632967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LafiAlmutairi"><b>Lafi Almutairi</b></a><br><sub>&#64;LafiAlmutairi</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/BashayerNoury"><img src="https://avatars.githubusercontent.com/u/53401879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BashayerNoury"><b>Bash</b></a><br><sub>&#64;BashayerNoury</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">77</td>
+<td><sub>Kuwait</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/mayankShukla17"><img src="https://avatars.githubusercontent.com/u/29341714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayankShukla17"><b>Mayank Shukla</b></a><br><sub>&#64;mayankShukla17</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">66</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>

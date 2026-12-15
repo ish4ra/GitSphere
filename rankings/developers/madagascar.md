@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 163</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -785,7 +785,7 @@
 | 151 | [Ritso](https://github.com/whatevernameisfine) <sub>&#64;whatevernameisfine</sub> | **28** | 4 | <sub>Antananarivo, Madagascar</sub> |
 | 152 | [Harivony RATEFIARISON](https://github.com/harivonyR) <sub>&#64;harivonyR</sub> | **27** | 142 | <sub>Antananarivo - Madagascar</sub> |
 | 153 | [Noeline Marie](https://github.com/vakodrazan) <sub>&#64;vakodrazan</sub> | **27** | 95 | <sub>Mahanoro, Madagascar</sub> |
-| 154 | [Andry Narson](https://github.com/rbd3) <sub>&#64;rbd3</sub> | **27** | 90 | <sub>Madagascar</sub> |
+| 154 | [Andry Narson](https://github.com/rbd3) <sub>&#64;rbd3</sub> | **27** | 91 | <sub>Madagascar</sub> |
 | 155 | [ABDILLAH Cousema Anjary](https://github.com/CousemaAnjary) <sub>&#64;CousemaAnjary</sub> | **27** | 31 | <sub>Antananarivo - Madagascar</sub> |
 | 156 | [Creep](https://github.com/ITokianaR) <sub>&#64;ITokianaR</sub> | **27** | 25 | <sub>Antananarivo, Madagascar</sub> |
 | 157 | [Valisoa Nomena Loic](https://github.com/HawlSome) <sub>&#64;HawlSome</sub> | **27** | 17 | <sub>Madagascar</sub> |

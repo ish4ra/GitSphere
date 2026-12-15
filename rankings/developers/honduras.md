@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -819,7 +819,7 @@
 | 185 | [Josué Rojas](https://github.com/josuenoel) <sub>&#64;josuenoel</sub> | **12** | 4 | <sub>Honduras</sub> |
 | 186 | [Miles Evenson](https://github.com/MilesEvenson) <sub>&#64;MilesEvenson</sub> | **12** | 2 | <sub>Roatán, Honduras</sub> |
 | 187 | [Jorge Cruz](https://github.com/JorgeCruz19) <sub>&#64;JorgeCruz19</sub> | **11** | 88 | <sub>Honduras, Olancho, Juticalpa</sub> |
-| 188 | [Luis Flores](https://github.com/luiscf1226) <sub>&#64;luiscf1226</sub> | **11** | 83 | <sub>Tegucigalpa Honduras</sub> |
+| 188 | [Luis Flores](https://github.com/luiscf1226) <sub>&#64;luiscf1226</sub> | **11** | 84 | <sub>Tegucigalpa Honduras</sub> |
 | 189 | [Hedmon Lopez](https://github.com/hedmon84) <sub>&#64;hedmon84</sub> | **11** | 78 | <sub>honduras</sub> |
 | 190 | [Juan Carlos Espinoza](https://github.com/jcespinoza) <sub>&#64;jcespinoza</sub> | **11** | 72 | <sub>Honduras</sub> |
 | 191 | [José Izaguirre](https://github.com/JoseAFlores777) <sub>&#64;JoseAFlores777</sub> | **11** | 57 | <sub>Tegucigalpa, Honduras</sub> |

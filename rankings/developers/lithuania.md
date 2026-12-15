@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 122</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -782,10 +782,10 @@
 | 148 | [Valmantas Palikša](https://github.com/walmis) <sub>&#64;walmis</sub> | **52** | 66 | <sub>Lithuania</sub> |
 | 149 | [Giedrius Rimkus](https://github.com/giedriusr) <sub>&#64;giedriusr</sub> | **52** | 36 | <sub>Vilnius, Lithuania</sub> |
 | 150 | [Tautvydas](https://github.com/fosron) <sub>&#64;fosron</sub> | **52** | 16 | <sub>Klaipeda, Lithuania</sub> |
-| 151 | [Andrius Bentkus](https://github.com/txdv) <sub>&#64;txdv</sub> | **51** | 190 | <sub>Lithuania, Vilnius</sub> |
-| 152 | [Arvydas Juskevicius](https://github.com/arvydas) <sub>&#64;arvydas</sub> | **51** | 30 | <sub>Kaunas, Lithuania</sub> |
-| 153 | [Evaldas Lavrinovičius](https://github.com/xTheEc0) <sub>&#64;xTheEc0</sub> | **51** | 10 | <sub>Lithuania</sub> |
-| 154 | [Alvydas Poškevičius](https://github.com/alvyxaz) <sub>&#64;alvyxaz</sub> | **51** | 8 | <sub>Lithuania</sub> |
+| 151 | [Alvydas Poškevičius](https://github.com/alvyxaz) <sub>&#64;alvyxaz</sub> | **52** | 8 | <sub>Lithuania</sub> |
+| 152 | [Andrius Bentkus](https://github.com/txdv) <sub>&#64;txdv</sub> | **51** | 190 | <sub>Lithuania, Vilnius</sub> |
+| 153 | [Arvydas Juskevicius](https://github.com/arvydas) <sub>&#64;arvydas</sub> | **51** | 30 | <sub>Kaunas, Lithuania</sub> |
+| 154 | [Evaldas Lavrinovičius](https://github.com/xTheEc0) <sub>&#64;xTheEc0</sub> | **51** | 10 | <sub>Lithuania</sub> |
 | 155 | [Andrew Marcinkevičius](https://github.com/ifdattic) <sub>&#64;ifdattic</sub> | **50** | 38 | <sub>Lithuania</sub> |
 | 156 | [Lukas Chodosevičius](https://github.com/lukaschod) <sub>&#64;lukaschod</sub> | **50** | 29 | <sub>Lithuania, Vilnius</sub> |
 | 157 | [Xianpeng Shen](https://github.com/shenxianpeng) <sub>&#64;shenxianpeng</sub> | **49** | 210 | <sub>Lithuania</sub> |

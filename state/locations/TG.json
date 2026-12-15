@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-24T11:12:00.167Z",
 "terms": {"count":37,"fingerprint":"37:33623abe"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Togo","kind":"users","queue":[{"metric":[0,2],"created":null,"cursor":"Y3Vyc29yOjg1MA==","page":18,"retrieved":850,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:12:00.167Z","stats":{"splits":25,"leaves":25,"pages":47}},
+"specIndex": 1,
+"active": {"term":"Togo","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-15T14:29:39.571Z","stats":{"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":72,"pages":47,"accounts":1256},
-"updatedAt": "2026-11-24T11:12:00.167Z"
+"stats": {"requests":78,"pages":53,"accounts":1553},
+"updatedAt": "2026-12-15T14:29:39.571Z"
 }

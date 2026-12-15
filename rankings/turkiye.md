@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/frknkrc44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frknkrc44/HMA-OSS"><b>frknkrc44/HMA-OSS</b></a><br><sub>A Zygisk module to hide your app list, settings, package installers and some more. It is a fork of Hide My Applist proj…</sub></td>
-<td align="right"><b>4,619</b></td>
+<td align="right"><b>4,637</b></td>
 <td align="right">285</td>
 <td>Kotlin</td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/mewebstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mewebstudio/Purifier"><b>mewebstudio/Purifier</b></a><br><sub>HTMLPurifier for Laravel 5+</sub></td>
-<td align="right"><b>1,974</b></td>
+<td align="right"><b>1,973</b></td>
 <td align="right">238</td>
 <td>PHP</td>
 </tr>
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,637 stars; 150 attributed candidates are tracked.
-- 145 multi-repository owners are queued for expansion.
+- 144 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

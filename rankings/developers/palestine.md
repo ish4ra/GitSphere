@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 122</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Eslam AlBaik](https://github.com/eslamalbaik) <sub>&#64;eslamalbaik</sub> | **50** | 99 | <sub>palestine</sub> |
+| 101 | [Eslam AlBaik](https://github.com/eslamalbaik) <sub>&#64;eslamalbaik</sub> | **50** | 100 | <sub>palestine</sub> |
 | 102 | [Ahmad Saleh](https://github.com/AhmadSaleh22) <sub>&#64;AhmadSaleh22</sub> | **50** | 85 | <sub>palestine</sub> |
 | 103 | [Abdulhamid Abuzanunah](https://github.com/abozanona) <sub>&#64;abozanona</sub> | **50** | 46 | <sub>Palestine</sub> |
 | 104 | [Foo-Manroot](https://github.com/Foo-Manroot) <sub>&#64;Foo-Manroot</sub> | **50** | 36 | <sub>Free Palestine 🇵🇸</sub> |

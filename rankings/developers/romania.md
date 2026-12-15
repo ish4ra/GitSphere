@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/aypeg"><img src="https://avatars.githubusercontent.com/u/204620829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aypeg"><b>SIMON/WILL</b></a><br><sub>&#64;aypeg</sub></td>
+<td align="right"><b>581</b></td>
+<td align="right">1</td>
+<td><sub>cod/crk area or mcyt area! (ponytown)</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/ovidiuch"><img src="https://avatars.githubusercontent.com/u/250750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ovidiuch"><b>Ovidiu Cherecheș</b></a><br><sub>&#64;ovidiuch</sub></td>
 <td align="right"><b>579</b></td>
 <td align="right">55</td>
 <td><sub>Cluj-Napoca, Romania</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/aypeg"><img src="https://avatars.githubusercontent.com/u/204620829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aypeg"><b>SIMON/WILL</b></a><br><sub>&#64;aypeg</sub></td>
-<td align="right"><b>579</b></td>
-<td align="right">1</td>
-<td><sub>cod/crk area or mcyt area! (ponytown)</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/MAJigsaw77"><img src="https://avatars.githubusercontent.com/u/77043862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MAJigsaw77"><b>Mihai Alexandru</b></a><br><sub>&#64;MAJigsaw77</sub></td>
-<td align="right"><b>524</b></td>
+<td align="right"><b>522</b></td>
 <td align="right">19</td>
 <td><sub>Bârlad, Romania</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/bpoplauschi"><img src="https://avatars.githubusercontent.com/u/154913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpoplauschi"><b>Bogdan Poplauschi</b></a><br><sub>&#64;bpoplauschi</sub></td>
-<td align="right"><b>493</b></td>
+<td align="right"><b>491</b></td>
 <td align="right">29</td>
 <td><sub>Cluj-Napoca, Romania</sub></td>
 </tr>
@@ -285,20 +285,20 @@
 <td align="right">38</td>
 <td><a href="https://github.com/vladfrangu"><img src="https://avatars.githubusercontent.com/u/17960496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladfrangu"><b>Vlad Frangu</b></a><br><sub>&#64;vladfrangu</sub></td>
 <td align="right"><b>469</b></td>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><sub>Bucharest / Timisoara, Romania</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/SimedruF"><img src="https://avatars.githubusercontent.com/u/6348962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimedruF"><b>Automatic-House.ro</b></a><br><sub>&#64;SimedruF</sub></td>
-<td align="right"><b>454</b></td>
+<td align="right"><b>456</b></td>
 <td align="right">41</td>
 <td><sub>Romania, Sibiu</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/alexandrutanasie"><img src="https://avatars.githubusercontent.com/u/18072222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandrutanasie"><b>Alexandru Tanasie</b></a><br><sub>&#64;alexandrutanasie</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>444</b></td>
 <td align="right">3</td>
 <td><sub>Bucharest</sub></td>
 </tr>

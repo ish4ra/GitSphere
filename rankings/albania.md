@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 161</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/james-see.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/james-see/ltx-video-mac"><b>james-see/ltx-video-mac</b></a><br><sub>Native macOS app for local AI video on Apple Silicon — LTX-2, LTX-2.3, LTX-2.5, and MiniMax H3</sub></td>
-<td align="right"><b>471</b></td>
+<td align="right"><b>473</b></td>
 <td align="right">63</td>
 <td>Swift</td>
 </tr>
@@ -744,7 +744,7 @@
 | C# | 3 | █▍ | 86 | #83 <a href="https://github.com/nertilpoci/PeopleCounter">nertilpoci/PeopleCounter</a> |
 | C++ | 2 | ▉ | 707 | #7 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
 | C | 2 | ▉ | 594 | #10 <a href="https://github.com/imatix/gsl">imatix/gsl</a> |
-| Swift | 2 | ▉ | 533 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
+| Swift | 2 | ▉ | 535 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
 | Java | 2 | ▉ | 115 | #39 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |
 | Makefile | 2 | ▉ | 79 | #61 <a href="https://github.com/redispade/device_xiaomi_grus-twrp">redispade/device&#95;xiaomi&#95;grus-twrp</a> |
 | Kotlin | 1 | ▌ | 12k | #1 <a href="https://github.com/deniscerri/ytdlnis">deniscerri/ytdlnis</a> |

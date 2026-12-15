@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/Tyler-Barham"><img src="https://avatars.githubusercontent.com/u/20099987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tyler-Barham"><b>Tyler Barham</b></a><br><sub>&#64;Tyler-Barham</sub></td>
-<td align="right"><b>565</b></td>
+<td align="right"><b>564</b></td>
 <td align="right">14</td>
 <td><sub>Hamilton, New Zealand</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/CyrisXD"><img src="https://avatars.githubusercontent.com/u/3248638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyrisXD"><b>Cyris</b></a><br><sub>&#64;CyrisXD</sub></td>
-<td align="right"><b>503</b></td>
+<td align="right"><b>504</b></td>
 <td align="right">39</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/AmirulAndalib"><img src="https://avatars.githubusercontent.com/u/86344856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirulAndalib"><b>M Amirul</b></a><br><sub>&#64;AmirulAndalib</sub></td>
-<td align="right"><b>468</b></td>
+<td align="right"><b>467</b></td>
 <td align="right">5,255</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/RyanBlundell"><img src="https://avatars.githubusercontent.com/u/18232558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanBlundell"><b>Ryan Blundell</b></a><br><sub>&#64;RyanBlundell</sub></td>
-<td align="right"><b>442</b></td>
+<td align="right"><b>443</b></td>
 <td align="right">0</td>
 <td><sub>Auckland</sub></td>
 </tr>
@@ -1115,12 +1115,12 @@
 | 473 | [Oliver Batchelor](https://github.com/oliver-batchelor) <sub>&#64;oliver-batchelor</sub> | **70** | 133 | <sub>Christchurch, New Zealand</sub> |
 | 474 | [John Louis Del Rosario](https://github.com/john2x) <sub>&#64;john2x</sub> | **70** | 84 | <sub>Auckland, New Zealand</sub> |
 | 475 | [ahnwarez](https://github.com/ahnwarez) <sub>&#64;ahnwarez</sub> | **70** | 62 | <sub>New Zealand</sub> |
-| 476 | [Roc Wong](https://github.com/rocwang) <sub>&#64;rocwang</sub> | **70** | 24 | <sub>Auckland, New Zealand</sub> |
-| 477 | [Prime](https://github.com/AlphaDelta) <sub>&#64;AlphaDelta</sub> | **70** | 21 | <sub>New Zealand</sub> |
-| 478 | [Alisson Sales](https://github.com/alissonsales) <sub>&#64;alissonsales</sub> | **70** | 9 | <sub>Wellington, New Zealand</sub> |
-| 479 | [Michael Whelan](https://github.com/mwhelan) <sub>&#64;mwhelan</sub> | **69** | 78 | <sub>New Zealand</sub> |
-| 480 | [Akamiya Chizui](https://github.com/Chizuui) <sub>&#64;Chizuui</sub> | **69** | 77 | <sub>New Zealand</sub> |
-| 481 | [Brian E Carpenter](https://github.com/becarpenter) <sub>&#64;becarpenter</sub> | **69** | 27 | <sub>Auckland, NZ</sub> |
+| 476 | [Brian E Carpenter](https://github.com/becarpenter) <sub>&#64;becarpenter</sub> | **70** | 27 | <sub>Auckland, NZ</sub> |
+| 477 | [Roc Wong](https://github.com/rocwang) <sub>&#64;rocwang</sub> | **70** | 24 | <sub>Auckland, New Zealand</sub> |
+| 478 | [Prime](https://github.com/AlphaDelta) <sub>&#64;AlphaDelta</sub> | **70** | 21 | <sub>New Zealand</sub> |
+| 479 | [Alisson Sales](https://github.com/alissonsales) <sub>&#64;alissonsales</sub> | **70** | 9 | <sub>Wellington, New Zealand</sub> |
+| 480 | [Michael Whelan](https://github.com/mwhelan) <sub>&#64;mwhelan</sub> | **69** | 78 | <sub>New Zealand</sub> |
+| 481 | [Akamiya Chizui](https://github.com/Chizuui) <sub>&#64;Chizuui</sub> | **69** | 77 | <sub>New Zealand</sub> |
 | 482 | [Toby Suggate](https://github.com/GitFiend) <sub>&#64;GitFiend</sub> | **69** | 9 | <sub>New Zealand</sub> |
 | 483 | [anthonix](https://github.com/anthonix) <sub>&#64;anthonix</sub> | **69** | 2 | <sub>New Zealand</sub> |
 | 484 | [Hao](https://github.com/qfgaohao) <sub>&#64;qfgaohao</sub> | **69** | 0 | <sub>Auckland NZ</sub> |

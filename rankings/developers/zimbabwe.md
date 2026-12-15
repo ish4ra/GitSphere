@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 124</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/KnowledgeSeeker101-bit"><img src="https://avatars.githubusercontent.com/u/102947003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KnowledgeSeeker101-bit"><b>Nyashadzaishe Masvongo</b></a><br><sub>&#64;KnowledgeSeeker101-bit</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">9</td>
 <td><sub>harare Zimbabwe</sub></td>
 </tr>
@@ -756,12 +756,12 @@
 | 122 | [Charle...](https://github.com/charle-k) <sub>&#64;charle-k</sub> | **28** | 16 | <sub>Harare, Zimbabwe</sub> |
 | 123 | [Tafadzwa Kahwai](https://github.com/tafadzwaonline) <sub>&#64;tafadzwaonline</sub> | **28** | 9 | <sub>Zimbabwe</sub> |
 | 124 | [Osi](https://github.com/OsirumijiIhude) <sub>&#64;OsirumijiIhude</sub> | **28** | 4 | <sub>Zimbabwe</sub> |
-| 125 | [Sean Riley Hawkins](https://github.com/rileyhawk1417) <sub>&#64;rileyhawk1417</sub> | **27** | 96 | <sub>Victoria Falls, Zimbabwe</sub> |
-| 126 | [Pilate Chinyengetere](https://github.com/pilatech) <sub>&#64;pilatech</sub> | **27** | 82 | <sub>Masvingo, Zimbabwe</sub> |
-| 127 | [LYLE CHADYA](https://github.com/lyle-bongani) <sub>&#64;lyle-bongani</sub> | **27** | 59 | <sub>bulawayo Zimbabwe</sub> |
-| 128 | [White Wolf](https://github.com/Leeroy-Preston-Williams) <sub>&#64;Leeroy-Preston-Williams</sub> | **27** | 33 | <sub>Bulawayo Zimbabwe</sub> |
-| 129 | [Isheanesu Gwangwanyu](https://github.com/ishe19) <sub>&#64;ishe19</sub> | **27** | 27 | <sub>Harare, Zimbabwe</sub> |
-| 130 | [FattiesPatties](https://github.com/fatima2003) <sub>&#64;fatima2003</sub> | **27** | 21 | <sub>Zimbabwe</sub> |
+| 125 | [Pilate Chinyengetere](https://github.com/pilatech) <sub>&#64;pilatech</sub> | **27** | 82 | <sub>Masvingo, Zimbabwe</sub> |
+| 126 | [LYLE CHADYA](https://github.com/lyle-bongani) <sub>&#64;lyle-bongani</sub> | **27** | 59 | <sub>bulawayo Zimbabwe</sub> |
+| 127 | [White Wolf](https://github.com/Leeroy-Preston-Williams) <sub>&#64;Leeroy-Preston-Williams</sub> | **27** | 33 | <sub>Bulawayo Zimbabwe</sub> |
+| 128 | [Isheanesu Gwangwanyu](https://github.com/ishe19) <sub>&#64;ishe19</sub> | **27** | 27 | <sub>Harare, Zimbabwe</sub> |
+| 129 | [FattiesPatties](https://github.com/fatima2003) <sub>&#64;fatima2003</sub> | **27** | 21 | <sub>Zimbabwe</sub> |
+| 130 | [Sean Riley Hawkins](https://github.com/rileyhawk1417) <sub>&#64;rileyhawk1417</sub> | **26** | 97 | <sub>Victoria Falls, Zimbabwe</sub> |
 | 131 | [Mqondisi](https://github.com/mqoey) <sub>&#64;mqoey</sub> | **26** | 73 | <sub>Harare, Zimbabwe</sub> |
 | 132 | [Trust Musikiri](https://github.com/trustwebmaster) <sub>&#64;trustwebmaster</sub> | **26** | 68 | <sub>Harare, Zimbabwe</sub> |
 | 133 | [Tinashe Mahwenda](https://github.com/tinashemahwenda) <sub>&#64;tinashemahwenda</sub> | **26** | 64 | <sub>Zimbabwe</sub> |
@@ -1674,7 +1674,7 @@
 | Masvingo | 8 | ▏ | #64 <a href="https://github.com/tate2301">&#64;tate2301</a> |
 | Zimbabwe Harare | 7 | ▏ | #31 <a href="https://github.com/123nicky">&#64;123nicky</a> |
 | Gweru | 6 | ▏ | #247 <a href="https://github.com/mashcom">&#64;mashcom</a> |
-| Victoria Falls | 4 | ▏ | #125 <a href="https://github.com/rileyhawk1417">&#64;rileyhawk1417</a> |
+| Victoria Falls | 4 | ▏ | #130 <a href="https://github.com/rileyhawk1417">&#64;rileyhawk1417</a> |
 | Zimbabwe 🇿🇼 | 3 | ▏ | #223 <a href="https://github.com/sanchotech">&#64;sanchotech</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,312 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,417 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 0 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

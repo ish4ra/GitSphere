@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 131</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/AbdulrhmanBashammmakh"><img src="https://avatars.githubusercontent.com/u/73081256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulrhmanBashammmakh"><b>AB238</b></a><br><sub>&#64;AbdulrhmanBashammmakh</sub></td>
-<td align="right"><b>584</b></td>
+<td align="right"><b>585</b></td>
 <td align="right">50</td>
 <td><sub>Sanaa Yemen</sub></td>
 </tr>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/HajarHelal"><img src="https://avatars.githubusercontent.com/u/57069902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HajarHelal"><b>Hajar Helal</b></a><br><sub>&#64;HajarHelal</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">135</td>
-<td><sub>Yemen,Sana&#39;a</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/MokarmDev"><img src="https://avatars.githubusercontent.com/u/139019058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MokarmDev"><b>Mokarm Mohammed</b></a><br><sub>&#64;MokarmDev</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">6</td>
 <td><sub>Yemen</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/HajarHelal"><img src="https://avatars.githubusercontent.com/u/57069902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HajarHelal"><b>Hajar Helal</b></a><br><sub>&#64;HajarHelal</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">135</td>
+<td><sub>Yemen,Sana&#39;a</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -802,13 +802,13 @@
 | 168 | [Saqer Aljabri](https://github.com/saqer23) <sub>&#64;saqer23</sub> | **23** | 28 | <sub>Yemen</sub> |
 | 169 | [Abdulfattah Alselwi](https://github.com/Ab-Alselwi) <sub>&#64;Ab-Alselwi</sub> | **23** | 20 | <sub>Sana&#39;a,Yemen</sub> |
 | 170 | [Salem Alawi](https://github.com/salem-alawi) <sub>&#64;salem-alawi</sub> | **23** | 19 | <sub>Yemen</sub> |
-| 171 | [Abobakr Mahdi](https://github.com/AbobakrMahdii) <sub>&#64;AbobakrMahdii</sub> | **22** | 144 | <sub>yemen/sana&#39;a</sub> |
-| 172 | [Mohamed Talal Munibari](https://github.com/Tomybarq) <sub>&#64;Tomybarq</sub> | **22** | 118 | <sub>Yemen</sub> |
-| 173 | [apps maker](https://github.com/brhomapps) <sub>&#64;brhomapps</sub> | **22** | 61 | <sub>yemen</sub> |
-| 174 | [Saeed Hubaishan](https://github.com/hubaishan) <sub>&#64;hubaishan</sub> | **22** | 30 | <sub>Sana&#39;a, Yemen</sub> |
-| 175 | [Khattab Ahmed Al-zubairi](https://github.com/khattabAlAhmed) <sub>&#64;khattabAlAhmed</sub> | **22** | 30 | <sub>Yemen - Sana&#39;a</sub> |
-| 176 | [Ali Bin Shoaib](https://github.com/Ali-Bin-Shoaib) <sub>&#64;Ali-Bin-Shoaib</sub> | **22** | 14 | <sub>Yemen - Hadramout - Mukalla</sub> |
-| 177 | [omaima](https://github.com/mimo12gx-gif) <sub>&#64;mimo12gx-gif</sub> | **22** | 1 | <sub>yemen, aden</sub> |
+| 171 | [Mohamed Talal Munibari](https://github.com/Tomybarq) <sub>&#64;Tomybarq</sub> | **22** | 118 | <sub>Yemen</sub> |
+| 172 | [apps maker](https://github.com/brhomapps) <sub>&#64;brhomapps</sub> | **22** | 61 | <sub>yemen</sub> |
+| 173 | [Saeed Hubaishan](https://github.com/hubaishan) <sub>&#64;hubaishan</sub> | **22** | 30 | <sub>Sana&#39;a, Yemen</sub> |
+| 174 | [Khattab Ahmed Al-zubairi](https://github.com/khattabAlAhmed) <sub>&#64;khattabAlAhmed</sub> | **22** | 30 | <sub>Yemen - Sana&#39;a</sub> |
+| 175 | [Ali Bin Shoaib](https://github.com/Ali-Bin-Shoaib) <sub>&#64;Ali-Bin-Shoaib</sub> | **22** | 14 | <sub>Yemen - Hadramout - Mukalla</sub> |
+| 176 | [omaima](https://github.com/mimo12gx-gif) <sub>&#64;mimo12gx-gif</sub> | **22** | 1 | <sub>yemen, aden</sub> |
+| 177 | [Abobakr Mahdi](https://github.com/AbobakrMahdii) <sub>&#64;AbobakrMahdii</sub> | **21** | 144 | <sub>yemen/sana&#39;a</sub> |
 | 178 | [Abdulateef Mohammed Al-radaee](https://github.com/Abdulateef-Muhammad) <sub>&#64;Abdulateef-Muhammad</sub> | **21** | 127 | <sub>Yemen</sub> |
 | 179 | [Abdulwaisa Al Nuaimi](https://github.com/alnuaimicoder) <sub>&#64;alnuaimicoder</sub> | **21** | 114 | <sub>Yemen ,Sana&#39;a</sub> |
 | 180 | [Rasheed](https://github.com/ws-rush) <sub>&#64;ws-rush</sub> | **21** | 81 | <sub>Yemen</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,292 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,390 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 0 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

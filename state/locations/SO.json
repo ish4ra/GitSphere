@@ -6,9 +6,9 @@
 "terms": {"count":99,"fingerprint":"99:b17c3f7e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Somalia","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T20:22:30Z","2026-11-24T11:09:58Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2017-04-28T05:35:00Z","2022-02-09T20:22:29Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:34:59Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:09:58.572Z","stats":{"splits":29,"leaves":27,"pages":43}},
+"active": {"term":"Somalia","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T20:22:30Z","2026-11-24T11:09:58Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2017-04-28T05:35:00Z","2022-02-09T20:22:29Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:34:59Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:09:58.572Z","stats":{"splits":29,"leaves":27,"pages":49}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":72,"pages":43,"accounts":1017},
+"stats": {"requests":78,"pages":49,"accounts":1317},
 "updatedAt": "2026-11-24T11:09:58.572Z"
 }

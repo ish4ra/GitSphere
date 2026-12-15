@@ -5,7 +5,7 @@
 "country": {"code":"KY","name":"Cayman Islands","slug":"cayman-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":306,"measuredAccounts":208,"measurementBacklog":98,"window":{"from":"2025-12-13T06:00:00Z","to":"2026-12-13T06:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":34,"terms":67,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":306,"measuredAccounts":214,"measurementBacklog":92,"window":{"from":"2025-12-13T06:00:00Z","to":"2026-12-13T06:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":34,"terms":67,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ4NjAzMTk0","login":"pjdurden","name":"Prajjwal Chittori","url":"https://github.com/pjdurden","avatarUrl":"https://avatars.githubusercontent.com/u/48603194?s=80&v=4","followers":147,"publicRepos":173,"location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":2256,"commits":1653,"pullRequests":313,"reviews":0,"issues":207,"repositories":83,"windowFrom":"2025-12-13T06:00:00Z","windowTo":"2026-12-13T06:00:00Z","measuredOn":"2026-12-13"}},
   {"rank":2,"id":"MDQ6VXNlcjM2Nzk2NzE=","login":"yannickrocks","name":"Yannick Mermet","url":"https://github.com/yannickrocks","avatarUrl":"https://avatars.githubusercontent.com/u/3679671?s=80&v=4","followers":3,"publicRepos":19,"location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":1553,"commits":1438,"pullRequests":99,"reviews":1,"issues":11,"repositories":4,"windowFrom":"2025-12-14T03:00:00Z","windowTo":"2026-12-14T03:00:00Z","measuredOn":"2026-12-14"}},
@@ -87,8 +87,8 @@
   {"rank":78,"id":"U_kgDOBnJMCA","login":"chrisnelmes","name":"Christopher Nelmes","url":"https://github.com/chrisnelmes","avatarUrl":"https://avatars.githubusercontent.com/u/108153864?s=80&v=4","followers":1,"publicRepos":1,"location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":1,"repositories":0,"windowFrom":"2025-12-08T02:00:00Z","windowTo":"2026-12-08T02:00:00Z","measuredOn":"2026-12-08"}},
   {"rank":79,"id":"MDQ6VXNlcjEyNzA3ODYw","login":"artbap34","name":"Rui Baptista","url":"https://github.com/artbap34","avatarUrl":"https://avatars.githubusercontent.com/u/12707860?s=80&v=4","followers":0,"publicRepos":1,"location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-09T00:00:00Z","windowTo":"2026-12-09T00:00:00Z","measuredOn":"2026-12-09"}}
 ],
-"contentHash": "98f5d2aaf1e3abda",
-"updatedAt": "2026-12-15T14:12:31.475Z",
+"contentHash": "4a36103511d99705",
+"updatedAt": "2026-12-15T14:52:54.249Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-15T14:12:31.475Z"
+"generatedAt": "2026-12-15T14:52:54.249Z"
 }

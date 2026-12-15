@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 121</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/stsewd"><img src="https://avatars.githubusercontent.com/u/4975310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stsewd"><b>Santos Gallegos</b></a><br><sub>&#64;stsewd</sub></td>
-<td align="right"><b>538</b></td>
+<td align="right"><b>539</b></td>
 <td align="right">113</td>
 <td><sub>Ecuador</sub></td>
 </tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/mleyvaz"><img src="https://avatars.githubusercontent.com/u/7613816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mleyvaz"><b>Maikel Leyva</b></a><br><sub>&#64;mleyvaz</sub></td>
 <td align="right"><b>464</b></td>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><sub>Guayaquil</sub></td>
 </tr>
 <tr>
@@ -1024,7 +1024,7 @@
 | 382 | [mauro-velasco-coderoad-com](https://github.com/MauroVelasco) <sub>&#64;MauroVelasco</sub> | **20** | 12 | <sub>Quito/Ecuador</sub> |
 | 383 | [Ronald Vélez](https://github.com/RVelez97) <sub>&#64;RVelez97</sub> | **20** | 6 | <sub>Ecuador</sub> |
 | 384 | [Estefano Sánchez](https://github.com/edsrodriguez99) <sub>&#64;edsrodriguez99</sub> | **20** | 1 | <sub>Ecuador, Guayaquil</sub> |
-| 385 | [Igor](https://github.com/j-tap) <sub>&#64;j-tap</sub> | **19** | 134 | <sub>Ecuador</sub> |
+| 385 | [Igor](https://github.com/j-tap) <sub>&#64;j-tap</sub> | **19** | 135 | <sub>Ecuador</sub> |
 | 386 | [Armando Tapia](https://github.com/Armando115Tapia) <sub>&#64;Armando115Tapia</sub> | **19** | 101 | <sub>Quito-Ecuador</sub> |
 | 387 | [Edisson Reinozo](https://github.com/edzzn) <sub>&#64;edzzn</sub> | **19** | 85 | <sub>Cuenca - Ecuador</sub> |
 | 388 | [Ricardo Arrobo](https://github.com/krarrobo1) <sub>&#64;krarrobo1</sub> | **19** | 77 | <sub>Cuenca, Ecuador</sub> |

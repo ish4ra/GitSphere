@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../norfolk-island.md">⭐<br><sub>Repositories</sub><br><sub>🟡 23</sub></a> | <a href="../developers/norfolk-island.md">👥<br><sub>Developers</sub><br><sub>🟢 6</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 2</sub> |
+| <a href="../norfolk-island.md">⭐<br><sub>Repositories</sub><br><sub>🟢 23</sub></a> | <a href="../developers/norfolk-island.md">👥<br><sub>Developers</sub><br><sub>🟢 6</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 2</sub> |
 | :---: | :---: | :---: |
 
 </div>

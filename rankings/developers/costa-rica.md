@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 135</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 141</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/r0r0x-xx"><img src="https://avatars.githubusercontent.com/u/55760024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r0r0x-xx"><b>r0r0x</b></a><br><sub>&#64;r0r0x-xx</sub></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>490</b></td>
 <td align="right">22</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -710,14 +710,14 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/Bran18"><img src="https://avatars.githubusercontent.com/u/31634868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bran18"><b>Brandon Fernández</b></a><br><sub>&#64;Bran18</sub></td>
+<td><a href="https://github.com/aglemann"><img src="https://avatars.githubusercontent.com/u/18565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aglemann"><b>Aeron Glemann</b></a><br><sub>&#64;aglemann</sub></td>
 <td align="right"><b>49</b></td>
-<td align="right">119</td>
-<td><sub>San José, Costa Rica</sub></td>
+<td align="right">17</td>
+<td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/aglemann"><img src="https://avatars.githubusercontent.com/u/18565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aglemann"><b>Aeron Glemann</b></a><br><sub>&#64;aglemann</sub></td>
+<td><a href="https://github.com/RolandoDrRobot"><img src="https://avatars.githubusercontent.com/u/55175623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RolandoDrRobot"><b>Rolo 🐉✨🎮</b></a><br><sub>&#64;RolandoDrRobot</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">17</td>
 <td><sub>Costa Rica</sub></td>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Rolo 🐉✨🎮](https://github.com/RolandoDrRobot) <sub>&#64;RolandoDrRobot</sub> | **49** | 17 | <sub>Costa Rica</sub> |
+| 101 | [Brandon Fernández](https://github.com/Bran18) <sub>&#64;Bran18</sub> | **48** | 119 | <sub>San José, Costa Rica</sub> |
 | 102 | [Wilbur Powery](https://github.com/wilburpowery) <sub>&#64;wilburpowery</sub> | **48** | 44 | <sub>Costa Rica</sub> |
 | 103 | [Fabian Fernandez](https://github.com/FabsCR) <sub>&#64;FabsCR</sub> | **48** | 24 | <sub>Costa Rica</sub> |
 | 104 | [Jean Carlo](https://github.com/jeancarlozapata) <sub>&#64;jeancarlozapata</sub> | **48** | 0 | <sub>Costa Rica</sub> |

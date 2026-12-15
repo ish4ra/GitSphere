@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../bermuda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bermuda.md">👥<br><sub>Developers</sub><br><sub>🟢 275</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 79</sub> |
+| <a href="../bermuda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bermuda.md">👥<br><sub>Developers</sub><br><sub>🟢 275</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 81</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>81</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BM.json">JSON</a>
 
 </div>
 
@@ -728,6 +728,24 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/ChawzDlr"><img src="https://avatars.githubusercontent.com/u/349673892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChawzDlr"><b>ChawzDeal</b></a><br><sub>&#64;ChawzDlr · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/clodgebma"><img src="https://avatars.githubusercontent.com/u/286705343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clodgebma"><b>clodgebma</b></a><br><sub>&#64;clodgebma · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/jaydubya"><img src="https://avatars.githubusercontent.com/u/4654558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaydubya"><b>Jason Whittenburg</b></a><br><sub>&#64;jaydubya · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -793,7 +811,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 212 of 275 discovered developers (63 awaiting measurement).
+- **Measured:** 219 of 275 discovered developers (56 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 13 Dec 2026.

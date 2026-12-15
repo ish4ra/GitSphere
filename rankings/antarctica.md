@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 170</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/nekuroporisu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nekuroporisu/norris-android"><b>nekuroporisu/norris-android</b></a> <sub>archived</sub><br><sub>An app that existed before Android existed! 🔥</sub></td>
-<td align="right"><b>474</b></td>
+<td align="right"><b>473</b></td>
 <td align="right">35</td>
 <td>Kotlin</td>
 </tr>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/Alle"><b>bestruirui/Alle</b></a><br><sub>AI Powered Email Aggregation Client &#124; AI识别的邮件聚合客户端</sub></td>
 <td align="right"><b>461</b></td>
-<td align="right">156</td>
+<td align="right">155</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -748,7 +748,7 @@
 | C++ | 2 | █▎ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |
 | Solidity | 2 | █▎ | 355 | #49 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |
 | HTML | 2 | █▎ | 295 | #66 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
-| Kotlin | 1 | ▋ | 474 | #26 <a href="https://github.com/nekuroporisu/norris-android">nekuroporisu/norris-android</a> |
+| Kotlin | 1 | ▋ | 473 | #26 <a href="https://github.com/nekuroporisu/norris-android">nekuroporisu/norris-android</a> |
 | Assembly | 1 | ▋ | 413 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
 | Perl | 1 | ▋ | 320 | #40 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |
 | Vim Snippet | 1 | ▋ | 165 | #68 <a href="https://github.com/enriquephl/QuantumultX_config">enriquephl/QuantumultX&#95;config</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 110</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 116</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ConradPB"><img src="https://avatars.githubusercontent.com/u/6654866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ConradPB"><b>Conrad P.B</b></a><br><sub>&#64;ConradPB</sub></td>
-<td align="right"><b>539</b></td>
+<td align="right"><b>540</b></td>
 <td align="right">56</td>
 <td><sub>Kampala</sub></td>
 </tr>
@@ -844,13 +844,13 @@
 | 210 | [Kasim Lyee](https://github.com/kasimlyee) <sub>&#64;kasimlyee</sub> | **41** | 56 | <sub>Kampala, Uganda</sub> |
 | 211 | [Mohammed Kateregga](https://github.com/mohkatz) <sub>&#64;mohkatz</sub> | **41** | 52 | <sub>Uganda</sub> |
 | 212 | [Okongo Derrick](https://github.com/derrick1451) <sub>&#64;derrick1451</sub> | **41** | 48 | <sub>Kampala,Uganda</sub> |
-| 213 | [Ssewannonda Keith Edwin](https://github.com/edcsu) <sub>&#64;edcsu</sub> | **40** | 202 | <sub>Uganda</sub> |
-| 214 | [Patrick Walukagga](https://github.com/PatrickCmd) <sub>&#64;PatrickCmd</sub> | **40** | 172 | <sub>Kampala - Uganda</sub> |
-| 215 | [Beingana Jim Junior](https://github.com/jim-junior) <sub>&#64;jim-junior</sub> | **40** | 102 | <sub>Kampala, Uganda</sub> |
-| 216 | [Alfred Okedi](https://github.com/okedialf) <sub>&#64;okedialf</sub> | **40** | 100 | <sub>Uganda, Kampala</sub> |
-| 217 | [Alfred Ssekagiri](https://github.com/AlfredUg) <sub>&#64;AlfredUg</sub> | **40** | 39 | <sub>Uganda</sub> |
-| 218 | [Mulindwa Denis](https://github.com/MulindwaDenis13) <sub>&#64;MulindwaDenis13</sub> | **40** | 26 | <sub>Uganda</sub> |
-| 219 | [Samuel Wicky](https://github.com/soxyl) <sub>&#64;soxyl</sub> | **40** | 3 | <sub>Kampala, Uganda</sub> |
+| 213 | [Patrick Walukagga](https://github.com/PatrickCmd) <sub>&#64;PatrickCmd</sub> | **40** | 172 | <sub>Kampala - Uganda</sub> |
+| 214 | [Beingana Jim Junior](https://github.com/jim-junior) <sub>&#64;jim-junior</sub> | **40** | 102 | <sub>Kampala, Uganda</sub> |
+| 215 | [Alfred Okedi](https://github.com/okedialf) <sub>&#64;okedialf</sub> | **40** | 100 | <sub>Uganda, Kampala</sub> |
+| 216 | [Alfred Ssekagiri](https://github.com/AlfredUg) <sub>&#64;AlfredUg</sub> | **40** | 39 | <sub>Uganda</sub> |
+| 217 | [Mulindwa Denis](https://github.com/MulindwaDenis13) <sub>&#64;MulindwaDenis13</sub> | **40** | 26 | <sub>Uganda</sub> |
+| 218 | [Samuel Wicky](https://github.com/soxyl) <sub>&#64;soxyl</sub> | **40** | 3 | <sub>Kampala, Uganda</sub> |
+| 219 | [Ssewannonda Keith Edwin](https://github.com/edcsu) <sub>&#64;edcsu</sub> | **39** | 202 | <sub>Uganda</sub> |
 | 220 | [Odong Sunday](https://github.com/OdongAlican) <sub>&#64;OdongAlican</sub> | **39** | 101 | <sub>Kampala Uganda</sub> |
 | 221 | [Benjamin Mayanja](https://github.com/v1b3m) <sub>&#64;v1b3m</sub> | **39** | 97 | <sub>Kampala, Uganda</sub> |
 | 222 | [Aliddeki Mulindwa Bryan](https://github.com/baliddeki) <sub>&#64;baliddeki</sub> | **39** | 47 | <sub>Kampala, Uganda</sub> |
@@ -879,9 +879,9 @@
 | 245 | [Travis](https://github.com/Humble689) <sub>&#64;Humble689</sub> | **36** | 70 | <sub>kampala Uganda</sub> |
 | 246 | [Amka](https://github.com/mke2111) <sub>&#64;mke2111</sub> | **36** | 36 | <sub>Uganda</sub> |
 | 247 | [Matthew Asiimwe](https://github.com/Matt-707) <sub>&#64;Matt-707</sub> | **36** | 12 | <sub>Uganda</sub> |
-| 248 | [Hamid Semitala](https://github.com/hsemix) <sub>&#64;hsemix</sub> | **35** | 197 | <sub>Munyonyo, Kampala, Uganda</sub> |
-| 249 | [AYEBAZIBWE ISHMAEL](https://github.com/ayebaishmo) <sub>&#64;ayebaishmo</sub> | **35** | 183 | <sub>kampala uganda</sub> |
-| 250 | [WENAREEBA INNOCENT](https://github.com/wandieinnocents) <sub>&#64;wandieinnocents</sub> | **35** | 169 | <sub>Uganda ,Kampala, East Africa</sub> |
+| 248 | [AYEBAZIBWE ISHMAEL](https://github.com/ayebaishmo) <sub>&#64;ayebaishmo</sub> | **35** | 183 | <sub>kampala uganda</sub> |
+| 249 | [WENAREEBA INNOCENT](https://github.com/wandieinnocents) <sub>&#64;wandieinnocents</sub> | **35** | 169 | <sub>Uganda ,Kampala, East Africa</sub> |
+| 250 | [Have Samuel Kabareebe](https://github.com/Have-Samuel) <sub>&#64;Have-Samuel</sub> | **35** | 166 | <sub>Kampala, Uganda</sub> |
 
 </details>
 
@@ -890,11 +890,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Have Samuel Kabareebe](https://github.com/Have-Samuel) <sub>&#64;Have-Samuel</sub> | **35** | 166 | <sub>Kampala, Uganda</sub> |
-| 252 | [Ikoote Rasuli](https://github.com/ikoote1) <sub>&#64;ikoote1</sub> | **35** | 57 | <sub>Uganda</sub> |
-| 253 | [Koshao Kazungu Godfrey](https://github.com/Koshao-sys) <sub>&#64;Koshao-sys</sub> | **35** | 40 | <sub>Uganda</sub> |
-| 254 | [Angela Lehru](https://github.com/LehruAngela) <sub>&#64;LehruAngela</sub> | **35** | 20 | <sub>Kampala, Uganda</sub> |
-| 255 | [SAMUEL DOUGLAS OTHIENO](https://github.com/Samuel-othieno) <sub>&#64;Samuel-othieno</sub> | **35** | 15 | <sub>Kampala Uganda</sub> |
+| 251 | [Ikoote Rasuli](https://github.com/ikoote1) <sub>&#64;ikoote1</sub> | **35** | 57 | <sub>Uganda</sub> |
+| 252 | [Koshao Kazungu Godfrey](https://github.com/Koshao-sys) <sub>&#64;Koshao-sys</sub> | **35** | 40 | <sub>Uganda</sub> |
+| 253 | [Angela Lehru](https://github.com/LehruAngela) <sub>&#64;LehruAngela</sub> | **35** | 20 | <sub>Kampala, Uganda</sub> |
+| 254 | [SAMUEL DOUGLAS OTHIENO](https://github.com/Samuel-othieno) <sub>&#64;Samuel-othieno</sub> | **35** | 15 | <sub>Kampala Uganda</sub> |
+| 255 | [Hamid Semitala](https://github.com/hsemix) <sub>&#64;hsemix</sub> | **34** | 197 | <sub>Munyonyo, Kampala, Uganda</sub> |
 | 256 | [code&#95;ZimA](https://github.com/thedarkarchitect) <sub>&#64;thedarkarchitect</sub> | **34** | 123 | <sub>kampala, uganda</sub> |
 | 257 | [Kauta Marvin](https://github.com/marvins56) <sub>&#64;marvins56</sub> | **34** | 88 | <sub>Kampala( Uganda)</sub> |
 | 258 | [Ahairwe Jordan](https://github.com/GP10DevHTS) <sub>&#64;GP10DevHTS</sub> | **34** | 85 | <sub>Kampala Uganda</sub> |
@@ -984,7 +984,7 @@
 | 342 | [Omara Elijah](https://github.com/omaraelijah74-oss) <sub>&#64;omaraelijah74-oss</sub> | **27** | 8 | <sub>Kampala, Uganda</sub> |
 | 343 | [MBOGO .A. ALFRED](https://github.com/ALFREDANALYST) <sub>&#64;ALFREDANALYST</sub> | **27** | 6 | <sub>Kampala, Uganda</sub> |
 | 344 | [Remo Samuel Paul](https://github.com/remo4sam) <sub>&#64;remo4sam</sub> | **27** | 5 | <sub>Kampala,Uganda</sub> |
-| 345 | [Calvin Magezi](https://github.com/CalvinMagezi) <sub>&#64;CalvinMagezi</sub> | **26** | 197 | <sub>Uganda</sub> |
+| 345 | [Calvin Magezi](https://github.com/CalvinMagezi) <sub>&#64;CalvinMagezi</sub> | **26** | 198 | <sub>Uganda</sub> |
 | 346 | [Shahiid Kiyaga](https://github.com/Skiyaga) <sub>&#64;Skiyaga</sub> | **26** | 159 | <sub>Uganda</sub> |
 | 347 | [jnsereko](https://github.com/jnsereko) <sub>&#64;jnsereko</sub> | **26** | 118 | <sub>Kampala, Uganda</sub> |
 | 348 | [Irene Nyakate](https://github.com/Irenyak1) <sub>&#64;Irenyak1</sub> | **26** | 113 | <sub>Kampala- Uganda</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,373 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,455 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

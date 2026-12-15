@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 623</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
+| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 623</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/sumaili-shabani"><img src="https://avatars.githubusercontent.com/u/61083807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sumaili-shabani"><b>sumaili shabani roger(patrona)</b></a><br><sub>&#64;sumaili-shabani</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">40</td>
 <td><sub>Congo</sub></td>
 </tr>

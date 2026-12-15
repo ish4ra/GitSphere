@@ -3,9 +3,9 @@
 "mode": "repositories",
 "methodologyVersion": "1.0.0",
 "country": {"code":"TC","name":"Turks & Caicos Islands","slug":"turks-caicos-islands"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":1,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":29,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":29,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2NDA5NzQx","name":"Flask-S3-Uploader","nameWithOwner":"doobeh/Flask-S3-Uploader","url":"https://github.com/doobeh/Flask-S3-Uploader","description":"A simple project to show how to use Flask with Amazon S3 to enable user's uploaded files to be stored directly to an S3 bucket","stars":97,"forks":41,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2012-10-26T20:07:00Z","pushedAt":"2016-10-26T20:28:04Z","archived":false,"owner":{"login":"doobeh","name":"Anthony Plunkett","type":"User","url":"https://github.com/doobeh","location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk5MjMzMDY1Ng==","name":"flask-gunicorn","nameWithOwner":"doobeh/flask-gunicorn","url":"https://github.com/doobeh/flask-gunicorn","description":"Flask-Gunicorn replaces the default `flask run` web server with gunicorn.","stars":25,"forks":7,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2017-05-24T19:50:03Z","pushedAt":"2017-11-10T21:50:33Z","archived":false,"owner":{"login":"doobeh","name":"Anthony Plunkett","type":"User","url":"https://github.com/doobeh","location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzNjUzNjg5NA==","name":"try-out-text","nameWithOwner":"KINGJP500/try-out-text","url":"https://github.com/KINGJP500/try-out-text","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2015-05-30T00:56:51Z","pushedAt":"2015-05-30T00:57:27Z","archived":false,"owner":{"login":"KINGJP500","name":"KING JP","type":"User","url":"https://github.com/KINGJP500","location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-15"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk2MDYyNzczNg==","name":"works_challenge","nameWithOwner":"KINGJP500/works_challenge","url":"https://github.com/KINGJP500/works_challenge","description":"this is my practice challenge learning from mc on youtube","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2016-06-07T16:09:30Z","pushedAt":"2016-06-07T16:17:44Z","archived":false,"owner":{"login":"KINGJP500","name":"KING JP","type":"User","url":"https://github.com/KINGJP500","location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "9db96fe04d479894",
-"updatedAt": "2026-12-15T14:12:31.475Z",
+"contentHash": "2c036ebce829e154",
+"updatedAt": "2026-12-15T14:52:54.249Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-15T14:12:31.475Z"
+"generatedAt": "2026-12-15T14:52:54.249Z"
 }

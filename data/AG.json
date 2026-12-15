@@ -3,9 +3,9 @@
 "mode": "repositories",
 "methodologyVersion": "1.0.0",
 "country": {"code":"AG","name":"Antigua & Barbuda","slug":"antigua-barbuda"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":1,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":34,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNzU4Nzk5NTY=","name":"diktat","nameWithOwner":"saveourtool/diktat","url":"https://github.com/saveourtool/diktat","description":"Strict coding standard for Kotlin and a custom set of rules for detecting code smells, code style issues and bugs","stars":571,"forks":40,"primaryLanguage":"Kotlin","license":{"spdxId":"MIT"},"createdAt":"2020-06-29T17:14:54Z","pushedAt":"2026-06-03T09:05:01Z","archived":false,"owner":{"login":"saveourtool","name":"Save Our Tool!","type":"Organization","url":"https://github.com/saveourtool","location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNDA2NTQ1Mjk=","name":"save-cli","nameWithOwner":"saveourtool/save-cli","url":"https://github.com/saveourtool/save-cli","description":"Universal test framework for cli tools [mainly for code analyzers and compilers]","stars":44,"forks":4,"primaryLanguage":"Kotlin","license":{"spdxId":"MIT"},"createdAt":"2021-02-20T12:55:34Z","pushedAt":"2026-06-07T05:34:22Z","archived":false,"owner":{"login":"saveourtool","name":"Save Our Tool!","type":"Organization","url":"https://github.com/saveourtool","location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDONUN7sw","name":"comp2245-assignment5","nameWithOwner":"CasperJasper/comp2245-assignment5","url":"https://github.com/CasperJasper/comp2245-assignment5","description":null,"stars":0,"forks":0,"primaryLanguage":"PHP","license":null,"createdAt":"2024-11-24T22:05:17Z","pushedAt":"2024-11-25T00:54:17Z","archived":false,"owner":{"login":"CasperJasper","name":"Kemier F. FRANCIS","type":"User","url":"https://github.com/CasperJasper","location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDONLjBTQ","name":"comp2245-project1","nameWithOwner":"CasperJasper/comp2245-project1","url":"https://github.com/CasperJasper/comp2245-project1","description":null,"stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2024-11-06T22:54:19Z","pushedAt":"2024-11-07T02:34:00Z","archived":false,"owner":{"login":"CasperJasper","name":"Kemier F. FRANCIS","type":"User","url":"https://github.com/CasperJasper","location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "0e5cd80651d84207",
-"updatedAt": "2026-12-15T14:12:31.475Z",
+"contentHash": "ba95d949f1ffbe55",
+"updatedAt": "2026-12-15T14:52:54.249Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-15T14:12:31.475Z"
+"generatedAt": "2026-12-15T14:52:54.249Z"
 }

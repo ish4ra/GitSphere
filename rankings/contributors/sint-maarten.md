@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../sint-maarten.md">⭐<br><sub>Repositories</sub><br><sub>🟡 51</sub></a> | <a href="../developers/sint-maarten.md">👥<br><sub>Developers</sub><br><sub>🟢 27</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 5</sub> |
+| <a href="../sint-maarten.md">⭐<br><sub>Repositories</sub><br><sub>🟢 51</sub></a> | <a href="../developers/sint-maarten.md">👥<br><sub>Developers</sub><br><sub>🟢 28</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 6</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;380 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>6</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;381 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SX.json">JSON</a>
 
 </div>
 
@@ -69,6 +69,15 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
+<tr>
+<td align="right">6</td>
+<td><a href="https://github.com/isleflame-cloud"><img src="https://avatars.githubusercontent.com/u/365547252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isleflame-cloud"><b>Isleflame</b></a><br><sub>&#64;isleflame-cloud · 1 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
@@ -96,7 +105,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 27 of 27 discovered developers (0 awaiting measurement).
+- **Measured:** 28 of 28 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 01 Dec 2026.

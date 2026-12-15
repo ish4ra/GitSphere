@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 183</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/CsarGomez"><img src="https://avatars.githubusercontent.com/u/5133753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CsarGomez"><b>Cesar Gomez</b></a><br><sub>&#64;CsarGomez</sub></td>
-<td align="right"><b>556</b></td>
+<td align="right"><b>555</b></td>
 <td align="right">19</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/zdeiby"><img src="https://avatars.githubusercontent.com/u/111442309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zdeiby"><b>Deiby Graciano</b></a><br><sub>&#64;zdeiby</sub></td>
-<td align="right"><b>535</b></td>
-<td align="right">37</td>
-<td><sub>Medellin Antioquia</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/goanpeca"><img src="https://avatars.githubusercontent.com/u/3627835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goanpeca"><b>Gonzalo Peña-Castellanos</b></a><br><sub>&#64;goanpeca</sub></td>
 <td align="right"><b>534</b></td>
 <td align="right">864</td>
 <td><sub>Bogotá, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/zdeiby"><img src="https://avatars.githubusercontent.com/u/111442309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zdeiby"><b>Deiby Graciano</b></a><br><sub>&#64;zdeiby</sub></td>
+<td align="right"><b>534</b></td>
+<td align="right">37</td>
+<td><sub>Medellin Antioquia</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/musartedev"><img src="https://avatars.githubusercontent.com/u/22798836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musartedev"><b>Mariangélica Useche</b></a><br><sub>&#64;musartedev</sub></td>
-<td align="right"><b>505</b></td>
+<td align="right"><b>504</b></td>
 <td align="right">48</td>
 <td><sub>Currently Living in Bogotá, CO.</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/KillerZeus666"><img src="https://avatars.githubusercontent.com/u/142058319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KillerZeus666"><b>Katheryn Guasca</b></a><br><sub>&#64;KillerZeus666</sub></td>
-<td align="right"><b>473</b></td>
+<td align="right"><b>470</b></td>
 <td align="right">56</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>

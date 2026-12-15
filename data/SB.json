@@ -3,9 +3,9 @@
 "mode": "repositories",
 "methodologyVersion": "1.0.0",
 "country": {"code":"SB","name":"Solomon Islands","slug":"solomon-islands"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":2,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":37,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":37,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKCVu7w","name":"clewd","nameWithOwner":"h-a-s-k/clewd","url":"https://github.com/h-a-s-k/clewd","description":null,"stars":127,"forks":1178,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-08-01T21:44:28Z","pushedAt":"2025-06-19T00:00:06Z","archived":false,"owner":{"login":"h-a-s-k","name":"Hask","type":"User","url":"https://github.com/h-a-s-k","location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDOScKotQ","name":"openflow","nameWithOwner":"lininn/openflow","url":"https://github.com/lininn/openflow","description":null,"stars":86,"forks":15,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-05-13T08:29:37Z","pushedAt":"2026-09-01T07:30:25Z","archived":false,"owner":{"login":"lininn","name":"Emerson Towne","type":"User","url":"https://github.com/lininn","location":"029 ,Bosco Views ,Aishaburgh ,South Carolina ,Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOK9DB2A","name":"MJRefresh","nameWithOwner":"dimdumon/MJRefresh","url":"https://github.com/dimdumon/MJRefresh","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2023-12-23T17:05:13Z","pushedAt":"2023-12-23T17:05:14Z","archived":false,"owner":{"login":"dimdumon","name":"374At0micNumber0small","type":"User","url":"https://github.com/dimdumon","location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-15"},
   {"rank":100,"id":"R_kgDOK9DBoQ","name":"react-ui","nameWithOwner":"dimdumon/react-ui","url":"https://github.com/dimdumon/react-ui","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2023-12-23T17:04:58Z","pushedAt":"2023-12-23T17:04:59Z","archived":false,"owner":{"login":"dimdumon","name":"374At0micNumber0small","type":"User","url":"https://github.com/dimdumon","location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "339dec449bc2c782",
-"updatedAt": "2026-12-15T14:12:31.475Z",
+"contentHash": "d231bf8dd12e294f",
+"updatedAt": "2026-12-15T14:52:54.249Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-15T14:12:31.475Z"
+"generatedAt": "2026-12-15T14:52:54.249Z"
 }

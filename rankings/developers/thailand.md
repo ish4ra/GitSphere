@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/NRTnarathip"><img src="https://avatars.githubusercontent.com/u/61742272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NRTnarathip"><b>NRTnarathip</b></a><br><sub>&#64;NRTnarathip</sub></td>
-<td align="right"><b>341</b></td>
+<td align="right"><b>342</b></td>
 <td align="right">51</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -1259,17 +1259,17 @@
 | 609 | [Beamsters](https://github.com/beamivalice) <sub>&#64;beamivalice</sub> | **57** | 13 | <sub>Bangkok, Thailand</sub> |
 | 610 | [Denis Nefedov](https://github.com/Le0nX) <sub>&#64;Le0nX</sub> | **57** | 0 | <sub>Bangkok</sub> |
 | 611 | [OliverOdo](https://github.com/olivierodo) <sub>&#64;olivierodo</sub> | **57** | 0 | <sub>Bangkok</sub> |
-| 612 | [Panupong Chamsomboon](https://github.com/PanupongDeve) <sub>&#64;PanupongDeve</sub> | **56** | 336 | <sub>Thailand, BKK</sub> |
-| 613 | [Per-Erik Bergman](https://github.com/pererikbergman) <sub>&#64;pererikbergman</sub> | **56** | 85 | <sub>Bangkok, Thailand</sub> |
-| 614 | [Job Natdhanai](https://github.com/spped2000) <sub>&#64;spped2000</sub> | **56** | 72 | <sub>Thailand</sub> |
-| 615 | [GmBeHappy](https://github.com/GmBeHappy) <sub>&#64;GmBeHappy</sub> | **56** | 53 | <sub>Bangkok,Thailand</sub> |
-| 616 | [Md Afjal Hossain](https://github.com/smafjal) <sub>&#64;smafjal</sub> | **56** | 48 | <sub>Thailand</sub> |
-| 617 | [Troy Melhase](https://github.com/natural) <sub>&#64;natural</sub> | **56** | 45 | <sub>Chaing Ma, Thailand</sub> |
-| 618 | [Christian Witts](https://github.com/ChristianWitts) <sub>&#64;ChristianWitts</sub> | **56** | 44 | <sub>Bangkok, Thailand</sub> |
-| 619 | [shimmy](https://github.com/tigeryant) <sub>&#64;tigeryant</sub> | **56** | 44 | <sub>Thailand</sub> |
-| 620 | [Thant Zin](https://github.com/tz-thantzin) <sub>&#64;tz-thantzin</sub> | **56** | 41 | <sub>Bangkok, Thailand</sub> |
-| 621 | [Can Udomcharoenchaikit](https://github.com/c4n) <sub>&#64;c4n</sub> | **56** | 31 | <sub>Wangchan, Thailand</sub> |
-| 622 | [Nattamon Polv](https://github.com/natTP) <sub>&#64;natTP</sub> | **56** | 20 | <sub>Bangkok, Thailand</sub> |
+| 612 | [Per-Erik Bergman](https://github.com/pererikbergman) <sub>&#64;pererikbergman</sub> | **56** | 85 | <sub>Bangkok, Thailand</sub> |
+| 613 | [Job Natdhanai](https://github.com/spped2000) <sub>&#64;spped2000</sub> | **56** | 72 | <sub>Thailand</sub> |
+| 614 | [GmBeHappy](https://github.com/GmBeHappy) <sub>&#64;GmBeHappy</sub> | **56** | 53 | <sub>Bangkok,Thailand</sub> |
+| 615 | [Md Afjal Hossain](https://github.com/smafjal) <sub>&#64;smafjal</sub> | **56** | 48 | <sub>Thailand</sub> |
+| 616 | [Troy Melhase](https://github.com/natural) <sub>&#64;natural</sub> | **56** | 45 | <sub>Chaing Ma, Thailand</sub> |
+| 617 | [Christian Witts](https://github.com/ChristianWitts) <sub>&#64;ChristianWitts</sub> | **56** | 44 | <sub>Bangkok, Thailand</sub> |
+| 618 | [shimmy](https://github.com/tigeryant) <sub>&#64;tigeryant</sub> | **56** | 44 | <sub>Thailand</sub> |
+| 619 | [Thant Zin](https://github.com/tz-thantzin) <sub>&#64;tz-thantzin</sub> | **56** | 41 | <sub>Bangkok, Thailand</sub> |
+| 620 | [Can Udomcharoenchaikit](https://github.com/c4n) <sub>&#64;c4n</sub> | **56** | 31 | <sub>Wangchan, Thailand</sub> |
+| 621 | [Nattamon Polv](https://github.com/natTP) <sub>&#64;natTP</sub> | **56** | 20 | <sub>Bangkok, Thailand</sub> |
+| 622 | [Panupong Chamsomboon](https://github.com/PanupongDeve) <sub>&#64;PanupongDeve</sub> | **55** | 336 | <sub>Thailand, BKK</sub> |
 | 623 | [Pongsiri Pisutakarathada](https://github.com/savepong) <sub>&#64;savepong</sub> | **55** | 264 | <sub>Bangkok, Thailand</sub> |
 | 624 | [Oylsister](https://github.com/oylsister) <sub>&#64;oylsister</sub> | **55** | 192 | <sub>KhonKaen, Thailand</sub> |
 | 625 | [Nick Ostrovsky](https://github.com/firedev) <sub>&#64;firedev</sub> | **55** | 161 | <sub>Phuket, Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,439 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 1,525 attributed developers are tracked; the cutoff is 35 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

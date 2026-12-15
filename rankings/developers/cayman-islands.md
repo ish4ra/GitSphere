@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/guhhhhaa"><img src="https://avatars.githubusercontent.com/u/24271918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guhhhhaa"><b>Guhhhhaa</b></a><br><sub>&#64;guhhhhaa</sub></td>
-<td align="right"><b>43</b></td>
+<td align="right"><b>42</b></td>
 <td align="right">65</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>

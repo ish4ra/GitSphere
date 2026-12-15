@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../wallis-futuna.md">⭐<br><sub>Repositories</sub><br><sub>🟡 19</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 9</sub> | <a href="../contributors/wallis-futuna.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
+| <a href="../wallis-futuna.md">⭐<br><sub>Repositories</sub><br><sub>🟢 19</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 9</sub> | <a href="../contributors/wallis-futuna.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

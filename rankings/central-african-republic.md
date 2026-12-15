@@ -563,161 +563,161 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/francklin0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francklin0/francklin0"><b>francklin0/francklin0</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/francklin0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francklin0/portfolio"><b>francklin0/portfolio</b></a><br><sub>Mon portfolio de développeur web - HTML, CSS, JavaScript &#124; Bangui, RCA &#124; Remote</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/goungsDesign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goungsDesign/crd"><b>goungsDesign/crd</b></a><br><sub>site du crd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/goungsDesign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goungsDesign/EasyLabels"><b>goungsDesign/EasyLabels</b></a><br><sub>This is the code repository for the project EasyLabels to create a desktop software for designing and printing labels i…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/goungsDesign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goungsDesign/GE_STOCK"><b>goungsDesign/GE&#95;STOCK</b></a><br><sub>Projet professionnel de gestion de stock à BFST</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/goungsDesign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goungsDesign/goungsDesign"><b>goungsDesign/goungsDesign</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/goungsDesign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goungsDesign/Hello-world"><b>goungsDesign/Hello-world</b></a><br><sub>Well, as others I suppose, I am here, trying to do interesting things to make life easier!</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/goungsDesign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goungsDesign/projet_GRH"><b>goungsDesign/projet&#95;GRH</b></a><br><sub>projet d&#39;application pour la douane</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/goungsDesign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goungsDesign/rendez_vous"><b>goungsDesign/rendez&#95;vous</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/hingyuen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hingyuen/graduation_project_backEnd"><b>hingyuen/graduation&#95;project&#95;backEnd</b></a><br><sub>毕设后端</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/hingyuen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hingyuen/graduation_project_frontEnd"><b>hingyuen/graduation&#95;project&#95;frontEnd</b></a><br><sub>毕设前端</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/hingyuen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hingyuen/linanjiangVue3"><b>hingyuen/linanjiangVue3</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/hingyuen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hingyuen/OrderingSystemMini"><b>hingyuen/OrderingSystemMini</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/hingyuen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hingyuen/OrderingSystemMiniProgram"><b>hingyuen/OrderingSystemMiniProgram</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/hingyuen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hingyuen/vue3practice"><b>hingyuen/vue3practice</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ikouecode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikouecode/webdev-001"><b>ikouecode/webdev-001</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/academy-nextjs-intro"><b>ikoueorg/academy-nextjs-intro</b></a><br><sub>Introduction à NextJS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/bantu-docs"><b>ikoueorg/bantu-docs</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MDX</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/formation-github"><b>ikoueorg/formation-github</b></a><br><sub>Dépôt pour la première formation Git/Github</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/ikoue-academy-backend-02"><b>ikoueorg/ikoue-academy-backend-02</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/ikoue-academy-react"><b>ikoueorg/ikoue-academy-react</b></a><br><sub>Codes de la formation React</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/ikoue-academy-session-books"><b>ikoueorg/ikoue-academy-session-books</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/talents"><b>ikoueorg/talents</b></a><br><sub>Talent acquisition tests</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/test-promotion-2024"><b>ikoueorg/test-promotion-2024</b></a><br><sub>Test pour la promotion 2024</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/josuehdasse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuehdasse/donnes-r-base"><b>josuehdasse/donnes-r-base</b></a><br><sub>Jeux de données d&#39;exercices pour le cours d&#39;introduction sur R</sub></td>
+<td><img src="https://github.com/ikoueorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoueorg/talents"><b>ikoueorg/talents</b></a><br><sub>Talent acquisition tests</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>12 languages</b> — led by No language detected (39 repositories)</summary>
+<summary><b>12 languages</b> — led by No language detected (38 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 39 | ████████ | 1 | #21 <a href="https://github.com/josuehdasse/Rdata_analysis">josuehdasse/Rdata&#95;analysis</a> |
-| PHP | 29 | ██████ | 37 | #11 <a href="https://github.com/platine-php/docx-template">platine-php/docx-template</a> |
-| TypeScript | 10 | ██ | 341 | #2 <a href="https://github.com/xusenlin/marewood">xusenlin/marewood</a> |
+| No language detected | 38 | ████████ | 1 | #21 <a href="https://github.com/josuehdasse/Rdata_analysis">josuehdasse/Rdata&#95;analysis</a> |
+| PHP | 29 | ██████▏ | 37 | #11 <a href="https://github.com/platine-php/docx-template">platine-php/docx-template</a> |
+| TypeScript | 10 | ██▏ | 341 | #2 <a href="https://github.com/xusenlin/marewood">xusenlin/marewood</a> |
 | JavaScript | 8 | █▋ | 116 | #5 <a href="https://github.com/xusenlin/vue-multiple-pages">xusenlin/vue-multiple-pages</a> |
 | Vue | 3 | ▋ | 475 | #1 <a href="https://github.com/xusenlin/vue-element-ui-admin">xusenlin/vue-element-ui-admin</a> |
 | Jinja | 3 | ▋ | 369 | #3 <a href="https://github.com/Oefenweb/ansible-postfix">Oefenweb/ansible-postfix</a> |
+| HTML | 3 | ▋ | 3 | #12 <a href="https://github.com/ikoueorg/formation-codes-web">ikoueorg/formation-codes-web</a> |
 | Go | 2 | ▍ | 109 | #6 <a href="https://github.com/xusenlin/forest-blog">xusenlin/forest-blog</a> |
-| HTML | 2 | ▍ | 3 | #12 <a href="https://github.com/ikoueorg/formation-codes-web">ikoueorg/formation-codes-web</a> |
 | Shell | 1 | ▎ | 80 | #7 <a href="https://github.com/Oefenweb/ansible-wordpress">Oefenweb/ansible-wordpress</a> |
 | CSS | 1 | ▎ | 0 | #61 <a href="https://github.com/cexswap/website">cexswap/website</a> |
-| MDX | 1 | ▎ | 0 | #93 <a href="https://github.com/ikoueorg/bantu-docs">ikoueorg/bantu-docs</a> |
+| MDX | 1 | ▎ | 0 | #95 <a href="https://github.com/ikoueorg/bantu-docs">ikoueorg/bantu-docs</a> |
 | Solidity | 1 | ▎ | 0 | #45 <a href="https://github.com/fadswap/contracts">fadswap/contracts</a> |
 
 </details>
@@ -752,8 +752,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 124 attributed candidates are tracked.
-- 1 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 126 attributed candidates are tracked.
 - **Location discovery:** term 39 of 59 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

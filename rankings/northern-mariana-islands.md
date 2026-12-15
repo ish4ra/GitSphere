@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/northern-mariana-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 18</sub></a> | <a href="./contributors/northern-mariana-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/northern-mariana-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 18</sub></a> | <a href="./contributors/northern-mariana-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MP.json">JSON</a>
 
 </div>
 
@@ -262,462 +262,462 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/Bradley-Jones-Hisashi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bradley-Jones-Hisashi/Future-Home"><b>Bradley-Jones-Hisashi/Future-Home</b></a><br><sub>Final Presentation</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/Bradley-Jones-Hisashi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bradley-Jones-Hisashi/Future-Homes"><b>Bradley-Jones-Hisashi/Future-Homes</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
+<td><img src="https://github.com/Bradley-Jones-Hisashi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bradley-Jones-Hisashi/wk1_assignment2"><b>Bradley-Jones-Hisashi/wk1&#95;assignment2</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/Bradley-Jones-Hisashi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bradley-Jones-Hisashi/Wk3_assignment"><b>Bradley-Jones-Hisashi/Wk3&#95;assignment</b></a><br><sub>Favorite Restaurant</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/Bradley-Jones-Hisashi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bradley-Jones-Hisashi/Wk3-Assignment"><b>Bradley-Jones-Hisashi/Wk3-Assignment</b></a><br><sub>Favorite Restaurant</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/Bradley-Jones-Hisashi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bradley-Jones-Hisashi/Wk4-Assignment-sample"><b>Bradley-Jones-Hisashi/Wk4-Assignment-sample</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/Bradley-Jones-Hisashi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bradley-Jones-Hisashi/WK5ACTIVITY-CS222"><b>Bradley-Jones-Hisashi/WK5ACTIVITY-CS222</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/bratmasarukioto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bratmasarukioto/bratmasarukioto"><b>bratmasarukioto/bratmasarukioto</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">43</td>
 <td><img src="https://github.com/chris-yng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chris-yng/c-kv-c"><b>chris-yng/c-kv-c</b></a><br><sub>a local Key-Value database in pure C using an LSM tree (MemTable/SkipList, WAL, SSTables with Bloom filters, compaction…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">44</td>
 <td><img src="https://github.com/chris-yng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chris-yng/CloudTech"><b>chris-yng/CloudTech</b></a><br><sub>a Go serverless-FaaS platform with JWT auth, a function registry on SQLite, and isolated function execution via OS proc…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">45</td>
 <td><img src="https://github.com/chris-yng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chris-yng/duet-orbit"><b>chris-yng/duet-orbit</b></a><br><sub>a neon browser dodge game where a pair of dots orbit around a center that the player steers past incoming obstacles.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">46</td>
 <td><img src="https://github.com/chris-yng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chris-yng/good_prj"><b>chris-yng/good&#95;prj</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">47</td>
 <td><img src="https://github.com/chris-yng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chris-yng/tether-swing"><b>chris-yng/tether-swing</b></a><br><sub>a browser 2D game of a ball rolling down an endless vertical tunnel, swinging on a spring tether around anchors to buil…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">48</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/401-starter-template"><b>donnaada/401-starter-template</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">49</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/api-server"><b>donnaada/api-server</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">50</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/arrow-functions"><b>donnaada/arrow-functions</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">51</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/auth-api"><b>donnaada/auth-api</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">52</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/autojoin_zoom"><b>donnaada/autojoin&#95;zoom</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">53</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/aws-dynamoDB"><b>donnaada/aws-dynamoDB</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">54</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/basic-auth"><b>donnaada/basic-auth</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">55</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/basic-express-server"><b>donnaada/basic-express-server</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">56</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/bearer-auth"><b>donnaada/bearer-auth</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">57</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/can-of-books-be"><b>donnaada/can-of-books-be</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">58</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/can-of-books-fe"><b>donnaada/can-of-books-fe</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">59</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/can-of-books-frontend"><b>donnaada/can-of-books-frontend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">60</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/caps"><b>donnaada/caps</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">61</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/city-explorer"><b>donnaada/city-explorer</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">62</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/city-explorer-api"><b>donnaada/city-explorer-api</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">63</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/data-structures-and-algorithms"><b>donnaada/data-structures-and-algorithms</b></a><br><sub>Practice with Data Structures and Algorithms”</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">64</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/horned-beast"><b>donnaada/horned-beast</b></a><br><sub>Code301d98 Lab - An application that displays images and information of horned animals.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">65</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/horned-beast-redo"><b>donnaada/horned-beast-redo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">66</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/images-bucket"><b>donnaada/images-bucket</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">67</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/lab16"><b>donnaada/lab16</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">68</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/portfolio"><b>donnaada/portfolio</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">69</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/portfolio-prep"><b>donnaada/portfolio-prep</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">70</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/resty"><b>donnaada/resty</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">71</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/server-deployment-practice"><b>donnaada/server-deployment-practice</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">72</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/test-site"><b>donnaada/test-site</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">73</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/todo-app"><b>donnaada/todo-app</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">74</td>
 <td><img src="https://github.com/donnaada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnaada/whatchu-got"><b>donnaada/whatchu-got</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">75</td>
 <td><img src="https://github.com/ellieroark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellieroark/gitpractice"><b>ellieroark/gitpractice</b></a><br><sub>testing git with rstudio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">76</td>
 <td><img src="https://github.com/ellieroark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellieroark/Translocation"><b>ellieroark/Translocation</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">77</td>
 <td><img src="https://github.com/EveMHallock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EveMHallock/Assignment-5"><b>EveMHallock/Assignment-5</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">78</td>
 <td><img src="https://github.com/EveMHallock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EveMHallock/Assignment-6"><b>EveMHallock/Assignment-6</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">79</td>
 <td><img src="https://github.com/EveMHallock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EveMHallock/assignment-7"><b>EveMHallock/assignment-7</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">80</td>
 <td><img src="https://github.com/EveMHallock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EveMHallock/Assignment-8"><b>EveMHallock/Assignment-8</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">81</td>
 <td><img src="https://github.com/EveMHallock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EveMHallock/markdown-test"><b>EveMHallock/markdown-test</b></a><br><sub>displaying a html file</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">82</td>
 <td><img src="https://github.com/EveMHallock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EveMHallock/pets"><b>EveMHallock/pets</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">83</td>
 <td><img src="https://github.com/EveMHallock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EveMHallock/testing"><b>EveMHallock/testing</b></a><br><sub>testing for functionality</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">84</td>
 <td><img src="https://github.com/isaaccalvo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isaaccalvo/bhwcode"><b>isaaccalvo/bhwcode</b></a><br><sub>bhwstuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">85</td>
 <td><img src="https://github.com/isaaccalvo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isaaccalvo/IA-website"><b>isaaccalvo/IA-website</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">86</td>
 <td><img src="https://github.com/isaaccalvo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isaaccalvo/isaacdev-frontend"><b>isaaccalvo/isaacdev-frontend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">87</td>
 <td><img src="https://github.com/mhscc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhscc/about"><b>mhscc/about</b></a><br><sub>About this GitHub page</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">88</td>
 <td><img src="https://github.com/mhscc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhscc/workshop-tuts"><b>mhscc/workshop-tuts</b></a><br><sub>Workshop code examples</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">89</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/didactic-eureka"><b>michaelrodgers-marianas/didactic-eureka</b></a><br><sub>using to demonstrating code necessary to connect external git repository to remote repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">90</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/first-web-form"><b>michaelrodgers-marianas/first-web-form</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">91</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/FTP_GitHub_Workflow_Action"><b>michaelrodgers-marianas/FTP&#95;GitHub&#95;Workflow&#95;Action</b></a><br><sub>This is a sample project that contains a basic website, pointer to GitHub Secrets, and GitHub Actions for deploying cod…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">92</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/grid-web-layout"><b>michaelrodgers-marianas/grid-web-layout</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">93</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/website_layout_template"><b>michaelrodgers-marianas/website&#95;layout&#95;template</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">94</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/wk1_assign2"><b>michaelrodgers-marianas/wk1&#95;assign2</b></a><br><sub>folder that stores homework for week 1 assignment 2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">95</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/wk1_assignment2"><b>michaelrodgers-marianas/wk1&#95;assignment2</b></a><br><sub>This repo contains work for NMC Course CS222</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">96</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/wk3_assignement1"><b>michaelrodgers-marianas/wk3&#95;assignement1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">97</td>
+<td><img src="https://github.com/rudi-marshall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rudi-marshall/rudi-marshall"><b>rudi-marshall/rudi-marshall</b></a><br><sub>Rudi Marshall owner of rudimarshall.com</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/rudi-marshall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rudi-marshall/rudimarshall"><b>rudi-marshall/rudimarshall</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/stephenalonzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenalonzo/authmail"><b>stephenalonzo/authmail</b></a><br><sub>Understanding user authentication and email sending</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/stephenalonzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenalonzo/band-archive"><b>stephenalonzo/band-archive</b></a><br><sub>An archiving tool to easily find past chords.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/stephenalonzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenalonzo/branch"><b>stephenalonzo/branch</b></a><br><sub>A social media platform that features blog posts, podcasts &amp; news feed updates.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/stephenalonzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenalonzo/chirper"><b>stephenalonzo/chirper</b></a><br><sub>A simple social media web app that allows you to: create posts (chirps), follow other users, repost (rechirp) a post, l…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/stephenalonzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenalonzo/cloud-deploy"><b>stephenalonzo/cloud-deploy</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Blade</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/stephenalonzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenalonzo/easyride-rental"><b>stephenalonzo/easyride-rental</b></a><br><sub>A web-based app that offers hassle-free, affordable car rentals with a diverse fleet, flexible options, and 24/7 custom…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Blade</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/stephenalonzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenalonzo/employee-self-service"><b>stephenalonzo/employee-self-service</b></a><br><sub>A self-service portal for employees to view their timesheets, pay and tax information, and request time-off.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Vue</td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><img src="https://github.com/stephenalonzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenalonzo/employme"><b>stephenalonzo/employme</b></a><br><sub>A job board where employers register and post jobs, and candidates register and apply for the jobs.</sub></td>
+<td><img src="https://github.com/rudi-marshall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rudi-marshall/rudimarshall.com"><b>rudi-marshall/rudimarshall.com</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>PHP</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/stephenalonzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenalonzo/github-projects"><b>stephenalonzo/github-projects</b></a></td>
+<td><img src="https://github.com/stephenalonzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenalonzo/authmail"><b>stephenalonzo/authmail</b></a><br><sub>Understanding user authentication and email sending</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -728,41 +728,39 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by JavaScript (31 repositories)</summary>
+<summary><b>20 languages</b> — led by JavaScript (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 31 | ████████ | 3 | #7 <a href="https://github.com/kallo-project/kallo-student-extension">kallo-project/kallo-student-extension</a> |
-| No language detected | 20 | █████▏ | 6 | #3 <a href="https://github.com/kallo-project/about">kallo-project/about</a> |
-| HTML | 15 | ███▉ | 3 | #4 <a href="https://github.com/Ar7Backup/generator">Ar7Backup/generator</a> |
-| R | 6 | █▌ | 1 | #10 <a href="https://github.com/ellieroark/StopoverHabitatMonitoring">ellieroark/StopoverHabitatMonitoring</a> |
-| PHP | 4 | █ | 0 | #92 <a href="https://github.com/stephenalonzo/authmail">stephenalonzo/authmail</a> |
-| Vue | 4 | █ | 0 | #28 <a href="https://github.com/BaiJaCheng/code">BaiJaCheng/code</a> |
-| TypeScript | 3 | ▊ | 4 | #6 <a href="https://github.com/kallo-project/kallo-backend">kallo-project/kallo-backend</a> |
+| JavaScript | 29 | ████████ | 3 | #7 <a href="https://github.com/kallo-project/kallo-student-extension">kallo-project/kallo-student-extension</a> |
+| No language detected | 26 | ███████▏ | 6 | #3 <a href="https://github.com/kallo-project/about">kallo-project/about</a> |
+| HTML | 17 | ████▊ | 3 | #4 <a href="https://github.com/Ar7Backup/generator">Ar7Backup/generator</a> |
+| R | 6 | █▋ | 1 | #10 <a href="https://github.com/ellieroark/StopoverHabitatMonitoring">ellieroark/StopoverHabitatMonitoring</a> |
+| TypeScript | 3 | ▉ | 4 | #6 <a href="https://github.com/kallo-project/kallo-backend">kallo-project/kallo-backend</a> |
+| Vue | 3 | ▉ | 0 | #28 <a href="https://github.com/BaiJaCheng/code">BaiJaCheng/code</a> |
 | CSS | 2 | ▌ | 2 | #5 <a href="https://github.com/donnaada/starter-template">donnaada/starter-template</a> |
 | Batchfile | 2 | ▌ | 0 | #18 <a href="https://github.com/Batchproducts/Batch-terminal">Batchproducts/Batch-terminal</a> |
-| Blade | 2 | ▌ | 0 | #96 <a href="https://github.com/stephenalonzo/cloud-deploy">stephenalonzo/cloud-deploy</a> |
 | Rust | 1 | ▎ | 5 | #1 <a href="https://github.com/raipay/chronik">raipay/chronik</a> |
 | C# | 1 | ▎ | 3 | #2 <a href="https://github.com/mhscc/mhs-sh">mhscc/mhs-sh</a> |
 | AutoIt | 1 | ▎ | 0 | #24 <a href="https://github.com/Ar7Backup/IncrementalCubes-Auto">Ar7Backup/IncrementalCubes-Auto</a> |
-| C | 1 | ▎ | 0 | #37 <a href="https://github.com/chris-yng/c-kv-c">chris-yng/c-kv-c</a> |
+| C | 1 | ▎ | 0 | #43 <a href="https://github.com/chris-yng/c-kv-c">chris-yng/c-kv-c</a> |
 | C++ | 1 | ▎ | 0 | #21 <a href="https://github.com/raipay/bitcoin-abc">raipay/bitcoin-abc</a> |
-| Go | 1 | ▎ | 0 | #38 <a href="https://github.com/chris-yng/CloudTech">chris-yng/CloudTech</a> |
+| Go | 1 | ▎ | 0 | #44 <a href="https://github.com/chris-yng/CloudTech">chris-yng/CloudTech</a> |
 | Handlebars | 1 | ▎ | 0 | #25 <a href="https://github.com/Ar7Backup/SomfyController_WebTOSerial">Ar7Backup/SomfyController&#95;WebTOSerial</a> |
-| Python | 1 | ▎ | 0 | #40 <a href="https://github.com/chris-yng/good_prj">chris-yng/good&#95;prj</a> |
-| SCSS | 1 | ▎ | 0 | #62 <a href="https://github.com/donnaada/portfolio">donnaada/portfolio</a> |
-| Shell | 1 | ▎ | 0 | #50 <a href="https://github.com/donnaada/bearer-auth">donnaada/bearer-auth</a> |
-| TeX | 1 | ▎ | 0 | #70 <a href="https://github.com/ellieroark/Translocation">ellieroark/Translocation</a> |
+| PHP | 1 | ▎ | 0 | #100 <a href="https://github.com/stephenalonzo/authmail">stephenalonzo/authmail</a> |
+| Python | 1 | ▎ | 0 | #46 <a href="https://github.com/chris-yng/good_prj">chris-yng/good&#95;prj</a> |
+| SCSS | 1 | ▎ | 0 | #68 <a href="https://github.com/donnaada/portfolio">donnaada/portfolio</a> |
+| Shell | 1 | ▎ | 0 | #56 <a href="https://github.com/donnaada/bearer-auth">donnaada/bearer-auth</a> |
+| TeX | 1 | ▎ | 0 | #76 <a href="https://github.com/ellieroark/Translocation">ellieroark/Translocation</a> |
 
 </details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 128 attributed candidates are tracked.
-- 2 multi-repository owners are queued for expansion.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 0 stars; 136 attributed candidates are tracked.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

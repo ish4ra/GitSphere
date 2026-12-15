@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 99</sub> | <a href="./developers/montserrat.md">👥<br><sub>Developers</sub><br><sub>🟢 20</sub></a> | <a href="./contributors/montserrat.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/montserrat.md">👥<br><sub>Developers</sub><br><sub>🟢 20</sub></a> | <a href="./contributors/montserrat.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>99</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;MoonScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;MoonScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MS.json">JSON</a>
 
 </div>
 
@@ -715,6 +715,13 @@
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/xiralinux-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiralinux-lab/xiralinux"><b>xiralinux-lab/xiralinux</b></a><br><sub>xiralinux: lightweight Debian 12 + Openbox live ISO for older PCs. Full build recipe.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -731,8 +738,8 @@
 | Ruby | 6 | █▍ | 8 | #6 <a href="https://github.com/manishval/pearl">manishval/pearl</a> |
 | Python | 4 | ▉ | 53 | #2 <a href="https://github.com/MagicStarTrace/xiaomi_cloud">MagicStarTrace/xiaomi&#95;cloud</a> |
 | HTML | 4 | ▉ | 0 | #25 <a href="https://github.com/SpicePayne/set08801">SpicePayne/set08801</a> |
+| Shell | 3 | ▋ | 2 | #14 <a href="https://github.com/MagicStarTrace/ubuntu-xrdp-chrom">MagicStarTrace/ubuntu-xrdp-chrom</a> |
 | JavaScript | 3 | ▋ | 0 | #61 <a href="https://github.com/crd-project/tanks-2020-client">crd-project/tanks-2020-client</a> |
-| Shell | 2 | ▌ | 2 | #14 <a href="https://github.com/MagicStarTrace/ubuntu-xrdp-chrom">MagicStarTrace/ubuntu-xrdp-chrom</a> |
 | Java | 2 | ▌ | 0 | #24 <a href="https://github.com/SpicePayne/devops-group18">SpicePayne/devops-group18</a> |
 | Rust | 1 | ▎ | 109 | #1 <a href="https://github.com/m3f157O/combine_harvester">m3f157O/combine&#95;harvester</a> |
 | Astro | 1 | ▎ | 1 | #15 <a href="https://github.com/Become-Trainsgender-today/blog">Become-Trainsgender-today/blog</a> |
@@ -744,10 +751,9 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 99 attributed candidates are tracked.
-- 2 multi-repository owners are queued for expansion.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 0 stars; 101 attributed candidates are tracked.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

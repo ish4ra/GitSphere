@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 460</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 460</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/SireenWadi"><img src="https://avatars.githubusercontent.com/u/228326614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SireenWadi"><b>Sireen Wadi</b></a><br><sub>&#64;SireenWadi</sub></td>
-<td align="right"><b>517</b></td>
+<td align="right"><b>516</b></td>
 <td align="right">20</td>
 <td><sub>serbia</sub></td>
 </tr>
@@ -816,7 +816,7 @@
 | 182 | [Osip Fatkullin](https://github.com/osipxd) <sub>&#64;osipxd</sub> | **91** | 80 | <sub>Serbia</sub> |
 | 183 | [Dušan](https://github.com/reljicd) <sub>&#64;reljicd</sub> | **91** | 30 | <sub>Belgrade, Serbia</sub> |
 | 184 | [dsheedes](https://github.com/dsheedes) <sub>&#64;dsheedes</sub> | **89** | 0 | <sub>Serbia</sub> |
-| 185 | [Sasha Drmic](https://github.com/sasa95) <sub>&#64;sasa95</sub> | **89** | 0 | <sub>Serbia</sub> |
+| 185 | [Sasha Drmic](https://github.com/sasa95) <sub>&#64;sasa95</sub> | **88** | 0 | <sub>Serbia</sub> |
 | 186 | [Ivan Vlatković](https://github.com/ivandotv) <sub>&#64;ivandotv</sub> | **87** | 62 | <sub>Novi Sad, Serbia</sub> |
 | 187 | [Pavel Čief](https://github.com/ciefp) <sub>&#64;ciefp</sub> | **87** | 0 | <sub>Kisač Serbia</sub> |
 | 188 | [Lazar Ljubenović](https://github.com/lazarljubenovic) <sub>&#64;lazarljubenovic</sub> | **86** | 120 | <sub>Niš, Serbia</sub> |

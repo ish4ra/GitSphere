@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟢 40</sub></a> | <a href="./contributors/kiribati.md">🔥<br><sub>Contributors</sub><br><sub>🟢 17</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟢 40</sub></a> | <a href="./contributors/kiribati.md">🔥<br><sub>Contributors</sub><br><sub>🟢 17</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KI.json">JSON</a>
 
 </div>
 
@@ -339,385 +339,385 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/cl6x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cl6x/roblox-chill-server"><b>cl6x/roblox-chill-server</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/entrejambe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/entrejambe/branlitox"><b>entrejambe/branlitox</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/hellopir2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellopir2/cc-seed-calculator"><b>hellopir2/cc-seed-calculator</b></a><br><sub>stuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/hellopir2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellopir2/ctf"><b>hellopir2/ctf</b></a><br><sub>ctf stuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/hellopir2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellopir2/hellopir2"><b>hellopir2/hellopir2</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/hakerfile"><b>hola2005kaikai/hakerfile</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/hola2005kaikai.github.io"><b>hola2005kaikai/hola2005kaikai.github.io</b></a><br><sub>Kiribati.dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/KayShade.dev"><b>hola2005kaikai/KayShade.dev</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/Kiribati01"><b>hola2005kaikai/Kiribati01</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/Profile"><b>hola2005kaikai/Profile</b></a><br><sub>Kiribati.dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/project02kay"><b>hola2005kaikai/project02kay</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/Tabokai"><b>hola2005kaikai/Tabokai</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/Visitme"><b>hola2005kaikai/Visitme</b></a><br><sub>Web</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/Web"><b>hola2005kaikai/Web</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/James1348.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/James1348/me"><b>James1348/me</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/jinxing150.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jinxing150/Standard-Data-For-Normal-Population-I-Luminosity-Class-V-Stars"><b>jinxing150/Standard-Data-For-Normal-Population-I-Luminosity-Class-V-Stars</b></a><br><sub>A small segment of Hertzsprung-Russel Diagram</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/jojoramarsexypanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jojoramarsexypanda/jojoramarsexypanda"><b>jojoramarsexypanda/jojoramarsexypanda</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/lagerredzilla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lagerredzilla/lagerredzilla"><b>lagerredzilla/lagerredzilla</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Lambdius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lambdius/Combinatorial-algorithms"><b>Lambdius/Combinatorial-algorithms</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Lambdius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lambdius/Data-structures"><b>Lambdius/Data-structures</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Lambdius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lambdius/JSuck"><b>Lambdius/JSuck</b></a><br><sub>My personal fun challenge like JSFuck.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Lambdius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lambdius/mof-bandgap"><b>Lambdius/mof-bandgap</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Lambdius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lambdius/outlook-scrapper"><b>Lambdius/outlook-scrapper</b></a><br><sub>Automates Outlook email forwarding setup to any external address.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Lambdius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lambdius/Sets-algorithms"><b>Lambdius/Sets-algorithms</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Lambdius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lambdius/Strings-algorithms"><b>Lambdius/Strings-algorithms</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/lepatriinukast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lepatriinukast/jooseptrumm"><b>lepatriinukast/jooseptrumm</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/lepatriinukast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lepatriinukast/kandlekeel"><b>lepatriinukast/kandlekeel</b></a><br><sub>The repository of sublime inspiration</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/lepatriinukast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lepatriinukast/photo-organizer"><b>lepatriinukast/photo-organizer</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/lepatriinukast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lepatriinukast/REACT-lists-demo"><b>lepatriinukast/REACT-lists-demo</b></a><br><sub>A demo application for practicing making simple AXIOS requests and rendering lists with REACT.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/lepatriinukast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lepatriinukast/test"><b>lepatriinukast/test</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/lepatriinukast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lepatriinukast/word-counter"><b>lepatriinukast/word-counter</b></a><br><sub>A command-line program that reads the text contents of a file, counts each individual word and outputs a word-count int…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/LinsClub1228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LinsClub1228/IB-math"><b>LinsClub1228/IB-math</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/mhms-developer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhms-developer/hello-world"><b>mhms-developer/hello-world</b></a><br><sub>just to learn about it</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Minecraft-COMiC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Minecraft-COMiC/-byteorder"><b>Minecraft-COMiC/-byteorder</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CMake</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Minecraft-COMiC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Minecraft-COMiC/-chat"><b>Minecraft-COMiC/-chat</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Minecraft-COMiC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Minecraft-COMiC/-engine"><b>Minecraft-COMiC/-engine</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CMake</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Minecraft-COMiC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Minecraft-COMiC/-env"><b>Minecraft-COMiC/-env</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Minecraft-COMiC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Minecraft-COMiC/-os"><b>Minecraft-COMiC/-os</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Minecraft-COMiC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Minecraft-COMiC/-os_windows"><b>Minecraft-COMiC/-os&#95;windows</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Minecraft-COMiC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Minecraft-COMiC/-os-gui"><b>Minecraft-COMiC/-os-gui</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CMake</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Minecraft-COMiC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Minecraft-COMiC/-os-gui_windows"><b>Minecraft-COMiC/-os-gui&#95;windows</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CMake</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Minecraft-COMiC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Minecraft-COMiC/-types"><b>Minecraft-COMiC/-types</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Minecraft-COMiC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Minecraft-COMiC/Mojang-server-GUI"><b>Minecraft-COMiC/Mojang-server-GUI</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CMake</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/MoteNakau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoteNakau/mhms-dental-screening"><b>MoteNakau/mhms-dental-screening</b></a><br><sub>MHMS Oral Screening v1 Implementation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/MoteNakau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoteNakau/mhms-oral-screening"><b>MoteNakau/mhms-oral-screening</b></a><br><sub>MHMS Oral Health Screening Application - Kiribati Ministry of Health and Medical Services</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
+<td><img src="https://github.com/oricci27184.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oricci27184/simple-concurrent-hash-array"><b>oricci27184/simple-concurrent-hash-array</b></a><br><sub>Hash array with CAS writes for lock-free updates.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/oricci27184.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oricci27184/ts-throttle-decorator"><b>oricci27184/ts-throttle-decorator</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/PAJO-egg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PAJO-egg/.github"><b>PAJO-egg/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/riteta-rimon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riteta-rimon/poolkj"><b>riteta-rimon/poolkj</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/s11189926.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s11189926/Tekiaa_s11189926"><b>s11189926/Tekiaa&#95;s11189926</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/arduino-esp"><b>Sahur-PTU/arduino-esp</b></a><br><sub>тут будут публиковаться небольше DIY проекты на arduino и esp контроллерах</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-analytics"><b>Sahur-PTU/sahur-analytics</b></a><br><sub>Sahur Analytics - программа отображающая актуальное время, пинг, инфо о диске и курсы валют. есть в консольном и оконно…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-chat"><b>Sahur-PTU/sahur-chat</b></a><br><sub>Консольный мессенджер, который позволяет вам: общаться, настраивать, и контролировать его как угодно. подключайте его к…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-system-1"><b>Sahur-PTU/sahur-system-1</b></a><br><sub>Автозапуск процессов с приколдесным меню, CLI управлением и записью сессий. Актуальные функции: открытие папок/файлов,…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-timer"><b>Sahur-PTU/sahur-timer</b></a><br><sub>Простой таймер считающий дни, часы, минуты и секунды. Управление CLI / Запись данных в json делается</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-ToDo"><b>Sahur-PTU/sahur-ToDo</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/tornadoluckysun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornadoluckysun/tornadoluckysun"><b>tornadoluckysun/tornadoluckysun</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/truneosprinter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truneosprinter/3dRenderPython"><b>truneosprinter/3dRenderPython</b></a><br><sub>Silly human tries to create 3d object on 2d screen (dumb ahh monkey)</sub></td>
+<td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-timer"><b>Sahur-PTU/sahur-timer</b></a><br><sub>Простой таймер считающий дни, часы, минуты и секунды. Управление CLI / Запись данных в json делается</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -728,34 +728,33 @@
 ## 🧩 By language
 
 <details>
-<summary><b>14 languages</b> — led by HTML (26 repositories)</summary>
+<summary><b>14 languages</b> — led by HTML (27 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| HTML | 26 | ████████ | 3 | #3 <a href="https://github.com/bekarakaranabutae-oss/MY-PORTFOLIO">bekarakaranabutae-oss/MY-PORTFOLIO</a> |
-| No language detected | 22 | ██████▊ | 0 | #25 <a href="https://github.com/Aj-Kazza/skills-introduction-to-github">Aj-Kazza/skills-introduction-to-github</a> |
-| Python | 12 | ███▊ | 0 | #17 <a href="https://github.com/Aj-Kazza/cse210">Aj-Kazza/cse210</a> |
-| C | 9 | ██▊ | 4 | #7 <a href="https://github.com/Minecraft-COMiC/COMiC">Minecraft-COMiC/COMiC</a> |
-| JavaScript | 8 | ██▌ | 0 | #14 <a href="https://github.com/hellopir2/cc-mods">hellopir2/cc-mods</a> |
-| TypeScript | 8 | ██▌ | 0 | #38 <a href="https://github.com/bekarakaranabutae-oss/kevin-taake-ai">bekarakaranabutae-oss/kevin-taake-ai</a> |
-| CMake | 5 | █▌ | 0 | #78 <a href="https://github.com/Minecraft-COMiC/-byteorder">Minecraft-COMiC/-byteorder</a> |
+| HTML | 27 | ████████ | 3 | #3 <a href="https://github.com/bekarakaranabutae-oss/MY-PORTFOLIO">bekarakaranabutae-oss/MY-PORTFOLIO</a> |
+| No language detected | 21 | ██████▎ | 0 | #25 <a href="https://github.com/Aj-Kazza/skills-introduction-to-github">Aj-Kazza/skills-introduction-to-github</a> |
+| JavaScript | 10 | ███ | 0 | #14 <a href="https://github.com/hellopir2/cc-mods">hellopir2/cc-mods</a> |
+| Python | 10 | ███ | 0 | #17 <a href="https://github.com/Aj-Kazza/cse210">Aj-Kazza/cse210</a> |
+| C | 9 | ██▋ | 4 | #7 <a href="https://github.com/Minecraft-COMiC/COMiC">Minecraft-COMiC/COMiC</a> |
+| TypeScript | 8 | ██▍ | 0 | #38 <a href="https://github.com/bekarakaranabutae-oss/kevin-taake-ai">bekarakaranabutae-oss/kevin-taake-ai</a> |
+| CMake | 5 | █▌ | 0 | #79 <a href="https://github.com/Minecraft-COMiC/-byteorder">Minecraft-COMiC/-byteorder</a> |
 | C# | 3 | ▉ | 4 | #2 <a href="https://github.com/PAJO-egg/ancient_defense">PAJO-egg/ancient&#95;defense</a> |
 | Assembly | 2 | ▋ | 2 | #10 <a href="https://github.com/truneosprinter/snakeboot2">truneosprinter/snakeboot2</a> |
 | ShaderLab | 1 | ▎ | 4 | #1 <a href="https://github.com/PAJO-egg/Line22_gamejam-team-01">PAJO-egg/Line22&#95;gamejam-team-01</a> |
 | CSS | 1 | ▎ | 1 | #12 <a href="https://github.com/xcctsu/dotfiles">xcctsu/dotfiles</a> |
 | Jupyter Notebook | 1 | ▎ | 1 | #6 <a href="https://github.com/jinxing150/urbanSoundsCnn">jinxing150/urbanSoundsCnn</a> |
 | EJS | 1 | ▎ | 0 | #24 <a href="https://github.com/Aj-Kazza/CSE340">Aj-Kazza/CSE340</a> |
-| Java | 1 | ▎ | 0 | #63 <a href="https://github.com/Lambdius/Combinatorial-algorithms">Lambdius/Combinatorial-algorithms</a> |
+| Java | 1 | ▎ | 0 | #64 <a href="https://github.com/Lambdius/Combinatorial-algorithms">Lambdius/Combinatorial-algorithms</a> |
 
 </details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 128 attributed candidates are tracked.
-- 3 multi-repository owners are queued for expansion.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 0 stars; 132 attributed candidates are tracked.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

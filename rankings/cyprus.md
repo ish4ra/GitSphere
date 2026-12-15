@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 168</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -417,21 +417,21 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/5andr0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5andr0/PogoLocationFeeder"><b>5andr0/PogoLocationFeeder</b></a><br><sub>Json feed of pokemon location data</sub></td>
-<td align="right"><b>479</b></td>
+<td align="right"><b>478</b></td>
 <td align="right">158</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/PopupBlocker"><b>AdguardTeam/PopupBlocker</b></a><br><sub>Popup blocking userscript</sub></td>
-<td align="right"><b>477</b></td>
+<td align="right"><b>478</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/vladimir-kotikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladimir-kotikov/clink-completions"><b>vladimir-kotikov/clink-completions</b></a><br><sub>Completion files to clink util</sub></td>
-<td align="right"><b>473</b></td>
+<td align="right"><b>474</b></td>
 <td align="right">95</td>
 <td>Lua</td>
 </tr>
@@ -752,7 +752,7 @@
 | Swift | 1 | ▋ | 1.7k | #16 <a href="https://github.com/AdguardTeam/AdguardForiOS">AdguardTeam/AdguardForiOS</a> |
 | Vue | 1 | ▋ | 697 | #40 <a href="https://github.com/arkntools/arknights-toolbox">arkntools/arknights-toolbox</a> |
 | SCSS | 1 | ▋ | 578 | #51 <a href="https://github.com/semver/semver.org">semver/semver.org</a> |
-| Lua | 1 | ▋ | 473 | #59 <a href="https://github.com/vladimir-kotikov/clink-completions">vladimir-kotikov/clink-completions</a> |
+| Lua | 1 | ▋ | 474 | #59 <a href="https://github.com/vladimir-kotikov/clink-completions">vladimir-kotikov/clink-completions</a> |
 | Groovy | 1 | ▋ | 385 | #80 <a href="https://github.com/jk1/Gradle-License-Report">jk1/Gradle-License-Report</a> |
 | Rich Text Format | 1 | ▋ | 335 | #97 <a href="https://github.com/nival/Blitzkrieg">nival/Blitzkrieg</a> |
 | CSS | 1 | ▋ | 331 | #100 <a href="https://github.com/arturpanteleev/backendinterview">arturpanteleev/backendinterview</a> |

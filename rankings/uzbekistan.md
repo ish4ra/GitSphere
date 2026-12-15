@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 136</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/iota-uz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iota-uz/iota-sdk"><b>iota-uz/iota-sdk</b></a><br><sub>IOTA-SDK - is an open-source modular ERP. An alternative to SAP, Oracle, Odoo written in Go with modern look &amp; feel</sub></td>
 <td align="right"><b>491</b></td>
-<td align="right">87</td>
+<td align="right">86</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Karimov-Akbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karimov-Akbar/sa-coop"><b>Karimov-Akbar/sa-coop</b></a><br><sub>Cooperative mod for GTA: San Andreas</sub></td>
-<td align="right"><b>453</b></td>
+<td align="right"><b>455</b></td>
 <td align="right">48</td>
 <td>C++</td>
 </tr>
@@ -743,7 +743,7 @@
 | Nix | 3 | ▉ | 798 | #19 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
 | PHP | 3 | ▉ | 402 | #30 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
 | Shell | 2 | ▌ | 1.7k | #6 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
-| C++ | 2 | ▌ | 961 | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
+| C++ | 2 | ▌ | 963 | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
 | Go | 2 | ▌ | 580 | #15 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
 | Vue | 2 | ▌ | 529 | #16 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
 | FreeBASIC | 2 | ▌ | 317 | #29 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 71 stars; 150 attributed candidates are tracked.
-- 114 multi-repository owners are queued for expansion.
+- 113 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

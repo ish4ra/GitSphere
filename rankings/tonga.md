@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tonga.md">👥<br><sub>Developers</sub><br><sub>🟢 115</sub></a> | <a href="./contributors/tonga.md">🔥<br><sub>Contributors</sub><br><sub>🟢 38</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tonga.md">👥<br><sub>Developers</sub><br><sub>🟢 115</sub></a> | <a href="./contributors/tonga.md">🔥<br><sub>Contributors</sub><br><sub>🟢 38</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TO.json">JSON</a>
 
 </div>
 
@@ -556,171 +556,171 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/brobertson89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brobertson89/EM-scanner-framework"><b>brobertson89/EM-scanner-framework</b></a><br><sub>Framework for Agents to scan for bugs inside Elitemobs plugin.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/byte315.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byte315/namecheap-"><b>byte315/namecheap-</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
+<td><img src="https://github.com/byte315.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byte315/Satosh-bot"><b>byte315/Satosh-bot</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/Cartus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cartus/AVeriTeC"><b>Cartus/AVeriTeC</b></a><br><sub>Automated Verification of Textual Claims</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Cartus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cartus/cartus.github.io"><b>Cartus/cartus.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/ccrryysstt44ll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccrryysstt44ll/ai-detector-extension"><b>ccrryysstt44ll/ai-detector-extension</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/ccrryysstt44ll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccrryysstt44ll/latent-music-visualiser"><b>ccrryysstt44ll/latent-music-visualiser</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/click-mouse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/click-mouse/python"><b>click-mouse/python</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/bindonce"><b>CookieDogxox/bindonce</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/jquery.pin"><b>CookieDogxox/jquery.pin</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/karma"><b>CookieDogxox/karma</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/PullZoomView"><b>CookieDogxox/PullZoomView</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/supercollider"><b>CookieDogxox/supercollider</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/Agents-newsletter"><b>DevSilva-BR/Agents-newsletter</b></a><br><sub>The News Agents project aims to automate the process of researching, creating, formatting, and reviewing content for ne…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/AppMovie"><b>DevSilva-BR/AppMovie</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/Cat-logo-de-Filmes-Pessoais"><b>DevSilva-BR/Cat-logo-de-Filmes-Pessoais</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/Chatbot-Telegram-vendas"><b>DevSilva-BR/Chatbot-Telegram-vendas</b></a><br><sub>Chatbot para vendas de grupos vips no telegram</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/Controle-de-Almoxarifado-Estoque-de-TI"><b>DevSilva-BR/Controle-de-Almoxarifado-Estoque-de-TI</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/CRUD-PHP"><b>DevSilva-BR/CRUD-PHP</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/DevSilva-BR"><b>DevSilva-BR/DevSilva-BR</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/kxaFreelancer-Rn"><b>DevSilva-BR/kxaFreelancer-Rn</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/React-Native-Class-For-Function"><b>DevSilva-BR/React-Native-Class-For-Function</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Digital-Transformation-Tonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Digital-Transformation-Tonga/mosip-tonga-admin-services"><b>Digital-Transformation-Tonga/mosip-tonga-admin-services</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Digital-Transformation-Tonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Digital-Transformation-Tonga/mosip-tonga-esignet"><b>Digital-Transformation-Tonga/mosip-tonga-esignet</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Digital-Transformation-Tonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Digital-Transformation-Tonga/public-resources"><b>Digital-Transformation-Tonga/public-resources</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Eddy-ESKOR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eddy-ESKOR/bass-web-site-lov"><b>Eddy-ESKOR/bass-web-site-lov</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>14 languages</b> — led by No language detected (23 repositories)</summary>
+<summary><b>14 languages</b> — led by No language detected (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 23 | ████████ | 584 | #1 <a href="https://github.com/Cartus/Automated-Fact-Checking-Resources">Cartus/Automated-Fact-Checking-Resources</a> |
-| JavaScript | 16 | █████▋ | 24 | #7 <a href="https://github.com/Tonspay/Tonspay-monitor">Tonspay/Tonspay-monitor</a> |
-| Python | 13 | ████▌ | 560 | #2 <a href="https://github.com/Cartus/AGGCN">Cartus/AGGCN</a> |
-| HTML | 12 | ████▏ | 8 | #23 <a href="https://github.com/Tonspay/Tonscard-website">Tonspay/Tonscard-website</a> |
-| C# | 10 | ███▌ | 13 | #13 <a href="https://github.com/heberholanda/LocalizationJson-NetCore10">heberholanda/LocalizationJson-NetCore10</a> |
-| Java | 7 | ██▍ | 2 | #46 <a href="https://github.com/kauanmatos224/MOBILE_-DEVELOPMENT_ANDROID">kauanmatos224/MOBILE&#95;-DEVELOPMENT&#95;ANDRO…</a> |
-| TypeScript | 5 | █▊ | 3 | #25 <a href="https://github.com/Tonspay/Tonspack-font-end-nextjs">Tonspay/Tonspack-font-end-nextjs</a> |
-| CSS | 4 | █▍ | 3 | #17 <a href="https://github.com/staumoepeau/motor_vehicle_management">staumoepeau/motor&#95;vehicle&#95;management</a> |
-| PHP | 4 | █▍ | 0 | #65 <a href="https://github.com/11someone/hello-world">11someone/hello-world</a> |
+| No language detected | 21 | ████████ | 584 | #1 <a href="https://github.com/Cartus/Automated-Fact-Checking-Resources">Cartus/Automated-Fact-Checking-Resources</a> |
+| JavaScript | 17 | ██████▌ | 24 | #7 <a href="https://github.com/Tonspay/Tonspay-monitor">Tonspay/Tonspay-monitor</a> |
+| Python | 14 | █████▍ | 560 | #2 <a href="https://github.com/Cartus/AGGCN">Cartus/AGGCN</a> |
+| HTML | 12 | ████▋ | 8 | #23 <a href="https://github.com/Tonspay/Tonscard-website">Tonspay/Tonscard-website</a> |
+| C# | 10 | ███▊ | 13 | #13 <a href="https://github.com/heberholanda/LocalizationJson-NetCore10">heberholanda/LocalizationJson-NetCore10</a> |
+| Java | 7 | ██▋ | 2 | #46 <a href="https://github.com/kauanmatos224/MOBILE_-DEVELOPMENT_ANDROID">kauanmatos224/MOBILE&#95;-DEVELOPMENT&#95;ANDRO…</a> |
+| TypeScript | 5 | █▉ | 3 | #25 <a href="https://github.com/Tonspay/Tonspack-font-end-nextjs">Tonspay/Tonspack-font-end-nextjs</a> |
+| CSS | 4 | █▌ | 3 | #17 <a href="https://github.com/staumoepeau/motor_vehicle_management">staumoepeau/motor&#95;vehicle&#95;management</a> |
+| PHP | 4 | █▌ | 0 | #65 <a href="https://github.com/11someone/hello-world">11someone/hello-world</a> |
 | Solidity | 2 | ▊ | 2 | #22 <a href="https://github.com/Tonspay/Tonsbridge-EVM">Tonspay/Tonsbridge-EVM</a> |
 | Batchfile | 1 | ▍ | 1 | #49 <a href="https://github.com/openbakk/zippa">openbakk/zippa</a> |
 | Vue | 1 | ▍ | 1 | #45 <a href="https://github.com/kauanmatos224/dog_house">kauanmatos224/dog&#95;house</a> |
-| C | 1 | ▍ | 0 | #90 <a href="https://github.com/DevSilva-BR/Cat-logo-de-Filmes-Pessoais">DevSilva-BR/Cat-logo-de-Filmes-Pessoais</a> |
+| C | 1 | ▍ | 0 | #92 <a href="https://github.com/DevSilva-BR/Cat-logo-de-Filmes-Pessoais">DevSilva-BR/Cat-logo-de-Filmes-Pessoais</a> |
 | Dockerfile | 1 | ▍ | 0 | #64 <a href="https://github.com/11someone/docker-symf">11someone/docker-symf</a> |
 
 </details>
@@ -752,10 +752,9 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 4 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

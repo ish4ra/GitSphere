@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/esneko"><img src="https://avatars.githubusercontent.com/u/64329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esneko"><b>Andrejs Agejevs</b></a><br><sub>&#64;esneko</sub></td>
-<td align="right"><b>509</b></td>
+<td align="right"><b>507</b></td>
 <td align="right">57</td>
 <td><sub>Latvia</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/tostercx"><img src="https://avatars.githubusercontent.com/u/4965387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tostercx"><b>tostercx</b></a><br><sub>&#64;tostercx</sub></td>
-<td align="right"><b>457</b></td>
+<td align="right"><b>458</b></td>
 <td align="right">30</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>

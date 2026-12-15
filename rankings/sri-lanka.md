@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 168</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/my-internet"><b>sameerasw/my-internet</b></a><br><sub>Custom CSS to make the web transparent, beautiful and zen. Main style repo for the Zen Internet add-on</sub></td>
 <td align="right"><b>490</b></td>
-<td align="right">142</td>
+<td align="right">141</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -347,8 +347,8 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/madushadhanushka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madushadhanushka/github-readme"><b>madushadhanushka/github-readme</b></a><br><sub>Collection of GitHub readme widgets</sub></td>
-<td align="right"><b>464</b></td>
-<td align="right">40</td>
+<td align="right"><b>463</b></td>
+<td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../french-polynesia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/french-polynesia.md">👥<br><sub>Developers</sub><br><sub>🟡 173</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 55</sub> |
+| <a href="../french-polynesia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/french-polynesia.md">👥<br><sub>Developers</sub><br><sub>🟡 173</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 58</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>55</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PF.json">JSON</a>
 
 </div>
 
@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/PolyDier-58"><img src="https://avatars.githubusercontent.com/u/310815719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PolyDier-58"><b>PolyDier</b></a><br><sub>&#64;PolyDier-58 · 0 followers</sub></td>
+<td><a href="https://github.com/hawaikisystems"><img src="https://avatars.githubusercontent.com/u/290971101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hawaikisystems"><b>Hawaiki</b></a><br><sub>&#64;hawaikisystems · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -512,6 +512,33 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/philippe-pdsr-manao"><img src="https://avatars.githubusercontent.com/u/340321277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philippe-pdsr-manao"><b>Philippe Pérez de San Roman</b></a><br><sub>&#64;philippe-pdsr-manao · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/pm9gh9m89h-rgb"><img src="https://avatars.githubusercontent.com/u/288275008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pm9gh9m89h-rgb"><b>Projet Ratco</b></a><br><sub>&#64;pm9gh9m89h-rgb · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/PolyDier-58"><img src="https://avatars.githubusercontent.com/u/310815719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PolyDier-58"><b>PolyDier</b></a><br><sub>&#64;PolyDier-58 · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/Saffear"><img src="https://avatars.githubusercontent.com/u/267566312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saffear"><b>Saffear</b></a><br><sub>&#64;Saffear · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -581,7 +608,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 167 of 173 discovered developers (6 awaiting measurement).
+- **Measured:** 173 of 173 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 38 of 55 in round 1.

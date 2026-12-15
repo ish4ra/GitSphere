@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 82</sub> | <a href="./developers/st-martin.md">👥<br><sub>Developers</sub><br><sub>🟢 26</sub></a> | <a href="./contributors/st-martin.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 86</sub> | <a href="./developers/st-martin.md">👥<br><sub>Developers</sub><br><sub>🟢 26</sub></a> | <a href="./contributors/st-martin.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>82</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;23 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;23 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MF.json">JSON</a>
 
 </div>
 
@@ -556,41 +556,69 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/smerlinm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smerlinm/compliance-gateway-v1"><b>smerlinm/compliance-gateway-v1</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/smerlinm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smerlinm/sgs-ener-licenses"><b>smerlinm/sgs-ener-licenses</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
+<td><img src="https://github.com/smerlinm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smerlinm/sgs-sovereign-licenses"><b>smerlinm/sgs-sovereign-licenses</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/smerlinm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smerlinm/system_auth_v1_66.jsonlong"><b>smerlinm/system&#95;auth&#95;v1&#95;66.jsonlong</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/smerlinm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smerlinm/system_auth_v1_99.jsonlong"><b>smerlinm/system&#95;auth&#95;v1&#95;99.jsonlong</b></a><br><sub>XXXXXXXXXXXX</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/tanyaschmitt2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanyaschmitt2/CAHL-Website"><b>tanyaschmitt2/CAHL-Website</b></a><br><sub>CAHL Website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">83</td>
 <td><img src="https://github.com/tanyaschmitt2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanyaschmitt2/P4_Ohmyfood"><b>tanyaschmitt2/P4&#95;Ohmyfood</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">84</td>
 <td><img src="https://github.com/tanyaschmitt2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanyaschmitt2/P6_Portfolio-architecte-sophie-bluel-master"><b>tanyaschmitt2/P6&#95;Portfolio-architecte-sophie-bluel-master</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">85</td>
 <td><img src="https://github.com/tanyaschmitt2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanyaschmitt2/Print_it_JS"><b>tanyaschmitt2/Print&#95;it&#95;JS</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">86</td>
 <td><img src="https://github.com/tanyaschmitt2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanyaschmitt2/tanyaschmitt2"><b>tanyaschmitt2/tanyaschmitt2</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -602,19 +630,19 @@
 ## 🧩 By language
 
 <details>
-<summary><b>14 languages</b> — led by No language detected (19 repositories)</summary>
+<summary><b>14 languages</b> — led by No language detected (23 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 19 | ████████ | 3 | #3 <a href="https://github.com/achoisy/javascript">achoisy/javascript</a> |
-| JavaScript | 16 | ██████▊ | 7 | #5 <a href="https://github.com/lucilebgt/Cookies">lucilebgt/Cookies</a> |
-| HTML | 14 | █████▉ | 6 | #4 <a href="https://github.com/lucilebgt/CAROT-CRUE">lucilebgt/CAROT-CRUE</a> |
-| TypeScript | 12 | █████ | 3 | #1 <a href="https://github.com/bluepnwage/yalography-website">bluepnwage/yalography-website</a> |
-| CSS | 5 | ██▏ | 2 | #8 <a href="https://github.com/lucilebgt/IMC-calculateur">lucilebgt/IMC-calculateur</a> |
-| Svelte | 4 | █▋ | 0 | #45 <a href="https://github.com/bluepnwage/pix-edit">bluepnwage/pix-edit</a> |
-| Jupyter Notebook | 3 | █▎ | 0 | #63 <a href="https://github.com/maham-kayani/coursera-crash-course-on-python-google">maham-kayani/coursera-crash-course-on-p…</a> |
-| Python | 2 | ▉ | 0 | #62 <a href="https://github.com/maham-kayani/Advanced-Api-Access-control-in-cloud-native-environment">maham-kayani/Advanced-Api-Access-contro…</a> |
-| Vue | 2 | ▉ | 0 | #30 <a href="https://github.com/achoisy/homesecours">achoisy/homesecours</a> |
+| No language detected | 23 | ████████ | 3 | #3 <a href="https://github.com/achoisy/javascript">achoisy/javascript</a> |
+| JavaScript | 16 | █████▋ | 7 | #5 <a href="https://github.com/lucilebgt/Cookies">lucilebgt/Cookies</a> |
+| HTML | 14 | ████▉ | 6 | #4 <a href="https://github.com/lucilebgt/CAROT-CRUE">lucilebgt/CAROT-CRUE</a> |
+| TypeScript | 12 | ████▏ | 3 | #1 <a href="https://github.com/bluepnwage/yalography-website">bluepnwage/yalography-website</a> |
+| CSS | 5 | █▊ | 2 | #8 <a href="https://github.com/lucilebgt/IMC-calculateur">lucilebgt/IMC-calculateur</a> |
+| Svelte | 4 | █▍ | 0 | #45 <a href="https://github.com/bluepnwage/pix-edit">bluepnwage/pix-edit</a> |
+| Jupyter Notebook | 3 | █ | 0 | #63 <a href="https://github.com/maham-kayani/coursera-crash-course-on-python-google">maham-kayani/coursera-crash-course-on-p…</a> |
+| Python | 2 | ▊ | 0 | #62 <a href="https://github.com/maham-kayani/Advanced-Api-Access-control-in-cloud-native-environment">maham-kayani/Advanced-Api-Access-contro…</a> |
+| Vue | 2 | ▊ | 0 | #30 <a href="https://github.com/achoisy/homesecours">achoisy/homesecours</a> |
 | EJS | 1 | ▍ | 1 | #11 <a href="https://github.com/lucilebgt/MARAICHER">lucilebgt/MARAICHER</a> |
 | SCSS | 1 | ▍ | 1 | #15 <a href="https://github.com/lucilebgt/pink">lucilebgt/pink</a> |
 | MATLAB | 1 | ▍ | 0 | #60 <a href="https://github.com/fbeiger/ML-standford-coursera">fbeiger/ML-standford-coursera</a> |
@@ -626,10 +654,9 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 82 attributed candidates are tracked.
-- 1 multi-repository owners are queued for expansion.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 0 stars; 86 attributed candidates are tracked.
 - **Location discovery:** round completed 04 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

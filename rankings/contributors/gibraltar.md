@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../gibraltar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gibraltar.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 66</sub> |
+| <a href="../gibraltar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gibraltar.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 68</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>68</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
 
 </div>
 
@@ -611,6 +611,24 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/Gemsquest-IA"><img src="https://avatars.githubusercontent.com/u/327109514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gemsquest-IA"><b>Queste de pierres précieuses</b></a><br><sub>&#64;Gemsquest-IA · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/gibraltarrocktours"><img src="https://avatars.githubusercontent.com/u/323168707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gibraltarrocktours"><b>Gibraltar Rock Tours</b></a><br><sub>&#64;gibraltarrocktours · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/juanluisbf"><img src="https://avatars.githubusercontent.com/u/99347930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanluisbf"><b>Juan Luis Ramirez Garcia</b></a><br><sub>&#64;juanluisbf · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -676,7 +694,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 195 of 272 discovered developers (77 awaiting measurement).
+- **Measured:** 201 of 272 discovered developers (71 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 09 Dec 2026.

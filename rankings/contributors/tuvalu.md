@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../tuvalu.md">⭐<br><sub>Repositories</sub><br><sub>🟡 95</sub></a> | <a href="../developers/tuvalu.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 7</sub> |
+| <a href="../tuvalu.md">⭐<br><sub>Repositories</sub><br><sub>🟢 96</sub></a> | <a href="../developers/tuvalu.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 7</sub> |
 | :---: | :---: | :---: |
 
 </div>

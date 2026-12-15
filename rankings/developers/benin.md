@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 832</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 70</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 832</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 76</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/hounfodji"><img src="https://avatars.githubusercontent.com/u/101807836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hounfodji"><b>HOUNFODJI Hospice</b></a><br><sub>&#64;hounfodji</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">65</td>
-<td><sub>Cotonou, Benin</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/tcisse"><img src="https://avatars.githubusercontent.com/u/97899569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tcisse"><b>AMIDOU Cissé</b></a><br><sub>&#64;tcisse</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">59</td>
 <td><sub>Cotonou Benin</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/hounfodji"><img src="https://avatars.githubusercontent.com/u/101807836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hounfodji"><b>HOUNFODJI Hospice</b></a><br><sub>&#64;hounfodji</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">65</td>
+<td><sub>Cotonou, Benin</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>

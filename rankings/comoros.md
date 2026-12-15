@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;36 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;36 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KM.json">JSON</a>
 
 </div>
 
@@ -507,220 +507,220 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/epkaz-ecole-priveekaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epkaz-ecole-priveekaz/Epkaz"><b>epkaz-ecole-priveekaz/Epkaz</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/epkaz-ecole-priveekaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epkaz-ecole-priveekaz/https-epkaz-ecole-priveekaz.github.io-Epkaz-"><b>epkaz-ecole-priveekaz/https-epkaz-ecole-priveekaz.github.io-Epkaz-</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/epkaz-ecole-priveekaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epkaz-ecole-priveekaz/index.html"><b>epkaz-ecole-priveekaz/index.html</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/faustfizz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faustfizz/app-bar-component"><b>faustfizz/app-bar-component</b></a><br><sub>Ionic component fab button with BottomAppBar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">74</td>
 <td><img src="https://github.com/faustfizz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faustfizz/php-crud-model"><b>faustfizz/php-crud-model</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">75</td>
 <td><img src="https://github.com/fazad-colab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fazad-colab/Comores-expess-transport-"><b>fazad-colab/Comores-expess-transport-</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">76</td>
 <td><img src="https://github.com/fazad-colab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fazad-colab/Omnimath.dev"><b>fazad-colab/Omnimath.dev</b></a><br><sub>Omnimath.dev est un éditeur EdTech basé aux Comores dédié à l&#39;apprentissage des sciences et des maths. Notre applicatio…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><img src="https://github.com/fazad-colab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fazad-colab/supreme-guide"><b>fazad-colab/supreme-guide</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><img src="https://github.com/fefe269.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fefe269/odin-recipes"><b>fefe269/odin-recipes</b></a><br><sub>that is a small project that learn to me, the practice of html</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/hassanidjaloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hassanidjaloud/git-test"><b>hassanidjaloud/git-test</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
+<td><img src="https://github.com/horizoninfojeune-ux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/horizoninfojeune-ux/horizon-whatsapp-bot"><b>horizoninfojeune-ux/horizon-whatsapp-bot</b></a><br><sub>Chatbot WhatsApp de Horizon Jeunesse et Développement</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/horizoninfojeune-ux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/horizoninfojeune-ux/horizonjeunesse-whatsapp-bot"><b>horizoninfojeune-ux/horizonjeunesse-whatsapp-bot</b></a><br><sub>Centre de de l&#39;innovation technologique et développement personnel</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/horizoninfojeune-ux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/horizoninfojeune-ux/NCT-Agent-Network"><b>horizoninfojeune-ux/NCT-Agent-Network</b></a><br><sub>NCT Agent Network — Plateforme web de gestion et de collaboration des agents, accessible depuis n’importe quel téléphon…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">83</td>
 <td><img src="https://github.com/intospacemrgenry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intospacemrgenry/intospacemrgenry"><b>intospacemrgenry/intospacemrgenry</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">84</td>
 <td><img src="https://github.com/JXR-Juicer-Studios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JXR-Juicer-Studios/jxr-js"><b>JXR-Juicer-Studios/jxr-js</b></a><br><sub>React Native + React build framework with MoQ transport, Web Crypto, and Worker pools. Use it in VSCode, Warp, Cursor —…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Kaissanes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaissanes/DEI-StudyBloom"><b>Kaissanes/DEI-StudyBloom</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Kaissanes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaissanes/safarloc"><b>Kaissanes/safarloc</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Twig</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/Analyse-resultats-bac-2023-ngazidja--Comores-"><b>Kymhd/Analyse-resultats-bac-2023-ngazidja--Comores-</b></a><br><sub>Ce dépôt contient un programme Python qui permet de gérer les données CSV des résultats du baccalauréat 2023 aux Comore…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/Apprendre-coder-avec-python-FUN-MOOC"><b>Kymhd/Apprendre-coder-avec-python-FUN-MOOC</b></a><br><sub>MOOC, apprendre à coder avec python, proposé par France Université Numérique (FUN).</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/Challenges"><b>Kymhd/Challenges</b></a><br><sub>Codewars challenge,</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/CS50p-projet-Gestion-des-preinscriptions-dans-un-etablissemnt-superieur"><b>Kymhd/CS50p-projet-Gestion-des-preinscriptions-dans-un-etablissemnt-superieur</b></a><br><sub>Ce programme a pour objectif de simuler le processus d’inscription des étudiants à l’Université des Comores (UDC), dans…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/dowload-youtube-video-with-python"><b>Kymhd/dowload-youtube-video-with-python</b></a><br><sub>juste two lines of code in python</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/kymhd"><b>Kymhd/kymhd</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/Meta_Front-End_Developer_Certificat_Professionnel"><b>Kymhd/Meta&#95;Front-End&#95;Developer&#95;Certificat&#95;Professionnel</b></a><br><sub>Meta Front-End Developer Certificat Professionnel, est une Formation proposée par Meta via Coursera, elle vise à donner…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/pythonProject1"><b>Kymhd/pythonProject1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/Tutorial-python"><b>Kymhd/Tutorial-python</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">96</td>
 <td><img src="https://github.com/LaGuildeInteractive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LaGuildeInteractive/scenario-dataset"><b>LaGuildeInteractive/scenario-dataset</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">97</td>
 <td><img src="https://github.com/LaGuildeInteractive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LaGuildeInteractive/script-generation"><b>LaGuildeInteractive/script-generation</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">98</td>
 <td><img src="https://github.com/linkhousni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkhousni/cookbook-app"><b>linkhousni/cookbook-app</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">99</td>
 <td><img src="https://github.com/linkhousni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkhousni/listbook"><b>linkhousni/listbook</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">100</td>
 <td><img src="https://github.com/linkhousni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkhousni/scorevb"><b>linkhousni/scorevb</b></a><br><sub>Gestion du score sur le jeu de questions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Visual Basic</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/m-abz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-abz/ClaudeKode"><b>m-abz/ClaudeKode</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/m-abz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-abz/School_Management"><b>m-abz/School&#95;Management</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/maanrouf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maanrouf/cv"><b>maanrouf/cv</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/maanrouf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maanrouf/divers"><b>maanrouf/divers</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/maanrouf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maanrouf/fil_rouge1.md"><b>maanrouf/fil&#95;rouge1.md</b></a><br><sub>Mooc Afrique Innovation</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,25 +728,25 @@
 ## 🧩 By language
 
 <details>
-<summary><b>15 languages</b> — led by No language detected (27 repositories)</summary>
+<summary><b>15 languages</b> — led by No language detected (25 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 27 | ████████ | 3 | #8 <a href="https://github.com/faustfizz/faustfizz">faustfizz/faustfizz</a> |
-| PHP | 15 | ████▌ | 10 | #2 <a href="https://github.com/faustfizz/footup">faustfizz/footup</a> |
-| JavaScript | 15 | ████▌ | 2 | #11 <a href="https://github.com/linkhousni/cursor">linkhousni/cursor</a> |
-| TypeScript | 11 | ███▎ | 2 | #6 <a href="https://github.com/azad-YM/siam">azad-YM/siam</a> |
-| Python | 10 | ███ | 10 | #1 <a href="https://github.com/fazad-colab/MonQuizKivy">fazad-colab/MonQuizKivy</a> |
-| HTML | 7 | ██▏ | 2 | #10 <a href="https://github.com/fefe269/git_test">fefe269/git&#95;test</a> |
-| CSS | 5 | █▌ | 1 | #12 <a href="https://github.com/linkhousni/This">linkhousni/This</a> |
-| Java | 3 | ▉ | 3 | #3 <a href="https://github.com/SanyaKRY/git-demo">SanyaKRY/git-demo</a> |
-| C++ | 1 | ▎ | 1 | #20 <a href="https://github.com/yvssineyh269/Flutter_bottom_navigation">yvssineyh269/Flutter&#95;bottom&#95;navigation</a> |
-| Dart | 1 | ▎ | 1 | #18 <a href="https://github.com/soirfaneabdallah/guide-scolaire">soirfaneabdallah/guide-scolaire</a> |
-| Go | 1 | ▎ | 1 | #5 <a href="https://github.com/azad-YM/learn-go-by-tdd">azad-YM/learn-go-by-tdd</a> |
-| Blade | 1 | ▎ | 0 | #32 <a href="https://github.com/AnkidineIbrahim/cs-moindzazamboini">AnkidineIbrahim/cs-moindzazamboini</a> |
-| Ruby | 1 | ▎ | 0 | #63 <a href="https://github.com/daroussilab88/github-slideshow">daroussilab88/github-slideshow</a> |
-| Twig | 1 | ▎ | 0 | #81 <a href="https://github.com/Kaissanes/safarloc">Kaissanes/safarloc</a> |
-| Visual Basic | 1 | ▎ | 0 | #95 <a href="https://github.com/linkhousni/scorevb">linkhousni/scorevb</a> |
+| No language detected | 25 | ████████ | 3 | #8 <a href="https://github.com/faustfizz/faustfizz">faustfizz/faustfizz</a> |
+| JavaScript | 16 | █████▏ | 2 | #11 <a href="https://github.com/linkhousni/cursor">linkhousni/cursor</a> |
+| PHP | 15 | ████▊ | 10 | #2 <a href="https://github.com/faustfizz/footup">faustfizz/footup</a> |
+| TypeScript | 11 | ███▌ | 2 | #6 <a href="https://github.com/azad-YM/siam">azad-YM/siam</a> |
+| Python | 10 | ███▎ | 10 | #1 <a href="https://github.com/fazad-colab/MonQuizKivy">fazad-colab/MonQuizKivy</a> |
+| HTML | 9 | ██▉ | 2 | #10 <a href="https://github.com/fefe269/git_test">fefe269/git&#95;test</a> |
+| CSS | 4 | █▎ | 1 | #12 <a href="https://github.com/linkhousni/This">linkhousni/This</a> |
+| Java | 3 | █ | 3 | #3 <a href="https://github.com/SanyaKRY/git-demo">SanyaKRY/git-demo</a> |
+| C++ | 1 | ▍ | 1 | #20 <a href="https://github.com/yvssineyh269/Flutter_bottom_navigation">yvssineyh269/Flutter&#95;bottom&#95;navigation</a> |
+| Dart | 1 | ▍ | 1 | #18 <a href="https://github.com/soirfaneabdallah/guide-scolaire">soirfaneabdallah/guide-scolaire</a> |
+| Go | 1 | ▍ | 1 | #5 <a href="https://github.com/azad-YM/learn-go-by-tdd">azad-YM/learn-go-by-tdd</a> |
+| Blade | 1 | ▍ | 0 | #32 <a href="https://github.com/AnkidineIbrahim/cs-moindzazamboini">AnkidineIbrahim/cs-moindzazamboini</a> |
+| Ruby | 1 | ▍ | 0 | #63 <a href="https://github.com/daroussilab88/github-slideshow">daroussilab88/github-slideshow</a> |
+| Twig | 1 | ▍ | 0 | #86 <a href="https://github.com/Kaissanes/safarloc">Kaissanes/safarloc</a> |
+| Visual Basic | 1 | ▍ | 0 | #100 <a href="https://github.com/linkhousni/scorevb">linkhousni/scorevb</a> |
 
 </details>
 
@@ -756,7 +756,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 3 multi-repository owners are queued for expansion.
 - **Location discovery:** term 38 of 88 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

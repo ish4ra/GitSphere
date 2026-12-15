@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TG.json">JSON</a>
 
 </div>
 
@@ -115,612 +115,612 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><img src="https://github.com/AllDotPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AllDotPy/Forklet"><b>AllDotPy/Forklet</b></a><br><sub>Download any file or folder from any GitHub repo by branch, tag, or commit with glob pattern filtering.</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">22</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><img src="https://github.com/Docteur-Parfait.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Docteur-Parfait/os228"><b>Docteur-Parfait/os228</b></a><br><sub>Les projets Togolais pour le hackoctoberfest</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">37</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/omarfarouk228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarfarouk228/ventilator_animation"><b>omarfarouk228/ventilator&#95;animation</b></a><br><sub>Flutter animation demo: a spinning 3-blade fan built with custom animations</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">18</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/kof70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kof70/coolify-mcp-server"><b>kof70/coolify-mcp-server</b></a></td>
 <td align="right"><b>28</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
+<td><img src="https://github.com/FlutterTogo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FlutterTogo/flutter-desktop-codelab"><b>FlutterTogo/flutter-desktop-codelab</b></a></td>
+<td align="right"><b>28</b></td>
+<td align="right">3</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/Ygryan360.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ygryan360/localhost"><b>Ygryan360/localhost</b></a><br><sub>Quick and easy access to your localhost for rapid web development.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">20</td>
+<td><img src="https://github.com/LambdaSection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LambdaSection/NeuralDBG"><b>LambdaSection/NeuralDBG</b></a><br><sub>Causal debugger for PyTorch training: tells you WHY it failed (vanishing/exploding gradients, NaN, dead neurons) with l…</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/Docteur-Parfait.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Docteur-Parfait/beautiful_dialog"><b>Docteur-Parfait/beautiful&#95;dialog</b></a><br><sub>Beautiful Dialogs is a Flutter open-source project where developers can contribute by adding beautiful dialog widgets!</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">26</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">22</td>
 <td><img src="https://github.com/gausoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gausoft/flutter-mvc-s-riverpod-example"><b>gausoft/flutter-mvc-s-riverpod-example</b></a> <sub>archived</sub><br><sub>MVC+S implementation using riverpod and freezed</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">6</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">23</td>
+<td><img src="https://github.com/AllDotPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AllDotPy/EasySwitch"><b>AllDotPy/EasySwitch</b></a><br><sub>EasySwitch is a unified Python SDK for Mobile Money integration across major aggregators in Africa. It provides a singl…</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">16</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/JosephESSEY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JosephESSEY/dwg2dxf-converter"><b>JosephESSEY/dwg2dxf-converter</b></a><br><sub>Converter of DWG Files To DXF</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">25</td>
 <td><img src="https://github.com/omarfarouk228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarfarouk228/smart_recipe_assistant"><b>omarfarouk228/smart&#95;recipe&#95;assistant</b></a><br><sub>On-device AI with Flutter &amp; Gemma 3 Nano: generate recipes from ingredient photos or text, fully offline. Includes a ha…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">8</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">26</td>
 <td><img src="https://github.com/Paskod121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paskod121/relais"><b>Paskod121/relais</b></a><br><sub>Checks npm packages before you, or your AI agent, install them: invented names, fresh releases, known malware, lookalik…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">27</td>
 <td><img src="https://github.com/omarfarouk228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarfarouk228/flutter_bottle"><b>omarfarouk228/flutter&#95;bottle</b></a><br><sub>Flutter UI showcase: a bottle product app</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">4</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Paskod121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paskod121/C2P-Python-Essentiel"><b>Paskod121/C2P-Python-Essentiel</b></a><br><sub>&gt; Un espace ouvert pour apprendre Python à partir de zéro, avec des projets, des défis, des cours et des ressources pra…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">29</td>
+<td><img src="https://github.com/frus-rs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frus-rs/frus"><b>frus-rs/frus</b></a><br><sub>Frus — a Rust-native, mobile-first and declarative UI framework</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">3</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/gausoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gausoft/awesome-TgTech-communities"><b>gausoft/awesome-TgTech-communities</b></a> <sub>archived</sub><br><sub>A collection of Togolese Dev and Tech Communities</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">31</td>
 <td><img src="https://github.com/bernadinkele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernadinkele/flash_food"><b>bernadinkele/flash&#95;food</b></a><br><sub>Flash Food is a Flutter food delivery app that allows users to order food from a variety of local restaurants. The app…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Docteur-Parfait.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Docteur-Parfait/PytDm"><b>Docteur-Parfait/PytDm</b></a><br><sub>Un gestionnaire de téléchargement moderne et intuitif</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">33</td>
 <td><img src="https://github.com/developerandre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developerandre/strophe-dart"><b>developerandre/strophe-dart</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">34</td>
 <td><img src="https://github.com/nyawuwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nyawuwe/williams"><b>nyawuwe/williams</b></a><br><sub>Williams : un buste lumineux qui donne un visage à vos conversations. Page statique, sans dépendance.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">35</td>
 <td><img src="https://github.com/afrocodeur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afrocodeur/native-document"><b>afrocodeur/native-document</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">36</td>
 <td><img src="https://github.com/amk-7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amk-7/amk.github.io"><b>amk-7/amk.github.io</b></a><br><sub>Say happyNewYear.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">16</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">37</td>
 <td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/GSM-ADJAA-RAMDISK"><b>gsmadjaa05/GSM-ADJAA-RAMDISK</b></a><br><sub>RECOMMENDED BYPASS SOFTWARE FOR CHECKM8 &amp; LIMERA1N DEVICES</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">38</td>
+<td><img src="https://github.com/AllDotPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AllDotPy/Ryx"><b>AllDotPy/Ryx</b></a><br><sub>Ryx gives you the ergonomic query API of Django&#39;s ORM while running SQL execution through a compiled Rust core — giving…</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">4</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/bernadinkele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernadinkele/flutter-ui-card-collections"><b>bernadinkele/flutter-ui-card-collections</b></a><br><sub>A collection of Flutter UI Kits. Star⭐ the repository and follow me.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Godwinh19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Godwinh19/gotorch"><b>Godwinh19/gotorch</b></a><br><sub>Pytorch - Python + Golang = Gotorch</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">41</td>
 <td><img src="https://github.com/MaximeKELI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaximeKELI/AFRILANG"><b>MaximeKELI/AFRILANG</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">42</td>
 <td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/APPLE-A12-INJECTION"><b>gsmadjaa05/APPLE-A12-INJECTION</b></a><br><sub>APPLE A12+ CPU INJECTION THREAD</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">5</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">43</td>
 <td><img src="https://github.com/sebandroidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebandroidev/Orabank-MyKeaz-Design-Concept"><b>sebandroidev/Orabank-MyKeaz-Design-Concept</b></a><br><sub>Concept design de l&#39;application de banking MyKeaz d&#39;Orabank.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">44</td>
 <td><img src="https://github.com/lecodeur228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lecodeur228/challenge-cac"><b>lecodeur228/challenge-cac</b></a><br><sub>Studia — gestion étudiants (Next.js + Supabase). SECURITY.md = guide pentest autorisé.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">45</td>
 <td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/IOS-DIAG-FILES-OPEN-SOURCES"><b>gsmadjaa05/IOS-DIAG-FILES-OPEN-SOURCES</b></a><br><sub>HOW TO USE THESE FILES TO ENTER PURPLE MODE COMMANDS ARE IN HELP.txt file thanks subscribe me :</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">12</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">46</td>
 <td><img src="https://github.com/DibeRebecca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DibeRebecca/30DaysLearningChallenge"><b>DibeRebecca/30DaysLearningChallenge</b></a></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">47</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/kosher9.github.io"><b>kosher9/kosher9.github.io</b></a><br><sub>A web todo list application. Based on local storage. Set a task and remove it if finished.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Gildas29-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gildas29-tech/nasa_spaceAPP_2026"><b>Gildas29-tech/nasa&#95;spaceAPP&#95;2026</b></a><br><sub>FieldShift est une plateforme mondiale d’intelligence agricole qui combine données satellitaires, climatiques et géospa…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Godwin-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Godwin-creator/Neon-survival"><b>Godwin-creator/Neon-survival</b></a><br><sub>A minimalist, high-speed survival game built in 60 minutes using Cursor AI.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">50</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/goflix"><b>kosher9/goflix</b></a><br><sub>A web service that allows you to view movies. Using MySQL as database to store your data</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">51</td>
 <td><img src="https://github.com/tchallaStephanie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tchallaStephanie/JavaBankProject"><b>tchallaStephanie/JavaBankProject</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">15</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">52</td>
 <td><img src="https://github.com/amk-7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amk-7/WETUBE"><b>amk-7/WETUBE</b></a><br><sub>Clone de Youtube en nodejs</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">53</td>
 <td><img src="https://github.com/KDAVID9h.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KDAVID9h/localisation_with_python"><b>KDAVID9h/localisation&#95;with&#95;python</b></a><br><sub>Localiser un téléphone à partir de du numéro de téléphone</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">54</td>
 <td><img src="https://github.com/maxolex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxolex/Facemash"><b>maxolex/Facemash</b></a><br><sub>Facemash is a website created by Mark Zuckerberg in 2003, where people had to choose between two photos. This is clone…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">55</td>
+<td><img src="https://github.com/hijazisdungeon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hijazisdungeon/hitl-corona"><b>hijazisdungeon/hitl-corona</b></a> <sub>archived</sub><br><sub>Site that shows information about the coronavirus from Brazil and the world.</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/dictionary"><b>kosher9/dictionary</b></a><br><sub>A CLI dictionnary app. Create your own dictionnary and save everything you want. Anything but text only :)</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">57</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/NiceCheckBox"><b>kosher9/NiceCheckBox</b></a><br><sub>A custom checkbox for android native application. Looks a bit amazing. You can customize it a set your own colors.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">58</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/pasthee"><b>kosher9/pasthee</b></a><br><sub>A chrome extension to see texts you copied. No account needed. Only local storage used.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">59</td>
 <td><img src="https://github.com/omarfarouk228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarfarouk228/window_animation"><b>omarfarouk228/window&#95;animation</b></a><br><sub>An animated window</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">60</td>
+<td><img src="https://github.com/Togodevelopers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Togodevelopers/Api_commune_Togo"><b>Togodevelopers/Api&#95;commune&#95;Togo</b></a><br><sub>Where we build an open source API to retrieve some data about Togo&#39;s region</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">16</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/amk-7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amk-7/gestion_contact"><b>amk-7/gestion&#95;contact</b></a><br><sub>Une application de gestion de contact pour un article et un cours sur comment créer et déployer une application web fai…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">62</td>
 <td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/CHECKM8-DFU-EXPLOIT"><b>gsmadjaa05/CHECKM8-DFU-EXPLOIT</b></a><br><sub>Windows Built Checkm8 experiment to understand AP/SEP internals.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">63</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/certificateGenerator"><b>kosher9/certificateGenerator</b></a><br><sub>A simple certificate generator. This is a good work around to learn some amazing stuff with Golang</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">64</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/portfolio"><b>kosher9/portfolio</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">65</td>
+<td><img src="https://github.com/Classroom-Koffi-Sani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Classroom-Koffi-Sani/gestion-des-notes"><b>Classroom-Koffi-Sani/gestion-des-notes</b></a> <sub>archived</sub><br><sub>Application de gestion des notes des étudiants</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">8</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/gausoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gausoft/228-startups"><b>gausoft/228-startups</b></a> <sub>archived</sub><br><sub>Une liste non exhaustive des startups et incubateurs de startups du Togo</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">67</td>
 <td><img src="https://github.com/jeanclaudesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeanclaudesoft/SmartDialog"><b>jeanclaudesoft/SmartDialog</b></a><br><sub>A simple library to show custom dialog with animation in android</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">68</td>
 <td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/ALL-IN-ONE-PHP-IDEVICES-"><b>gsmadjaa05/ALL-IN-ONE-PHP-IDEVICES-</b></a><br><sub>PHP MEID / GSM IOS15/16 BYPASS SN CHANGE NO SN CHANE / BROKEN BASEBAND / CARRIER BYPASS / REQUEST LIB / MDM ACTIVATION…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">69</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/Compose-Round-CheckBox"><b>kosher9/Compose-Round-CheckBox</b></a><br><sub>RoundCheckboxes allow users to select one or more items from a set. RoundCheckboxes can turn an option on or off.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">70</td>
 <td><img src="https://github.com/omarfarouk228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarfarouk228/flexible_location_picker"><b>omarfarouk228/flexible&#95;location&#95;picker</b></a><br><sub>A Flutter package to pick locations flexibly, supporting both web and mobile platforms.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">71</td>
+<td><img src="https://github.com/giannloic16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giannloic16/giannloic16"><b>giannloic16/giannloic16</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/HackermanMe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackermanMe/flashapi"><b>HackermanMe/flashapi</b></a><br><sub>Define your models. FlashAPI does the rest. Auto-generates REST API + CRUD from Python models (FastAPI, Django, Flask)</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">73</td>
 <td><img src="https://github.com/omarfarouk228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarfarouk228/Prep4Dev"><b>omarfarouk228/Prep4Dev</b></a><br><sub>Flutter app powered by the Gemini API to help developers prepare for technical interviews (MCQs, audio answers)</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">74</td>
+<td><img src="https://github.com/AllDotPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AllDotPy/Valkyrie"><b>AllDotPy/Valkyrie</b></a><br><sub>The guardian of your Pull Requests. She decides what gets to merge.</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/skpassegna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skpassegna/USSD-Togo"><b>skpassegna/USSD-Togo</b></a><br><sub>Code USSD pour tous les réseau du Togo</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">76</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/kosher9"><b>kosher9/kosher9</b></a><br><sub>My profile</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">77</td>
 <td><img src="https://github.com/agnilondapakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agnilondapakou/open-source-hub"><b>agnilondapakou/open-source-hub</b></a><br><sub>Open Source Hub is a web application that allows users to search and explore open source projects on GitHub. It offers…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Docteur-Parfait.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Docteur-Parfait/vocab_vortex_gemini_flutter"><b>Docteur-Parfait/vocab&#95;vortex&#95;gemini&#95;flutter</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">79</td>
 <td><img src="https://github.com/GhostEsso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GhostEsso/bookstore-react"><b>GhostEsso/bookstore-react</b></a><br><sub>The Single-Page React App for the Bookstore enables users to explore and buy books. Constructed using the React JavaScr…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">80</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/leaderdoard"><b>kosher9/leaderdoard</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">81</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/tech_event"><b>kosher9/tech&#95;event</b></a><br><sub>A great event about new technologies and tech related products. This could be a good opportunity for you to build a big…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">82</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/try_gitflow"><b>kosher9/try&#95;gitflow</b></a><br><sub>A workaround on gitflow.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">83</td>
 <td><img src="https://github.com/paulpascal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulpascal/country_state_city"><b>paulpascal/country&#95;state&#95;city</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">18</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">84</td>
 <td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/RAMDISK-MAKER-SSHRD-FIXED-"><b>gsmadjaa05/RAMDISK-MAKER-SSHRD-FIXED-</b></a><br><sub>THIS SSHRD SHELL BASED SCRIPT WILL ALLOW YOU BUILD RAMDISK FILES FOR IDEVICES</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">85</td>
+<td><img src="https://github.com/AllDotPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AllDotPy/fake-shop"><b>AllDotPy/fake-shop</b></a><br><sub>🎯 FakeShop – A minimalist e-commerce showcase app built with Flet and FletX. 🛍️ Sell items like stickers, t-shirts, h…</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/iCloudBypass_SDK"><b>gsmadjaa05/iCloudBypass&#95;SDK</b></a><br><sub>SDK to Bypass iCloud</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">87</td>
 <td><img src="https://github.com/lecodeur228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lecodeur228/rodiumai-laravel-sdk"><b>lecodeur228/rodiumai-laravel-sdk</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">88</td>
 <td><img src="https://github.com/starlabman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/starlabman/TradingView-Premium"><b>starlabman/TradingView-Premium</b></a><br><sub>TradingView Premium</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">89</td>
 <td><img src="https://github.com/DibeRebecca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DibeRebecca/TdevChallenge"><b>DibeRebecca/TdevChallenge</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Docteur-Parfait.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Docteur-Parfait/flutter_gem_linkedin_analyst"><b>Docteur-Parfait/flutter&#95;gem&#95;linkedin&#95;analyst</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">91</td>
 <td><img src="https://github.com/geekobueno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geekobueno/HikariFlix"><b>geekobueno/HikariFlix</b></a><br><sub>A free streaming app for anime and hentai</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Godark14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Godark14/compose-task-manager"><b>Godark14/compose-task-manager</b></a><br><sub>A polished task manager app built with Jetpack Compose &amp; Material 3. Categories, priorities, subtask checklists, due-da…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">93</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/create-react-app-lambda"><b>kosher9/create-react-app-lambda</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">94</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/react_from_scratch"><b>kosher9/react&#95;from&#95;scratch</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">95</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/react_tailwind"><b>kosher9/react&#95;tailwind</b></a><br><sub>A simple wesite built with react and tailwind</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">96</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/tailwind_site"><b>kosher9/tailwind&#95;site</b></a><br><sub>A simple website built with tailwind</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Kotokou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kotokou/e_commerce_ui"><b>Kotokou/e&#95;commerce&#95;ui</b></a><br><sub>UI E-commerce en Flutter basée sur un design Figma</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">98</td>
 <td><img src="https://github.com/KronosCodeur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KronosCodeur/news_pilot"><b>KronosCodeur/news&#95;pilot</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Matthieu96Code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matthieu96Code/portfolio-setup-mobile-first"><b>Matthieu96Code/portfolio-setup-mobile-first</b></a><br><sub>Portfolio is currently a version of my portfolio that is available on both mobile and desktop, with actions and interac…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Paskod121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paskod121/techdecodee-studio"><b>Paskod121/techdecodee-studio</b></a><br><sub>Moteur de montage vidéo automatisé avec Remotion : transcription Whisper, sous-titres mot-à-mot, illustrations et rendu…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/clarkhawk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clarkhawk/Learn-Kotlin"><b>clarkhawk/Learn-Kotlin</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">4</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/DibeRebecca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DibeRebecca/Lome30DaysFlutter"><b>DibeRebecca/Lome30DaysFlutter</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">4</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/iruzen-dono.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iruzen-dono/workless"><b>iruzen-dono/workless</b></a><br><sub>Self-hosted workflow engine that records every step: which one failed, with which input, on which attempt - then retrie…</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">4</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/IPHONE-BOOTLOGO-MAKER"><b>gsmadjaa05/IPHONE-BOOTLOGO-MAKER</b></a><br><sub>MAKE IOS BOOTLOGO ON WINDOWS</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/GhostEsso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GhostEsso/Conference-page"><b>GhostEsso/Conference-page</b></a><br><sub>Crafted entirely from the ground up, this inaugural capstone project emerged during Module 1 of the Microverse Full-Sta…</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/RAMDISK-MAKER-AND-LOADER"><b>gsmadjaa05/RAMDISK-MAKER-AND-LOADER</b></a><br><sub>BASH SCRIPT FOR RAMDISK MAKING AND LOADER IN BASH MAC/LINU</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/HordRic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HordRic/meteo"><b>HordRic/meteo</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/Bookstore"><b>kosher9/Bookstore</b></a><br><sub>A book store that allows you to create a book with the title, author, and category. This is a react based project.</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/GhostEsso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GhostEsso/toDoList"><b>GhostEsso/toDoList</b></a><br><sub>Introducing To-Do List - a simple and efficient task management application. Stay organized and productive with this us…</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Godark14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Godark14/compose-recomposition-auditor"><b>Godark14/compose-recomposition-auditor</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/apiProject"><b>kosher9/apiProject</b></a><br><sub>first api using golang</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/awesome_book"><b>kosher9/awesome&#95;book</b></a><br><sub>A workaround using ES6 and export/import features</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,29 +728,29 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by Dart (18 repositories)</summary>
+<summary><b>19 languages</b> — led by Dart (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Dart | 18 | ████████ | 236 | #15 <a href="https://github.com/omarfarouk228/ventilator_animation">omarfarouk228/ventilator&#95;animation</a> |
-| JavaScript | 16 | ███████▏ | 200 | #8 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
-| No language detected | 12 | █████▍ | 170 | #7 <a href="https://github.com/jordanBuilder/bitcoin-bruteforce">jordanBuilder/bitcoin-bruteforce</a> |
-| Python | 7 | ███▏ | 200 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
-| TypeScript | 7 | ███▏ | 135 | #14 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
-| Kotlin | 6 | ██▋ | 72 | #13 <a href="https://github.com/Godark14/coroutine-leak-detector">Godark14/coroutine-leak-detector</a> |
-| Go | 5 | ██▎ | 53 | #34 <a href="https://github.com/Godwinh19/gotorch">Godwinh19/gotorch</a> |
-| Java | 4 | █▊ | 105 | #6 <a href="https://github.com/HackermanMe/spring-flashapi">HackermanMe/spring-flashapi</a> |
-| HTML | 4 | █▊ | 80 | #10 <a href="https://github.com/tchagau/Introduction-to-Data-Science-in-Python">tchagau/Introduction-to-Data-Science-in…</a> |
-| C++ | 4 | █▊ | 53 | #23 <a href="https://github.com/omarfarouk228/flutter_bottle">omarfarouk228/flutter&#95;bottle</a> |
-| CSS | 4 | █▊ | 31 | #56 <a href="https://github.com/kosher9/portfolio">kosher9/portfolio</a> |
-| PHP | 4 | █▊ | 30 | #48 <a href="https://github.com/maxolex/Facemash">maxolex/Facemash</a> |
-| Shell | 3 | █▍ | 97 | #9 <a href="https://github.com/gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN">gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-…</a> |
+| Dart | 17 | ████████ | 252 | #16 <a href="https://github.com/omarfarouk228/ventilator_animation">omarfarouk228/ventilator&#95;animation</a> |
+| JavaScript | 14 | ██████▋ | 193 | #8 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
+| No language detected | 13 | ██████▏ | 179 | #7 <a href="https://github.com/jordanBuilder/bitcoin-bruteforce">jordanBuilder/bitcoin-bruteforce</a> |
+| Python | 12 | █████▋ | 292 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
+| TypeScript | 7 | ███▎ | 135 | #15 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
+| Java | 4 | █▉ | 105 | #6 <a href="https://github.com/HackermanMe/spring-flashapi">HackermanMe/spring-flashapi</a> |
+| HTML | 4 | █▉ | 80 | #10 <a href="https://github.com/tchagau/Introduction-to-Data-Science-in-Python">tchagau/Introduction-to-Data-Science-in…</a> |
+| Kotlin | 4 | █▉ | 60 | #13 <a href="https://github.com/Godark14/coroutine-leak-detector">Godark14/coroutine-leak-detector</a> |
+| C++ | 4 | █▉ | 53 | #27 <a href="https://github.com/omarfarouk228/flutter_bottle">omarfarouk228/flutter&#95;bottle</a> |
+| Go | 4 | █▉ | 47 | #40 <a href="https://github.com/Godwinh19/gotorch">Godwinh19/gotorch</a> |
+| CSS | 4 | █▉ | 34 | #64 <a href="https://github.com/kosher9/portfolio">kosher9/portfolio</a> |
+| Rust | 3 | █▍ | 131 | #3 <a href="https://github.com/HACKER2025998/cvedeck">HACKER2025998/cvedeck</a> |
+| PHP | 3 | █▍ | 28 | #54 <a href="https://github.com/maxolex/Facemash">maxolex/Facemash</a> |
+| Shell | 2 | █ | 91 | #9 <a href="https://github.com/gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN">gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-…</a> |
 | C | 1 | ▌ | 236 | #1 <a href="https://github.com/Is-Daouda/is-Engine">Is-Daouda/is-Engine</a> |
 | GDScript | 1 | ▌ | 186 | #2 <a href="https://github.com/JeanKouss/godot-third-person-camera">JeanKouss/godot-third-person-camera</a> |
-| Rust | 1 | ▌ | 98 | #3 <a href="https://github.com/HACKER2025998/cvedeck">HACKER2025998/cvedeck</a> |
 | QML | 1 | ▌ | 73 | #5 <a href="https://github.com/Einswilli/KivymdStudio">Einswilli/KivymdStudio</a> |
-| R | 1 | ▌ | 13 | #36 <a href="https://github.com/gsmadjaa05/APPLE-A12-INJECTION">gsmadjaa05/APPLE-A12-INJECTION</a> |
-| C# | 1 | ▌ | 7 | #74 <a href="https://github.com/gsmadjaa05/iCloudBypass_SDK">gsmadjaa05/iCloudBypass&#95;SDK</a> |
+| R | 1 | ▌ | 13 | #42 <a href="https://github.com/gsmadjaa05/APPLE-A12-INJECTION">gsmadjaa05/APPLE-A12-INJECTION</a> |
+| C# | 1 | ▌ | 7 | #86 <a href="https://github.com/gsmadjaa05/iCloudBypass_SDK">gsmadjaa05/iCloudBypass&#95;SDK</a> |
 
 </details>
 
@@ -759,8 +759,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

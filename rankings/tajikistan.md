@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 136</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -367,360 +367,360 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/foxlye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxlye/Win10Pro-Activator"><b>foxlye/Win10Pro-Activator</b></a><br><sub>Works only Win10 Pro</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/Thexasan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thexasan/memoryGame"><b>Thexasan/memoryGame</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Thexasan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thexasan/React-query.Todo"><b>Thexasan/React-query.Todo</b></a><br><sub>creating todolist with react query</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Thexasan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thexasan/tic-tac-toe"><b>Thexasan/tic-tac-toe</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/controller-based_TodoApi"><b>abdullokhonz/controller-based&#95;TodoApi</b></a><br><sub>A simple ASP.NET Core Web API built with controllers, routing, and EF Core InMemory — based on the official Microsoft t…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/minimal-api_TodoApi"><b>abdullokhonz/minimal-api&#95;TodoApi</b></a><br><sub>Minimal API Todo project using ASP.NET Core 8. Simple CRUD API with in-memory database for learning and testing. Based…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/ifteakhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ifteakhor/mini-alpine"><b>ifteakhor/mini-alpine</b></a><br><sub>Minimal alpine.js clone</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/behruzbahromzoda97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/behruzbahromzoda97/OtpView"><b>behruzbahromzoda97/OtpView</b></a><br><sub>Simple Otp view in compose</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
+<td><img src="https://github.com/foxlye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxlye/VBA-PROTECT-DUMPER"><b>foxlye/VBA-PROTECT-DUMPER</b></a><br><sub>&quot;Project is unviewable&quot; VBA unlocker</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">2</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/rorua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rorua/leetcode_go"><b>rorua/leetcode&#95;go</b></a><br><sub>LeetCode solutions in Go.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><img src="https://github.com/umedsondoniyor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umedsondoniyor/PyQT-Image-Processing-Desktop-app"><b>umedsondoniyor/PyQT-Image-Processing-Desktop-app</b></a><br><sub>In this application, the image can be transformed into binary, rogue, negatife, edge and reverse, show pixels, resize,…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">61</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/csharp_lessons"><b>abdullokhonz/csharp&#95;lessons</b></a><br><sub>C# lessons are here.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">62</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/IntroductionToWebAPIs"><b>abdullokhonz/IntroductionToWebAPIs</b></a><br><sub>Introduction To Web APIs</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/python_lessons"><b>abdullokhonz/python&#95;lessons</b></a><br><sub>Python lessons are here.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Abubakr7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abubakr7/market_api"><b>Abubakr7/market&#95;api</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">65</td>
 <td><img src="https://github.com/behruzrahimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/behruzrahimov/simple-blockchain"><b>behruzrahimov/simple-blockchain</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">66</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/calculator"><b>kurushqosimi/calculator</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/GraphConstructor"><b>kurushqosimi/GraphConstructor</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/PharmacyManagementSystem"><b>kurushqosimi/PharmacyManagementSystem</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/textEditor"><b>kurushqosimi/textEditor</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><img src="https://github.com/SaidMehroj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaidMehroj/hardware-decoding"><b>SaidMehroj/hardware-decoding</b></a><br><sub>Выпускная Квалификационная Работа МГУ 2025</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/SuhrobKholmurodov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SuhrobKholmurodov/monkeytype"><b>SuhrobKholmurodov/monkeytype</b></a><br><sub>A minimalistic typing test site to improve your typing skills and track your progress. Inspired by https://monkeytype.c…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/komdil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/komdil/DMaster"><b>komdil/DMaster</b></a><br><sub>Simple desktop application of an Agile sprint board based on WPF C#, allowing your team to collaborate in real time. Th…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/RahimovAbdurahmon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RahimovAbdurahmon/Royal-shop"><b>RahimovAbdurahmon/Royal-shop</b></a><br><sub>Online-shop using ReactJs and Redux</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/FoxBerry.Web"><b>abdullokhonz/FoxBerry.Web</b></a><br><sub>FoxBerry.Web: Angular frontend for the FoxBerry social network platform, consuming the FoxBerry.API.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/GameStore"><b>abdullokhonz/GameStore</b></a><br><sub>GameStore API - A simple REST API for managing video games and genres. Built with ASP.NET Core, Entity Framework Core,…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/Project"><b>abdullokhonz/Project</b></a><br><sub>This website is my portfolio.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Abubakr7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abubakr7/market_admin_mui"><b>Abubakr7/market&#95;admin&#95;mui</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/awtb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awtb/SharpCalc"><b>awtb/SharpCalc</b></a><br><sub>Simple mathematical expressions evalulator, created with AST &amp; RD.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/AzamBayzaev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzamBayzaev/AzamBayzaev"><b>AzamBayzaev/AzamBayzaev</b></a><br><sub>About me</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/dalerazimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalerazimov/CashCodeJava"><b>dalerazimov/CashCodeJava</b></a><br><sub>The CashCode SM integration driver of CashCode SM bill validator with standardized communication</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/jabduvohidov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jabduvohidov/selectify"><b>jabduvohidov/selectify</b></a><br><sub>auto information selecting using generics in go</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Jacobamv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jacobamv/go-rabbitmq-client"><b>Jacobamv/go-rabbitmq-client</b></a><br><sub>go-rabbitmq-client is a lightweight Go library for interacting with RabbitMQ. It provides features like auto-reconnect…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/jkhurshed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkhurshed/Job-board"><b>jkhurshed/Job-board</b></a><br><sub>A job-board project is a web application that facilitates the process of connecting job seekers with employers and job…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/audio-steganography-bot"><b>kurushqosimi/audio-steganography-bot</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/backendBank"><b>kurushqosimi/backendBank</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/greenlight"><b>kurushqosimi/greenlight</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/kafka-example"><b>kurushqosimi/kafka-example</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Muhammad0602.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muhammad0602/AwesomeBooksES6"><b>Muhammad0602/AwesomeBooksES6</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Muhammad0602.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muhammad0602/First-Capstone-Project"><b>Muhammad0602/First-Capstone-Project</b></a><br><sub>This is a web development website built with CSS, HTML, and JavaScript. It has multiple pages and you can iterate throu…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Muhammad0602.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muhammad0602/my-books"><b>Muhammad0602/my-books</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/RahimovAbdurahmon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RahimovAbdurahmon/Admin_Panel-online-shop"><b>RahimovAbdurahmon/Admin&#95;Panel-online-shop</b></a><br><sub>this is made with redux-toolkit and reactjs</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/SMILE-NM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SMILE-NM/offline-tts-natural-voices"><b>SMILE-NM/offline-tts-natural-voices</b></a><br><sub>This project allows you to use Microsoft Natural Voices offline in Python programs for speech synthesis via the pyttsx3…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/SuhrobKholmurodov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SuhrobKholmurodov/portfolio"><b>SuhrobKholmurodov/portfolio</b></a><br><sub>VSCode Portfolio - A developer portfolio built to look and feel like Visual Studio Code</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Abdughafur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdughafur/GTA"><b>Abdughafur/GTA</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/rust_lessons"><b>abdullokhonz/rust&#95;lessons</b></a><br><sub>Rust lessons are here.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/faridun-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faridun-dev/learn-english-app"><b>faridun-dev/learn-english-app</b></a><br><sub>Learn English by playing this awesome game 😍</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/RahimovAbdurahmon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RahimovAbdurahmon/Sass-project"><b>RahimovAbdurahmon/Sass-project</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/AlisherARI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlisherARI/light-vue3-validation"><b>AlisherARI/light-vue3-validation</b></a><br><sub>Form validation hooks for vue 3</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/aryansoer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aryansoer/laravelstarter"><b>aryansoer/laravelstarter</b></a><br><sub>laravel-vuejs2-adminlte-acl-starter-template</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/behryuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/behryuz/laravel-filter"><b>behryuz/laravel-filter</b></a><br><sub>Simple Laravel filter</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/dev-muhammad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dev-muhammad/django-odata"><b>dev-muhammad/django-odata</b></a><br><sub>OData-compliant APIs in Django with advanced querying and efficient data access</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/elixir-js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elixir-js/vue-formats"><b>elixir-js/vue-formats</b></a><br><sub>:sparkles: :book: Vue formats is a single library with all the convenient input formats</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,16 +728,16 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by JavaScript (22 repositories)</summary>
+<summary><b>18 languages</b> — led by JavaScript (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 22 | ████████ | 217 | #6 <a href="https://github.com/n1k02/three-js-projects">n1k02/three-js-projects</a> |
-| Go | 14 | █████▏ | 179 | #4 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
-| C# | 12 | ████▍ | 164 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
-| Python | 11 | ████ | 434 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
-| CSS | 7 | ██▌ | 56 | #29 <a href="https://github.com/Abdughafur/AbduBook">Abdughafur/AbduBook</a> |
-| Java | 5 | █▉ | 34 | #64 <a href="https://github.com/kurushqosimi/calculator">kurushqosimi/calculator</a> |
+| JavaScript | 21 | ████████ | 212 | #6 <a href="https://github.com/n1k02/three-js-projects">n1k02/three-js-projects</a> |
+| C# | 14 | █████▍ | 179 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
+| Go | 14 | █████▍ | 179 | #4 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
+| Python | 10 | ███▊ | 429 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
+| CSS | 7 | ██▋ | 56 | #29 <a href="https://github.com/Abdughafur/AbduBook">Abdughafur/AbduBook</a> |
+| Java | 5 | █▉ | 34 | #66 <a href="https://github.com/kurushqosimi/calculator">kurushqosimi/calculator</a> |
 | TypeScript | 5 | █▉ | 34 | #27 <a href="https://github.com/GulomovCreative/vscode-modx">GulomovCreative/vscode-modx</a> |
 | No language detected | 4 | █▌ | 40 | #19 <a href="https://github.com/abdullokhonz/abdullokhonz">abdullokhonz/abdullokhonz</a> |
 | PHP | 3 | █▏ | 87 | #3 <a href="https://github.com/bakhtiyor/leetcode-challenge">bakhtiyor/leetcode-challenge</a> |
@@ -749,7 +749,7 @@
 | HTML | 2 | ▊ | 15 | #34 <a href="https://github.com/Abdughafur/WebClones">Abdughafur/WebClones</a> |
 | Swift | 1 | ▍ | 17 | #10 <a href="https://github.com/behruzinho/MacSense">behruzinho/MacSense</a> |
 | Shell | 1 | ▍ | 13 | #15 <a href="https://github.com/sr-44/dots">sr-44/dots</a> |
-| Dart | 1 | ▍ | 5 | #94 <a href="https://github.com/faridun-dev/learn-english-app">faridun-dev/learn-english-app</a> |
+| Dart | 1 | ▍ | 5 | #96 <a href="https://github.com/faridun-dev/learn-english-app">faridun-dev/learn-english-app</a> |
 
 </details>
 
@@ -759,8 +759,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
-- **Location discovery:** term 2 of 97 in round 1.
+- 101 multi-repository owners are queued for expansion.
+- **Location discovery:** term 5 of 97 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

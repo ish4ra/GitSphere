@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 122</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/alvyxaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvyxaz/barebones-masterserver"><b>alvyxaz/barebones-masterserver</b></a><br><sub>Master Server framework for Unity</sub></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>486</b></td>
 <td align="right">94</td>
 <td>C#</td>
 </tr>
@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/p12tic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/p12tic/cppreference-doc"><b>p12tic/cppreference-doc</b></a><br><sub>C++ standard library reference</sub></td>
 <td align="right"><b>481</b></td>
-<td align="right">128</td>
+<td align="right">129</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/nicegram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicegram/Nicegram-Android"><b>nicegram/Nicegram-Android</b></a><br><sub>Nicegram for Android — an independent Telegram client with Nicegram-specific integrations.</sub></td>
+<td align="right"><b>451</b></td>
+<td align="right">95</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/Pawka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pawka/phrozn"><b>Pawka/phrozn</b></a> <sub>archived</sub><br><sub>Phrozn is extremely flexible static site generator in PHP.</sub></td>
 <td align="right"><b>451</b></td>
 <td align="right">56</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/nicegram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicegram/Nicegram-Android"><b>nicegram/Nicegram-Android</b></a><br><sub>Nicegram for Android — an independent Telegram client with Nicegram-specific integrations.</sub></td>
-<td align="right"><b>450</b></td>
-<td align="right">95</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">63</td>

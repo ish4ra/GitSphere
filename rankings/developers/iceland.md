@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/starrylumi"><img src="https://avatars.githubusercontent.com/u/171023859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starrylumi"><b>࿔𝜗𝜚‧₊&#96;Lumi‹𝟹༉‧₊˚.</b></a><br><sub>&#64;starrylumi</sub></td>
-<td align="right"><b>543</b></td>
+<td align="right"><b>544</b></td>
 <td align="right">3</td>
 <td><sub>mostly at gi area, sometimes at docks/island, u…</sub></td>
 </tr>
@@ -1013,7 +1013,7 @@
 | 371 | [Valur Sverrisson](https://github.com/Valur) <sub>&#64;Valur</sub> | **13** | 2 | <sub>Iceland</sub> |
 | 372 | [Ezra Morse](https://github.com/ezramorse) <sub>&#64;ezramorse</sub> | **13** | 0 | <sub>Vancouver Island, CA</sub> |
 | 373 | [Skafti Sveinsson](https://github.com/skaftisveins) <sub>&#64;skaftisveins</sub> | **12** | 84 | <sub>Iceland</sub> |
-| 374 | [Sigurður Guðbrandsson](https://github.com/SGudbrandsson) <sub>&#64;SGudbrandsson</sub> | **12** | 70 | <sub>ICELAND</sub> |
+| 374 | [Sigurður Guðbrandsson](https://github.com/SGudbrandsson) <sub>&#64;SGudbrandsson</sub> | **12** | 71 | <sub>ICELAND</sub> |
 | 375 | [𝐌𝐑 𝑎𝑣𝑎𝑟𝑣𝑜𝑘](https://github.com/MRAvarvokiranshare) <sub>&#64;MRAvarvokiranshare</sub> | **12** | 42 | <sub>Iceland</sub> |
 | 376 | [Ívar Oddsson](https://github.com/oddsson) <sub>&#64;oddsson</sub> | **12** | 37 | <sub>Iceland</sub> |
 | 377 | [Baldur Þór Emilsson](https://github.com/baldurthoremilsson) <sub>&#64;baldurthoremilsson</sub> | **12** | 34 | <sub>Reykjavík, Iceland</sub> |

@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/guhhhhaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guhhhhaa/4675-scifi"><b>guhhhhaa/4675-scifi</b></a><br><sub>chinese NLP corpus of chinese science fiction,chinese science fiction corpus : About 4675 Chinese science fiction novel…</sub></td>
-<td align="right"><b>494</b></td>
+<td align="right"><b>493</b></td>
 <td align="right">82</td>
 <td>—</td>
 </tr>

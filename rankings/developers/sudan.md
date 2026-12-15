@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 126</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Mohamed Ibrahem](https://github.com/JermineJunior) <sub>&#64;JermineJunior</sub> | **16** | 45 | <sub>khartoum , sudan</sub> |
+| 101 | [Mohamed Ibrahem](https://github.com/JermineJunior) <sub>&#64;JermineJunior</sub> | **16** | 47 | <sub>khartoum , sudan</sub> |
 | 102 | [Alzubair Mhmoud](https://github.com/AlzubairMohammed) <sub>&#64;AlzubairMohammed</sub> | **16** | 40 | <sub>Sudan</sub> |
 | 103 | [Awad](https://github.com/Awadyisif) <sub>&#64;Awadyisif</sub> | **16** | 15 | <sub>Sudan</sub> |
 | 104 | [Omer Taha](https://github.com/Sudani-Coder) <sub>&#64;Sudani-Coder</sub> | **16** | 6 | <sub>Khartoum, Sudan</sub> |

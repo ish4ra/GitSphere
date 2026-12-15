@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 170</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
+<td align="right"><b>495</b></td>
+<td align="right">84</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/arviedelgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arviedelgado/roro"><b>arviedelgado/roro</b></a> <sub>archived</sub><br><sub>roro is a free, open-source robotic process automation software</sub></td>
 <td align="right"><b>491</b></td>
 <td align="right">208</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
-<td align="right"><b>490</b></td>
-<td align="right">83</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -563,9 +563,9 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/benjsicam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benjsicam/nestjs-rest-microservices"><b>benjsicam/nestjs-rest-microservices</b></a><br><sub>REST API with gRPC back-end microservices built using the NestJS framework. Used for learning/trial &amp; boilerplate purpo…</sub></td>
+<td><img src="https://github.com/benjsicam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benjsicam/react-nestjs-rest-microservices"><b>benjsicam/react-nestjs-rest-microservices</b></a><br><sub>Full stack Web Application built on React + NestJS with REST API and gRPC back-end microservices. Used for learning/tri…</sub></td>
 <td align="right"><b>464</b></td>
-<td align="right">119</td>
+<td align="right">118</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/AccountGo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AccountGo/accountgo"><b>AccountGo/accountgo</b></a><br><sub>Modern multi-tenant cloud ERP and accounting suite built with .NET 10, React 19, and Tailwind CSS v4 on Cloudflare Work…</sub></td>
-<td align="right"><b>450</b></td>
+<td align="right"><b>451</b></td>
 <td align="right">322</td>
 <td>C#</td>
 </tr>

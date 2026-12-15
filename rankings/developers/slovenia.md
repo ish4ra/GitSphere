@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 144</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -770,10 +770,10 @@
 | 136 | [Alenka Frim](https://github.com/AlenkaF) <sub>&#64;AlenkaF</sub> | **52** | 29 | <sub>Slovenia</sub> |
 | 137 | [Simon Šuster](https://github.com/SimonSuster) <sub>&#64;SimonSuster</sub> | **51** | 42 | <sub>Slovenia</sub> |
 | 138 | [m̵͕͈̜̖̭̱̦̬͍̗̞̻̋̐̀͆̾͐̂̄͝ͅa̴ͭ̈́̍̈͑́̓̌̂̒͒͘͞…](https://github.com/MarioStojcevski) <sub>&#64;MarioStojcevski</sub> | **51** | 28 | <sub>Slovenia</sub> |
-| 139 | [Domen Gabrovšek](https://github.com/domengabrovsek) <sub>&#64;domengabrovsek</sub> | **50** | 49 | <sub>Ljubljana, Slovenia</sub> |
-| 140 | [Jernej L.](https://github.com/JernejL) <sub>&#64;JernejL</sub> | **50** | 27 | <sub>Slovenia</sub> |
-| 141 | [Aljo](https://github.com/Aljoberg) <sub>&#64;Aljoberg</sub> | **50** | 18 | <sub>Slovenia</sub> |
-| 142 | [Tadej Janež](https://github.com/tjanez) <sub>&#64;tjanez</sub> | **49** | 113 | <sub>Slovenia</sub> |
+| 139 | [Tadej Janež](https://github.com/tjanez) <sub>&#64;tjanez</sub> | **50** | 113 | <sub>Slovenia</sub> |
+| 140 | [Domen Gabrovšek](https://github.com/domengabrovsek) <sub>&#64;domengabrovsek</sub> | **50** | 49 | <sub>Ljubljana, Slovenia</sub> |
+| 141 | [Jernej L.](https://github.com/JernejL) <sub>&#64;JernejL</sub> | **50** | 27 | <sub>Slovenia</sub> |
+| 142 | [Aljo](https://github.com/Aljoberg) <sub>&#64;Aljoberg</sub> | **50** | 18 | <sub>Slovenia</sub> |
 | 143 | [Rok Fajfar](https://github.com/rokf) <sub>&#64;rokf</sub> | **49** | 84 | <sub>Slovenia</sub> |
 | 144 | [Mitja Bezenšek](https://github.com/MitjaBezensek) <sub>&#64;MitjaBezensek</sub> | **49** | 59 | <sub>Slovenia</sub> |
 | 145 | [Iztok Jeras](https://github.com/jeras) <sub>&#64;jeras</sub> | **48** | 93 | <sub>Ljubljana, Slovenia</sub> |
@@ -1684,7 +1684,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,395 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,493 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

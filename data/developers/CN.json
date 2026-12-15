@@ -5,12 +5,12 @@
 "country": {"code":"CN","name":"China","slug":"china"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":769,"candidates":2171,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":195,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":769,"candidates":2180,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":195,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjkwNTQzNA==","login":"ruanyf","name":"Ruan YiFeng","url":"https://github.com/ruanyf","avatarUrl":"https://avatars.githubusercontent.com/u/905434?s=80&v=4","followers":88216,"publicRepos":79,"location":"Shanghai, China","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":2,"id":"MDQ6VXNlcjEyOTk0ODg3","login":"peng-zhihui","name":"稚晖","url":"https://github.com/peng-zhihui","avatarUrl":"https://avatars.githubusercontent.com/u/12994887?s=80&v=4","followers":87829,"publicRepos":61,"location":"Shanghai","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-15"},
   {"rank":3,"id":"MDQ6VXNlcjQ3MDA1OA==","login":"michaelliao","name":"Crypto Michael","url":"https://github.com/michaelliao","avatarUrl":"https://avatars.githubusercontent.com/u/470058?s=80&v=4","followers":38739,"publicRepos":122,"location":"Beijing, China","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
-  {"rank":4,"id":"MDQ6VXNlcjI2MDM3NzAz","login":"liyupi","name":"程序员鱼皮","url":"https://github.com/liyupi","avatarUrl":"https://avatars.githubusercontent.com/u/26037703?s=80&v=4","followers":25210,"publicRepos":145,"location":"China Shanghai","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
+  {"rank":4,"id":"MDQ6VXNlcjI2MDM3NzAz","login":"liyupi","name":"程序员鱼皮","url":"https://github.com/liyupi","avatarUrl":"https://avatars.githubusercontent.com/u/26037703?s=80&v=4","followers":25209,"publicRepos":145,"location":"China Shanghai","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":5,"id":"MDQ6VXNlcjI1MDM0MjM=","login":"daimajia","name":"代码家","url":"https://github.com/daimajia","avatarUrl":"https://avatars.githubusercontent.com/u/2503423?s=80&v=4","followers":24955,"publicRepos":98,"location":"Beijing, China","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":6,"id":"MDQ6VXNlcjE1Mjk3MA==","login":"xiaolai","name":"xiaolai","url":"https://github.com/xiaolai","avatarUrl":"https://avatars.githubusercontent.com/u/152970?s=80&v=4","followers":24369,"publicRepos":197,"location":"beijing","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-15"},
   {"rank":7,"id":"MDQ6VXNlcjQwMjc5NTc=","login":"programthink","name":"编程随想","url":"https://github.com/programthink","avatarUrl":"https://avatars.githubusercontent.com/u/4027957?s=80&v=4","followers":22854,"publicRepos":5,"location":"China","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
@@ -41,7 +41,7 @@
   {"rank":32,"id":"MDQ6VXNlcjIwMTU1NDU=","login":"YunaiV","name":"芋道源码","url":"https://github.com/YunaiV","avatarUrl":"https://avatars.githubusercontent.com/u/2015545?s=80&v=4","followers":12900,"publicRepos":47,"location":"Shanghai, China","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":33,"id":"MDQ6VXNlcjEwMTQ1NTg=","login":"haoel","name":"Hao Chen","url":"https://github.com/haoel","avatarUrl":"https://avatars.githubusercontent.com/u/1014558?s=80&v=4","followers":12712,"publicRepos":24,"location":"Beijing","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-15"},
   {"rank":34,"id":"MDQ6VXNlcjEyOTQ3NjA=","login":"easychen","name":"Easy","url":"https://github.com/easychen","avatarUrl":"https://avatars.githubusercontent.com/u/1294760?s=80&v=4","followers":12514,"publicRepos":319,"location":"Chongqing, China","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
-  {"rank":35,"id":"MDQ6VXNlcjEyMDY0OTM=","login":"yetone","name":"yetone","url":"https://github.com/yetone","avatarUrl":"https://avatars.githubusercontent.com/u/1206493?s=80&v=4","followers":11928,"publicRepos":642,"location":"China","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
+  {"rank":35,"id":"MDQ6VXNlcjEyMDY0OTM=","login":"yetone","name":"yetone","url":"https://github.com/yetone","avatarUrl":"https://avatars.githubusercontent.com/u/1206493?s=80&v=4","followers":11930,"publicRepos":642,"location":"China","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":36,"id":"MDQ6VXNlcjExNDU4MjYz","login":"mqyqingfeng","name":"冴羽","url":"https://github.com/mqyqingfeng","avatarUrl":"https://avatars.githubusercontent.com/u/11458263?s=80&v=4","followers":11521,"publicRepos":37,"location":"Hangzhou, China","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":37,"id":"MDQ6VXNlcjc4MzAxNjE=","login":"QianMo","name":"浅墨（毛星云）","url":"https://github.com/QianMo","avatarUrl":"https://avatars.githubusercontent.com/u/7830161?s=80&v=4","followers":11514,"publicRepos":37,"location":"Shenzhen, China","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":38,"id":"MDQ6VXNlcjUzNjI5Nw==","login":"fouber","name":"张云龙","url":"https://github.com/fouber","avatarUrl":"https://avatars.githubusercontent.com/u/536297?s=80&v=4","followers":11280,"publicRepos":171,"location":"China","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQwNzY3MjY1","login":"hugoycj","name":"Chongjie Ye","url":"https://github.com/hugoycj","avatarUrl":"https://avatars.githubusercontent.com/u/40767265?s=80&v=4","followers":770,"publicRepos":30,"location":"ShenZhen, China","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":1000,"id":"MDQ6VXNlcjUwNDg3NTYz","login":"Ucas-HaoranWei","name":"WeiHaoran","url":"https://github.com/Ucas-HaoranWei","avatarUrl":"https://avatars.githubusercontent.com/u/50487563?s=80&v=4","followers":769,"publicRepos":15,"location":"Beijing","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "61239b56ecc6e81a",
-"updatedAt": "2026-12-15T14:12:31.475Z",
+"contentHash": "f62611fcd6402ab2",
+"updatedAt": "2026-12-15T14:52:54.249Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-15T14:12:31.475Z"
+"generatedAt": "2026-12-15T14:52:54.249Z"
 }

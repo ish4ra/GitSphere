@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 96</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 29</sub> |
+| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 96</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 29</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>29</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>29</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SB.json">JSON</a>
 
 </div>
 
@@ -126,26 +126,26 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Killcode-tech"><img src="https://avatars.githubusercontent.com/u/216891356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Killcode-tech"><b>Killcode&#95;DK</b></a><br><sub>&#64;Killcode-tech · 3 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">6</td>
+<td align="right"><b>11</b></td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Aziel-Orihao"><img src="https://avatars.githubusercontent.com/u/95199091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziel-Orihao"><b>AzureBlueSapphire</b></a><br><sub>&#64;Aziel-Orihao · 0 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">4</td>
+<td><a href="https://github.com/arotevakaofficial-cell"><img src="https://avatars.githubusercontent.com/u/339655095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arotevakaofficial-cell"><b>AroTevaka</b></a><br><sub>&#64;arotevakaofficial-cell · 0 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/arotevakaofficial-cell"><img src="https://avatars.githubusercontent.com/u/339655095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arotevakaofficial-cell"><b>AroTevaka</b></a><br><sub>&#64;arotevakaofficial-cell · 0 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">3</td>
+<td><a href="https://github.com/Aziel-Orihao"><img src="https://avatars.githubusercontent.com/u/95199091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziel-Orihao"><b>AzureBlueSapphire</b></a><br><sub>&#64;Aziel-Orihao · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

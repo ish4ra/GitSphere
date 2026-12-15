@@ -3,9 +3,9 @@
 "mode": "repositories",
 "methodologyVersion": "1.0.0",
 "country": {"code":"CX","name":"Christmas Island","slug":"christmas-island"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":3,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":21,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":21,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0MDA3MTEwNTM=","name":"OpenCord","nameWithOwner":"MateriiApps/OpenCord","url":"https://github.com/MateriiApps/OpenCord","description":"An open-source Material You implementation of the Discord Android app","stars":1300,"forks":104,"primaryLanguage":"Kotlin","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-08-28T05:34:31Z","pushedAt":"2025-08-22T10:05:02Z","archived":true,"owner":{"login":"MateriiApps","name":"Materii","type":"Organization","url":"https://github.com/MateriiApps","location":"Christmas Island","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"R_kgDOHQaIYg","name":"Gloom","nameWithOwner":"MateriiApps/Gloom","url":"https://github.com/MateriiApps/Gloom","description":"GitHub reimagined with Material You","stars":791,"forks":37,"primaryLanguage":"Kotlin","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-04-29T12:39:50Z","pushedAt":"2026-06-13T00:07:40Z","archived":false,"owner":{"login":"MateriiApps","name":"Materii","type":"Organization","url":"https://github.com/MateriiApps","location":"Christmas Island","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
@@ -106,10 +106,10 @@
   {"rank":97,"id":"R_kgDOPXx5tg","name":"SmartAudit-Deploy","nameWithOwner":"Altidias/SmartAudit-Deploy","url":"https://github.com/Altidias/SmartAudit-Deploy","description":"For cloud training","stars":0,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2025-08-04T02:13:08Z","pushedAt":"2025-08-05T07:43:27Z","archived":false,"owner":{"login":"Altidias","name":"Jakob","type":"User","url":"https://github.com/Altidias","location":"Christmas Island","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":98,"id":"R_kgDOT_UZRQ","name":"tetris-game","nameWithOwner":"Altidias/tetris-game","url":"https://github.com/Altidias/tetris-game","description":null,"stars":0,"forks":0,"primaryLanguage":"Java","license":null,"createdAt":"2026-08-21T06:09:16Z","pushedAt":"2026-10-05T11:43:01Z","archived":false,"owner":{"login":"Altidias","name":"Jakob","type":"User","url":"https://github.com/Altidias","location":"Christmas Island","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":99,"id":"R_kgDOPrN5EA","name":"tokenized_cpt_sc","nameWithOwner":"Altidias/tokenized_cpt_sc","url":"https://github.com/Altidias/tokenized_cpt_sc","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2025-09-07T04:20:25Z","pushedAt":"2025-09-07T04:20:25Z","archived":false,"owner":{"login":"Altidias","name":"Jakob","type":"User","url":"https://github.com/Altidias","location":"Christmas Island","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
-  {"rank":100,"id":"R_kgDOUXAV0w","name":"Testekkk","nameWithOwner":"AnjooWk/Testekkk","url":"https://github.com/AnjooWk/Testekkk","description":"Calculadora faculdade.","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-09-11T14:38:09Z","pushedAt":"2026-09-11T14:38:23Z","archived":false,"owner":{"login":"AnjooWk","name":"Anjo","type":"User","url":"https://github.com/AnjooWk","location":"6798, Christmas Island CX, Christmas Island 6798, Ilha Christmas","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
+  {"rank":100,"id":"R_kgDOUXAV0w","name":"Testekkk","nameWithOwner":"AnjooWk/Testekkk","url":"https://github.com/AnjooWk/Testekkk","description":"Calculadora faculdade.","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-09-11T14:38:09Z","pushedAt":"2026-09-11T14:38:23Z","archived":false,"owner":{"login":"AnjooWk","name":"Anjo","type":"User","url":"https://github.com/AnjooWk","location":"6798, Christmas Island CX, Christmas Island 6798, Ilha Christmas","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "de22238b2cead9c7",
-"updatedAt": "2026-12-15T14:12:31.475Z",
+"contentHash": "cc28fc92708ab5f8",
+"updatedAt": "2026-12-15T14:52:54.249Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-15T14:12:31.475Z"
+"generatedAt": "2026-12-15T14:52:54.249Z"
 }

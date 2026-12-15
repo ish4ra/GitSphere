@@ -5,7 +5,7 @@
 "country": {"code":"SS","name":"South Sudan","slug":"south-sudan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":27,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":30,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5NTMzMTI2Mw==","name":"bundle-buddy","nameWithOwner":"samccone/bundle-buddy","url":"https://github.com/samccone/bundle-buddy","description":"A tool to understand your bundle size and why files are in your bundle","stars":2874,"forks":58,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-06-25T01:15:25Z","pushedAt":"2024-01-09T00:14:27Z","archived":false,"owner":{"login":"samccone","name":"Sam Saccone","type":"User","url":"https://github.com/samccone","location":"∆∆∆<script>alert(prompt('why'))</script>","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMzM4NzIwNzc=","name":"SanAndreasUnity","nameWithOwner":"in0finite/SanAndreasUnity","url":"https://github.com/in0finite/SanAndreasUnity","description":"Open source reimplementation of GTA San Andreas game engine in Unity","stars":2737,"forks":489,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2018-05-17T21:51:27Z","pushedAt":"2023-06-16T14:51:41Z","archived":false,"owner":{"login":"in0finite","name":null,"type":"User","url":"https://github.com/in0finite","location":"/opt/Unity/Editor/","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOHxFZEQ","name":"thekingdomcomes.github.io","nameWithOwner":"AlierPM/thekingdomcomes.github.io","url":"https://github.com/AlierPM/thekingdomcomes.github.io","description":"The Kingdom Come Global Worship Conference","stars":2,"forks":0,"primaryLanguage":"CSS","license":null,"createdAt":"2022-08-04T10:58:32Z","pushedAt":"2022-08-05T13:56:53Z","archived":false,"owner":{"login":"AlierPM","name":"Alier Philip Maguet","type":"User","url":"https://github.com/AlierPM","location":"Juba, South Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOH2cIMA","name":"To-Do-List","nameWithOwner":"AlierPM/To-Do-List","url":"https://github.com/AlierPM/To-Do-List","description":"In this project, you will build a simple HTML list of To Do tasks. The list will be styled according to the specifications listed later in this lesson. This si…","stars":2,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2022-08-20T06:31:44Z","pushedAt":"2022-08-26T22:23:26Z","archived":false,"owner":{"login":"AlierPM","name":"Alier Philip Maguet","type":"User","url":"https://github.com/AlierPM","location":"Juba, South Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "d03a4fee47195e21",
-"updatedAt": "2026-12-15T12:07:26.277Z",
+"contentHash": "1c48369ced83bf9a",
+"updatedAt": "2026-12-15T14:52:54.249Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-15T12:07:26.277Z"
+"generatedAt": "2026-12-15T14:52:54.249Z"
 }

@@ -3,9 +3,9 @@
 "mode": "repositories",
 "methodologyVersion": "1.0.0",
 "country": {"code":"WF","name":"Wallis & Futuna","slug":"wallis-futuna"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":1,"candidates":19,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":21,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":19,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":21,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzQxODcyMjI=","name":"cbw-tools","nameWithOwner":"marcas1/cbw-tools","url":"https://github.com/marcas1/cbw-tools","description":"Tools around cyberwatch Vulnrabilty and compliance managers","stars":1,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2020-01-15T22:37:09Z","pushedAt":"2025-12-06T13:52:30Z","archived":false,"owner":{"login":"marcas1","name":null,"type":"User","url":"https://github.com/marcas1","location":"Wallis et Futuna","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzMDYwNjQ0NjQ=","name":"my-lnk-tools","nameWithOwner":"marcas1/my-lnk-tools","url":"https://github.com/marcas1/my-lnk-tools","description":"Tools andd scripts to manage Windows shortcut under linux","stars":1,"forks":0,"primaryLanguage":"Shell","license":{"spdxId":"LGPL-2.1"},"createdAt":"2020-10-21T15:13:04Z","pushedAt":"2020-10-22T14:33:41Z","archived":false,"owner":{"login":"marcas1","name":null,"type":"User","url":"https://github.com/marcas1","location":"Wallis et Futuna","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
@@ -27,8 +27,8 @@
   {"rank":18,"id":"R_kgDOJZhFOA","name":"x1b-remix","nameWithOwner":"strategos-nzr/x1b-remix","url":"https://github.com/strategos-nzr/x1b-remix","description":"Installation Suite for custom build XPS spectrometer setup using bluesky, databroker, and XiCAM for acquisition and experiment control.","stars":0,"forks":0,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2023-04-21T03:18:41Z","pushedAt":"2023-04-21T16:22:05Z","archived":false,"owner":{"login":"strategos-nzr","name":"Nick","type":"User","url":"https://github.com/strategos-nzr","location":"Wallis and Futuna","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-15"},
   {"rank":19,"id":"R_kgDOITuImg","name":"xspectratools","nameWithOwner":"strategos-nzr/xspectratools","url":"https://github.com/strategos-nzr/xspectratools","description":"Quick plotting and lite analysis routines for ALS soft x-ray absorption beamlines.","stars":0,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2022-10-25T22:14:20Z","pushedAt":"2024-04-28T17:45:37Z","archived":false,"owner":{"login":"strategos-nzr","name":"Nick","type":"User","url":"https://github.com/strategos-nzr","location":"Wallis and Futuna","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "0abb0a4e9d332b9b",
-"updatedAt": "2026-12-15T14:12:31.475Z",
+"contentHash": "d405683f04b348ac",
+"updatedAt": "2026-12-15T14:52:54.249Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-15T14:12:31.475Z"
+"generatedAt": "2026-12-15T14:52:54.249Z"
 }

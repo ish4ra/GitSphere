@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../vatican-city.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/vatican-city.md">👥<br><sub>Developers</sub><br><sub>🟢 100</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 42</sub> |
+| <a href="../vatican-city.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/vatican-city.md">👥<br><sub>Developers</sub><br><sub>🟢 100</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 42</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -224,15 +224,6 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/dru91ce"><img src="https://avatars.githubusercontent.com/u/98011531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dru91ce"><b>dru91ce</b></a><br><sub>&#64;dru91ce · 4 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/reijop"><img src="https://avatars.githubusercontent.com/u/799229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reijop"><b>Reijo Pitkanen</b></a><br><sub>&#64;reijop · 6 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -241,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/michaelraymondwood"><img src="https://avatars.githubusercontent.com/u/261593316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelraymondwood"><b>Michael Wood</b></a><br><sub>&#64;michaelraymondwood · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -250,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/kubonnt"><img src="https://avatars.githubusercontent.com/u/60918070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kubonnt"><b>kubonnt</b></a><br><sub>&#64;kubonnt · 15 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -259,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/arturoregueira"><img src="https://avatars.githubusercontent.com/u/153575836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arturoregueira"><b>Arturo Regueira</b></a><br><sub>&#64;arturoregueira · 2 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -268,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/EgorCorp-228"><img src="https://avatars.githubusercontent.com/u/102915483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EgorCorp-228"><b>EgorCorp-228</b></a><br><sub>&#64;EgorCorp-228 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -277,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Meister8d3"><img src="https://avatars.githubusercontent.com/u/174163418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meister8d3"><b>Friedrich Meister</b></a><br><sub>&#64;Meister8d3 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -286,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/TAST114"><img src="https://avatars.githubusercontent.com/u/295607833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TAST114"><b>TAST</b></a><br><sub>&#64;TAST114 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -295,7 +286,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/0xSums"><img src="https://avatars.githubusercontent.com/u/177404123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xSums"><b>﷽</b></a><br><sub>&#64;0xSums · 4 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -304,13 +295,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/NorgFire"><img src="https://avatars.githubusercontent.com/u/108142303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NorgFire"><b>omega&#95;nyaa</b></a><br><sub>&#64;NorgFire · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/dru91ce"><img src="https://avatars.githubusercontent.com/u/98011531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dru91ce"><b>dru91ce</b></a><br><sub>&#64;dru91ce · 4 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -428,8 +428,8 @@
 | 🥇 | [amogus](https://github.com/Czuowuek-SOS) <sub>&#64;Czuowuek-SOS</sub> | **2** | #5 |
 | 🥈 | [Ami](https://github.com/mateitheking) <sub>&#64;mateitheking</sub> | **1** | #1 |
 | 🥉 | [NOPR9D ☄️](https://github.com/NOPR9D) <sub>&#64;NOPR9D</sub> | **1** | #14 |
-| 4 | [dru91ce](https://github.com/dru91ce) <sub>&#64;dru91ce</sub> | **1** | #23 |
-| 5 | [TAST](https://github.com/TAST114) <sub>&#64;TAST114</sub> | **1** | #30 |
+| 4 | [TAST](https://github.com/TAST114) <sub>&#64;TAST114</sub> | **1** | #29 |
+| 5 | [dru91ce](https://github.com/dru91ce) <sub>&#64;dru91ce</sub> | **1** | #32 |
 
 </details>
 

@@ -5,7 +5,7 @@
 "country": {"code":"GQ","name":"Equatorial Guinea","slug":"equatorial-guinea"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":5,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":38,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":38,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKRsgYg","name":"MMAUD","nameWithOwner":"ntu-aris/MMAUD","url":"https://github.com/ntu-aris/MMAUD","description":"[ICRA-2024] MMAUD: A comprehensive multi-modal anti-UAV dataset for modern miniature drone threats","stars":299,"forks":30,"primaryLanguage":"SCSS","license":{"spdxId":"MIT"},"createdAt":"2023-09-10T13:15:30Z","pushedAt":"2026-10-27T19:53:13Z","archived":false,"owner":{"login":"ntu-aris","name":"NTU ARIS","type":"Organization","url":"https://github.com/ntu-aris","location":"S1-B4C-14, NTU, 50 Nanyang Avenue, Singapore 639798","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzMzU1Mzc2ODc=","name":"ntu_viral_dataset","nameWithOwner":"ntu-aris/ntu_viral_dataset","url":"https://github.com/ntu-aris/ntu_viral_dataset","description":null,"stars":241,"forks":19,"primaryLanguage":"SCSS","license":{"spdxId":"MIT"},"createdAt":"2021-02-03T07:07:17Z","pushedAt":"2026-10-25T20:27:37Z","archived":false,"owner":{"login":"ntu-aris","name":"NTU ARIS","type":"Organization","url":"https://github.com/ntu-aris","location":"S1-B4C-14, NTU, 50 Nanyang Avenue, Singapore 639798","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-15"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDORTG2Vw","name":"CARLOTA-RAQUEL-NCHAMA","nameWithOwner":"carlota-raquel/CARLOTA-RAQUEL-NCHAMA","url":"https://github.com/carlota-raquel/CARLOTA-RAQUEL-NCHAMA","description":"Estudiante de Ingenieria de Informatica","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-02-18T13:42:12Z","pushedAt":"2026-02-18T14:26:42Z","archived":false,"owner":{"login":"carlota-raquel","name":"Carlota Raquel Nchama Abeso","type":"User","url":"https://github.com/carlota-raquel","location":"Djibloho, Ciudad de la Paz","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-15"},
   {"rank":100,"id":"R_kgDOQWB-AA","name":"microservicios-tutorial","nameWithOwner":"carlota-raquel/microservicios-tutorial","url":"https://github.com/carlota-raquel/microservicios-tutorial","description":null,"stars":0,"forks":0,"primaryLanguage":"Java","license":null,"createdAt":"2025-11-15T03:35:13Z","pushedAt":"2025-11-15T03:53:21Z","archived":false,"owner":{"login":"carlota-raquel","name":"Carlota Raquel Nchama Abeso","type":"User","url":"https://github.com/carlota-raquel","location":"Djibloho, Ciudad de la Paz","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "8e48c45eea7caaf0",
-"updatedAt": "2026-12-15T14:12:31.475Z",
+"contentHash": "351082e3e8fb1ea0",
+"updatedAt": "2026-12-15T14:52:54.249Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-15T14:12:31.475Z"
+"generatedAt": "2026-12-15T14:52:54.249Z"
 }

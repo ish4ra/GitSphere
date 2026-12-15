@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 77</sub> | <a href="./developers/palau.md">👥<br><sub>Developers</sub><br><sub>🟡 17</sub></a> | <a href="./contributors/palau.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 79</sub> | <a href="./developers/palau.md">👥<br><sub>Developers</sub><br><sub>🟡 17</sub></a> | <a href="./contributors/palau.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>77</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;36 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;36 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PW.json">JSON</a>
 
 </div>
 
@@ -514,48 +514,62 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/lustrecker-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lustrecker-lang/rustytalk"><b>lustrecker-lang/rustytalk</b></a><br><sub>Rusty Website</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/lustrecker-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lustrecker-lang/whosfreeweb"><b>lustrecker-lang/whosfreeweb</b></a><br><sub>whosfreewebsite</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/nbaulesglobalsolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nbaulesglobalsolutions/probable-potato"><b>nbaulesglobalsolutions/probable-potato</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Redacted85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Redacted85/Razor-Gale-Tenk-no-Kaze-F-jin-Tenk-no-Kaze-"><b>Redacted85/Razor-Gale-Tenk-no-Kaze-F-jin-Tenk-no-Kaze-</b></a><br><sub>//blinding speed solana tx&#39;s - money printer on steroids</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/rite-of-moloch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rite-of-moloch/.github"><b>rite-of-moloch/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/rite-of-moloch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rite-of-moloch/RiteOfMoloch-v0.1"><b>rite-of-moloch/RiteOfMoloch-v0.1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/rite-of-moloch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rite-of-moloch/rom-frontend"><b>rite-of-moloch/rom-frontend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/satosheetcorp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satosheetcorp/satosheet"><b>satosheetcorp/satosheet</b></a><br><sub>satosheet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/tekinged.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tekinged/.github"><b>tekinged/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -573,13 +587,13 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 35 | ████████ | 19 | #1 <a href="https://github.com/tekinged/missing">tekinged/missing</a> |
 | Java | 29 | ██████▋ | 7 | #3 <a href="https://github.com/CMPUT301F25chicks/chicks-events">CMPUT301F25chicks/chicks-events</a> |
+| HTML | 3 | ▋ | 6 | #2 <a href="https://github.com/tekinged/tekinged.com">tekinged/tekinged.com</a> |
 | TypeScript | 3 | ▋ | 2 | #4 <a href="https://github.com/rite-of-moloch/RiteOfMoloch-v1.0">rite-of-moloch/RiteOfMoloch-v1.0</a> |
 | JavaScript | 3 | ▋ | 0 | #38 <a href="https://github.com/Dohrnii-Labs/Academy-Backoffice">Dohrnii-Labs/Academy-Backoffice</a> |
 | C# | 2 | ▌ | 1 | #7 <a href="https://github.com/jbalbalosa/JokesWebApp_">jbalbalosa/JokesWebApp&#95;</a> |
 | CSS | 2 | ▌ | 0 | #31 <a href="https://github.com/bcys/bcys.github.io">bcys/bcys.github.io</a> |
-| HTML | 1 | ▎ | 6 | #2 <a href="https://github.com/tekinged/tekinged.com">tekinged/tekinged.com</a> |
 | Visual Basic .NET | 1 | ▎ | 1 | #12 <a href="https://github.com/jbalbalosa/Surangel_and_Sons_ERT4">jbalbalosa/Surangel&#95;and&#95;Sons&#95;ERT4</a> |
-| Solidity | 1 | ▎ | 0 | #74 <a href="https://github.com/rite-of-moloch/RiteOfMoloch-v0.1">rite-of-moloch/RiteOfMoloch-v0.1</a> |
+| Solidity | 1 | ▎ | 0 | #76 <a href="https://github.com/rite-of-moloch/RiteOfMoloch-v0.1">rite-of-moloch/RiteOfMoloch-v0.1</a> |
 
 </details>
 
@@ -588,8 +602,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 77 attributed candidates are tracked.
-- 1 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 79 attributed candidates are tracked.
 - **Location discovery:** term 39 of 40 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
