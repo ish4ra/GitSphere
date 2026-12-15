@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 470</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 116</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 470</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 115</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;26k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IQ.json">JSON</a>
 
 </div>
 
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/sa4hnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sa4hnd/YouDash"><b>sa4hnd/YouDash</b></a><br><sub>YouDash brings native YouTube to Apple CarPlay with YouMod ad blocking, responsive layouts, and an on-screen keyboard.…</sub></td>
-<td align="right"><b>690</b></td>
-<td align="right">74</td>
+<td align="right"><b>708</b></td>
+<td align="right">73</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | C# | 6 | ██▍ | 947 | #15 <a href="https://github.com/PawanOsman/ChatGPT.Net">PawanOsman/ChatGPT.Net</a> |
 | C++ | 4 | █▋ | 401 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
 | Kotlin | 4 | █▋ | 294 | #24 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
-| Objective-C | 2 | ▊ | 720 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
+| Objective-C | 2 | ▊ | 738 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |
 | Swift | 2 | ▊ | 262 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
 | Java | 2 | ▊ | 169 | #35 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |

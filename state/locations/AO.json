@@ -6,9 +6,9 @@
 "terms": {"count":134,"fingerprint":"134:8ed7d82e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Angola","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:04.589Z","stats":{"splits":25,"leaves":24,"pages":47}},
+"active": {"term":"Angola","kind":"users","queue":[{"metric":[2,2],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:04.589Z","stats":{"splits":26,"leaves":25,"pages":52}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":72,"pages":47,"accounts":1287},
+"stats": {"requests":78,"pages":52,"accounts":1498},
 "updatedAt": "2026-11-22T10:48:04.589Z"
 }

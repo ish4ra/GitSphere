@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/MicroPythonOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MicroPythonOS/MicroPythonOS"><b>MicroPythonOS/MicroPythonOS</b></a><br><sub>A complete operating system for microcontrollers like the ESP32, inspired by Android and iOS.</sub></td>
 <td align="right"><b>791</b></td>
-<td align="right">102</td>
+<td align="right">100</td>
 <td>C</td>
 </tr>
 <tr>

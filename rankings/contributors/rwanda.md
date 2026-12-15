@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/iragena25egide"><img src="https://avatars.githubusercontent.com/u/81806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iragena25egide"><b>egide iragena</b></a><br><sub>&#64;iragena25egide · 115 followers</sub></td>
-<td align="right"><b>1,325</b></td>
-<td align="right">1,307</td>
+<td align="right"><b>1,286</b></td>
+<td align="right">1,268</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -125,9 +125,9 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Mucyo-chris"><img src="https://avatars.githubusercontent.com/u/183734587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mucyo-chris"><b>Christian MUCYO</b></a><br><sub>&#64;Mucyo-chris · 386 followers</sub></td>
-<td align="right"><b>1,124</b></td>
-<td align="right">1,055</td>
+<td><a href="https://github.com/Mucyo-chris"><img src="https://avatars.githubusercontent.com/u/183734587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mucyo-chris"><b>Christian MUCYO</b></a><br><sub>&#64;Mucyo-chris · 387 followers</sub></td>
+<td align="right"><b>996</b></td>
+<td align="right">928</td>
 <td align="right">42</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -602,6 +602,15 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/Claudine2004"><img src="https://avatars.githubusercontent.com/u/157997533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Claudine2004"><b>Claudine</b></a><br><sub>&#64;Claudine2004 · 0 followers</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">42</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/ABDUSALIMSUBAHIELBASHI"><img src="https://avatars.githubusercontent.com/u/217039418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABDUSALIMSUBAHIELBASHI"><b>Abdu Salim &#91; Mr push &#93;</b></a><br><sub>&#64;ABDUSALIMSUBAHIELBASHI · 261 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">22</td>
@@ -610,7 +619,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/arsenemugisha"><img src="https://avatars.githubusercontent.com/u/93091738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsenemugisha"><b>mugisha arsene</b></a><br><sub>&#64;arsenemugisha · 1 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">50</td>
@@ -619,7 +628,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/gilbert650"><img src="https://avatars.githubusercontent.com/u/199798267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gilbert650"><b>MUGISHA Gilbert</b></a><br><sub>&#64;gilbert650 · 0 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">27</td>
@@ -628,7 +637,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/belysenatete"><img src="https://avatars.githubusercontent.com/u/110929560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/belysenatete"><b>belysenatete</b></a><br><sub>&#64;belysenatete · 0 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">48</td>
@@ -637,7 +646,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/ikuzweelisa"><img src="https://avatars.githubusercontent.com/u/163114861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikuzweelisa"><b>Ikuzwe</b></a><br><sub>&#64;ikuzweelisa · 1,657 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">43</td>
@@ -646,22 +655,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/asmaatagelsir"><img src="https://avatars.githubusercontent.com/u/231688838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asmaatagelsir"><b>Asmaa Tagelsir</b></a><br><sub>&#64;asmaatagelsir · 1 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">43</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/Claudine2004"><img src="https://avatars.githubusercontent.com/u/157997533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Claudine2004"><b>Claudine</b></a><br><sub>&#64;Claudine2004 · 0 followers</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">37</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/Remy1010"><img src="https://avatars.githubusercontent.com/u/276074275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Remy1010"><b>CYUSA REMY ISHIMWE</b></a><br><sub>&#64;Remy1010 · 102 followers</sub></td>
+<td><a href="https://github.com/Remy1010"><img src="https://avatars.githubusercontent.com/u/276074275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Remy1010"><b>CYUSA REMY ISHIMWE</b></a><br><sub>&#64;Remy1010 · 103 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">15</td>
 <td align="right">2</td>

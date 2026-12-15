@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/Shipow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shipow/searchstone"><b>Shipow/searchstone</b></a><br><sub>:black&#95;joker: Hearthstone&#39;s cards search engine built with algolia instantsearch.</sub></td>
 <td align="right"><b>128</b></td>
-<td align="right">22</td>
+<td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>

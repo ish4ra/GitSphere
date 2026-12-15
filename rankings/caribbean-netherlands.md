@@ -696,28 +696,28 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/oliviervet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliviervet/urban-enigma"><b>oliviervet/urban-enigma</b></a><br><sub>city dashboards</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/PickuphurenBonaire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PickuphurenBonaire/pickupbonaire"><b>PickuphurenBonaire/pickupbonaire</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/polamierzejewska.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polamierzejewska/machine-learning"><b>polamierzejewska/machine-learning</b></a><br><sub>Assignments for Fundamentals of Machine Learning</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/tgkinney1351.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tgkinney1351/tgkinney"><b>tgkinney1351/tgkinney</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/TheCactusGuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheCactusGuy/enlive"><b>TheCactusGuy/enlive</b></a></td>
+<td><img src="https://github.com/tgkinney1351.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tgkinney1351/tgkinney"><b>tgkinney1351/tgkinney</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -758,8 +758,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 107 attributed candidates are tracked.
-- 23 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 108 attributed candidates are tracked.
+- 21 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

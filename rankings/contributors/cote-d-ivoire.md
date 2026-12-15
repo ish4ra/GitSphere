@@ -387,8 +387,8 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/adewalesamuel"><img src="https://avatars.githubusercontent.com/u/37175266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adewalesamuel"><b>Samuel Adewale</b></a><br><sub>&#64;adewalesamuel · 5 followers</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">195</td>
+<td align="right"><b>206</b></td>
+<td align="right">201</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -881,15 +881,6 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/Innocentkonan93"><img src="https://avatars.githubusercontent.com/u/63507839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Innocentkonan93"><b>Konan Koffi Innocent</b></a><br><sub>&#64;Innocentkonan93 · 1 followers</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">21</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/Gauthier7312"><img src="https://avatars.githubusercontent.com/u/57389480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gauthier7312"><b>K.Gauthier kader wilfried</b></a><br><sub>&#64;Gauthier7312 · 9 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">15</td>
@@ -898,12 +889,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/boyeClaude"><img src="https://avatars.githubusercontent.com/u/25248586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boyeClaude"><b>Frederic Boye</b></a><br><sub>&#64;boyeClaude · 137 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">12</td>
 <td align="right">3</td>
 <td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/Innocentkonan93"><img src="https://avatars.githubusercontent.com/u/63507839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Innocentkonan93"><b>Konan Koffi Innocent</b></a><br><sub>&#64;Innocentkonan93 · 1 followers</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">20</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1051,7 +1051,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 191 of 1,186 discovered developers (995 awaiting measurement).
+- **Measured:** 191 of 1,212 discovered developers (1,021 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

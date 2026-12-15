@@ -178,24 +178,24 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/AlipSnowMan"><img src="https://avatars.githubusercontent.com/u/218337761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlipSnowMan"><b>Alip Bin Abdullah</b></a><br><sub>&#64;AlipSnowMan</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">39</td>
-<td><sub>Brunei Darussalam</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/zerosansan"><img src="https://avatars.githubusercontent.com/u/13113910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zerosansan"><b>Hafiq Anas</b></a><br><sub>&#64;zerosansan</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">10</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/bk7312"><img src="https://avatars.githubusercontent.com/u/14029543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bk7312"><b>Boon Kai</b></a><br><sub>&#64;bk7312</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">48</td>
 <td><sub>Brunei</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/AlipSnowMan"><img src="https://avatars.githubusercontent.com/u/218337761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlipSnowMan"><b>Alip Bin Abdullah</b></a><br><sub>&#64;AlipSnowMan</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">39</td>
+<td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -1013,7 +1013,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 350 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 32 of 47 in round 1.
+- **Location discovery:** term 35 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

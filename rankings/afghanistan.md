@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/AntiCope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntiCope/meteor-crash-addon"><b>AntiCope/meteor-crash-addon</b></a><br><sub>Add-on that includes various server crashing methods</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">36</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/shahghasiadil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahghasiadil/laravel-clean-architecture-ddd-cqrs"><b>shahghasiadil/laravel-clean-architecture-ddd-cqrs</b></a><br><sub>Explore Domain-Driven Design and CQRS in Laravel with this clean and scalable architecture template, ideal for complex…</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">29</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/AntiCope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntiCope/meteor-crash-addon"><b>AntiCope/meteor-crash-addon</b></a><br><sub>Add-on that includes various server crashing methods</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">36</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -738,7 +738,7 @@
 | No language detected | 10 | ██▌ | 2.5k | #1 <a href="https://github.com/openlibrecommunity/olcrtc">openlibrecommunity/olcrtc</a> |
 | Python | 7 | █▊ | 398 | #28 <a href="https://github.com/AntiCope/anticope.ml">AntiCope/anticope.ml</a> |
 | Go | 5 | █▎ | 872 | #8 <a href="https://github.com/openlibrecommunity/twl">openlibrecommunity/twl</a> |
-| Java | 4 | █ | 934 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
+| Java | 4 | █ | 935 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
 | TypeScript | 4 | █ | 295 | #38 <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter">ahmadjoya/typescript-express-mongoose-s…</a> |
 | HTML | 3 | ▊ | 198 | #31 <a href="https://github.com/shayanheidari01/rubika">shayanheidari01/rubika</a> |
 | Rust | 2 | ▌ | 675 | #5 <a href="https://github.com/AryanpurTech/BlueEngine">AryanpurTech/BlueEngine</a> |

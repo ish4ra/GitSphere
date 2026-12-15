@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/javisperez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javisperez/tailwindcolorshades"><b>javisperez/tailwindcolorshades</b></a><br><sub>Color shades generator for TailwindCSS - https://javisperez.github.io/tailwindcolorshades</sub></td>
-<td align="right"><b>765</b></td>
+<td align="right"><b>764</b></td>
 <td align="right">59</td>
 <td>Vue</td>
 </tr>

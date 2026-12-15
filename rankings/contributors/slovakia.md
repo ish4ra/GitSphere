@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/PavolUlicny"><img src="https://avatars.githubusercontent.com/u/200281279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PavolUlicny"><b>Pavol Ulicny</b></a><br><sub>&#64;PavolUlicny · 106 followers</sub></td>
+<td><a href="https://github.com/PavolUlicny"><img src="https://avatars.githubusercontent.com/u/200281279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PavolUlicny"><b>Pavol Ulicny</b></a><br><sub>&#64;PavolUlicny · 104 followers</sub></td>
 <td align="right"><b>2,357</b></td>
 <td align="right">2,343</td>
 <td align="right">3</td>
@@ -791,21 +791,21 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/gabonator"><img src="https://avatars.githubusercontent.com/u/1020041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabonator"><b>Gabriel Valky</b></a><br><sub>&#64;gabonator · 181 followers</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">90</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/jborza"><img src="https://avatars.githubusercontent.com/u/9028155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jborza"><b>Juraj Borza</b></a><br><sub>&#64;jborza · 62 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">61</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">8</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/gabonator"><img src="https://avatars.githubusercontent.com/u/1020041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabonator"><b>Gabriel Valky</b></a><br><sub>&#64;gabonator · 181 followers</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">82</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">88</td>

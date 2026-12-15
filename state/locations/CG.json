@@ -6,9 +6,9 @@
 "terms": {"count":46,"fingerprint":"46:b2929e03"},
 "termIndex": 2,
 "specIndex": 0,
-"active": {"term":"Congo","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-25T04:28:03.456Z","stats":{"splits":27,"leaves":26,"pages":33}},
+"active": {"term":"Congo","kind":"users","queue":[{"metric":[0,0],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-25T04:28:03.456Z","stats":{"splits":27,"leaves":27,"pages":39}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":70,"pages":43,"accounts":919},
+"stats": {"requests":76,"pages":49,"accounts":1183},
 "updatedAt": "2026-11-25T04:28:03.456Z"
 }

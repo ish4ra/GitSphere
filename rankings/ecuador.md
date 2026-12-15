@@ -89,13 +89,13 @@
 <td align="right">10</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-charts"><b>asantibanez/livewire-charts</b></a><br><sub>Neat Livewire Charts for your Laravel projects</sub></td>
 <td align="right"><b>897</b></td>
-<td align="right">181</td>
+<td align="right">180</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Eddycrack864.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eddycrack864/UVR5-UI"><b>Eddycrack864/UVR5-UI</b></a><br><sub>Ultimate Vocal Remover 5 with Gradio UI. Separate an audio file into various stems, using multiple models</sub></td>
-<td align="right"><b>843</b></td>
+<td align="right"><b>845</b></td>
 <td align="right">76</td>
 <td>Python</td>
 </tr>

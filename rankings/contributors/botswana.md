@@ -350,15 +350,6 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/GovanDBT"><img src="https://avatars.githubusercontent.com/u/62579660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GovanDBT"><b>Thembi Dibotelo</b></a><br><sub>&#64;GovanDBT · 12 followers</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">67</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/ThabangIsaac1"><img src="https://avatars.githubusercontent.com/u/43004808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThabangIsaac1"><b>Thabang&#95;Isaka</b></a><br><sub>&#64;ThabangIsaac1 · 23 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">74</td>
@@ -367,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Carol-A-Mosenki"><img src="https://avatars.githubusercontent.com/u/250173207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carol-A-Mosenki"><b>Carol Abang Mosenki</b></a><br><sub>&#64;Carol-A-Mosenki · 3 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">61</td>
@@ -376,11 +367,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/chimbise"><img src="https://avatars.githubusercontent.com/u/58652155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chimbise"><b>chimbise</b></a><br><sub>&#64;chimbise · 2 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">70</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/GovanDBT"><img src="https://avatars.githubusercontent.com/u/62579660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GovanDBT"><b>Thembi Dibotelo</b></a><br><sub>&#64;GovanDBT · 12 followers</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">64</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1033,7 +1033,7 @@
 - **Measured:** 192 of 1,113 discovered developers (921 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 1 of 118 in round 1.
+- **Location discovery:** term 4 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

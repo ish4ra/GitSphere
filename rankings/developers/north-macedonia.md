@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/BojanaVasilevska"><img src="https://avatars.githubusercontent.com/u/38317008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BojanaVasilevska"><b>Bojana</b></a><br><sub>&#64;BojanaVasilevska</sub></td>
-<td align="right"><b>289</b></td>
+<td align="right"><b>285</b></td>
 <td align="right">29</td>
 <td><sub>Macedonia</sub></td>
 </tr>

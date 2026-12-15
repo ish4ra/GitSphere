@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Oil3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oil3/Mkv-Quicklook"><b>Oil3/Mkv-Quicklook</b></a><br><sub>Update November 3rd 2025: free macOS plugin to play mkv movies in Quick Look Preview.</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
@@ -737,7 +737,7 @@
 | No language detected | 9 | ███▍ | 683 | #3 <a href="https://github.com/migueesc123/PowerBIRESTAPI">migueesc123/PowerBIRESTAPI</a> |
 | C++ | 9 | ███▍ | 263 | #32 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
 | PHP | 7 | ██▋ | 603 | #4 <a href="https://github.com/calvinfroedge/codeigniter-payments">calvinfroedge/codeigniter-payments</a> |
-| C | 7 | ██▋ | 310 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
+| C | 7 | ██▋ | 311 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
 | Python | 4 | █▌ | 205 | #18 <a href="https://github.com/muniter/halinuxcompanion">muniter/halinuxcompanion</a> |
 | Java | 4 | █▌ | 130 | #28 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
 | Rust | 4 | █▌ | 129 | #24 <a href="https://github.com/juanra/audiobook-forge">juanra/audiobook-forge</a> |

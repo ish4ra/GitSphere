@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 555</sub></a> | <a href="./contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 124</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 623</sub></a> | <a href="./contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 124</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/jxsey19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxsey19/GoFetch"><b>jxsey19/GoFetch</b></a><br><sub>A Neofetch inspired program, made in Golang.</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/knowledge-sharing-campaign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knowledge-sharing-campaign/QuickBooking"><b>knowledge-sharing-campaign/QuickBooking</b></a><br><sub>A python web app for the knowledge sharing campaign</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">7</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/knowledge-sharing-campaign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knowledge-sharing-campaign/site"><b>knowledge-sharing-campaign/site</b></a><br><sub>knowledgesharingcampaign.org source</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Styven-Emmanuel-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Styven-Emmanuel-Dev/WhatsApp-base-bot-"><b>Styven-Emmanuel-Dev/WhatsApp-base-bot-</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/fongwama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fongwama/Mosungi"><b>fongwama/Mosungi</b></a><br><sub>Application d&#39;aide au personel medecin, de lutte contre les épidemies et de sensibilisation de masse</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">3</td>
-<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>13 languages</b> — led by Python (37 repositories)</summary>
+<summary><b>12 languages</b> — led by Python (37 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -737,14 +737,13 @@
 | HTML | 12 | ██▋ | 109 | #48 <a href="https://github.com/IMA-WorldHealth/bhima-1.X">IMA-WorldHealth/bhima-1.X</a> |
 | No language detected | 11 | ██▍ | 363 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
 | CSS | 10 | ██▏ | 104 | #34 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |
+| Go | 5 | █▏ | 99 | #4 <a href="https://github.com/josuebrunel/ezauth">josuebrunel/ezauth</a> |
 | TypeScript | 5 | █▏ | 59 | #28 <a href="https://github.com/Osiris-Balonga/docn-ui">Osiris-Balonga/docn-ui</a> |
-| Go | 4 | ▉ | 93 | #4 <a href="https://github.com/josuebrunel/ezauth">josuebrunel/ezauth</a> |
 | PHP | 2 | ▍ | 20 | #39 <a href="https://github.com/lepresk/momo-api">lepresk/momo-api</a> |
 | Lua | 1 | ▎ | 29 | #14 <a href="https://github.com/chronoss09/Script-Mod-PS4">chronoss09/Script-Mod-PS4</a> |
 | Dart | 1 | ▎ | 10 | #52 <a href="https://github.com/leloeduk/trouvemoi">leloeduk/trouvemoi</a> |
 | C# | 1 | ▎ | 9 | #72 <a href="https://github.com/DanKyungu/OverSheet">DanKyungu/OverSheet</a> |
 | Ruby | 1 | ▎ | 7 | #88 <a href="https://github.com/destino92/freelance">destino92/freelance</a> |
-| Java | 1 | ▎ | 5 | #100 <a href="https://github.com/fongwama/Mosungi">fongwama/Mosungi</a> |
 
 </details>
 
@@ -754,7 +753,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
-- 125 multi-repository owners are queued for expansion.
+- 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 2 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

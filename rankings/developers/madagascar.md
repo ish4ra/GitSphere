@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/andostronaut"><img src="https://avatars.githubusercontent.com/u/65276708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andostronaut"><b>Ando</b></a><br><sub>&#64;andostronaut</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">207</td>
 <td><sub>Antananarivo, MG</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Ydiboras04"><img src="https://avatars.githubusercontent.com/u/218462244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ydiboras04"><b>Nomeny Mitia ANDRIAMAHEVA</b></a><br><sub>&#64;Ydiboras04</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">20</td>
 <td><sub>Madagascar, Antananarivo</sub></td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/HeryTal"><img src="https://avatars.githubusercontent.com/u/142089902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeryTal"><b>RAHERINIRINA Jocelyn</b></a><br><sub>&#64;HeryTal</sub></td>
-<td align="right"><b>80</b></td>
+<td align="right"><b>79</b></td>
 <td align="right">32</td>
 <td><sub>Madagascar</sub></td>
 </tr>

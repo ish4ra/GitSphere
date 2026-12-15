@@ -189,15 +189,15 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Grld-Andy"><img src="https://avatars.githubusercontent.com/u/169835168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Grld-Andy"><b>Andy Ansong</b></a><br><sub>&#64;Grld-Andy · 160 followers</sub></td>
-<td align="right"><b>910</b></td>
-<td align="right">878</td>
+<td align="right"><b>901</b></td>
+<td align="right">869</td>
 <td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/ChristianAgyapong"><img src="https://avatars.githubusercontent.com/u/171925164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristianAgyapong"><b>Christian Agyapong</b></a><br><sub>&#64;ChristianAgyapong · 102 followers</sub></td>
+<td><a href="https://github.com/ChristianAgyapong"><img src="https://avatars.githubusercontent.com/u/171925164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristianAgyapong"><b>Christian Agyapong</b></a><br><sub>&#64;ChristianAgyapong · 104 followers</sub></td>
 <td align="right"><b>789</b></td>
 <td align="right">718</td>
 <td align="right">62</td>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/VirtusDakura"><img src="https://avatars.githubusercontent.com/u/171680462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VirtusDakura"><b>Virtus Dakura</b></a><br><sub>&#64;VirtusDakura · 102 followers</sub></td>
+<td><a href="https://github.com/VirtusDakura"><img src="https://avatars.githubusercontent.com/u/171680462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VirtusDakura"><b>Virtus Dakura</b></a><br><sub>&#64;VirtusDakura · 101 followers</sub></td>
 <td align="right"><b>470</b></td>
 <td align="right">365</td>
 <td align="right">62</td>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/KwesitheDev"><img src="https://avatars.githubusercontent.com/u/174883738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KwesitheDev"><b>Godfred Kwesi Agyeman</b></a><br><sub>&#64;KwesitheDev · 102 followers</sub></td>
+<td><a href="https://github.com/KwesitheDev"><img src="https://avatars.githubusercontent.com/u/174883738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KwesitheDev"><b>Godfred Kwesi Agyeman</b></a><br><sub>&#64;KwesitheDev · 101 followers</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">359</td>
 <td align="right">0</td>
@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/austinbediako"><img src="https://avatars.githubusercontent.com/u/75854997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/austinbediako"><b>Austin Bediako</b></a><br><sub>&#64;austinbediako · 104 followers</sub></td>
+<td><a href="https://github.com/austinbediako"><img src="https://avatars.githubusercontent.com/u/75854997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/austinbediako"><b>Austin Bediako</b></a><br><sub>&#64;austinbediako · 105 followers</sub></td>
 <td align="right"><b>347</b></td>
 <td align="right">279</td>
 <td align="right">43</td>
@@ -467,9 +467,9 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/braswelljr"><img src="https://avatars.githubusercontent.com/u/53278231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/braswelljr"><b>Braswell Kenneth Azu Junior</b></a><br><sub>&#64;braswelljr · 101 followers</sub></td>
-<td align="right"><b>242</b></td>
-<td align="right">204</td>
+<td><a href="https://github.com/braswelljr"><img src="https://avatars.githubusercontent.com/u/53278231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/braswelljr"><b>Braswell Kenneth Azu Junior</b></a><br><sub>&#64;braswelljr · 100 followers</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">200</td>
 <td align="right">12</td>
 <td align="right">1</td>
 <td align="right">11</td>
@@ -522,8 +522,8 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/Mushud"><img src="https://avatars.githubusercontent.com/u/30238304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mushud"><b>Mushud Kofi</b></a><br><sub>&#64;Mushud · 265 followers</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">145</td>
+<td align="right"><b>149</b></td>
+<td align="right">146</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

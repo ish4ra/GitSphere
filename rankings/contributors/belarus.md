@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>93</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;56k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>93</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;56k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
 
 </div>
 
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/fxpw"><img src="https://avatars.githubusercontent.com/u/84588274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fxpw"><b>fxpw</b></a><br><sub>&#64;fxpw · 77 followers</sub></td>
+<td><a href="https://github.com/fxpw"><img src="https://avatars.githubusercontent.com/u/84588274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fxpw"><b>fxpw</b></a><br><sub>&#64;fxpw · 78 followers</sub></td>
 <td align="right"><b>483</b></td>
 <td align="right">345</td>
 <td align="right">15</td>
@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/Pathologic"><img src="https://avatars.githubusercontent.com/u/3012304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pathologic"><b>Pathologic</b></a><br><sub>&#64;Pathologic · 54 followers</sub></td>
+<td><a href="https://github.com/Pathologic"><img src="https://avatars.githubusercontent.com/u/3012304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pathologic"><b>Pathologic</b></a><br><sub>&#64;Pathologic · 53 followers</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">54</td>
 <td align="right">4</td>
@@ -710,21 +710,21 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/alexandrgoryachko"><img src="https://avatars.githubusercontent.com/u/17109581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandrgoryachko"><b>Alexandr</b></a><br><sub>&#64;alexandrgoryachko · 0 followers</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/asaskevich"><img src="https://avatars.githubusercontent.com/u/5049590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asaskevich"><b>Aliaksei (Alex) Saskevich</b></a><br><sub>&#64;asaskevich · 188 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/alexandrgoryachko"><img src="https://avatars.githubusercontent.com/u/17109581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandrgoryachko"><b>Alexandr</b></a><br><sub>&#64;alexandrgoryachko · 0 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -924,7 +924,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 194 of 1,398 discovered developers (1,204 awaiting measurement).
+- **Measured:** 194 of 1,491 discovered developers (1,297 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 159 in round 1.

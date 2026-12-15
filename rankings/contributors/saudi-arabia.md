@@ -171,10 +171,10 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/timofeymukha"><img src="https://avatars.githubusercontent.com/u/7013791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timofeymukha"><b>Timofey Mukha</b></a><br><sub>&#64;timofeymukha · 124 followers</sub></td>
-<td align="right"><b>645</b></td>
-<td align="right">256</td>
+<td align="right"><b>664</b></td>
+<td align="right">267</td>
 <td align="right">136</td>
-<td align="right">235</td>
+<td align="right">243</td>
 <td align="right">8</td>
 </tr>
 <tr>
@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/SEAbdulbasit"><img src="https://avatars.githubusercontent.com/u/33172684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SEAbdulbasit"><b>Abdul Basit</b></a><br><sub>&#64;SEAbdulbasit · 752 followers</sub></td>
+<td><a href="https://github.com/SEAbdulbasit"><img src="https://avatars.githubusercontent.com/u/33172684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SEAbdulbasit"><b>Abdul Basit</b></a><br><sub>&#64;SEAbdulbasit · 751 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">86</td>
 <td align="right">1</td>
@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/ecleel"><img src="https://avatars.githubusercontent.com/u/25447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ecleel"><b>Abdulaziz Alshetwi</b></a><br><sub>&#64;ecleel · 190 followers</sub></td>
+<td><a href="https://github.com/ecleel"><img src="https://avatars.githubusercontent.com/u/25447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ecleel"><b>Abdulaziz Alshetwi</b></a><br><sub>&#64;ecleel · 191 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">15</td>
 <td align="right">8</td>
@@ -942,9 +942,9 @@
 | 106 | [Bandar Alruwaili](https://github.com/BandarHL) <sub>&#64;BandarHL</sub> | **8** | 3 | 2 | 0 | 0 |
 | 107 | [Mazen Abdullah](https://github.com/mznmel) <sub>&#64;mznmel</sub> | **7** | 5 | 0 | 0 | 0 |
 | 108 | [Abdullah Alhazmy](https://github.com/alhazmy13) <sub>&#64;alhazmy13</sub> | **7** | 3 | 1 | 2 | 0 |
-| 109 | [Suhail Alkowaileet](https://github.com/xsoh) <sub>&#64;xsoh</sub> | **7** | 2 | 2 | 1 | 0 |
-| 110 | [MinhBau](https://github.com/minhbau) <sub>&#64;minhbau</sub> | **7** | 0 | 0 | 0 | 0 |
-| 111 | [AbdulRhman Alfaifi](https://github.com/AbdulRhmanAlfaifi) <sub>&#64;AbdulRhmanAlfaifi</sub> | **5** | 5 | 0 | 0 | 0 |
+| 109 | [MinhBau](https://github.com/minhbau) <sub>&#64;minhbau</sub> | **7** | 0 | 0 | 0 | 0 |
+| 110 | [AbdulRhman Alfaifi](https://github.com/AbdulRhmanAlfaifi) <sub>&#64;AbdulRhmanAlfaifi</sub> | **5** | 5 | 0 | 0 | 0 |
+| 111 | [Suhail Alkowaileet](https://github.com/xsoh) <sub>&#64;xsoh</sub> | **5** | 2 | 1 | 1 | 0 |
 | 112 | [Saif Al-Harthi](https://github.com/saifalharthi) <sub>&#64;saifalharthi</sub> | **5** | 1 | 1 | 0 | 0 |
 | 113 | [Naif Alshaye](https://github.com/naifalshaye) <sub>&#64;naifalshaye</sub> | **4** | 4 | 0 | 0 | 0 |
 | 114 | [Mais Alheraki](https://github.com/pr-Mais) <sub>&#64;pr-Mais</sub> | **4** | 3 | 0 | 0 | 1 |
@@ -996,7 +996,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mohannad Faihan Otaibi](https://github.com/mo9a7i) <sub>&#64;mo9a7i</sub> | **2,343** | #2 |
 | 🥈 | [orangci](https://github.com/orangci) <sub>&#64;orangci</sub> | **255** | #6 |
-| 🥉 | [Timofey Mukha](https://github.com/timofeymukha) <sub>&#64;timofeymukha</sub> | **235** | #17 |
+| 🥉 | [Timofey Mukha](https://github.com/timofeymukha) <sub>&#64;timofeymukha</sub> | **243** | #17 |
 | 4 | [Zaid Alyafeai](https://github.com/zaidalyafeai) <sub>&#64;zaidalyafeai</sub> | **141** | #22 |
 | 5 | [Lisandro Dalcin](https://github.com/dalcinl) <sub>&#64;dalcinl</sub> | **30** | #15 |
 | 6 | [Abdulrahman Mosaibah](https://github.com/Mosaibah) <sub>&#64;Mosaibah</sub> | **18** | #75 |

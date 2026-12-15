@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>43</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;184 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>43</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;185 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FM.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/MotherSphere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MotherSphere/NIKKE-Launcher-Check"><b>MotherSphere/NIKKE-Launcher-Check</b></a><br><sub>Read-only check for traces of the November 2026 NIKKE PC launcher compromise. Windows, Linux (Proton, Steam Deck) and m…</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
@@ -338,7 +338,7 @@
 | HTML | 5 | ██ | 0 | #14 <a href="https://github.com/Digitaltransform/github-slideshow">Digitaltransform/github-slideshow</a> |
 | TypeScript | 4 | █▋ | 0 | #15 <a href="https://github.com/Digitaltransform/Jamumas">Digitaltransform/Jamumas</a> |
 | Java | 3 | █▎ | 1 | #7 <a href="https://github.com/toshioue/TileMatcherGame">toshioue/TileMatcherGame</a> |
-| Rust | 1 | ▍ | 119 | #1 <a href="https://github.com/MotherSphere/NIKKE-Launcher-Check">MotherSphere/NIKKE-Launcher-Check</a> |
+| Rust | 1 | ▍ | 120 | #1 <a href="https://github.com/MotherSphere/NIKKE-Launcher-Check">MotherSphere/NIKKE-Launcher-Check</a> |
 | Visual Basic .NET | 1 | ▍ | 2 | #3 <a href="https://github.com/Cassonetto/Argoniano">Cassonetto/Argoniano</a> |
 | PHP | 1 | ▍ | 1 | #6 <a href="https://github.com/heyesr/sqliteedit">heyesr/sqliteedit</a> |
 | R | 1 | ▍ | 0 | #27 <a href="https://github.com/R-e-t-r-o-C-l-o-u-d/SALSA-vintergatan-uwu">R-e-t-r-o-C-l-o-u-d/SALSA-vintergatan-u…</a> |

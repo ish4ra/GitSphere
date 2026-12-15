@@ -458,6 +458,15 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/Behram-Khattak"><img src="https://avatars.githubusercontent.com/u/81041662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Behram-Khattak"><b>Behram Khattak</b></a><br><sub>&#64;Behram-Khattak · 87 followers</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">92</td>
+<td align="right">17</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/m-hamzak"><img src="https://avatars.githubusercontent.com/u/46857881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-hamzak"><b>Muhammad Hamza Khalid</b></a><br><sub>&#64;m-hamzak · 3 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">104</td>
@@ -466,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/JoshuaShalim"><img src="https://avatars.githubusercontent.com/u/89259536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshuaShalim"><b>Joshua Shalim</b></a><br><sub>&#64;JoshuaShalim · 1 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">94</td>
@@ -475,20 +484,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Santshoe"><img src="https://avatars.githubusercontent.com/u/240300575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Santshoe"><b>Sanele Ayanda Ndebele</b></a><br><sub>&#64;Santshoe · 0 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">99</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/Behram-Khattak"><img src="https://avatars.githubusercontent.com/u/81041662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Behram-Khattak"><b>Behram Khattak</b></a><br><sub>&#64;Behram-Khattak · 88 followers</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">88</td>
-<td align="right">17</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

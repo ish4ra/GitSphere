@@ -207,9 +207,9 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/SUBiango"><img src="https://avatars.githubusercontent.com/u/53955319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SUBiango"><b>UMARU SAHR BIANGO</b></a><br><sub>&#64;SUBiango · 5 followers</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">253</td>
-<td align="right">77</td>
+<td align="right"><b>326</b></td>
+<td align="right">245</td>
+<td align="right">78</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -377,15 +377,6 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/BarrieLAJ"><img src="https://avatars.githubusercontent.com/u/41100890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BarrieLAJ"><b>Alhaji Abubakarr Barrie</b></a><br><sub>&#64;BarrieLAJ · 20 followers</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">129</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/Mustapha-Official"><img src="https://avatars.githubusercontent.com/u/261605622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mustapha-Official"><b>Mustapha Gbanie</b></a><br><sub>&#64;Mustapha-Official · 10 followers</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">123</td>
@@ -394,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Jmsandi"><img src="https://avatars.githubusercontent.com/u/95098405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jmsandi"><b>jm sandi</b></a><br><sub>&#64;Jmsandi · 3 followers</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">120</td>
@@ -403,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/PeeapDev"><img src="https://avatars.githubusercontent.com/u/181523259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeeapDev"><b>mohamed abdul kabia</b></a><br><sub>&#64;PeeapDev · 3 followers</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">118</td>
@@ -412,7 +403,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/beodw"><img src="https://avatars.githubusercontent.com/u/48998844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beodw"><b>Beod Wilson</b></a><br><sub>&#64;beodw · 10 followers</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">132</td>
@@ -421,7 +412,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Macpernamcfarna"><img src="https://avatars.githubusercontent.com/u/175408018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Macpernamcfarna"><b>Macperna Mcfarna</b></a><br><sub>&#64;Macpernamcfarna · 29 followers</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">117</td>
@@ -430,13 +421,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/solomonx-star"><img src="https://avatars.githubusercontent.com/u/105060839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solomonx-star"><b>Solomon kanu</b></a><br><sub>&#64;solomonx-star · 17 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">52</td>
 <td align="right">39</td>
 <td align="right">0</td>
 <td align="right">35</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/BarrieLAJ"><img src="https://avatars.githubusercontent.com/u/41100890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BarrieLAJ"><b>Alhaji Abubakarr Barrie</b></a><br><sub>&#64;BarrieLAJ · 20 followers</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">116</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -979,7 +979,7 @@
 | 6 | [Christiana Mabel Nyuma](https://github.com/Mabel007) <sub>&#64;Mabel007</sub> | **124** | #13 |
 | 7 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **95** | #6 |
 | 8 | [Saidu](https://github.com/saidubundukamara) <sub>&#64;saidubundukamara</sub> | **80** | #3 |
-| 9 | [UMARU SAHR BIANGO](https://github.com/SUBiango) <sub>&#64;SUBiango</sub> | **77** | #21 |
+| 9 | [UMARU SAHR BIANGO](https://github.com/SUBiango) <sub>&#64;SUBiango</sub> | **78** | #21 |
 | 10 | [Ben](https://github.com/bnjox) <sub>&#64;bnjox</sub> | **61** | #8 |
 
 </details>
@@ -1007,7 +1007,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Solomon kanu](https://github.com/solomonx-star) <sub>&#64;solomonx-star</sub> | **35** | #46 |
+| 🥇 | [Solomon kanu](https://github.com/solomonx-star) <sub>&#64;solomonx-star</sub> | **35** | #45 |
 | 🥈 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **27** | #5 |
 | 🥉 | [Mitch](https://github.com/stElmitchay) <sub>&#64;stElmitchay</sub> | **15** | #9 |
 | 4 | [Jinjon](https://github.com/adewoleeugene) <sub>&#64;adewoleeugene</sub> | **15** | #20 |

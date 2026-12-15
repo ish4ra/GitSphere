@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟡 786</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 140</sub> |
+| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟡 790</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 140</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>01 Dec 2025</b> to <b>01 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/guruwangchuk7"><img src="https://avatars.githubusercontent.com/u/181871771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guruwangchuk7"><b>Guru Wangchuk</b></a><br><sub>&#64;guruwangchuk7 · 7 followers</sub></td>
-<td align="right"><b>6,535</b></td>
-<td align="right">6,510</td>
+<td align="right"><b>6,716</b></td>
+<td align="right">6,691</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -940,25 +940,25 @@
 | 104 | [Phuntsho Wangdi](https://github.com/phuntshoWangdi) <sub>&#64;phuntshoWangdi</sub> | **7** | 6 | 0 | 0 | 0 |
 | 105 | [Tashi Wangchuk](https://github.com/TasheeWangchuk) <sub>&#64;TasheeWangchuk</sub> | **7** | 5 | 0 | 0 | 0 |
 | 106 | [Thinley Jigme](https://github.com/Thinley24) <sub>&#64;Thinley24</sub> | **7** | 4 | 0 | 0 | 0 |
-| 107 | [Binku Kumar Sinha](https://github.com/binkukumarsinha) <sub>&#64;binkukumarsinha</sub> | **6** | 4 | 0 | 0 | 0 |
-| 108 | [Manish Sharma](https://github.com/Mansh05) <sub>&#64;Mansh05</sub> | **6** | 0 | 6 | 0 | 0 |
-| 109 | [Tshewang Rinzin](https://github.com/tshewang-rinzin) <sub>&#64;tshewang-rinzin</sub> | **5** | 5 | 0 | 0 | 0 |
-| 110 | [thinley norbu](https://github.com/Thinley-bot) <sub>&#64;Thinley-bot</sub> | **5** | 5 | 0 | 0 | 0 |
-| 111 | [Samuel Pradhan](https://github.com/samuelstrike) <sub>&#64;samuelstrike</sub> | **5** | 4 | 1 | 0 | 0 |
-| 112 | [Kinzang Dorji](https://github.com/KinzangDorji66) <sub>&#64;KinzangDorji66</sub> | **5** | 3 | 0 | 1 | 0 |
-| 113 | [rewathkafley](https://github.com/rewathkafley) <sub>&#64;rewathkafley</sub> | **5** | 1 | 0 | 0 | 1 |
-| 114 | [Jimpa Jamtsho](https://github.com/Jimsss55) <sub>&#64;Jimsss55</sub> | **4** | 4 | 0 | 0 | 0 |
-| 115 | [Govinda Ghimeray](https://github.com/govindaghr) <sub>&#64;govindaghr</sub> | **4** | 4 | 0 | 0 | 0 |
-| 116 | [Uzal](https://github.com/uuzall) <sub>&#64;uuzall</sub> | **4** | 4 | 0 | 0 | 0 |
-| 117 | [Tashi Dorji](https://github.com/ruBhutan) <sub>&#64;ruBhutan</sub> | **4** | 0 | 2 | 0 | 0 |
-| 118 | [Suzal Wakhley](https://github.com/suzWaks) <sub>&#64;suzWaks</sub> | **3** | 3 | 0 | 0 | 0 |
-| 119 | [Yeshi Dorji](https://github.com/Yeshijrod28) <sub>&#64;Yeshijrod28</sub> | **3** | 3 | 0 | 0 | 0 |
-| 120 | [Sanjay Chhetri](https://github.com/Chhetri-66chhetri) <sub>&#64;Chhetri-66chhetri</sub> | **3** | 2 | 0 | 0 | 0 |
-| 121 | [Sangay Wangchuk](https://github.com/sangaywangchuk) <sub>&#64;sangaywangchuk</sub> | **3** | 0 | 1 | 0 | 0 |
-| 122 | [ThuktenSingye](https://github.com/ThuktenSingye) <sub>&#64;ThuktenSingye</sub> | **3** | 0 | 0 | 2 | 0 |
-| 123 | [runtimeterror](https://github.com/runtimeterror1997) <sub>&#64;runtimeterror1997</sub> | **3** | 0 | 0 | 0 | 0 |
-| 124 | [Bikash Gurung](https://github.com/kashgurung) <sub>&#64;kashgurung</sub> | **2** | 1 | 0 | 0 | 1 |
-| 125 | [Phuntsho Norbu](https://github.com/phuens) <sub>&#64;phuens</sub> | **2** | 1 | 0 | 0 | 0 |
+| 107 | [Manish Sharma](https://github.com/Mansh05) <sub>&#64;Mansh05</sub> | **6** | 0 | 6 | 0 | 0 |
+| 108 | [Tshewang Rinzin](https://github.com/tshewang-rinzin) <sub>&#64;tshewang-rinzin</sub> | **5** | 5 | 0 | 0 | 0 |
+| 109 | [thinley norbu](https://github.com/Thinley-bot) <sub>&#64;Thinley-bot</sub> | **5** | 5 | 0 | 0 | 0 |
+| 110 | [Samuel Pradhan](https://github.com/samuelstrike) <sub>&#64;samuelstrike</sub> | **5** | 4 | 1 | 0 | 0 |
+| 111 | [Kinzang Dorji](https://github.com/KinzangDorji66) <sub>&#64;KinzangDorji66</sub> | **5** | 3 | 0 | 1 | 0 |
+| 112 | [rewathkafley](https://github.com/rewathkafley) <sub>&#64;rewathkafley</sub> | **5** | 1 | 0 | 0 | 1 |
+| 113 | [Jimpa Jamtsho](https://github.com/Jimsss55) <sub>&#64;Jimsss55</sub> | **4** | 4 | 0 | 0 | 0 |
+| 114 | [Govinda Ghimeray](https://github.com/govindaghr) <sub>&#64;govindaghr</sub> | **4** | 4 | 0 | 0 | 0 |
+| 115 | [Uzal](https://github.com/uuzall) <sub>&#64;uuzall</sub> | **4** | 4 | 0 | 0 | 0 |
+| 116 | [Tashi Dorji](https://github.com/ruBhutan) <sub>&#64;ruBhutan</sub> | **4** | 0 | 2 | 0 | 0 |
+| 117 | [Suzal Wakhley](https://github.com/suzWaks) <sub>&#64;suzWaks</sub> | **3** | 3 | 0 | 0 | 0 |
+| 118 | [Yeshi Dorji](https://github.com/Yeshijrod28) <sub>&#64;Yeshijrod28</sub> | **3** | 3 | 0 | 0 | 0 |
+| 119 | [Sanjay Chhetri](https://github.com/Chhetri-66chhetri) <sub>&#64;Chhetri-66chhetri</sub> | **3** | 2 | 0 | 0 | 0 |
+| 120 | [Sangay Wangchuk](https://github.com/sangaywangchuk) <sub>&#64;sangaywangchuk</sub> | **3** | 0 | 1 | 0 | 0 |
+| 121 | [ThuktenSingye](https://github.com/ThuktenSingye) <sub>&#64;ThuktenSingye</sub> | **3** | 0 | 0 | 2 | 0 |
+| 122 | [runtimeterror](https://github.com/runtimeterror1997) <sub>&#64;runtimeterror1997</sub> | **3** | 0 | 0 | 0 | 0 |
+| 123 | [Bikash Gurung](https://github.com/kashgurung) <sub>&#64;kashgurung</sub> | **2** | 1 | 0 | 0 | 1 |
+| 124 | [Phuntsho Norbu](https://github.com/phuens) <sub>&#64;phuens</sub> | **2** | 1 | 0 | 0 | 0 |
+| 125 | [Binku Kumar Sinha](https://github.com/binkukumarsinha) <sub>&#64;binkukumarsinha</sub> | **2** | 1 | 0 | 0 | 0 |
 | 126 | [Prakash Sanyasi](https://github.com/ps-ruby) <sub>&#64;ps-ruby</sub> | **2** | 0 | 0 | 0 | 0 |
 | 127 | [Rinzin Dorji](https://github.com/rnzdoj) <sub>&#64;rnzdoj</sub> | **2** | 0 | 0 | 0 | 0 |
 | 128 | [Pema](https://github.com/Pemacoder) <sub>&#64;Pemacoder</sub> | **2** | 0 | 0 | 0 | 0 |
@@ -1010,7 +1010,7 @@
 | 6 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **4** | #35 |
 | 7 | [Joi Ito](https://github.com/Joi) <sub>&#64;Joi</sub> | **3** | #3 |
 | 8 | [Eshan Basnet](https://github.com/EshanB101) <sub>&#64;EshanB101</sub> | **3** | #94 |
-| 9 | [ThuktenSingye](https://github.com/ThuktenSingye) <sub>&#64;ThuktenSingye</sub> | **2** | #122 |
+| 9 | [ThuktenSingye](https://github.com/ThuktenSingye) <sub>&#64;ThuktenSingye</sub> | **2** | #121 |
 | 10 | [Sangay Thinley](https://github.com/sangayt1997) <sub>&#64;sangayt1997</sub> | **1** | #5 |
 
 </details>
@@ -1037,10 +1037,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 193 of 786 discovered developers (593 awaiting measurement).
+- **Measured:** 193 of 790 discovered developers (597 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 26 of 38 in round 1.
+- **Location discovery:** term 29 of 38 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 885</sub> | <a href="../contributors/maldives.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
+| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 885</sub> | <a href="../contributors/maldives.md">🔥<br><sub>Contributors</sub><br><sub>🟡 131</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/eyaadh"><img src="https://avatars.githubusercontent.com/u/26605973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eyaadh"><b>eyaadh</b></a><br><sub>&#64;eyaadh</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">31</td>
 <td><sub>Maldives</sub></td>
 </tr>
@@ -591,51 +591,51 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/ahmedmansoor"><img src="https://avatars.githubusercontent.com/u/53648329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedmansoor"><b>Ahmed Mansoor</b></a><br><sub>&#64;ahmedmansoor</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">32</td>
-<td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/nazan"><img src="https://avatars.githubusercontent.com/u/683005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazan"><b>Hussain Nazan Naeem</b></a><br><sub>&#64;nazan</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">27</td>
 <td><sub>Male&#39;, Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/awwam"><img src="https://avatars.githubusercontent.com/u/1275064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awwam"><b>Awwam</b></a><br><sub>&#64;awwam</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">25</td>
 <td><sub>Male/Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/n-elmasry"><img src="https://avatars.githubusercontent.com/u/106111307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n-elmasry"><b>n-elmasry</b></a><br><sub>&#64;n-elmasry</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">25</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/leewan-09"><img src="https://avatars.githubusercontent.com/u/60838584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leewan-09"><b>Leewan</b></a><br><sub>&#64;leewan-09</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">8</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/aliaafee"><img src="https://avatars.githubusercontent.com/u/25876409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliaafee"><b>Ali Aafee</b></a><br><sub>&#64;aliaafee</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">56</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/naifmhd"><img src="https://avatars.githubusercontent.com/u/13846414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naifmhd"><b>Naif Mohamed</b></a><br><sub>&#64;naifmhd</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">47</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/ahmedmansoor"><img src="https://avatars.githubusercontent.com/u/53648329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedmansoor"><b>Ahmed Mansoor</b></a><br><sub>&#64;ahmedmansoor</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">32</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
-<td align="right"><b>1,209</b></td>
+<td align="right"><b>1,218</b></td>
 <td align="right">229</td>
 <td><sub>Tallinn</sub></td>
 </tr>
@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/marklit"><img src="https://avatars.githubusercontent.com/u/359316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marklit"><b>Mark Litwintschik</b></a><br><sub>&#64;marklit</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">36</td>
+<td><sub>Tallinn, Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/dennwc"><img src="https://avatars.githubusercontent.com/u/676724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dennwc"><b>Denys Smirnov</b></a><br><sub>&#64;dennwc</sub></td>
 <td align="right"><b>206</b></td>
 <td align="right">130</td>
 <td><sub>Tallinn</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/marklit"><img src="https://avatars.githubusercontent.com/u/359316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marklit"><b>Mark Litwintschik</b></a><br><sub>&#64;marklit</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">36</td>
-<td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>

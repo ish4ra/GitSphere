@@ -530,15 +530,6 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/victorhahncastell"><img src="https://avatars.githubusercontent.com/u/3177019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victorhahncastell"><b>Victor Hahn</b></a><br><sub>&#64;victorhahncastell · 9 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">52</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">8</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/ianmuscat"><img src="https://avatars.githubusercontent.com/u/3533586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianmuscat"><b>Ian Muscat</b></a><br><sub>&#64;ianmuscat · 3 followers</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">19</td>
@@ -547,7 +538,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/zeppu"><img src="https://avatars.githubusercontent.com/u/7858320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeppu"><b>Joseph DeBono</b></a><br><sub>&#64;zeppu · 9 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">45</td>
@@ -556,7 +547,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Garfield-Chen"><img src="https://avatars.githubusercontent.com/u/1573598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Garfield-Chen"><b>Garfield</b></a><br><sub>&#64;Garfield-Chen · 20 followers</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">0</td>
@@ -565,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/gustavoflw"><img src="https://avatars.githubusercontent.com/u/59900067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustavoflw"><b>𝕘𝕦𝕤𝕥𝕒𝕧𝕠</b></a><br><sub>&#64;gustavoflw · 3 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">57</td>
@@ -574,13 +565,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/andrearizzomt"><img src="https://avatars.githubusercontent.com/u/28256550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrearizzomt"><b>Andrea Rizzo</b></a><br><sub>&#64;andrearizzomt · 0 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">41</td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/victorhahncastell"><img src="https://avatars.githubusercontent.com/u/3177019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victorhahncastell"><b>Victor Hahn</b></a><br><sub>&#64;victorhahncastell · 9 followers</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">45</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">63</td>

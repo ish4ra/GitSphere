@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/m1k1o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1k1o/neko"><b>m1k1o/neko</b></a><br><sub>A self hosted virtual browser that runs in docker and uses WebRTC.</sub></td>
-<td align="right"><b>22,807</b></td>
-<td align="right">1,685</td>
+<td align="right"><b>22,811</b></td>
+<td align="right">1,687</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/janpaepke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janpaepke/ScrollMagic"><b>janpaepke/ScrollMagic</b></a><br><sub>The javascript library for magical scroll interactions.</sub></td>
 <td align="right"><b>14,961</b></td>
-<td align="right">2,103</td>
+<td align="right">2,102</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/imsnif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imsnif/bandwhich"><b>imsnif/bandwhich</b></a><br><sub>Terminal bandwidth utilization tool</sub></td>
-<td align="right"><b>12,284</b></td>
-<td align="right">354</td>
+<td align="right"><b>12,176</b></td>
+<td align="right">353</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/alexjc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexjc/neural-enhance"><b>alexjc/neural-enhance</b></a> <sub>archived</sub><br><sub>Super Resolution for images using deep learning.</sub></td>
-<td align="right"><b>11,853</b></td>
+<td align="right"><b>11,852</b></td>
 <td align="right">1,346</td>
 <td>Python</td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/mherrmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mherrmann/helium"><b>mherrmann/helium</b></a><br><sub>Lighter web automation with Python</sub></td>
-<td align="right"><b>8,340</b></td>
+<td align="right"><b>8,339</b></td>
 <td align="right">507</td>
 <td>Python</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/mfussenegger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mfussenegger/nvim-dap"><b>mfussenegger/nvim-dap</b></a><br><sub>Debug Adapter Protocol client implementation for Neovim</sub></td>
-<td align="right"><b>7,339</b></td>
+<td align="right"><b>7,340</b></td>
 <td align="right">266</td>
 <td>Lua</td>
 </tr>
@@ -179,8 +179,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/gsantner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsantner/markor"><b>gsantner/markor</b></a><br><sub>Text editor - Notes, ToDo &amp; Filemanager (for Android) - Markdown, todo.txt, plaintext, math, ..</sub></td>
-<td align="right"><b>6,581</b></td>
-<td align="right">582</td>
+<td align="right"><b>6,583</b></td>
+<td align="right">583</td>
 <td>Java</td>
 </tr>
 <tr>

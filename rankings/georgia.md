@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/omarchy-spaces"><b>tornikegomareli/omarchy-spaces</b></a><br><sub>See what runs on every workspace. An Omarchy bar widget that shows the apps open on each workspace.</sub></td>
 <td align="right"><b>262</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -556,24 +556,24 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/nickberckley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickberckley/kabadoni"><b>nickberckley/kabadoni</b></a><br><sub>Feature-rich light &amp; dark Obsidian theme that prioritizes readability &amp; simplicity over excessive design. Designed for…</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">7</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><img src="https://github.com/Heyosseus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Heyosseus/sloppy"><b>Heyosseus/sloppy</b></a><br><sub>Static analysis for the debt AI agents leave in PHP: 34 rules, Claude Code hooks, git-diff review, a Rector and Pint fi…</sub></td>
 <td align="right"><b>245</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/m-burst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-burst/flake8-pytest-style"><b>m-burst/flake8-pytest-style</b></a><br><sub>A flake8 plugin checking common style issues or inconsistencies with pytest-based tests.</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">23</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/nickberckley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickberckley/kabadoni"><b>nickberckley/kabadoni</b></a><br><sub>Feature-rich light &amp; dark Obsidian theme that prioritizes readability &amp; simplicity over excessive design. Designed for…</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">7</td>
+<td>CSS</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -743,7 +743,7 @@
 | Swift | 3 | █▎ | 1.1k | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
 | Java | 2 | ▉ | 956 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
 | Objective-C | 2 | ▉ | 809 | #34 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
-| CSS | 2 | ▉ | 480 | #77 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
+| CSS | 2 | ▉ | 479 | #79 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
 | Dart | 1 | ▍ | 4.6k | #3 <a href="https://github.com/gokadzev/Musify">gokadzev/Musify</a> |
 | Rust | 1 | ▍ | 2.0k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
 | Go | 1 | ▍ | 1.7k | #11 <a href="https://github.com/n7olkachev/imgdiff">n7olkachev/imgdiff</a> |

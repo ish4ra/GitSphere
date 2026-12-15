@@ -452,37 +452,37 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/BananaChristian"><img src="https://avatars.githubusercontent.com/u/91086239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BananaChristian"><b>Unforgivable</b></a><br><sub>&#64;BananaChristian</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">16</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/Kaweesi-Matia"><img src="https://avatars.githubusercontent.com/u/71219070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaweesi-Matia"><b>Kaweesi Matia</b></a><br><sub>&#64;Kaweesi-Matia</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">99</td>
+<td><sub>Kampala,Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/Debas-31"><img src="https://avatars.githubusercontent.com/u/65129228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Debas-31"><b>Debas Gebreslasie</b></a><br><sub>&#64;Debas-31</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">66</td>
 <td><sub>Kampala-Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/mtvbrianking"><img src="https://avatars.githubusercontent.com/u/5412360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtvbrianking"><b>Brian Matovu</b></a><br><sub>&#64;mtvbrianking</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">64</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/skapeyi"><img src="https://avatars.githubusercontent.com/u/3304659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skapeyi"><b>Samson Kapeyi</b></a><br><sub>&#64;skapeyi</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">33</td>
 <td><sub>Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/Kaweesi-Matia"><img src="https://avatars.githubusercontent.com/u/71219070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaweesi-Matia"><b>Kaweesi Matia</b></a><br><sub>&#64;Kaweesi-Matia</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">99</td>
-<td><sub>Kampala,Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -1669,7 +1669,7 @@
 | Kampala | 438 | ████████ | #1 <a href="https://github.com/Arison99">&#64;Arison99</a> |
 | Kampala Uganda | 95 | █▊ | #45 <a href="https://github.com/Hussseinkizz">&#64;Hussseinkizz</a> |
 | Kampala - Uganda | 18 | ▍ | #86 <a href="https://github.com/Ernestbent">&#64;Ernestbent</a> |
-| Kampala-Uganda | 17 | ▎ | #63 <a href="https://github.com/Debas-31">&#64;Debas-31</a> |
+| Kampala-Uganda | 17 | ▎ | #64 <a href="https://github.com/Debas-31">&#64;Debas-31</a> |
 | Mbarara | 11 | ▎ | #25 <a href="https://github.com/kimrichies">&#64;kimrichies</a> |
 | Entebbe | 10 | ▏ | #138 <a href="https://github.com/francis951">&#64;francis951</a> |
 | Uganda kampala | 7 | ▏ | #95 <a href="https://github.com/Kyomuhe">&#64;Kyomuhe</a> |

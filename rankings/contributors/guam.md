@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>35</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>35</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GU.json">JSON</a>
 
 </div>
 
@@ -224,15 +224,6 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/justjohnnyj"><img src="https://avatars.githubusercontent.com/u/177209891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjohnnyj"><b>Johnny T</b></a><br><sub>&#64;justjohnnyj · 3 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/Ej22raptor"><img src="https://avatars.githubusercontent.com/u/19356810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ej22raptor"><b>Edward Delos Santos II</b></a><br><sub>&#64;Ej22raptor · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -241,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/ChairGTables"><img src="https://avatars.githubusercontent.com/u/9557142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChairGTables"><b>Jurichii</b></a><br><sub>&#64;ChairGTables · 5 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -250,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/guamencja"><img src="https://avatars.githubusercontent.com/u/56258709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guamencja"><b>guam</b></a><br><sub>&#64;guamencja · 4 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -259,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/Duplexx52"><img src="https://avatars.githubusercontent.com/u/152381511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Duplexx52"><b>Notfooledbyallyou</b></a><br><sub>&#64;Duplexx52 · 47 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -268,7 +259,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/Oddbrother"><img src="https://avatars.githubusercontent.com/u/4009572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oddbrother"><b>Oddbrother</b></a><br><sub>&#64;Oddbrother · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -277,7 +268,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/josephcastro89"><img src="https://avatars.githubusercontent.com/u/283025740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josephcastro89"><b>Joseph Thaddeus Cruz Castro</b></a><br><sub>&#64;josephcastro89 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -286,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/nmscott00"><img src="https://avatars.githubusercontent.com/u/284808938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nmscott00"><b>Natalie Scott</b></a><br><sub>&#64;nmscott00 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -295,13 +286,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/randyebilane-lab"><img src="https://avatars.githubusercontent.com/u/295070792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/randyebilane-lab"><b>Randy CJ G. Ebilane</b></a><br><sub>&#64;randyebilane-lab · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/justjohnnyj"><img src="https://avatars.githubusercontent.com/u/177209891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjohnnyj"><b>Johnny T</b></a><br><sub>&#64;justjohnnyj · 3 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -358,7 +358,7 @@
 | 7 | [cidne](https://github.com/cidne) <sub>&#64;cidne</sub> | **2** | #20 |
 | 8 | [Chovin](https://github.com/Chovin) <sub>&#64;Chovin</sub> | **1** | #5 |
 | 9 | [josiah](https://github.com/jlongus) <sub>&#64;jlongus</sub> | **1** | #7 |
-| 10 | [Jurichii](https://github.com/ChairGTables) <sub>&#64;ChairGTables</sub> | **1** | #25 |
+| 10 | [Jurichii](https://github.com/ChairGTables) <sub>&#64;ChairGTables</sub> | **1** | #24 |
 
 </details>
 
@@ -383,10 +383,10 @@
 | 🥉 | [Chovin](https://github.com/Chovin) <sub>&#64;Chovin</sub> | **44** | #5 |
 | 4 | [Alexander Xavier](https://github.com/lexxiBlue) <sub>&#64;lexxiBlue</sub> | **9** | #19 |
 | 5 | [Renante B Baniaga](https://github.com/ReyBan82) <sub>&#64;ReyBan82</sub> | **1** | #16 |
-| 6 | [Johnny T](https://github.com/justjohnnyj) <sub>&#64;justjohnnyj</sub> | **1** | #23 |
-| 7 | [Notfooledbyallyou](https://github.com/Duplexx52) <sub>&#64;Duplexx52</sub> | **1** | #27 |
-| 8 | [Oddbrother](https://github.com/Oddbrother) <sub>&#64;Oddbrother</sub> | **1** | #28 |
-| 9 | [Natalie Scott](https://github.com/nmscott00) <sub>&#64;nmscott00</sub> | **1** | #30 |
+| 6 | [Notfooledbyallyou](https://github.com/Duplexx52) <sub>&#64;Duplexx52</sub> | **1** | #26 |
+| 7 | [Oddbrother](https://github.com/Oddbrother) <sub>&#64;Oddbrother</sub> | **1** | #27 |
+| 8 | [Natalie Scott](https://github.com/nmscott00) <sub>&#64;nmscott00</sub> | **1** | #29 |
+| 9 | [Johnny T](https://github.com/justjohnnyj) <sub>&#64;justjohnnyj</sub> | **1** | #31 |
 
 </details>
 

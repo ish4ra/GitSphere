@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;277 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;277 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SZ.json">JSON</a>
 
 </div>
 
@@ -668,59 +668,59 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/2025635.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2025635/SalesProfitAnalysisPython"><b>2025635/SalesProfitAnalysisPython</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/2025635.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2025635/ShoppingBillingSystem-Cpp"><b>2025635/ShoppingBillingSystem-Cpp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
+<td><img src="https://github.com/2025635.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2025635/University-Student-Registration-System-with-SQLite-Database-Integration"><b>2025635/University-Student-Registration-System-with-SQLite-Database-Integration</b></a><br><sub>I have developed a Python registration form that allows students to enter their name, university, phone number, and phy…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/AI-Eswatini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AI-Eswatini/indaba-x-machine-learning-practicals"><b>AI-Eswatini/indaba-x-machine-learning-practicals</b></a><br><sub>Indaba X Machine Learning Practicals</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/AI-Eswatini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AI-Eswatini/indaba-x-presentations"><b>AI-Eswatini/indaba-x-presentations</b></a><br><sub>A collection of Indaba X presentations in eSwatini</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/AI-Eswatini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AI-Eswatini/Python-Basics-2"><b>AI-Eswatini/Python-Basics-2</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Annis-Monadjem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Annis-Monadjem/Laravel-Demo"><b>Annis-Monadjem/Laravel-Demo</b></a><br><sub>Create a simple app with minimal CSS and mostly to demonstrate your ability to setup Laravel on your machine and to cod…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/ardiamamba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardiamamba/CarComputerBox-"><b>ardiamamba/CarComputerBox-</b></a><br><sub>This project gives understanding on. How car computer box control the function of the car</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/ardiamamba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardiamamba/Guide-plate-drawing-using-python-"><b>ardiamamba/Guide-plate-drawing-using-python-</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/bayankhosi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bayankhosi/FarmProgram"><b>bayankhosi/FarmProgram</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Jupyter Notebook</td>
 </tr>
 </tbody>
 </table>
@@ -735,11 +735,11 @@
 | No language detected | 20 | ████████ | 37 | #15 <a href="https://github.com/SiveMdluli/Bootstrap-Portfolio">SiveMdluli/Bootstrap-Portfolio</a> |
 | JavaScript | 13 | █████▎ | 24 | #19 <a href="https://github.com/TheFaro/TheFaro.github.io">TheFaro/TheFaro.github.io</a> |
 | HTML | 11 | ████▍ | 22 | #18 <a href="https://github.com/SiveMdluli/Survey">SiveMdluli/Survey</a> |
-| Python | 8 | ███▎ | 23 | #4 <a href="https://github.com/crypto-jobs-fyi/crawler">crypto-jobs-fyi/crawler</a> |
+| Python | 9 | ███▋ | 24 | #4 <a href="https://github.com/crypto-jobs-fyi/crawler">crypto-jobs-fyi/crawler</a> |
 | TypeScript | 8 | ███▎ | 10 | #23 <a href="https://github.com/rapthar/sync">rapthar/sync</a> |
-| Jupyter Notebook | 7 | ██▊ | 12 | #9 <a href="https://github.com/Mtsetfosisekelo/Variance-Gamma-Model-Calibration">Mtsetfosisekelo/Variance-Gamma-Model-Ca…</a> |
 | C# | 6 | ██▍ | 78 | #1 <a href="https://github.com/Njabulo240/InventorySystem">Njabulo240/InventorySystem</a> |
 | CSS | 6 | ██▍ | 18 | #6 <a href="https://github.com/SiveMdluli/My-Portfolio">SiveMdluli/My-Portfolio</a> |
+| Jupyter Notebook | 6 | ██▍ | 11 | #9 <a href="https://github.com/Mtsetfosisekelo/Variance-Gamma-Model-Calibration">Mtsetfosisekelo/Variance-Gamma-Model-Ca…</a> |
 | Java | 5 | ██ | 12 | #13 <a href="https://github.com/Njabulo240/AffableBean">Njabulo240/AffableBean</a> |
 | Shell | 3 | █▎ | 11 | #5 <a href="https://github.com/allGhostAnon/wifi-hacker-advanced">allGhostAnon/wifi-hacker-advanced</a> |
 | PHP | 3 | █▎ | 7 | #10 <a href="https://github.com/nigeljohnson73/gStation">nigeljohnson73/gStation</a> |
@@ -757,7 +757,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 80 multi-repository owners are queued for expansion.
+- 67 multi-repository owners are queued for expansion.
 - **Location discovery:** term 31 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

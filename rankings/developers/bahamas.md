@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 415</sub> | <a href="../contributors/bahamas.md">🔥<br><sub>Contributors</sub><br><sub>🟡 75</sub></a> |
+| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 416</sub> | <a href="../contributors/bahamas.md">🔥<br><sub>Contributors</sub><br><sub>🟡 75</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>415</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>416</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BS.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–415
+### Ranks 101–416
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -886,7 +886,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–415</b></summary>
+<summary><b>Ranks 251–416</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -1030,31 +1030,32 @@
 | 388 | [McCarroll Real Estate](https://github.com/mccarrollrealestate12-afk) <sub>&#64;mccarrollrealestate12-afk</sub> | **0** | 0 | <sub>McCarrol Real Estate P.O. Box C…</sub> |
 | 389 | [Michael](https://github.com/Michael-BFCS) <sub>&#64;Michael-BFCS</sub> | **0** | 0 | <sub>The Bahamas</sub> |
 | 390 | [michaelrowe1](https://github.com/michaelrowe1) <sub>&#64;michaelrowe1</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 391 | [Munchies](https://github.com/munchies-bs) <sub>&#64;munchies-bs</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 392 | [neku](https://github.com/ne-ku) <sub>&#64;ne-ku</sub> | **0** | 0 | <sub>Cat Island</sub> |
-| 393 | [Minted](https://github.com/Omrikelly) <sub>&#64;Omrikelly</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 394 | [Osaz0](https://github.com/Osaz0) <sub>&#64;Osaz0</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 395 | [PACTIMGlobal](https://github.com/pactimglobal) <sub>&#64;pactimglobal</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 396 | [Holybump](https://github.com/PCarrete) <sub>&#64;PCarrete</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 397 | [poshwell nessandaesthetics](https://github.com/poshwellnessandaesthetics) <sub>&#64;poshwellnessandaesthetics</sub> | **0** | 0 | <sub>23 Madeira Street, Palmdale, Na…</sub> |
-| 398 | [Alan](https://github.com/pryke2) <sub>&#64;pryke2</sub> | **0** | 0 | <sub>Nassau Bahamas</sub> |
-| 399 | [ReegieeHomeCat](https://github.com/ReegieeHomeCat) <sub>&#64;ReegieeHomeCat</sub> | **0** | 0 | <sub>Cat Island</sub> |
-| 400 | [RenSoAbrupt](https://github.com/RenSoAbrupt) <sub>&#64;RenSoAbrupt</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 401 | [Rk](https://github.com/RkDimarola17) <sub>&#64;RkDimarola17</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 402 | [Azim](https://github.com/ronin-altf4) <sub>&#64;ronin-altf4</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 403 | [Ryan Davis](https://github.com/rsdavis-242) <sub>&#64;rsdavis-242</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 404 | [h13io](https://github.com/ruiyao918384-coder) <sub>&#64;ruiyao918384-coder</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 405 | [Sitemapp](https://github.com/sitemapp) <sub>&#64;sitemapp</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 406 | [SWV-BJB](https://github.com/SWV-BJB) <sub>&#64;SWV-BJB</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 407 | [TAB Innovations](https://github.com/tabinnov) <sub>&#64;tabinnov</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
-| 408 | [ta3den](https://github.com/taeden) <sub>&#64;taeden</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 409 | [TechKnowledgeit](https://github.com/Techknowledgeit) <sub>&#64;Techknowledgeit</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
-| 410 | [Pegasus Stealth](https://github.com/tok300404-hub) <sub>&#64;tok300404-hub</sub> | **0** | 0 | <sub>bahamas</sub> |
-| 411 | [Tom Vukota](https://github.com/tomvukota) <sub>&#64;tomvukota</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 412 | [Werner Gruner](https://github.com/wernergruner) <sub>&#64;wernergruner</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
-| 413 | [Yorick Brown](https://github.com/Yorickbrown) <sub>&#64;Yorickbrown</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 414 | [Juan M Zatarain](https://github.com/zebraTesterAI) <sub>&#64;zebraTesterAI</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 415 | [Zhivon M Young](https://github.com/ZYoung-CBL) <sub>&#64;ZYoung-CBL</sub> | **0** | 0 | <sub>Nassau, The Bahamas</sub> |
+| 391 | [Moonflower on Eleuthera](https://github.com/moonflowerbs) <sub>&#64;moonflowerbs</sub> | **0** | 0 | <sub>Gaulding Cay Beach, North Eleut…</sub> |
+| 392 | [Munchies](https://github.com/munchies-bs) <sub>&#64;munchies-bs</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 393 | [neku](https://github.com/ne-ku) <sub>&#64;ne-ku</sub> | **0** | 0 | <sub>Cat Island</sub> |
+| 394 | [Minted](https://github.com/Omrikelly) <sub>&#64;Omrikelly</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 395 | [Osaz0](https://github.com/Osaz0) <sub>&#64;Osaz0</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 396 | [PACTIMGlobal](https://github.com/pactimglobal) <sub>&#64;pactimglobal</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 397 | [Holybump](https://github.com/PCarrete) <sub>&#64;PCarrete</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 398 | [poshwell nessandaesthetics](https://github.com/poshwellnessandaesthetics) <sub>&#64;poshwellnessandaesthetics</sub> | **0** | 0 | <sub>23 Madeira Street, Palmdale, Na…</sub> |
+| 399 | [Alan](https://github.com/pryke2) <sub>&#64;pryke2</sub> | **0** | 0 | <sub>Nassau Bahamas</sub> |
+| 400 | [ReegieeHomeCat](https://github.com/ReegieeHomeCat) <sub>&#64;ReegieeHomeCat</sub> | **0** | 0 | <sub>Cat Island</sub> |
+| 401 | [RenSoAbrupt](https://github.com/RenSoAbrupt) <sub>&#64;RenSoAbrupt</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 402 | [Rk](https://github.com/RkDimarola17) <sub>&#64;RkDimarola17</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 403 | [Azim](https://github.com/ronin-altf4) <sub>&#64;ronin-altf4</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 404 | [Ryan Davis](https://github.com/rsdavis-242) <sub>&#64;rsdavis-242</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 405 | [h13io](https://github.com/ruiyao918384-coder) <sub>&#64;ruiyao918384-coder</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 406 | [Sitemapp](https://github.com/sitemapp) <sub>&#64;sitemapp</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 407 | [SWV-BJB](https://github.com/SWV-BJB) <sub>&#64;SWV-BJB</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 408 | [TAB Innovations](https://github.com/tabinnov) <sub>&#64;tabinnov</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
+| 409 | [ta3den](https://github.com/taeden) <sub>&#64;taeden</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 410 | [TechKnowledgeit](https://github.com/Techknowledgeit) <sub>&#64;Techknowledgeit</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
+| 411 | [Pegasus Stealth](https://github.com/tok300404-hub) <sub>&#64;tok300404-hub</sub> | **0** | 0 | <sub>bahamas</sub> |
+| 412 | [Tom Vukota](https://github.com/tomvukota) <sub>&#64;tomvukota</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 413 | [Werner Gruner](https://github.com/wernergruner) <sub>&#64;wernergruner</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
+| 414 | [Yorick Brown](https://github.com/Yorickbrown) <sub>&#64;Yorickbrown</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 415 | [Juan M Zatarain](https://github.com/zebraTesterAI) <sub>&#64;zebraTesterAI</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 416 | [Zhivon M Young](https://github.com/ZYoung-CBL) <sub>&#64;ZYoung-CBL</sub> | **0** | 0 | <sub>Nassau, The Bahamas</sub> |
 
 </details>
 
@@ -1084,8 +1085,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 415 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 31 of 61 in round 1.
+- Organizations are excluded. 416 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 34 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

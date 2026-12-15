@@ -90,15 +90,15 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/rashevskyv"><img src="https://avatars.githubusercontent.com/u/18294541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rashevskyv"><b>xHR</b></a><br><sub>&#64;rashevskyv · 509 followers</sub></td>
-<td align="right"><b>4,857</b></td>
-<td align="right">4,763</td>
-<td align="right">13</td>
+<td align="right"><b>5,017</b></td>
+<td align="right">4,918</td>
+<td align="right">15</td>
 <td align="right">0</td>
-<td align="right">41</td>
+<td align="right">40</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/korchasa"><img src="https://avatars.githubusercontent.com/u/66022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korchasa"><b>Stanislav Korchagin</b></a><br><sub>&#64;korchasa · 56 followers</sub></td>
+<td><a href="https://github.com/korchasa"><img src="https://avatars.githubusercontent.com/u/66022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korchasa"><b>Stanislav Korchagin</b></a><br><sub>&#64;korchasa · 55 followers</sub></td>
 <td align="right"><b>3,846</b></td>
 <td align="right">3,480</td>
 <td align="right">195</td>
@@ -243,11 +243,11 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/cawa-93"><img src="https://avatars.githubusercontent.com/u/1662812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cawa-93"><b>Alex Kozack</b></a><br><sub>&#64;cawa-93 · 165 followers</sub></td>
-<td align="right"><b>1,490</b></td>
-<td align="right">1,453</td>
-<td align="right">20</td>
+<td align="right"><b>1,485</b></td>
+<td align="right">1,452</td>
+<td align="right">18</td>
 <td align="right">2</td>
-<td align="right">5</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -494,15 +494,6 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/roman01la"><img src="https://avatars.githubusercontent.com/u/1355501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roman01la"><b>Roman Liutikov</b></a><br><sub>&#64;roman01la · 857 followers</sub></td>
-<td align="right"><b>464</b></td>
-<td align="right">426</td>
-<td align="right">11</td>
-<td align="right">4</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/logotip4ik"><img src="https://avatars.githubusercontent.com/u/56201308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/logotip4ik"><b>Bogdan Kostyuk</b></a><br><sub>&#64;logotip4ik · 65 followers</sub></td>
 <td align="right"><b>462</b></td>
 <td align="right">460</td>
@@ -511,12 +502,21 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/Iryna-Vyshniak"><img src="https://avatars.githubusercontent.com/u/111734415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iryna-Vyshniak"><b>Iryna V-N</b></a><br><sub>&#64;Iryna-Vyshniak · 152 followers</sub></td>
 <td align="right"><b>458</b></td>
 <td align="right">434</td>
 <td align="right">1</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/roman01la"><img src="https://avatars.githubusercontent.com/u/1355501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roman01la"><b>Roman Liutikov</b></a><br><sub>&#64;roman01la · 857 followers</sub></td>
+<td align="right"><b>449</b></td>
+<td align="right">415</td>
+<td align="right">10</td>
+<td align="right">4</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -845,21 +845,21 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/Xotabu4"><img src="https://avatars.githubusercontent.com/u/3033972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xotabu4"><b>Oleksandr Khotemskyi</b></a><br><sub>&#64;Xotabu4 · 466 followers</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">62</td>
+<td align="right">16</td>
+<td align="right">41</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/RusinovAnton"><img src="https://avatars.githubusercontent.com/u/13165540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RusinovAnton"><b>Anton Rusinov</b></a><br><sub>&#64;RusinovAnton · 122 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">109</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/Xotabu4"><img src="https://avatars.githubusercontent.com/u/3033972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xotabu4"><b>Oleksandr Khotemskyi</b></a><br><sub>&#64;Xotabu4 · 466 followers</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">60</td>
-<td align="right">16</td>
-<td align="right">39</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -1033,7 +1033,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 151 of 1,467 discovered developers (1,316 awaiting measurement).
+- **Measured:** 151 of 1,464 discovered developers (1,313 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 2.

@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/rodion-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodion-m/self_taught_programming"><b>rodion-m/self&#95;taught&#95;programming</b></a><br><sub>База знаний по изучению программирования. Преимущественно на русском языке.</sub></td>
-<td align="right"><b>536</b></td>
+<td align="right"><b>537</b></td>
 <td align="right">40</td>
 <td>—</td>
 </tr>
@@ -522,8 +522,8 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/hexlet-components.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hexlet-components/ru-my-first-pullrequest"><b>hexlet-components/ru-my-first-pullrequest</b></a><br><sub>Репозиторий, который автоматически мержит пулреквесты. Создан для тренировки в курсе по git</sub></td>
-<td align="right"><b>249</b></td>
-<td align="right">4,047</td>
+<td align="right"><b>251</b></td>
+<td align="right">4,056</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/roxy-wi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roxy-wi/IncidentRelay"><b>roxy-wi/IncidentRelay</b></a><br><sub>Open-source self-hosted on-call scheduling, alert routing, escalation, and incident response platform for SRE and DevOp…</sub></td>
-<td align="right"><b>245</b></td>
+<td align="right"><b>246</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/tokkozhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tokkozhin/react-native-qrcode-styled"><b>tokkozhin/react-native-qrcode-styled</b></a><br><sub>Fully customizable QR Codes generator for React Native</sub></td>
-<td align="right"><b>239</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>

@@ -441,8 +441,8 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/i-christian"><img src="https://avatars.githubusercontent.com/u/111076892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i-christian"><b>Christian</b></a><br><sub>&#64;i-christian · 201 followers</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">133</td>
+<td align="right"><b>140</b></td>
+<td align="right">137</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -467,21 +467,21 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/Cod3ddy"><img src="https://avatars.githubusercontent.com/u/97362835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cod3ddy"><b>Edward Chirwa</b></a><br><sub>&#64;Cod3ddy · 99 followers</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">85</td>
+<td align="right">12</td>
+<td align="right">1</td>
+<td align="right">17</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/Bright-Phiri"><img src="https://avatars.githubusercontent.com/u/75673222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bright-Phiri"><b>Bright Issah</b></a><br><sub>&#64;Bright-Phiri · 79 followers</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">117</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/Cod3ddy"><img src="https://avatars.githubusercontent.com/u/97362835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cod3ddy"><b>Edward Chirwa</b></a><br><sub>&#64;Cod3ddy · 99 followers</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">85</td>
-<td align="right">12</td>
-<td align="right">1</td>
-<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/Kimberley-saka"><img src="https://avatars.githubusercontent.com/u/98763503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kimberley-saka"><b>Kimberley saka</b></a><br><sub>&#64;Kimberley-saka · 104 followers</sub></td>
+<td><a href="https://github.com/Kimberley-saka"><img src="https://avatars.githubusercontent.com/u/98763503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kimberley-saka"><b>Kimberley saka</b></a><br><sub>&#64;Kimberley-saka · 101 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">42</td>
 <td align="right">0</td>
@@ -1036,7 +1036,7 @@
 | 4 | [Daniel Justin](https://github.com/uniquedj95) <sub>&#64;uniquedj95</sub> | **59** | #10 |
 | 5 | [Mclean Kasambala](https://github.com/mcleanka) <sub>&#64;mcleanka</sub> | **58** | #1 |
 | 6 | [Patrick Solomon](https://github.com/Patisto) <sub>&#64;Patisto</sub> | **23** | #12 |
-| 7 | [Edward Chirwa](https://github.com/Cod3ddy) <sub>&#64;Cod3ddy</sub> | **17** | #51 |
+| 7 | [Edward Chirwa](https://github.com/Cod3ddy) <sub>&#64;Cod3ddy</sub> | **17** | #50 |
 | 8 | [Hope Kalitera](https://github.com/hopekali04) <sub>&#64;hopekali04</sub> | **14** | #14 |
 | 9 | [Michael Tatani Kazembe](https://github.com/MichaelKazembe) <sub>&#64;MichaelKazembe</sub> | **11** | #31 |
 | 10 | [codaMW](https://github.com/codaMW) <sub>&#64;codaMW</sub> | **9** | #13 |

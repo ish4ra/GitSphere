@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
 
 </div>
 
@@ -350,18 +350,18 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/dbootrego-star"><img src="https://avatars.githubusercontent.com/u/248585189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbootrego-star"><b>Julio Amaral do Rego</b></a><br><sub>&#64;dbootrego-star · 0 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">5</td>
+<td><a href="https://github.com/welcaaman"><img src="https://avatars.githubusercontent.com/u/292289197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/welcaaman"><b>Welca Aman</b></a><br><sub>&#64;welcaaman · 0 followers</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/welcaaman"><img src="https://avatars.githubusercontent.com/u/292289197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/welcaaman"><b>Welca Aman</b></a><br><sub>&#64;welcaaman · 0 followers</sub></td>
+<td><a href="https://github.com/dbootrego-star"><img src="https://avatars.githubusercontent.com/u/248585189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbootrego-star"><b>Julio Amaral do Rego</b></a><br><sub>&#64;dbootrego-star · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">6</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

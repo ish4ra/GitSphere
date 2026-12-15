@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/yyx990803"><img src="https://avatars.githubusercontent.com/u/499550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yyx990803"><b>Evan You</b></a><br><sub>&#64;yyx990803 · 111,778 followers</sub></td>
+<td><a href="https://github.com/yyx990803"><img src="https://avatars.githubusercontent.com/u/499550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yyx990803"><b>Evan You</b></a><br><sub>&#64;yyx990803 · 110,725 followers</sub></td>
 <td align="right"><b>1,352</b></td>
 <td align="right">1,332</td>
 <td align="right">7</td>
@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/peterxcli"><img src="https://avatars.githubusercontent.com/u/54034701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterxcli"><b>Peter Lee</b></a><br><sub>&#64;peterxcli · 104 followers</sub></td>
+<td><a href="https://github.com/peterxcli"><img src="https://avatars.githubusercontent.com/u/54034701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterxcli"><b>Peter Lee</b></a><br><sub>&#64;peterxcli · 105 followers</sub></td>
 <td align="right"><b>1,333</b></td>
 <td align="right">505</td>
 <td align="right">342</td>
@@ -468,8 +468,8 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/ivanleomk"><img src="https://avatars.githubusercontent.com/u/45760326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanleomk"><b>Ivan Leo</b></a><br><sub>&#64;ivanleomk · 228 followers</sub></td>
-<td align="right"><b>869</b></td>
-<td align="right">670</td>
+<td align="right"><b>867</b></td>
+<td align="right">669</td>
 <td align="right">143</td>
 <td align="right">4</td>
 <td align="right">12</td>
@@ -566,21 +566,21 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/woojiahao"><img src="https://avatars.githubusercontent.com/u/29497029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/woojiahao"><b>Jiahao</b></a><br><sub>&#64;woojiahao · 345 followers</sub></td>
-<td align="right"><b>686</b></td>
-<td align="right">576</td>
-<td align="right">49</td>
-<td align="right">32</td>
-<td align="right">7</td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/laixintao"><img src="https://avatars.githubusercontent.com/u/9675939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laixintao"><b>laixintao</b></a><br><sub>&#64;laixintao · 1,649 followers</sub></td>
 <td align="right"><b>683</b></td>
 <td align="right">586</td>
 <td align="right">66</td>
 <td align="right">2</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/woojiahao"><img src="https://avatars.githubusercontent.com/u/29497029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/woojiahao"><b>Jiahao</b></a><br><sub>&#64;woojiahao · 344 followers</sub></td>
+<td align="right"><b>639</b></td>
+<td align="right">536</td>
+<td align="right">49</td>
+<td align="right">27</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -978,8 +978,8 @@
 | 142 | [Wesley](https://github.com/microfisher) <sub>&#64;microfisher</sub> | **11** | 0 | 2 | 0 | 0 |
 | 143 | [Santhosh Baswa](https://github.com/P3t3rp4rk3r) <sub>&#64;P3t3rp4rk3r</sub> | **10** | 6 | 0 | 0 | 0 |
 | 144 | [QiChang Li](https://github.com/QC-L) <sub>&#64;QC-L</sub> | **7** | 6 | 0 | 0 | 0 |
-| 145 | [Qian](https://github.com/SivilTaram) <sub>&#64;SivilTaram</sub> | **6** | 4 | 0 | 0 | 1 |
-| 146 | [MengZhang](https://github.com/mivanzhang) <sub>&#64;mivanzhang</sub> | **6** | 0 | 0 | 0 | 0 |
+| 145 | [MengZhang](https://github.com/mivanzhang) <sub>&#64;mivanzhang</sub> | **6** | 0 | 0 | 0 | 0 |
+| 146 | [Qian](https://github.com/SivilTaram) <sub>&#64;SivilTaram</sub> | **5** | 4 | 0 | 0 | 1 |
 | 147 | [Siew Yi Liang](https://github.com/sonictk) <sub>&#64;sonictk</sub> | **4** | 0 | 0 | 0 | 1 |
 | 148 | [Tan Li Hau](https://github.com/tanhauhau) <sub>&#64;tanhauhau</sub> | **3** | 2 | 1 | 0 | 0 |
 | 149 | [Vikram Dutt](https://github.com/vdt) <sub>&#64;vdt</sub> | **3** | 1 | 0 | 0 | 0 |

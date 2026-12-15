@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 555</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 124</sub> |
+| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 623</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 124</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -332,6 +332,15 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/robland"><img src="https://avatars.githubusercontent.com/u/30968655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robland"><b>Léon R.</b></a><br><sub>&#64;robland · 8 followers</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">91</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/jiramaru"><img src="https://avatars.githubusercontent.com/u/84083922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiramaru"><b>M!ster D. Ace</b></a><br><sub>&#64;jiramaru · 8 followers</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">87</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/verchy1"><img src="https://avatars.githubusercontent.com/u/104854501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/verchy1"><b>oba verchy</b></a><br><sub>&#64;verchy1 · 3 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">70</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/GLISH-prog"><img src="https://avatars.githubusercontent.com/u/224400326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GLISH-prog"><b>Glish&#95;Le&#95;programmeur</b></a><br><sub>&#64;GLISH-prog · 3 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">80</td>
@@ -358,20 +367,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/gracefulnes-lag"><img src="https://avatars.githubusercontent.com/u/264639379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gracefulnes-lag"><b>gracefulnes-lag</b></a><br><sub>&#64;gracefulnes-lag · 1 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">87</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/robland"><img src="https://avatars.githubusercontent.com/u/30968655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robland"><b>Léon R.</b></a><br><sub>&#64;robland · 8 followers</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">83</td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -992,7 +992,7 @@
 | 4 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **26** | #2 |
 | 5 | [Chalbhery MALONGA](https://github.com/Chal-B) <sub>&#64;Chal-B</sub> | **12** | #10 |
 | 6 | [HIRWA Jean Baptiste](https://github.com/JBixx) <sub>&#64;JBixx</sub> | **12** | #25 |
-| 7 | [oba verchy](https://github.com/verchy1) <sub>&#64;verchy1</sub> | **6** | #36 |
+| 7 | [oba verchy](https://github.com/verchy1) <sub>&#64;verchy1</sub> | **6** | #37 |
 | 8 | [BABA Aristote Cleven](https://github.com/babacleven) <sub>&#64;babacleven</sub> | **5** | #16 |
 | 9 | [rick ollas](https://github.com/RICKOLLAS12) <sub>&#64;RICKOLLAS12</sub> | **4** | #11 |
 | 10 | [Arsène Gloire AKIANA](https://github.com/arsene-akiana) <sub>&#64;arsene-akiana</sub> | **4** | #26 |
@@ -1021,7 +1021,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 555 discovered developers (390 awaiting measurement).
+- **Measured:** 165 of 623 discovered developers (458 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 2 of 46 in round 1.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,15 +235,15 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/Goreth-Manuel"><img src="https://avatars.githubusercontent.com/u/70892358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goreth-Manuel"><b>Goreth-Manuel</b></a><br><sub>&#64;Goreth-Manuel</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">31</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noejunior299"><b>Noé Idagi</b></a><br><sub>&#64;noejunior299</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">88</td>
+<td align="right"><b>103</b></td>
+<td align="right">90</td>
 <td><sub>Angola/Luanda</sub></td>
 </tr>
 <tr>
@@ -318,37 +318,37 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/ZeferinoDias"><img src="https://avatars.githubusercontent.com/u/77049561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeferinoDias"><b>Zeferino Dias</b></a><br><sub>&#64;ZeferinoDias</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">2</td>
+<td><sub>Angola-Luanda</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/jsilva23"><img src="https://avatars.githubusercontent.com/u/60812100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsilva23"><b>José da Silva</b></a><br><sub>&#64;jsilva23</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">80</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Antoniopedromuteka"><img src="https://avatars.githubusercontent.com/u/90418160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antoniopedromuteka"><b>Pedro Muteka</b></a><br><sub>&#64;Antoniopedromuteka</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">74</td>
 <td><sub>Luanda/Angola</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/YuriDomingos"><img src="https://avatars.githubusercontent.com/u/64822018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuriDomingos"><b>Yuri Domingos</b></a><br><sub>&#64;YuriDomingos</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">56</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/goncalveshigino"><img src="https://avatars.githubusercontent.com/u/62660875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goncalveshigino"><b>Gonçalves Higino</b></a><br><sub>&#64;goncalveshigino</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">111</td>
-<td><sub>Angola-Luanda</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/ZeferinoDias"><img src="https://avatars.githubusercontent.com/u/77049561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeferinoDias"><b>Zeferino Dias</b></a><br><sub>&#64;ZeferinoDias</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">2</td>
 <td><sub>Angola-Luanda</sub></td>
 </tr>
 <tr>
@@ -368,23 +368,23 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/Mariajtik"><img src="https://avatars.githubusercontent.com/u/191963167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mariajtik"><b>MARIA BAPTISTA</b></a><br><sub>&#64;Mariajtik</sub></td>
-<td align="right"><b>76</b></td>
+<td align="right"><b>75</b></td>
 <td align="right">13</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/rogeragostinho"><img src="https://avatars.githubusercontent.com/u/167251142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rogeragostinho"><b>Roger Agostinho</b></a><br><sub>&#64;rogeragostinho</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">14</td>
-<td><sub>Luanda, Angola</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/edricel"><img src="https://avatars.githubusercontent.com/u/89753656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edricel"><b>edricel</b></a><br><sub>&#64;edricel</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">1</td>
 <td><sub>Angola, Luanda</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/rogeragostinho"><img src="https://avatars.githubusercontent.com/u/167251142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rogeragostinho"><b>Roger Agostinho</b></a><br><sub>&#64;rogeragostinho</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">16</td>
+<td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -409,17 +409,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/helciodev"><img src="https://avatars.githubusercontent.com/u/26149692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helciodev"><b>helcio andre</b></a><br><sub>&#64;helciodev</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">118</td>
-<td><sub>Angola, Luanda</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/FabioJunik"><img src="https://avatars.githubusercontent.com/u/73350218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FabioJunik"><b>Fábio Junik</b></a><br><sub>&#64;FabioJunik</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">53</td>
 <td><sub>Luanda, Angola</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/helciodev"><img src="https://avatars.githubusercontent.com/u/26149692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helciodev"><b>helcio andre</b></a><br><sub>&#64;helciodev</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">118</td>
+<td><sub>Angola, Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,371 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,419 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

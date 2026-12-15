@@ -675,49 +675,49 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/Sambbg"><img src="https://avatars.githubusercontent.com/u/182613547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sambbg"><b>Samuel Gonzalves</b></a><br><sub>&#64;Sambbg</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Seychelles</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/ThalerToken"><img src="https://avatars.githubusercontent.com/u/53354004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThalerToken"><b>Thaler Token</b></a><br><sub>&#64;ThalerToken</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Seychelles,Victoria</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/wouldnt"><img src="https://avatars.githubusercontent.com/u/78238371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wouldnt"><b>Wouldnt</b></a><br><sub>&#64;wouldnt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/apvg"><img src="https://avatars.githubusercontent.com/u/52395797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apvg"><b>APV</b></a><br><sub>&#64;apvg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/claude38715"><img src="https://avatars.githubusercontent.com/u/26138996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claude38715"><b>Claude Runolfsson</b></a><br><sub>&#64;claude38715</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/deanh248"><img src="https://avatars.githubusercontent.com/u/1035798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deanh248"><b>Dean H</b></a><br><sub>&#64;deanh248</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/DefiBullWorld"><img src="https://avatars.githubusercontent.com/u/206049137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DefiBullWorld"><b>DefiBullWorld Ltd</b></a><br><sub>&#64;DefiBullWorld</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Seychelles</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/Harkiella"><img src="https://avatars.githubusercontent.com/u/74614564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Harkiella"><b>Joella Maria</b></a><br><sub>&#64;Harkiella</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Seychelles</sub></td>
@@ -732,48 +732,48 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Joella Maria](https://github.com/Harkiella) <sub>&#64;Harkiella</sub> | **0** | 2 | <sub>Seychelles</sub> |
-| 102 | [KEERTHIVASAN RAVICHANDRAN](https://github.com/Keerthii-r) <sub>&#64;Keerthii-r</sub> | **0** | 2 | <sub>Seychelles</sub> |
-| 103 | [LocalUSDT](https://github.com/localusdt-hq) <sub>&#64;localusdt-hq</sub> | **0** | 2 | <sub>Seychelles</sub> |
-| 104 | [QTX Labs](https://github.com/QTXLabs) <sub>&#64;QTXLabs</sub> | **0** | 2 | <sub>Seychelles</sub> |
+| 101 | [KEERTHIVASAN RAVICHANDRAN](https://github.com/Keerthii-r) <sub>&#64;Keerthii-r</sub> | **0** | 2 | <sub>Seychelles</sub> |
+| 102 | [LocalUSDT](https://github.com/localusdt-hq) <sub>&#64;localusdt-hq</sub> | **0** | 2 | <sub>Seychelles</sub> |
+| 103 | [QTX Labs](https://github.com/QTXLabs) <sub>&#64;QTXLabs</sub> | **0** | 2 | <sub>Seychelles</sub> |
+| 104 | [Samuel Gonzalves](https://github.com/Sambbg) <sub>&#64;Sambbg</sub> | **0** | 2 | <sub>Seychelles</sub> |
 | 105 | [Tahira Dufrense](https://github.com/TahiraD27) <sub>&#64;TahiraD27</sub> | **0** | 2 | <sub>Seychelles</sub> |
 | 106 | [Veloz Network](https://github.com/VelozNetwork) <sub>&#64;VelozNetwork</sub> | **0** | 2 | <sub>Seychelles</sub> |
 | 107 | [VertEXchange.pro - Crypto Exchange](https://github.com/vertexchange-pro) <sub>&#64;vertexchange-pro</sub> | **0** | 2 | <sub>Seychelles</sub> |
 | 108 | [Michel](https://github.com/Xcommet) <sub>&#64;Xcommet</sub> | **0** | 2 | <sub>Seychelles</sub> |
-| 109 | [Air Seychelles Roblox](https://github.com/airseychellesroblox) <sub>&#64;airseychellesroblox</sub> | **0** | 1 | <sub>Victoria, Seychelles</sub> |
-| 110 | [Alice Chionni](https://github.com/alisez02) <sub>&#64;alisez02</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 111 | [Apollonia Sandel](https://github.com/ApolloniaSandel) <sub>&#64;ApolloniaSandel</sub> | **0** | 1 | <sub>Suite C, 2nd Floor, Orion Mall,…</sub> |
-| 112 | [bitmania](https://github.com/bitmania-ex) <sub>&#64;bitmania-ex</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 113 | [blackcod3r](https://github.com/blackcod3r) <sub>&#64;blackcod3r</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 114 | [BNQ GLOBQAL](https://github.com/bnqglobalofficial) <sub>&#64;bnqglobalofficial</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 115 | [BUCKY HOUSE](https://github.com/buckyhouse) <sub>&#64;buckyhouse</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 116 | [Caraekosiemah9ab](https://github.com/Caraekosiemah9ab) <sub>&#64;Caraekosiemah9ab</sub> | **0** | 1 | <sub>Republic of Seychelles</sub> |
-| 117 | [Christopher Jones](https://github.com/copytrader) <sub>&#64;copytrader</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 118 | [Emily2019sey](https://github.com/Emily2019sey) <sub>&#64;Emily2019sey</sub> | **0** | 1 | <sub>Victoria, Seychelles</sub> |
-| 119 | [Eucoinz](https://github.com/Eucoinz) <sub>&#64;Eucoinz</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 120 | [HiveDAO](https://github.com/HiveDAO) <sub>&#64;HiveDAO</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 121 | [ikigai](https://github.com/ikigaingo) <sub>&#64;ikigaingo</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 122 | [Interra](https://github.com/InterraMedia) <sub>&#64;InterraMedia</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 123 | [Isira Uthpala](https://github.com/IsiraUthpala) <sub>&#64;IsiraUthpala</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 124 | [Jean-Francois Rose](https://github.com/jfrose) <sub>&#64;jfrose</sub> | **0** | 1 | <sub>SEYCHELLES</sub> |
-| 125 | [libertylance](https://github.com/libertylance) <sub>&#64;libertylance</sub> | **0** | 1 | <sub>Victoria, Seychelles</sub> |
-| 126 | [云海隧道](https://github.com/liehuoliaoyuan1997) <sub>&#64;liehuoliaoyuan1997</sub> | **0** | 1 | <sub>Republic of Seychelles</sub> |
-| 127 | [Maryam Henrie🌺](https://github.com/maryamhenrie-byte) <sub>&#64;maryamhenrie-byte</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 128 | [Moneta Tech](https://github.com/moneta-tech) <sub>&#64;moneta-tech</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 129 | [moorbit](https://github.com/moorbit) <sub>&#64;moorbit</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 130 | [Alexander Stravens](https://github.com/musclestravens) <sub>&#64;musclestravens</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 131 | [Venus-VNS](https://github.com/myVenus) <sub>&#64;myVenus</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 132 | [ocnusor](https://github.com/ocnusor) <sub>&#64;ocnusor</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 133 | [www.qlearing.com](https://github.com/Qlearing) <sub>&#64;Qlearing</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 134 | [TradeApe](https://github.com/Radeh) <sub>&#64;Radeh</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 135 | [Rimond](https://github.com/Rimond-bot) <sub>&#64;Rimond-bot</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 136 | [Salim Mathieu (SEYCOIN -SEYC)](https://github.com/salimmathieu) <sub>&#64;salimmathieu</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 137 | [Seychelles National MUN](https://github.com/seychellesnationalmun) <sub>&#64;seychellesnationalmun</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 138 | [Seychellestrusts](https://github.com/seychellestrusts11-byte) <sub>&#64;seychellestrusts11-byte</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 139 | [SmsNotif.com](https://github.com/SmsNotif) <sub>&#64;SmsNotif</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 140 | [Supreme Truth](https://github.com/SupremeTruth) <sub>&#64;SupremeTruth</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 141 | [Txbit Exchange](https://github.com/TxbitExchange) <sub>&#64;TxbitExchange</sub> | **0** | 1 | <sub>Seychelles</sub> |
-| 142 | [乙3ｲ丂丂ひ](https://github.com/z3tssu) <sub>&#64;z3tssu</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 109 | [乙3ｲ丂丂ひ](https://github.com/z3tssu) <sub>&#64;z3tssu</sub> | **0** | 2 | <sub>Seychelles</sub> |
+| 110 | [Air Seychelles Roblox](https://github.com/airseychellesroblox) <sub>&#64;airseychellesroblox</sub> | **0** | 1 | <sub>Victoria, Seychelles</sub> |
+| 111 | [Alice Chionni](https://github.com/alisez02) <sub>&#64;alisez02</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 112 | [Apollonia Sandel](https://github.com/ApolloniaSandel) <sub>&#64;ApolloniaSandel</sub> | **0** | 1 | <sub>Suite C, 2nd Floor, Orion Mall,…</sub> |
+| 113 | [bitmania](https://github.com/bitmania-ex) <sub>&#64;bitmania-ex</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 114 | [blackcod3r](https://github.com/blackcod3r) <sub>&#64;blackcod3r</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 115 | [BNQ GLOBQAL](https://github.com/bnqglobalofficial) <sub>&#64;bnqglobalofficial</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 116 | [BUCKY HOUSE](https://github.com/buckyhouse) <sub>&#64;buckyhouse</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 117 | [Caraekosiemah9ab](https://github.com/Caraekosiemah9ab) <sub>&#64;Caraekosiemah9ab</sub> | **0** | 1 | <sub>Republic of Seychelles</sub> |
+| 118 | [Christopher Jones](https://github.com/copytrader) <sub>&#64;copytrader</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 119 | [Emily2019sey](https://github.com/Emily2019sey) <sub>&#64;Emily2019sey</sub> | **0** | 1 | <sub>Victoria, Seychelles</sub> |
+| 120 | [Eucoinz](https://github.com/Eucoinz) <sub>&#64;Eucoinz</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 121 | [HiveDAO](https://github.com/HiveDAO) <sub>&#64;HiveDAO</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 122 | [ikigai](https://github.com/ikigaingo) <sub>&#64;ikigaingo</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 123 | [Interra](https://github.com/InterraMedia) <sub>&#64;InterraMedia</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 124 | [Isira Uthpala](https://github.com/IsiraUthpala) <sub>&#64;IsiraUthpala</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 125 | [Jean-Francois Rose](https://github.com/jfrose) <sub>&#64;jfrose</sub> | **0** | 1 | <sub>SEYCHELLES</sub> |
+| 126 | [libertylance](https://github.com/libertylance) <sub>&#64;libertylance</sub> | **0** | 1 | <sub>Victoria, Seychelles</sub> |
+| 127 | [云海隧道](https://github.com/liehuoliaoyuan1997) <sub>&#64;liehuoliaoyuan1997</sub> | **0** | 1 | <sub>Republic of Seychelles</sub> |
+| 128 | [Maryam Henrie🌺](https://github.com/maryamhenrie-byte) <sub>&#64;maryamhenrie-byte</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 129 | [Moneta Tech](https://github.com/moneta-tech) <sub>&#64;moneta-tech</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 130 | [moorbit](https://github.com/moorbit) <sub>&#64;moorbit</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 131 | [Alexander Stravens](https://github.com/musclestravens) <sub>&#64;musclestravens</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 132 | [Venus-VNS](https://github.com/myVenus) <sub>&#64;myVenus</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 133 | [ocnusor](https://github.com/ocnusor) <sub>&#64;ocnusor</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 134 | [www.qlearing.com](https://github.com/Qlearing) <sub>&#64;Qlearing</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 135 | [TradeApe](https://github.com/Radeh) <sub>&#64;Radeh</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 136 | [Rimond](https://github.com/Rimond-bot) <sub>&#64;Rimond-bot</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 137 | [Salim Mathieu (SEYCOIN -SEYC)](https://github.com/salimmathieu) <sub>&#64;salimmathieu</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 138 | [Seychelles National MUN](https://github.com/seychellesnationalmun) <sub>&#64;seychellesnationalmun</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 139 | [Seychellestrusts](https://github.com/seychellestrusts11-byte) <sub>&#64;seychellestrusts11-byte</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 140 | [SmsNotif.com](https://github.com/SmsNotif) <sub>&#64;SmsNotif</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 141 | [Supreme Truth](https://github.com/SupremeTruth) <sub>&#64;SupremeTruth</sub> | **0** | 1 | <sub>Seychelles</sub> |
+| 142 | [Txbit Exchange](https://github.com/TxbitExchange) <sub>&#64;TxbitExchange</sub> | **0** | 1 | <sub>Seychelles</sub> |
 | 143 | [1337gamesnl](https://github.com/1337gamesnl) <sub>&#64;1337gamesnl</sub> | **0** | 0 | <sub>Mahé, Seychelles</sub> |
 | 144 | [Actseychelles](https://github.com/actseychelles4) <sub>&#64;actseychelles4</sub> | **0** | 0 | <sub>seychelles</sub> |
 | 145 | [AIOCS](https://github.com/aiocs) <sub>&#64;aiocs</sub> | **0** | 0 | <sub>Seychelles</sub> |

@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/fairbird"><img src="https://avatars.githubusercontent.com/u/1761779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fairbird"><b>RAED</b></a><br><sub>&#64;fairbird · 120 followers</sub></td>
-<td align="right"><b>4,832</b></td>
-<td align="right">4,759</td>
-<td align="right">69</td>
+<td align="right"><b>4,989</b></td>
+<td align="right">4,910</td>
+<td align="right">75</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -683,6 +683,15 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/s4lm-xi"><img src="https://avatars.githubusercontent.com/u/44272500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s4lm-xi"><b>Salman Sheikh</b></a><br><sub>&#64;s4lm-xi · 1 followers</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">80</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/0xMsecurity"><img src="https://avatars.githubusercontent.com/u/76614129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xMsecurity"><b>CyberBh</b></a><br><sub>&#64;0xMsecurity · 2 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">68</td>
@@ -691,17 +700,8 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">75</td>
-<td><a href="https://github.com/s4lm-xi"><img src="https://avatars.githubusercontent.com/u/44272500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s4lm-xi"><b>Salman Sheikh</b></a><br><sub>&#64;s4lm-xi · 1 followers</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">74</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">76</td>
-<td><a href="https://github.com/almadhoob"><img src="https://avatars.githubusercontent.com/u/5044069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almadhoob"><b>Ahmed Almadhoob</b></a><br><sub>&#64;almadhoob · 50 followers</sub></td>
+<td><a href="https://github.com/almadhoob"><img src="https://avatars.githubusercontent.com/u/5044069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almadhoob"><b>Ahmed Almadhoob</b></a><br><sub>&#64;almadhoob · 49 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">73</td>
 <td align="right">0</td>
@@ -1056,7 +1056,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 196 of 1,036 discovered developers (840 awaiting measurement).
+- **Measured:** 196 of 1,300 discovered developers (1,104 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 18 in round 1.

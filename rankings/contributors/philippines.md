@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/rn-santos227"><img src="https://avatars.githubusercontent.com/u/24487055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rn-santos227"><b>Rn Santos</b></a><br><sub>&#64;rn-santos227 · 130 followers</sub></td>
-<td align="right"><b>9,338</b></td>
-<td align="right">9,323</td>
-<td align="right">7</td>
+<td align="right"><b>8,925</b></td>
+<td align="right">8,920</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/BastiDood"><img src="https://avatars.githubusercontent.com/u/39114273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BastiDood"><b>Basti Ortiz</b></a><br><sub>&#64;BastiDood · 102 followers</sub></td>
+<td><a href="https://github.com/BastiDood"><img src="https://avatars.githubusercontent.com/u/39114273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BastiDood"><b>Basti Ortiz</b></a><br><sub>&#64;BastiDood · 103 followers</sub></td>
 <td align="right"><b>2,725</b></td>
 <td align="right">2,508</td>
 <td align="right">62</td>
@@ -261,11 +261,11 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/lodev09"><img src="https://avatars.githubusercontent.com/u/6686328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lodev09"><b>Jovanni Lo</b></a><br><sub>&#64;lodev09 · 150 followers</sub></td>
-<td align="right"><b>2,071</b></td>
-<td align="right">1,485</td>
-<td align="right">449</td>
-<td align="right">68</td>
-<td align="right">17</td>
+<td align="right"><b>1,950</b></td>
+<td align="right">1,387</td>
+<td align="right">426</td>
+<td align="right">76</td>
+<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -504,7 +504,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/francismontalbo"><img src="https://avatars.githubusercontent.com/u/65653238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francismontalbo"><b>Francis Jesmar Montalbo</b></a><br><sub>&#64;francismontalbo · 188 followers</sub></td>
-<td align="right"><b>616</b></td>
+<td align="right"><b>617</b></td>
 <td align="right">437</td>
 <td align="right">137</td>
 <td align="right">0</td>
@@ -656,9 +656,9 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/AnimMouse"><img src="https://avatars.githubusercontent.com/u/40349541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnimMouse"><b>Anim Mouse</b></a><br><sub>&#64;AnimMouse · 274 followers</sub></td>
-<td align="right"><b>336</b></td>
-<td align="right">304</td>
+<td><a href="https://github.com/AnimMouse"><img src="https://avatars.githubusercontent.com/u/40349541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnimMouse"><b>Anim Mouse</b></a><br><sub>&#64;AnimMouse · 272 followers</sub></td>
+<td align="right"><b>358</b></td>
+<td align="right">326</td>
 <td align="right">21</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -809,7 +809,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/jjd214"><img src="https://avatars.githubusercontent.com/u/133477618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jjd214"><b>ジョン ジェイコブ</b></a><br><sub>&#64;jjd214 · 104 followers</sub></td>
+<td><a href="https://github.com/jjd214"><img src="https://avatars.githubusercontent.com/u/133477618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jjd214"><b>ジョン ジェイコブ</b></a><br><sub>&#64;jjd214 · 102 followers</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">146</td>
 <td align="right">5</td>
@@ -899,7 +899,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/Wetooa"><img src="https://avatars.githubusercontent.com/u/103910243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wetooa"><b>Adrian Sajulga</b></a><br><sub>&#64;Wetooa · 102 followers</sub></td>
+<td><a href="https://github.com/Wetooa"><img src="https://avatars.githubusercontent.com/u/103910243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wetooa"><b>Adrian Sajulga</b></a><br><sub>&#64;Wetooa · 103 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">106</td>
 <td align="right">6</td>
@@ -1023,8 +1023,8 @@
 | 🥉 | [Alexis H. Munsayac](https://github.com/lxsmnsyc) <sub>&#64;lxsmnsyc</sub> | **445** | #1 |
 | 4 | [Waren Gonzaga](https://github.com/warengonzaga) <sub>&#64;warengonzaga</sub> | **154** | #13 |
 | 5 | [Arjay Angeles](https://github.com/yajra) <sub>&#64;yajra</sub> | **108** | #59 |
-| 6 | [Joff Tiquez](https://github.com/jofftiquez) <sub>&#64;jofftiquez</sub> | **73** | #14 |
-| 7 | [Jovanni Lo](https://github.com/lodev09) <sub>&#64;lodev09</sub> | **68** | #27 |
+| 6 | [Jovanni Lo](https://github.com/lodev09) <sub>&#64;lodev09</sub> | **76** | #27 |
+| 7 | [Joff Tiquez](https://github.com/jofftiquez) <sub>&#64;jofftiquez</sub> | **73** | #14 |
 | 8 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **64** | #5 |
 | 9 | [Basti Ortiz](https://github.com/BastiDood) <sub>&#64;BastiDood</sub> | **58** | #17 |
 | 10 | [Jasper Blues](https://github.com/jasperblues) <sub>&#64;jasperblues</sub> | **48** | #7 |

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/fluffypony"><img src="https://avatars.githubusercontent.com/u/1944293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fluffypony"><b>Riccardo Spagni</b></a><br><sub>&#64;fluffypony</sub></td>
-<td align="right"><b>1,540</b></td>
+<td align="right"><b>1,539</b></td>
 <td align="right">84</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><a href="https://github.com/ShaunSHamilton"><img src="https://avatars.githubusercontent.com/u/51722130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShaunSHamilton"><b>Shaun Hamilton</b></a><br><sub>&#64;ShaunSHamilton</sub></td>
 <td align="right"><b>195</b></td>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
@@ -843,26 +843,26 @@
 | 209 | [Raydo M](https://github.com/burnt-exe) <sub>&#64;burnt-exe</sub> | **107** | 65 | <sub>South Africa</sub> |
 | 210 | [Nick Lombard](https://github.com/nickl-) <sub>&#64;nickl-</sub> | **106** | 185 | <sub>Pretoria, South Africa</sub> |
 | 211 | [Llewellyn Pritchard](https://github.com/leppie) <sub>&#64;leppie</sub> | **106** | 52 | <sub>Cape Town, South Africa</sub> |
-| 212 | [trentpark8800](https://github.com/trentpark8800) <sub>&#64;trentpark8800</sub> | **106** | 29 | <sub>Johannesburg, South Africa</sub> |
-| 213 | [Jennifer Hull](https://github.com/JennHull-builds) <sub>&#64;JennHull-builds</sub> | **106** | 5 | <sub>KZN Midlands, South Africa</sub> |
-| 214 | [Danny Kopping](https://github.com/dannykopping) <sub>&#64;dannykopping</sub> | **105** | 124 | <sub>Cape Town, South Africa</sub> |
-| 215 | [Schalk Burger](https://github.com/schalkburger) <sub>&#64;schalkburger</sub> | **105** | 45 | <sub>Cape Town, South Africa</sub> |
-| 216 | [Nyasha Hama](https://github.com/nyashahama) <sub>&#64;nyashahama</sub> | **105** | 29 | <sub>South Africa</sub> |
-| 217 | [Alexander Chemeris](https://github.com/chemeris) <sub>&#64;chemeris</sub> | **105** | 24 | <sub>Cape Town, South Africa</sub> |
-| 218 | [King&#39;ori Maina](https://github.com/itskingori) <sub>&#64;itskingori</sub> | **105** | 8 | <sub>Cape Town, South Africa</sub> |
-| 219 | [matdelusion](https://github.com/MasemeneMatlakanaBenny) <sub>&#64;MasemeneMatlakanaBenny</sub> | **105** | 7 | <sub>Polokwane, South Africa</sub> |
-| 220 | [Lawrence Rabasotho](https://github.com/LawrenceTheAnalyst) <sub>&#64;LawrenceTheAnalyst</sub> | **104** | 74 | <sub>Johannesburg, South Africa</sub> |
-| 221 | [Boitumelo Rakobeloa](https://github.com/Boitumellow012) <sub>&#64;Boitumellow012</sub> | **104** | 47 | <sub>South Africa</sub> |
-| 222 | [Ridhwana](https://github.com/Ridhwana) <sub>&#64;Ridhwana</sub> | **104** | 40 | <sub>South Africa</sub> |
-| 223 | [Johannes Meyer](https://github.com/JohannesMeyerYC) <sub>&#64;JohannesMeyerYC</sub> | **104** | 12 | <sub>Cape Town</sub> |
-| 224 | [Kadijah](https://github.com/Kayciegh) <sub>&#64;Kayciegh</sub> | **104** | 7 | <sub>Johannesburg, South Africa</sub> |
-| 225 | [Jon AlphaIdea](https://github.com/tombqin) <sub>&#64;tombqin</sub> | **104** | 5 | <sub>South Africa</sub> |
-| 226 | [WJeanSmith](https://github.com/WJeanSmith) <sub>&#64;WJeanSmith</sub> | **103** | 135 | <sub>South Africa</sub> |
-| 227 | [Sabur Olamilekan Yinus](https://github.com/LincolnX2) <sub>&#64;LincolnX2</sub> | **103** | 71 | <sub>Johanessburg - South Africa</sub> |
-| 228 | [Binder Tronics](https://github.com/Devilbinder) <sub>&#64;Devilbinder</sub> | **103** | 70 | <sub>South Africa</sub> |
-| 229 | [Ernest Bhekizwe Shongwe](https://github.com/bshongwe) <sub>&#64;bshongwe</sub> | **102** | 320 | <sub>Johannesburg, South Africa</sub> |
+| 212 | [Jennifer Hull](https://github.com/JennHull-builds) <sub>&#64;JennHull-builds</sub> | **106** | 5 | <sub>KZN Midlands, South Africa</sub> |
+| 213 | [Danny Kopping](https://github.com/dannykopping) <sub>&#64;dannykopping</sub> | **105** | 124 | <sub>Cape Town, South Africa</sub> |
+| 214 | [Nyasha Hama](https://github.com/nyashahama) <sub>&#64;nyashahama</sub> | **105** | 29 | <sub>South Africa</sub> |
+| 215 | [trentpark8800](https://github.com/trentpark8800) <sub>&#64;trentpark8800</sub> | **105** | 29 | <sub>Johannesburg, South Africa</sub> |
+| 216 | [Alexander Chemeris](https://github.com/chemeris) <sub>&#64;chemeris</sub> | **105** | 24 | <sub>Cape Town, South Africa</sub> |
+| 217 | [King&#39;ori Maina](https://github.com/itskingori) <sub>&#64;itskingori</sub> | **105** | 8 | <sub>Cape Town, South Africa</sub> |
+| 218 | [Schalk Burger](https://github.com/schalkburger) <sub>&#64;schalkburger</sub> | **104** | 45 | <sub>Cape Town, South Africa</sub> |
+| 219 | [Ridhwana](https://github.com/Ridhwana) <sub>&#64;Ridhwana</sub> | **104** | 40 | <sub>South Africa</sub> |
+| 220 | [Johannes Meyer](https://github.com/JohannesMeyerYC) <sub>&#64;JohannesMeyerYC</sub> | **104** | 12 | <sub>Cape Town</sub> |
+| 221 | [Kadijah](https://github.com/Kayciegh) <sub>&#64;Kayciegh</sub> | **104** | 7 | <sub>Johannesburg, South Africa</sub> |
+| 222 | [Jon AlphaIdea](https://github.com/tombqin) <sub>&#64;tombqin</sub> | **104** | 5 | <sub>South Africa</sub> |
+| 223 | [WJeanSmith](https://github.com/WJeanSmith) <sub>&#64;WJeanSmith</sub> | **103** | 135 | <sub>South Africa</sub> |
+| 224 | [Lawrence Rabasotho](https://github.com/LawrenceTheAnalyst) <sub>&#64;LawrenceTheAnalyst</sub> | **103** | 74 | <sub>Johannesburg, South Africa</sub> |
+| 225 | [Binder Tronics](https://github.com/Devilbinder) <sub>&#64;Devilbinder</sub> | **103** | 70 | <sub>South Africa</sub> |
+| 226 | [Boitumelo Rakobeloa](https://github.com/Boitumellow012) <sub>&#64;Boitumellow012</sub> | **103** | 47 | <sub>South Africa</sub> |
+| 227 | [matdelusion](https://github.com/MasemeneMatlakanaBenny) <sub>&#64;MasemeneMatlakanaBenny</sub> | **103** | 7 | <sub>Polokwane, South Africa</sub> |
+| 228 | [Ernest Bhekizwe Shongwe](https://github.com/bshongwe) <sub>&#64;bshongwe</sub> | **102** | 320 | <sub>Johannesburg, South Africa</sub> |
+| 229 | [Sabur Olamilekan Yinus](https://github.com/LincolnX2) <sub>&#64;LincolnX2</sub> | **102** | 71 | <sub>Johanessburg - South Africa</sub> |
 | 230 | [Spike](https://github.com/looxonline) <sub>&#64;looxonline</sub> | **102** | 24 | <sub>South Africa</sub> |
-| 231 | [Arnold](https://github.com/ArnoldT01) <sub>&#64;ArnoldT01</sub> | **102** | 22 | <sub>Pretoria, Gauteng, South Africa</sub> |
+| 231 | [Arnold](https://github.com/ArnoldT01) <sub>&#64;ArnoldT01</sub> | **101** | 22 | <sub>Pretoria, Gauteng, South Africa</sub> |
 | 232 | [Nico Katzke](https://github.com/Nicktz) <sub>&#64;Nicktz</sub> | **101** | 16 | <sub>Cape Town</sub> |
 | 233 | [Mantontolwane Katulo Hlabisa](https://github.com/simphiwehlabisa) <sub>&#64;simphiwehlabisa</sub> | **100** | 132 | <sub>Richard&#39;s Bay</sub> |
 | 234 | [Sean Dylan Patterson](https://github.com/SeanDylan1982) <sub>&#64;SeanDylan1982</sub> | **100** | 97 | <sub>Johannesburg, South Africa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,306 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 1,442 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -35,6 +35,15 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><a href="https://github.com/Zangetsu38"><img src="https://avatars.githubusercontent.com/u/5261759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zangetsu38"><b>Zangetsu</b></a><br><sub>&#64;Zangetsu38 · 226 followers</sub></td>
+<td align="right"><b>508</b></td>
+<td align="right">273</td>
+<td align="right">70</td>
+<td align="right">163</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><a href="https://github.com/whashby"><img src="https://avatars.githubusercontent.com/u/848241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whashby"><b>Wafiq Harris-Ashby</b></a><br><sub>&#64;whashby · 0 followers</sub></td>
 <td align="right"><b>502</b></td>
 <td align="right">492</td>
@@ -43,22 +52,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
+<td align="right">4</td>
 <td><a href="https://github.com/hammertoe"><img src="https://avatars.githubusercontent.com/u/1651303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hammertoe"><b>Matt Hamilton</b></a><br><sub>&#64;hammertoe · 84 followers</sub></td>
 <td align="right"><b>483</b></td>
 <td align="right">452</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">15</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/Zangetsu38"><img src="https://avatars.githubusercontent.com/u/5261759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zangetsu38"><b>Zangetsu</b></a><br><sub>&#64;Zangetsu38 · 226 followers</sub></td>
-<td align="right"><b>469</b></td>
-<td align="right">270</td>
-<td align="right">71</td>
-<td align="right">126</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -899,7 +899,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [caritechsolutions](https://github.com/caritechsolutions) <sub>&#64;caritechsolutions</sub> | **90** | #5 |
-| 🥈 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **71** | #4 |
+| 🥈 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **70** | #2 |
 | 🥉 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **49** | #10 |
 | 4 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **41** | #7 |
 | 5 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **36** | #18 |
@@ -916,7 +916,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **126** | #4 |
+| 🥇 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **163** | #2 |
 | 🥈 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **53** | #7 |
 | 🥉 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **4** | #25 |
 | 4 | [Luke](https://github.com/intricate) <sub>&#64;intricate</sub> | **4** | #31 |
@@ -939,7 +939,7 @@
 | 🥉 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **20** | #10 |
 | 4 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **20** | #13 |
 | 5 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **16** | #9 |
-| 6 | [Matt Hamilton](https://github.com/hammertoe) <sub>&#64;hammertoe</sub> | **15** | #3 |
+| 6 | [Matt Hamilton](https://github.com/hammertoe) <sub>&#64;hammertoe</sub> | **15** | #4 |
 | 7 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **15** | #7 |
 | 8 | [Shankar Ramharack](https://github.com/sramharack) <sub>&#64;sramharack</sub> | **11** | #15 |
 | 9 | [Brian Branch](https://github.com/baebranch) <sub>&#64;baebranch</sub> | **4** | #16 |

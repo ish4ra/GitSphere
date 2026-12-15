@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/RMPR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RMPR/atbswp"><b>RMPR/atbswp</b></a><br><sub>A minimalist macro recorder</sub></td>
-<td align="right"><b>753</b></td>
+<td align="right"><b>754</b></td>
 <td align="right">91</td>
 <td>Python</td>
 </tr>
@@ -109,15 +109,15 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/laravelcm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laravelcm/laravel-subscriptions"><b>laravelcm/laravel-subscriptions</b></a><br><sub>Laravel Subscriptions is a flexible plans and subscription management system for Laravel.</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">37</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/elliottminns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elliottminns/dotfiles"><b>elliottminns/dotfiles</b></a></td>
-<td align="right"><b>244</b></td>
-<td align="right">12</td>
+<td align="right"><b>246</b></td>
+<td align="right">13</td>
 <td>Nix</td>
 </tr>
 <tr>
@@ -746,7 +746,7 @@
 | C | 2 | ▊ | 117 | #37 <a href="https://github.com/douggilliland/Retro-Computers">douggilliland/Retro-Computers</a> |
 | C# | 2 | ▊ | 98 | #45 <a href="https://github.com/YBTopaz8/Dimmer-MAUI">YBTopaz8/Dimmer-MAUI</a> |
 | CSS | 1 | ▍ | 372 | #9 <a href="https://github.com/djantche/site-du-zero-old-pdf">djantche/site-du-zero-old-pdf</a> |
-| Nix | 1 | ▍ | 244 | #14 <a href="https://github.com/elliottminns/dotfiles">elliottminns/dotfiles</a> |
+| Nix | 1 | ▍ | 246 | #14 <a href="https://github.com/elliottminns/dotfiles">elliottminns/dotfiles</a> |
 | HCL | 1 | ▍ | 164 | #19 <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert">donaldte/azure-devops-bootcamp-zero-a-e…</a> |
 | MQL5 | 1 | ▍ | 149 | #23 <a href="https://github.com/nkanven/MT4-MT5-Trading-EA-Collections">nkanven/MT4-MT5-Trading-EA-Collections</a> |
 | VHDL | 1 | ▍ | 78 | #39 <a href="https://github.com/douggilliland/MultiComp">douggilliland/MultiComp</a> |

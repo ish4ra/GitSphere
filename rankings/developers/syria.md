@@ -381,24 +381,24 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/Dada6x"><img src="https://avatars.githubusercontent.com/u/154422347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dada6x"><b>Yahiea Dada</b></a><br><sub>&#64;Dada6x</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">24</td>
-<td><sub>Syria</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/MohammedAbdelkarem"><img src="https://avatars.githubusercontent.com/u/152021672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedAbdelkarem"><b>Mohammed Abdelkarem</b></a><br><sub>&#64;MohammedAbdelkarem</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">25</td>
 <td><sub>Damascus - Syria</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/ahmadnourallah"><img src="https://avatars.githubusercontent.com/u/22223093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadnourallah"><b>Ahmad Nour Alla</b></a><br><sub>&#64;ahmadnourallah</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">55</td>
 <td><sub>syria</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/Dada6x"><img src="https://avatars.githubusercontent.com/u/154422347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dada6x"><b>Yahiea Dada</b></a><br><sub>&#64;Dada6x</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">24</td>
+<td><sub>Syria</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -1671,7 +1671,7 @@
 | Syria - Damascus | 20 | ▉ | #93 <a href="https://github.com/AbdAlrahmanShammout">&#64;AbdAlrahmanShammout</a> |
 | Homs | 18 | ▊ | #28 <a href="https://github.com/evoiz">&#64;evoiz</a> |
 | Damascus-Syria | 16 | ▋ | #70 <a href="https://github.com/k-alaya9">&#64;k-alaya9</a> |
-| Damascus - Syria | 14 | ▋ | #53 <a href="https://github.com/MohammedAbdelkarem">&#64;MohammedAbdelkarem</a> |
+| Damascus - Syria | 14 | ▋ | #52 <a href="https://github.com/MohammedAbdelkarem">&#64;MohammedAbdelkarem</a> |
 | Latakia | 12 | ▌ | #26 <a href="https://github.com/nebrassy">&#64;nebrassy</a> |
 | Syria-Aleppo | 11 | ▌ | #210 <a href="https://github.com/karammaarouf">&#64;karammaarouf</a> |
 | Lattakia | 9 | ▍ | #55 <a href="https://github.com/ZainMazloum">&#64;ZainMazloum</a> |

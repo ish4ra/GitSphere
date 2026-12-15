@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>93</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>93</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GT.json">JSON</a>
 
 </div>
 
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/eylles"><img src="https://avatars.githubusercontent.com/u/33670677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eylles"><b>eylles</b></a><br><sub>&#64;eylles · 72 followers</sub></td>
+<td><a href="https://github.com/eylles"><img src="https://avatars.githubusercontent.com/u/33670677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eylles"><b>eylles</b></a><br><sub>&#64;eylles · 73 followers</sub></td>
 <td align="right"><b>1,165</b></td>
 <td align="right">1,132</td>
 <td align="right">19</td>
@@ -387,8 +387,8 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/atzroselia"><img src="https://avatars.githubusercontent.com/u/173432800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atzroselia"><b>Roselia Atz</b></a><br><sub>&#64;atzroselia · 0 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">45</td>
+<td align="right"><b>55</b></td>
+<td align="right">43</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/YahnisElsts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahnisElsts/wp-update-server"><b>YahnisElsts/wp-update-server</b></a><br><sub>A custom update API for WordPress plugins and themes. Intended to be used in conjunction with my plugin-update-checker…</sub></td>
-<td align="right"><b>883</b></td>
+<td align="right"><b>884</b></td>
 <td align="right">178</td>
 <td>PHP</td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/erica-synths.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erica-synths/diy-eurorack"><b>erica-synths/diy-eurorack</b></a><br><sub>Erica Synths DIY Eurorack Modules</sub></td>
-<td align="right"><b>785</b></td>
+<td align="right"><b>786</b></td>
 <td align="right">99</td>
 <td>—</td>
 </tr>

@@ -98,21 +98,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/rishi-latchmepersad"><img src="https://avatars.githubusercontent.com/u/27012723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rishi-latchmepersad"><b>Rishi Latchmepersad</b></a><br><sub>&#64;rishi-latchmepersad · 2 followers</sub></td>
-<td align="right"><b>658</b></td>
-<td align="right">566</td>
-<td align="right">68</td>
-<td align="right">0</td>
-<td align="right">21</td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/matteing"><img src="https://avatars.githubusercontent.com/u/7959397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matteing"><b>Sergio Mattei</b></a><br><sub>&#64;matteing · 205 followers</sub></td>
 <td align="right"><b>474</b></td>
 <td align="right">419</td>
 <td align="right">43</td>
 <td align="right">2</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/rishi-latchmepersad"><img src="https://avatars.githubusercontent.com/u/27012723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rishi-latchmepersad"><b>Rishi Latchmepersad</b></a><br><sub>&#64;rishi-latchmepersad · 2 followers</sub></td>
+<td align="right"><b>472</b></td>
+<td align="right">424</td>
+<td align="right">24</td>
+<td align="right">0</td>
+<td align="right">21</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/Zetvue"><img src="https://avatars.githubusercontent.com/u/87939327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zetvue"><b>Zetvue</b></a><br><sub>&#64;Zetvue · 12 followers</sub></td>
+<td><a href="https://github.com/Zetvue"><img src="https://avatars.githubusercontent.com/u/87939327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zetvue"><b>Zetvue</b></a><br><sub>&#64;Zetvue · 13 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">10</td>
 <td align="right">0</td>
@@ -949,11 +949,11 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Aidan Pinard](https://github.com/jeiang) <sub>&#64;jeiang</sub> | **2,375** | #1 |
 | 🥈 | [Osei Fortune](https://github.com/triniwiz) <sub>&#64;triniwiz</sub> | **553** | #2 |
-| 🥉 | [Rishi Latchmepersad](https://github.com/rishi-latchmepersad) <sub>&#64;rishi-latchmepersad</sub> | **68** | #9 |
-| 4 | [Sergio Mattei](https://github.com/matteing) <sub>&#64;matteing</sub> | **43** | #10 |
-| 5 | [Marcus Sanatan](https://github.com/msanatan) <sub>&#64;msanatan</sub> | **36** | #16 |
-| 6 | [Joseph Singh](https://github.com/joes9987) <sub>&#64;joes9987</sub> | **27** | #20 |
-| 7 | [JadeOfMaar](https://github.com/JadeOfMaar) <sub>&#64;JadeOfMaar</sub> | **25** | #15 |
+| 🥉 | [Sergio Mattei](https://github.com/matteing) <sub>&#64;matteing</sub> | **43** | #9 |
+| 4 | [Marcus Sanatan](https://github.com/msanatan) <sub>&#64;msanatan</sub> | **36** | #16 |
+| 5 | [Joseph Singh](https://github.com/joes9987) <sub>&#64;joes9987</sub> | **27** | #20 |
+| 6 | [JadeOfMaar](https://github.com/JadeOfMaar) <sub>&#64;JadeOfMaar</sub> | **25** | #15 |
+| 7 | [Rishi Latchmepersad](https://github.com/rishi-latchmepersad) <sub>&#64;rishi-latchmepersad</sub> | **24** | #10 |
 | 8 | [アレクシス ジョサイア](https://github.com/JOSIAHTHEPROGRAMMER) <sub>&#64;JOSIAHTHEPROGRAMMER</sub> | **23** | #5 |
 | 9 | [Kyle E DeFreitas](https://github.com/kyledef) <sub>&#64;kyledef</sub> | **21** | #56 |
 | 10 | [Jameel Ali](https://github.com/J4m331) <sub>&#64;J4m331</sub> | **20** | #22 |
@@ -973,7 +973,7 @@
 | 6 | [Arnold Chand](https://github.com/creativenull) <sub>&#64;creativenull</sub> | **5** | #7 |
 | 7 | [Jonathan Herbert](https://github.com/foohyfooh) <sub>&#64;foohyfooh</sub> | **4** | #48 |
 | 8 | [Darnell Garcia](https://github.com/ZeroDayz77) <sub>&#64;ZeroDayz77</sub> | **3** | #29 |
-| 9 | [Sergio Mattei](https://github.com/matteing) <sub>&#64;matteing</sub> | **2** | #10 |
+| 9 | [Sergio Mattei](https://github.com/matteing) <sub>&#64;matteing</sub> | **2** | #9 |
 | 10 | [Kyle E DeFreitas](https://github.com/kyledef) <sub>&#64;kyledef</sub> | **2** | #56 |
 
 </details>
@@ -988,7 +988,7 @@
 | 🥉 | [Kendall Arneaud](https://github.com/karneaud) <sub>&#64;karneaud</sub> | **52** | #46 |
 | 4 | [Joseph Singh](https://github.com/joes9987) <sub>&#64;joes9987</sub> | **49** | #20 |
 | 5 | [Yuvraj Manoo](https://github.com/YuvrajM108) <sub>&#64;YuvrajM108</sub> | **40** | #51 |
-| 6 | [Rishi Latchmepersad](https://github.com/rishi-latchmepersad) <sub>&#64;rishi-latchmepersad</sub> | **21** | #9 |
+| 6 | [Rishi Latchmepersad](https://github.com/rishi-latchmepersad) <sub>&#64;rishi-latchmepersad</sub> | **21** | #10 |
 | 7 | [Ishika&#95;Gopie](https://github.com/IshikaGopie) <sub>&#64;IshikaGopie</sub> | **18** | #23 |
 | 8 | [アレクシス ジョサイア](https://github.com/JOSIAHTHEPROGRAMMER) <sub>&#64;JOSIAHTHEPROGRAMMER</sub> | **13** | #5 |
 | 9 | [Sherezz Grant](https://github.com/rezziemaven) <sub>&#64;rezziemaven</sub> | **12** | #18 |

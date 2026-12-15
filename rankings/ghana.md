@@ -101,17 +101,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/bernardassan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernardassan/awesome-neovim"><b>bernardassan/awesome-neovim</b></a><br><sub>Awesome Configurations for C/C++, Zig, Rust, Python, Shell, Web and Lua development in NeoVim</sub></td>
-<td align="right"><b>248</b></td>
-<td align="right">142</td>
-<td>Lua</td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><img src="https://github.com/heyOnuoha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp"><b>heyOnuoha/Free-Fintech-Engineering-Bootcamp</b></a><br><sub>Free learning materials on Fintech Engineering!</sub></td>
 <td align="right"><b>248</b></td>
 <td align="right">39</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/bernardassan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernardassan/awesome-neovim"><b>bernardassan/awesome-neovim</b></a><br><sub>Awesome Configurations for C/C++, Zig, Rust, Python, Shell, Web and Lua development in NeoVim</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">143</td>
+<td>Lua</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/ernest19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ernest19/Geospatial_Developers"><b>ernest19/Geospatial&#95;Developers</b></a></td>
+<td align="right"><b>91</b></td>
+<td align="right">18</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/eyedol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyedol/tools"><b>eyedol/tools</b></a><br><sub>Little codes here and there to automate some of my boring daily routines and configurations</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">46</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><img src="https://github.com/ernest19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ernest19/Geospatial_Developers"><b>ernest19/Geospatial&#95;Developers</b></a></td>
-<td align="right"><b>90</b></td>
-<td align="right">18</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -737,7 +737,7 @@
 | TypeScript | 13 | ██████▌ | 2.6k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
 | PHP | 10 | █████ | 1.4k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
 | Python | 8 | ████ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
-| No language detected | 8 | ████ | 892 | #13 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
+| No language detected | 8 | ████ | 892 | #12 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
 | Java | 7 | ███▌ | 820 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
 | C# | 5 | ██▌ | 291 | #31 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
 | Go | 3 | █▌ | 317 | #28 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
@@ -745,8 +745,8 @@
 | C++ | 2 | █ | 351 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
 | HTML | 2 | █ | 179 | #35 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
 | Rust | 2 | █ | 149 | #42 <a href="https://github.com/1mrnewton/cutlass">1mrnewton/cutlass</a> |
-| Shell | 2 | █ | 125 | #50 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
-| Lua | 1 | ▌ | 248 | #12 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
+| Shell | 2 | █ | 125 | #51 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
+| Lua | 1 | ▌ | 247 | #13 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
 | Jupyter Notebook | 1 | ▌ | 106 | #38 <a href="https://github.com/bamtak/machine-learning-implemetation-python">bamtak/machine-learning-implemetation-p…</a> |
 | Crystal | 1 | ▌ | 57 | #72 <a href="https://github.com/GrottoPress/shield">GrottoPress/shield</a> |
 | HCL | 1 | ▌ | 53 | #80 <a href="https://github.com/NanaGyamfiPrempeh30/k8s-devsecops">NanaGyamfiPrempeh30/k8s-devsecops</a> |

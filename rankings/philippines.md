@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/sejjy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sejjy/mechabar"><b>sejjy/mechabar</b></a><br><sub>A mecha-themed Waybar configuration</sub></td>
-<td align="right"><b>891</b></td>
+<td align="right"><b>892</b></td>
 <td align="right">77</td>
 <td>CSS</td>
 </tr>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/yajra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yajra/laravel-oci8"><b>yajra/laravel-oci8</b></a><br><sub>Oracle DB driver for Laravel via OCI8</sub></td>
 <td align="right"><b>873</b></td>
-<td align="right">246</td>
+<td align="right">248</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -305,14 +305,14 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/qxb3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qxb3/conf"><b>qxb3/conf</b></a><br><sub>My hyprland configurations</sub></td>
-<td align="right"><b>800</b></td>
+<td align="right"><b>801</b></td>
 <td align="right">16</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/Blapples.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blapples/SekaiPop"><b>Blapples/SekaiPop</b></a><br><sub>a project sekai inspired quickshell rice</sub></td>
-<td align="right"><b>779</b></td>
+<td align="right"><b>783</b></td>
 <td align="right">58</td>
 <td>QML</td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/lxsmnsyc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxsmnsyc/seroval"><b>lxsmnsyc/seroval</b></a><br><sub>Stringify JS values</sub></td>
-<td align="right"><b>750</b></td>
+<td align="right"><b>751</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
@@ -472,24 +472,24 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/ndycode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndycode/codex-multi-auth"><b>ndycode/codex-multi-auth</b></a><br><sub>Codex CLI multi-account OAuth manager with account switching, health checks, runtime rotation, diagnostics, and recover…</sub></td>
+<td align="right"><b>581</b></td>
+<td align="right">76</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/ronmarasigan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronmarasigan/LavaLust"><b>ronmarasigan/LavaLust</b></a><br><sub>LavaLust is a lightweight Web Framework - (using MVC pattern) - for people who are developing web sites using PHP. It h…</sub></td>
 <td align="right"><b>580</b></td>
 <td align="right">327</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/mixxorz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mixxorz/slippers"><b>mixxorz/slippers</b></a><br><sub>A UI component framework for Django. Built on top of Django Template Language.</sub></td>
 <td align="right"><b>579</b></td>
 <td align="right">42</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/ndycode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndycode/codex-multi-auth"><b>ndycode/codex-multi-auth</b></a><br><sub>Codex CLI multi-account OAuth manager with account switching, health checks, runtime rotation, diagnostics, and recover…</sub></td>
-<td align="right"><b>578</b></td>
-<td align="right">76</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -752,7 +752,7 @@
 | Kotlin | 1 | ▌ | 2.3k | #12 <a href="https://github.com/tyron12233/CodeAssist">tyron12233/CodeAssist</a> |
 | Astro | 1 | ▌ | 1.5k | #18 <a href="https://github.com/bryllim/workout-guide">bryllim/workout-guide</a> |
 | Shell | 1 | ▌ | 934 | #31 <a href="https://github.com/janleigh/dotfiles">janleigh/dotfiles</a> |
-| QML | 1 | ▌ | 779 | #42 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
+| QML | 1 | ▌ | 783 | #42 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
 | Visual Basic .NET | 1 | ▌ | 630 | #58 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
 | Swift | 1 | ▌ | 600 | #61 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
 | Typst | 1 | ▌ | 519 | #69 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |

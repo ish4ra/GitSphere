@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/theevilbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theevilbit/injection"><b>theevilbit/injection</b></a></td>
-<td align="right"><b>831</b></td>
+<td align="right"><b>832</b></td>
 <td align="right">200</td>
 <td>C++</td>
 </tr>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/omnetpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnetpp/omnetpp"><b>omnetpp/omnetpp</b></a><br><sub>OMNeT++ Discrete Event Simulator</sub></td>
+<td align="right"><b>776</b></td>
+<td align="right">179</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/UltimateHackingKeyboard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UltimateHackingKeyboard/agent"><b>UltimateHackingKeyboard/agent</b></a><br><sub>Ultimate Hacking Keyboard configurator</sub></td>
 <td align="right"><b>776</b></td>
 <td align="right">101</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/omnetpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnetpp/omnetpp"><b>omnetpp/omnetpp</b></a><br><sub>OMNeT++ Discrete Event Simulator</sub></td>
-<td align="right"><b>775</b></td>
-<td align="right">179</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">73</td>

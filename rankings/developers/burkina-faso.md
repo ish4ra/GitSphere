@@ -255,31 +255,31 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/astridgrace"><img src="https://avatars.githubusercontent.com/u/142365147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astridgrace"><b>astridgrace</b></a><br><sub>&#64;astridgrace</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">14</td>
+<td><sub>Ouagadougou, Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/SABF226"><img src="https://avatars.githubusercontent.com/u/208259631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SABF226"><b>SANON Ben</b></a><br><sub>&#64;SABF226</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">28</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/time-bandite"><img src="https://avatars.githubusercontent.com/u/6539924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/time-bandite"><b>André Sékou ZONGO</b></a><br><sub>&#64;time-bandite</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">21</td>
 <td><sub>Avenue de la Nation, Bobo-Dioulasso, Burkina Fa…</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/yenteck"><img src="https://avatars.githubusercontent.com/u/16417198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yenteck"><b>Yentema Nadjoari</b></a><br><sub>&#64;yenteck</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">20</td>
 <td><sub>Ouagadougou,Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/astridgrace"><img src="https://avatars.githubusercontent.com/u/142365147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astridgrace"><b>astridgrace</b></a><br><sub>&#64;astridgrace</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">14</td>
-<td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -1050,10 +1050,10 @@
 | 408 | [ARON VOKOUMA](https://github.com/aron733) <sub>&#64;aron733</sub> | **0** | 20 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 409 | [SEBGO ELVIS](https://github.com/DEVELVIS54) <sub>&#64;DEVELVIS54</sub> | **0** | 18 | <sub>Burkina Faso</sub> |
 | 410 | [Wend-passamde Ghislain DIPAMA](https://github.com/dipamaghislain) <sub>&#64;dipamaghislain</sub> | **0** | 18 | <sub>Burkina Faso</sub> |
-| 411 | [Baguinébié Bazongo](https://github.com/bazongo) <sub>&#64;bazongo</sub> | **0** | 15 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 412 | [Berenger ZOUNGRANA](https://github.com/Berenger0131) <sub>&#64;Berenger0131</sub> | **0** | 15 | <sub>Burkina Faso</sub> |
-| 413 | [YAMEOGO Narcisse](https://github.com/Narcisse-gif) <sub>&#64;Narcisse-gif</sub> | **0** | 15 | <sub>Koudougou, Burkina Faso</sub> |
-| 414 | [Nestor COMPAORE](https://github.com/open-tech-stack) <sub>&#64;open-tech-stack</sub> | **0** | 15 | <sub>Ouagadougou, BURKINA FASO</sub> |
+| 411 | [Nestor COMPAORE](https://github.com/open-tech-stack) <sub>&#64;open-tech-stack</sub> | **0** | 16 | <sub>Ouagadougou, BURKINA FASO</sub> |
+| 412 | [Baguinébié Bazongo](https://github.com/bazongo) <sub>&#64;bazongo</sub> | **0** | 15 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 413 | [Berenger ZOUNGRANA](https://github.com/Berenger0131) <sub>&#64;Berenger0131</sub> | **0** | 15 | <sub>Burkina Faso</sub> |
+| 414 | [YAMEOGO Narcisse](https://github.com/Narcisse-gif) <sub>&#64;Narcisse-gif</sub> | **0** | 15 | <sub>Koudougou, Burkina Faso</sub> |
 | 415 | [Betsaleel Dakuyo](https://github.com/DevBlock777) <sub>&#64;DevBlock777</sub> | **0** | 14 | <sub>Burkina Faso/Bobo-dioulasso</sub> |
 | 416 | [kafando Joël](https://github.com/joelkafando) <sub>&#64;joelkafando</sub> | **0** | 14 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 417 | [Ouindbark Rodrigue](https://github.com/RODRIGGUE) <sub>&#64;RODRIGGUE</sub> | **0** | 14 | <sub>Burkina Faso</sub> |
@@ -1395,7 +1395,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 714 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 28 of 115 in round 1.
+- **Location discovery:** term 31 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

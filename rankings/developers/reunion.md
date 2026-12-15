@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/nvagno"><img src="https://avatars.githubusercontent.com/u/98644255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvagno"><b>VAGNO</b></a><br><sub>&#64;nvagno</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">8</td>
+<td align="right"><b>27</b></td>
+<td align="right">7</td>
 <td><sub>La Réunion</sub></td>
 </tr>
 <tr>
@@ -563,7 +563,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/IdrissSaid"><img src="https://avatars.githubusercontent.com/u/72014154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IdrissSaid"><b>Idriss Said</b></a><br><sub>&#64;IdrissSaid</sub></td>
+<td><a href="https://github.com/IdrissSaid"><img src="https://avatars.githubusercontent.com/u/72014154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IdrissSaid"><b>Idriss Bret</b></a><br><sub>&#64;IdrissSaid</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">20</td>
 <td><sub>La Réunion</sub></td>

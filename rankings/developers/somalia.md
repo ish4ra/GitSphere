@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SO.json">JSON</a>
 
 </div>
 
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/saiid20k"><img src="https://avatars.githubusercontent.com/u/77093838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saiid20k"><b>سعيد عبدالله</b></a><br><sub>&#64;saiid20k</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">48</td>
 <td><sub>somalia</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Hasson23"><img src="https://avatars.githubusercontent.com/u/110424641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hasson23"><b>Hassan Abdullah</b></a><br><sub>&#64;Hasson23</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">32</td>
 <td><sub>Somalia - Mogadishu</sub></td>
 </tr>
@@ -647,59 +647,59 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/yousumohamed"><img src="https://avatars.githubusercontent.com/u/158146306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousumohamed"><b>Yousuf Mohamed</b></a><br><sub>&#64;yousumohamed</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">47</td>
+<td><sub>somalia</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/ibrozdev"><img src="https://avatars.githubusercontent.com/u/136188574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrozdev"><b>ibrahim</b></a><br><sub>&#64;ibrozdev</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">39</td>
 <td><sub>Muqdisho-somalia</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/ahmedozmaan"><img src="https://avatars.githubusercontent.com/u/15309212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedozmaan"><b>Ahmed Osman</b></a><br><sub>&#64;ahmedozmaan</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">38</td>
 <td><sub>Mogadishu, Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Abdihakiin8393"><img src="https://avatars.githubusercontent.com/u/154616509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdihakiin8393"><b>Abdihakiin Gedi Mohamed</b></a><br><sub>&#64;Abdihakiin8393</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">32</td>
 <td><sub>Somalia Mogadishu</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Hasina-Mohamed"><img src="https://avatars.githubusercontent.com/u/99988121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hasina-Mohamed"><b>Hasina Goosaar</b></a><br><sub>&#64;Hasina-Mohamed</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">23</td>
 <td><sub>Mogadishu, Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/zakarieyusuf0"><img src="https://avatars.githubusercontent.com/u/105209898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakarieyusuf0"><b>Zakarie Yusuf</b></a><br><sub>&#64;zakarieyusuf0</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">7</td>
 <td><sub>Mogadishu Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Amen252"><img src="https://avatars.githubusercontent.com/u/160180048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amen252"><b>Maomar</b></a><br><sub>&#64;Amen252</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">61</td>
 <td><sub>Mogadishu , Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/najmabashiir"><img src="https://avatars.githubusercontent.com/u/177779662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/najmabashiir"><b>Eng Najma Bashiir Ali</b></a><br><sub>&#64;najmabashiir</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">51</td>
 <td><sub>Mogadishu, Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><a href="https://github.com/yousumohamed"><img src="https://avatars.githubusercontent.com/u/158146306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousumohamed"><b>Yousuf Mohamed</b></a><br><sub>&#64;yousumohamed</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">47</td>
-<td><sub>somalia</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>

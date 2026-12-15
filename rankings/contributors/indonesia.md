@@ -170,6 +170,15 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/maulanasdqn"><img src="https://avatars.githubusercontent.com/u/53475078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maulanasdqn"><b>Maulana Sodiqin</b></a><br><sub>&#64;maulanasdqn · 120 followers</sub></td>
+<td align="right"><b>3,164</b></td>
+<td align="right">2,902</td>
+<td align="right">141</td>
+<td align="right">16</td>
+<td align="right">42</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/ismailsunni"><img src="https://avatars.githubusercontent.com/u/1421861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismailsunni"><b>Ismail Sunni</b></a><br><sub>&#64;ismailsunni · 108 followers</sub></td>
 <td align="right"><b>2,820</b></td>
 <td align="right">2,555</td>
@@ -178,22 +187,13 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/zuramai"><img src="https://avatars.githubusercontent.com/u/45036724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuramai"><b>Saugi</b></a><br><sub>&#64;zuramai · 1,632 followers</sub></td>
 <td align="right"><b>2,811</b></td>
 <td align="right">2,729</td>
 <td align="right">59</td>
 <td align="right">6</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/maulanasdqn"><img src="https://avatars.githubusercontent.com/u/53475078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maulanasdqn"><b>Maulana Sodiqin</b></a><br><sub>&#64;maulanasdqn · 120 followers</sub></td>
-<td align="right"><b>2,808</b></td>
-<td align="right">2,620</td>
-<td align="right">82</td>
-<td align="right">16</td>
-<td align="right">27</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -315,11 +315,11 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/naranyala"><img src="https://avatars.githubusercontent.com/u/25216912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naranyala"><b>naranyala</b></a><br><sub>&#64;naranyala · 124 followers</sub></td>
-<td align="right"><b>1,451</b></td>
-<td align="right">1,344</td>
-<td align="right">5</td>
+<td align="right"><b>1,468</b></td>
+<td align="right">1,360</td>
+<td align="right">7</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -666,8 +666,8 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/willnode"><img src="https://avatars.githubusercontent.com/u/20214420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willnode"><b>Wildan M</b></a><br><sub>&#64;willnode · 208 followers</sub></td>
-<td align="right"><b>376</b></td>
-<td align="right">282</td>
+<td align="right"><b>370</b></td>
+<td align="right">276</td>
 <td align="right">41</td>
 <td align="right">1</td>
 <td align="right">4</td>
@@ -1029,12 +1029,12 @@
 | 🥈 | [dw1](https://github.com/dwisiswant0) <sub>&#64;dwisiswant0</sub> | **296** | #15 |
 | 🥉 | [Meysam](https://github.com/meysam81) <sub>&#64;meysam81</sub> | **276** | #28 |
 | 4 | [Zain Fathoni](https://github.com/zainfathoni) <sub>&#64;zainfathoni</sub> | **127** | #21 |
-| 5 | [Ismail Sunni](https://github.com/ismailsunni) <sub>&#64;ismailsunni</sub> | **100** | #17 |
+| 5 | [Ismail Sunni](https://github.com/ismailsunni) <sub>&#64;ismailsunni</sub> | **100** | #18 |
 | 6 | [Abraham Yusuf](https://github.com/abraham-yusuf) <sub>&#64;abraham-yusuf</sub> | **56** | #38 |
 | 7 | [Ilham Ramadhan](https://github.com/ilramdhan) <sub>&#64;ilramdhan</sub> | **52** | #9 |
 | 8 | [M Nindra Zaka](https://github.com/mnindrazaka) <sub>&#64;mnindrazaka</sub> | **28** | #36 |
 | 9 | [Rafid Aslam](https://github.com/refeed) <sub>&#64;refeed</sub> | **23** | #75 |
-| 10 | [Maulana Sodiqin](https://github.com/maulanasdqn) <sub>&#64;maulanasdqn</sub> | **16** | #19 |
+| 10 | [Maulana Sodiqin](https://github.com/maulanasdqn) <sub>&#64;maulanasdqn</sub> | **16** | #17 |
 
 </details>
 

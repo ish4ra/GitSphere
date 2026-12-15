@@ -743,10 +743,10 @@
 | 109 | [Bana Tawalbeh](https://github.com/rknastenka) <sub>&#64;rknastenka</sub> | **59** | 21 | <sub>Amman, Jordan</sub> |
 | 110 | [Ahmad K. Bawaneh](https://github.com/vegegoku) <sub>&#64;vegegoku</sub> | **58** | 97 | <sub>Amman-Jordan</sub> |
 | 111 | [Nihad Zeidan](https://github.com/NihadZeidan) <sub>&#64;NihadZeidan</sub> | **58** | 59 | <sub>Jordan</sub> |
-| 112 | [Abdallah Alwarawreh](https://github.com/Abdallah-Alwarawreh) <sub>&#64;Abdallah-Alwarawreh</sub> | **58** | 27 | <sub>Amman, Jordan</sub> |
-| 113 | [Jasser Khaled Alshaer](https://github.com/JasserAlshaer) <sub>&#64;JasserAlshaer</sub> | **58** | 6 | <sub>Amman - Jordan</sub> |
-| 114 | [Mujahed Altahleh](https://github.com/mtahle) <sub>&#64;mtahle</sub> | **57** | 136 | <sub>Amman, Jordan</sub> |
-| 115 | [Razan Srour](https://github.com/Srourrzan) <sub>&#64;Srourrzan</sub> | **57** | 46 | <sub>Amman, Jordan</sub> |
+| 112 | [Jasser Khaled Alshaer](https://github.com/JasserAlshaer) <sub>&#64;JasserAlshaer</sub> | **58** | 6 | <sub>Amman - Jordan</sub> |
+| 113 | [Mujahed Altahleh](https://github.com/mtahle) <sub>&#64;mtahle</sub> | **57** | 136 | <sub>Amman, Jordan</sub> |
+| 114 | [Razan Srour](https://github.com/Srourrzan) <sub>&#64;Srourrzan</sub> | **57** | 46 | <sub>Amman, Jordan</sub> |
+| 115 | [Abdallah Alwarawreh](https://github.com/Abdallah-Alwarawreh) <sub>&#64;Abdallah-Alwarawreh</sub> | **57** | 27 | <sub>Amman, Jordan</sub> |
 | 116 | [Shwawra](https://github.com/shwawra) <sub>&#64;shwawra</sub> | **56** | 25 | <sub>Jordan</sub> |
 | 117 | [Tamer Tahamoqa](https://github.com/tamerthamoqa) <sub>&#64;tamerthamoqa</sub> | **56** | 21 | <sub>Amman, Jordan</sub> |
 | 118 | [Jaber-Said](https://github.com/Jaber-Saed) <sub>&#64;Jaber-Saed</sub> | **55** | 125 | <sub>Amman Jordan</sub> |

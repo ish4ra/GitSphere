@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/AzyzHm"><img src="https://avatars.githubusercontent.com/u/128410730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzyzHm"><b>Mohammed Aziz Hammemi</b></a><br><sub>&#64;AzyzHm · 167 followers</sub></td>
-<td align="right"><b>2,050</b></td>
-<td align="right">1,716</td>
+<td align="right"><b>2,043</b></td>
+<td align="right">1,709</td>
 <td align="right">113</td>
 <td align="right">21</td>
 <td align="right">165</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/MohamedRejeb"><img src="https://avatars.githubusercontent.com/u/41842296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedRejeb"><b>Mohamed Rejeb</b></a><br><sub>&#64;MohamedRejeb · 932 followers</sub></td>
+<td><a href="https://github.com/MohamedRejeb"><img src="https://avatars.githubusercontent.com/u/41842296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedRejeb"><b>Mohamed Rejeb</b></a><br><sub>&#64;MohamedRejeb · 931 followers</sub></td>
 <td align="right"><b>1,389</b></td>
 <td align="right">1,100</td>
 <td align="right">259</td>
@@ -324,8 +324,8 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/a-mhamdi"><img src="https://avatars.githubusercontent.com/u/42786918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a-mhamdi"><b>Abdelbacet Mhamdi</b></a><br><sub>&#64;a-mhamdi · 104 followers</sub></td>
-<td align="right"><b>303</b></td>
-<td align="right">298</td>
+<td align="right"><b>281</b></td>
+<td align="right">275</td>
 <td align="right">0</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -530,28 +530,28 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/Oumeima-IbnElfekih"><img src="https://avatars.githubusercontent.com/u/58104890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oumeima-IbnElfekih"><b>Oumeima IbnElfekih</b></a><br><sub>&#64;Oumeima-IbnElfekih · 108 followers</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">112</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/omarabid"><img src="https://avatars.githubusercontent.com/u/909237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarabid"><b>Abid Omar</b></a><br><sub>&#64;omarabid · 175 followers</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">103</td>
+<td align="right"><b>116</b></td>
+<td align="right">104</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/TalelMejri"><img src="https://avatars.githubusercontent.com/u/96019025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TalelMejri"><b>Talel Mejri</b></a><br><sub>&#64;TalelMejri · 151 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">90</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/Oumeima-IbnElfekih"><img src="https://avatars.githubusercontent.com/u/58104890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oumeima-IbnElfekih"><b>Oumeima IbnElfekih</b></a><br><sub>&#64;Oumeima-IbnElfekih · 108 followers</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">100</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -881,7 +881,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/Eya-Laouini"><img src="https://avatars.githubusercontent.com/u/102996241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eya-Laouini"><b>Eya Laouini</b></a><br><sub>&#64;Eya-Laouini · 101 followers</sub></td>
+<td><a href="https://github.com/Eya-Laouini"><img src="https://avatars.githubusercontent.com/u/102996241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eya-Laouini"><b>Eya Laouini</b></a><br><sub>&#64;Eya-Laouini · 102 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">22</td>
 <td align="right">0</td>

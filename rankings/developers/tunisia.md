@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/MohamedRejeb"><img src="https://avatars.githubusercontent.com/u/41842296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedRejeb"><b>Mohamed Rejeb</b></a><br><sub>&#64;MohamedRejeb</sub></td>
-<td align="right"><b>932</b></td>
+<td align="right"><b>931</b></td>
 <td align="right">93</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -774,10 +774,10 @@
 | 140 | [Abdelbacet Mhamdi](https://github.com/a-mhamdi) <sub>&#64;a-mhamdi</sub> | **104** | 49 | <sub>Tunisia</sub> |
 | 141 | [bettaieb](https://github.com/medalibettaieb) <sub>&#64;medalibettaieb</sub> | **103** | 251 | <sub>Tunis</sub> |
 | 142 | [Sayed Hamdi](https://github.com/sayedhamdi) <sub>&#64;sayedhamdi</sub> | **103** | 110 | <sub>Tunisia</sub> |
-| 143 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 508 | <sub>Tunisia</sub> |
-| 144 | [Hamza Boulahia](https://github.com/Hmzbo) <sub>&#64;Hmzbo</sub> | **101** | 33 | <sub>Tunisia, Tunis</sub> |
-| 145 | [Eya Laouini](https://github.com/Eya-Laouini) <sub>&#64;Eya-Laouini</sub> | **101** | 19 | <sub>Tunisia</sub> |
-| 146 | [Skander Blaiti](https://github.com/blaiti) <sub>&#64;blaiti</sub> | **101** | 14 | <sub>Tunisia</sub> |
+| 143 | [Eya Laouini](https://github.com/Eya-Laouini) <sub>&#64;Eya-Laouini</sub> | **102** | 19 | <sub>Tunisia</sub> |
+| 144 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 508 | <sub>Tunisia</sub> |
+| 145 | [Hamza Boulahia](https://github.com/Hmzbo) <sub>&#64;Hmzbo</sub> | **101** | 33 | <sub>Tunisia, Tunis</sub> |
+| 146 | [Skander Blaiti](https://github.com/blaiti) <sub>&#64;blaiti</sub> | **101** | 15 | <sub>Tunisia</sub> |
 | 147 | [Omar Bounawara](https://github.com/omarbounawarapy) <sub>&#64;omarbounawarapy</sub> | **101** | 13 | <sub>Tunisia</sub> |
 | 148 | [AhmedGrati](https://github.com/AhmedGrati) <sub>&#64;AhmedGrati</sub> | **100** | 81 | <sub>Tunisia</sub> |
 | 149 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **99** | 66 | <sub>Tunisia, Monastir</sub> |

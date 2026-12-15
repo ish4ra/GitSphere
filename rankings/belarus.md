@@ -158,8 +158,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Duff89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duff89/parser_avito"><b>Duff89/parser&#95;avito</b></a><br><sub>Avito Parser —бесплатный парсер для автоматического мониторинга новых объявлений Avito и\или выгрузки объявлений в файл</sub></td>
-<td align="right"><b>852</b></td>
-<td align="right">210</td>
+<td align="right"><b>855</b></td>
+<td align="right">212</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/gojuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gojuno/composer"><b>gojuno/composer</b></a> <sub>archived</sub><br><sub>Reactive Android Instrumentation Test Runner. Archived. Marathon is recommended as an alternative (https://github.com/M…</sub></td>
-<td align="right"><b>537</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">44</td>
 <td>Kotlin</td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/MitrofD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MitrofD/AnalogJoystick"><b>MitrofD/AnalogJoystick</b></a><br><sub>A customizable analog joystick for SpriteKit with circular or square movement, supporting events for begin, move, and e…</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">41</td>
 <td>Swift</td>
 </tr>
@@ -771,7 +771,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 155 stars; 150 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/DiogoPires2003"><img src="https://avatars.githubusercontent.com/u/181859353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiogoPires2003"><b>Diogo Filipe Alves Pires</b></a><br><sub>&#64;DiogoPires2003 · 6 followers</sub></td>
+<td align="right"><b>339</b></td>
+<td align="right">113</td>
+<td align="right">46</td>
+<td align="right">23</td>
+<td align="right">146</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/PaulMatencio"><img src="https://avatars.githubusercontent.com/u/5259065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulMatencio"><b>Paul Matencio</b></a><br><sub>&#64;PaulMatencio · 5 followers</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">292</td>
@@ -232,22 +241,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/alvarofraguas"><img src="https://avatars.githubusercontent.com/u/69167722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarofraguas"><b>alvarofraguas</b></a><br><sub>&#64;alvarofraguas · 3 followers</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">257</td>
 <td align="right">31</td>
 <td align="right">1</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/DiogoPires2003"><img src="https://avatars.githubusercontent.com/u/181859353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiogoPires2003"><b>Diogo Filipe Alves Pires</b></a><br><sub>&#64;DiogoPires2003 · 6 followers</sub></td>
-<td align="right"><b>299</b></td>
-<td align="right">98</td>
-<td align="right">27</td>
-<td align="right">19</td>
-<td align="right">146</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -997,7 +997,7 @@
 | 6 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #33 |
 | 7 | [George Agapov](https://github.com/georgeee) <sub>&#64;georgeee</sub> | **31** | #26 |
 | 8 | [Salvador Gironès Gil](https://github.com/sgirones) <sub>&#64;sgirones</sub> | **28** | #42 |
-| 9 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **19** | #25 |
+| 9 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **23** | #23 |
 | 10 | [Jorge Arco](https://github.com/jorge07) <sub>&#64;jorge07</sub> | **18** | #37 |
 
 </details>
@@ -1009,7 +1009,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **390** | #3 |
 | 🥈 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **223** | #6 |
-| 🥉 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **146** | #25 |
+| 🥉 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **146** | #23 |
 | 4 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **135** | #11 |
 | 5 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **45** | #4 |
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **40** | #8 |

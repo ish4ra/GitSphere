@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 139</sub> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 138</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>139</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;47k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>138</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;47k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
 
 </div>
 
@@ -387,9 +387,9 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/mervinhemaraju"><img src="https://avatars.githubusercontent.com/u/115166315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mervinhemaraju"><b>Mervin Hemaraju</b></a><br><sub>&#64;mervinhemaraju · 1 followers</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">201</td>
-<td align="right">24</td>
+<td align="right"><b>229</b></td>
+<td align="right">199</td>
+<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -467,20 +467,20 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/ishwon"><img src="https://avatars.githubusercontent.com/u/3367001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ishwon"><b>Ish Sookun</b></a><br><sub>&#64;ishwon · 48 followers</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">74</td>
-<td align="right">28</td>
-<td align="right">5</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/Kassix007"><img src="https://avatars.githubusercontent.com/u/94225754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kassix007"><b>Kishanlall Kassinathdoss</b></a><br><sub>&#64;Kassix007 · 3 followers</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">81</td>
 <td align="right">15</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/ishwon"><img src="https://avatars.githubusercontent.com/u/3367001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ishwon"><b>Ish Sookun</b></a><br><sub>&#64;ishwon · 48 followers</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">72</td>
+<td align="right">28</td>
+<td align="right">3</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–139
+### Ranks 101–138
 
 <details>
-<summary><b>Ranks 101–139</b></summary>
+<summary><b>Ranks 101–138</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -965,14 +965,13 @@
 | 129 | [AMADOU BAKARI](https://github.com/amadoubakari) <sub>&#64;amadoubakari</sub> | **2** | 1 | 0 | 0 | 0 |
 | 130 | [hongfei](https://github.com/feik) <sub>&#64;feik</sub> | **2** | 0 | 0 | 0 | 0 |
 | 131 | [Shana Straycat](https://github.com/shanastraycat) <sub>&#64;shanastraycat</sub> | **1** | 1 | 0 | 0 | 0 |
-| 132 | [David Tendai Gondo](https://github.com/Stoichiometrical) <sub>&#64;Stoichiometrical</sub> | **1** | 1 | 0 | 0 | 0 |
-| 133 | [A. Marius Rabenarivo](https://github.com/puchka) <sub>&#64;puchka</sub> | **1** | 0 | 0 | 0 | 1 |
-| 134 | [Veegish Ramdani](https://github.com/veegishx) <sub>&#64;veegishx</sub> | **1** | 0 | 0 | 0 | 0 |
-| 135 | [Dusyant Goolab](https://github.com/doushan) <sub>&#64;doushan</sub> | **1** | 0 | 0 | 0 | 0 |
-| 136 | [Kheshav Sewnundun](https://github.com/kheshav) <sub>&#64;kheshav</sub> | **1** | 0 | 0 | 0 | 0 |
-| 137 | [Darren Ramen](https://github.com/TheNotOnly) <sub>&#64;TheNotOnly</sub> | **1** | 0 | 0 | 0 | 0 |
-| 138 | [Dicksen](https://github.com/Dicksenz) <sub>&#64;Dicksenz</sub> | **1** | 0 | 0 | 0 | 1 |
-| 139 | [sarvam seetohul](https://github.com/sasatee) <sub>&#64;sasatee</sub> | **1** | 0 | 0 | 0 | 0 |
+| 132 | [A. Marius Rabenarivo](https://github.com/puchka) <sub>&#64;puchka</sub> | **1** | 0 | 0 | 0 | 1 |
+| 133 | [Veegish Ramdani](https://github.com/veegishx) <sub>&#64;veegishx</sub> | **1** | 0 | 0 | 0 | 0 |
+| 134 | [Dusyant Goolab](https://github.com/doushan) <sub>&#64;doushan</sub> | **1** | 0 | 0 | 0 | 0 |
+| 135 | [Kheshav Sewnundun](https://github.com/kheshav) <sub>&#64;kheshav</sub> | **1** | 0 | 0 | 0 | 0 |
+| 136 | [Darren Ramen](https://github.com/TheNotOnly) <sub>&#64;TheNotOnly</sub> | **1** | 0 | 0 | 0 | 0 |
+| 137 | [Dicksen](https://github.com/Dicksenz) <sub>&#64;Dicksenz</sub> | **1** | 0 | 0 | 0 | 1 |
+| 138 | [sarvam seetohul](https://github.com/sasatee) <sub>&#64;sasatee</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

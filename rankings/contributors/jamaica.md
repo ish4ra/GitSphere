@@ -72,11 +72,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/taslangraham"><img src="https://avatars.githubusercontent.com/u/49318261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taslangraham"><b>Taslan A. Graham</b></a><br><sub>&#64;taslangraham · 15 followers</sub></td>
-<td align="right"><b>685</b></td>
-<td align="right">220</td>
-<td align="right">284</td>
-<td align="right">155</td>
-<td align="right">24</td>
+<td align="right"><b>696</b></td>
+<td align="right">221</td>
+<td align="right">289</td>
+<td align="right">159</td>
+<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/njbrown"><img src="https://avatars.githubusercontent.com/u/1708550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njbrown"><b>Nicolas Brown</b></a><br><sub>&#64;njbrown · 74 followers</sub></td>
+<td><a href="https://github.com/njbrown"><img src="https://avatars.githubusercontent.com/u/1708550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njbrown"><b>Nicolas Brown</b></a><br><sub>&#64;njbrown · 75 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">371</td>
 <td align="right">13</td>
@@ -975,7 +975,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **3,239** | #1 |
 | 🥈 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **325** | #4 |
-| 🥉 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **284** | #6 |
+| 🥉 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **289** | #6 |
 | 4 | [JonCooperWorks](https://github.com/JonCooperWorks) <sub>&#64;JonCooperWorks</sub> | **121** | #8 |
 | 5 | [Romario Fitzgerald](https://github.com/SirFitz) <sub>&#64;SirFitz</sub> | **118** | #7 |
 | 6 | [Daryn Brown](https://github.com/daryn-brown) <sub>&#64;daryn-brown</sub> | **92** | #10 |
@@ -992,7 +992,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **1,483** | #1 |
-| 🥈 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **155** | #6 |
+| 🥈 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **159** | #6 |
 | 🥉 | [Marc R. Hoffmann](https://github.com/marchof) <sub>&#64;marchof</sub> | **106** | #5 |
 | 4 | [Stefano Cudini](https://github.com/stefanocudini) <sub>&#64;stefanocudini</sub> | **62** | #20 |
 | 5 | [Roujel Williams](https://github.com/SIsilicon) <sub>&#64;SIsilicon</sub> | **8** | #48 |
@@ -1014,7 +1014,7 @@
 | 🥉 | [Vantol Bennett](https://github.com/titan-65) <sub>&#64;titan-65</sub> | **46** | #9 |
 | 4 | [Stefano Cudini](https://github.com/stefanocudini) <sub>&#64;stefanocudini</sub> | **42** | #20 |
 | 5 | [Yannick Lyn Fatt](https://github.com/ylynfatt) <sub>&#64;ylynfatt</sub> | **35** | #16 |
-| 6 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **24** | #6 |
+| 6 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **25** | #6 |
 | 7 | [Michael Mior](https://github.com/michaelmior) <sub>&#64;michaelmior</sub> | **20** | #19 |
 | 8 | [Marc R. Hoffmann](https://github.com/marchof) <sub>&#64;marchof</sub> | **13** | #5 |
 | 9 | [Steve Anderson / Steve Ronuken](https://github.com/fuzzysteve) <sub>&#64;fuzzysteve</sub> | **9** | #12 |

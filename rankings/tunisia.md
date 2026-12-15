@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/Safemood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Safemood/discountify"><b>Safemood/discountify</b></a><br><sub>Laravel package for dynamic discounts with custom conditions.</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>235</b></td>
 <td align="right">20</td>
 <td>PHP</td>
 </tr>

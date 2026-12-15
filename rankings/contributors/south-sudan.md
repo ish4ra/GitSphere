@@ -188,15 +188,6 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/mathyeoyel"><img src="https://avatars.githubusercontent.com/u/103266724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathyeoyel"><b>Mathew Yelose</b></a><br><sub>&#64;mathyeoyel · 8 followers</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">124</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/NebuTNBMiner"><img src="https://avatars.githubusercontent.com/u/261852673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NebuTNBMiner"><b>NebuTNBMiner</b></a><br><sub>&#64;NebuTNBMiner · 0 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">108</td>
@@ -205,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Jur815"><img src="https://avatars.githubusercontent.com/u/74957399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jur815"><b>Peter Jur</b></a><br><sub>&#64;Jur815 · 0 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">100</td>
@@ -214,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Prototype20204"><img src="https://avatars.githubusercontent.com/u/188240895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prototype20204"><b>Mach Deng Mach</b></a><br><sub>&#64;Prototype20204 · 0 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">95</td>
@@ -223,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/bearded7"><img src="https://avatars.githubusercontent.com/u/43548354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bearded7"><b>XaLabs03</b></a><br><sub>&#64;bearded7 · 14 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">86</td>
@@ -232,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/dutkulang"><img src="https://avatars.githubusercontent.com/u/69721309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dutkulang"><b>Dut Kulang</b></a><br><sub>&#64;dutkulang · 134 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">89</td>
@@ -241,10 +232,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/Deng-Goch"><img src="https://avatars.githubusercontent.com/u/173347835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deng-Goch"><b>Deng Goch</b></a><br><sub>&#64;Deng-Goch · 2 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">83</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/mathyeoyel"><img src="https://avatars.githubusercontent.com/u/103266724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathyeoyel"><b>Mathew Yelose</b></a><br><sub>&#64;mathyeoyel · 8 followers</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">84</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -904,8 +904,8 @@
 | 4 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **56** | #7 |
 | 5 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **19** | #29 |
 | 6 | [James Wol](https://github.com/jameswol-ai) <sub>&#64;jameswol-ai</sub> | **15** | #2 |
-| 7 | [Peter Jur](https://github.com/Jur815) <sub>&#64;Jur815</sub> | **7** | #21 |
-| 8 | [XaLabs03](https://github.com/bearded7) <sub>&#64;bearded7</sub> | **6** | #23 |
+| 7 | [Peter Jur](https://github.com/Jur815) <sub>&#64;Jur815</sub> | **7** | #20 |
+| 8 | [XaLabs03](https://github.com/bearded7) <sub>&#64;bearded7</sub> | **6** | #22 |
 | 9 | [David Leek](https://github.com/davelee001) <sub>&#64;davelee001</sub> | **5** | #1 |
 | 10 | [Nhial Cham](https://github.com/nhial-cham) <sub>&#64;nhial-cham</sub> | **4** | #13 |
 

@@ -386,19 +386,19 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Mcdtronix"><img src="https://avatars.githubusercontent.com/u/141135997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mcdtronix"><b>macdonald gudo</b></a><br><sub>&#64;Mcdtronix · 0 followers</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">105</td>
-<td align="right">5</td>
+<td><a href="https://github.com/AshtonFabby"><img src="https://avatars.githubusercontent.com/u/32361867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AshtonFabby"><b>Ashton Farai Bauti</b></a><br><sub>&#64;AshtonFabby · 0 followers</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">111</td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/AshtonFabby"><img src="https://avatars.githubusercontent.com/u/32361867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AshtonFabby"><b>Ashton Farai Bauti</b></a><br><sub>&#64;AshtonFabby · 0 followers</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">109</td>
-<td align="right">6</td>
+<td><a href="https://github.com/Mcdtronix"><img src="https://avatars.githubusercontent.com/u/141135997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mcdtronix"><b>macdonald gudo</b></a><br><sub>&#64;Mcdtronix · 0 followers</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">105</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -611,18 +611,18 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/IamTinashe"><img src="https://avatars.githubusercontent.com/u/27784507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IamTinashe"><b>Tinashe Zvihwati</b></a><br><sub>&#64;IamTinashe · 4 followers</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">35</td>
+<td><a href="https://github.com/ChristionMush"><img src="https://avatars.githubusercontent.com/u/145977443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristionMush"><b>Christion Mushariwa</b></a><br><sub>&#64;ChristionMush · 0 followers</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">31</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/ChristionMush"><img src="https://avatars.githubusercontent.com/u/145977443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristionMush"><b>Christion Mushariwa</b></a><br><sub>&#64;ChristionMush · 0 followers</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">31</td>
+<td><a href="https://github.com/IamTinashe"><img src="https://avatars.githubusercontent.com/u/27784507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IamTinashe"><b>Tinashe Zvihwati</b></a><br><sub>&#64;IamTinashe · 4 followers</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1007,7 +1007,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 150 of 1,217 discovered developers (1,067 awaiting measurement).
+- **Measured:** 150 of 1,312 discovered developers (1,162 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 66 in round 1.

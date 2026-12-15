@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/ueno-llc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ueno-llc/react-native-starter"><b>ueno-llc/react-native-starter</b></a> <sub>archived</sub><br><sub>Professional react-native starter kit with everything you&#39;ll ever need to deploy rock solid apps</sub></td>
 <td align="right"><b>569</b></td>
-<td align="right">91</td>
+<td align="right">90</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/Ruvikm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruvikm/Wangdao-Data-Structures"><b>Ruvikm/Wangdao-Data-Structures</b></a><br><sub>2021王道数据结构课后大题代码全部实现</sub></td>
 <td align="right"><b>234</b></td>
-<td align="right">35</td>
+<td align="right">34</td>
 <td>C++</td>
 </tr>
 <tr>

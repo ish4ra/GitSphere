@@ -261,8 +261,8 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/secret-moctar"><img src="https://avatars.githubusercontent.com/u/182828157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/secret-moctar"><b>secret-moctar</b></a><br><sub>&#64;secret-moctar · 4 followers</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">82</td>
+<td align="right"><b>95</b></td>
+<td align="right">77</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">4</td>

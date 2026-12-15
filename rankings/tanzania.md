@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/MMGIS"><b>NASA-AMMOS/MMGIS</b></a><br><sub>Multi-Mission Geographic Information System - A Web-based Mapping and Spatial Data Infrastructure for Earth, Lunar and…</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">87</td>
 <td>JavaScript</td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/mr-X-force.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-X-force/LUCKY-MD-XFORCE"><b>mr-X-force/LUCKY-MD-XFORCE</b></a><br><sub>💦 LUCKYMD X-FORCE 💨 Multi Device Is A Simple And Fast WhatsApp Bot Created By FrediEzra Powered By FredieTech &#64;Fred1e…</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">540</td>
 <td>JavaScript</td>
 </tr>
@@ -360,17 +360,17 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/Tanzania-Developers-Community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tanzania-Developers-Community/made-in-tanzania"><b>Tanzania-Developers-Community/made-in-tanzania</b></a><br><sub>A curation of awesome tools and projects built by Tanzanian developers.</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">30</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/ApimorLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ApimorLabs/ThinkRchive"><b>ApimorLabs/ThinkRchive</b></a><br><sub>An app showing all details for various Lenovo Thinkpad models. Made to try out Jepack Compose for Android.</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">8</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><img src="https://github.com/Tanzania-Developers-Community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tanzania-Developers-Community/made-in-tanzania"><b>Tanzania-Developers-Community/made-in-tanzania</b></a><br><sub>A curation of awesome tools and projects built by Tanzanian developers.</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">30</td>
-<td>CSS</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -741,7 +741,7 @@
 | PHP | 3 | ▉ | 664 | #9 <a href="https://github.com/ringlesoft/laravel-process-approval">ringlesoft/laravel-process-approval</a> |
 | No language detected | 2 | ▋ | 1.0k | #6 <a href="https://github.com/spidersuite/SpiderSuite">spidersuite/SpiderSuite</a> |
 | MQL5 | 2 | ▋ | 391 | #17 <a href="https://github.com/MegaJoctan/ML5">MegaJoctan/ML5</a> |
-| CSS | 2 | ▋ | 185 | #40 <a href="https://github.com/lykmapipo/themify-icons">lykmapipo/themify-icons</a> |
+| CSS | 2 | ▋ | 186 | #40 <a href="https://github.com/lykmapipo/themify-icons">lykmapipo/themify-icons</a> |
 | TypeScript | 2 | ▋ | 174 | #32 <a href="https://github.com/yezyilomo/state-pool">yezyilomo/state-pool</a> |
 | HTML | 2 | ▋ | 127 | #45 <a href="https://github.com/wickerlabs/maintenance">wickerlabs/maintenance</a> |
 | Vue | 2 | ▋ | 125 | #57 <a href="https://github.com/ospic/webapp">ospic/webapp</a> |

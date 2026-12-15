@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/Kin69"><img src="https://avatars.githubusercontent.com/u/109698804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kin69"><b>Kin</b></a><br><sub>&#64;Kin69</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">3</td>
 <td><sub>Slovakia, Bratislava</sub></td>
 </tr>
@@ -578,23 +578,23 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/PavolUlicny"><img src="https://avatars.githubusercontent.com/u/200281279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PavolUlicny"><b>Pavol Ulicny</b></a><br><sub>&#64;PavolUlicny</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">9</td>
 <td><sub>Bratislava</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChmaraX"><b>Adam Chmara</b></a><br><sub>&#64;ChmaraX</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">31</td>
+<td><sub>Slovakia, Bratislava</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/michaltakac"><img src="https://avatars.githubusercontent.com/u/6513576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaltakac"><b>Michal Takac</b></a><br><sub>&#64;michaltakac</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">223</td>
 <td><sub>Košice, Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChmaraX"><b>Adam Chmara</b></a><br><sub>&#64;ChmaraX</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">31</td>
-<td><sub>Slovakia, Bratislava</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -769,7 +769,7 @@
 | 135 | [inetic](https://github.com/inetic) <sub>&#64;inetic</sub> | **61** | 52 | <sub>Slovakia</sub> |
 | 136 | [Juraj Bubniak](https://github.com/jbub) <sub>&#64;jbub</sub> | **61** | 27 | <sub>Slovakia</sub> |
 | 137 | [AndraxDev](https://github.com/AndraxDev) <sub>&#64;AndraxDev</sub> | **60** | 48 | <sub>Slovakia</sub> |
-| 138 | [Matúš Koprda](https://github.com/bladeSk) <sub>&#64;bladeSk</sub> | **60** | 0 | <sub>Bratislava</sub> |
+| 138 | [Matúš Koprda](https://github.com/bladeSk) <sub>&#64;bladeSk</sub> | **60** | 13 | <sub>Bratislava</sub> |
 | 139 | [Peter Plevko](https://github.com/PeterPlevko) <sub>&#64;PeterPlevko</sub> | **59** | 6 | <sub>Slovakia</sub> |
 | 140 | [Evangelos](https://github.com/estamos) <sub>&#64;estamos</sub> | **59** | 0 | <sub>BC, KI</sub> |
 | 141 | [rmd26](https://github.com/robert2687) <sub>&#64;robert2687</sub> | **58** | 242 | <sub>Slovakia</sub> |

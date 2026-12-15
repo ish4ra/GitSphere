@@ -6,9 +6,9 @@
 "terms": {"count":123,"fingerprint":"123:985f2af0"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Bosnia & Herzegovina","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:49:42.887Z","stats":{"splits":27,"leaves":26,"pages":45}},
+"active": {"term":"Bosnia & Herzegovina","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-27T05:24:52Z","2026-11-22T10:49:42Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T05:24:51Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:49:42.887Z","stats":{"splits":28,"leaves":27,"pages":50}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":72,"pages":45,"accounts":1101},
+"stats": {"requests":78,"pages":50,"accounts":1345},
 "updatedAt": "2026-11-22T10:49:42.887Z"
 }

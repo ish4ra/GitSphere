@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirantal"><b>Liran Tal</b></a><br><sub>&#64;lirantal · 2,583 followers</sub></td>
+<td><a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirantal"><b>Liran Tal</b></a><br><sub>&#64;lirantal · 2,584 followers</sub></td>
 <td align="right"><b>7,767</b></td>
 <td align="right">6,365</td>
 <td align="right">1,100</td>
@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/bennypowers"><img src="https://avatars.githubusercontent.com/u/1466420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bennypowers"><b>Benny Powers</b></a><br><sub>&#64;bennypowers · 334 followers</sub></td>
+<td><a href="https://github.com/bennypowers"><img src="https://avatars.githubusercontent.com/u/1466420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bennypowers"><b>Benny Powers</b></a><br><sub>&#64;bennypowers · 333 followers</sub></td>
 <td align="right"><b>4,244</b></td>
 <td align="right">3,017</td>
 <td align="right">608</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/jondot"><img src="https://avatars.githubusercontent.com/u/83390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jondot"><b>Dotan J. Nahum</b></a><br><sub>&#64;jondot · 1,705 followers</sub></td>
+<td><a href="https://github.com/jondot"><img src="https://avatars.githubusercontent.com/u/83390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jondot"><b>Dotan J. Nahum</b></a><br><sub>&#64;jondot · 1,706 followers</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">256</td>
 <td align="right">69</td>
@@ -872,6 +872,15 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/ohadlevy"><img src="https://avatars.githubusercontent.com/u/20167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ohadlevy"><b>Ohad Levy</b></a><br><sub>&#64;ohadlevy · 154 followers</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">128</td>
+<td align="right">63</td>
+<td align="right">3</td>
+<td align="right">38</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/pgilad"><img src="https://avatars.githubusercontent.com/u/4533329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pgilad"><b>Gilad Peleg</b></a><br><sub>&#64;pgilad · 125 followers</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">175</td>
@@ -880,7 +889,7 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/amitaibu"><img src="https://avatars.githubusercontent.com/u/125707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amitaibu"><b>Amitai Burstein</b></a><br><sub>&#64;amitaibu · 167 followers</sub></td>
 <td align="right"><b>230</b></td>
 <td align="right">91</td>
@@ -889,7 +898,7 @@
 <td align="right">21</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/cool-RR"><img src="https://avatars.githubusercontent.com/u/56778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cool-RR"><b>Ram Rachum</b></a><br><sub>&#64;cool-RR · 555 followers</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">191</td>
@@ -898,7 +907,7 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/snoyberg"><img src="https://avatars.githubusercontent.com/u/49415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snoyberg"><b>Michael Snoyman</b></a><br><sub>&#64;snoyberg · 1,518 followers</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">151</td>
@@ -907,22 +916,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/moshfeu"><img src="https://avatars.githubusercontent.com/u/3723951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moshfeu"><b>Mosh Feu</b></a><br><sub>&#64;moshfeu · 160 followers</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">128</td>
 <td align="right">50</td>
 <td align="right">13</td>
 <td align="right">19</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/mayashavin"><img src="https://avatars.githubusercontent.com/u/6650139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayashavin"><b>Maya Shavin</b></a><br><sub>&#64;mayashavin · 428 followers</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">57</td>
-<td align="right">19</td>
-<td align="right">26</td>
-<td align="right">117</td>
 </tr>
 </tbody>
 </table>
@@ -934,10 +934,10 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Iddan Aaronsohn](https://github.com/iddan) <sub>&#64;iddan</sub> | **216** | 162 | 35 | 5 | 2 |
-| 102 | [Alexey Korolev](https://github.com/Pulimet) <sub>&#64;Pulimet</sub> | **215** | 211 | 0 | 0 | 0 |
-| 103 | [Yaniv Kessler](https://github.com/kessler) <sub>&#64;kessler</sub> | **205** | 195 | 0 | 0 | 3 |
-| 104 | [Ohad Levy](https://github.com/ohadlevy) <sub>&#64;ohadlevy</sub> | **197** | 109 | 42 | 3 | 37 |
+| 101 | [Maya Shavin](https://github.com/mayashavin) <sub>&#64;mayashavin</sub> | **221** | 57 | 19 | 26 | 117 |
+| 102 | [Iddan Aaronsohn](https://github.com/iddan) <sub>&#64;iddan</sub> | **216** | 162 | 35 | 5 | 2 |
+| 103 | [Alexey Korolev](https://github.com/Pulimet) <sub>&#64;Pulimet</sub> | **215** | 211 | 0 | 0 | 0 |
+| 104 | [Yaniv Kessler](https://github.com/kessler) <sub>&#64;kessler</sub> | **205** | 195 | 0 | 0 | 3 |
 | 105 | [Arik Fraimovich](https://github.com/arikfr) <sub>&#64;arikfr</sub> | **174** | 66 | 68 | 29 | 4 |
 | 106 | [Shai Mishali](https://github.com/freak4pc) <sub>&#64;freak4pc</sub> | **165** | 98 | 32 | 11 | 9 |
 | 107 | [Benjamin Gruenbaum](https://github.com/benjamingr) <sub>&#64;benjamingr</sub> | **161** | 57 | 28 | 68 | 1 |
@@ -977,8 +977,8 @@
 | 141 | [Tomer Bar-Shlomo](https://github.com/VRDate) <sub>&#64;VRDate</sub> | **29** | 0 | 14 | 0 | 2 |
 | 142 | [KunYuChen](https://github.com/18z) <sub>&#64;18z</sub> | **28** | 17 | 2 | 0 | 1 |
 | 143 | [Shem](https://github.com/shem8) <sub>&#64;shem8</sub> | **27** | 25 | 2 | 0 | 0 |
-| 144 | [krypto5863](https://github.com/krypto5863) <sub>&#64;krypto5863</sub> | **25** | 15 | 0 | 1 | 5 |
-| 145 | [Shlomi Assaf](https://github.com/shlomiassaf) <sub>&#64;shlomiassaf</sub> | **25** | 9 | 2 | 0 | 9 |
+| 144 | [Shlomi Assaf](https://github.com/shlomiassaf) <sub>&#64;shlomiassaf</sub> | **27** | 9 | 2 | 0 | 11 |
+| 145 | [krypto5863](https://github.com/krypto5863) <sub>&#64;krypto5863</sub> | **25** | 15 | 0 | 1 | 5 |
 | 146 | [Gal Bracha](https://github.com/rootux) <sub>&#64;rootux</sub> | **22** | 14 | 2 | 0 | 2 |
 | 147 | [Avichay Eyal](https://github.com/eavichay) <sub>&#64;eavichay</sub> | **20** | 14 | 1 | 1 | 1 |
 | 148 | [Bnaya Peretz](https://github.com/Bnaya) <sub>&#64;Bnaya</sub> | **20** | 4 | 6 | 0 | 3 |
@@ -995,7 +995,7 @@
 | 159 | [Elad Meidar](https://github.com/eladmeidar) <sub>&#64;eladmeidar</sub> | **4** | 1 | 0 | 0 | 1 |
 | 160 | [Tally Barak](https://github.com/Tallyb) <sub>&#64;Tallyb</sub> | **3** | 2 | 0 | 0 | 1 |
 | 161 | [Paul](https://github.com/tsarpaul) <sub>&#64;tsarpaul</sub> | **3** | 1 | 0 | 0 | 0 |
-| 162 | [Shai Alon](https://github.com/shaialon) <sub>&#64;shaialon</sub> | **3** | 0 | 0 | 0 | 0 |
+| 162 | [Shai Alon](https://github.com/shaialon) <sub>&#64;shaialon</sub> | **2** | 0 | 0 | 0 | 0 |
 | 163 | [я котик пур-пур](https://github.com/mvasilkov) <sub>&#64;mvasilkov</sub> | **1** | 1 | 0 | 0 | 0 |
 
 </details>

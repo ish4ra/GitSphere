@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc · 1,209 followers</sub></td>
+<td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc · 1,218 followers</sub></td>
 <td align="right"><b>51,453</b></td>
 <td align="right">46,556</td>
 <td align="right">4,285</td>
@@ -198,11 +198,11 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/angryziber"><img src="https://avatars.githubusercontent.com/u/882016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angryziber"><b>Anton Keks</b></a><br><sub>&#64;angryziber · 647 followers</sub></td>
-<td align="right"><b>2,303</b></td>
-<td align="right">2,269</td>
+<td align="right"><b>2,252</b></td>
+<td align="right">2,219</td>
 <td align="right">0</td>
 <td align="right">1</td>
-<td align="right">29</td>
+<td align="right">28</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -431,6 +431,15 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/erengy"><img src="https://avatars.githubusercontent.com/u/1078430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erengy"><b>Eren Okka</b></a><br><sub>&#64;erengy · 216 followers</sub></td>
+<td align="right"><b>515</b></td>
+<td align="right">511</td>
+<td align="right">1</td>
+<td align="right">2</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/valgur"><img src="https://avatars.githubusercontent.com/u/1778160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valgur"><b>Martin Valgur</b></a><br><sub>&#64;valgur · 138 followers</sub></td>
 <td align="right"><b>512</b></td>
 <td align="right">509</td>
@@ -439,7 +448,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/ly0va"><img src="https://avatars.githubusercontent.com/u/44246068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ly0va"><b>Lyova Potyomkin</b></a><br><sub>&#64;ly0va · 153 followers</sub></td>
 <td align="right"><b>511</b></td>
 <td align="right">473</td>
@@ -448,7 +457,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/aiqualitylab"><img src="https://avatars.githubusercontent.com/u/221746275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aiqualitylab"><b>Sreekanth Harigovindan</b></a><br><sub>&#64;aiqualitylab · 99 followers</sub></td>
 <td align="right"><b>482</b></td>
 <td align="right">340</td>
@@ -457,7 +466,7 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/visualGravitySense"><img src="https://avatars.githubusercontent.com/u/26278690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/visualGravitySense"><b>Dmitri Gornakov</b></a><br><sub>&#64;visualGravitySense · 3,912 followers</sub></td>
 <td align="right"><b>468</b></td>
 <td align="right">323</td>
@@ -466,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/itsbalamurali"><img src="https://avatars.githubusercontent.com/u/1926303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsbalamurali"><b>Balamurali Pandranki</b></a><br><sub>&#64;itsbalamurali · 110 followers</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">294</td>
@@ -475,7 +484,7 @@
 <td align="right">39</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/maltsev"><img src="https://avatars.githubusercontent.com/u/923973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maltsev"><b>Kirill Maltsev</b></a><br><sub>&#64;maltsev · 48 followers</sub></td>
 <td align="right"><b>423</b></td>
 <td align="right">411</td>
@@ -484,22 +493,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/alvarlaigna"><img src="https://avatars.githubusercontent.com/u/216535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarlaigna"><b>Alvar Laigna</b></a><br><sub>&#64;alvarlaigna · 117 followers</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">260</td>
 <td align="right">73</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/erengy"><img src="https://avatars.githubusercontent.com/u/1078430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erengy"><b>Eren Okka</b></a><br><sub>&#64;erengy · 216 followers</sub></td>
-<td align="right"><b>397</b></td>
-<td align="right">393</td>
-<td align="right">1</td>
-<td align="right">2</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -941,8 +941,8 @@
 | 105 | [Nikita Goltsev](https://github.com/urmasa-tar) <sub>&#64;urmasa-tar</sub> | **52** | 48 | 0 | 0 | 0 |
 | 106 | [pongstr](https://github.com/pongstr) <sub>&#64;pongstr</sub> | **52** | 46 | 4 | 0 | 0 |
 | 107 | [Taha Tesser](https://github.com/TahaTesser) <sub>&#64;TahaTesser</sub> | **51** | 46 | 0 | 0 | 3 |
-| 108 | [Mark Litwintschik](https://github.com/marklit) <sub>&#64;marklit</sub> | **51** | 4 | 0 | 0 | 42 |
-| 109 | [alexandervlpl](https://github.com/alexandervlpl) <sub>&#64;alexandervlpl</sub> | **50** | 39 | 6 | 0 | 3 |
+| 108 | [alexandervlpl](https://github.com/alexandervlpl) <sub>&#64;alexandervlpl</sub> | **50** | 39 | 6 | 0 | 3 |
+| 109 | [Mark Litwintschik](https://github.com/marklit) <sub>&#64;marklit</sub> | **50** | 4 | 0 | 0 | 41 |
 | 110 | [Ali Zahedigol](https://github.com/ali-zahedi) <sub>&#64;ali-zahedi</sub> | **48** | 35 | 11 | 0 | 2 |
 | 111 | [Mustafa Dalga](https://github.com/mustafadalga) <sub>&#64;mustafadalga</sub> | **46** | 46 | 0 | 0 | 0 |
 | 112 | [Nikhil Singh](https://github.com/nikhilmufc7) <sub>&#64;nikhilmufc7</sub> | **41** | 38 | 0 | 0 | 0 |

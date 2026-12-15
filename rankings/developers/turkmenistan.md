@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/octonet29"><img src="https://avatars.githubusercontent.com/u/58729614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/octonet29"><b>Gulbahar</b></a><br><sub>&#64;octonet29</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">6</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/MerdanDev"><img src="https://avatars.githubusercontent.com/u/70772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerdanDev"><b>Merdan Atamyradow</b></a><br><sub>&#64;MerdanDev</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">22</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
@@ -495,7 +495,7 @@
 <td align="right">68</td>
 <td><a href="https://github.com/msoltanov"><img src="https://avatars.githubusercontent.com/u/9082494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msoltanov"><b>Mekan</b></a><br><sub>&#64;msoltanov</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><sub>Ashgabat Turkmenistan</sub></td>
 </tr>
 <tr>

@@ -270,8 +270,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/MohamedFarag6"><img src="https://avatars.githubusercontent.com/u/176765276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedFarag6"><b>Mohamed Farag</b></a><br><sub>&#64;MohamedFarag6 · 123 followers</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">238</td>
+<td align="right"><b>288</b></td>
+<td align="right">235</td>
 <td align="right">41</td>
 <td align="right">1</td>
 <td align="right">0</td>

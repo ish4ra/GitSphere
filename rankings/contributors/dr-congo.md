@@ -269,19 +269,19 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Nisan-Galilee-Kazadi"><img src="https://avatars.githubusercontent.com/u/192259035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nisan-Galilee-Kazadi"><b>Nisan-Galilee-Kazadi</b></a><br><sub>&#64;Nisan-Galilee-Kazadi · 3 followers</sub></td>
-<td align="right"><b>299</b></td>
-<td align="right">268</td>
-<td align="right">0</td>
+<td><a href="https://github.com/nkayisi"><img src="https://avatars.githubusercontent.com/u/57523788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nkayisi"><b>Nelson Kayisirirya</b></a><br><sub>&#64;nkayisi · 1 followers</sub></td>
+<td align="right"><b>283</b></td>
+<td align="right">271</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/nkayisi"><img src="https://avatars.githubusercontent.com/u/57523788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nkayisi"><b>Nelson Kayisirirya</b></a><br><sub>&#64;nkayisi · 1 followers</sub></td>
-<td align="right"><b>283</b></td>
-<td align="right">271</td>
-<td align="right">2</td>
+<td><a href="https://github.com/Nisan-Galilee-Kazadi"><img src="https://avatars.githubusercontent.com/u/192259035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nisan-Galilee-Kazadi"><b>Nisan-Galilee-Kazadi</b></a><br><sub>&#64;Nisan-Galilee-Kazadi · 3 followers</sub></td>
+<td align="right"><b>277</b></td>
+<td align="right">249</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -423,8 +423,8 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/DanielMwamba"><img src="https://avatars.githubusercontent.com/u/106288230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielMwamba"><b>Daniel Mwamba</b></a><br><sub>&#64;DanielMwamba · 11 followers</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">173</td>
+<td align="right"><b>193</b></td>
+<td align="right">176</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -990,8 +990,8 @@
 | 154 | [Dieum Akonkwa Lwabaguma](https://github.com/dieum512) <sub>&#64;dieum512</sub> | **2** | 1 | 0 | 0 | 0 |
 | 155 | [Benjamin Tondase](https://github.com/BenNdase) <sub>&#64;BenNdase</sub> | **2** | 1 | 0 | 0 | 0 |
 | 156 | [4B6555S](https://github.com/klausmonga) <sub>&#64;klausmonga</sub> | **2** | 1 | 0 | 0 | 0 |
-| 157 | [herman ngumbu](https://github.com/hermanngumbu) <sub>&#64;hermanngumbu</sub> | **2** | 0 | 0 | 0 | 0 |
-| 158 | [Junior Ngangeli](https://github.com/juniorngangeli) <sub>&#64;juniorngangeli</sub> | **2** | 0 | 0 | 0 | 0 |
+| 157 | [Junior Ngangeli](https://github.com/juniorngangeli) <sub>&#64;juniorngangeli</sub> | **2** | 0 | 0 | 0 | 0 |
+| 158 | [herman ngumbu](https://github.com/hermanngumbu) <sub>&#64;hermanngumbu</sub> | **1** | 0 | 0 | 0 | 0 |
 | 159 | [Landry Bitege](https://github.com/land-bit) <sub>&#64;land-bit</sub> | **1** | 0 | 0 | 0 | 0 |
 | 160 | [Kevin Olenga](https://github.com/kevinolenga) <sub>&#64;kevinolenga</sub> | **1** | 0 | 0 | 0 | 0 |
 | 161 | [maximederoeux](https://github.com/maximederoeux) <sub>&#64;maximederoeux</sub> | **1** | 0 | 0 | 0 | 1 |
@@ -1059,10 +1059,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 1,233 discovered developers (1,045 awaiting measurement).
+- **Measured:** 188 of 1,237 discovered developers (1,049 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 17 of 112 in round 1.
+- **Location discovery:** term 20 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

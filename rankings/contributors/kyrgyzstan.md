@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KG.json">JSON</a>
 
 </div>
 
@@ -44,6 +44,15 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/AlekseiChirkov"><img src="https://avatars.githubusercontent.com/u/50975295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlekseiChirkov"><b>Aleksei</b></a><br><sub>&#64;AlekseiChirkov · 3 followers</sub></td>
+<td align="right"><b>2,537</b></td>
+<td align="right">2,198</td>
+<td align="right">336</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/raimbekovm"><img src="https://avatars.githubusercontent.com/u/144048515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raimbekovm"><b>Murat Raimbekov</b></a><br><sub>&#64;raimbekovm · 54 followers</sub></td>
 <td align="right"><b>1,762</b></td>
 <td align="right">845</td>
@@ -52,7 +61,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/dontsovcmc"><img src="https://avatars.githubusercontent.com/u/6192152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dontsovcmc"><b>Evgeny Dontsov</b></a><br><sub>&#64;dontsovcmc · 72 followers</sub></td>
 <td align="right"><b>1,631</b></td>
 <td align="right">1,242</td>
@@ -61,22 +70,13 @@
 <td align="right">31</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/oxura"><img src="https://avatars.githubusercontent.com/u/179014267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oxura"><b>Mansurshakh Japarov</b></a><br><sub>&#64;oxura · 5 followers</sub></td>
 <td align="right"><b>1,433</b></td>
 <td align="right">653</td>
 <td align="right">503</td>
 <td align="right">0</td>
 <td align="right">246</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/AlekseiChirkov"><img src="https://avatars.githubusercontent.com/u/50975295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlekseiChirkov"><b>Aleksei</b></a><br><sub>&#64;AlekseiChirkov · 3 followers</sub></td>
-<td align="right"><b>1,191</b></td>
-<td align="right">1,013</td>
-<td align="right">175</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -548,6 +548,15 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/mustafanabiev"><img src="https://avatars.githubusercontent.com/u/95737924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustafanabiev"><b>Mustafa Nabiev</b></a><br><sub>&#64;mustafanabiev · 83 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">30</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/Elyosh5"><img src="https://avatars.githubusercontent.com/u/175908321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elyosh5"><b>Elaman</b></a><br><sub>&#64;Elyosh5 · 2 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">20</td>
@@ -556,20 +565,11 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/bmamatkadyr"><img src="https://avatars.githubusercontent.com/u/90905002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmamatkadyr"><b>beks</b></a><br><sub>&#64;bmamatkadyr · 112 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">30</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/mustafanabiev"><img src="https://avatars.githubusercontent.com/u/95737924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustafanabiev"><b>Mustafa Nabiev</b></a><br><sub>&#64;mustafanabiev · 83 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">28</td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -959,10 +959,10 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **854** | #3 |
-| 🥈 | [Mansurshakh Japarov](https://github.com/oxura) <sub>&#64;oxura</sub> | **503** | #5 |
-| 🥉 | [Evgeny Dontsov](https://github.com/dontsovcmc) <sub>&#64;dontsovcmc</sub> | **340** | #4 |
-| 4 | [Aleksei](https://github.com/AlekseiChirkov) <sub>&#64;AlekseiChirkov</sub> | **175** | #6 |
+| 🥇 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **854** | #4 |
+| 🥈 | [Mansurshakh Japarov](https://github.com/oxura) <sub>&#64;oxura</sub> | **503** | #6 |
+| 🥉 | [Evgeny Dontsov](https://github.com/dontsovcmc) <sub>&#64;dontsovcmc</sub> | **340** | #5 |
+| 4 | [Aleksei](https://github.com/AlekseiChirkov) <sub>&#64;AlekseiChirkov</sub> | **336** | #3 |
 | 5 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **145** | #7 |
 | 6 | [Ibrokhim](https://github.com/ibrodevs) <sub>&#64;ibrodevs</sub> | **112** | #2 |
 | 7 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **75** | #18 |
@@ -979,7 +979,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **108** | #18 |
 | 🥈 | [Sergey Biryukov](https://github.com/SergeyBiryukov) <sub>&#64;SergeyBiryukov</sub> | **50** | #11 |
-| 🥉 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **30** | #3 |
+| 🥉 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **30** | #4 |
 | 4 | [Dmitry Shihovtsev](https://github.com/soffokl) <sub>&#64;soffokl</sub> | **25** | #29 |
 | 5 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **24** | #7 |
 | 6 | [it.Architect](https://github.com/rubygitflow) <sub>&#64;rubygitflow</sub> | **3** | #64 |
@@ -995,15 +995,15 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Toksaitov Dmitrii Alexandrovich](https://github.com/toksaitov) <sub>&#64;toksaitov</sub> | **5,473** | #1 |
-| 🥈 | [Mansurshakh Japarov](https://github.com/oxura) <sub>&#64;oxura</sub> | **246** | #5 |
-| 🥉 | [Evgeny Dontsov](https://github.com/dontsovcmc) <sub>&#64;dontsovcmc</sub> | **31** | #4 |
+| 🥈 | [Mansurshakh Japarov](https://github.com/oxura) <sub>&#64;oxura</sub> | **246** | #6 |
+| 🥉 | [Evgeny Dontsov](https://github.com/dontsovcmc) <sub>&#64;dontsovcmc</sub> | **31** | #5 |
 | 4 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **20** | #7 |
 | 5 | [Dan](https://github.com/Dasakami) <sub>&#64;Dasakami</sub> | **16** | #31 |
 | 6 | [Basil Sh.](https://github.com/bashu) <sub>&#64;bashu</sub> | **14** | #10 |
 | 7 | [murat](https://github.com/jumasheff) <sub>&#64;jumasheff</sub> | **11** | #35 |
 | 8 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **6** | #18 |
 | 9 | [Ibrokhim](https://github.com/ibrodevs) <sub>&#64;ibrodevs</sub> | **5** | #2 |
-| 10 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **5** | #3 |
+| 10 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **5** | #4 |
 
 </details>
 

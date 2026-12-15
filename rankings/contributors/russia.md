@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>01 Dec 2025</b> to <b>01 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/vshulcz"><img src="https://avatars.githubusercontent.com/u/99616188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vshulcz"><b>Vlad Shulcz</b></a><br><sub>&#64;vshulcz · 171 followers</sub></td>
-<td align="right"><b>11,730</b></td>
-<td align="right">5,435</td>
-<td align="right">3,353</td>
-<td align="right">114</td>
-<td align="right">2,702</td>
+<td align="right"><b>12,087</b></td>
+<td align="right">5,405</td>
+<td align="right">3,410</td>
+<td align="right">287</td>
+<td align="right">2,858</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/dmarov"><img src="https://avatars.githubusercontent.com/u/17164498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmarov"><b>Dmitry Marov</b></a><br><sub>&#64;dmarov · 64 followers</sub></td>
+<td><a href="https://github.com/dmarov"><img src="https://avatars.githubusercontent.com/u/17164498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmarov"><b>Dmitry Marov</b></a><br><sub>&#64;dmarov · 65 followers</sub></td>
 <td align="right"><b>270</b></td>
 <td align="right">95</td>
 <td align="right">85</td>
@@ -674,21 +674,21 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/RodionGork"><img src="https://avatars.githubusercontent.com/u/5152886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodionGork"><b>Rodion Gorkovenko</b></a><br><sub>&#64;RodionGork · 191 followers</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">161</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">26</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/kmike"><img src="https://avatars.githubusercontent.com/u/107893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmike"><b>Mikhail Korobov</b></a><br><sub>&#64;kmike · 1,191 followers</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">117</td>
 <td align="right">21</td>
 <td align="right">31</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/RodionGork"><img src="https://avatars.githubusercontent.com/u/5152886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodionGork"><b>Rodion Gorkovenko</b></a><br><sub>&#64;RodionGork · 191 followers</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">148</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">21</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/mrBelka"><img src="https://avatars.githubusercontent.com/u/10098508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrBelka"><b>Миша Тарачков</b></a><br><sub>&#64;mrBelka · 101 followers</sub></td>
+<td><a href="https://github.com/mrBelka"><img src="https://avatars.githubusercontent.com/u/10098508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrBelka"><b>Миша Тарачков</b></a><br><sub>&#64;mrBelka · 102 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">66</td>
 <td align="right">0</td>
@@ -935,11 +935,11 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Yuriy Pliskovsky](https://github.com/Zzaaf) <sub>&#64;Zzaaf</sub> | **68** | 57 | 0 | 0 | 0 |
-| 102 | [Alex V. Morozov](https://github.com/MoonFox2006) <sub>&#64;MoonFox2006</sub> | **62** | 41 | 0 | 0 | 0 |
-| 103 | [tazjin](https://github.com/tazjin) <sub>&#64;tazjin</sub> | **60** | 40 | 2 | 8 | 7 |
+| 102 | [tazjin](https://github.com/tazjin) <sub>&#64;tazjin</sub> | **60** | 40 | 2 | 8 | 7 |
+| 103 | [Alex V. Morozov](https://github.com/MoonFox2006) <sub>&#64;MoonFox2006</sub> | **60** | 40 | 0 | 0 | 0 |
 | 104 | [Oleg Ginzburg](https://github.com/olevole) <sub>&#64;olevole</sub> | **60** | 38 | 2 | 0 | 7 |
 | 105 | [Dmitry Kurtaev](https://github.com/dkurt) <sub>&#64;dkurt</sub> | **60** | 16 | 11 | 31 | 1 |
-| 106 | [Nikita Krapivin](https://github.com/nkrapivin) <sub>&#64;nkrapivin</sub> | **59** | 25 | 8 | 0 | 19 |
+| 106 | [Nikita Krapivin](https://github.com/nkrapivin) <sub>&#64;nkrapivin</sub> | **56** | 23 | 8 | 0 | 19 |
 | 107 | [Aleksei Khudiakov](https://github.com/Xerkus) <sub>&#64;Xerkus</sub> | **53** | 46 | 3 | 1 | 3 |
 | 108 | [JS-Neo](https://github.com/js-neo) <sub>&#64;js-neo</sub> | **50** | 48 | 0 | 0 | 0 |
 | 109 | [Artem Kuznetsov](https://github.com/arkuznetsov) <sub>&#64;arkuznetsov</sub> | **46** | 44 | 0 | 0 | 1 |
@@ -986,7 +986,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Vlad Shulcz](https://github.com/vshulcz) <sub>&#64;vshulcz</sub> | **3,353** | #1 |
+| 🥇 | [Vlad Shulcz](https://github.com/vshulcz) <sub>&#64;vshulcz</sub> | **3,410** | #1 |
 | 🥈 | [Максим Иванов](https://github.com/splincode) <sub>&#64;splincode</sub> | **1,684** | #4 |
 | 🥉 | [Mikhail](https://github.com/fagci) <sub>&#64;fagci</sub> | **1,458** | #10 |
 | 4 | [Vsevolod Strukchinsky](https://github.com/floatdrop) <sub>&#64;floatdrop</sub> | **976** | #6 |
@@ -1008,8 +1008,8 @@
 | 🥈 | [Валентин Сичкар](https://github.com/sichkar-valentyn) <sub>&#64;sichkar-valentyn</sub> | **760** | #37 |
 | 🥉 | [Максим Иванов](https://github.com/splincode) <sub>&#64;splincode</sub> | **616** | #4 |
 | 4 | [WofWca](https://github.com/WofWca) <sub>&#64;WofWca</sub> | **426** | #11 |
-| 5 | [Alexander V. Wolf](https://github.com/alex-w) <sub>&#64;alex-w</sub> | **128** | #34 |
-| 6 | [Vlad Shulcz](https://github.com/vshulcz) <sub>&#64;vshulcz</sub> | **114** | #1 |
+| 5 | [Vlad Shulcz](https://github.com/vshulcz) <sub>&#64;vshulcz</sub> | **287** | #1 |
+| 6 | [Alexander V. Wolf](https://github.com/alex-w) <sub>&#64;alex-w</sub> | **128** | #34 |
 | 7 | [K900](https://github.com/K900) <sub>&#64;K900</sub> | **76** | #13 |
 | 8 | [Malik Mukhametzyanov](https://github.com/T8RIN) <sub>&#64;T8RIN</sub> | **72** | #5 |
 | 9 | [nin-jin](https://github.com/nin-jin) <sub>&#64;nin-jin</sub> | **72** | #8 |
@@ -1022,7 +1022,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Vlad Shulcz](https://github.com/vshulcz) <sub>&#64;vshulcz</sub> | **2,702** | #1 |
+| 🥇 | [Vlad Shulcz](https://github.com/vshulcz) <sub>&#64;vshulcz</sub> | **2,858** | #1 |
 | 🥈 | [Malik Mukhametzyanov](https://github.com/T8RIN) <sub>&#64;T8RIN</sub> | **854** | #5 |
 | 🥉 | [Максим Иванов](https://github.com/splincode) <sub>&#64;splincode</sub> | **251** | #4 |
 | 4 | [Vsevolod Strukchinsky](https://github.com/floatdrop) <sub>&#64;floatdrop</sub> | **221** | #6 |

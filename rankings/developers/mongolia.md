@@ -1124,8 +1124,8 @@
 | 482 | [Лувсанням](https://github.com/iluvya-bb) <sub>&#64;iluvya-bb</sub> | **2** | 28 | <sub>Mongolia</sub> |
 | 483 | [Ankhbayar Munkhbaatar](https://github.com/anhaa0219) <sub>&#64;anhaa0219</sub> | **2** | 25 | <sub>Mongolia</sub> |
 | 484 | [Biligjargal Ganbold](https://github.com/b1rigu) <sub>&#64;b1rigu</sub> | **2** | 24 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 485 | [Davakashi](https://github.com/Davakashi) <sub>&#64;Davakashi</sub> | **2** | 23 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 486 | [Dembereltseren](https://github.com/DembereltserenD) <sub>&#64;DembereltserenD</sub> | **2** | 23 | <sub>Mongolia, Ulaanbaatar</sub> |
+| 485 | [Dembereltseren](https://github.com/DembereltserenD) <sub>&#64;DembereltserenD</sub> | **2** | 23 | <sub>Mongolia, Ulaanbaatar</sub> |
+| 486 | [Davakashi](https://github.com/Davakashi) <sub>&#64;Davakashi</sub> | **2** | 22 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 487 | [Sainbayar](https://github.com/SainaaMoco) <sub>&#64;SainaaMoco</sub> | **2** | 22 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 488 | [Babiga Baterdene](https://github.com/babiga) <sub>&#64;babiga</sub> | **2** | 21 | <sub>Ulaanbaatar, Mongolia, 14252</sub> |
 | 489 | [Baasandorj Erdenebayar](https://github.com/BaskaLemon) <sub>&#64;BaskaLemon</sub> | **2** | 21 | <sub>Ulaanbaatar, Mongolia</sub> |

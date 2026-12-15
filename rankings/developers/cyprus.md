@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/protesilaos"><img src="https://avatars.githubusercontent.com/u/12828033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/protesilaos"><b>Protesilaos</b></a><br><sub>&#64;protesilaos</sub></td>
-<td align="right"><b>1,394</b></td>
+<td align="right"><b>1,395</b></td>
 <td align="right">160</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/ashagraev"><img src="https://avatars.githubusercontent.com/u/6789687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashagraev"><b>Alexey Shagraev</b></a><br><sub>&#64;ashagraev</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">22</td>
-<td><sub>Limassol</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/asan"><img src="https://avatars.githubusercontent.com/u/154874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asan"><b>discopalevo</b></a><br><sub>&#64;asan</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">14</td>
 <td><sub>Cyprus</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/ashagraev"><img src="https://avatars.githubusercontent.com/u/6789687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashagraev"><b>Alexey Shagraev</b></a><br><sub>&#64;ashagraev</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">22</td>
+<td><sub>Limassol</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>

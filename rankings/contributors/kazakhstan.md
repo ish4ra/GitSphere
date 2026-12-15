@@ -80,15 +80,6 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Nai64"><img src="https://avatars.githubusercontent.com/u/122532548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nai64"><b>nai</b></a><br><sub>&#64;Nai64 · 8,439 followers</sub></td>
-<td align="right"><b>2,157</b></td>
-<td align="right">2,137</td>
-<td align="right">5</td>
-<td align="right">1</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/fnc12"><img src="https://avatars.githubusercontent.com/u/6009640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fnc12"><b>Yevgeniy Zakharov</b></a><br><sub>&#64;fnc12 · 115 followers</sub></td>
 <td align="right"><b>2,124</b></td>
 <td align="right">1,478</td>
@@ -97,7 +88,7 @@
 <td align="right">56</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><a href="https://github.com/D00mch"><img src="https://avatars.githubusercontent.com/u/14236531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D00mch"><b>Artur Dumchev</b></a><br><sub>&#64;D00mch · 71 followers</sub></td>
 <td align="right"><b>1,675</b></td>
 <td align="right">786</td>
@@ -106,12 +97,21 @@
 <td align="right">317</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/anuveyatsu"><img src="https://avatars.githubusercontent.com/u/17809581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anuveyatsu"><b>Anuar Ustayev (aka Anu)</b></a><br><sub>&#64;anuveyatsu · 98 followers</sub></td>
 <td align="right"><b>1,662</b></td>
 <td align="right">1,141</td>
 <td align="right">486</td>
 <td align="right">30</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/Nai64"><img src="https://avatars.githubusercontent.com/u/122532548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nai64"><b>nai</b></a><br><sub>&#64;Nai64 · 8,448 followers</sub></td>
+<td align="right"><b>1,614</b></td>
+<td align="right">1,594</td>
+<td align="right">5</td>
+<td align="right">1</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/alimbekovKZ"><img src="https://avatars.githubusercontent.com/u/2087546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alimbekovKZ"><b>Renat Alimbekov</b></a><br><sub>&#64;alimbekovKZ · 133 followers</sub></td>
-<td align="right"><b>10</b></td>
+<td align="right"><b>11</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/Sh3lldon"><img src="https://avatars.githubusercontent.com/u/78950174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sh3lldon"><b>Sh3lldon</b></a><br><sub>&#64;Sh3lldon · 285 followers</sub></td>
+<td><a href="https://github.com/Sh3lldon"><img src="https://avatars.githubusercontent.com/u/78950174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sh3lldon"><b>Sh3lldon</b></a><br><sub>&#64;Sh3lldon · 284 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -949,9 +949,9 @@
 | 🥇 | [Danil Silantyev](https://github.com/rldyourmnd) <sub>&#64;rldyourmnd</sub> | **3,206** | #1 |
 | 🥈 | [PhysShell](https://github.com/PhysShell) <sub>&#64;PhysShell</sub> | **917** | #4 |
 | 🥉 | [Mikhail Podgurskiy](https://github.com/kmmbvnr) <sub>&#64;kmmbvnr</sub> | **512** | #2 |
-| 4 | [Anuar Ustayev (aka Anu)](https://github.com/anuveyatsu) <sub>&#64;anuveyatsu</sub> | **486** | #10 |
-| 5 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **471** | #8 |
-| 6 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **446** | #9 |
+| 4 | [Anuar Ustayev (aka Anu)](https://github.com/anuveyatsu) <sub>&#64;anuveyatsu</sub> | **486** | #9 |
+| 5 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **471** | #7 |
+| 6 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **446** | #8 |
 | 7 | [Ilya Gulya](https://github.com/IlyaGulya) <sub>&#64;IlyaGulya</sub> | **237** | #3 |
 | 8 | [Konstantin Skobeltsyn](https://github.com/Skobeltsyn) <sub>&#64;Skobeltsyn</sub> | **213** | #13 |
 | 9 | [Alex Kuleshov](https://github.com/0xAX) <sub>&#64;0xAX</sub> | **151** | #14 |
@@ -964,12 +964,12 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **116** | #9 |
-| 🥈 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **110** | #8 |
+| 🥇 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **116** | #8 |
+| 🥈 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **110** | #7 |
 | 🥉 | [Nikita Tsukanov](https://github.com/kekekeks) <sub>&#64;kekekeks</sub> | **87** | #17 |
 | 4 | [Alisher A. Khassanov](https://github.com/khssnv) <sub>&#64;khssnv</sub> | **46** | #19 |
 | 5 | [Alex Kuleshov](https://github.com/0xAX) <sub>&#64;0xAX</sub> | **32** | #14 |
-| 6 | [Anuar Ustayev (aka Anu)](https://github.com/anuveyatsu) <sub>&#64;anuveyatsu</sub> | **30** | #10 |
+| 6 | [Anuar Ustayev (aka Anu)](https://github.com/anuveyatsu) <sub>&#64;anuveyatsu</sub> | **30** | #9 |
 | 7 | [Danil Silantyev](https://github.com/rldyourmnd) <sub>&#64;rldyourmnd</sub> | **28** | #1 |
 | 8 | [PhysShell](https://github.com/PhysShell) <sub>&#64;PhysShell</sub> | **18** | #4 |
 | 9 | [Dmitry](https://github.com/zerobias) <sub>&#64;zerobias</sub> | **17** | #48 |
@@ -984,10 +984,10 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Danil Silantyev](https://github.com/rldyourmnd) <sub>&#64;rldyourmnd</sub> | **1,216** | #1 |
 | 🥈 | [Mikhail Podgurskiy](https://github.com/kmmbvnr) <sub>&#64;kmmbvnr</sub> | **793** | #2 |
-| 🥉 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **317** | #9 |
+| 🥉 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **317** | #8 |
 | 4 | [PhysShell](https://github.com/PhysShell) <sub>&#64;PhysShell</sub> | **255** | #4 |
 | 5 | [Arman Jussupgaliyev](https://github.com/shinovon) <sub>&#64;shinovon</sub> | **62** | #6 |
-| 6 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **56** | #8 |
+| 6 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **56** | #7 |
 | 7 | [Bogdan Shevchenko](https://github.com/ScriptedSnark) <sub>&#64;ScriptedSnark</sub> | **45** | #24 |
 | 8 | [Alisher A. Khassanov](https://github.com/khssnv) <sub>&#64;khssnv</sub> | **44** | #19 |
 | 9 | [Rodion Mostovoi](https://github.com/rodion-m) <sub>&#64;rodion-m</sub> | **34** | #11 |

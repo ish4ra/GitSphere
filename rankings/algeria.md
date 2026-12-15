@@ -675,17 +675,17 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/ScientificClubofESI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ScientificClubofESI/LaraHack"><b>ScientificClubofESI/LaraHack</b></a><br><sub>Administration system for Hackathons :chart&#95;with&#95;upwards&#95;trend: !</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">35</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/nadir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadir/adobe-rpc"><b>nadir/adobe-rpc</b></a> <sub>archived</sub><br><sub>Discord Rich Presence for all of your Adobe apps. 🎨</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">16</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/ScientificClubofESI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ScientificClubofESI/LaraHack"><b>ScientificClubofESI/LaraHack</b></a><br><sub>Administration system for Hackathons :chart&#95;with&#95;upwards&#95;trend: !</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">35</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -740,7 +740,7 @@
 | HTML | 6 | █▊ | 2.0k | #12 <a href="https://github.com/azouaoui-med/pro-sidebar-template">azouaoui-med/pro-sidebar-template</a> |
 | Shell | 4 | █▏ | 1.8k | #10 <a href="https://github.com/M4sc3r4n0/Evil-Droid">M4sc3r4n0/Evil-Droid</a> |
 | JavaScript | 4 | █▏ | 971 | #32 <a href="https://github.com/samirdjelal/mail-dev">samirdjelal/mail-dev</a> |
-| PHP | 4 | █▏ | 611 | #46 <a href="https://github.com/kossa/laradminator">kossa/laradminator</a> |
+| PHP | 4 | █▏ | 612 | #46 <a href="https://github.com/kossa/laradminator">kossa/laradminator</a> |
 | Java | 3 | ▉ | 692 | #43 <a href="https://github.com/redouane59/twittered">redouane59/twittered</a> |
 | Jupyter Notebook | 2 | ▋ | 3.5k | #3 <a href="https://github.com/x4nth055/pythoncode-tutorials">x4nth055/pythoncode-tutorials</a> |
 | Vue | 2 | ▋ | 855 | #17 <a href="https://github.com/yaminncco/vue-sidebar-menu">yaminncco/vue-sidebar-menu</a> |

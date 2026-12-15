@@ -777,15 +777,15 @@
 | 143 | [Racheal Kuranchie](https://github.com/Racheal777) <sub>&#64;Racheal777</sub> | **106** | 114 | <sub>Accra, Ghana</sub> |
 | 144 | [David Selorm Walker](https://github.com/davidselorm) <sub>&#64;davidselorm</sub> | **106** | 49 | <sub>Ghana</sub> |
 | 145 | [Developer Majesty](https://github.com/majestyjnr) <sub>&#64;majestyjnr</sub> | **106** | 45 | <sub>Accra, Ghana.</sub> |
-| 146 | [Austin Bediako](https://github.com/austinbediako) <sub>&#64;austinbediako</sub> | **104** | 82 | <sub>Accra, Ghana</sub> |
-| 147 | [Richard Nii Lante Lawson](https://github.com/niilante) <sub>&#64;niilante</sub> | **103** | 2,286 | <sub>Accra, Ghana</sub> |
-| 148 | [Samuel Twumasi](https://github.com/samtuga1) <sub>&#64;samtuga1</sub> | **103** | 106 | <sub>Ghana</sub> |
-| 149 | [Richard Korbla Adzido](https://github.com/oneadzido) <sub>&#64;oneadzido</sub> | **103** | 3 | <sub>Ghana</sub> |
-| 150 | [Christian Agyapong](https://github.com/ChristianAgyapong) <sub>&#64;ChristianAgyapong</sub> | **102** | 61 | <sub>Accra Newtown, Greater Accra, G…</sub> |
+| 146 | [Austin Bediako](https://github.com/austinbediako) <sub>&#64;austinbediako</sub> | **105** | 82 | <sub>Accra, Ghana</sub> |
+| 147 | [Christian Agyapong](https://github.com/ChristianAgyapong) <sub>&#64;ChristianAgyapong</sub> | **104** | 61 | <sub>Accra Newtown, Greater Accra, G…</sub> |
+| 148 | [Richard Nii Lante Lawson](https://github.com/niilante) <sub>&#64;niilante</sub> | **103** | 2,286 | <sub>Accra, Ghana</sub> |
+| 149 | [Samuel Twumasi](https://github.com/samtuga1) <sub>&#64;samtuga1</sub> | **103** | 106 | <sub>Ghana</sub> |
+| 150 | [Richard Korbla Adzido](https://github.com/oneadzido) <sub>&#64;oneadzido</sub> | **103** | 3 | <sub>Ghana</sub> |
 | 151 | [Alex Teye Ametepey](https://github.com/aa-Teye) <sub>&#64;aa-Teye</sub> | **102** | 40 | <sub>Ghana</sub> |
-| 152 | [Godfred Kwesi Agyeman](https://github.com/KwesitheDev) <sub>&#64;KwesitheDev</sub> | **102** | 20 | <sub>Ghana</sub> |
-| 153 | [Virtus Dakura](https://github.com/VirtusDakura) <sub>&#64;VirtusDakura</sub> | **102** | 18 | <sub>Ghana</sub> |
-| 154 | [Braswell Kenneth Azu Junior](https://github.com/braswelljr) <sub>&#64;braswelljr</sub> | **101** | 54 | <sub>Ghana</sub> |
+| 152 | [Godfred Kwesi Agyeman](https://github.com/KwesitheDev) <sub>&#64;KwesitheDev</sub> | **101** | 20 | <sub>Ghana</sub> |
+| 153 | [Virtus Dakura](https://github.com/VirtusDakura) <sub>&#64;VirtusDakura</sub> | **101** | 18 | <sub>Ghana</sub> |
+| 154 | [Braswell Kenneth Azu Junior](https://github.com/braswelljr) <sub>&#64;braswelljr</sub> | **100** | 54 | <sub>Ghana</sub> |
 | 155 | [Dennis Appiah](https://github.com/dennisappiah) <sub>&#64;dennisappiah</sub> | **100** | 8 | <sub>Accra, Ghana</sub> |
 | 156 | [Kojo Nhyira](https://github.com/KojoNhyira) <sub>&#64;KojoNhyira</sub> | **100** | 3 | <sub>Ghana</sub> |
 | 157 | [Kwabena Twumasi](https://github.com/angelotheman) <sub>&#64;angelotheman</sub> | **99** | 72 | <sub>Accra, Ghana</sub> |

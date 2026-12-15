@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/keepassium"><img src="https://avatars.githubusercontent.com/u/38399598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keepassium"><b>KeePassium</b></a><br><sub>&#64;keepassium</sub></td>
-<td align="right"><b>123</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">18</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -339,24 +339,24 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/hridaybavle"><img src="https://avatars.githubusercontent.com/u/13379060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hridaybavle"><b>Hriday Bavle</b></a><br><sub>&#64;hridaybavle</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">84</td>
+<td><sub>Luxembourg</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/gcuisinier"><img src="https://avatars.githubusercontent.com/u/135300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gcuisinier"><b>Gildas Cuisinier</b></a><br><sub>&#64;gcuisinier</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">76</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/qjerome"><img src="https://avatars.githubusercontent.com/u/5018884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qjerome"><b>Quentin JEROME</b></a><br><sub>&#64;qjerome</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">35</td>
 <td><sub>Luxembourg City, Luxembourg</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/hridaybavle"><img src="https://avatars.githubusercontent.com/u/13379060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hridaybavle"><b>Hriday Bavle</b></a><br><sub>&#64;hridaybavle</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">84</td>
-<td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -1669,7 +1669,7 @@
 | Esch-sur-Alzette | 14 | ████████ | #120 <a href="https://github.com/kwisatz">&#64;kwisatz</a> |
 | Belval | 7 | ████ | #75 <a href="https://github.com/schymane">&#64;schymane</a> |
 | Luxemburg | 4 | ██▎ | #4 <a href="https://github.com/righettod">&#64;righettod</a> |
-| Luxembourg City | 3 | █▊ | #47 <a href="https://github.com/qjerome">&#64;qjerome</a> |
+| Luxembourg City | 3 | █▊ | #48 <a href="https://github.com/qjerome">&#64;qjerome</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/angkosal"><img src="https://avatars.githubusercontent.com/u/15922367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angkosal"><b>Orng Sorl (Kosal)</b></a><br><sub>&#64;angkosal</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">207</td>
 <td><sub>Cambodia</sub></td>
 </tr>
@@ -228,8 +228,8 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/phathsopheakmeangkuol2007-netizen"><img src="https://avatars.githubusercontent.com/u/234181718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phathsopheakmeangkuol2007-netizen"><b>Phath Sopheakmeangkuol</b></a><br><sub>&#64;phathsopheakmeangkuol2007-netizen</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">18</td>
+<td align="right"><b>101</b></td>
+<td align="right">19</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/Touexe"><img src="https://avatars.githubusercontent.com/u/51247539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Touexe"><b>Tou</b></a><br><sub>&#64;Touexe</sub></td>
-<td align="right"><b>19</b></td>
+<td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
@@ -839,8 +839,8 @@
 | 205 | [Sarayuth](https://github.com/Sarayuth15) <sub>&#64;Sarayuth15</sub> | **0** | 36 | <sub>Cambodia</sub> |
 | 206 | [Chithain&#95;Samony](https://github.com/Chithian) <sub>&#64;Chithian</sub> | **0** | 34 | <sub>PHONM PENH Cambodia</sub> |
 | 207 | [SEA&#95;Chan](https://github.com/chansea999) <sub>&#64;chansea999</sub> | **0** | 31 | <sub>Siem Reap Province, Cambodia.</sub> |
-| 208 | [Neth Tithyarita](https://github.com/tithyarita) <sub>&#64;tithyarita</sub> | **0** | 31 | <sub>86, Russian Federation Blvd, Sa…</sub> |
-| 209 | [Lyy](https://github.com/Eangly99) <sub>&#64;Eangly99</sub> | **0** | 30 | <sub>Cambodia</sub> |
+| 208 | [Lyy](https://github.com/Eangly99) <sub>&#64;Eangly99</sub> | **0** | 31 | <sub>Cambodia</sub> |
+| 209 | [Neth Tithyarita](https://github.com/tithyarita) <sub>&#64;tithyarita</sub> | **0** | 31 | <sub>86, Russian Federation Blvd, Sa…</sub> |
 | 210 | [Yoeurn Kimsan](https://github.com/sliptfrogs) <sub>&#64;sliptfrogs</sub> | **0** | 30 | <sub>Cambodia, Phnom Penh</sub> |
 | 211 | [RY RAVIN](https://github.com/yravin) <sub>&#64;yravin</sub> | **0** | 29 | <sub>Cambodia</sub> |
 | 212 | [CHEA Devit](https://github.com/devit-chea) <sub>&#64;devit-chea</sub> | **0** | 27 | <sub>Cambodia</sub> |

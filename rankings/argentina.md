@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/alitto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alitto/pond"><b>alitto/pond</b></a><br><sub>🔘 Minimalistic and High-performance goroutine worker pool written in Go</sub></td>
 <td align="right"><b>2,205</b></td>
-<td align="right">96</td>
+<td align="right">95</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/linuxmobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxmobile/shin"><b>linuxmobile/shin</b></a><br><sub>A study in structural evolution. An elegant NixOS environment designed to move with the rhythm of your creative core.</sub></td>
-<td align="right"><b>888</b></td>
+<td align="right"><b>889</b></td>
 <td align="right">48</td>
 <td>Nix</td>
 </tr>
@@ -634,8 +634,8 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/enzonotario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzonotario/dolarapi.com"><b>enzonotario/dolarapi.com</b></a><br><sub>API desarrollada en EsJS para las diferentes cotizaciones de Dólar en Argentina, Chile, Venezuela, Uruguay, México, Bol…</sub></td>
-<td align="right"><b>777</b></td>
-<td align="right">62</td>
+<td align="right"><b>779</b></td>
+<td align="right">63</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/aaaguirrep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aaaguirrep/offensive-docker"><b>aaaguirrep/offensive-docker</b></a> <sub>archived</sub><br><sub>Offensive Docker is an image with the more used offensive tools to create an environment easily and quickly to launch a…</sub></td>
 <td align="right"><b>772</b></td>
-<td align="right">156</td>
+<td align="right">157</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
@@ -753,7 +753,7 @@
 | Nim | 1 | ▍ | 1.1k | #55 <a href="https://github.com/juancarlospaco/faster-than-requests">juancarlospaco/faster-than-requests</a> |
 | Starlark | 1 | ▍ | 1.0k | #61 <a href="https://github.com/lucperkins/colossus">lucperkins/colossus</a> |
 | Pug | 1 | ▍ | 930 | #71 <a href="https://github.com/frontend-rescue/keep-up-to-date">frontend-rescue/keep-up-to-date</a> |
-| Nix | 1 | ▍ | 888 | #78 <a href="https://github.com/linuxmobile/shin">linuxmobile/shin</a> |
+| Nix | 1 | ▍ | 889 | #78 <a href="https://github.com/linuxmobile/shin">linuxmobile/shin</a> |
 | Processing | 1 | ▍ | 879 | #81 <a href="https://github.com/manoloide/AllSketchs">manoloide/AllSketchs</a> |
 | CSS | 1 | ▍ | 817 | #87 <a href="https://github.com/atom-material/atom-material-ui">atom-material/atom-material-ui</a> |
 | Dockerfile | 1 | ▍ | 772 | #91 <a href="https://github.com/aaaguirrep/offensive-docker">aaaguirrep/offensive-docker</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 708 stars; 150 attributed candidates are tracked.
-- 97 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

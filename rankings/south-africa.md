@@ -234,43 +234,43 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/InitRoot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InitRoot/BurpJSLinkFinder"><b>InitRoot/BurpJSLinkFinder</b></a><br><sub>Burp Extension for a passive scanning JS files for endpoint links.</sub></td>
-<td align="right"><b>819</b></td>
-<td align="right">109</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
-<td align="right"><b>817</b></td>
+<td align="right"><b>819</b></td>
 <td align="right">30</td>
 <td>C</td>
 </tr>
 <tr>
+<td align="right">32</td>
+<td><img src="https://github.com/InitRoot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InitRoot/BurpJSLinkFinder"><b>InitRoot/BurpJSLinkFinder</b></a><br><sub>Burp Extension for a passive scanning JS files for endpoint links.</sub></td>
+<td align="right"><b>818</b></td>
+<td align="right">109</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">33</td>
 <td><img src="https://github.com/micah5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micah5/PSone.css"><b>micah5/PSone.css</b></a><br><sub>🎮 PS1 style CSS Framework, inspired by NES.css</sub></td>
-<td align="right"><b>808</b></td>
+<td align="right"><b>809</b></td>
 <td align="right">35</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/fluffypony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluffypony/yojam"><b>fluffypony/yojam</b></a><br><sub>open links on macOS in whatever browser, app, or profile you need - whatever yo jam is</sub></td>
-<td align="right"><b>800</b></td>
+<td align="right"><b>799</b></td>
 <td align="right">408</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/micah5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micah5/ace-attorney-reddit-bot"><b>micah5/ace-attorney-reddit-bot</b></a><br><sub>👨🏼⚖️ reddit bot that turns comment chains into ace attorney scenes</sub></td>
-<td align="right"><b>770</b></td>
+<td align="right"><b>769</b></td>
 <td align="right">56</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/laurenwaller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laurenwaller/cssco"><b>laurenwaller/cssco</b></a><br><sub>Photographic filters made with CSS, inspired by VSCO and CSSgram</sub></td>
-<td align="right"><b>761</b></td>
+<td align="right"><b>760</b></td>
 <td align="right">29</td>
 <td>CSS</td>
 </tr>
@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/olivernn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olivernn/davis.js"><b>olivernn/davis.js</b></a><br><sub>RESTful degradable JavaScript routing using pushState</sub></td>
 <td align="right"><b>527</b></td>
-<td align="right">57</td>
+<td align="right">56</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -766,7 +766,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 338 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

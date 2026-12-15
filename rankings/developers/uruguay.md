@@ -409,17 +409,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/GitRepoFabi"><img src="https://avatars.githubusercontent.com/u/188477109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GitRepoFabi"><b>Fabián Larrosa</b></a><br><sub>&#64;GitRepoFabi</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">20</td>
+<td><sub>Montevideo, Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/Pythonesa"><img src="https://avatars.githubusercontent.com/u/127327918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pythonesa"><b>Pythonesa</b></a><br><sub>&#64;Pythonesa</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">42</td>
 <td><sub>Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/GitRepoFabi"><img src="https://avatars.githubusercontent.com/u/188477109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GitRepoFabi"><b>Fabián Larrosa</b></a><br><sub>&#64;GitRepoFabi</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">20</td>
-<td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>

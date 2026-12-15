@@ -215,9 +215,9 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/TiagoDongo"><img src="https://avatars.githubusercontent.com/u/167580464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiagoDongo"><b>Tiago</b></a><br><sub>&#64;TiagoDongo · 17 followers</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">100</td>
+<td><a href="https://github.com/TiagoDongo"><img src="https://avatars.githubusercontent.com/u/167580464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiagoDongo"><b>Tiago</b></a><br><sub>&#64;TiagoDongo · 16 followers</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">96</td>
 <td align="right">16</td>
 <td align="right">2</td>
 <td align="right">1</td>

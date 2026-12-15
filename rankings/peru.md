@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/DataScienceResearchPeru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DataScienceResearchPeru/OpenSource-RoadMap-DataScience"><b>DataScienceResearchPeru/OpenSource-RoadMap-DataScience</b></a><br><sub>¡Camino a una educación autodidacta en Ciencia de Datos!</sub></td>
 <td align="right"><b>807</b></td>
-<td align="right">209</td>
+<td align="right">208</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

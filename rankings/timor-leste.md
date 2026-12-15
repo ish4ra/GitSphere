@@ -416,311 +416,311 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/axlescurial-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axlescurial-lang/axlescurial-lang"><b>axlescurial-lang/axlescurial-lang</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/joshbrooks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joshbrooks/django_viewedmodels"><b>joshbrooks/django&#95;viewedmodels</b></a><br><sub>A Django app to define Postgres Views as Django Models</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/raul-jamur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raul-jamur/aset"><b>raul-jamur/aset</b></a><br><sub>Sistem Informasi Aset ISBI Bandung</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/timorleste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timorleste/audiovisualarchive"><b>timorleste/audiovisualarchive</b></a><br><sub>https://timorleste.github.io/audiovisualarchive</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/xfitu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xfitu/Java-web-application"><b>xfitu/Java-web-application</b></a><br><sub>Java web application to register new user to Microsoft Active Directory and send activation link to user email address</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/AbereWEB13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbereWEB13/Portofolio1-Html"><b>AbereWEB13/Portofolio1-Html</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/AbereWEB13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbereWEB13/Sistema-Kantina-Eskola-Codelngiter4"><b>AbereWEB13/Sistema-Kantina-Eskola-Codelngiter4</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/AbereWEB13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbereWEB13/Sistema-Loja-Mini-Codelngiter4"><b>AbereWEB13/Sistema-Loja-Mini-Codelngiter4</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/create-calculator-using-python"><b>abindacarmo/create-calculator-using-python</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/laravel_basic_learning"><b>abindacarmo/laravel&#95;basic&#95;learning</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/learning-django-crud"><b>abindacarmo/learning-django-crud</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/python-for-DE"><b>abindacarmo/python-for-DE</b></a><br><sub>Python for Data Engineering: from foundations to ETL pipelines and Airflow orchestration — with PostgreSQL, pandas, and…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/python-learning"><b>abindacarmo/python-learning</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/Simple-Clinic-Information-System"><b>abindacarmo/Simple-Clinic-Information-System</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/abraog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abraog/aqua_fresca"><b>abraog/aqua&#95;fresca</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/aersida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aersida/PhonemeJs"><b>aersida/PhonemeJs</b></a><br><sub>Node package to convert a text string to its phonetic equivalent. Useful for basic text to speech, or sounds like hashi…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/ajito89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajito89/docker-hadoop"><b>ajito89/docker-hadoop</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/aiorreal"><b>ajitonelsonn/aiorreal</b></a><br><sub>Test your perception in this fast-paced arena. 12 images. 2 seconds each. Can you tell AI-generated images from real ph…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/garbageidentify"><b>ajitonelsonn/garbageidentify</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/LafeAINet"><b>ajitonelsonn/LafeAINet</b></a><br><sub>🏆 Submission for AI for Connectivity Hackathon II: Building Resilient Networks</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/napkin-to-cloud"><b>ajitonelsonn/napkin-to-cloud</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/ashon2202.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ashon2202/nelson.github.io"><b>ashon2202/nelson.github.io</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/BKHONEL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BKHONEL/OllyDBG-v2.0-Plugins"><b>BKHONEL/OllyDBG-v2.0-Plugins</b></a><br><sub>OllyDBG v2.0 Plugins</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/bmzashura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bmzashura/akademik-mahasiswa"><b>bmzashura/akademik-mahasiswa</b></a><br><sub>Aplikasi Akademik Mahasiswa berbasis Flutter — 5 pages: Splash, Login, Home, Jadwal, Profil. Material Design 3 + Bottom…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
+<td><img src="https://github.com/Celio-err.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Celio-err/SPR-AAE-FECT"><b>Celio-err/SPR-AAE-FECT</b></a><br><sub>Sistema manejamentu ba planu no relatoriu atividade AAE-FECT ne&#39;ebe mak dezenvolve husi Celio Sousa Silva utiliza HTML…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/Celio-err.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Celio-err/SRE_12-03-2026"><b>Celio-err/SRE&#95;12-03-2026</b></a><br><sub>Projetu Ne&#39;ebe Kria hodi halo atendimentu ba Rejistrasaun Produsaun ba Kartaun Orientasaun Akademika FECT-UNTL.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/Celio-err.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Celio-err/Team-Project-SJD"><b>Celio-err/Team-Project-SJD</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/FlavioCristinoBubu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FlavioCristinoBubu/Flavio-Cristino-Bubu"><b>FlavioCristinoBubu/Flavio-Cristino-Bubu</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/FlavioCristinoBubu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FlavioCristinoBubu/web_development"><b>FlavioCristinoBubu/web&#95;development</b></a><br><sub>test</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Floren-pinto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Floren-pinto/ToDo-List-APP"><b>Floren-pinto/ToDo-List-APP</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Floren-pinto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Floren-pinto/weather-app"><b>Floren-pinto/weather-app</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/gabriel-de-jesus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabriel-de-jesus/labadain-stemmer"><b>gabriel-de-jesus/labadain-stemmer</b></a><br><sub>A rule-based stemming algorithm for Tetun</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/gabriel-de-jesus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabriel-de-jesus/tetun-tokenizer"><b>gabriel-de-jesus/tetun-tokenizer</b></a><br><sub>A set of rule-based tokenization techniques for Tetun</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/GrigorioGuterres.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrigorioGuterres/SISTEMA-INFORMASAUN-DADUS-ALUMNI-IHA-ESKOLA-SECUNDARI-SAO-JOSE-OPERARIU-REMESIO"><b>GrigorioGuterres/SISTEMA-INFORMASAUN-DADUS-ALUMNI-IHA-ESKOLA-SECUNDARI-SAO-JOSE-OPERARIU-REMESIO</b></a><br><sub>ida nee mak project neebe valid ona no prontu atu uza deit kona ba :SISTEMA INFORMASAUN DADUS ALUMNI IHA ESKOLA SECUNDA…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/hugomonizdorego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugomonizdorego/Eduka-Block"><b>hugomonizdorego/Eduka-Block</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/hugomonizdorego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugomonizdorego/Eduka-Customizer"><b>hugomonizdorego/Eduka-Customizer</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/hugomonizdorego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugomonizdorego/Eduka-Desktop"><b>hugomonizdorego/Eduka-Desktop</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/hugomonizdorego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugomonizdorego/Eduka-Konekta"><b>hugomonizdorego/Eduka-Konekta</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/hugomonizdorego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugomonizdorego/Eduka-Lafa"><b>hugomonizdorego/Eduka-Lafa</b></a><br><sub>Virtual Assistant</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/hugomonizdorego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugomonizdorego/Eduka-Orca"><b>hugomonizdorego/Eduka-Orca</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/hugomonizdorego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugomonizdorego/Eduka-Update"><b>hugomonizdorego/Eduka-Update</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/hugomonizdorego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugomonizdorego/Eduka-Welcome"><b>hugomonizdorego/Eduka-Welcome</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/hugomonizdorego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugomonizdorego/SDE-Desktop"><b>hugomonizdorego/SDE-Desktop</b></a><br><sub>Selviana Desktop Environment (SDE) is an EDE-based desktop project designed for Debian and Debian-based Linux distribut…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/jeaniniarmindo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeaniniarmindo/Bootcamp-Arkademy"><b>jeaniniarmindo/Bootcamp-Arkademy</b></a><br><sub>Ini Adalah Tugas 10 web Menggunkan CRUD</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/jeaniniarmindo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeaniniarmindo/Educational-Risk-Prediction-in-Timor-Leste-Using-Machine-Learning"><b>jeaniniarmindo/Educational-Risk-Prediction-in-Timor-Leste-Using-Machine-Learning</b></a><br><sub>Source code for my Master&#39;s thesis on educational risk prediction in Timor-Leste using machine learning and a localized…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/JERRYTOU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JERRYTOU/Jtnewtrong-Students-Management-System"><b>JERRYTOU/Jtnewtrong-Students-Management-System</b></a><br><sub>BA SKOLA OAN SIRA</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Kicebear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kicebear/DosBox-"><b>Kicebear/DosBox-</b></a><br><sub>一些Dosbox软件</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -734,10 +734,10 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 27 | #8 <a href="https://github.com/Noro18/neuro-traffic-v2">Noro18/neuro-traffic-v2</a> |
 | No language detected | 17 | ███████▏ | 210 | #1 <a href="https://github.com/Akokonunes/Private-Nuclei-Templates">Akokonunes/Private-Nuclei-Templates</a> |
+| HTML | 11 | ████▋ | 14 | #34 <a href="https://github.com/ajitonelsonn/tutorial_django">ajitonelsonn/tutorial&#95;django</a> |
 | TypeScript | 10 | ████▎ | 20 | #14 <a href="https://github.com/ajitonelsonn/plant-identifier">ajitonelsonn/plant-identifier</a> |
-| HTML | 9 | ███▊ | 12 | #34 <a href="https://github.com/ajitonelsonn/tutorial_django">ajitonelsonn/tutorial&#95;django</a> |
-| PHP | 8 | ███▍ | 19 | #5 <a href="https://github.com/xfitu/adfsfederationPHPweb">xfitu/adfsfederationPHPweb</a> |
-| Jupyter Notebook | 7 | ███ | 16 | #10 <a href="https://github.com/sergiojosevalente/FinalProject-gait-cycle-detection-algorithm">sergiojosevalente/FinalProject-gait-cyc…</a> |
+| PHP | 7 | ███ | 18 | #5 <a href="https://github.com/xfitu/adfsfederationPHPweb">xfitu/adfsfederationPHPweb</a> |
+| Jupyter Notebook | 6 | ██▌ | 15 | #10 <a href="https://github.com/sergiojosevalente/FinalProject-gait-cycle-detection-algorithm">sergiojosevalente/FinalProject-gait-cyc…</a> |
 | JavaScript | 6 | ██▌ | 8 | #27 <a href="https://github.com/timorleste/raster-surface-overlay-vector-map">timorleste/raster-surface-overlay-vecto…</a> |
 | CSS | 5 | ██▏ | 96 | #2 <a href="https://github.com/Noro18/linux-ricing-dotfiles">Noro18/linux-ricing-dotfiles</a> |
 | Java | 5 | ██▏ | 37 | #4 <a href="https://github.com/zemalay/biblioteca">zemalay/biblioteca</a> |
@@ -745,11 +745,11 @@
 | Shell | 3 | █▎ | 5 | #13 <a href="https://github.com/abindacarmo/dotfiles-i3">abindacarmo/dotfiles-i3</a> |
 | Dart | 2 | ▉ | 2 | #54 <a href="https://github.com/ajitonelsonn/lafaek_ai_farm">ajitonelsonn/lafaek&#95;ai&#95;farm</a> |
 | C# | 1 | ▍ | 25 | #3 <a href="https://github.com/aersida/GCodeClean">aersida/GCodeClean</a> |
-| Blade | 1 | ▍ | 1 | #65 <a href="https://github.com/abindacarmo/laravel_basic_learning">abindacarmo/laravel&#95;basic&#95;learning</a> |
-| C | 1 | ▍ | 1 | #78 <a href="https://github.com/BKHONEL/OllyDBG-v2.0-Plugins">BKHONEL/OllyDBG-v2.0-Plugins</a> |
-| C++ | 1 | ▍ | 1 | #96 <a href="https://github.com/hugomonizdorego/SDE-Desktop">hugomonizdorego/SDE-Desktop</a> |
-| Elixir | 1 | ▍ | 1 | #74 <a href="https://github.com/ajitonelsonn/garbageidentify">ajitonelsonn/garbageidentify</a> |
-| Rust | 1 | ▍ | 1 | #94 <a href="https://github.com/hugomonizdorego/Eduka-Update">hugomonizdorego/Eduka-Update</a> |
+| Blade | 1 | ▍ | 1 | #66 <a href="https://github.com/abindacarmo/laravel_basic_learning">abindacarmo/laravel&#95;basic&#95;learning</a> |
+| C | 1 | ▍ | 1 | #79 <a href="https://github.com/BKHONEL/OllyDBG-v2.0-Plugins">BKHONEL/OllyDBG-v2.0-Plugins</a> |
+| C++ | 1 | ▍ | 1 | #99 <a href="https://github.com/hugomonizdorego/SDE-Desktop">hugomonizdorego/SDE-Desktop</a> |
+| Elixir | 1 | ▍ | 1 | #75 <a href="https://github.com/ajitonelsonn/garbageidentify">ajitonelsonn/garbageidentify</a> |
+| Rust | 1 | ▍ | 1 | #97 <a href="https://github.com/hugomonizdorego/Eduka-Update">hugomonizdorego/Eduka-Update</a> |
 
 </details>
 
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 77 multi-repository owners are queued for expansion.
+- 74 multi-repository owners are queued for expansion.
 - **Location discovery:** term 34 of 49 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

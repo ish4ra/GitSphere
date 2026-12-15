@@ -451,24 +451,24 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/TiagoDongo"><img src="https://avatars.githubusercontent.com/u/167580464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiagoDongo"><b>Tiago</b></a><br><sub>&#64;TiagoDongo</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">19</td>
-<td><sub>Mindelo, Cabo Verde</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/thisisleobro"><img src="https://avatars.githubusercontent.com/u/25367871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thisisleobro"><b>Leo Carvalho</b></a><br><sub>&#64;thisisleobro</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
 <td><sub>Cape Verde</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Steven-J-Alves"><img src="https://avatars.githubusercontent.com/u/38396164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Steven-J-Alves"><b>Steven Alves</b></a><br><sub>&#64;Steven-J-Alves</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">45</td>
 <td><sub>Cabo Verde - Mindelo</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/TiagoDongo"><img src="https://avatars.githubusercontent.com/u/167580464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiagoDongo"><b>Tiago</b></a><br><sub>&#64;TiagoDongo</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">19</td>
+<td><sub>Mindelo, Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>

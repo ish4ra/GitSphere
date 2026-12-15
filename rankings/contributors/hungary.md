@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/akarnokd"><img src="https://avatars.githubusercontent.com/u/1269832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akarnokd"><b>David Karnok</b></a><br><sub>&#64;akarnokd · 1,402 followers</sub></td>
+<td><a href="https://github.com/akarnokd"><img src="https://avatars.githubusercontent.com/u/1269832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akarnokd"><b>David Karnok</b></a><br><sub>&#64;akarnokd · 1,401 followers</sub></td>
 <td align="right"><b>1,014</b></td>
 <td align="right">444</td>
 <td align="right">149</td>
@@ -360,10 +360,10 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/kvch"><img src="https://avatars.githubusercontent.com/u/3876218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kvch"><b>Noémi Ványi</b></a><br><sub>&#64;kvch · 150 followers</sub></td>
-<td align="right"><b>616</b></td>
-<td align="right">250</td>
-<td align="right">163</td>
-<td align="right">169</td>
+<td align="right"><b>631</b></td>
+<td align="right">256</td>
+<td align="right">165</td>
+<td align="right">176</td>
 <td align="right">28</td>
 </tr>
 <tr>
@@ -504,11 +504,11 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/gasparnagy"><img src="https://avatars.githubusercontent.com/u/144701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gasparnagy"><b>Gáspár Nagy</b></a><br><sub>&#64;gasparnagy · 208 followers</sub></td>
-<td align="right"><b>383</b></td>
-<td align="right">230</td>
-<td align="right">36</td>
-<td align="right">53</td>
+<td align="right"><b>372</b></td>
+<td align="right">215</td>
 <td align="right">44</td>
+<td align="right">49</td>
+<td align="right">45</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/kistasi"><img src="https://avatars.githubusercontent.com/u/1311945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kistasi"><b>Marton Tasnadi</b></a><br><sub>&#64;kistasi · 106 followers</sub></td>
+<td><a href="https://github.com/kistasi"><img src="https://avatars.githubusercontent.com/u/1311945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kistasi"><b>Marton Tasnadi</b></a><br><sub>&#64;kistasi · 104 followers</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">292</td>
 <td align="right">3</td>
@@ -648,11 +648,11 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/nagydani"><img src="https://avatars.githubusercontent.com/u/374934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nagydani"><b>Daniel A. Nagy</b></a><br><sub>&#64;nagydani · 108 followers</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">160</td>
-<td align="right">24</td>
+<td align="right"><b>249</b></td>
+<td align="right">172</td>
+<td align="right">19</td>
 <td align="right">1</td>
-<td align="right">42</td>
+<td align="right">41</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -971,7 +971,7 @@
 | 135 | [Bence Dányi](https://github.com/madbence) <sub>&#64;madbence</sub> | **25** | 22 | 1 | 0 | 0 |
 | 136 | [Balint Erdi](https://github.com/balinterdi) <sub>&#64;balinterdi</sub> | **25** | 8 | 12 | 2 | 0 |
 | 137 | [Gabor Varadi](https://github.com/Zhuinden) <sub>&#64;Zhuinden</sub> | **23** | 18 | 0 | 0 | 3 |
-| 138 | [T](https://github.com/valamidev) <sub>&#64;valamidev</sub> | **22** | 16 | 0 | 3 | 2 |
+| 138 | [T](https://github.com/valamidev) <sub>&#64;valamidev</sub> | **21** | 16 | 0 | 3 | 1 |
 | 139 | [Martin Joo](https://github.com/mmartinjoo) <sub>&#64;mmartinjoo</sub> | **21** | 6 | 6 | 0 | 0 |
 | 140 | [Gábor Molnár](https://github.com/molnarg) <sub>&#64;molnarg</sub> | **20** | 16 | 0 | 0 | 2 |
 | 141 | [Tibor Kiss](https://github.com/tibkiss) <sub>&#64;tibkiss</sub> | **19** | 16 | 2 | 0 | 0 |

@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/AbdelazizSoliman"><img src="https://avatars.githubusercontent.com/u/51516029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdelazizSoliman"><b>Abdelaziz Soliman</b></a><br><sub>&#64;AbdelazizSoliman · 295 followers</sub></td>
+<td><a href="https://github.com/AbdelazizSoliman"><img src="https://avatars.githubusercontent.com/u/51516029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdelazizSoliman"><b>Abdelaziz Soliman</b></a><br><sub>&#64;AbdelazizSoliman · 296 followers</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">201</td>
 <td align="right">17</td>

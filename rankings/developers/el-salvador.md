@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Androz2091"><img src="https://avatars.githubusercontent.com/u/42497995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Androz2091"><b>Simon</b></a><br><sub>&#64;Androz2091</sub></td>
-<td align="right"><b>1,257</b></td>
+<td align="right"><b>1,256</b></td>
 <td align="right">261</td>
 <td><sub>San Francisco, US</sub></td>
 </tr>
@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/DanielRivera03"><img src="https://avatars.githubusercontent.com/u/44457989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielRivera03"><b>Daniel Rivera</b></a><br><sub>&#64;DanielRivera03</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">20</td>
-<td><sub>San Salvador, El Salvador</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/workcontrolgit"><img src="https://avatars.githubusercontent.com/u/6401095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/workcontrolgit"><b>Fuji Nguyen</b></a><br><sub>&#64;workcontrolgit</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">547</td>
 <td><sub>Virginia, US</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/DanielRivera03"><img src="https://avatars.githubusercontent.com/u/44457989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielRivera03"><b>Daniel Rivera</b></a><br><sub>&#64;DanielRivera03</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">20</td>
+<td><sub>San Salvador, El Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>

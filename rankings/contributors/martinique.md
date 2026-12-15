@@ -153,10 +153,10 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Ulrico972"><img src="https://avatars.githubusercontent.com/u/24393953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ulrico972"><b>Ulrich Giberné</b></a><br><sub>&#64;Ulrico972 · 2 followers</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">112</td>
+<td align="right"><b>169</b></td>
+<td align="right">110</td>
 <td align="right">9</td>
-<td align="right">47</td>
+<td align="right">50</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -566,6 +566,15 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/Ro-PG"><img src="https://avatars.githubusercontent.com/u/13536909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ro-PG"><b>Rocio Prieto Gonzalez</b></a><br><sub>&#64;Ro-PG · 2 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/nvidot"><img src="https://avatars.githubusercontent.com/u/23439719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvidot"><b>Nicolas Vidot</b></a><br><sub>&#64;nvidot · 1 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -574,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/bcsirt"><img src="https://avatars.githubusercontent.com/u/4466339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bcsirt"><b>Laurent LOUIS-THERESE</b></a><br><sub>&#64;bcsirt · 14 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -583,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/giovanny972"><img src="https://avatars.githubusercontent.com/u/49912844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giovanny972"><b>giovanny adelaide</b></a><br><sub>&#64;giovanny972 · 16 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -592,17 +601,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><a href="https://github.com/phnxtrill"><img src="https://avatars.githubusercontent.com/u/67480068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phnxtrill"><b>Quentin</b></a><br><sub>&#64;phnxtrill · 6 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">65</td>
-<td><a href="https://github.com/Ro-PG"><img src="https://avatars.githubusercontent.com/u/13536909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ro-PG"><b>Rocio Prieto Gonzalez</b></a><br><sub>&#64;Ro-PG · 2 followers</sub></td>
+<td><a href="https://github.com/phnxtrill"><img src="https://avatars.githubusercontent.com/u/67480068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phnxtrill"><b>Quentin</b></a><br><sub>&#64;phnxtrill · 6 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -763,7 +763,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **47** | #15 |
+| 🥇 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **50** | #15 |
 | 🥈 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **19** | #3 |
 | 🥉 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **17** | #6 |
 | 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **9** | #28 |

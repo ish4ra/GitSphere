@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/me-shaon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-shaon/GLWTPL"><b>me-shaon/GLWTPL</b></a><br><sub>&quot;Good Luck With That&quot; Public License</sub></td>
-<td align="right"><b>5,067</b></td>
+<td align="right"><b>5,068</b></td>
 <td align="right">169</td>
 <td>—</td>
 </tr>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/arifszn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arifszn/gitprofile"><b>arifszn/gitprofile</b></a><br><sub>🚀 Create and publish a GitHub-synced portfolio by just providing your GitHub username.</sub></td>
 <td align="right"><b>2,333</b></td>
-<td align="right">2,146</td>
+<td align="right">2,145</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -458,24 +458,24 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/shahedbd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahedbd/awesome-project-management"><b>shahedbd/awesome-project-management</b></a><br><sub>Awesome lists about Project Management interesting and useful topics.</sub></td>
-<td align="right"><b>825</b></td>
-<td align="right">158</td>
-<td>—</td>
+<td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/TeleDrive"><b>Mahmud0808/TeleDrive</b></a><br><sub>Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optiona…</sub></td>
+<td align="right"><b>848</b></td>
+<td align="right">99</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/shahedbd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahedbd/awesome-project-management"><b>shahedbd/awesome-project-management</b></a><br><sub>Awesome lists about Project Management interesting and useful topics.</sub></td>
+<td align="right"><b>825</b></td>
+<td align="right">160</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/track-ip"><b>htr-tech/track-ip</b></a> <sub>archived</sub><br><sub>Advanced Ip Tracker Tool</sub></td>
 <td align="right"><b>808</b></td>
 <td align="right">127</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/TeleDrive"><b>Mahmud0808/TeleDrive</b></a><br><sub>Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optiona…</sub></td>
-<td align="right"><b>799</b></td>
-<td align="right">96</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/iamismile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamismile/web-dev-resources"><b>iamismile/web-dev-resources</b></a><br><sub>The complete web development resources you ever need. More than 150+ resources for your web development.</sub></td>
 <td align="right"><b>793</b></td>
-<td align="right">210</td>
+<td align="right">212</td>
 <td>—</td>
 </tr>
 <tr>
@@ -718,8 +718,8 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Rafiquzzaman420.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rafiquzzaman420/Math-Books"><b>Rafiquzzaman420/Math-Books</b></a><br><sub>Important math books for university and beginner students</sub></td>
-<td align="right"><b>577</b></td>
-<td align="right">123</td>
+<td align="right"><b>579</b></td>
+<td align="right">124</td>
 <td>—</td>
 </tr>
 </tbody>
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 577 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 579 stars; 150 attributed candidates are tracked.
 - 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 172 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -508,21 +508,21 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/1nikolas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1nikolas/play-integrity-checker-app"><b>1nikolas/play-integrity-checker-app</b></a><br><sub>Get info about your Device Integrity through the Play Intergrity API</sub></td>
-<td align="right"><b>891</b></td>
-<td align="right">105</td>
+<td align="right"><b>894</b></td>
+<td align="right">106</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/dspinellis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dspinellis/git-issue"><b>dspinellis/git-issue</b></a><br><sub>Git-based decentralized issue management</sub></td>
-<td align="right"><b>889</b></td>
+<td align="right"><b>890</b></td>
 <td align="right">75</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/dimtpap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimtpap/obs-pipewire-audio-capture"><b>dimtpap/obs-pipewire-audio-capture</b></a><br><sub>Audio device and application capture for OBS Studio using PipeWire</sub></td>
-<td align="right"><b>866</b></td>
+<td align="right"><b>867</b></td>
 <td align="right">25</td>
 <td>C</td>
 </tr>
@@ -543,14 +543,14 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/gakonst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gakonst/solidity-book"><b>gakonst/solidity-book</b></a><br><sub>The Senior Solidity Engineer&#39;s Book is a resource meant to transform you into a Senior Solidity Engineer.</sub></td>
-<td align="right"><b>836</b></td>
+<td align="right"><b>835</b></td>
 <td align="right">54</td>
 <td>Makefile</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/homelab-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/homelab-00/TranscriptionSuite"><b>homelab-00/TranscriptionSuite</b></a><br><sub>A fully local and private Speech-To-Text app, offering multiple model backends, diarization &amp; calendar mode - Available…</sub></td>
-<td align="right"><b>830</b></td>
+<td align="right"><b>831</b></td>
 <td align="right">78</td>
 <td>TypeScript</td>
 </tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE</b></a><br><sub>Raylib C++ Starter Template for VSCODE</sub></td>
-<td align="right"><b>809</b></td>
+<td align="right"><b>810</b></td>
 <td align="right">60</td>
 <td>C++</td>
 </tr>
@@ -599,22 +599,22 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/ThanosFisherman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThanosFisherman/WifiUtils"><b>ThanosFisherman/WifiUtils</b></a> <sub>archived</sub><br><sub>Easily Connect to WiFi Networks</sub></td>
-<td align="right"><b>798</b></td>
+<td align="right"><b>799</b></td>
 <td align="right">207</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/npat-efault.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npat-efault/picocom"><b>npat-efault/picocom</b></a><br><sub>Minimal dumb-terminal emulation program</sub></td>
-<td align="right"><b>783</b></td>
-<td align="right">144</td>
+<td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/ps5-mvfg"><b>Swordpdf/ps5-mvfg</b></a><br><sub>Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu</sub></td>
+<td align="right"><b>795</b></td>
+<td align="right">71</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/ps5-mvfg"><b>Swordpdf/ps5-mvfg</b></a><br><sub>Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu</sub></td>
-<td align="right"><b>771</b></td>
-<td align="right">71</td>
+<td><img src="https://github.com/npat-efault.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npat-efault/picocom"><b>npat-efault/picocom</b></a><br><sub>Minimal dumb-terminal emulation program</sub></td>
+<td align="right"><b>783</b></td>
+<td align="right">144</td>
 <td>C</td>
 </tr>
 <tr>
@@ -633,17 +633,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/Lovely-Sim-Racing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lovely-Sim-Racing/lovely-dashboard"><b>Lovely-Sim-Racing/lovely-dashboard</b></a><br><sub>A multifunctional feature packed SimHub Dashboard (DDU) and a matching Stream Overlay.</sub></td>
+<td align="right"><b>761</b></td>
+<td align="right">52</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/rewindui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rewindui/rewindui"><b>rewindui/rewindui</b></a><br><sub>A React component library for building modern web applications using Tailwind CSS.</sub></td>
 <td align="right"><b>761</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/Lovely-Sim-Racing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lovely-Sim-Racing/lovely-dashboard"><b>Lovely-Sim-Racing/lovely-dashboard</b></a><br><sub>A multifunctional feature packed SimHub Dashboard (DDU) and a matching Stream Overlay.</sub></td>
-<td align="right"><b>759</b></td>
-<td align="right">52</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/Ilias1988.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ilias1988/Hacking-Cheatsheets"><b>Ilias1988/Hacking-Cheatsheets</b></a><br><sub>A comprehensive collection of penetration testing cheatsheets, guides, and tools.</sub></td>
-<td align="right"><b>751</b></td>
+<td align="right"><b>752</b></td>
 <td align="right">102</td>
 <td>—</td>
 </tr>
@@ -753,7 +753,7 @@
 | MDX | 1 | ▌ | 2.8k | #27 <a href="https://github.com/vorillaz/devicons">vorillaz/devicons</a> |
 | Visual Basic .NET | 1 | ▌ | 2.3k | #35 <a href="https://github.com/AAndyProgram/SCrawler">AAndyProgram/SCrawler</a> |
 | TeX | 1 | ▌ | 1.3k | #48 <a href="https://github.com/dspinellis/latex-advice">dspinellis/latex-advice</a> |
-| Makefile | 1 | ▌ | 836 | #75 <a href="https://github.com/gakonst/solidity-book">gakonst/solidity-book</a> |
+| Makefile | 1 | ▌ | 835 | #75 <a href="https://github.com/gakonst/solidity-book">gakonst/solidity-book</a> |
 | R | 1 | ▌ | 816 | #77 <a href="https://github.com/Mcompetitions/M4-methods">Mcompetitions/M4-methods</a> |
 | Vala | 1 | ▌ | 766 | #86 <a href="https://github.com/GeopJr/Tuba">GeopJr/Tuba</a> |
 | Vim Script | 1 | ▌ | 764 | #87 <a href="https://github.com/z4p5a9/blamer.nvim">z4p5a9/blamer.nvim</a> |

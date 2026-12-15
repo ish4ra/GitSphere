@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/rvera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rvera/image-picker"><b>rvera/image-picker</b></a><br><sub>Image Picker is a simple jQuery plugin that transforms a select element into a more user friendly graphical interface.</sub></td>
 <td align="right"><b>897</b></td>
-<td align="right">209</td>
+<td align="right">208</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/EFTEC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EFTEC/BladeOne"><b>EFTEC/BladeOne</b></a><br><sub>The standalone version Blade Template Engine without Laravel in a single php file and without dependencies</sub></td>
 <td align="right"><b>831</b></td>
-<td align="right">125</td>
+<td align="right">126</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/jsgrrchg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsgrrchg/NeverWrite"><b>jsgrrchg/NeverWrite</b></a><br><sub>Your ultimate agentic markdown workspace</sub></td>
-<td align="right"><b>813</b></td>
+<td align="right"><b>814</b></td>
 <td align="right">76</td>
 <td>TypeScript</td>
 </tr>

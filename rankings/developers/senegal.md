@@ -248,23 +248,23 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniasse"><b>Adama Niasse</b></a><br><sub>&#64;aniasse</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">69</td>
+<td><sub>Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/LaurianeMD"><img src="https://avatars.githubusercontent.com/u/127349712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaurianeMD"><b>Lauriane Mbagdje Dorenan</b></a><br><sub>&#64;LaurianeMD</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">52</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/khadimshiny2-beep"><img src="https://avatars.githubusercontent.com/u/254786202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadimshiny2-beep"><b>CirnoFlame221</b></a><br><sub>&#64;khadimshiny2-beep</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">9</td>
-<td><sub>Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniasse"><b>Adama Niasse</b></a><br><sub>&#64;aniasse</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">69</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
@@ -367,31 +367,31 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/LebzoDev"><img src="https://avatars.githubusercontent.com/u/44217902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LebzoDev"><b>LebzoDev</b></a><br><sub>&#64;LebzoDev</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">70</td>
-<td><sub>Senegal, Dakar</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/birante"><img src="https://avatars.githubusercontent.com/u/24479155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/birante"><b>Birante SY</b></a><br><sub>&#64;birante</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">45</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/bmaxtar"><img src="https://avatars.githubusercontent.com/u/57157288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmaxtar"><b>Moctar Mamadou</b></a><br><sub>&#64;bmaxtar</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">208</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/mmbaye"><img src="https://avatars.githubusercontent.com/u/10470281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmbaye"><b>Modou Mbaye</b></a><br><sub>&#64;mmbaye</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">73</td>
 <td><sub>Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/LebzoDev"><img src="https://avatars.githubusercontent.com/u/44217902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LebzoDev"><b>LebzoDev</b></a><br><sub>&#64;LebzoDev</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">70</td>
+<td><sub>Senegal, Dakar</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>

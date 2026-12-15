@@ -189,9 +189,9 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/alexandersr92"><img src="https://avatars.githubusercontent.com/u/15306559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandersr92"><b>Alexander Sanchez</b></a><br><sub>&#64;alexandersr92 · 3 followers</sub></td>
-<td align="right"><b>450</b></td>
-<td align="right">372</td>
-<td align="right">69</td>
+<td align="right"><b>471</b></td>
+<td align="right">387</td>
+<td align="right">75</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -986,7 +986,7 @@
 | 7 | [Bryan&#95;Alvarado](https://github.com/Bryan18-Alvarado) <sub>&#64;Bryan18-Alvarado</sub> | **101** | #10 |
 | 8 | [Maycoll Jaramillo](https://github.com/MaycollJaramillo01) <sub>&#64;MaycollJaramillo01</sub> | **95** | #3 |
 | 9 | [Joshua Chávez Lau](https://github.com/Benchav) <sub>&#64;Benchav</sub> | **83** | #9 |
-| 10 | [Gerardo Hernández](https://github.com/edgewl2) <sub>&#64;edgewl2</sub> | **74** | #45 |
+| 10 | [Alexander Sanchez](https://github.com/alexandersr92) <sub>&#64;alexandersr92</sub> | **75** | #19 |
 
 </details>
 

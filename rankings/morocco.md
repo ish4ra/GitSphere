@@ -158,14 +158,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/yassinebridi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassinebridi/serpl"><b>yassinebridi/serpl</b></a><br><sub>A simple terminal UI for search and replace, ala VS Code.</sub></td>
-<td align="right"><b>867</b></td>
+<td align="right"><b>866</b></td>
 <td align="right">15</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/chadi0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chadi0x/TheBigBrother"><b>chadi0x/TheBigBrother</b></a><br><sub>The Big Brother is a weaponized OSINT platform featuring username enumeration (473+ platforms), quad-vector visual inte…</sub></td>
-<td align="right"><b>799</b></td>
+<td align="right"><b>800</b></td>
 <td align="right">119</td>
 <td>Python</td>
 </tr>
@@ -228,8 +228,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/elhizazi1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhizazi1/ShizuCoreFetch"><b>elhizazi1/ShizuCoreFetch</b></a><br><sub>An advanced centralized platform for fetching and managing applications requiring core permissions.</sub></td>
-<td align="right"><b>586</b></td>
-<td align="right">11</td>
+<td align="right"><b>593</b></td>
+<td align="right">12</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/itisnajim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itisnajim/SocketIOUnity"><b>itisnajim/SocketIOUnity</b></a><br><sub>A Wrapper for socket.io-client-csharp to work with Unity.</sub></td>
-<td align="right"><b>511</b></td>
+<td align="right"><b>510</b></td>
 <td align="right">86</td>
 <td>C#</td>
 </tr>
@@ -556,17 +556,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/said-ohamouddou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/said-ohamouddou/LIDARLearn"><b>said-ohamouddou/LIDARLearn</b></a><br><sub>LIDARLearn: A Unified Deep Learning Library for 3D Point Cloud Classification, Segmentation, and Self-Supervised Repres…</sub></td>
+<td align="right"><b>266</b></td>
+<td align="right">30</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/dark-kill"><b>SaadAhla/dark-kill</b></a><br><sub>A user-mode code and its rootkit that will Kill EDR Processes permanently by leveraging the power of Process Creation B…</sub></td>
 <td align="right"><b>265</b></td>
 <td align="right">52</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/said-ohamouddou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/said-ohamouddou/LIDARLearn"><b>said-ohamouddou/LIDARLearn</b></a><br><sub>LIDARLearn: A Unified Deep Learning Library for 3D Point Cloud Classification, Segmentation, and Self-Supervised Repres…</sub></td>
-<td align="right"><b>265</b></td>
-<td align="right">30</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -749,8 +749,8 @@
 | Ruby | 2 | █▏ | 1.2k | #28 <a href="https://github.com/seuros/capistrano-puma">seuros/capistrano-puma</a> |
 | Dart | 2 | █▏ | 975 | #27 <a href="https://github.com/anasfik/openai">anasfik/openai</a> |
 | PLSQL | 1 | ▌ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
-| Kotlin | 1 | ▌ | 586 | #30 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
-| C# | 1 | ▌ | 511 | #32 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
+| Kotlin | 1 | ▌ | 593 | #30 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
+| C# | 1 | ▌ | 510 | #32 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
 | Swift | 1 | ▌ | 379 | #49 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
 | R | 1 | ▌ | 363 | #55 <a href="https://github.com/salimk/Rcrawler">salimk/Rcrawler</a> |
 | OCaml | 1 | ▌ | 322 | #60 <a href="https://github.com/mirleft/ocaml-tls">mirleft/ocaml-tls</a> |

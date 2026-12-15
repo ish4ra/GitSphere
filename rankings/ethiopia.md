@@ -179,8 +179,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/betsha1830.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/betsha1830/navispot"><b>betsha1830/navispot</b></a><br><sub>Export Spotify playlists to Navidrome.</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">16</td>
+<td align="right"><b>155</b></td>
+<td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>

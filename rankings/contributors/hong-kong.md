@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>163</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;142k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>163</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;143k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HK.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>01 Dec 2025</b> to <b>01 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Anduin2017"><img src="https://avatars.githubusercontent.com/u/19531547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anduin2017"><b>Anduin Xue</b></a><br><sub>&#64;Anduin2017 · 3,583 followers</sub></td>
-<td align="right"><b>20,245</b></td>
-<td align="right">20,115</td>
-<td align="right">13</td>
-<td align="right">36</td>
-<td align="right">9</td>
+<td align="right"><b>21,137</b></td>
+<td align="right">20,999</td>
+<td align="right">24</td>
+<td align="right">34</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/ZhiyuanChen"><img src="https://avatars.githubusercontent.com/u/28757366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZhiyuanChen"><b>Zhiyuan Chen</b></a><br><sub>&#64;ZhiyuanChen · 187 followers</sub></td>
-<td align="right"><b>4,435</b></td>
-<td align="right">4,393</td>
-<td align="right">13</td>
+<td align="right"><b>4,437</b></td>
+<td align="right">4,323</td>
+<td align="right">46</td>
 <td align="right">0</td>
-<td align="right">12</td>
+<td align="right">46</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/youngjunning"><img src="https://avatars.githubusercontent.com/u/13204332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youngjunning"><b>俊宁</b></a><br><sub>&#64;youngjunning · 395 followers</sub></td>
+<td><a href="https://github.com/youngjunning"><img src="https://avatars.githubusercontent.com/u/13204332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youngjunning"><b>俊宁</b></a><br><sub>&#64;youngjunning · 394 followers</sub></td>
 <td align="right"><b>1,045</b></td>
 <td align="right">1,018</td>
 <td align="right">5</td>
@@ -521,6 +521,15 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/DaZuiZui"><img src="https://avatars.githubusercontent.com/u/66861267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaZuiZui"><b>DaZuiZui</b></a><br><sub>&#64;DaZuiZui · 121 followers</sub></td>
+<td align="right"><b>518</b></td>
+<td align="right">306</td>
+<td align="right">122</td>
+<td align="right">0</td>
+<td align="right">49</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/larrykoo711"><img src="https://avatars.githubusercontent.com/u/1057589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larrykoo711"><b>Larry</b></a><br><sub>&#64;larrykoo711 · 68 followers</sub></td>
 <td align="right"><b>491</b></td>
 <td align="right">335</td>
@@ -529,7 +538,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/dhowe"><img src="https://avatars.githubusercontent.com/u/737638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhowe"><b>Daniel Howe</b></a><br><sub>&#64;dhowe · 337 followers</sub></td>
 <td align="right"><b>477</b></td>
 <td align="right">414</td>
@@ -538,7 +547,7 @@
 <td align="right">45</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/daoyuan14"><img src="https://avatars.githubusercontent.com/u/7311190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daoyuan14"><b>Daoyuan Wu</b></a><br><sub>&#64;daoyuan14 · 122 followers</sub></td>
 <td align="right"><b>476</b></td>
 <td align="right">437</td>
@@ -547,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/ChenYCL"><img src="https://avatars.githubusercontent.com/u/25706676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChenYCL"><b>ChenYCL</b></a><br><sub>&#64;ChenYCL · 107 followers</sub></td>
 <td align="right"><b>453</b></td>
 <td align="right">377</td>
@@ -556,31 +565,22 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">60</td>
-<td><a href="https://github.com/DaZuiZui"><img src="https://avatars.githubusercontent.com/u/66861267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaZuiZui"><b>DaZuiZui</b></a><br><sub>&#64;DaZuiZui · 122 followers</sub></td>
-<td align="right"><b>444</b></td>
-<td align="right">306</td>
-<td align="right">81</td>
+<td align="right">61</td>
+<td><a href="https://github.com/rphilipzhang"><img src="https://avatars.githubusercontent.com/u/57337337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rphilipzhang"><b>Philip R. Zhang</b></a><br><sub>&#64;rphilipzhang · 138 followers</sub></td>
+<td align="right"><b>445</b></td>
+<td align="right">397</td>
+<td align="right">19</td>
 <td align="right">0</td>
-<td align="right">16</td>
+<td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/ChinaArJun"><img src="https://avatars.githubusercontent.com/u/15144287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChinaArJun"><b>ArJun</b></a><br><sub>&#64;ChinaArJun · 144 followers</sub></td>
 <td align="right"><b>437</b></td>
 <td align="right">431</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/rphilipzhang"><img src="https://avatars.githubusercontent.com/u/57337337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rphilipzhang"><b>Philip R. Zhang</b></a><br><sub>&#64;rphilipzhang · 138 followers</sub></td>
-<td align="right"><b>437</b></td>
-<td align="right">389</td>
-<td align="right">19</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -1050,9 +1050,9 @@
 | 5 | [Max](https://github.com/maxvint) <sub>&#64;maxvint</sub> | **92** | #34 |
 | 6 | [Elliot](https://github.com/elliothux) <sub>&#64;elliothux</sub> | **78** | #28 |
 | 7 | [Kris Stern](https://github.com/krisstern) <sub>&#64;krisstern</sub> | **66** | #18 |
-| 8 | [Johnson Chu](https://github.com/johnsoncodehk) <sub>&#64;johnsoncodehk</sub> | **46** | #10 |
-| 9 | [kennytm](https://github.com/kennytm) <sub>&#64;kennytm</sub> | **46** | #86 |
-| 10 | [Raphael MANSUY](https://github.com/raphaelmansuy) <sub>&#64;raphaelmansuy</sub> | **45** | #7 |
+| 8 | [DaZuiZui](https://github.com/DaZuiZui) <sub>&#64;DaZuiZui</sub> | **49** | #56 |
+| 9 | [Zhiyuan Chen](https://github.com/ZhiyuanChen) <sub>&#64;ZhiyuanChen</sub> | **46** | #4 |
+| 10 | [Johnson Chu](https://github.com/johnsoncodehk) <sub>&#64;johnsoncodehk</sub> | **46** | #10 |
 
 </details>
 

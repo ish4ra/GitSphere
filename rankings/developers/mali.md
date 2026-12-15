@@ -869,8 +869,8 @@
 | 235 | [Malet Sidibe](https://github.com/sidibemallet8-sudo) <sub>&#64;sidibemallet8-sudo</sub> | **1** | 20 | <sub>MALI</sub> |
 | 236 | [Coulibaly](https://github.com/ckabah) <sub>&#64;ckabah</sub> | **1** | 19 | <sub>Mali</sub> |
 | 237 | [Noumouténè Traoré](https://github.com/Noum684) <sub>&#64;Noum684</sub> | **1** | 18 | <sub>Mali</sub> |
-| 238 | [Fatou Touré](https://github.com/phatwo) <sub>&#64;phatwo</sub> | **1** | 17 | <sub>Bamako, Mali</sub> |
-| 239 | [Maimouna T. Coulibaly](https://github.com/mymunah-07lmtc) <sub>&#64;mymunah-07lmtc</sub> | **1** | 16 | <sub>Bamako, Mali</sub> |
+| 238 | [Maimouna T. Coulibaly](https://github.com/mymunah-07lmtc) <sub>&#64;mymunah-07lmtc</sub> | **1** | 17 | <sub>Bamako, Mali</sub> |
+| 239 | [Fatou Touré](https://github.com/phatwo) <sub>&#64;phatwo</sub> | **1** | 17 | <sub>Bamako, Mali</sub> |
 | 240 | [Mr Robot](https://github.com/camara-eng) <sub>&#64;camara-eng</sub> | **1** | 14 | <sub>MALI</sub> |
 | 241 | [Logic-pro](https://github.com/Logic-pro263) <sub>&#64;Logic-pro263</sub> | **1** | 13 | <sub>Bamako</sub> |
 | 242 | [Abdourhamane](https://github.com/sawane8) <sub>&#64;sawane8</sub> | **1** | 13 | <sub>Bamako</sub> |

@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/VLA-Handbook"><b>sou350121/VLA-Handbook</b></a><br><sub>本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。 不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战</sub></td>
-<td align="right"><b>819</b></td>
+<td align="right"><b>822</b></td>
 <td align="right">51</td>
 <td>HTML</td>
 </tr>
@@ -227,45 +227,45 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/HydroSophy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HydroSophy/ToxiMol"><b>HydroSophy/ToxiMol</b></a><br><sub>📄 ACM SIGKDD 2026 Oral</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><img src="https://github.com/Lico124378.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lico124378/macau-hidden-bites"><b>Lico124378/macau-hidden-bites</b></a><br><sub>A Macau food recommendation Agent built on Thompson Sampling + StackedPareto weight fusion, with a full evaluation pipe…</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><img src="https://github.com/zzz3bbb3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zzz3bbb3/yolov7-pose"><b>zzz3bbb3/yolov7-pose</b></a><br><sub>pose detection base on yolov7</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">20</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/TroveKit"><b>1595901624/TroveKit</b></a><br><sub>An open-source, lightweight, fully offline, cross-platform toolbox.</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><img src="https://github.com/greatzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/greatzh/Image-Forgery-Datasets-List"><b>greatzh/Image-Forgery-Datasets-List</b></a><br><sub>Available datasets for training and testing the method about Image Forgery Detection and Localization</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><img src="https://github.com/henryRDlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henryRDlab/ElectricityTheftDetection"><b>henryRDlab/ElectricityTheftDetection</b></a><br><sub>Electricity-Theft Detection in Smart Grids</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">36</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/HydroSophy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HydroSophy/ToxiMol"><b>HydroSophy/ToxiMol</b></a><br><sub>📄 ACM SIGKDD 2026 Oral</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">0</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -736,7 +736,7 @@
 | Python | 24 | ████████ | 2.8k | #5 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
 | JavaScript | 13 | ████▍ | 1.5k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
 | Shell | 8 | ██▋ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
-| C++ | 8 | ██▋ | 596 | #32 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
+| C++ | 8 | ██▋ | 596 | #31 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
 | Jupyter Notebook | 4 | █▍ | 330 | #25 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
 | C# | 4 | █▍ | 201 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
 | HTML | 3 | █ | 1.7k | #4 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |

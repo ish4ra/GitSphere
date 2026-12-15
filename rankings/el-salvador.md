@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/JCarterJohnson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JCarterJohnson/vibecoded-design-tells"><b>JCarterJohnson/vibecoded-design-tells</b></a><br><sub>Reddit-mined data ranking the visual tells of vibe-coded (AI-built) sites: 3.2M posts scanned across 47 subreddits, wit…</sub></td>
-<td align="right"><b>563</b></td>
+<td align="right"><b>564</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>

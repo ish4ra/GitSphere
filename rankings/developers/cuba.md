@@ -108,24 +108,24 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/CJPD00"><img src="https://avatars.githubusercontent.com/u/126727599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJPD00"><b>CJPD00</b></a><br><sub>&#64;CJPD00</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">26</td>
-<td><sub>Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/Innavoj"><img src="https://avatars.githubusercontent.com/u/145022054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Innavoj"><b>Innavoj</b></a><br><sub>&#64;Innavoj</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">12</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/sdleffler"><img src="https://avatars.githubusercontent.com/u/5241142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdleffler"><b>Shea Leffler</b></a><br><sub>&#64;sdleffler</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">101</td>
 <td><sub>Briones, California</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/CJPD00"><img src="https://avatars.githubusercontent.com/u/126727599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJPD00"><b>CJPD00</b></a><br><sub>&#64;CJPD00</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">26</td>
+<td><sub>Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>

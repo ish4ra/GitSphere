@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 668</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 52</sub> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 832</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 52</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Fabrice000"><img src="https://avatars.githubusercontent.com/u/119886402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fabrice000"><b>D4rkC4rl</b></a><br><sub>&#64;Fabrice000 · 60 followers</sub></td>
+<td><a href="https://github.com/Fabrice000"><img src="https://avatars.githubusercontent.com/u/119886402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fabrice000"><b>D4rkC4rl</b></a><br><sub>&#64;Fabrice000 · 57 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">17</td>
 <td align="right">0</td>
@@ -341,15 +341,6 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/kevindegila"><img src="https://avatars.githubusercontent.com/u/54590771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevindegila"><b>Kevin Degila</b></a><br><sub>&#64;kevindegila · 391 followers</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">22</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/KurtzL"><img src="https://avatars.githubusercontent.com/u/26407866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KurtzL"><b>Zegue Kurt</b></a><br><sub>&#64;KurtzL · 29 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">31</td>
@@ -358,11 +349,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/AInelo"><img src="https://avatars.githubusercontent.com/u/128850963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AInelo"><b>TOTON Lionel</b></a><br><sub>&#64;AInelo · 36 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">23</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/kevindegila"><img src="https://avatars.githubusercontent.com/u/54590771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevindegila"><b>Kevin Degila</b></a><br><sub>&#64;kevindegila · 391 followers</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">19</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -386,6 +386,15 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/rakviyem"><img src="https://avatars.githubusercontent.com/u/205751150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakviyem"><b>probably a starscream fan</b></a><br><sub>&#64;rakviyem · 482 followers</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/gjivaros"><img src="https://avatars.githubusercontent.com/u/69278829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gjivaros"><b>Jivaros</b></a><br><sub>&#64;gjivaros · 21 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">14</td>
@@ -394,19 +403,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/VEGLOgabin"><img src="https://avatars.githubusercontent.com/u/103586405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VEGLOgabin"><b>Gabin Houetchenou VEGLO</b></a><br><sub>&#64;VEGLOgabin · 108 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">15</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/rakviyem"><img src="https://avatars.githubusercontent.com/u/205751150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakviyem"><b>probably a starscream fan</b></a><br><sub>&#64;rakviyem · 480 followers</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/okobsamoht"><img src="https://avatars.githubusercontent.com/u/5099481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okobsamoht"><b>Thomas BOKO</b></a><br><sub>&#64;okobsamoht · 61 followers</sub></td>
+<td><a href="https://github.com/okobsamoht"><img src="https://avatars.githubusercontent.com/u/5099481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okobsamoht"><b>Thomas BOKO</b></a><br><sub>&#64;okobsamoht · 59 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -555,7 +555,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 60 of 668 discovered developers (608 awaiting measurement).
+- **Measured:** 60 of 832 discovered developers (772 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 86 in round 1.

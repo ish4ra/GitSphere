@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/lupidan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lupidan/apple-signin-unity"><b>lupidan/apple-signin-unity</b></a><br><sub>Unity plugin to support Sign In With Apple Id</sub></td>
-<td align="right"><b>750</b></td>
+<td align="right"><b>751</b></td>
 <td align="right">104</td>
 <td>C#</td>
 </tr>
@@ -741,7 +741,7 @@
 | TypeScript | 5 | ██▏ | 207 | #12 <a href="https://github.com/SalmeronDevZone/azure-lab">SalmeronDevZone/azure-lab</a> |
 | Swift | 4 | █▋ | 145 | #15 <a href="https://github.com/toupper/Wyler">toupper/Wyler</a> |
 | PHP | 4 | █▋ | 90 | #23 <a href="https://github.com/Surt/Granada">Surt/Granada</a> |
-| C# | 3 | █▎ | 799 | #4 <a href="https://github.com/lupidan/apple-signin-unity">lupidan/apple-signin-unity</a> |
+| C# | 3 | █▎ | 800 | #4 <a href="https://github.com/lupidan/apple-signin-unity">lupidan/apple-signin-unity</a> |
 | Dart | 3 | █▎ | 70 | #37 <a href="https://github.com/kerrongordon/covid19">kerrongordon/covid19</a> |
 | C | 3 | █▎ | 50 | #32 <a href="https://github.com/rubenlagus/Tsupport">rubenlagus/Tsupport</a> |
 | CSS | 2 | ▉ | 67 | #17 <a href="https://github.com/jose-016al/Hyprland">jose-016al/Hyprland</a> |

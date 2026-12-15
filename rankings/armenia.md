@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/JaneySprings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JaneySprings/DotRush"><b>JaneySprings/DotRush</b></a><br><sub>Lightweight C# development environment for VSCode</sub></td>
-<td align="right"><b>798</b></td>
+<td align="right"><b>800</b></td>
 <td align="right">37</td>
 <td>C#</td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/maloyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maloyan/manim-web"><b>maloyan/manim-web</b></a><br><sub>Mathematical animations for the web — Manim in TypeScript</sub></td>
-<td align="right"><b>534</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/infoculture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infoculture/awesome-datajournalism"><b>infoculture/awesome-datajournalism</b></a><br><sub>Awesome list for data journalists and future data journalists</sub></td>
 <td align="right"><b>243</b></td>
-<td align="right">41</td>
+<td align="right">42</td>
 <td>—</td>
 </tr>
 <tr>

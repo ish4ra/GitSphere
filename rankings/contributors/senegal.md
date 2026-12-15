@@ -143,9 +143,9 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniasse"><b>Adama Niasse</b></a><br><sub>&#64;aniasse · 87 followers</sub></td>
-<td align="right"><b>386</b></td>
-<td align="right">316</td>
+<td><a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniasse"><b>Adama Niasse</b></a><br><sub>&#64;aniasse · 88 followers</sub></td>
+<td align="right"><b>382</b></td>
+<td align="right">313</td>
 <td align="right">24</td>
 <td align="right">0</td>
 <td align="right">5</td>
@@ -242,15 +242,6 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/Jukoo"><img src="https://avatars.githubusercontent.com/u/34043000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jukoo"><b>Jukoo</b></a><br><sub>&#64;Jukoo · 58 followers</sub></td>
-<td align="right"><b>243</b></td>
-<td align="right">178</td>
-<td align="right">51</td>
-<td align="right">1</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/LaurianeMD"><img src="https://avatars.githubusercontent.com/u/127349712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaurianeMD"><b>Lauriane Mbagdje Dorenan</b></a><br><sub>&#64;LaurianeMD · 88 followers</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">196</td>
@@ -259,13 +250,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/mouhamedsylla"><img src="https://avatars.githubusercontent.com/u/84444144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouhamedsylla"><b>Mouhamed Sylla</b></a><br><sub>&#64;mouhamedsylla · 61 followers</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">223</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/Jukoo"><img src="https://avatars.githubusercontent.com/u/34043000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jukoo"><b>Jukoo</b></a><br><sub>&#64;Jukoo · 58 followers</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">170</td>
+<td align="right">49</td>
+<td align="right">1</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -1008,7 +1008,7 @@
 | 6 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **1** | #1 |
 | 7 | [Alpha Diop](https://github.com/khossdev) <sub>&#64;khossdev</sub> | **1** | #7 |
 | 8 | [zlorg](https://github.com/zlorgoncho1) <sub>&#64;zlorgoncho1</sub> | **1** | #19 |
-| 9 | [Jukoo](https://github.com/Jukoo) <sub>&#64;Jukoo</sub> | **1** | #25 |
+| 9 | [Jukoo](https://github.com/Jukoo) <sub>&#64;Jukoo</sub> | **1** | #27 |
 | 10 | [Até Tougué Aristide](https://github.com/atetheone) <sub>&#64;atetheone</sub> | **1** | #36 |
 
 </details>

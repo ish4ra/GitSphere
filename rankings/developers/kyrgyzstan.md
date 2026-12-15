@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/bashu"><img src="https://avatars.githubusercontent.com/u/144783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashu"><b>Basil Sh.</b></a><br><sub>&#64;bashu</sub></td>
 <td align="right"><b>104</b></td>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>

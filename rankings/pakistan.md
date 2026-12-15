@@ -592,14 +592,14 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/thsnkhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thsnkhn/harbor"><b>thsnkhn/harbor</b></a><br><sub>Beautiful native macOS download manager for direct links, magnets, and torrents.</sub></td>
-<td align="right"><b>838</b></td>
+<td align="right"><b>839</b></td>
 <td align="right">34</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/quantumcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quantumcore/paradoxiaRAT"><b>quantumcore/paradoxiaRAT</b></a><br><sub>ParadoxiaRat : Native Windows Remote access Tool.</sub></td>
-<td align="right"><b>834</b></td>
+<td align="right"><b>835</b></td>
 <td align="right">155</td>
 <td>C</td>
 </tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/msrbuilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msrbuilds/elementor-mcp"><b>msrbuilds/elementor-mcp</b></a><br><sub>WordPress MCP server with 249 Free tools and 606 total with Pro for building pages, managing content, and operating you…</sub></td>
 <td align="right"><b>781</b></td>
-<td align="right">165</td>
+<td align="right">166</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/WaEnhancerX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WaEnhancerX/WaEnhancer"><b>WaEnhancerX/WaEnhancer</b></a><br><sub>WhatsApp tools for Android</sub></td>
+<td align="right"><b>665</b></td>
+<td align="right">26</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/RizwanMunawar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RizwanMunawar/yolov7-object-tracking"><b>RizwanMunawar/yolov7-object-tracking</b></a><br><sub>YOLOv7 Object Tracking Using PyTorch, OpenCV and Sort Tracking</sub></td>
 <td align="right"><b>653</b></td>
 <td align="right">175</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/WaEnhancerX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WaEnhancerX/WaEnhancer"><b>WaEnhancerX/WaEnhancer</b></a><br><sub>WaEnhancer X - An open-source Xposed/LSPosed module for WhatsApp &amp; WhatsApp Business with privacy tools, anti-delete, v…</sub></td>
-<td align="right"><b>646</b></td>
-<td align="right">22</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/umarz317.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umarz317/WatchPointer"><b>umarz317/WatchPointer</b></a><br><sub>Use your Apple Watch as a pointer for your Mac. Point to move, tap to click, hold to drag.</sub></td>
-<td align="right"><b>600</b></td>
+<td align="right"><b>604</b></td>
 <td align="right">50</td>
 <td>Swift</td>
 </tr>

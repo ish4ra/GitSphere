@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../cook-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 99</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 34</sub> | <a href="../contributors/cook-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 11</sub></a> |
+| <a href="../cook-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 34</sub> | <a href="../contributors/cook-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 11</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>34</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;45 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>34</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;43 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CK.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/FriedKhan"><img src="https://avatars.githubusercontent.com/u/19413019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FriedKhan"><b>Fried</b></a><br><sub>&#64;FriedKhan</sub></td>
-<td align="right"><b>8</b></td>
+<td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td><sub>Cook Islands</sub></td>
 </tr>

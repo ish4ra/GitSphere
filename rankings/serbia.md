@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/namishh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namishh/crystal"><b>namishh/crystal</b></a><br><sub>nix dotfiles for chilly people</sub></td>
-<td align="right"><b>893</b></td>
+<td align="right"><b>895</b></td>
 <td align="right">21</td>
 <td>Nix</td>
 </tr>
@@ -361,8 +361,8 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/YuriSizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YuriSizov/boscaceoil-blue"><b>YuriSizov/boscaceoil-blue</b></a><br><sub>A beginner-friendly music making app.</sub></td>
-<td align="right"><b>848</b></td>
-<td align="right">42</td>
+<td align="right"><b>850</b></td>
+<td align="right">44</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -403,14 +403,14 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/stefanpejcic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanpejcic/OpenPanel"><b>stefanpejcic/OpenPanel</b></a><br><sub>Open source web hosting control panel built around containers ✌️</sub></td>
-<td align="right"><b>792</b></td>
-<td align="right">119</td>
+<td align="right"><b>795</b></td>
+<td align="right">120</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/radianttap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radianttap/CardPresentationController"><b>radianttap/CardPresentationController</b></a> <sub>archived</sub><br><sub>Custom UIPresentationController which mimics the behavior of Apple Music UI</sub></td>
-<td align="right"><b>788</b></td>
+<td align="right"><b>787</b></td>
 <td align="right">40</td>
 <td>Swift</td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/wiresock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiresock/ndisapi"><b>wiresock/ndisapi</b></a><br><sub>C/C++ and .NET interfaces to Windows Packet Filter (WinpkFilter). Inspect, filter, modify, and inject network packets f…</sub></td>
-<td align="right"><b>551</b></td>
+<td align="right"><b>552</b></td>
 <td align="right">103</td>
 <td>C++</td>
 </tr>
@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/proffesor-for-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proffesor-for-testing/agentic-qe"><b>proffesor-for-testing/agentic-qe</b></a><br><sub>Agentic QE Fleet is an open-source AI-powered QA/QE platform designed for use with Coding Agents (works best with Claud…</sub></td>
 <td align="right"><b>547</b></td>
-<td align="right">107</td>
+<td align="right">108</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/mr-fatalyst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-fatalyst/fastopenapi"><b>mr-fatalyst/fastopenapi</b></a><br><sub>FastOpenAPI is a library for generating and integrating OpenAPI schemas using Pydantic v2 and various frameworks (AioHt…</sub></td>
 <td align="right"><b>508</b></td>
-<td align="right">22</td>
+<td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -752,8 +752,8 @@
 | Common Lisp | 1 | ▌ | 1.5k | #27 <a href="https://github.com/vydd/sketch">vydd/sketch</a> |
 | Ruby | 1 | ▌ | 1.1k | #36 <a href="https://github.com/nikolalsvk/render_async">nikolalsvk/render&#95;async</a> |
 | Vue | 1 | ▌ | 975 | #40 <a href="https://github.com/Wlada/vue-carousel-3d">Wlada/vue-carousel-3d</a> |
-| Nix | 1 | ▌ | 893 | #47 <a href="https://github.com/namishh/crystal">namishh/crystal</a> |
-| GDScript | 1 | ▌ | 848 | #49 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
+| Nix | 1 | ▌ | 895 | #47 <a href="https://github.com/namishh/crystal">namishh/crystal</a> |
+| GDScript | 1 | ▌ | 850 | #49 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
 | CSS | 1 | ▌ | 705 | #65 <a href="https://github.com/StefanKovac/flex-layout-attribute">StefanKovac/flex-layout-attribute</a> |
 | Markdown | 1 | ▌ | 575 | #80 <a href="https://github.com/stn1slv/awesome-integration">stn1slv/awesome-integration</a> |
 | Lua | 1 | ▌ | 475 | #98 <a href="https://github.com/saxon1964/neovim-tips">saxon1964/neovim-tips</a> |

@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/nagwww.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nagwww/101-AWS-S3-Hacks"><b>nagwww/101-AWS-S3-Hacks</b></a><br><sub>AWS S3 Hacks</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">28</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/callmenick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmenick/Custom-Context-Menu"><b>callmenick/Custom-Context-Menu</b></a><br><sub>Code and test application for creating a custom context menu.</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">40</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/nagwww.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nagwww/101-AWS-S3-Hacks"><b>nagwww/101-AWS-S3-Hacks</b></a><br><sub>AWS S3 Hacks</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">28</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>

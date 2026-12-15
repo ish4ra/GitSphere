@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/elpapi42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elpapi42/pi-observational-memory"><b>elpapi42/pi-observational-memory</b></a><br><sub>Make Pi sessions feel endless</sub></td>
-<td align="right"><b>775</b></td>
-<td align="right">110</td>
+<td align="right"><b>777</b></td>
+<td align="right">109</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/prevalentWare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prevalentWare/opencode-goal-plugin"><b>prevalentWare/opencode-goal-plugin</b></a><br><sub>OpenCode goal plugin for Codex-style goal mode, /goal slash commands, persistent objectives, and AI coding agent focus.</sub></td>
-<td align="right"><b>533</b></td>
+<td align="right"><b>534</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/bancolombia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bancolombia/scaffold-clean-architecture"><b>bancolombia/scaffold-clean-architecture</b></a><br><sub>Gradle plugin to create a clean application in Java that already works, It follows our best practices!</sub></td>
 <td align="right"><b>532</b></td>
-<td align="right">199</td>
+<td align="right">198</td>
 <td>Java</td>
 </tr>
 <tr>

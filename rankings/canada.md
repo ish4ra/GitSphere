@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/adam-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adam-p/markdown-here"><b>adam-p/markdown-here</b></a><br><sub>Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending.</sub></td>
-<td align="right"><b>60,234</b></td>
+<td align="right"><b>60,235</b></td>
 <td align="right">10,938</td>
 <td>JavaScript</td>
 </tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ibraheemdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibraheemdev/modern-unix"><b>ibraheemdev/modern-unix</b></a><br><sub>A collection of modern/faster/saner alternatives to common unix commands.</sub></td>
-<td align="right"><b>33,047</b></td>
-<td align="right">823</td>
+<td align="right"><b>33,045</b></td>
+<td align="right">824</td>
 <td>—</td>
 </tr>
 <tr>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/StevenBlack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenBlack/hosts"><b>StevenBlack/hosts</b></a><br><sub>🔒 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, soci…</sub></td>
 <td align="right"><b>31,602</b></td>
-<td align="right">2,468</td>
+<td align="right">2,469</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/syl20bnr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syl20bnr/spacemacs"><b>syl20bnr/spacemacs</b></a><br><sub>A community-driven Emacs distribution - The best editor is neither Emacs nor Vim, it&#39;s Emacs &#42;and&#42; Vim!</sub></td>
 <td align="right"><b>24,564</b></td>
-<td align="right">4,805</td>
+<td align="right">4,806</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
@@ -179,8 +179,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/k4yt3x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4yt3x/video2x"><b>k4yt3x/video2x</b></a><br><sub>A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018.</sub></td>
-<td align="right"><b>23,096</b></td>
-<td align="right">2,024</td>
+<td align="right"><b>23,119</b></td>
+<td align="right">2,026</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/stas00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stas00/ml-engineering"><b>stas00/ml-engineering</b></a><br><sub>Machine Learning Engineering Open Book</sub></td>
-<td align="right"><b>19,864</b></td>
+<td align="right"><b>19,871</b></td>
 <td align="right">1,325</td>
 <td>Python</td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/clauderic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clauderic/dnd-kit"><b>clauderic/dnd-kit</b></a><br><sub>The modern toolkit for building drag and drop interfaces</sub></td>
-<td align="right"><b>17,939</b></td>
+<td align="right"><b>17,943</b></td>
 <td align="right">966</td>
 <td>TypeScript</td>
 </tr>
@@ -361,14 +361,14 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/benfred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benfred/py-spy"><b>benfred/py-spy</b></a><br><sub>Sampling profiler for Python programs</sub></td>
-<td align="right"><b>15,688</b></td>
+<td align="right"><b>15,690</b></td>
 <td align="right">566</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/zziz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zziz/pwc"><b>zziz/pwc</b></a><br><sub>This repository is no longer maintained.</sub></td>
-<td align="right"><b>15,291</b></td>
+<td align="right"><b>15,289</b></td>
 <td align="right">2,407</td>
 <td>—</td>
 </tr>
@@ -403,15 +403,15 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/ClementTsang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClementTsang/bottom"><b>ClementTsang/bottom</b></a><br><sub>Yet another cross-platform graphical process/system monitor.</sub></td>
-<td align="right"><b>14,484</b></td>
+<td align="right"><b>14,406</b></td>
 <td align="right">412</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/ajayyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajayyy/SponsorBlock"><b>ajayyy/SponsorBlock</b></a><br><sub>Skip YouTube video sponsors (browser extension)</sub></td>
-<td align="right"><b>14,354</b></td>
-<td align="right">498</td>
+<td align="right"><b>14,356</b></td>
+<td align="right">496</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -444,22 +444,22 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/DustinBrett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DustinBrett/daedalOS"><b>DustinBrett/daedalOS</b></a><br><sub>Desktop environment in the browser</sub></td>
-<td align="right"><b>13,134</b></td>
-<td align="right">1,211</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><img src="https://github.com/TwiN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TwiN/gatus"><b>TwiN/gatus</b></a><br><sub>Automated developer-oriented status page with alerting and incident support</sub></td>
 <td align="right"><b>13,134</b></td>
 <td align="right">955</td>
 <td>Go</td>
 </tr>
 <tr>
+<td align="right">62</td>
+<td><img src="https://github.com/DustinBrett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DustinBrett/daedalOS"><b>DustinBrett/daedalOS</b></a><br><sub>Desktop environment in the browser</sub></td>
+<td align="right"><b>13,133</b></td>
+<td align="right">1,211</td>
+<td>JavaScript</td>
+</tr>
+<tr>
 <td align="right">63</td>
 <td><img src="https://github.com/chenyuntc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chenyuntc/pytorch-book"><b>chenyuntc/pytorch-book</b></a><br><sub>PyTorch tutorials and fun projects including neural talk, neural style, poem writing, anime generation (《深度学习框架PyTorch：…</sub></td>
-<td align="right"><b>12,848</b></td>
+<td align="right"><b>12,847</b></td>
 <td align="right">3,695</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/elebumm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elebumm/RedditVideoMakerBot"><b>elebumm/RedditVideoMakerBot</b></a><br><sub>Create Reddit Videos with just✨ one command ✨</sub></td>
-<td align="right"><b>12,576</b></td>
+<td align="right"><b>12,577</b></td>
 <td align="right">2,853</td>
 <td>Python</td>
 </tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/adambard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adambard/learnxinyminutes-docs"><b>adambard/learnxinyminutes-docs</b></a><br><sub>Code documentation written as code! How novel and totally my idea!</sub></td>
-<td align="right"><b>12,395</b></td>
+<td align="right"><b>12,394</b></td>
 <td align="right">3,718</td>
 <td>Markdown</td>
 </tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/xuebinqin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xuebinqin/U-2-Net"><b>xuebinqin/U-2-Net</b></a><br><sub>The code for our newly accepted paper in Pattern Recognition 2020: &quot;U^2-Net: Going Deeper with Nested U-Structure for S…</sub></td>
-<td align="right"><b>9,913</b></td>
+<td align="right"><b>9,911</b></td>
 <td align="right">1,611</td>
 <td>Python</td>
 </tr>
@@ -704,8 +704,8 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/lmcinnes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lmcinnes/umap"><b>lmcinnes/umap</b></a><br><sub>Uniform Manifold Approximation and Projection</sub></td>
-<td align="right"><b>8,356</b></td>
-<td align="right">906</td>
+<td align="right"><b>8,355</b></td>
+<td align="right">908</td>
 <td>Python</td>
 </tr>
 <tr>

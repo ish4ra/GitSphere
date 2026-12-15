@@ -6,9 +6,9 @@
 "terms": {"count":151,"fingerprint":"151:e53e5f7b"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Switzerland","kind":"users","queue":[{"metric":[48,71],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,47],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:00:00.204Z","stats":{"splits":22,"leaves":21,"pages":50}},
+"active": {"term":"Switzerland","kind":"users","queue":[{"metric":[0,47],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:00:00.204Z","stats":{"splits":22,"leaves":22,"pages":56}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":72,"pages":50,"accounts":1637},
+"stats": {"requests":78,"pages":56,"accounts":1911},
 "updatedAt": "2026-11-22T22:00:00.204Z"
 }

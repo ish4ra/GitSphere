@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/Kaweesi-Matia"><img src="https://avatars.githubusercontent.com/u/71219070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaweesi-Matia"><b>Kaweesi Matia</b></a><br><sub>&#64;Kaweesi-Matia · 102 followers</sub></td>
+<td><a href="https://github.com/Kaweesi-Matia"><img src="https://avatars.githubusercontent.com/u/71219070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaweesi-Matia"><b>Kaweesi Matia</b></a><br><sub>&#64;Kaweesi-Matia · 103 followers</sub></td>
 <td align="right"><b>1,142</b></td>
 <td align="right">1,098</td>
 <td align="right">15</td>
@@ -179,20 +179,20 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/BananaChristian"><img src="https://avatars.githubusercontent.com/u/91086239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BananaChristian"><b>Unforgivable</b></a><br><sub>&#64;BananaChristian · 106 followers</sub></td>
-<td align="right"><b>508</b></td>
-<td align="right">466</td>
-<td align="right">34</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/uthumany"><img src="https://avatars.githubusercontent.com/u/129793568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uthumany"><b>Uthuman Moody</b></a><br><sub>&#64;uthumany · 1,052 followers</sub></td>
 <td align="right"><b>502</b></td>
 <td align="right">409</td>
 <td align="right">5</td>
 <td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/BananaChristian"><img src="https://avatars.githubusercontent.com/u/91086239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BananaChristian"><b>Unforgivable</b></a><br><sub>&#64;BananaChristian · 105 followers</sub></td>
+<td align="right"><b>493</b></td>
+<td align="right">446</td>
+<td align="right">37</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -252,8 +252,8 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/ABAASA-BYOONA"><img src="https://avatars.githubusercontent.com/u/205238180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABAASA-BYOONA"><b>ABAASA</b></a><br><sub>&#64;ABAASA-BYOONA · 515 followers</sub></td>
-<td align="right"><b>267</b></td>
-<td align="right">245</td>
+<td align="right"><b>272</b></td>
+<td align="right">251</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -351,8 +351,8 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/ceasor-elvis"><img src="https://avatars.githubusercontent.com/u/155080563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceasor-elvis"><b>Elvis Joseph Kawalya</b></a><br><sub>&#64;ceasor-elvis · 210 followers</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">144</td>
+<td align="right"><b>172</b></td>
+<td align="right">140</td>
 <td align="right">19</td>
 <td align="right">1</td>
 <td align="right">1</td>
@@ -791,15 +791,6 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/AaronOnosala"><img src="https://avatars.githubusercontent.com/u/164625563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AaronOnosala"><b>Aaron On&#39;osala</b></a><br><sub>&#64;AaronOnosala · 0 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/jesar-enl"><img src="https://avatars.githubusercontent.com/u/85540701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesar-enl"><b>Jesse Kyambadde</b></a><br><sub>&#64;jesar-enl · 381 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -808,10 +799,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/arow63"><img src="https://avatars.githubusercontent.com/u/22984272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arow63"><b>Aropet Arthur</b></a><br><sub>&#64;arow63 · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/AaronOnosala"><img src="https://avatars.githubusercontent.com/u/164625563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AaronOnosala"><b>Aaron On&#39;osala</b></a><br><sub>&#64;AaronOnosala · 1 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

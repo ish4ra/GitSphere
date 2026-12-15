@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../south-georgia-south-sandwich-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 61</sub></a> | <a href="../developers/south-georgia-south-sandwich-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 3</sub> |
+| <a href="../south-georgia-south-sandwich-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 76</sub></a> | <a href="../developers/south-georgia-south-sandwich-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 3</sub> |
 | :---: | :---: | :---: |
 
 </div>

@@ -73,17 +73,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/Sannabs"><img src="https://avatars.githubusercontent.com/u/141773105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sannabs"><b>Sanna BS Jammeh</b></a><br><sub>&#64;Sannabs</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">14</td>
+<td><sub>Gambia banjul</sub></td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/laminbarrow"><img src="https://avatars.githubusercontent.com/u/199055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laminbarrow"><b>Lamin Barrow</b></a><br><sub>&#64;laminbarrow</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">49</td>
 <td><sub>Bakoteh, Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/Sannabs"><img src="https://avatars.githubusercontent.com/u/141773105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sannabs"><b>Sanna BS Jammeh</b></a><br><sub>&#64;Sannabs</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">14</td>
-<td><sub>Gambia banjul</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>

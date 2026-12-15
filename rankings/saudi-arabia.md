@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/MohOulabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohOulabi/react-brackets"><b>MohOulabi/react-brackets</b></a><br><sub>Tournament brackets for React and React Native. Single and double elimination, round robin and Swiss: headless on the w…</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">66</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/akaifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akaifi/MultiObjectTrackingBasedOnColor"><b>akaifi/MultiObjectTrackingBasedOnColor</b></a><br><sub>Track multiple objects based on their color using OpenCV</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">61</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/MohOulabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohOulabi/react-brackets"><b>MohOulabi/react-brackets</b></a><br><sub>Tournament brackets for React and React Native. Single and double elimination, round robin and Swiss: headless on the w…</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">66</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">98</td>

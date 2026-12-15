@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/lfades"><img src="https://avatars.githubusercontent.com/u/4278345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lfades"><b>Luis Alvarez D.</b></a><br><sub>&#64;lfades</sub></td>
-<td align="right"><b>763</b></td>
+<td align="right"><b>764</b></td>
 <td align="right">115</td>
 <td><sub>Sabaneta - Colombia</sub></td>
 </tr>
@@ -927,27 +927,27 @@
 | 285 | [Juan Felipe Alvarez](https://github.com/nebiros) <sub>&#64;nebiros</sub> | **107** | 75 | <sub>Medellin, Colombia</sub> |
 | 286 | [Andres Segura-Tinoco](https://github.com/ansegura7) <sub>&#64;ansegura7</sub> | **107** | 38 | <sub>Bogotá, Colombia</sub> |
 | 287 | [Fabio Guzman](https://github.com/fguzman82) <sub>&#64;fguzman82</sub> | **107** | 29 | <sub>Colombia</sub> |
-| 288 | [Geraldine](https://github.com/GeraldineE) <sub>&#64;GeraldineE</sub> | **106** | 251 | <sub>Medellin, Antioquia, Colombia</sub> |
-| 289 | [Fabio A. González](https://github.com/fagonzalezo) <sub>&#64;fagonzalezo</sub> | **106** | 62 | <sub>Bogotá</sub> |
-| 290 | [Chuanming Liu](https://github.com/Chuanming-Liu) <sub>&#64;Chuanming-Liu</sub> | **106** | 52 | <sub>Columbia</sub> |
-| 291 | [Paolo Mancini](https://github.com/PaoloManciniV) <sub>&#64;PaoloManciniV</sub> | **106** | 18 | <sub>Barranquilla</sub> |
+| 288 | [Fabio A. González](https://github.com/fagonzalezo) <sub>&#64;fagonzalezo</sub> | **106** | 62 | <sub>Bogotá</sub> |
+| 289 | [Chuanming Liu](https://github.com/Chuanming-Liu) <sub>&#64;Chuanming-Liu</sub> | **106** | 52 | <sub>Columbia</sub> |
+| 290 | [Paolo Mancini](https://github.com/PaoloManciniV) <sub>&#64;PaoloManciniV</sub> | **106** | 18 | <sub>Barranquilla</sub> |
+| 291 | [Geraldine](https://github.com/GeraldineE) <sub>&#64;GeraldineE</sub> | **105** | 251 | <sub>Medellin, Antioquia, Colombia</sub> |
 | 292 | [Mateo Tibaquirá](https://github.com/matheo) <sub>&#64;matheo</sub> | **105** | 90 | <sub>Colombia</sub> |
 | 293 | [Ronald Prato](https://github.com/Ronald-Prato) <sub>&#64;Ronald-Prato</sub> | **105** | 65 | <sub>Colombia</sub> |
-| 294 | [Kevin Hernández](https://github.com/kevteg) <sub>&#64;kevteg</sub> | **105** | 56 | <sub>Medellin</sub> |
-| 295 | [Fabian](https://github.com/fabirt) <sub>&#64;fabirt</sub> | **105** | 45 | <sub>Colombia</sub> |
-| 296 | [Carlos Marrugo](https://github.com/Carlos-Marrugo) <sub>&#64;Carlos-Marrugo</sub> | **104** | 103 | <sub>Colombia, Cartagena</sub> |
-| 297 | [Darwin Ovalle](https://github.com/darwinovalle) <sub>&#64;darwinovalle</sub> | **104** | 7 | <sub>Bogota, Colombia</sub> |
-| 298 | [DevDiego](https://github.com/Dev-Diego) <sub>&#64;Dev-Diego</sub> | **104** | 5 | <sub>Colombia</sub> |
-| 299 | [Fray Leon Osorio Rivera](https://github.com/frayosorio) <sub>&#64;frayosorio</sub> | **103** | 219 | <sub>Medellín</sub> |
+| 294 | [Fabian](https://github.com/fabirt) <sub>&#64;fabirt</sub> | **105** | 45 | <sub>Colombia</sub> |
+| 295 | [Carlos Marrugo](https://github.com/Carlos-Marrugo) <sub>&#64;Carlos-Marrugo</sub> | **104** | 103 | <sub>Colombia, Cartagena</sub> |
+| 296 | [Kevin Hernández](https://github.com/kevteg) <sub>&#64;kevteg</sub> | **104** | 56 | <sub>Medellin</sub> |
+| 297 | [DevDiego](https://github.com/Dev-Diego) <sub>&#64;Dev-Diego</sub> | **104** | 5 | <sub>Colombia</sub> |
+| 298 | [Fray Leon Osorio Rivera](https://github.com/frayosorio) <sub>&#64;frayosorio</sub> | **103** | 219 | <sub>Medellín</sub> |
+| 299 | [Sebastian Rojo](https://github.com/arpagon) <sub>&#64;arpagon</sub> | **103** | 88 | <sub>medellin, colombia</sub> |
 | 300 | [Cristian Gómez](https://github.com/go-cristian) <sub>&#64;go-cristian</sub> | **103** | 78 | <sub>Medellin</sub> |
 | 301 | [Armando Ríos Gallego](https://github.com/armando555) <sub>&#64;armando555</sub> | **103** | 35 | <sub>Medellín, CO</sub> |
 | 302 | [Douglas Fugazi](https://github.com/fugazi) <sub>&#64;fugazi</sub> | **103** | 19 | <sub>Medellin, Colombia</sub> |
 | 303 | [Daniel Valencia](https://github.com/dafevara) <sub>&#64;dafevara</sub> | **103** | 14 | <sub>Colombia</sub> |
-| 304 | [Sebastian Rojo](https://github.com/arpagon) <sub>&#64;arpagon</sub> | **102** | 88 | <sub>medellin, colombia</sub> |
-| 305 | [Camesenin](https://github.com/camesenin) <sub>&#64;camesenin</sub> | **102** | 22 | <sub>Colombia</sub> |
-| 306 | [JA&#95;DevAndGames](https://github.com/jadevandgames8518) <sub>&#64;jadevandgames8518</sub> | **102** | 13 | <sub>Bogota</sub> |
-| 307 | [Daniel Lozano Navas](https://github.com/DLozanoNavas) <sub>&#64;DLozanoNavas</sub> | **101** | 38 | <sub>Medellín, Colombia</sub> |
-| 308 | [Moisés Cantillo](https://github.com/moicanbas) <sub>&#64;moicanbas</sub> | **101** | 35 | <sub>Barranquilla</sub> |
+| 304 | [Camesenin](https://github.com/camesenin) <sub>&#64;camesenin</sub> | **102** | 22 | <sub>Colombia</sub> |
+| 305 | [JA&#95;DevAndGames](https://github.com/jadevandgames8518) <sub>&#64;jadevandgames8518</sub> | **102** | 13 | <sub>Bogota</sub> |
+| 306 | [Daniel Lozano Navas](https://github.com/DLozanoNavas) <sub>&#64;DLozanoNavas</sub> | **101** | 38 | <sub>Medellín, Colombia</sub> |
+| 307 | [Moisés Cantillo](https://github.com/moicanbas) <sub>&#64;moicanbas</sub> | **101** | 35 | <sub>Barranquilla</sub> |
+| 308 | [Darwin Ovalle](https://github.com/darwinovalle) <sub>&#64;darwinovalle</sub> | **101** | 7 | <sub>Bogota, Colombia</sub> |
 | 309 | [William Held](https://github.com/Helw150) <sub>&#64;Helw150</sub> | **100** | 95 | <sub>ATL/MPK</sub> |
 | 310 | [Alex Ramirez](https://github.com/RamirezAlex) <sub>&#64;RamirezAlex</sub> | **100** | 78 | <sub>Medellin, Colombia</sub> |
 | 311 | [Fredy Mena Andrade](https://github.com/xfry) <sub>&#64;xfry</sub> | **100** | 67 | <sub>Quibdó-Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,463 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 1,468 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

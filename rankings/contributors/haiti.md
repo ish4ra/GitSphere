@@ -305,19 +305,19 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/platon777"><img src="https://avatars.githubusercontent.com/u/68266045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/platon777"><b>Wichley Valentin</b></a><br><sub>&#64;platon777 · 5 followers</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">98</td>
-<td align="right">15</td>
+<td><a href="https://github.com/Rocky1324"><img src="https://avatars.githubusercontent.com/u/160816092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rocky1324"><b>Rock Khyshnert</b></a><br><sub>&#64;Rocky1324 · 1 followers</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">99</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Rocky1324"><img src="https://avatars.githubusercontent.com/u/160816092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rocky1324"><b>Rock Khyshnert</b></a><br><sub>&#64;Rocky1324 · 1 followers</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">99</td>
-<td align="right">0</td>
+<td><a href="https://github.com/platon777"><img src="https://avatars.githubusercontent.com/u/68266045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/platon777"><b>Wichley Valentin</b></a><br><sub>&#64;platon777 · 5 followers</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">91</td>
+<td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -341,15 +341,6 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/eddo4life"><img src="https://avatars.githubusercontent.com/u/92237004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddo4life"><b>Boaz E.C Theodoris</b></a><br><sub>&#64;eddo4life · 25 followers</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">74</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/jbob9"><img src="https://avatars.githubusercontent.com/u/66387067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbob9"><b>Jean Baptiste Berlensky O.</b></a><br><sub>&#64;jbob9 · 14 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">80</td>
@@ -358,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Claudin0305"><img src="https://avatars.githubusercontent.com/u/54493904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Claudin0305"><b>Claudin Saintil</b></a><br><sub>&#64;Claudin0305 · 6 followers</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">79</td>
@@ -367,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/AgnusDeiGabriel"><img src="https://avatars.githubusercontent.com/u/199018180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AgnusDeiGabriel"><b>Agnus Dei Louis GABRIEL</b></a><br><sub>&#64;AgnusDeiGabriel · 3 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">62</td>
@@ -376,11 +367,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/jrsem"><img src="https://avatars.githubusercontent.com/u/29410847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrsem"><b>Junior Semerzier</b></a><br><sub>&#64;jrsem · 2 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">66</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/eddo4life"><img src="https://avatars.githubusercontent.com/u/92237004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddo4life"><b>Boaz E.C Theodoris</b></a><br><sub>&#64;eddo4life · 25 followers</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">57</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -432,8 +432,8 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/MrCocktail"><img src="https://avatars.githubusercontent.com/u/109545664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrCocktail"><b>Jean David Bruno</b></a><br><sub>&#64;MrCocktail · 8 followers</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">42</td>
+<td align="right"><b>50</b></td>
+<td align="right">40</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

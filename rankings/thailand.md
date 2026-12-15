@@ -439,20 +439,20 @@
 <td align="right">60</td>
 <td><img src="https://github.com/myugan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myugan/awesome-cicd-security"><b>myugan/awesome-cicd-security</b></a><br><sub>:books: A curated list of awesome CI CD security resources</sub></td>
 <td align="right"><b>875</b></td>
-<td align="right">127</td>
+<td align="right">130</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/Saramagrean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saramagrean/CWCheat-Database-Plus-"><b>Saramagrean/CWCheat-Database-Plus-</b></a><br><sub>Cheat Database for PPSSPP/PSP</sub></td>
-<td align="right"><b>869</b></td>
+<td align="right"><b>870</b></td>
 <td align="right">111</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/GajuuzZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GajuuzZ/Human-Falling-Detect-Tracks"><b>GajuuzZ/Human-Falling-Detect-Tracks</b></a><br><sub>AlphaPose + ST-GCN + SORT.</sub></td>
-<td align="right"><b>868</b></td>
+<td align="right"><b>867</b></td>
 <td align="right">256</td>
 <td>Python</td>
 </tr>
@@ -508,8 +508,8 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/CVE-2021-3156"><b>worawit/CVE-2021-3156</b></a><br><sub>Sudo Baron Samedit Exploit</sub></td>
-<td align="right"><b>812</b></td>
-<td align="right">174</td>
+<td align="right"><b>811</b></td>
+<td align="right">173</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -529,8 +529,8 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/technyon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technyon/nuki_hub"><b>technyon/nuki&#95;hub</b></a><br><sub>Use an ESP32 as a Hub between a NUKI Lock and your smarthome.</sub></td>
-<td align="right"><b>761</b></td>
-<td align="right">61</td>
+<td align="right"><b>763</b></td>
+<td align="right">62</td>
 <td>C++</td>
 </tr>
 <tr>

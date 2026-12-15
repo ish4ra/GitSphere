@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>68</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>68</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LC.json">JSON</a>
 
 </div>
 
@@ -152,6 +152,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/EdselEdward"><img src="https://avatars.githubusercontent.com/u/324449400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdselEdward"><b>Edsel Glen Edward</b></a><br><sub>&#64;EdselEdward · 0 followers</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">51</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/Paganets"><img src="https://avatars.githubusercontent.com/u/26026486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paganets"><b>Alex</b></a><br><sub>&#64;Paganets · 0 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">42</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/UVLabs"><img src="https://avatars.githubusercontent.com/u/10324144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UVLabs"><b>Uriahs Victor</b></a><br><sub>&#64;UVLabs · 48 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">41</td>
@@ -169,7 +178,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Calixte-Williams"><img src="https://avatars.githubusercontent.com/u/19271947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Calixte-Williams"><b>Calixte</b></a><br><sub>&#64;Calixte-Williams · 5 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">43</td>
@@ -178,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/Pendu1699"><img src="https://avatars.githubusercontent.com/u/122589312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pendu1699"><b>Angad Singh</b></a><br><sub>&#64;Pendu1699 · 1 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">39</td>
@@ -187,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/swelanauguste"><img src="https://avatars.githubusercontent.com/u/51264116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swelanauguste"><b>Swelan R. Auguste</b></a><br><sub>&#64;swelanauguste · 9 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">38</td>
@@ -196,20 +205,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/KingNeyme"><img src="https://avatars.githubusercontent.com/u/127268675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingNeyme"><b>Nehemiah Monrose</b></a><br><sub>&#64;KingNeyme · 0 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">35</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/EdselEdward"><img src="https://avatars.githubusercontent.com/u/324449400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdselEdward"><b>Edsel Glen Edward</b></a><br><sub>&#64;EdselEdward · 0 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">29</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -651,9 +651,9 @@
 | 🥉 | [fontius](https://github.com/fontius) <sub>&#64;fontius</sub> | **62** | #11 |
 | 4 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **37** | #10 |
 | 5 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **9** | #14 |
-| 6 | [Calixte](https://github.com/Calixte-Williams) <sub>&#64;Calixte-Williams</sub> | **8** | #17 |
+| 6 | [Calixte](https://github.com/Calixte-Williams) <sub>&#64;Calixte-Williams</sub> | **8** | #18 |
 | 7 | [wilsonwolf](https://github.com/wilsonwolf) <sub>&#64;wilsonwolf</sub> | **5** | #6 |
-| 8 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **4** | #16 |
+| 8 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **4** | #17 |
 | 9 | [Lidia St](https://github.com/granges0storage) <sub>&#64;granges0storage</sub> | **2** | #34 |
 | 10 | [H](https://github.com/n0dal) <sub>&#64;n0dal</sub> | **1** | #8 |
 
@@ -679,7 +679,7 @@
 | 🥇 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **111** | #7 |
 | 🥈 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **45** | #1 |
 | 🥉 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **26** | #10 |
-| 4 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **8** | #16 |
+| 4 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **8** | #17 |
 | 5 | [H](https://github.com/n0dal) <sub>&#64;n0dal</sub> | **2** | #8 |
 | 6 | [Lidia St](https://github.com/granges0storage) <sub>&#64;granges0storage</sub> | **2** | #34 |
 | 7 | [jarnickae](https://github.com/jarnickae) <sub>&#64;jarnickae</sub> | **1** | #46 |

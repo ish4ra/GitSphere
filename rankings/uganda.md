@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/kernel-extenders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kernel-extenders/nt61"><b>kernel-extenders/nt61</b></a><br><sub>kernel update for windows 7 (nt 6.1)</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">5</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/Carthigan-Open-Source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Carthigan-Open-Source/terminalphone"><b>Carthigan-Open-Source/terminalphone</b></a></td>
 <td align="right"><b>129</b></td>
 <td align="right">7</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/kernel-extenders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kernel-extenders/nt61"><b>kernel-extenders/nt61</b></a><br><sub>kernel update for windows 7 (nt 6.1)</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">5</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -737,10 +737,10 @@
 | TypeScript | 10 | ██▎ | 341 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
 | PHP | 9 | ██ | 888 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
 | No language detected | 5 | █▏ | 196 | #41 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
-| HTML | 4 | ▉ | 258 | #17 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
+| HTML | 4 | ▉ | 259 | #16 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
 | Go | 3 | ▋ | 324 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
 | C | 3 | ▋ | 272 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
-| Shell | 3 | ▋ | 210 | #16 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
+| Shell | 3 | ▋ | 210 | #17 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
 | C# | 2 | ▌ | 210 | #14 <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore">TimothyMeadows/reCAPTCHA.AspNetCore</a> |
 | Jupyter Notebook | 2 | ▌ | 189 | #15 <a href="https://github.com/has2k1/plotnine-examples">has2k1/plotnine-examples</a> |
 | Java | 2 | ▌ | 127 | #33 <a href="https://github.com/egimaben/WhatsappCloneAndroid">egimaben/WhatsappCloneAndroid</a> |

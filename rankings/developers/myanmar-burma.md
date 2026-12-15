@@ -1229,12 +1229,12 @@
 | 579 | [koeshwin197](https://github.com/koeshwin197) <sub>&#64;koeshwin197</sub> | **5** | 2 | <sub>Burma</sub> |
 | 580 | [Kyaw Thu Ra Han](https://github.com/SNKyaw) <sub>&#64;SNKyaw</sub> | **5** | 0 | <sub>Burma</sub> |
 | 581 | [htunlinnkyaw](https://github.com/htunlinnkyaw) <sub>&#64;htunlinnkyaw</sub> | **4** | 65 | <sub>Burma</sub> |
-| 582 | [Kaung Zin Lin](https://github.com/KaungZinLin) <sub>&#64;KaungZinLin</sub> | **4** | 26 | <sub>Rangoon, Burma</sub> |
-| 583 | [AMS](https://github.com/jacmoez) <sub>&#64;jacmoez</sub> | **4** | 24 | <sub>Rangoon, Burma.</sub> |
-| 584 | [Shin Maung Maung](https://github.com/skmetheloper) <sub>&#64;skmetheloper</sub> | **4** | 20 | <sub>Yangon, Myanmar (Burma)</sub> |
-| 585 | [Yan Naing Soe](https://github.com/YanNaingSoe469) <sub>&#64;YanNaingSoe469</sub> | **4** | 14 | <sub>Yangon, Burma</sub> |
-| 586 | [Hein Htet Kyaw](https://github.com/h2kyaw) <sub>&#64;h2kyaw</sub> | **3** | 62 | <sub>Yangon, Myanmar (Burma)</sub> |
-| 587 | [Aung Myint Lwin](https://github.com/aungmyintlwin) <sub>&#64;aungmyintlwin</sub> | **3** | 35 | <sub>Yangon , Myanmar (Burma)</sub> |
+| 582 | [AMS](https://github.com/jacmoez) <sub>&#64;jacmoez</sub> | **4** | 24 | <sub>Rangoon, Burma.</sub> |
+| 583 | [Shin Maung Maung](https://github.com/skmetheloper) <sub>&#64;skmetheloper</sub> | **4** | 20 | <sub>Yangon, Myanmar (Burma)</sub> |
+| 584 | [Yan Naing Soe](https://github.com/YanNaingSoe469) <sub>&#64;YanNaingSoe469</sub> | **4** | 14 | <sub>Yangon, Burma</sub> |
+| 585 | [Hein Htet Kyaw](https://github.com/h2kyaw) <sub>&#64;h2kyaw</sub> | **3** | 62 | <sub>Yangon, Myanmar (Burma)</sub> |
+| 586 | [Aung Myint Lwin](https://github.com/aungmyintlwin) <sub>&#64;aungmyintlwin</sub> | **3** | 35 | <sub>Yangon , Myanmar (Burma)</sub> |
+| 587 | [Kaung Zin Lin](https://github.com/KaungZinLin) <sub>&#64;KaungZinLin</sub> | **3** | 26 | <sub>Rangoon, Burma</sub> |
 | 588 | [Kieko](https://github.com/MyatTheingi) <sub>&#64;MyatTheingi</sub> | **3** | 19 | <sub>Ahlone Township, Yangon.</sub> |
 | 589 | [Go Goal](https://github.com/GoGoal92) <sub>&#64;GoGoal92</sub> | **3** | 17 | <sub>Yangon,Burma</sub> |
 | 590 | [thihatheinhtutlu](https://github.com/thihatheinhtutlu) <sub>&#64;thihatheinhtutlu</sub> | **3** | 14 | <sub>Yangon, Burma</sub> |
@@ -1298,9 +1298,9 @@
 | 648 | [Linux Pinux](https://github.com/linux-pinux12) <sub>&#64;linux-pinux12</sub> | **0** | 8 | <sub>Myanmar (Burma)</sub> |
 | 649 | [Nyi Nyi Lwin](https://github.com/NyinyiL) <sub>&#64;NyinyiL</sub> | **0** | 8 | <sub>Burma(Myanmar)</sub> |
 | 650 | [Han Htet Win](https://github.com/qweryhuin) <sub>&#64;qweryhuin</sub> | **0** | 8 | <sub>Mandalay , Myanmar(Burma)</sub> |
-| 651 | [kit](https://github.com/rejectX) <sub>&#64;rejectX</sub> | **0** | 8 | <sub>Akyab, Rakhine State, Myanmar</sub> |
-| 652 | [rustedfish](https://github.com/rustedfish) <sub>&#64;rustedfish</sub> | **0** | 8 | <sub>Burma</sub> |
-| 653 | [Phyo Si Thu (Phyo Zay Yyar)](https://github.com/PhyoZayYyar) <sub>&#64;PhyoZayYyar</sub> | **0** | 7 | <sub>Yangon, Myanmar (Burma)</sub> |
+| 651 | [rustedfish](https://github.com/rustedfish) <sub>&#64;rustedfish</sub> | **0** | 8 | <sub>Burma</sub> |
+| 652 | [Phyo Si Thu (Phyo Zay Yyar)](https://github.com/PhyoZayYyar) <sub>&#64;PhyoZayYyar</sub> | **0** | 7 | <sub>Yangon, Myanmar (Burma)</sub> |
+| 653 | [kit](https://github.com/rejectX) <sub>&#64;rejectX</sub> | **0** | 7 | <sub>Akyab, Rakhine State, Myanmar</sub> |
 | 654 | [Pye Sone Aung Myint Htay](https://github.com/timoros) <sub>&#64;timoros</sub> | **0** | 7 | <sub>Pyin Oo Lwin, Mandalay Devision…</sub> |
 | 655 | [alphauser](https://github.com/alphauser93) <sub>&#64;alphauser93</sub> | **0** | 6 | <sub>Ngu Shwe War Street, No.(8) Qua…</sub> |
 | 656 | [Hlaing Phyo Aung](https://github.com/mrwhitehat85) <sub>&#64;mrwhitehat85</sub> | **0** | 6 | <sub>Burma</sub> |

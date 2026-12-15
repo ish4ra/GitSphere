@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 42</sub> | <a href="./developers/french-southern-territories.md">👥<br><sub>Developers</sub><br><sub>🟢 17</sub></a> | <a href="./contributors/french-southern-territories.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 44</sub> | <a href="./developers/french-southern-territories.md">👥<br><sub>Developers</sub><br><sub>🟢 17</sub></a> | <a href="./contributors/french-southern-territories.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;75 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>44</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;75 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TF.json">JSON</a>
 
 </div>
 
@@ -316,6 +316,20 @@
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/Zzl-0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zzl-0/python-"><b>Zzl-0/python-</b></a><br><sub>个人学习使用的爬虫案例</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/Zzl-0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zzl-0/WeChatAPP_faceRecognition"><b>Zzl-0/WeChatAPP&#95;faceRecognition</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -327,9 +341,9 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | PHP | 8 | ████████ | 24 | #1 <a href="https://github.com/seeschloss/jus">seeschloss/jus</a> |
-| Python | 6 | ██████ | 8 | #7 <a href="https://github.com/seeschloss/grammalecte">seeschloss/grammalecte</a> |
+| Python | 7 | ███████ | 8 | #7 <a href="https://github.com/seeschloss/grammalecte">seeschloss/grammalecte</a> |
 | C | 6 | ██████ | 4 | #6 <a href="https://github.com/seeschloss/wmcoincoin">seeschloss/wmcoincoin</a> |
-| JavaScript | 4 | ████ | 30 | #2 <a href="https://github.com/seeschloss/francedom">seeschloss/francedom</a> |
+| JavaScript | 5 | █████ | 30 | #2 <a href="https://github.com/seeschloss/francedom">seeschloss/francedom</a> |
 | D | 4 | ████ | 6 | #9 <a href="https://github.com/seeschloss/deeborg">seeschloss/deeborg</a> |
 | No language detected | 4 | ████ | 0 | #20 <a href="https://github.com/chewkekofmeister/chewkekofmeister">chewkekofmeister/chewkekofmeister</a> |
 | C++ | 3 | ███ | 1 | #18 <a href="https://github.com/seeschloss/trackballs">seeschloss/trackballs</a> |
@@ -347,8 +361,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 42 attributed candidates are tracked.
-- 9 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 44 attributed candidates are tracked.
+- 6 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

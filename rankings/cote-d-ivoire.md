@@ -138,8 +138,8 @@
 <td align="right">17</td>
 <td><img src="https://github.com/lomiafrica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lomiafrica/lomi."><b>lomiafrica/lomi.</b></a><br><sub>We help businesses in Africa get paid.</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">9</td>
-<td>MDX</td>
+<td align="right">8</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -728,12 +728,12 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by No language detected (21 repositories)</summary>
+<summary><b>19 languages</b> — led by No language detected (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 21 | ████████ | 744 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
-| TypeScript | 12 | ████▋ | 218 | #9 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
+| TypeScript | 13 | █████ | 263 | #9 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
 | JavaScript | 11 | ████▎ | 466 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
 | Python | 8 | ███ | 59 | #38 <a href="https://github.com/alzeph/django-forge-log">alzeph/django-forge-log</a> |
 | PHP | 7 | ██▋ | 271 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
@@ -748,7 +748,6 @@
 | Kotlin | 2 | ▊ | 51 | #18 <a href="https://github.com/agnamc9/ArcsView">agnamc9/ArcsView</a> |
 | Jupyter Notebook | 2 | ▊ | 43 | #19 <a href="https://github.com/Mr-KAM/cartograpy">Mr-KAM/cartograpy</a> |
 | Shell | 2 | ▊ | 19 | #29 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
-| MDX | 1 | ▍ | 45 | #17 <a href="https://github.com/lomiafrica/lomi.">lomiafrica/lomi.</a> |
 | C++ | 1 | ▍ | 9 | #43 <a href="https://github.com/sanayasfp/WirelessAudioStream">sanayasfp/WirelessAudioStream</a> |
 | Blade | 1 | ▍ | 7 | #63 <a href="https://github.com/gabeta/laravel-custom-sms-channels">gabeta/laravel-custom-sms-channels</a> |
 | PowerShell | 1 | ▍ | 7 | #60 <a href="https://github.com/AngeTia/CheckUACBypass">AngeTia/CheckUACBypass</a> |

@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><a href="https://github.com/DiogoPires2003"><img src="https://avatars.githubusercontent.com/u/181859353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiogoPires2003"><b>Diogo Filipe Alves Pires</b></a><br><sub>&#64;DiogoPires2003</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
@@ -764,8 +764,8 @@
 | 130 | [Denis](https://github.com/kolyden) <sub>&#64;kolyden</sub> | **3** | 16 | <sub>Andorra</sub> |
 | 131 | [Franco Lobos](https://github.com/Franco-Lobos) <sub>&#64;Franco-Lobos</sub> | **3** | 13 | <sub>Andorra</sub> |
 | 132 | [alvarofraguas](https://github.com/alvarofraguas) <sub>&#64;alvarofraguas</sub> | **3** | 11 | <sub>Andorra</sub> |
-| 133 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **3** | 8 | <sub>Ordino, Andorra</sub> |
-| 134 | [Dylan Da Costa](https://github.com/DylanDaCosta23) <sub>&#64;DylanDaCosta23</sub> | **3** | 8 | <sub>Andorra la Vella, Andorra</sub> |
+| 133 | [Dylan Da Costa](https://github.com/DylanDaCosta23) <sub>&#64;DylanDaCosta23</sub> | **3** | 8 | <sub>Andorra la Vella, Andorra</sub> |
+| 134 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **3** | 6 | <sub>Ordino, Andorra</sub> |
 | 135 | [Gerard Sentís](https://github.com/sitnesTIC) <sub>&#64;sitnesTIC</sub> | **3** | 5 | <sub>Andorra</sub> |
 | 136 | [alex-pauer](https://github.com/alex-pauer) <sub>&#64;alex-pauer</sub> | **3** | 4 | <sub>andorra</sub> |
 | 137 | [grxnd3r](https://github.com/grxnd3r) <sub>&#64;grxnd3r</sub> | **3** | 2 | <sub>Andorra la Vella</sub> |

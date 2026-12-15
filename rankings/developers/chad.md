@@ -870,17 +870,17 @@
 | 236 | [TARHAINDOM MBAIRASSEM JOSUE](https://github.com/kingtarmb) <sub>&#64;kingtarmb</sub> | **0** | 6 | <sub>Tchad</sub> |
 | 237 | [L&#39;Autodidacte](https://github.com/lautodidakte) <sub>&#64;lautodidakte</sub> | **0** | 6 | <sub>N&#39;Djamena</sub> |
 | 238 | [𝑴𝑮𝑹&#95;𝑩𝑶𝑼𝑹✪☠](https://github.com/alkhaliousmane142-svg) <sub>&#64;alkhaliousmane142-svg</sub> | **0** | 4 | <sub>N&#39;djamena</sub> |
-| 239 | [dunpagedormen](https://github.com/dunpagedormen) <sub>&#64;dunpagedormen</sub> | **0** | 4 | <sub>Chad (TD)</sub> |
-| 240 | [sweetgerporupor](https://github.com/sweetgerporupor) <sub>&#64;sweetgerporupor</sub> | **0** | 4 | <sub>Chad (TD)</sub> |
-| 241 | [Defallah Mahamat Saleh](https://github.com/defalson) <sub>&#64;defalson</sub> | **0** | 3 | <sub>Ndjamena, Tchad</sub> |
-| 242 | [Faure-dev](https://github.com/faure235) <sub>&#64;faure235</sub> | **0** | 3 | <sub>N&#39;Djaména,Tchad</sub> |
-| 243 | [LOSSIRIMOU HOINA GASTON](https://github.com/lossirimouhgaston-sys) <sub>&#64;lossirimouhgaston-sys</sub> | **0** | 3 | <sub>Tchad, N&#39;Djamena</sub> |
-| 244 | [lucado Dev](https://github.com/lucadohibe-sys) <sub>&#64;lucadohibe-sys</sub> | **0** | 3 | <sub>Amdjarass tchad</sub> |
-| 245 | [Davy Mahamat Belna](https://github.com/007Belna) <sub>&#64;007Belna</sub> | **0** | 2 | <sub>N&#39;Djamena Tchad</sub> |
-| 246 | [Abderahim Amine Ali](https://github.com/aamineali) <sub>&#64;aamineali</sub> | **0** | 2 | <sub>N&#39;Djaména - Tchad</sub> |
-| 247 | [younous](https://github.com/ahmatyounous) <sub>&#64;ahmatyounous</sub> | **0** | 2 | <sub>N&#39;djamena/Tchad</sub> |
-| 248 | [aigle-One](https://github.com/choromafils92) <sub>&#64;choromafils92</sub> | **0** | 2 | <sub>N&#39;djamena-chad</sub> |
-| 249 | [Djetatoroum Daïmian sylvaire](https://github.com/djetatoroumsylvaire-del) <sub>&#64;djetatoroumsylvaire-del</sub> | **0** | 2 | <sub>Tchad</sub> |
+| 239 | [Djetatoroum Daïmian sylvaire](https://github.com/djetatoroumsylvaire-del) <sub>&#64;djetatoroumsylvaire-del</sub> | **0** | 4 | <sub>Tchad</sub> |
+| 240 | [dunpagedormen](https://github.com/dunpagedormen) <sub>&#64;dunpagedormen</sub> | **0** | 4 | <sub>Chad (TD)</sub> |
+| 241 | [sweetgerporupor](https://github.com/sweetgerporupor) <sub>&#64;sweetgerporupor</sub> | **0** | 4 | <sub>Chad (TD)</sub> |
+| 242 | [Defallah Mahamat Saleh](https://github.com/defalson) <sub>&#64;defalson</sub> | **0** | 3 | <sub>Ndjamena, Tchad</sub> |
+| 243 | [Faure-dev](https://github.com/faure235) <sub>&#64;faure235</sub> | **0** | 3 | <sub>N&#39;Djaména,Tchad</sub> |
+| 244 | [LOSSIRIMOU HOINA GASTON](https://github.com/lossirimouhgaston-sys) <sub>&#64;lossirimouhgaston-sys</sub> | **0** | 3 | <sub>Tchad, N&#39;Djamena</sub> |
+| 245 | [lucado Dev](https://github.com/lucadohibe-sys) <sub>&#64;lucadohibe-sys</sub> | **0** | 3 | <sub>Amdjarass tchad</sub> |
+| 246 | [Davy Mahamat Belna](https://github.com/007Belna) <sub>&#64;007Belna</sub> | **0** | 2 | <sub>N&#39;Djamena Tchad</sub> |
+| 247 | [Abderahim Amine Ali](https://github.com/aamineali) <sub>&#64;aamineali</sub> | **0** | 2 | <sub>N&#39;Djaména - Tchad</sub> |
+| 248 | [younous](https://github.com/ahmatyounous) <sub>&#64;ahmatyounous</sub> | **0** | 2 | <sub>N&#39;djamena/Tchad</sub> |
+| 249 | [aigle-One](https://github.com/choromafils92) <sub>&#64;choromafils92</sub> | **0** | 2 | <sub>N&#39;djamena-chad</sub> |
 | 250 | [Herr Hans Von Sauerkraut](https://github.com/Dr-Hans-Chucrute2016) <sub>&#64;Dr-Hans-Chucrute2016</sub> | **0** | 2 | <sub>Chad</sub> |
 
 </details>

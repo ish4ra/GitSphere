@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AL.json">JSON</a>
 
 </div>
 
@@ -185,24 +185,24 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/nikolliervin"><img src="https://avatars.githubusercontent.com/u/45341025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikolliervin"><b>undefined</b></a><br><sub>&#64;nikolliervin</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">29</td>
-<td><sub>Tirana, Albania</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/devklajd"><img src="https://avatars.githubusercontent.com/u/145049182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devklajd"><b>Klajd Belishaku</b></a><br><sub>&#64;devklajd</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">5</td>
-<td><sub>Tirana, Albania</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/KristiSeraj"><img src="https://avatars.githubusercontent.com/u/65773022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KristiSeraj"><b>Kristi</b></a><br><sub>&#64;KristiSeraj</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">55</td>
 <td><sub>Albania</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/nikolliervin"><img src="https://avatars.githubusercontent.com/u/45341025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikolliervin"><b>undefined</b></a><br><sub>&#64;nikolliervin</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">29</td>
+<td><sub>Tirana, Albania</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/devklajd"><img src="https://avatars.githubusercontent.com/u/145049182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devklajd"><b>Klajd Belishaku</b></a><br><sub>&#64;devklajd</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">5</td>
+<td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/hummans"><img src="https://avatars.githubusercontent.com/u/8291792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hummans"><b>Florian</b></a><br><sub>&#64;hummans</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">2,286</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><a href="https://github.com/adalenv"><img src="https://avatars.githubusercontent.com/u/7238874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adalenv"><b>Adalen Vladi</b></a><br><sub>&#64;adalenv</sub></td>
 <td align="right"><b>52</b></td>
-<td align="right">7</td>
+<td align="right">9</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,215 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,301 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

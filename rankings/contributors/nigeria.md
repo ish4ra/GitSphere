@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/xt42io"><img src="https://avatars.githubusercontent.com/u/54487532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xt42io"><b>Akinkunmi</b></a><br><sub>&#64;xt42io · 682 followers</sub></td>
-<td align="right"><b>5,503</b></td>
-<td align="right">5,455</td>
-<td align="right">30</td>
+<td align="right"><b>5,288</b></td>
+<td align="right">5,244</td>
+<td align="right">28</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -341,10 +341,10 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/heyrapto"><img src="https://avatars.githubusercontent.com/u/155694747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heyrapto"><b>Caleb Kale!</b></a><br><sub>&#64;heyrapto · 419 followers</sub></td>
-<td align="right"><b>713</b></td>
-<td align="right">627</td>
-<td align="right">24</td>
+<td><a href="https://github.com/heyrapto"><img src="https://avatars.githubusercontent.com/u/155694747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heyrapto"><b>Caleb Kale!</b></a><br><sub>&#64;heyrapto · 420 followers</sub></td>
+<td align="right"><b>683</b></td>
+<td align="right">597</td>
+<td align="right">26</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>
@@ -719,21 +719,21 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/kengoon"><img src="https://avatars.githubusercontent.com/u/42192162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kengoon"><b>Kenechukwu Akubue</b></a><br><sub>&#64;kengoon · 129 followers</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">121</td>
-<td align="right">39</td>
-<td align="right">1</td>
-<td align="right">32</td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/Vinyl-Davyl"><img src="https://avatars.githubusercontent.com/u/68241801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vinyl-Davyl"><b>Vinyl-Davyl</b></a><br><sub>&#64;Vinyl-Davyl · 201 followers</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">145</td>
 <td align="right">29</td>
 <td align="right">0</td>
 <td align="right">3</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/kengoon"><img src="https://avatars.githubusercontent.com/u/42192162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kengoon"><b>Kenechukwu Akubue</b></a><br><sub>&#64;kengoon · 129 followers</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">111</td>
+<td align="right">37</td>
+<td align="right">1</td>
+<td align="right">32</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -944,9 +944,9 @@
 | 108 | [Adaeze Ndupu](https://github.com/vermilion4) <sub>&#64;vermilion4</sub> | **111** | 89 | 11 | 0 | 0 |
 | 109 | [Tomilola Oluwafemi](https://github.com/Tomilola-ng) <sub>&#64;Tomilola-ng</sub> | **109** | 95 | 2 | 0 | 0 |
 | 110 | [Ogechukwu Justin](https://github.com/freshy969) <sub>&#64;freshy969</sub> | **102** | 0 | 0 | 0 | 1 |
-| 111 | [Bright Robert](https://github.com/guruskid) <sub>&#64;guruskid</sub> | **96** | 93 | 0 | 0 | 0 |
-| 112 | [Noble Osinachi](https://github.com/NobleOsinachi) <sub>&#64;NobleOsinachi</sub> | **95** | 88 | 2 | 0 | 0 |
-| 113 | [Esther Uzoma Ogbu](https://github.com/OgbuEsther) <sub>&#64;OgbuEsther</sub> | **92** | 66 | 10 | 0 | 0 |
+| 111 | [Esther Uzoma Ogbu](https://github.com/OgbuEsther) <sub>&#64;OgbuEsther</sub> | **101** | 73 | 10 | 0 | 0 |
+| 112 | [Bright Robert](https://github.com/guruskid) <sub>&#64;guruskid</sub> | **96** | 93 | 0 | 0 | 0 |
+| 113 | [Noble Osinachi](https://github.com/NobleOsinachi) <sub>&#64;NobleOsinachi</sub> | **95** | 88 | 2 | 0 | 0 |
 | 114 | [Tomiwa Idowu](https://github.com/cscoderr) <sub>&#64;cscoderr</sub> | **87** | 73 | 1 | 0 | 0 |
 | 115 | [Innocent Chukwuemeka](https://github.com/Innocent9712) <sub>&#64;Innocent9712</sub> | **84** | 69 | 7 | 0 | 0 |
 | 116 | [Daniel Njoku](https://github.com/njokdan) <sub>&#64;njokdan</sub> | **84** | 60 | 0 | 0 | 0 |
@@ -962,10 +962,10 @@
 | 126 | [Olawale Akinro](https://github.com/lexycole) <sub>&#64;lexycole</sub> | **50** | 9 | 2 | 0 | 0 |
 | 127 | [Prof. James D. T.](https://github.com/Official0mega) <sub>&#64;Official0mega</sub> | **48** | 43 | 0 | 0 | 0 |
 | 128 | [Chuks Opia](https://github.com/9jaswag) <sub>&#64;9jaswag</sub> | **43** | 27 | 0 | 0 | 0 |
-| 129 | [Abdulmalik Muhammad](https://github.com/codeships) <sub>&#64;codeships</sub> | **36** | 32 | 0 | 0 | 0 |
-| 130 | [Kanu Mike Chibundu](https://github.com/koachcode) <sub>&#64;koachcode</sub> | **35** | 10 | 8 | 0 | 0 |
-| 131 | [MUHAMMAD MANNIR AHMAD](https://github.com/manniru) <sub>&#64;manniru</sub> | **34** | 33 | 0 | 0 | 0 |
-| 132 | [Asaolu Elijah](https://github.com/AsaoluElijah) <sub>&#64;AsaoluElijah</sub> | **34** | 28 | 0 | 0 | 0 |
+| 129 | [Asaolu Elijah](https://github.com/AsaoluElijah) <sub>&#64;AsaoluElijah</sub> | **37** | 30 | 1 | 0 | 0 |
+| 130 | [Abdulmalik Muhammad](https://github.com/codeships) <sub>&#64;codeships</sub> | **36** | 32 | 0 | 0 | 0 |
+| 131 | [Kanu Mike Chibundu](https://github.com/koachcode) <sub>&#64;koachcode</sub> | **35** | 10 | 8 | 0 | 0 |
+| 132 | [MUHAMMAD MANNIR AHMAD](https://github.com/manniru) <sub>&#64;manniru</sub> | **34** | 33 | 0 | 0 | 0 |
 | 133 | [Adeyinka Michael Sotunde](https://github.com/Adeyinka-hub) <sub>&#64;Adeyinka-hub</sub> | **33** | 23 | 0 | 0 | 0 |
 | 134 | [Eloghosa Osagie](https://github.com/Elozzy) <sub>&#64;Elozzy</sub> | **32** | 22 | 6 | 0 | 0 |
 | 135 | [Emmanuel Umeh](https://github.com/Emmanuel-umeh) <sub>&#64;Emmanuel-umeh</sub> | **30** | 15 | 13 | 0 | 0 |
@@ -1052,7 +1052,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 166 of 1,576 discovered developers (1,410 awaiting measurement).
+- **Measured:** 166 of 1,578 discovered developers (1,412 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 1.

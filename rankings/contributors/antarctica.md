@@ -296,21 +296,21 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/hoverdart"><img src="https://avatars.githubusercontent.com/u/66713007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoverdart"><b>Shaurya Verma</b></a><br><sub>&#64;hoverdart · 5 followers</sub></td>
+<td align="right"><b>342</b></td>
+<td align="right">246</td>
+<td align="right">75</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/echo108471"><img src="https://avatars.githubusercontent.com/u/66149270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/echo108471"><b>Eugene Cho</b></a><br><sub>&#64;echo108471 · 31 followers</sub></td>
 <td align="right"><b>317</b></td>
 <td align="right">291</td>
 <td align="right">24</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/hoverdart"><img src="https://avatars.githubusercontent.com/u/66713007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoverdart"><b>Shaurya Verma</b></a><br><sub>&#64;hoverdart · 5 followers</sub></td>
-<td align="right"><b>314</b></td>
-<td align="right">245</td>
-<td align="right">49</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -603,10 +603,10 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/piplup7575"><img src="https://avatars.githubusercontent.com/u/88395302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piplup7575"><b>pipl</b></a><br><sub>&#64;piplup7575 · 90 followers</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">101</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>

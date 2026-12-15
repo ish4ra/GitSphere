@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 97</sub> | <a href="./developers/sao-tome-principe.md">👥<br><sub>Developers</sub><br><sub>🟢 21</sub></a> | <a href="./contributors/sao-tome-principe.md">🔥<br><sub>Contributors</sub><br><sub>🟢 7</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/sao-tome-principe.md">👥<br><sub>Developers</sub><br><sub>🟢 21</sub></a> | <a href="./contributors/sao-tome-principe.md">🔥<br><sub>Contributors</sub><br><sub>🟢 7</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>97</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;64 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ST.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;64 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ST.json">JSON</a>
 
 </div>
 
@@ -479,223 +479,244 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/EdmyPenhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdmyPenhor/customer-shopping-eda"><b>EdmyPenhor/customer-shopping-eda</b></a><br><sub>Exploratory data analysis of customer shopping behavior, including data cleaning, consistency checks, missing value tre…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/EdmyPenhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdmyPenhor/EdmyPenhor"><b>EdmyPenhor/EdmyPenhor</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><img src="https://github.com/EuclidesPn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EuclidesPn/EuclidesPn"><b>EuclidesPn/EuclidesPn</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">68</td>
-<td><img src="https://github.com/fredemarta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fredemarta/Projecto-"><b>fredemarta/Projecto-</b></a></td>
+<td><img src="https://github.com/EdmyPenhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdmyPenhor/public-procurement-dashboard"><b>EdmyPenhor/public-procurement-dashboard</b></a><br><sub>Advanced Excel Public Procurement &amp; Supplier Risk Dashboard</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/EuclidesPn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EuclidesPn/EuclidesPn"><b>EuclidesPn/EuclidesPn</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/fredemarta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fredemarta/Projecto-"><b>fredemarta/Projecto-</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/henilcioterras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henilcioterras/AtalhoDEVs-Java"><b>henilcioterras/AtalhoDEVs-Java</b></a><br><sub>Este repositório contem os arquivos do curso de java do canal AtalhoDEVs no Youtube</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/henilcioterras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henilcioterras/AtalhoDEVsExercicios"><b>henilcioterras/AtalhoDEVsExercicios</b></a><br><sub>Este repositório contem os arquivos dos exercícios de java do canal AtalhoDEVs no Youtube</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/henilcioterras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henilcioterras/Testes-Online-USTP---Disciplina-Specific"><b>henilcioterras/Testes-Online-USTP---Disciplina-Specific</b></a><br><sub>Bem-vindo ao Testes Online USTP - Disciplina-Specific! Aqui, cada professor tem a oportunidade de criar testes personal…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/JoaoNoel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoaoNoel/admin-tempalte"><b>JoaoNoel/admin-tempalte</b></a><br><sub>template for administration off project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
+<td><img src="https://github.com/joaopontifice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaopontifice/joaopontifice"><b>joaopontifice/joaopontifice</b></a><br><sub>Creating my own framework full-stak!</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/Api_professor_ustp"><b>JoelGraca/Api&#95;professor&#95;ustp</b></a><br><sub>Criação de uma api contendo os dados dos professores do curso de engenharia informática da USTP-FCT</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/Condificador-JavaScript"><b>JoelGraca/Condificador-JavaScript</b></a><br><sub>Sistema de Codificação e descodificação da senha.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/Cosumindo-API-de-Clima"><b>JoelGraca/Cosumindo-API-de-Clima</b></a><br><sub>Sistema que permite o consumo de uma api de previsão de tempo em cada cidade de um dado país.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/Sondagem-Eleitoral"><b>JoelGraca/Sondagem-Eleitoral</b></a><br><sub>Sistema de Sondagem eleitoral em São Tomé e Príncipe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/josias-gsd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josias-gsd/loveRepository-frontEnd"><b>josias-gsd/loveRepository-frontEnd</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><img src="https://github.com/kotvnaskefunmaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kotvnaskefunmaker/kotvnaskefunmaker"><b>kotvnaskefunmaker/kotvnaskefunmaker</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><img src="https://github.com/linkolndanyamirny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkolndanyamirny/linkolndanyamirny"><b>linkolndanyamirny/linkolndanyamirny</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/bdsvendas-frontend"><b>nevesade/bdsvendas-frontend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/carrosTop"><b>nevesade/carrosTop</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/desafioDIO-AppSeries"><b>nevesade/desafioDIO-AppSeries</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/dscatalog-bootcamp-React"><b>nevesade/dscatalog-bootcamp-React</b></a><br><sub>dscatalog: Catálogo de produtos</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/DsLocalizaLabs"><b>nevesade/DsLocalizaLabs</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/dsmeta"><b>nevesade/dsmeta</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/dssales-bc3"><b>nevesade/dssales-bc3</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/img-location"><b>nevesade/img-location</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/mobile-dscatalog"><b>nevesade/mobile-dscatalog</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/movieFlix-bc3"><b>nevesade/movieFlix-bc3</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/MyImages"><b>nevesade/MyImages</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/pj-asp-dotnet-mongo-infectado-virus"><b>nevesade/pj-asp-dotnet-mongo-infectado-virus</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/pj-DIO-testVaquinhaOnline"><b>nevesade/pj-DIO-testVaquinhaOnline</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/reactForm_EstudoDeCaso"><b>nevesade/reactForm&#95;EstudoDeCaso</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/sds_dsmovie"><b>nevesade/sds&#95;dsmovie</b></a><br><sub>DSMovie permite à visualização e avaliação de filmes.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/WebTestingRobotFramework"><b>nevesade/WebTestingRobotFramework</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>RobotFramework</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/pretpo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pretpo/RunJS"><b>pretpo/RunJS</b></a><br><sub>Run JavaScript instantly in your browser.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/thebestfragbetman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thebestfragbetman/thebestfragbetman"><b>thebestfragbetman/thebestfragbetman</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -707,23 +728,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>13 languages</b> — led by No language detected (24 repositories)</summary>
+<summary><b>14 languages</b> — led by No language detected (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 24 | ████████ | 11 | #7 <a href="https://github.com/denisquintasluiz/denisquintasluiz">denisquintasluiz/denisquintasluiz</a> |
-| Java | 20 | ██████▋ | 12 | #3 <a href="https://github.com/denisquintasluiz/Calculadora-Basica">denisquintasluiz/Calculadora-Basica</a> |
-| JavaScript | 17 | █████▋ | 16 | #4 <a href="https://github.com/denisquintasluiz/Calculo-de-IMC">denisquintasluiz/Calculo-de-IMC</a> |
-| HTML | 8 | ██▋ | 9 | #1 <a href="https://github.com/benildebonfim/Proj_Apresentacao">benildebonfim/Proj&#95;Apresentacao</a> |
-| TypeScript | 8 | ██▋ | 2 | #23 <a href="https://github.com/denisquintasluiz/Fiscalizacao-aluno-ustp">denisquintasluiz/Fiscalizacao-aluno-ustp</a> |
-| CSS | 5 | █▋ | 5 | #5 <a href="https://github.com/denisquintasluiz/Clima_Global">denisquintasluiz/Clima&#95;Global</a> |
-| Python | 4 | █▍ | 3 | #28 <a href="https://github.com/henilcioterras/Gest_Desport_Pyhon">henilcioterras/Gest&#95;Desport&#95;Pyhon</a> |
-| C# | 4 | █▍ | 1 | #49 <a href="https://github.com/nevesade/app-bank-transfert">nevesade/app-bank-transfert</a> |
-| PHP | 3 | █ | 2 | #31 <a href="https://github.com/henilcioterras/Padr_mvc_php">henilcioterras/Padr&#95;mvc&#95;php</a> |
-| C | 1 | ▍ | 2 | #10 <a href="https://github.com/denisquintasluiz/Linguagem-C-e-MYSQL">denisquintasluiz/Linguagem-C-e-MYSQL</a> |
-| Handlebars | 1 | ▍ | 1 | #26 <a href="https://github.com/denisquintasluiz/Salos.stp">denisquintasluiz/Salos.stp</a> |
-| Go | 1 | ▍ | 0 | #63 <a href="https://github.com/denisquintasluiz/nlw_journey_devops">denisquintasluiz/nlw&#95;journey&#95;devops</a> |
-| RobotFramework | 1 | ▍ | 0 | #95 <a href="https://github.com/nevesade/WebTestingRobotFramework">nevesade/WebTestingRobotFramework</a> |
+| No language detected | 26 | ████████ | 11 | #7 <a href="https://github.com/denisquintasluiz/denisquintasluiz">denisquintasluiz/denisquintasluiz</a> |
+| Java | 20 | ██████▏ | 12 | #3 <a href="https://github.com/denisquintasluiz/Calculadora-Basica">denisquintasluiz/Calculadora-Basica</a> |
+| JavaScript | 17 | █████▎ | 16 | #4 <a href="https://github.com/denisquintasluiz/Calculo-de-IMC">denisquintasluiz/Calculo-de-IMC</a> |
+| HTML | 8 | ██▌ | 9 | #1 <a href="https://github.com/benildebonfim/Proj_Apresentacao">benildebonfim/Proj&#95;Apresentacao</a> |
+| TypeScript | 8 | ██▌ | 2 | #23 <a href="https://github.com/denisquintasluiz/Fiscalizacao-aluno-ustp">denisquintasluiz/Fiscalizacao-aluno-ustp</a> |
+| CSS | 5 | █▌ | 5 | #5 <a href="https://github.com/denisquintasluiz/Clima_Global">denisquintasluiz/Clima&#95;Global</a> |
+| Python | 4 | █▎ | 3 | #28 <a href="https://github.com/henilcioterras/Gest_Desport_Pyhon">henilcioterras/Gest&#95;Desport&#95;Pyhon</a> |
+| C# | 4 | █▎ | 1 | #49 <a href="https://github.com/nevesade/app-bank-transfert">nevesade/app-bank-transfert</a> |
+| PHP | 3 | ▉ | 2 | #31 <a href="https://github.com/henilcioterras/Padr_mvc_php">henilcioterras/Padr&#95;mvc&#95;php</a> |
+| C | 1 | ▎ | 2 | #10 <a href="https://github.com/denisquintasluiz/Linguagem-C-e-MYSQL">denisquintasluiz/Linguagem-C-e-MYSQL</a> |
+| Handlebars | 1 | ▎ | 1 | #26 <a href="https://github.com/denisquintasluiz/Salos.stp">denisquintasluiz/Salos.stp</a> |
+| Go | 1 | ▎ | 0 | #63 <a href="https://github.com/denisquintasluiz/nlw_journey_devops">denisquintasluiz/nlw&#95;journey&#95;devops</a> |
+| Jupyter Notebook | 1 | ▎ | 0 | #66 <a href="https://github.com/EdmyPenhor/customer-shopping-eda">EdmyPenhor/customer-shopping-eda</a> |
+| RobotFramework | 1 | ▎ | 0 | #98 <a href="https://github.com/nevesade/WebTestingRobotFramework">nevesade/WebTestingRobotFramework</a> |
 
 </details>
 
@@ -732,8 +754,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 97 attributed candidates are tracked.
-- 14 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 100 attributed candidates are tracked.
+- 11 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

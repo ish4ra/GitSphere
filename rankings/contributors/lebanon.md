@@ -287,6 +287,15 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/AmerAbb"><img src="https://avatars.githubusercontent.com/u/31899206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmerAbb"><b>AmerAbb</b></a><br><sub>&#64;AmerAbb · 0 followers</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">105</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/Moemen12"><img src="https://avatars.githubusercontent.com/u/99843903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moemen12"><b>moemen saadeh</b></a><br><sub>&#64;Moemen12 · 61 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">85</td>
@@ -295,22 +304,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/callmephil"><img src="https://avatars.githubusercontent.com/u/2213079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/callmephil"><b>Phil</b></a><br><sub>&#64;callmephil · 49 followers</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">3</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">87</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/AmerAbb"><img src="https://avatars.githubusercontent.com/u/31899206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmerAbb"><b>AmerAbb</b></a><br><sub>&#64;AmerAbb · 0 followers</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">86</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -990,7 +990,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Phil](https://github.com/callmephil) <sub>&#64;callmephil</sub> | **87** | #31 |
+| 🥇 | [Phil](https://github.com/callmephil) <sub>&#64;callmephil</sub> | **87** | #32 |
 | 🥈 | [Khaled Saeed](https://github.com/KhaledSaeed18) <sub>&#64;KhaledSaeed18</sub> | **56** | #1 |
 | 🥉 | [Jay Khawaja](https://github.com/jihadkhawaja) <sub>&#64;jihadkhawaja</sub> | **36** | #9 |
 | 4 | [Fadi Nicolas Zahhar](https://github.com/FadiZahhar) <sub>&#64;FadiZahhar</sub> | **26** | #23 |

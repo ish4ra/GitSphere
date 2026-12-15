@@ -89,15 +89,6 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/SatriaSuriaAriffin"><img src="https://avatars.githubusercontent.com/u/57977752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SatriaSuriaAriffin"><b>Satria Suria</b></a><br><sub>&#64;SatriaSuriaAriffin · 1 followers</sub></td>
-<td align="right"><b>254</b></td>
-<td align="right">174</td>
-<td align="right">58</td>
-<td align="right">0</td>
-<td align="right">21</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/bumplzz69"><img src="https://avatars.githubusercontent.com/u/12493098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bumplzz69"><b>Eddie</b></a><br><sub>&#64;bumplzz69 · 5 followers</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">0</td>
@@ -106,7 +97,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/mintongli0125"><img src="https://avatars.githubusercontent.com/u/233198277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mintongli0125"><b>Mintong</b></a><br><sub>&#64;mintongli0125 · 1 followers</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">191</td>
@@ -115,13 +106,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><a href="https://github.com/Zylioth"><img src="https://avatars.githubusercontent.com/u/180102364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zylioth"><b>Muhammad Amir Sabrin bin Mohamad Ali</b></a><br><sub>&#64;Zylioth · 7 followers</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">167</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/SatriaSuriaAriffin"><img src="https://avatars.githubusercontent.com/u/57977752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SatriaSuriaAriffin"><b>Satria Suria</b></a><br><sub>&#64;SatriaSuriaAriffin · 1 followers</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">120</td>
+<td align="right">44</td>
+<td align="right">0</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -774,10 +774,10 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Christopher Stephen Walker](https://github.com/chriswalker-afk) <sub>&#64;chriswalker-afk</sub> | **989** | #1 |
 | 🥈 | [Grey Matter Coffee Werks](https://github.com/greymattercoffeewerks) <sub>&#64;greymattercoffeewerks</sub> | **714** | #3 |
-| 🥉 | [Eddie](https://github.com/bumplzz69) <sub>&#64;bumplzz69</sub> | **213** | #9 |
+| 🥉 | [Eddie](https://github.com/bumplzz69) <sub>&#64;bumplzz69</sub> | **213** | #8 |
 | 4 | [Danial Othman](https://github.com/danialothman) <sub>&#64;danialothman</sub> | **100** | #7 |
 | 5 | [Amirul Menjeni](https://github.com/amirulmenjeni) <sub>&#64;amirulmenjeni</sub> | **58** | #5 |
-| 6 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **58** | #8 |
+| 6 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **44** | #11 |
 | 7 | [Timothy Lim](https://github.com/thewheat) <sub>&#64;thewheat</sub> | **42** | #23 |
 | 8 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **37** | #6 |
 | 9 | [Daniel Ridzwan Bin Mohamad](https://github.com/DannyRidz) <sub>&#64;DannyRidz</sub> | **29** | #4 |
@@ -795,7 +795,7 @@
 | 🥉 | [Timothy Lim](https://github.com/thewheat) <sub>&#64;thewheat</sub> | **3** | #23 |
 | 4 | [Hafiz Izzuddin](https://github.com/hfzizz) <sub>&#64;hfzizz</sub> | **2** | #32 |
 | 5 | [Grey Matter Coffee Werks](https://github.com/greymattercoffeewerks) <sub>&#64;greymattercoffeewerks</sub> | **1** | #3 |
-| 6 | [Eddie](https://github.com/bumplzz69) <sub>&#64;bumplzz69</sub> | **1** | #9 |
+| 6 | [Eddie](https://github.com/bumplzz69) <sub>&#64;bumplzz69</sub> | **1** | #8 |
 
 </details>
 
@@ -806,14 +806,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **27** | #6 |
 | 🥈 | [Amirul Menjeni](https://github.com/amirulmenjeni) <sub>&#64;amirulmenjeni</sub> | **23** | #5 |
-| 🥉 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **21** | #8 |
-| 4 | [Prince Alip Robin Clinton (Mohamad Alip…](https://github.com/princealip211-sketch) <sub>&#64;princealip211-sketch</sub> | **12** | #20 |
+| 🥉 | [Prince Alip Robin Clinton (Mohamad Alip…](https://github.com/princealip211-sketch) <sub>&#64;princealip211-sketch</sub> | **12** | #20 |
+| 4 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **4** | #11 |
 | 5 | [Nathaniel](https://github.com/nathanielcwm) <sub>&#64;nathanielcwm</sub> | **4** | #25 |
 | 6 | [Hazwan Mohaimin](https://github.com/HazwanMohaimin) <sub>&#64;HazwanMohaimin</sub> | **4** | #52 |
 | 7 | [Christopher Stephen Walker](https://github.com/chriswalker-afk) <sub>&#64;chriswalker-afk</sub> | **3** | #1 |
 | 8 | [PenguinMiaou](https://github.com/PenguinMiaou) <sub>&#64;PenguinMiaou</sub> | **3** | #19 |
 | 9 | [Zam HS](https://github.com/zam-hs) <sub>&#64;zam-hs</sub> | **3** | #26 |
-| 10 | [Muhammad Amir Sabrin bin Mohamad Ali](https://github.com/Zylioth) <sub>&#64;Zylioth</sub> | **2** | #11 |
+| 10 | [Muhammad Amir Sabrin bin Mohamad Ali](https://github.com/Zylioth) <sub>&#64;Zylioth</sub> | **2** | #10 |
 
 </details>
 
@@ -824,7 +824,7 @@
 - **Measured:** 192 of 350 discovered developers (158 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 32 of 47 in round 1.
+- **Location discovery:** term 35 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/mgedmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgedmin/objgraph"><b>mgedmin/objgraph</b></a><br><sub>Visually explore Python object graphs</sub></td>
 <td align="right"><b>840</b></td>
-<td align="right">74</td>
+<td align="right">73</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/espkvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/espkvm/espkvm"><b>espkvm/espkvm</b></a><br><sub>IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS</sub></td>
+<td align="right"><b>779</b></td>
+<td align="right">57</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/vkuznecovas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vkuznecovas/mouthful"><b>vkuznecovas/mouthful</b></a><br><sub>Mouthful is a self-hosted alternative to Disqus</sub></td>
 <td align="right"><b>777</b></td>
 <td align="right">43</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><img src="https://github.com/espkvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/espkvm/espkvm"><b>espkvm/espkvm</b></a><br><sub>IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS</sub></td>
-<td align="right"><b>768</b></td>
-<td align="right">56</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/gytis-ivaskevicius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gytis-ivaskevicius/flake-utils-plus"><b>gytis-ivaskevicius/flake-utils-plus</b></a><br><sub>Use Nix flakes without any fluff.</sub></td>
-<td align="right"><b>546</b></td>
+<td align="right"><b>547</b></td>
 <td align="right">56</td>
 <td>Nix</td>
 </tr>

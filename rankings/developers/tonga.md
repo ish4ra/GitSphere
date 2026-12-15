@@ -157,9 +157,9 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/quorvaep-oss"><img src="https://avatars.githubusercontent.com/u/238707471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quorvaep-oss"><b>JP</b></a><br><sub>&#64;quorvaep-oss</sub></td>
+<td><a href="https://github.com/joaquimaugusto2008"><img src="https://avatars.githubusercontent.com/u/238707471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joaquimaugusto2008"><b>JP</b></a><br><sub>&#64;joaquimaugusto2008</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>

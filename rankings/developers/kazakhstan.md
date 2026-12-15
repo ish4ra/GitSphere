@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Nai64"><img src="https://avatars.githubusercontent.com/u/122532548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nai64"><b>nai</b></a><br><sub>&#64;Nai64</sub></td>
-<td align="right"><b>8,439</b></td>
+<td align="right"><b>8,448</b></td>
 <td align="right">10</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Sh3lldon"><img src="https://avatars.githubusercontent.com/u/78950174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sh3lldon"><b>Sh3lldon</b></a><br><sub>&#64;Sh3lldon</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">10</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -774,11 +774,11 @@
 | 140 | [Baglan Dosmagambetov](https://github.com/Baglan) <sub>&#64;Baglan</sub> | **47** | 40 | <sub>Kazakhstan</sub> |
 | 141 | [Aryn](https://github.com/arynyklas) <sub>&#64;arynyklas</sub> | **47** | 0 | <sub>🇰🇿 Kazakhstan</sub> |
 | 142 | [ItsJesewe](https://github.com/Jesewe) <sub>&#64;Jesewe</sub> | **46** | 0 | <sub>Kazakhstan</sub> |
-| 143 | [Denis Dyakov](https://github.com/d2r2) <sub>&#64;d2r2</sub> | **45** | 0 | <sub>Almaty, Kazakhstan</sub> |
-| 144 | [Berkut Karlibay](https://github.com/indicozy) <sub>&#64;indicozy</sub> | **45** | 0 | <sub>Astana, Kazakhstan</sub> |
-| 145 | [tektology](https://github.com/mduisenov) <sub>&#64;mduisenov</sub> | **44** | 0 | <sub>Alma-ata</sub> |
-| 146 | [mfhonley](https://github.com/mfhonley) <sub>&#64;mfhonley</sub> | **44** | 0 | <sub>Kazakhstan</sub> |
-| 147 | [Alisher Abenov](https://github.com/TheAlisher) <sub>&#64;TheAlisher</sub> | **44** | 0 | <sub>Almaty, Kazakhstan</sub> |
+| 143 | [Berkut Karlibay](https://github.com/indicozy) <sub>&#64;indicozy</sub> | **45** | 67 | <sub>Astana, Kazakhstan</sub> |
+| 144 | [Denis Dyakov](https://github.com/d2r2) <sub>&#64;d2r2</sub> | **45** | 0 | <sub>Almaty, Kazakhstan</sub> |
+| 145 | [Alisher Abenov](https://github.com/TheAlisher) <sub>&#64;TheAlisher</sub> | **44** | 45 | <sub>Almaty, Kazakhstan</sub> |
+| 146 | [tektology](https://github.com/mduisenov) <sub>&#64;mduisenov</sub> | **44** | 0 | <sub>Alma-ata</sub> |
+| 147 | [mfhonley](https://github.com/mfhonley) <sub>&#64;mfhonley</sub> | **44** | 0 | <sub>Kazakhstan</sub> |
 | 148 | [Binur Konarbai](https://github.com/binchik) <sub>&#64;binchik</sub> | **42** | 0 | <sub>Kazakhstan, Almaty</sub> |
 | 149 | [Mikhail Saidov](https://github.com/mikhailsdv) <sub>&#64;mikhailsdv</sub> | **42** | 0 | <sub>Almaty, Kazakhstan</sub> |
 | 150 | [Shakhizat Nurgaliyev](https://github.com/shahizat) <sub>&#64;shahizat</sub> | **41** | 33 | <sub>Kazakhstan</sub> |

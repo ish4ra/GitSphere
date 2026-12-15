@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Daniel0110000"><img src="https://avatars.githubusercontent.com/u/108102267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daniel0110000"><b>Daniel Blas</b></a><br><sub>&#64;Daniel0110000</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">19</td>
 <td><sub>Guatemala</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/eylles"><img src="https://avatars.githubusercontent.com/u/33670677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eylles"><b>eylles</b></a><br><sub>&#64;eylles</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">83</td>
 <td><sub>Guatemala</sub></td>
 </tr>

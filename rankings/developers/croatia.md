@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin</sub></td>
-<td align="right"><b>37,591</b></td>
+<td align="right"><b>37,592</b></td>
 <td align="right">173</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><a href="https://github.com/dottyboy"><img src="https://avatars.githubusercontent.com/u/15633926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dottyboy"><b>Dottyboy</b></a><br><sub>&#64;dottyboy</sub></td>
 <td align="right"><b>131</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Croatia</sub></td>
 </tr>
 <tr>
@@ -523,7 +523,7 @@
 <td align="right">72</td>
 <td><a href="https://github.com/tonyiboy"><img src="https://avatars.githubusercontent.com/u/126675750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonyiboy"><b>Antonio</b></a><br><sub>&#64;tonyiboy</sub></td>
 <td align="right"><b>120</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><sub>Croatia</sub></td>
 </tr>
 <tr>
@@ -809,9 +809,9 @@
 | 175 | [Nikica Jokic](https://github.com/neektza) <sub>&#64;neektza</sub> | **56** | 51 | <sub>Zagreb, Croatia</sub> |
 | 176 | [Davor Kapša](https://github.com/dvrkps) <sub>&#64;dvrkps</sub> | **56** | 4 | <sub>Europe, Croatia, Bjelovar</sub> |
 | 177 | [Tomislav Tenodi](https://github.com/tenodi) <sub>&#64;tenodi</sub> | **56** | 0 | <sub>Zagreb</sub> |
-| 178 | [Josip Ćavar](https://github.com/jcavar) <sub>&#64;jcavar</sub> | **55** | 79 | <sub>Dubrovnik, Croatia</sub> |
-| 179 | [Nenad Ticaric](https://github.com/nticaric) <sub>&#64;nticaric</sub> | **55** | 45 | <sub>Zagreb, Croatia</sub> |
-| 180 | [Nikola Plejic](https://github.com/nikolaplejic) <sub>&#64;nikolaplejic</sub> | **55** | 31 | <sub>Zagreb, Croatia</sub> |
+| 178 | [Nenad Ticaric](https://github.com/nticaric) <sub>&#64;nticaric</sub> | **55** | 45 | <sub>Zagreb, Croatia</sub> |
+| 179 | [Nikola Plejic](https://github.com/nikolaplejic) <sub>&#64;nikolaplejic</sub> | **55** | 31 | <sub>Zagreb, Croatia</sub> |
+| 180 | [Josip Ćavar](https://github.com/jcavar) <sub>&#64;jcavar</sub> | **54** | 79 | <sub>Dubrovnik, Croatia</sub> |
 | 181 | [Bruno Jurković](https://github.com/BrunoJurkovic) <sub>&#64;BrunoJurkovic</sub> | **54** | 27 | <sub>Karlovac, Croatia</sub> |
 | 182 | [Karlo Mikus](https://github.com/karlomikus) <sub>&#64;karlomikus</sub> | **53** | 51 | <sub>Zagreb, Croatia</sub> |
 | 183 | [Davor Grubelić](https://github.com/dgrubelic) <sub>&#64;dgrubelic</sub> | **53** | 36 | <sub>Osijek, Croatia</sub> |

@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/jeremi"><img src="https://avatars.githubusercontent.com/u/9537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeremi"><b>Jeremi Joslin</b></a><br><sub>&#64;jeremi · 103 followers</sub></td>
+<td><a href="https://github.com/jeremi"><img src="https://avatars.githubusercontent.com/u/9537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeremi"><b>Jeremi Joslin</b></a><br><sub>&#64;jeremi · 104 followers</sub></td>
 <td align="right"><b>14,627</b></td>
 <td align="right">10,745</td>
 <td align="right">1,872</td>
@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/strickyak"><img src="https://avatars.githubusercontent.com/u/73520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strickyak"><b>Strick Yak (Henry Strickland) (whence, whither)</b></a><br><sub>&#64;strickyak · 106 followers</sub></td>
+<td><a href="https://github.com/strickyak"><img src="https://avatars.githubusercontent.com/u/73520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strickyak"><b>Strick Yak (Henry Strickland) (whence, whither)</b></a><br><sub>&#64;strickyak · 105 followers</sub></td>
 <td align="right"><b>1,825</b></td>
 <td align="right">1,778</td>
 <td align="right">0</td>
@@ -396,11 +396,11 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/siriwatknp"><img src="https://avatars.githubusercontent.com/u/18292247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siriwatknp"><b>Siriwat K</b></a><br><sub>&#64;siriwatknp · 934 followers</sub></td>
-<td align="right"><b>950</b></td>
-<td align="right">508</td>
-<td align="right">178</td>
-<td align="right">233</td>
-<td align="right">22</td>
+<td align="right"><b>994</b></td>
+<td align="right">523</td>
+<td align="right">199</td>
+<td align="right">240</td>
+<td align="right">23</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -431,6 +431,15 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/akexorcist"><img src="https://avatars.githubusercontent.com/u/1949576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akexorcist"><b>Akexorcist</b></a><br><sub>&#64;akexorcist · 1,100 followers</sub></td>
+<td align="right"><b>755</b></td>
+<td align="right">672</td>
+<td align="right">61</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/siongui"><img src="https://avatars.githubusercontent.com/u/2153023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siongui"><b>Siong-Ui Te (戴上為)</b></a><br><sub>&#64;siongui · 121 followers</sub></td>
 <td align="right"><b>747</b></td>
 <td align="right">747</td>
@@ -439,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/liruqi"><img src="https://avatars.githubusercontent.com/u/244492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liruqi"><b>Ruqi</b></a><br><sub>&#64;liruqi · 464 followers</sub></td>
 <td align="right"><b>747</b></td>
 <td align="right">617</td>
@@ -448,22 +457,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/laiso"><img src="https://avatars.githubusercontent.com/u/39830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laiso"><b>laiso/Kazuya HIRASAWA</b></a><br><sub>&#64;laiso · 272 followers</sub></td>
 <td align="right"><b>741</b></td>
 <td align="right">555</td>
 <td align="right">107</td>
 <td align="right">20</td>
 <td align="right">44</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/akexorcist"><img src="https://avatars.githubusercontent.com/u/1949576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akexorcist"><b>Akexorcist</b></a><br><sub>&#64;akexorcist · 1,100 followers</sub></td>
-<td align="right"><b>724</b></td>
-<td align="right">626</td>
-<td align="right">71</td>
-<td align="right">0</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -539,7 +539,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/Celesca"><img src="https://avatars.githubusercontent.com/u/121187906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Celesca"><b>Sawit Koseeyaumporn</b></a><br><sub>&#64;Celesca · 102 followers</sub></td>
+<td><a href="https://github.com/Celesca"><img src="https://avatars.githubusercontent.com/u/121187906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Celesca"><b>Sawit Koseeyaumporn</b></a><br><sub>&#64;Celesca · 103 followers</sub></td>
 <td align="right"><b>597</b></td>
 <td align="right">513</td>
 <td align="right">47</td>
@@ -692,19 +692,19 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/pallat"><img src="https://avatars.githubusercontent.com/u/7007368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pallat"><b>Pallat Anchaleechamaikorn</b></a><br><sub>&#64;pallat · 259 followers</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">319</td>
-<td align="right">0</td>
+<td><a href="https://github.com/SiwakornPhimpanit"><img src="https://avatars.githubusercontent.com/u/211640734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiwakornPhimpanit"><b>Siwakorn Phimpanit</b></a><br><sub>&#64;SiwakornPhimpanit · 238 followers</sub></td>
+<td align="right"><b>328</b></td>
+<td align="right">222</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/SiwakornPhimpanit"><img src="https://avatars.githubusercontent.com/u/211640734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiwakornPhimpanit"><b>Siwakorn Phimpanit</b></a><br><sub>&#64;SiwakornPhimpanit · 237 followers</sub></td>
-<td align="right"><b>325</b></td>
-<td align="right">219</td>
-<td align="right">5</td>
+<td><a href="https://github.com/pallat"><img src="https://avatars.githubusercontent.com/u/7007368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pallat"><b>Pallat Anchaleechamaikorn</b></a><br><sub>&#64;pallat · 259 followers</sub></td>
+<td align="right"><b>326</b></td>
+<td align="right">319</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1010,7 +1010,7 @@
 | 🥇 | [Phoomparin Mano](https://github.com/heypoom) <sub>&#64;heypoom</sub> | **608** | #8 |
 | 🥈 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **601** | #15 |
 | 🥉 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **464** | #38 |
-| 4 | [Siriwat K](https://github.com/siriwatknp) <sub>&#64;siriwatknp</sub> | **233** | #42 |
+| 4 | [Siriwat K](https://github.com/siriwatknp) <sub>&#64;siriwatknp</sub> | **240** | #42 |
 | 5 | [Vladimir Rudnykh](https://github.com/dreadatour) <sub>&#64;dreadatour</sub> | **135** | #80 |
 | 6 | [Nat](https://github.com/nazt) <sub>&#64;nazt</sub> | **92** | #1 |
 | 7 | [Shahar &quot;Dawn&quot; Or](https://github.com/mightyiam) <sub>&#64;mightyiam</sub> | **74** | #29 |

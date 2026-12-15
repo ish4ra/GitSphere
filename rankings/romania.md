@@ -655,14 +655,14 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/ionelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionelmc/python-hunter"><b>ionelmc/python-hunter</b></a><br><sub>Hunter is a flexible code tracing toolkit.</sub></td>
-<td align="right"><b>872</b></td>
+<td align="right"><b>871</b></td>
 <td align="right">52</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/cubedro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cubedro/eth-netstats"><b>cubedro/eth-netstats</b></a><br><sub>Ethereum Network Stats</sub></td>
-<td align="right"><b>857</b></td>
+<td align="right"><b>858</b></td>
 <td align="right">544</td>
 <td>JavaScript</td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/peterbuga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peterbuga/HASS-sonoff-ewelink"><b>peterbuga/HASS-sonoff-ewelink</b></a> <sub>archived</sub><br><sub>Home Assistant component to control Sonoff/eWeLink devices with original firmware</sub></td>
-<td align="right"><b>789</b></td>
+<td align="right"><b>788</b></td>
 <td align="right">280</td>
 <td>Python</td>
 </tr>

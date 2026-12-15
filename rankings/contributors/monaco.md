@@ -19,26 +19,26 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>04 Dec 2025</b> to <b>04 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/kiminmonaco"><img src="https://avatars.githubusercontent.com/u/106341436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiminmonaco"><b>Kim Dachung</b></a><br><sub>&#64;kiminmonaco · 0 followers</sub></td>
-<td align="right"><b>1,787</b></td>
-<td align="right">1,786</td>
-<td align="right">0</td>
+<td><a href="https://github.com/KristofM854"><img src="https://avatars.githubusercontent.com/u/144924265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KristofM854"><b>Kristof Moeller</b></a><br><sub>&#64;KristofM854 · 1 followers</sub></td>
+<td align="right"><b>1,826</b></td>
+<td align="right">1,259</td>
+<td align="right">560</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/KristofM854"><img src="https://avatars.githubusercontent.com/u/144924265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KristofM854"><b>Kristof Moeller</b></a><br><sub>&#64;KristofM854 · 1 followers</sub></td>
-<td align="right"><b>1,786</b></td>
-<td align="right">1,239</td>
-<td align="right">541</td>
+<td><a href="https://github.com/kiminmonaco"><img src="https://avatars.githubusercontent.com/u/106341436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiminmonaco"><b>Kim Dachung</b></a><br><sub>&#64;kiminmonaco · 0 followers</sub></td>
+<td align="right"><b>1,787</b></td>
+<td align="right">1,786</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -835,7 +835,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Kristof Moeller](https://github.com/KristofM854) <sub>&#64;KristofM854</sub> | **541** | #2 |
+| 🥇 | [Kristof Moeller](https://github.com/KristofM854) <sub>&#64;KristofM854</sub> | **560** | #1 |
 | 🥈 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **254** | #4 |
 | 🥉 | [𝐀𝐱𝐞𝐥𝐥𝐞 💫](https://github.com/MissAxelle) <sub>&#64;MissAxelle</sub> | **200** | #6 |
 | 4 | [Cocotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **82** | #13 |

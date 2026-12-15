@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/paracycle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paracycle/slackthemes"><b>paracycle/slackthemes</b></a><br><sub>A Slack sidebar theme browser</sub></td>
 <td align="right"><b>872</b></td>
-<td align="right">247</td>
+<td align="right">246</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/ContentBlocker"><b>AdguardTeam/ContentBlocker</b></a><br><sub>Content blocking extension for Samsung Internet and Yandex Browser</sub></td>
 <td align="right"><b>777</b></td>
-<td align="right">158</td>
+<td align="right">159</td>
 <td>Java</td>
 </tr>
 <tr>

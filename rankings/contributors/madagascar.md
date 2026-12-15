@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/HeryTal"><img src="https://avatars.githubusercontent.com/u/142089902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeryTal"><b>RAHERINIRINA Jocelyn</b></a><br><sub>&#64;HeryTal · 80 followers</sub></td>
+<td><a href="https://github.com/HeryTal"><img src="https://avatars.githubusercontent.com/u/142089902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeryTal"><b>RAHERINIRINA Jocelyn</b></a><br><sub>&#64;HeryTal · 79 followers</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">264</td>
 <td align="right">0</td>
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/andostronaut"><img src="https://avatars.githubusercontent.com/u/65276708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andostronaut"><b>Ando</b></a><br><sub>&#64;andostronaut · 101 followers</sub></td>
+<td><a href="https://github.com/andostronaut"><img src="https://avatars.githubusercontent.com/u/65276708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andostronaut"><b>Ando</b></a><br><sub>&#64;andostronaut · 102 followers</sub></td>
 <td align="right"><b>247</b></td>
 <td align="right">160</td>
 <td align="right">43</td>
@@ -476,21 +476,21 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/Stephan30206"><img src="https://avatars.githubusercontent.com/u/184386435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephan30206"><b>Stéphan ANDRIAMITANTSOA</b></a><br><sub>&#64;Stephan30206 · 148 followers</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">151</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/andrianarivo"><img src="https://avatars.githubusercontent.com/u/32914511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrianarivo"><b>David Andrianarivo</b></a><br><sub>&#64;andrianarivo · 53 followers</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">178</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/Stephan30206"><img src="https://avatars.githubusercontent.com/u/184386435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephan30206"><b>Stéphan ANDRIAMITANTSOA</b></a><br><sub>&#64;Stephan30206 · 148 followers</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">144</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -908,18 +908,18 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/mcrai-dev"><img src="https://avatars.githubusercontent.com/u/62558016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcrai-dev"><b>mcrai laydam</b></a><br><sub>&#64;mcrai-dev · 3 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">23</td>
+<td><a href="https://github.com/naojulius"><img src="https://avatars.githubusercontent.com/u/32788004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naojulius"><b>Nao Julius</b></a><br><sub>&#64;naojulius · 4 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/drowolath"><img src="https://avatars.githubusercontent.com/u/622651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drowolath"><b>Thomas Ayih-Akakpo</b></a><br><sub>&#64;drowolath · 61 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">26</td>
+<td><a href="https://github.com/mcrai-dev"><img src="https://avatars.githubusercontent.com/u/62558016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcrai-dev"><b>mcrai laydam</b></a><br><sub>&#64;mcrai-dev · 3 followers</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -934,8 +934,8 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [MANAMPISOA Mamitiana Landry](https://github.com/Manampisoalandry) <sub>&#64;Manampisoalandry</sub> | **30** | 26 | 0 | 0 | 0 |
-| 102 | [Nao Julius](https://github.com/naojulius) <sub>&#64;naojulius</sub> | **30** | 16 | 0 | 0 | 0 |
+| 101 | [Thomas Ayih-Akakpo](https://github.com/drowolath) <sub>&#64;drowolath</sub> | **30** | 26 | 0 | 0 | 0 |
+| 102 | [MANAMPISOA Mamitiana Landry](https://github.com/Manampisoalandry) <sub>&#64;Manampisoalandry</sub> | **30** | 26 | 0 | 0 | 0 |
 | 103 | [Marc RAZANAJATOVO](https://github.com/MarcHerilala) <sub>&#64;MarcHerilala</sub> | **29** | 25 | 2 | 0 | 0 |
 | 104 | [Limbi](https://github.com/Limbi32) <sub>&#64;Limbi32</sub> | **28** | 13 | 0 | 0 | 0 |
 | 105 | [Tojonirina Hasiniaina](https://github.com/has6niaina) <sub>&#64;has6niaina</sub> | **27** | 0 | 27 | 0 | 0 |

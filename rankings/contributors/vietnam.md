@@ -90,10 +90,10 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/HoangTran0410"><img src="https://avatars.githubusercontent.com/u/36368107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HoangTran0410"><b>Hoang Tran</b></a><br><sub>&#64;HoangTran0410 · 514 followers</sub></td>
-<td align="right"><b>5,952</b></td>
-<td align="right">5,875</td>
+<td align="right"><b>6,031</b></td>
+<td align="right">5,959</td>
 <td align="right">11</td>
-<td align="right">4</td>
+<td align="right">6</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -540,7 +540,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/TDFS-Dom"><img src="https://avatars.githubusercontent.com/u/12974761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TDFS-Dom"><b>Nguyễn Hữu Toàn</b></a><br><sub>&#64;TDFS-Dom · 116 followers</sub></td>
-<td align="right"><b>288</b></td>
+<td align="right"><b>285</b></td>
 <td align="right">204</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -828,11 +828,11 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/lexuanquynh"><img src="https://avatars.githubusercontent.com/u/17588791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lexuanquynh"><b>Le Quynh</b></a><br><sub>&#64;lexuanquynh · 120 followers</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">35</td>
+<td align="right"><b>84</b></td>
+<td align="right">34</td>
 <td align="right">25</td>
 <td align="right">0</td>
-<td align="right">25</td>
+<td align="right">24</td>
 </tr>
 <tr>
 <td align="right">91</td>

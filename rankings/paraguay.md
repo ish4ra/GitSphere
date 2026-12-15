@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/AppsBoulevard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AppsBoulevard/ABVideoRangeSlider"><b>AppsBoulevard/ABVideoRangeSlider</b></a><br><sub>Simple video range slider written in Swift 3</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">68</td>
 <td>Swift</td>
 </tr>
@@ -744,7 +744,7 @@
 | Rust | 3 | █▍ | 264 | #15 <a href="https://github.com/nemesiscodex/actix-todo">nemesiscodex/actix-todo</a> |
 | Shell | 3 | █▍ | 230 | #23 <a href="https://github.com/NodesBlocks/Haqq-Network">NodesBlocks/Haqq-Network</a> |
 | Kotlin | 3 | █▍ | 208 | #31 <a href="https://github.com/pwh-pwh/fuck_shake">pwh-pwh/fuck&#95;shake</a> |
-| Swift | 2 | ▉ | 160 | #22 <a href="https://github.com/AppsBoulevard/ABVideoRangeSlider">AppsBoulevard/ABVideoRangeSlider</a> |
+| Swift | 2 | ▉ | 159 | #22 <a href="https://github.com/AppsBoulevard/ABVideoRangeSlider">AppsBoulevard/ABVideoRangeSlider</a> |
 | Lua | 2 | ▉ | 136 | #28 <a href="https://github.com/olrtg/nvim-emmet">olrtg/nvim-emmet</a> |
 | Ruby | 2 | ▉ | 53 | #73 <a href="https://github.com/matiasinsaurralde/wikipedia">matiasinsaurralde/wikipedia</a> |
 | Roff | 1 | ▌ | 1.3k | #4 <a href="https://github.com/matiasinsaurralde/facebook-tunnel">matiasinsaurralde/facebook-tunnel</a> |

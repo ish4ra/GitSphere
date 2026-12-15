@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/AsselAlAssel"><img src="https://avatars.githubusercontent.com/u/77459566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AsselAlAssel"><b>AsselAlAssel</b></a><br><sub>&#64;AsselAlAssel</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">60</td>
-<td><sub>Jenin, Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/bsaqqa"><img src="https://avatars.githubusercontent.com/u/21352835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsaqqa"><b>Baraa A. Al-Saqqa</b></a><br><sub>&#64;bsaqqa</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">28</td>
 <td><sub>Palestine, Gaza</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/AsselAlAssel"><img src="https://avatars.githubusercontent.com/u/77459566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AsselAlAssel"><b>AsselAlAssel</b></a><br><sub>&#64;AsselAlAssel</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">60</td>
+<td><sub>Jenin, Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>

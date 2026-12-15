@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jh3y"><img src="https://avatars.githubusercontent.com/u/842246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jh3y"><b>Jhey Tompkins</b></a><br><sub>&#64;jh3y</sub></td>
-<td align="right"><b>3,459</b></td>
+<td align="right"><b>3,460</b></td>
 <td align="right">145</td>
 <td><sub>Null Island</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/birkir"><img src="https://avatars.githubusercontent.com/u/180773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/birkir"><b>Birkir Gudjonsson</b></a><br><sub>&#64;birkir</sub></td>
-<td align="right"><b>452</b></td>
+<td align="right"><b>453</b></td>
 <td align="right">83</td>
 <td><sub>Reykjavík, Iceland</sub></td>
 </tr>
@@ -409,17 +409,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/phayes"><img src="https://avatars.githubusercontent.com/u/207037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phayes"><b>Patrick Hayes</b></a><br><sub>&#64;phayes</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">170</td>
-<td><sub>Vancouver Island</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/CrystalsFalling"><img src="https://avatars.githubusercontent.com/u/210673694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrystalsFalling"><b>⋆. 𐙚 ˚𝓓𝓲𝓶𝓸𝓻𝓲𝓶ꭿ⁀➴𝓲𝓼𝓼𝔂 ₊ ⊹ּ ֶָ֢.𖹭𓍲﹋﹋ֶָ֢⊹𐙚 ꒱</b></a><br><sub>&#64;CrystalsFalling</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">0</td>
 <td><sub>☆ . safe serv 1 ..~ ch area ..~ sometimesss isl…</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/phayes"><img src="https://avatars.githubusercontent.com/u/207037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phayes"><b>Patrick Hayes</b></a><br><sub>&#64;phayes</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">170</td>
+<td><sub>Vancouver Island</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -675,17 +675,17 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/yaralviana"><img src="https://avatars.githubusercontent.com/u/69833210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaralviana"><b>Yara Viana</b></a><br><sub>&#64;yaralviana</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">6</td>
-<td><sub>Null Island (0°N, 0°E)</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/sairamoffl"><img src="https://avatars.githubusercontent.com/u/288646182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sairamoffl"><b>Sairam Nishanth</b></a><br><sub>&#64;sairamoffl</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">2</td>
 <td><sub>Coding Island 🔗</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/yaralviana"><img src="https://avatars.githubusercontent.com/u/69833210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaralviana"><b>Yara Viana</b></a><br><sub>&#64;yaralviana</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">6</td>
+<td><sub>Null Island (0°N, 0°E)</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>61</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;281 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>61</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;280 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AG.json">JSON</a>
 
 </div>
 
@@ -115,24 +115,24 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/KrutkoVitaliy"><img src="https://avatars.githubusercontent.com/u/16057746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrutkoVitaliy"><b>Vitalii Krutko</b></a><br><sub>&#64;KrutkoVitaliy</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td><sub>Antigua and Barbuda</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/TZF-365"><img src="https://avatars.githubusercontent.com/u/83666532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TZF-365"><b>Technologically Zealous Family</b></a><br><sub>&#64;TZF-365</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">31</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/SkB1RD"><img src="https://avatars.githubusercontent.com/u/143463598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SkB1RD"><b>Joshua E. Langford</b></a><br><sub>&#64;SkB1RD</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Antigua &amp; Barbuda</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/KrutkoVitaliy"><img src="https://avatars.githubusercontent.com/u/16057746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrutkoVitaliy"><b>Vitalii Krutko</b></a><br><sub>&#64;KrutkoVitaliy</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>

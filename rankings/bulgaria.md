@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/djlastnight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djlastnight/KeyboardSplitterXbox"><b>djlastnight/KeyboardSplitterXbox</b></a><br><sub>Creates up to 4 virtual xbox 360 controllers and feeds them via one or more keyboards.</sub></td>
-<td align="right"><b>895</b></td>
+<td align="right"><b>897</b></td>
 <td align="right">73</td>
 <td>C#</td>
 </tr>
@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><img src="https://github.com/hkdobrev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hkdobrev/cleanmac"><b>hkdobrev/cleanmac</b></a> <sub>archived</sub><br><sub>Clean your macOS with a script, not an expensive app</sub></td>
 <td align="right"><b>819</b></td>
-<td align="right">58</td>
+<td align="right">57</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/me-no-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-no-dev/ESPAsyncTCP"><b>me-no-dev/ESPAsyncTCP</b></a> <sub>archived</sub><br><sub>Async TCP Library for ESP8266</sub></td>
 <td align="right"><b>783</b></td>
-<td align="right">415</td>
+<td align="right">416</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/irusanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/irusanov/ZenTimings"><b>irusanov/ZenTimings</b></a></td>
-<td align="right"><b>754</b></td>
+<td align="right"><b>755</b></td>
 <td align="right">36</td>
 <td>C#</td>
 </tr>

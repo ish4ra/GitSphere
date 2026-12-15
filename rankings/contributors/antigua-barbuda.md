@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/KrutkoVitaliy"><img src="https://avatars.githubusercontent.com/u/16057746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrutkoVitaliy"><b>Vitalii Krutko</b></a><br><sub>&#64;KrutkoVitaliy · 3 followers</sub></td>
+<td><a href="https://github.com/KrutkoVitaliy"><img src="https://avatars.githubusercontent.com/u/16057746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrutkoVitaliy"><b>Vitalii Krutko</b></a><br><sub>&#64;KrutkoVitaliy · 2 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td align="right">0</td>

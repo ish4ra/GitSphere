@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/creaturefeaturelarry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creaturefeaturelarry/casualties-together"><b>creaturefeaturelarry/casualties-together</b></a><br><sub>Online Multiplayer Co-op mod for game &quot;Casualties: Unknown&quot;</sub></td>
-<td align="right"><b>573</b></td>
+<td align="right"><b>581</b></td>
 <td align="right">47</td>
 <td>C#</td>
 </tr>
@@ -743,7 +743,7 @@
 | C | 2 | ▌ | 80 | #5 <a href="https://github.com/uael/sv">uael/sv</a> |
 | Rust | 2 | ▌ | 15 | #27 <a href="https://github.com/KodekoStudios/trackerx">KodekoStudios/trackerx</a> |
 | PHP | 2 | ▌ | 10 | #35 <a href="https://github.com/dukenst2006/Bookkeeper">dukenst2006/Bookkeeper</a> |
-| C# | 1 | ▎ | 573 | #3 <a href="https://github.com/creaturefeaturelarry/casualties-together">creaturefeaturelarry/casualties-together</a> |
+| C# | 1 | ▎ | 581 | #3 <a href="https://github.com/creaturefeaturelarry/casualties-together">creaturefeaturelarry/casualties-together</a> |
 | Eagle | 1 | ▎ | 36 | #6 <a href="https://github.com/gpoteau/CommLinkUSB">gpoteau/CommLinkUSB</a> |
 | Kotlin | 1 | ▎ | 10 | #18 <a href="https://github.com/didierganthier/SocialEyes">didierganthier/SocialEyes</a> |
 | Jupyter Notebook | 1 | ▎ | 8 | #23 <a href="https://github.com/didierganthier/leaf_recognition">didierganthier/leaf&#95;recognition</a> |

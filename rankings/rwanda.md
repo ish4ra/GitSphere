@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/kin-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kin-lang/kin"><b>kin-lang/kin</b></a><br><sub>The Kin Programming Language ( Write computer programs in Kinyarwanda - native language for Rwandans )</sub></td>
-<td align="right"><b>241</b></td>
-<td align="right">17</td>
+<td align="right"><b>238</b></td>
+<td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>

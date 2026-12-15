@@ -19,16 +19,16 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>01 Dec 2025</b> to <b>01 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/yousumohamed"><img src="https://avatars.githubusercontent.com/u/158146306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousumohamed"><b>Yousuf Mohamed</b></a><br><sub>&#64;yousumohamed · 25 followers</sub></td>
-<td align="right"><b>5,325</b></td>
-<td align="right">5,198</td>
+<td><a href="https://github.com/yousumohamed"><img src="https://avatars.githubusercontent.com/u/158146306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousumohamed"><b>Yousuf Mohamed</b></a><br><sub>&#64;yousumohamed · 26 followers</sub></td>
+<td align="right"><b>5,186</b></td>
+<td align="right">5,061</td>
 <td align="right">24</td>
 <td align="right">0</td>
 <td align="right">69</td>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/abdimalik2004"><img src="https://avatars.githubusercontent.com/u/117597380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdimalik2004"><b>Abdimalik Abdirahman Mohamed</b></a><br><sub>&#64;abdimalik2004 · 14 followers</sub></td>
-<td align="right"><b>393</b></td>
-<td align="right">391</td>
+<td align="right"><b>377</b></td>
+<td align="right">376</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/caaqilyare"><img src="https://avatars.githubusercontent.com/u/33082586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caaqilyare"><b>Munasar Abuukar</b></a><br><sub>&#64;caaqilyare · 4 followers</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">86</td>
+<td align="right"><b>98</b></td>
+<td align="right">92</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -938,10 +938,10 @@
 | 102 | [Zakaria Ahmed Mahad](https://github.com/ENG-MAXAAD) <sub>&#64;ENG-MAXAAD</sub> | **3** | 3 | 0 | 0 | 0 |
 | 103 | [Fidow Dev](https://github.com/fidowdev) <sub>&#64;fidowdev</sub> | **3** | 2 | 0 | 0 | 0 |
 | 104 | [Juweria Elmi](https://github.com/Juweria86) <sub>&#64;Juweria86</sub> | **3** | 2 | 0 | 0 | 0 |
-| 105 | [سعيد عبدالله](https://github.com/saiid20k) <sub>&#64;saiid20k</sub> | **3** | 1 | 0 | 0 | 0 |
-| 106 | [Abdimalik Osman Hassan](https://github.com/Abdimalik-Osman) <sub>&#64;Abdimalik-Osman</sub> | **3** | 1 | 0 | 0 | 0 |
-| 107 | [Mohamed Abdinur Adam](https://github.com/hamada-SOS) <sub>&#64;hamada-SOS</sub> | **3** | 1 | 0 | 0 | 0 |
-| 108 | [Ahmad Isse Farah](https://github.com/CanoGel) <sub>&#64;CanoGel</sub> | **2** | 1 | 0 | 0 | 0 |
+| 105 | [Abdimalik Osman Hassan](https://github.com/Abdimalik-Osman) <sub>&#64;Abdimalik-Osman</sub> | **3** | 1 | 0 | 0 | 0 |
+| 106 | [Mohamed Abdinur Adam](https://github.com/hamada-SOS) <sub>&#64;hamada-SOS</sub> | **3** | 1 | 0 | 0 | 0 |
+| 107 | [Ahmad Isse Farah](https://github.com/CanoGel) <sub>&#64;CanoGel</sub> | **2** | 1 | 0 | 0 | 0 |
+| 108 | [سعيد عبدالله](https://github.com/saiid20k) <sub>&#64;saiid20k</sub> | **2** | 1 | 0 | 0 | 0 |
 | 109 | [Abdifatah Mohamed Yusuf(Bicir)](https://github.com/Bicir1) <sub>&#64;Bicir1</sub> | **2** | 1 | 0 | 0 | 0 |
 | 110 | [Bushra Mohamed Ahmed](https://github.com/bnthurre) <sub>&#64;bnthurre</sub> | **2** | 1 | 0 | 0 | 0 |
 | 111 | [Aisha Mohamed Elmi](https://github.com/Aisha-mohaa) <sub>&#64;Aisha-mohaa</sub> | **2** | 1 | 0 | 0 | 0 |

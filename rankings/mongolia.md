@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/flow-mn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flow-mn/flow"><b>flow-mn/flow</b></a><br><sub>A personal finance tracker app built with love, and Flutter</sub></td>
-<td align="right"><b>530</b></td>
-<td align="right">79</td>
+<td align="right"><b>533</b></td>
+<td align="right">78</td>
 <td>Dart</td>
 </tr>
 <tr>

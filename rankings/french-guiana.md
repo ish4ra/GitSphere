@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GF.json">JSON</a>
 
 </div>
 
@@ -605,119 +605,119 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/Anne-Sophie-Andersson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anne-Sophie-Andersson/Anne-Sophie-Andersson"><b>Anne-Sophie-Andersson/Anne-Sophie-Andersson</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/Anne-Sophie-Andersson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anne-Sophie-Andersson/Python-Labs"><b>Anne-Sophie-Andersson/Python-Labs</b></a><br><sub>repo for python labs project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/ArianeMirabel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArianeMirabel/Hymobio"><b>ArianeMirabel/Hymobio</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/ArianeMirabel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArianeMirabel/Manuscript_PhD"><b>ArianeMirabel/Manuscript&#95;PhD</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/ArianeMirabel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArianeMirabel/RecruitmentTrajectories_PhD"><b>ArianeMirabel/RecruitmentTrajectories&#95;PhD</b></a><br><sub>Third chapter</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/ArianeMirabel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArianeMirabel/TaxonomicUncertainties_PhD"><b>ArianeMirabel/TaxonomicUncertainties&#95;PhD</b></a><br><sub>First chapter</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/aschounette1D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aschounette1D/aschou-euh"><b>aschounette1D/aschou-euh</b></a><br><sub>une fille normale dans blog normale</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/ashiyr-agency.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ashiyr-agency/ashiyr-replay"><b>ashiyr-agency/ashiyr-replay</b></a><br><sub>ASHIYR Replay - site officiel / official website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Atlas-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Atlas-00/Aetheria-games"><b>Atlas-00/Aetheria-games</b></a><br><sub>Aetheria — A 2D adventure game in C (C11) built with raylib and cJSON. Cross-platform (macOS &amp; Windows), built with CMa…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CMake</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Atlas-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Atlas-00/Atlas-00"><b>Atlas-00/Atlas-00</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Atlas-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Atlas-00/atlas-00.github.io"><b>Atlas-00/atlas-00.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Atlas-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Atlas-00/MyToDoList"><b>Atlas-00/MyToDoList</b></a><br><sub>Le gestionnaire de tâches en Java est une application en ligne de commande qui permet aux utilisateurs de gérer leur li…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Atlas-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Atlas-00/pinterest-clone"><b>Atlas-00/pinterest-clone</b></a><br><sub>Un petit clone de pinterest fait avec angular 17</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Atlas-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Atlas-00/ug-prog"><b>Atlas-00/ug-prog</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/babooblackflame.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/babooblackflame/babooblackflame"><b>babooblackflame/babooblackflame</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/baffy-req.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baffy-req/any-641"><b>baffy-req/any-641</b></a><br><sub>Window south cover trip hard usually.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/baffy-req.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baffy-req/baffy-req"><b>baffy-req/baffy-req</b></a><br><sub>Profile README</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/baffy-req.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baffy-req/camera-690"><b>baffy-req/camera-690</b></a><br><sub>Us staff find statement away energy their.</sub></td>
+<td><img src="https://github.com/baffy-req.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baffy-req/baffy-req"><b>baffy-req/baffy-req</b></a><br><sub>Profile README</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -751,9 +751,9 @@
 | Lua | 1 | ▍ | 1 | #45 <a href="https://github.com/Itz-Capy/minesweeper-gui-4-roblox">Itz-Capy/minesweeper-gui-4-roblox</a> |
 | Ruby | 1 | ▍ | 1 | #44 <a href="https://github.com/haylie28575/theine">haylie28575/theine</a> |
 | Smarty | 1 | ▍ | 1 | #35 <a href="https://github.com/andrenajp/dandys_store">andrenajp/dandys&#95;store</a> |
-| CMake | 1 | ▍ | 0 | #91 <a href="https://github.com/Atlas-00/Aetheria-games">Atlas-00/Aetheria-games</a> |
-| Java | 1 | ▍ | 0 | #94 <a href="https://github.com/Atlas-00/MyToDoList">Atlas-00/MyToDoList</a> |
-| Jupyter Notebook | 1 | ▍ | 0 | #84 <a href="https://github.com/Anne-Sophie-Andersson/Python-Labs">Anne-Sophie-Andersson/Python-Labs</a> |
+| CMake | 1 | ▍ | 0 | #92 <a href="https://github.com/Atlas-00/Aetheria-games">Atlas-00/Aetheria-games</a> |
+| Java | 1 | ▍ | 0 | #95 <a href="https://github.com/Atlas-00/MyToDoList">Atlas-00/MyToDoList</a> |
+| Jupyter Notebook | 1 | ▍ | 0 | #85 <a href="https://github.com/Anne-Sophie-Andersson/Python-Labs">Anne-Sophie-Andersson/Python-Labs</a> |
 | Perl | 1 | ▍ | 0 | #68 <a href="https://github.com/Shyrka973/HCxUpdateVar">Shyrka973/HCxUpdateVar</a> |
 | Svelte | 1 | ▍ | 0 | #72 <a href="https://github.com/andrenajp/chwitiweb">andrenajp/chwitiweb</a> |
 
@@ -765,7 +765,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 42 multi-repository owners are queued for expansion.
+- 34 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

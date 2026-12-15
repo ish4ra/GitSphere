@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/alaouy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alaouy/YouTube"><b>alaouy/YouTube</b></a><br><sub>🔥 Laravel PHP Facade/Wrapper for the Youtube Data API</sub></td>
-<td align="right"><b>806</b></td>
+<td align="right"><b>807</b></td>
 <td align="right">200</td>
 <td>PHP</td>
 </tr>

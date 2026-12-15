@@ -108,10 +108,10 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/matheuscscp"><img src="https://avatars.githubusercontent.com/u/2975506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matheuscscp"><b>Matheus Pimenta</b></a><br><sub>&#64;matheuscscp · 129 followers</sub></td>
-<td align="right"><b>7,210</b></td>
-<td align="right">4,064</td>
-<td align="right">1,200</td>
-<td align="right">1,717</td>
+<td align="right"><b>7,476</b></td>
+<td align="right">4,227</td>
+<td align="right">1,221</td>
+<td align="right">1,800</td>
 <td align="right">155</td>
 </tr>
 <tr>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/flaviojmendes"><img src="https://avatars.githubusercontent.com/u/2036723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flaviojmendes"><b>Flávio Mendes</b></a><br><sub>&#64;flaviojmendes · 631 followers</sub></td>
+<td><a href="https://github.com/flaviojmendes"><img src="https://avatars.githubusercontent.com/u/2036723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flaviojmendes"><b>Flávio Mendes</b></a><br><sub>&#64;flaviojmendes · 630 followers</sub></td>
 <td align="right"><b>309</b></td>
 <td align="right">298</td>
 <td align="right">1</td>
@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/laisbsc"><img src="https://avatars.githubusercontent.com/u/42092770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laisbsc"><b>Lais Carvalho</b></a><br><sub>&#64;laisbsc · 102 followers</sub></td>
+<td><a href="https://github.com/laisbsc"><img src="https://avatars.githubusercontent.com/u/42092770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laisbsc"><b>Lais Carvalho</b></a><br><sub>&#64;laisbsc · 103 followers</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">126</td>
 <td align="right">33</td>
@@ -1020,7 +1020,7 @@
 | 6 | [Alice V.](https://github.com/oisee) <sub>&#64;oisee</sub> | **2,052** | #6 |
 | 7 | [Andrew Maguire](https://github.com/andrewm4894) <sub>&#64;andrewm4894</sub> | **1,350** | #9 |
 | 8 | [Guilherme Branco Stracini](https://github.com/guibranco) <sub>&#64;guibranco</sub> | **1,320** | #5 |
-| 9 | [Matheus Pimenta](https://github.com/matheuscscp) <sub>&#64;matheuscscp</sub> | **1,200** | #10 |
+| 9 | [Matheus Pimenta](https://github.com/matheuscscp) <sub>&#64;matheuscscp</sub> | **1,221** | #10 |
 | 10 | [Emanuele Stoppa](https://github.com/ematipico) <sub>&#64;ematipico</sub> | **1,094** | #15 |
 
 </details>
@@ -1034,7 +1034,7 @@
 | 🥈 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **3,888** | #7 |
 | 🥉 | [Emanuele Stoppa](https://github.com/ematipico) <sub>&#64;ematipico</sub> | **2,377** | #15 |
 | 4 | [Andrew Maguire](https://github.com/andrewm4894) <sub>&#64;andrewm4894</sub> | **2,250** | #9 |
-| 5 | [Matheus Pimenta](https://github.com/matheuscscp) <sub>&#64;matheuscscp</sub> | **1,717** | #10 |
+| 5 | [Matheus Pimenta](https://github.com/matheuscscp) <sub>&#64;matheuscscp</sub> | **1,800** | #10 |
 | 6 | [Thiago Kenji Okada](https://github.com/thiagokokada) <sub>&#64;thiagokokada</sub> | **851** | #18 |
 | 7 | [Alan Greene](https://github.com/AlanGreene) <sub>&#64;AlanGreene</sub> | **739** | #43 |
 | 8 | [Chirag Aggarwal](https://github.com/ChiragAgg5k) <sub>&#64;ChiragAgg5k</sub> | **510** | #2 |
