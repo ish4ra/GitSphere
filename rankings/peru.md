@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 161</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/diffbandit.nvim"><b>CoreyKaylor/diffbandit.nvim</b></a><br><sub>A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map chan…</sub></td>
-<td align="right"><b>364</b></td>
+<td align="right"><b>375</b></td>
 <td align="right">10</td>
 <td>Lua</td>
 </tr>
@@ -751,7 +751,7 @@
 | C# | 2 | █▏ | 914 | #19 <a href="https://github.com/PieroCastillo/Aura.UI">PieroCastillo/Aura.UI</a> |
 | Vala | 1 | ▌ | 5.9k | #2 <a href="https://github.com/alainm23/planify">alainm23/planify</a> |
 | Blade | 1 | ▌ | 377 | #41 <a href="https://github.com/aleckrh/laravel-sb-admin-2">aleckrh/laravel-sb-admin-2</a> |
-| Lua | 1 | ▌ | 364 | #42 <a href="https://github.com/CoreyKaylor/diffbandit.nvim">CoreyKaylor/diffbandit.nvim</a> |
+| Lua | 1 | ▌ | 375 | #42 <a href="https://github.com/CoreyKaylor/diffbandit.nvim">CoreyKaylor/diffbandit.nvim</a> |
 | Emacs Lisp | 1 | ▌ | 356 | #43 <a href="https://github.com/emacs-pe/docker-tramp.el">emacs-pe/docker-tramp.el</a> |
 | Ruby | 1 | ▌ | 326 | #46 <a href="https://github.com/continuum/active_importer">continuum/active&#95;importer</a> |
 | Pascal | 1 | ▌ | 264 | #53 <a href="https://github.com/elbereth/DragonUnPACKer">elbereth/DragonUnPACKer</a> |

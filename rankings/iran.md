@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 181</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -613,114 +613,114 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/mjnaderi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mjnaderi/Sharif-Judge"><b>mjnaderi/Sharif-Judge</b></a><br><sub>A free and open source online judge system for programming courses</sub></td>
-<td align="right"><b>394</b></td>
+<td align="right"><b>396</b></td>
 <td align="right">156</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/erfjab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erfjab/Backuper"><b>erfjab/Backuper</b></a><br><sub>Backuper is an automated backup script with full customization options.</sub></td>
-<td align="right"><b>386</b></td>
+<td align="right"><b>387</b></td>
 <td align="right">80</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/ALIILAPRO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ALIILAPRO/v2rayNG-Config"><b>ALIILAPRO/v2rayNG-Config</b></a><br><sub>Get new and fast config for bypassing net.</sub></td>
-<td align="right"><b>382</b></td>
-<td align="right">53</td>
+<td align="right"><b>383</b></td>
+<td align="right">54</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/Arcadio-1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arcadio-1/Taraneh_v1"><b>Arcadio-1/Taraneh&#95;v1</b></a><br><sub>Digikala-style e-commerce &amp; blog built with Next.js 14, TypeScript, Tailwind, Prisma, MongoDB, Redis, NextAuth, Zod, Re…</sub></td>
+<td align="right"><b>381</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/FDX100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FDX100/GOD-KILLER"><b>FDX100/GOD-KILLER</b></a><br><sub>simple SMS-BOMBER and SMS Sender made with python work for Windows and Linux</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">70</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/mehrabmp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mehrabmp/kara-shop"><b>mehrabmp/kara-shop</b></a> <sub>archived</sub><br><sub>KARA - Ecommerce built with T3 Stack : NextJS, TypeScript, tRPC, Prisma, NextAuth and styled with Tailwind CSS</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">65</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/VahidN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VahidN/PdfReport.Core"><b>VahidN/PdfReport.Core</b></a><br><sub>PdfReport.Core is a code first reporting engine, which is built on top of the iTextSharp.LGPLv2.Core and EPPlus.Core li…</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">84</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ParsaKSH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParsaKSH/spoof-tunnel"><b>ParsaKSH/spoof-tunnel</b></a><br><sub>client-server tunnel with IP-Spoofing</sub></td>
 <td align="right"><b>369</b></td>
 <td align="right">116</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Mds92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mds92/MD.BootstrapPersianDateTimePicker"><b>Mds92/MD.BootstrapPersianDateTimePicker</b></a><br><sub>Bootstrap Persian/Gregorian Date Time Picker</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">103</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/opiran-club.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opiran-club/VPS-Optimizer"><b>opiran-club/VPS-Optimizer</b></a><br><sub>Linux Optimizer One-click bash script , swap maker and bbr tcp congestion control , xanmod kernel and bbrv3</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">94</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/VahidN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VahidN/EPPlus.Core"><b>VahidN/EPPlus.Core</b></a> <sub>archived</sub><br><sub>EPPlus.Core is an unofficial port of the EPPlus library to .NET Core</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">87</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/Nova-Server"><b>IRNova/Nova-Server</b></a><br><sub>Self-hosted, censorship-resistant proxy server with an all-in-one admin panel for Xray-core, sing-box, Hysteria2, and A…</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">88</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/ehsan-mohammadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ehsan-mohammadi/Aim-IK"><b>ehsan-mohammadi/Aim-IK</b></a><br><sub>A Unity package, to procedurally orientate the character&#39;s head (and spine) in a direction without using any animation…</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">30</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/cf-ip-scanner-py"><b>vfarid/cf-ip-scanner-py</b></a><br><sub>Cloudflare&#39;s IP Scanner in Python</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">71</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/kavaan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kavaan/awesome-clean-code-projects-across-languages-and-framework"><b>kavaan/awesome-clean-code-projects-across-languages-and-framework</b></a><br><sub>Explore a curated list of awesome clean code projects across various programming languages and frameworks. Perfect for…</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">70</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/teleMirror"><b>ircfspace/teleMirror</b></a><br><sub>A simple desktop client for viewing Telegram channels, specifically designed for complex filtering environments like Ir…</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">59</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Hameds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hameds/IranCountryDivisions"><b>Hameds/IranCountryDivisions</b></a><br><sub>کلیه تقسیمات کشوری ایران تا سطح آبادی بر اساس اطلاعات مرکز آمار ایران تا پایان سال ۱۴۰۴</sub></td>
-<td align="right"><b>352</b></td>
-<td align="right">23</td>
-<td>TSQL</td>
 </tr>
 </tbody>
 </table>
@@ -728,16 +728,16 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by Python (15 repositories)</summary>
+<summary><b>20 languages</b> — led by Python (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 15 | ████████ | 26k | #2 <a href="https://github.com/MatrixTM/MHDDoS">MatrixTM/MHDDoS</a> |
 | C# | 11 | █████▉ | 8.7k | #8 <a href="https://github.com/bezzad/Downloader">bezzad/Downloader</a> |
 | JavaScript | 10 | █████▍ | 8.6k | #5 <a href="https://github.com/IRNova/NovaWorker">IRNova/NovaWorker</a> |
+| TypeScript | 9 | ████▊ | 5.6k | #10 <a href="https://github.com/vfarid/v2ray-worker">vfarid/v2ray-worker</a> |
 | PHP | 9 | ████▊ | 5.0k | #21 <a href="https://github.com/shetabit/payment">shetabit/payment</a> |
 | No language detected | 8 | ████▎ | 19k | #3 <a href="https://github.com/rzashakeri/beautify-github-profile">rzashakeri/beautify-github-profile</a> |
-| TypeScript | 8 | ████▎ | 5.2k | #10 <a href="https://github.com/vfarid/v2ray-worker">vfarid/v2ray-worker</a> |
 | HTML | 6 | ███▎ | 9.4k | #4 <a href="https://github.com/ultrasecurity/Storm-Breaker">ultrasecurity/Storm-Breaker</a> |
 | Go | 6 | ███▎ | 3.5k | #26 <a href="https://github.com/IRNova/Nova-Proxy-App">IRNova/Nova-Proxy-App</a> |
 | Shell | 6 | ███▎ | 3.3k | #16 <a href="https://github.com/HirbodBehnam/MTProtoProxyInstaller">HirbodBehnam/MTProtoProxyInstaller</a> |
@@ -752,7 +752,6 @@
 | QML | 1 | ▌ | 434 | #74 <a href="https://github.com/saeedmasoudie/pywarp">saeedmasoudie/pywarp</a> |
 | GDScript | 1 | ▌ | 431 | #75 <a href="https://github.com/maktoobgar/scene_manager">maktoobgar/scene&#95;manager</a> |
 | Markdown | 1 | ▌ | 399 | #83 <a href="https://github.com/mthri/dfp-persian">mthri/dfp-persian</a> |
-| TSQL | 1 | ▌ | 352 | #100 <a href="https://github.com/Hameds/IranCountryDivisions">Hameds/IranCountryDivisions</a> |
 
 </details>
 
@@ -761,8 +760,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 352 stars; 150 attributed candidates are tracked.
-- 104 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 354 stars; 150 attributed candidates are tracked.
+- 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

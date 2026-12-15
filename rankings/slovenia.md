@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/bojan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bojan/xcode-one"><b>bojan/xcode-one</b></a><br><sub>Atom One Dark and One Light themes for Xcode</sub></td>
-<td align="right"><b>388</b></td>
+<td align="right"><b>387</b></td>
 <td align="right">36</td>
 <td>—</td>
 </tr>

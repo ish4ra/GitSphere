@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 683</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 134</sub> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 683</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 138</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>138</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
 
 </div>
 
@@ -530,6 +530,15 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/jasurbabajanow"><img src="https://avatars.githubusercontent.com/u/115019821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasurbabajanow"><b>Jasur Babajanow</b></a><br><sub>&#64;jasurbabajanow · 7 followers</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">46</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/Petya2603"><img src="https://avatars.githubusercontent.com/u/173343307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Petya2603"><b>Perman Hudaynazarov</b></a><br><sub>&#64;Petya2603 · 5 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">45</td>
@@ -538,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/ilyasseisov"><img src="https://avatars.githubusercontent.com/u/70940669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyasseisov"><b>Ilyas Seisov</b></a><br><sub>&#64;ilyasseisov · 3 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">41</td>
@@ -547,7 +556,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Dragon-0609"><img src="https://avatars.githubusercontent.com/u/80271099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dragon-0609"><b>Dragon-LV</b></a><br><sub>&#64;Dragon-0609 · 14 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">39</td>
@@ -556,7 +565,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/DowranRowshenow"><img src="https://avatars.githubusercontent.com/u/104587267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DowranRowshenow"><b>Dowran Rowshenow</b></a><br><sub>&#64;DowranRowshenow · 1 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">37</td>
@@ -565,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/JB5621"><img src="https://avatars.githubusercontent.com/u/207410472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JB5621"><b>JB5621</b></a><br><sub>&#64;JB5621 · 6 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">22</td>
@@ -574,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/bayramBabagulyyev"><img src="https://avatars.githubusercontent.com/u/134759394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayramBabagulyyev"><b>Bayram Babagulyyev</b></a><br><sub>&#64;bayramBabagulyyev · 24 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">31</td>
@@ -583,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/azatmuhammetamanov01"><img src="https://avatars.githubusercontent.com/u/222208092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azatmuhammetamanov01"><b>Azat Muhammetamanov</b></a><br><sub>&#64;azatmuhammetamanov01 · 13 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">18</td>
@@ -592,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Hanaly-dev"><img src="https://avatars.githubusercontent.com/u/178632490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanaly-dev"><b>Hanaly Hanalyyev</b></a><br><sub>&#64;Hanaly-dev · 5 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">21</td>
@@ -601,7 +610,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/mradurdymyradov"><img src="https://avatars.githubusercontent.com/u/198500257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mradurdymyradov"><b>Myrat Durdymyradov</b></a><br><sub>&#64;mradurdymyradov · 0 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">28</td>
@@ -610,7 +619,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/MaysaShad"><img src="https://avatars.githubusercontent.com/u/156514054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaysaShad"><b>MaysaShad</b></a><br><sub>&#64;MaysaShad · 148 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">17</td>
@@ -619,7 +628,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/MerlinEmris"><img src="https://avatars.githubusercontent.com/u/24506754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerlinEmris"><b>Merdan Chariyarov</b></a><br><sub>&#64;MerlinEmris · 64 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">23</td>
@@ -628,7 +637,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/azathub"><img src="https://avatars.githubusercontent.com/u/132196163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azathub"><b>Azat Agamyradow</b></a><br><sub>&#64;azathub · 11 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">20</td>
@@ -637,7 +646,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/toylyarapovich"><img src="https://avatars.githubusercontent.com/u/316572706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toylyarapovich"><b>Toyly</b></a><br><sub>&#64;toylyarapovich · 2 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">4</td>
@@ -646,7 +655,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Babajangeldimuradow"><img src="https://avatars.githubusercontent.com/u/169333947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Babajangeldimuradow"><b>Бабажан Гелдимурадов</b></a><br><sub>&#64;Babajangeldimuradow · 2 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">19</td>
@@ -655,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/evgeniy-dammer"><img src="https://avatars.githubusercontent.com/u/57175456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evgeniy-dammer"><b>Evgeniy Dammer</b></a><br><sub>&#64;evgeniy-dammer · 161 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">22</td>
@@ -664,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Novruz3"><img src="https://avatars.githubusercontent.com/u/161121707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Novruz3"><b>Nowruz Owliyagulyyew</b></a><br><sub>&#64;Novruz3 · 6 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">18</td>
@@ -673,7 +682,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/GuljahanG"><img src="https://avatars.githubusercontent.com/u/63462303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuljahanG"><b>Guljahan Ilmedova</b></a><br><sub>&#64;GuljahanG · 17 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">19</td>
@@ -682,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/19Admin96"><img src="https://avatars.githubusercontent.com/u/209913361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/19Admin96"><b>Mekan</b></a><br><sub>&#64;19Admin96 · 1 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">19</td>
@@ -691,7 +700,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/azamattajiyev"><img src="https://avatars.githubusercontent.com/u/103027477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamattajiyev"><b>Azamat Tajiyev</b></a><br><sub>&#64;azamattajiyev · 24 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">19</td>
@@ -700,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/al-fara-bi"><img src="https://avatars.githubusercontent.com/u/89218416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/al-fara-bi"><b>Farhat Baymuradov</b></a><br><sub>&#64;al-fara-bi · 5 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">14</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/arslanAta"><img src="https://avatars.githubusercontent.com/u/151555819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arslanAta"><b>Arslan</b></a><br><sub>&#64;arslanAta · 16 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">18</td>
@@ -718,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/merdan-hudaygulyyev"><img src="https://avatars.githubusercontent.com/u/176057089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/merdan-hudaygulyyev"><b>Merdan</b></a><br><sub>&#64;merdan-hudaygulyyev · 5 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">18</td>
@@ -727,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/t-lnarr"><img src="https://avatars.githubusercontent.com/u/185362442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t-lnarr"><b>Yusup</b></a><br><sub>&#64;t-lnarr · 1 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">16</td>
@@ -736,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/SevaraYoldashova"><img src="https://avatars.githubusercontent.com/u/206318250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SevaraYoldashova"><b>SevaraYoldashova</b></a><br><sub>&#64;SevaraYoldashova · 9 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">13</td>
@@ -745,7 +754,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/AnonimTM1"><img src="https://avatars.githubusercontent.com/u/96441754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnonimTM1"><b>Merdan Caryyew</b></a><br><sub>&#64;AnonimTM1 · 8 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">11</td>
@@ -754,7 +763,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/resuls"><img src="https://avatars.githubusercontent.com/u/34271039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/resuls"><b>Resul</b></a><br><sub>&#64;resuls · 51 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">8</td>
@@ -763,7 +772,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/mgochmuradov"><img src="https://avatars.githubusercontent.com/u/17276537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgochmuradov"><b>Merdan Gochmuradov</b></a><br><sub>&#64;mgochmuradov · 12 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
@@ -772,7 +781,7 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/AtaGurban"><img src="https://avatars.githubusercontent.com/u/90609289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtaGurban"><b>Ata Gurban</b></a><br><sub>&#64;AtaGurban · 4 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">11</td>
@@ -781,7 +790,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/toby-28"><img src="https://avatars.githubusercontent.com/u/64332592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toby-28"><b>hushnud</b></a><br><sub>&#64;toby-28 · 1 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
@@ -790,7 +799,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Marshall-06"><img src="https://avatars.githubusercontent.com/u/171051712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marshall-06"><b>Kakajan</b></a><br><sub>&#64;Marshall-06 · 10 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">5</td>
@@ -799,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/click-artist"><img src="https://avatars.githubusercontent.com/u/126856779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/click-artist"><b>Redemptionist</b></a><br><sub>&#64;click-artist · 3 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
@@ -808,7 +817,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/GulshirinAved"><img src="https://avatars.githubusercontent.com/u/96064594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GulshirinAved"><b>Gulshirin Avediyeva</b></a><br><sub>&#64;GulshirinAved · 13 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">11</td>
@@ -817,7 +826,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Nephys222"><img src="https://avatars.githubusercontent.com/u/59939839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nephys222"><b>Nephys</b></a><br><sub>&#64;Nephys222 · 21 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">10</td>
@@ -826,7 +835,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/focusdev2024"><img src="https://avatars.githubusercontent.com/u/124024132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/focusdev2024"><b>FocusDev</b></a><br><sub>&#64;focusdev2024 · 4 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">6</td>
@@ -835,7 +844,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Atamyrat2005"><img src="https://avatars.githubusercontent.com/u/111558815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atamyrat2005"><b>ᴀᴛᴀᴍʏʀᴀᴛ</b></a><br><sub>&#64;Atamyrat2005 · 88 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">11</td>
@@ -844,7 +853,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Kerim-N"><img src="https://avatars.githubusercontent.com/u/211007551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kerim-N"><b>Kerim Nuryyev</b></a><br><sub>&#64;Kerim-N · 1 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
@@ -853,7 +862,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Hudayberdyyev"><img src="https://avatars.githubusercontent.com/u/72361135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hudayberdyyev"><b>&#91;A&#93;&#91;H&#93;</b></a><br><sub>&#64;Hudayberdyyev · 24 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">9</td>
@@ -862,7 +871,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/zemtsow"><img src="https://avatars.githubusercontent.com/u/57963205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zemtsow"><b>Nikolay Zemtsow</b></a><br><sub>&#64;zemtsow · 25 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
@@ -871,7 +880,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/EzizmuhammetAshyrmuhammedow"><img src="https://avatars.githubusercontent.com/u/152854769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EzizmuhammetAshyrmuhammedow"><b>Ezizmuhammet</b></a><br><sub>&#64;EzizmuhammetAshyrmuhammedow · 2 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
@@ -880,7 +889,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/nazar-41"><img src="https://avatars.githubusercontent.com/u/89843408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazar-41"><b>Nazar</b></a><br><sub>&#64;nazar-41 · 37 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">8</td>
@@ -889,7 +898,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
+<td><a href="https://github.com/hydyrowdanatar"><img src="https://avatars.githubusercontent.com/u/128173436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hydyrowdanatar"><b>Danatar</b></a><br><sub>&#64;hydyrowdanatar · 5 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/MerBerd"><img src="https://avatars.githubusercontent.com/u/62761492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerBerd"><b>MerBerd</b></a><br><sub>&#64;MerBerd · 4 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -898,26 +916,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><a href="https://github.com/orazgulcayew"><img src="https://avatars.githubusercontent.com/u/97003268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazgulcayew"><b>Oraz Gulchayev</b></a><br><sub>&#64;orazgulcayew · 45 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><a href="https://github.com/gurbandev"><img src="https://avatars.githubusercontent.com/u/108336610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gurbandev"><b>Gurbanmuhammet(Dev)</b></a><br><sub>&#64;gurbandev · 12 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><a href="https://github.com/rovshena"><img src="https://avatars.githubusercontent.com/u/81748081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rovshena"><b>Rovshen Annayev</b></a><br><sub>&#64;rovshena · 6 followers</sub></td>
+<td><a href="https://github.com/orazgulcayew"><img src="https://avatars.githubusercontent.com/u/97003268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazgulcayew"><b>Oraz Gulchayev</b></a><br><sub>&#64;orazgulcayew · 45 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
@@ -927,47 +927,51 @@
 </tbody>
 </table>
 
-### Ranks 101–134
+### Ranks 101–138
 
 <details>
-<summary><b>Ranks 101–134</b></summary>
+<summary><b>Ranks 101–138</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [M. Tumėnas](https://github.com/apuokenas) <sub>&#64;apuokenas</sub> | **8** | 3 | 0 | 0 | 0 |
-| 102 | [Toyjan Yaziyev](https://github.com/yaziyevtoyjan) <sub>&#64;yaziyevtoyjan</sub> | **8** | 0 | 0 | 0 | 0 |
-| 103 | [Ata](https://github.com/Rozyyev23) <sub>&#64;Rozyyev23</sub> | **7** | 6 | 0 | 0 | 0 |
-| 104 | [Babag3ldi](https://github.com/Babag3ldi) <sub>&#64;Babag3ldi</sub> | **7** | 5 | 0 | 0 | 0 |
-| 105 | [Agamyrat](https://github.com/myrat012) <sub>&#64;myrat012</sub> | **7** | 5 | 0 | 0 | 0 |
-| 106 | [Didar](https://github.com/Gayypow) <sub>&#64;Gayypow</sub> | **7** | 4 | 0 | 0 | 1 |
-| 107 | [Arslanmyrat Torayev](https://github.com/garagoz) <sub>&#64;garagoz</sub> | **7** | 4 | 0 | 0 | 0 |
-| 108 | [Kakajan SH](https://github.com/kakajansh) <sub>&#64;kakajansh</sub> | **7** | 2 | 3 | 0 | 0 |
-| 109 | [SOBER ACTIVE](https://github.com/BeyondSofter) <sub>&#64;BeyondSofter</sub> | **7** | 0 | 0 | 0 | 0 |
-| 110 | [shovket1001](https://github.com/shovkethudaykuliev) <sub>&#64;shovkethudaykuliev</sub> | **6** | 4 | 0 | 0 | 0 |
-| 111 | [Suleyman Myradov](https://github.com/suleymanmyradov) <sub>&#64;suleymanmyradov</sub> | **5** | 4 | 0 | 0 | 0 |
-| 112 | [Merdan Ahmetovich](https://github.com/merdiano) <sub>&#64;merdiano</sub> | **5** | 3 | 0 | 0 | 0 |
-| 113 | [Serdar Agamyradow](https://github.com/serikdev) <sub>&#64;serikdev</sub> | **4** | 2 | 0 | 0 | 0 |
-| 114 | [Kerim T.](https://github.com/tachgurbanov) <sub>&#64;tachgurbanov</sub> | **4** | 0 | 0 | 0 | 0 |
-| 115 | [Pena Muhammedov](https://github.com/pmuhammedov) <sub>&#64;pmuhammedov</sub> | **4** | 0 | 0 | 0 | 0 |
-| 116 | [Bezirgen](https://github.com/Vatiba) <sub>&#64;Vatiba</sub> | **3** | 3 | 0 | 0 | 0 |
-| 117 | [Andrew](https://github.com/andre-w2) <sub>&#64;andre-w2</sub> | **3** | 3 | 0 | 0 | 0 |
-| 118 | [Aishe](https://github.com/AysheSammy) <sub>&#64;AysheSammy</sub> | **3** | 2 | 0 | 0 | 0 |
-| 119 | [Zulfiya Rejepova](https://github.com/zulfiyarejepowa) <sub>&#64;zulfiyarejepowa</sub> | **3** | 2 | 0 | 0 | 0 |
-| 120 | [Salyh](https://github.com/Slane-tm) <sub>&#64;Slane-tm</sub> | **3** | 1 | 0 | 0 | 0 |
-| 121 | [Timur](https://github.com/user4000) <sub>&#64;user4000</sub> | **3** | 0 | 0 | 0 | 1 |
-| 122 | [Dovlet Komekov](https://github.com/dowletos) <sub>&#64;dowletos</sub> | **3** | 0 | 0 | 0 | 3 |
-| 123 | [Sohbet Gurbanov](https://github.com/Sohbetbackend) <sub>&#64;Sohbetbackend</sub> | **2** | 2 | 0 | 0 | 0 |
-| 124 | [Serdar Mutirov](https://github.com/mutirov) <sub>&#64;mutirov</sub> | **2** | 2 | 0 | 0 | 0 |
-| 125 | [Nurali Hudayarow](https://github.com/nurali0709) <sub>&#64;nurali0709</sub> | **2** | 1 | 0 | 0 | 0 |
-| 126 | [Wekil](https://github.com/wekilos) <sub>&#64;wekilos</sub> | **2** | 1 | 0 | 0 | 0 |
-| 127 | [Vadim Bolotov](https://github.com/voddybol) <sub>&#64;voddybol</sub> | **2** | 1 | 0 | 0 | 0 |
-| 128 | [Atageldi Didarov](https://github.com/diat01) <sub>&#64;diat01</sub> | **2** | 0 | 0 | 0 | 0 |
-| 129 | [ciscostarboy](https://github.com/cuscoboy) <sub>&#64;cuscoboy</sub> | **2** | 0 | 0 | 0 | 0 |
-| 130 | [RastyGT500](https://github.com/RastyRock) <sub>&#64;RastyRock</sub> | **2** | 0 | 1 | 0 | 0 |
-| 131 | [Gözel](https://github.com/arsgozel) <sub>&#64;arsgozel</sub> | **1** | 1 | 0 | 0 | 0 |
-| 132 | [ahmetakyyev](https://github.com/ahmetakyyev) <sub>&#64;ahmetakyyev</sub> | **1** | 1 | 0 | 0 | 0 |
-| 133 | [Eziz](https://github.com/ezzhood) <sub>&#64;ezzhood</sub> | **1** | 0 | 0 | 0 | 1 |
-| 134 | [Abdullayev](https://github.com/aj1603) <sub>&#64;aj1603</sub> | **1** | 0 | 0 | 0 | 0 |
+| 101 | [Gurbanmuhammet(Dev)](https://github.com/gurbandev) <sub>&#64;gurbandev</sub> | **8** | 6 | 0 | 0 | 2 |
+| 102 | [Rovshen Annayev](https://github.com/rovshena) <sub>&#64;rovshena</sub> | **8** | 6 | 0 | 0 | 0 |
+| 103 | [M. Tumėnas](https://github.com/apuokenas) <sub>&#64;apuokenas</sub> | **8** | 3 | 0 | 0 | 0 |
+| 104 | [Toyjan Yaziyev](https://github.com/yaziyevtoyjan) <sub>&#64;yaziyevtoyjan</sub> | **8** | 0 | 0 | 0 | 0 |
+| 105 | [Ata](https://github.com/Rozyyev23) <sub>&#64;Rozyyev23</sub> | **7** | 6 | 0 | 0 | 0 |
+| 106 | [Babag3ldi](https://github.com/Babag3ldi) <sub>&#64;Babag3ldi</sub> | **7** | 5 | 0 | 0 | 0 |
+| 107 | [Agamyrat](https://github.com/myrat012) <sub>&#64;myrat012</sub> | **7** | 5 | 0 | 0 | 0 |
+| 108 | [Didar](https://github.com/Gayypow) <sub>&#64;Gayypow</sub> | **7** | 4 | 0 | 0 | 1 |
+| 109 | [Arslanmyrat Torayev](https://github.com/garagoz) <sub>&#64;garagoz</sub> | **7** | 4 | 0 | 0 | 0 |
+| 110 | [Kakajan SH](https://github.com/kakajansh) <sub>&#64;kakajansh</sub> | **7** | 2 | 3 | 0 | 0 |
+| 111 | [SOBER ACTIVE](https://github.com/BeyondSofter) <sub>&#64;BeyondSofter</sub> | **7** | 0 | 0 | 0 | 0 |
+| 112 | [shovket1001](https://github.com/shovkethudaykuliev) <sub>&#64;shovkethudaykuliev</sub> | **6** | 4 | 0 | 0 | 0 |
+| 113 | [Suleyman Myradov](https://github.com/suleymanmyradov) <sub>&#64;suleymanmyradov</sub> | **5** | 4 | 0 | 0 | 0 |
+| 114 | [Ayhancik](https://github.com/ayhandev) <sub>&#64;ayhandev</sub> | **5** | 4 | 0 | 0 | 0 |
+| 115 | [Merdan Ahmetovich](https://github.com/merdiano) <sub>&#64;merdiano</sub> | **5** | 3 | 0 | 0 | 0 |
+| 116 | [Serdar Agamyradow](https://github.com/serikdev) <sub>&#64;serikdev</sub> | **4** | 2 | 0 | 0 | 0 |
+| 117 | [Kerim T.](https://github.com/tachgurbanov) <sub>&#64;tachgurbanov</sub> | **4** | 0 | 0 | 0 | 0 |
+| 118 | [Pena Muhammedov](https://github.com/pmuhammedov) <sub>&#64;pmuhammedov</sub> | **4** | 0 | 0 | 0 | 0 |
+| 119 | [Bezirgen](https://github.com/Vatiba) <sub>&#64;Vatiba</sub> | **3** | 3 | 0 | 0 | 0 |
+| 120 | [Andrew](https://github.com/andre-w2) <sub>&#64;andre-w2</sub> | **3** | 3 | 0 | 0 | 0 |
+| 121 | [Aishe](https://github.com/AysheSammy) <sub>&#64;AysheSammy</sub> | **3** | 2 | 0 | 0 | 0 |
+| 122 | [Zulfiya Rejepova](https://github.com/zulfiyarejepowa) <sub>&#64;zulfiyarejepowa</sub> | **3** | 2 | 0 | 0 | 0 |
+| 123 | [Salyh](https://github.com/Slane-tm) <sub>&#64;Slane-tm</sub> | **3** | 1 | 0 | 0 | 0 |
+| 124 | [Timur](https://github.com/user4000) <sub>&#64;user4000</sub> | **3** | 0 | 0 | 0 | 1 |
+| 125 | [Dovlet Komekov](https://github.com/dowletos) <sub>&#64;dowletos</sub> | **3** | 0 | 0 | 0 | 3 |
+| 126 | [Sohbet Gurbanov](https://github.com/Sohbetbackend) <sub>&#64;Sohbetbackend</sub> | **2** | 2 | 0 | 0 | 0 |
+| 127 | [Serdar Mutirov](https://github.com/mutirov) <sub>&#64;mutirov</sub> | **2** | 2 | 0 | 0 | 0 |
+| 128 | [Nurali Hudayarow](https://github.com/nurali0709) <sub>&#64;nurali0709</sub> | **2** | 1 | 0 | 0 | 0 |
+| 129 | [Wekil](https://github.com/wekilos) <sub>&#64;wekilos</sub> | **2** | 1 | 0 | 0 | 0 |
+| 130 | [Vadim Bolotov](https://github.com/voddybol) <sub>&#64;voddybol</sub> | **2** | 1 | 0 | 0 | 0 |
+| 131 | [Atageldi Didarov](https://github.com/diat01) <sub>&#64;diat01</sub> | **2** | 0 | 0 | 0 | 0 |
+| 132 | [ciscostarboy](https://github.com/cuscoboy) <sub>&#64;cuscoboy</sub> | **2** | 0 | 0 | 0 | 0 |
+| 133 | [RastyGT500](https://github.com/RastyRock) <sub>&#64;RastyRock</sub> | **2** | 0 | 1 | 0 | 0 |
+| 134 | [Ovezdurdy Hojagulyyev](https://github.com/Hojagulyyev) <sub>&#64;Hojagulyyev</sub> | **1** | 1 | 0 | 0 | 0 |
+| 135 | [Gözel](https://github.com/arsgozel) <sub>&#64;arsgozel</sub> | **1** | 1 | 0 | 0 | 0 |
+| 136 | [ahmetakyyev](https://github.com/ahmetakyyev) <sub>&#64;ahmetakyyev</sub> | **1** | 1 | 0 | 0 | 0 |
+| 137 | [Eziz](https://github.com/ezzhood) <sub>&#64;ezzhood</sub> | **1** | 0 | 0 | 0 | 1 |
+| 138 | [Abdullayev](https://github.com/aj1603) <sub>&#64;aj1603</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1015,7 +1019,7 @@
 | 🥉 | [Osman](https://github.com/eliotlastdance00-art) <sub>&#64;eliotlastdance00-art</sub> | **141** | #7 |
 | 4 | [Aky](https://github.com/Akmyrat03) <sub>&#64;Akmyrat03</sub> | **102** | #29 |
 | 5 | [Kerim](https://github.com/Kerim002) <sub>&#64;Kerim002</sub> | **25** | #34 |
-| 6 | [Merdan Gochmuradov](https://github.com/mgochmuradov) <sub>&#64;mgochmuradov</sub> | **15** | #83 |
+| 6 | [Merdan Gochmuradov](https://github.com/mgochmuradov) <sub>&#64;mgochmuradov</sub> | **15** | #84 |
 | 7 | [Vladimir Bauer](https://github.com/vbauerster) <sub>&#64;vbauerster</sub> | **9** | #5 |
 | 8 | [Mekan Baymyradov](https://github.com/mekanbaymyradov) <sub>&#64;mekanbaymyradov</sub> | **9** | #9 |
 | 9 | [Gadam Jumayev](https://github.com/hypergadam) <sub>&#64;hypergadam</sub> | **4** | #23 |
@@ -1027,7 +1031,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 180 of 683 discovered developers (503 awaiting measurement).
+- **Measured:** 185 of 683 discovered developers (498 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 12 of 132 in round 2.

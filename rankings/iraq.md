@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 470</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 470</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 131</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Lu3ky13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-"><b>Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-</b></a><br><sub>Search for all leaked keys/secrets using one regex! bugbounty</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">43</td>
 <td>—</td>
 </tr>
@@ -735,7 +735,7 @@
 | Python | 20 | ████████ | 5.3k | #3 <a href="https://github.com/Ha3MrX/DDos-Attack">Ha3MrX/DDos-Attack</a> |
 | TypeScript | 13 | █████▎ | 9.1k | #1 <a href="https://github.com/PawanOsman/OpenCursor">PawanOsman/OpenCursor</a> |
 | JavaScript | 11 | ████▍ | 515 | #31 <a href="https://github.com/rabeeaali/AdminLTE-3-RTL">rabeeaali/AdminLTE-3-RTL</a> |
-| No language detected | 8 | ███▎ | 613 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
+| No language detected | 8 | ███▎ | 612 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
 | PHP | 7 | ██▊ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
 | Dart | 7 | ██▊ | 883 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
 | Shell | 6 | ██▍ | 2.1k | #4 <a href="https://github.com/Ha3MrX/InstaBrute">Ha3MrX/InstaBrute</a> |

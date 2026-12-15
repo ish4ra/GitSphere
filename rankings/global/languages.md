@@ -20,15 +20,15 @@ Every ranked repository grouped by its primary language.
 | # | Language | Repositories | | Combined ★ | Countries | Most-starred |
 | --: | :-- | --: | :-- | --: | --: | :-- |
 | 1 | **Python** | 3,367 | ████████ | 12M | 248 | <a href="https://github.com/donnemartin/system-design-primer">donnemartin/system-design-primer</a> |
-| 2 | **JavaScript** | 3,185 | ███████▋ | 7.5M | 248 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
-| 3 | **TypeScript** | 2,376 | █████▋ | 8.9M | 242 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
+| 2 | **JavaScript** | 3,183 | ███████▋ | 7.5M | 248 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
+| 3 | **TypeScript** | 2,377 | █████▋ | 8.9M | 242 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
 | 4 | **HTML** | 1,191 | ██▉ | 1.1M | 237 | <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
 | 5 | **PHP** | 1,093 | ██▋ | 1.1M | 211 | <a href="https://github.com/danielmiessler/SecLists">danielmiessler/SecLists</a> |
-| 6 | **Java** | 1,007 | ██▍ | 2.1M | 219 | <a href="https://github.com/NationalSecurityAgency/ghidra">NationalSecurityAgency/ghidra</a> |
-| 7 | **C#** | 826 | ██ | 1.2M | 198 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
+| 6 | **Java** | 1,009 | ██▍ | 2.1M | 219 | <a href="https://github.com/NationalSecurityAgency/ghidra">NationalSecurityAgency/ghidra</a> |
+| 7 | **C#** | 824 | ██ | 1.2M | 198 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
 | 8 | **Go** | 815 | █▉ | 3.5M | 187 | <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
-| 9 | **C++** | 773 | █▉ | 2.1M | 203 | <a href="https://github.com/electron/electron">electron/electron</a> |
-| 10 | **Shell** | 626 | █▌ | 2.0M | 214 | <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
+| 9 | **C++** | 774 | █▉ | 2.1M | 204 | <a href="https://github.com/electron/electron">electron/electron</a> |
+| 10 | **Shell** | 625 | █▌ | 2.0M | 214 | <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
 | 11 | **Dart** | 610 | █▌ | 392k | 138 | <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
 | 12 | **C** | 603 | █▍ | 1.7M | 197 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
 | 13 | **Rust** | 546 | █▎ | 2.9M | 176 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
@@ -73,7 +73,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>JavaScript</b> — 3,185 repositories · ★ 7.5M</summary>
+<summary><b>JavaScript</b> — 3,183 repositories · ★ 7.5M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -91,7 +91,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>TypeScript</b> — 2,376 repositories · ★ 8.9M</summary>
+<summary><b>TypeScript</b> — 2,377 repositories · ★ 8.9M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -145,7 +145,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Java</b> — 1,007 repositories · ★ 2.1M</summary>
+<summary><b>Java</b> — 1,009 repositories · ★ 2.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -163,7 +163,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>C#</b> — 826 repositories · ★ 1.2M</summary>
+<summary><b>C#</b> — 824 repositories · ★ 1.2M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -199,7 +199,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>C++</b> — 773 repositories · ★ 2.1M</summary>
+<summary><b>C++</b> — 774 repositories · ★ 2.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -217,7 +217,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Shell</b> — 626 repositories · ★ 2.0M</summary>
+<summary><b>Shell</b> — 625 repositories · ★ 2.0M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |

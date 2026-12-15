@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 151</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/ZoranPandovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZoranPandovski/awesome-testing-tools"><b>ZoranPandovski/awesome-testing-tools</b></a><br><sub>A curated collection of the best software testing tools for QA, automation, accessibility, performance, API, security,…</sub></td>
 <td align="right"><b>390</b></td>
-<td align="right">248</td>
+<td align="right">254</td>
 <td>CSS</td>
 </tr>
 <tr>

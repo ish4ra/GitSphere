@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 195</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/Gargaj"><img src="https://avatars.githubusercontent.com/u/1702533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gargaj"><b>Gargaj</b></a><br><sub>&#64;Gargaj</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>319</b></td>
 <td align="right">48</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -790,11 +790,11 @@
 | 156 | [Ferenc Pintér](https://github.com/pinterf) <sub>&#64;pinterf</sub> | **94** | 45 | <sub>Hungary</sub> |
 | 157 | [Bajusz Tamás](https://github.com/gbtami) <sub>&#64;gbtami</sub> | **93** | 243 | <sub>Hungary</sub> |
 | 158 | [CST1229](https://github.com/CST1229) <sub>&#64;CST1229</sub> | **93** | 66 | <sub>Hungary</sub> |
-| 159 | [Attila Györffy](https://github.com/attilagyorffy) <sub>&#64;attilagyorffy</sub> | **92** | 246 | <sub>Budapest, Hungary</sub> |
-| 160 | [Judit Acs](https://github.com/juditacs) <sub>&#64;juditacs</sub> | **92** | 55 | <sub>Budapest, Hungary</sub> |
-| 161 | [Zsolt Váradi](https://github.com/vzsg) <sub>&#64;vzsg</sub> | **92** | 41 | <sub>Budapest, Hungary</sub> |
-| 162 | [Attila Gyöngyösi](https://github.com/attilagyongyosi) <sub>&#64;attilagyongyosi</sub> | **92** | 12 | <sub>Debrecen, Hungary</sub> |
-| 163 | [Imre Kaloz](https://github.com/kaloz) <sub>&#64;kaloz</sub> | **92** | 9 | <sub>Budapest, Hungary</sub> |
+| 159 | [Imre Kaloz](https://github.com/kaloz) <sub>&#64;kaloz</sub> | **93** | 9 | <sub>Budapest, Hungary</sub> |
+| 160 | [Attila Györffy](https://github.com/attilagyorffy) <sub>&#64;attilagyorffy</sub> | **92** | 246 | <sub>Budapest, Hungary</sub> |
+| 161 | [Judit Acs](https://github.com/juditacs) <sub>&#64;juditacs</sub> | **92** | 55 | <sub>Budapest, Hungary</sub> |
+| 162 | [Zsolt Váradi](https://github.com/vzsg) <sub>&#64;vzsg</sub> | **92** | 41 | <sub>Budapest, Hungary</sub> |
+| 163 | [Attila Gyöngyösi](https://github.com/attilagyongyosi) <sub>&#64;attilagyongyosi</sub> | **92** | 12 | <sub>Debrecen, Hungary</sub> |
 | 164 | [Attila Lendvai](https://github.com/attila-lendvai) <sub>&#64;attila-lendvai</sub> | **89** | 12 | <sub>Budapest, Central Europe</sub> |
 | 165 | [Mészáros Mihály](https://github.com/misi) <sub>&#64;misi</sub> | **88** | 8 | <sub>Debrecen, Hungary</sub> |
 | 166 | [ern0 - Zalka Ernő](https://github.com/ern0) <sub>&#64;ern0</sub> | **87** | 64 | <sub>Fót, Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,368 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 1,498 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

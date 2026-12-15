@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 159</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -759,13 +759,13 @@
 | 125 | [William Moreno](https://github.com/williamjmorenor) <sub>&#64;williamjmorenor</sub> | **21** | 4 | <sub>Managua Nicaragua</sub> |
 | 126 | [Cesar Abel](https://github.com/xangcastle) <sub>&#64;xangcastle</sub> | **20** | 178 | <sub>Nicaragua</sub> |
 | 127 | [Denis West](https://github.com/DenisRitchie) <sub>&#64;DenisRitchie</sub> | **20** | 114 | <sub>Nicaragua</sub> |
-| 128 | [Steven Rocha](https://github.com/RochaMoran) <sub>&#64;RochaMoran</sub> | **20** | 71 | <sub>Matagalpa, Nicaragua</sub> |
-| 129 | [Ari Castillo](https://github.com/Void-CA) <sub>&#64;Void-CA</sub> | **20** | 66 | <sub>Nicaragua</sub> |
-| 130 | [Santiago Moraga Caldera](https://github.com/Remy349) <sub>&#64;Remy349</sub> | **20** | 55 | <sub>Granada, Nicaragua</sub> |
-| 131 | [Larios](https://github.com/CristopherLarios) <sub>&#64;CristopherLarios</sub> | **20** | 34 | <sub>Nicaragua</sub> |
-| 132 | [Kenet](https://github.com/kenetpicado) <sub>&#64;kenetpicado</sub> | **20** | 16 | <sub>León, Nicaragua</sub> |
-| 133 | [Víctor Hugo Rodríguez Salguera](https://github.com/VHugo-85) <sub>&#64;VHugo-85</sub> | **20** | 12 | <sub>Managua, Nicaragua</sub> |
-| 134 | [Omar Berroterán Silva](https://github.com/berroteran) <sub>&#64;berroteran</sub> | **19** | 138 | <sub>Managua, Nicaragua, America</sub> |
+| 128 | [Ari Castillo](https://github.com/Void-CA) <sub>&#64;Void-CA</sub> | **20** | 66 | <sub>Nicaragua</sub> |
+| 129 | [Santiago Moraga Caldera](https://github.com/Remy349) <sub>&#64;Remy349</sub> | **20** | 55 | <sub>Granada, Nicaragua</sub> |
+| 130 | [Larios](https://github.com/CristopherLarios) <sub>&#64;CristopherLarios</sub> | **20** | 34 | <sub>Nicaragua</sub> |
+| 131 | [Kenet](https://github.com/kenetpicado) <sub>&#64;kenetpicado</sub> | **20** | 16 | <sub>León, Nicaragua</sub> |
+| 132 | [Víctor Hugo Rodríguez Salguera](https://github.com/VHugo-85) <sub>&#64;VHugo-85</sub> | **20** | 12 | <sub>Managua, Nicaragua</sub> |
+| 133 | [Omar Berroterán Silva](https://github.com/berroteran) <sub>&#64;berroteran</sub> | **19** | 138 | <sub>Managua, Nicaragua, America</sub> |
+| 134 | [Steven Rocha](https://github.com/RochaMoran) <sub>&#64;RochaMoran</sub> | **19** | 71 | <sub>Matagalpa, Nicaragua</sub> |
 | 135 | [Hollman Barahona](https://github.com/habarahonaa) <sub>&#64;habarahonaa</sub> | **19** | 69 | <sub>Managua, Nicaragua</sub> |
 | 136 | [José Daniel Narváez Flores](https://github.com/jdanieln) <sub>&#64;jdanieln</sub> | **19** | 60 | <sub>Nicaragua</sub> |
 | 137 | [Aaron Ulloa](https://github.com/craftxdog) <sub>&#64;craftxdog</sub> | **19** | 51 | <sub>Managua, Nicaragua</sub> |
@@ -1669,14 +1669,14 @@
 | Managua | 297 | ████████ | #14 <a href="https://github.com/soyjimmysaenz">&#64;soyjimmysaenz</a> |
 | Masaya | 11 | ▎ | #70 <a href="https://github.com/Cvga">&#64;Cvga</a> |
 | Managua - Nicaragua | 9 | ▎ | #102 <a href="https://github.com/FranciscoMelen10">&#64;FranciscoMelen10</a> |
-| Granada | 9 | ▎ | #130 <a href="https://github.com/Remy349">&#64;Remy349</a> |
+| Granada | 9 | ▎ | #129 <a href="https://github.com/Remy349">&#64;Remy349</a> |
 | Nueva Guinea | 7 | ▎ | #43 <a href="https://github.com/darwinsalinas">&#64;darwinsalinas</a> |
 | León | 7 | ▎ | #55 <a href="https://github.com/slzno">&#64;slzno</a> |
 | Managua Nicaragua | 7 | ▎ | #125 <a href="https://github.com/williamjmorenor">&#64;williamjmorenor</a> |
 | Leon | 6 | ▏ | #11 <a href="https://github.com/linuxmel27">&#64;linuxmel27</a> |
 | Estelí | 6 | ▏ | #16 <a href="https://github.com/felixicaza">&#64;felixicaza</a> |
 | Chinandega | 6 | ▏ | #47 <a href="https://github.com/ruckonic">&#64;ruckonic</a> |
-| Matagalpa | 5 | ▏ | #128 <a href="https://github.com/RochaMoran">&#64;RochaMoran</a> |
+| Matagalpa | 5 | ▏ | #134 <a href="https://github.com/RochaMoran">&#64;RochaMoran</a> |
 | Managua-Nicaragua | 5 | ▏ | #423 <a href="https://github.com/mreyes2017">&#64;mreyes2017</a> |
 | San Marcos | 4 | ▏ | #275 <a href="https://github.com/supercancala">&#64;supercancala</a> |
 | Rivas | 4 | ▏ | #413 <a href="https://github.com/mrincer">&#64;mrincer</a> |

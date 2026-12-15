@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../bangladesh.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 208</sub></a> |
+| <a href="../bangladesh.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 212</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -837,8 +837,8 @@
 | 203 | [Shibbir Ahmad](https://github.com/ShibbirAhmad) <sub>&#64;ShibbirAhmad</sub> | **361** | 85 | <sub>Dhaka,Bangladesh</sub> |
 | 204 | [Shakirul Hasan Khan](https://github.com/KhanShaheb34) <sub>&#64;KhanShaheb34</sub> | **360** | 116 | <sub>Dhaka, Bangladesh</sub> |
 | 205 | [Mahady Hasan Fahim](https://github.com/fmahadyBD) <sub>&#64;fmahadyBD</sub> | **360** | 86 | <sub>Bangladesh</sub> |
-| 206 | [Md. Rakibul Islam](https://github.com/rakibul6002) <sub>&#64;rakibul6002</sub> | **360** | 39 | <sub>Barisal</sub> |
-| 207 | [Md Raihan](https://github.com/kingRayhan) <sub>&#64;kingRayhan</sub> | **359** | 419 | <sub>Dhaka,Bangladesh</sub> |
+| 206 | [Md Raihan](https://github.com/kingRayhan) <sub>&#64;kingRayhan</sub> | **359** | 419 | <sub>Dhaka,Bangladesh</sub> |
+| 207 | [Md. Rakibul Islam](https://github.com/rakibul6002) <sub>&#64;rakibul6002</sub> | **359** | 39 | <sub>Barisal</sub> |
 | 208 | [Humaion Kobir](https://github.com/HumaionKobir1) <sub>&#64;HumaionKobir1</sub> | **358** | 119 | <sub>Dhaka, Bangladesh</sub> |
 | 209 | [Md. Mahinur Rahman](https://github.com/MahinMuhammad) <sub>&#64;MahinMuhammad</sub> | **357** | 55 | <sub>Dhanmondi, Dhaka</sub> |
 | 210 | [Abdullah Al Masud Tushar](https://github.com/darkprinx) <sub>&#64;darkprinx</sub> | **357** | 51 | <sub>Dhaka Bangladesh</sub> |
@@ -872,14 +872,14 @@
 | 238 | [Imtiaz Ahmed](https://github.com/imtiaz-cnits) <sub>&#64;imtiaz-cnits</sub> | **315** | 86 | <sub>Bangladesh</sub> |
 | 239 | [Asif](https://github.com/miasif) <sub>&#64;miasif</sub> | **315** | 57 | <sub>Level 1, House 1A, Road 16/A, G…</sub> |
 | 240 | [Bisnu Ray](https://github.com/bisnuray) <sub>&#64;bisnuray</sub> | **315** | 26 | <sub>Dinajpur Bangladesh</sub> |
-| 241 | [Mozammel Haque](https://github.com/mozammel) <sub>&#64;mozammel</sub> | **314** | 22 | <sub>Dhaka, Bangladesh</sub> |
-| 242 | [Sazzad Chowdhury](https://github.com/bdsazzad3) <sub>&#64;bdsazzad3</sub> | **313** | 718 | <sub>Dhaka</sub> |
+| 241 | [Sazzad Chowdhury](https://github.com/bdsazzad3) <sub>&#64;bdsazzad3</sub> | **314** | 718 | <sub>Dhaka</sub> |
+| 242 | [Mozammel Haque](https://github.com/mozammel) <sub>&#64;mozammel</sub> | **314** | 22 | <sub>Dhaka, Bangladesh</sub> |
 | 243 | [Nahidul Hasan](https://github.com/nahidulhasan) <sub>&#64;nahidulhasan</sub> | **313** | 86 | <sub>Dhaka,Bangladesh</sub> |
 | 244 | [Abdulla Bin Aziz](https://github.com/code-abdullabinaziz) <sub>&#64;code-abdullabinaziz</sub> | **312** | 53 | <sub>Rangpur,Gangachora,Bangladesh</sub> |
 | 245 | [KHALID SHAIFULLAH](https://github.com/KHALID-404) <sub>&#64;KHALID-404</sub> | **311** | 60 | <sub>Bangladesh</sub> |
 | 246 | [Tushar Mahmud](https://github.com/tusharhow) <sub>&#64;tusharhow</sub> | **310** | 245 | <sub>Dhaka, Bangladesh</sub> |
-| 247 | [SM Jubayer](https://github.com/SadatJubayer) <sub>&#64;SadatJubayer</sub> | **309** | 56 | <sub>&#64;Dhaka</sub> |
-| 248 | [RONY](https://github.com/hasanuxaman) <sub>&#64;hasanuxaman</sub> | **309** | 38 | <sub>Dhaka</sub> |
+| 247 | [RONY](https://github.com/hasanuxaman) <sub>&#64;hasanuxaman</sub> | **310** | 39 | <sub>Dhaka</sub> |
+| 248 | [SM Jubayer](https://github.com/SadatJubayer) <sub>&#64;SadatJubayer</sub> | **309** | 56 | <sub>&#64;Dhaka</sub> |
 | 249 | [Md. Aminul Islam Fahim](https://github.com/Cipfahim) <sub>&#64;Cipfahim</sub> | **309** | 13 | <sub>Dhaka,Bangladesh</sub> |
 | 250 | [Nasir Khan Saikat](https://github.com/nasirkhan) <sub>&#64;nasirkhan</sub> | **307** | 70 | <sub>Dhaka, Bangladesh</sub> |
 

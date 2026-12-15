@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/Safiullahgithub"><img src="https://avatars.githubusercontent.com/u/141447767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Safiullahgithub"><b>Safi Ullah Khan</b></a><br><sub>&#64;Safiullahgithub</sub></td>
-<td align="right"><b>357</b></td>
+<td align="right"><b>356</b></td>
 <td align="right">44</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/singer-yang"><img src="https://avatars.githubusercontent.com/u/25293821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singer-yang"><b>Xinge Yang</b></a><br><sub>&#64;singer-yang</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">29</td>
 <td><sub>Thuwal, Saudi Arabia</sub></td>
 </tr>

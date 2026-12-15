@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 135</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/Kingjux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kingjux/Venocyber-md"><b>Kingjux/Venocyber-md</b></a><br><sub>Introducing Venocyber md bot your personal chuddybuddy md you were looking for this is most powerful Whatsapp chat bot…</sub></td>
 <td align="right"><b>400</b></td>
-<td align="right">1,481</td>
+<td align="right">1,480</td>
 <td>JavaScript</td>
 </tr>
 <tr>

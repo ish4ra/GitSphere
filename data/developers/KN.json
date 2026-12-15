@@ -51,7 +51,7 @@
   {"rank":42,"id":"U_kgDOBkSHMw","login":"aba443","name":null,"url":"https://github.com/aba443","avatarUrl":"https://avatars.githubusercontent.com/u/105154355?s=80&v=4","followers":0,"publicRepos":1,"location":"Basseterre, St Kitts & Nevis","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":43,"id":"U_kgDOCNOXjw","login":"Aloapollo","name":"Allondrae Fyfield","url":"https://github.com/Aloapollo","avatarUrl":"https://avatars.githubusercontent.com/u/148084623?s=80&v=4","followers":0,"publicRepos":1,"location":"Saint Kitts","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-15"},
   {"rank":44,"id":"U_kgDOEDeMzg","login":"cryptodeposit","name":"CryptoDeposit","url":"https://github.com/cryptodeposit","avatarUrl":"https://avatars.githubusercontent.com/u/272075982?s=80&v=4","followers":0,"publicRepos":1,"location":"St Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
-  {"rank":45,"id":"MDQ6VXNlcjU5Mzg4Mjkz","login":"CryptoSoftwareInc","name":"CryptoSoftwareIncorporated","url":"https://github.com/CryptoSoftwareInc","avatarUrl":"https://avatars.githubusercontent.com/u/59388293?s=80&v=4","followers":0,"publicRepos":1,"location":"Ste 3 Horsford's Business Centre, Long Point Road Charlestown, Nevis, Federation of Saint Kitts and Nevis. PO Box 587 N…","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
+  {"rank":45,"id":"MDQ6VXNlcjU5Mzg4Mjkz","login":"CryptoSoftwareInc","name":"CryptoSoftwareIncorporated","url":"https://github.com/CryptoSoftwareInc","avatarUrl":"https://avatars.githubusercontent.com/u/59388293?s=80&v=4","followers":0,"publicRepos":1,"location":"Ste 3 Horsford's Business Centre, Long Point Road Charlestown, Nevis, Federation of Saint Kitts and Nevis. PO Box 587 N…","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-15"},
   {"rank":46,"id":"U_kgDOB7AnEw","login":"dparis164","name":"Dwayne Paris","url":"https://github.com/dparis164","avatarUrl":"https://avatars.githubusercontent.com/u/128984851?s=80&v=4","followers":0,"publicRepos":1,"location":"St. Kitts & Nevis","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":47,"id":"U_kgDOCTkd9Q","login":"GiggyDragoon","name":"GiggyDragoon","url":"https://github.com/GiggyDragoon","avatarUrl":"https://avatars.githubusercontent.com/u/154738165?s=80&v=4","followers":0,"publicRepos":1,"location":"Basseterre","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-15"},
   {"rank":48,"id":"MDQ6VXNlcjM0Njg5NDI0","login":"gildercoin","name":"Gilder Ledger Project","url":"https://github.com/gildercoin","avatarUrl":"https://avatars.githubusercontent.com/u/34689424?s=80&v=4","followers":0,"publicRepos":1,"location":"Nevis","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-15"},
@@ -67,8 +67,8 @@
   {"rank":58,"id":"U_kgDOFA5uew","login":"michaelcantrell23","name":null,"url":"https://github.com/michaelcantrell23","avatarUrl":"https://avatars.githubusercontent.com/u/336490107?s=80&v=4","followers":0,"publicRepos":0,"location":"Windsor University School of Medicine - St. Kitts Medical School, St. Kitts, 1621 Brighton’s Estate, Cayon, St. Kitts &…","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":59,"id":"MDQ6VXNlcjc2NTY2OTM4","login":"neil-prog","name":"Dr Ricardo Neil","url":"https://github.com/neil-prog","avatarUrl":"https://avatars.githubusercontent.com/u/76566938?s=80&v=4","followers":0,"publicRepos":0,"location":"St Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"}
 ],
-"contentHash": "4c6749d0415d0c93",
-"updatedAt": "2026-12-15T15:35:02.289Z",
+"contentHash": "7abb5113c13ec27e",
+"updatedAt": "2026-12-15T16:16:26.967Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-15T15:35:02.289Z"
+"generatedAt": "2026-12-15T16:16:26.967Z"
 }

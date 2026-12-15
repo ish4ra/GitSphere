@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 122</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -94,36 +94,36 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/MUKE-coder"><img src="https://avatars.githubusercontent.com/u/64189841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MUKE-coder"><b>MUKE JOHNBAPTIST</b></a><br><sub>&#64;MUKE-coder</sub></td>
+<td align="right"><b>322</b></td>
+<td align="right">259</td>
+<td><sub>KAMPALA -UGANDA</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/Fresh-Teacher"><img src="https://avatars.githubusercontent.com/u/98003374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fresh-Teacher"><b>Fresh Teacher</b></a><br><sub>&#64;Fresh-Teacher</sub></td>
-<td align="right"><b>323</b></td>
+<td align="right"><b>321</b></td>
 <td align="right">637</td>
 <td><sub>Kampala</sub></td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><a href="https://github.com/MUKE-coder"><img src="https://avatars.githubusercontent.com/u/64189841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MUKE-coder"><b>MUKE JOHNBAPTIST</b></a><br><sub>&#64;MUKE-coder</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">258</td>
-<td><sub>KAMPALA -UGANDA</sub></td>
-</tr>
-<tr>
 <td align="right">13</td>
 <td><a href="https://github.com/KubanjaElijahEldred"><img src="https://avatars.githubusercontent.com/u/185238919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KubanjaElijahEldred"><b>KUBANJA ELIJAH ELDRED</b></a><br><sub>&#64;KubanjaElijahEldred</sub></td>
-<td align="right"><b>321</b></td>
+<td align="right"><b>320</b></td>
 <td align="right">126</td>
 <td><sub>UGANDA</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/kidde60"><img src="https://avatars.githubusercontent.com/u/95461386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kidde60"><b>GEORGE WILLIAM KIDDE</b></a><br><sub>&#64;kidde60</sub></td>
-<td align="right"><b>320</b></td>
+<td align="right"><b>319</b></td>
 <td align="right">73</td>
 <td><sub>KAMPALA, UGANDA</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/aivan2798"><img src="https://avatars.githubusercontent.com/u/77699614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivan2798"><b>aivan2798</b></a><br><sub>&#64;aivan2798</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">52</td>
 <td><sub>Kampala</sub></td>
 </tr>
@@ -817,12 +817,12 @@
 | 183 | [Nnyenje Ibrahim](https://github.com/ibra56) <sub>&#64;ibra56</sub> | **45** | 46 | <sub>Uganda</sub> |
 | 184 | [Victoria Tumwebaze](https://github.com/Victoria129) <sub>&#64;Victoria129</sub> | **45** | 41 | <sub>Kampala - Uganda</sub> |
 | 185 | [Nanyonjo Irene](https://github.com/mbabaliiryn) <sub>&#64;mbabaliiryn</sub> | **45** | 20 | <sub>Kampala, Uganda</sub> |
-| 186 | [MAKMOT JOHNSON](https://github.com/makmot256) <sub>&#64;makmot256</sub> | **44** | 175 | <sub>Kampala, Uganda</sub> |
-| 187 | [Herman Muhereza](https://github.com/mherman22) <sub>&#64;mherman22</sub> | **44** | 154 | <sub>Wakiso, uganda</sub> |
-| 188 | [Joel Kugonza](https://github.com/Joel-100) <sub>&#64;Joel-100</sub> | **44** | 75 | <sub>Uganda,Kampala</sub> |
-| 189 | [Balikuddembe Emmanuel](https://github.com/Balikuddembe) <sub>&#64;Balikuddembe</sub> | **44** | 71 | <sub>Uganda-Kampala</sub> |
-| 190 | [Tisha Patience Malongo](https://github.com/Tisha-patience) <sub>&#64;Tisha-patience</sub> | **44** | 19 | <sub>Entebbe, Uganda</sub> |
-| 191 | [Noah Tayebwa](https://github.com/Ndacyayisenga-droid) <sub>&#64;Ndacyayisenga-droid</sub> | **43** | 240 | <sub>Uganda</sub> |
+| 186 | [Herman Muhereza](https://github.com/mherman22) <sub>&#64;mherman22</sub> | **44** | 154 | <sub>Wakiso, uganda</sub> |
+| 187 | [Joel Kugonza](https://github.com/Joel-100) <sub>&#64;Joel-100</sub> | **44** | 75 | <sub>Uganda,Kampala</sub> |
+| 188 | [Balikuddembe Emmanuel](https://github.com/Balikuddembe) <sub>&#64;Balikuddembe</sub> | **44** | 71 | <sub>Uganda-Kampala</sub> |
+| 189 | [Tisha Patience Malongo](https://github.com/Tisha-patience) <sub>&#64;Tisha-patience</sub> | **44** | 19 | <sub>Entebbe, Uganda</sub> |
+| 190 | [Noah Tayebwa](https://github.com/Ndacyayisenga-droid) <sub>&#64;Ndacyayisenga-droid</sub> | **43** | 240 | <sub>Uganda</sub> |
+| 191 | [MAKMOT JOHNSON](https://github.com/makmot256) <sub>&#64;makmot256</sub> | **43** | 175 | <sub>Kampala, Uganda</sub> |
 | 192 | [Luzinda Douglas](https://github.com/LDouglasOT) <sub>&#64;LDouglasOT</sub> | **43** | 79 | <sub>Kampala - Uganda</sub> |
 | 193 | [Tendo Calvin](https://github.com/tendocalvin1) <sub>&#64;tendocalvin1</sub> | **43** | 52 | <sub>Kampala, Uganda</sub> |
 | 194 | [Joseph M. Matembu](https://github.com/jmatembu) <sub>&#64;jmatembu</sub> | **43** | 27 | <sub>Kampala - Uganda</sub> |
@@ -1673,9 +1673,9 @@
 | Mbarara | 11 | ▎ | #25 <a href="https://github.com/kimrichies">&#64;kimrichies</a> |
 | Entebbe | 10 | ▏ | #138 <a href="https://github.com/francis951">&#64;francis951</a> |
 | Uganda kampala | 7 | ▏ | #95 <a href="https://github.com/Kyomuhe">&#64;Kyomuhe</a> |
-| Uganda-Kampala | 4 | ▏ | #189 <a href="https://github.com/Balikuddembe">&#64;Balikuddembe</a> |
+| Uganda-Kampala | 4 | ▏ | #188 <a href="https://github.com/Balikuddembe">&#64;Balikuddembe</a> |
 | Kampala- Uganda | 4 | ▏ | #287 <a href="https://github.com/Daniel-Kigozi">&#64;Daniel-Kigozi</a> |
-| Kampala -Uganda | 3 | ▏ | #12 <a href="https://github.com/MUKE-coder">&#64;MUKE-coder</a> |
+| Kampala -Uganda | 3 | ▏ | #11 <a href="https://github.com/MUKE-coder">&#64;MUKE-coder</a> |
 | Kabale | 3 | ▏ | #142 <a href="https://github.com/eng-atwijukire">&#64;eng-atwijukire</a> |
 | Mbarara Uganda | 3 | ▏ | #615 <a href="https://github.com/KeithMuwanguzi">&#64;KeithMuwanguzi</a> |
 

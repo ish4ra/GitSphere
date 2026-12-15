@@ -11,7 +11,7 @@ Discover the most-starred GitHub repositories by country.
 
 **250** countries and territories · **24,226** repositories ranked
 
-<sub>🟢 128 published · 🟡 122 provisional</sub>
+<sub>🟢 129 published · 🟡 121 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -47,7 +47,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 
 ### 🌍 Africa
 
-<sub>59 countries and territories · 59 with results · 🟢 12 published · 🟡 47 provisional · <a href="./regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>59 countries and territories · 59 with results · 🟢 13 published · 🟡 46 provisional · <a href="./regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Repositories | Combined ★ | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -95,14 +95,14 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 757 | <sub>kodjodevf/d4rt · ★ 77</sub> |
 | 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟡 100 | 666 | <sub>ntu-aris/MMAUD · ★ 299</sub> |
 | 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 624 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
-| 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 582 | <sub>tshakalekholoane/bat · ★ 378</sub> |
+| 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 583 | <sub>tshakalekholoane/bat · ★ 379</sub> |
 | 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 509 | <sub>alidi-hassani/IMEI-Tracker · ★ 14</sub> |
 | 47 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 502 | <sub>mkantem/tikzedt · ★ 26</sub> |
 | 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 417 | <sub>jattanjie21/plan-and-build · ★ 18</sub> |
 | 49 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟢 92 | 343 | <sub>silkjs/tedis · ★ 147</sub> |
 | 50 | 🇬🇦 [Gabon](./gabon.md) | 🟡 100 | 292 | <sub>Mantas-2155X/illusion-wine-guide · ★ 58</sub> |
 | 51 | 🇸🇿 [Eswatini](./eswatini.md) | 🟡 100 | 277 | <sub>Njabulo240/InventorySystem · ★ 39</sub> |
-| 52 | 🇩🇯 [Djibouti](./djibouti.md) | 🟡 100 | 157 | <sub>moustapha-aden/sakinah · ★ 10</sub> |
+| 52 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 100 | 157 | <sub>moustapha-aden/sakinah · ★ 10</sub> |
 | 53 | 🇪🇭 [Western Sahara](./western-sahara.md) | 🟡 100 | 150 | <sub>tecmie/rettiwt · ★ 71</sub> |
 | 54 | 🇸🇭 [St. Helena](./st-helena.md) | 🟢 100 | 131 | <sub>Gabegi/entity-framework-core-reposi… · ★ 34</sub> |
 | 55 | 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟢 100 | 64 | <sub>benildebonfim/Proj&#95;Apresentacao · ★ 2</sub> |

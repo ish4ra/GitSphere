@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 135</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/TripleHat"><img src="https://avatars.githubusercontent.com/u/68332137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TripleHat"><b>TripleHat</b></a><br><sub>&#64;TripleHat</sub></td>
-<td align="right"><b>308</b></td>
+<td align="right"><b>309</b></td>
 <td align="right">62</td>
 <td><sub>Tanzania</sub></td>
 </tr>
@@ -749,10 +749,10 @@
 | 115 | [Haji Bamsi](https://github.com/bamsi) <sub>&#64;bamsi</sub> | **62** | 56 | <sub>Tanzania</sub> |
 | 116 | [Joshua Daniel Minja](https://github.com/joshdanminja) <sub>&#64;joshdanminja</sub> | **62** | 15 | <sub>Dar es Salaam, Tanzania</sub> |
 | 117 | [Emmanuel Kusiluka](https://github.com/Emmanuelkusiluka) <sub>&#64;Emmanuelkusiluka</sub> | **62** | 12 | <sub>Tanzania</sub> |
-| 118 | [eDDie](https://github.com/eDDie-05) <sub>&#64;eDDie-05</sub> | **61** | 109 | <sub>Tanzania</sub> |
-| 119 | [Donati Seta](https://github.com/Setadonati) <sub>&#64;Setadonati</sub> | **61** | 23 | <sub>Dodoma, Tanzania</sub> |
-| 120 | [vincent laizer](https://github.com/vincent-laizer) <sub>&#64;vincent-laizer</sub> | **61** | 20 | <sub>Arusha, Tanzania</sub> |
-| 121 | [elineka](https://github.com/elineka) <sub>&#64;elineka</sub> | **61** | 14 | <sub>Tanzania</sub> |
+| 118 | [Donati Seta](https://github.com/Setadonati) <sub>&#64;Setadonati</sub> | **61** | 23 | <sub>Dodoma, Tanzania</sub> |
+| 119 | [vincent laizer](https://github.com/vincent-laizer) <sub>&#64;vincent-laizer</sub> | **61** | 20 | <sub>Arusha, Tanzania</sub> |
+| 120 | [elineka](https://github.com/elineka) <sub>&#64;elineka</sub> | **61** | 14 | <sub>Tanzania</sub> |
+| 121 | [eDDie](https://github.com/eDDie-05) <sub>&#64;eDDie-05</sub> | **60** | 114 | <sub>Tanzania</sub> |
 | 122 | [Mamsery P. R.](https://github.com/PatrickMamsery) <sub>&#64;PatrickMamsery</sub> | **60** | 55 | <sub>Dar es Salaam, Tanzania</sub> |
 | 123 | [fridolinmpiza, Msc.](https://github.com/fmpiza) <sub>&#64;fmpiza</sub> | **59** | 90 | <sub>Tanzania</sub> |
 | 124 | [Karim](https://github.com/karimkawambwa) <sub>&#64;karimkawambwa</sub> | **59** | 53 | <sub>Bagamoyo, Tanzania</sub> |

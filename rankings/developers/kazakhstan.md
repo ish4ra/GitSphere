@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 580</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 126</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 580</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 131</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhysShell"><b>PhysShell</b></a><br><sub>&#64;PhysShell</sub></td>
-<td align="right"><b>346</b></td>
+<td align="right"><b>347</b></td>
 <td align="right">462</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
@@ -577,24 +577,24 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/skulmakov-oss"><img src="https://avatars.githubusercontent.com/u/261052971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skulmakov-oss"><b>Said</b></a><br><sub>&#64;skulmakov-oss</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">21</td>
+<td><sub>Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/evgenyigumnov"><img src="https://avatars.githubusercontent.com/u/10693931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evgenyigumnov"><b>Evgeny Igumnov</b></a><br><sub>&#64;evgenyigumnov</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">11</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/epeshk"><img src="https://avatars.githubusercontent.com/u/8140483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/epeshk"><b>Eugene Peshkov</b></a><br><sub>&#64;epeshk</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">98</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/skulmakov-oss"><img src="https://avatars.githubusercontent.com/u/261052971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skulmakov-oss"><b>Said</b></a><br><sub>&#64;skulmakov-oss</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">21</td>
-<td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -752,9 +752,9 @@
 | 118 | [Danil Silantyev](https://github.com/rldyourmnd) <sub>&#64;rldyourmnd</sub> | **66** | 92 | <sub>Kazakhstan</sub> |
 | 119 | [Ilyas Zhuanyshev](https://github.com/ilyasgalacticos) <sub>&#64;ilyasgalacticos</sub> | **66** | 79 | <sub>Almaty, Kazakhstan</sub> |
 | 120 | [Sultan Orazbayev](https://github.com/SultanOrazbayev) <sub>&#64;SultanOrazbayev</sub> | **66** | 68 | <sub>Kazakhstan</sub> |
-| 121 | [Alex](https://github.com/wsehl) <sub>&#64;wsehl</sub> | **66** | 19 | <sub>Astana, Kazakhstan</sub> |
-| 122 | [乂 𝖄𝖚𝖐𝖎 乂](https://github.com/Lokki16) <sub>&#64;Lokki16</sub> | **66** | 0 | <sub>Almaty, Kazakhstan</sub> |
-| 123 | [Zhansen](https://github.com/alerrad) <sub>&#64;alerrad</sub> | **65** | 20 | <sub>Kazakhstan, Astana</sub> |
+| 121 | [Zhansen](https://github.com/alerrad) <sub>&#64;alerrad</sub> | **66** | 20 | <sub>Kazakhstan, Astana</sub> |
+| 122 | [Alex](https://github.com/wsehl) <sub>&#64;wsehl</sub> | **66** | 19 | <sub>Astana, Kazakhstan</sub> |
+| 123 | [乂 𝖄𝖚𝖐𝖎 乂](https://github.com/Lokki16) <sub>&#64;Lokki16</sub> | **66** | 0 | <sub>Almaty, Kazakhstan</sub> |
 | 124 | [Kory](https://github.com/Koryandr) <sub>&#64;Koryandr</sub> | **65** | 8 | <sub>Kazakhstan</sub> |
 | 125 | [Mikhail Menshikov](https://github.com/ixth) <sub>&#64;ixth</sub> | **64** | 44 | <sub>Almaty, Kazakhstan</sub> |
 | 126 | [Seitbekov Sanzhar](https://github.com/diable201) <sub>&#64;diable201</sub> | **64** | 43 | <sub>Kazakhstan, Almaty</sub> |

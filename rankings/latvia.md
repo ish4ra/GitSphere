@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -459,14 +459,14 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/web-apps"><b>ONLYOFFICE/web-apps</b></a><br><sub>The frontend for ONLYOFFICE Document Server which builds the program interface</sub></td>
-<td align="right"><b>389</b></td>
-<td align="right">442</td>
+<td align="right"><b>390</b></td>
+<td align="right">445</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/denis-g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denis-g/windows10-latency-optimization"><b>denis-g/windows10-latency-optimization</b></a><br><sub>:rocket: Windows 10/11 Latency Optimization – гайд про оптимизацию Windows и уменьшение задержек (latency, input-lag, t…</sub></td>
-<td align="right"><b>389</b></td>
+<td align="right"><b>388</b></td>
 <td align="right">29</td>
 <td>Batchfile</td>
 </tr>
@@ -752,7 +752,7 @@
 | PowerShell | 1 | ▌ | 453 | #53 <a href="https://github.com/Crypt32/PSPKI">Crypt32/PSPKI</a> |
 | Rust | 1 | ▌ | 444 | #54 <a href="https://github.com/bakape/shamichan">bakape/shamichan</a> |
 | Kotlin | 1 | ▌ | 407 | #60 <a href="https://github.com/ChiliLabs/ChiliPhotoPicker">ChiliLabs/ChiliPhotoPicker</a> |
-| Batchfile | 1 | ▌ | 389 | #64 <a href="https://github.com/denis-g/windows10-latency-optimization">denis-g/windows10-latency-optimization</a> |
+| Batchfile | 1 | ▌ | 388 | #64 <a href="https://github.com/denis-g/windows10-latency-optimization">denis-g/windows10-latency-optimization</a> |
 | Handlebars | 1 | ▌ | 338 | #70 <a href="https://github.com/DashboardPack/architectui-html-theme-free">DashboardPack/architectui-html-theme-fr…</a> |
 | Objective-C | 1 | ▌ | 299 | #79 <a href="https://github.com/emoRaivis/MacMorpheus">emoRaivis/MacMorpheus</a> |
 

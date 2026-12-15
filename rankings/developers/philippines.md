@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/joshuanice"><img src="https://avatars.githubusercontent.com/u/127286890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshuanice"><b>Joshua Peñamante</b></a><br><sub>&#64;joshuanice</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">1</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/anchetaWern"><img src="https://avatars.githubusercontent.com/u/743603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anchetaWern"><b>Wern Ancheta</b></a><br><sub>&#64;anchetaWern</sub></td>
 <td align="right"><b>345</b></td>
 <td align="right">243</td>
 <td><sub>San Fernando City, La Union Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/joshuanice"><img src="https://avatars.githubusercontent.com/u/127286890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshuanice"><b>Joshua Peñamante</b></a><br><sub>&#64;joshuanice</sub></td>
+<td align="right"><b>345</b></td>
+<td align="right">1</td>
+<td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -516,13 +516,13 @@
 <td align="right">71</td>
 <td><a href="https://github.com/pageman"><img src="https://avatars.githubusercontent.com/u/24869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pageman"><b>Paul Pajo</b></a><br><sub>&#64;pageman</sub></td>
 <td align="right"><b>329</b></td>
-<td align="right">207</td>
+<td align="right">210</td>
 <td><sub>Manila, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/craine01"><img src="https://avatars.githubusercontent.com/u/229670415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craine01"><b>Craiii24</b></a><br><sub>&#64;craine01</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>326</b></td>
 <td align="right">19</td>
 <td><sub>Batangas City</sub></td>
 </tr>
@@ -530,27 +530,27 @@
 <td align="right">73</td>
 <td><a href="https://github.com/Baelfyre"><img src="https://avatars.githubusercontent.com/u/192281269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baelfyre"><b>James Ongo</b></a><br><sub>&#64;Baelfyre</sub></td>
 <td align="right"><b>326</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/jasperblues"><img src="https://avatars.githubusercontent.com/u/430321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasperblues"><b>Jasper Blues</b></a><br><sub>&#64;jasperblues</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">90</td>
-<td><sub>Earth (Mostly Australia &amp; Philippines)</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/albertyumol"><img src="https://avatars.githubusercontent.com/u/17405515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albertyumol"><b>Albert &#39;Bash&#39; Yumol</b></a><br><sub>&#64;albertyumol</sub></td>
 <td align="right"><b>324</b></td>
 <td align="right">70</td>
 <td><sub>Manila, Philippines</sub></td>
 </tr>
 <tr>
+<td align="right">75</td>
+<td><a href="https://github.com/jasperblues"><img src="https://avatars.githubusercontent.com/u/430321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasperblues"><b>Jasper Blues</b></a><br><sub>&#64;jasperblues</sub></td>
+<td align="right"><b>323</b></td>
+<td align="right">90</td>
+<td><sub>Earth (Mostly Australia &amp; Philippines)</sub></td>
+</tr>
+<tr>
 <td align="right">76</td>
 <td><a href="https://github.com/JohnEsleyer"><img src="https://avatars.githubusercontent.com/u/66754038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnEsleyer"><b>Ralph John Policarpio</b></a><br><sub>&#64;JohnEsleyer</sub></td>
-<td align="right"><b>320</b></td>
+<td align="right"><b>319</b></td>
 <td align="right">129</td>
 <td><sub>Koronadal City, South Cotabato, Philippines</sub></td>
 </tr>

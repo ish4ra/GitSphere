@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/pozitronik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pozitronik/CloudMailRu"><b>pozitronik/CloudMailRu</b></a><br><sub>Total Commander plugin for cloud.mail.ru service</sub></td>
-<td align="right"><b>394</b></td>
+<td align="right"><b>395</b></td>
 <td align="right">53</td>
 <td>Pascal</td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-android"><b>h-mdm/hmdm-android</b></a><br><sub>Mobile Device Management (MDM) System for Android (mobile agent - launcher). Used for silent app installation and sendi…</sub></td>
-<td align="right"><b>381</b></td>
+<td align="right"><b>382</b></td>
 <td align="right">213</td>
 <td>Java</td>
 </tr>
@@ -741,7 +741,7 @@
 | Shell | 3 | █▎ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
 | HTML | 3 | █▎ | 1.8k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
 | Swift | 3 | █▎ | 1.1k | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
-| Java | 2 | ▉ | 956 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
+| Java | 2 | ▉ | 957 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
 | Objective-C | 2 | ▉ | 809 | #34 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
 | CSS | 2 | ▉ | 479 | #79 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
 | Dart | 1 | ▍ | 4.6k | #3 <a href="https://github.com/gokadzev/Musify">gokadzev/Musify</a> |
@@ -750,7 +750,7 @@
 | Jupyter Notebook | 1 | ▍ | 1.4k | #12 <a href="https://github.com/bonlime/keras-deeplab-v3-plus">bonlime/keras-deeplab-v3-plus</a> |
 | CoffeeScript | 1 | ▍ | 1.2k | #16 <a href="https://github.com/andreyvit/json-diff">andreyvit/json-diff</a> |
 | GDScript | 1 | ▍ | 424 | #42 <a href="https://github.com/H2xDev/GodotVMF">H2xDev/GodotVMF</a> |
-| Pascal | 1 | ▍ | 394 | #45 <a href="https://github.com/pozitronik/CloudMailRu">pozitronik/CloudMailRu</a> |
+| Pascal | 1 | ▍ | 395 | #45 <a href="https://github.com/pozitronik/CloudMailRu">pozitronik/CloudMailRu</a> |
 | C | 1 | ▍ | 364 | #50 <a href="https://github.com/Paxa/fast_excel">Paxa/fast&#95;excel</a> |
 | Ruby | 1 | ▍ | 281 | #71 <a href="https://github.com/7even/vkontakte_api">7even/vkontakte&#95;api</a> |
 
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 188 stars; 150 attributed candidates are tracked.
 - 138 multi-repository owners are queued for expansion.
-- **Location discovery:** term 18 of 166 in round 2.
+- **Location discovery:** term 21 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/azerioid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azerioid/azerioid-stack-manager"><b>azerioid/azerioid-stack-manager</b></a></td>
-<td align="right"><b>388</b></td>
+<td align="right"><b>387</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
@@ -746,7 +746,7 @@
 | C | 3 | █ | 223 | #35 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | Rust | 2 | ▋ | 687 | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
 | HTML | 2 | ▋ | 340 | #14 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
-| PHP | 1 | ▍ | 388 | #10 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
+| PHP | 1 | ▍ | 387 | #10 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
 | QML | 1 | ▍ | 165 | #23 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
 | CSS | 1 | ▍ | 63 | #59 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
 | Shell | 1 | ▍ | 56 | #70 <a href="https://github.com/TraftG/opencode-game-studio">TraftG/opencode-game-studio</a> |

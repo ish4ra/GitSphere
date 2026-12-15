@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/barbados.md">👥<br><sub>Developers</sub><br><sub>🟢 368</sub></a> | <a href="./contributors/barbados.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/barbados.md">👥<br><sub>Developers</sub><br><sub>🟢 368</sub></a> | <a href="./contributors/barbados.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

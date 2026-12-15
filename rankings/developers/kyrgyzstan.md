@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 137</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/flyudvik"><img src="https://avatars.githubusercontent.com/u/6695817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flyudvik"><b>Malik Sulaimanov</b></a><br><sub>&#64;flyudvik</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">72</td>
-<td><sub>Bishkek/Kyrgyzstan</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/hinex"><img src="https://avatars.githubusercontent.com/u/4774328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hinex"><b>Roman Hinex</b></a><br><sub>&#64;hinex</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">27</td>
 <td><sub>Kyrgyzstan, Bishkek</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/flyudvik"><img src="https://avatars.githubusercontent.com/u/6695817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flyudvik"><b>Malik Sulaimanov</b></a><br><sub>&#64;flyudvik</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">72</td>
+<td><sub>Bishkek/Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>

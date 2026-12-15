@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -990,7 +990,7 @@
 | 348 | [Lucas](https://github.com/Whitent-bo) <sub>&#64;Whitent-bo</sub> | **12** | 3 | <sub>CBB - Bolivia</sub> |
 | 349 | [jose luis](https://github.com/yacel100) <sub>&#64;yacel100</sub> | **11** | 130 | <sub>Bolivia</sub> |
 | 350 | [Diego Adrian Barra Paredes](https://github.com/diego-adrian) <sub>&#64;diego-adrian</sub> | **11** | 110 | <sub>Bolivia - La Paz</sub> |
-| 351 | [Timoteo Ponce](https://github.com/timoteoponce) <sub>&#64;timoteoponce</sub> | **11** | 101 | <sub>Santa Cruz, Bolivia</sub> |
+| 351 | [Timoteo Ponce](https://github.com/timoteoponce) <sub>&#64;timoteoponce</sub> | **11** | 102 | <sub>Santa Cruz, Bolivia</sub> |
 | 352 | [Isaias Morochi](https://github.com/IsaiasMorochi) <sub>&#64;IsaiasMorochi</sub> | **11** | 85 | <sub>Santa Cruz - Bolivia</sub> |
 | 353 | [Arnold Gandarillas Castillo](https://github.com/arkgast) <sub>&#64;arkgast</sub> | **11** | 64 | <sub>Bolivia</sub> |
 | 354 | [Gonzalo Salazar Velasquez](https://github.com/wir0x) <sub>&#64;wir0x</sub> | **11** | 60 | <sub>Santa Cruz de la Sierra- Bolivia</sub> |

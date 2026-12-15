@@ -3,9 +3,9 @@
 "mode": "repositories",
 "methodologyVersion": "1.0.0",
 "country": {"code":"DJ","name":"Djibouti","slug":"djibouti"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":37,"terms":37,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":37,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQwlCNg","name":"sakinah","nameWithOwner":"moustapha-aden/sakinah","url":"https://github.com/moustapha-aden/sakinah","description":"Sakīnah est Une application mobile dédiée aux invocations et adkâr islamiques, conçue pour faciliter l'accès aux invocations authentiques et vous aider à les i…","stars":10,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2025-12-29T12:33:25Z","pushedAt":"2026-10-28T08:18:19Z","archived":false,"owner":{"login":"moustapha-aden","name":"MOUSTAPHA ADEN DIRIYEH","type":"User","url":"https://github.com/moustapha-aden","location":"Djibouti Dj","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"R_kgDOQCGLxA","name":"moustapha-aden","nameWithOwner":"moustapha-aden/moustapha-aden","url":"https://github.com/moustapha-aden/moustapha-aden","description":null,"stars":9,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2025-10-14T07:36:16Z","pushedAt":"2026-12-14T03:36:18Z","archived":false,"owner":{"login":"moustapha-aden","name":"MOUSTAPHA ADEN DIRIYEH","type":"User","url":"https://github.com/moustapha-aden","location":"Djibouti Dj","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNzExMTM3ODc=","name":"Alison","nameWithOwner":"abdibogor/Alison","url":"https://github.com/abdibogor/Alison","description":"webdesign using html5 and css3 and Introduction to new features of Html5 and Web page Development and other","stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2019-02-17T11:25:07Z","pushedAt":"2022-12-09T19:42:10Z","archived":false,"owner":{"login":"abdibogor","name":null,"type":"User","url":"https://github.com/abdibogor","location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyMDQwMDU3NTA=","name":"codedamn","nameWithOwner":"abdibogor/codedamn","url":"https://github.com/abdibogor/codedamn","description":"All source from tutorial","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2019-08-23T13:39:28Z","pushedAt":"2020-01-05T07:24:33Z","archived":false,"owner":{"login":"abdibogor","name":null,"type":"User","url":"https://github.com/abdibogor","location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "61c66cb9a5d4dff8",
-"updatedAt": "2026-12-15T14:52:54.249Z",
+"contentHash": "8c4eade42660ebb7",
+"updatedAt": "2026-12-15T16:16:26.967Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-15T14:52:54.249Z"
+"generatedAt": "2026-12-15T16:16:26.967Z"
 }

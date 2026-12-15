@@ -1,14 +1,16 @@
 {
 "schemaVersion": 3,
 "country": "DJ",
-"round": 1,
-"roundStartedAt": "2026-11-22T22:02:46.332Z",
+"round": 2,
+"roundStartedAt": "2026-12-15T15:49:13.462Z",
 "terms": {"count":37,"fingerprint":"37:e2a391e5"},
-"termIndex": 37,
+"termIndex": 0,
 "specIndex": 0,
 "active": null,
 "unresolved": [],
-"completedRounds": [],
+"completedRounds": [
+  {"round":1,"startedAt":"2026-11-22T22:02:46.332Z","completedAt":"2026-12-15T15:49:13.462Z","terms":37,"unresolved":0}
+],
 "stats": {"requests":78,"pages":78,"accounts":229},
 "updatedAt": "2026-12-15T12:23:58.501Z"
 }

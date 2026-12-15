@@ -41,7 +41,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/developers/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>162,368 developers ranked · 250 countries with results</sub>
+<sub>162,498 developers ranked · 250 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/contributors/README.md">
@@ -53,7 +53,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>29,583 contributors ranked · 250 countries with results</sub>
+<sub>30,390 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
@@ -110,11 +110,11 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>333,897</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>333,901</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>118,750</b> | 🇧🇷 <a href="./rankings/developers/brazil.md">Brazil</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/499550?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yyx990803"><b>Evan You</b></a> <sub>&#64;yyx990803</sub> | <b>110,725</b> | 🇸🇬 <a href="./rankings/developers/singapore.md">Singapore</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/905434?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a> <sub>&#64;ruanyf</sub> | <b>88,216</b> | 🇨🇳 <a href="./rankings/developers/china.md">China</a> |
-| 5 | <img src="https://avatars.githubusercontent.com/u/12994887?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/peng-zhihui"><b>稚晖</b></a> <sub>&#64;peng-zhihui</sub> | <b>87,829</b> | 🇨🇳 <a href="./rankings/developers/china.md">China</a> |
+| 5 | <img src="https://avatars.githubusercontent.com/u/12994887?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/peng-zhihui"><b>稚晖</b></a> <sub>&#64;peng-zhihui</sub> | <b>87,827</b> | 🇨🇳 <a href="./rankings/developers/china.md">China</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/5550850?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/bradtraversy"><b>Brad Traversy</b></a> <sub>&#64;bradtraversy</sub> | <b>76,793</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/66577?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JakeWharton"><b>Jake Wharton</b></a> <sub>&#64;JakeWharton</sub> | <b>68,853</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/18186995?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a> <sub>&#64;IDouble</sub> | <b>63,788</b> | 🇨🇭 <a href="./rankings/developers/switzerland.md">Switzerland</a> |
@@ -146,24 +146,24 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 
 | # | Country | ★ Stars | 👥 Followers | 🔥 Contributions |
 | --: | :-- | --: | --: | --: |
-| 🥇 | 🇺🇸 <a href="./rankings/united-states.md">United States</a> | **12M** | 2.4M | 648k |
-| 🥈 | 🇨🇳 <a href="./rankings/china.md">China</a> | **5.3M** | 1.2M | 511k |
-| 🥉 | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> | **3.1M** | 671k | 546k |
-| 4 | 🇩🇪 <a href="./rankings/germany.md">Germany</a> | **2.9M** | 435k | 434k |
-| 5 | 🇮🇳 <a href="./rankings/india.md">India</a> | **2.3M** | 601k | 182k |
-| 6 | 🇨🇦 <a href="./rankings/canada.md">Canada</a> | **2.1M** | 456k | 659k |
-| 7 | 🇫🇷 <a href="./rankings/france.md">France</a> | **1.9M** | 335k | 469k |
+| 🥇 | 🇺🇸 <a href="./rankings/united-states.md">United States</a> | **12M** | 2.4M | 664k |
+| 🥈 | 🇨🇳 <a href="./rankings/china.md">China</a> | **5.3M** | 1.2M | 518k |
+| 🥉 | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> | **3.1M** | 671k | 548k |
+| 4 | 🇩🇪 <a href="./rankings/germany.md">Germany</a> | **2.9M** | 435k | 437k |
+| 5 | 🇮🇳 <a href="./rankings/india.md">India</a> | **2.3M** | 601k | 184k |
+| 6 | 🇨🇦 <a href="./rankings/canada.md">Canada</a> | **2.1M** | 456k | 661k |
+| 7 | 🇫🇷 <a href="./rankings/france.md">France</a> | **1.9M** | 335k | 470k |
 | 8 | 🇸🇬 <a href="./rankings/singapore.md">Singapore</a> | **1.9M** | 344k | 295k |
 | 9 | 🇳🇱 <a href="./rankings/netherlands.md">Netherlands</a> | **1.5M** | 216k | 642k |
-| 10 | 🇦🇺 <a href="./rankings/australia.md">Australia</a> | **1.4M** | 254k | 445k |
+| 10 | 🇦🇺 <a href="./rankings/australia.md">Australia</a> | **1.4M** | 254k | 447k |
 
 ## 📊 Coverage
 
 | Ranking | 🟢 Published | 🟡 Provisional | 🔵 Building | 🟠 Stale | ⚪ No attributable results | 🔴 Blocked | Total |
 | :-- | --: | --: | --: | --: | --: | --: | --: |
-| Top Repositories | 128 | 122 | 0 | 0 | 0 | 0 | 250 |
-| Top Developers | 75 | 175 | 0 | 0 | 0 | 0 | 250 |
-| Top Contributors | 49 | 201 | 0 | 0 | 0 | 0 | 250 |
+| Top Repositories | 129 | 121 | 0 | 0 | 0 | 0 | 250 |
+| Top Developers | 77 | 173 | 0 | 0 | 0 | 0 | 250 |
+| Top Contributors | 50 | 200 | 0 | 0 | 0 | 0 | 250 |
 
 Every country has exactly one status per ranking. **Published** means coverage was established by the scans; **Provisional** rankings are verified results while deeper discovery continues. Nothing is presented as complete unless the scan establishes it.
 

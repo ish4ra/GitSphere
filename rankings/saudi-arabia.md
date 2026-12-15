@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/SamiEnazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamiEnazi/infamous2-port"><b>SamiEnazi/infamous2-port</b></a><br><sub>inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilat…</sub></td>
+<td align="right"><b>406</b></td>
+<td align="right">15</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/singer-yang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/singer-yang/awesome-deep-optics"><b>singer-yang/awesome-deep-optics</b></a><br><sub>A paper list for deep optics design.</sub></td>
 <td align="right"><b>399</b></td>
 <td align="right">33</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/SamiEnazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamiEnazi/infamous2-port"><b>SamiEnazi/infamous2-port</b></a><br><sub>inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilat…</sub></td>
-<td align="right"><b>398</b></td>
-<td align="right">15</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">35</td>

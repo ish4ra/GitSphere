@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -757,7 +757,7 @@
 | 123 | [Dave Gamphani Phiri](https://github.com/gamphani) <sub>&#64;gamphani</sub> | **26** | 27 | <sub>Lilongwe - Malawi</sub> |
 | 124 | [Jelome Ngamuti](https://github.com/jelome265) <sub>&#64;jelome265</sub> | **26** | 18 | <sub>malawi</sub> |
 | 125 | [Martin Suleman](https://github.com/sulemartin87) <sub>&#64;sulemartin87</sub> | **26** | 18 | <sub>Malawi</sub> |
-| 126 | [Maranatha James Ndege](https://github.com/MarronMw) <sub>&#64;MarronMw</sub> | **25** | 34 | <sub>Lilongwe,Malawi</sub> |
+| 126 | [Maranatha James Ndege](https://github.com/MarronMw) <sub>&#64;MarronMw</sub> | **25** | 35 | <sub>Lilongwe,Malawi</sub> |
 | 127 | [Taonga Kamanga](https://github.com/TaoTyro) <sub>&#64;TaoTyro</sub> | **25** | 15 | <sub>Malawi</sub> |
 | 128 | [Yamie Nyirenda](https://github.com/yamienyirenda) <sub>&#64;yamienyirenda</sub> | **25** | 12 | <sub>Malawi, Lilongwe</sub> |
 | 129 | [Lusayo Nyondo](https://github.com/lusayo-nyondo) <sub>&#64;lusayo-nyondo</sub> | **24** | 55 | <sub>Blantyre, Malawi</sub> |
@@ -1110,7 +1110,7 @@
 | 468 | [Cheza Dzabala](https://github.com/Cheza-Dzabala) <sub>&#64;Cheza-Dzabala</sub> | **3** | 64 | <sub>Blantyre, Malawi</sub> |
 | 469 | [EJ](https://github.com/EJyoungc) <sub>&#64;EJyoungc</sub> | **3** | 47 | <sub>Malawi</sub> |
 | 470 | [Tmore](https://github.com/TimothyKandiado) <sub>&#64;TimothyKandiado</sub> | **3** | 42 | <sub>Malawi</sub> |
-| 471 | [Rex Jonathan](https://github.com/Rex407) <sub>&#64;Rex407</sub> | **3** | 33 | <sub>malawi</sub> |
+| 471 | [Rex Jonathan](https://github.com/Rex407) <sub>&#64;Rex407</sub> | **3** | 35 | <sub>malawi</sub> |
 | 472 | [Steve Cozmic Madi](https://github.com/steve-madi) <sub>&#64;steve-madi</sub> | **3** | 28 | <sub>Malawi</sub> |
 | 473 | [frank kwizigira](https://github.com/frvnk900) <sub>&#64;frvnk900</sub> | **3** | 25 | <sub>Lilongwe,Malawi</sub> |
 | 474 | [Forgata](https://github.com/Forgata) <sub>&#64;Forgata</sub> | **3** | 23 | <sub>Malawi</sub> |

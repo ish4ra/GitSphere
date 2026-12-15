@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 137</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/alebeta06"><img src="https://avatars.githubusercontent.com/u/94909757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alebeta06"><b>Alejandro Betancourt</b></a><br><sub>&#64;alebeta06</sub></td>
-<td align="right"><b>354</b></td>
-<td align="right">64</td>
+<td align="right"><b>353</b></td>
+<td align="right">65</td>
 <td><sub>Panamá</sub></td>
 </tr>
 <tr>
@@ -743,11 +743,11 @@
 | 109 | [Bryan Thomas](https://github.com/bryanjtc) <sub>&#64;bryanjtc</sub> | **16** | 73 | <sub>Panama</sub> |
 | 110 | [Julio Seña](https://github.com/jcsena) <sub>&#64;jcsena</sub> | **16** | 66 | <sub>Panama</sub> |
 | 111 | [Sergio Barria](https://github.com/sergiobarria) <sub>&#64;sergiobarria</sub> | **16** | 57 | <sub>Panama, Panama</sub> |
-| 112 | [Fabrizio Sgura](https://github.com/xiloss) <sub>&#64;xiloss</sub> | **16** | 46 | <sub>Panama</sub> |
-| 113 | [Eric De Sedas](https://github.com/ericdsw) <sub>&#64;ericdsw</sub> | **16** | 30 | <sub>Panama</sub> |
-| 114 | [Aaron C.](https://github.com/A-Cronnex) <sub>&#64;A-Cronnex</sub> | **16** | 18 | <sub>Panama</sub> |
-| 115 | [Javier Feliu](https://github.com/wanderindev) <sub>&#64;wanderindev</sub> | **16** | 6 | <sub>Panama City, Panama</sub> |
-| 116 | [jason cai](https://github.com/jasoncai0) <sub>&#64;jasoncai0</sub> | **15** | 53 | <sub>8635 ,Jerold Knoll ,West Albert…</sub> |
+| 112 | [jason cai](https://github.com/jasoncai0) <sub>&#64;jasoncai0</sub> | **16** | 54 | <sub>8635 ,Jerold Knoll ,West Albert…</sub> |
+| 113 | [Fabrizio Sgura](https://github.com/xiloss) <sub>&#64;xiloss</sub> | **16** | 46 | <sub>Panama</sub> |
+| 114 | [Eric De Sedas](https://github.com/ericdsw) <sub>&#64;ericdsw</sub> | **16** | 30 | <sub>Panama</sub> |
+| 115 | [Aaron C.](https://github.com/A-Cronnex) <sub>&#64;A-Cronnex</sub> | **16** | 18 | <sub>Panama</sub> |
+| 116 | [Javier Feliu](https://github.com/wanderindev) <sub>&#64;wanderindev</sub> | **16** | 6 | <sub>Panama City, Panama</sub> |
 | 117 | [Roy Henriquez](https://github.com/rhenriquez28) <sub>&#64;rhenriquez28</sub> | **15** | 36 | <sub>Panama</sub> |
 | 118 | [Antoine Berger](https://github.com/antoine-berger) <sub>&#64;antoine-berger</sub> | **15** | 23 | <sub>Panama City, Panama</sub> |
 | 119 | [Moi](https://github.com/moisnx) <sub>&#64;moisnx</sub> | **15** | 23 | <sub>Panama</sub> |

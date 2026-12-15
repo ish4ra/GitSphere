@@ -5,7 +5,7 @@
 "country": {"code":"GY","name":"Guyana","slug":"guyana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":36,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":36,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOTWAucg","name":"ChillPill-Shell","nameWithOwner":"LUCKYS1NGHH/ChillPill-Shell","url":"https://github.com/LUCKYS1NGHH/ChillPill-Shell","description":"A Lightweight and feature-rich dynamic pill bar made for No Dedicated GPU machines for Hyprland","stars":244,"forks":26,"primaryLanguage":"QML","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-07-12T09:30:15Z","pushedAt":"2026-12-12T09:16:36Z","archived":false,"owner":{"login":"LUCKYS1NGHH","name":"LUCKY","type":"User","url":"https://github.com/LUCKYS1NGHH","location":"kiTTY","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNjk2MjgyOA==","name":"Kademlia","nameWithOwner":"JoshuaKissoon/Kademlia","url":"https://github.com/JoshuaKissoon/Kademlia","description":"A Java implementation of Kademlia Routing Protocol and DHT","stars":198,"forks":71,"primaryLanguage":"Java","license":{"spdxId":"MIT"},"createdAt":"2014-02-18T20:35:43Z","pushedAt":"2018-12-13T15:50:52Z","archived":false,"owner":{"login":"JoshuaKissoon","name":"Joshua Kissoon","type":"User","url":"https://github.com/JoshuaKissoon","location":"Georgetown, Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk4MDkwMzUwMQ==","name":"dictionary","nameWithOwner":"LunettoRandall/dictionary","url":"https://github.com/LunettoRandall/dictionary","description":null,"stars":1,"forks":1,"primaryLanguage":null,"license":null,"createdAt":"2017-02-04T07:49:14Z","pushedAt":"2017-02-06T02:02:43Z","archived":false,"owner":{"login":"LunettoRandall","name":"Randall Lunetto","type":"User","url":"https://github.com/LunettoRandall","location":"French Amazonia (Guyane)","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk4MTA0MDY1MQ==","name":"RandallLunetto.com","nameWithOwner":"LunettoRandall/RandallLunetto.com","url":"https://github.com/LunettoRandall/RandallLunetto.com","description":null,"stars":1,"forks":1,"primaryLanguage":"JavaScript","license":null,"createdAt":"2017-02-06T02:38:50Z","pushedAt":"2017-08-21T07:38:53Z","archived":false,"owner":{"login":"LunettoRandall","name":"Randall Lunetto","type":"User","url":"https://github.com/LunettoRandall","location":"French Amazonia (Guyane)","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "ad681bfe673cd85f",
-"updatedAt": "2026-12-15T12:49:40.214Z",
+"contentHash": "c28994b6a519f96f",
+"updatedAt": "2026-12-15T16:16:26.967Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-15T12:49:40.214Z"
+"generatedAt": "2026-12-15T16:16:26.967Z"
 }

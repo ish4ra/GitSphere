@@ -242,15 +242,6 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/raccoonio"><img src="https://avatars.githubusercontent.com/u/196249315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raccoonio"><b>tanuko</b></a><br><sub>&#64;raccoonio · 0 followers</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">0</td>
-<td align="right">2</td>
-<td align="right">35</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/MiguelCard0so"><img src="https://avatars.githubusercontent.com/u/131684593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiguelCard0so"><b>MiguelCard0so</b></a><br><sub>&#64;MiguelCard0so · 6 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">29</td>
@@ -259,12 +250,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/eydunn"><img src="https://avatars.githubusercontent.com/u/9845199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eydunn"><b>Eyðun Nielsen</b></a><br><sub>&#64;eydunn · 11 followers</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>34</b></td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/raccoonio"><img src="https://avatars.githubusercontent.com/u/196249315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raccoonio"><b>tanuko</b></a><br><sub>&#64;raccoonio · 0 followers</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">32</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -647,8 +647,8 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Julius á Rógvi Biskopstø](https://github.com/jbiskur) <sub>&#64;jbiskur</sub> | **35** | #8 |
-| 🥈 | [tanuko](https://github.com/raccoonio) <sub>&#64;raccoonio</sub> | **35** | #25 |
-| 🥉 | [Jóhann Østerø](https://github.com/suuunly) <sub>&#64;suuunly</sub> | **34** | #10 |
+| 🥈 | [Jóhann Østerø](https://github.com/suuunly) <sub>&#64;suuunly</sub> | **34** | #10 |
+| 🥉 | [tanuko](https://github.com/raccoonio) <sub>&#64;raccoonio</sub> | **32** | #27 |
 | 4 | [Brian Bischoff](https://github.com/argilzar) <sub>&#64;argilzar</sub> | **31** | #20 |
 | 5 | [Brian E](https://github.com/Brian-ED) <sub>&#64;Brian-ED</sub> | **24** | #4 |
 | 6 | [Halla W. Reinert](https://github.com/hallareinert) <sub>&#64;hallareinert</sub> | **10** | #30 |
@@ -684,7 +684,7 @@
 - **Measured:** 135 of 135 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 38 of 50 in round 1.
+- **Location discovery:** term 41 of 50 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

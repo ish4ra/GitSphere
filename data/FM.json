@@ -5,7 +5,7 @@
 "country": {"code":"FM","name":"Micronesia","slug":"micronesia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":106,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":39,"terms":59,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":106,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":42,"terms":59,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOVhzdWw","name":"NIKKE-Launcher-Check","nameWithOwner":"MotherSphere/NIKKE-Launcher-Check","url":"https://github.com/MotherSphere/NIKKE-Launcher-Check","description":"Read-only check for traces of the November 2026 NIKKE PC launcher compromise. Windows, Linux (Proton, Steam Deck) and macOS.","stars":120,"forks":4,"primaryLanguage":"Rust","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-11-03T19:19:24Z","pushedAt":"2026-11-09T18:00:56Z","archived":false,"owner":{"login":"MotherSphere","name":"MotherSphere","type":"User","url":"https://github.com/MotherSphere","location":"Colony","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-15"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTcyNzI5NA==","name":"rgraph","nameWithOwner":"heyesr/rgraph","url":"https://github.com/heyesr/rgraph","description":"RGraph is an Open Source JavaScript charts library for websites. Started in 2008, it supports over 60 responsive chart types across SVG and canvas, multiple da…","stars":59,"forks":11,"primaryLanguage":"JavaScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2013-07-28T23:17:33Z","pushedAt":"2026-12-11T13:48:06Z","archived":false,"owner":{"login":"heyesr","name":"Richard","type":"User","url":"https://github.com/heyesr","location":"Federated States of Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyNTQxODM3NDM=","name":"Island-News-DiscussionBoard","nameWithOwner":"toshioue/Island-News-DiscussionBoard","url":"https://github.com/toshioue/Island-News-DiscussionBoard","description":"ongoing project that features a website that aggregates News around the Pacific Islands using RSS through JavaScript, AJAX, and PHP","stars":0,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2020-04-08T19:39:49Z","pushedAt":"2020-09-04T22:20:26Z","archived":false,"owner":{"login":"toshioue","name":"Hitoshi Oue","type":"User","url":"https://github.com/toshioue","location":"Pohnpei, Micronesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNDkwNjk3MTA=","name":"KnowOceania","nameWithOwner":"toshioue/KnowOceania","url":"https://github.com/toshioue/KnowOceania","description":"Mobile OS development class project about Pacific Island Info. and Quiz application.","stars":0,"forks":0,"primaryLanguage":"Java","license":null,"createdAt":"2020-03-21T22:11:03Z","pushedAt":"2020-04-28T17:33:59Z","archived":false,"owner":{"login":"toshioue","name":"Hitoshi Oue","type":"User","url":"https://github.com/toshioue","location":"Pohnpei, Micronesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "b468799db6937108",
-"updatedAt": "2026-12-15T14:12:31.475Z",
+"contentHash": "65e34302ace8dfb9",
+"updatedAt": "2026-12-15T16:16:26.967Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-15T14:12:31.475Z"
+"generatedAt": "2026-12-15T16:16:26.967Z"
 }

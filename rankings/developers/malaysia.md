@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -924,8 +924,8 @@
 | 282 | [Khairil Yusof](https://github.com/kaerumy) <sub>&#64;kaerumy</sub> | **74** | 61 | <sub>Malaysia</sub> |
 | 283 | [RB](https://github.com/qeifar) <sub>&#64;qeifar</sub> | **74** | 51 | <sub>Malaysia</sub> |
 | 284 | [MOHD FIROZ](https://github.com/hansolo5589-hub) <sub>&#64;hansolo5589-hub</sub> | **74** | 6 | <sub>Malaysia Selangor ,Port klang</sub> |
-| 285 | [Him C.](https://github.com/HimC29) <sub>&#64;HimC29</sub> | **73** | 56 | <sub>Malaysia</sub> |
-| 286 | [Takase](https://github.com/takase1121) <sub>&#64;takase1121</sub> | **72** | 177 | <sub>Malaysia</sub> |
+| 285 | [Takase](https://github.com/takase1121) <sub>&#64;takase1121</sub> | **73** | 177 | <sub>Malaysia</sub> |
+| 286 | [Him C.](https://github.com/HimC29) <sub>&#64;HimC29</sub> | **73** | 56 | <sub>Malaysia</sub> |
 | 287 | [Tay Zheng Yu](https://github.com/ZhengYuTay) <sub>&#64;ZhengYuTay</sub> | **72** | 78 | <sub>Malaysia</sub> |
 | 288 | [Lee Ren Jie](https://github.com/LeeRenJie) <sub>&#64;LeeRenJie</sub> | **72** | 49 | <sub>Selangor, Malaysia</sub> |
 | 289 | [Adi Ahmad Danish](https://github.com/MagusWyvern) <sub>&#64;MagusWyvern</sub> | **72** | 36 | <sub>Malaysia</sub> |

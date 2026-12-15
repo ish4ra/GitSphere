@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 199</sub></a> |
+| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 205</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Pythondeveloper6"><img src="https://avatars.githubusercontent.com/u/13594839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pythondeveloper6"><b>Mahmoud Ahmed</b></a><br><sub>&#64;Pythondeveloper6</sub></td>
-<td align="right"><b>3,767</b></td>
+<td align="right"><b>3,765</b></td>
 <td align="right">139</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -738,26 +738,26 @@
 | 104 | [Abdullah Ghanem](https://github.com/AbdullahGhanem) <sub>&#64;AbdullahGhanem</sub> | **365** | 81 | <sub>Cairo, Egypt</sub> |
 | 105 | [Mohamed Ibrahim](https://github.com/M0hamedIbrahim1) <sub>&#64;M0hamedIbrahim1</sub> | **365** | 20 | <sub>Cairo</sub> |
 | 106 | [Abdallah Ahmed](https://github.com/xUser5000) <sub>&#64;xUser5000</sub> | **362** | 44 | <sub>Egypt</sub> |
-| 107 | [Mohamed Nagy](https://github.com/Ged0oo) <sub>&#64;Ged0oo</sub> | **359** | 124 | <sub>Alexandria, Egypt</sub> |
+| 107 | [Mohamed Nagy](https://github.com/Ged0oo) <sub>&#64;Ged0oo</sub> | **358** | 124 | <sub>Alexandria, Egypt</sub> |
 | 108 | [Wedad ElKammash](https://github.com/wedadosama) <sub>&#64;wedadosama</sub> | **356** | 44 | <sub>Egypt</sub> |
 | 109 | [Omar Mekkawy](https://github.com/omarKmekkawy) <sub>&#64;omarKmekkawy</sub> | **354** | 123 | <sub>Egypt</sub> |
-| 110 | [Abdulrhman mohamed salama](https://github.com/abdulrhmansalama) <sub>&#64;abdulrhmansalama</sub> | **354** | 26 | <sub>egypt</sub> |
+| 110 | [Abdulrhman mohamed salama](https://github.com/abdulrhmansalama) <sub>&#64;abdulrhmansalama</sub> | **353** | 26 | <sub>egypt</sub> |
 | 111 | [أحمد الطبراني](https://github.com/AhmedElTabarani) <sub>&#64;AhmedElTabarani</sub> | **349** | 14 | <sub>Al Arish, North Sinai, Egypt</sub> |
 | 112 | [Ahmed Saber](https://github.com/ahmed0saber) <sub>&#64;ahmed0saber</sub> | **346** | 312 | <sub>Egypt</sub> |
-| 113 | [Ahmed Abd Elsalam](https://github.com/ahmedabdelsalam22) <sub>&#64;ahmedabdelsalam22</sub> | **346** | 69 | <sub>Egypt</sub> |
+| 113 | [Ahmed Abd Elsalam](https://github.com/ahmedabdelsalam22) <sub>&#64;ahmedabdelsalam22</sub> | **345** | 69 | <sub>Egypt</sub> |
 | 114 | [Mohamed ShamsEldeen](https://github.com/30omda) <sub>&#64;30omda</sub> | **344** | 39 | <sub>Egypt</sub> |
-| 115 | [Sama Ahmed](https://github.com/samaahmed1) <sub>&#64;samaahmed1</sub> | **338** | 46 | <sub>Egypt</sub> |
-| 116 | [Mohamed Khalifa](https://github.com/Khalifa5000) <sub>&#64;Khalifa5000</sub> | **337** | 80 | <sub>Cairo, Egypt</sub> |
+| 115 | [Mohamed Khalifa](https://github.com/Khalifa5000) <sub>&#64;Khalifa5000</sub> | **338** | 80 | <sub>Cairo, Egypt</sub> |
+| 116 | [Sama Ahmed](https://github.com/samaahmed1) <sub>&#64;samaahmed1</sub> | **338** | 46 | <sub>Egypt</sub> |
 | 117 | [Mostafa Wael](https://github.com/Mostafa-wael) <sub>&#64;Mostafa-wael</sub> | **326** | 124 | <sub>Egypt</sub> |
-| 118 | [Abdelazeem Kuratem](https://github.com/Abdelazeem777) <sub>&#64;Abdelazeem777</sub> | **325** | 59 | <sub>Egypt</sub> |
+| 118 | [Abdelazeem Kuratem](https://github.com/Abdelazeem777) <sub>&#64;Abdelazeem777</sub> | **326** | 59 | <sub>Egypt</sub> |
 | 119 | [Megz](https://github.com/OmarElmelegy) <sub>&#64;OmarElmelegy</sub> | **325** | 34 | <sub>Egypt</sub> |
-| 120 | [Mohab Mohie](https://github.com/MohabMohie) <sub>&#64;MohabMohie</sub> | **319** | 57 | <sub>Giza, Egypt</sub> |
-| 121 | [Ahmed Abdelbaset](https://github.com/AhmedBaset) <sub>&#64;AhmedBaset</sub> | **318** | 88 | <sub>Egypt</sub> |
+| 120 | [Mohab Mohie](https://github.com/MohabMohie) <sub>&#64;MohabMohie</sub> | **320** | 57 | <sub>Giza, Egypt</sub> |
+| 121 | [Ahmed Abdelbaset](https://github.com/AhmedBaset) <sub>&#64;AhmedBaset</sub> | **317** | 88 | <sub>Egypt</sub> |
 | 122 | [Ahmed Kamel](https://github.com/Kamona-WD) <sub>&#64;Kamona-WD</sub> | **317** | 42 | <sub>Egypt</sub> |
-| 123 | [Sara El-Metwally](https://github.com/SaraEl-Metwally) <sub>&#64;SaraEl-Metwally</sub> | **313** | 27 | <sub>Egypt</sub> |
+| 123 | [Sara El-Metwally](https://github.com/SaraEl-Metwally) <sub>&#64;SaraEl-Metwally</sub> | **314** | 27 | <sub>Egypt</sub> |
 | 124 | [Monzer Omer](https://github.com/monzeromer-lab) <sub>&#64;monzeromer-lab</sub> | **312** | 65 | <sub>Egypt</sub> |
 | 125 | [VA](https://github.com/deveni0) <sub>&#64;deveni0</sub> | **311** | 10 | <sub>Egypt, Cairo</sub> |
-| 126 | [Mohammed Hammad](https://github.com/hammad36) <sub>&#64;hammad36</sub> | **311** | 9 | <sub>Cairo , Egypt</sub> |
+| 126 | [Mohammed Hammad](https://github.com/hammad36) <sub>&#64;hammad36</sub> | **310** | 9 | <sub>Cairo , Egypt</sub> |
 | 127 | [Shehab Tarek](https://github.com/back1ply) <sub>&#64;back1ply</sub> | **308** | 75 | <sub>Egypt</sub> |
 | 128 | [Mo&#39;men Sherif](https://github.com/MomenSherif) <sub>&#64;MomenSherif</sub> | **306** | 76 | <sub>Cairo</sub> |
 | 129 | [Himasaif](https://github.com/himasaif) <sub>&#64;himasaif</sub> | **306** | 17 | <sub>Cairo, Egypt</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,596 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 1,687 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

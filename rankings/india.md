@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/india.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/india.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/abhigyanpatwari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abhigyanpatwari/GitNexus"><b>abhigyanpatwari/GitNexus</b></a><br><sub>GitNexus: The Zero-Server Code Intelligence Engine</sub></td>
-<td align="right"><b>49,168</b></td>
-<td align="right">5,490</td>
+<td align="right"><b>49,174</b></td>
+<td align="right">5,491</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/kailashahirwar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kailashahirwar/cheatsheets-ai"><b>kailashahirwar/cheatsheets-ai</b></a><br><sub>Essential Cheat Sheets for deep learning and machine learning researchers https://medium.com/&#64;kailashahirwar/essential-…</sub></td>
-<td align="right"><b>15,439</b></td>
+<td align="right"><b>15,438</b></td>
 <td align="right">3,351</td>
 <td>—</td>
 </tr>
@@ -452,14 +452,14 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/Kuberwastaken.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kuberwastaken/claurst"><b>Kuberwastaken/claurst</b></a><br><sub>Agentic Coding for Builders who Ship</sub></td>
-<td align="right"><b>10,367</b></td>
-<td align="right">7,611</td>
+<td align="right"><b>10,370</b></td>
+<td align="right">7,610</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/ParthJadhav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParthJadhav/Tkinter-Designer"><b>ParthJadhav/Tkinter-Designer</b></a><br><sub>An easy and fast way to create a Python GUI 🐍</sub></td>
-<td align="right"><b>10,255</b></td>
+<td align="right"><b>10,254</b></td>
 <td align="right">925</td>
 <td>Python</td>
 </tr>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/subhra74.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/subhra74/xdm"><b>subhra74/xdm</b></a><br><sub>Fast, reliable download accelerator and video downloader since 2013</sub></td>
-<td align="right"><b>9,173</b></td>
+<td align="right"><b>9,186</b></td>
 <td align="right">1,249</td>
 <td>Kotlin</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 181</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ThierryRakotomanana"><img src="https://avatars.githubusercontent.com/u/105288252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThierryRakotomanana"><b>ThierryRakt</b></a><br><sub>&#64;ThierryRakotomanana</sub></td>
-<td align="right"><b>345</b></td>
+<td align="right"><b>344</b></td>
 <td align="right">58</td>
 <td><sub>Antananarivo</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/lahatra3"><img src="https://avatars.githubusercontent.com/u/89080737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahatra3"><b>Lahatra Anjara RAVELONARIVO</b></a><br><sub>&#64;lahatra3</sub></td>
-<td align="right"><b>341</b></td>
+<td align="right"><b>339</b></td>
 <td align="right">118</td>
 <td><sub>Madagascar-Antananarivo</sub></td>
 </tr>
@@ -925,7 +925,7 @@
 | 283 | [Stéphanie Maminiaina](https://github.com/stephaniemaminiaina) <sub>&#64;stephaniemaminiaina</sub> | **16** | 2 | <sub>Madagascar</sub> |
 | 284 | [Nomena Rkt](https://github.com/nomenarkt) <sub>&#64;nomenarkt</sub> | **16** | 1 | <sub>Madagascar</sub> |
 | 285 | [Mahefa Abel](https://github.com/MahefaAbel) <sub>&#64;MahefaAbel</sub> | **15** | 101 | <sub>Madagascar</sub> |
-| 286 | [COCO](https://github.com/colombefioren) <sub>&#64;colombefioren</sub> | **15** | 81 | <sub>Madagascar, Antananarivo</sub> |
+| 286 | [COCO](https://github.com/colombefioren) <sub>&#64;colombefioren</sub> | **15** | 82 | <sub>Madagascar, Antananarivo</sub> |
 | 287 | [Rinon Tendrinomena](https://github.com/rinonTen) <sub>&#64;rinonTen</sub> | **15** | 76 | <sub>Toamasina, Madagascar</sub> |
 | 288 | [Abi](https://github.com/Abi-Nf) <sub>&#64;Abi-Nf</sub> | **15** | 52 | <sub>Antananarivo, Madagascar</sub> |
 | 289 | [RAMANANTSOA Rotsiniaina](https://github.com/NOOBIERAM) <sub>&#64;NOOBIERAM</sub> | **15** | 20 | <sub>Madagascar</sub> |

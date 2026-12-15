@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lesotho.md">👥<br><sub>Developers</sub><br><sub>🟡 567</sub></a> | <a href="./contributors/lesotho.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lesotho.md">👥<br><sub>Developers</sub><br><sub>🟡 567</sub></a> | <a href="./contributors/lesotho.md">🔥<br><sub>Contributors</sub><br><sub>🟡 126</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;582 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;583 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LS.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/tshakalekholoane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tshakalekholoane/bat"><b>tshakalekholoane/bat</b></a><br><sub>Battery management utility for Linux laptops.</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">29</td>
 <td>Go</td>
 </tr>
@@ -738,7 +738,7 @@
 | HTML | 8 | ███▍ | 10 | #14 <a href="https://github.com/LeetoMotloheloaJoseph40/LIMO-ThePark">LeetoMotloheloaJoseph40/LIMO-ThePark</a> |
 | TypeScript | 7 | ███ | 19 | #5 <a href="https://github.com/ntholi/fivedays-prototype">ntholi/fivedays-prototype</a> |
 | PHP | 4 | █▋ | 10 | #12 <a href="https://github.com/LomNtetha/Online-Electronics">LomNtetha/Online-Electronics</a> |
-| Go | 3 | █▎ | 387 | #1 <a href="https://github.com/tshakalekholoane/bat">tshakalekholoane/bat</a> |
+| Go | 3 | █▎ | 388 | #1 <a href="https://github.com/tshakalekholoane/bat">tshakalekholoane/bat</a> |
 | Dart | 3 | █▎ | 8 | #13 <a href="https://github.com/KNkoe/Tourist-personal-assistant-app">KNkoe/Tourist-personal-assistant-app</a> |
 | Java | 3 | █▎ | 5 | #32 <a href="https://github.com/LehlohonoloMoketa/spring-boot-keycloak-oidc-demo">LehlohonoloMoketa/spring-boot-keycloak-…</a> |
 | C++ | 3 | █▎ | 4 | #29 <a href="https://github.com/Katleho-Ernest-Borotho/cs3520-ai-processor">Katleho-Ernest-Borotho/cs3520-ai-proces…</a> |

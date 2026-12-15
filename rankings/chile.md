@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 202</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 208</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -423,17 +423,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/rhobuild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhobuild/runpool"><b>rhobuild/runpool</b></a><br><sub>Docker-native control plane for autoscaling ephemeral CI runners on a single host—without Kubernetes.</sub></td>
-<td align="right"><b>408</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><img src="https://github.com/clbustos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clbustos/statsample"><b>clbustos/statsample</b></a><br><sub>A suite for basic and advanced statistics on Ruby.</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">92</td>
 <td>Ruby</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/rhobuild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhobuild/runpool"><b>rhobuild/runpool</b></a><br><sub>Docker-native control plane for autoscaling ephemeral CI runners on a single host—without Kubernetes.</sub></td>
+<td align="right"><b>406</b></td>
+<td align="right">0</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">60</td>

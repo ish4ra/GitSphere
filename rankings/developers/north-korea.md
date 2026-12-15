@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 567</sub> | <a href="../contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 102</sub></a> |
+| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 567</sub> | <a href="../contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 105</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -891,23 +891,23 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 251 | [cuddliesbyloka](https://github.com/cuddliesbyloka) <sub>&#64;cuddliesbyloka</sub> | **0** | 4 | <sub>North Korea (KP)</sub> |
-| 252 | [kjj07dev](https://github.com/kjj07dev) <sub>&#64;kjj07dev</sub> | **0** | 4 | <sub>Democratic People&#39;s Republic of…</sub> |
-| 253 | [Noor](https://github.com/noor200plays) <sub>&#64;noor200plays</sub> | **0** | 4 | <sub>North Korea</sub> |
-| 254 | [Revy](https://github.com/revyian) <sub>&#64;revyian</sub> | **0** | 4 | <sub>North korea</sub> |
-| 255 | [Toxic&#95;TT](https://github.com/rmit-3686078-Yuhui-Tong) <sub>&#64;rmit-3686078-Yuhui-Tong</sub> | **0** | 4 | <sub>North Korea</sub> |
-| 256 | [Your Habibi](https://github.com/Tozhirko) <sub>&#64;Tozhirko</sub> | **0** | 4 | <sub>Pyongyang, North Korea</sub> |
-| 257 | [sleppyo](https://github.com/zcyatar) <sub>&#64;zcyatar</sub> | **0** | 4 | <sub>North Korea</sub> |
-| 258 | [548CJackSparrow](https://github.com/548CJackSparrow) <sub>&#64;548CJackSparrow</sub> | **0** | 3 | <sub>North Korea</sub> |
-| 259 | [Altue](https://github.com/Altue) <sub>&#64;Altue</sub> | **0** | 3 | <sub>North Korea</sub> |
-| 260 | [AAAAAAAA?????](https://github.com/Angel-ahhh) <sub>&#64;Angel-ahhh</sub> | **0** | 3 | <sub>North Korea</sub> |
-| 261 | [Choragus](https://github.com/Appropriation) <sub>&#64;Appropriation</sub> | **0** | 3 | <sub>North Korea</sub> |
-| 262 | [azertyiuop](https://github.com/azertyiuop) <sub>&#64;azertyiuop</sub> | **0** | 3 | <sub>North Korea</sub> |
-| 263 | [carlopault](https://github.com/carlopault) <sub>&#64;carlopault</sub> | **0** | 3 | <sub>North Korea</sub> |
-| 264 | [Clxppy](https://github.com/Clxppyy) <sub>&#64;Clxppyy</sub> | **0** | 3 | <sub>North Korea</sub> |
-| 265 | [Yugari](https://github.com/coolmapper01) <sub>&#64;coolmapper01</sub> | **0** | 3 | <sub>North Korea</sub> |
-| 266 | [&#95;&#95;döge1948](https://github.com/doge1948) <sub>&#64;doge1948</sub> | **0** | 3 | <sub>Pyongyang, Democratic People&#39;s…</sub> |
-| 267 | [gaga-rgb](https://github.com/gaga-rgb) <sub>&#64;gaga-rgb</sub> | **0** | 3 | <sub>North Korea</sub> |
-| 268 | [Help](https://github.com/Help-How-Do-I-Code) <sub>&#64;Help-How-Do-I-Code</sub> | **0** | 3 | <sub>North Korea</sub> |
+| 252 | [Help](https://github.com/Help-How-Do-I-Code) <sub>&#64;Help-How-Do-I-Code</sub> | **0** | 4 | <sub>North Korea</sub> |
+| 253 | [kjj07dev](https://github.com/kjj07dev) <sub>&#64;kjj07dev</sub> | **0** | 4 | <sub>Democratic People&#39;s Republic of…</sub> |
+| 254 | [Noor](https://github.com/noor200plays) <sub>&#64;noor200plays</sub> | **0** | 4 | <sub>North Korea</sub> |
+| 255 | [Revy](https://github.com/revyian) <sub>&#64;revyian</sub> | **0** | 4 | <sub>North korea</sub> |
+| 256 | [Toxic&#95;TT](https://github.com/rmit-3686078-Yuhui-Tong) <sub>&#64;rmit-3686078-Yuhui-Tong</sub> | **0** | 4 | <sub>North Korea</sub> |
+| 257 | [Your Habibi](https://github.com/Tozhirko) <sub>&#64;Tozhirko</sub> | **0** | 4 | <sub>Pyongyang, North Korea</sub> |
+| 258 | [sleppyo](https://github.com/zcyatar) <sub>&#64;zcyatar</sub> | **0** | 4 | <sub>North Korea</sub> |
+| 259 | [548CJackSparrow](https://github.com/548CJackSparrow) <sub>&#64;548CJackSparrow</sub> | **0** | 3 | <sub>North Korea</sub> |
+| 260 | [Altue](https://github.com/Altue) <sub>&#64;Altue</sub> | **0** | 3 | <sub>North Korea</sub> |
+| 261 | [AAAAAAAA?????](https://github.com/Angel-ahhh) <sub>&#64;Angel-ahhh</sub> | **0** | 3 | <sub>North Korea</sub> |
+| 262 | [Choragus](https://github.com/Appropriation) <sub>&#64;Appropriation</sub> | **0** | 3 | <sub>North Korea</sub> |
+| 263 | [azertyiuop](https://github.com/azertyiuop) <sub>&#64;azertyiuop</sub> | **0** | 3 | <sub>North Korea</sub> |
+| 264 | [carlopault](https://github.com/carlopault) <sub>&#64;carlopault</sub> | **0** | 3 | <sub>North Korea</sub> |
+| 265 | [Clxppy](https://github.com/Clxppyy) <sub>&#64;Clxppyy</sub> | **0** | 3 | <sub>North Korea</sub> |
+| 266 | [Yugari](https://github.com/coolmapper01) <sub>&#64;coolmapper01</sub> | **0** | 3 | <sub>North Korea</sub> |
+| 267 | [&#95;&#95;döge1948](https://github.com/doge1948) <sub>&#64;doge1948</sub> | **0** | 3 | <sub>Pyongyang, Democratic People&#39;s…</sub> |
+| 268 | [gaga-rgb](https://github.com/gaga-rgb) <sub>&#64;gaga-rgb</sub> | **0** | 3 | <sub>North Korea</sub> |
 | 269 | [Marc Lou Dumb Smith](https://github.com/marclouisdumb) <sub>&#64;marclouisdumb</sub> | **0** | 3 | <sub>North Korea</sub> |
 | 270 | [mehman3000](https://github.com/marinpokopec-maker) <sub>&#64;marinpokopec-maker</sub> | **0** | 3 | <sub>Pyongyang</sub> |
 | 271 | [NiceFrontend](https://github.com/NiceFrontend) <sub>&#64;NiceFrontend</sub> | **0** | 3 | <sub>North Korea</sub> |

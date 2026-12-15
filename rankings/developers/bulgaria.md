@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 201</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 207</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/martin-g"><img src="https://avatars.githubusercontent.com/u/232002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martin-g"><b>Martin Grigorov</b></a><br><sub>&#64;martin-g</sub></td>
-<td align="right"><b>314</b></td>
-<td align="right">84</td>
-<td><sub>Veliko Tarnovo, Bulgaria</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/antoniaat"><img src="https://avatars.githubusercontent.com/u/20865548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antoniaat"><b>Antonia Atanasova</b></a><br><sub>&#64;antoniaat</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">35</td>
 <td><sub>Sofia, Bulgaria</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/martin-g"><img src="https://avatars.githubusercontent.com/u/232002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martin-g"><b>Martin Grigorov</b></a><br><sub>&#64;martin-g</sub></td>
+<td align="right"><b>313</b></td>
+<td align="right">84</td>
+<td><sub>Veliko Tarnovo, Bulgaria</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -1409,7 +1409,7 @@
 | 751 | [Plamen Tsanev](https://github.com/PlamenTSV) <sub>&#64;PlamenTSV</sub> | **32** | 6 | <sub>Tryavna, Bulgaria</sub> |
 | 752 | [Veselin Stoyanov](https://github.com/st0yanov) <sub>&#64;st0yanov</sub> | **32** | 1 | <sub>Sofia/Bulgaria</sub> |
 | 753 | [Gultekin Ahmed](https://github.com/crazzyguti) <sub>&#64;crazzyguti</sub> | **31** | 193 | <sub>Bulgaria</sub> |
-| 754 | [Kristiyan Nikolov](https://github.com/cnicolov) <sub>&#64;cnicolov</sub> | **31** | 102 | <sub>Sofia, Bulgaria</sub> |
+| 754 | [Kristiyan Nikolov](https://github.com/cnicolov) <sub>&#64;cnicolov</sub> | **31** | 103 | <sub>Sofia, Bulgaria</sub> |
 | 755 | [Tsvetomir Georgiev Krastev](https://github.com/cuckata23) <sub>&#64;cuckata23</sub> | **31** | 58 | <sub>Lovech,bulgaria</sub> |
 | 756 | [Finn Fitzsimons](https://github.com/finnfiddle) <sub>&#64;finnfiddle</sub> | **31** | 54 | <sub>Sofia, Bulgaria</sub> |
 | 757 | [Vladi Belperchinov-Shabanski](https://github.com/cade-vs) <sub>&#64;cade-vs</sub> | **31** | 48 | <sub>Sofia, Bulgaria</sub> |
@@ -1671,7 +1671,7 @@
 | Plovdiv | 42 | ▋ | #45 <a href="https://github.com/ivo0509">&#64;ivo0509</a> |
 | Burgas | 12 | ▎ | #224 <a href="https://github.com/petko-todorov">&#64;petko-todorov</a> |
 | Sliven | 6 | ▏ | #25 <a href="https://github.com/bobeff">&#64;bobeff</a> |
-| Veliko Tarnovo | 6 | ▏ | #50 <a href="https://github.com/martin-g">&#64;martin-g</a> |
+| Veliko Tarnovo | 6 | ▏ | #51 <a href="https://github.com/martin-g">&#64;martin-g</a> |
 | Ruse | 6 | ▏ | #215 <a href="https://github.com/ZoranNikolov">&#64;ZoranNikolov</a> |
 | Blagoevgrad | 4 | ▏ | #43 <a href="https://github.com/alexmehandzhiyska">&#64;alexmehandzhiyska</a> |
 | Sofia Bulgaria | 4 | ▏ | #118 <a href="https://github.com/Ivaylo-Bachvarov">&#64;Ivaylo-Bachvarov</a> |

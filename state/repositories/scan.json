@@ -5,20 +5,19 @@
 "cycle": 2,
 "cycleStartedAt": "2026-12-14T14:49:50.992Z",
 "queue": [
-  {"metric":[404,406],"created":null,"cursor":null,"page":1},
-  {"metric":[400,403],"created":null,"cursor":null,"page":1},
-  {"metric":[393,399],"created":null,"cursor":null,"page":1},
-  {"metric":[364,392],"created":null,"cursor":null,"page":1},
+  {"metric":[370,371],"created":null,"cursor":null,"page":1},
+  {"metric":[368,369],"created":null,"cursor":null,"page":1},
+  {"metric":[364,367],"created":null,"cursor":null,"page":1},
   {"metric":[307,363],"created":null,"cursor":null,"page":1},
   {"metric":[50,306],"created":null,"cursor":null,"page":1}
 ],
 "unresolved": [],
-"stats": {"pages":10875,"splits":1519,"leaves":1515,"nodes":1012577,"cyclePages":1861,"cycleNodes":153107},
+"stats": {"pages":11013,"splits":1538,"leaves":1535,"nodes":1025331,"cyclePages":2018,"cycleNodes":165861},
 "completedCycles": [
   {"cycle":1,"floor":50,"verifiedFloor":50,"startedAt":"2026-11-22T10:32:48.200Z","completedAt":"2026-12-14T14:49:50.992Z","pages":10533,"nodes":859470,"unresolved":0,"unresolvedPartitions":[]}
 ],
 "createdAt": "2026-11-22T10:32:48.200Z",
-"updatedAt": "2026-12-15T15:07:58.777Z",
+"updatedAt": "2026-12-15T15:49:13.086Z",
 "frontierLog": [
   {"at":"2026-12-13T03:59:43.674Z","requests":175,"cycle":1,"verifiedFloor":75,"advanced":true},
   {"at":"2026-12-13T04:42:55.266Z","requests":176,"cycle":1,"verifiedFloor":73,"advanced":true},
@@ -48,7 +47,8 @@
   {"at":"2026-12-15T13:03:58.786Z","requests":168,"cycle":2,"verifiedFloor":567,"advanced":true},
   {"at":"2026-12-15T13:44:22.713Z","requests":161,"cycle":2,"verifiedFloor":503,"advanced":true},
   {"at":"2026-12-15T14:26:48.296Z","requests":159,"cycle":2,"verifiedFloor":450,"advanced":true},
-  {"at":"2026-12-15T15:07:59.437Z","requests":156,"cycle":2,"verifiedFloor":407,"advanced":true}
+  {"at":"2026-12-15T15:07:59.437Z","requests":156,"cycle":2,"verifiedFloor":407,"advanced":true},
+  {"at":"2026-12-15T15:49:13.086Z","requests":157,"cycle":2,"verifiedFloor":372,"advanced":true}
 ],
 "nextFloor": 50
 }

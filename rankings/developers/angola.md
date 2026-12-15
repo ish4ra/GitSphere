@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -689,24 +689,24 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/DagmarMpheio"><img src="https://avatars.githubusercontent.com/u/43245323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DagmarMpheio"><b>Dagmar de Matos Mpheio</b></a><br><sub>&#64;DagmarMpheio</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">74</td>
-<td><sub>Angola</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/Mario-Coxe"><img src="https://avatars.githubusercontent.com/u/94186890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mario-Coxe"><b>Mário Coxe</b></a><br><sub>&#64;Mario-Coxe</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">212</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/TyperGuy"><img src="https://avatars.githubusercontent.com/u/60783000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TyperGuy"><b>Ray</b></a><br><sub>&#64;TyperGuy</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">81</td>
 <td><sub>Angola/Luanda</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/DagmarMpheio"><img src="https://avatars.githubusercontent.com/u/43245323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DagmarMpheio"><b>Dagmar de Matos Mpheio</b></a><br><sub>&#64;DagmarMpheio</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">74</td>
+<td><sub>Angola</sub></td>
 </tr>
 <tr>
 <td align="right">99</td>

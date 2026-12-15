@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/cool-japan"><img src="https://avatars.githubusercontent.com/u/75523087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cool-japan"><b>KitaSan</b></a><br><sub>&#64;cool-japan</sub></td>
-<td align="right"><b>337</b></td>
+<td align="right"><b>338</b></td>
 <td align="right">58</td>
 <td><sub>Estonia</sub></td>
 </tr>
@@ -745,7 +745,7 @@
 | 111 | [Alex Kmoch](https://github.com/allixender) <sub>&#64;allixender</sub> | **89** | 115 | <sub>Estonia</sub> |
 | 112 | [Sabbir Hasan](https://github.com/sh-sabbir) <sub>&#64;sh-sabbir</sub> | **89** | 95 | <sub>Estonia</sub> |
 | 113 | [Timo Triisa](https://github.com/timotr) <sub>&#64;timotr</sub> | **89** | 18 | <sub>Tallinn, Estonia</sub> |
-| 114 | [Matt Earnshaw](https://github.com/mattearnshaw) <sub>&#64;mattearnshaw</sub> | **89** | 8 | <sub>Tartu, Estonia</sub> |
+| 114 | [Matt Earnshaw](https://github.com/mattearnshaw) <sub>&#64;mattearnshaw</sub> | **88** | 8 | <sub>Tartu, Estonia</sub> |
 | 115 | [Andreas Beger](https://github.com/andybega) <sub>&#64;andybega</sub> | **87** | 60 | <sub>Tallinn, Estonia</sub> |
 | 116 | [Avamander](https://github.com/Avamander) <sub>&#64;Avamander</sub> | **87** | 53 | <sub>Estonia</sub> |
 | 117 | [Vladimir Ivanov](https://github.com/vvsevolodovich) <sub>&#64;vvsevolodovich</sub> | **86** | 47 | <sub>Tallinn, Estonia</sub> |
@@ -779,7 +779,7 @@
 | 145 | [Romet Tagobert](https://github.com/amPerl) <sub>&#64;amPerl</sub> | **73** | 39 | <sub>Estonia</sub> |
 | 146 | [Anton Egorov](https://github.com/satyrius) <sub>&#64;satyrius</sub> | **73** | 26 | <sub>Tallinn, Estonia</sub> |
 | 147 | [Leo Nikkilä](https://github.com/lnikkila) <sub>&#64;lnikkila</sub> | **73** | 15 | <sub>Tallinn, Estonia</sub> |
-| 148 | [Arti Zirk](https://github.com/artizirk) <sub>&#64;artizirk</sub> | **72** | 113 | <sub>Tallinn, Estonia</sub> |
+| 148 | [Arti Zirk](https://github.com/artizirk) <sub>&#64;artizirk</sub> | **72** | 114 | <sub>Tallinn, Estonia</sub> |
 | 149 | [Harry Kodua](https://github.com/n1md7) <sub>&#64;n1md7</sub> | **72** | 78 | <sub>Estonia</sub> |
 | 150 | [Andres Vahter](https://github.com/andresv) <sub>&#64;andresv</sub> | **72** | 74 | <sub>Estonia</sub> |
 | 151 | [Kaido Järvemets](https://github.com/Kaidja) <sub>&#64;Kaidja</sub> | **72** | 17 | <sub>Estonia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,482 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 1,563 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 163</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -793,17 +793,17 @@
 | 159 | [Saniasan&#95;sgn](https://github.com/saniasan-sgn) <sub>&#64;saniasan-sgn</sub> | **18** | 1 | <sub>Dakar - Senegal</sub> |
 | 160 | [Moustapha](https://github.com/moustaphadiakhate) <sub>&#64;moustaphadiakhate</sub> | **17** | 68 | <sub>senegal</sub> |
 | 161 | [Espéra AWO](https://github.com/esperaking81) <sub>&#64;esperaking81</sub> | **17** | 56 | <sub>Dakar, Senegal</sub> |
-| 162 | [Mouhamed Bakhoum](https://github.com/Mouhamed-B) <sub>&#64;Mouhamed-B</sub> | **17** | 51 | <sub>Dakar, Senegal</sub> |
-| 163 | [Ibrahima Gaye](https://github.com/ibstelix) <sub>&#64;ibstelix</sub> | **17** | 49 | <sub>Dakar/Senegal</sub> |
-| 164 | [Serigne Mbacke KA](https://github.com/serignembackeka) <sub>&#64;serignembackeka</sub> | **17** | 49 | <sub>Senegal, Dakar</sub> |
-| 165 | [Ousmane DIENE](https://github.com/electron44) <sub>&#64;electron44</sub> | **17** | 34 | <sub>Dakar ,Senegal</sub> |
-| 166 | [Docko](https://github.com/dockoS) <sub>&#64;dockoS</sub> | **17** | 24 | <sub>Senegal,Dakar</sub> |
-| 167 | [Mouhamadou Moustapha FALL](https://github.com/Mmf45) <sub>&#64;Mmf45</sub> | **17** | 9 | <sub>Senegal,Dakar</sub> |
-| 168 | [Papa Seynou Sy NDIAYE](https://github.com/MiceBishop) <sub>&#64;MiceBishop</sub> | **17** | 3 | <sub>Dakar, Senegal</sub> |
-| 169 | [Cheikh Tidiane DIOP](https://github.com/Scorpion160) <sub>&#64;Scorpion160</sub> | **17** | 2 | <sub>senegal</sub> |
-| 170 | [Obasi Christogonus](https://github.com/christogonus) <sub>&#64;christogonus</sub> | **16** | 98 | <sub>Dakar, Senegal</sub> |
-| 171 | [ousseinii](https://github.com/ousseinii) <sub>&#64;ousseinii</sub> | **16** | 57 | <sub>Dakar, Senegal</sub> |
-| 172 | [Babacar NDIAYE](https://github.com/Babs95) <sub>&#64;Babs95</sub> | **16** | 50 | <sub>Dakar,Senegal</sub> |
+| 162 | [Ibrahima Gaye](https://github.com/ibstelix) <sub>&#64;ibstelix</sub> | **17** | 49 | <sub>Dakar/Senegal</sub> |
+| 163 | [Serigne Mbacke KA](https://github.com/serignembackeka) <sub>&#64;serignembackeka</sub> | **17** | 49 | <sub>Senegal, Dakar</sub> |
+| 164 | [Ousmane DIENE](https://github.com/electron44) <sub>&#64;electron44</sub> | **17** | 34 | <sub>Dakar ,Senegal</sub> |
+| 165 | [Docko](https://github.com/dockoS) <sub>&#64;dockoS</sub> | **17** | 24 | <sub>Senegal,Dakar</sub> |
+| 166 | [Mouhamadou Moustapha FALL](https://github.com/Mmf45) <sub>&#64;Mmf45</sub> | **17** | 9 | <sub>Senegal,Dakar</sub> |
+| 167 | [Papa Seynou Sy NDIAYE](https://github.com/MiceBishop) <sub>&#64;MiceBishop</sub> | **17** | 3 | <sub>Dakar, Senegal</sub> |
+| 168 | [Cheikh Tidiane DIOP](https://github.com/Scorpion160) <sub>&#64;Scorpion160</sub> | **17** | 2 | <sub>senegal</sub> |
+| 169 | [Obasi Christogonus](https://github.com/christogonus) <sub>&#64;christogonus</sub> | **16** | 98 | <sub>Dakar, Senegal</sub> |
+| 170 | [ousseinii](https://github.com/ousseinii) <sub>&#64;ousseinii</sub> | **16** | 57 | <sub>Dakar, Senegal</sub> |
+| 171 | [Babacar NDIAYE](https://github.com/Babs95) <sub>&#64;Babs95</sub> | **16** | 51 | <sub>Dakar,Senegal</sub> |
+| 172 | [Mouhamed Bakhoum](https://github.com/Mouhamed-B) <sub>&#64;Mouhamed-B</sub> | **16** | 51 | <sub>Dakar, Senegal</sub> |
 | 173 | [Thierno Ibrahima Lo](https://github.com/thiere18) <sub>&#64;thiere18</sub> | **16** | 46 | <sub>Senegal</sub> |
 | 174 | [Cheikh](https://github.com/Cheikh785) <sub>&#64;Cheikh785</sub> | **16** | 36 | <sub>Dakar - Senegal</sub> |
 | 175 | [Moussa Aminata Gueye](https://github.com/kalah26) <sub>&#64;kalah26</sub> | **16** | 33 | <sub>Dakar, Senegal</sub> |

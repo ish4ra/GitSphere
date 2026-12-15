@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,21 +123,21 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/KhanbalaRashidov"><img src="https://avatars.githubusercontent.com/u/50279392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhanbalaRashidov"><b>Khanbala Rashidov</b></a><br><sub>&#64;KhanbalaRashidov</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">185</td>
 <td><sub>Baku/Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/NijatZeynalov"><img src="https://avatars.githubusercontent.com/u/31247506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NijatZeynalov"><b>Nijat Zeynalov</b></a><br><sub>&#64;NijatZeynalov</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>333</b></td>
 <td align="right">101</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/hmd37"><img src="https://avatars.githubusercontent.com/u/168060829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmd37"><b>Ahmad Allahverdiyev</b></a><br><sub>&#64;hmd37</sub></td>
-<td align="right"><b>323</b></td>
+<td align="right"><b>322</b></td>
 <td align="right">24</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
@@ -786,11 +786,11 @@
 | 152 | [Anar Safarov](https://github.com/anarsafar) <sub>&#64;anarsafar</sub> | **62** | 1 | <sub>Azerbaijan Baku</sub> |
 | 153 | [Farid Yusifzadeh](https://github.com/FaridYusifzadeh) <sub>&#64;FaridYusifzadeh</sub> | **61** | 74 | <sub>Azerbaijan, Baku</sub> |
 | 154 | [Nigar](https://github.com/NigarMovsumova) <sub>&#64;NigarMovsumova</sub> | **61** | 71 | <sub>Baku, Azerbaijan</sub> |
-| 155 | [Zaman Kazimov](https://github.com/kazimovzaman2) <sub>&#64;kazimovzaman2</sub> | **60** | 93 | <sub>Azerbaijan</sub> |
-| 156 | [UlviParviz](https://github.com/UlviParviz) <sub>&#64;UlviParviz</sub> | **60** | 29 | <sub>Baku, Azerbaijan</sub> |
-| 157 | [Murad Imanbayli](https://github.com/muradimanbayli) <sub>&#64;muradimanbayli</sub> | **60** | 21 | <sub>Baku , Azerbaijan</sub> |
-| 158 | [Toghrul Mirzayev](https://github.com/ToghrulMr) <sub>&#64;ToghrulMr</sub> | **60** | 11 | <sub>Baku Azerbaijan</sub> |
-| 159 | [BabakMammadli](https://github.com/verticaio) <sub>&#64;verticaio</sub> | **59** | 132 | <sub>Baku, Azerbaijan</sub> |
+| 155 | [UlviParviz](https://github.com/UlviParviz) <sub>&#64;UlviParviz</sub> | **60** | 29 | <sub>Baku, Azerbaijan</sub> |
+| 156 | [Murad Imanbayli](https://github.com/muradimanbayli) <sub>&#64;muradimanbayli</sub> | **60** | 21 | <sub>Baku , Azerbaijan</sub> |
+| 157 | [Toghrul Mirzayev](https://github.com/ToghrulMr) <sub>&#64;ToghrulMr</sub> | **60** | 11 | <sub>Baku Azerbaijan</sub> |
+| 158 | [BabakMammadli](https://github.com/verticaio) <sub>&#64;verticaio</sub> | **59** | 132 | <sub>Baku, Azerbaijan</sub> |
+| 159 | [Zaman Kazimov](https://github.com/kazimovzaman2) <sub>&#64;kazimovzaman2</sub> | **59** | 93 | <sub>Azerbaijan</sub> |
 | 160 | [leyla](https://github.com/leylakhalilli) <sub>&#64;leylakhalilli</sub> | **59** | 27 | <sub>Azerbaijan Baku</sub> |
 | 161 | [Rashad Amirjanov](https://github.com/amirashad) <sub>&#64;amirashad</sub> | **59** | 16 | <sub>Azerbaijan, Baku</sub> |
 | 162 | [Kenan Mamedov](https://github.com/Kenan2000) <sub>&#64;Kenan2000</sub> | **59** | 15 | <sub>Azerbaijan, Baku</sub> |

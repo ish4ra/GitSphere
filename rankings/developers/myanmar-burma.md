@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 131</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 136</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -859,7 +859,7 @@
 | 225 | [Kyaw Nyein ( KN Metal Fabrication )](https://github.com/kyawnyein8-sudo) <sub>&#64;kyawnyein8-sudo</sub> | **25** | 12 | <sub>Yangon, Myanmar</sub> |
 | 226 | [Naing Linn Phyo](https://github.com/nainglinnphyo) <sub>&#64;nainglinnphyo</sub> | **25** | 0 | <sub>Yangon</sub> |
 | 227 | [rgn4652638rgn9536903rgn5075169](https://github.com/rgn9536903tun) <sub>&#64;rgn9536903tun</sub> | **25** | 0 | <sub>myanmar</sub> |
-| 228 | [Thant Ko Zaw](https://github.com/thantko20) <sub>&#64;thantko20</sub> | **24** | 100 | <sub>Yangon, Myanmar.</sub> |
+| 228 | [Thant Ko Zaw](https://github.com/thantko20) <sub>&#64;thantko20</sub> | **24** | 101 | <sub>Yangon, Myanmar.</sub> |
 | 229 | [Htet Zarni](https://github.com/retardH) <sub>&#64;retardH</sub> | **24** | 48 | <sub>Yangon, Myanmar</sub> |
 | 230 | [Retro](https://github.com/retrouser955) <sub>&#64;retrouser955</sub> | **24** | 46 | <sub>Yangon, Myanmar</sub> |
 | 231 | [Hein Zin](https://github.com/heinzin) <sub>&#64;heinzin</sub> | **24** | 44 | <sub>Yangon,Burma(Myanmar)</sub> |

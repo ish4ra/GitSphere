@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cayman-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 306</sub></a> | <a href="./contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 79</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cayman-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 306</sub></a> | <a href="./contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 80</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/OceanTroop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OceanTroop/orca-one"><b>OceanTroop/orca-one</b></a> <sub>archived</sub><br><sub>A collection of alternatives for running Flipper Zero functions on more affordable devices such as M5Stack, Liligo and…</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">26</td>
 <td>C++</td>
 </tr>
@@ -739,7 +739,7 @@
 | Solidity | 7 | ██▊ | 599 | #18 <a href="https://github.com/berachain/offchain-sdk">berachain/offchain-sdk</a> |
 | Python | 6 | ██▍ | 680 | #11 <a href="https://github.com/gitcoinco/kudosbadges">gitcoinco/kudosbadges</a> |
 | Rust | 4 | █▋ | 1.3k | #2 <a href="https://github.com/paean-ai/deeptide">paean-ai/deeptide</a> |
-| C++ | 2 | ▊ | 499 | #8 <a href="https://github.com/OceanTroop/orca-one">OceanTroop/orca-one</a> |
+| C++ | 2 | ▊ | 498 | #8 <a href="https://github.com/OceanTroop/orca-one">OceanTroop/orca-one</a> |
 | HTML | 2 | ▊ | 244 | #13 <a href="https://github.com/gitcoinco/creative">gitcoinco/creative</a> |
 | Jupyter Notebook | 2 | ▊ | 88 | #40 <a href="https://github.com/gitcoinco/gitcoin_cadcad_model">gitcoinco/gitcoin&#95;cadcad&#95;model</a> |
 | Ruby | 1 | ▍ | 381 | #7 <a href="https://github.com/gitcoinco/code_fund_ads">gitcoinco/code&#95;fund&#95;ads</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 140</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/mrluc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrluc/peerage"><b>mrluc/peerage</b></a><br><sub>Easy Elixir clusters, pluggable discovery. DNS-based (Kubernetes, Weave), UDP multicast, others.</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>397</b></td>
 <td align="right">19</td>
 <td>Elixir</td>
 </tr>
@@ -744,7 +744,7 @@
 | C# | 3 | █▋ | 2.4k | #3 <a href="https://github.com/Carlos487/awesome-wpf">Carlos487/awesome-wpf</a> |
 | Go | 3 | █▋ | 730 | #22 <a href="https://github.com/dmgk/faker">dmgk/faker</a> |
 | Rust | 2 | █▏ | 19k | #1 <a href="https://github.com/eythaann/Seelen-UI">eythaann/Seelen-UI</a> |
-| Elixir | 2 | █▏ | 557 | #21 <a href="https://github.com/mrluc/peerage">mrluc/peerage</a> |
+| Elixir | 2 | █▏ | 556 | #21 <a href="https://github.com/mrluc/peerage">mrluc/peerage</a> |
 | Ruby | 2 | █▏ | 281 | #38 <a href="https://github.com/olabini/paipr">olabini/paipr</a> |
 | Jupyter Notebook | 2 | █▏ | 192 | #73 <a href="https://github.com/Magody/Umaplay">Magody/Umaplay</a> |
 | Objective-C | 1 | ▌ | 209 | #35 <a href="https://github.com/darwin-morocho/flutter-facebook-auth">darwin-morocho/flutter-facebook-auth</a> |

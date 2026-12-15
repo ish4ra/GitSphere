@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 562</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 564</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 159</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/laudarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laudarch/ANDRAX-Mobile-Pentest"><b>laudarch/ANDRAX-Mobile-Pentest</b></a><br><sub>ANDRAX The first and unique Penetration Testing platform for Android smartphones</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>129</b></td>
 <td align="right">138</td>
 <td>JavaScript</td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/RedHatPentester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB"><b>RedHatPentester/DIGITAL-FORENSICS-CTF-LAB</b></a><br><sub>Custom Built Digital Forensics Labs</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>112</b></td>
 <td align="right">17</td>
 <td>HTML</td>
 </tr>
@@ -661,66 +661,66 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/nonydev27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nonydev27/knust-java-hub"><b>nonydev27/knust-java-hub</b></a><br><sub>All assignments, trials and whatsoever past questions and co are here.</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">7</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/Clifftech123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clifftech123/CliffTechYouTube"><b>Clifftech123/CliffTechYouTube</b></a><br><sub>CliffTech YouTube code repository! This is the one-stop destination for all the code snippets, projects, and tutorials…</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">16</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/iamEtornam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamEtornam/ProjectMgtTool_Flutter_Desktop"><b>iamEtornam/ProjectMgtTool&#95;Flutter&#95;Desktop</b></a></td>
 <td align="right"><b>39</b></td>
 <td align="right">8</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/stylebender"><b>blackmann/stylebender</b></a><br><sub>No code style generator for fast moving indie web developers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/qbentil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qbentil/genuis-weather-app"><b>qbentil/genuis-weather-app</b></a></td>
 <td align="right"><b>38</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/thedumbtechguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedumbtechguy/Folio"><b>thedumbtechguy/Folio</b></a><br><sub>A Page based navigation framework for Android with a simplified lifecycle and easy transition animations.</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">5</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Netcode-Hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Netcode-Hub/DemoMauiHybridJWTAuthenticationAndAuthorization"><b>Netcode-Hub/DemoMauiHybridJWTAuthenticationAndAuthorization</b></a><br><sub>.Net Maui Blazor Hybrid &#124; Role-Based JWT Authentication and Authorization using Web API with SQLite Database</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">9</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/iykex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iykex/android_system_extraction_and_repack_tool"><b>iykex/android&#95;system&#95;extraction&#95;and&#95;repack&#95;tool</b></a><br><sub>For the Unpack &amp; Repack of system.new.dat of android(5.0/5.1 - 7.0/7.1); with file&#95;context.bin conversion.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">16</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/WhatsApp-Clone-With-Flet"><b>1mrnewton/WhatsApp-Clone-With-Flet</b></a></td>
 <td align="right"><b>35</b></td>
 <td align="right">15</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Netcode-Hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Netcode-Hub/DemoConnectMauiAppToDotNet8DefaultAuthAPIEnpointSolution"><b>Netcode-Hub/DemoConnectMauiAppToDotNet8DefaultAuthAPIEnpointSolution</b></a><br><sub>.NET 8 Core Web API Authentication in Maui App: Effortless User Login &amp; Registration with Tokens! 🚀</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">11</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -738,12 +738,12 @@
 | PHP | 10 | █████ | 1.4k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
 | Python | 8 | ████ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
 | No language detected | 8 | ████ | 892 | #12 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
-| Java | 7 | ███▌ | 820 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
-| C# | 5 | ██▌ | 291 | #31 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
+| Java | 8 | ████ | 860 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
+| C# | 4 | ██ | 256 | #31 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
 | Go | 3 | █▌ | 317 | #28 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
 | CSS | 3 | █▌ | 197 | #43 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
 | C++ | 2 | █ | 351 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
-| HTML | 2 | █ | 179 | #35 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
+| HTML | 2 | █ | 180 | #35 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
 | Rust | 2 | █ | 149 | #42 <a href="https://github.com/1mrnewton/cutlass">1mrnewton/cutlass</a> |
 | Shell | 2 | █ | 125 | #51 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
 | Lua | 1 | ▌ | 247 | #13 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 35 stars; 150 attributed candidates are tracked.
-- 119 multi-repository owners are queued for expansion.
+- 118 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

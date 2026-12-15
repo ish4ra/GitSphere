@@ -5,7 +5,7 @@
 "country": {"code":"SR","name":"Suriname","slug":"suriname"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":267,"measuredAccounts":184,"measurementBacklog":83,"window":{"from":"2025-12-13T23:00:00Z","to":"2026-12-13T23:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":33,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":267,"measuredAccounts":189,"measurementBacklog":78,"window":{"from":"2025-12-13T23:00:00Z","to":"2026-12-13T23:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":33,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI1ODkyNDgw","login":"rafageist","name":"Rafa Rodríguez","url":"https://github.com/rafageist","avatarUrl":"https://avatars.githubusercontent.com/u/25892480?s=80&v=4","followers":27,"publicRepos":46,"location":"Paramaribo, Suriname","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13","contributions":{"public":33858,"commits":29894,"pullRequests":3583,"reviews":11,"issues":369,"repositories":1,"windowFrom":"2025-12-13T23:00:00Z","windowTo":"2026-12-13T23:00:00Z","measuredOn":"2026-12-13"}},
   {"rank":2,"id":"MDQ6VXNlcjg4Mzg4MDM=","login":"ragnarok22","name":"Reinier Hernández","url":"https://github.com/ragnarok22","avatarUrl":"https://avatars.githubusercontent.com/u/8838803?s=80&v=4","followers":120,"publicRepos":129,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":3020,"commits":2738,"pullRequests":122,"reviews":2,"issues":120,"repositories":38,"windowFrom":"2025-12-13T07:00:00Z","windowTo":"2026-12-13T07:00:00Z","measuredOn":"2026-12-13"}},
@@ -85,8 +85,8 @@
   {"rank":76,"id":"U_kgDOBbrLPQ","login":"tadhq","name":"TAD HQ","url":"https://github.com/tadhq","avatarUrl":"https://avatars.githubusercontent.com/u/96127805?s=80&v=4","followers":0,"publicRepos":3,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-08T13:00:00Z","windowTo":"2026-12-08T13:00:00Z","measuredOn":"2026-12-08"}},
   {"rank":77,"id":"MDQ6VXNlcjg5MTA4NDU1","login":"Tim-Infinitri","name":"Tim","url":"https://github.com/Tim-Infinitri","avatarUrl":"https://avatars.githubusercontent.com/u/89108455?s=80&v=4","followers":0,"publicRepos":3,"location":"Paramaribo, Suriname","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-10","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-09T00:00:00Z","windowTo":"2026-12-09T00:00:00Z","measuredOn":"2026-12-09"}}
 ],
-"contentHash": "b422f2a8ebbb87fe",
-"updatedAt": "2026-12-15T15:35:02.289Z",
+"contentHash": "54e372ff936f344f",
+"updatedAt": "2026-12-15T16:16:26.967Z",
 "verifiedOn": "2026-12-01",
-"generatedAt": "2026-12-15T15:35:02.289Z"
+"generatedAt": "2026-12-15T16:16:26.967Z"
 }

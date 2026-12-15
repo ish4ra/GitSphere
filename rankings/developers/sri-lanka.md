@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Mavros-Lykos"><img src="https://avatars.githubusercontent.com/u/87313168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mavros-Lykos"><b>Charaka Hashan</b></a><br><sub>&#64;Mavros-Lykos</sub></td>
-<td align="right"><b>349</b></td>
+<td align="right"><b>348</b></td>
 <td align="right">56</td>
 <td><sub>Veyangoda, Sri Lanka</sub></td>
 </tr>
@@ -375,14 +375,14 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/lahiruroot"><img src="https://avatars.githubusercontent.com/u/45584797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahiruroot"><b>Lahiru Udawaththa</b></a><br><sub>&#64;lahiruroot</sub></td>
-<td align="right"><b>330</b></td>
-<td align="right">201</td>
+<td align="right"><b>331</b></td>
+<td align="right">202</td>
 <td><sub>Colombo - Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/MoviniGayaraa"><img src="https://avatars.githubusercontent.com/u/125722056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoviniGayaraa"><b>Movini Gayara</b></a><br><sub>&#64;MoviniGayaraa</sub></td>
-<td align="right"><b>323</b></td>
+<td align="right"><b>322</b></td>
 <td align="right">27</td>
 <td><sub>Galle,Sri Lanka</sub></td>
 </tr>
@@ -409,22 +409,22 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/fancygazatte-ai"><img src="https://avatars.githubusercontent.com/u/237122448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fancygazatte-ai"><b>KKP</b></a><br><sub>&#64;fancygazatte-ai</sub></td>
+<td align="right"><b>318</b></td>
+<td align="right">2</td>
+<td><sub>SRI LANKA</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/udarasan"><img src="https://avatars.githubusercontent.com/u/73924968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/udarasan"><b>Udara San</b></a><br><sub>&#64;udarasan</sub></td>
 <td align="right"><b>317</b></td>
 <td align="right">112</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
-<td><a href="https://github.com/fancygazatte-ai"><img src="https://avatars.githubusercontent.com/u/237122448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fancygazatte-ai"><b>KKP</b></a><br><sub>&#64;fancygazatte-ai</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">2</td>
-<td><sub>SRI LANKA</sub></td>
-</tr>
-<tr>
 <td align="right">58</td>
 <td><a href="https://github.com/DidulaGamage-lk"><img src="https://avatars.githubusercontent.com/u/174726133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DidulaGamage-lk"><b>Didula Gamage</b></a><br><sub>&#64;DidulaGamage-lk</sub></td>
-<td align="right"><b>316</b></td>
+<td align="right"><b>315</b></td>
 <td align="right">28</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -1489,7 +1489,7 @@
 | 831 | [Deshitha Gallage](https://github.com/deshithagallage) <sub>&#64;deshithagallage</sub> | **40** | 19 | <sub>Sri Lanka</sub> |
 | 832 | [Isira Adithya](https://github.com/isira-adithya) <sub>&#64;isira-adithya</sub> | **40** | 16 | <sub>Badulla, Sri Lanka</sub> |
 | 833 | [Dineth Sethsara✅](https://github.com/Dinaaofficial) <sub>&#64;Dinaaofficial</sub> | **40** | 12 | <sub>Sri Lanka</sub> |
-| 834 | [Madusanka Premaratne](https://github.com/madusankapremaratne) <sub>&#64;madusankapremaratne</sub> | **39** | 166 | <sub>Sri Lanka</sub> |
+| 834 | [Madusanka Premaratne](https://github.com/madusankapremaratne) <sub>&#64;madusankapremaratne</sub> | **39** | 167 | <sub>Sri Lanka</sub> |
 | 835 | [Kavith Lokuhewage](https://github.com/kaviththiranga) <sub>&#64;kaviththiranga</sub> | **39** | 143 | <sub>Sri Lanka</sub> |
 | 836 | [Lahiru De Silva](https://github.com/NomadXD) <sub>&#64;NomadXD</sub> | **39** | 142 | <sub>Sri Lanka</sub> |
 | 837 | [Namila Bandara](https://github.com/namila007) <sub>&#64;namila007</sub> | **39** | 111 | <sub>Sri Lanka</sub> |
